@@ -5,9 +5,13 @@ from __future__ import annotations
 
 import io
 import json
+import os
+import subprocess
+import sys
 import time
 import zipfile
 from datetime import timedelta
+from pathlib import Path
 
 import httpx
 import jwt
@@ -128,6 +132,23 @@ def test_malformed_stripe_settings_are_reported_without_echoing_them(over, fragm
 def test_a_misspelled_payment_provider_does_not_silently_disable_billing():
     assert any("PAYMENT_PROVIDER" in p for p in production_problems(prod(PAYMENT_PROVIDER="strip")))
     assert production_problems(prod(PAYMENT_PROVIDER="")) == []
+
+
+def _fresh_import(extra_env: dict) -> subprocess.CompletedProcess:
+    env = {**os.environ, "ENVIRONMENT": "production", "SECRET_KEY": "s" * 48, "DATABASE_URL": "postgresql+psycopg://svc_app:Zk3n-Vq9x-Lm2p-Tr7w@/anatova?host=/cloudsql/p:r:i",
+           "CORS_ORIGINS": "https://app.example.com", "FRONTEND_URL": "https://app.example.com", "BACKEND_URL": "https://app.example.com", "AUTO_CREATE_TABLES": "false",
+           "RATE_LIMIT_ENABLED": "true", "PAYMENT_PROVIDER": "", "STRIPE_SECRET_KEY": "", "STRIPE_WEBHOOK_SECRET": "", "STRIPE_PRICE_PRO": "", "STRIPE_PRICE_PREMIUM": "", **extra_env}
+    return subprocess.run([sys.executable, "-c", "import app.main"], cwd=Path(__file__).resolve().parents[1], env=env, capture_output=True, text=True, timeout=120)
+
+
+def test_the_application_boots_in_production_with_an_admin_account_configured():
+    """Regression (found by the deployment pre-flight): validating ADMIN_PASSWORD during start-up imported app.core.security while
+    app.core.config was still initialising -> circular ImportError, so no production deployment with ADMIN_EMAIL/ADMIN_PASSWORD could start.
+    An import-order bug only shows in a fresh interpreter, so this test starts one."""
+    ok = _fresh_import({"ADMIN_EMAIL": "ops@example.com", "ADMIN_PASSWORD": "Str0ng-Adm1n-Passw0rd!"})
+    assert ok.returncode == 0, ok.stderr[-600:]
+    weak = _fresh_import({"ADMIN_EMAIL": "ops@example.com", "ADMIN_PASSWORD": "password"})  # ... and the validator still refuses a weak one, with its own message
+    assert weak.returncode != 0 and "ADMIN_PASSWORD is too weak" in weak.stderr and "circular" not in weak.stderr
 
 
 def test_simulated_billing_is_never_a_fallback_in_production(monkeypatch):

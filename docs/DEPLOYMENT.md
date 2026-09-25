@@ -44,7 +44,7 @@ Provider keys are read from your shell environment when you run `secrets` (for e
 
 The Cloud Run service runs with: `--no-cpu-throttling` (background embedding/indexing threads keep running between requests), `--min-instances 1` (no cold start on chat), `--cpu-boost`, `--concurrency 40`, `--timeout 300` (long research answers), a dedicated service account with only `cloudsql.client` and `secretmanager.secretAccessor`, and `--add-cloudsql-instances` (Unix-socket connection; no public database IP required).
 
-Environment set by the script: `ENVIRONMENT=production`, `LOG_FORMAT=json`, `STORE_UPLOADED_FILES=false` (Cloud Run's disk is ephemeral — extracted text and embeddings live in PostgreSQL), `OLLAMA_BASE_URL=` (empty disables Ollama; there is no Ollama in the cloud), `EMBEDDING_PROVIDER=gemini` by default (hosted embeddings; local `bge-m3` on a CPU is far too slow for production), `TRUSTED_PROXY_COUNT=1`, `PAYMENTS_MODE=disabled` until you deliberately enable a provider.
+Environment set by the script: `ENVIRONMENT=production`, `LOG_FORMAT=json`, `STORE_UPLOADED_FILES=false` (Cloud Run's disk is ephemeral — extracted text and embeddings live in PostgreSQL), `OLLAMA_BASE_URL=` (empty disables Ollama; there is no Ollama in the cloud), `EMBEDDING_PROVIDER=local` by default (offline hashing embeddings: works without any embedding key, lower retrieval quality; set `gemini` or `openai` when you decide on hosted embeddings, and re-index — local `bge-m3` on a CPU is far too slow for production), `TRUSTED_PROXY_COUNT=1`, `PAYMENTS_MODE=disabled` until you deliberately enable a provider.
 
 ### DNS
 

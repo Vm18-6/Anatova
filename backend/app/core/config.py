@@ -254,7 +254,7 @@ def production_problems(s: Settings) -> list[str]:
     if s.AUTO_CREATE_TABLES:
         p.append("AUTO_CREATE_TABLES must be false: apply schema changes with Alembic migrations.")
     if s.ADMIN_EMAIL and s.ADMIN_PASSWORD:
-        from app.core.security import validate_password_strength
+        from app.core.passwords import validate_password_strength
 
         err = validate_password_strength(s.ADMIN_PASSWORD)
         if err:

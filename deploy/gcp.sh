@@ -98,7 +98,7 @@ cmd_deploy() {
   env="$env;TRUSTED_PROXY_COUNT=${TRUSTED_PROXY_COUNT:-1};DB_POOL_SIZE=$DB_POOL_SIZE;DB_MAX_OVERFLOW=$DB_MAX_OVERFLOW"
   env="$env;OLLAMA_BASE_URL=;PAYMENTS_MODE=disabled;PAYMENT_PROVIDER=${PAYMENT_PROVIDER:-}"
   env="$env;STRIPE_PRICE_PRO=${STRIPE_PRICE_PRO:-};STRIPE_PRICE_PREMIUM=${STRIPE_PRICE_PREMIUM:-};PADDLE_PRICE_PRO=${PADDLE_PRICE_PRO:-};PADDLE_PRICE_PREMIUM=${PADDLE_PRICE_PREMIUM:-}"
-  env="$env;PADDLE_ENVIRONMENT=${PADDLE_ENVIRONMENT:-sandbox};EMBEDDING_PROVIDER=${EMBEDDING_PROVIDER:-gemini}"
+  env="$env;PADDLE_ENVIRONMENT=${PADDLE_ENVIRONMENT:-sandbox};EMBEDDING_PROVIDER=${EMBEDDING_PROVIDER:-local}"
   env="$env;ADMIN_EMAIL=${ADMIN_EMAIL:-};SEARCH_PROVIDER=${SEARCH_PROVIDER:-pubmed};NCBI_EMAIL=${NCBI_EMAIL:-}"
   # --no-cpu-throttling: background embedding/indexing threads keep running between requests. --min-instances 1: no cold start for chat.
   gcloud run deploy "$SERVICE" --image "$IMAGE" --region "$REGION" --project "$PROJECT" --service-account "$sa" --allow-unauthenticated \

@@ -3,7 +3,6 @@ from __future__ import annotations
 import base64
 import hashlib
 import hmac
-import re
 import secrets
 import uuid
 from datetime import datetime, timedelta, timezone
@@ -12,8 +11,7 @@ import bcrypt
 import jwt
 
 from app.core.config import settings
-
-PASSWORD_MIN_LEN = 10
+from app.core.passwords import PASSWORD_MIN_LEN, validate_password_strength  # noqa: F401  (re-exported; defined without a config dependency)
 
 
 def utcnow() -> datetime:
@@ -39,17 +37,6 @@ def verify_password(password: str, hashed: str) -> bool:
         return bcrypt.checkpw(_prehash(password), hashed.encode("ascii"))
     except (ValueError, TypeError):
         return False
-
-
-def validate_password_strength(password: str) -> str | None:
-    if len(password) < PASSWORD_MIN_LEN:
-        return f"Password must be at least {PASSWORD_MIN_LEN} characters."
-    if len(password) > 256:
-        return "Password is too long."
-    classes = sum(bool(re.search(p, password)) for p in (r"[a-z]", r"[A-Z]", r"\d", r"[^\w\s]"))
-    if classes < 3:
-        return "Password must contain at least three of: lowercase, uppercase, digit, symbol."
-    return None
 
 
 def create_access_token(user_id: str, role: str, token_version: int = 0) -> tuple[str, datetime]:
