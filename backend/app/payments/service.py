@@ -217,6 +217,12 @@ def apply_event(db: Session, ev: NormalizedEvent) -> tuple[str, str | None, str 
     if ev.kind == "ignored":
         return "not_relevant", None, None
     user_id = _resolve_user(db, ev)
+    if not user_id and ev.user_hint and ev.kind in ("payment_failed", "payment_succeeded") and db.get(User, ev.user_hint):
+        # Stripe does not order deliveries: an invoice can arrive before any event that links this subscription/customer to the user.
+        # The subscription metadata (written by our own checkout, delivered under a verified signature) tells us who it is for, so the
+        # delivery is acknowledged instead of failing with 500. Nothing is applied: no stored link proves the subscription is theirs yet,
+        # and the subscription events that follow carry the authoritative state (status, plan, period).
+        return "awaiting_subscription", ev.user_hint, None
     if ev.kind == "customer_link":
         if not user_id:
             raise LookupError("cannot resolve user for customer link")
@@ -293,7 +299,7 @@ def process_webhook(db: Session, provider_name: str, payload: bytes, headers: Ma
     try:
         outcome, user_id, sub_id = apply_event(db, ev)
         row = db.get(PaymentEvent, row_id)
-        row.status = "processed" if outcome not in ("not_relevant", "stale_ignored", "other_subscription_ignored", "not_applicable", "no_subscription") else "ignored"
+        row.status = "processed" if outcome not in ("not_relevant", "stale_ignored", "other_subscription_ignored", "not_applicable", "no_subscription", "awaiting_subscription") else "ignored"
         row.outcome, row.user_id, row.subscription_id, row.processed_at, row.error = outcome, user_id, sub_id, utcnow(), ""
         db.commit()  # subscription changes, audit rows and the event record become durable together
         logger.info("billing event %s (%s) -> %s", ev.event_id, ev.event_type, outcome)

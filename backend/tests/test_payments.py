@@ -617,6 +617,124 @@ def test_a_refund_that_revoked_access_still_blocks_older_subscription_events(cli
     assert r["outcome"] == "stale_ignored" and plan_of(client, student) == "FREE"
 
 
+# ----------------------------------------------------------------------------- invoice arrives before any event that identifies the user
+
+
+def _inv_meta(uid: str | None, shape: str = "parent", *, sub="sub_1", cust="cus_1", iid="in_h", end: int | None = None) -> dict:
+    """A subscription invoice as Stripe sends it, with the subscription metadata in different places (see stripe_provider._invoice_user_hint)."""
+    now = int(time.time())
+    meta = {"user_id": uid, "plan": "PRO"} if uid else {}
+    line = {"period": {"start": now, "end": end or now + 30 * 86400}, "metadata": meta if shape == "line" else {}}
+    inv: dict = {"id": iid, "customer": cust, "lines": {"data": [line]}}
+    if shape == "parent":  # current API versions (this is the payload Stripe sent in the sandbox run)
+        inv["parent"] = {"type": "subscription_details", "quote_details": None, "subscription_details": {"subscription": sub, "metadata": meta}}
+    elif shape == "legacy":
+        inv["subscription"] = sub
+        inv["subscription_details"] = {"metadata": meta}
+    elif shape == "line":
+        inv["subscription"] = sub
+    else:
+        raise AssertionError(shape)
+    return inv
+
+
+@pytest.mark.parametrize("shape", ["parent", "legacy", "line"])
+def test_invoice_paid_before_any_linking_event_is_acknowledged_not_500(client, student, stripe_cfg, shape):
+    """The sandbox finding: invoice.paid arrived first, no stored link named the user, the handler answered 500 ('cannot resolve user')."""
+    t0 = int(time.time()) - 60
+    ev = s_evt("invoice.paid", _inv_meta(student["id"], shape), created=t0 + 1)
+    r = post_stripe(client, ev)
+    assert r.status_code == 200 and r.json()["status"] == "ignored" and r.json()["outcome"] == "awaiting_subscription"
+    with dbsession.SessionLocal() as s:
+        row = s.scalar(select(PaymentEvent).where(PaymentEvent.event_id == ev["id"]))
+        assert (row.status, row.user_id, row.attempts, row.error) == ("ignored", student["id"], 1, "")
+    sub = sub_of(student["id"])
+    assert (sub.provider, sub.provider_subscription_id, sub.plan, sub.payment_event_at) == (None, None, "FREE", None)  # nothing was applied on a hint alone
+    assert plan_of(client, student) == "FREE"
+    # the subscription events that follow carry the authoritative state
+    assert post_stripe(client, s_evt("customer.subscription.created", s_sub(student["id"], status="incomplete"), created=t0)).status_code == 200
+    assert post_stripe(client, s_evt("customer.subscription.updated", s_sub(student["id"], status="active"), created=t0 + 2)).status_code == 200
+    sub = sub_of(student["id"])
+    assert (sub.status, sub.plan, sub.provider_subscription_id) == ("active", "PRO", "sub_1") and plan_of(client, student) == "PRO"
+    assert post_stripe(client, ev, payload=body(ev)).json()["status"] == "duplicate"  # Stripe redelivering it later is harmless
+
+
+@pytest.mark.parametrize("order", [(0, 1, 2), (0, 2, 1), (1, 0, 2), (1, 2, 0), (2, 0, 1), (2, 1, 0)])
+def test_with_subscription_metadata_no_delivery_order_ever_produces_a_500(client, student, stripe_cfg, order):
+    t0 = int(time.time()) - 60
+    events = [
+        s_evt("customer.subscription.created", s_sub(student["id"], status="incomplete"), created=t0),
+        s_evt("invoice.paid", _inv_meta(student["id"]), created=t0 + 1),
+        s_evt("customer.subscription.updated", s_sub(student["id"], status="active"), created=t0 + 2),
+    ]
+    for i in order:
+        assert post_stripe(client, events[i]).status_code == 200  # no retry needed, whichever arrives first
+    sub = sub_of(student["id"])
+    assert (sub.status, sub.plan) == ("active", "PRO") and plan_of(client, student) == "PRO"
+
+
+def test_invoice_without_the_metadata_path_still_fails_until_the_subscription_is_known(client, student, stripe_cfg):
+    """No metadata on the invoice and no stored link: nothing identifies the user, so the old contract holds (500 -> Stripe retries -> 200)."""
+    t0 = int(time.time()) - 60
+    inv = s_evt("invoice.paid", _inv_meta(None, "parent"), created=t0 + 1)
+    r = post_stripe(client, inv)
+    assert r.status_code == 500
+    with dbsession.SessionLocal() as s:
+        row = s.scalar(select(PaymentEvent).where(PaymentEvent.event_id == inv["id"]))
+        assert row.status == "failed" and "cannot resolve user" in row.error
+    assert post_stripe(client, s_evt("customer.subscription.created", s_sub(student["id"]), created=t0)).status_code == 200
+    r = post_stripe(client, inv)  # Stripe's retry
+    assert r.status_code == 200 and r.json()["outcome"] == "payment_recorded"
+    assert plan_of(client, student) == "PRO"
+
+
+def test_a_metadata_user_that_does_not_exist_is_not_trusted(client, student, stripe_cfg):
+    ev = s_evt("invoice.paid", _inv_meta("00000000-0000-0000-0000-000000000000"), created=int(time.time()))
+    assert post_stripe(client, ev).status_code == 500  # unresolved, retried
+    assert sub_of(student["id"]).provider is None and plan_of(client, student) == "FREE"
+
+
+def test_stored_links_win_over_the_metadata_hint(client, student, stripe_cfg):
+    from tests.conftest import make_user
+
+    other = make_user(client, "FREE")
+    _activate(client, student)  # sub_1 / cus_1 belong to `student`
+    ev = s_evt("invoice.paid", _inv_meta(other["id"], "parent", end=int(time.time()) + 60 * 86400), created=int(time.time()) + 5)  # metadata names someone else
+    r = post_stripe(client, ev).json()
+    assert r["outcome"] == "payment_recorded"
+    assert sub_of(student["id"]).current_period_end > datetime.now(timezone.utc) + timedelta(days=55)  # applied to the linked owner
+    assert sub_of(other["id"]).provider is None and plan_of(client, other) == "FREE"
+
+
+def test_a_payment_failure_arriving_first_does_not_touch_an_unrelated_subscription_row(client, pro, stripe_cfg):
+    """An admin-granted PRO user starts a Stripe subscription; a failed first invoice arriving early must not downgrade the granted access."""
+    ev = s_evt("invoice.payment_failed", _inv_meta(pro["id"]), created=int(time.time()))
+    r = post_stripe(client, ev)
+    assert r.status_code == 200 and r.json()["outcome"] == "awaiting_subscription"
+    sub = sub_of(pro["id"])
+    assert (sub.status, sub.grace_until, sub.source) == ("active", None, "admin") and plan_of(client, pro) == "PRO"
+
+
+def test_the_metadata_path_does_not_weaken_webhook_authentication(client, student, stripe_cfg):
+    ev = s_evt("invoice.paid", _inv_meta(student["id"]))
+    assert post_stripe(client, ev, sig=stripe_sig(body(ev), "whsec_" + "z" * 24)).status_code == 400  # wrong secret
+    assert post_stripe(client, ev, t=int(time.time()) - 900).status_code == 400  # stale timestamp (replay window)
+    with dbsession.SessionLocal() as s:
+        assert s.scalar(select(func.count()).select_from(PaymentEvent).where(PaymentEvent.event_id == ev["id"])) == 0
+    assert sub_of(student["id"]).provider is None
+
+
+def test_invoice_user_hint_extraction_is_defensive():
+    p = PROVIDERS["stripe"]
+    now = datetime.now(timezone.utc)
+    for bad in ("nope", ["x"], None, {"user_id": 123}, {"user_id": ""}, {}):
+        inv = {"id": "in_x", "customer": "cus_x", "lines": {"data": [{"period": {}}]}, "parent": {"subscription_details": {"subscription": "sub_x", "metadata": bad}}}
+        assert p.normalize(s_evt("invoice.paid", inv)).user_hint is None
+    one_off = {"id": "in_z", "customer": "cus_x", "lines": {"data": [{"metadata": {"user_id": "u1"}}]}}  # no subscription: never a hint
+    assert p.normalize(s_evt("invoice.paid", one_off)).user_hint is None
+    assert p.normalize(s_evt("invoice.paid", _inv_meta("u-123"))).user_hint == "u-123" and now
+
+
 # ----------------------------------------------------------------------------- Stripe sandbox readiness (configuration shapes, no network)
 
 

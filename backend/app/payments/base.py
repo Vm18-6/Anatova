@@ -50,6 +50,7 @@ class NormalizedEvent:
     created_at: datetime
     kind: str  # subscription | payment_failed | payment_succeeded | refund | customer_link | ignored
     user_id: str | None = None
+    user_hint: str | None = None  # weaker than user_id: only used when no stored subscription/customer link identifies the user
     customer_id: str | None = None
     subscription_id: str | None = None
     email: str = ""

@@ -36,6 +36,25 @@ def flatten(data: Any, prefix: str = "") -> list[tuple[str, str]]:
     return out
 
 
+def _invoice_user_hint(invoice: dict, line: dict) -> str | None:
+    """The ANATOVA user id that our checkout wrote into the subscription's metadata, as Stripe copies it onto subscription invoices.
+
+    Newer API versions: invoice.parent.subscription_details.metadata; older: invoice.subscription_details.metadata; and the
+    subscription line item carries a copy. Only ever a fallback (see service._resolve_user); a value that is not a known user is ignored there.
+    """
+    parent = invoice.get("parent")
+    candidates = [
+        ((parent.get("subscription_details") or {}).get("metadata") if isinstance(parent, dict) else None),
+        (invoice.get("subscription_details") or {}).get("metadata") if isinstance(invoice.get("subscription_details"), dict) else None,
+        line.get("metadata") if isinstance(line, dict) else None,
+    ]
+    for meta in candidates:
+        uid = meta.get("user_id") if isinstance(meta, dict) else None
+        if isinstance(uid, str) and uid:
+            return uid
+    return None
+
+
 class StripeProvider(PaymentProvider):
     name = "stripe"
 
@@ -181,6 +200,7 @@ class StripeProvider(PaymentProvider):
             period = line.get("period") or {}
             return NormalizedEvent(
                 kind="payment_failed" if etype == "invoice.payment_failed" else "payment_succeeded", customer_id=obj.get("customer"), subscription_id=sub_id,
+                user_hint=_invoice_user_hint(obj, line) if sub_id else None,
                 period_start=from_unix(period.get("start")), period_end=from_unix(period.get("end")), **base,
             )
 
