@@ -69,7 +69,7 @@ Paid plans are bought through the configured processor (`PAYMENT_PROVIDER=stripe
 ## Testing
 
 ```powershell
-.\scripts\test.ps1              # backend hermetic (no network; 581 tests) + frontend unit tests (33) + type-check/build
+.\scripts\test.ps1              # backend hermetic (no network; 618 tests) + frontend unit tests (33) + type-check/build
 .\scripts\test.ps1 -Live        # + real-API tests (provider keys in .env; PubMed, Europe PMC)
 .\scripts\test.ps1 -E2E         # + Playwright browser tests against the running stack
 .\scripts\test.ps1 -Eval        # + AI evaluation harness (writes backend\eval\reports)

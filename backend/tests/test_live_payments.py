@@ -26,19 +26,21 @@ def _real_transport():
 
 
 def _need(name: str, *vars_: str):
-    missing = [v for v in vars_ if not os.environ.get(v)]
+    missing = [v for v in vars_ if not (os.environ.get(v) or getattr(settings, v, ""))]  # shell environment or the git-ignored .env
     if missing:
         pytest.skip(f"{name} sandbox not tested: set {', '.join(missing)}")
 
 
 def test_stripe_test_mode_customer_and_checkout_session():
-    _need("Stripe", "STRIPE_SECRET_KEY", "STRIPE_PRICE_PRO")
+    _need("Stripe", "STRIPE_SECRET_KEY", "STRIPE_PRICE_PRO", "STRIPE_PRICE_PREMIUM")
     p = PROVIDERS["stripe"]
     assert p.configured() and p.mode() == "test", "refusing to run against a live Stripe key"
     cid = p.create_customer(user_id="live-test-user", email="anatova-live-test@example.com", name="ANATOVA Live Test")
     assert cid.startswith("cus_")
     s = p.create_checkout(user_id="live-test-user", customer_id=cid, plan="PRO", success_url="https://example.com/ok", cancel_url="https://example.com/cancel")
     assert s.id.startswith("cs_test_") and s.url.startswith("https://checkout.stripe.com/")
+    s2 = p.create_checkout(user_id="live-test-user", customer_id=cid, plan="PREMIUM", success_url="https://example.com/ok", cancel_url="https://example.com/cancel")
+    assert s2.id.startswith("cs_test_") and s2.id != s.id  # both configured prices are valid recurring prices of this Stripe account
 
 
 def test_paddle_sandbox_customer_and_transaction():

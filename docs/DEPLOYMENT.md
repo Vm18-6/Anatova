@@ -58,7 +58,7 @@ Schema changes are applied by the migration job, **before** the new revision rec
 2. `./deploy/gcp.sh migrate` (fails the deploy if a migration fails; `--max-retries 0`)
 3. `./deploy/gcp.sh deploy`
 
-Migrations are written to be backward compatible with the previous release (add columns/tables/indexes first, remove later) so a rolling deploy never sees a schema it cannot read. The chain (`0001`–`0004`) was verified locally on PostgreSQL 16: `upgrade head` → `alembic check` (models == schema) → `downgrade base` → `upgrade head`. `AUTO_CREATE_TABLES` must stay `false` in production (the start-up validator refuses otherwise).
+Migrations are written to be backward compatible with the previous release (add columns/tables/indexes first, remove later) so a rolling deploy never sees a schema it cannot read. The chain (`0001`–`0005`) was verified locally on PostgreSQL 16: `upgrade head` → `alembic check` (models == schema) → `downgrade base` → `upgrade head`. `AUTO_CREATE_TABLES` must stay `false` in production (the start-up validator refuses otherwise).
 
 ## 5. Database, pooling and backups
 
@@ -69,7 +69,7 @@ Migrations are written to be backward compatible with the previous release (add 
 
 ## 6. Security posture in the cloud
 
-The application refuses to start with `ENVIRONMENT=production` and any of: a missing or shorter-than-32-character `SECRET_KEY`; a `DATABASE_URL` with the development credentials or SQLite; `CORS_ORIGINS`/`FRONTEND_URL` that are not public `https://` URLs (or contain localhost); `BACKEND_URL` not `https`; `RATE_LIMIT_ENABLED=false`; `AUTO_CREATE_TABLES=true`; a weak `ADMIN_PASSWORD`; a selected payment provider without its webhook secret; an invalid `REFRESH_COOKIE_SAMESITE`/`PADDLE_ENVIRONMENT`. All problems except the `SECRET_KEY` check are reported together in one message. `/api/metrics` is simply disabled while `METRICS_TOKEN` is empty.
+The application refuses to start with `ENVIRONMENT=production` and any of: a missing or shorter-than-32-character `SECRET_KEY`; a `DATABASE_URL` with the development credentials or SQLite; `CORS_ORIGINS`/`FRONTEND_URL` that are not public `https://` URLs (or contain localhost); `BACKEND_URL` not `https`; `RATE_LIMIT_ENABLED=false`; `AUTO_CREATE_TABLES=true`; a weak `ADMIN_PASSWORD`; `PAYMENT_PROVIDER=stripe` without its API key, webhook secret and both price ids (or a misspelled provider name); a Paddle selection without its webhook secret; an invalid `REFRESH_COOKIE_SAMESITE`/`PADDLE_ENVIRONMENT`. All problems except the `SECRET_KEY` check are reported together in one message. `/api/metrics` is simply disabled while `METRICS_TOKEN` is empty.
 
 * **Client IP / rate limits:** Cloud Run puts exactly one Google front end in front of the container, hence `TRUSTED_PROXY_COUNT=1`. If you add a load balancer (Cloud Armor / external HTTPS LB) the count becomes 2. **Verify, do not assume:** sign in as admin and call `GET /api/admin/diagnostics/request` — `resolved_client_ip` must be *your* public address. If it shows a Google address, the count is too low; if it changes when you send your own `X-Forwarded-For`, it is too high.
 * **Rate limiting is per process** (in-memory sliding window). With several instances the effective limit is `limit × instances`. For hard guarantees add Cloud Armor rate-based rules on the load balancer or a shared limiter (Redis/Memorystore). This is a known limit, not a hidden one.

@@ -2,7 +2,7 @@
 
 | Layer | Where | Network | What it proves |
 |---|---|---|---|
-| Backend unit + API | `backend/tests` (pytest, SQLite in memory, a `FakeLLM`; 581 pass, 23 live tests skipped) | none | auth, entitlements/quotas, RAG, research pipeline, citation validation, chat, MCQ, cases, OSCE, flashcards, plans, progress, admin, provider wire formats, redaction; **multilingual** retrieval/ranking/source classification (`test_multilingual`), **payments** (`test_payments`: signatures, replay, idempotency, out-of-order, lifecycle, refunds, admin reprocess), **production security** (`test_production_security`: validator, proxy IP, JWT/session revocation, CSRF/Origin, SSRF, uploads, injection, headers, body limits, log redaction) |
+| Backend unit + API | `backend/tests` (pytest, SQLite in memory, a `FakeLLM`; 618 pass, 23 live tests skipped) | none | auth, entitlements/quotas, RAG, research pipeline, citation validation, chat, MCQ, cases, OSCE, flashcards, plans, progress, admin, provider wire formats, redaction; **multilingual** retrieval/ranking/source classification (`test_multilingual`), **payments** (`test_payments`: signatures, replay, idempotency, out-of-order, lifecycle, refunds, admin reprocess), **production security** (`test_production_security`: validator, proxy IP, JWT/session revocation, CSRF/Origin, SSRF, uploads, injection, headers, body limits, log redaction) |
 | Backend LIVE | `test_live_llm.py`, `test_live_multilingual.py`, `test_live_payments.py` (`ANATOVA_LIVE=1`, marker `live`) | real provider API, PubMed, Europe PMC, OpenAlex, WHO IRIS, Ollama `bge-m3`; payments only with sandbox keys, otherwise skipped | connection, model discovery, simple question, hard reasoning, RAG, PubMed, Europe PMC, citation validation, Arabic, English, fallback on a rejected key |
 | Frontend unit | `frontend/src/test` (Vitest + Testing Library; 33 tests) | none | i18n integrity, citation rendering and XSS safety, API client (refresh, errors, SSE, `VITE_API_BASE_URL`), provenance panel, Subscription page states, components |
 | Production build | `npm run build` (type-check + bundle); CI also builds the Docker image and probes the Compose stack (**CI never run**) | none | the shipped artefact compiles and boots |
@@ -28,7 +28,7 @@ Reference run (final build; Groq free tier, PostgreSQL knowledge base, live lite
 
 ### Last full verification (this repository, Windows, PostgreSQL 16 portable, Groq)
 
-* Backend hermetic: **581 passed, 23 skipped**. Frontend unit: **33 passed**; production build OK. Migrations up/down/up + `alembic check` on PostgreSQL 16: OK.
+* Backend hermetic: **618 passed, 23 skipped**. Frontend unit: **33 passed**; production build OK. Migrations up/down/up + `alembic check` on PostgreSQL 16: OK.
 * Browser e2e (Edge, `RATE_LIMIT_AUTH_PER_MIN=400`): **18 passed, 1 skipped** (the admin-console test is skipped unless `E2E_ADMIN_EMAIL`/`E2E_ADMIN_PASSWORD` are set). Live multilingual suite (`ANATOVA_LIVE=1`): 8 passed, 2 skipped (the Stripe/Paddle sandbox tests, which need keys). A cold live-search test needs a long timeout on a CPU-only machine (local `bge-m3` embeds new records slowly), and the demo Premium user must not be left on another UI language by an interrupted run (that made one test fail once; it passes on re-run).
 * **Not run anywhere**: Stripe/Paddle sandbox, xAI, Tavily/Brave, Docker build, CI workflow, cloud deployment.
 * Flake fixed: `test_adaptive_prefers_weak_subjects` depended on the picker's random jitter (about 1 failure in 15 runs) and is now deterministic.

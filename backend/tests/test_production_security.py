@@ -85,6 +85,79 @@ def test_unsafe_production_settings_are_reported(over, fragment):
     assert any(fragment in p for p in production_problems(prod(**over)))
 
 
+STRIPE_PROD = dict(PAYMENT_PROVIDER="stripe", STRIPE_SECRET_KEY="sk_live_" + "K" * 24, STRIPE_WEBHOOK_SECRET="whsec_" + "W" * 24, STRIPE_PRICE_PRO="price_1ProAAAAAAAA", STRIPE_PRICE_PREMIUM="price_1PremBBBBBBB")
+
+
+def test_a_complete_stripe_configuration_passes_in_production():
+    assert production_problems(prod(**STRIPE_PROD)) == []
+    assert production_problems(prod(**{**STRIPE_PROD, "STRIPE_SECRET_KEY": "sk_test_" + "K" * 24})) == []  # a sandbox key is allowed (staging), it is reported as test mode
+    assert production_problems(prod(**{**STRIPE_PROD, "STRIPE_SECRET_KEY": "rk_live_" + "K" * 24})) == []  # restricted keys are allowed
+
+
+@pytest.mark.parametrize("missing", ["STRIPE_SECRET_KEY", "STRIPE_WEBHOOK_SECRET", "STRIPE_PRICE_PRO", "STRIPE_PRICE_PREMIUM"])
+def test_startup_fails_in_production_when_any_stripe_requirement_is_missing(missing):
+    problems = production_problems(prod(**{**STRIPE_PROD, missing: ""}))
+    assert len(problems) == 1 and problems[0].startswith(f"{missing} is required")
+    text = " ".join(problems)
+    assert all(v not in text for k, v in STRIPE_PROD.items() if k != "PAYMENT_PROVIDER")  # names and shapes only, never values
+
+
+def test_every_missing_stripe_setting_is_reported_at_once():
+    problems = production_problems(prod(PAYMENT_PROVIDER="stripe"))
+    for name in ("STRIPE_SECRET_KEY", "STRIPE_WEBHOOK_SECRET", "STRIPE_PRICE_PRO", "STRIPE_PRICE_PREMIUM"):
+        assert any(name in p for p in problems)
+
+
+@pytest.mark.parametrize(
+    "over,fragment",
+    [
+        (dict(STRIPE_SECRET_KEY="pk_live_" + "K" * 24), "STRIPE_SECRET_KEY is not a Stripe secret key"),  # publishable key pasted by mistake
+        (dict(STRIPE_SECRET_KEY="whsec_" + "K" * 24), "STRIPE_SECRET_KEY is not a Stripe secret key"),
+        (dict(STRIPE_WEBHOOK_SECRET="sk_live_" + "W" * 24), "STRIPE_WEBHOOK_SECRET is malformed"),
+        (dict(STRIPE_PRICE_PRO="prod_ABC123"), "STRIPE_PRICE_PRO is malformed"),  # a product id, not a price id
+        (dict(STRIPE_PRICE_PREMIUM="prod_ABC123"), "STRIPE_PRICE_PREMIUM is malformed"),
+        (dict(STRIPE_PRICE_PREMIUM=STRIPE_PROD["STRIPE_PRICE_PRO"]), "must be different prices"),
+    ],
+)
+def test_malformed_stripe_settings_are_reported_without_echoing_them(over, fragment):
+    problems = production_problems(prod(**{**STRIPE_PROD, **over}))
+    assert any(fragment in p for p in problems)
+    assert all(v not in " ".join(problems) for v in over.values())
+
+
+def test_a_misspelled_payment_provider_does_not_silently_disable_billing():
+    assert any("PAYMENT_PROVIDER" in p for p in production_problems(prod(PAYMENT_PROVIDER="strip")))
+    assert production_problems(prod(PAYMENT_PROVIDER="")) == []
+
+
+def test_simulated_billing_is_never_a_fallback_in_production(monkeypatch):
+    from app.core import config
+
+    env = dict(ENVIRONMENT="production", SECRET_KEY="p" * 48, DATABASE_URL="postgresql+psycopg://svc:S3cr3t-Pw@db.internal:5432/anatova", CORS_ORIGINS="https://app.anatova.com",
+               FRONTEND_URL="https://app.anatova.com", BACKEND_URL="https://api.anatova.com", ADMIN_EMAIL="ops@anatova.com", ADMIN_PASSWORD="Str0ng-Adm1n-Passw0rd!",
+               AUTO_CREATE_TABLES="false", RATE_LIMIT_ENABLED="true", PAYMENT_PROVIDER="", PAYMENTS_MODE="simulated")
+    for k, v in env.items():
+        monkeypatch.setenv(k, v)
+    config.get_settings.cache_clear()
+    try:
+        s = config.get_settings()
+        assert s.PAYMENTS_MODE == "disabled" and s.payment_provider_name == ""
+        monkeypatch.setenv("PAYMENT_PROVIDER", "stripe")  # a provider that is selected but incomplete stops the start-up
+        config.get_settings.cache_clear()
+        with pytest.raises(RuntimeError) as e:
+            config.get_settings()
+        assert "STRIPE_SECRET_KEY" in str(e.value) and "STRIPE_PRICE_PREMIUM" in str(e.value)
+    finally:
+        monkeypatch.undo()
+        config.get_settings.cache_clear()
+
+
+def test_simulated_plan_switch_endpoint_is_refused_in_production(client, student, monkeypatch):
+    monkeypatch.setattr(settings, "ENVIRONMENT", "production")
+    monkeypatch.setattr(settings, "PAYMENTS_MODE", "simulated")
+    assert client.post("/api/subscription/change", json={"plan": "PREMIUM"}, headers=student["headers"]).status_code == 501
+
+
 def test_get_settings_refuses_to_start_in_production_with_an_unsafe_configuration(monkeypatch):
     from app.core import config
 

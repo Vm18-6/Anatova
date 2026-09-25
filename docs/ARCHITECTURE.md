@@ -21,7 +21,7 @@ React SPA ──HTTP/SSE──► FastAPI ──► services ──► PostgreSQ
 | `rag/` | `textproc` (PDF/DOCX/HTML/TXT extraction, sanitising), `multilingual` (Arabic/Russian/German stemming, compound splitting, language detection), `ingest` (chunk, dedupe, embed), `index` (in-process vector + BM25 snapshot), `retrieval` (language-aware hybrid search, RRF, rerank, context assembly) |
 | `research/` | `literature` + `connectors` (PubMed, Europe PMC, OpenAlex, WHO IRIS), `source_registry` (domain rules: tier, kind, country, language), `source_ranking` (7-factor rank), `multilingual` (query planning/expansion), `citations`, `engine` (the research pipeline), `openfda`, `repo` |
 | `core/` | settings + production validator, JWT/bcrypt, rate limiting, SSRF-safe fetch with IP pinning, `netutil` (trusted-proxy client IP), `observability` (request ids, JSON logs, metrics) |
-| `db/` | SQLAlchemy models (41 tables), sessions/pooling. Migrations `0001`-`0004` in `backend/alembic` |
+| `db/` | SQLAlchemy models (41 tables), sessions/pooling. Migrations `0001`-`0005` in `backend/alembic` |
 | `seed/` | Reference content: 20 educational documents, 11 subjects with topics, 4 exam definitions, ~56 questions, 4 cases, 5 OSCE stations, 12 drug records (no dosing) |
 
 ## AI provider layer

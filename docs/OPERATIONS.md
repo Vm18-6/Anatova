@@ -37,7 +37,7 @@ All settings are environment variables (or `.env` at the repository root). `.env
 
 ## Database
 
-* Schema is managed by Alembic (`backend/alembic`, revisions `0001`-`0004`). `alembic check` reports no drift from the models; up/down/up was verified on PostgreSQL 16. Apply migrations from a one-off job before rolling out a new version; `/api/health/ready` answers 503 while the schema is behind this build.
+* Schema is managed by Alembic (`backend/alembic`, revisions `0001`-`0005`). `alembic check` reports no drift from the models; up/down/up was verified on PostgreSQL 16. Apply migrations from a one-off job before rolling out a new version; `/api/health/ready` answers 503 while the schema is behind this build.
 * Portable local PostgreSQL: `.\scripts\db.ps1 init|start|stop|status|psql` (data in `.data\pg`, port 5433, database/user `anatova`).
 * Production backups: managed automated backups + point-in-time recovery (docs/DEPLOYMENT.md); rehearse a restore. Local backup: `pg_dump` (`.tools\pgsql\bin\pg_dump.exe -h 127.0.0.1 -p 5433 -U anatova anatova > backup.sql`). Uploaded originals are in `UPLOAD_DIR`; extracted text and embeddings are in the database.
 

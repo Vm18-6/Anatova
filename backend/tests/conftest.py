@@ -29,6 +29,11 @@ os.environ.update(
 if not LIVE:
     for k in ("XAI_API_KEY", "GROQ_API_KEY", "GEMINI_API_KEY", "OPENAI_API_KEY", "ANTHROPIC_API_KEY", "TAVILY_API_KEY", "BRAVE_API_KEY", "NCBI_API_KEY"):
         os.environ[k] = ""
+    # payment credentials in a developer's .env must never reach the hermetic tests (they configure providers explicitly)
+    for k in ("PAYMENT_PROVIDER", "STRIPE_SECRET_KEY", "STRIPE_WEBHOOK_SECRET", "STRIPE_PRICE_PRO", "STRIPE_PRICE_PREMIUM", "STRIPE_API_VERSION",
+              "PADDLE_API_KEY", "PADDLE_WEBHOOK_SECRET", "PADDLE_PRICE_PRO", "PADDLE_PRICE_PREMIUM", "FRONTEND_URL", "BACKEND_URL"):
+        os.environ[k] = ""
+    os.environ["PADDLE_ENVIRONMENT"] = "sandbox"
     os.environ.update(OLLAMA_BASE_URL="http://127.0.0.1:9", EMBEDDING_PROVIDER="local", SEARCH_ENABLE_PUBMED="false", SEARCH_ENABLE_EUROPEPMC="false", SEARCH_PROVIDER="none", AI_FALLBACK_ORDER="xai,groq,gemini,anthropic,openai")
 
 import pytest  # noqa: E402

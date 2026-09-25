@@ -6,11 +6,15 @@ ANATOVA sells two paid plans, **PRO** and **PREMIUM**, on top of **FREE**. Payme
 
 | Piece | Status |
 |---|---|
-| Webhook signature verification (Stripe + Paddle), timestamp/replay protection, idempotency, ordering, transaction safety | **Tested** (64 backend tests; signatures generated with each provider's documented algorithm) |
+| Webhook signature verification (Stripe + Paddle), timestamp/replay protection, idempotency, ordering, transaction safety | **Tested** (signatures generated with each provider's documented algorithm) |
+| Event ordering: subscription events and invoice/transaction events are ordered independently; every delivery order of a new subscription converges to the paid plan | **Tested** (regression tests, checked to fail against the previous logic) |
 | Subscription lifecycle -> entitlements (activate, renew, fail + grace, cancel-at-period-end, expire, upgrade, downgrade, refund) | **Tested** |
 | Checkout / portal / change-plan / cancel / resume **request construction** | **Tested against a mock transport** (exact endpoints, form/JSON fields, headers) |
-| Real Stripe test-mode and Paddle sandbox API calls | **IMPLEMENTED - NOT LIVE TESTED.** No Stripe/Paddle credentials existed in development. `tests/test_live_payments.py` runs them automatically when credentials are present. |
-| Hosted checkout, customer portal, real webhook deliveries from the providers | **IMPLEMENTED - NOT LIVE TESTED** |
+| Production start-up validation of the Stripe configuration (key, webhook secret, both price ids; shapes; nothing echoed) | **Tested** |
+| Real Stripe test-mode API calls, hosted checkout, customer portal, real webhook deliveries | **IMPLEMENTED - NOT LIVE TESTED.** No Stripe credentials existed in development. **Stripe sandbox: READY TO TEST** once you provide the settings listed in "Stripe sandbox: what to provide". `tests/test_live_payments.py` runs against Stripe test mode automatically when they are present. |
+| Paddle | **IMPLEMENTED - NOT LIVE TESTED and NOT ready for a real checkout.** Paddle's hosted checkout returns a payment-link URL that must load Paddle.js; the web app does not include it yet (and the CSP would block it). Do not select `PAYMENT_PROVIDER=paddle` until that is built. |
+
+Test counts (last run): `tests/test_payments.py` 85 cases, `tests/test_live_payments.py` 2 (skipped without credentials), Stripe start-up validation cases in `tests/test_production_security.py`; the whole backend suite is listed in docs/TESTING.md.
 
 Do not announce "payments work" until you have run the sandbox checklist below with your own accounts.
 
@@ -53,7 +57,7 @@ User -> /subscription -> Upgrade
 | **full refund** | access revoked at once (`REFUND_REVOKES_ACCESS=false` to only record it); partial refunds are recorded only |
 | upgrade / downgrade | requested through the API (`/api/billing/change-plan`) or the portal; the plan changes **only** when the provider's webhook confirms. Upgrades are prorated; Stripe downgrades take effect immediately without proration |
 
-Out-of-order deliveries are handled: an event older than the newest applied one for the same subscription is acknowledged and ignored. A late event about a previous subscription cannot cancel the current one. A paying customer whose price cannot be mapped to a plan makes the event **fail** (visible in Admin -> Subscriptions, retried by the provider) instead of silently leaving them on FREE.
+Out-of-order deliveries are handled with **two independent ordering markers** on the subscription row: `provider_updated_at` (newest applied *subscription* event, plus a full refund that revoked access) and `payment_event_at` (newest applied invoice/transaction event). A subscription event older than the newest applied subscription event is acknowledged and ignored; an invoice event can never make an unapplied subscription event look stale (earlier versions shared one marker, which could leave a paid customer stuck on `incomplete` when `invoice.paid` arrived before an older `customer.subscription.updated`). An older payment success cannot undo a newer failure, and an older failure cannot undo a newer success. An invoice that arrives before any event has identified the user is answered 500 so Stripe redelivers it. A late event about a previous subscription cannot cancel the current one. A paying customer whose price cannot be mapped to a plan makes the event **fail** (visible in Admin -> Subscriptions, retried by the provider) instead of silently leaving them on FREE.
 
 ## Webhook security
 
@@ -62,8 +66,14 @@ Out-of-order deliveries are handled: an event older than the newest applied one 
 * Idempotency: `(provider, event_id)` is unique in `payment_events`; duplicates are acknowledged without re-applying. Concurrent duplicates are resolved by the unique constraint.
 * Transaction safety: the subscription change, audit rows and the event record commit together; on any error everything rolls back, the event is marked `failed`, HTTP 500 is returned and the provider retries.
 * No secret configured -> the endpoint answers 503 (an unauthenticated webhook is never accepted). Invalid signatures answer 400, are audited (`billing.webhook_rejected`) and leave no event record.
+* Start-up validation (production): with `PAYMENT_PROVIDER=stripe` the application refuses to start unless `STRIPE_SECRET_KEY` (`sk_`/`rk_`), `STRIPE_WEBHOOK_SECRET` (`whsec_`), `STRIPE_PRICE_PRO` and `STRIPE_PRICE_PREMIUM` (`price_`, different from each other) are present and well-formed; a misspelled `PAYMENT_PROVIDER` also stops start-up. Messages name the variable and the expected shape, never a value. `PAYMENTS_MODE=simulated` is forced to `disabled` in production and `POST /api/subscription/change` answers 501 there. Admins see the same check (names only) in `GET /api/admin/billing/overview` -> `config_problems`.
 * Payload limit 1 MB; dedicated rate-limit bucket; no authentication cookie is needed or used on this route.
 * Stored events contain the provider payload (customer email, ids) but never signatures, keys or card data.
+
+## Stripe sandbox: what to provide
+
+Environment variables (names only; put the values in the git-ignored `.env` or your secret store, never in chat or git):
+`PAYMENT_PROVIDER=stripe`, `STRIPE_SECRET_KEY` (`sk_test_...`), `STRIPE_WEBHOOK_SECRET` (`whsec_...`), `STRIPE_PRICE_PRO`, `STRIPE_PRICE_PREMIUM`, `FRONTEND_URL`, `BACKEND_URL`. Hermetic tests ignore any payment values in `.env` (`tests/conftest.py`), so filling it in cannot change their results.
 
 ## Setup: Stripe
 
@@ -84,7 +94,7 @@ Out-of-order deliveries are handled: an event older than the newest applied one 
 
 ## Sandbox acceptance checklist (do this before going live)
 
-1. `pytest -m live tests/test_live_payments.py` with your sandbox keys passes (customer + hosted checkout created).
+1. `ANATOVA_LIVE=1 pytest -m live tests/test_live_payments.py` with your sandbox settings passes (customer + a hosted checkout for PRO and for PREMIUM created; the test refuses to run against a live key).
 2. Upgrade FREE -> PRO with a test card; the page shows "waiting" then "active"; Admin -> Subscriptions shows a `processed` event and the plan.
 3. Replay the same webhook from the dashboard: event shows as duplicate, nothing changes.
 4. Cancel in the portal: the page shows "cancels on ..."; access continues; after the period (use the provider's test clock) plan returns to FREE.

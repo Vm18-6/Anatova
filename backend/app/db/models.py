@@ -131,7 +131,10 @@ class Subscription(Base, TimestampMixin):
     cancel_at_period_end: Mapped[bool] = mapped_column(Boolean, default=False)
     canceled_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
     grace_until: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)  # access kept after a failed payment until then
-    provider_updated_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)  # timestamp of the newest applied provider event
+    # Ordering markers. They are deliberately separate: an invoice/transaction event must never make an older-but-unapplied
+    # subscription event look stale. provider_updated_at: newest applied subscription-state event (and a refund that revoked access).
+    provider_updated_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
+    payment_event_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)  # newest applied invoice/transaction event
     user: Mapped[User] = relationship(back_populates="subscription")
 
 

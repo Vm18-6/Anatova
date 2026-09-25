@@ -520,6 +520,163 @@ def test_refund_policy_is_configurable(client, student, stripe_cfg, monkeypatch)
     assert plan_of(client, student) == "PRO"
 
 
+# ----------------------------------------------------------------------------- event ordering: invoice events vs subscription events
+
+
+def _invoice(created_period_end: int | None = None, *, iid="in_o", sub="sub_1") -> dict:
+    now = int(time.time())
+    return {"id": iid, "customer": "cus_1", "subscription": sub, "lines": {"data": [{"period": {"start": now, "end": created_period_end or now + 30 * 86400}}]}}
+
+
+def test_invoice_paid_does_not_make_an_older_subscription_event_stale(client, student, stripe_cfg):
+    """Regression: invoice.paid used to advance the same freshness marker as subscription events, so a legitimate subscription event
+    that was created before the invoice but delivered after it (e.g. a cancel-at-period-end confirmation) was silently dropped."""
+    now = int(time.time())
+    assert post_stripe(client, s_evt("customer.subscription.created", s_sub(student["id"]), created=now - 100)).status_code == 200
+    assert post_stripe(client, s_evt("invoice.paid", _invoice(), created=now)).json()["outcome"] == "payment_recorded"
+    late = s_evt("customer.subscription.updated", s_sub(student["id"], cancel=True), created=now - 50)  # older than the invoice, never applied
+    r = post_stripe(client, late).json()
+    assert r["status"] == "processed" and r["outcome"] == "subscription_active"
+    sub = sub_of(student["id"])
+    assert sub.cancel_at_period_end is True and plan_of(client, student) == "PRO"
+    assert abs(sub.provider_updated_at.timestamp() - (now - 50)) < 2 and abs(sub.payment_event_at.timestamp() - now) < 2  # independent markers
+
+
+def test_a_plan_upgrade_confirmation_delivered_after_the_invoice_is_applied(client, student, stripe_cfg):
+    now = int(time.time())
+    _activate(client, student)
+    assert post_stripe(client, s_evt("invoice.paid", _invoice(), created=now + 20)).json()["outcome"] == "payment_recorded"
+    assert post_stripe(client, s_evt("customer.subscription.updated", s_sub(student["id"], price=S_PREM), created=now + 10)).json()["outcome"] == "subscription_active"
+    assert plan_of(client, student) == "PREMIUM"
+
+
+def test_subscription_events_are_still_ordered_against_each_other(client, student, stripe_cfg):
+    now = int(time.time())
+    assert post_stripe(client, s_evt("customer.subscription.updated", s_sub(student["id"], price=S_PREM), created=now)).status_code == 200
+    r = post_stripe(client, s_evt("customer.subscription.updated", s_sub(student["id"], price=S_PRO), created=now - 30)).json()  # older, arrives late
+    assert r["status"] == "ignored" and r["outcome"] == "stale_ignored" and plan_of(client, student) == "PREMIUM"
+
+
+@pytest.mark.parametrize("order", [(0, 1, 2), (0, 2, 1), (1, 0, 2), (1, 2, 0), (2, 0, 1), (2, 1, 0)])
+@pytest.mark.parametrize("invoice_offset", [1, 3])  # the invoice is created before / after the final subscription update
+def test_a_new_subscription_ends_active_whatever_the_delivery_order(client, student, stripe_cfg, order, invoice_offset):
+    """Stripe does not guarantee delivery order. incomplete -> (invoice.paid) -> active must converge to PRO for every permutation."""
+    t0 = int(time.time()) - 60
+    events = [
+        s_evt("customer.subscription.created", s_sub(student["id"], status="incomplete"), created=t0),
+        s_evt("invoice.paid", _invoice(), created=t0 + invoice_offset),
+        s_evt("customer.subscription.updated", s_sub(student["id"], status="active"), created=t0 + 2),
+    ]
+    retry = []
+    for i in order:
+        r = post_stripe(client, events[i])
+        if r.status_code == 500:  # an invoice that arrives before any event names the user: answered 500 so that Stripe redelivers it later
+            retry.append(events[i])
+        else:
+            assert r.status_code == 200
+    for e in retry:
+        assert post_stripe(client, e).status_code == 200
+    sub = sub_of(student["id"])
+    assert (sub.status, sub.plan) == ("active", "PRO") and plan_of(client, student) == "PRO"
+
+
+def test_an_older_payment_success_cannot_undo_a_newer_payment_failure(client, student, stripe_cfg):
+    now = int(time.time())
+    _activate(client, student)
+    assert post_stripe(client, s_evt("invoice.payment_failed", _invoice(iid="in_f"), created=now + 10)).json()["outcome"] == "past_due"
+    assert post_stripe(client, s_evt("invoice.paid", _invoice(iid="in_old"), created=now + 5)).json()["outcome"] == "payment_recorded"  # delivered late
+    assert sub_of(student["id"]).status == "past_due"
+    assert post_stripe(client, s_evt("invoice.paid", _invoice(iid="in_new"), created=now + 20)).json()["outcome"] == "payment_recorded"
+    assert sub_of(student["id"]).status == "active"
+
+
+def test_an_older_payment_failure_after_a_newer_success_is_ignored(client, student, stripe_cfg):
+    now = int(time.time())
+    _activate(client, student)
+    post_stripe(client, s_evt("invoice.payment_failed", _invoice(iid="in_f1"), created=now + 5))
+    post_stripe(client, s_evt("invoice.paid", _invoice(iid="in_ok"), created=now + 20))
+    r = post_stripe(client, s_evt("invoice.payment_failed", _invoice(iid="in_f2"), created=now + 10)).json()  # delivered late
+    assert r["outcome"] == "stale_ignored" and sub_of(student["id"]).status == "active" and plan_of(client, student) == "PRO"
+
+
+def test_a_payment_failure_still_starts_the_grace_window_if_the_past_due_subscription_update_came_first(client, student, stripe_cfg):
+    now = int(time.time())
+    _activate(client, student)
+    post_stripe(client, s_evt("customer.subscription.updated", s_sub(student["id"], status="past_due"), created=now + 10))
+    assert plan_of(client, student) == "FREE"  # past_due without a recorded grace window grants nothing
+    assert post_stripe(client, s_evt("invoice.payment_failed", _invoice(iid="in_pf"), created=now + 5)).json()["outcome"] == "past_due"  # older, but a different kind of event
+    assert plan_of(client, student) == "PRO" and sub_of(student["id"]).grace_until is not None
+
+
+def test_a_refund_that_revoked_access_still_blocks_older_subscription_events(client, student, stripe_cfg):
+    now = int(time.time())
+    post_stripe(client, s_evt("customer.subscription.created", s_sub(student["id"]), created=now - 100))
+    full = {"id": "ch_9", "customer": "cus_1", "amount": 1900, "amount_refunded": 1900, "refunded": True}
+    assert post_stripe(client, s_evt("charge.refunded", full, created=now)).json()["outcome"] == "refunded_access_revoked"
+    r = post_stripe(client, s_evt("customer.subscription.updated", s_sub(student["id"]), created=now - 50)).json()  # says "active", but predates the refund
+    assert r["outcome"] == "stale_ignored" and plan_of(client, student) == "FREE"
+
+
+# ----------------------------------------------------------------------------- Stripe sandbox readiness (configuration shapes, no network)
+
+
+SANDBOX = dict(PAYMENT_PROVIDER="stripe", STRIPE_SECRET_KEY="sk_test_" + "a" * 24, STRIPE_WEBHOOK_SECRET="whsec_" + "b" * 24, STRIPE_PRICE_PRO="price_1PROxxxxxxxxxx", STRIPE_PRICE_PREMIUM="price_1PREMxxxxxxxxx")
+
+
+def test_sandbox_shaped_credentials_are_recognised_as_test_mode_and_valid(monkeypatch):
+    from app.core.config import Settings, stripe_config_problems
+
+    for k, v in SANDBOX.items():
+        monkeypatch.setattr(settings, k, v)
+    p = PROVIDERS["stripe"]
+    assert p.configured() and p.webhook_configured() and p.mode() == "test"
+    assert (p.price_id("PRO"), p.price_id("PREMIUM")) == (SANDBOX["STRIPE_PRICE_PRO"], SANDBOX["STRIPE_PRICE_PREMIUM"])
+    assert (p.plan_for_price(SANDBOX["STRIPE_PRICE_PRO"]), p.plan_for_price(SANDBOX["STRIPE_PRICE_PREMIUM"])) == ("PRO", "PREMIUM")
+    assert stripe_config_problems(Settings(**SANDBOX)) == []
+    monkeypatch.setattr(settings, "STRIPE_SECRET_KEY", "sk_live_" + "a" * 24)
+    assert p.mode() == "live"
+
+
+def test_sandbox_rehearsal_checkout_then_signed_webhooks_from_stripe(client, student, monkeypatch):
+    """Everything up to (not including) the real network: the exact sequence Stripe sends after a test-card payment."""
+    for k, v in {**SANDBOX, "FRONTEND_URL": "https://app.example.test"}.items():
+        monkeypatch.setattr(settings, k, v)
+    rec = Recorder("stripe")
+    PaymentProvider.set_transport(httpx.MockTransport(rec))
+    co = client.post("/api/billing/checkout", json={"plan": "PRO"}, headers=student["headers"])
+    assert co.status_code == 200 and co.json()["mode"] == "test" and co.json()["url"].startswith("https://checkout.stripe.com/")
+    form = rec.form(next(r for r in rec.requests if r.url.path == "/v1/checkout/sessions"))
+    assert form["mode"] == "subscription" and form["line_items[0][price]"] == SANDBOX["STRIPE_PRICE_PRO"] and form["client_reference_id"] == student["id"]
+    assert next(r for r in rec.requests if r.url.path == "/v1/checkout/sessions").headers["Authorization"] == f"Bearer {SANDBOX['STRIPE_SECRET_KEY']}"
+    assert plan_of(client, student) == "FREE"  # the redirect alone grants nothing
+    t0 = int(time.time())
+    sub = s_sub(student["id"], sid="sub_sbx", cust="cus_sbx")
+    sub_incomplete = {**sub, "status": "incomplete"}
+    payload_sig = lambda e: {"Stripe-Signature": stripe_sig(body(e), SANDBOX["STRIPE_WEBHOOK_SECRET"]), "Content-Type": "application/json"}  # noqa: E731
+    for e in (
+        s_evt("checkout.session.completed", {"id": "cs_test_1", "mode": "subscription", "customer": "cus_sbx", "subscription": "sub_sbx", "client_reference_id": student["id"]}, created=t0),
+        s_evt("customer.subscription.created", sub_incomplete, created=t0),
+        s_evt("invoice.paid", _invoice(iid="in_sbx", sub="sub_sbx"), created=t0 + 1),
+        s_evt("customer.subscription.updated", sub, created=t0 + 1),
+    ):
+        assert client.post("/api/billing/webhook/stripe", content=body(e), headers=payload_sig(e)).status_code == 200
+    assert plan_of(client, student) == "PRO" and sub_of(student["id"]).provider_subscription_id == "sub_sbx"
+    bad = s_evt("customer.subscription.deleted", {**sub, "status": "canceled"})  # signed with a different secret: rejected, nothing changes
+    assert client.post("/api/billing/webhook/stripe", content=body(bad), headers={"Stripe-Signature": stripe_sig(body(bad), "whsec_" + "z" * 24)}).status_code == 400
+    assert plan_of(client, student) == "PRO"
+
+
+def test_admin_overview_lists_missing_stripe_settings_by_name_only(client, admin, stripe_cfg, monkeypatch):
+    ov = client.get("/api/admin/billing/overview", headers=admin["headers"]).json()
+    assert ov["config_problems"] == []
+    monkeypatch.setattr(settings, "STRIPE_PRICE_PREMIUM", "")
+    monkeypatch.setattr(settings, "STRIPE_WEBHOOK_SECRET", "")
+    raw = client.get("/api/admin/billing/overview", headers=admin["headers"]).text
+    ov = json.loads(raw)
+    assert any("STRIPE_PRICE_PREMIUM" in m for m in ov["config_problems"]) and any("STRIPE_WEBHOOK_SECRET" in m for m in ov["config_problems"])
+    assert STRIPE_KEY not in raw and STRIPE_WH not in raw
+
+
 def test_resubscribing_after_cancellation_replaces_the_old_subscription(client, student, stripe_cfg):
     _activate(client, student)
     post_stripe(client, s_evt("customer.subscription.deleted", s_sub(student["id"], status="canceled"), created=int(time.time()) + 5))

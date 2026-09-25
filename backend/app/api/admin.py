@@ -830,6 +830,7 @@ def billing_events(status: str | None = None, provider: str | None = None, limit
 
 @router.get("/billing/overview")
 def billing_overview(db: Session = Depends(get_db)):
+    from app.core.config import stripe_config_problems
     from app.db.models import PaymentEvent
     from app.payments import PROVIDERS
 
@@ -838,6 +839,7 @@ def billing_overview(db: Session = Depends(get_db)):
     return {
         "providers": {n: {"configured": p.configured(), "webhook_ready": p.webhook_configured(), "mode": p.mode()} for n, p in PROVIDERS.items()},
         "active_provider": settings.payment_provider_name or None,
+        "config_problems": stripe_config_problems(settings) if settings.payment_provider_name == "stripe" else [],  # names/shapes only, never values
         "subscriptions": [{"source": s, "plan": p, "status": st, "count": c} for s, p, st, c in subs],
         "events": events,
     }

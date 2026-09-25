@@ -232,23 +232,28 @@ def apply_event(db: Session, ev: NormalizedEvent) -> tuple[str, str | None, str 
     sub = _find_subscription(db, ev, user_id)
     if not sub:
         return "no_subscription", user_id, None
+    # Invoice/transaction events are ordered only against other invoice/transaction events (payment_event_at). They never touch
+    # provider_updated_at, so a payment event can not make a legitimate, not-yet-applied subscription event look stale.
     if ev.kind == "payment_failed":
-        if sub.provider_updated_at and ev.created_at < sub.provider_updated_at:
+        if sub.payment_event_at and ev.created_at < sub.payment_event_at:
             return "stale_ignored", user_id, sub.id
         if sub.status in ("active", "trialing", "past_due"):
             if sub.status != "past_due" or not sub.grace_until:
                 sub.grace_until = utcnow() + timedelta(days=settings.BILLING_GRACE_DAYS)
             sub.status = "past_due"
-            sub.provider_updated_at = ev.created_at
+            sub.payment_event_at = ev.created_at
             _audit(db, user_id, "billing.webhook.payment_failed", sub.id, provider=ev.provider, event=ev.event_id, grace_until=sub.grace_until.isoformat())
             return "past_due", user_id, sub.id
         return "not_applicable", user_id, sub.id
     if ev.kind == "payment_succeeded":
-        if sub.status == "past_due":
+        # An older success must not undo a newer failure, nor a newer subscription state (e.g. an already-applied past_due update).
+        newest_payment = not (sub.payment_event_at and ev.created_at < sub.payment_event_at)
+        newer_state = bool(sub.provider_updated_at and ev.created_at < sub.provider_updated_at)
+        if sub.status == "past_due" and newest_payment and not newer_state:
             sub.status, sub.grace_until = "active", None
         if ev.period_end and sub.status in ("active", "trialing") and (not sub.current_period_end or ev.period_end > sub.current_period_end):
             sub.current_period_start, sub.current_period_end = ev.period_start or sub.current_period_start, ev.period_end
-        sub.provider_updated_at = max(filter(None, [sub.provider_updated_at, ev.created_at]))
+        sub.payment_event_at = max(filter(None, [sub.payment_event_at, ev.created_at]))
         _audit(db, user_id, "billing.webhook.payment_succeeded", sub.id, provider=ev.provider, event=ev.event_id, status=sub.status)
         return "payment_recorded", user_id, sub.id
     if ev.kind == "refund":

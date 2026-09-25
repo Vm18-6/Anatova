@@ -214,6 +214,28 @@ class Settings(BaseSettings):
         return [p.strip().lower() for p in self.AI_FALLBACK_ORDER.split(",") if p.strip()]
 
 
+def stripe_config_problems(s: Settings) -> list[str]:
+    """What is missing or malformed for PAYMENT_PROVIDER=stripe. Names and expected shapes only - never the configured values."""
+    p: list[str] = []
+    key, whsec, pro, prem = s.STRIPE_SECRET_KEY.strip(), s.STRIPE_WEBHOOK_SECRET.strip(), s.STRIPE_PRICE_PRO.strip(), s.STRIPE_PRICE_PREMIUM.strip()
+    if not key:
+        p.append("STRIPE_SECRET_KEY is required when PAYMENT_PROVIDER=stripe (sk_test_... for the sandbox, sk_live_... for live).")
+    elif not key.startswith(("sk_", "rk_")):
+        p.append("STRIPE_SECRET_KEY is not a Stripe secret key (expected sk_test_/sk_live_ or a restricted rk_ key; a publishable pk_ key cannot create checkouts).")
+    if not whsec:
+        p.append("STRIPE_WEBHOOK_SECRET is required when PAYMENT_PROVIDER=stripe (the whsec_... signing secret of your webhook endpoint); without it no webhook can be trusted.")
+    elif not whsec.startswith("whsec_"):
+        p.append("STRIPE_WEBHOOK_SECRET is malformed (expected the whsec_... signing secret, not an API key).")
+    for name, val in (("STRIPE_PRICE_PRO", pro), ("STRIPE_PRICE_PREMIUM", prem)):
+        if not val:
+            p.append(f"{name} is required when PAYMENT_PROVIDER=stripe (the price_... id of the recurring monthly price).")
+        elif not val.startswith("price_"):
+            p.append(f"{name} is malformed (expected a price_... id, not a product prod_... id).")
+    if pro and pro == prem:
+        p.append("STRIPE_PRICE_PRO and STRIPE_PRICE_PREMIUM must be different prices.")
+    return p
+
+
 def production_problems(s: Settings) -> list[str]:
     """Configuration that must never reach production. Checked at start-up; every problem is reported at once."""
     from urllib.parse import urlparse
@@ -237,11 +259,14 @@ def production_problems(s: Settings) -> list[str]:
         err = validate_password_strength(s.ADMIN_PASSWORD)
         if err:
             p.append(f"ADMIN_PASSWORD is too weak: {err}")
-    if s.payment_provider_name:
-        secret = s.STRIPE_WEBHOOK_SECRET if s.payment_provider_name == "stripe" else s.PADDLE_WEBHOOK_SECRET
-        if not secret:
-            p.append(f"{s.payment_provider_name.upper()}_WEBHOOK_SECRET is required when PAYMENT_PROVIDER={s.payment_provider_name}.")
-        if s.payment_provider_name == "paddle" and s.PADDLE_ENVIRONMENT not in ("sandbox", "production"):
+    if s.PAYMENT_PROVIDER.strip() and not s.payment_provider_name:
+        p.append("PAYMENT_PROVIDER must be 'stripe', 'paddle' or empty (a misspelling would silently disable billing).")
+    if s.payment_provider_name == "stripe":
+        p += stripe_config_problems(s)
+    elif s.payment_provider_name == "paddle":
+        if not s.PADDLE_WEBHOOK_SECRET:
+            p.append("PADDLE_WEBHOOK_SECRET is required when PAYMENT_PROVIDER=paddle.")
+        if s.PADDLE_ENVIRONMENT not in ("sandbox", "production"):
             p.append("PADDLE_ENVIRONMENT must be 'sandbox' or 'production'.")
     if s.REFRESH_COOKIE_SAMESITE.lower() not in ("lax", "strict", "none"):
         p.append("REFRESH_COOKIE_SAMESITE must be lax, strict or none.")
