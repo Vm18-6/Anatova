@@ -128,7 +128,7 @@ export default function Tutor() {
                   {m.meta?.degraded && <Alert tone="warn">{t('chat.degraded')}</Alert>}
                   {m.meta?.source_verified === false && !m.meta?.degraded && <Alert tone="warn">{t('chat.unverified')}</Alert>}
                   <Markdown text={m.content} onCite={(n) => { setOpenSources(m.id); setTimeout(() => scrollToSource(`m-${m.id}`, n), 60) }} />
-                  {openSources === m.id && m.citations && <><h4 className="mt">{t('chat.sourcesTitle')}</h4><SourceList sources={m.citations} prefix={`m-${m.id}`} /></>}
+                  {openSources === m.id && m.citations && <><h4 className="mt">{t('chat.sourcesTitle')}</h4><SourceList sources={m.citations} prefix={`m-${m.id}`} prov={{ messageId: m.id }} /></>}
                 </div>
                 <div className="actions">
                   <button className="btn sm ghost" onClick={() => { void navigator.clipboard.writeText(m.content); toast(t('common.copied')) }} title={t('common.copy')}><Icon name="copy" size={15} /></button>

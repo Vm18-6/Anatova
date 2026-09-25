@@ -3,131 +3,21 @@
 from __future__ import annotations
 
 import re
+from dataclasses import dataclass, field
 from datetime import date
-from urllib.parse import urlparse
 
-# (tier, authority score, publisher label)
-_TIER1 = {
-    "who.int": "World Health Organization",
-    "cdc.gov": "CDC",
-    "nih.gov": "NIH",
-    "nlm.nih.gov": "NIH / NLM",
-    "ncbi.nlm.nih.gov": "NCBI / NLM",
-    "pubmed.ncbi.nlm.nih.gov": "PubMed / NLM",
-    "medlineplus.gov": "MedlinePlus / NLM",
-    "cancer.gov": "National Cancer Institute",
-    "fda.gov": "US FDA",
-    "ema.europa.eu": "European Medicines Agency",
-    "ecdc.europa.eu": "ECDC",
-    "nice.org.uk": "NICE",
-    "nhs.uk": "NHS",
-    "cochranelibrary.com": "Cochrane",
-    "cochrane.org": "Cochrane",
-    "ahrq.gov": "AHRQ",
-    "uspreventiveservicestaskforce.org": "USPSTF",
-    "rki.de": "Robert Koch Institute",
-    "awmf.org": "AWMF (German guidelines)",
-    "bfarm.de": "BfArM",
-    "canada.ca": "Health Canada",
-    "health.gov.au": "Australian Department of Health",
-    "europepmc.org": "Europe PMC",
-}
-_TIER2 = {
-    "escardio.org": "European Society of Cardiology",
-    "heart.org": "American Heart Association",
-    "ahajournals.org": "AHA Journals",
-    "acc.org": "American College of Cardiology",
-    "diabetes.org": "American Diabetes Association",
-    "diabetesjournals.org": "ADA Journals",
-    "kdigo.org": "KDIGO",
-    "esmo.org": "ESMO",
-    "asco.org": "ASCO",
-    "acog.org": "ACOG",
-    "aap.org": "American Academy of Pediatrics",
-    "aafp.org": "American Academy of Family Physicians",
-    "acponline.org": "American College of Physicians",
-    "acpjournals.org": "ACP Journals",
-    "idsociety.org": "IDSA",
-    "thoracic.org": "American Thoracic Society",
-    "ersnet.org": "European Respiratory Society",
-    "goldcopd.org": "GOLD",
-    "ginasthma.org": "GINA",
-    "gastro.org": "American Gastroenterological Association",
-    "aasld.org": "AASLD",
-    "eular.org": "EULAR",
-    "rheumatology.org": "American College of Rheumatology",
-    "nejm.org": "New England Journal of Medicine",
-    "thelancet.com": "The Lancet",
-    "jamanetwork.com": "JAMA Network",
-    "bmj.com": "BMJ",
-    "nature.com": "Nature Portfolio",
-    "sciencedirect.com": "ScienceDirect (Elsevier)",
-    "link.springer.com": "Springer",
-    "onlinelibrary.wiley.com": "Wiley",
-    "academic.oup.com": "Oxford Academic",
-    "pmc.ncbi.nlm.nih.gov": "PubMed Central",
-    "esc.org": "ESC",
-    "wfns.org": "WFNS",
-    "ilae.org": "ILAE",
-    "aan.com": "American Academy of Neurology",
-    "eso-stroke.org": "European Stroke Organisation",
-    "strokeassociation.org": "American Stroke Association",
-}
-_TIER3 = {
-    "mayoclinic.org": "Mayo Clinic",
-    "clevelandclinic.org": "Cleveland Clinic",
-    "hopkinsmedicine.org": "Johns Hopkins Medicine",
-    "msdmanuals.com": "MSD Manuals",
-    "uptodate.com": "UpToDate",
-    "medscape.com": "Medscape",
-    "statpearls.com": "StatPearls",
-    "radiopaedia.org": "Radiopaedia",
-    "aafp.org/pubs": "AAFP",
-    "ebmconsult.com": "EBM Consult",
-}
-_TIER4 = {
-    "webmd.com": "WebMD",
-    "healthline.com": "Healthline",
-    "verywellhealth.com": "Verywell Health",
-    "wikipedia.org": "Wikipedia",
-    "drugs.com": "Drugs.com",
-    "medicalnewstoday.com": "Medical News Today",
-}
-
-_TIER_SCORE = {1: 1.0, 2: 0.85, 3: 0.65, 4: 0.35, 5: 0.15}
+from app.research.source_registry import TIER_SCORE as _TIER_SCORE
+from app.research.source_registry import classify_source, host_of
 
 
 def domain_of(url: str) -> str:
-    try:
-        host = (urlparse(url).hostname or "").lower()
-    except ValueError:
-        return ""
-    return host[4:] if host.startswith("www.") else host
-
-
-def _match(host: str, table: dict[str, str]) -> str | None:
-    for dom, label in table.items():
-        d = dom.split("/")[0]
-        if host == d or host.endswith("." + d):
-            return label
-    return None
+    return host_of(url)
 
 
 def classify_domain(url: str) -> tuple[int, float, str]:
-    """Return (tier 1..5, authority score, publisher label)."""
-    host = domain_of(url)
-    if not host:
-        return 5, _TIER_SCORE[5], ""
-    for tier, table in ((1, _TIER1), (2, _TIER2), (3, _TIER3), (4, _TIER4)):
-        label = _match(host, table)
-        if label:
-            return tier, _TIER_SCORE[tier], label
-    # generic institutional patterns
-    if host.endswith(".gov") or re.search(r"\.gov\.[a-z]{2}$", host) or host.endswith(".gob.es"):
-        return 1, 0.9, host
-    if host.endswith(".edu") or re.search(r"\.ac\.[a-z]{2}$", host) or host.endswith(".edu.au"):
-        return 3, 0.6, host
-    return 5, _TIER_SCORE[5], host
+    """Return (tier 1..5, authority score, publisher label). Data lives in `source_registry`."""
+    c = classify_source(url)
+    return c.tier, c.score, c.publisher
 
 
 def tier_score(tier: int) -> float:
@@ -211,6 +101,9 @@ def classify_evidence(pub_types: list[str] | None = None, title: str = "", abstr
         return "observational"
     if re.search(r"\bcase report\b", text):
         return "case_report"
+    ml = _multilingual_evidence(text)
+    if ml:
+        return ml
     host = domain_of(url)
     if "ncbi.nlm.nih.gov" in host and "/books/" in url:
         return "textbook"
@@ -220,9 +113,27 @@ def classify_evidence(pub_types: list[str] | None = None, title: str = "", abstr
         return "guideline" if re.search(r"guideline|recommend", text + url.lower()) else "educational"
     if any(h in host for h in ("fda.gov", "ema.europa.eu")):
         return "drug_label"
-    if "review" in text:
+    if "review" in text or re.search(r"übersichtsarbeit|обзор|مراجعة", text):
         return "review"
     return "other"
+
+
+_ML_CUES: list[tuple[str, re.Pattern[str]]] = [
+    ("meta_analysis", re.compile(r"meta-?analyse|метаанализ|мета-анализ|تحليل تلوي|تحليل ميتا")),
+    ("systematic_review", re.compile(r"systematische[rn]? (übersicht|uebersicht|review)|систематическ\w+ обзор|مراجعة منهجية")),
+    ("guideline", re.compile(r"leitlinie|handlungsempfehlung|versorgungsleitlinie|клиническ\w+ рекомендаци|إرشادات|دليل إرشادي|توصيات (سريرية|طبية)")),
+    ("rct", re.compile(r"randomisiert\w* kontrollierte|randomisiert\w* (studie|doppelblind)|рандомизированн\w+|تجربة عشوائية|تجارب عشوائية|عشوائية مضبوطة")),
+    ("observational", re.compile(r"kohortenstudie|fall-kontroll|когортн\w+|случай-контроль|دراسة الأتراب|دراسة أترابية|الحالات والشواهد")),
+    ("case_report", re.compile(r"fallbericht|клинический случай|описание случая|تقرير حالة")),
+]
+
+
+def _multilingual_evidence(text: str) -> str | None:
+    """Evidence cues in German, Russian and Arabic titles/abstracts (PubMed publication types are always English)."""
+    for label, rx in _ML_CUES:
+        if rx.search(text):
+            return label
+    return None
 
 
 def parse_year(published: str) -> int | None:
@@ -243,3 +154,94 @@ def recency_score(published: str, evidence_type: str = "other", today: date | No
 def source_weight(authority: float, evidence_type: str, published: str) -> float:
     """Combined prior used in reranking: authority, evidence strength and recency."""
     return 0.45 * authority + 0.35 * (EVIDENCE_RANK.get(evidence_type, 0) / 7.0) + 0.20 * recency_score(published, evidence_type)
+
+
+# ------------------------------------------------------------------ multi-factor ranking
+
+# Explicit, testable weights (sum to 1). Authority alone never decides the order: a tier-1 source that barely matches the
+# query loses to a well-matching tier-2 source, while low-authority sources are capped so they cannot outrank guidelines.
+RANK_WEIGHTS = {"authority": 0.22, "evidence": 0.20, "recency": 0.12, "relevance": 0.24, "language": 0.06, "kind": 0.06, "quality": 0.10}
+KIND_PRIOR = {"regulator": 1.0, "guideline_body": 0.95, "government": 0.9, "society": 0.85, "journal": 0.8, "database": 0.75, "university": 0.7, "reference": 0.6, "aggregator": 0.5, "consumer": 0.25, "other": 0.3}
+TIER_CAP = {4: 0.55, 5: 0.40}  # ceiling on the final score of consumer / unverified sources
+
+_HIGH_QUALITY_JOURNALS = (
+    "new england journal of medicine", "the lancet", "lancet ", "jama", "bmj", "nature medicine", "annals of internal medicine", "cochrane database",
+    "circulation", "european heart journal", "journal of the american college of cardiology", "diabetes care", "gastroenterology",
+    "deutsches ärzteblatt", "deutsches arzteblatt", "russian cardiology journal", "российский кардиологический журнал", "eastern mediterranean health journal",
+)
+_PREPRINT = re.compile(r"preprint|medrxiv|biorxiv|ssrn|researchsquare|research square|arxiv", re.I)
+
+
+def language_relevance(doc_lang: str, user_lang: str, expansion_langs: tuple[str, ...] | list[str] = ()) -> float:
+    """1.0 same language as the user; English keeps a high value because most medical evidence is published in English."""
+    d, u = (doc_lang or "en")[:2].lower(), (user_lang or "en")[:2].lower()
+    if d == u:
+        return 1.0
+    if d in expansion_langs:
+        return 0.8
+    return 0.75 if d == "en" else 0.45
+
+
+def publication_quality(*, journal: str = "", publisher: str = "", origin: str = "", evidence_type: str = "other", retracted: bool = False) -> float:
+    """0..1 indicator of editorial quality control (indexing, peer review, retraction status, preprint status)."""
+    if retracted:
+        return 0.0
+    label = f"{journal} {publisher}".lower()
+    if _PREPRINT.search(label) or evidence_type == "preprint":
+        return 0.25
+    if any(re.search(rf"(?<!\w){re.escape(j.strip())}(?!\w)", label) for j in _HIGH_QUALITY_JOURNALS):
+        return 1.0
+    if origin in ("pubmed", "europepmc"):
+        return 0.75  # MEDLINE / PMC indexed, peer reviewed
+    if origin == "openalex":
+        return 0.6  # scholarly index, not necessarily MEDLINE
+    if origin in ("seed", "upload", "admin"):
+        return 0.6
+    return 0.5
+
+
+@dataclass
+class RankBreakdown:
+    total: float
+    components: dict[str, float] = field(default_factory=dict)
+    capped: bool = False
+
+    def as_dict(self) -> dict:
+        return {"total": round(self.total, 4), "capped": self.capped, **{k: round(v, 3) for k, v in self.components.items()}}
+
+
+def _components(*, authority: float, evidence_type: str, published: str, kind: str, doc_lang: str, user_lang: str, expansion_langs, quality: float) -> dict[str, float]:
+    return {
+        "authority": authority,
+        "evidence": EVIDENCE_RANK.get(evidence_type, 0) / 7.0,
+        "recency": recency_score(published, evidence_type),
+        "language": language_relevance(doc_lang, user_lang, tuple(expansion_langs or ())),
+        "kind": KIND_PRIOR.get(kind, 0.3),
+        "quality": quality,
+    }
+
+
+def rank_source(
+    *, authority: float, tier: int, evidence_type: str, published: str = "", relevance: float, kind: str = "other", doc_lang: str = "en",
+    user_lang: str = "en", expansion_langs=(), quality: float = 0.5, weights: dict[str, float] | None = None,
+) -> RankBreakdown:
+    """Full ranking score in 0..1 combining authority, evidence strength, recency, query relevance, language, source kind and quality."""
+    w = weights or RANK_WEIGHTS
+    comp = _components(authority=authority, evidence_type=evidence_type, published=published, kind=kind, doc_lang=doc_lang, user_lang=user_lang, expansion_langs=expansion_langs, quality=quality)
+    comp["relevance"] = max(0.0, min(1.0, relevance))
+    total = sum(w[k] * comp[k] for k in w)
+    cap = TIER_CAP.get(tier)
+    capped = cap is not None and total > cap
+    return RankBreakdown(min(total, cap) if cap is not None else total, comp, capped)
+
+
+def source_prior(
+    *, authority: float, tier: int, evidence_type: str, published: str = "", kind: str = "other", doc_lang: str = "en", user_lang: str = "en",
+    expansion_langs=(), quality: float = 0.5,
+) -> float:
+    """Query-independent part of the ranking (everything except relevance), rescaled to 0..1 for use inside passage scoring."""
+    comp = _components(authority=authority, evidence_type=evidence_type, published=published, kind=kind, doc_lang=doc_lang, user_lang=user_lang, expansion_langs=expansion_langs, quality=quality)
+    weights = {k: v for k, v in RANK_WEIGHTS.items() if k != "relevance"}
+    prior = sum(weights[k] * comp[k] for k in weights) / sum(weights.values())
+    cap = TIER_CAP.get(tier)
+    return min(prior, cap) if cap is not None else prior

@@ -13,6 +13,7 @@ import threading
 import time
 from collections.abc import Iterator
 from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import TimeoutError as FutureTimeout
 from dataclasses import dataclass, field
 
 import httpx
@@ -28,8 +29,9 @@ from app.db.models import MedicalSource
 from app.rag import ingest as rag_ingest
 from app.rag.retrieval import ContextBundle, Passage, assemble_context, hybrid_search, llm_rerank
 from app.rag.textproc import tokenize
-from app.research import literature
+from app.research import connectors, literature
 from app.research.citations import MARKER_RE, validate_citations
+from app.research.multilingual import QueryVariant, build_variants, dedupe_records
 from app.research.repo import source_dict, upsert_from_record
 from app.research.source_ranking import EVIDENCE_LABELS
 
@@ -56,6 +58,9 @@ class ResearchPlan:
     complexity: str = "standard"
     rationale: str = ""
     analyzer: str = "heuristic"
+    language: str = "en"
+    original_query: str = ""
+    variants: list[dict] = field(default_factory=list)  # multilingual query variants actually used: [{text, lang, purpose}]
 
     def to_dict(self) -> dict:
         return self.__dict__.copy()
@@ -69,7 +74,7 @@ def _keywords(text: str) -> list[str]:
     from app.rag.textproc import _STOP
 
     seen: list[str] = []
-    for w in re.findall(r"[A-Za-z][A-Za-z\-]{2,}", text):
+    for w in re.findall(r"[^\W\d_][\w\-]{2,}", text):
         lw = w.lower()
         if lw in _STOP or lw in _QUESTION_WORDS or lw in seen:
             continue
@@ -77,15 +82,19 @@ def _keywords(text: str) -> list[str]:
     return seen
 
 
-def _heuristic_plan(question: str) -> ResearchPlan:
+def _heuristic_plan(question: str, language: str = "en") -> ResearchPlan:
     q = question.strip()
     if _CHITCHAT.match(q) or len(q) < 4:
-        return ResearchPlan(False, "other", q, [], "", [], "simple", "conversational message, no research needed")
+        return ResearchPlan(False, "other", q, [], "", [], "simple", "conversational message, no research needed", language=language, original_query=q)
     tokens = _keywords(q)
     core = " ".join(tokens[:8])
     needs = True  # retrieval never depends on a model decision; only greetings/chit-chat (handled above) skip it
     intent = "guideline" if re.search(r"guideline|recommend|leitlinie|рекомендац|إرشادات", q, re.I) else "drug" if re.search(r"dose|dosing|drug|medication|adverse|interaction|доз|جرعة", q, re.I) else "comparison" if re.search(r"\bvs\b|versus|compare|difference between", q, re.I) else "explain"
-    return ResearchPlan(needs, intent, q, [q] + ([core] if core != q else []), core, tokens[:6], "standard", "keyword heuristic")
+    if language != "en":
+        # Without a translator there is no English query: never pretend the original text is English. Original-language
+        # searching (below) still runs, and a model-planned English variant is added when one is available.
+        return ResearchPlan(needs, intent, "", [q] + ([core] if core != q else []), "", tokens[:6], "standard", "keyword heuristic", language=language, original_query=q)
+    return ResearchPlan(needs, intent, q, [q] + ([core] if core != q else []), core, tokens[:6], "standard", "keyword heuristic", language=language, original_query=q)
 
 
 def analyze_question(question: str, language: str = "en", history: list[str] | None = None, use_llm: bool = True) -> ResearchPlan:
@@ -94,7 +103,7 @@ def analyze_question(question: str, language: str = "en", history: list[str] | N
     Cost control: plain English single-turn questions are planned heuristically (no model call). The fast model is used
     when it adds value: translation to an English retrieval query, resolving follow-ups, or building a PubMed query.
     """
-    base = _heuristic_plan(question)
+    base = _heuristic_plan(question, language)
     if not use_llm or _CHITCHAT.match(question.strip()):
         return base
     ctx = ("Recent conversation (for resolving follow-ups):\n" + "\n".join(history[-4:]) + "\n\n") if history else ""
@@ -116,6 +125,7 @@ def analyze_question(question: str, language: str = "en", history: list[str] | N
                 complexity=str(data.get("complexity", "standard")),
                 rationale="model-planned",
                 analyzer=f"{res.provider}/{res.model}" if res else "llm",
+                language=language, original_query=question.strip(),
             )
         except (TypeError, ValueError):
             pass
@@ -129,14 +139,17 @@ def _sentences(text: str) -> list[str]:
     return [s.strip() for s in re.split(r"(?<=[.!?])\s+|\n+", text) if len(s.strip()) > 30]
 
 
-def extract_evidence(query: str, bundle: ContextBundle, per_source: int = 2) -> list[dict]:
-    q = set(tokenize(query))
+def extract_evidence(query: str | list[tuple[str, str | None]], bundle: ContextBundle, per_source: int = 2) -> list[dict]:
+    """Most query-relevant sentences per source. `query` may be a list of (text, language) variants for cross-language matching."""
+    variants = [(query, None)] if isinstance(query, str) else query
+    qsets = [set(tokenize(t, lg)) for t, lg in variants]
     items = []
     for cs in bundle.sources:
         scored = []
         for p in cs.passages:
             for s in _sentences(p.text):
-                st = set(tokenize(s))
+                st = set(tokenize(s, p.signals.get("language") or cs.source.language))
+                q = max(qsets, key=lambda qs: len(qs & st), default=set())
                 if st:
                     scored.append((len(q & st) / (len(st) ** 0.5), s))
         scored.sort(key=lambda x: x[0], reverse=True)
@@ -162,6 +175,8 @@ class GatherStats:
     europepmc_records: int = 0
     web_records: int = 0
     ingested: int = 0
+    deduplicated: int = 0
+    by_source: dict[str, int] = field(default_factory=dict)  # records returned per connector (pubmed, europepmc, openalex, who_iris, web)
     errors: list[str] = field(default_factory=list)
 
 
@@ -171,52 +186,83 @@ def _locally_sufficient(passages: list[Passage]) -> bool:
     return len(strong) >= 3 and len({p.source_id for p in strong}) >= 2
 
 
-def gather_live(db: Session, plan: ResearchPlan, *, max_results: int, stats: GatherStats, embed_sync: bool = True) -> list[MedicalSource]:
-    """Search external literature, persist real records as sources and ingest their text for retrieval."""
+def _live_jobs(plan: ResearchPlan, variants: list[QueryVariant], max_results: int) -> list[tuple[str, object]]:
+    """Connector calls for one research request: English literature searches, then each non-English variant in its own language."""
+    jobs: list[tuple[str, object]] = []
+    en_query = plan.english_query or next((v.text for v in variants if v.lang == "en"), "")
+    if en_query:
+        pm_query = plan.pubmed_query or en_query
+        jobs += [
+            ("pubmed", lambda: literature.pubmed_search(pm_query, max_results=max_results, high_evidence_only=True)),
+            ("pubmed", lambda: literature.pubmed_search(pm_query, max_results=max_results)),
+            ("europepmc", lambda: literature.europepmc_search(en_query, max_results=max(4, max_results // 2))),
+            ("web", lambda: literature.web_search(en_query, max_results=5, lang="en")),
+        ]
+    half = max(3, max_results // 2)
+    for v in variants:
+        if v.lang == "en":
+            continue
+        jobs += [
+            ("europepmc", lambda v=v: literature.europepmc_search(v.text, max_results=half, lang=v.lang)),
+            ("pubmed", lambda v=v: literature.pubmed_search(v.text, max_results=half, lang=v.lang)),
+            ("openalex", lambda v=v: connectors.openalex_search(v.text, lang=v.lang, max_results=half)),
+            ("who_iris", lambda v=v: connectors.who_iris_search(v.text, lang=v.lang, max_results=3)),
+            ("web", lambda v=v: literature.web_search(v.text, max_results=4, lang=v.lang)),
+        ]
+    return jobs
+
+
+def gather_live(
+    db: Session, plan: ResearchPlan, *, max_results: int, stats: GatherStats, embed_sync: bool = True, variants: list[QueryVariant] | None = None,
+) -> list[MedicalSource]:
+    """Search external literature in every query language, de-duplicate, persist real records as sources and ingest their text."""
+    variants = variants if variants is not None else [QueryVariant(plan.original_query or plan.english_query, plan.language, "original")]
+    jobs = _live_jobs(plan, variants, max_results)
     records: list[literature.LiteratureRecord] = []
-    pm_query = plan.pubmed_query or plan.english_query
-    jobs = (
-        ("pubmed", lambda: literature.pubmed_search(pm_query, max_results=max_results, high_evidence_only=True)),
-        ("pubmed", lambda: literature.pubmed_search(pm_query, max_results=max_results)),
-        ("europepmc", lambda: literature.europepmc_search(plan.english_query, max_results=max(4, max_results // 2))),
-        ("web", lambda: literature.web_search(plan.english_query, max_results=5)),
-    )
-    # independent network calls run concurrently (the NCBI client serialises itself to respect the rate limit)
-    with ThreadPoolExecutor(max_workers=len(jobs)) as pool:
+    # independent network calls run concurrently (the NCBI client serialises itself to respect the rate limit); a deadline keeps a slow
+    # connector from delaying the answer - its results are simply left out.
+    pool = ThreadPoolExecutor(max_workers=max(1, min(len(jobs), 12)))
+    deadline = time.monotonic() + settings.LIVE_SEARCH_DEADLINE_SECONDS
+    try:
         futures = [(label, pool.submit(fn)) for label, fn in jobs]
         for label, fut in futures:
             try:
-                got = fut.result()
+                got = fut.result(timeout=max(0.1, deadline - time.monotonic()))
+            except FutureTimeout:
+                stats.errors.append(f"{label}: timed out")
+                continue
             except (httpx.HTTPError, ValueError) as e:
                 stats.errors.append(f"{label}: {type(e).__name__}: {str(e)[:120]}")
                 logger.warning("live search %s failed: %s", label, e)
                 continue
+            stats.by_source[label] = stats.by_source.get(label, 0) + len(got)
             if label == "pubmed":
                 stats.pubmed_records += len(got)
             elif label == "europepmc":
                 stats.europepmc_records += len(got)
-            else:
+            elif label == "web":
                 stats.web_records += len(got)
             records.extend(got)
-    if stats.pubmed_records == 0 and len(pm_query.split()) > 4:
+    finally:
+        pool.shutdown(wait=False, cancel_futures=True)
+    pm_query = plan.pubmed_query or plan.english_query
+    if stats.pubmed_records == 0 and pm_query and len(pm_query.split()) > 4:
         try:  # over-specific query: relax to the leading key terms
             relaxed = literature.pubmed_search(" ".join(pm_query.split()[:4]), max_results=max_results)
             stats.pubmed_records += len(relaxed)
             records.extend(relaxed)
         except (httpx.HTTPError, ValueError) as e:
             stats.errors.append(f"pubmed-relaxed: {type(e).__name__}")
-    seen: set[str] = set()
+    usable = [r for r in records if r.abstract and (r.pmid or r.doi or r.url)]
+    unique = dedupe_records(usable)
+    stats.deduplicated = len(usable) - len(unique)
     sources: list[MedicalSource] = []
     new_chunk_ids: list[str] = []
-    for rec in records:
-        key = rec.pmid or rec.doi.lower() or rec.url
-        if not key or key in seen or not rec.abstract:
-            continue
-        seen.add(key)
+    for rec in unique[: max_results * 4]:
         src = upsert_from_record(db, rec)
         db.commit()
         sources.append(src)
-        if src.origin in ("pubmed", "europepmc", "web") and not _has_document(db, src):
+        if src.origin in ("pubmed", "europepmc", "openalex", "who_iris", "web", "import") and not _has_document(db, src):
             header = f"{rec.title}\n{', '.join(rec.authors[:6])}. {rec.journal}. {rec.published_date}.\n\n"
             try:
                 res = rag_ingest.ingest_text(db, title=rec.title, text=header + rec.abstract, source=src, language=rec.language or "en", embed=False)
@@ -225,17 +271,26 @@ def gather_live(db: Session, plan: ResearchPlan, *, max_results: int, stats: Gat
             except ValueError:
                 continue
     if new_chunk_ids:
-        if embed_sync:
+        # Latency: new records are keyword-searchable immediately (BM25). Only a bounded number of chunks is embedded before answering
+        # (none on a local CPU embedder, where one chunk can take seconds); the remainder is embedded off the request path.
+        limit = settings.EMBED_SYNC_MAX_CHUNKS if embed_sync and not _local_embedder() else 0
+        now_ids, later_ids = new_chunk_ids[:limit], new_chunk_ids[limit:]
+        if now_ids:
             try:
-                rag_ingest.embed_chunks(db, new_chunk_ids)  # one batched embedding pass for all new records
+                rag_ingest.embed_chunks(db, now_ids)
             except Exception as e:  # noqa: BLE001 - records stay searchable by keyword
                 stats.errors.append(f"embedding: {type(e).__name__}")
                 logger.warning("batch embedding failed: %s", e)
-        else:
-            # Latency: new records are keyword-searchable immediately (BM25); vectors are computed off the request path.
-            threading.Thread(target=_embed_in_background, args=(new_chunk_ids,), daemon=True).start()
+        if later_ids:
+            threading.Thread(target=_embed_in_background, args=(later_ids,), daemon=True).start()
     rag_ingest.rag_index.invalidate()
     return sources
+
+
+def _local_embedder() -> bool:
+    from app.ai.embeddings import get_embedder
+
+    return get_embedder().provider == "ollama"
 
 
 def _embed_in_background(chunk_ids: list[str]) -> None:
@@ -307,7 +362,7 @@ def extractive_answer(question: str, bundle: ContextBundle, language: str) -> st
     if not bundle.sources:
         return note + "\n\nNo sources matching the question were found."
     lines = [note, ""]
-    for it in extract_evidence(question, bundle, per_source=2)[:8]:
+    for it in extract_evidence([(question, language)], bundle, per_source=2)[:8]:
         lines.append(f"- {it['quote']} [S{it['marker']}]")
     return "\n".join(lines)
 
@@ -370,6 +425,9 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
     plan = analyze_question(question, lang, history_text, use_llm=opts.mode in ("search", "research") or lang != "en" or bool(history_text))
     if opts.mode in ("search", "research"):
         plan.needs_research = True
+    variants = build_variants(question, lang, plan.english_query, opts.mode) if plan.needs_research else []
+    plan.variants = [v.as_dict() for v in variants]
+    expansion_langs = tuple(sorted({v.lang for v in variants} - {lang}))
     t = lap("analysis", t)
     yield {"type": "plan", "plan": plan.to_dict()}
 
@@ -377,24 +435,26 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
     bundle = ContextBundle(sources=[])
     stats = GatherStats()
     if plan.needs_research:
-        query = plan.english_query or question
+        query = question.strip()  # the user's own words first; English / translated variants are searched alongside
         filters = {"user_id": opts.user_id, "max_tier": None}
+        extras: list[tuple[str, str | None]] = [(v.text, v.lang) for v in variants[1:]] + [(q, "en") for q in plan.search_queries[1:] if plan.english_query]
+        hs = dict(k=24, filters=filters, extra_queries=extras, candidates=50, lang=lang, user_lang=lang, expansion_langs=expansion_langs)
         yield {"type": "status", "stage": "retrieving"}
-        passages: list[Passage] = hybrid_search(db, query, k=24, filters=filters, extra_queries=plan.search_queries[1:], candidates=50)
+        passages: list[Passage] = hybrid_search(db, query, **hs)
         t = lap("retrieval", t)
         # Chat is local-first: live literature is fetched only when the knowledge base cannot already answer well.
         # Search/research modes always go live so the user gets fresh, comprehensive evidence.
         if opts.allow_live and (opts.mode in ("search", "research") or not _locally_sufficient(passages)):
             yield {"type": "status", "stage": "searching"}
-            gather_live(db, plan, max_results=settings.SEARCH_MAX_RESULTS, stats=stats, embed_sync=opts.mode in ("search", "research"))
+            gather_live(db, plan, max_results=settings.SEARCH_MAX_RESULTS, stats=stats, embed_sync=opts.mode in ("search", "research"), variants=variants)
             t = lap("live_search", t)
-            passages = hybrid_search(db, query, k=24, filters=filters, extra_queries=plan.search_queries[1:], candidates=50)
+            passages = hybrid_search(db, query, **hs)
             t = lap("retrieval_2", t)
         stats.local_hits = len(passages)
         if passages:
             yield {"type": "status", "stage": "reranking"}
             if opts.mode == "research" or plan.complexity == "hard":
-                passages = llm_rerank(query, passages, keep=16)
+                passages = llm_rerank(plan.english_query or query, passages, keep=16)
             small = llm.primary_is_local()  # small local models: tighter context keeps latency and quality reasonable
             bundle = assemble_context(db, passages, max_sources=min(opts.max_sources, 4) if small else opts.max_sources, per_source=2 if small else 3, budget_chars=5500 if small else 12000)
             t = lap("rerank", t)
@@ -403,7 +463,8 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
     yield {"type": "sources", "sources": _source_payload(bundle), "count": len(bundle.sources)}
 
     # 3. evidence + conflicts
-    evidence = extract_evidence(plan.english_query or question, bundle) if bundle.sources else []
+    evidence_queries = [(v.text, v.lang) for v in variants] or [(question, lang)]
+    evidence = extract_evidence(evidence_queries, bundle) if bundle.sources else []
     conflicts: list[dict] = []
     conflicts_assessed = False
     if opts.conflicts and opts.mode in ("research", "search") and len(bundle.sources) >= 2:

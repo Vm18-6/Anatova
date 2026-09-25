@@ -80,10 +80,11 @@ class Fetched:
     content_type: str
     text: str
     truncated: bool
+    content: bytes = b""
 
 
-def safe_fetch(url: str, *, max_bytes: int | None = None, require_authoritative: bool = True, max_redirects: int = 3) -> Fetched:
-    """Fetch a page with redirect re-validation, size cap and content-type allow-list."""
+def safe_fetch(url: str, *, max_bytes: int | None = None, require_authoritative: bool = True, max_redirects: int = 3, allow_pdf: bool = False) -> Fetched:
+    """Fetch a page with redirect re-validation, size cap and content-type allow-list (PDF only when `allow_pdf`)."""
     max_bytes = max_bytes or settings.FETCH_MAX_BYTES
     current = url
     with httpx.Client(timeout=settings.SEARCH_TIMEOUT_SECONDS, follow_redirects=False, transport=_TRANSPORT,
@@ -101,7 +102,7 @@ def safe_fetch(url: str, *, max_bytes: int | None = None, require_authoritative:
                     continue
                 r.raise_for_status()
                 ctype = r.headers.get("content-type", "").split(";")[0].strip().lower()
-                if ctype and not ctype.startswith(ALLOWED_CONTENT):
+                if ctype and not ctype.startswith(ALLOWED_CONTENT + (("application/pdf",) if allow_pdf else ())):
                     raise UnsafeURL(f"content type '{ctype}' not allowed")
                 buf = bytearray()
                 truncated = False
@@ -110,5 +111,7 @@ def safe_fetch(url: str, *, max_bytes: int | None = None, require_authoritative:
                     if len(buf) > max_bytes:
                         truncated = True
                         break
-                return Fetched(current, ctype, bytes(buf[:max_bytes]).decode(r.encoding or "utf-8", errors="replace"), truncated)
+                raw = bytes(buf[:max_bytes])
+                is_pdf = ctype == "application/pdf"
+                return Fetched(current, ctype, "" if is_pdf else raw.decode(r.encoding or "utf-8", errors="replace"), truncated, raw)
     raise UnsafeURL("too many redirects")

@@ -6,7 +6,13 @@ from app.ai.safety import SYSTEM_GUARD
 
 LANGUAGES = {"en": "English", "ar": "Arabic (Modern Standard Arabic, right-to-left)", "ru": "Russian", "de": "German"}
 
-_GERMAN_WORDS = {"der", "die", "das", "und", "ist", "nicht", "mit", "für", "bei", "ein", "eine", "wie", "was", "welche", "welcher", "wird", "werden", "behandlung", "therapie", "erste", "wahl", "bei", "patient", "patienten", "sind", "oder"}
+_GERMAN_WORDS = {"der", "die", "das", "und", "ist", "nicht", "mit", "für", "bei", "ein", "eine", "wie", "was", "welche", "welcher", "wird", "werden", "erste", "wahl", "sind", "oder", "zur", "zum", "des", "dem", "den"}
+# distinctly German medical vocabulary: one hit is already strong evidence (these words do not occur in English text)
+_GERMAN_MEDICAL = {
+    "behandlung", "therapie", "leitlinie", "leitlinien", "diagnostik", "symptome", "ursachen", "erkrankung", "erkrankungen", "entzündung", "untersuchung",
+    "akute", "akuten", "akuter", "chronische", "chronischen", "patienten", "krankheit", "medikamente", "nebenwirkungen", "dosierung", "wirkung",
+    "blutdruck", "schmerzen", "vorbeugung", "prophylaxe", "wirkstoff", "risikofaktoren",
+}
 
 
 def detect_language(text: str) -> str | None:
@@ -19,9 +25,9 @@ def detect_language(text: str) -> str | None:
         return "ar"
     if sum("Ѐ" <= c <= "ӿ" for c in letters) / n > 0.4:
         return "ru"
-    words = [w.lower() for w in text.replace("?", " ").replace(",", " ").split()]
-    hits = sum(w in _GERMAN_WORDS for w in words)
-    if any(c in text for c in "äöüß") and hits >= 1 or hits >= 3:
+    words = [w.lower().strip(".:;!()") for w in text.replace("?", " ").replace(",", " ").split()]
+    score = sum(w in _GERMAN_WORDS for w in words) + 2 * sum(w in _GERMAN_MEDICAL for w in words)
+    if any(c in text for c in "äöüß") and score >= 1 or score >= 3:
         return "de"
     return None
 

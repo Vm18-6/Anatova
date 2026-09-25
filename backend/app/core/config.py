@@ -97,7 +97,7 @@ class Settings(BaseSettings):
     OLLAMA_REASONING_MODEL: str = ""
     OLLAMA_RESEARCH_MODEL: str = ""
     OLLAMA_FAST_MODEL: str = ""
-    OLLAMA_EMBEDDING_MODEL: str = "nomic-embed-text"
+    OLLAMA_EMBEDDING_MODEL: str = "bge-m3"  # multilingual (100+ languages); nomic-embed-text is English-centric
 
     LLM_TIMEOUT_SECONDS: float = 180.0
     LLM_MAX_OUTPUT_TOKENS: int = 2048
@@ -108,6 +108,15 @@ class Settings(BaseSettings):
     SEARCH_PROVIDER: str = "pubmed"  # pubmed | europepmc | tavily | brave | none (PubMed+EuropePMC always usable)
     SEARCH_ENABLE_PUBMED: bool = True
     SEARCH_ENABLE_EUROPEPMC: bool = True
+    SEARCH_ENABLE_OPENALEX: bool = True  # scholarly index incl. Russian/German/Arabic journals (keyless)
+    SEARCH_ENABLE_WHO_IRIS: bool = True  # WHO publications, many available in Arabic and Russian (keyless)
+    OPENALEX_API_KEY: str = ""  # OpenAlex meters usage in daily credits; a free key raises the quota (anonymous use allows ~100 searches/day)
+    OPENALEX_EMAIL: str = ""  # optional contact address for OpenAlex's polite pool (falls back to NCBI_EMAIL)
+    # Multilingual research. The original question is always searched in its own language. Expansion adds translated
+    # queries in the other supported languages: off | auto (research mode only) | always (every live search).
+    MULTILINGUAL_EXPANSION: str = "auto"
+    MULTILINGUAL_LANGUAGES: str = "en,de,ru,ar"
+    MULTILINGUAL_MAX_EXPANSIONS: int = 2
     TAVILY_API_KEY: str = ""
     BRAVE_API_KEY: str = ""
     OPENFDA_API_KEY: str = ""
@@ -116,10 +125,13 @@ class Settings(BaseSettings):
     NCBI_TOOL: str = "anatova"
     SEARCH_TIMEOUT_SECONDS: float = 20.0
     SEARCH_MAX_RESULTS: int = 8
+    LIVE_SEARCH_DEADLINE_SECONDS: float = 25.0  # slow connectors are dropped after this long instead of delaying the answer
     FETCH_MAX_BYTES: int = 1_500_000
     ALLOW_UNTRUSTED_WEB_SOURCES: bool = False  # if False, only allow-listed authoritative domains from web search
 
     # --- RAG ---
+    EMBED_SYNC_MAX_CHUNKS: int = 24  # newly fetched chunks embedded before answering; the rest are embedded in the background
+    EMBED_BATCH_SIZE: int = 32  # chunks per embedding request (local CPU models are automatically limited further)
     CHUNK_SIZE_CHARS: int = 1100
     CHUNK_OVERLAP_CHARS: int = 180
     RAG_TOP_K: int = 8
@@ -144,6 +156,10 @@ class Settings(BaseSettings):
     @property
     def vector_url(self) -> str:
         return self.VECTOR_DATABASE_URL or self.DATABASE_URL
+
+    @property
+    def multilingual_languages(self) -> list[str]:
+        return [x.strip().lower() for x in self.MULTILINGUAL_LANGUAGES.split(",") if x.strip()]
 
     @property
     def fallback_order(self) -> list[str]:

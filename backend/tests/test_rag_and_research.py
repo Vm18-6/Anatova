@@ -78,7 +78,8 @@ def test_metadata_filters_narrow_results(db):
     cardio = db.scalar(select(Subject).where(Subject.slug == "cardiology"))
     res = hybrid_search(db, "treatment", k=10, filters={"subject_id": cardio.id})
     assert res and all(db.get(Document, p.document_id).subject_id == cardio.id for p in res)
-    assert hybrid_search(db, "treatment", k=5, filters={"source_types": ["guideline"]}) == []  # seed content is 'educational'
+    only_guidelines = hybrid_search(db, "treatment", k=5, filters={"source_types": ["guideline"]})
+    assert all(db.get(MedicalSource, p.source_id).source_type == "guideline" for p in only_guidelines)  # seed content is 'educational' and must be excluded
 
 
 def test_private_documents_are_isolated_per_user(client, db, student):

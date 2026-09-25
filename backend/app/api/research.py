@@ -156,7 +156,7 @@ def get_run(run_id: str, user: User = Depends(get_current_user), db: Session = D
     sources = []
     for c, s in rows:
         d = source_dict(s)
-        d.update(marker=c.marker, relevance=round(c.relevance, 3), cited=c.cited_in_text, snippets=[c.quote] if c.quote else [])
+        d.update(marker=c.marker, relevance=round(c.relevance, 3), cited=c.cited_in_text, snippets=[c.quote] if c.quote else [], citation_id=c.id)
         sources.append(d)
     return {
         "id": run.id, "query": run.question, "mode": run.mode, "answer": run.answer, "sources": sources, "groups": _group_sources(sources),

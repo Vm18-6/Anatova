@@ -59,6 +59,7 @@ export const en = {
   'admin.title': 'Administration', 'admin.users': 'Users', 'admin.content': 'Content review', 'admin.knowledge': 'Knowledge & sources', 'admin.analytics': 'Analytics', 'admin.audit': 'Audit log', 'admin.ai': 'AI health', 'admin.subs': 'Subscriptions',
   'gate.title': 'This feature is part of {plan}', 'gate.body': 'Upgrade your plan to unlock {feature}.',
   'emergency': 'If this is an emergency, contact your local emergency services immediately.',
+  'src.provenance': 'Provenance', 'src.language': 'Language', 'src.retrieved': 'Retrieved', 'src.updated': 'Updated', 'src.kind': 'Publisher type', 'src.passage': 'Passage used', 'src.document': 'Stored document', 'src.original': 'Original source', 'src.answerSentence': 'Cited in this answer', 'research.variants': 'Search queries by language', 'research.expanded': 'Translated search',
 } as const
 
 export type Key = keyof typeof en
@@ -103,6 +104,7 @@ export const ar: Dict = {
   'sub.title': 'الاشتراك', 'sub.current': 'الباقة الحالية', 'sub.choose': 'اختر باقة', 'sub.simulated': 'المدفوعات غير مفعّلة في هذه النسخة: تغيير الباقة محاكى للتجربة.', 'sub.usage': 'الاستخدام اليومي', 'sub.planned': 'قريباً', 'sub.perMonth': '/ شهرياً',
   'admin.title': 'الإدارة', 'admin.users': 'المستخدمون', 'admin.content': 'مراجعة المحتوى', 'admin.knowledge': 'المعرفة والمصادر', 'admin.analytics': 'التحليلات', 'admin.audit': 'سجل التدقيق', 'admin.ai': 'صحة الذكاء الاصطناعي', 'admin.subs': 'الاشتراكات',
   'gate.title': 'هذه الميزة ضمن باقة {plan}', 'gate.body': 'قم بترقية باقتك لفتح {feature}.', 'emergency': 'إذا كانت حالة طارئة فاتصل بخدمات الطوارئ المحلية فوراً.',
+  'src.provenance': 'مسار المصدر', 'src.language': 'اللغة', 'src.retrieved': 'تاريخ الجلب', 'src.updated': 'آخر تحديث', 'src.kind': 'نوع الناشر', 'src.passage': 'المقطع المستخدم', 'src.document': 'المستند المخزّن', 'src.original': 'المصدر الأصلي', 'src.answerSentence': 'مُستشهَد به في هذه الإجابة', 'research.variants': 'استعلامات البحث حسب اللغة', 'research.expanded': 'بحث مترجم',
 }
 
 export const ru: Dict = {
@@ -139,6 +141,7 @@ export const ru: Dict = {
   'sub.title': 'Подписка', 'sub.current': 'Текущий тариф', 'sub.choose': 'Выберите тариф', 'sub.simulated': 'Платежи в этой сборке не подключены: смена тарифа имитируется.', 'sub.usage': 'Использование за день', 'sub.planned': 'В планах', 'sub.perMonth': '/ мес.',
   'admin.title': 'Администрирование', 'admin.users': 'Пользователи', 'admin.content': 'Проверка контента', 'admin.knowledge': 'Знания и источники', 'admin.analytics': 'Аналитика', 'admin.audit': 'Журнал аудита', 'admin.ai': 'Состояние ИИ', 'admin.subs': 'Подписки',
   'gate.title': 'Эта функция входит в тариф {plan}', 'gate.body': 'Повысьте тариф, чтобы открыть: {feature}.', 'emergency': 'В экстренной ситуации немедленно обратитесь в местную службу спасения.',
+  'src.provenance': 'Происхождение', 'src.language': 'Язык', 'src.retrieved': 'Получено', 'src.updated': 'Обновлено', 'src.kind': 'Тип издателя', 'src.passage': 'Использованный фрагмент', 'src.document': 'Сохранённый документ', 'src.original': 'Первоисточник', 'src.answerSentence': 'Цитируется в этом ответе', 'research.variants': 'Поисковые запросы по языкам', 'research.expanded': 'Переведённый поиск',
 }
 
 export const de: Dict = {
@@ -175,4 +178,5 @@ export const de: Dict = {
   'sub.title': 'Abonnement', 'sub.current': 'Aktueller Tarif', 'sub.choose': 'Tarif wählen', 'sub.simulated': 'Zahlungen sind in dieser Version nicht angebunden: Tarifwechsel werden simuliert.', 'sub.usage': 'Tagesnutzung', 'sub.planned': 'Geplant', 'sub.perMonth': '/ Monat',
   'admin.title': 'Administration', 'admin.users': 'Nutzer', 'admin.content': 'Inhaltsprüfung', 'admin.knowledge': 'Wissen & Quellen', 'admin.analytics': 'Analysen', 'admin.audit': 'Audit-Log', 'admin.ai': 'KI-Status', 'admin.subs': 'Abonnements',
   'gate.title': 'Diese Funktion gehört zu {plan}', 'gate.body': 'Upgrade deinen Tarif, um {feature} freizuschalten.', 'emergency': 'Im Notfall wende dich sofort an den örtlichen Rettungsdienst.',
+  'src.provenance': 'Herkunft', 'src.language': 'Sprache', 'src.retrieved': 'Abgerufen', 'src.updated': 'Aktualisiert', 'src.kind': 'Herausgebertyp', 'src.passage': 'Verwendete Passage', 'src.document': 'Gespeichertes Dokument', 'src.original': 'Originalquelle', 'src.answerSentence': 'In dieser Antwort zitiert', 'research.variants': 'Suchanfragen nach Sprache', 'research.expanded': 'Übersetzte Suche',
 }

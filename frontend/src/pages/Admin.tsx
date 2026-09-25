@@ -93,7 +93,13 @@ function Knowledge() {
   const [publisher, setPublisher] = useState('')
   const [url, setUrl] = useState('')
   const [err, setErr] = useState('')
+  const [impUrl, setImpUrl] = useState('')
+  const [impLang, setImpLang] = useState('')
   const sources = useAsync(() => api.get<{ items: ASource[]; total: number }>('/admin/sources', { q, limit: 50 }), [q])
+  const importUrl = async () => {
+    setBusy(true); setErr('')
+    try { const r = await api.post<{ source: ASource & { language: string; source_kind: string }; chunks: number }>('/admin/sources/import-url', { url: impUrl.trim(), language: impLang }); toast(`Imported: tier ${r.source.authority_tier}, ${r.source.source_kind}, ${r.source.language}, ${r.chunks} chunks`); setImpUrl(''); docs.reload(); sources.reload() } catch (x) { setErr(errorMessage(x)) } finally { setBusy(false) }
+  }
   const docs = useAsync(() => api.get<{ items: ADoc[]; total: number }>('/admin/documents', { limit: 50 }), [])
   const upload = async (e: FormEvent) => {
     e.preventDefault(); if (!file) return
@@ -119,6 +125,11 @@ function Knowledge() {
         <div className="row"><button className="btn primary" disabled={!file || busy}>{busy ? 'Indexing...' : 'Upload & index'}</button>
           <button type="button" className="btn" onClick={async () => { try { const r = await api.post<Record<string, number>>('/admin/knowledge/reindex'); toast(JSON.stringify(r)) } catch (x) { toast(errorMessage(x)) } }}>Re-index missing embeddings</button></div>
       </form>
+      <div className="card col"><h3>Import an official document by URL</h3>
+        <p className="small muted" style={{ margin: 0 }}>Guideline pages or PDFs from listed authoritative domains (AWMF, RKI, BfArM, Russian Ministry of Health, WHO, national ministries, ...). Authority tier and publisher type are assigned by the source registry, not by the language of the page.</p>
+        <div className="row" style={{ flexWrap: 'nowrap' }}><input className="input" placeholder="https://register.awmf.org/..." value={impUrl} onChange={(e) => setImpUrl(e.target.value)} dir="ltr" />
+          <select className="input" style={{ width: 'auto' }} value={impLang} onChange={(e) => setImpLang(e.target.value)} aria-label="language"><option value="">auto</option>{['en', 'de', 'ru', 'ar'].map((l) => <option key={l}>{l}</option>)}</select>
+          <button className="btn primary" disabled={busy || impUrl.trim().length < 8} onClick={() => void importUrl()}>Import</button></div></div>
       <div className="grid g2" style={{ alignItems: 'start' }}>
         <div className="card"><h3>Documents ({docs.data?.total ?? 0})</h3>
           {docs.loading && !docs.data ? <Loading /> : <table className="tbl"><tbody>{docs.data?.items.map((d) => <tr key={d.id}><td dir="auto">{d.title}<div className="tiny muted">{d.filename} - {d.char_count} chars</div></td><td><Badge tone={d.status === 'ready' ? 'ok' : 'warn'}>{d.status}</Badge></td><td><button className="btn sm danger" onClick={async () => { if (confirm('Delete document and its chunks?')) { await api.del(`/admin/documents/${d.id}`); docs.reload() } }}>Delete</button></td></tr>)}</tbody></table>}
@@ -183,6 +194,7 @@ function AiTab() {
       <div className="card"><h3>Model routing (fallback order)</h3>
         <table className="tbl"><tbody>{Object.entries(data.roles).map(([r, c]) => <tr key={r}><td style={{ width: 110, textTransform: 'capitalize' }}><strong>{r}</strong></td><td>{c.length ? c.map((x, i) => <span key={i} className="badge" style={{ marginInlineEnd: 4 }}>{i + 1}. {x.provider}/{x.model}</span>) : <span className="muted">none</span>}{check?.[r] && <div className="small mt-s">{check[r].ok ? <Badge tone="ok">{check[r].provider}/{check[r].model} {check[r].latency_ms} ms</Badge> : <Badge tone="bad">{check[r].error}</Badge>}</div>}</td></tr>)}</tbody></table>
         <p className="small muted mt-s">Embeddings: {JSON.stringify(data.embedding)}</p>
+        {data.embedding.multilingual === false && <Alert tone="warn">The active embedding model is not multilingual, so cross-language retrieval (Arabic / German / Russian questions against sources in other languages) relies on query translation only. Use a multilingual model such as bge-m3, Gemini or OpenAI embeddings.</Alert>}
       </div>
     </div>
   )

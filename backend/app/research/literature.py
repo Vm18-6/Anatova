@@ -21,6 +21,19 @@ logger = logging.getLogger("anatova.search")
 
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
 EUROPEPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
+LANG_CODES = {"en": "eng", "de": "ger", "ru": "rus", "ar": "ara"}  # PubMed [la] and Europe PMC LANG: use the same ISO 639-2 codes
+CODE_TO_LANG = {v: k for k, v in LANG_CODES.items()}
+_ISO3_TO_ISO1 = {
+    "eng": "en", "ger": "de", "deu": "de", "rus": "ru", "ara": "ar", "dut": "nl", "nld": "nl", "fre": "fr", "fra": "fr", "spa": "es", "ita": "it", "por": "pt",
+    "chi": "zh", "zho": "zh", "jpn": "ja", "pol": "pl", "tur": "tr", "swe": "sv", "dan": "da", "nor": "no", "fin": "fi", "cze": "cs", "ces": "cs", "hun": "hu",
+    "kor": "ko", "heb": "he", "per": "fa", "fas": "fa", "ukr": "uk", "rum": "ro", "ron": "ro", "gre": "el", "ell": "el", "bul": "bg", "hrv": "hr", "srp": "sr",
+}
+
+
+def iso1(code: str) -> str:
+    """Normalise a language code from PubMed / Europe PMC (ISO 639-2, e.g. 'dut') or OpenAlex (ISO 639-1) to two letters."""
+    c = (code or "en").strip().lower()
+    return _ISO3_TO_ISO1.get(c, c[:2])
 
 _TRANSPORT: httpx.BaseTransport | None = None
 _throttle_lock = threading.Lock()
@@ -88,6 +101,9 @@ class LiteratureRecord:
     publisher: str = ""
     retracted: bool = False
     full_text: str = ""
+    updated_date: str = ""
+    country: str = ""
+    source_kind: str = ""
 
     @property
     def evidence_type(self) -> str:
@@ -162,18 +178,20 @@ def parse_pubmed_xml(xml_text: str) -> list[LiteratureRecord]:
             LiteratureRecord(
                 title=title.rstrip("."), abstract="\n".join(parts), authors=authors, journal=_text(art.find(".//Article/Journal/Title")),
                 published_date=_pub_date(art), pmid=pmid, pmcid=ids.get("pmc", ""), doi=ids.get("doi", ""),
-                url=f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/", pub_types=types, language={"eng": "en", "ger": "de", "rus": "ru", "ara": "ar"}.get(lang, lang[:2]),
+                url=f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/", pub_types=types, language=iso1(lang),
                 origin="pubmed", publisher="PubMed / NLM", retracted=any("retract" in t.lower() for t in types),
             )
         )
     return out
 
 
-def pubmed_search(query: str, *, max_results: int = 8, high_evidence_only: bool = False, years: int | None = None) -> list[LiteratureRecord]:
-    """Query PubMed. Results are real records from NCBI; nothing is generated."""
+def pubmed_search(query: str, *, max_results: int = 8, high_evidence_only: bool = False, years: int | None = None, lang: str | None = None) -> list[LiteratureRecord]:
+    """Query PubMed. Results are real records from NCBI; nothing is generated. `lang` restricts to articles written in that language."""
     if not settings.SEARCH_ENABLE_PUBMED or not query.strip():
         return []
     term = f"({query}) AND hasabstract"
+    if lang in LANG_CODES:
+        term += f" AND {LANG_CODES[lang]}[la]"
     if high_evidence_only:
         term += ' AND (guideline[pt] OR practice guideline[pt] OR systematic[sb] OR meta-analysis[pt] OR randomized controlled trial[pt] OR consensus development conference[pt])'
     if years:
@@ -201,10 +219,12 @@ def pubmed_search(query: str, *, max_results: int = 8, high_evidence_only: bool 
 # ------------------------------------------------------------------------------ Europe PMC
 
 
-def europepmc_search(query: str, *, max_results: int = 8) -> list[LiteratureRecord]:
+def europepmc_search(query: str, *, max_results: int = 8, lang: str | None = None) -> list[LiteratureRecord]:
     if not settings.SEARCH_ENABLE_EUROPEPMC or not query.strip():
         return []
     q = f"({query}) AND HAS_ABSTRACT:y AND NOT SRC:PPR"
+    if lang in LANG_CODES:
+        q += f" AND LANG:{LANG_CODES[lang]}"
     ckey = ("epmc", q, max_results)
     hit = cache.cache_get("search", *ckey)
     if hit is not None:
@@ -233,6 +253,8 @@ def europepmc_search(query: str, *, max_results: int = 8) -> list[LiteratureReco
                 journal=(it.get("journalInfo", {}).get("journal", {}) or {}).get("title", "") or it.get("journalTitle", ""),
                 published_date=it.get("firstPublicationDate") or str(it.get("pubYear") or ""), pmid=pmid, pmcid=pmcid, doi=doi, url=url,
                 pub_types=types, origin="europepmc", publisher="Europe PMC", retracted=any("retract" in t.lower() for t in types),
+                language=iso1(it.get("language") or "eng"),
+                updated_date=(it.get("firstIndexDate") or "")[:10],
             )
         )
     out = [o for o in out if not o.retracted]
@@ -243,27 +265,30 @@ def europepmc_search(query: str, *, max_results: int = 8) -> list[LiteratureReco
 # ------------------------------------------------------------------------------ web search (optional)
 
 
-def web_search(query: str, *, max_results: int = 6) -> list[LiteratureRecord]:
-    """Web search via Tavily or Brave, restricted to authoritative domains. Requires an API key."""
+def web_search(query: str, *, max_results: int = 6, lang: str | None = None) -> list[LiteratureRecord]:
+    """Web search via Tavily or Brave, restricted to authoritative domains for the query language. Requires an API key."""
     provider = settings.SEARCH_PROVIDER.lower()
     if provider == "tavily" and settings.TAVILY_API_KEY:
-        return _tavily(query, max_results)
+        return _tavily(query, max_results, lang)
     if provider == "brave" and settings.BRAVE_API_KEY:
-        return _brave(query, max_results)
+        return _brave(query, max_results, lang)
     return []
 
 
-_TRUSTED_DOMAINS = [
-    "who.int", "cdc.gov", "nih.gov", "nice.org.uk", "nhs.uk", "cochranelibrary.com", "fda.gov", "ema.europa.eu", "ecdc.europa.eu",
-    "escardio.org", "heart.org", "ahajournals.org", "acc.org", "diabetes.org", "kdigo.org", "esmo.org", "acog.org", "aap.org",
-    "idsociety.org", "thoracic.org", "goldcopd.org", "ginasthma.org", "gastro.org", "cancer.gov", "medlineplus.gov", "awmf.org", "rki.de",
-]
+def trusted_search_domains(lang: str | None, limit: int | None = None) -> list[str]:
+    """Registry domains (tier 1-2) usable for site-restricted search: those publishing in `lang`, then the international ones."""
+    from app.research.source_registry import trusted_domains
+
+    own = trusted_domains(lang, max_tier=2) if lang and lang != "en" else []
+    intl = [d for d in trusted_domains("en", max_tier=2) if d not in own]
+    merged = own + intl
+    return merged[:limit] if limit else merged
 
 
-def _tavily(query: str, n: int) -> list[LiteratureRecord]:
+def _tavily(query: str, n: int, lang: str | None = None) -> list[LiteratureRecord]:
     body = {"query": query, "max_results": n, "search_depth": "advanced", "include_raw_content": True}
     if not settings.ALLOW_UNTRUSTED_WEB_SOURCES:
-        body["include_domains"] = _TRUSTED_DOMAINS
+        body["include_domains"] = trusted_search_domains(lang)
     with _client() as c:
         r = c.post("https://api.tavily.com/search", json=body, headers={"Authorization": f"Bearer {settings.TAVILY_API_KEY}"})
         r.raise_for_status()
@@ -274,14 +299,14 @@ def _tavily(query: str, n: int) -> list[LiteratureRecord]:
         if tier > 3 and not settings.ALLOW_UNTRUSTED_WEB_SOURCES:
             continue
         text = it.get("raw_content") or it.get("content") or ""
-        out.append(LiteratureRecord(title=it.get("title", url), abstract=text[:20000], url=url, origin="web", publisher=publisher or domain_of(url), published_date=(it.get("published_date") or "")[:10]))
+        out.append(LiteratureRecord(title=it.get("title", url), abstract=text[:20000], url=url, origin="web", publisher=publisher or domain_of(url), published_date=(it.get("published_date") or "")[:10], language=lang or "en"))
     return out
 
 
-def _brave(query: str, n: int) -> list[LiteratureRecord]:
+def _brave(query: str, n: int, lang: str | None = None) -> list[LiteratureRecord]:
     q = query
     if not settings.ALLOW_UNTRUSTED_WEB_SOURCES:
-        q += " (" + " OR ".join(f"site:{d}" for d in _TRUSTED_DOMAINS[:14]) + ")"
+        q += " (" + " OR ".join(f"site:{d}" for d in trusted_search_domains(lang, 14)) + ")"
     with _client() as c:
         r = c.get("https://api.search.brave.com/res/v1/web/search", params={"q": q, "count": n}, headers={"X-Subscription-Token": settings.BRAVE_API_KEY, "Accept": "application/json"})
         r.raise_for_status()
@@ -297,5 +322,5 @@ def _brave(query: str, n: int) -> list[LiteratureRecord]:
             logger.info("skip %s: %s", url, e)
             continue
         text, title = html_to_text(page.text) if "html" in page.content_type else (page.text, "")
-        out.append(LiteratureRecord(title=title or it.get("title", url), abstract=text[:20000], url=page.url, origin="web", publisher=publisher or domain_of(url), published_date=(it.get("page_age") or "")[:10]))
+        out.append(LiteratureRecord(title=title or it.get("title", url), abstract=text[:20000], url=page.url, origin="web", publisher=publisher or domain_of(url), published_date=(it.get("page_age") or "")[:10], language=lang or "en"))
     return out

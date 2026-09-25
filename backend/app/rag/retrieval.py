@@ -15,7 +15,7 @@ from app.ai.safety import sanitize_untrusted
 from app.db.models import MedicalSource
 from app.rag import index as rag_index
 from app.rag.textproc import tokenize
-from app.research.source_ranking import source_weight
+from app.research.source_ranking import publication_quality, source_prior
 
 logger = logging.getLogger("anatova.rag")
 
@@ -45,6 +45,10 @@ def _rrf(lists: list[tuple[list[tuple[int, float]], float]]) -> dict[int, float]
     return fused
 
 
+def _as_variant(q: str | tuple[str, str | None], default_lang: str | None) -> tuple[str, str | None]:
+    return (q[0], q[1]) if isinstance(q, tuple) else (q, default_lang)
+
+
 def hybrid_search(
     db: Session,
     query: str,
@@ -52,17 +56,31 @@ def hybrid_search(
     k: int = 8,
     candidates: int = 40,
     filters: dict | None = None,
-    extra_queries: list[str] | None = None,
+    extra_queries: list[str | tuple[str, str | None]] | None = None,
     use_vector: bool = True,
+    lang: str | None = None,
+    user_lang: str | None = None,
+    expansion_langs: tuple[str, ...] | list[str] = (),
 ) -> list[Passage]:
+    """BM25 + dense retrieval fused with RRF, then scored with lexical coverage and the multi-factor source prior.
+
+    `query` (language `lang`) and each `extra_queries` entry - a string or a (text, language) pair - are all searched: lexical
+    matching tokenises every query with its own language rules, and the multilingual embedding model bridges languages.
+    `user_lang` drives the language-relevance factor of the source prior (same language = 1.0, English = 0.75).
+    """
     snap = rag_index.get_snapshot(db)
     if not snap.ids:
         return []
-    queries = [query] + [q for q in (extra_queries or []) if q and q != query]
+    user_lang = user_lang or lang or "en"
+    variants: list[tuple[str, str | None]] = [(query, lang)]
+    for q in extra_queries or []:
+        text, qlang = _as_variant(q, lang)
+        if text and all(text != v[0] for v in variants):
+            variants.append((text, qlang))
     bm_lists: list[tuple[list[tuple[int, float]], float]] = []
     bm_raw: dict[int, float] = {}
-    for n, q in enumerate(queries):
-        res = rag_index.bm25_search(snap, q, candidates, filters)
+    for n, (q, ql) in enumerate(variants):
+        res = rag_index.bm25_search(snap, q, candidates, filters, lang=ql)
         bm_lists.append((res, 1.0 if n == 0 else 0.6))
         for i, sc in res:
             bm_raw[i] = max(bm_raw.get(i, 0.0), sc)
@@ -71,10 +89,10 @@ def hybrid_search(
     used_vector = False
     if use_vector:
         try:
-            qmat, emb = embed_texts(queries, task="query")
+            qmat, emb = embed_texts([v[0] for v in variants], task="query")
             if rag_index.has_vectors(snap, emb.id):
                 used_vector = True
-                for n, q in enumerate(queries):
+                for n in range(len(variants)):
                     res = rag_index.vector_search(snap, qmat[n], emb.id, candidates, filters)
                     vec_lists.append((res, 1.0 if n == 0 else 0.6))
                     for i, sc in res:
@@ -89,10 +107,12 @@ def hybrid_search(
     src_ids = {snap.source_ids[i] for i, _ in top if snap.source_ids[i]}
     sources = {s.id: s for s in db.scalars(select(MedicalSource).where(MedicalSource.id.in_(src_ids)))} if src_ids else {}
 
-    q_tokens = list(dict.fromkeys(tokenize(query)))
     n_docs = len(snap.ids)
-    idf = {t: math.log(1 + n_docs / (1 + len(snap.inv.get(t, [])))) for t in q_tokens}
-    idf_total = sum(idf.values()) or 1.0
+    prepared = []
+    for text_q, ql in variants:
+        toks = list(dict.fromkeys(tokenize(text_q, ql)))
+        idf = {t: math.log(1 + n_docs / (1 + len(snap.inv.get(t, [])))) for t in toks}
+        prepared.append((toks, idf, sum(idf.values()) or 1.0))
     q_lower = query.lower()
     q_words = re.findall(r"\w+", q_lower)
     bigrams = {f"{a} {b}" for a, b in zip(q_words, q_words[1:])}
@@ -101,21 +121,29 @@ def hybrid_search(
     for i, f in top:
         src = sources.get(snap.source_ids[i] or "")
         text = snap.texts[i]
-        toks = set(tokenize(f"{snap.sections[i]} {text}"))
-        coverage = sum(idf[t] for t in q_tokens if t in toks) / idf_total
+        doc_lang = snap.meta[i].get("language") or (src.language if src else "en")
+        toks = set(tokenize(f"{snap.sections[i]} {text}", doc_lang))
+        coverage = max((sum(idf[t] for t in qt if t in toks) / total for qt, idf, total in prepared if qt), default=0.0)
         low = text.lower()
         phrase = (sum(1 for b in bigrams if b in low) / len(bigrams)) if bigrams else 0.0
         title_overlap = 0.0
-        if src and q_tokens:
-            tt = set(tokenize(src.title + " " + snap.sections[i]))
-            title_overlap = sum(idf[t] for t in q_tokens if t in tt) / idf_total
-        prior = source_weight(src.authority_score, src.source_type, src.published_date) if src else 0.2
+        if src:
+            tt = set(tokenize(src.title + " " + snap.sections[i], src.language))
+            title_overlap = max((sum(idf[t] for t in qt if t in tt) / total for qt, idf, total in prepared if qt), default=0.0)
+        if src:
+            prior = source_prior(
+                authority=src.authority_score, tier=src.authority_tier, evidence_type=src.source_type, published=src.published_date, kind=src.source_kind or "other",
+                doc_lang=doc_lang, user_lang=user_lang, expansion_langs=expansion_langs,
+                quality=publication_quality(journal=src.journal, publisher=src.publisher, origin=src.origin, evidence_type=src.source_type),
+            )
+        else:
+            prior = 0.2
         score = 0.40 * (f / max_f) + 0.25 * coverage + 0.10 * phrase + 0.05 * title_overlap + 0.20 * prior
         out.append(
             Passage(
                 chunk_id=snap.ids[i], source_id=snap.source_ids[i], document_id=snap.doc_ids[i], text=text,
                 section=snap.sections[i], bm25=bm_raw.get(i, 0.0), vector=vec_raw.get(i, 0.0), fused=f / max_f, prior=prior,
-                score=score, signals={"coverage": round(coverage, 3), "phrase": round(phrase, 3), "vector_used": used_vector},
+                score=score, signals={"coverage": round(coverage, 3), "phrase": round(phrase, 3), "vector_used": used_vector, "language": doc_lang},
             )
         )
     out.sort(key=lambda p: p.score, reverse=True)

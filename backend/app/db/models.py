@@ -209,9 +209,12 @@ class MedicalSource(Base, TimestampMixin):
     authors: Mapped[list[str]] = mapped_column(JSONType, default=list)
     journal: Mapped[str] = mapped_column(String(300), default="")
     published_date: Mapped[str] = mapped_column(String(20), default="")  # ISO partial: YYYY[-MM[-DD]]
+    updated_date: Mapped[str] = mapped_column(String(20), default="")  # last revision reported by the publisher/index
     abstract: Mapped[str] = mapped_column(Text, default="")
     language: Mapped[str] = mapped_column(String(8), default="en")
-    origin: Mapped[str] = mapped_column(String(20), default="seed")  # seed|pubmed|europepmc|web|upload|admin
+    country: Mapped[str] = mapped_column(String(8), default="")  # ISO 3166 of the publishing institution, when known
+    source_kind: Mapped[str] = mapped_column(String(20), default="other")  # regulator|government|guideline_body|society|university|journal|database|reference|aggregator|consumer|other
+    origin: Mapped[str] = mapped_column(String(20), default="seed")  # seed|pubmed|europepmc|openalex|who_iris|web|upload|admin|import
     is_trusted: Mapped[bool] = mapped_column(Boolean, default=True)
     retrieved_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow)
     extra: Mapped[dict[str, Any]] = mapped_column(JSONType, default=dict)

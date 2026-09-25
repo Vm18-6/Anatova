@@ -35,6 +35,10 @@ class FakeLLM(Provider):
             q = re.search(r"User question \(\w+\): (.*)", last)
             question = q.group(1).strip() if q else last
             return json.dumps({"needs_research": True, "intent": "explain", "english_query": question, "search_queries": [question, question.split()[0] if question else ""], "pubmed_query": question, "topics": [], "complexity": "standard"})
+        if "medical translator" in s:
+            targets = re.findall(r'"(\w\w)": <', last)
+            query = last.split("Query:", 1)[-1].strip()
+            return json.dumps({t: f"[{t}] {query}" for t in targets})
         if "retrieval judge" in s:
             n = len(re.findall(r"^\[\d+\]", last, re.M))
             return json.dumps({"scores": [{"i": i, "s": 3 - min(i, 3)} for i in range(n)]})

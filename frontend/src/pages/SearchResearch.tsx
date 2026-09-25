@@ -47,12 +47,13 @@ export function EvidenceView({ r, showPipeline }: { r: ResearchResult; showPipel
       <div>
         <div className="row between mb"><h3 style={{ margin: 0 }}>{t('common.sources')} ({r.sources.length})</h3>
           <div className="row">{(['all', 'guidelines', 'papers', 'other'] as const).map((k) => <button key={k} className={`btn sm ${tab === k ? 'primary' : ''}`} onClick={() => setTab(k)}>{k === 'all' ? t('common.all') : t(`search.${k}` as Key)} {k === 'all' ? '' : `(${r.groups[k].length})`}</button>)}</div></div>
-        {list.length === 0 ? <p className="muted">{t('search.noResults')}</p> : tab === 'all' ? <SourceList sources={list} prefix="rs" /> : <div className="sources-panel">{list.map((s) => <SourceCard key={s.id} s={s} id={`rs-${s.marker}`} />)}</div>}
+        {list.length === 0 ? <p className="muted">{t('search.noResults')}</p> : tab === 'all' ? <SourceList sources={list} prefix="rs" prov={{ runId: r.id }} /> : <div className="sources-panel">{list.map((s) => <SourceCard key={s.id} s={s} id={`rs-${s.marker}`} prov={{ runId: r.id }} />)}</div>}
       </div>
       {showPipeline && (
         <div className="card"><h3>{t('research.pipeline')}</h3>
           <table className="tbl"><tbody>
             <tr><td>Question analysis</td><td className="muted small">{r.plan.analyzer ?? 'heuristic'} {r.plan.english_query && `- "${r.plan.english_query}"`}</td></tr>
+            {r.plan.variants && r.plan.variants.length > 0 && <tr><td>{t('research.variants')}</td><td className="small">{r.plan.variants.map((v, i) => <div key={i} dir="auto"><Badge tone={v.purpose === 'original' ? 'brand' : ''}>{v.lang.toUpperCase()}</Badge> {v.text} {v.purpose === 'expansion' && <span className="tiny muted">({t('research.expanded')})</span>}</div>)}</td></tr>}
             {Object.entries(r.diagnostics.timings ?? {}).map(([k, v]) => <tr key={k}><td>{k}</td><td className="muted small">{v} ms</td></tr>)}
             {r.diagnostics.retrieval && <tr><td>Retrieval</td><td className="muted small">{JSON.stringify(r.diagnostics.retrieval)}</td></tr>}
           </tbody></table>

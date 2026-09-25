@@ -201,26 +201,12 @@ def _split_long(para: str, size: int) -> list[str]:
 
 # ------------------------------------------------------------------ tokenization for lexical search
 
-_WORD = re.compile(r"[\w]+", re.UNICODE)
-_STOP = set(
-    """a an the and or of to in on for with without by from as at is are was were be been being it its this that these those
-    which who whom what when where why how do does did done not no nor but if then than so such can could may might must shall
-    should will would into over under between about after before during also very more most other some any each per via vs
-    der die das und oder von zu mit ohne für auf ist sind war waren nicht ein eine einer eines dem den des im am bei
-    и в во не что он на я с со как а то все она так его но да ты к у же вы за бы по только ее мне было вот от меня
-    في من على إلى عن مع هذا هذه ذلك التي الذي هو هي أن إن كان""".split()
-)
+from app.rag import multilingual as _ml  # noqa: E402  (kept at the bottom: it has no dependency on this module)
+
+_STOP = _ml.STOPWORDS
+_stem = _ml.stem_english
 
 
-def _stem(w: str) -> str:
-    if not w.isascii() or len(w) < 5:
-        return w
-    for suf in ("ations", "ation", "ities", "ity", "ings", "ing", "ies", "ied", "es", "ed", "s"):
-        if w.endswith(suf) and len(w) - len(suf) >= 4:
-            return w[: -len(suf)] + ("y" if suf in ("ies", "ied") else "")
-    return w
-
-
-def tokenize(text: str) -> list[str]:
-    text = unicodedata.normalize("NFKC", text.lower())
-    return [_stem(w) for w in _WORD.findall(text) if w not in _STOP and len(w) > 1]
+def tokenize(text: str, lang: str | None = None) -> list[str]:
+    """Lexical terms for BM25 / overlap scoring. `lang` (en|de|ru|ar) selects language-specific stemming; None auto-detects by script."""
+    return _ml.tokenize(text, lang)

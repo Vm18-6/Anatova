@@ -13,6 +13,7 @@ export interface Source {
   id: string; title: string; source_type: string; evidence_label: string; evidence_rank: number; authority_tier: number; authority_score: number
   publisher: string; journal: string; authors: string[]; published_date: string; url: string; doi: string; pmid: string; origin: string; is_trusted: boolean
   marker?: number; relevance?: number; snippets?: string[]; cited?: boolean | null; quote?: string; abstract?: string; excerpts?: string[]; times_cited?: number
+  language?: string; country?: string; source_kind?: string; evidence_type?: string; updated_date?: string; retrieved_at?: string; pmcid?: string; citation_id?: string
 }
 export interface Conflict { topic: string; explanation: string; positions: { marker: number; title: string; published_date: string; publisher: string; stance: string }[] }
 export interface Message {
@@ -25,7 +26,7 @@ export interface ConversationItem { id: string; title: string; language: string;
 export interface ResearchResult {
   id: string; query: string; mode: string; answer: string; sources: Source[]; groups: { guidelines: Source[]; papers: Source[]; other: Source[] }
   evidence: { marker: number; quote: string; evidence_label: string; published_date: string; title: string }[]; conflicts: Conflict[]
-  plan: { english_query?: string; needs_research?: boolean; analyzer?: string }; provider?: string; model?: string; source_verified?: boolean
+  plan: { english_query?: string; needs_research?: boolean; analyzer?: string; language?: string; original_query?: string; variants?: { text: string; lang: string; purpose: string }[] }; provider?: string; model?: string; source_verified?: boolean
   diagnostics: { timings?: Record<string, number>; citation?: { citation_coverage?: number; invalid_markers_removed?: string[]; unverified_identifiers_removed?: string[]; cited_markers?: number[] }; retrieval?: Record<string, unknown>; degraded?: string }
 }
 

@@ -11,6 +11,7 @@ from sqlalchemy import delete, select
 from sqlalchemy.orm import Session
 
 from app.ai.embeddings import embed_texts, get_embedder
+from app.core.config import settings
 from app.core.security import new_id
 from app.db.models import ChunkVector, Document, DocumentChunk, MedicalSource
 from app.rag import index as rag_index
@@ -34,10 +35,15 @@ def embed_chunks(db: Session, chunk_ids: list[str]) -> str:
     if not chunk_ids:
         return ""
     rows = db.execute(select(DocumentChunk.id, DocumentChunk.text, DocumentChunk.section).where(DocumentChunk.id.in_(chunk_ids))).all()
-    mat, emb = embed_texts([f"{s}\n{t}" if s else t for _, t, s in rows])
-    store_vectors(db, [r[0] for r in rows], mat, emb.id)
-    rag_index.invalidate()
-    return emb.id
+    step = 8 if get_embedder().provider == "ollama" else max(1, settings.EMBED_BATCH_SIZE)
+    model_id = ""
+    for i in range(0, len(rows), step):
+        batch = rows[i : i + step]
+        mat, emb = embed_texts([f"{s}\n{t}" if s else t for _, t, s in batch])
+        store_vectors(db, [r[0] for r in batch], mat, emb.id)
+        model_id = emb.id
+        rag_index.invalidate()
+    return model_id
 
 
 def chunk_meta(source: MedicalSource | None, doc: Document) -> dict:
@@ -151,8 +157,9 @@ def reindex_missing(db: Session, limit: int = 2000) -> dict:
         have = set(conn.scalars(select(ChunkVector.chunk_id).where(ChunkVector.model == emb.id)))
     todo = [c for c in db.execute(select(DocumentChunk.id, DocumentChunk.text, DocumentChunk.section)).all() if c[0] not in have][:limit]
     done = 0
-    for i in range(0, len(todo), 64):
-        batch = todo[i : i + 64]
+    step = 8 if emb.provider == "ollama" else max(1, settings.EMBED_BATCH_SIZE)  # a CPU-bound local model must stay under the request timeout
+    for i in range(0, len(todo), step):
+        batch = todo[i : i + step]
         mat, used = embed_texts([f"{s}\n{t}" for _, t, s in batch])
         if used.id != emb.id:
             break

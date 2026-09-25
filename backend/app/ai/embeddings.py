@@ -46,6 +46,9 @@ def local_hash_embed(text: str) -> np.ndarray:
     return normalize(vec)
 
 
+_MULTILINGUAL_HINTS = ("bge-m3", "multilingual", "-m3", "labse", "jina-embeddings-v3", "text-embedding-3", "text-embedding-004", "gemini-embedding", "embedding-001", "e5-m", "e5-large")
+
+
 @dataclass
 class Embedder:
     provider: str  # gemini | openai | ollama | local
@@ -55,21 +58,31 @@ class Embedder:
     def id(self) -> str:
         return f"{self.provider}:{self.model}"
 
+    @property
+    def multilingual(self) -> bool:
+        """Whether the model is known to place the same meaning in different languages close together (cross-language retrieval)."""
+        return self.provider != "local" and any(h in self.model.lower() for h in _MULTILINGUAL_HINTS)
+
     def embed(self, texts: list[str], task: str = "document") -> np.ndarray:
         if not texts:
             return np.zeros((0, LOCAL_DIM), dtype=np.float32)
         if self.provider == "local":
             return np.vstack([local_hash_embed(t) for t in texts])
-        # per-text cache for queries (documents are persisted in the vector store instead)
-        if task == "query" and len(texts) == 1:
-            hit = cache.cache_get("emb", self.id, texts[0])
+        if task != "query":  # documents are persisted in the vector store instead of being cached
+            return normalize(np.array(PROVIDERS[self.provider].embed(self.model, texts, task=task), dtype=np.float32))
+        # queries: cache per text, so a repeated or shared query variant never triggers a second (possibly slow) embedding call
+        found: dict[int, list[float]] = {}
+        for i, t in enumerate(texts):
+            hit = cache.cache_get("emb", self.id, t)
             if hit:
-                return np.array([hit], dtype=np.float32)
-        vecs = PROVIDERS[self.provider].embed(self.model, texts, task=task)
-        arr = normalize(np.array(vecs, dtype=np.float32))
-        if task == "query" and len(texts) == 1:
-            cache.cache_set("emb", self.id, texts[0], value=arr[0].tolist(), ttl=86400)
-        return arr
+                found[i] = hit
+        missing = [i for i in range(len(texts)) if i not in found]
+        if missing:
+            vecs = normalize(np.array(PROVIDERS[self.provider].embed(self.model, [texts[i] for i in missing], task=task), dtype=np.float32))
+            for i, v in zip(missing, vecs):
+                found[i] = v.tolist()
+                cache.cache_set("emb", self.id, texts[i], value=found[i], ttl=86400)
+        return np.array([found[i] for i in range(len(texts))], dtype=np.float32)
 
 
 _state: dict = {"embedder": None, "at": 0.0, "failed_until": 0.0}
@@ -105,7 +118,8 @@ def _resolve() -> Embedder:
             match = next((i for i in installed if i == want or i.split(":")[0] == want.split(":")[0]), None)
             if match:
                 return Embedder("ollama", match)
-            alt = next((i for i in installed if any(h in i.lower() for h in ("embed", "bge", "minilm", "nomic"))), None)
+            embeddable = [i for i in installed if any(h in i.lower() for h in ("embed", "bge", "minilm", "nomic", "e5", "labse"))]
+            alt = next((i for i in embeddable if any(h in i.lower() for h in _MULTILINGUAL_HINTS)), embeddable[0] if embeddable else None)  # prefer a multilingual model
             if alt:
                 return Embedder("ollama", alt)
     return Embedder("local", f"hash-{LOCAL_DIM}")
@@ -142,4 +156,4 @@ def embed_texts(texts: list[str], task: str = "document") -> tuple[np.ndarray, E
 
 def describe_embedder() -> dict:
     e = get_embedder()
-    return {"provider": e.provider, "model": e.model, "semantic": e.provider != "local"}
+    return {"provider": e.provider, "model": e.model, "semantic": e.provider != "local", "multilingual": e.multilingual}

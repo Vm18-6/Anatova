@@ -6,6 +6,7 @@ import uuid
 from datetime import date, timedelta
 from pathlib import Path
 
+import httpx
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Query, Request, UploadFile
 from pydantic import BaseModel, ConfigDict, Field
 from sqlalchemy import delete, func, or_, select
@@ -624,6 +625,43 @@ def delete_source(sid: str, db: Session = Depends(get_db)):
         rag_ingest.delete_document(db, d)
     db.delete(s)
     db.commit()
+
+
+class ImportUrlIn(BaseModel):
+    url: str = Field(min_length=8, max_length=2000)
+    language: str = Field(default="", pattern="^(|en|de|ru|ar)$")
+    title: str = Field(default="", max_length=500)
+    source_type: str | None = None  # override the automatic evidence classification (e.g. "guideline")
+
+
+@router.post("/sources/import-url", status_code=201)
+def import_source_url(body: ImportUrlIn, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    """Import an official document (guideline PDF/page from AWMF, a ministry portal, WHO, ...). Only registry-trusted domains are fetched."""
+    from app.core.ssrf import UnsafeURL
+    from app.research import connectors
+    from app.research.repo import upsert_from_record
+
+    if body.source_type and body.source_type not in EVIDENCE_RANK:
+        raise HTTPException(422, "Unknown source_type")
+    try:
+        rec = connectors.import_document_url(body.url, language=body.language, title=body.title)
+    except UnsafeURL as e:
+        raise HTTPException(422, f"URL rejected: {e}") from e
+    except ValueError as e:
+        raise HTTPException(422, str(e)) from e
+    except httpx.HTTPError as e:
+        raise HTTPException(502, f"Could not fetch the document: {type(e).__name__}") from e
+    if body.source_type:
+        rec.pub_types = [body.source_type]
+    if find_existing(db, url=rec.url):
+        raise HTTPException(409, "This URL is already in the knowledge base")
+    src = upsert_from_record(db, rec)
+    if body.source_type:
+        src.source_type, src.evidence_rank = body.source_type, EVIDENCE_RANK[body.source_type]
+    db.commit()
+    res = rag_ingest.ingest_text(db, title=rec.title, text=rec.abstract, source=src, language=rec.language, filename=rec.url[-120:], mime_type="text/html")
+    audit(db, request, admin.id, "admin.source_import", "source", src.id, url=rec.url, chunks=res.chunks, tier=src.authority_tier)
+    return {"source": source_dict(src), "chunks": res.chunks, "duplicate": res.skipped_duplicate, "embedder": res.embedder}
 
 
 @router.get("/documents")

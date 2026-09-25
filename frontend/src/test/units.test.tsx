@@ -147,3 +147,24 @@ describe('UI components', () => {
     fireEvent.click(screen.getByRole('link', { name: 'Upgrade' }))
   })
 })
+
+describe('multilingual sources and provenance', () => {
+  const src = { id: 's1', title: 'S3-Leitlinie Appendizitis', source_type: 'guideline', evidence_label: 'Guideline / consensus', evidence_rank: 7, authority_tier: 1, authority_score: 1, publisher: 'AWMF', journal: '', authors: [], published_date: '2023', url: 'https://register.awmf.org/x', doi: '', pmid: '', origin: 'import', is_trusted: true, marker: 1, language: 'de', source_kind: 'guideline_body', country: 'DE', retrieved_at: '2026-09-25T10:00:00Z', updated_date: '2024-01-01', citation_id: 'c1' }
+  it('shows the source language, publisher type and dates, and resolves provenance on demand', async () => {
+    const chain = { answer: { kind: 'message', id: 'm1', sentences: ['Die Therapie ist operativ [S1].'] }, citation: { id: 'c1', marker: 1, quote: '', relevance: 0.9, cited_in_text: true, validated: true }, passage: { chunk_id: 'k1', ordinal: 0, section: 'Therapie', text: 'Appendektomie ist Standard.' }, document: { id: 'd1', title: 'S3-Leitlinie', filename: '', language: 'de', char_count: 1200, text_hash: 'abcdef1234567890', ingested_at: '2026-09-25' }, source: { ...src, links: { original: 'https://register.awmf.org/x', pubmed: '', doi: '', pmc: '' } } }
+    const f = vi.spyOn(globalThis, 'fetch').mockResolvedValue(json(chain))
+    const { SourceCard } = await import('../components/Sources')
+    render(<UiProvider><SourceCard s={src} prov={{ messageId: 'm1' }} open /></UiProvider>)
+    expect(screen.getByText('Deutsch')).toBeInTheDocument()
+    expect(screen.getByText(/Publisher type: guideline body/)).toBeInTheDocument()
+    await userEvent.click(screen.getByRole('button', { name: 'Provenance' }))
+    expect(await screen.findByText(/Appendektomie ist Standard/)).toBeInTheDocument()
+    expect(screen.getByText(/Die Therapie ist operativ/)).toBeInTheDocument()
+    expect(f.mock.calls[0][0]).toBe('/api/provenance/c1')
+  })
+  it('does not show a language badge for English sources', async () => {
+    const { SourceCard } = await import('../components/Sources')
+    render(<UiProvider><SourceCard s={{ ...src, language: 'en' }} /></UiProvider>)
+    expect(screen.queryByText('English')).toBeNull()
+  })
+})

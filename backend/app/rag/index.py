@@ -103,7 +103,7 @@ def _build(db: Session, stamp: tuple[int, int]) -> Snapshot:
         s.source_ids.append(sid)
         s.meta.append(meta or {})
         s.pos[cid] = i
-        toks = tokenize(f"{section or ''} {text}")
+        toks = tokenize(f"{section or ''} {text}", (meta or {}).get("language"))
         lens.append(len(toks))
         tf: dict[str, int] = defaultdict(int)
         for t in toks:
@@ -142,6 +142,8 @@ def match_filter(meta: dict, f: dict | None) -> bool:
         want = f.get(key)
         if want and meta.get(key) != want:
             return False
+    if f.get("languages") and (meta.get("language") or "en") not in f["languages"]:
+        return False
     if f.get("source_types") and meta.get("source_type") not in f["source_types"]:
         return False
     if f.get("source_ids") and meta.get("source_id") not in f["source_ids"]:
@@ -151,8 +153,8 @@ def match_filter(meta: dict, f: dict | None) -> bool:
     return True
 
 
-def bm25_search(s: Snapshot, query: str, k: int = 30, filt: dict | None = None) -> list[tuple[int, float]]:
-    q = list(dict.fromkeys(tokenize(query)))
+def bm25_search(s: Snapshot, query: str, k: int = 30, filt: dict | None = None, lang: str | None = None) -> list[tuple[int, float]]:
+    q = list(dict.fromkeys(tokenize(query, lang)))
     if not q or not s.ids:
         return []
     n = len(s.ids)
