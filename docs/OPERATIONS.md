@@ -16,23 +16,30 @@ All settings are environment variables (or `.env` at the repository root). `.env
 | `EMBEDDING_PROVIDER` | empty (auto) | `local` forces offline hashing embeddings |
 | `SEARCH_PROVIDER` | `pubmed` | plus optional `tavily` / `brave` web search restricted to authoritative domains |
 | `NCBI_API_KEY`, `NCBI_EMAIL` | empty | higher PubMed rate limit; recommended by NCBI |
-| `RATE_LIMIT_*_PER_MIN` | 20 / 30 / 240 | auth / AI / default, per IP |
-| `PAYMENTS_MODE` | `simulated` | `disabled` turns plan switching off |
+| `RATE_LIMIT_*_PER_MIN` | 20 / 30 / 240 | auth / AI / default, per client address, per process |
+| `TRUSTED_PROXY_COUNT` | `0` | proxies you control in front of the app (Cloud Run: 1); verify with `GET /api/admin/diagnostics/request` |
+| `PAYMENT_PROVIDER`, `PAYMENTS_MODE` | empty, `simulated` | `stripe` / `paddle` (see docs/PAYMENTS.md); `simulated` is development-only, `disabled` turns purchasing off |
+| `MULTILINGUAL_EXPANSION` | `auto` | `off` / `auto` / `always`: add translated query variants for retrieval (docs/MEDICAL_SOURCES.md) |
+| `DB_POOL_SIZE`, `DB_MAX_OVERFLOW`, `DB_STATEMENT_TIMEOUT_MS` | 10, 20, 30000 | instances x (pool+overflow) must stay below PostgreSQL `max_connections` |
+| `LOG_FORMAT`, `METRICS_TOKEN` | `text`, empty | `json` for Cloud Logging; `/api/metrics` needs the bearer token (disabled when empty) |
+| `STORE_UPLOADED_FILES` | `true` | `false` on stateless hosts; text and embeddings stay in the database |
+| `COOKIE_DOMAIN`, `REFRESH_COOKIE_SAMESITE`, `ALLOWED_HOSTS`, `MAX_REQUEST_BYTES` | empty, `lax`, empty, 2 MB | split-domain cookies, Host allow-list, JSON body limit |
 
 ## Production checklist
 
-1. `ENVIRONMENT=production`, a strong `SECRET_KEY`, a real `ADMIN_PASSWORD`, `ALLOW_REGISTRATION` as desired, `CORS_ORIGINS` set to your origin.
+1. `ENVIRONMENT=production`, a strong `SECRET_KEY` (>= 32 chars), a real `ADMIN_PASSWORD`, `ALLOW_REGISTRATION` as desired, `CORS_ORIGINS`/`FRONTEND_URL`/`BACKEND_URL` set to your public https origins. The application refuses to start otherwise and lists the problems (`core/config.production_problems`).
 2. Managed PostgreSQL; run `python -m alembic upgrade head` (the app does not create tables in production); then `python -m app.seed` (without `--demo`).
-3. Serve behind an HTTPS reverse proxy (cookies are `Secure` in production). If the proxy sits in front, ensure it forwards the client IP so per-IP rate limits are meaningful.
+3. Serve behind an HTTPS reverse proxy (cookies are `Secure` in production). Set `TRUSTED_PROXY_COUNT` to the number of proxies in front of the app and confirm with `GET /api/admin/diagnostics/request`; with the default `0` every client is seen as the proxy's address.
 4. `npm run build`; the backend serves `frontend/dist` itself, or serve it from the proxy and route `/api` to uvicorn. Run uvicorn with several workers (`--workers N`); rate-limit buckets are per process, so put a shared limiter at the proxy for multi-worker deployments.
 5. Put provider keys in the secret store of your platform, not in files. Rotate any key that was ever shared in chat or a ticket.
-6. Payments: integrate a real processor before charging anyone; `PAYMENTS_MODE=simulated` is for demonstrations only.
+6. Payments: follow the sandbox checklist in docs/PAYMENTS.md and only then switch the provider to live keys; `PAYMENTS_MODE=simulated` is refused in production.
+7. Containers, Cloud Run, Cloud SQL, domains: docs/DEPLOYMENT.md.
 
 ## Database
 
-* Schema is managed by Alembic (`backend/alembic`, initial revision `0001`). `alembic check` reports no drift from the models.
+* Schema is managed by Alembic (`backend/alembic`, revisions `0001`-`0004`). `alembic check` reports no drift from the models; up/down/up was verified on PostgreSQL 16. Apply migrations from a one-off job before rolling out a new version; `/api/health/ready` answers 503 while the schema is behind this build.
 * Portable local PostgreSQL: `.\scripts\db.ps1 init|start|stop|status|psql` (data in `.data\pg`, port 5433, database/user `anatova`).
-* Backup: `pg_dump` (`.tools\pgsql\bin\pg_dump.exe -h 127.0.0.1 -p 5433 -U anatova anatova > backup.sql`). Uploaded originals are in `UPLOAD_DIR`; extracted text and embeddings are in the database.
+* Production backups: managed automated backups + point-in-time recovery (docs/DEPLOYMENT.md); rehearse a restore. Local backup: `pg_dump` (`.tools\pgsql\bin\pg_dump.exe -h 127.0.0.1 -p 5433 -U anatova anatova > backup.sql`). Uploaded originals are in `UPLOAD_DIR`; extracted text and embeddings are in the database.
 
 ## Knowledge base
 
@@ -47,5 +54,9 @@ All settings are environment variables (or `.env` at the repository root). `.env
 | Login returns 429 | auth rate limit (20/min/IP by default) - wait a minute, or raise `RATE_LIMIT_AUTH_PER_MIN` for test automation |
 | Port 8000 / 5173 busy | another process owns it; the scripts use 8010 / 5174 (`-ApiPort`, `-WebPort`) |
 | `pg_ctl` cannot start | check `.data\pg.log`; port 5433 taken -> set `ANATOVA_PG_PORT` and `DATABASE_URL` |
+| Every user hits the rate limit together / audit IPs are the proxy's | `TRUSTED_PROXY_COUNT` too low |
+| `unsafe configuration` at start-up in production | the production validator; the message lists the problems |
+| Webhook rejected (400/401) | wrong signing secret, modified body, or clock skew; see the `payment_events` rows and docs/PAYMENTS.md |
+| Search takes minutes locally | CPU embeddings (`bge-m3` via Ollama) for new records; use a hosted `EMBEDDING_PROVIDER` |
 | Europe PMC 503 | transient upstream error; retried automatically, results fall back to PubMed + local knowledge |
 | Arabic/Cyrillic text garbled in source files after scripted edits | edit with UTF-8-aware tools; avoid PowerShell 5.1 `Get-Content`/`Set-Content` round-trips |

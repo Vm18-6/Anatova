@@ -14,6 +14,9 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | POST | `/admin/ai/validate` | admin | Ai Validate |
 | GET | `/admin/analytics` | admin | Analytics |
 | GET | `/admin/audit-logs` | admin | Audit Logs |
+| GET | `/admin/billing/events` | admin | Billing Events |
+| POST | `/admin/billing/events/{event_id}/reprocess` | admin | Billing Reprocess |
+| GET | `/admin/billing/overview` | admin | Billing Overview |
 | POST | `/admin/cache/purge` | admin | Purge Cache |
 | GET | `/admin/cases` | admin | Admin Cases |
 | POST | `/admin/cases` | admin | Create Case |
@@ -22,6 +25,7 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | GET | `/admin/cases/{cid}` | admin | Admin Case |
 | PUT | `/admin/cases/{cid}` | admin | Update Case |
 | POST | `/admin/cases/{cid}/status` | admin | Case Status |
+| GET | `/admin/diagnostics/request` | admin | Request Diagnostics |
 | GET | `/admin/documents` | admin | Admin Documents |
 | POST | `/admin/documents` | admin | Upload Document |
 | DELETE | `/admin/documents/{did}` | admin | Delete Document |
@@ -46,6 +50,7 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | POST | `/admin/questions/{qid}/validate` | admin | Revalidate Question |
 | GET | `/admin/sources` | admin | Admin Sources |
 | POST | `/admin/sources` | admin | Create Source |
+| POST | `/admin/sources/import-url` | admin | Import Source Url |
 | DELETE | `/admin/sources/{sid}` | admin | Delete Source |
 | PUT | `/admin/sources/{sid}` | admin | Update Source |
 | POST | `/admin/subjects` | admin | Create Subject |
@@ -71,6 +76,18 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | GET | `/auth/me` | signed-in | Me |
 | POST | `/auth/refresh` | public | Refresh |
 | POST | `/auth/register` | public | Register |
+
+## billing
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| POST | `/billing/cancel` | signed-in | Cancel |
+| POST | `/billing/change-plan` | signed-in | Change Plan |
+| POST | `/billing/checkout` | signed-in | Checkout |
+| GET | `/billing/config` | signed-in | Config |
+| POST | `/billing/portal` | signed-in | Portal |
+| POST | `/billing/resume` | signed-in | Resume |
+| POST | `/billing/webhook/{provider}` | signed-in | Webhook |
 
 ## cases
 
@@ -143,6 +160,14 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | GET | `/questions/{qid}` | signed-in; `question_bank` | Get Question |
 | POST | `/questions/{qid}/answer` | signed-in; `question_bank` | Answer Question |
 
+## ops
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/health/live` | signed-in | Live |
+| GET | `/health/ready` | signed-in | Ready |
+| GET | `/metrics` | signed-in | Metrics Endpoint |
+
 ## osce
 
 | Method | Path | Access | Summary |
@@ -168,6 +193,13 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | GET | `/subjects` | signed-in | Subjects |
 | GET | `/subscription` | signed-in | Subscription |
 | POST | `/subscription/change` | signed-in | Change Plan |
+
+## provenance
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/provenance` | signed-in | By Marker |
+| GET | `/provenance/{citation_id}` | signed-in | By Citation |
 
 ## research
 

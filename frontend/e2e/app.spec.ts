@@ -198,10 +198,11 @@ test.describe('AI tutor with real retrieval', () => {
   })
 
   test('medical search returns ranked, inspectable sources', async ({ page }) => {
+    test.setTimeout(300_000) // live PubMed/Europe PMC + LLM; local CPU embeddings (bge-m3) make a cold search slow
     await loginAs(page, 'pro', '/search')
     await page.getByPlaceholder('e.g. Acute appendicitis diagnosis').fill('acute appendicitis diagnosis')
     await page.getByRole('button', { name: 'Search' }).first().click()
-    await expect(page.getByRole('heading', { name: 'AI summary' })).toBeVisible({ timeout: 90_000 })
+    await expect(page.getByRole('heading', { name: 'AI summary' })).toBeVisible({ timeout: 240_000 })
     await expect(page.locator('.source').first()).toBeVisible()
   })
 })

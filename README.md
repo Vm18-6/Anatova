@@ -5,7 +5,9 @@ Evidence-grounded AI medical learning platform. A tutor that answers with **insp
 * **Backend** FastAPI + SQLAlchemy 2 + Alembic, PostgreSQL 16 (SQLite for hermetic tests)
 * **Frontend** React 19 + TypeScript + Vite (custom design system, light/dark, RTL)
 * **AI** provider abstraction: xAI Grok, Groq, Gemini, OpenAI, Anthropic, Ollama - automatic model discovery, role-based routing, circuit breakers, graceful fallback to an extractive answer
-* **Retrieval** hybrid BM25 + vector search over a local knowledge base, plus live PubMed and Europe PMC; source ranking, evidence classification, citation validation, conflict detection
+* **Retrieval** hybrid BM25 + vector search over a local knowledge base, plus live PubMed, Europe PMC, OpenAlex and WHO IRIS; multilingual (EN/DE/RU/AR) trusted-source registry, 7-factor source ranking, evidence classification, citation validation, conflict detection, full provenance (answer -> citation -> passage -> document -> source)
+* **Billing** FREE / PRO / PREMIUM enforced by the backend; provider-agnostic payments (Stripe or Paddle, chosen by `PAYMENT_PROVIDER`) where signed webhooks are the only source of truth for entitlements
+* **Operations** production start-up validator, JSON logs, health/readiness/metrics, Dockerfile, Compose, CI workflow, Cloud Run + Cloud SQL deployment script
 
 > ANATOVA is an educational tool. It is not a medical device and does not give individual medical advice.
 
@@ -60,12 +62,14 @@ Check what is live: sign in as admin -> **Admin -> AI health** (providers, reach
 | Medical search, research, sources, question banks, exams, live PubMed/Europe PMC | - | yes (research 20/day) | yes (80/day) |
 | Adaptive & AI-generated MCQs, clinical cases, OSCE + AI patient, flashcards, study plan, progress, voice, personalization | - | - | yes (60 AI generations/day) |
 
-Enforcement is server-side (entitlements + daily quotas); the UI merely mirrors it. Administrators can grant per-user entitlements and plans. **No payment processor is integrated**: `PAYMENTS_MODE=simulated` lets a plan change be recorded for demos; set `disabled` to turn that off.
+Enforcement is server-side (entitlements + daily quotas); the UI merely mirrors it. Administrators can grant per-user entitlements and plans.
+
+Paid plans are bought through the configured processor (`PAYMENT_PROVIDER=stripe|paddle`). The browser is only redirected to hosted checkout; **the plan changes when a verified webhook arrives**, never because the browser says so. The Stripe and Paddle integrations are **IMPLEMENTED - NOT LIVE TESTED against the real sandboxes** (they are exercised by signed-payload tests against a mock transport; see [docs/PAYMENTS.md](docs/PAYMENTS.md) for the credentials and the sandbox checklist). `PAYMENTS_MODE=simulated` (development only, refused in production) records a plan change for demos; `disabled` turns purchasing off.
 
 ## Testing
 
 ```powershell
-.\scripts\test.ps1              # backend hermetic (no network) + frontend unit tests + type-check/build
+.\scripts\test.ps1              # backend hermetic (no network; 581 tests) + frontend unit tests (33) + type-check/build
 .\scripts\test.ps1 -Live        # + real-API tests (provider keys in .env; PubMed, Europe PMC)
 .\scripts\test.ps1 -E2E         # + Playwright browser tests against the running stack
 .\scripts\test.ps1 -Eval        # + AI evaluation harness (writes backend\eval\reports)
@@ -76,14 +80,20 @@ For e2e, start the stack with a higher auth rate limit (20 auth calls/min/IP by 
 ## Documentation
 
 * [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) - components, RAG and research pipeline, provider router, security model, data model
-* [docs/API.md](docs/API.md) - all 136 endpoints (generated)
+* [docs/API.md](docs/API.md) - all 153 endpoints (generated)
 * [docs/TESTING.md](docs/TESTING.md) - test layers, evaluation methodology and measured results
 * [docs/OPERATIONS.md](docs/OPERATIONS.md) - configuration reference, production notes, backup, troubleshooting
+* [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) - Docker, Cloud Run + Cloud SQL + Firebase Hosting, domain, migrations, what is and is not verified
+* [docs/PAYMENTS.md](docs/PAYMENTS.md) - Stripe/Paddle setup, webhook security, subscription lifecycle, sandbox checklist
+* [docs/MEDICAL_SOURCES.md](docs/MEDICAL_SOURCES.md) - multilingual source policy, authority tiers, ranking, provenance
 
 ## Known limitations
 
 * The bundled knowledge base is a small set of **educational summaries** (clearly labelled "ANATOVA educational"), not clinical guidelines. Authoritative answers come from live PubMed / Europe PMC retrieval and from documents an administrator uploads (PDF, DOCX, TXT, MD, HTML).
 * Vector search runs in-process (numpy) over embeddings stored in PostgreSQL; `pgvector` is not required. Fine to tens of thousands of chunks; use a dedicated vector store beyond that (`VECTOR_DATABASE_URL` already separates the database).
-* No real payment processing; no email delivery (no password-reset e-mail flow - administrators can revoke sessions and reset via the database).
+* Stripe/Paddle sandbox calls, Tavily/Brave web search, the Docker image build, the CI workflow and any cloud deployment have **not been executed** (no credentials, Docker or cloud project in the development environment) - see the status tables in docs/PAYMENTS.md and docs/DEPLOYMENT.md.
+* No email delivery (no password-reset e-mail flow - administrators can revoke sessions and reset via the database).
+* Rate limiting is per process; behind several instances use Cloud Armor or a shared limiter for hard limits.
+* No direct connectors for AWMF, RKI, BfArM, Minzdrav, eLIBRARY etc. (no public APIs): those sources are recognised, classified and ranked when they appear via web search or admin import, but are not crawled.
 * Seed content for cases/OSCE/questions is largely English; the UI and AI answers are localised.
 * xAI Grok support is implemented and unit-tested against the documented API shape, but was not exercised against the live xAI service in development (no `xai-` key was available); Groq was validated live.

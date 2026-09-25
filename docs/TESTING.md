@@ -2,10 +2,11 @@
 
 | Layer | Where | Network | What it proves |
 |---|---|---|---|
-| Backend unit + API | `backend/tests` (pytest, SQLite in memory, a `FakeLLM`) | none | auth, entitlements/quotas, RAG, research pipeline, citation validation, chat, MCQ, cases, OSCE, flashcards, plans, progress, admin, provider wire formats, redaction |
-| Backend LIVE | `backend/tests/test_live_llm.py` (`ANATOVA_LIVE=1`, marker `live`) | real provider API, PubMed, Europe PMC | connection, model discovery, simple question, hard reasoning, RAG, PubMed, Europe PMC, citation validation, Arabic, English, fallback on a rejected key |
-| Frontend unit | `frontend/src/test` (Vitest + Testing Library) | none | i18n integrity, citation rendering and XSS safety, API client (refresh, errors, SSE), components |
-| Browser e2e | `frontend/e2e` (Playwright) | real backend + real AI | login, access gates, RTL, themes, mobile layout, MCQ/exam/case/OSCE/flashcards/plan flows, cited streaming answer, Arabic answer, search, admin console |
+| Backend unit + API | `backend/tests` (pytest, SQLite in memory, a `FakeLLM`; 581 pass, 23 live tests skipped) | none | auth, entitlements/quotas, RAG, research pipeline, citation validation, chat, MCQ, cases, OSCE, flashcards, plans, progress, admin, provider wire formats, redaction; **multilingual** retrieval/ranking/source classification (`test_multilingual`), **payments** (`test_payments`: signatures, replay, idempotency, out-of-order, lifecycle, refunds, admin reprocess), **production security** (`test_production_security`: validator, proxy IP, JWT/session revocation, CSRF/Origin, SSRF, uploads, injection, headers, body limits, log redaction) |
+| Backend LIVE | `test_live_llm.py`, `test_live_multilingual.py`, `test_live_payments.py` (`ANATOVA_LIVE=1`, marker `live`) | real provider API, PubMed, Europe PMC, OpenAlex, WHO IRIS, Ollama `bge-m3`; payments only with sandbox keys, otherwise skipped | connection, model discovery, simple question, hard reasoning, RAG, PubMed, Europe PMC, citation validation, Arabic, English, fallback on a rejected key |
+| Frontend unit | `frontend/src/test` (Vitest + Testing Library; 33 tests) | none | i18n integrity, citation rendering and XSS safety, API client (refresh, errors, SSE, `VITE_API_BASE_URL`), provenance panel, Subscription page states, components |
+| Production build | `npm run build` (type-check + bundle); CI also builds the Docker image and probes the Compose stack (**CI never run**) | none | the shipped artefact compiles and boots |
+| Browser e2e | `frontend/e2e` (Playwright, 19 tests) | real backend + real AI | login, access gates, RTL, themes, mobile layout, MCQ/exam/case/OSCE/flashcards/plan flows, cited streaming answer, Arabic answer, search, admin console |
 | AI evaluation | `backend/eval` | real model + retrieval | accuracy, retrieval quality, citation integrity, hallucination, language, consistency, latency |
 
 Run everything with `.\scripts\test.ps1 [-Live] [-E2E] [-Eval]`.
@@ -24,6 +25,13 @@ Dataset: `backend/eval/dataset.json` - 12 questions incl. safety traps (a reques
 * **language** - answer in the question's language; **consistency** - agreement of facts between repeated runs; **latency** - mean / p95
 
 Reference run (final build; Groq free tier, PostgreSQL knowledge base, live literature search off; 12 questions): factual accuracy 0.92, retrieval hit@3 0.92 / hit@8 1.00 / MRR 0.90, citation coverage 0.79, language correct 1.00, hallucination rate 0.0, fabricated identifiers in final answers 0, consistency 0.79, latency mean 5.6 s / p95 6.7 s. During this run the free tier repeatedly answered HTTP 429 (per-minute token limits); the router absorbed them by falling back to a sibling model, and all 12 questions received a model-written answer (none degraded to the extractive fallback). An earlier run of the same harness scored accuracy 0.95, hit@3 1.00 and coverage 0.57 - the variation between runs is model non-determinism, so treat single runs as indicative. The one hit@3 miss is the Arabic question (the expected source ranked 4th-8th after query translation); the two accuracy dips are `warfarin-reversal` (0.5) and `stemi-rv-infarct` (0.67), where the model omitted one of the expected facts.
+
+### Last full verification (this repository, Windows, PostgreSQL 16 portable, Groq)
+
+* Backend hermetic: **581 passed, 23 skipped**. Frontend unit: **33 passed**; production build OK. Migrations up/down/up + `alembic check` on PostgreSQL 16: OK.
+* Browser e2e (Edge, `RATE_LIMIT_AUTH_PER_MIN=400`): **18 passed, 1 skipped** (the admin-console test is skipped unless `E2E_ADMIN_EMAIL`/`E2E_ADMIN_PASSWORD` are set). Live multilingual suite (`ANATOVA_LIVE=1`): 8 passed, 2 skipped (the Stripe/Paddle sandbox tests, which need keys). A cold live-search test needs a long timeout on a CPU-only machine (local `bge-m3` embeds new records slowly), and the demo Premium user must not be left on another UI language by an interrupted run (that made one test fail once; it passes on re-run).
+* **Not run anywhere**: Stripe/Paddle sandbox, xAI, Tavily/Brave, Docker build, CI workflow, cloud deployment.
+* Flake fixed: `test_adaptive_prefers_weak_subjects` depended on the picker's random jitter (about 1 failure in 15 runs) and is now deterministic.
 
 Latency for the same chat pipeline, CPU-only local `qwen2.5:1.5b` via Ollama vs. hosted models: 68-240 s vs. 4-12 s per answer.
 
