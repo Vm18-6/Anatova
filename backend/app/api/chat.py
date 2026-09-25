@@ -68,7 +68,8 @@ def chat(body: ChatIn, user: User = Depends(feature_required("chat"))):
     last = None
     for ev in chat_events(user.id, body.conversation_id, body.message, language=body.language):
         if ev["type"] == "error":
-            code = 429 if isinstance(ev["error"], dict) and ev["error"].get("code") == "quota_exceeded" else 400
+            err = ev["error"] if isinstance(ev["error"], dict) else {}
+            code = 429 if err.get("code") == "quota_exceeded" else 404 if err.get("message") == "Conversation not found" else 400
             raise HTTPException(code, ev["error"])
         if ev["type"] == "done":
             last = ev

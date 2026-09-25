@@ -13,8 +13,7 @@ from app.services import entitlements as ent
 bearer = HTTPBearer(auto_error=False)
 
 
-def client_ip(request: Request) -> str:
-    return request.client.host if request.client else ""
+from app.core.netutil import client_ip  # noqa: E402,F401  (re-exported: audit rows record the real client address)
 
 
 def get_current_user(
@@ -31,6 +30,8 @@ def get_current_user(
     user = db.get(User, payload.get("sub"))
     if not user or not user.is_active:
         raise HTTPException(status_code=401, detail="Account not found or disabled")
+    if payload.get("tv", 0) != (user.token_version or 0):
+        raise HTTPException(status_code=401, detail="Session revoked", headers={"WWW-Authenticate": "Bearer"})
     return user
 
 

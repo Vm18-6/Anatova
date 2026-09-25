@@ -11,6 +11,7 @@ from fastapi.responses import JSONResponse
 from starlette.middleware.base import BaseHTTPMiddleware
 
 from app.core.config import settings
+from app.core.netutil import client_ip
 
 AI_PATHS = ("/api/chat", "/api/research", "/api/search", "/api/mcq/generate", "/api/flashcards/generate", "/api/cases/", "/api/osce/", "/api/study-plan/generate", "/api/drugs/ask")
 
@@ -47,7 +48,7 @@ class RateLimitMiddleware(BaseHTTPMiddleware):
         if not settings.RATE_LIMIT_ENABLED or request.method == "OPTIONS":
             return await call_next(request)
         path = request.url.path
-        ip = request.client.host if request.client else "unknown"
+        ip = client_ip(request) or "unknown"
         if path.startswith("/api/billing/webhook"):
             bucket, limit = "webhook", max(settings.RATE_LIMIT_DEFAULT_PER_MIN * 4, 600)  # provider retries can burst; signatures are verified before any work
         elif path.startswith("/api/auth/login") or path.startswith("/api/auth/register") or path.startswith("/api/auth/refresh"):

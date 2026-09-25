@@ -103,9 +103,11 @@ def patch_user(uid: str, body: UserPatch, request: Request, admin: User = Depend
     if u.id == admin.id and (body.role not in (None, "admin") or body.is_active is False):
         raise HTTPException(400, "You cannot demote or deactivate your own account")
     changes = body.model_dump(exclude_unset=True)
+    role_changed = "role" in changes and changes["role"] != u.role
     for k, v in changes.items():
         setattr(u, k, v)
-    if body.is_active is False:
+    if body.is_active is False or role_changed:
+        u.token_version = (u.token_version or 0) + 1  # role changes and deactivation take effect immediately, not when the token expires
         db.execute(RefreshToken.__table__.update().where(RefreshToken.user_id == uid, RefreshToken.revoked_at.is_(None)).values(revoked_at=utcnow()))
     db.commit()
     audit(db, request, admin.id, "admin.user_update", "user", uid, **changes)
@@ -152,6 +154,9 @@ def remove_entitlement(uid: str, feature: str, db: Session = Depends(get_db)):
 @router.post("/users/{uid}/revoke-sessions")
 def revoke_sessions(uid: str, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
     n = db.execute(RefreshToken.__table__.update().where(RefreshToken.user_id == uid, RefreshToken.revoked_at.is_(None)).values(revoked_at=utcnow())).rowcount
+    target = db.get(User, uid)
+    if target:
+        target.token_version = (target.token_version or 0) + 1
     db.commit()
     audit(db, request, admin.id, "admin.sessions_revoked", "user", uid, count=n)
     return {"revoked": n}
@@ -684,8 +689,9 @@ async def upload_document(
         text = textproc.extract_text(safe_name, data)
     except textproc.FileValidationError as e:
         raise HTTPException(422, str(e)) from e
-    Path(settings.UPLOAD_DIR).mkdir(parents=True, exist_ok=True)
-    (Path(settings.UPLOAD_DIR) / f"{uuid.uuid4().hex}{Path(safe_name).suffix.lower()}").write_bytes(data)
+    if settings.STORE_UPLOADED_FILES:  # stateless hosts (Cloud Run) keep only the extracted text and embeddings, which live in the database
+        Path(settings.UPLOAD_DIR).mkdir(parents=True, exist_ok=True)
+        (Path(settings.UPLOAD_DIR) / f"{uuid.uuid4().hex}{Path(safe_name).suffix.lower()}").write_bytes(data)
     src = MedicalSource(
         title=title or safe_name, source_type=source_type, evidence_rank=EVIDENCE_RANK[source_type], authority_tier=max(1, min(5, authority_tier)), authority_score=tier_score(max(1, min(5, authority_tier))),
         publisher=publisher, domain=domain_of(url), url=url, published_date=published_date[:20], origin="upload", language=language,
@@ -865,6 +871,17 @@ def admin_feedback(rating: int | None = None, limit: int = Query(50, le=200), db
         m = db.get(Message, f.message_id) if f.message_id else None
         out.append({"id": f.id, "rating": f.rating, "category": f.category, "comment": f.comment, "created_at": f.created_at, "answer_preview": m.content[:300] if m else ""})
     return {"items": out}
+
+
+@router.get("/diagnostics/request")
+def request_diagnostics(request: Request):
+    """Shows how this request reached the app, to verify TRUSTED_PROXY_COUNT after putting a proxy / load balancer in front."""
+    from app.core.netutil import client_ip
+
+    return {
+        "peer": request.client.host if request.client else "", "x_forwarded_for": request.headers.get("x-forwarded-for", ""), "trusted_proxy_count": settings.TRUSTED_PROXY_COUNT,
+        "resolved_client_ip": client_ip(request), "host": request.headers.get("host", ""), "scheme": request.url.scheme, "x_forwarded_proto": request.headers.get("x-forwarded-proto", ""),
+    }
 
 
 @router.get("/ai/health")

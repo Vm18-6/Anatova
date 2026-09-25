@@ -72,7 +72,7 @@ def profile_out(p: Profile) -> dict:
 
 
 def _issue_tokens(db: Session, user: User, request: Request, response: Response) -> dict:
-    access, exp = create_access_token(user.id, user.role)
+    access, exp = create_access_token(user.id, user.role, user.token_version or 0)
     raw, hashed = new_refresh_token()
     db.add(
         RefreshToken(
@@ -81,8 +81,10 @@ def _issue_tokens(db: Session, user: User, request: Request, response: Response)
         )
     )
     db.commit()
+    samesite = settings.REFRESH_COOKIE_SAMESITE.lower()
     response.set_cookie(
-        COOKIE, raw, max_age=settings.REFRESH_TOKEN_DAYS * 86400, httponly=True, samesite="lax", secure=settings.is_production, path="/api/auth"
+        COOKIE, raw, max_age=settings.REFRESH_TOKEN_DAYS * 86400, httponly=True, samesite=samesite, secure=settings.is_production or samesite == "none",
+        path="/api/auth", domain=settings.COOKIE_DOMAIN or None,
     )
     return {"access_token": access, "token_type": "bearer", "expires_at": exp, "refresh_token": raw, "user": user_out(db, user)}
 
@@ -129,8 +131,28 @@ def login(body: LoginIn, request: Request, response: Response, db: Session = Dep
     return _issue_tokens(db, user, request, response)
 
 
+def enforce_origin(request: Request) -> None:
+    """CSRF defence in depth for the cookie-authenticated endpoints (SameSite already blocks cross-site cookies in modern browsers).
+
+    Browsers always send `Origin` on cross-origin POSTs; a request that names an origin we do not serve is refused. Requests without an
+    Origin header (non-browser clients, same-origin navigations) are not affected.
+    """
+    origin = request.headers.get("origin")
+    if not origin:
+        return
+    allowed = {o.rstrip("/") for o in settings.cors_origin_list}
+    if settings.frontend_url:
+        allowed.add(settings.frontend_url)
+    host = request.headers.get("host", "")
+    allowed.update({f"http://{host}", f"https://{host}"} if not settings.is_production else {f"https://{host}"})
+    if origin.rstrip("/") not in allowed:
+        raise HTTPException(status_code=403, detail="Origin not allowed")
+
+
 @router.post("/refresh")
 def refresh(request: Request, response: Response, body: RefreshIn | None = None, cookie: str | None = Cookie(default=None, alias=COOKIE), db: Session = Depends(get_db)):
+    if cookie and not (body and body.refresh_token):
+        enforce_origin(request)
     raw = (body.refresh_token if body and body.refresh_token else None) or cookie
     if not raw:
         raise HTTPException(401, "No refresh token")
@@ -153,6 +175,8 @@ def refresh(request: Request, response: Response, body: RefreshIn | None = None,
 
 @router.post("/logout")
 def logout(request: Request, response: Response, body: RefreshIn | None = None, cookie: str | None = Cookie(default=None, alias=COOKIE), db: Session = Depends(get_db)):
+    if cookie and not (body and body.refresh_token):
+        enforce_origin(request)
     raw = (body.refresh_token if body and body.refresh_token else None) or cookie
     if raw:
         tok = db.scalar(select(RefreshToken).where(RefreshToken.token_hash == hash_token(raw)))
@@ -160,7 +184,7 @@ def logout(request: Request, response: Response, body: RefreshIn | None = None, 
             tok.revoked_at = utcnow()
             db.commit()
             audit(db, request, tok.user_id, "auth.logout", "user", tok.user_id)
-    response.delete_cookie(COOKIE, path="/api/auth")
+    response.delete_cookie(COOKIE, path="/api/auth", domain=settings.COOKIE_DOMAIN or None)
     return {"ok": True}
 
 
@@ -178,6 +202,7 @@ def change_password(body: ChangePasswordIn, request: Request, user: User = Depen
         raise HTTPException(422, err)
     user.password_hash = hash_password(body.new_password)
     db.execute(update(RefreshToken).where(RefreshToken.user_id == user.id, RefreshToken.revoked_at.is_(None)).values(revoked_at=utcnow()))
+    user.token_version = (user.token_version or 0) + 1  # every access token issued before the change stops working immediately
     db.commit()
     audit(db, request, user.id, "auth.password_changed", "user", user.id)
     return {"ok": True}

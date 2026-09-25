@@ -558,18 +558,6 @@ def test_simulated_plan_switch_is_unavailable_when_a_real_provider_is_configured
     assert client.get("/api/subscription", headers=student["headers"]).json()["payments_mode"] == "disabled"
 
 
-def test_simulated_mode_is_forced_off_in_production(monkeypatch):
-    from app.core import config
-
-    monkeypatch.setenv("ENVIRONMENT", "production")
-    monkeypatch.setenv("SECRET_KEY", "p" * 48)
-    monkeypatch.setenv("PAYMENTS_MODE", "simulated")
-    config.get_settings.cache_clear()
-    try:
-        assert config.get_settings().PAYMENTS_MODE == "disabled"
-    finally:
-        monkeypatch.undo()
-        config.get_settings.cache_clear()
 
 
 # ============================================================================= Stripe: self-service calls

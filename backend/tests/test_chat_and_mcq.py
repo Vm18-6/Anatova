@@ -180,8 +180,9 @@ def test_review_mode_returns_previously_missed_questions(client, premium, db):
     assert [x["id"] for x in r["questions"]] == [q["id"]]
 
 
-def test_adaptive_prefers_weak_subjects(client, premium, db):
+def test_adaptive_prefers_weak_subjects(client, premium, db, monkeypatch):
     h = premium["headers"]
+    monkeypatch.setattr("app.api.mcq.random.random", lambda: 0.5)  # the picker's jitter is random by design; pin it so the test is deterministic
     weak = [q for q in _pick(client, h, language="en") if q["subject_id"]][0]
     for _ in range(3):  # fail one subject repeatedly so its mastery is low
         for q in [x for x in _pick(client, h, language="en") if x["subject_id"] == weak["subject_id"]][:3]:

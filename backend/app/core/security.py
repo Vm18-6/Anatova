@@ -52,14 +52,20 @@ def validate_password_strength(password: str) -> str | None:
     return None
 
 
-def create_access_token(user_id: str, role: str) -> tuple[str, datetime]:
+def create_access_token(user_id: str, role: str, token_version: int = 0) -> tuple[str, datetime]:
     exp = utcnow() + timedelta(minutes=settings.ACCESS_TOKEN_MINUTES)
-    payload = {"sub": user_id, "role": role, "type": "access", "exp": exp, "iat": utcnow(), "jti": secrets.token_hex(8)}
+    payload = {
+        "sub": user_id, "role": role, "type": "access", "exp": exp, "iat": utcnow(), "jti": secrets.token_hex(8), "tv": token_version,
+        "iss": settings.JWT_ISSUER, "aud": settings.JWT_AUDIENCE,
+    }
     return jwt.encode(payload, settings.SECRET_KEY, algorithm=settings.JWT_ALGORITHM), exp
 
 
 def decode_access_token(token: str) -> dict:
-    payload = jwt.decode(token, settings.SECRET_KEY, algorithms=[settings.JWT_ALGORITHM])
+    payload = jwt.decode(
+        token, settings.SECRET_KEY, algorithms=[settings.JWT_ALGORITHM], audience=settings.JWT_AUDIENCE, issuer=settings.JWT_ISSUER,
+        options={"require": ["exp", "iat", "sub", "aud", "iss"]},
+    )
     if payload.get("type") != "access":
         raise jwt.InvalidTokenError("wrong token type")
     return payload

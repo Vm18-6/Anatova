@@ -1,0 +1,63 @@
+# Production-like stack on one machine: PostgreSQL 16 + one-off migration + the API (which also serves the web app).
+#   docker compose up --build            -> http://localhost:8010
+# For evaluation and integration testing only. Real deployments use a managed database and secret manager (docs/DEPLOYMENT.md).
+# AI provider keys come from the environment / .env (never baked into the image):  docker compose --env-file .env up --build
+
+name: anatova
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: anatova
+      POSTGRES_PASSWORD: ${COMPOSE_DB_PASSWORD:-anatova-local-only}
+      POSTGRES_DB: anatova
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U anatova -d anatova"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  migrate:
+    build: .
+    command: ["sh", "-c", "alembic upgrade head && python -m app.seed"]
+    environment: &app_env
+      ENVIRONMENT: development            # the image defaults to production, which refuses localhost URLs and default credentials
+      DATABASE_URL: postgresql+psycopg://anatova:${COMPOSE_DB_PASSWORD:-anatova-local-only}@db:5432/anatova
+      SECRET_KEY: ${SECRET_KEY:?set SECRET_KEY (python -c "import secrets; print(secrets.token_urlsafe(48))")}
+      CORS_ORIGINS: http://localhost:8010
+      FRONTEND_URL: http://localhost:8010
+      LOG_FORMAT: text
+      STORE_UPLOADED_FILES: "true"
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      XAI_API_KEY: ${XAI_API_KEY:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+    depends_on:
+      db:
+        condition: service_healthy
+
+  api:
+    build: .
+    environment: *app_env
+    ports:
+      - "8010:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/api/health/ready', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  pgdata:

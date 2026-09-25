@@ -29,7 +29,13 @@ def make_engine(url: str) -> Engine:
             cur.close()
 
         return eng
-    return create_engine(url, pool_pre_ping=True, pool_size=10, max_overflow=20)
+    connect_args: dict = {"connect_timeout": settings.DB_CONNECT_TIMEOUT_SECONDS}
+    if u.get_backend_name() == "postgresql" and settings.DB_STATEMENT_TIMEOUT_MS > 0:
+        connect_args["options"] = f"-c statement_timeout={int(settings.DB_STATEMENT_TIMEOUT_MS)}"  # a runaway query cannot hold a connection forever
+    return create_engine(
+        url, pool_pre_ping=True, pool_size=settings.DB_POOL_SIZE, max_overflow=settings.DB_MAX_OVERFLOW, pool_recycle=settings.DB_POOL_RECYCLE_SECONDS,
+        pool_timeout=settings.DB_POOL_TIMEOUT_SECONDS, connect_args=connect_args,
+    )
 
 
 engine: Engine = make_engine(settings.DATABASE_URL)

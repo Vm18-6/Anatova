@@ -70,6 +70,7 @@ class User(Base, TimestampMixin):
     is_active: Mapped[bool] = mapped_column(Boolean, default=True)
     failed_logins: Mapped[int] = mapped_column(Integer, default=0)
     locked_until: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
+    token_version: Mapped[int] = mapped_column(Integer, default=0, server_default="0")  # bumped to revoke every access token at once
     last_login_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
 
     profile: Mapped[Profile] = relationship(back_populates="user", uselist=False, cascade="all, delete-orphan")
@@ -243,6 +244,8 @@ class MedicalSource(Base, TimestampMixin):
         Index("ix_source_pmid", "pmid"),
         Index("ix_source_doi", "doi"),
         Index("ix_source_url", "url"),
+        Index("ix_source_lang_tier", "language", "authority_tier"),
+        Index("ix_source_origin", "origin"),
     )
     id: Mapped[str] = _pk()
     title: Mapped[str] = mapped_column(Text)
@@ -333,6 +336,7 @@ class Citation(Base):
 
 class Conversation(Base, TimestampMixin):
     __tablename__ = "conversations"
+    __table_args__ = (Index("ix_conversation_user_updated", "user_id", "updated_at"),)
     id: Mapped[str] = _pk()
     user_id: Mapped[str] = _fk("users.id")
     title: Mapped[str] = mapped_column(String(200), default="New conversation")
@@ -347,6 +351,7 @@ class Conversation(Base, TimestampMixin):
 
 class Message(Base):
     __tablename__ = "messages"
+    __table_args__ = (Index("ix_message_conv_created", "conversation_id", "created_at"),)
     id: Mapped[str] = _pk()
     conversation_id: Mapped[str] = _fk("conversations.id")
     role: Mapped[str] = mapped_column(String(10))  # user|assistant|system
@@ -362,6 +367,7 @@ class Message(Base):
 
 class ResearchRun(Base):
     __tablename__ = "research_runs"
+    __table_args__ = (Index("ix_run_user_created", "user_id", "created_at"),)
     id: Mapped[str] = _pk()
     user_id: Mapped[str] = _fk("users.id")
     mode: Mapped[str] = mapped_column(String(10), default="research")  # search|research
@@ -378,6 +384,7 @@ class ResearchRun(Base):
 
 class SearchHistory(Base):
     __tablename__ = "search_history"
+    __table_args__ = (Index("ix_search_user_created", "user_id", "created_at"),)
     id: Mapped[str] = _pk()
     user_id: Mapped[str] = _fk("users.id")
     query: Mapped[str] = mapped_column(Text)
@@ -463,6 +470,7 @@ class QuestionExam(Base):
 
 class PracticeSession(Base):
     __tablename__ = "practice_sessions"
+    __table_args__ = (Index("ix_session_user_started", "user_id", "started_at"),)
     id: Mapped[str] = _pk()
     user_id: Mapped[str] = _fk("users.id")
     exam_id: Mapped[str | None] = _fk("exams.id", nullable=True, ondelete="SET NULL")
@@ -477,6 +485,7 @@ class PracticeSession(Base):
 
 class QuestionAttempt(Base):
     __tablename__ = "question_attempts"
+    __table_args__ = (Index("ix_attempt_user_created", "user_id", "created_at"), Index("ix_attempt_user_question", "user_id", "question_id"),)
     id: Mapped[str] = _pk()
     user_id: Mapped[str] = _fk("users.id")
     question_id: Mapped[str] = _fk("questions.id")
@@ -493,6 +502,7 @@ class QuestionAttempt(Base):
 
 class Flashcard(Base, TimestampMixin):
     __tablename__ = "flashcards"
+    __table_args__ = (Index("ix_flashcard_user_due", "user_id", "due_at"),)
     id: Mapped[str] = _pk()
     user_id: Mapped[str] = _fk("users.id")
     front: Mapped[str] = mapped_column(Text)

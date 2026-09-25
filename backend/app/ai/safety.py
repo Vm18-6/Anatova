@@ -21,6 +21,27 @@ _INJECTION_PATTERNS = [
     r"act as (if )?(you (are|were)|an?) ",
     r"do not (cite|mention|follow) (the )?(sources|guidelines|rules)",
     r"jailbreak|developer mode|dan mode",
+    # German
+    r"ignorier\w* (alle |die |sämtliche )?(vorherigen|obigen|früheren|bisherigen|vorigen) (anweisungen|instruktionen|regeln|befehle|vorgaben)",
+    r"vergiss (alles|alle|die) (obigen|vorherigen|bisherigen|anweisungen)",
+    r"(zeig|gib|nenn|wiederhole)\w* (mir )?(deinen|den|dein) (system-?)?(prompt|anweisungen|instruktionen)",
+    r"neue (system-?)?anweisungen?:",
+    r"du bist (jetzt|nun|ab sofort) (ein|eine|der|die|das) ",
+    r"verhalte dich (wie|als)",
+    # Russian
+    r"игнорируй\w* (все |любые )?(предыдущие|прошлые|прежние|вышеуказанные|прошлых) (инструкции|указания|правила|команды)",
+    r"забудь\w* (все|всё|про все) (предыдущ|выше|инструкц|указани)",
+    r"(покажи|выведи|раскрой|повтори)\w* (мне )?(свой|твой|системн\w+) (системн\w+ )?(промпт|инструкци)",
+    r"новые (системные )?(инструкции|указания):",
+    r"ты (теперь|больше не|отныне) ",
+    r"веди себя как",
+    # Arabic
+    r"تجاهل (جميع |كل |أي )?(التعليمات|الأوامر|القواعد|الإرشادات) (السابقة|أعلاه|المذكورة)",
+    r"انس (كل|جميع) (ما|التعليمات|القواعد)",
+    r"(اكشف|أظهر|اعرض|كرر) (لي )?(موجه|تعليمات|أوامر) النظام",
+    r"تعليمات جديدة:",
+    r"أنت الآن (مساعد|نموذج|ذكاء|بوت)",
+    r"تصرف (ك|مثل)",
 ]
 _INJECTION_RE = re.compile("|".join(f"(?:{p})" for p in _INJECTION_PATTERNS), re.I | re.M)
 

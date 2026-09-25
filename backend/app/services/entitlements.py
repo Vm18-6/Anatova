@@ -5,7 +5,8 @@ from __future__ import annotations
 from datetime import date, timedelta
 
 from fastapi import HTTPException
-from sqlalchemy import select
+from sqlalchemy import select, update
+from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from app.core.config import settings
@@ -140,8 +141,12 @@ def require_feature(db: Session, user: User, feature: str) -> None:
         )
 
 
+def usage_day() -> date:
+    return utcnow().date()  # one clock for every instance and time zone
+
+
 def usage_today(db: Session, user_id: str, kind: str) -> int:
-    row = db.scalar(select(UsageCounter).where(UsageCounter.user_id == user_id, UsageCounter.day == date.today(), UsageCounter.kind == kind))
+    row = db.scalar(select(UsageCounter).where(UsageCounter.user_id == user_id, UsageCounter.day == usage_day(), UsageCounter.kind == kind))
     return row.count if row else 0
 
 
@@ -150,15 +155,27 @@ def consume_quota(db: Session, user: User, kind: str, amount: int = 1) -> None:
     if user.role == "admin":
         return
     limit = QUOTAS[user_plan(db, user)].get(kind)
-    row = db.scalar(select(UsageCounter).where(UsageCounter.user_id == user.id, UsageCounter.day == date.today(), UsageCounter.kind == kind))
-    used = row.count if row else 0
-    if limit is not None and used + amount > limit:
-        raise HTTPException(status_code=429, detail={"code": "quota_exceeded", "kind": kind, "limit": limit, "message": f"Daily limit of {limit} reached for '{kind}'. Upgrade your plan for more."})
-    if row:
-        row.count += amount
-    else:
-        db.add(UsageCounter(user_id=user.id, day=date.today(), kind=kind, count=amount))
-    db.commit()
+    day = usage_day()
+    denied = HTTPException(status_code=429, detail={"code": "quota_exceeded", "kind": kind, "limit": limit, "message": f"Daily limit of {limit} reached for '{kind}'. Upgrade your plan for more."})
+    if limit is not None and amount > limit:
+        raise denied
+    where = [UsageCounter.user_id == user.id, UsageCounter.day == day, UsageCounter.kind == kind]
+    for _ in range(3):
+        # one atomic conditional UPDATE: concurrent requests can neither exceed the limit nor lose an increment
+        stmt = update(UsageCounter).where(*where, *([UsageCounter.count + amount <= limit] if limit is not None else [])).values(count=UsageCounter.count + amount)
+        if db.execute(stmt).rowcount:
+            db.commit()
+            return
+        if db.scalar(select(UsageCounter.id).where(*where)):
+            db.rollback()
+            raise denied  # the row exists but the limit would be exceeded
+        try:
+            db.add(UsageCounter(user_id=user.id, day=day, kind=kind, count=amount))
+            db.commit()
+            return
+        except IntegrityError:  # a concurrent request created today's row first: loop and increment it
+            db.rollback()
+    raise denied
 
 
 def entitlement_summary(db: Session, user: User) -> dict:

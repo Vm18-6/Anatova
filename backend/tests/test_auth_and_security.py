@@ -6,7 +6,7 @@ import pytest
 from sqlalchemy import select
 
 from app.core.config import settings
-from app.core.security import create_access_token, hash_password, verify_password
+from app.core.security import create_access_token, decode_access_token, hash_password, verify_password
 from app.core.ssrf import UnsafeURL, safe_fetch, set_transport, validate_public_url
 from app.db.models import AuditLog, RefreshToken, User
 from tests.conftest import PASSWORD, make_user
@@ -205,5 +205,5 @@ def test_safe_fetch_rejects_binary_content_and_caps_size():
 
 def test_access_token_lifetime_is_short():
     tok, exp = create_access_token("u1", "student")
-    assert jwt.decode(tok, settings.SECRET_KEY, algorithms=["HS256"])["sub"] == "u1"
+    assert decode_access_token(tok)["sub"] == "u1"
     assert settings.ACCESS_TOKEN_MINUTES <= 60

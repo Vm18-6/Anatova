@@ -1,0 +1,28 @@
+# secrets and local state never enter the build context
+.env
+.env.*
+!.env.example
+.git
+.data
+.tools
+uploads
+*.zip
+*.log
+
+# dependencies / build output are produced inside the image
+**/node_modules
+**/dist
+backend/.venv
+**/__pycache__
+**/*.pyc
+.pytest_cache
+frontend/test-results
+frontend/playwright-report
+
+# not needed at runtime
+backend/tests
+backend/eval
+docs
+scripts
+.github
+deploy

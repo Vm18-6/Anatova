@@ -13,6 +13,9 @@ export class ApiError extends Error {
   }
 }
 
+// Same-origin by default ('/api'); a split deployment (static frontend + API on another host) sets VITE_API_BASE_URL at build time.
+export const API_BASE = `${(import.meta.env.VITE_API_BASE_URL ?? '').replace(/\/+$/, '')}/api`
+
 let accessToken: string | null = null
 let refreshing: Promise<boolean> | null = null
 let onAuthLost: (() => void) | null = null
@@ -31,7 +34,7 @@ export async function refreshSession(): Promise<boolean> {
   if (!refreshing) {
     refreshing = (async () => {
       try {
-        const res = await fetch('/api/auth/refresh', { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: '{}' })
+        const res = await fetch(`${API_BASE}/auth/refresh`, { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: '{}' })
         if (!res.ok) return false
         const data = (await res.json()) as { access_token: string }
         accessToken = data.access_token
@@ -46,7 +49,7 @@ interface Opts { method?: string; body?: unknown; form?: FormData; params?: Reco
 
 function url(path: string, params?: Opts['params']): string {
   const q = params ? Object.entries(params).filter(([, v]) => v !== undefined && v !== null && v !== '').map(([k, v]) => `${encodeURIComponent(k)}=${encodeURIComponent(String(v))}`).join('&') : ''
-  return `/api${path}${q ? `?${q}` : ''}`
+  return `${API_BASE}${path}${q ? `?${q}` : ''}`
 }
 
 function headers(o: Opts): HeadersInit {

@@ -12,26 +12,34 @@ from fastapi.staticfiles import StaticFiles
 from sqlalchemy import select
 from starlette.middleware.base import BaseHTTPMiddleware
 
-from app.ai.providers import RedactingFilter
-from app.api import admin, auth, billing, cases, chat, drugs, flashcards, mcq, osce, profile, provenance, research, sources, studyplan
+from app.api import admin, auth, billing, cases, chat, drugs, flashcards, mcq, ops, osce, profile, provenance, research, sources, studyplan
 from app.core.config import ROOT_DIR, settings
+from app.core.observability import BodySizeLimitMiddleware, RequestContextMiddleware, configure_logging
 from app.core.ratelimit import RateLimitMiddleware
 from app.core.security import hash_password, validate_password_strength
 from app.db import session as dbsession
 from app.db.models import Profile, Subscription, User
 from app.db.session import Base
 
-logging.basicConfig(level=getattr(logging, settings.LOG_LEVEL.upper(), logging.INFO), format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+configure_logging()
 logger = logging.getLogger("anatova")
-for _handler in logging.getLogger().handlers:
-    _handler.addFilter(RedactingFilter())  # no log line from any library may contain a credential
 
-FRONTEND_DIST = ROOT_DIR / "frontend" / "dist"
+FRONTEND_DIST = Path(settings.FRONTEND_DIST_DIR) if settings.FRONTEND_DIST_DIR else ROOT_DIR / "frontend" / "dist"
 
+
+def _origin(url: str) -> str:
+    from urllib.parse import urlparse
+
+    p = urlparse(url)
+    return f"{p.scheme}://{p.netloc}" if p.scheme and p.netloc else ""
+
+
+# script-src stays 'self' only: the application ships no inline scripts. connect-src also allows the API origin when the SPA is served
+# from a different host (split deployment) - set BACKEND_URL for that case.
 CSP = (
     "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; "
-    "img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
-)
+    f"img-src 'self' data:; connect-src 'self' {_origin(settings.BACKEND_URL)}; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'"
+).replace("  ", " ")
 
 
 def ensure_admin() -> None:
@@ -83,7 +91,9 @@ class SecurityHeaders(BaseHTTPMiddleware):
         resp.headers.setdefault("X-Content-Type-Options", "nosniff")
         resp.headers.setdefault("X-Frame-Options", "DENY")
         resp.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
-        resp.headers.setdefault("Permissions-Policy", "microphone=(self), camera=(), geolocation=()")
+        resp.headers.setdefault("Permissions-Policy", "microphone=(self), camera=(), geolocation=(), payment=()")
+        resp.headers.setdefault("Cross-Origin-Opener-Policy", "same-origin")
+        resp.headers.setdefault("X-Permitted-Cross-Domain-Policies", "none")
         path = request.url.path
         if not path.startswith(("/api", "/docs", "/redoc", "/openapi.json")):
             resp.headers.setdefault("Content-Security-Policy", CSP)
@@ -103,9 +113,15 @@ def create_app() -> FastAPI:
     app.add_middleware(RateLimitMiddleware)
     app.add_middleware(
         CORSMiddleware, allow_origins=settings.cors_origin_list, allow_credentials=True, allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-        allow_headers=["Authorization", "Content-Type"], max_age=600,
+        allow_headers=["Authorization", "Content-Type", "X-Request-ID"], expose_headers=["X-Request-ID", "Retry-After"], max_age=600,
     )
-    for r in (auth.router, profile.router, chat.router, research.router, sources.router, provenance.router, billing.router, mcq.router, cases.router, osce.router, flashcards.router, studyplan.router, drugs.router, admin.router):
+    if settings.ALLOWED_HOSTS.strip():
+        from starlette.middleware.trustedhost import TrustedHostMiddleware
+
+        app.add_middleware(TrustedHostMiddleware, allowed_hosts=[h.strip() for h in settings.ALLOWED_HOSTS.split(",") if h.strip()])
+    app.add_middleware(BodySizeLimitMiddleware)
+    app.add_middleware(RequestContextMiddleware)  # outermost: every request gets an id, an access-log line and metrics
+    for r in (ops.router, auth.router, profile.router, chat.router, research.router, sources.router, provenance.router, billing.router, mcq.router, cases.router, osce.router, flashcards.router, studyplan.router, drugs.router, admin.router):
         app.include_router(r, prefix=settings.API_PREFIX)
 
     @app.exception_handler(Exception)

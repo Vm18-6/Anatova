@@ -27,9 +27,18 @@ class Settings(BaseSettings):
     API_PREFIX: str = "/api"
     CORS_ORIGINS: str = "http://localhost:5173,http://127.0.0.1:5173"
     LOG_LEVEL: str = "INFO"
+    FRONTEND_DIST_DIR: str = ""  # built SPA to serve (default: <repo>/frontend/dist); empty dir/missing = API only
+    LOG_FORMAT: str = "text"  # text | json (one JSON object per line with a "severity" field: Cloud Logging / Datadog friendly)
+    METRICS_TOKEN: str = ""  # bearer token required by GET /api/metrics; the endpoint is disabled while empty
 
     # --- Database ---
     DATABASE_URL: str = "postgresql+psycopg://anatova:anatova@localhost:5433/anatova"
+    DB_POOL_SIZE: int = 10  # per process: instances x (pool + overflow) must stay below the database's max_connections
+    DB_MAX_OVERFLOW: int = 20
+    DB_POOL_RECYCLE_SECONDS: int = 1800
+    DB_POOL_TIMEOUT_SECONDS: int = 30
+    DB_CONNECT_TIMEOUT_SECONDS: int = 10
+    DB_STATEMENT_TIMEOUT_MS: int = 30000  # PostgreSQL only; 0 disables
     VECTOR_DATABASE_URL: str = ""  # empty -> same database as DATABASE_URL
     AUTO_CREATE_TABLES: bool = False  # dev/test convenience; production uses Alembic
 
@@ -43,6 +52,15 @@ class Settings(BaseSettings):
     ADMIN_EMAIL: str = ""
     ADMIN_PASSWORD: str = ""
     ALLOW_REGISTRATION: bool = True
+    JWT_ISSUER: str = "anatova"
+    JWT_AUDIENCE: str = "anatova-api"
+    REFRESH_COOKIE_SAMESITE: str = "lax"  # lax | strict | none ("none" is only for a frontend on a different site; requires https)
+    COOKIE_DOMAIN: str = ""  # e.g. .anatova.com when the app and the API are sibling subdomains
+    # Number of reverse proxies / load balancers YOU control in front of the app. 0 = trust no forwarding header (safe default);
+    # N = take the client address from X-Forwarded-For counting N entries from the right. Needed for correct rate limits and audit IPs.
+    TRUSTED_PROXY_COUNT: int = 0
+    ALLOWED_HOSTS: str = ""  # optional comma-separated Host header allow-list (e.g. api.anatova.com)
+    MAX_REQUEST_BYTES: int = 2_000_000  # JSON request bodies; file uploads use MAX_UPLOAD_MB
 
     # --- Rate limiting (per client, sliding window) ---
     RATE_LIMIT_ENABLED: bool = True
@@ -136,6 +154,7 @@ class Settings(BaseSettings):
     CHUNK_OVERLAP_CHARS: int = 180
     RAG_TOP_K: int = 8
     UPLOAD_DIR: str = str(ROOT_DIR / "uploads")
+    STORE_UPLOADED_FILES: bool = True  # keep the original file on disk; set false on stateless hosts (extracted text + embeddings live in the database)
     MAX_UPLOAD_MB: int = 15
 
     # --- Billing ---
@@ -195,6 +214,42 @@ class Settings(BaseSettings):
         return [p.strip().lower() for p in self.AI_FALLBACK_ORDER.split(",") if p.strip()]
 
 
+def production_problems(s: Settings) -> list[str]:
+    """Configuration that must never reach production. Checked at start-up; every problem is reported at once."""
+    from urllib.parse import urlparse
+
+    p: list[str] = []
+    dsn = s.DATABASE_URL
+    if dsn == "postgresql+psycopg://anatova:anatova@localhost:5433/anatova" or ":anatova@" in dsn or dsn.startswith("sqlite"):
+        p.append("DATABASE_URL points at the development database (default credentials or SQLite); use a managed PostgreSQL with its own credentials.")
+    origins = s.cors_origin_list
+    if not origins or any(not o.startswith("https://") or "localhost" in o or "127.0.0.1" in o for o in origins):
+        p.append("CORS_ORIGINS must list only https:// origins of your deployed frontend (no localhost).")
+    if not s.frontend_url.startswith("https://") or "localhost" in s.frontend_url or "127.0.0.1" in s.frontend_url:
+        p.append("FRONTEND_URL must be the public https URL of the web app.")
+    if not s.RATE_LIMIT_ENABLED:
+        p.append("RATE_LIMIT_ENABLED must be true.")
+    if s.AUTO_CREATE_TABLES:
+        p.append("AUTO_CREATE_TABLES must be false: apply schema changes with Alembic migrations.")
+    if s.ADMIN_EMAIL and s.ADMIN_PASSWORD:
+        from app.core.security import validate_password_strength
+
+        err = validate_password_strength(s.ADMIN_PASSWORD)
+        if err:
+            p.append(f"ADMIN_PASSWORD is too weak: {err}")
+    if s.payment_provider_name:
+        secret = s.STRIPE_WEBHOOK_SECRET if s.payment_provider_name == "stripe" else s.PADDLE_WEBHOOK_SECRET
+        if not secret:
+            p.append(f"{s.payment_provider_name.upper()}_WEBHOOK_SECRET is required when PAYMENT_PROVIDER={s.payment_provider_name}.")
+        if s.payment_provider_name == "paddle" and s.PADDLE_ENVIRONMENT not in ("sandbox", "production"):
+            p.append("PADDLE_ENVIRONMENT must be 'sandbox' or 'production'.")
+    if s.REFRESH_COOKIE_SAMESITE.lower() not in ("lax", "strict", "none"):
+        p.append("REFRESH_COOKIE_SAMESITE must be lax, strict or none.")
+    if s.BACKEND_URL and urlparse(s.BACKEND_URL).scheme != "https":
+        p.append("BACKEND_URL must use https.")
+    return p
+
+
 @lru_cache
 def get_settings() -> Settings:
     s = Settings()
@@ -205,6 +260,10 @@ def get_settings() -> Settings:
         logger.warning("SECRET_KEY not set; using an ephemeral key (tokens are invalidated on restart).")
     elif s.is_production and len(s.SECRET_KEY) < 32:
         raise RuntimeError("SECRET_KEY must be at least 32 characters in production.")
+    if s.is_production:
+        problems = production_problems(s)
+        if problems:
+            raise RuntimeError("Refusing to start in production with an unsafe configuration:\n - " + "\n - ".join(problems))
     if s.is_production and s.PAYMENTS_MODE == "simulated":
         s.PAYMENTS_MODE = "disabled"  # simulated plan changes are never available in production
         logger.warning("PAYMENTS_MODE=simulated is not allowed in production; plan switching without payment is disabled.")
