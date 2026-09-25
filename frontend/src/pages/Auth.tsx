@@ -1,0 +1,77 @@
+import { useState, type FormEvent } from 'react'
+import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom'
+import { errorMessage } from '../api/client'
+import type { Lang } from '../api/types'
+import { Alert, Icon, LangSwitch, Spinner, ThemeSwitch } from '../components/ui'
+import { useAuth, useT, useUi } from '../state/app'
+
+function Shell({ title, children }: { title: string; children: React.ReactNode }) {
+  const t = useT()
+  return (
+    <div className="auth-wrap">
+      <div className="auth-card">
+        <div className="row between mb"><Link to="/" className="brand" style={{ padding: 0 }}><span className="logo"><Icon name="stetho" size={20} /></span>{t('app.name')}</Link><div className="row"><LangSwitch /><ThemeSwitch /></div></div>
+        <div className="card"><h1 style={{ fontSize: '1.4rem' }}>{title}</h1>{children}</div>
+      </div>
+    </div>
+  )
+}
+
+export function Login() {
+  const t = useT()
+  const { user, login } = useAuth()
+  const nav = useNavigate()
+  const loc = useLocation()
+  const [email, setEmail] = useState('')
+  const [password, setPassword] = useState('')
+  const [err, setErr] = useState('')
+  const [busy, setBusy] = useState(false)
+  if (user) return <Navigate to={(loc.state as { from?: string } | null)?.from ?? '/dashboard'} replace />
+  const submit = async (e: FormEvent) => {
+    e.preventDefault(); setBusy(true); setErr('')
+    try { await login(email.trim(), password); nav((loc.state as { from?: string } | null)?.from ?? '/dashboard', { replace: true }) } catch (x) { setErr(errorMessage(x)) } finally { setBusy(false) }
+  }
+  return (
+    <Shell title={t('auth.welcome')}>
+      <form className="col" onSubmit={submit}>
+        {err && <Alert tone="error">{err}</Alert>}
+        <label className="field">{t('auth.email')}<input className="input" type="email" autoComplete="username" required value={email} onChange={(e) => setEmail(e.target.value)} dir="ltr" /></label>
+        <label className="field">{t('auth.password')}<input className="input" type="password" autoComplete="current-password" required value={password} onChange={(e) => setPassword(e.target.value)} dir="ltr" /></label>
+        <button className="btn primary" disabled={busy}>{busy ? <Spinner /> : t('auth.login')}</button>
+        <p className="small muted center" style={{ margin: 0 }}>{t('auth.noAccount')} <Link to="/register">{t('auth.register')}</Link></p>
+      </form>
+    </Shell>
+  )
+}
+
+export function Register() {
+  const t = useT()
+  const { lang } = useUi()
+  const { user, register } = useAuth()
+  const nav = useNavigate()
+  const [f, setF] = useState({ full_name: '', email: '', password: '', level: 'student' })
+  const [err, setErr] = useState('')
+  const [busy, setBusy] = useState(false)
+  if (user) return <Navigate to="/dashboard" replace />
+  const submit = async (e: FormEvent) => {
+    e.preventDefault(); setBusy(true); setErr('')
+    try { await register({ ...f, email: f.email.trim(), language: lang as Lang }); nav('/dashboard', { replace: true }) } catch (x) { setErr(errorMessage(x)) } finally { setBusy(false) }
+  }
+  return (
+    <Shell title={t('auth.createTitle')}>
+      <form className="col" onSubmit={submit}>
+        {err && <Alert tone="error">{err}</Alert>}
+        <label className="field">{t('auth.fullName')}<input className="input" required maxLength={120} value={f.full_name} onChange={(e) => setF({ ...f, full_name: e.target.value })} autoComplete="name" /></label>
+        <label className="field">{t('auth.email')}<input className="input" type="email" required value={f.email} onChange={(e) => setF({ ...f, email: e.target.value })} autoComplete="email" dir="ltr" /></label>
+        <label className="field">{t('auth.password')}<input className="input" type="password" required minLength={10} value={f.password} onChange={(e) => setF({ ...f, password: e.target.value })} autoComplete="new-password" dir="ltr" /><span className="hint">{t('auth.passwordHint')}</span></label>
+        <label className="field">{t('auth.level')}
+          <select className="input" value={f.level} onChange={(e) => setF({ ...f, level: e.target.value })}>
+            {(['premed', 'student', 'intern', 'resident', 'doctor'] as const).map((l) => <option key={l} value={l}>{t(`level.${l}`)}</option>)}
+          </select>
+        </label>
+        <button className="btn primary" disabled={busy}>{busy ? <Spinner /> : t('auth.register')}</button>
+        <p className="small muted center" style={{ margin: 0 }}>{t('auth.haveAccount')} <Link to="/login">{t('auth.login')}</Link></p>
+      </form>
+    </Shell>
+  )
+}

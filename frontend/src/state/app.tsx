@@ -1,0 +1,100 @@
+import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
+import { api, refreshSession, setAccessToken, setAuthLostHandler } from '../api/client'
+import type { AuthResponse, Lang, Plan, User } from '../api/types'
+import { ar, de, en, ru, type Key } from '../i18n/dictionary'
+
+const dicts: Record<Lang, Partial<Record<Key, string>>> = { en, ar, ru, de }
+export const LANGS: { code: Lang; label: string; native: string }[] = [
+  { code: 'en', label: 'English', native: 'English' }, { code: 'ar', label: 'Arabic', native: 'العربية' },
+  { code: 'ru', label: 'Russian', native: 'Русский' }, { code: 'de', label: 'German', native: 'Deutsch' },
+]
+
+const safeGet = (k: string) => { try { return localStorage.getItem(k) } catch { return null } }
+const safeSet = (k: string, v: string) => { try { localStorage.setItem(k, v) } catch { /* storage may be unavailable */ } }
+
+// ------------------------------------------------------------------ i18n + theme
+
+interface UiCtx {
+  lang: Lang; setLang: (l: Lang) => void; t: (k: Key, vars?: Record<string, string | number>) => string
+  theme: 'light' | 'dark' | 'system'; setTheme: (t: 'light' | 'dark' | 'system') => void; dir: 'ltr' | 'rtl'
+}
+const Ui = createContext<UiCtx | null>(null)
+
+export function UiProvider({ children }: { children: ReactNode }) {
+  const [lang, setLangState] = useState<Lang>(() => (safeGet('anatova-lang') as Lang) || 'en')
+  const [theme, setThemeState] = useState<UiCtx['theme']>(() => (safeGet('anatova-theme') as UiCtx['theme']) || 'system')
+  const dir: 'ltr' | 'rtl' = lang === 'ar' ? 'rtl' : 'ltr'
+
+  useEffect(() => { document.documentElement.lang = lang; document.documentElement.dir = dir }, [lang, dir])
+  useEffect(() => { document.documentElement.dataset.theme = theme }, [theme])
+
+  const setLang = useCallback((l: Lang) => { setLangState(l); safeSet('anatova-lang', l) }, [])
+  const setTheme = useCallback((t: UiCtx['theme']) => { setThemeState(t); safeSet('anatova-theme', t) }, [])
+  const t = useCallback((k: Key, vars?: Record<string, string | number>) => {
+    let s = dicts[lang][k] ?? en[k] ?? k
+    if (vars) for (const [name, v] of Object.entries(vars)) s = s.replaceAll(`{${name}}`, String(v))
+    return s
+  }, [lang])
+  const value = useMemo(() => ({ lang, setLang, t, theme, setTheme, dir }), [lang, setLang, t, theme, setTheme, dir])
+  return <Ui.Provider value={value}>{children}</Ui.Provider>
+}
+
+export function useUi(): UiCtx {
+  const c = useContext(Ui)
+  if (!c) throw new Error('UiProvider missing')
+  return c
+}
+export const useT = () => useUi().t
+
+// ------------------------------------------------------------------ auth
+
+interface AuthCtx {
+  user: User | null; loading: boolean
+  login: (email: string, password: string) => Promise<void>
+  register: (data: { email: string; password: string; full_name: string; language: Lang; level: string }) => Promise<void>
+  logout: () => Promise<void>; reload: () => Promise<void>
+  has: (feature: string) => boolean; plan: Plan
+}
+const Auth = createContext<AuthCtx | null>(null)
+
+export function AuthProvider({ children }: { children: ReactNode }) {
+  const { setLang, setTheme } = useUi()
+  const [user, setUser] = useState<User | null>(null)
+  const [loading, setLoading] = useState(true)
+
+  const adopt = useCallback((u: User) => {
+    setUser(u)
+    if (u.profile) { setLang(u.profile.language); setTheme(u.profile.theme) }
+  }, [setLang, setTheme])
+
+  const reload = useCallback(async () => { adopt(await api.get<User>('/auth/me')) }, [adopt])
+
+  useEffect(() => {
+    setAuthLostHandler(() => { setAccessToken(null); setUser(null) })
+    void (async () => {
+      try { if (await refreshSession()) await reload() } catch { /* not signed in */ } finally { setLoading(false) }
+    })()
+  }, [reload])
+
+  const login = useCallback(async (email: string, password: string) => {
+    const r = await api.post<AuthResponse>('/auth/login', { email, password })
+    setAccessToken(r.access_token); adopt(r.user)
+  }, [adopt])
+  const register = useCallback<AuthCtx['register']>(async (data) => {
+    const r = await api.post<AuthResponse>('/auth/register', data)
+    setAccessToken(r.access_token); adopt(r.user)
+  }, [adopt])
+  const logout = useCallback(async () => {
+    try { await api.post('/auth/logout') } finally { setAccessToken(null); setUser(null) }
+  }, [])
+
+  const has = useCallback((f: string) => !!user?.entitlements.features.includes(f), [user])
+  const value = useMemo(() => ({ user, loading, login, register, logout, reload, has, plan: (user?.entitlements.plan ?? 'FREE') as Plan }), [user, loading, login, register, logout, reload, has])
+  return <Auth.Provider value={value}>{children}</Auth.Provider>
+}
+
+export function useAuth(): AuthCtx {
+  const c = useContext(Auth)
+  if (!c) throw new Error('AuthProvider missing')
+  return c
+}

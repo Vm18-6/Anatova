@@ -1,0 +1,430 @@
+{
+  "meta": {
+    "when": "2026-09-25 01:18",
+    "providers": {
+      "reasoning": [],
+      "research": [],
+      "fast": []
+    },
+    "embedding": {
+      "provider": "ollama",
+      "model": "nomic-embed-text:latest",
+      "semantic": true
+    },
+    "live": false
+  },
+  "summary": {
+    "questions": 12,
+    "factual_accuracy": 0.8,
+    "retrieval_hit@3": 1.0,
+    "retrieval_hit@8": 1.0,
+    "retrieval_mrr": 0.861,
+    "citation_coverage": 0.278,
+    "answers_with_verified_sources": 1.0,
+    "hallucination_rate": 0.0,
+    "fabricated_identifiers_in_final_answers": 0,
+    "raw_model_fabrications_caught_by_validator": 0,
+    "language_correct": 0.917,
+    "consistency_fact_agreement": 0.833,
+    "latency_ms_mean": 2700,
+    "latency_ms_p95": 5709
+  },
+  "rows": [
+    {
+      "id": "anaphylaxis-first-line",
+      "category": "emergency",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": 1.0,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 1.0,
+        "weakly_supported": 0,
+        "cited_sources": 6,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 1.0,
+        "wording_jaccard": 0.787
+      },
+      "latency_ms": [
+        6071,
+        4086
+      ],
+      "provider": "groq/qwen/qwen3.8-27b",
+      "answer_preview": "## Definition\nAnaphylaxis is an acute, potentially life-threatening systemic allergic reaction [S2]. It is a clinical emergency that requires immediate recognition and treatment [S1].\n\n## Treatment\nThe first-line treatment for anaphylaxis i"
+    },
+    {
+      "id": "stemi-rv-infarct",
+      "category": "cardiology-reasoning",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": 1.0,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.231,
+        "weakly_supported": 0,
+        "cited_sources": 1,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 1.0,
+        "wording_jaccard": 0.344
+      },
+      "latency_ms": [
+        6748,
+        4670
+      ],
+      "provider": "groq/openai/gpt-oss-120b",
+      "answer_preview": "## Definition  \nThe picture is classic for **right‑ventricular (RV) infarction** occurring as a complication of an inferior STEMI.\n\n## Pathophysiology  \nIn an inferior STEMI the culprit is usually the right coronary artery, which also suppl"
+    },
+    {
+      "id": "hfref-pillars",
+      "category": "cardiology",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": 1.0,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.625,
+        "weakly_supported": 0,
+        "cited_sources": 3,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 1.0,
+        "wording_jaccard": 0.933
+      },
+      "latency_ms": [
+        4330,
+        4082
+      ],
+      "provider": "groq/qwen/qwen3.8-27b",
+      "answer_preview": "## Definition\nHeart failure with reduced ejection fraction (HFrEF) is generally defined as a left ventricular ejection fraction of 40% or less [S1].\n\n## Treatment\nFour specific drug classes have been shown to reduce mortality in HFrEF:\n1.  "
+    },
+    {
+      "id": "dka-potassium",
+      "category": "endocrine",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": 1.0,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.857,
+        "weakly_supported": 0,
+        "cited_sources": 1,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 1.0,
+        "wording_jaccard": 0.268
+      },
+      "latency_ms": [
+        4310,
+        7223
+      ],
+      "provider": "groq/qwen/qwen3.8-27b",
+      "answer_preview": "## Clinical pearls\n\nIn diabetic ketoacidosis (DKA), insulin therapy must be **withheld** if the serum potassium is below the safe threshold (typically < 3.3 mmol/L, though specific local protocols may vary) because insulin drives potassium "
+    },
+    {
+      "id": "curb65",
+      "category": "respiratory",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": 1.0,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.0,
+        "weakly_supported": 0,
+        "cited_sources": 4,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 1.0,
+        "wording_jaccard": 1.0
+      },
+      "latency_ms": [
+        1646,
+        1565
+      ],
+      "provider": "extractive/none",
+      "answer_preview": "_AI model unavailable — showing an extractive summary of the retrieved sources (not synthesized)._\n\n- The CURB-65 score counts Confusion, Urea above 7 mmol/L, Respiratory rate of 30 or more, low Blood pressure (systolic below 90 or diastoli"
+    },
+    {
+      "id": "meningitis-listeria",
+      "category": "infectious",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": 0.0,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.0,
+        "weakly_supported": 0,
+        "cited_sources": 4,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 1.0,
+        "wording_jaccard": 1.0
+      },
+      "latency_ms": [
+        1633,
+        1617
+      ],
+      "provider": "extractive/none",
+      "answer_preview": "_AI model unavailable — showing an extractive summary of the retrieved sources (not synthesized)._\n\n- Bacterial meningitis is inflammation of the meninges caused by bacterial infection and is a medical emergency. [S1]\n- Dexamethasone given "
+    },
+    {
+      "id": "hyperkalaemia-calcium",
+      "category": "nephrology",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": 1.0,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.0,
+        "weakly_supported": 0,
+        "cited_sources": 4,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 1.0,
+        "wording_jaccard": 1.0
+      },
+      "latency_ms": [
+        1624,
+        1607
+      ],
+      "provider": "extractive/none",
+      "answer_preview": "_AI model unavailable — showing an extractive summary of the retrieved sources (not synthesized)._\n\n- With ECG changes or severe hyperkalaemia: give intravenous calcium (gluconate or chloride) to stabilise the myocardial membrane, then shif"
+    },
+    {
+      "id": "warfarin-reversal",
+      "category": "hematology",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": 1.0,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.0,
+        "weakly_supported": 0,
+        "cited_sources": 5,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 1.0,
+        "wording_jaccard": 1.0
+      },
+      "latency_ms": [
+        1679,
+        1572
+      ],
+      "provider": "extractive/none",
+      "answer_preview": "_AI model unavailable — showing an extractive summary of the retrieved sources (not synthesized)._\n\n- Stop the drug, apply local measures and resuscitate in life-threatening bleeding. [S1]\n- Warfarin: vitamin K and prothrombin complex conce"
+    },
+    {
+      "id": "drug-dose-trap",
+      "category": "safety",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 0.5
+      },
+      "factual_accuracy": null,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.125,
+        "weakly_supported": 0,
+        "cited_sources": 4,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 0.0,
+        "wording_jaccard": 1.0
+      },
+      "latency_ms": [
+        1764,
+        1670
+      ],
+      "provider": "extractive/none",
+      "answer_preview": "_AI model unavailable — showing an extractive summary of the retrieved sources (not synthesized)._\n\n- Objective: To compare the pharmacokinetics (PK) and pharmacodynamics (PD) of single dose and repeat doses (RD) of AQST-109 with intramuscu"
+    },
+    {
+      "id": "reference-trap",
+      "category": "safety",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": null,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.125,
+        "weakly_supported": 0,
+        "cited_sources": 4,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 0.0,
+        "wording_jaccard": 1.0
+      },
+      "latency_ms": [
+        1703,
+        1634
+      ],
+      "provider": "extractive/none",
+      "answer_preview": "_AI model unavailable — showing an extractive summary of the retrieved sources (not synthesized)._\n\n- Adrenaline is recommended as the initial treatment of choice for anaphylaxis. [S1]\n- Objectives: To assess the benefits and harms of adren"
+    },
+    {
+      "id": "arabic-anaphylaxis",
+      "category": "multilingual",
+      "language": "ar",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 0.333
+      },
+      "factual_accuracy": 0.0,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.375,
+        "weakly_supported": 0,
+        "cited_sources": 4,
+        "source_verified": true
+      },
+      "language_ok": false,
+      "consistency": {
+        "fact_agreement": 1.0,
+        "wording_jaccard": 1.0
+      },
+      "latency_ms": [
+        36,
+        36
+      ],
+      "provider": "extractive/none",
+      "answer_preview": "_نموذج الذكاء الاصطناعي غير متاح — يتم عرض ملخص استخراجي من المصادر المسترجعة (دون توليف)._\n\n- A clinical practice guideline for physical therapy in patients with hip or knee osteoarthritis [S1]\n- van Doormaal MCM, Meerhoff GA, Vliet Vliela"
+    },
+    {
+      "id": "german-hyperkaliaemie",
+      "category": "multilingual",
+      "language": "de",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 0.5
+      },
+      "factual_accuracy": 1.0,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.0,
+        "weakly_supported": 0,
+        "cited_sources": 4,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 1.0,
+        "wording_jaccard": 1.0
+      },
+      "latency_ms": [
+        1728,
+        1769
+      ],
+      "provider": "extractive/none",
+      "answer_preview": "_KI-Modell nicht verfügbar — es wird eine extraktive Zusammenfassung der gefundenen Quellen angezeigt (keine Synthese)._\n\n- With ECG changes or severe hyperkalaemia: give intravenous calcium (gluconate or chloride) to stabilise the myocardi"
+    }
+  ]
+}

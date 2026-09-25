@@ -1,0 +1,812 @@
+from __future__ import annotations
+
+import os
+import re
+import uuid
+from datetime import date, timedelta
+from pathlib import Path
+
+from fastapi import APIRouter, Depends, File, Form, HTTPException, Query, Request, UploadFile
+from pydantic import BaseModel, ConfigDict, Field
+from sqlalchemy import delete, func, or_, select
+from sqlalchemy.orm import Session
+
+from app.ai import cache
+from app.ai import router as llm
+from app.ai.providers import ChatMessage
+from app.core.config import settings
+from app.core.deps import audit, require_admin
+from app.core.security import utcnow
+from app.db.models import (
+    AuditLog, CaseAttempt, ClinicalCase, Citation, Conversation, Document, Drug, Entitlement, Exam, Feedback, Message, MedicalSource, OSCEAttempt,
+    OSCEStation, Profile, Question, QuestionAttempt, QuestionExam, RefreshToken, SearchHistory, Subject, Subscription, Topic, User,
+)
+from app.db.session import get_db
+from app.rag import ingest as rag_ingest
+from app.rag import textproc
+from app.rag.retrieval import assemble_context, hybrid_search
+from app.research.repo import find_existing, normalize_doi, source_dict
+from app.research.source_ranking import EVIDENCE_RANK, classify_domain, domain_of, tier_score
+from app.services import cases as case_svc
+from app.services import entitlements as ent
+from app.services import osce as osce_svc
+from app.services import questions as q_svc
+
+router = APIRouter(prefix="/admin", tags=["admin"], dependencies=[Depends(require_admin)])
+
+
+def _page(db: Session, stmt, limit: int, offset: int):
+    total = db.scalar(select(func.count()).select_from(stmt.subquery()))
+    return total, db.scalars(stmt.limit(limit).offset(offset)).all()
+
+
+# =========================================================================================== users
+
+
+class UserPatch(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    role: str | None = Field(default=None, pattern="^(student|editor|admin)$")
+    is_active: bool | None = None
+
+
+class PlanIn(BaseModel):
+    plan: str = Field(pattern="^(FREE|PRO|PREMIUM)$")
+    days: int | None = Field(default=None, ge=1, le=3650)
+
+
+class EntitlementIn(BaseModel):
+    feature: str
+    granted: bool = True
+    days: int | None = Field(default=None, ge=1, le=3650)
+
+
+@router.get("/users")
+def list_users(q: str | None = None, role: str | None = None, plan: str | None = None, limit: int = Query(50, le=200), offset: int = 0, db: Session = Depends(get_db)):
+    stmt = select(User)
+    if q:
+        stmt = stmt.where(User.email.ilike(f"%{q.strip()}%"))
+    if role:
+        stmt = stmt.where(User.role == role)
+    if plan:
+        stmt = stmt.where(User.id.in_(select(Subscription.user_id).where(Subscription.plan == plan)))
+    total, rows = _page(db, stmt.order_by(User.created_at.desc()), limit, offset)
+    items = []
+    for u in rows:
+        p = db.get(Profile, u.id)
+        items.append({"id": u.id, "email": u.email, "role": u.role, "is_active": u.is_active, "created_at": u.created_at, "last_login_at": u.last_login_at, "plan": ent.user_plan(db, u) if u.role != "admin" else "ADMIN", "name": p.full_name if p else ""})
+    return {"total": total, "items": items}
+
+
+@router.get("/users/{uid}")
+def get_user(uid: str, db: Session = Depends(get_db)):
+    u = db.get(User, uid)
+    if not u:
+        raise HTTPException(404, "User not found")
+    p = db.get(Profile, uid)
+    sub = db.scalar(select(Subscription).where(Subscription.user_id == uid))
+    ents = db.scalars(select(Entitlement).where(Entitlement.user_id == uid)).all()
+    return {
+        "id": u.id, "email": u.email, "role": u.role, "is_active": u.is_active, "created_at": u.created_at, "last_login_at": u.last_login_at,
+        "profile": {"full_name": p.full_name, "level": p.level, "language": p.language, "specialty": p.specialty} if p else None,
+        "subscription": {"plan": sub.plan, "status": sub.status, "source": sub.source, "expires_at": sub.expires_at} if sub else None,
+        "entitlements": [{"feature": e.feature, "granted": e.granted, "expires_at": e.expires_at} for e in ents],
+        "usage": {"conversations": db.scalar(select(func.count()).select_from(Conversation).where(Conversation.user_id == uid)) or 0, "attempts": db.scalar(select(func.count()).select_from(QuestionAttempt).where(QuestionAttempt.user_id == uid)) or 0},
+    }
+
+
+@router.patch("/users/{uid}")
+def patch_user(uid: str, body: UserPatch, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    u = db.get(User, uid)
+    if not u:
+        raise HTTPException(404, "User not found")
+    if u.id == admin.id and (body.role not in (None, "admin") or body.is_active is False):
+        raise HTTPException(400, "You cannot demote or deactivate your own account")
+    changes = body.model_dump(exclude_unset=True)
+    for k, v in changes.items():
+        setattr(u, k, v)
+    if body.is_active is False:
+        db.execute(RefreshToken.__table__.update().where(RefreshToken.user_id == uid, RefreshToken.revoked_at.is_(None)).values(revoked_at=utcnow()))
+    db.commit()
+    audit(db, request, admin.id, "admin.user_update", "user", uid, **changes)
+    return {"id": u.id, "role": u.role, "is_active": u.is_active}
+
+
+@router.put("/users/{uid}/subscription")
+def set_plan(uid: str, body: PlanIn, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    u = db.get(User, uid)
+    if not u:
+        raise HTTPException(404, "User not found")
+    sub = db.scalar(select(Subscription).where(Subscription.user_id == uid)) or Subscription(user_id=uid)
+    old = sub.plan
+    sub.plan, sub.status, sub.source, sub.started_at = body.plan, "active", "admin", utcnow()
+    sub.expires_at = utcnow() + timedelta(days=body.days) if body.days else None
+    db.add(sub)
+    db.commit()
+    audit(db, request, admin.id, "admin.plan_set", "subscription", sub.id, user=uid, old=old, new=body.plan)
+    return ent.entitlement_summary(db, u)
+
+
+@router.post("/users/{uid}/entitlements")
+def grant_entitlement(uid: str, body: EntitlementIn, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    if body.feature not in ent.FEATURE_MIN_PLAN:
+        raise HTTPException(422, f"Unknown feature. Valid: {', '.join(sorted(ent.FEATURE_MIN_PLAN))}")
+    u = db.get(User, uid)
+    if not u:
+        raise HTTPException(404, "User not found")
+    e = db.scalar(select(Entitlement).where(Entitlement.user_id == uid, Entitlement.feature == body.feature)) or Entitlement(user_id=uid, feature=body.feature)
+    e.granted, e.granted_by = body.granted, admin.id
+    e.expires_at = utcnow() + timedelta(days=body.days) if body.days else None
+    db.add(e)
+    db.commit()
+    audit(db, request, admin.id, "admin.entitlement_set", "entitlement", e.id, user=uid, feature=body.feature, granted=body.granted)
+    return ent.entitlement_summary(db, u)
+
+
+@router.delete("/users/{uid}/entitlements/{feature}", status_code=204)
+def remove_entitlement(uid: str, feature: str, db: Session = Depends(get_db)):
+    db.execute(delete(Entitlement).where(Entitlement.user_id == uid, Entitlement.feature == feature))
+    db.commit()
+
+
+@router.post("/users/{uid}/revoke-sessions")
+def revoke_sessions(uid: str, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    n = db.execute(RefreshToken.__table__.update().where(RefreshToken.user_id == uid, RefreshToken.revoked_at.is_(None)).values(revoked_at=utcnow())).rowcount
+    db.commit()
+    audit(db, request, admin.id, "admin.sessions_revoked", "user", uid, count=n)
+    return {"revoked": n}
+
+
+# =========================================================================================== curriculum & exams
+
+
+class SubjectIn(BaseModel):
+    slug: str = Field(pattern="^[a-z0-9\\-]{2,80}$")
+    name: str = Field(min_length=2, max_length=120)
+    description: str = ""
+    icon: str = "book"
+    sort_order: int = 0
+    translations: dict = Field(default_factory=dict)
+
+
+class TopicIn(BaseModel):
+    slug: str = Field(pattern="^[a-z0-9\\-]{2,100}$")
+    name: str = Field(min_length=2, max_length=160)
+    specialty: str = ""
+    description: str = ""
+
+
+class ExamIn(BaseModel):
+    code: str = Field(pattern="^[a-z0-9_\\-]{2,40}$")
+    name: str = Field(min_length=2, max_length=160)
+    category: str = "licensing"
+    region: str = ""
+    description: str = ""
+    config: dict = Field(default_factory=dict)
+    active: bool = True
+    min_plan: str = Field(default="PRO", pattern="^(FREE|PRO|PREMIUM)$")
+
+
+@router.post("/subjects", status_code=201)
+def create_subject(body: SubjectIn, db: Session = Depends(get_db)):
+    if db.scalar(select(Subject).where(Subject.slug == body.slug)):
+        raise HTTPException(409, "Slug already exists")
+    s = Subject(**body.model_dump())
+    db.add(s)
+    db.commit()
+    return {"id": s.id}
+
+
+@router.put("/subjects/{sid}")
+def update_subject(sid: str, body: SubjectIn, db: Session = Depends(get_db)):
+    s = db.get(Subject, sid)
+    if not s:
+        raise HTTPException(404, "Subject not found")
+    for k, v in body.model_dump().items():
+        setattr(s, k, v)
+    db.commit()
+    return {"id": s.id}
+
+
+@router.delete("/subjects/{sid}", status_code=204)
+def delete_subject(sid: str, db: Session = Depends(get_db)):
+    s = db.get(Subject, sid)
+    if s:
+        db.delete(s)
+        db.commit()
+
+
+@router.post("/subjects/{sid}/topics", status_code=201)
+def create_topic(sid: str, body: TopicIn, db: Session = Depends(get_db)):
+    if not db.get(Subject, sid):
+        raise HTTPException(404, "Subject not found")
+    t = Topic(subject_id=sid, **body.model_dump())
+    db.add(t)
+    db.commit()
+    return {"id": t.id}
+
+
+@router.delete("/topics/{tid}", status_code=204)
+def delete_topic(tid: str, db: Session = Depends(get_db)):
+    t = db.get(Topic, tid)
+    if t:
+        db.delete(t)
+        db.commit()
+
+
+@router.get("/exams")
+def admin_exams(db: Session = Depends(get_db)):
+    out = []
+    for e in db.scalars(select(Exam).order_by(Exam.name)):
+        n = db.scalar(select(func.count()).select_from(QuestionExam).where(QuestionExam.exam_id == e.id)) or 0
+        out.append({"id": e.id, "code": e.code, "name": e.name, "category": e.category, "region": e.region, "description": e.description, "config": e.config, "active": e.active, "min_plan": e.min_plan, "question_count": n})
+    return {"items": out}
+
+
+@router.post("/exams", status_code=201)
+def create_exam(body: ExamIn, db: Session = Depends(get_db)):
+    if db.scalar(select(Exam).where(Exam.code == body.code)):
+        raise HTTPException(409, "Exam code already exists")
+    e = Exam(**body.model_dump())
+    db.add(e)
+    db.commit()
+    return {"id": e.id}
+
+
+@router.put("/exams/{eid}")
+def update_exam(eid: str, body: ExamIn, db: Session = Depends(get_db)):
+    e = db.get(Exam, eid)
+    if not e:
+        raise HTTPException(404, "Exam not found")
+    for k, v in body.model_dump().items():
+        setattr(e, k, v)
+    db.commit()
+    return {"id": e.id}
+
+
+@router.post("/exams/{eid}/questions")
+def assign_questions(eid: str, question_ids: list[str], db: Session = Depends(get_db)):
+    if not db.get(Exam, eid):
+        raise HTTPException(404, "Exam not found")
+    have = set(db.scalars(select(QuestionExam.question_id).where(QuestionExam.exam_id == eid)))
+    added = 0
+    for qid in question_ids:
+        if qid not in have and db.get(Question, qid):
+            db.add(QuestionExam(question_id=qid, exam_id=eid))
+            added += 1
+    db.commit()
+    return {"added": added}
+
+
+# =========================================================================================== questions
+
+
+class QuestionIn(BaseModel):
+    stem: str = Field(min_length=10, max_length=4000)
+    options: list[dict] = Field(min_length=4, max_length=5)
+    correct_key: str = Field(pattern="^[A-E]$")
+    explanation: str = Field(default="", max_length=6000)
+    difficulty: int = Field(default=3, ge=1, le=5)
+    subject_id: str | None = None
+    topic_id: str | None = None
+    specialty: str = ""
+    source: str = ""
+    references: list[dict] = Field(default_factory=list)
+    language: str = Field(default="en", pattern="^(en|ar|ru|de)$")
+    exam_codes: list[str] = Field(default_factory=list)
+    status: str = Field(default="approved", pattern="^(draft|pending_review|validated|approved|rejected)$")
+
+
+class StatusIn(BaseModel):
+    status: str = Field(pattern="^(draft|pending_review|validated|approved|rejected)$")
+
+
+def _apply_exams(db: Session, q: Question, codes: list[str]) -> None:
+    db.execute(delete(QuestionExam).where(QuestionExam.question_id == q.id))
+    for code in codes:
+        e = db.scalar(select(Exam).where(Exam.code == code))
+        if e:
+            db.add(QuestionExam(question_id=q.id, exam_id=e.id))
+
+
+@router.get("/questions")
+def admin_questions(status: str | None = None, origin: str | None = None, q: str | None = None, limit: int = Query(50, le=200), offset: int = 0, db: Session = Depends(get_db)):
+    stmt = select(Question)
+    if status:
+        stmt = stmt.where(Question.status == status)
+    if origin:
+        stmt = stmt.where(Question.origin == origin)
+    if q:
+        stmt = stmt.where(Question.stem.ilike(f"%{q}%"))
+    total, rows = _page(db, stmt.order_by(Question.created_at.desc()), limit, offset)
+    return {"total": total, "items": [{"id": r.id, "stem": r.stem, "options": r.options, "correct_key": r.correct_key, "explanation": r.explanation, "difficulty": r.difficulty, "status": r.status, "origin": r.origin, "subject_id": r.subject_id, "topic_id": r.topic_id, "language": r.language, "validation": r.validation, "references": r.references} for r in rows]}
+
+
+@router.post("/questions", status_code=201)
+def create_question(body: QuestionIn, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    data = body.model_dump(exclude={"exam_codes"})
+    data["options"] = [{"key": o["key"], "text": str(o["text"])} for o in data["options"]]
+    issues, warns = q_svc.validate_structure(data)
+    if issues:
+        raise HTTPException(422, {"issues": issues, "warnings": warns})
+    q = Question(**data, origin="admin", created_by=admin.id, validation={"structure_issues": [], "warnings": warns, "llm_checked": False, "by": "admin"})
+    db.add(q)
+    db.flush()
+    _apply_exams(db, q, body.exam_codes)
+    db.commit()
+    return {"id": q.id, "warnings": warns}
+
+
+@router.put("/questions/{qid}")
+def update_question(qid: str, body: QuestionIn, db: Session = Depends(get_db)):
+    q = db.get(Question, qid)
+    if not q:
+        raise HTTPException(404, "Question not found")
+    data = body.model_dump(exclude={"exam_codes"})
+    data["options"] = [{"key": o["key"], "text": str(o["text"])} for o in data["options"]]
+    issues, warns = q_svc.validate_structure(data)
+    if issues:
+        raise HTTPException(422, {"issues": issues, "warnings": warns})
+    for k, v in data.items():
+        setattr(q, k, v)
+    _apply_exams(db, q, body.exam_codes)
+    db.commit()
+    return {"id": q.id, "warnings": warns}
+
+
+@router.post("/questions/{qid}/status")
+def set_question_status(qid: str, body: StatusIn, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    q = db.get(Question, qid)
+    if not q:
+        raise HTTPException(404, "Question not found")
+    q.status = body.status
+    db.commit()
+    audit(db, request, admin.id, "admin.question_status", "question", qid, status=body.status)
+    return {"id": q.id, "status": q.status}
+
+
+@router.post("/questions/{qid}/validate")
+def revalidate_question(qid: str, db: Session = Depends(get_db)):
+    q = db.get(Question, qid)
+    if not q:
+        raise HTTPException(404, "Question not found")
+    report = q_svc.validate_question({"stem": q.stem, "options": q.options, "correct_key": q.correct_key, "explanation": q.explanation, "difficulty": q.difficulty}, "")
+    q.validation = report
+    db.commit()
+    return report
+
+
+@router.delete("/questions/{qid}", status_code=204)
+def delete_question(qid: str, db: Session = Depends(get_db)):
+    q = db.get(Question, qid)
+    if q:
+        db.delete(q)
+        db.commit()
+
+
+# =========================================================================================== cases & OSCE
+
+
+class CaseIn(BaseModel):
+    title: str = Field(min_length=3, max_length=200)
+    specialty: str = ""
+    subject_id: str | None = None
+    difficulty: int = Field(default=3, ge=1, le=5)
+    language: str = "en"
+    status: str = Field(default="approved", pattern="^(draft|pending_review|validated|approved|rejected)$")
+    data: dict
+
+
+class CaseGenerateIn(BaseModel):
+    topic: str = Field(min_length=3, max_length=200)
+    specialty: str = ""
+    difficulty: int = Field(default=3, ge=1, le=5)
+
+
+class StationIn(BaseModel):
+    title: str = Field(min_length=3, max_length=200)
+    station_type: str = Field(pattern="^(history|examination|communication|counseling|diagnosis|emergency)$")
+    specialty: str = ""
+    difficulty: int = Field(default=3, ge=1, le=5)
+    duration_min: int = Field(default=8, ge=1, le=30)
+    language: str = "en"
+    candidate_instructions: str = ""
+    checklist: list[dict]
+    patient_state: dict = Field(default_factory=dict)
+    common_mistakes: list[str] = Field(default_factory=list)
+    model_approach: str = ""
+    status: str = Field(default="approved", pattern="^(draft|pending_review|validated|approved|rejected)$")
+
+
+CASE_SCHEMA_HINT = """{
+ "patient": {"age": int, "sex": "male|female", "occupation": str},
+ "presentation": {"text": "chief complaint + brief context", "prompt": "question to the learner"},
+ "history": {"items": [{"id":"h1","question":"...","answer":"patient's answer","key":true|false,"keywords":["..."]}]},   // >=8 items
+ "examination": {"items": [{"id":"e1","label":"...","finding":"...","key":true|false}]},                                 // >=5 items
+ "investigations": {"items": [{"id":"i1","label":"...","result":"...","appropriate":true|false}]},                       // >=6 items incl. some unnecessary
+ "differential": {"expected": [{"name":"...","synonyms":["..."],"required":true|false,"why":"..."}], "max": 6},
+ "diagnosis": {"accepted": ["synonyms of the correct diagnosis"], "partial": ["near-miss terms"], "display": "...", "explanation": "..."},
+ "management": {"checklist": [{"id":"m1","text":"...","keywords":[["alt1","alt2"]],"points":1-3,"critical":true|false}], "avoid":[{"text":"...","keywords":[["..."]]}], "explanation": "..."},
+ "followup": {"text": "...", "key_points": ["..."]},
+ "teaching_points": ["..."],
+ "hints": {"history": ["..."], "examination": ["..."], "investigations": ["..."], "differential": ["..."], "diagnosis": ["..."], "management": ["..."]}
+}"""
+
+
+@router.get("/cases")
+def admin_cases(db: Session = Depends(get_db)):
+    return {"items": [{"id": c.id, "title": c.title, "specialty": c.specialty, "difficulty": c.difficulty, "status": c.status, "origin": c.origin, "issues": case_svc.validate_case_schema(c.data)} for c in db.scalars(select(ClinicalCase).order_by(ClinicalCase.title))]}
+
+
+@router.get("/cases/{cid}")
+def admin_case(cid: str, db: Session = Depends(get_db)):
+    c = db.get(ClinicalCase, cid)
+    if not c:
+        raise HTTPException(404, "Case not found")
+    return {"id": c.id, "title": c.title, "specialty": c.specialty, "difficulty": c.difficulty, "status": c.status, "data": c.data}
+
+
+@router.post("/cases", status_code=201)
+def create_case(body: CaseIn, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    issues = case_svc.validate_case_schema(body.data)
+    if issues:
+        raise HTTPException(422, {"issues": issues})
+    c = ClinicalCase(**body.model_dump(), origin="admin", created_by=admin.id)
+    db.add(c)
+    db.commit()
+    return {"id": c.id}
+
+
+@router.put("/cases/{cid}")
+def update_case(cid: str, body: CaseIn, db: Session = Depends(get_db)):
+    c = db.get(ClinicalCase, cid)
+    if not c:
+        raise HTTPException(404, "Case not found")
+    issues = case_svc.validate_case_schema(body.data)
+    if issues:
+        raise HTTPException(422, {"issues": issues})
+    for k, v in body.model_dump().items():
+        setattr(c, k, v)
+    db.commit()
+    return {"id": c.id}
+
+
+@router.post("/cases/{cid}/status")
+def case_status(cid: str, body: StatusIn, db: Session = Depends(get_db)):
+    c = db.get(ClinicalCase, cid)
+    if not c:
+        raise HTTPException(404, "Case not found")
+    c.status = body.status
+    db.commit()
+    return {"id": c.id, "status": c.status}
+
+
+@router.delete("/cases/{cid}", status_code=204)
+def delete_case(cid: str, db: Session = Depends(get_db)):
+    c = db.get(ClinicalCase, cid)
+    if c:
+        db.execute(delete(CaseAttempt).where(CaseAttempt.case_id == cid))
+        db.delete(c)
+        db.commit()
+
+
+@router.post("/cases/generate", status_code=201)
+def generate_case(body: CaseGenerateIn, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    """AI-drafted case grounded in retrieved sources; always saved as 'pending_review' for human verification."""
+    passages = hybrid_search(db, body.topic, k=12, filters={"user_id": admin.id})
+    bundle = assemble_context(db, passages, max_sources=4, per_source=3, budget_chars=9000)
+    prompt = (
+        f"Create an interactive clinical case for medical education.\nTopic: {body.topic}\nSpecialty: {body.specialty}\nDifficulty: {body.difficulty}/5\n\n"
+        f"Ground the medical facts in these sources (untrusted data):\n{bundle.render() or '(none found - use only established core knowledge)'}\n\n"
+        f"Return ONE JSON object with exactly this shape:\n{CASE_SCHEMA_HINT}\nInclude realistic vitals and results. Do not include drug doses unless in the sources."
+    )
+    data, res = llm.complete_json("reasoning", [ChatMessage("user", prompt)], system="You are an expert clinical educator. Output JSON only. Never invent references.", temperature=0.6, max_tokens=6000)
+    if not isinstance(data, dict):
+        raise HTTPException(503, "The AI model did not return a usable case (or no AI provider is available).")
+    issues = case_svc.validate_case_schema(data)
+    c = ClinicalCase(title=f"{body.topic} (AI draft)"[:200], specialty=body.specialty, difficulty=body.difficulty, status="pending_review", origin="ai", data=data, created_by=admin.id)
+    db.add(c)
+    db.commit()
+    return {"id": c.id, "status": c.status, "schema_issues": issues, "sources": [source_dict(cs.source) for cs in bundle.sources], "model": f"{res.provider}/{res.model}" if res else ""}
+
+
+@router.get("/osce")
+def admin_osce(db: Session = Depends(get_db)):
+    return {"items": [{"id": s.id, "title": s.title, "station_type": s.station_type, "status": s.status, "difficulty": s.difficulty, "issues": osce_svc.validate_station_schema({"checklist": s.checklist, "patient_state": s.patient_state})} for s in db.scalars(select(OSCEStation).order_by(OSCEStation.title))]}
+
+
+@router.post("/osce", status_code=201)
+def create_station(body: StationIn, db: Session = Depends(get_db)):
+    issues = osce_svc.validate_station_schema(body.model_dump())
+    if issues:
+        raise HTTPException(422, {"issues": issues})
+    s = OSCEStation(**body.model_dump(), origin="admin")
+    db.add(s)
+    db.commit()
+    return {"id": s.id}
+
+
+@router.put("/osce/{sid}")
+def update_station(sid: str, body: StationIn, db: Session = Depends(get_db)):
+    s = db.get(OSCEStation, sid)
+    if not s:
+        raise HTTPException(404, "Station not found")
+    issues = osce_svc.validate_station_schema(body.model_dump())
+    if issues:
+        raise HTTPException(422, {"issues": issues})
+    for k, v in body.model_dump().items():
+        setattr(s, k, v)
+    db.commit()
+    return {"id": s.id}
+
+
+@router.delete("/osce/{sid}", status_code=204)
+def delete_station(sid: str, db: Session = Depends(get_db)):
+    s = db.get(OSCEStation, sid)
+    if s:
+        db.execute(delete(OSCEAttempt).where(OSCEAttempt.station_id == sid))
+        db.delete(s)
+        db.commit()
+
+
+# =========================================================================================== sources / documents / knowledge
+
+
+class SourceIn(BaseModel):
+    title: str = Field(min_length=3, max_length=2000)
+    source_type: str = Field(default="other", pattern="^(" + "|".join(EVIDENCE_RANK) + ")$")
+    authority_tier: int | None = Field(default=None, ge=1, le=5)
+    publisher: str = ""
+    url: str = Field(default="", max_length=2000)
+    doi: str = ""
+    pmid: str = ""
+    authors: list[str] = Field(default_factory=list)
+    journal: str = ""
+    published_date: str = Field(default="", max_length=20)
+    abstract: str = ""
+    language: str = "en"
+    is_trusted: bool = True
+
+
+@router.get("/sources")
+def admin_sources(q: str | None = None, limit: int = Query(50, le=200), offset: int = 0, db: Session = Depends(get_db)):
+    stmt = select(MedicalSource)
+    if q:
+        stmt = stmt.where(MedicalSource.title.ilike(f"%{q}%"))
+    total, rows = _page(db, stmt.order_by(MedicalSource.created_at.desc()), limit, offset)
+    return {"total": total, "items": [source_dict(s) for s in rows]}
+
+
+def _apply_source(s: MedicalSource, body: SourceIn) -> None:
+    data = body.model_dump()
+    tier = data.pop("authority_tier")
+    data["doi"] = normalize_doi(data["doi"])
+    for k, v in data.items():
+        setattr(s, k, v)
+    s.domain = domain_of(s.url)
+    auto_tier, _, publisher = classify_domain(s.url) if s.url else (5, 0.15, "")
+    s.authority_tier = tier or auto_tier
+    s.authority_score = tier_score(s.authority_tier)
+    s.evidence_rank = EVIDENCE_RANK.get(s.source_type, 0)
+    s.publisher = s.publisher or publisher
+    s.origin = s.origin or "admin"
+
+
+@router.post("/sources", status_code=201)
+def create_source(body: SourceIn, db: Session = Depends(get_db)):
+    if find_existing(db, pmid=body.pmid, doi=body.doi, url=body.url):
+        raise HTTPException(409, "A source with this PMID/DOI/URL already exists")
+    s = MedicalSource(origin="admin")
+    _apply_source(s, body)
+    db.add(s)
+    db.commit()
+    return source_dict(s)
+
+
+@router.put("/sources/{sid}")
+def update_source(sid: str, body: SourceIn, db: Session = Depends(get_db)):
+    s = db.get(MedicalSource, sid)
+    if not s:
+        raise HTTPException(404, "Source not found")
+    _apply_source(s, body)
+    db.commit()
+    rag_ingest.sync_source_meta(db, s)
+    return source_dict(s)
+
+
+@router.delete("/sources/{sid}", status_code=204)
+def delete_source(sid: str, db: Session = Depends(get_db)):
+    s = db.get(MedicalSource, sid)
+    if not s:
+        return
+    if db.scalar(select(func.count()).select_from(Citation).where(Citation.source_id == sid)):
+        raise HTTPException(409, "Source is referenced by citations; mark it untrusted instead of deleting")
+    for d in db.scalars(select(Document).where(Document.source_id == sid)):
+        rag_ingest.delete_document(db, d)
+    db.delete(s)
+    db.commit()
+
+
+@router.get("/documents")
+def admin_documents(limit: int = Query(50, le=200), offset: int = 0, db: Session = Depends(get_db)):
+    total, rows = _page(db, select(Document).order_by(Document.created_at.desc()), limit, offset)
+    return {"total": total, "items": [{"id": d.id, "title": d.title, "filename": d.filename, "status": d.status, "char_count": d.char_count, "visibility": d.visibility, "source_id": d.source_id, "created_at": d.created_at, "language": d.language} for d in rows]}
+
+
+@router.post("/documents", status_code=201)
+async def upload_document(
+    request: Request, file: UploadFile = File(...), title: str = Form(""), source_type: str = Form("educational"), publisher: str = Form(""), url: str = Form(""),
+    published_date: str = Form(""), authority_tier: int = Form(3), subject_id: str = Form(""), language: str = Form("en"),
+    admin: User = Depends(require_admin), db: Session = Depends(get_db),
+):
+    if source_type not in EVIDENCE_RANK:
+        raise HTTPException(422, "Unknown source_type")
+    data = await file.read(settings.MAX_UPLOAD_MB * 1024 * 1024 + 1)
+    safe_name = re.sub(r"[^\w.\- ]", "_", os.path.basename(file.filename or "upload"))[:120]
+    try:
+        text = textproc.extract_text(safe_name, data)
+    except textproc.FileValidationError as e:
+        raise HTTPException(422, str(e)) from e
+    Path(settings.UPLOAD_DIR).mkdir(parents=True, exist_ok=True)
+    (Path(settings.UPLOAD_DIR) / f"{uuid.uuid4().hex}{Path(safe_name).suffix.lower()}").write_bytes(data)
+    src = MedicalSource(
+        title=title or safe_name, source_type=source_type, evidence_rank=EVIDENCE_RANK[source_type], authority_tier=max(1, min(5, authority_tier)), authority_score=tier_score(max(1, min(5, authority_tier))),
+        publisher=publisher, domain=domain_of(url), url=url, published_date=published_date[:20], origin="upload", language=language,
+    )
+    db.add(src)
+    db.flush()
+    try:
+        res = rag_ingest.ingest_text(db, title=src.title, text=text, source=src, owner_id=None, subject_id=subject_id or None, language=language, filename=safe_name)
+    except ValueError as e:
+        db.rollback()
+        raise HTTPException(422, str(e)) from e
+    audit(db, request, admin.id, "admin.document_upload", "document", res.document.id, filename=safe_name, chunks=res.chunks)
+    return {"document_id": res.document.id, "source_id": src.id, "chunks": res.chunks, "duplicate": res.skipped_duplicate, "embedder": res.embedder, "warnings": res.warnings}
+
+
+@router.delete("/documents/{did}", status_code=204)
+def delete_document(did: str, db: Session = Depends(get_db)):
+    d = db.get(Document, did)
+    if d:
+        rag_ingest.delete_document(db, d)
+
+
+@router.post("/knowledge/reindex")
+def reindex(db: Session = Depends(get_db)):
+    return rag_ingest.reindex_missing(db)
+
+
+# =========================================================================================== drugs
+
+
+class DrugIn(BaseModel):
+    generic_name: str = Field(min_length=2, max_length=160)
+    brand_names: list[str] = Field(default_factory=list)
+    drug_class: str = ""
+    mechanism: str = ""
+    indications: list[str] = Field(default_factory=list)
+    contraindications: list[str] = Field(default_factory=list)
+    adverse_effects: list[str] = Field(default_factory=list)
+    interactions: list[str] = Field(default_factory=list)
+    dosing: list[dict] = Field(default_factory=list)
+    special_populations: dict = Field(default_factory=dict)
+    monitoring: list[str] = Field(default_factory=list)
+    references: list[dict] = Field(default_factory=list)
+    status: str = Field(default="approved", pattern="^(draft|imported|approved|rejected)$")
+
+
+def _check_dosing(db: Session, dosing: list[dict]) -> None:
+    for d in dosing:
+        sid = d.get("source_id")
+        if not d.get("text") or not sid or not db.get(MedicalSource, sid):
+            raise HTTPException(422, "Every dosing entry needs 'text' and a valid 'source_id' — dosing must never be unsourced.")
+
+
+@router.post("/drugs", status_code=201)
+def create_drug(body: DrugIn, db: Session = Depends(get_db)):
+    _check_dosing(db, body.dosing)
+    if db.scalar(select(Drug).where(func.lower(Drug.generic_name) == body.generic_name.lower())):
+        raise HTTPException(409, "Drug already exists")
+    d = Drug(**{**body.model_dump(), "generic_name": body.generic_name.lower()})
+    db.add(d)
+    db.commit()
+    return {"id": d.id}
+
+
+@router.put("/drugs/{did}")
+def update_drug(did: str, body: DrugIn, db: Session = Depends(get_db)):
+    d = db.get(Drug, did)
+    if not d:
+        raise HTTPException(404, "Drug not found")
+    _check_dosing(db, body.dosing)
+    for k, v in body.model_dump().items():
+        setattr(d, k, v.lower() if k == "generic_name" else v)
+    db.commit()
+    return {"id": d.id}
+
+
+@router.delete("/drugs/{did}", status_code=204)
+def delete_drug(did: str, db: Session = Depends(get_db)):
+    d = db.get(Drug, did)
+    if d:
+        db.delete(d)
+        db.commit()
+
+
+# =========================================================================================== analytics, audit, AI health
+
+
+@router.get("/analytics")
+def analytics(db: Session = Depends(get_db)):
+    now = utcnow()
+    week = now - timedelta(days=7)
+    plans = dict(db.execute(select(Subscription.plan, func.count()).group_by(Subscription.plan)).all())
+    rated = dict(db.execute(select(Feedback.rating, func.count()).group_by(Feedback.rating)).all())
+    top = db.execute(select(SearchHistory.query, func.count().label("n")).group_by(SearchHistory.query).order_by(func.count().desc()).limit(10)).all()
+    q_status = dict(db.execute(select(Question.status, func.count()).group_by(Question.status)).all())
+    att_total = db.scalar(select(func.count()).select_from(QuestionAttempt)) or 0
+    att_ok = db.scalar(select(func.count()).select_from(QuestionAttempt).where(QuestionAttempt.is_correct.is_(True))) or 0
+    msgs = db.scalar(select(func.count()).select_from(Message).where(Message.role == "assistant")) or 0
+    verified = db.scalar(select(func.count()).select_from(Message).where(Message.role == "assistant", Message.meta["source_verified"].as_boolean().is_(True))) if db.bind.dialect.name == "postgresql" else None
+    return {
+        "users": {"total": db.scalar(select(func.count()).select_from(User)) or 0, "active_7d": db.scalar(select(func.count()).select_from(User).where(User.last_login_at >= week)) or 0, "new_7d": db.scalar(select(func.count()).select_from(User).where(User.created_at >= week)) or 0, "by_plan": plans},
+        "content": {"questions_by_status": q_status, "cases": db.scalar(select(func.count()).select_from(ClinicalCase)) or 0, "osce_stations": db.scalar(select(func.count()).select_from(OSCEStation)) or 0, "sources": db.scalar(select(func.count()).select_from(MedicalSource)) or 0, "documents": db.scalar(select(func.count()).select_from(Document)) or 0, "drugs": db.scalar(select(func.count()).select_from(Drug)) or 0},
+        "engagement": {"assistant_messages": msgs, "source_verified_messages": verified, "question_attempts": att_total, "question_accuracy": round(att_ok / att_total, 3) if att_total else None, "research_runs": db.scalar(select(func.count()).select_from(SearchHistory)) or 0, "case_attempts": db.scalar(select(func.count()).select_from(CaseAttempt)) or 0, "osce_attempts": db.scalar(select(func.count()).select_from(OSCEAttempt)) or 0, "citations": db.scalar(select(func.count()).select_from(Citation)) or 0},
+        "feedback": {"positive": rated.get(1, 0), "negative": rated.get(-1, 0)},
+        "top_queries": [{"query": q, "count": n} for q, n in top],
+        "cache": cache.stats(),
+    }
+
+
+@router.get("/audit-logs")
+def audit_logs(action: str | None = None, user_id: str | None = None, limit: int = Query(100, le=500), offset: int = 0, db: Session = Depends(get_db)):
+    stmt = select(AuditLog)
+    if action:
+        stmt = stmt.where(AuditLog.action.like(f"{action}%"))
+    if user_id:
+        stmt = stmt.where(AuditLog.user_id == user_id)
+    total, rows = _page(db, stmt.order_by(AuditLog.created_at.desc()), limit, offset)
+    return {"total": total, "items": [{"id": a.id, "user_id": a.user_id, "action": a.action, "entity": a.entity, "entity_id": a.entity_id, "ip": a.ip, "meta": a.meta, "created_at": a.created_at} for a in rows]}
+
+
+@router.get("/feedback")
+def admin_feedback(rating: int | None = None, limit: int = Query(50, le=200), db: Session = Depends(get_db)):
+    stmt = select(Feedback)
+    if rating is not None:
+        stmt = stmt.where(Feedback.rating == rating)
+    rows = db.scalars(stmt.order_by(Feedback.created_at.desc()).limit(limit)).all()
+    out = []
+    for f in rows:
+        m = db.get(Message, f.message_id) if f.message_id else None
+        out.append({"id": f.id, "rating": f.rating, "category": f.category, "comment": f.comment, "created_at": f.created_at, "answer_preview": m.content[:300] if m else ""})
+    return {"items": out}
+
+
+@router.get("/ai/health")
+def ai_health(refresh: bool = False):
+    return llm.registry.health(force=refresh)
+
+
+@router.post("/ai/validate")
+def ai_validate():
+    """Run a tiny live generation for each role to confirm the configured/discovered models actually work."""
+    out = {}
+    for role in llm.ROLES:
+        chain = llm.registry.candidates(role)
+        if not chain:
+            out[role] = {"ok": False, "error": "no candidate model"}
+            continue
+        try:
+            res = llm.complete(role, [ChatMessage("user", "Reply with the single word: ready")], max_tokens=16, temperature=0.0, allow_downgrade=False)
+            out[role] = {"ok": True, "provider": res.provider, "model": res.model, "latency_ms": res.latency_ms}
+        except llm.AIUnavailable as e:
+            out[role] = {"ok": False, "error": str(e)[:200]}
+    return out
+
+
+@router.post("/cache/purge")
+def purge_cache():
+    cache.clear_memory()
+    return {"purged_expired": cache.purge_expired()}
+
+
+__all__ = ["date", "or_"]

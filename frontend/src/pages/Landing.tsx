@@ -1,0 +1,42 @@
+import { Link } from 'react-router-dom'
+import { Icon, LangSwitch, ThemeSwitch, type IconName } from '../components/ui'
+import { useAuth, useT } from '../state/app'
+import type { Key } from '../i18n/dictionary'
+
+const FEATURES: { icon: IconName; t: Key; d: Key }[] = [
+  { icon: 'link', t: 'landing.f1', d: 'landing.f1d' }, { icon: 'search', t: 'landing.f2', d: 'landing.f2d' }, { icon: 'clipboard', t: 'landing.f3', d: 'landing.f3d' },
+  { icon: 'stetho', t: 'landing.f4', d: 'landing.f4d' }, { icon: 'calendar', t: 'landing.f5', d: 'landing.f5d' }, { icon: 'globe', t: 'landing.f6', d: 'landing.f6d' },
+]
+
+export default function Landing() {
+  const t = useT()
+  const { user } = useAuth()
+  return (
+    <>
+      <nav className="landing-nav">
+        <span className="brand" style={{ padding: 0 }}><span className="logo"><Icon name="stetho" size={20} /></span>{t('app.name')}</span>
+        <div className="grow" />
+        <LangSwitch /><ThemeSwitch />
+        {user ? <Link className="btn primary" to="/dashboard">{t('landing.open')}</Link> : <><Link className="btn" to="/login">{t('auth.login')}</Link><Link className="btn primary" to="/register">{t('auth.register')}</Link></>}
+      </nav>
+      <header className="hero">
+        <h1>{t('landing.hero')}</h1>
+        <p>{t('landing.sub')}</p>
+        <div className="row" style={{ justifyContent: 'center', marginTop: '1.5rem' }}>
+          <Link className="btn primary" style={{ padding: '.8rem 1.6rem', fontSize: '1.05rem' }} to={user ? '/dashboard' : '/register'}>{user ? t('landing.open') : t('landing.cta')}</Link>
+        </div>
+      </header>
+      <div className="landing">
+        <div className="grid g3">
+          {FEATURES.map((f) => (
+            <div className="card" key={f.t}>
+              <div className="logo" style={{ marginBottom: '.75rem' }}><Icon name={f.icon} size={20} /></div>
+              <h3>{t(f.t)}</h3><p className="muted small" style={{ margin: 0 }}>{t(f.d)}</p>
+            </div>
+          ))}
+        </div>
+        <p className="center muted small mt">{t('chat.disclaimer')}</p>
+      </div>
+    </>
+  )
+}

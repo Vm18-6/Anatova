@@ -1,0 +1,168 @@
+from __future__ import annotations
+
+from datetime import date, timedelta
+
+from fastapi import APIRouter, Depends, HTTPException, Query, Request
+from pydantic import BaseModel, Field
+from sqlalchemy import func, select
+from sqlalchemy.orm import Session
+
+from app.ai.router import registry
+from app.api.auth import profile_out
+from app.core.config import settings
+from app.core.deps import audit, feature_required, get_current_user
+from app.core.security import utcnow
+from app.db.models import Conversation, Flashcard, Profile, Progress, Question, StudyPlan, Subject, Subscription, Topic, User
+from app.db.session import get_db
+from app.services import entitlements as ent
+from app.services import progress as prog
+
+router = APIRouter(tags=["profile"])
+
+PLAN_INFO = {
+    "FREE": {"price": "0", "tagline": "Start learning with the AI tutor", "highlights": ["AI medical chat (basic answers)", "Chat history", "Language selection (EN / AR / RU / DE)"]},
+    "PRO": {"price": "19", "tagline": "Exam preparation with trusted sources", "highlights": ["Everything in Free", "Medical search & research mode", "Cited answers from authoritative sources", "Exam preparation & advanced question banks", "Live PubMed / Europe PMC retrieval"]},
+    "PREMIUM": {"price": "39", "tagline": "The complete ANATOVA experience", "highlights": ["Everything in Pro", "Advanced AI (strongest reasoning model)", "Adaptive & AI-generated MCQs", "Interactive clinical cases", "OSCE with AI patient", "Flashcards & spaced repetition", "Study plans, progress analytics, voice, personalization", "Anatomy module (planned)"]},
+}
+
+
+class ProfileIn(BaseModel):
+    full_name: str | None = Field(default=None, max_length=120)
+    level: str | None = Field(default=None, pattern="^(premed|student|intern|resident|doctor)$")
+    specialty: str | None = Field(default=None, max_length=80)
+    language: str | None = Field(default=None, pattern="^(en|ar|ru|de)$")
+    learning_style: str | None = Field(default=None, pattern="^(visual|concise|detailed|clinical|balanced)$")
+    country: str | None = Field(default=None, max_length=60)
+    target_exam: str | None = Field(default=None, max_length=40)
+    exam_date: date | None = None
+    theme: str | None = Field(default=None, pattern="^(light|dark|system)$")
+    daily_goal_minutes: int | None = Field(default=None, ge=5, le=960)
+    preferences: dict | None = None
+
+
+class PlanChangeIn(BaseModel):
+    plan: str = Field(pattern="^(FREE|PRO|PREMIUM)$")
+
+
+@router.get("/health")
+def health(db: Session = Depends(get_db)):
+    db.execute(select(1))
+    return {"status": "ok", "app": settings.APP_NAME, "environment": settings.ENVIRONMENT, "database": db.bind.dialect.name if db.bind else "unknown"}
+
+
+@router.get("/profile")
+def get_profile(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    return profile_out(db.get(Profile, user.id))
+
+
+@router.put("/profile")
+def update_profile(body: ProfileIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    p = db.get(Profile, user.id)
+    data = body.model_dump(exclude_unset=True)
+    if "preferences" in data and data["preferences"] is not None:
+        if len(str(data["preferences"])) > 4000:
+            raise HTTPException(422, "Preferences too large")
+        data["preferences"] = {**(p.preferences or {}), **data["preferences"]}
+    for k, v in data.items():
+        if v is not None or k == "exam_date":
+            setattr(p, k, v.strip() if isinstance(v, str) else v)
+    db.commit()
+    return profile_out(p)
+
+
+@router.get("/subjects")
+def subjects(lang: str | None = None, db: Session = Depends(get_db), user: User = Depends(get_current_user)):
+    out = []
+    counts = dict(db.execute(select(Question.subject_id, func.count()).where(Question.status == "approved").group_by(Question.subject_id)).all())
+    for s in db.scalars(select(Subject).order_by(Subject.sort_order, Subject.name)):
+        tr = (s.translations or {}).get(lang or "", {})
+        out.append(
+            {
+                "id": s.id, "slug": s.slug, "name": tr.get("name", s.name), "name_en": s.name, "description": tr.get("description", s.description), "icon": s.icon,
+                "question_count": counts.get(s.id, 0),
+                "topics": [{"id": t.id, "name": t.name, "slug": t.slug, "specialty": t.specialty} for t in db.scalars(select(Topic).where(Topic.subject_id == s.id).order_by(Topic.name))],
+            }
+        )
+    return {"items": out}
+
+
+@router.get("/subscription")
+def subscription(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    sub = db.scalar(select(Subscription).where(Subscription.user_id == user.id))
+    plans = []
+    for name in ent.PLANS:
+        feats = [f for f, mp in ent.FEATURE_MIN_PLAN.items() if ent.PLAN_RANK[name] >= ent.PLAN_RANK[mp]]
+        plans.append({"plan": name, **PLAN_INFO[name], "features": [{"key": f, "label": ent.FEATURE_LABELS[f]} for f in feats], "quotas": ent.QUOTAS[name]})
+    return {
+        "current": {**ent.entitlement_summary(db, user), "status": sub.status if sub else "active", "source": sub.source if sub else "default", "started_at": sub.started_at if sub else None},
+        "plans": plans, "payments_mode": settings.PAYMENTS_MODE, "planned_features": ent.PLANNED_FEATURES,
+    }
+
+
+@router.post("/subscription/change")
+def change_plan(body: PlanChangeIn, request: Request, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    """No payment processor is integrated. In 'simulated' mode a plan switch is recorded directly (development/demo)."""
+    if settings.PAYMENTS_MODE != "simulated":
+        raise HTTPException(501, "Payments are not configured. Contact an administrator to change your plan.")
+    sub = db.scalar(select(Subscription).where(Subscription.user_id == user.id))
+    old = sub.plan if sub else "FREE"
+    if not sub:
+        sub = Subscription(user_id=user.id)
+        db.add(sub)
+    sub.plan, sub.status, sub.source, sub.started_at = body.plan, "active", "simulated" if body.plan != "FREE" else "default", utcnow()
+    sub.expires_at = utcnow() + timedelta(days=30) if body.plan != "FREE" else None
+    db.commit()
+    audit(db, request, user.id, "subscription.change", "subscription", sub.id, old=old, new=body.plan, simulated=True)
+    return ent.entitlement_summary(db, user)
+
+
+@router.get("/dashboard/summary")
+def dashboard_summary(tz: int = Query(0, ge=-840, le=840, description="client UTC offset in minutes (east positive)"), user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    convs = db.scalars(select(Conversation).where(Conversation.user_id == user.id, Conversation.mode == "chat", Conversation.archived.is_(False)).order_by(Conversation.updated_at.desc()).limit(5)).all()
+    summary = ent.entitlement_summary(db, user)
+    out = {"entitlements": summary, "recent_conversations": [{"id": c.id, "title": c.title, "updated_at": c.updated_at} for c in convs], "conversation_count": db.scalar(select(func.count()).select_from(Conversation).where(Conversation.user_id == user.id, Conversation.mode == "chat")) or 0}
+    if "progress" in summary["features"]:
+        out["analytics"] = prog.dashboard(db, user.id, days=14, tz_offset_minutes=tz)
+    return out
+
+
+@router.get("/progress/dashboard")
+def progress_dashboard(days: int = Query(30, ge=7, le=180), tz: int = Query(0, ge=-840, le=840), user: User = Depends(feature_required("progress")), db: Session = Depends(get_db)):
+    return prog.dashboard(db, user.id, days, tz_offset_minutes=tz)
+
+
+@router.get("/progress/recommendations")
+def recommendations(user: User = Depends(feature_required("personalization")), db: Session = Depends(get_db)):
+    """Personalised next actions derived from measured performance (no generative model involved)."""
+    dash = prog.dashboard(db, user.id, days=30)
+    recs = []
+    if dash["totals"]["cards_due"]:
+        recs.append({"kind": "flashcards", "priority": 1, "title": f"Review {dash['totals']['cards_due']} due flashcards", "reason": "Spaced repetition works best when reviews are on time."})
+    for t in dash["weak_topics"][:3]:
+        recs.append({"kind": "questions", "priority": 2, "title": f"Practice {t['name']}", "reason": f"Accuracy is {round(t['accuracy'] * 100)}% over {t['answered']} questions.", "topic_id": t["topic_id"]})
+    weak_subj = [s for s in dash["subjects"] if s["accuracy"] is not None and s["answered"] >= 5 and s["accuracy"] < 0.65]
+    for s in weak_subj[:2]:
+        recs.append({"kind": "study", "priority": 3, "title": f"Revisit {s['name']} fundamentals", "reason": f"Subject accuracy is {round(s['accuracy'] * 100)}%.", "subject_id": s["subject_id"]})
+    if dash["totals"]["questions"] < 20:
+        recs.append({"kind": "questions", "priority": 4, "title": "Answer 20 adaptive questions", "reason": "More data lets ANATOVA personalise difficulty and revision priorities."})
+    goal_gap = [g for g in dash["goals"] if not g["achieved"]]
+    for g in goal_gap[:2]:
+        recs.append({"kind": g["kind"], "priority": 5, "title": f"{g['target'] - g['current']} more {g['kind']} to reach your {g['period']} goal", "reason": "Goal in progress."})
+    if dash["exam"]["days_left"] is not None and dash["exam"]["days_left"] < 30:
+        recs.append({"kind": "mock", "priority": 2, "title": f"Take a timed mock exam ({dash['exam']['days_left']} days to {dash['exam']['name'] or 'your exam'})", "reason": "Exam is approaching."})
+    plan = db.scalar(select(StudyPlan).where(StudyPlan.user_id == user.id, StudyPlan.status == "active"))
+    if not plan:
+        recs.append({"kind": "study_plan", "priority": 4, "title": "Create a study plan", "reason": "A schedule with daily targets improves consistency."})
+    recs.sort(key=lambda r: r["priority"])
+    return {"items": recs[:8]}
+
+
+@router.get("/ai/status")
+def ai_status(user: User = Depends(get_current_user)):
+    h = registry.health()
+    for p in h["providers"].values():
+        p.pop("error", None)  # do not leak upstream error text to end users
+    return h
+
+
+__all__ = ["Flashcard", "Progress"]

@@ -1,0 +1,167 @@
+from __future__ import annotations
+
+import logging
+import secrets
+from functools import lru_cache
+from pathlib import Path
+
+from pydantic import Field
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+logger = logging.getLogger("anatova")
+
+ROOT_DIR = Path(__file__).resolve().parents[3]
+BACKEND_DIR = ROOT_DIR / "backend"
+
+
+class Settings(BaseSettings):
+    model_config = SettingsConfigDict(
+        env_file=(str(ROOT_DIR / ".env"), str(BACKEND_DIR / ".env")),
+        env_file_encoding="utf-8",
+        extra="ignore",
+    )
+
+    # --- General ---
+    ENVIRONMENT: str = "development"  # development | test | production
+    APP_NAME: str = "ANATOVA 2.0"
+    API_PREFIX: str = "/api"
+    CORS_ORIGINS: str = "http://localhost:5173,http://127.0.0.1:5173"
+    LOG_LEVEL: str = "INFO"
+
+    # --- Database ---
+    DATABASE_URL: str = "postgresql+psycopg://anatova:anatova@localhost:5433/anatova"
+    VECTOR_DATABASE_URL: str = ""  # empty -> same database as DATABASE_URL
+    AUTO_CREATE_TABLES: bool = False  # dev/test convenience; production uses Alembic
+
+    # --- Auth ---
+    SECRET_KEY: str = ""
+    JWT_ALGORITHM: str = "HS256"
+    ACCESS_TOKEN_MINUTES: int = 30
+    REFRESH_TOKEN_DAYS: int = 14
+    MAX_FAILED_LOGINS: int = 8
+    LOCKOUT_MINUTES: int = 10
+    ADMIN_EMAIL: str = ""
+    ADMIN_PASSWORD: str = ""
+    ALLOW_REGISTRATION: bool = True
+
+    # --- Rate limiting (per client, sliding window) ---
+    RATE_LIMIT_ENABLED: bool = True
+    RATE_LIMIT_AUTH_PER_MIN: int = 20
+    RATE_LIMIT_AI_PER_MIN: int = 30
+    RATE_LIMIT_DEFAULT_PER_MIN: int = 240
+
+    # --- AI providers ---
+    AI_PROVIDER: str = "auto"  # auto | xai | groq | gemini | openai | anthropic | ollama
+    AI_FALLBACK_ORDER: str = "xai,groq,gemini,anthropic,openai"  # Ollama is not a text provider here (embeddings only); add it explicitly to opt in
+    REASONING_PROVIDER: str = ""
+    RESEARCH_PROVIDER: str = ""
+    FAST_PROVIDER: str = ""
+    EMBEDDING_PROVIDER: str = ""  # "" -> auto; "local" -> offline hashing embeddings
+
+    XAI_API_KEY: str = ""
+    XAI_BASE_URL: str = "https://api.x.ai/v1"
+    XAI_MODEL: str = ""  # blank -> discovered from the account (strongest Grok); used for all roles unless overridden
+    XAI_REASONING_MODEL: str = ""
+    XAI_RESEARCH_MODEL: str = ""
+    XAI_FAST_MODEL: str = ""
+
+    GROQ_API_KEY: str = ""
+    GROQ_BASE_URL: str = "https://api.groq.com/openai/v1"
+    GROQ_MODEL: str = ""
+    GROQ_REASONING_MODEL: str = ""
+    GROQ_RESEARCH_MODEL: str = ""
+    GROQ_FAST_MODEL: str = ""
+
+    GEMINI_API_KEY: str = ""
+    GEMINI_BASE_URL: str = "https://generativelanguage.googleapis.com/v1beta"
+    GEMINI_REASONING_MODEL: str = ""  # blank -> discovered from account
+    GEMINI_RESEARCH_MODEL: str = ""
+    GEMINI_FAST_MODEL: str = ""
+    GEMINI_EMBEDDING_MODEL: str = ""
+
+    OPENAI_API_KEY: str = ""
+    OPENAI_BASE_URL: str = "https://api.openai.com/v1"
+    OPENAI_REASONING_MODEL: str = ""
+    OPENAI_RESEARCH_MODEL: str = ""
+    OPENAI_FAST_MODEL: str = ""
+    OPENAI_EMBEDDING_MODEL: str = ""
+
+    ANTHROPIC_API_KEY: str = ""
+    ANTHROPIC_BASE_URL: str = "https://api.anthropic.com"
+    ANTHROPIC_REASONING_MODEL: str = ""
+    ANTHROPIC_RESEARCH_MODEL: str = ""
+    ANTHROPIC_FAST_MODEL: str = ""
+
+    OLLAMA_BASE_URL: str = "http://localhost:11434"
+    OLLAMA_MODEL: str = ""  # blank -> best installed model; used for all roles unless overridden
+    OLLAMA_REASONING_MODEL: str = ""
+    OLLAMA_RESEARCH_MODEL: str = ""
+    OLLAMA_FAST_MODEL: str = ""
+    OLLAMA_EMBEDDING_MODEL: str = "nomic-embed-text"
+
+    LLM_TIMEOUT_SECONDS: float = 180.0
+    LLM_MAX_OUTPUT_TOKENS: int = 2048
+    MODEL_DISCOVERY_TTL_SECONDS: int = 900
+    CACHE_TTL_SECONDS: int = 3600
+
+    # --- Search / research ---
+    SEARCH_PROVIDER: str = "pubmed"  # pubmed | europepmc | tavily | brave | none (PubMed+EuropePMC always usable)
+    SEARCH_ENABLE_PUBMED: bool = True
+    SEARCH_ENABLE_EUROPEPMC: bool = True
+    TAVILY_API_KEY: str = ""
+    BRAVE_API_KEY: str = ""
+    OPENFDA_API_KEY: str = ""
+    NCBI_API_KEY: str = ""
+    NCBI_EMAIL: str = ""
+    NCBI_TOOL: str = "anatova"
+    SEARCH_TIMEOUT_SECONDS: float = 20.0
+    SEARCH_MAX_RESULTS: int = 8
+    FETCH_MAX_BYTES: int = 1_500_000
+    ALLOW_UNTRUSTED_WEB_SOURCES: bool = False  # if False, only allow-listed authoritative domains from web search
+
+    # --- RAG ---
+    CHUNK_SIZE_CHARS: int = 1100
+    CHUNK_OVERLAP_CHARS: int = 180
+    RAG_TOP_K: int = 8
+    UPLOAD_DIR: str = str(ROOT_DIR / "uploads")
+    MAX_UPLOAD_MB: int = 15
+
+    # --- Billing (no real payment processing) ---
+    PAYMENTS_MODE: str = "simulated"  # simulated | disabled
+
+    @property
+    def is_production(self) -> bool:
+        return self.ENVIRONMENT.lower() == "production"
+
+    @property
+    def is_test(self) -> bool:
+        return self.ENVIRONMENT.lower() == "test"
+
+    @property
+    def cors_origin_list(self) -> list[str]:
+        return [o.strip() for o in self.CORS_ORIGINS.split(",") if o.strip()]
+
+    @property
+    def vector_url(self) -> str:
+        return self.VECTOR_DATABASE_URL or self.DATABASE_URL
+
+    @property
+    def fallback_order(self) -> list[str]:
+        return [p.strip().lower() for p in self.AI_FALLBACK_ORDER.split(",") if p.strip()]
+
+
+@lru_cache
+def get_settings() -> Settings:
+    s = Settings()
+    if not s.SECRET_KEY:
+        if s.is_production:
+            raise RuntimeError("SECRET_KEY must be set in production.")
+        s.SECRET_KEY = secrets.token_urlsafe(48)
+        logger.warning("SECRET_KEY not set; using an ephemeral key (tokens are invalidated on restart).")
+    elif s.is_production and len(s.SECRET_KEY) < 32:
+        raise RuntimeError("SECRET_KEY must be at least 32 characters in production.")
+    return s
+
+
+settings = get_settings()
+

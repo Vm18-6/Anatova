@@ -1,0 +1,118 @@
+// Thin fetch wrapper: in-memory access token, transparent refresh via the httpOnly cookie, SSE streaming.
+
+export class ApiError extends Error {
+  status: number
+  detail: unknown
+  constructor(status: number, detail: unknown) {
+    super(typeof detail === 'string' ? detail : (detail as { message?: string })?.message ?? `HTTP ${status}`)
+    this.status = status
+    this.detail = detail
+  }
+  get code(): string | undefined {
+    return (this.detail as { code?: string })?.code
+  }
+}
+
+let accessToken: string | null = null
+let refreshing: Promise<boolean> | null = null
+let onAuthLost: (() => void) | null = null
+
+export const setAccessToken = (t: string | null) => { accessToken = t }
+export const getAccessToken = () => accessToken
+export const setAuthLostHandler = (fn: () => void) => { onAuthLost = fn }
+
+async function parse(res: Response): Promise<unknown> {
+  const text = await res.text()
+  if (!text) return null
+  try { return JSON.parse(text) } catch { return text }
+}
+
+export async function refreshSession(): Promise<boolean> {
+  if (!refreshing) {
+    refreshing = (async () => {
+      try {
+        const res = await fetch('/api/auth/refresh', { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: '{}' })
+        if (!res.ok) return false
+        const data = (await res.json()) as { access_token: string }
+        accessToken = data.access_token
+        return true
+      } catch { return false } finally { setTimeout(() => { refreshing = null }, 0) }
+    })()
+  }
+  return refreshing
+}
+
+interface Opts { method?: string; body?: unknown; form?: FormData; params?: Record<string, string | number | boolean | undefined | null>; signal?: AbortSignal }
+
+function url(path: string, params?: Opts['params']): string {
+  const q = params ? Object.entries(params).filter(([, v]) => v !== undefined && v !== null && v !== '').map(([k, v]) => `${encodeURIComponent(k)}=${encodeURIComponent(String(v))}`).join('&') : ''
+  return `/api${path}${q ? `?${q}` : ''}`
+}
+
+function headers(o: Opts): HeadersInit {
+  const h: Record<string, string> = {}
+  if (accessToken) h.Authorization = `Bearer ${accessToken}`
+  if (o.body !== undefined) h['Content-Type'] = 'application/json'
+  return h
+}
+
+export async function request<T = unknown>(path: string, o: Opts = {}, retry = true): Promise<T> {
+  const res = await fetch(url(path, o.params), { method: o.method ?? 'GET', credentials: 'include', headers: headers(o), body: o.form ?? (o.body !== undefined ? JSON.stringify(o.body) : undefined), signal: o.signal })
+  if (res.status === 401 && retry && !path.startsWith('/auth/')) {
+    if (await refreshSession()) return request<T>(path, o, false)
+    onAuthLost?.()
+  }
+  const data = await parse(res)
+  if (!res.ok) {
+    const detail = (data as { detail?: unknown } | null)?.detail ?? data
+    throw new ApiError(res.status, detail)
+  }
+  return data as T
+}
+
+export const api = {
+  get: <T,>(p: string, params?: Opts['params'], signal?: AbortSignal) => request<T>(p, { params, signal }),
+  post: <T,>(p: string, body?: unknown, params?: Opts['params']) => request<T>(p, { method: 'POST', body: body ?? {}, params }),
+  put: <T,>(p: string, body?: unknown) => request<T>(p, { method: 'PUT', body: body ?? {} }),
+  patch: <T,>(p: string, body?: unknown) => request<T>(p, { method: 'PATCH', body: body ?? {} }),
+  del: <T = void,>(p: string, params?: Opts['params']) => request<T>(p, { method: 'DELETE', params }),
+  upload: <T,>(p: string, form: FormData) => request<T>(p, { method: 'POST', form }),
+}
+
+export interface StreamEvent { type: string; [k: string]: unknown }
+
+/** POST + Server-Sent-Events. Calls onEvent for each event; resolves when the stream ends. */
+export async function stream(path: string, body: unknown, onEvent: (e: StreamEvent) => void, signal?: AbortSignal, retry = true): Promise<void> {
+  const res = await fetch(url(path), { method: 'POST', credentials: 'include', headers: headers({ body }), body: JSON.stringify(body), signal })
+  if (res.status === 401 && retry && (await refreshSession())) return stream(path, body, onEvent, signal, false)
+  if (!res.ok || !res.body) {
+    const data = await parse(res)
+    throw new ApiError(res.status, (data as { detail?: unknown } | null)?.detail ?? data)
+  }
+  const reader = res.body.getReader()
+  const dec = new TextDecoder()
+  let buf = ''
+  for (;;) {
+    const { value, done } = await reader.read()
+    if (done) break
+    buf += dec.decode(value, { stream: true })
+    let i: number
+    while ((i = buf.indexOf('\n\n')) !== -1) {
+      const block = buf.slice(0, i)
+      buf = buf.slice(i + 2)
+      if (block.startsWith('data: ')) {
+        try { onEvent(JSON.parse(block.slice(6)) as StreamEvent) } catch { /* ignore malformed keep-alive */ }
+      }
+    }
+  }
+}
+
+export function errorMessage(e: unknown): string {
+  if (e instanceof ApiError) {
+    const d = e.detail as { message?: string; issues?: string[] } | string
+    if (typeof d === 'object' && d?.issues?.length) return d.issues.join(' ')
+    if (Array.isArray(e.detail)) return (e.detail as { msg?: string }[]).map((x) => x.msg).filter(Boolean).join(' ')
+    return e.message
+  }
+  return e instanceof Error ? e.message : 'Unexpected error'
+}

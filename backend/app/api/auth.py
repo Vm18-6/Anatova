@@ -1,0 +1,183 @@
+from __future__ import annotations
+
+from datetime import timedelta
+
+from fastapi import APIRouter, Cookie, Depends, HTTPException, Request, Response
+from pydantic import BaseModel, EmailStr, Field
+from sqlalchemy import select, update
+from sqlalchemy.orm import Session
+
+from app.core.config import settings
+from app.core.deps import audit, get_current_user
+from app.core.security import (
+    create_access_token,
+    hash_password,
+    hash_token,
+    new_refresh_token,
+    utcnow,
+    validate_password_strength,
+    verify_password,
+)
+from app.db.models import Profile, RefreshToken, Subscription, User
+from app.db.session import get_db
+from app.services import entitlements as ent
+
+router = APIRouter(prefix="/auth", tags=["auth"])
+
+COOKIE = "anatova_rt"
+_DUMMY_HASH = hash_password("dummy-password-for-timing")
+
+
+class RegisterIn(BaseModel):
+    email: EmailStr
+    password: str = Field(min_length=1, max_length=256)
+    full_name: str = Field(default="", max_length=120)
+    language: str = Field(default="en", pattern="^(en|ar|ru|de)$")
+    level: str = Field(default="student", pattern="^(premed|student|intern|resident|doctor)$")
+
+
+class LoginIn(BaseModel):
+    email: str = Field(min_length=3, max_length=254)  # not EmailStr: seeded/admin accounts may use reserved domains such as .local
+    password: str = Field(min_length=1, max_length=256)
+
+
+class RefreshIn(BaseModel):
+    refresh_token: str | None = None
+
+
+class ChangePasswordIn(BaseModel):
+    current_password: str = Field(max_length=256)
+    new_password: str = Field(max_length=256)
+
+
+def user_out(db: Session, user: User) -> dict:
+    p = db.get(Profile, user.id)
+    return {
+        "id": user.id,
+        "email": user.email,
+        "role": user.role,
+        "created_at": user.created_at,
+        "profile": profile_out(p) if p else None,
+        "entitlements": ent.entitlement_summary(db, user),
+    }
+
+
+def profile_out(p: Profile) -> dict:
+    return {
+        "full_name": p.full_name, "level": p.level, "specialty": p.specialty, "language": p.language,
+        "learning_style": p.learning_style, "country": p.country, "target_exam": p.target_exam,
+        "exam_date": p.exam_date.isoformat() if p.exam_date else None, "theme": p.theme,
+        "daily_goal_minutes": p.daily_goal_minutes, "preferences": p.preferences or {},
+    }
+
+
+def _issue_tokens(db: Session, user: User, request: Request, response: Response) -> dict:
+    access, exp = create_access_token(user.id, user.role)
+    raw, hashed = new_refresh_token()
+    db.add(
+        RefreshToken(
+            user_id=user.id, token_hash=hashed, expires_at=utcnow() + timedelta(days=settings.REFRESH_TOKEN_DAYS),
+            user_agent=request.headers.get("user-agent", "")[:200],
+        )
+    )
+    db.commit()
+    response.set_cookie(
+        COOKIE, raw, max_age=settings.REFRESH_TOKEN_DAYS * 86400, httponly=True, samesite="lax", secure=settings.is_production, path="/api/auth"
+    )
+    return {"access_token": access, "token_type": "bearer", "expires_at": exp, "refresh_token": raw, "user": user_out(db, user)}
+
+
+@router.post("/register", status_code=201)
+def register(body: RegisterIn, request: Request, response: Response, db: Session = Depends(get_db)):
+    if not settings.ALLOW_REGISTRATION:
+        raise HTTPException(403, "Registration is disabled")
+    err = validate_password_strength(body.password)
+    if err:
+        raise HTTPException(422, err)
+    email = body.email.lower()
+    if db.scalar(select(User).where(User.email == email)):
+        raise HTTPException(409, "An account with this email already exists")
+    user = User(email=email, password_hash=hash_password(body.password), role="student")
+    db.add(user)
+    db.flush()
+    db.add(Profile(user_id=user.id, full_name=body.full_name.strip(), language=body.language, level=body.level))
+    db.add(Subscription(user_id=user.id, plan="FREE", status="active", source="default"))
+    db.commit()
+    audit(db, request, user.id, "auth.register", "user", user.id)
+    return _issue_tokens(db, user, request, response)
+
+
+@router.post("/login")
+def login(body: LoginIn, request: Request, response: Response, db: Session = Depends(get_db)):
+    user = db.scalar(select(User).where(User.email == body.email.lower()))
+    now = utcnow()
+    if user and user.locked_until and user.locked_until > now:
+        raise HTTPException(429, "Too many failed attempts. Try again later.")
+    ok = verify_password(body.password, user.password_hash if user else _DUMMY_HASH)
+    if not user or not ok or not user.is_active:
+        if user:
+            user.failed_logins += 1
+            if user.failed_logins >= settings.MAX_FAILED_LOGINS:
+                user.locked_until = now + timedelta(minutes=settings.LOCKOUT_MINUTES)
+                user.failed_logins = 0
+            db.commit()
+        audit(db, request, user.id if user else None, "auth.login_failed", "user", user.id if user else "")
+        raise HTTPException(401, "Invalid email or password")
+    user.failed_logins, user.locked_until, user.last_login_at = 0, None, now
+    db.commit()
+    audit(db, request, user.id, "auth.login", "user", user.id)
+    return _issue_tokens(db, user, request, response)
+
+
+@router.post("/refresh")
+def refresh(request: Request, response: Response, body: RefreshIn | None = None, cookie: str | None = Cookie(default=None, alias=COOKIE), db: Session = Depends(get_db)):
+    raw = (body.refresh_token if body and body.refresh_token else None) or cookie
+    if not raw:
+        raise HTTPException(401, "No refresh token")
+    tok = db.scalar(select(RefreshToken).where(RefreshToken.token_hash == hash_token(raw)))
+    if not tok or tok.expires_at < utcnow():
+        raise HTTPException(401, "Invalid or expired refresh token")
+    if tok.revoked_at:
+        # reuse of a rotated token: assume theft and revoke the whole family
+        db.execute(update(RefreshToken).where(RefreshToken.user_id == tok.user_id, RefreshToken.revoked_at.is_(None)).values(revoked_at=utcnow()))
+        db.commit()
+        audit(db, request, tok.user_id, "auth.refresh_reuse_detected", "user", tok.user_id)
+        raise HTTPException(401, "Refresh token reuse detected; please sign in again")
+    user = db.get(User, tok.user_id)
+    if not user or not user.is_active:
+        raise HTTPException(401, "Account not found or disabled")
+    tok.revoked_at = utcnow()
+    db.commit()
+    return _issue_tokens(db, user, request, response)
+
+
+@router.post("/logout")
+def logout(request: Request, response: Response, body: RefreshIn | None = None, cookie: str | None = Cookie(default=None, alias=COOKIE), db: Session = Depends(get_db)):
+    raw = (body.refresh_token if body and body.refresh_token else None) or cookie
+    if raw:
+        tok = db.scalar(select(RefreshToken).where(RefreshToken.token_hash == hash_token(raw)))
+        if tok and not tok.revoked_at:
+            tok.revoked_at = utcnow()
+            db.commit()
+            audit(db, request, tok.user_id, "auth.logout", "user", tok.user_id)
+    response.delete_cookie(COOKIE, path="/api/auth")
+    return {"ok": True}
+
+
+@router.get("/me")
+def me(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    return user_out(db, user)
+
+
+@router.post("/change-password")
+def change_password(body: ChangePasswordIn, request: Request, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    if not verify_password(body.current_password, user.password_hash):
+        raise HTTPException(400, "Current password is incorrect")
+    err = validate_password_strength(body.new_password)
+    if err:
+        raise HTTPException(422, err)
+    user.password_hash = hash_password(body.new_password)
+    db.execute(update(RefreshToken).where(RefreshToken.user_id == user.id, RefreshToken.revoked_at.is_(None)).values(revoked_at=utcnow()))
+    db.commit()
+    audit(db, request, user.id, "auth.password_changed", "user", user.id)
+    return {"ok": True}

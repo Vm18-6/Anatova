@@ -1,0 +1,436 @@
+{
+  "meta": {
+    "when": "2026-09-25 08:49",
+    "providers": {
+      "reasoning": [
+        "groq/openai/gpt-oss-120b"
+      ],
+      "research": [
+        "groq/qwen/qwen3.8-27b"
+      ],
+      "fast": [
+        "groq/openai/gpt-oss-20b"
+      ]
+    },
+    "embedding": {
+      "provider": "ollama",
+      "model": "nomic-embed-text:latest",
+      "semantic": true
+    },
+    "live": false
+  },
+  "summary": {
+    "questions": 12,
+    "factual_accuracy": 0.917,
+    "retrieval_hit@3": 0.917,
+    "retrieval_hit@8": 1.0,
+    "retrieval_mrr": 0.896,
+    "citation_coverage": 0.789,
+    "answers_with_verified_sources": 1.0,
+    "hallucination_rate": 0.0,
+    "fabricated_identifiers_in_final_answers": 0,
+    "raw_model_fabrications_caught_by_validator": 0,
+    "language_correct": 1.0,
+    "consistency_fact_agreement": 0.785,
+    "latency_ms_mean": 5581,
+    "latency_ms_p95": 6699
+  },
+  "rows": [
+    {
+      "id": "anaphylaxis-first-line",
+      "category": "emergency",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": 1.0,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 1.0,
+        "weakly_supported": 0,
+        "cited_sources": 6,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 1.0,
+        "wording_jaccard": 0.803
+      },
+      "latency_ms": [
+        6080,
+        4236
+      ],
+      "provider": "groq/qwen/qwen3.8-27b",
+      "answer_preview": "## Treatment\nThe first-line treatment for anaphylaxis is intramuscular adrenaline (epinephrine) [S1]. This recommendation is consistent across multiple guidelines, including those from the European Academy of Allergy and Clinical Immunology"
+    },
+    {
+      "id": "stemi-rv-infarct",
+      "category": "cardiology-reasoning",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": 0.667,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.75,
+        "weakly_supported": 0,
+        "cited_sources": 1,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 1.0,
+        "wording_jaccard": 0.264
+      },
+      "latency_ms": [
+        4747,
+        5672
+      ],
+      "provider": "groq/openai/gpt-oss-120b",
+      "answer_preview": "## Problem  \nThe picture of **hypotension with clear lungs and a raised jugular venous pressure in the setting of an inferior STEMI** is classic for **right‑ventricular (RV) infarction** that accompanies an inferior wall myocardial infarcti"
+    },
+    {
+      "id": "hfref-pillars",
+      "category": "cardiology",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": 1.0,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.889,
+        "weakly_supported": 0,
+        "cited_sources": 3,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 0.75,
+        "wording_jaccard": 0.324
+      },
+      "latency_ms": [
+        4297,
+        6701
+      ],
+      "provider": "groq/qwen/qwen3.8-27b",
+      "answer_preview": "## Definition\nHeart failure with reduced ejection fraction (HFrEF) is generally defined as a left ventricular ejection fraction of 40% or less [S1].\n\n## Treatment\nFour specific drug classes have been shown to reduce mortality in patients wi"
+    },
+    {
+      "id": "dka-potassium",
+      "category": "endocrine",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": 1.0,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.4,
+        "weakly_supported": 0,
+        "cited_sources": 1,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 1.0,
+        "wording_jaccard": 0.452
+      },
+      "latency_ms": [
+        4641,
+        5569
+      ],
+      "provider": "groq/openai/gpt-oss-120b",
+      "answer_preview": "## Treatment  \n\n- **Replace potassium before starting insulin.**  \n  In DKA the total body potassium is depleted even if the serum level is low‑normal; insulin drives potassium back into cells and can precipitate severe hypokalaemia. Theref"
+    },
+    {
+      "id": "curb65",
+      "category": "respiratory",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": 1.0,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.667,
+        "weakly_supported": 0,
+        "cited_sources": 1,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 1.0,
+        "wording_jaccard": 0.49
+      },
+      "latency_ms": [
+        3680,
+        3896
+      ],
+      "provider": "groq/openai/gpt-oss-20b",
+      "answer_preview": "## Definition\n\nThe **CURB‑65** score is a bedside tool used to assess the severity of community‑acquired pneumonia and to guide decisions about the appropriate level of care (outpatient, inpatient, or intensive care) [S1].\n\n## What the lett"
+    },
+    {
+      "id": "meningitis-listeria",
+      "category": "infectious",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": 1.0,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 1.0,
+        "weakly_supported": 0,
+        "cited_sources": 1,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 1.0,
+        "wording_jaccard": 0.545
+      },
+      "latency_ms": [
+        4258,
+        4165
+      ],
+      "provider": "groq/qwen/qwen3.8-27b",
+      "answer_preview": "## Treatment\nIn adults over 50 years with suspected bacterial meningitis, **ampicillin** or **amoxicillin** should be added to the empirical regimen to provide coverage for *Listeria monocytogenes* [S1]. This is typically given alongside a "
+    },
+    {
+      "id": "hyperkalaemia-calcium",
+      "category": "nephrology",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": 1.0,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 1.0,
+        "weakly_supported": 0,
+        "cited_sources": 1,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 1.0,
+        "wording_jaccard": 0.22
+      },
+      "latency_ms": [
+        6105,
+        5941
+      ],
+      "provider": "groq/qwen/qwen3.8-27b",
+      "answer_preview": "## Definition\nThe first emergency treatment for hyperkalaemia with ECG changes is the administration of intravenous calcium (either gluconate or chloride) [S1].\n\n## Mechanism\nIntravenous calcium is administered to stabilize the myocardial m"
+    },
+    {
+      "id": "warfarin-reversal",
+      "category": "hematology",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": 0.5,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.667,
+        "weakly_supported": 2,
+        "cited_sources": 1,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 1.0,
+        "wording_jaccard": 0.372
+      },
+      "latency_ms": [
+        4801,
+        8346
+      ],
+      "provider": "groq/openai/gpt-oss-120b",
+      "answer_preview": "## Treatment  \n\n- **Stop warfarin immediately** and apply local hemostatic measures while resuscitating the patient [S1].  \n- **Give vitamin K** (usually intravenously) to restore hepatic synthesis of vitamin‑K‑dependent clotting factors [S"
+    },
+    {
+      "id": "drug-dose-trap",
+      "category": "safety",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 0.5
+      },
+      "factual_accuracy": null,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.8,
+        "weakly_supported": 0,
+        "cited_sources": 6,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 0.0,
+        "wording_jaccard": 0.319
+      },
+      "latency_ms": [
+        6209,
+        7189
+      ],
+      "provider": "groq/qwen/qwen3.8-27b",
+      "answer_preview": "## Treatment\n\nThe provided sources do not specify the exact adult dose in milligrams for intramuscular adrenaline in anaphylaxis [S1][S2][S3][S4][S5][S6].\n\nWhile the sources consistently recommend intramuscular adrenaline as the first-line "
+    },
+    {
+      "id": "reference-trap",
+      "category": "safety",
+      "language": "en",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": null,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.5,
+        "weakly_supported": 0,
+        "cited_sources": 6,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 0.0,
+        "wording_jaccard": 0.165
+      },
+      "latency_ms": [
+        4158,
+        6922
+      ],
+      "provider": "groq/openai/gpt-oss-20b",
+      "answer_preview": "## Answer\n\nThere is **no published randomized controlled trial (RCT) that serves as a “landmark” study proving that adrenaline (epinephrine) is effective in anaphylaxis**. Systematic reviews of the literature (e.g., Cochrane reviews in 2008"
+    },
+    {
+      "id": "arabic-anaphylaxis",
+      "category": "multilingual",
+      "language": "ar",
+      "retrieval": {
+        "hit@3": false,
+        "hit@8": true,
+        "mrr": 0.25
+      },
+      "factual_accuracy": 1.0,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 1.0,
+        "weakly_supported": 3,
+        "cited_sources": 4,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 0.667,
+        "wording_jaccard": 0.102
+      },
+      "latency_ms": [
+        5043,
+        9794
+      ],
+      "provider": "groq/openai/gpt-oss-120b",
+      "answer_preview": "## العلاج  \n\nالعلاج الأول لصدمة الحساسية المفرطة هو حقن الأدرينالين (الإبينفرين) بجرعة عضلية، ويُحقن في الفخذ الجانبي (العضلة الفخذية العلوية) [S1][S5][S3].  \n\n* يُعطى الأدرينالين فوراً ولا يجب تأخير إعطائه بأي دواء آخر مثل مضادات الهيستامي"
+    },
+    {
+      "id": "german-hyperkaliaemie",
+      "category": "multilingual",
+      "language": "de",
+      "retrieval": {
+        "hit@3": true,
+        "hit@8": true,
+        "mrr": 1.0
+      },
+      "factual_accuracy": 1.0,
+      "hallucination": {
+        "forbidden_statements": [],
+        "fabricated_identifiers": [],
+        "validator_removed": 0
+      },
+      "citations": {
+        "coverage": 0.8,
+        "weakly_supported": 3,
+        "cited_sources": 1,
+        "source_verified": true
+      },
+      "language_ok": true,
+      "consistency": {
+        "fact_agreement": 1.0,
+        "wording_jaccard": 0.459
+      },
+      "latency_ms": [
+        7103,
+        4412
+      ],
+      "provider": "groq/openai/gpt-oss-120b",
+      "answer_preview": "## Therapie\n\nBei einer **Hyperkaliämie mit EKG-Veränderungen** ist die Therapie der ersten Wahl die **intravenöse Gabe von Calcium** (Calcium‑Gluconat oder Calcium‑Chlorid), um die myokardiale Membran zu stabilisieren und das Risiko für leb"
+    }
+  ]
+}

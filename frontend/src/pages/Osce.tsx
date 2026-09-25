@@ -1,0 +1,126 @@
+import { useEffect, useRef, useState, type FormEvent } from 'react'
+import { useSearchParams } from 'react-router-dom'
+import { api, errorMessage } from '../api/client'
+import { Alert, Badge, Bar, Empty, Icon, Loading, PageHeader, pct, useAsync } from '../components/ui'
+import { useT, useUi } from '../state/app'
+
+interface Station { id: string; title: string; station_type: string; specialty: string; difficulty: number; duration_min: number; candidate_instructions: string; interactive: boolean; written_response: boolean; best_score: number | null }
+interface Turn { role: 'student' | 'patient'; text: string }
+interface Results {
+  score: number; rating: string; earned: number; total: number; critical_missed: string[]; narrative: string; judged_by_ai: boolean; domains: Record<string, number>
+  checklist: { id: string; domain: string; text: string; points: number; achieved: boolean; critical: boolean; evidence: string }[]; common_mistakes: string[]; model_approach: string
+}
+interface Attempt { id: string; station: Station; status: string; transcript: Turn[]; remaining_s: number; submission: string; results: Results | null; score: number | null }
+
+const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`
+const ratingTone = (r: string) => (r.includes('pass') || r === 'Pass' ? 'ok' : r === 'Borderline' ? 'warn' : 'bad') as 'ok' | 'warn' | 'bad'
+
+function List({ onOpen }: { onOpen: (id: string) => void }) {
+  const t = useT()
+  const [err, setErr] = useState('')
+  const [busy, setBusy] = useState('')
+  const { data, loading } = useAsync(() => api.get<{ items: Station[] }>('/osce/stations'), [])
+  const start = async (id: string) => { setBusy(id); setErr(''); try { const a = await api.post<Attempt>(`/osce/stations/${id}/start`); onOpen(a.id) } catch (e) { setErr(errorMessage(e)) } finally { setBusy('') } }
+  if (loading) return <Loading />
+  return (
+    <>
+      <PageHeader title={t('osce.title')} />
+      {err && <Alert tone="error">{err}</Alert>}
+      {!data?.items.length ? <Empty /> : <div className="grid g2">{data.items.map((s) => (
+        <div className="card" key={s.id}>
+          <div className="row between"><h3 style={{ margin: 0 }} dir="auto">{s.title}</h3>{s.best_score != null && <Badge tone="ok">{pct(s.best_score)}</Badge>}</div>
+          <div className="row mt-s"><Badge tone="brand">{s.station_type}</Badge><Badge>{s.specialty}</Badge><Badge><Icon name="clock" size={11} /> {s.duration_min} {t('common.minutes')}</Badge>{s.interactive && <Badge tone="blue">AI patient</Badge>}</div>
+          <button className="btn primary mt" onClick={() => void start(s.id)} disabled={!!busy}>{t('osce.startStation')}</button>
+        </div>))}</div>}
+    </>
+  )
+}
+
+function Run({ id, onExit }: { id: string; onExit: () => void }) {
+  const t = useT()
+  const { lang } = useUi()
+  const [a, setA] = useState<Attempt | null>(null)
+  const [text, setText] = useState('')
+  const [sub, setSub] = useState('')
+  const [left, setLeft] = useState<number | null>(null)
+  const [busy, setBusy] = useState(false)
+  const [err, setErr] = useState('')
+  const end = useRef<HTMLDivElement>(null)
+
+  useEffect(() => { void api.get<Attempt>(`/osce/attempts/${id}`).then((x) => { setA(x); setLeft(x.remaining_s); setSub(x.submission) }).catch((e) => setErr(errorMessage(e))) }, [id])
+  useEffect(() => { end.current?.scrollIntoView({ block: 'end' }) }, [a?.transcript.length])
+  const finish = async () => {
+    if (!a) return
+    setBusy(true); setErr('')
+    try { const r = await api.post<{ attempt: Attempt }>(`/osce/attempts/${id}/finish`, { submission: sub, language: lang }); setA(r.attempt) } catch (e) { setErr(errorMessage(e)) } finally { setBusy(false) }
+  }
+  useEffect(() => {
+    if (left === null || !a || a.status !== 'in_progress') return
+    if (left <= 0) return
+    const h = setTimeout(() => setLeft((x) => (x === null ? x : x - 1)), 1000)
+    return () => clearTimeout(h)
+  }, [left, a])
+
+  if (!a) return err ? <Alert tone="error">{err}</Alert> : <Loading />
+  const st = a.station
+  const done = a.status === 'completed'
+  const say = async (e: FormEvent) => {
+    e.preventDefault()
+    const msg = text.trim(); if (!msg || busy) return
+    setText(''); setBusy(true); setErr('')
+    setA((x) => x && { ...x, transcript: [...x.transcript, { role: 'student', text: msg }] })
+    try {
+      const r = await api.post<{ reply: string }>(`/osce/attempts/${id}/message`, { text: msg, language: lang })
+      setA((x) => x && { ...x, transcript: [...x.transcript, { role: 'patient', text: r.reply }] })
+    } catch (x) { setErr(errorMessage(x)) } finally { setBusy(false) }
+  }
+  const r = a.results
+
+  return (
+    <>
+      <PageHeader title={st.title} actions={<>{!done && left !== null && <Badge tone={left < 60 ? 'bad' : 'brand'}><Icon name="clock" size={13} /> {t('osce.timeLeft')}: {fmt(Math.max(0, left))}</Badge>}<button className="btn" onClick={onExit}>{t('common.back')}</button></>} />
+      {err && <Alert tone="error">{err}</Alert>}
+      <div className="card mb"><h4>{t('osce.instructions')}</h4><p dir="auto" style={{ margin: 0 }}>{st.candidate_instructions}</p></div>
+      {!done && left !== null && left <= 0 && <Alert tone="warn">Time is up - submit your work for marking.</Alert>}
+      {!done ? (
+        <div className="col">
+          {st.interactive && (
+            <div className="card">
+              <div className="col" style={{ maxHeight: 380, overflowY: 'auto', gap: '.5rem' }} aria-live="polite">
+                {a.transcript.length === 0 && <p className="muted small">{t('osce.patient')}</p>}
+                {a.transcript.map((m, i) => <div key={i} className={`msg ${m.role === 'student' ? 'user' : 'assistant'}`}><div className="bubble" dir="auto" style={m.role === 'student' ? undefined : { padding: '.5rem .8rem' }}><span className="tiny" style={{ opacity: .7 }}>{m.role === 'student' ? t('osce.you') : t('osce.patient')}</span><div>{m.text}</div></div></div>)}
+                <div ref={end} />
+              </div>
+              <form className="composer mt" onSubmit={(e) => void say(e)}><input className="input" dir="auto" value={text} onChange={(e) => setText(e.target.value)} maxLength={600} placeholder={t('chat.placeholder')} /><button className="btn primary" disabled={busy || !text.trim()}><Icon name="send" size={16} /></button></form>
+            </div>
+          )}
+          {(st.written_response || !st.interactive) && (
+            <label className="field card">{t('osce.written')}<textarea className="input" dir="auto" rows={8} value={sub} onChange={(e) => setSub(e.target.value)} maxLength={6000} /></label>
+          )}
+          <div className="row end"><button className="btn primary" onClick={() => void finish()} disabled={busy}>{t('osce.finish')}</button></div>
+        </div>
+      ) : r && (
+        <div className="col">
+          <div className="card">
+            <div className="row between"><h2 style={{ margin: 0 }}>{pct(r.score)}</h2><Badge tone={ratingTone(r.rating)}>{t('osce.rating')}: {r.rating}</Badge></div>
+            <p className="tiny muted">{r.earned}/{r.total} points{r.judged_by_ai ? ' - some items judged by the AI examiner' : ''}</p>
+            {r.narrative && <p dir="auto">{r.narrative}</p>}
+            {r.critical_missed.length > 0 && <Alert tone="error">Critical items missed: {r.critical_missed.join('; ')}</Alert>}
+            <div className="grid g3 mt">{Object.entries(r.domains).map(([k, v]) => <div key={k}><div className="row between small"><span style={{ textTransform: 'capitalize' }}>{k}</span><span>{pct(v)}</span></div><Bar value={v} tone={v >= 0.7 ? '' : v >= 0.45 ? 'warn' : 'bad'} /></div>)}</div>
+          </div>
+          <div className="card"><h3>{t('osce.checklist')}</h3>
+            <ul className="checklist">{r.checklist.map((c) => <li key={c.id} dir="auto"><span style={{ color: c.achieved ? 'var(--ok)' : 'var(--bad)' }}><Icon name={c.achieved ? 'check' : 'x'} size={16} /></span><span className="grow">{c.text}{c.critical && <Badge tone="bad"> critical</Badge>} <span className="tiny muted">{c.points} pt {c.evidence && `- ${c.evidence}`}</span></span></li>)}</ul>
+          </div>
+          {r.common_mistakes.length > 0 && <div className="card"><h3>{t('osce.mistakes')}</h3><ul dir="auto">{r.common_mistakes.map((m) => <li key={m}>{m}</li>)}</ul></div>}
+          {r.model_approach && <div className="card"><h3>{t('osce.model')}</h3><p dir="auto" style={{ whiteSpace: 'pre-wrap', margin: 0 }}>{r.model_approach}</p></div>}
+        </div>
+      )}
+    </>
+  )
+}
+
+export default function Osce() {
+  const [params, setParams] = useSearchParams()
+  const attempt = params.get('attempt')
+  return attempt ? <Run id={attempt} onExit={() => setParams({})} /> : <List onOpen={(id) => setParams({ attempt: id })} />
+}

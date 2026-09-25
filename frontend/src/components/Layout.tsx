@@ -1,0 +1,56 @@
+import { useState } from 'react'
+import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
+import { useAuth, useT } from '../state/app'
+import type { Key } from '../i18n/dictionary'
+import { Icon, LangSwitch, ThemeSwitch, type IconName } from './ui'
+
+interface Item { to: string; key: Key; icon: IconName; feature?: string }
+const GROUPS: { label: Key; items: Item[] }[] = [
+  { label: 'nav.learn', items: [
+    { to: '/dashboard', key: 'nav.dashboard', icon: 'home' }, { to: '/tutor', key: 'nav.tutor', icon: 'chat', feature: 'chat' }, { to: '/search', key: 'nav.search', icon: 'search', feature: 'search' },
+    { to: '/research', key: 'nav.research', icon: 'flask', feature: 'research' }, { to: '/conversations', key: 'nav.conversations', icon: 'list', feature: 'chat_history' }, { to: '/drugs', key: 'nav.drugs', icon: 'pill', feature: 'sources' } ] },
+  { label: 'nav.practice', items: [
+    { to: '/subjects', key: 'nav.subjects', icon: 'book' }, { to: '/mcq', key: 'nav.mcq', icon: 'check', feature: 'question_bank' }, { to: '/exams', key: 'nav.exams', icon: 'clipboard', feature: 'exams' },
+    { to: '/cases', key: 'nav.cases', icon: 'heart', feature: 'cases' }, { to: '/osce', key: 'nav.osce', icon: 'stetho', feature: 'osce' }, { to: '/flashcards', key: 'nav.flashcards', icon: 'cards', feature: 'flashcards' } ] },
+  { label: 'nav.plan_group', items: [ { to: '/plan', key: 'nav.plan', icon: 'calendar', feature: 'study_plan' }, { to: '/progress', key: 'nav.progress', icon: 'chart', feature: 'progress' } ] },
+  { label: 'nav.account', items: [ { to: '/profile', key: 'nav.profile', icon: 'user' }, { to: '/settings', key: 'nav.settings', icon: 'cog' }, { to: '/subscription', key: 'nav.subscription', icon: 'card' } ] },
+]
+
+export default function Layout() {
+  const { user, has, logout } = useAuth()
+  const t = useT()
+  const [open, setOpen] = useState(false)
+  const nav = useNavigate()
+  const loc = useLocation()
+  const close = () => setOpen(false)
+  const groups = user?.role === 'admin' ? [...GROUPS, { label: 'nav.admin' as Key, items: [{ to: '/admin', key: 'nav.admin' as Key, icon: 'shield' as IconName }] }] : GROUPS
+  return (
+    <div className="app">
+      <aside className={`sidebar ${open ? 'open' : ''}`} aria-label="main navigation">
+        <Link to="/dashboard" className="brand" onClick={close}><span className="logo"><Icon name="stetho" size={20} /></span>{t('app.name')}</Link>
+        {groups.map((g) => (
+          <div key={g.label}>
+            <div className="nav-group">{t(g.label)}</div>
+            {g.items.map((i) => (
+              <NavLink key={i.to} to={i.to} className={({ isActive }) => `nav-link ${isActive || (i.to !== '/dashboard' && loc.pathname.startsWith(i.to)) ? 'active' : ''}`} onClick={close}>
+                <Icon name={i.icon} /> <span>{t(i.key)}</span>
+                {i.feature && !has(i.feature) && <span className="lock" title="Upgrade required"><Icon name="lock" size={14} /></span>}
+              </NavLink>
+            ))}
+          </div>
+        ))}
+      </aside>
+      {open && <div className="scrim" onClick={close} />}
+      <div className="main">
+        <header className="topbar">
+          <button className="btn icon ghost burger" aria-label="menu" onClick={() => setOpen((v) => !v)}><Icon name="menu" /></button>
+          <div className="grow" />
+          <Link to="/subscription" className="badge brand" title={t('sub.current')}>{user?.entitlements.plan}</Link>
+          <LangSwitch /><ThemeSwitch />
+          <button className="btn sm" onClick={async () => { await logout(); nav('/') }}><Icon name="logout" size={16} /> <span className="hide-sm">{t('auth.logout')}</span></button>
+        </header>
+        <main className="content" id="main"><Outlet /></main>
+      </div>
+    </div>
+  )
+}

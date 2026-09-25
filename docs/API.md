@@ -1,0 +1,203 @@
+# ANATOVA 2.0 - HTTP API
+
+Generated from the running application's OpenAPI schema (`scripts/gen_api_docs.py`). The interactive version is served at `/docs` when `ENVIRONMENT != production`.
+
+All paths are prefixed with `/api`. Authenticated calls send `Authorization: Bearer <access token>`; the refresh token lives in an httpOnly cookie.
+Feature-gated endpoints answer `403 {code: upgrade_required}` when the plan lacks the entitlement and `429 {code: quota_exceeded}` when a daily quota is used up.
+Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`, `/research/stream`) return Server-Sent Events: `meta`, `status`, `sources`, `token`, `done`, `error`.
+
+## admin
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/admin/ai/health` | admin | Ai Health |
+| POST | `/admin/ai/validate` | admin | Ai Validate |
+| GET | `/admin/analytics` | admin | Analytics |
+| GET | `/admin/audit-logs` | admin | Audit Logs |
+| POST | `/admin/cache/purge` | admin | Purge Cache |
+| GET | `/admin/cases` | admin | Admin Cases |
+| POST | `/admin/cases` | admin | Create Case |
+| POST | `/admin/cases/generate` | admin | Generate Case |
+| DELETE | `/admin/cases/{cid}` | admin | Delete Case |
+| GET | `/admin/cases/{cid}` | admin | Admin Case |
+| PUT | `/admin/cases/{cid}` | admin | Update Case |
+| POST | `/admin/cases/{cid}/status` | admin | Case Status |
+| GET | `/admin/documents` | admin | Admin Documents |
+| POST | `/admin/documents` | admin | Upload Document |
+| DELETE | `/admin/documents/{did}` | admin | Delete Document |
+| POST | `/admin/drugs` | admin | Create Drug |
+| DELETE | `/admin/drugs/{did}` | admin | Delete Drug |
+| PUT | `/admin/drugs/{did}` | admin | Update Drug |
+| GET | `/admin/exams` | admin | Admin Exams |
+| POST | `/admin/exams` | admin | Create Exam |
+| PUT | `/admin/exams/{eid}` | admin | Update Exam |
+| POST | `/admin/exams/{eid}/questions` | admin | Assign Questions |
+| GET | `/admin/feedback` | admin | Admin Feedback |
+| POST | `/admin/knowledge/reindex` | admin | Reindex |
+| GET | `/admin/osce` | admin | Admin Osce |
+| POST | `/admin/osce` | admin | Create Station |
+| DELETE | `/admin/osce/{sid}` | admin | Delete Station |
+| PUT | `/admin/osce/{sid}` | admin | Update Station |
+| GET | `/admin/questions` | admin | Admin Questions |
+| POST | `/admin/questions` | admin | Create Question |
+| DELETE | `/admin/questions/{qid}` | admin | Delete Question |
+| PUT | `/admin/questions/{qid}` | admin | Update Question |
+| POST | `/admin/questions/{qid}/status` | admin | Set Question Status |
+| POST | `/admin/questions/{qid}/validate` | admin | Revalidate Question |
+| GET | `/admin/sources` | admin | Admin Sources |
+| POST | `/admin/sources` | admin | Create Source |
+| DELETE | `/admin/sources/{sid}` | admin | Delete Source |
+| PUT | `/admin/sources/{sid}` | admin | Update Source |
+| POST | `/admin/subjects` | admin | Create Subject |
+| DELETE | `/admin/subjects/{sid}` | admin | Delete Subject |
+| PUT | `/admin/subjects/{sid}` | admin | Update Subject |
+| POST | `/admin/subjects/{sid}/topics` | admin | Create Topic |
+| DELETE | `/admin/topics/{tid}` | admin | Delete Topic |
+| GET | `/admin/users` | admin | List Users |
+| GET | `/admin/users/{uid}` | admin | Get User |
+| PATCH | `/admin/users/{uid}` | admin | Patch User |
+| POST | `/admin/users/{uid}/entitlements` | admin | Grant Entitlement |
+| DELETE | `/admin/users/{uid}/entitlements/{feature}` | admin | Remove Entitlement |
+| POST | `/admin/users/{uid}/revoke-sessions` | admin | Revoke Sessions |
+| PUT | `/admin/users/{uid}/subscription` | admin | Set Plan |
+
+## auth
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| POST | `/auth/change-password` | signed-in | Change Password |
+| POST | `/auth/login` | public | Login |
+| POST | `/auth/logout` | public | Logout |
+| GET | `/auth/me` | signed-in | Me |
+| POST | `/auth/refresh` | public | Refresh |
+| POST | `/auth/register` | public | Register |
+
+## cases
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/case-attempts` | signed-in; `cases` | My Attempts |
+| GET | `/case-attempts/{aid}` | signed-in; `cases` | Get Attempt |
+| POST | `/case-attempts/{aid}/advance` | signed-in; `cases` | Advance |
+| POST | `/case-attempts/{aid}/diagnosis` | signed-in; `cases` | Diagnosis |
+| POST | `/case-attempts/{aid}/differential` | signed-in; `cases` | Differential |
+| POST | `/case-attempts/{aid}/examination` | signed-in; `cases` | Examine |
+| POST | `/case-attempts/{aid}/finish` | signed-in; `cases` | Finish |
+| POST | `/case-attempts/{aid}/history` | signed-in; `cases` | Ask History |
+| POST | `/case-attempts/{aid}/investigations` | signed-in; `cases` | Investigate |
+| POST | `/case-attempts/{aid}/management` | signed-in; `cases` | Management |
+| POST | `/case-attempts/{aid}/tutor` | signed-in; `cases` | Tutor |
+| GET | `/cases` | signed-in; `cases` | List Cases |
+| POST | `/cases/{case_id}/start` | signed-in; `cases` | Start Case |
+
+## chat
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| DELETE | `/bookmarks` | signed-in | Remove Bookmark |
+| GET | `/bookmarks` | signed-in | List Bookmarks |
+| POST | `/bookmarks` | signed-in | Add Bookmark |
+| POST | `/chat` | signed-in | Chat |
+| POST | `/chat/regenerate/stream` | signed-in | Regenerate Stream |
+| POST | `/chat/stream` | signed-in | Chat Stream |
+| GET | `/conversations` | signed-in | List Conversations |
+| DELETE | `/conversations/{conv_id}` | signed-in | Delete Conversation |
+| GET | `/conversations/{conv_id}` | signed-in | Get Conversation |
+| PATCH | `/conversations/{conv_id}` | signed-in | Patch Conversation |
+| POST | `/messages/{message_id}/feedback` | signed-in | Message Feedback |
+| GET | `/messages/{message_id}/sources` | signed-in | Message Sources |
+
+## drugs
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/drugs` | signed-in; `sources` | Search |
+| POST | `/drugs/import` | signed-in; `sources` | Import From Label |
+| GET | `/drugs/{drug_id}` | signed-in; `sources` | Get Drug |
+
+## flashcards
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/flashcards` | signed-in; `flashcards` | List Cards |
+| POST | `/flashcards` | signed-in; `flashcards` | Create Card |
+| POST | `/flashcards/generate` | signed-in; `flashcards` | Generate |
+| GET | `/flashcards/review/queue` | signed-in; `flashcards` | Review Queue |
+| GET | `/flashcards/stats` | signed-in; `flashcards` | Stats |
+| DELETE | `/flashcards/{cid}` | signed-in; `flashcards` | Delete Card |
+| PUT | `/flashcards/{cid}` | signed-in; `flashcards` | Edit Card |
+| POST | `/flashcards/{cid}/bookmark` | signed-in; `flashcards` | Toggle Bookmark |
+| POST | `/flashcards/{cid}/review` | signed-in; `flashcards` | Review |
+
+## mcq
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/exams` | signed-in | List Exams |
+| POST | `/mcq/generate` | signed-in; `mcq_generate` | Generate |
+| GET | `/practice/sessions` | signed-in | List Sessions |
+| POST | `/practice/sessions` | signed-in | Create Session |
+| GET | `/practice/sessions/{sid}` | signed-in | Get Session |
+| POST | `/practice/sessions/{sid}/finish` | signed-in | Finish Session |
+| GET | `/questions` | signed-in; `question_bank` | List Questions |
+| GET | `/questions/{qid}` | signed-in; `question_bank` | Get Question |
+| POST | `/questions/{qid}/answer` | signed-in; `question_bank` | Answer Question |
+
+## osce
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/osce/attempts` | signed-in; `osce` | Attempts |
+| GET | `/osce/attempts/{aid}` | signed-in; `osce` | Get Attempt |
+| POST | `/osce/attempts/{aid}/finish` | signed-in; `osce` | Finish |
+| POST | `/osce/attempts/{aid}/message` | signed-in; `osce` | Message |
+| GET | `/osce/stations` | signed-in; `osce` | List Stations |
+| POST | `/osce/stations/{sid}/start` | signed-in; `osce` | Start |
+
+## profile
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/ai/status` | signed-in | Ai Status |
+| GET | `/dashboard/summary` | signed-in | Dashboard Summary |
+| GET | `/health` | public | Health |
+| GET | `/profile` | signed-in | Get Profile |
+| PUT | `/profile` | signed-in | Update Profile |
+| GET | `/progress/dashboard` | signed-in; `progress` | Progress Dashboard |
+| GET | `/progress/recommendations` | signed-in; `personalization` | Recommendations |
+| GET | `/subjects` | signed-in | Subjects |
+| GET | `/subscription` | signed-in | Subscription |
+| POST | `/subscription/change` | signed-in | Change Plan |
+
+## research
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| POST | `/research` | signed-in; `research` | Research |
+| DELETE | `/research/history` | signed-in; `research` | Clear History |
+| GET | `/research/history` | signed-in; `research` | History |
+| POST | `/research/stream` | signed-in; `research` | Research Stream |
+| GET | `/research/{run_id}` | signed-in; `research` | Get Run |
+| POST | `/search` | signed-in; `search` | Medical Search |
+| POST | `/search/stream` | signed-in; `search` | Medical Search Stream |
+
+## sources
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/sources` | signed-in; `sources` | List Sources |
+| GET | `/sources/{source_id}` | signed-in; `sources` | Get Source |
+
+## study
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/goals` | signed-in; `study_plan` | List Goals |
+| POST | `/goals` | signed-in; `study_plan` | Add Goal |
+| DELETE | `/goals/{gid}` | signed-in; `study_plan` | Delete Goal |
+| GET | `/study-plan` | signed-in; `study_plan` | Current |
+| POST | `/study-plan` | signed-in; `study_plan` | Create |
+| PATCH | `/study-plan/tasks/{tid}` | signed-in; `study_plan` | Patch Task |
+| DELETE | `/study-plan/{pid}` | signed-in; `study_plan` | Delete |
+| POST | `/study-plan/{pid}/adjust` | signed-in; `study_plan` | Adjust |
+| POST | `/study-sessions` | signed-in; `study_plan` | Log Session |

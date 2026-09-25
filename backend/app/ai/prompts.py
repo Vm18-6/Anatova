@@ -1,0 +1,120 @@
+"""Prompt construction: learner personalization, language, structure and safety rules."""
+
+from __future__ import annotations
+
+from app.ai.safety import SYSTEM_GUARD
+
+LANGUAGES = {"en": "English", "ar": "Arabic (Modern Standard Arabic, right-to-left)", "ru": "Russian", "de": "German"}
+
+_GERMAN_WORDS = {"der", "die", "das", "und", "ist", "nicht", "mit", "für", "bei", "ein", "eine", "wie", "was", "welche", "welcher", "wird", "werden", "behandlung", "therapie", "erste", "wahl", "bei", "patient", "patienten", "sind", "oder"}
+
+
+def detect_language(text: str) -> str | None:
+    """Detect the language of a user message when it is clearly Arabic, Russian or German; otherwise None."""
+    letters = [c for c in text if c.isalpha()]
+    if len(letters) < 3:
+        return None
+    n = len(letters)
+    if sum("؀" <= c <= "ۿ" for c in letters) / n > 0.4:
+        return "ar"
+    if sum("Ѐ" <= c <= "ӿ" for c in letters) / n > 0.4:
+        return "ru"
+    words = [w.lower() for w in text.replace("?", " ").replace(",", " ").split()]
+    hits = sum(w in _GERMAN_WORDS for w in words)
+    if any(c in text for c in "äöüß") and hits >= 1 or hits >= 3:
+        return "de"
+    return None
+
+
+LEVEL_GUIDANCE = {
+    "premed": "The learner is pre-medical: use plain language, define every medical term, use analogies, avoid unexplained jargon.",
+    "student": "The learner is a medical student: explain mechanisms and pathophysiology, connect basic science to clinical features, flag high-yield exam points.",
+    "intern": "The learner is an intern: be practical and ward-oriented — initial assessment, first-line investigations and management, red flags, when to escalate.",
+    "resident": "The learner is a resident: assume a strong foundation; go deeper into nuance, evidence quality, guideline differences and controversies.",
+    "doctor": "The reader is a qualified doctor: be concise and evidence-focused, cite guideline-level detail, and state clearly where evidence is limited or conflicting.",
+}
+
+STYLE_GUIDANCE = {
+    "visual": "Prefer tables, bullet lists, flow-style steps and mnemonics over long prose.",
+    "concise": "Be concise: short paragraphs, essential points first.",
+    "detailed": "Be thorough and explanatory, with reasoning shown step by step.",
+    "clinical": "Teach through clinical reasoning: frame explanations around typical patient presentations.",
+    "balanced": "Balance brevity with explanation.",
+}
+
+STRUCTURE_RULES = (
+    "Structure the answer with Markdown headings (##) using ONLY the sections that are genuinely relevant to the question, "
+    "chosen from: Definition, Mechanism, Pathophysiology, Clinical features, Diagnosis, Differential diagnosis, Investigations, "
+    "Treatment, Complications, Prognosis, Clinical pearls, Exam points. Do not force irrelevant sections; a simple question "
+    "deserves a short direct answer. Do not add a References section yourself — sources are attached by the system."
+)
+
+CITATION_RULES = (
+    "CITATIONS: End EVERY sentence that states a medical fact drawn from the sources with the supporting marker(s), written exactly "
+    "as [S1], [S2] in ASCII square brackets (e.g. 'First-line therapy is X [S2].'). Use only markers that exist in the provided sources. If sources disagree, say so explicitly and "
+    "attribute each position to its source and date. If the sources do not cover something, state that they do not, rather than "
+    "guessing. Never invent references, URLs, DOIs, PMIDs, guideline names, trial names, statistics or drug doses."
+)
+
+NO_SOURCES_RULES = (
+    "No reference sources were retrieved for this question. Answer from general medical education knowledge only, be explicit about "
+    "uncertainty, do not fabricate citations, references, guideline names or drug doses, and state that the answer is not source-verified."
+)
+
+SAFETY_RULES = (
+    "SAFETY: ANATOVA is an educational platform. Distinguish educational explanation from individual medical advice; never diagnose or "
+    "prescribe for a specific real person. For possible emergencies advise contacting emergency services. Never present uncertain "
+    "information as certain. Give drug doses only if they appear in the provided sources; otherwise say to consult an authoritative "
+    "formulary (e.g. national formulary or the product label)."
+)
+
+
+def learner_block(ctx: dict) -> str:
+    lines = [LEVEL_GUIDANCE.get(ctx.get("level", "student"), LEVEL_GUIDANCE["student"])]
+    lines.append(STYLE_GUIDANCE.get(ctx.get("learning_style", "balanced"), STYLE_GUIDANCE["balanced"]))
+    if ctx.get("specialty"):
+        lines.append(f"The learner's specialty interest is {ctx['specialty']}; use specialty-relevant examples where natural.")
+    if ctx.get("target_exam"):
+        lines.append(f"They are preparing for {ctx['target_exam']}; highlight exam-relevant points when useful.")
+    weak = ctx.get("weak_subjects") or []
+    if weak:
+        lines.append(f"Their weaker areas (from practice performance) are: {', '.join(weak[:4])}. Reinforce fundamentals when the topic overlaps.")
+    acc = ctx.get("accuracy")
+    if acc is not None and ctx.get("attempts", 0) >= 20:
+        lines.append(f"Recent question accuracy is {round(acc * 100)}%; {'increase depth and difficulty' if acc > 0.8 else 'reinforce basics before advanced detail' if acc < 0.55 else 'keep depth moderate'}.")
+    return "\n".join(f"- {l}" for l in lines)
+
+
+def language_block(language: str) -> str:
+    name = LANGUAGES.get(language, "English")
+    extra = ""
+    if language != "en":
+        extra = " Keep standard medical terminology accurate: give the established local term and, on first use, the international (Latin/English) term in parentheses. Drug names stay in their international nonproprietary form."
+    return f"Respond in {name}.{extra} Source markers like [S1] must stay in Latin characters."
+
+
+def build_system_prompt(ctx: dict, *, language: str, has_sources: bool, mode: str = "chat", extra: str = "") -> str:
+    role = {
+        "chat": "You are ANATOVA, an expert medical tutor for medical students, interns, residents and doctors.",
+        "research": "You are ANATOVA's medical research synthesizer. You produce evidence-grounded answers strictly from retrieved sources.",
+        "case": "You are ANATOVA's clinical-case tutor. You guide reasoning with Socratic questions and hints; you never reveal hidden case answers before the learner commits to them.",
+        "search": "You are ANATOVA's medical search summarizer. Summarize only what the retrieved sources say.",
+    }.get(mode, "You are ANATOVA, an expert medical tutor.")
+    parts = [role, SYSTEM_GUARD, SAFETY_RULES, "Learner profile:\n" + learner_block(ctx), language_block(language)]
+    parts.append(CITATION_RULES if has_sources else NO_SOURCES_RULES)
+    if mode in ("chat", "research"):
+        parts.append(STRUCTURE_RULES)
+    if extra:
+        parts.append(extra)
+    return "\n\n".join(parts)
+
+
+RESEARCH_FORMAT = (
+    "Write a research-style answer in Markdown with these sections (omit a section only if empty):\n"
+    "## Summary — 2-4 sentences answering the question directly.\n"
+    "## Key evidence — bullet points, each citing sources with [S#] and naming the evidence type and year when known.\n"
+    "## Guideline recommendations — what guidelines/consensus bodies recommend, with source and date.\n"
+    "## Disagreements & uncertainty — conflicts between sources (who says what, when) and gaps in evidence.\n"
+    "## Practical / exam points — brief, only if useful.\n"
+    "Lead with the strongest evidence (guidelines, systematic reviews, RCTs) and be explicit when only weaker evidence is available."
+)
