@@ -13,7 +13,7 @@ from sqlalchemy import select
 from starlette.middleware.base import BaseHTTPMiddleware
 
 from app.ai.providers import RedactingFilter
-from app.api import admin, auth, cases, chat, drugs, flashcards, mcq, osce, profile, provenance, research, sources, studyplan
+from app.api import admin, auth, billing, cases, chat, drugs, flashcards, mcq, osce, profile, provenance, research, sources, studyplan
 from app.core.config import ROOT_DIR, settings
 from app.core.ratelimit import RateLimitMiddleware
 from app.core.security import hash_password, validate_password_strength
@@ -105,7 +105,7 @@ def create_app() -> FastAPI:
         CORSMiddleware, allow_origins=settings.cors_origin_list, allow_credentials=True, allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
         allow_headers=["Authorization", "Content-Type"], max_age=600,
     )
-    for r in (auth.router, profile.router, chat.router, research.router, sources.router, provenance.router, mcq.router, cases.router, osce.router, flashcards.router, studyplan.router, drugs.router, admin.router):
+    for r in (auth.router, profile.router, chat.router, research.router, sources.router, provenance.router, billing.router, mcq.router, cases.router, osce.router, flashcards.router, studyplan.router, drugs.router, admin.router):
         app.include_router(r, prefix=settings.API_PREFIX)
 
     @app.exception_handler(Exception)

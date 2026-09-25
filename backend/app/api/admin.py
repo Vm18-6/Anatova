@@ -806,6 +806,54 @@ def audit_logs(action: str | None = None, user_id: str | None = None, limit: int
     return {"total": total, "items": [{"id": a.id, "user_id": a.user_id, "action": a.action, "entity": a.entity, "entity_id": a.entity_id, "ip": a.ip, "meta": a.meta, "created_at": a.created_at} for a in rows]}
 
 
+@router.get("/billing/events")
+def billing_events(status: str | None = None, provider: str | None = None, limit: int = Query(50, le=200), offset: int = 0, db: Session = Depends(get_db)):
+    from app.db.models import PaymentEvent
+
+    stmt = select(PaymentEvent)
+    if status:
+        stmt = stmt.where(PaymentEvent.status == status)
+    if provider:
+        stmt = stmt.where(PaymentEvent.provider == provider)
+    total, rows = _page(db, stmt.order_by(PaymentEvent.received_at.desc()), limit, offset)
+    return {"total": total, "items": [{
+        "id": e.id, "provider": e.provider, "event_id": e.event_id, "event_type": e.event_type, "status": e.status, "outcome": e.outcome, "error": e.error,
+        "user_id": e.user_id, "attempts": e.attempts, "received_at": e.received_at, "processed_at": e.processed_at,
+    } for e in rows]}
+
+
+@router.get("/billing/overview")
+def billing_overview(db: Session = Depends(get_db)):
+    from app.db.models import PaymentEvent
+    from app.payments import PROVIDERS
+
+    subs = db.execute(select(Subscription.source, Subscription.plan, Subscription.status, func.count()).group_by(Subscription.source, Subscription.plan, Subscription.status)).all()
+    events = dict(db.execute(select(PaymentEvent.status, func.count()).group_by(PaymentEvent.status)).all())
+    return {
+        "providers": {n: {"configured": p.configured(), "webhook_ready": p.webhook_configured(), "mode": p.mode()} for n, p in PROVIDERS.items()},
+        "active_provider": settings.payment_provider_name or None,
+        "subscriptions": [{"source": s, "plan": p, "status": st, "count": c} for s, p, st, c in subs],
+        "events": events,
+    }
+
+
+@router.post("/billing/events/{event_id}/reprocess")
+def billing_reprocess(event_id: str, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    from app.db.models import PaymentEvent
+    from app.payments import BillingError
+    from app.payments import service as billing
+
+    row = db.get(PaymentEvent, event_id)
+    if not row:
+        raise HTTPException(404, "Event not found")
+    try:
+        res = billing.reprocess_event(db, row)
+    except BillingError as e:
+        raise HTTPException(e.status_code, str(e)) from e
+    audit(db, request, admin.id, "admin.billing_reprocess", "payment_event", event_id, outcome=res["outcome"])
+    return res
+
+
 @router.get("/feedback")
 def admin_feedback(rating: int | None = None, limit: int = Query(50, le=200), db: Session = Depends(get_db)):
     stmt = select(Feedback)

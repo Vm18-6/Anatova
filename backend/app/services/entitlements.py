@@ -2,17 +2,19 @@
 
 from __future__ import annotations
 
-from datetime import date
+from datetime import date, timedelta
 
 from fastapi import HTTPException
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from app.core.config import settings
 from app.core.security import utcnow
 from app.db.models import Entitlement, Subscription, UsageCounter, User
 
 PLANS = ("FREE", "PRO", "PREMIUM")
 PLAN_RANK = {p: i for i, p in enumerate(PLANS)}
+PAID = ("PRO", "PREMIUM")
 
 # feature -> minimum plan
 FEATURE_MIN_PLAN: dict[str, str] = {
@@ -75,11 +77,43 @@ def user_plan(db: Session, user: User) -> str:
     if user.role == "admin":
         return "PREMIUM"
     sub = db.scalar(select(Subscription).where(Subscription.user_id == user.id))
-    if not sub or sub.status != "active":
-        return "FREE"
-    if sub.expires_at and sub.expires_at < utcnow():
+    if not sub or not has_access(sub):
         return "FREE"
     return sub.plan if sub.plan in PLAN_RANK else "FREE"
+
+
+def has_access(sub: Subscription, now=None) -> bool:  # noqa: ANN001
+    """Does this subscription row currently grant its plan? The rules live in one place so every code path agrees.
+
+    * admin / simulated grants: status active and not past `expires_at`;
+    * provider subscriptions: active or trialing until the paid period ends (plus a small slack for a delayed renewal webhook);
+      past_due keeps access only during the grace window; canceled (incl. cancel-at-period-end once the period has ended), unpaid,
+      paused, incomplete, expired and refunded grant nothing.
+    """
+    now = now or utcnow()
+    if sub.status not in ("active", "trialing", "past_due"):
+        return False
+    if sub.provider:
+        if sub.status == "past_due":
+            return bool(sub.grace_until and now < sub.grace_until)
+        end = sub.current_period_end
+        return not (end and now > end + timedelta(days=settings.BILLING_PERIOD_SLACK_DAYS))
+    if sub.status == "past_due":
+        return False
+    return not (sub.expires_at and sub.expires_at < now)
+
+
+def billing_summary(db: Session, user: User) -> dict:
+    """Subscription state shown on the billing page (never contains provider secrets or card data)."""
+    sub = db.scalar(select(Subscription).where(Subscription.user_id == user.id))
+    if not sub:
+        return {"status": "none", "plan": "FREE", "provider": None, "renews_at": None, "cancel_at_period_end": False, "grace_until": None, "manageable": False}
+    return {
+        "status": sub.status, "plan": user_plan(db, user), "provider": sub.provider, "source": sub.source,
+        "renews_at": sub.current_period_end if sub.provider else sub.expires_at, "current_period_start": sub.current_period_start,
+        "cancel_at_period_end": bool(sub.cancel_at_period_end), "canceled_at": sub.canceled_at, "grace_until": sub.grace_until if sub.status == "past_due" else None,
+        "manageable": bool(sub.provider and sub.provider_customer_id), "started_at": sub.started_at,
+    }
 
 
 def user_features(db: Session, user: User) -> set[str]:

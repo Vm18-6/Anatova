@@ -3,7 +3,7 @@ import { api, errorMessage } from '../api/client'
 import { Alert, Badge, Empty, Loading, Modal, PageHeader, Tabs, pct, useAsync, useToast } from '../components/ui'
 import { useAuth, useT } from '../state/app'
 
-type Tab = 'users' | 'content' | 'knowledge' | 'analytics' | 'audit' | 'ai'
+type Tab = 'users' | 'content' | 'knowledge' | 'billing' | 'analytics' | 'audit' | 'ai'
 const STATUSES = ['draft', 'pending_review', 'validated', 'approved', 'rejected'] as const
 const statusTone = (s: string) => (s === 'approved' ? 'ok' : s === 'rejected' ? 'bad' : s === 'pending_review' ? 'warn' : 'blue') as 'ok' | 'bad' | 'warn' | 'blue'
 
@@ -144,6 +144,36 @@ function Knowledge() {
   )
 }
 
+// ---------------------------------------------------------------- billing
+interface BillingOverview { providers: Record<string, { configured: boolean; webhook_ready: boolean; mode: string }>; active_provider: string | null; subscriptions: { source: string; plan: string; status: string; count: number }[]; events: Record<string, number> }
+interface BillingEvent { id: string; provider: string; event_id: string; event_type: string; status: string; outcome: string; error: string; user_id: string | null; attempts: number; received_at: string }
+function BillingTab() {
+  const toast = useToast()
+  const [status, setStatus] = useState('failed')
+  const ov = useAsync(() => api.get<BillingOverview>('/admin/billing/overview'), [])
+  const ev = useAsync(() => api.get<{ items: BillingEvent[]; total: number }>('/admin/billing/events', { status, limit: 50 }), [status])
+  const reprocess = async (id: string) => { try { await api.post(`/admin/billing/events/${id}/reprocess`); toast('Reprocessed'); ev.reload(); ov.reload() } catch (e) { toast(errorMessage(e)) } }
+  if (ov.loading && !ov.data) return <Loading />
+  if (!ov.data) return <Alert tone="error">{ov.error}</Alert>
+  const d = ov.data
+  return (
+    <div className="col">
+      {!d.active_provider && <Alert tone="warn">No payment provider is active (PAYMENT_PROVIDER is empty). Paid plans can only be granted by administrators.</Alert>}
+      <div className="card"><h3>Providers</h3>
+        <table className="tbl"><thead><tr><th>Provider</th><th>API key</th><th>Webhook secret</th><th>Mode</th><th /></tr></thead><tbody>{Object.entries(d.providers).map(([n, p]) => <tr key={n}><td><strong>{n}</strong></td><td>{p.configured ? <Badge tone="ok">configured</Badge> : <Badge>missing</Badge>}</td><td>{p.webhook_ready ? <Badge tone="ok">configured</Badge> : <Badge tone={p.configured ? 'bad' : ''}>missing</Badge>}</td><td>{p.configured ? <Badge tone={p.mode === 'live' ? 'brand' : 'warn'}>{p.mode}</Badge> : '-'}</td><td>{d.active_provider === n && <Badge tone="brand">active</Badge>}</td></tr>)}</tbody></table>
+        <p className="tiny muted mt-s">Keys and secrets are never displayed. Webhook URL: <code>{'<BACKEND_URL>/api/billing/webhook/<provider>'}</code></p>
+      </div>
+      <div className="grid g2" style={{ alignItems: 'start' }}>
+        <div className="card"><h3>Subscriptions</h3><table className="tbl"><tbody>{d.subscriptions.map((s, i) => <tr key={i}><td>{s.source}</td><td>{s.plan}</td><td><Badge tone={s.status === 'active' ? 'ok' : s.status === 'past_due' ? 'warn' : ''}>{s.status}</Badge></td><td>{s.count}</td></tr>)}</tbody></table></div>
+        <div className="card"><h3>Webhook events</h3><div className="row">{Object.entries(d.events).map(([k, v]) => <Badge key={k} tone={k === 'failed' ? 'bad' : k === 'processed' ? 'ok' : ''}>{k}: {v}</Badge>)}{Object.keys(d.events).length === 0 && <span className="muted small">none yet</span>}</div></div>
+      </div>
+      <div className="card"><div className="row between"><h3 style={{ margin: 0 }}>Events</h3><select className="input" style={{ width: 'auto' }} value={status} onChange={(e) => setStatus(e.target.value)} aria-label="status">{['failed', 'received', 'processed', 'ignored', ''].map((s) => <option key={s} value={s}>{s || 'all'}</option>)}</select></div>
+        {ev.loading && !ev.data ? <Loading /> : !ev.data?.items.length ? <Empty /> : <div className="table-wrap mt"><table className="tbl"><thead><tr><th>Received</th><th>Type</th><th>Status</th><th>Outcome / error</th><th /></tr></thead><tbody>{ev.data.items.map((e) => <tr key={e.id}><td className="small">{new Date(e.received_at).toLocaleString()}</td><td className="small">{e.provider}: {e.event_type}</td><td><Badge tone={e.status === 'failed' ? 'bad' : e.status === 'processed' ? 'ok' : ''}>{e.status}</Badge> <span className="tiny muted">x{e.attempts}</span></td><td className="tiny muted">{e.error || e.outcome}</td><td>{e.status !== 'processed' && <button className="btn sm" onClick={() => void reprocess(e.id)}>Reprocess</button>}</td></tr>)}</tbody></table></div>}
+      </div>
+    </div>
+  )
+}
+
 // ---------------------------------------------------------------- analytics / audit / ai
 interface Analytics { users: { total: number; active_7d: number; new_7d: number; by_plan: Record<string, number> }; content: Record<string, unknown>; engagement: Record<string, number | null>; feedback: { positive: number; negative: number }; top_queries: { query: string; count: number }[]; cache: Record<string, unknown> }
 function AnalyticsTab() {
@@ -206,8 +236,8 @@ export default function Admin() {
   return (
     <>
       <PageHeader title={t('admin.title')} />
-      <Tabs tabs={[{ id: 'users', label: t('admin.users') }, { id: 'content', label: t('admin.content') }, { id: 'knowledge', label: t('admin.knowledge') }, { id: 'analytics', label: t('admin.analytics') }, { id: 'audit', label: t('admin.audit') }, { id: 'ai', label: t('admin.ai') }]} value={tab} onChange={setTab} />
-      {tab === 'users' && <Users />}{tab === 'content' && <Content />}{tab === 'knowledge' && <Knowledge />}{tab === 'analytics' && <AnalyticsTab />}{tab === 'audit' && <AuditTab />}{tab === 'ai' && <AiTab />}
+      <Tabs tabs={[{ id: 'users', label: t('admin.users') }, { id: 'content', label: t('admin.content') }, { id: 'knowledge', label: t('admin.knowledge') }, { id: 'billing', label: t('admin.subs') }, { id: 'analytics', label: t('admin.analytics') }, { id: 'audit', label: t('admin.audit') }, { id: 'ai', label: t('admin.ai') }]} value={tab} onChange={setTab} />
+      {tab === 'users' && <Users />}{tab === 'content' && <Content />}{tab === 'knowledge' && <Knowledge />}{tab === 'billing' && <BillingTab />}{tab === 'analytics' && <AnalyticsTab />}{tab === 'audit' && <AuditTab />}{tab === 'ai' && <AiTab />}
     </>
   )
 }

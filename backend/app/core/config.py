@@ -138,8 +138,28 @@ class Settings(BaseSettings):
     UPLOAD_DIR: str = str(ROOT_DIR / "uploads")
     MAX_UPLOAD_MB: int = 15
 
-    # --- Billing (no real payment processing) ---
+    # --- Billing ---
+    # PAYMENT_PROVIDER selects the real processor: "" (none) | stripe | paddle. PAYMENTS_MODE=simulated is a development-only shortcut that
+    # switches plans without any payment; it is ignored when a provider is configured and forced to "disabled" in production.
     PAYMENTS_MODE: str = "simulated"  # simulated | disabled
+    PAYMENT_PROVIDER: str = ""
+    PAYMENT_TIMEOUT_SECONDS: float = 20.0
+    FRONTEND_URL: str = ""  # public URL of the web app (checkout return URLs, CORS); e.g. https://app.anatova.com
+    BACKEND_URL: str = ""  # public URL of the API (webhook endpoints are <BACKEND_URL>/api/billing/webhook/<provider>)
+    STRIPE_SECRET_KEY: str = ""  # sk_test_... (test mode) or sk_live_...
+    STRIPE_WEBHOOK_SECRET: str = ""  # whsec_...
+    STRIPE_PRICE_PRO: str = ""  # price_... of the recurring PRO price
+    STRIPE_PRICE_PREMIUM: str = ""
+    STRIPE_API_VERSION: str = ""  # blank = the account's default API version
+    PADDLE_API_KEY: str = ""
+    PADDLE_WEBHOOK_SECRET: str = ""
+    PADDLE_PRICE_PRO: str = ""  # pri_...
+    PADDLE_PRICE_PREMIUM: str = ""
+    PADDLE_ENVIRONMENT: str = "sandbox"  # sandbox | production
+    BILLING_GRACE_DAYS: int = 7  # access kept after a failed renewal payment while the provider retries
+    BILLING_PERIOD_SLACK_DAYS: int = 2  # tolerated delay of a renewal webhook past the period end before access lapses
+    WEBHOOK_TOLERANCE_SECONDS: int = 300  # replay protection window for webhook signature timestamps
+    REFUND_REVOKES_ACCESS: bool = True  # a full refund ends access immediately
 
     @property
     def is_production(self) -> bool:
@@ -156,6 +176,15 @@ class Settings(BaseSettings):
     @property
     def vector_url(self) -> str:
         return self.VECTOR_DATABASE_URL or self.DATABASE_URL
+
+    @property
+    def frontend_url(self) -> str:
+        return (self.FRONTEND_URL or (self.cors_origin_list[0] if self.cors_origin_list else "")).rstrip("/")
+
+    @property
+    def payment_provider_name(self) -> str:
+        p = self.PAYMENT_PROVIDER.strip().lower()
+        return p if p in ("stripe", "paddle") else ""
 
     @property
     def multilingual_languages(self) -> list[str]:
@@ -176,6 +205,9 @@ def get_settings() -> Settings:
         logger.warning("SECRET_KEY not set; using an ephemeral key (tokens are invalidated on restart).")
     elif s.is_production and len(s.SECRET_KEY) < 32:
         raise RuntimeError("SECRET_KEY must be at least 32 characters in production.")
+    if s.is_production and s.PAYMENTS_MODE == "simulated":
+        s.PAYMENTS_MODE = "disabled"  # simulated plan changes are never available in production
+        logger.warning("PAYMENTS_MODE=simulated is not allowed in production; plan switching without payment is disabled.")
     return s
 
 

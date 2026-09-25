@@ -107,17 +107,67 @@ class RefreshToken(Base):
 
 
 class Subscription(Base, TimestampMixin):
+    """One row per user: the entitlement source of truth. Rows created by a payment provider are only ever changed by verified webhooks."""
+
     __tablename__ = "subscriptions"
+    __table_args__ = (UniqueConstraint("provider", "provider_subscription_id", name="uq_subscription_provider_sub"),)
     id: Mapped[str] = _pk()
     user_id: Mapped[str] = mapped_column(
         String(36), ForeignKey("users.id", ondelete="CASCADE"), unique=True, index=True
     )
     plan: Mapped[str] = mapped_column(String(10), default="FREE")  # FREE|PRO|PREMIUM
-    status: Mapped[str] = mapped_column(String(15), default="active")  # active|cancelled|expired
-    source: Mapped[str] = mapped_column(String(20), default="default")  # default|simulated|admin
+    # active | trialing | past_due | canceled | incomplete | unpaid | paused | expired | refunded  (legacy "cancelled" is treated like canceled)
+    status: Mapped[str] = mapped_column(String(20), default="active")
+    source: Mapped[str] = mapped_column(String(20), default="default")  # default | simulated | admin | stripe | paddle
     started_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow)
-    expires_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
+    expires_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)  # admin / simulated grants only
+    provider: Mapped[str | None] = mapped_column(String(20), nullable=True)
+    provider_customer_id: Mapped[str | None] = mapped_column(String(80), nullable=True, index=True)
+    provider_subscription_id: Mapped[str | None] = mapped_column(String(80), nullable=True, index=True)
+    price_id: Mapped[str | None] = mapped_column(String(80), nullable=True)
+    current_period_start: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
+    current_period_end: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
+    cancel_at_period_end: Mapped[bool] = mapped_column(Boolean, default=False)
+    canceled_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
+    grace_until: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)  # access kept after a failed payment until then
+    provider_updated_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)  # timestamp of the newest applied provider event
     user: Mapped[User] = relationship(back_populates="subscription")
+
+
+class PaymentCustomer(Base, TimestampMixin):
+    """Link between a user and the customer object at a payment provider. Contains no card or bank data."""
+
+    __tablename__ = "payment_customers"
+    __table_args__ = (
+        UniqueConstraint("provider", "provider_customer_id", name="uq_payment_customer_provider_id"),
+        UniqueConstraint("user_id", "provider", name="uq_payment_customer_user_provider"),
+    )
+    id: Mapped[str] = _pk()
+    user_id: Mapped[str] = _fk("users.id")
+    provider: Mapped[str] = mapped_column(String(20))
+    provider_customer_id: Mapped[str] = mapped_column(String(80))
+    email: Mapped[str] = mapped_column(String(254), default="")
+
+
+class PaymentEvent(Base):
+    """Every webhook delivery, keyed by (provider, event id): the basis of idempotency, replay protection and auditing."""
+
+    __tablename__ = "payment_events"
+    __table_args__ = (UniqueConstraint("provider", "event_id", name="uq_payment_event_provider_event"), Index("ix_payment_event_status", "status", "received_at"))
+    id: Mapped[str] = _pk()
+    provider: Mapped[str] = mapped_column(String(20))
+    event_id: Mapped[str] = mapped_column(String(120))
+    event_type: Mapped[str] = mapped_column(String(80), default="")
+    status: Mapped[str] = mapped_column(String(12), default="received")  # received | processed | ignored | failed
+    outcome: Mapped[str] = mapped_column(String(80), default="")
+    error: Mapped[str] = mapped_column(Text, default="")
+    user_id: Mapped[str | None] = mapped_column(String(36), nullable=True, index=True)
+    subscription_id: Mapped[str | None] = mapped_column(String(36), nullable=True)
+    payload: Mapped[dict[str, Any]] = mapped_column(JSONType, default=dict)
+    occurred_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
+    received_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow)
+    processed_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
+    attempts: Mapped[int] = mapped_column(Integer, default=1)
 
 
 class Entitlement(Base):
