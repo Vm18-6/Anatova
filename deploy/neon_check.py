@@ -62,9 +62,12 @@ eng = make_engine(dsn)
 t0 = time.time()
 with eng.connect() as c:
     cold = time.time() - t0
-    ssl = c.execute(text("select ssl from pg_stat_ssl where pid = pg_backend_pid()")).scalar()
-    version = c.execute(text("select ssl, version, cipher from pg_stat_ssl where pid = pg_backend_pid()")).one()
-    line("TLS in use", f"{bool(ssl)} ({version[1]})" if ssl else "False", bool(ssl))
+    # TLS is judged from the CLIENT side (libpq). Neon terminates TLS at its own proxy, so the server-side view (pg_stat_ssl) reports "no SSL"
+    # even for an encrypted connection and would give a false alarm.
+    dbapi = c.connection.driver_connection
+    ssl = bool(dbapi.pgconn.ssl_in_use)
+    mode = (u.query or {}).get("sslmode", "(not set)")
+    line("TLS in use (client side, libpq)", f"True (sslmode={mode})" if ssl else "False - the connection is NOT encrypted", ssl)
     line("server", c.execute(text("show server_version")).scalar())
     line("PostgreSQL query", str(c.execute(text("select 1")).scalar()), True)
     timeout = c.execute(text("show statement_timeout")).scalar()
