@@ -37,12 +37,13 @@ Not used, on purpose: Cloud SQL, `--min-instances 1`, `--no-cpu-throttling`, Fir
 
 ```bash
 export PROJECT=<your-project-id>             # REGION defaults to us-central1
-./deploy/gcp.sh neon      # connection facts of your Neon database: direct endpoint, TLS, statement timeout, cold connect, reconnect
+./deploy/gcp.sh neon      # (no Google project needed) connection facts of your Neon database: direct endpoint, TLS, empty?, statement timeout, cold connect, reconnect
 ./deploy/gcp.sh setup     # enables the APIs, creates the Artifact Registry repository and the runtime service account
 ./deploy/gcp.sh webhook   # creates the Stripe TEST webhook endpoint for the predicted URL; its signing secret goes straight into Secret Manager
 ./deploy/gcp.sh secrets   # stores the 6 secrets
 ./deploy/gcp.sh build     # Cloud Build -> Artifact Registry
-./deploy/gcp.sh migrate   # alembic upgrade head + check + seed, run FROM YOUR MACHINE against Neon, BEFORE the app is public
+./deploy/gcp.sh migrate   # (no Google project needed) alembic upgrade head + check + seed FROM YOUR MACHINE against Neon, then verifies the result, BEFORE the app is public
+./deploy/gcp.sh neon-verify   # read-only re-check of the migrated database: revision = head, all 41 tables, no drift, seed content, reconnect
 ./deploy/gcp.sh deploy    # Cloud Run: min 0, max 1
 ./deploy/gcp.sh verify    # smoke test of the public URL
 ./deploy/gcp.sh budget    # optional: budget e-mail alerts (BILLING_ACCOUNT)

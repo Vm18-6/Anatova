@@ -15,7 +15,7 @@
 set -euo pipefail
 
 # ------------------------------------------------------------------ configuration (override through the environment)
-PROJECT="${PROJECT:?set PROJECT to your Google Cloud project id}"
+PROJECT="${PROJECT:-}"                          # required by every command that talks to Google Cloud; NOT by neon / neon-verify / migrate
 REGION="${REGION:-us-central1}"                 # US region: the always-free egress / storage allowances only apply to North America
 SERVICE="${SERVICE:-anatova}"
 REPO="${REPO:-anatova}"
@@ -58,6 +58,8 @@ load_deploy_env() {
 }
 load_deploy_env
 
+need_project() { [ -n "$PROJECT" ] || { printf 'ERROR: set PROJECT to your Google Cloud project id
+' >&2; exit 1; }; }
 say() { printf '\n==> %s\n' "$*"; }
 die() { printf 'ERROR: %s\n' "$*" >&2; exit 1; }
 secret_exists() { gcloud secrets describe "$1" --project "$PROJECT" >/dev/null 2>&1; }
@@ -145,7 +147,14 @@ cmd_migrate() {
     "$py" -m alembic upgrade head
     "$py" -m alembic check
     "$py" -m app.seed )
-  echo "Neon schema is at head and matches the models."
+  "$py" deploy/neon_check.py --after-migration      # revision == head, all tables, no drift, seed present, reconnect works
+  echo "Neon schema is at head, matches the models and is seeded."
+}
+
+cmd_neon_verify() {
+  say "Verify the migrated Neon database (read-only)"
+  neon_direct_check
+  "$(backend_python)" deploy/neon_check.py --after-migration
 }
 
 cmd_deploy() {
@@ -186,7 +195,11 @@ cmd_verify() {
 }
 
 case "${1:-}" in
-  setup) cmd_setup ;; webhook) cmd_webhook ;; secrets) cmd_secrets ;; build) cmd_build ;; neon) cmd_neon ;; migrate) cmd_migrate ;; deploy) cmd_deploy ;; budget) cmd_budget ;; verify) cmd_verify ;;
+  neon|neon-verify|migrate) ;;                  # database-only: no Google Cloud involved
+  setup|webhook|secrets|build|deploy|budget|verify|all) need_project ;;
+esac
+case "${1:-}" in
+  setup) cmd_setup ;; webhook) cmd_webhook ;; secrets) cmd_secrets ;; build) cmd_build ;; neon) cmd_neon ;; neon-verify) cmd_neon_verify ;; migrate) cmd_migrate ;; deploy) cmd_deploy ;; budget) cmd_budget ;; verify) cmd_verify ;;
   all) cmd_setup; cmd_webhook; cmd_secrets; cmd_build; cmd_migrate; cmd_deploy; cmd_verify ;;
-  *) echo "usage: PROJECT=<id> $0 {setup|neon|webhook|secrets|build|migrate|deploy|budget|verify|all}"; exit 2 ;;
+  *) echo "usage: PROJECT=<id> $0 {setup|neon|neon-verify|webhook|secrets|build|migrate|deploy|budget|verify|all}"; exit 2 ;;
 esac

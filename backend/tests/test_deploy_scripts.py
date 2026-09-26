@@ -127,7 +127,7 @@ def test_the_cloud_run_environment_matches_the_free_architecture():
 def test_migrations_run_locally_against_the_direct_neon_endpoint_before_the_deploy():
     s = _script()
     assert "-pooler" in s and "alembic upgrade head" in s and "alembic check" in s
-    order = re.search(r"all\) (.*?) ;;", s).group(1)
+    order = next(m for m in re.findall(r"all\) (.*?) ;;", s) if "cmd_migrate" in m)  # the command sequence, not the PROJECT check
     assert order.index("cmd_migrate") < order.index("cmd_deploy") and order.index("cmd_webhook") < order.index("cmd_secrets")
 
 
@@ -149,3 +149,42 @@ def test_the_deploy_env_file_loader_reads_only_known_names_and_never_evaluates_a
     assert not (tmp_path / "pwned").exists()
     r = subprocess.run([bash, "-c", script], cwd=tmp_path, env={**env, "GROQ_API_KEY": "from_env"}, capture_output=True, text=True)
     assert r.stdout.split("|")[1] == "from_env"  # an exported value wins over the file
+
+
+def test_the_database_commands_need_no_google_project_but_the_cloud_commands_do(tmp_path):
+    bash = shutil.which("bash")
+    if not bash:
+        pytest.skip("bash not available")
+    import os
+
+    env = {k: v for k, v in os.environ.items() if k not in ("PROJECT", "NEON_DATABASE_URL")}
+    for cmd in ("setup", "webhook", "secrets", "build", "deploy", "budget", "verify", "all"):
+        r = subprocess.run([bash, str(SCRIPT), cmd], cwd=tmp_path, env=env, capture_output=True, text=True)
+        assert r.returncode != 0 and "PROJECT" in r.stderr, cmd
+    for cmd in ("neon", "neon-verify", "migrate"):  # these stop at the missing database URL, not at a missing Google project
+        r = subprocess.run([bash, str(SCRIPT), cmd], cwd=tmp_path, env=env, capture_output=True, text=True)
+        assert r.returncode != 0 and "NEON_DATABASE_URL" in r.stderr and "PROJECT" not in r.stderr, cmd
+
+
+def test_the_migration_verifies_the_result_and_the_pooled_endpoint_is_rejected_first(tmp_path):
+    s = _script()
+    assert "neon_check.py --after-migration" in s and "cmd_neon_verify" in s
+    bash = shutil.which("bash")
+    if not bash:
+        pytest.skip("bash not available")
+    import os
+
+    env = {**os.environ, "NEON_DATABASE_URL": "postgresql://u:pw-secret@ep-x-pooler.us-east-2.aws.neon.tech/db?sslmode=require"}
+    for cmd in ("neon", "neon-verify", "migrate"):
+        r = subprocess.run([bash, str(SCRIPT), cmd], cwd=tmp_path, env=env, capture_output=True, text=True)
+        assert r.returncode != 0 and "pooled" in r.stderr, cmd
+        assert "pw-secret" not in r.stdout + r.stderr and "ep-x-pooler" not in r.stdout + r.stderr  # neither password nor host is ever echoed
+
+
+def test_neon_check_needs_a_url_and_never_prints_one():
+    import os
+    import sys
+
+    env = {k: v for k, v in os.environ.items() if k != "NEON_DATABASE_URL"}
+    r = subprocess.run([sys.executable, str(ROOT / "deploy" / "neon_check.py")], env=env, capture_output=True, text=True)
+    assert r.returncode != 0 and "NEON_DATABASE_URL" in (r.stdout + r.stderr)
