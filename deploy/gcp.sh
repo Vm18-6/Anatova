@@ -9,10 +9,28 @@
 # NOT EXECUTED YET: nothing in this script has run against a Google Cloud project. Read docs/DEPLOYMENT.md first.
 # Secret values are never put on a command line: they are read from environment variables and piped to Secret Manager.
 #
-# Order:  neon (check) -> setup -> webhook -> secrets -> build -> migrate -> deploy -> verify        (or: all)
+# Order:  neon (check) -> project (once, dry run first) -> setup -> webhook -> secrets -> build -> migrate -> deploy -> verify        (or: all)
 # Values come from the environment or from the git-ignored file .env.deploy (NEON_DATABASE_URL, STRIPE_SECRET_KEY, STRIPE_PRICE_PRO, STRIPE_PRICE_PREMIUM,
 # GROQ_API_KEY, ADMIN_EMAIL, ADMIN_PASSWORD, optional NCBI_EMAIL, BILLING_ACCOUNT).
 set -euo pipefail
+
+# Optional git-ignored file (default .env.deploy) with NAME=value lines, so secrets never have to be typed or pasted. Only these names are read;
+# nothing is evaluated by the shell, values already exported in the environment win.
+load_deploy_env() {
+  local f="${DEPLOY_ENV_FILE:-.env.deploy}" line name val cr=$'\r'
+  [ -f "$f" ] || return 0
+  while IFS= read -r line || [ -n "$line" ]; do
+    line="${line%"$cr"}"
+    case "$line" in ''|'#'*) continue;; esac
+    name="${line%%=*}"; val="${line#*=}"
+    if [[ "$val" == \"*\" || "$val" == \'*\' ]]; then val="${val:1:${#val}-2}"; fi   # strip one pair of surrounding quotes
+    case "$name" in
+      PROJECT|NEON_DATABASE_URL|STRIPE_SECRET_KEY|STRIPE_PRICE_PRO|STRIPE_PRICE_PREMIUM|GROQ_API_KEY|ADMIN_EMAIL|ADMIN_PASSWORD|NCBI_EMAIL|BILLING_ACCOUNT)
+        [ -n "${!name:-}" ] || export "$name=$val" ;;
+    esac
+  done < "$f"
+}
+load_deploy_env
 
 # ------------------------------------------------------------------ configuration (override through the environment)
 PROJECT="${PROJECT:-}"                          # required by every command that talks to Google Cloud; NOT by neon / neon-verify / migrate
@@ -29,6 +47,7 @@ IMAGE="${IMAGE:-$REGION-docker.pkg.dev/$PROJECT/$REPO/anatova:$(git rev-parse --
 # Neon: connections per process = DB_POOL_SIZE + DB_MAX_OVERFLOW (one instance only)
 DB_POOL_SIZE="${DB_POOL_SIZE:-3}"; DB_MAX_OVERFLOW="${DB_MAX_OVERFLOW:-3}"
 DB_POOL_RECYCLE_SECONDS=240                     # Neon suspends idle compute after 5 minutes; do not keep connections longer than that
+export DB_CONNECT_TIMEOUT_SECONDS=30            # waking a suspended Neon compute took 3.6-7.6 s when measured; the app default (10 s) leaves no margin. Also used by the neon / migrate checks
 
 # Exactly 6 secrets = Secret Manager's free allowance of active versions.  name inside Cloud Run -> secret id
 declare -A SECRET_ID=(
@@ -40,23 +59,6 @@ declare -A SECRET_SOURCE=(
   [DATABASE_URL]=NEON_DATABASE_URL [STRIPE_SECRET_KEY]=STRIPE_SECRET_KEY [GROQ_API_KEY]=GROQ_API_KEY [ADMIN_PASSWORD]=ADMIN_PASSWORD
 )
 
-# Optional git-ignored file (default .env.deploy) with NAME=value lines, so secrets never have to be typed or pasted. Only these names are read;
-# nothing is evaluated by the shell, values already exported in the environment win.
-load_deploy_env() {
-  local f="${DEPLOY_ENV_FILE:-.env.deploy}" line name val cr=$'\r'
-  [ -f "$f" ] || return 0
-  while IFS= read -r line || [ -n "$line" ]; do
-    line="${line%"$cr"}"
-    case "$line" in ''|'#'*) continue;; esac
-    name="${line%%=*}"; val="${line#*=}"
-    if [[ "$val" == \"*\" || "$val" == \'*\' ]]; then val="${val:1:${#val}-2}"; fi   # strip one pair of surrounding quotes
-    case "$name" in
-      NEON_DATABASE_URL|STRIPE_SECRET_KEY|STRIPE_PRICE_PRO|STRIPE_PRICE_PREMIUM|GROQ_API_KEY|ADMIN_EMAIL|ADMIN_PASSWORD|NCBI_EMAIL|BILLING_ACCOUNT)
-        [ -n "${!name:-}" ] || export "$name=$val" ;;
-    esac
-  done < "$f"
-}
-load_deploy_env
 
 need_project() { [ -n "$PROJECT" ] || { printf 'ERROR: set PROJECT to your Google Cloud project id
 ' >&2; exit 1; }; }
@@ -89,6 +91,18 @@ backend_python() {  # absolute path of the backend virtualenv's python (or a sys
 }
 
 # ------------------------------------------------------------------ commands
+cmd_project() {
+  say "Dedicated Google Cloud project '$PROJECT' (DRY RUN unless CONFIRM_CREATE_PROJECT=yes)"
+  : "${BILLING_ACCOUNT:?export BILLING_ACCOUNT (gcloud billing accounts list) or put it in .env.deploy}"
+  echo "Would run:"
+  echo "  1. gcloud projects create $PROJECT --name \"${PROJECT_NAME:-ANATOVA 2}\"                    (free; a project by itself costs nothing)"
+  echo "  2. gcloud billing projects link $PROJECT --billing-account <your billing account>      (free by itself; it is what allows paid services)"
+  echo "Nothing else: no API is enabled and no resource is created by this command."
+  [ "${CONFIRM_CREATE_PROJECT:-}" = "yes" ] || { echo "Dry run only. Re-run with CONFIRM_CREATE_PROJECT=yes to create the project."; return 0; }
+  gcloud projects create "$PROJECT" --name "${PROJECT_NAME:-ANATOVA 2}"
+  gcloud billing projects link "$PROJECT" --billing-account "$BILLING_ACCOUNT"
+}
+
 cmd_setup() {
   say "Enabling APIs (all have free allowances; none is billed by itself)"
   gcloud services enable run.googleapis.com cloudbuild.googleapis.com artifactregistry.googleapis.com secretmanager.googleapis.com iam.googleapis.com cloudresourcemanager.googleapis.com --project "$PROJECT"
@@ -128,7 +142,7 @@ cmd_secrets() {
 
 cmd_build() {
   say "Building $IMAGE with Cloud Build (same-origin web app: VITE_API_BASE_URL stays empty)"
-  gcloud builds submit --project "$PROJECT" --tag "$IMAGE" .
+  gcloud builds submit --project "$PROJECT" --machine-type e2-standard-2 --tag "$IMAGE" .   # the 2,500 free build-minutes are for e2-standard-2 in the default pool
 }
 
 cmd_neon() {
@@ -166,7 +180,7 @@ cmd_deploy() {
   for name in "${!SECRET_ID[@]}"; do secrets="$secrets${secrets:+,}$name=${SECRET_ID[$name]}:latest"; done
   local env="ENVIRONMENT=production;LOG_FORMAT=json;LOG_LEVEL=INFO;STORE_UPLOADED_FILES=false;AUTO_CREATE_TABLES=false"
   env="$env;FRONTEND_URL=$url;BACKEND_URL=$url;CORS_ORIGINS=$url;TRUSTED_PROXY_COUNT=1"
-  env="$env;DB_POOL_SIZE=$DB_POOL_SIZE;DB_MAX_OVERFLOW=$DB_MAX_OVERFLOW;DB_POOL_RECYCLE_SECONDS=$DB_POOL_RECYCLE_SECONDS"
+  env="$env;DB_POOL_SIZE=$DB_POOL_SIZE;DB_MAX_OVERFLOW=$DB_MAX_OVERFLOW;DB_POOL_RECYCLE_SECONDS=$DB_POOL_RECYCLE_SECONDS;DB_CONNECT_TIMEOUT_SECONDS=$DB_CONNECT_TIMEOUT_SECONDS"
   env="$env;OLLAMA_BASE_URL=;EMBEDDING_PROVIDER=local;AI_FALLBACK_ORDER=groq;SEARCH_PROVIDER=pubmed;NCBI_EMAIL=${NCBI_EMAIL:-}"
   env="$env;PAYMENTS_MODE=disabled;PAYMENT_PROVIDER=stripe;STRIPE_PRICE_PRO=$STRIPE_PRICE_PRO;STRIPE_PRICE_PREMIUM=$STRIPE_PRICE_PREMIUM;ADMIN_EMAIL=$ADMIN_EMAIL"
   gcloud run deploy "$SERVICE" --image "$IMAGE" --region "$REGION" --project "$PROJECT" --service-account "$sa" --allow-unauthenticated \
@@ -196,10 +210,10 @@ cmd_verify() {
 
 case "${1:-}" in
   neon|neon-verify|migrate) ;;                  # database-only: no Google Cloud involved
-  setup|webhook|secrets|build|deploy|budget|verify|all) need_project ;;
+  project|setup|webhook|secrets|build|deploy|budget|verify|all) need_project ;;
 esac
 case "${1:-}" in
-  setup) cmd_setup ;; webhook) cmd_webhook ;; secrets) cmd_secrets ;; build) cmd_build ;; neon) cmd_neon ;; neon-verify) cmd_neon_verify ;; migrate) cmd_migrate ;; deploy) cmd_deploy ;; budget) cmd_budget ;; verify) cmd_verify ;;
+  project) cmd_project ;; setup) cmd_setup ;; webhook) cmd_webhook ;; secrets) cmd_secrets ;; build) cmd_build ;; neon) cmd_neon ;; neon-verify) cmd_neon_verify ;; migrate) cmd_migrate ;; deploy) cmd_deploy ;; budget) cmd_budget ;; verify) cmd_verify ;;
   all) cmd_setup; cmd_webhook; cmd_secrets; cmd_build; cmd_migrate; cmd_deploy; cmd_verify ;;
-  *) echo "usage: PROJECT=<id> $0 {setup|neon|neon-verify|webhook|secrets|build|migrate|deploy|budget|verify|all}"; exit 2 ;;
+  *) echo "usage: PROJECT=<id> $0 {project|setup|neon|neon-verify|webhook|secrets|build|migrate|deploy|budget|verify|all}"; exit 2 ;;
 esac

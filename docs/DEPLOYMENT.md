@@ -38,6 +38,7 @@ Not used, on purpose: Cloud SQL, `--min-instances 1`, `--no-cpu-throttling`, Fir
 ```bash
 export PROJECT=<your-project-id>             # REGION defaults to us-central1
 ./deploy/gcp.sh neon      # (no Google project needed) connection facts of your Neon database: direct endpoint, TLS, empty?, statement timeout, cold connect, reconnect
+./deploy/gcp.sh project   # once: DRY RUN by default; CONFIRM_CREATE_PROJECT=yes creates the dedicated project and links billing (nothing else)
 ./deploy/gcp.sh setup     # enables the APIs, creates the Artifact Registry repository and the runtime service account
 ./deploy/gcp.sh webhook   # creates the Stripe TEST webhook endpoint for the predicted URL; its signing secret goes straight into Secret Manager
 ./deploy/gcp.sh secrets   # stores the 6 secrets
@@ -78,7 +79,29 @@ Older versions are destroyed after each update, otherwise a rotation would excee
 
 ## Cost model
 
-Free allowances used (Google, verified against the official documentation on 2026-09-26): Cloud Run 2 M requests, 180,000 vCPU-seconds and 360,000 GiB-seconds per month with request-based billing; Cloud Build 2,500 build-minutes; Artifact Registry 0.5 GB; Secret Manager 6 active versions and 10,000 access operations; 1 GB outbound from North America.
+### Free-tier assumptions, checked against Google's own pages on 2026-09-26
+
+| Assumption | What the official page says |
+|---|---|
+| Cloud Run request-based billing, **us-central1** | Free per month: **180,000 vCPU-seconds, 360,000 GiB-seconds, 2 million requests**. "The free tier usage is aggregated across projects by billing account and resets every month." us-central1 is a **Tier 1** region. |
+| Scale to zero | With request-based billing you are charged only while an instance is **starting, shutting down, or processing at least one request** (rounded up to 100 ms). Idle instances that are not *minimum* instances are not charged. |
+| `min-instances 0` | The "idle" rate ($0.0000025 per vCPU-second and per GiB-second) applies only to minimum instances; with 0 it never applies. |
+| 512 MiB | 512 MiB is the default and the minimum for 2nd-generation Cloud Run (128 MiB for 1st generation). |
+| `max-instances 1` | Allowed (1 to the maximum). Google notes the maximum "can be exceeded for a brief period due to … traffic spikes" and that requests beyond capacity fail with "No available container instances". It bounds cost, it is not a hard cap. |
+| Price after the free tier (us-central1, active) | $0.000024 per vCPU-second, $0.0000025 per GiB-second, $0.40 per million requests. |
+| Egress | 1 GiB per month free within North America (Premium tier); more is billed. |
+| Default `run.app` URL | Deterministic form `https://SERVICE-PROJECT_NUMBER.REGION.run.app` (that is what `gcp.sh` predicts and checks). |
+| Cloud Build | 2,500 free build-minutes per month per billing account, **for e2-standard-2 in the default pool** (`gcp.sh build` passes `--machine-type e2-standard-2`); the page calls it a promotional limit that can change. |
+| Artifact Registry | First 0.5 GiB-month free, then about $0.10 per GiB-month; the free allowance is per billing account; traffic from a us-central1 repository to Cloud Run in us-central1 is free. Vulnerability scanning is billed only if its API is enabled (it is not). |
+| Secret Manager | 6 **active** versions free (active = enabled *or disabled*; destroyed versions are free), 10,000 access operations free, then $0.06 per extra version-month and $0.03 per 10,000 accesses. Allowances are per billing account. |
+| Cloud SQL | no always-free tier (not used) |
+| Free trial | $300 for 90 days and a payment method is required; when the trial ends or the credit is spent, a *Free Trial* billing account is closed and its projects stopped unless upgraded to a paid account. The Always Free allowances above continue after upgrading. |
+
+**Per billing account, not per project.** Everything above is shared by all projects on your billing account. On 2026-09-26 that account had four other projects; none of the three I could inspect uses Cloud Run, Cloud SQL or Compute Engine, so they do not consume these allowances.
+
+**Cold starts and Secret Manager.** Each new instance reads the 6 secrets once (6 access operations). 10,000 free operations cover about 1,600 cold starts a month; beyond that each extra 1,000 cold starts cost about $0.02.
+
+**Worst case for the Cloud Run service** (one instance busy every second of a month, 1 vCPU, 512 MiB): about 2.6 M vCPU-seconds and 1.3 M GiB-seconds, roughly $60 after the free tier. Realistic use at 100 users is around 47,000 vCPU-seconds (well inside the free 180,000).
 
 | Users (30% active daily, 4 chats + 0.3 research each) | Cloud Run | Neon | Groq | Total |
 |---|---|---|---|---|
@@ -112,6 +135,19 @@ The production start-up validator still applies: strong `SECRET_KEY`, real datab
 ./deploy/gcp.sh verify
 ```
 Then in a browser on the public URL: register → sign in → ask a question (an answer with numbered citations) → Subscription page shows "Test mode" → Upgrade opens `checkout.stripe.com` → pay with a Stripe **test** card → the webhook (Stripe dashboard > Developers > Webhooks > your endpoint) shows 200 and the plan becomes PRO. Then `GET /api/admin/diagnostics/request` as admin. Cold start (first request after idle) should complete within about a minute.
+
+## Approval checklist (nothing below has been done yet)
+
+| # | Action | Cost by itself | Reversible |
+|---|---|---|---|
+| 1 | `CONFIRM_CREATE_PROJECT=yes ./deploy/gcp.sh project`: create the dedicated project and link your billing account | $0 | yes (delete project) |
+| 2 | `./deploy/gcp.sh setup`: enable 6 APIs, create the Artifact Registry repository and one service account | $0 within the allowances | yes |
+| 3 | `./deploy/gcp.sh webhook` and `secrets`: create the Stripe TEST endpoint and 6 secrets | $0 within the allowances | yes |
+| 4 | `./deploy/gcp.sh build`: Cloud Build image (about 5 minutes) into Artifact Registry | free minutes; image storage inside 0.5 GiB | yes |
+| 5 | `./deploy/gcp.sh deploy`: Cloud Run service, min 0 / max 1, publicly reachable | $0 within the allowances; billed only above them | yes |
+| 6 | `./deploy/gcp.sh budget` (optional): e-mail alerts at $0.50 / $1 / $5 | $0 | yes |
+
+Open questions for you: (a) is your billing account a *Free trial* account (Billing console shows it)? If so, upgrade it to a paid account within 90 days or every project on it stops; (b) Google does not publish a limit on projects per billing account, but one may exist; if linking the fifth project fails, reuse an existing project instead.
 
 ## Rollback, updates, cleanup
 

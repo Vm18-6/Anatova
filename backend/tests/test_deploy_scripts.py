@@ -188,3 +188,77 @@ def test_neon_check_needs_a_url_and_never_prints_one():
     env = {k: v for k, v in os.environ.items() if k != "NEON_DATABASE_URL"}
     r = subprocess.run([sys.executable, str(ROOT / "deploy" / "neon_check.py")], env=env, capture_output=True, text=True)
     assert r.returncode != 0 and "NEON_DATABASE_URL" in (r.stdout + r.stderr)
+
+
+def test_the_cloud_run_connect_timeout_leaves_room_for_a_neon_wake_up():
+    """Waking a suspended Neon compute took 3.6-7.6 s when measured; the application default of 10 s would occasionally fail the first request."""
+    s = _script()
+    assert re.search(r"^export DB_CONNECT_TIMEOUT_SECONDS=30\b", s, re.M)
+    assert "DB_CONNECT_TIMEOUT_SECONDS=$DB_CONNECT_TIMEOUT_SECONDS" in s  # reaches the service environment
+    env_line = next(line for line in s.splitlines() if "DB_POOL_RECYCLE_SECONDS=$DB_POOL_RECYCLE_SECONDS" in line)
+    assert "DB_CONNECT_TIMEOUT_SECONDS=$DB_CONNECT_TIMEOUT_SECONDS" in env_line
+
+
+def test_the_service_environment_is_accepted_by_the_production_validator():
+    """The exact plain variables gcp.sh sets on Cloud Run must produce a configuration the start-up validator accepts (secrets added as Cloud Run does)."""
+    from app.core.config import Settings, production_problems
+
+    url = "https://anatova-123456789.us-central1.run.app"
+    s = Settings(
+        ENVIRONMENT="production", LOG_FORMAT="json", STORE_UPLOADED_FILES=False, AUTO_CREATE_TABLES=False, FRONTEND_URL=url, BACKEND_URL=url, CORS_ORIGINS=url, TRUSTED_PROXY_COUNT=1,
+        RATE_LIMIT_ENABLED=True,  # not set by gcp.sh: the service keeps the default (on); the test environment switches it off globally
+        DB_POOL_SIZE=3, DB_MAX_OVERFLOW=3, DB_POOL_RECYCLE_SECONDS=240, DB_CONNECT_TIMEOUT_SECONDS=30, OLLAMA_BASE_URL="", EMBEDDING_PROVIDER="local", AI_FALLBACK_ORDER="groq",
+        SEARCH_PROVIDER="pubmed", PAYMENTS_MODE="disabled", PAYMENT_PROVIDER="stripe", STRIPE_PRICE_PRO="price_1ProAAAAAAAA", STRIPE_PRICE_PREMIUM="price_1PremBBBBBBB", ADMIN_EMAIL="ops@example.com",
+        # the six secrets, as Secret Manager would supply them
+        DATABASE_URL="postgresql://neondb_owner:S3cr3t@ep-cool-darkness-a1b2c3d4.us-east-2.aws.neon.tech/neondb?sslmode=require", SECRET_KEY="k" * 64,
+        STRIPE_SECRET_KEY="sk_test_" + "K" * 24, STRIPE_WEBHOOK_SECRET="whsec_" + "W" * 24, GROQ_API_KEY="gsk_" + "G" * 24, ADMIN_PASSWORD="Str0ng-Adm1n-Passw0rd!",
+    )
+    assert "RATE_LIMIT_ENABLED" not in _script() and "AUTO_CREATE_TABLES=false" in _script()
+    assert production_problems(s) == [] and s.DB_CONNECT_TIMEOUT_SECONDS == 30 and s.EMBEDDING_PROVIDER == "local" and s.payment_provider_name == "stripe"
+    assert s.STRIPE_SECRET_KEY.startswith("sk_test_")  # Stripe stays in TEST mode
+
+
+def _fake_gcloud(tmp_path):
+    (tmp_path / "bin").mkdir(exist_ok=True)
+    g = tmp_path / "bin" / "gcloud"
+    g.write_text('#!/usr/bin/env bash\necho "gcloud $*" >> "' + (tmp_path / "calls.log").as_posix() + '"\nexit 0\n')
+    g.chmod(0o755)
+    return tmp_path / "bin", tmp_path / "calls.log"
+
+
+def test_creating_the_project_is_a_dry_run_unless_explicitly_confirmed(tmp_path):
+    bash = shutil.which("bash")
+    if not bash:
+        pytest.skip("bash not available")
+    import os
+
+    bindir, log = _fake_gcloud(tmp_path)
+    env = {**os.environ, "PATH": f"{bindir.as_posix()}{os.pathsep}{os.environ['PATH']}", "PROJECT": "anatova2-test", "BILLING_ACCOUNT": "AAAAAA-BBBBBB-CCCCCC"}
+    env.pop("CONFIRM_CREATE_PROJECT", None)
+    r = subprocess.run([bash, str(SCRIPT), "project"], cwd=tmp_path, env=env, capture_output=True, text=True)
+    assert r.returncode == 0 and "Dry run only" in r.stdout and not log.exists()  # nothing was sent to Google
+    assert "AAAAAA-BBBBBB-CCCCCC" not in r.stdout + r.stderr  # the billing account id is never echoed
+    r = subprocess.run([bash, str(SCRIPT), "project"], cwd=tmp_path, env={**env, "CONFIRM_CREATE_PROJECT": "yes"}, capture_output=True, text=True)
+    calls = log.read_text().splitlines()
+    assert r.returncode == 0 and len(calls) == 2
+    assert calls[0].startswith("gcloud projects create anatova2-test") and calls[1].startswith("gcloud billing projects link anatova2-test --billing-account")
+    assert not any("services enable" in c or "run " in c or "secrets" in c or "sql" in c for c in calls)  # the project command creates nothing else
+
+
+def test_project_is_required_and_readable_from_the_deploy_env_file(tmp_path):
+    bash = shutil.which("bash")
+    if not bash:
+        pytest.skip("bash not available")
+    import os
+
+    bindir, log = _fake_gcloud(tmp_path)
+    (tmp_path / ".env.deploy").write_text("PROJECT=from-file-project\nBILLING_ACCOUNT=AAAAAA-BBBBBB-CCCCCC\n")
+    env = {k: v for k, v in os.environ.items() if k not in ("PROJECT", "BILLING_ACCOUNT")}
+    env["PATH"] = f"{bindir.as_posix()}{os.pathsep}{env['PATH']}"
+    r = subprocess.run([bash, str(SCRIPT), "project"], cwd=tmp_path, env=env, capture_output=True, text=True)
+    assert r.returncode == 0 and "from-file-project" in r.stdout
+
+
+def test_cloud_build_uses_the_machine_type_that_carries_the_free_minutes():
+    s = _script()
+    assert "--machine-type e2-standard-2" in s  # the 2,500 free build-minutes per billing account are for e2-standard-2 in the default pool
