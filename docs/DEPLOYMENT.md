@@ -1,142 +1,139 @@
-# Deployment
+# Deployment ($0-first)
 
-Target: **Google Cloud Run** (API container) + **Cloud SQL for PostgreSQL** + **Secret Manager** + **Firebase Hosting** (static SPA behind a CDN), served from a configurable domain (`anatova.com` by default).
+> **Status: IMPLEMENTED — NOT DEPLOYED.** Nothing here has run against a Google Cloud project, a Neon database or a container registry. What *was* verified locally is listed in [Verified and not verified](#verified-and-not-verified). Do not describe the application as deployed until the [post-deploy checks](#post-deploy-checks) pass on the public URL.
 
-> **Status: IMPLEMENTED — NOT BUILT, NOT DEPLOYED.** The development machine had no Docker daemon, no `gcloud` and no Google Cloud project. Nothing in this file has been executed against a cloud. What *was* verified locally is listed under [What has and has not been verified](#what-has-and-has-not-been-verified). Do not describe a production deployment as done until you have run the [post-deploy checks](#post-deploy-checks) and they pass.
+## Architecture
 
-## 1. Topologies
-
-| | **Split (recommended)** | **Single container** |
-|---|---|---|
-| App | `https://anatova.com` (Firebase Hosting, CDN) | `https://anatova.com` (the API container serves the built SPA) |
-| API | `https://api.anatova.com` (Cloud Run) | same origin |
-| Cookies | refresh cookie on `.anatova.com`, `SameSite=lax` (same *site*, so no `none` needed) | host-only cookie |
-| CORS | `CORS_ORIGINS=https://anatova.com,https://www.anatova.com` | not needed |
-| Frontend build | `VITE_API_BASE_URL=https://api.anatova.com npm run build` | default (`/api`) |
-| Static asset caching | CDN edge | served by the app (`Cache-Control` set) |
-
-`deploy/gcp.sh` implements the split topology. The `Dockerfile` also builds and bundles the SPA, so the single-container topology works by deploying only the Cloud Run service and mapping `anatova.com` to it.
-
-Cookie/CORS settings for the split topology (all in `.env.example`): `COOKIE_DOMAIN=.anatova.com`, `REFRESH_COOKIE_SAMESITE=lax`, `CORS_ORIGINS=...`, `FRONTEND_URL=https://anatova.com`, `BACKEND_URL=https://api.anatova.com`, `ALLOWED_HOSTS=api.anatova.com`. Use `REFRESH_COOKIE_SAMESITE=none` only if the frontend lives on a different *site* (different registrable domain).
-
-## 2. Prerequisites
-
-* A Google Cloud project with billing enabled, `gcloud` authenticated (`gcloud auth login`, `gcloud config set project ...`).
-* Node 22 and `firebase-tools` for the frontend (`firebase login`, `firebase init hosting` once with `dist` as the public directory — `frontend/firebase.json` is already provided).
-* Ownership of the domain (DNS control).
-* Keys for the providers you want live (see §7). None are required to *boot*; without an AI key chat degrades to extractive, source-only answers.
-
-## 3. Deploy, step by step
-
-```bash
-export PROJECT=my-gcp-project REGION=europe-west1 DOMAIN=anatova.com
-./deploy/gcp.sh setup      # APIs, Artifact Registry, Cloud SQL (PG16, PITR backups), DB user, runtime service account
-./deploy/gcp.sh secrets    # SECRET_KEY (generated) + any provider keys present in your environment -> Secret Manager
-./deploy/gcp.sh build      # Cloud Build -> Artifact Registry image
-./deploy/gcp.sh migrate    # Cloud Run Job: alembic upgrade head + reference-content seed
-./deploy/gcp.sh deploy     # Cloud Run service
-./deploy/gcp.sh domain     # maps api.$DOMAIN; prints the DNS records to create
-./deploy/gcp.sh frontend   # builds the SPA for api.$DOMAIN and deploys it to Firebase Hosting
-./deploy/gcp.sh verify     # smoke test
+```
+browser ──HTTPS──► Cloud Run  "anatova"  (one container: API + built web app, same origin)
+                     min-instances 0 · max-instances 1 · CPU only while serving · 512 Mi · us-central1
+                     │  ├─► Neon Free PostgreSQL 16 (external, direct endpoint, TLS)
+                     │  ├─► Groq API (free tier)         AI answers
+                     │  ├─► PubMed / Europe PMC / OpenAlex / WHO IRIS   (keyless literature search)
+                     │  └─► Stripe (TEST mode)           checkout; webhooks arrive at  <url>/api/billing/webhook/stripe
+                     └─ Secret Manager: 6 secrets      Artifact Registry + Cloud Build: image
 ```
 
-Provider keys are read from your shell environment when you run `secrets` (for example `XAI_API_KEY=... STRIPE_SECRET_KEY=... ./deploy/gcp.sh secrets`) and are piped to Secret Manager — never written to disk, the image, the command line or the logs. Rotate a key by adding a new secret version and redeploying.
-
-The Cloud Run service runs with: `--no-cpu-throttling` (background embedding/indexing threads keep running between requests), `--min-instances 1` (no cold start on chat), `--cpu-boost`, `--concurrency 40`, `--timeout 300` (long research answers), a dedicated service account with only `cloudsql.client` and `secretmanager.secretAccessor`, and `--add-cloudsql-instances` (Unix-socket connection; no public database IP required).
-
-Environment set by the script: `ENVIRONMENT=production`, `LOG_FORMAT=json`, `STORE_UPLOADED_FILES=false` (Cloud Run's disk is ephemeral — extracted text and embeddings live in PostgreSQL), `OLLAMA_BASE_URL=` (empty disables Ollama; there is no Ollama in the cloud), `EMBEDDING_PROVIDER=local` by default (offline hashing embeddings: works without any embedding key, lower retrieval quality; set `gemini` or `openai` when you decide on hosted embeddings, and re-index — local `bge-m3` on a CPU is far too slow for production), `TRUSTED_PROXY_COUNT=1`, `PAYMENTS_MODE=disabled` until you deliberately enable a provider.
-
-### DNS
-
-`./deploy/gcp.sh domain` prints the records for `api.anatova.com` (a `CNAME` to `ghs.googlehosted.com.` for subdomains). Firebase Hosting shows the `A`/`TXT` records for `anatova.com` in its console. HTTPS certificates are issued automatically; allow up to an hour.
-
-## 4. Migrations
-
-Schema changes are applied by the migration job, **before** the new revision receives traffic, never by the web instances:
-
-1. `./deploy/gcp.sh build`
-2. `./deploy/gcp.sh migrate` (fails the deploy if a migration fails; `--max-retries 0`)
-3. `./deploy/gcp.sh deploy`
-
-Migrations are written to be backward compatible with the previous release (add columns/tables/indexes first, remove later) so a rolling deploy never sees a schema it cannot read. The chain (`0001`–`0005`) was verified locally on PostgreSQL 16: `upgrade head` → `alembic check` (models == schema) → `downgrade base` → `upgrade head`. `AUTO_CREATE_TABLES` must stay `false` in production (the start-up validator refuses otherwise).
-
-## 5. Database, pooling and backups
-
-* Cloud SQL PostgreSQL 16, automated daily backups (14 retained) and **point-in-time recovery** are enabled by `setup`. Restore = `gcloud sql backups restore` or a PITR clone (`gcloud sql instances clone --point-in-time ...`) followed by pointing `anatova-database-url` at the clone. **Run a restore drill before launch** — an untested backup is not a backup.
-* **Connection budget:** `MAX_INSTANCES × (DB_POOL_SIZE + DB_MAX_OVERFLOW)` plus the migration job must stay below the instance's `max_connections`. Defaults in the script: 5 × (4 + 4) = 40 connections. `db-custom-1-3840` allows a few hundred; raise the tier before raising these numbers, or put PgBouncer/Cloud SQL managed connection pooling in front.
-* Every query has a `statement_timeout` (`DB_STATEMENT_TIMEOUT_MS`, default 30 s) so a bad query cannot hold a connection forever; pool pre-ping and recycle are on.
-* Enable Cloud SQL **deletion protection** and, for production, `--availability-type=regional` (high availability) — the script defaults to `zonal` to keep the first deployment cheap.
-
-## 6. Security posture in the cloud
-
-The application refuses to start with `ENVIRONMENT=production` and any of: a missing or shorter-than-32-character `SECRET_KEY`; a `DATABASE_URL` with the development credentials or SQLite; `CORS_ORIGINS`/`FRONTEND_URL` that are not public `https://` URLs (or contain localhost); `BACKEND_URL` not `https`; `RATE_LIMIT_ENABLED=false`; `AUTO_CREATE_TABLES=true`; a weak `ADMIN_PASSWORD`; `PAYMENT_PROVIDER=stripe` without its API key, webhook secret and both price ids (or a misspelled provider name); a Paddle selection without its webhook secret; an invalid `REFRESH_COOKIE_SAMESITE`/`PADDLE_ENVIRONMENT`. All problems except the `SECRET_KEY` check are reported together in one message. `/api/metrics` is simply disabled while `METRICS_TOKEN` is empty.
-
-* **Client IP / rate limits:** Cloud Run puts exactly one Google front end in front of the container, hence `TRUSTED_PROXY_COUNT=1`. If you add a load balancer (Cloud Armor / external HTTPS LB) the count becomes 2. **Verify, do not assume:** sign in as admin and call `GET /api/admin/diagnostics/request` — `resolved_client_ip` must be *your* public address. If it shows a Google address, the count is too low; if it changes when you send your own `X-Forwarded-For`, it is too high.
-* **Rate limiting is per process** (in-memory sliding window). With several instances the effective limit is `limit × instances`. For hard guarantees add Cloud Armor rate-based rules on the load balancer or a shared limiter (Redis/Memorystore). This is a known limit, not a hidden one.
-* **Webhooks:** `https://api.anatova.com/api/billing/webhook/<provider>` must be reachable without authentication (it is authenticated by signature). Do not put it behind IAP or a login proxy. See `docs/PAYMENTS.md`.
-* **Uploads:** `STORE_UPLOADED_FILES=false`; originals are not persisted. If you need originals, mount a Cloud Storage bucket — not implemented.
-* **Outbound SSRF protection** pins resolved IPs; it is disabled automatically when an egress proxy (`HTTP_PROXY`/`HTTPS_PROXY`) is configured, because the proxy then resolves names. Prefer Cloud NAT over an HTTP proxy.
-* **Headers:** the API sends CSP, HSTS, `X-Content-Type-Options`, `Frame-Options`, `Referrer-Policy`; `frontend/firebase.json` sends the equivalent set for the CDN, with `connect-src` limited to `https://api.anatova.com`. Change that origin in `firebase.json` if you use another domain.
-* Secrets only in Secret Manager. `.env` is git-ignored and docker-ignored. CI uses throw-away values that appear nowhere else.
-
-## 7. Provider configuration
-
-| Capability | Variables | Notes |
+| Concern | Choice | Why |
 |---|---|---|
-| Text generation | `XAI_API_KEY`, `GROQ_API_KEY`, `GEMINI_API_KEY`, `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `AI_FALLBACK_ORDER` | The router falls through the order on failure. Only Groq has been exercised with real requests. |
-| Embeddings | `EMBEDDING_PROVIDER` = `gemini` \| `openai` \| `ollama` \| `local` | Changing the provider/model requires re-indexing (`POST /api/admin/knowledge/reindex`). Vectors of different models are never compared. |
-| Web search | `SEARCH_PROVIDER`, `TAVILY_API_KEY`, `BRAVE_API_KEY` | PubMed/Europe PMC/OpenAlex/WHO IRIS need no key; set `NCBI_EMAIL`/`NCBI_API_KEY`/`OPENALEX_API_KEY` (OpenAlex rate-limits keyless traffic hard). |
-| Payments | `PAYMENT_PROVIDER` = `stripe` \| `paddle`, `PAYMENTS_MODE`, keys and price ids | See `docs/PAYMENTS.md`. Stay in sandbox until an end-to-end sandbox run has passed. |
+| Backend + frontend | **One Cloud Run service**, `https://anatova-<project-number>.us-central1.run.app` | Scale to zero, automatic HTTPS, same origin (no cookie or CORS problems), no custom domain, no separate frontend host |
+| Database | **Neon Free** (0.5 GB, 100 CU-hours/month, suspends after 5 min idle) | Cloud SQL has no free tier |
+| Embeddings | `EMBEDDING_PROVIDER=local` (in-process) | Ollama/bge-m3 cannot run on a free scale-to-zero host |
+| Uploaded files | `STORE_UPLOADED_FILES=false` | Cloud Run's disk is ephemeral; text and vectors are stored in PostgreSQL |
+| Background jobs | none | Nothing is scheduled; leftover embeddings are filled at the next start |
+| Payments | Stripe **test** mode, webhook to the public URL | no live money |
 
-## 8. Local production-like stack (Docker Compose)
+Not used, on purpose: Cloud SQL, `--min-instances 1`, `--no-cpu-throttling`, Firebase Hosting, a custom domain, Cloud Run jobs, Cloud Storage. `deploy/gcp.sh` contains none of them and a test (`tests/test_deploy_scripts.py`) fails if one is added.
+
+## What you do yourself (the assistant cannot create accounts or enter payment details)
+
+1. **Neon** (no card asked for the Free plan): create an account and a project (region `AWS us-east-2` or `us-east-1`, close to `us-central1`). In *Connect* untick *Connection pooling* and copy the string. It is the **direct** endpoint: schema migrations and the statement timeout need session state, which Neon's pooler does not keep.
+2. **Google Cloud**: a billing account (a payment method is required by Google even for the free tier) and a project; `gcloud auth login` (already done on this machine).
+3. **Stripe**: test-mode products with two recurring monthly prices (PRO, PREMIUM).
+4. **Groq**: an API key.
+5. Put the values in the git-ignored file `.env.deploy` (template: `deploy/env.deploy.example`); never in chat, git or the image.
+
+## Steps
 
 ```bash
-export SECRET_KEY="$(python -c 'import secrets; print(secrets.token_urlsafe(48))')"
-docker compose --env-file .env up --build      # http://localhost:8010
+export PROJECT=<your-project-id>             # REGION defaults to us-central1
+./deploy/gcp.sh neon      # connection facts of your Neon database: direct endpoint, TLS, statement timeout, cold connect, reconnect
+./deploy/gcp.sh setup     # enables the APIs, creates the Artifact Registry repository and the runtime service account
+./deploy/gcp.sh webhook   # creates the Stripe TEST webhook endpoint for the predicted URL; its signing secret goes straight into Secret Manager
+./deploy/gcp.sh secrets   # stores the 6 secrets
+./deploy/gcp.sh build     # Cloud Build -> Artifact Registry
+./deploy/gcp.sh migrate   # alembic upgrade head + check + seed, run FROM YOUR MACHINE against Neon, BEFORE the app is public
+./deploy/gcp.sh deploy    # Cloud Run: min 0, max 1
+./deploy/gcp.sh verify    # smoke test of the public URL
+./deploy/gcp.sh budget    # optional: budget e-mail alerts (BILLING_ACCOUNT)
 ```
 
-Starts PostgreSQL 16, runs migrations + seed once, then the API (which serves the SPA). It forces `ENVIRONMENT=development` because the image defaults to `production`, which correctly rejects `http://localhost` URLs. For evaluation only.
+The Cloud Run URL is deterministic (`https://<service>-<project-number>.<region>.run.app`), so it is known before the first start, which the production validator needs (`FRONTEND_URL`, `BACKEND_URL` and `CORS_ORIGINS` must be public https URLs). `deploy` stops with the exact command to run if Google ever assigns a different URL.
 
-## 9. CI
+### Google APIs that will be enabled (by `setup`)
+`run.googleapis.com`, `cloudbuild.googleapis.com`, `artifactregistry.googleapis.com`, `secretmanager.googleapis.com`, `iam.googleapis.com`, `cloudresourcemanager.googleapis.com`. Cloud Build additionally enables Cloud Storage and Cloud Logging implicitly (its source bucket holds a few MB). `budget` adds `billingbudgets.googleapis.com`.
 
-`.github/workflows/ci.yml`: backend tests (hermetic, SQLite) → migrations up/down/up + `alembic check` on a PostgreSQL service → seed → `pip-audit`; frontend type-check + build + unit tests + `npm audit`; then the image job builds the image, boots the Compose stack, probes `/api/health/ready` and the SPA, and asserts that an unsafe production config is refused. **The workflow has never run** (no GitHub remote was available); its YAML and shell steps were only syntax-checked.
+### The 6 secrets (exactly Secret Manager's free allowance of active versions)
+| Secret id | Source |
+|---|---|
+| `anatova-database-url` | `NEON_DATABASE_URL` |
+| `anatova-secret-key` | generated (64 random characters) |
+| `anatova-stripe-secret-key` | `STRIPE_SECRET_KEY` (`sk_test_...`) |
+| `anatova-stripe-webhook-secret` | returned by `webhook` |
+| `anatova-groq-api-key` | `GROQ_API_KEY` |
+| `anatova-admin-password` | `ADMIN_PASSWORD` |
+
+Older versions are destroyed after each update, otherwise a rotation would exceed the 6 free versions.
+
+### Plain environment variables set on the service
+`ENVIRONMENT=production`, `LOG_FORMAT=json`, `STORE_UPLOADED_FILES=false`, `AUTO_CREATE_TABLES=false`, `FRONTEND_URL` / `BACKEND_URL` / `CORS_ORIGINS` (the service URL), `TRUSTED_PROXY_COUNT=1`, `DB_POOL_SIZE=3`, `DB_MAX_OVERFLOW=3`, `DB_POOL_RECYCLE_SECONDS=240`, `OLLAMA_BASE_URL=` (empty), `EMBEDDING_PROVIDER=local`, `AI_FALLBACK_ORDER=groq`, `SEARCH_PROVIDER=pubmed`, `PAYMENTS_MODE=disabled`, `PAYMENT_PROVIDER=stripe`, `STRIPE_PRICE_PRO`, `STRIPE_PRICE_PREMIUM`, `ADMIN_EMAIL`, `NCBI_EMAIL`.
+
+## Neon specifics (what the application does for it)
+
+* A Neon URL starts with `postgresql://`; SQLAlchemy would then look for the psycopg2 driver, which is not installed. `app.core.config.normalize_database_url` rewrites `postgres://` / `postgresql://` to `postgresql+psycopg://` for `DATABASE_URL` and `VECTOR_DATABASE_URL`; `sslmode=require` and `channel_binding=require` pass through to libpq unchanged.
+* On a **pooled** host (`-pooler`) the application does not send the `statement_timeout` startup option (PgBouncer transaction pooling keeps no session state). Use the direct endpoint to get the 30 s statement timeout; `gcp.sh` refuses a pooled URL for the migration and the secrets.
+* Neon suspends an idle compute after 5 minutes. Pool pre-ping reconnects transparently (verified against a server that drops every connection), and connections are recycled after 240 s. The first request after a pause is slower: container start plus compute wake-up.
+* Free-plan limits are hard: 0.5 GB storage (writes fail when full), 100 CU-hours/month (compute suspends until the next cycle), 5 GB egress. Nothing is billed; the site would stop working instead. Watch the Neon dashboard.
+
+## Cost model
+
+Free allowances used (Google, verified against the official documentation on 2026-09-26): Cloud Run 2 M requests, 180,000 vCPU-seconds and 360,000 GiB-seconds per month with request-based billing; Cloud Build 2,500 build-minutes; Artifact Registry 0.5 GB; Secret Manager 6 active versions and 10,000 access operations; 1 GB outbound from North America.
+
+| Users (30% active daily, 4 chats + 0.3 research each) | Cloud Run | Neon | Groq | Total |
+|---|---|---|---|---|
+| 0 | $0 | $0 (suspended) | $0 | **$0** |
+| 10 | $0 | $0 | $0 | **$0** |
+| 50 | $0 | $0 | $0 (three free models share the load) | **$0** |
+| 100 | $0 | $0 | free limit is about reached; paid overflow roughly $0–5 | **$0–5** |
+
+These are estimates from stated assumptions, not measurements.
+
+**Where a charge could still come from**
+* **No hard cap on Google Cloud.** Budgets only send e-mails. The service is capped at one instance, which bounds the worst case, but a traffic flood on the public URL could still use paid request time. `gcp.sh budget` sets alerts at $0.50, $1 and $5.
+* **Artifact Registry** over 0.5 GB (about $0.10 per extra GB-month): delete old images.
+* **Cloud Build source bucket** and its logs: pennies at most.
+* **Secret Manager** over 6 active versions: keep one version per secret (the script does).
+* **Groq** is free with per-model limits (429 when exceeded, no billing); paid use needs a card.
+* Egress outside North America is not free.
+
+## Security posture (unchanged)
+
+The production start-up validator still applies: strong `SECRET_KEY`, real database credentials (not the development defaults), https origins, admin password strength, Stripe key/webhook secret/both prices present and well-formed, no simulated billing, rate limiting on. The container runs as a non-root user; secrets come from Secret Manager; the service account may only read secrets.
+
+* **Client IP and rate limits:** Cloud Run puts one Google front end in front of the container, hence `TRUSTED_PROXY_COUNT=1`. Sign in as admin and open `GET /api/admin/diagnostics/request`: `resolved_client_ip` must be your own public address.
+* **Rate limiting is per process.** With `max-instances 1` that is exactly right.
+* **Webhooks** are authenticated by signature; do not put the URL behind a login proxy.
+* **CPU is throttled outside requests** (request-based billing, required for the free tier). Work that runs after a response may be paused or lost; the application re-indexes anything missing at the next start, so search results are only delayed, never wrong.
 
 ## Post-deploy checks
 
 ```bash
-curl -fsS https://api.anatova.com/api/health/ready                       # {"status":"ready","database":"postgresql"}
-curl -fsSI https://anatova.com/ | grep -i -e content-security-policy -e strict-transport-security
-curl -fsS https://api.anatova.com/api/auth/me -o /dev/null -w "%{http_code}\n"   # 401 (no token)
+./deploy/gcp.sh verify
 ```
+Then in a browser on the public URL: register → sign in → ask a question (an answer with numbered citations) → Subscription page shows "Test mode" → Upgrade opens `checkout.stripe.com` → pay with a Stripe **test** card → the webhook (Stripe dashboard > Developers > Webhooks > your endpoint) shows 200 and the plan becomes PRO. Then `GET /api/admin/diagnostics/request` as admin. Cold start (first request after idle) should complete within about a minute.
 
-Then, in a browser: register → confirm the refresh cookie is `Secure; HttpOnly` with domain `.anatova.com` → ask a question → check a citation opens its source → admin: `GET /api/admin/diagnostics/request` (client IP) → admin: `/api/admin/ai/health`. Payments: run the sandbox checklist in `docs/PAYMENTS.md` before enabling.
+## Rollback, updates, cleanup
 
-## Monitoring and operations
+* Update: `./deploy/gcp.sh build && ./deploy/gcp.sh migrate && ./deploy/gcp.sh deploy` (migrations first; they are written to be backward compatible).
+* Roll back traffic: `gcloud run services update-traffic anatova --to-revisions=<previous>=100 --region us-central1`.
+* Remove everything: delete the Cloud Run service, the Artifact Registry repository and the secrets (or the whole project); delete the Neon project.
 
-* Logs are JSON on stdout with a `severity` field, request id and no secrets → Cloud Logging picks them up natively. Create log-based metrics/alerts for `severity>=ERROR`, `webhook` failures, and HTTP 5xx.
-* `GET /api/health/live` (process) and `/api/health/ready` (database) for uptime checks; `GET /api/metrics` (Prometheus text, bearer `METRICS_TOKEN`) for scraping.
-* Alert on: 5xx rate, p95 latency, Cloud SQL CPU/connections/disk, unprocessed `PaymentEvent` rows (`status != processed`), AI provider breaker-open events.
-* Roll back with `gcloud run services update-traffic anatova-api --to-revisions=<previous>=100`. Database rollbacks are forward-fixes; keep migrations backward compatible.
+## Upgrading to a paid architecture later
 
-## Troubleshooting
+When revenue justifies it: Cloud SQL (or a paid Neon plan) for the database with backups/PITR, `min-instances 1` and instance-based billing for warm starts and background work, a custom domain, hosted embeddings (`EMBEDDING_PROVIDER=gemini` or `openai`, then re-index) and Cloud Armor or a shared limiter when running more than one instance. None of that needs application changes beyond configuration.
 
-| Symptom | Likely cause |
-|---|---|
-| Container exits at start with `unsafe configuration` | The production validator; read the listed problems. |
-| `503` on `/api/health/ready` | Cloud SQL instance not attached (`--add-cloudsql-instances`), wrong `DATABASE_URL` socket path, or the service account lacks `cloudsql.client`. |
-| Every user shares one rate limit / audit rows show Google IPs | `TRUSTED_PROXY_COUNT` too low — use the diagnostics endpoint. |
-| Login works but the session is lost on reload (split topology) | `COOKIE_DOMAIN`/`SameSite`/`CORS_ORIGINS` mismatch, or the SPA was built without `VITE_API_BASE_URL`. |
-| Webhook `400`/`401` | Wrong signing secret for that endpoint, body modified by a proxy, or clock skew beyond the tolerance. |
-| Slow first upload/answer after deploy | Hosted embedding key missing → falling back to `local` hashing (works, lower quality). |
+## Local production-like stack (Docker Compose) and CI
 
-## What has and has not been verified
+`docker compose up --build` (see `docker-compose.yml`) starts PostgreSQL 16, migrates, and serves the app on http://localhost:8010 for evaluation. `.github/workflows/ci.yml` runs the tests, checks migrations on PostgreSQL and builds the image. **Neither has been run** (no Docker, no GitHub remote).
+
+## Verified and not verified
 
 | Item | Status |
 |---|---|
-| Migrations up/down/up + `alembic check` on PostgreSQL 16 (local) | **Verified** |
-| Backend (hermetic + PostgreSQL) and frontend test suites, production frontend build | **Verified** |
-| Production start-up validator, SSRF, headers, proxy handling (unit/API tests) | **Verified** |
-| `deploy/gcp.sh` (`bash -n`), `firebase.json` (JSON), `docker-compose.yml` and `ci.yml` (YAML), Dockerfile stage references | Syntax-checked only |
-| Docker image build, Compose run, CI run | **NOT RUN** — needs Docker / a GitHub remote |
-| Cloud SQL, Cloud Run, Secret Manager, domain mapping, Firebase Hosting, TLS, Cloud Armor | **NOT DEPLOYED** — needs a Google Cloud project and DNS control |
-| Stripe / Paddle sandbox calls, xAI, Tavily/Brave | **NOT LIVE TESTED** — need the respective credentials |
+| Migrations `0001`→`0005` from an empty database via the script's own `migrate` command (bare `postgresql://` URL): 41 tables, `alembic check` clean, seed loaded | **Verified** (local PostgreSQL 16, scratch schema) |
+| `postgresql://` URL handling, direct vs pooled connection options, reconnect after every connection is dropped | **Verified** (unit tests and a real PostgreSQL) |
+| Production start-up inside an image-like layout with a clean Python 3.13 environment: complete config boots, bad configs are refused | **Verified** |
+| `deploy/gcp.sh` logic against a fake `gcloud`: 6 secrets, no secret value in any command, min 0 / max 1, no paid resources | **Verified** (fake `gcloud` only) |
+| `deploy/stripe_webhook.py`: refuses live keys, no duplicates, never prints the key or secret | **Verified** (tests with a fake Stripe) |
+| Neon itself: TLS, wake-up time, direct endpoint acceptance of the startup option | **NOT VERIFIED** — needs your Neon database (`./deploy/gcp.sh neon`) |
+| Docker image build, Cloud Build, Cloud Run start, Secret Manager, HTTPS on `run.app`, the Stripe webhook against the public URL | **NOT DEPLOYED** |

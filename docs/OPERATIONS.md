@@ -33,7 +33,7 @@ All settings are environment variables (or `.env` at the repository root). `.env
 4. `npm run build`; the backend serves `frontend/dist` itself, or serve it from the proxy and route `/api` to uvicorn. Run uvicorn with several workers (`--workers N`); rate-limit buckets are per process, so put a shared limiter at the proxy for multi-worker deployments.
 5. Put provider keys in the secret store of your platform, not in files. Rotate any key that was ever shared in chat or a ticket.
 6. Payments: follow the sandbox checklist in docs/PAYMENTS.md and only then switch the provider to live keys; `PAYMENTS_MODE=simulated` is refused in production.
-7. Containers, Cloud Run, Cloud SQL, domains: docs/DEPLOYMENT.md.
+7. Containers, Cloud Run, Neon, costs: docs/DEPLOYMENT.md (the deployment is designed to cost $0 until you have revenue).
 
 ## Database
 

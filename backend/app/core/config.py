@@ -5,10 +5,21 @@ import secrets
 from functools import lru_cache
 from pathlib import Path
 
-from pydantic import Field
+from pydantic import Field, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 logger = logging.getLogger("anatova")
+
+
+def normalize_database_url(url: str) -> str:
+    """Managed PostgreSQL providers (Neon, Supabase, Heroku ...) hand out `postgres://` or `postgresql://` URLs. SQLAlchemy would then look
+    for the psycopg2 driver, which is not installed, so name the psycopg 3 driver explicitly. URLs that already name a driver are unchanged."""
+    u = url.strip()
+    for prefix in ("postgresql://", "postgres://"):
+        if u.startswith(prefix):
+            return "postgresql+psycopg://" + u[len(prefix):]
+    return u
+
 
 ROOT_DIR = Path(__file__).resolve().parents[3]
 BACKEND_DIR = ROOT_DIR / "backend"
@@ -183,6 +194,11 @@ class Settings(BaseSettings):
     @property
     def is_production(self) -> bool:
         return self.ENVIRONMENT.lower() == "production"
+
+    @field_validator("DATABASE_URL", "VECTOR_DATABASE_URL")
+    @classmethod
+    def _driver_prefix(cls, v: str) -> str:
+        return normalize_database_url(v)
 
     @property
     def is_test(self) -> bool:

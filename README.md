@@ -7,7 +7,7 @@ Evidence-grounded AI medical learning platform. A tutor that answers with **insp
 * **AI** provider abstraction: xAI Grok, Groq, Gemini, OpenAI, Anthropic, Ollama - automatic model discovery, role-based routing, circuit breakers, graceful fallback to an extractive answer
 * **Retrieval** hybrid BM25 + vector search over a local knowledge base, plus live PubMed, Europe PMC, OpenAlex and WHO IRIS; multilingual (EN/DE/RU/AR) trusted-source registry, 7-factor source ranking, evidence classification, citation validation, conflict detection, full provenance (answer -> citation -> passage -> document -> source)
 * **Billing** FREE / PRO / PREMIUM enforced by the backend; provider-agnostic payments (Stripe or Paddle, chosen by `PAYMENT_PROVIDER`) where signed webhooks are the only source of truth for entitlements
-* **Operations** production start-up validator, JSON logs, health/readiness/metrics, Dockerfile, Compose, CI workflow, Cloud Run + Cloud SQL deployment script
+* **Operations** production start-up validator, JSON logs, health/readiness/metrics, Dockerfile, Compose, CI workflow, $0-first Cloud Run + Neon deployment script
 
 > ANATOVA is an educational tool. It is not a medical device and does not give individual medical advice.
 
@@ -83,7 +83,7 @@ For e2e, start the stack with a higher auth rate limit (20 auth calls/min/IP by 
 * [docs/API.md](docs/API.md) - all 153 endpoints (generated)
 * [docs/TESTING.md](docs/TESTING.md) - test layers, evaluation methodology and measured results
 * [docs/OPERATIONS.md](docs/OPERATIONS.md) - configuration reference, production notes, backup, troubleshooting
-* [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) - Docker, Cloud Run + Cloud SQL + Firebase Hosting, domain, migrations, what is and is not verified
+* [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) - $0-first deployment (Cloud Run scale-to-zero + Neon Free + Groq free tier), costs, migrations, what is and is not verified
 * [docs/PAYMENTS.md](docs/PAYMENTS.md) - Stripe/Paddle setup, webhook security, subscription lifecycle, sandbox checklist
 * [docs/MEDICAL_SOURCES.md](docs/MEDICAL_SOURCES.md) - multilingual source policy, authority tiers, ranking, provenance
 

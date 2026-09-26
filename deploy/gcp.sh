@@ -1,132 +1,192 @@
 #!/usr/bin/env bash
-# ANATOVA 2.0 -> Google Cloud: Cloud Run (API) + Cloud SQL for PostgreSQL + Secret Manager + Firebase Hosting (static frontend / CDN).
+# ANATOVA 2.0 -> Google Cloud, $0-first.
 #
-# NOT EXECUTED during development: no Google Cloud project, credentials, Docker or gcloud were available. Read it, run it step by step
-# (`./deploy/gcp.sh setup`, `secrets`, `build`, `migrate`, `deploy`, `domain`, `frontend`) and verify each result. See docs/DEPLOYMENT.md.
+#   ONE Cloud Run service (API + built web app, same origin, scale to zero, at most 1 instance)
+#   + Neon Free PostgreSQL (external; https://neon.com, no Cloud SQL)
+#   + Secret Manager (6 secrets = the free allowance) + Artifact Registry + Cloud Build (free allowances)
+#   + the free https://<service>-<project-number>.<region>.run.app address (no custom domain, no Firebase).
 #
-# Requirements: gcloud (authenticated, project selected), Docker or Cloud Build, Node 22 + firebase-tools for the frontend.
+# NOT EXECUTED YET: nothing in this script has run against a Google Cloud project. Read docs/DEPLOYMENT.md first.
+# Secret values are never put on a command line: they are read from environment variables and piped to Secret Manager.
+#
+# Order:  neon (check) -> setup -> webhook -> secrets -> build -> migrate -> deploy -> verify        (or: all)
+# Values come from the environment or from the git-ignored file .env.deploy (NEON_DATABASE_URL, STRIPE_SECRET_KEY, STRIPE_PRICE_PRO, STRIPE_PRICE_PREMIUM,
+# GROQ_API_KEY, ADMIN_EMAIL, ADMIN_PASSWORD, optional NCBI_EMAIL, BILLING_ACCOUNT).
 set -euo pipefail
 
 # ------------------------------------------------------------------ configuration (override through the environment)
 PROJECT="${PROJECT:?set PROJECT to your Google Cloud project id}"
-REGION="${REGION:-europe-west1}"
-DOMAIN="${DOMAIN:-anatova.com}"                 # public domain; the app is served from https://$DOMAIN and the API from https://api.$DOMAIN
-API_HOST="${API_HOST:-api.$DOMAIN}"
-APP_URL="${APP_URL:-https://$DOMAIN}"
-SERVICE="${SERVICE:-anatova-api}"
-JOB="${JOB:-anatova-migrate}"
+REGION="${REGION:-us-central1}"                 # US region: the always-free egress / storage allowances only apply to North America
+SERVICE="${SERVICE:-anatova}"
 REPO="${REPO:-anatova}"
-SQL_INSTANCE="${SQL_INSTANCE:-anatova-pg}"
-SQL_TIER="${SQL_TIER:-db-custom-1-3840}"        # 1 vCPU / 3.75 GB; raise for production load
-DB_NAME="${DB_NAME:-anatova}"
-DB_USER="${DB_USER:-anatova_app}"
+RUNTIME_SA_NAME="anatova-run"
+# Cost guard rails. Deliberately not overridable: more instances or a warm instance would leave the free tier.
+MIN_INSTANCES=0
+MAX_INSTANCES=1
+MEMORY="${MEMORY:-512Mi}"                       # measured: ~110 MB idle, ~135 MB after chats; raise to 1Gi if you ingest large PDFs
+CONCURRENCY="${CONCURRENCY:-20}"
 IMAGE="${IMAGE:-$REGION-docker.pkg.dev/$PROJECT/$REPO/anatova:$(git rev-parse --short HEAD 2>/dev/null || echo latest)}"
-SQL_CONN="$PROJECT:$REGION:$SQL_INSTANCE"
-MAX_INSTANCES="${MAX_INSTANCES:-5}"
-# connections per instance = DB_POOL_SIZE + DB_MAX_OVERFLOW; MAX_INSTANCES x that must stay below the Cloud SQL max_connections
-DB_POOL_SIZE="${DB_POOL_SIZE:-4}"; DB_MAX_OVERFLOW="${DB_MAX_OVERFLOW:-4}"
-AI_SECRETS=(XAI_API_KEY GROQ_API_KEY GEMINI_API_KEY OPENAI_API_KEY ANTHROPIC_API_KEY TAVILY_API_KEY BRAVE_API_KEY NCBI_API_KEY OPENALEX_API_KEY
-            STRIPE_SECRET_KEY STRIPE_WEBHOOK_SECRET PADDLE_API_KEY PADDLE_WEBHOOK_SECRET ADMIN_PASSWORD METRICS_TOKEN)
+# Neon: connections per process = DB_POOL_SIZE + DB_MAX_OVERFLOW (one instance only)
+DB_POOL_SIZE="${DB_POOL_SIZE:-3}"; DB_MAX_OVERFLOW="${DB_MAX_OVERFLOW:-3}"
+DB_POOL_RECYCLE_SECONDS=240                     # Neon suspends idle compute after 5 minutes; do not keep connections longer than that
+
+# Exactly 6 secrets = Secret Manager's free allowance of active versions.  name inside Cloud Run -> secret id
+declare -A SECRET_ID=(
+  [DATABASE_URL]=anatova-database-url [SECRET_KEY]=anatova-secret-key [STRIPE_SECRET_KEY]=anatova-stripe-secret-key
+  [STRIPE_WEBHOOK_SECRET]=anatova-stripe-webhook-secret [GROQ_API_KEY]=anatova-groq-api-key [ADMIN_PASSWORD]=anatova-admin-password
+)
+# Environment variable each value is read from (NEON_DATABASE_URL = the *direct* Neon connection string)
+declare -A SECRET_SOURCE=(
+  [DATABASE_URL]=NEON_DATABASE_URL [STRIPE_SECRET_KEY]=STRIPE_SECRET_KEY [GROQ_API_KEY]=GROQ_API_KEY [ADMIN_PASSWORD]=ADMIN_PASSWORD
+)
+
+# Optional git-ignored file (default .env.deploy) with NAME=value lines, so secrets never have to be typed or pasted. Only these names are read;
+# nothing is evaluated by the shell, values already exported in the environment win.
+load_deploy_env() {
+  local f="${DEPLOY_ENV_FILE:-.env.deploy}" line name val cr=$'\r'
+  [ -f "$f" ] || return 0
+  while IFS= read -r line || [ -n "$line" ]; do
+    line="${line%"$cr"}"
+    case "$line" in ''|'#'*) continue;; esac
+    name="${line%%=*}"; val="${line#*=}"
+    if [[ "$val" == \"*\" || "$val" == \'*\' ]]; then val="${val:1:${#val}-2}"; fi   # strip one pair of surrounding quotes
+    case "$name" in
+      NEON_DATABASE_URL|STRIPE_SECRET_KEY|STRIPE_PRICE_PRO|STRIPE_PRICE_PREMIUM|GROQ_API_KEY|ADMIN_EMAIL|ADMIN_PASSWORD|NCBI_EMAIL|BILLING_ACCOUNT)
+        [ -n "${!name:-}" ] || export "$name=$val" ;;
+    esac
+  done < "$f"
+}
+load_deploy_env
 
 say() { printf '\n==> %s\n' "$*"; }
+die() { printf 'ERROR: %s\n' "$*" >&2; exit 1; }
 secret_exists() { gcloud secrets describe "$1" --project "$PROJECT" >/dev/null 2>&1; }
-put_secret() {  # put_secret NAME VALUE  (value is piped, never printed or put on a command line)
-  if secret_exists "$1"; then printf '%s' "$2" | gcloud secrets versions add "$1" --project "$PROJECT" --data-file=- >/dev/null
-  else printf '%s' "$2" | gcloud secrets create "$1" --project "$PROJECT" --replication-policy=automatic --data-file=- >/dev/null; fi
+project_number() { gcloud projects describe "$PROJECT" --format='value(projectNumber)'; }
+app_url() { echo "${APP_URL:-https://$SERVICE-$(project_number).$REGION.run.app}"; }   # deterministic Cloud Run URL, needed at first boot
+
+put_secret() {  # put_secret SECRET_ID VALUE  (value is piped, never printed); older versions are destroyed
+  local id="$1" value="$2" latest v
+  if secret_exists "$id"; then printf '%s' "$value" | gcloud secrets versions add "$id" --project "$PROJECT" --data-file=- >/dev/null
+  else printf '%s' "$value" | gcloud secrets create "$id" --project "$PROJECT" --replication-policy=automatic --data-file=- >/dev/null; fi
+  # exactly one active version per secret, otherwise the free allowance of 6 active versions is exceeded
+  latest="$(gcloud secrets versions list "$id" --project "$PROJECT" --filter='state=enabled' --sort-by='~createTime' --limit=1 --format='value(name)')"
+  for v in $(gcloud secrets versions list "$id" --project "$PROJECT" --filter='state=enabled' --format='value(name)'); do
+    [ "$v" = "$latest" ] || gcloud secrets versions destroy "$v" --secret "$id" --project "$PROJECT" --quiet >/dev/null
+  done
 }
 
+neon_direct_check() {  # migrations and the startup statement timeout need Neon's *direct* endpoint, not the "-pooler" host
+  local url="${NEON_DATABASE_URL:?export NEON_DATABASE_URL (Neon dashboard > Connect > untick 'Connection pooling' > copy the string)}"
+  case "$url" in *-pooler.*) die "NEON_DATABASE_URL is a pooled (-pooler) connection string; use the direct one (migrations and the statement timeout need session state).";; esac
+  case "$url" in postgresql://*|postgres://*|postgresql+psycopg://*) ;; *) die "NEON_DATABASE_URL does not look like a PostgreSQL connection string";; esac
+}
+
+backend_python() {  # absolute path of the backend virtualenv's python (or a system python)
+  local p; for p in backend/.venv/Scripts/python.exe backend/.venv/bin/python; do [ -x "$p" ] && { echo "$(pwd)/$p"; return; }; done
+  command -v python3 || command -v python
+}
+
+# ------------------------------------------------------------------ commands
 cmd_setup() {
-  say "Enabling APIs"
-  gcloud services enable run.googleapis.com sqladmin.googleapis.com secretmanager.googleapis.com artifactregistry.googleapis.com cloudbuild.googleapis.com --project "$PROJECT"
+  say "Enabling APIs (all have free allowances; none is billed by itself)"
+  gcloud services enable run.googleapis.com cloudbuild.googleapis.com artifactregistry.googleapis.com secretmanager.googleapis.com iam.googleapis.com cloudresourcemanager.googleapis.com --project "$PROJECT"
   say "Artifact Registry repository"
   gcloud artifacts repositories describe "$REPO" --location "$REGION" --project "$PROJECT" >/dev/null 2>&1 || \
     gcloud artifacts repositories create "$REPO" --repository-format=docker --location "$REGION" --project "$PROJECT"
-  say "Cloud SQL (PostgreSQL 16, private backups + point-in-time recovery)"
-  if ! gcloud sql instances describe "$SQL_INSTANCE" --project "$PROJECT" >/dev/null 2>&1; then
-    gcloud sql instances create "$SQL_INSTANCE" --database-version=POSTGRES_16 --tier "$SQL_TIER" --region "$REGION" --project "$PROJECT" \
-      --storage-auto-increase --backup-start-time=03:00 --enable-point-in-time-recovery --retained-backups-count=14 --availability-type=zonal \
-      --database-flags=log_min_duration_statement=1000
-  fi
-  gcloud sql databases describe "$DB_NAME" --instance "$SQL_INSTANCE" --project "$PROJECT" >/dev/null 2>&1 || gcloud sql databases create "$DB_NAME" --instance "$SQL_INSTANCE" --project "$PROJECT"
-  if ! secret_exists anatova-database-url; then
-    local pw; pw="$(python3 -c 'import secrets; print(secrets.token_urlsafe(32))')"
-    gcloud sql users create "$DB_USER" --instance "$SQL_INSTANCE" --password "$pw" --project "$PROJECT" >/dev/null
-    put_secret anatova-database-url "postgresql+psycopg://$DB_USER:$pw@/$DB_NAME?host=/cloudsql/$SQL_CONN"
-    echo "Created database user and the anatova-database-url secret."
-  fi
-  say "Runtime service account"
-  local sa="anatova-run@$PROJECT.iam.gserviceaccount.com"
-  gcloud iam service-accounts describe "$sa" --project "$PROJECT" >/dev/null 2>&1 || gcloud iam service-accounts create anatova-run --display-name "ANATOVA Cloud Run" --project "$PROJECT"
-  for role in roles/cloudsql.client roles/secretmanager.secretAccessor; do
-    gcloud projects add-iam-policy-binding "$PROJECT" --member "serviceAccount:$sa" --role "$role" --condition=None >/dev/null
-  done
+  say "Runtime service account (may only read this project's secrets; there is no database role: the database is Neon)"
+  local sa="$RUNTIME_SA_NAME@$PROJECT.iam.gserviceaccount.com"
+  gcloud iam service-accounts describe "$sa" --project "$PROJECT" >/dev/null 2>&1 || gcloud iam service-accounts create "$RUNTIME_SA_NAME" --display-name "ANATOVA Cloud Run" --project "$PROJECT"
+  gcloud projects add-iam-policy-binding "$PROJECT" --member "serviceAccount:$sa" --role roles/secretmanager.secretAccessor --condition=None >/dev/null
+  echo "The public URL of the service will be: $(app_url)"
+}
+
+cmd_webhook() {
+  say "Stripe TEST-mode webhook endpoint for $(app_url)/api/billing/webhook/stripe (its signing secret goes straight into Secret Manager)"
+  : "${STRIPE_SECRET_KEY:?export STRIPE_SECRET_KEY (a sk_test_ key)}"
+  local py secret; py="$(backend_python)"
+  secret="$("$py" deploy/stripe_webhook.py create --url "$(app_url)/api/billing/webhook/stripe")"
+  [ -n "$secret" ] || die "no signing secret was returned"
+  put_secret "${SECRET_ID[STRIPE_WEBHOOK_SECRET]}" "$secret"
+  secret=""
+  echo "Stored ${SECRET_ID[STRIPE_WEBHOOK_SECRET]} (value not shown)."
 }
 
 cmd_secrets() {
-  say "Secret Manager (values are read from the environment; nothing is echoed)"
-  secret_exists anatova-secret-key || put_secret anatova-secret-key "$(python3 -c 'import secrets; print(secrets.token_urlsafe(64))')"
-  for name in "${AI_SECRETS[@]}"; do
-    if [ -n "${!name:-}" ]; then put_secret "anatova-$(echo "$name" | tr '[:upper:]_' '[:lower:]-')" "${!name}"; echo "  stored $name"; fi
+  say "Secret Manager: 6 secrets, values read from the environment, nothing echoed"
+  neon_direct_check
+  secret_exists "${SECRET_ID[SECRET_KEY]}" || put_secret "${SECRET_ID[SECRET_KEY]}" "$( (python3 -c 'import secrets; print(secrets.token_urlsafe(64))' 2>/dev/null) || python -c 'import secrets; print(secrets.token_urlsafe(64))')"
+  local name src
+  for name in "${!SECRET_SOURCE[@]}"; do
+    src="${SECRET_SOURCE[$name]}"
+    if [ -n "${!src:-}" ]; then put_secret "${SECRET_ID[$name]}" "${!src}"; echo "  stored ${SECRET_ID[$name]}"
+    elif ! secret_exists "${SECRET_ID[$name]}"; then die "missing: export $src (needed for ${SECRET_ID[$name]})"; fi
   done
-  echo "Set any missing key later with:  printf '%s' \"\$VALUE\" | gcloud secrets versions add anatova-<name> --data-file=-"
+  secret_exists "${SECRET_ID[STRIPE_WEBHOOK_SECRET]}" || die "missing ${SECRET_ID[STRIPE_WEBHOOK_SECRET]}: run '$0 webhook' first"
 }
 
 cmd_build() {
-  say "Building $IMAGE with Cloud Build (the SPA is baked for a same-origin deployment; use the 'frontend' command for the CDN)"
+  say "Building $IMAGE with Cloud Build (same-origin web app: VITE_API_BASE_URL stays empty)"
   gcloud builds submit --project "$PROJECT" --tag "$IMAGE" .
 }
 
+cmd_neon() {
+  say "Neon connection check (direct endpoint, TLS, statement timeout, cold connect, reconnect after all connections drop)"
+  neon_direct_check
+  "$(backend_python)" deploy/neon_check.py
+}
+
 cmd_migrate() {
-  say "Cloud Run job: alembic upgrade head + reference content (run BEFORE every deploy that changes the schema)"
-  local sa="anatova-run@$PROJECT.iam.gserviceaccount.com"
-  local verb=create; gcloud run jobs describe "$JOB" --region "$REGION" --project "$PROJECT" >/dev/null 2>&1 && verb=update
-  gcloud run jobs "$verb" "$JOB" --image "$IMAGE" --region "$REGION" --project "$PROJECT" --service-account "$sa" \
-    --set-cloudsql-instances "$SQL_CONN" --set-secrets "DATABASE_URL=anatova-database-url:latest,SECRET_KEY=anatova-secret-key:latest" \
-    --set-env-vars "^;^ENVIRONMENT=production;FRONTEND_URL=$APP_URL;BACKEND_URL=https://$API_HOST;CORS_ORIGINS=$APP_URL,https://www.$DOMAIN" \
-    --command sh --args "-c,alembic upgrade head && python -m app.seed" --max-retries 0 --task-timeout 600
-  gcloud run jobs execute "$JOB" --region "$REGION" --project "$PROJECT" --wait
+  say "Schema migration + reference content, run FROM THIS MACHINE against Neon (no Cloud Run job, so nothing extra is billed)"
+  neon_direct_check
+  local py; py="$(backend_python)"
+  "$py" deploy/neon_check.py
+  ( cd backend
+    export DATABASE_URL="$NEON_DATABASE_URL" ENVIRONMENT=development   # the environment beats .env; development: the runtime-only production settings are not needed here
+    "$py" -m alembic upgrade head
+    "$py" -m alembic check
+    "$py" -m app.seed )
+  echo "Neon schema is at head and matches the models."
 }
 
 cmd_deploy() {
-  say "Deploying $SERVICE"
-  local sa="anatova-run@$PROJECT.iam.gserviceaccount.com" secrets="DATABASE_URL=anatova-database-url:latest,SECRET_KEY=anatova-secret-key:latest"
-  for name in "${AI_SECRETS[@]}"; do
-    secret_exists "anatova-$(echo "$name" | tr '[:upper:]_' '[:lower:]-')" && secrets="$secrets,$name=anatova-$(echo "$name" | tr '[:upper:]_' '[:lower:]-'):latest"
-  done
+  local url; url="$(app_url)"
+  [ -n "${STRIPE_PRICE_PRO:-}" ] && [ -n "${STRIPE_PRICE_PREMIUM:-}" ] || die "export STRIPE_PRICE_PRO and STRIPE_PRICE_PREMIUM (Stripe TEST price ids)"
+  [ -n "${ADMIN_EMAIL:-}" ] || die "export ADMIN_EMAIL (first administrator)"
+  say "Deploying $SERVICE: min-instances=$MIN_INSTANCES max-instances=$MAX_INSTANCES, CPU throttled outside requests, $MEMORY, $REGION"
+  local sa="$RUNTIME_SA_NAME@$PROJECT.iam.gserviceaccount.com" secrets="" name
+  for name in "${!SECRET_ID[@]}"; do secrets="$secrets${secrets:+,}$name=${SECRET_ID[$name]}:latest"; done
   local env="ENVIRONMENT=production;LOG_FORMAT=json;LOG_LEVEL=INFO;STORE_UPLOADED_FILES=false;AUTO_CREATE_TABLES=false"
-  env="$env;FRONTEND_URL=$APP_URL;BACKEND_URL=https://$API_HOST;CORS_ORIGINS=$APP_URL,https://www.$DOMAIN"
-  env="$env;TRUSTED_PROXY_COUNT=${TRUSTED_PROXY_COUNT:-1};DB_POOL_SIZE=$DB_POOL_SIZE;DB_MAX_OVERFLOW=$DB_MAX_OVERFLOW"
-  env="$env;OLLAMA_BASE_URL=;PAYMENTS_MODE=disabled;PAYMENT_PROVIDER=${PAYMENT_PROVIDER:-}"
-  env="$env;STRIPE_PRICE_PRO=${STRIPE_PRICE_PRO:-};STRIPE_PRICE_PREMIUM=${STRIPE_PRICE_PREMIUM:-};PADDLE_PRICE_PRO=${PADDLE_PRICE_PRO:-};PADDLE_PRICE_PREMIUM=${PADDLE_PRICE_PREMIUM:-}"
-  env="$env;PADDLE_ENVIRONMENT=${PADDLE_ENVIRONMENT:-sandbox};EMBEDDING_PROVIDER=${EMBEDDING_PROVIDER:-local}"
-  env="$env;ADMIN_EMAIL=${ADMIN_EMAIL:-};SEARCH_PROVIDER=${SEARCH_PROVIDER:-pubmed};NCBI_EMAIL=${NCBI_EMAIL:-}"
-  # --no-cpu-throttling: background embedding/indexing threads keep running between requests. --min-instances 1: no cold start for chat.
+  env="$env;FRONTEND_URL=$url;BACKEND_URL=$url;CORS_ORIGINS=$url;TRUSTED_PROXY_COUNT=1"
+  env="$env;DB_POOL_SIZE=$DB_POOL_SIZE;DB_MAX_OVERFLOW=$DB_MAX_OVERFLOW;DB_POOL_RECYCLE_SECONDS=$DB_POOL_RECYCLE_SECONDS"
+  env="$env;OLLAMA_BASE_URL=;EMBEDDING_PROVIDER=local;AI_FALLBACK_ORDER=groq;SEARCH_PROVIDER=pubmed;NCBI_EMAIL=${NCBI_EMAIL:-}"
+  env="$env;PAYMENTS_MODE=disabled;PAYMENT_PROVIDER=stripe;STRIPE_PRICE_PRO=$STRIPE_PRICE_PRO;STRIPE_PRICE_PREMIUM=$STRIPE_PRICE_PREMIUM;ADMIN_EMAIL=$ADMIN_EMAIL"
   gcloud run deploy "$SERVICE" --image "$IMAGE" --region "$REGION" --project "$PROJECT" --service-account "$sa" --allow-unauthenticated \
-    --port 8080 --cpu 1 --memory 2Gi --cpu-boost --no-cpu-throttling --min-instances 1 --max-instances "$MAX_INSTANCES" --concurrency 40 --timeout 300 \
-    --add-cloudsql-instances "$SQL_CONN" --set-secrets "$secrets" --set-env-vars "^;^$env"
-  gcloud run services describe "$SERVICE" --region "$REGION" --project "$PROJECT" --format='value(status.url)'
+    --port 8080 --cpu 1 --memory "$MEMORY" --cpu-throttling --min-instances "$MIN_INSTANCES" --max-instances "$MAX_INSTANCES" --concurrency "$CONCURRENCY" --timeout 300 \
+    --set-secrets "$secrets" --set-env-vars "^;^$env"
+  local actual; actual="$(gcloud run services describe "$SERVICE" --region "$REGION" --project "$PROJECT" --format='value(status.url)')"
+  echo "Service URL: $actual"
+  [ "$actual" = "$url" ] || die "the service URL differs from the one configured at boot ($url). Re-run: APP_URL=$actual $0 deploy   (and recreate the Stripe webhook for that URL)"
 }
 
-cmd_domain() {
-  say "Custom domain for the API (then add the DNS records printed below at your DNS provider; HTTPS certificates are automatic)"
-  gcloud beta run domain-mappings create --service "$SERVICE" --domain "$API_HOST" --region "$REGION" --project "$PROJECT" || true
-  gcloud beta run domain-mappings describe --domain "$API_HOST" --region "$REGION" --project "$PROJECT" --format='yaml(status.resourceRecords)'
-}
-
-cmd_frontend() {
-  say "Building the SPA for the API at https://$API_HOST and deploying it to Firebase Hosting (CDN, automatic HTTPS)"
-  ( cd frontend && npm ci --no-audit --no-fund && VITE_API_BASE_URL="https://$API_HOST" npm run build && npx firebase-tools deploy --only hosting --project "$PROJECT" )
+cmd_budget() {
+  say "Budget alerts (email only: Google budgets do NOT stop spending). Needs BILLING_ACCOUNT (see: gcloud billing accounts list)"
+  : "${BILLING_ACCOUNT:?export BILLING_ACCOUNT=XXXXXX-XXXXXX-XXXXXX}"
+  gcloud services enable billingbudgets.googleapis.com --project "$PROJECT"
+  gcloud billing budgets create --billing-account "$BILLING_ACCOUNT" --display-name "anatova-guard" --budget-amount 1USD \
+    --filter-projects "projects/$PROJECT" --threshold-rule percent=0.5 --threshold-rule percent=1.0 --threshold-rule percent=5.0
 }
 
 cmd_verify() {
-  say "Smoke test"
-  curl -fsS "https://$API_HOST/api/health/ready" && echo
-  curl -fsS -o /dev/null -w "frontend HTTP %{http_code}\n" "$APP_URL/"
-  curl -fsSI "$APP_URL/" | grep -i "content-security-policy\|strict-transport-security" || true
+  local url; url="$(app_url)"
+  say "Smoke test of $url (the first request after idle wakes the container and Neon: allow up to a minute)"
+  curl -fsS --max-time 90 "$url/api/health/ready" && echo
+  curl -fsS --max-time 30 -o /dev/null -w "web app HTTP %{http_code}\n" "$url/"
+  curl -fsSI --max-time 30 "$url/" | grep -iE "content-security-policy|strict-transport-security" || true
+  curl -sS --max-time 30 -o /dev/null -w "webhook without a signature (expect 400) HTTP %{http_code}\n" -X POST -d '{}' "$url/api/billing/webhook/stripe"
 }
 
 case "${1:-}" in
-  setup) cmd_setup ;; secrets) cmd_secrets ;; build) cmd_build ;; migrate) cmd_migrate ;; deploy) cmd_deploy ;; domain) cmd_domain ;; frontend) cmd_frontend ;; verify) cmd_verify ;;
-  all) cmd_setup; cmd_secrets; cmd_build; cmd_migrate; cmd_deploy; cmd_domain ;;
-  *) echo "usage: PROJECT=<id> $0 {setup|secrets|build|migrate|deploy|domain|frontend|verify|all}"; exit 2 ;;
+  setup) cmd_setup ;; webhook) cmd_webhook ;; secrets) cmd_secrets ;; build) cmd_build ;; neon) cmd_neon ;; migrate) cmd_migrate ;; deploy) cmd_deploy ;; budget) cmd_budget ;; verify) cmd_verify ;;
+  all) cmd_setup; cmd_webhook; cmd_secrets; cmd_build; cmd_migrate; cmd_deploy; cmd_verify ;;
+  *) echo "usage: PROJECT=<id> $0 {setup|neon|webhook|secrets|build|migrate|deploy|budget|verify|all}"; exit 2 ;;
 esac

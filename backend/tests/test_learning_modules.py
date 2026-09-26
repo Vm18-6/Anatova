@@ -301,7 +301,7 @@ def test_study_plan_generation_targets_and_weak_area_weighting(client, premium):
     assert {"study", "questions", "flashcards", "revision", "mock"} <= kinds
     assert all(date.fromisoformat(t["day"]) < exam for t in plan["tasks"]) and len(s["weekly"]) == 6
     day1 = [t for t in plan["tasks"] if t["day"] == date.today().isoformat()]
-    assert sum(t["minutes"] for t in day1) in range(170, 300)
+    assert sum(t["minutes"] for t in day1) in range(170, 301)  # 3 h on a weekday, 5 h (=300) on a weekend day: the test must not depend on the weekday it runs on
     assert any(":" in t["title"] and t["kind"] == "study" for t in plan["tasks"])  # concrete topic titles from the curriculum
 
 
