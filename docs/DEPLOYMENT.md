@@ -41,7 +41,7 @@ export PROJECT=<your-project-id>             # REGION defaults to us-central1
 ./deploy/gcp.sh project   # once: DRY RUN by default; CONFIRM_CREATE_PROJECT=yes creates the dedicated project and links billing (nothing else)
 ./deploy/gcp.sh setup     # enables the APIs, creates the Artifact Registry repository and the runtime service account
 ./deploy/gcp.sh webhook   # creates the Stripe TEST webhook endpoint for the predicted URL; its signing secret goes straight into Secret Manager
-./deploy/gcp.sh secrets   # stores the 6 secrets
+./deploy/gcp.sh secrets   # stores the 6 secrets (ALLOW_MISSING_WEBHOOK_SECRET=yes stores the other five first; deploy still refuses to run without the sixth)
 ./deploy/gcp.sh build     # Cloud Build -> Artifact Registry
 ./deploy/gcp.sh migrate   # (no Google project needed) alembic upgrade head + check + seed FROM YOUR MACHINE against Neon, then verifies the result, BEFORE the app is public
 ./deploy/gcp.sh neon-verify   # read-only re-check of the migrated database: revision = head, all 41 tables, no drift, seed content, reconnect
@@ -65,7 +65,9 @@ The Cloud Run URL is deterministic (`https://<service>-<project-number>.<region>
 | `anatova-groq-api-key` | `GROQ_API_KEY` |
 | `anatova-admin-password` | `ADMIN_PASSWORD` |
 
-Older versions are destroyed after each update, otherwise a rotation would exceed the 6 free versions.
+Older versions are destroyed after each update, otherwise a rotation would exceed the 6 free versions (Secret Manager counts *enabled and disabled* versions as active; destroyed ones are free).
+
+**Where the values come from.** `.env.deploy` wins over an ambient environment variable of the same name (an unrelated `GROQ_API_KEY` left in a Windows environment was once uploaded by mistake because the old rule was the other way round); the script reports the *names* that differ, never the values. The admin login of the deployed site is separate from the development one: a generated e-mail on the reserved `.example` domain and a generated 24-character password, both only in `.env.deploy` and Secret Manager.
 
 ### Plain environment variables set on the service
 `ENVIRONMENT=production`, `LOG_FORMAT=json`, `STORE_UPLOADED_FILES=false`, `AUTO_CREATE_TABLES=false`, `FRONTEND_URL` / `BACKEND_URL` / `CORS_ORIGINS` (the service URL), `TRUSTED_PROXY_COUNT=1`, `DB_POOL_SIZE=3`, `DB_MAX_OVERFLOW=3`, `DB_POOL_RECYCLE_SECONDS=240`, `OLLAMA_BASE_URL=` (empty), `EMBEDDING_PROVIDER=local`, `AI_FALLBACK_ORDER=groq`, `SEARCH_PROVIDER=pubmed`, `PAYMENTS_MODE=disabled`, `PAYMENT_PROVIDER=stripe`, `STRIPE_PRICE_PRO`, `STRIPE_PRICE_PREMIUM`, `ADMIN_EMAIL`, `NCBI_EMAIL`.

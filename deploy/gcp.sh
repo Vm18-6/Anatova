@@ -15,7 +15,8 @@
 set -euo pipefail
 
 # Optional git-ignored file (default .env.deploy) with NAME=value lines, so secrets never have to be typed or pasted. Only these names are read;
-# nothing is evaluated by the shell, values already exported in the environment win.
+# nothing is evaluated by the shell. A non-empty value in the file WINS over an ambient environment variable of the same name (an unrelated
+# variable from another project must never be deployed by accident); the names that differ are reported, never the values.
 load_deploy_env() {
   local f="${DEPLOY_ENV_FILE:-.env.deploy}" line name val cr=$'\r'
   [ -f "$f" ] || return 0
@@ -26,7 +27,9 @@ load_deploy_env() {
     if [[ "$val" == \"*\" || "$val" == \'*\' ]]; then val="${val:1:${#val}-2}"; fi   # strip one pair of surrounding quotes
     case "$name" in
       PROJECT|NEON_DATABASE_URL|STRIPE_SECRET_KEY|STRIPE_PRICE_PRO|STRIPE_PRICE_PREMIUM|GROQ_API_KEY|ADMIN_EMAIL|ADMIN_PASSWORD|NCBI_EMAIL|BILLING_ACCOUNT)
-        [ -n "${!name:-}" ] || export "$name=$val" ;;
+        [ -n "$val" ] || continue
+        if [ -n "${!name:-}" ] && [ "${!name}" != "$val" ]; then echo "NOTE: $name is also set in your environment with a different value; the value in $f is used." >&2; fi
+        export "$name=$val" ;;
     esac
   done < "$f"
 }
@@ -73,8 +76,9 @@ put_secret() {  # put_secret SECRET_ID VALUE  (value is piped, never printed); o
   if secret_exists "$id"; then printf '%s' "$value" | gcloud secrets versions add "$id" --project "$PROJECT" --data-file=- >/dev/null
   else printf '%s' "$value" | gcloud secrets create "$id" --project "$PROJECT" --replication-policy=automatic --data-file=- >/dev/null; fi
   # exactly one active version per secret, otherwise the free allowance of 6 active versions is exceeded
-  latest="$(gcloud secrets versions list "$id" --project "$PROJECT" --filter='state=enabled' --sort-by='~createTime' --limit=1 --format='value(name)')"
-  for v in $(gcloud secrets versions list "$id" --project "$PROJECT" --filter='state=enabled' --format='value(name)'); do
+  # tr -d '\r': on Windows gcloud.cmd ends its lines with CRLF, which would corrupt the version id
+  latest="$(gcloud secrets versions list "$id" --project "$PROJECT" --filter='state=enabled' --sort-by='~createTime' --limit=1 --format='value(name.basename())' | tr -d '\r')"
+  for v in $(gcloud secrets versions list "$id" --project "$PROJECT" --filter='state=enabled' --format='value(name.basename())' | tr -d '\r'); do
     [ "$v" = "$latest" ] || gcloud secrets versions destroy "$v" --secret "$id" --project "$PROJECT" --quiet >/dev/null
   done
 }
@@ -137,7 +141,10 @@ cmd_secrets() {
     if [ -n "${!src:-}" ]; then put_secret "${SECRET_ID[$name]}" "${!src}"; echo "  stored ${SECRET_ID[$name]}"
     elif ! secret_exists "${SECRET_ID[$name]}"; then die "missing: export $src (needed for ${SECRET_ID[$name]})"; fi
   done
-  secret_exists "${SECRET_ID[STRIPE_WEBHOOK_SECRET]}" || die "missing ${SECRET_ID[STRIPE_WEBHOOK_SECRET]}: run '$0 webhook' first"
+  if ! secret_exists "${SECRET_ID[STRIPE_WEBHOOK_SECRET]}"; then
+    [ "${ALLOW_MISSING_WEBHOOK_SECRET:-}" = "yes" ] || die "missing ${SECRET_ID[STRIPE_WEBHOOK_SECRET]}: run '$0 webhook' first (or set ALLOW_MISSING_WEBHOOK_SECRET=yes to store the other five now)"
+    echo "NOTE: ${SECRET_ID[STRIPE_WEBHOOK_SECRET]} does not exist yet; '$0 webhook' creates it, and 'deploy' refuses to run without it."
+  fi
 }
 
 cmd_build() {
@@ -175,6 +182,7 @@ cmd_deploy() {
   local url; url="$(app_url)"
   [ -n "${STRIPE_PRICE_PRO:-}" ] && [ -n "${STRIPE_PRICE_PREMIUM:-}" ] || die "export STRIPE_PRICE_PRO and STRIPE_PRICE_PREMIUM (Stripe TEST price ids)"
   [ -n "${ADMIN_EMAIL:-}" ] || die "export ADMIN_EMAIL (first administrator)"
+  local id; for id in "${SECRET_ID[@]}"; do secret_exists "$id" || die "secret $id does not exist: run '$0 webhook' (Stripe webhook secret) and '$0 secrets' first"; done
   say "Deploying $SERVICE: min-instances=$MIN_INSTANCES max-instances=$MAX_INSTANCES, CPU throttled outside requests, $MEMORY, $REGION"
   local sa="$RUNTIME_SA_NAME@$PROJECT.iam.gserviceaccount.com" secrets="" name
   for name in "${!SECRET_ID[@]}"; do secrets="$secrets${secrets:+,}$name=${SECRET_ID[$name]}:latest"; done

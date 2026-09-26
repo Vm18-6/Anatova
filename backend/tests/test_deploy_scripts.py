@@ -147,8 +147,9 @@ def test_the_deploy_env_file_loader_reads_only_known_names_and_never_evaluates_a
     r = subprocess.run([bash, "-c", script], cwd=tmp_path, env=env, capture_output=True, text=True)
     assert r.stdout.strip() == "postgresql://u:p@ep-x.neon.tech/db?sslmode=require|gsk_x|price_q|ops@example.com|unset", r.stderr
     assert not (tmp_path / "pwned").exists()
-    r = subprocess.run([bash, "-c", script], cwd=tmp_path, env={**env, "GROQ_API_KEY": "from_env"}, capture_output=True, text=True)
-    assert r.stdout.split("|")[1] == "from_env"  # an exported value wins over the file
+    r = subprocess.run([bash, "-c", script], cwd=tmp_path, env={**env, "GROQ_API_KEY": "ambient_value_from_another_project"}, capture_output=True, text=True)
+    assert r.stdout.split("|")[1] == "gsk_x"  # the file wins over an unrelated ambient variable ...
+    assert "GROQ_API_KEY" in r.stderr and "ambient_value_from_another_project" not in r.stderr + r.stdout and "gsk_x" not in r.stderr  # ... and only the NAME is reported
 
 
 def test_the_database_commands_need_no_google_project_but_the_cloud_commands_do(tmp_path):
@@ -262,3 +263,60 @@ def test_project_is_required_and_readable_from_the_deploy_env_file(tmp_path):
 def test_cloud_build_uses_the_machine_type_that_carries_the_free_minutes():
     s = _script()
     assert "--machine-type e2-standard-2" in s  # the 2,500 free build-minutes per billing account are for e2-standard-2 in the default pool
+
+
+def test_secrets_can_be_stored_without_the_webhook_secret_only_when_explicitly_allowed_and_deploy_still_requires_it(tmp_path):
+    bash = shutil.which("bash")
+    if not bash:
+        pytest.skip("bash not available")
+    import os
+
+    bindir, log = _fake_gcloud(tmp_path)
+    # a fake gcloud where "secrets describe" fails until a secret was created (state files), and the project number is known
+    g = bindir / "gcloud"
+    g.write_text(
+        '#!/usr/bin/env bash\nD="' + tmp_path.as_posix() + '"\necho "gcloud $*" >> "$D/calls.log"\n'
+        'case "$1 $2" in\n  "secrets describe") [ -f "$D/state_$3" ] || exit 1 ;;\n  "secrets create") cat > /dev/null; touch "$D/state_$3" ;;\n'
+        '  "secrets versions") case "$3" in add) cat > /dev/null ;; list) echo 1 ;; esac ;;\n  "projects describe") echo 123456789 ;;\nesac\nexit 0\n'
+    )
+    base = {k: v for k, v in os.environ.items() if k not in ("PROJECT", "ALLOW_MISSING_WEBHOOK_SECRET")}
+    env = {**base, "PATH": f"{bindir.as_posix()}{os.pathsep}{base['PATH']}", "PROJECT": "demo",
+           "NEON_DATABASE_URL": "postgresql://u:p@ep-x.us-east-2.aws.neon.tech/db?sslmode=require", "STRIPE_SECRET_KEY": "sk_test_dummydummy", "GROQ_API_KEY": "gsk_dummydummy", "ADMIN_PASSWORD": "Dummy-Passw0rd!"}
+    r = subprocess.run([bash, str(SCRIPT), "secrets"], cwd=tmp_path, env=env, capture_output=True, text=True)
+    assert r.returncode != 0 and "webhook" in r.stderr  # default: still refuses
+    created = sorted(p.name.replace("state_", "") for p in tmp_path.glob("state_*"))
+    assert created == ["anatova-admin-password", "anatova-database-url", "anatova-groq-api-key", "anatova-secret-key", "anatova-stripe-secret-key"]  # the five were stored, the sixth was not invented
+    r = subprocess.run([bash, str(SCRIPT), "secrets"], cwd=tmp_path, env={**env, "ALLOW_MISSING_WEBHOOK_SECRET": "yes"}, capture_output=True, text=True)
+    assert r.returncode == 0 and "does not exist yet" in r.stdout
+    assert not (tmp_path / "state_anatova-stripe-webhook-secret").exists()
+    r = subprocess.run([bash, str(SCRIPT), "deploy"], cwd=tmp_path, env={**env, "STRIPE_PRICE_PRO": "price_a", "STRIPE_PRICE_PREMIUM": "price_b", "ADMIN_EMAIL": "a@b.example"}, capture_output=True, text=True)
+    assert r.returncode != 0 and "anatova-stripe-webhook-secret" in r.stderr and "run.googleapis" not in log.read_text()  # deploy refuses; nothing was deployed
+
+
+def test_old_secret_versions_are_destroyed_even_when_gcloud_ends_its_lines_with_crlf(tmp_path):
+    """Regression: on Windows gcloud.cmd prints CRLF line endings; the carriage return made 'versions destroy' reject the version id."""
+    bash = shutil.which("bash")
+    if not bash:
+        pytest.skip("bash not available")
+    import os
+
+    bindir, log = _fake_gcloud(tmp_path)
+    (bindir / "gcloud").write_text(
+        '#!/usr/bin/env bash\nD="' + tmp_path.as_posix() + '"\necho "gcloud $*" >> "$D/calls.log"\n'
+        'case "$1 $2" in\n  "secrets describe") exit 0 ;;\n'
+        '  "secrets versions") case "$3" in add) cat > /dev/null ;; list) case "$*" in *--limit=1*) printf "2\r\n" ;; *) printf "2\r\n1\r\n" ;; esac ;; esac ;;\nesac\nexit 0\n'
+    )
+    env = {**os.environ, "PATH": f"{bindir.as_posix()}{os.pathsep}{os.environ['PATH']}", "PROJECT": "demo", "NEON_DATABASE_URL": "postgresql://u:p@ep-x.us-east-2.aws.neon.tech/db?sslmode=require",
+           "STRIPE_SECRET_KEY": "sk_test_dummydummy", "GROQ_API_KEY": "gsk_dummydummy", "ADMIN_PASSWORD": "Dummy-Passw0rd!", "ALLOW_MISSING_WEBHOOK_SECRET": "yes"}
+    r = subprocess.run([bash, str(SCRIPT), "secrets"], cwd=tmp_path, env=env, capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    destroys = [c for c in log.read_text().splitlines() if "versions destroy" in c]
+    assert destroys and all("\r" not in c for c in destroys)  # a clean version id
+    assert all(c.split("versions destroy ")[1].split()[0] == "1" for c in destroys)  # only the OLD version is destroyed, never the latest (2)
+
+
+def test_the_script_has_no_raw_carriage_returns_and_strips_gcloud_line_endings_with_an_escape():
+    raw = SCRIPT.read_bytes()
+    assert b"\r" not in raw  # a stray CR inside a quoted string silently changes what the command does
+    backslash_r = bytes([92, 114])  # the two characters \ and r, written out because a plain escape would be read as a carriage return
+    assert raw.count(b"tr -d '" + backslash_r + b"'") >= 2
