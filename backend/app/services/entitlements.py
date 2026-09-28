@@ -109,11 +109,16 @@ def billing_summary(db: Session, user: User) -> dict:
     sub = db.scalar(select(Subscription).where(Subscription.user_id == user.id))
     if not sub:
         return {"status": "none", "plan": "FREE", "provider": None, "renews_at": None, "cancel_at_period_end": False, "grace_until": None, "manageable": False}
+    from app.payments import PROVIDERS  # local import: avoids a hard dependency of every entitlements caller on the payments package
+
+    prov = PROVIDERS.get(sub.provider or "")
     return {
         "status": sub.status, "plan": user_plan(db, user), "provider": sub.provider, "source": sub.source,
         "renews_at": sub.current_period_end if sub.provider else sub.expires_at, "current_period_start": sub.current_period_start,
         "cancel_at_period_end": bool(sub.cancel_at_period_end), "canceled_at": sub.canceled_at, "grace_until": sub.grace_until if sub.status == "past_due" else None,
-        "manageable": bool(sub.provider and sub.provider_customer_id), "started_at": sub.started_at,
+        # A provider without a self-service billing portal (e.g. CloudPayments: create_portal() has nothing to call) never
+        # reports "manageable", so the frontend does not offer a "manage billing" button that would only error when clicked.
+        "manageable": bool(sub.provider and sub.provider_customer_id and prov and prov.supports_portal), "started_at": sub.started_at,
     }
 
 

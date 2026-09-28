@@ -19,8 +19,8 @@ from app.core.config import settings
 from app.core.deps import audit, require_admin
 from app.core.security import utcnow
 from app.db.models import (
-    AuditLog, CaseAttempt, ClinicalCase, Citation, Conversation, Document, Drug, Entitlement, Exam, Feedback, Message, MedicalSource, OSCEAttempt,
-    OSCEStation, Profile, Question, QuestionAttempt, QuestionExam, RefreshToken, SearchHistory, Subject, Subscription, Topic, User,
+    AuditLog, CaseAttempt, ClinicalCase, Citation, Conversation, Document, Drug, Entitlement, Exam, Feedback, ManualSubscriptionRequest, Message,
+    MedicalSource, OSCEAttempt, OSCEStation, Profile, Question, QuestionAttempt, QuestionExam, RefreshToken, SearchHistory, Subject, Subscription, Topic, User,
 )
 from app.db.session import get_db
 from app.rag import ingest as rag_ingest
@@ -30,6 +30,7 @@ from app.research.repo import find_existing, normalize_doi, source_dict
 from app.research.source_ranking import EVIDENCE_RANK, classify_domain, domain_of, tier_score
 from app.services import cases as case_svc
 from app.services import entitlements as ent
+from app.services import manual_billing
 from app.services import osce as osce_svc
 from app.services import questions as q_svc
 
@@ -830,19 +831,115 @@ def billing_events(status: str | None = None, provider: str | None = None, limit
 
 @router.get("/billing/overview")
 def billing_overview(db: Session = Depends(get_db)):
-    from app.core.config import stripe_config_problems
+    from app.core.config import cloudpayments_config_problems, stripe_config_problems
     from app.db.models import PaymentEvent
     from app.payments import PROVIDERS
 
     subs = db.execute(select(Subscription.source, Subscription.plan, Subscription.status, func.count()).group_by(Subscription.source, Subscription.plan, Subscription.status)).all()
     events = dict(db.execute(select(PaymentEvent.status, func.count()).group_by(PaymentEvent.status)).all())
+    config_problems: list[str] = []  # names/shapes only, never values
+    if settings.payment_provider_name == "stripe":
+        config_problems = stripe_config_problems(settings)
+    elif settings.payment_provider_name == "cloudpayments":
+        config_problems = cloudpayments_config_problems(settings)
+    manual_pending = db.scalar(select(func.count()).select_from(ManualSubscriptionRequest).where(ManualSubscriptionRequest.status.in_(manual_billing.ACTIVE_STATUSES))) or 0
     return {
         "providers": {n: {"configured": p.configured(), "webhook_ready": p.webhook_configured(), "mode": p.mode()} for n, p in PROVIDERS.items()},
         "active_provider": settings.payment_provider_name or None,
-        "config_problems": stripe_config_problems(settings) if settings.payment_provider_name == "stripe" else [],  # names/shapes only, never values
+        "config_problems": config_problems,
         "subscriptions": [{"source": s, "plan": p, "status": st, "count": c} for s, p, st, c in subs],
         "events": events,
+        "manual_requests_pending": manual_pending,
     }
+
+
+# =========================================================================================== manual subscription requests (MVP)
+
+
+class ManualStatusIn(BaseModel):
+    status: str = Field(pattern="^(contacted|payment_pending|cancelled)$")
+    admin_note: str | None = Field(default=None, max_length=500)
+
+
+class ManualActivateIn(BaseModel):
+    plan: str = Field(pattern="^(PRO|PREMIUM)$")
+    days: int = Field(ge=1, le=3650)
+    payment_reference: str | None = Field(default=None, max_length=120)
+    admin_note: str | None = Field(default=None, max_length=500)
+
+
+class ManualRejectIn(BaseModel):
+    admin_note: str | None = Field(default=None, max_length=500)
+
+
+def _manual_or_404(db: Session, req_id: str) -> ManualSubscriptionRequest:
+    req = db.get(ManualSubscriptionRequest, req_id)
+    if not req:
+        raise HTTPException(404, "Request not found")
+    return req
+
+
+def _manual_http(e: manual_billing.ManualBillingError) -> HTTPException:
+    return HTTPException(e.status_code, detail={"code": e.code, "message": str(e)})
+
+
+@router.get("/billing/manual-requests")
+def list_manual_requests(status: str | None = None, plan: str | None = None, limit: int = Query(50, le=200), offset: int = 0, db: Session = Depends(get_db)):
+    if status and status not in manual_billing.ALL_STATUSES:
+        raise HTTPException(422, f"status must be one of: {', '.join(manual_billing.ALL_STATUSES)}")
+    if plan and plan not in ("PRO", "PREMIUM"):
+        raise HTTPException(422, "plan must be PRO or PREMIUM")
+    stmt = select(ManualSubscriptionRequest)
+    if status:
+        stmt = stmt.where(ManualSubscriptionRequest.status == status)
+    if plan:
+        stmt = stmt.where(ManualSubscriptionRequest.requested_plan == plan)
+    total, rows = _page(db, stmt.order_by(ManualSubscriptionRequest.created_at.desc()), limit, offset)
+    users = {u.id: u for u in db.scalars(select(User).where(User.id.in_({r.user_id for r in rows})))} if rows else {}
+    return {"total": total, "items": [manual_billing.admin_detail(r, users.get(r.user_id)) for r in rows]}
+
+
+@router.get("/billing/manual-requests/{req_id}")
+def get_manual_request(req_id: str, db: Session = Depends(get_db)):
+    req = _manual_or_404(db, req_id)
+    return manual_billing.admin_detail(req, db.get(User, req.user_id))
+
+
+@router.post("/billing/manual-requests/{req_id}/status")
+def manual_request_status(req_id: str, body: ManualStatusIn, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    req = _manual_or_404(db, req_id)
+    old = req.status
+    try:
+        manual_billing.set_status(db, req, admin=admin, status=body.status, admin_note=body.admin_note)
+    except manual_billing.ManualBillingError as e:
+        raise _manual_http(e) from e
+    audit(db, request, admin.id, "admin.manual_billing_status", "manual_subscription_request", req.id, user=req.user_id, old=old, new=req.status)
+    return manual_billing.admin_detail(req, db.get(User, req.user_id))
+
+
+@router.post("/billing/manual-requests/{req_id}/activate")
+def manual_request_activate(req_id: str, body: ManualActivateIn, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    req = _manual_or_404(db, req_id)
+    old = req.status
+    try:
+        manual_billing.activate(db, req, admin=admin, plan=body.plan, days=body.days, payment_reference=body.payment_reference, admin_note=body.admin_note)
+    except manual_billing.ManualBillingError as e:
+        raise _manual_http(e) from e
+    audit(db, request, admin.id, "admin.manual_billing_activated", "manual_subscription_request", req.id, user=req.user_id, old=old, new="approved", plan=body.plan, days=body.days, payment_reference=body.payment_reference or "")
+    u = db.get(User, req.user_id)
+    return {"request": manual_billing.admin_detail(req, u), "entitlements": ent.entitlement_summary(db, u)}
+
+
+@router.post("/billing/manual-requests/{req_id}/reject")
+def manual_request_reject(req_id: str, body: ManualRejectIn, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    req = _manual_or_404(db, req_id)
+    old = req.status
+    try:
+        manual_billing.reject(db, req, admin=admin, admin_note=body.admin_note)
+    except manual_billing.ManualBillingError as e:
+        raise _manual_http(e) from e
+    audit(db, request, admin.id, "admin.manual_billing_rejected", "manual_subscription_request", req.id, user=req.user_id, old=old, new="rejected")
+    return manual_billing.admin_detail(req, db.get(User, req.user_id))
 
 
 @router.post("/billing/events/{event_id}/reprocess")

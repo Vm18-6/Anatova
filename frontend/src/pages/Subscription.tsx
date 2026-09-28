@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
 import type { Entitlements, Plan } from '../api/types'
-import { Alert, Badge, Bar, Icon, Loading, PageHeader, useAsync, useToast } from '../components/ui'
+import { Alert, Badge, Bar, Icon, Loading, Modal, PageHeader, useAsync, useToast } from '../components/ui'
 import type { Key } from '../i18n/dictionary'
 import { useAuth, useT } from '../state/app'
 
@@ -11,7 +11,13 @@ interface BillingState {
   status: string; plan: Plan; provider: string | null; renews_at: string | null; cancel_at_period_end: boolean; grace_until: string | null; manageable: boolean
   provider_enabled: boolean; mode: string; provider_name: string | null
 }
-interface Data { current: Entitlements & { status: string; source: string }; billing: BillingState; plans: PlanInfo[]; payments_mode: string; planned_features: string[] }
+type ContactChannel = 'telegram' | 'whatsapp' | 'email'
+interface ManualBillingConfig { contacts: Partial<Record<ContactChannel, string>>; prices_rub: { PRO: string | null; PREMIUM: string | null } }
+interface ManualRequest { id: string; plan: Plan; status: string; contact_channel: ContactChannel; created_at: string }
+interface Data {
+  current: Entitlements & { status: string; source: string }; billing: BillingState; plans: PlanInfo[]; payments_mode: string; planned_features: string[]
+  manual_billing: ManualBillingConfig; manual_request: ManualRequest | null
+}
 const RANK: Record<Plan, number> = { FREE: 0, PRO: 1, PREMIUM: 2 }
 const fmtDate = (iso: string | null) => (iso ? new Date(iso).toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' }) : '')
 
@@ -26,6 +32,12 @@ export default function Subscription() {
   const [waiting, setWaiting] = useState<'checkout' | 'change' | null>(null)
   const baseline = useRef<string>('')
   const checkout = params.get('checkout')
+  const [manualPlan, setManualPlan] = useState<Plan | null>(null)
+  const [manualChannel, setManualChannel] = useState<ContactChannel | ''>('')
+  const [manualMsg, setManualMsg] = useState('')
+  const [manualBusy, setManualBusy] = useState(false)
+  const [manualErr, setManualErr] = useState('')
+  const [manualSent, setManualSent] = useState(false)
 
   const signature = (d: Data | null) => (d ? `${d.billing.plan}|${d.billing.status}|${d.billing.cancel_at_period_end}` : '')
 
@@ -68,6 +80,18 @@ export default function Subscription() {
   const resume = () => act('resume', () => api.post('/billing/resume'), () => { baseline.current = signature(data); setWaiting('change'); toast(t('sub.pending')) })
   const simulate = (plan: Plan) => act(`sim-${plan}`, () => api.post('/subscription/change', { plan }), async () => { await reload(); refetch() })
 
+  const contacts = Object.entries(data.manual_billing.contacts) as [ContactChannel, string][]
+  const openManual = (plan: Plan) => { setManualPlan(plan); setManualChannel(contacts[0]?.[0] ?? ''); setManualMsg(''); setManualErr(''); setManualSent(false) }
+  const closeManual = () => setManualPlan(null)
+  const submitManual = async () => {
+    if (!manualPlan || !manualChannel) return
+    setManualBusy(true); setManualErr('')
+    try { await api.post('/billing/manual/request', { plan: manualPlan, preferred_contact: manualChannel, message: manualMsg.trim() }); setManualSent(true); refetch() }
+    catch (e) { setManualErr(errorMessage(e)) } finally { setManualBusy(false) }
+  }
+  const contactHref = (ch: ContactChannel, value: string) => (ch === 'email' ? `mailto:${value}` : value)
+  const contactLabel: Record<ContactChannel, string> = { telegram: 'Telegram', whatsapp: 'WhatsApp', email: 'Email' }
+
   const statusTone = b.status === 'active' || b.status === 'trialing' ? 'ok' : b.status === 'past_due' ? 'warn' : 'bad'
   const statusText = t(`sub.status.${b.status}` as Key)
   const renewLine = b.status === 'past_due' && b.grace_until ? t('sub.accessUntil', { date: fmtDate(b.grace_until) })
@@ -83,6 +107,7 @@ export default function Subscription() {
       {checkout === 'cancelled' && <Alert>{t('sub.checkoutCancelled')}</Alert>}
       {waiting && <Alert tone="ok"><span className="row" style={{ gap: '.5rem' }}><span className="spinner" /> {waiting === 'checkout' ? t('sub.waiting') : t('sub.pending')}</span></Alert>}
       {b.status === 'past_due' && <Alert tone="error">{t('sub.pastDueNote')}</Alert>}
+      {data.manual_request && <Alert tone="ok">{t('sub.manualPending')} ({data.manual_request.plan})</Alert>}
       {err && <Alert tone="error">{err}</Alert>}
 
       {b.provider && (
@@ -115,7 +140,11 @@ export default function Subscription() {
                 {isCurrent ? <button className="btn" disabled>{t('sub.current')}</button>
                   : p.plan === 'FREE' ? <p className="tiny muted" style={{ margin: 0 }}>{hasProviderSub ? t('sub.freeNote') : ''}</p>
                     : simulated ? <button className={`btn ${higher ? 'primary' : ''}`} disabled={busy !== null} onClick={() => void simulate(p.plan)}>{higher ? t('common.upgrade') : t('sub.choose')}</button>
-                      : !online ? <button className="btn" disabled>{t('common.upgrade')}</button>
+                      : !online ? (
+                        data.manual_request && data.manual_request.plan === p.plan ? <button className="btn" disabled>{t('sub.manualPending')}</button>
+                          : contacts.length > 0 ? <button className="btn primary" disabled={busy !== null} onClick={() => openManual(p.plan)}>{t('sub.manualCta')}</button>
+                            : <button className="btn" disabled>{t('common.upgrade')}</button>
+                      )
                         : hasProviderSub && (b.status === 'active' || b.status === 'trialing') ? <button className={`btn ${higher ? 'primary' : ''}`} disabled={busy !== null || !!waiting} onClick={() => void switchPlan(p.plan)}>{busy === `sw-${p.plan}` ? t('common.loading') : t('sub.changePlan')}</button>
                           : <button className="btn primary" disabled={busy !== null || !!waiting || b.status === 'past_due'} onClick={() => void goCheckout(p.plan)}>{busy === `co-${p.plan}` ? t('common.loading') : t('common.upgrade')}</button>}
               </div>
@@ -133,6 +162,36 @@ export default function Subscription() {
           {data.planned_features.length > 0 && <><h4 className="mt">{t('sub.planned')}</h4><div className="row">{data.planned_features.map((f) => <Badge key={f}>{f}</Badge>)}</div></>}
         </div>
       </div>
+
+      {manualPlan && (
+        <Modal title={t('sub.manualTitle')} onClose={closeManual}>
+          {manualSent ? (
+            <div className="col"><Alert tone="ok">{t('sub.manualSubmitted')}</Alert><div className="row end"><button className="btn primary" onClick={closeManual}>{t('common.close')}</button></div></div>
+          ) : (
+            <div className="col">
+              <p><strong>{manualPlan}</strong>{(manualPlan === 'PRO' ? data.manual_billing.prices_rub.PRO : data.manual_billing.prices_rub.PREMIUM) && (
+                <span className="muted small"> - {t('sub.manualPriceNote', { price: (manualPlan === 'PRO' ? data.manual_billing.prices_rub.PRO : data.manual_billing.prices_rub.PREMIUM) ?? '' })}</span>
+              )}</p>
+              {manualErr && <Alert tone="error">{manualErr}</Alert>}
+              {contacts.length === 0 ? <Alert tone="warn">{t('sub.manualNoContact')}</Alert> : (
+                <div className="field">
+                  <label>{t('sub.manualContact')}</label>
+                  <div className="row" style={{ flexWrap: 'wrap' }}>
+                    {contacts.map(([ch, value]) => (
+                      <a key={ch} href={contactHref(ch, value)} target="_blank" rel="noreferrer" className={`btn sm ${manualChannel === ch ? 'primary' : ''}`}
+                        onClick={() => setManualChannel(ch)}>{contactLabel[ch]}</a>
+                    ))}
+                  </div>
+                </div>
+              )}
+              <label className="field">{t('sub.manualMessage')}<textarea className="input" rows={3} maxLength={500} value={manualMsg} onChange={(e) => setManualMsg(e.target.value)} /></label>
+              <p className="tiny muted">{t('sub.manualNote')}</p>
+              <div className="row end"><button className="btn" onClick={closeManual}>{t('common.cancel')}</button>
+                <button className="btn primary" disabled={manualBusy || !manualChannel} onClick={() => void submitManual()}>{manualBusy ? t('common.loading') : t('sub.manualSend')}</button></div>
+            </div>
+          )}
+        </Modal>
+      )}
     </>
   )
 }

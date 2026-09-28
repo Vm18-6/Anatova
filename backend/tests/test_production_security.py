@@ -573,7 +573,7 @@ def test_database_engine_uses_configured_pool_and_statement_timeout(monkeypatch)
 PUBLIC = {
     ("POST", "/api/auth/register"), ("POST", "/api/auth/login"), ("POST", "/api/auth/refresh"), ("POST", "/api/auth/logout"),
     ("GET", "/api/health"), ("GET", "/api/health/live"), ("GET", "/api/health/ready"), ("GET", "/api/metrics"),
-    ("POST", "/api/billing/webhook/{provider}"),
+    ("POST", "/api/billing/webhook/{provider}"), ("POST", "/api/billing/webhook/{provider}/{notification}"),
 }
 
 

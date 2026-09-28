@@ -186,6 +186,21 @@ class Settings(BaseSettings):
     PADDLE_PRICE_PRO: str = ""  # pri_...
     PADDLE_PRICE_PREMIUM: str = ""
     PADDLE_ENVIRONMENT: str = "sandbox"  # sandbox | production
+    # CloudPayments (https://cloudpayments.ru): primary processor for the Russian market. One PublicId/ApiSecret pair serves both
+    # test and live cards (there is no separate test key prefix); CLOUDPAYMENTS_TEST_MODE only affects what /api/billing/config reports.
+    CLOUDPAYMENTS_PUBLIC_ID: str = ""  # pk_...  (safe to expose to the browser; kept server-side anyway since ANATOVA never renders the widget)
+    CLOUDPAYMENTS_API_SECRET: str = ""  # HTTP Basic Auth password for api.cloudpayments.ru, and the HMAC key for Content-HMAC webhook signatures
+    CLOUDPAYMENTS_PRICE_PRO: str = ""  # recurring monthly amount for PRO, e.g. "990.00" (CloudPayments has no price-id catalogue: the amount is the price)
+    CLOUDPAYMENTS_PRICE_PREMIUM: str = ""
+    CLOUDPAYMENTS_CURRENCY: str = "RUB"  # RUB | USD | EUR | GBP
+    CLOUDPAYMENTS_TEST_MODE: bool = True  # cosmetic only (shown by /api/billing/config); CloudPayments itself does not key test vs live by credential
+    # Manual subscription MVP: a user requests PRO/PREMIUM, contacts the admin through one of these channels, pays outside
+    # ANATOVA, and an admin activates the plan by hand. Independent of PAYMENT_PROVIDER; usable even when it is empty.
+    MANUAL_BILLING_TELEGRAM_URL: str = ""
+    MANUAL_BILLING_WHATSAPP_URL: str = ""
+    MANUAL_BILLING_EMAIL: str = ""
+    MANUAL_PRICE_PRO_RUB: str = ""  # shown to the user in the contact dialog only; never used to grant anything by itself
+    MANUAL_PRICE_PREMIUM_RUB: str = ""
     BILLING_GRACE_DAYS: int = 7  # access kept after a failed renewal payment while the provider retries
     BILLING_PERIOD_SLACK_DAYS: int = 2  # tolerated delay of a renewal webhook past the period end before access lapses
     WEBHOOK_TOLERANCE_SECONDS: int = 300  # replay protection window for webhook signature timestamps
@@ -219,7 +234,7 @@ class Settings(BaseSettings):
     @property
     def payment_provider_name(self) -> str:
         p = self.PAYMENT_PROVIDER.strip().lower()
-        return p if p in ("stripe", "paddle") else ""
+        return p if p in ("stripe", "paddle", "cloudpayments") else ""
 
     @property
     def multilingual_languages(self) -> list[str]:
@@ -252,6 +267,34 @@ def stripe_config_problems(s: Settings) -> list[str]:
     return p
 
 
+def _positive_amount(val: str) -> bool:
+    try:
+        return float(val) > 0
+    except ValueError:
+        return False
+
+
+def cloudpayments_config_problems(s: Settings) -> list[str]:
+    """What is missing or malformed for PAYMENT_PROVIDER=cloudpayments. Names and expected shapes only - never the configured values."""
+    p: list[str] = []
+    pub, secret = s.CLOUDPAYMENTS_PUBLIC_ID.strip(), s.CLOUDPAYMENTS_API_SECRET.strip()
+    pro, prem = s.CLOUDPAYMENTS_PRICE_PRO.strip(), s.CLOUDPAYMENTS_PRICE_PREMIUM.strip()
+    if not pub:
+        p.append("CLOUDPAYMENTS_PUBLIC_ID is required when PAYMENT_PROVIDER=cloudpayments (Back Office > API keys > Public ID).")
+    if not secret:
+        p.append("CLOUDPAYMENTS_API_SECRET is required when PAYMENT_PROVIDER=cloudpayments (Back Office > API keys > API Secret).")
+    for name, val in (("CLOUDPAYMENTS_PRICE_PRO", pro), ("CLOUDPAYMENTS_PRICE_PREMIUM", prem)):
+        if not val:
+            p.append(f"{name} is required when PAYMENT_PROVIDER=cloudpayments (the recurring monthly amount, e.g. '990.00').")
+        elif not _positive_amount(val):
+            p.append(f"{name} is malformed (expected a positive decimal amount such as '990.00', not a price id: CloudPayments has no price catalogue).")
+    if pro and prem and _positive_amount(pro) and _positive_amount(prem) and float(pro) == float(prem):
+        p.append("CLOUDPAYMENTS_PRICE_PRO and CLOUDPAYMENTS_PRICE_PREMIUM must be different amounts.")
+    if s.CLOUDPAYMENTS_CURRENCY not in ("RUB", "USD", "EUR", "GBP"):
+        p.append("CLOUDPAYMENTS_CURRENCY must be one of RUB, USD, EUR, GBP.")
+    return p
+
+
 def production_problems(s: Settings) -> list[str]:
     """Configuration that must never reach production. Checked at start-up; every problem is reported at once."""
     from urllib.parse import urlparse
@@ -276,7 +319,7 @@ def production_problems(s: Settings) -> list[str]:
         if err:
             p.append(f"ADMIN_PASSWORD is too weak: {err}")
     if s.PAYMENT_PROVIDER.strip() and not s.payment_provider_name:
-        p.append("PAYMENT_PROVIDER must be 'stripe', 'paddle' or empty (a misspelling would silently disable billing).")
+        p.append("PAYMENT_PROVIDER must be 'stripe', 'paddle', 'cloudpayments' or empty (a misspelling would silently disable billing).")
     if s.payment_provider_name == "stripe":
         p += stripe_config_problems(s)
     elif s.payment_provider_name == "paddle":
@@ -284,6 +327,8 @@ def production_problems(s: Settings) -> list[str]:
             p.append("PADDLE_WEBHOOK_SECRET is required when PAYMENT_PROVIDER=paddle.")
         if s.PADDLE_ENVIRONMENT not in ("sandbox", "production"):
             p.append("PADDLE_ENVIRONMENT must be 'sandbox' or 'production'.")
+    elif s.payment_provider_name == "cloudpayments":
+        p += cloudpayments_config_problems(s)
     if s.REFRESH_COOKIE_SAMESITE.lower() not in ("lax", "strict", "none"):
         p.append("REFRESH_COOKIE_SAMESITE must be lax, strict or none.")
     if s.BACKEND_URL and urlparse(s.BACKEND_URL).scheme != "https":

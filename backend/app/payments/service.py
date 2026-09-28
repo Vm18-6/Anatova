@@ -85,8 +85,16 @@ def change_plan(db: Session, user: User, plan: str) -> dict:
     if sub.plan == plan:
         raise BillingError("You are already on this plan.", 409, "same_plan")
     upgrade = ent.PLAN_RANK[plan] > ent.PLAN_RANK.get(sub.plan, 0)
+    old_plan = sub.plan
     provider.change_plan(subscription_id=sub.provider_subscription_id, plan=plan, upgrade=upgrade)
-    _audit(db, user.id, "billing.plan_change_requested", sub.id, provider=provider.name, old=sub.plan, new=plan)
+    if provider.confirms_plan_change_synchronously:
+        # This provider (CloudPayments) does not push a separate asynchronous notification for a bare amount change; the
+        # authenticated HTTPS response we just received from change_plan() IS the confirmation (see PaymentProvider.confirms_plan_change_synchronously).
+        sub.plan, sub.price_id = plan, provider.price_id(plan)
+        _audit(db, user.id, "billing.plan_change_applied", sub.id, provider=provider.name, old=old_plan, new=plan)
+        db.commit()
+        return {"requested": plan, "pending_confirmation": False}
+    _audit(db, user.id, "billing.plan_change_requested", sub.id, provider=provider.name, old=old_plan, new=plan)
     db.commit()
     # The plan itself changes only when the provider confirms with a webhook.
     return {"requested": plan, "pending_confirmation": True}
@@ -216,6 +224,16 @@ def apply_event(db: Session, ev: NormalizedEvent) -> tuple[str, str | None, str 
     """Mutate subscription state for one verified event. Returns (outcome, user_id, subscription_id). Does not commit."""
     if ev.kind == "ignored":
         return "not_relevant", None, None
+    if ev.kind == "check":
+        # Pre-payment validation probe (CloudPayments' Check notification, sent before any money moves). Read-only: it never
+        # writes a Subscription/PaymentEvent row. The amount/currency/plan check already ran in normalize(); only the
+        # AccountId -> real-user check needs the database, so it happens here.
+        user_id = _resolve_user(db, ev)
+        if not user_id:
+            return "check_rejected_unknown_account", None, None
+        if ev.status != "valid":
+            return "check_rejected_amount_mismatch", user_id, None
+        return "check_ok", user_id, None
     user_id = _resolve_user(db, ev)
     if not user_id and ev.user_hint and ev.kind in ("payment_failed", "payment_succeeded") and db.get(User, ev.user_hint):
         # Stripe does not order deliveries: an invoice can arrive before any event that links this subscription/customer to the user.
@@ -273,13 +291,21 @@ def apply_event(db: Session, ev: NormalizedEvent) -> tuple[str, str | None, str 
     return "not_relevant", user_id, sub.id
 
 
-def process_webhook(db: Session, provider_name: str, payload: bytes, headers: Mapping[str, str], now: float | None = None) -> dict:
-    """Authenticate, de-duplicate and apply one webhook delivery. Raises WebhookError (-> 400) or BillingError (-> 5xx so the provider retries)."""
+def process_webhook(db: Session, provider_name: str, payload: bytes, headers: Mapping[str, str], now: float | None = None, notification_type: str | None = None) -> dict:
+    """Authenticate, de-duplicate and apply one webhook delivery. Raises WebhookError (-> 400) or BillingError (-> 5xx so the provider retries).
+
+    `notification_type` is only used by providers whose webhook URL itself carries the event kind (see PaymentProvider.verify_webhook).
+    """
     provider = get_provider(provider_name)
     if not provider.webhook_configured():
         raise BillingError("Webhook signing secret is not configured; refusing unauthenticated events.", 503, "webhook_not_configured")
-    event = provider.verify_webhook(payload, headers, now)  # raises WebhookError
+    event = provider.verify_webhook(payload, headers, now, **({"notification_type": notification_type} if notification_type is not None else {}))  # raises WebhookError
     ev = provider.normalize(event)
+
+    if ev.kind == "check":
+        # A pre-payment validation probe: nothing has happened yet to de-duplicate or store (see apply_event()).
+        outcome, user_id, _sub_id = apply_event(db, ev)
+        return {"status": outcome, "outcome": outcome, "event_id": ev.event_id}
 
     row = db.scalar(select(PaymentEvent).where(PaymentEvent.provider == provider.name, PaymentEvent.event_id == ev.event_id))
     if row and row.status in ("processed", "ignored"):

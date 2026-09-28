@@ -174,6 +174,33 @@ class PaymentEvent(Base):
     attempts: Mapped[int] = mapped_column(Integer, default=1)
 
 
+class ManualSubscriptionRequest(Base, TimestampMixin):
+    """Manual-billing MVP: a user asks for PRO/PREMIUM, contacts the admin outside ANATOVA, pays outside ANATOVA, and an
+    admin activates the plan by hand (see app/services/manual_billing.py). The `subscriptions` table stays the only source
+    of truth for entitlements; this table is only the request/review trail around that one manual activation action.
+
+    Deliberately holds no user contact details (phone/handle/email the *user* provided): the contact channels shown to the
+    user are the admin's own (MANUAL_BILLING_* settings), not collected here. `message` is free text the user chose to
+    type and may be empty; nothing here is a payment credential.
+    """
+
+    __tablename__ = "manual_subscription_requests"
+    __table_args__ = (Index("ix_manual_sub_req_user_plan_status", "user_id", "requested_plan", "status"),)
+    id: Mapped[str] = _pk()
+    user_id: Mapped[str] = _fk("users.id")
+    requested_plan: Mapped[str] = mapped_column(String(10))  # PRO | PREMIUM
+    status: Mapped[str] = mapped_column(String(20), default="pending")  # pending|contacted|payment_pending|approved|rejected|cancelled
+    contact_channel: Mapped[str] = mapped_column(String(20), default="")  # telegram|whatsapp|email
+    message: Mapped[str] = mapped_column(String(500), default="")  # optional note the user typed
+    reviewed_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
+    reviewed_by: Mapped[str | None] = mapped_column(String(36), nullable=True)  # admin user id; no FK so the trail survives account changes (like AuditLog)
+    admin_note: Mapped[str] = mapped_column(String(500), default="")
+    payment_reference: Mapped[str] = mapped_column(String(120), default="")  # whatever the admin typed to identify the manual payment; not a card/account number
+    activated_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
+    activated_plan: Mapped[str | None] = mapped_column(String(10), nullable=True)  # plan actually granted (admin may override the requested one)
+    expires_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)  # mirrors the expiration set on the Subscription row at activation time
+
+
 class Entitlement(Base):
     """Per-user feature override that is layered on top of the plan's features."""
 

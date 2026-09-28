@@ -48,7 +48,9 @@ class NormalizedEvent:
     event_id: str
     event_type: str
     created_at: datetime
-    kind: str  # subscription | payment_failed | payment_succeeded | refund | customer_link | ignored
+    kind: str  # subscription | payment_failed | payment_succeeded | refund | customer_link | check | ignored
+    # "check" is a pre-payment validation probe (CloudPayments' Check notification): apply_event() only validates and never
+    # mutates the database for it. `status` doubles as the validation verdict for this kind: "valid" | "unknown_account" | "amount_mismatch".
     user_id: str | None = None
     user_hint: str | None = None  # weaker than user_id: only used when no stored subscription/customer link identifies the user
     customer_id: str | None = None
@@ -99,6 +101,13 @@ class PaymentProvider(ABC):
     name: str = ""
     _transport: httpx.BaseTransport | None = None
 
+    # Capability flags. Defaults match Stripe/Paddle's actual behaviour so adding a provider that differs (see CloudPaymentsProvider)
+    # never changes existing providers. The billing service and API read these instead of branching on `provider.name`.
+    supports_scheduled_cancellation: bool = True  # cancel(at_period_end=True) keeps access until the paid period ends, not immediately
+    supports_resume: bool = True  # a scheduled cancellation can be undone with resume() before it takes effect
+    supports_portal: bool = True  # create_portal() returns a real self-service billing management URL
+    confirms_plan_change_synchronously: bool = False  # change_plan()'s own HTTP response (not a later webhook) is authoritative
+
     @classmethod
     def set_transport(cls, t: httpx.BaseTransport | None) -> None:
         cls._transport = t
@@ -144,8 +153,20 @@ class PaymentProvider(ABC):
 
     # ------------------------------------------------------------------ webhooks
     @abstractmethod
-    def verify_webhook(self, payload: bytes, headers: Mapping[str, str], now: float | None = None) -> dict:
-        """Authenticate the request (signature + timestamp) and return the decoded event. Raises WebhookError."""
+    def verify_webhook(self, payload: bytes, headers: Mapping[str, str], now: float | None = None, notification_type: str | None = None) -> dict:
+        """Authenticate the request (signature + timestamp) and return the decoded event. Raises WebhookError.
+
+        `notification_type` is only meaningful for providers whose webhook URL itself carries the event kind (CloudPayments
+        configures one URL per notification type in its Back Office, unlike Stripe/Paddle which put a `type` field in the body).
+        """
 
     @abstractmethod
     def normalize(self, event: dict) -> NormalizedEvent: ...
+
+    def webhook_ack(self, result: dict) -> dict:
+        """JSON body returned to the provider once a webhook delivery has been processed (or ignored).
+
+        Default matches Stripe/Paddle's existing contract, which is purely informational: neither inspects the response body,
+        only the HTTP status. Override when the provider's own retry/accept logic depends on the body (see CloudPaymentsProvider).
+        """
+        return {"received": True, **{k: v for k, v in result.items() if k in ("status", "outcome", "event_id")}}

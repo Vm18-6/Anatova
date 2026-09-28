@@ -16,11 +16,12 @@ const PLANS = [
 ]
 const ME = { id: 'u1', email: 'a@b.c', role: 'student', profile: { language: 'en', theme: 'light' }, entitlements: { plan: 'FREE', features: ['chat'], planned: [], quotas: {} } }
 
-function billing(over: Record<string, unknown> = {}, current: Record<string, unknown> = {}, mode = 'live', paymentsMode = 'disabled') {
+function billing(over: Record<string, unknown> = {}, current: Record<string, unknown> = {}, mode = 'live', paymentsMode = 'disabled', manual: Record<string, unknown> = {}) {
   return {
     current: { plan: 'FREE', features: ['chat'], planned: [], quotas: { chat: { limit: 15, used: 2 } }, status: 'active', source: 'default', ...current },
     billing: { status: 'none', plan: 'FREE', provider: null, renews_at: null, cancel_at_period_end: false, grace_until: null, manageable: false, provider_enabled: true, mode, provider_name: 'stripe', ...over },
     plans: PLANS, payments_mode: paymentsMode, planned_features: [],
+    manual_billing: { contacts: {}, prices_rub: { PRO: null, PREMIUM: null } }, manual_request: null, ...manual,
   }
 }
 

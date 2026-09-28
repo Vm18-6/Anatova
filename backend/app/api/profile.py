@@ -15,6 +15,7 @@ from app.core.security import utcnow
 from app.db.models import Conversation, Flashcard, Profile, Progress, Question, StudyPlan, Subject, Subscription, Topic, User
 from app.db.session import get_db
 from app.services import entitlements as ent
+from app.services import manual_billing
 from app.services import progress as prog
 
 router = APIRouter(tags=["profile"])
@@ -96,10 +97,12 @@ def subscription(user: User = Depends(get_current_user), db: Session = Depends(g
     from app.payments import PROVIDERS
 
     prov = PROVIDERS.get(settings.payment_provider_name)
+    my_manual = manual_billing.my_active_request(db, user)
     return {
         "current": {**ent.entitlement_summary(db, user), "status": sub.status if sub else "active", "source": sub.source if sub else "default", "started_at": sub.started_at if sub else None},
         "billing": {**ent.billing_summary(db, user), "provider_enabled": bool(prov and prov.configured()), "mode": prov.mode() if prov else "unconfigured", "provider_name": settings.payment_provider_name or None},
         "plans": plans, "payments_mode": "disabled" if settings.payment_provider_name else settings.PAYMENTS_MODE, "planned_features": ent.PLANNED_FEATURES,
+        "manual_billing": manual_billing.config_for_user(), "manual_request": manual_billing.user_summary(my_manual) if my_manual else None,
     }
 
 

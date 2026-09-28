@@ -145,8 +145,108 @@ function Knowledge() {
 }
 
 // ---------------------------------------------------------------- billing
-interface BillingOverview { providers: Record<string, { configured: boolean; webhook_ready: boolean; mode: string }>; active_provider: string | null; subscriptions: { source: string; plan: string; status: string; count: number }[]; events: Record<string, number> }
+interface BillingOverview { providers: Record<string, { configured: boolean; webhook_ready: boolean; mode: string }>; active_provider: string | null; subscriptions: { source: string; plan: string; status: string; count: number }[]; events: Record<string, number>; manual_requests_pending: number }
 interface BillingEvent { id: string; provider: string; event_id: string; event_type: string; status: string; outcome: string; error: string; user_id: string | null; attempts: number; received_at: string }
+interface ManualReq {
+  id: string; user_id: string; email: string | null; requested_plan: string; status: string; contact_channel: string; message: string
+  created_at: string; reviewed_at: string | null; reviewed_by: string | null; admin_note: string; payment_reference: string
+  activated_at: string | null; activated_plan: string | null; expires_at: string | null
+}
+const MANUAL_STATUS_TONE: Record<string, 'ok' | 'bad' | 'warn' | 'blue'> = { pending: 'warn', contacted: 'blue', payment_pending: 'blue', approved: 'ok', rejected: 'bad', cancelled: 'bad' }
+
+function ManualRequestsSection() {
+  const toast = useToast()
+  const [status, setStatus] = useState('pending')
+  const [plan, setPlan] = useState('')
+  const [activateFor, setActivateFor] = useState<ManualReq | null>(null)
+  const [rejectFor, setRejectFor] = useState<ManualReq | null>(null)
+  const [rejectNote, setRejectNote] = useState('')
+  const { data, loading, reload } = useAsync(() => api.get<{ items: ManualReq[]; total: number }>('/admin/billing/manual-requests', { status, plan, limit: 100 }), [status, plan])
+  const setReqStatus = async (id: string, s: string) => { try { await api.post(`/admin/billing/manual-requests/${id}/status`, { status: s }); reload() } catch (e) { toast(errorMessage(e)) } }
+  const doReject = async () => {
+    if (!rejectFor) return
+    try { await api.post(`/admin/billing/manual-requests/${rejectFor.id}/reject`, { admin_note: rejectNote || null }); toast('Rejected'); setRejectFor(null); reload() } catch (e) { toast(errorMessage(e)) }
+  }
+  return (
+    <div className="card">
+      <div className="row between"><h3 style={{ margin: 0 }}>Manual subscription requests</h3>
+        <div className="row">
+          <select className="input" style={{ width: 'auto' }} value={status} onChange={(e) => setStatus(e.target.value)} aria-label="status">
+            {['pending', 'contacted', 'payment_pending', 'approved', 'rejected', 'cancelled', ''].map((s) => <option key={s} value={s}>{s || 'all'}</option>)}
+          </select>
+          <select className="input" style={{ width: 'auto' }} value={plan} onChange={(e) => setPlan(e.target.value)} aria-label="plan">
+            <option value="">all plans</option><option value="PRO">PRO</option><option value="PREMIUM">PREMIUM</option>
+          </select>
+        </div>
+      </div>
+      {loading && !data ? <Loading /> : !data?.items.length ? <Empty /> : (
+        <div className="table-wrap mt"><table className="tbl"><thead><tr><th>User</th><th>Plan</th><th>Status</th><th>Requested</th><th>Contact</th><th>Note</th><th>Payment ref</th><th /></tr></thead><tbody>
+          {data.items.map((r) => (
+            <tr key={r.id}>
+              <td className="small">{r.email ?? r.user_id}</td>
+              <td>{r.requested_plan}</td>
+              <td><Badge tone={MANUAL_STATUS_TONE[r.status]}>{r.status}</Badge></td>
+              <td className="small">{new Date(r.created_at).toLocaleString()}</td>
+              <td className="small">{r.contact_channel}{r.message && <div className="tiny muted" dir="auto">{r.message}</div>}</td>
+              <td className="tiny muted" dir="auto">{r.admin_note}</td>
+              <td className="tiny muted">{r.payment_reference}</td>
+              <td><div className="row" style={{ flexWrap: 'nowrap' }}>
+                {(r.status === 'pending' || r.status === 'contacted' || r.status === 'payment_pending') && <>
+                  {r.status === 'pending' && <button className="btn sm" onClick={() => void setReqStatus(r.id, 'contacted')}>Contacted</button>}
+                  {r.status !== 'payment_pending' && <button className="btn sm" onClick={() => void setReqStatus(r.id, 'payment_pending')}>Payment pending</button>}
+                  <button className="btn sm primary" onClick={() => setActivateFor(r)}>Approve</button>
+                  <button className="btn sm danger" onClick={() => { setRejectFor(r); setRejectNote('') }}>Reject</button>
+                </>}
+              </div></td>
+            </tr>
+          ))}
+        </tbody></table></div>
+      )}
+      {activateFor && <ActivateDialog req={activateFor} onClose={() => setActivateFor(null)} onDone={() => { setActivateFor(null); reload() }} />}
+      {rejectFor && (
+        <Modal title={`Reject request - ${rejectFor.email ?? rejectFor.user_id}`} onClose={() => setRejectFor(null)}>
+          <div className="col">
+            <label className="field">Reason (optional, shown only to admins)<textarea className="input" rows={3} maxLength={500} value={rejectNote} onChange={(e) => setRejectNote(e.target.value)} /></label>
+            <div className="row end"><button className="btn" onClick={() => setRejectFor(null)}>Cancel</button><button className="btn danger" onClick={() => void doReject()}>Reject</button></div>
+          </div>
+        </Modal>
+      )}
+    </div>
+  )
+}
+
+function ActivateDialog({ req, onClose, onDone }: { req: ManualReq; onClose: () => void; onDone: () => void }) {
+  const toast = useToast()
+  const [plan, setPlan] = useState(req.requested_plan)
+  const [days, setDays] = useState(30)
+  const [ref, setRef] = useState('')
+  const [note, setNote] = useState('')
+  const [busy, setBusy] = useState(false)
+  const [done, setDone] = useState(false)
+  const expiresOn = new Date(Date.now() + days * 86400000).toLocaleDateString()
+  const confirmActivate = async () => {
+    setBusy(true)
+    try { await api.post(`/admin/billing/manual-requests/${req.id}/activate`, { plan, days, payment_reference: ref || null, admin_note: note || null }); setDone(true) }
+    catch (e) { toast(errorMessage(e)) } finally { setBusy(false) }
+  }
+  return (
+    <Modal title={`Activate subscription - ${req.email ?? req.user_id}`} onClose={done ? onDone : onClose}>
+      {done ? (
+        <div className="col"><Alert tone="ok">Activated: {plan} until {expiresOn}.</Alert><div className="row end"><button className="btn primary" onClick={onDone}>Close</button></div></div>
+      ) : (
+        <div className="col">
+          <label className="field">Plan<select className="input" value={plan} onChange={(e) => setPlan(e.target.value)}><option value="PRO">PRO</option><option value="PREMIUM">PREMIUM</option></select></label>
+          <label className="field">Duration (days)<input className="input" type="number" min={1} max={3650} value={days} onChange={(e) => setDays(Number(e.target.value))} /></label>
+          <p className="tiny muted">Expires on {expiresOn}.</p>
+          <label className="field">Payment reference (optional)<input className="input" value={ref} onChange={(e) => setRef(e.target.value)} maxLength={120} /></label>
+          <label className="field">Admin note (optional)<textarea className="input" rows={2} maxLength={500} value={note} onChange={(e) => setNote(e.target.value)} /></label>
+          <div className="row end"><button className="btn" onClick={onClose}>Cancel</button><button className="btn primary" disabled={busy} onClick={() => void confirmActivate()}>{busy ? 'Activating...' : 'Confirm activation'}</button></div>
+        </div>
+      )}
+    </Modal>
+  )
+}
+
 function BillingTab() {
   const toast = useToast()
   const [status, setStatus] = useState('failed')
@@ -159,6 +259,7 @@ function BillingTab() {
   return (
     <div className="col">
       {!d.active_provider && <Alert tone="warn">No payment provider is active (PAYMENT_PROVIDER is empty). Paid plans can only be granted by administrators.</Alert>}
+      {d.manual_requests_pending > 0 && <Alert tone="warn">{d.manual_requests_pending} manual subscription request(s) awaiting review below.</Alert>}
       <div className="card"><h3>Providers</h3>
         <table className="tbl"><thead><tr><th>Provider</th><th>API key</th><th>Webhook secret</th><th>Mode</th><th /></tr></thead><tbody>{Object.entries(d.providers).map(([n, p]) => <tr key={n}><td><strong>{n}</strong></td><td>{p.configured ? <Badge tone="ok">configured</Badge> : <Badge>missing</Badge>}</td><td>{p.webhook_ready ? <Badge tone="ok">configured</Badge> : <Badge tone={p.configured ? 'bad' : ''}>missing</Badge>}</td><td>{p.configured ? <Badge tone={p.mode === 'live' ? 'brand' : 'warn'}>{p.mode}</Badge> : '-'}</td><td>{d.active_provider === n && <Badge tone="brand">active</Badge>}</td></tr>)}</tbody></table>
         <p className="tiny muted mt-s">Keys and secrets are never displayed. Webhook URL: <code>{'<BACKEND_URL>/api/billing/webhook/<provider>'}</code></p>
@@ -170,6 +271,7 @@ function BillingTab() {
       <div className="card"><div className="row between"><h3 style={{ margin: 0 }}>Events</h3><select className="input" style={{ width: 'auto' }} value={status} onChange={(e) => setStatus(e.target.value)} aria-label="status">{['failed', 'received', 'processed', 'ignored', ''].map((s) => <option key={s} value={s}>{s || 'all'}</option>)}</select></div>
         {ev.loading && !ev.data ? <Loading /> : !ev.data?.items.length ? <Empty /> : <div className="table-wrap mt"><table className="tbl"><thead><tr><th>Received</th><th>Type</th><th>Status</th><th>Outcome / error</th><th /></tr></thead><tbody>{ev.data.items.map((e) => <tr key={e.id}><td className="small">{new Date(e.received_at).toLocaleString()}</td><td className="small">{e.provider}: {e.event_type}</td><td><Badge tone={e.status === 'failed' ? 'bad' : e.status === 'processed' ? 'ok' : ''}>{e.status}</Badge> <span className="tiny muted">x{e.attempts}</span></td><td className="tiny muted">{e.error || e.outcome}</td><td>{e.status !== 'processed' && <button className="btn sm" onClick={() => void reprocess(e.id)}>Reprocess</button>}</td></tr>)}</tbody></table></div>}
       </div>
+      <ManualRequestsSection />
     </div>
   )
 }
