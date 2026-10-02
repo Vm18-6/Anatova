@@ -537,6 +537,7 @@ def test_database_engine_uses_configured_pool_and_statement_timeout(monkeypatch)
 
 PUBLIC = {
     ("POST", "/api/auth/register"), ("POST", "/api/auth/login"), ("POST", "/api/auth/refresh"), ("POST", "/api/auth/logout"),
+    ("GET", "/api/auth/config"), ("POST", "/api/auth/google"),  # the Google credential in the body is verified by the server; config only exposes the public client id
     ("GET", "/api/health"), ("GET", "/api/health/live"), ("GET", "/api/health/ready"), ("GET", "/api/metrics"),
 }
 

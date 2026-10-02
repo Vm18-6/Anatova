@@ -1,15 +1,30 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { ApiError, api, errorMessage, stream, type StreamEvent } from '../api/client'
-import type { Message, Source } from '../api/types'
+import type { AnswerMode, Message, Source } from '../api/types'
+import { INTENT_TO_MODE, loadPrefs, prefsBody, savePrefs, type AnswerPrefs } from '../api/answerPrefs'
+import { AnswerOptions } from '../components/AnswerOptions'
 import { Markdown } from '../components/Markdown'
 import { SourceList, scrollToSource } from '../components/Sources'
 import { Alert, Badge, Icon, Spinner, useToast } from '../components/ui'
 import { useAuth, useT, useUi } from '../state/app'
 import type { Key } from '../i18n/dictionary'
 
-interface Live { text: string; stage: Key | ''; sources: Source[] }
+interface Live { text: string; stage: Key | ''; sources: Source[]; intent?: string }
 const EXAMPLES = ['What is the first-line treatment for anaphylaxis?', 'Explain the pathophysiology of diabetic ketoacidosis', 'Compare CURB-65 and PSI for pneumonia severity', 'ما هي أسباب التهاب البنكرياس الحاد؟']
+
+const MODE_EXAMPLES: Partial<Record<AnswerMode, string[]>> = {
+  disease: ['Heart failure', 'Rheumatoid arthritis', 'Diabetic ketoacidosis'],
+  pharmacology: ['Amiodarone: mechanism, adverse effects and interactions', 'Antibiotics active against Pseudomonas'],
+  clinical_case: ['A 58-year-old man presents with crushing chest pain radiating to the left arm and sweating for 40 minutes.'],
+  emergency: ['Management of anaphylaxis', 'ABCDE assessment of an unresponsive patient'],
+  oral_exam: ['Nephrotic syndrome', 'Thyrotoxicosis'],
+  osce: ['Chest pain history-taking station with a marking checklist'],
+  lab_interpretation: ['Hb 9.1 g/dL, MCV 68 fL, ferritin 6 ng/mL'],
+  evidence_based_medicine: ['SGLT2 inhibitors in heart failure: what do the trials show?'],
+  mind_map: ['Heart failure', 'Classes of antihypertensives'],
+  active_recall: ['10 MCQs on cardiology', 'Flashcards on the cranial nerves'],
+}
 
 function speak(text: string, lang: string) {
   if (!('speechSynthesis' in window)) return
@@ -36,6 +51,8 @@ export default function Tutor() {
   const [err, setErr] = useState<ApiError | string | null>(null)
   const [listening, setListening] = useState(false)
   const [openSources, setOpenSources] = useState<string | null>(null)
+  const [prefs, setPrefs] = useState<AnswerPrefs>(loadPrefs)
+  const [lastQ, setLastQ] = useState('')
   const bottom = useRef<HTMLDivElement>(null)
   const abort = useRef<AbortController | null>(null)
   const rec = useRef<SR | null>(null)
@@ -51,6 +68,7 @@ export default function Tutor() {
   const handle = useCallback((ev: StreamEvent, ctx: { tmpUser?: string }) => {
     switch (ev.type) {
       case 'meta': setConvId(ev.conversation_id as string); if (!id) nav(`/tutor/${ev.conversation_id as string}`, { replace: true }); break
+      case 'answer_plan': setLive((l) => l && { ...l, intent: (ev.answer as { intent?: string } | undefined)?.intent }); break
       case 'status': setLive((l) => l && { ...l, stage: `stage.${ev.stage as string}` as Key }); break
       case 'sources': setLive((l) => l && { ...l, sources: ev.sources as Source[] }); break
       case 'token': setLive((l) => l && { ...l, text: l.text + (ev.text as string), stage: '' }); break
@@ -77,15 +95,16 @@ export default function Tutor() {
   const send = async (text: string) => {
     const q = text.trim()
     if (!q || live) return
+    setLastQ(q)
     setInput('')
     const tmp: Message = { id: `tmp-${Date.now()}`, conversation_id: convId ?? '', role: 'user', content: q, provider: '', model: '', created_at: new Date().toISOString() }
     setMessages((m) => [...m, tmp])
-    await run('/chat/stream', { message: q, conversation_id: convId }, tmp)
+    await run('/chat/stream', { message: q, conversation_id: convId, ...prefsBody(prefs) }, tmp)
   }
   const regenerate = async (m: Message) => {
     if (!convId || live) return
     setMessages((prev) => prev.filter((x) => x.id !== m.id))
-    await run('/chat/regenerate/stream', { conversation_id: convId, message_id: m.id })
+    await run('/chat/regenerate/stream', { conversation_id: convId, message_id: m.id, ...prefsBody(prefs) })
   }
   const feedback = async (m: Message, rating: number) => { await api.post(`/messages/${m.id}/feedback`, { rating }); setMessages((p) => p.map((x) => x.id === m.id ? { ...x, feedback: rating } : x)) }
   const bookmark = async (m: Message) => {
@@ -116,7 +135,7 @@ export default function Tutor() {
             <div className="logo" style={{ margin: '0 auto 1rem' }}><Icon name="stetho" size={20} /></div>
             <h2>{t('app.tagline')}</h2><p className="muted small">{t('chat.disclaimer')}</p>
             <div className="muted small mb">{t('chat.examples')}</div>
-            <div className="col">{EXAMPLES.map((x) => <button key={x} className="btn" onClick={() => void send(x)} dir="auto">{x}</button>)}</div>
+            <div className="col">{(MODE_EXAMPLES[prefs.mode] ?? EXAMPLES).map((x) => <button key={x} className="btn" onClick={() => void send(x)} dir="auto">{x}</button>)}</div>
           </div>
         )}
         {messages.map((m) => (
@@ -138,6 +157,7 @@ export default function Tutor() {
                   <button className="btn sm ghost" onClick={() => void bookmark(m)} title={t('chat.bookmark')} style={{ color: m.bookmarked ? 'var(--warn)' : undefined }}><Icon name="bookmark" size={15} /></button>
                   {has('voice') && <button className="btn sm ghost" onClick={() => speak(m.content, lang)} title={t('chat.listen')}><Icon name="speaker" size={15} /></button>}
                   {m.citations && m.citations.length > 0 && <button className="btn sm ghost" onClick={() => setOpenSources(openSources === m.id ? null : m.id)}><Icon name="link" size={15} /> {m.citations.length} {t('common.sources')}</button>}
+                  {m.meta?.answer && INTENT_TO_MODE[m.meta.answer.intent] && <Badge tone="blue">{t(`mode.${INTENT_TO_MODE[m.meta.answer.intent]}` as Key)}</Badge>}
                   <Badge>{m.provider === 'extractive' ? 'extractive' : `${m.model || m.provider}`}</Badge>
                 </div>
               </>
@@ -147,6 +167,7 @@ export default function Tutor() {
         {live && (
           <div className="msg assistant">
             <div className="bubble">
+              {live.intent && INTENT_TO_MODE[live.intent] && <div className="tiny muted">{t('chat.detectedMode')}: {t(`mode.${INTENT_TO_MODE[live.intent]}` as Key)}</div>}
               {live.stage && <div className="stage"><Spinner /> {t(live.stage as Key)}</div>}
               {live.text && <Markdown text={live.text} />}
             </div>
@@ -156,9 +177,10 @@ export default function Tutor() {
       </div>
       {err && (
         <Alert tone="error">
-          {quota || upgrade ? <>{errorMessage(err)} <Link to="/subscription">{t('common.upgrade')}</Link></> : typeof err === 'string' ? err : errorMessage(err)}
+          {quota || upgrade ? <>{errorMessage(err)} <Link to="/subscription">{t('common.upgrade')}</Link></> : <>{typeof err === 'string' ? err : errorMessage(err)} {lastQ && !live && <button type="button" className="btn sm" onClick={() => void send(lastQ)}>{t('common.retry')}</button>}</>}
         </Alert>
       )}
+      <AnswerOptions value={prefs} onChange={(p) => { setPrefs(p); savePrefs(p) }} disabled={!!live} />
       <form className="composer" onSubmit={(e) => { e.preventDefault(); void send(input) }}>
         <textarea className="input" dir="auto" rows={1} placeholder={t('chat.placeholder')} value={input} maxLength={8000} aria-label={t('chat.placeholder')}
           onChange={(e) => setInput(e.target.value)} onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); void send(input) } }} />

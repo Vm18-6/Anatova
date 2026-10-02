@@ -2,6 +2,7 @@ import { useState, type FormEvent } from 'react'
 import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom'
 import { errorMessage } from '../api/client'
 import type { Lang } from '../api/types'
+import { GoogleButton } from '../components/GoogleButton'
 import { Alert, Icon, LangSwitch, Spinner, ThemeSwitch } from '../components/ui'
 import { useAuth, useT, useUi } from '../state/app'
 
@@ -17,15 +18,23 @@ function Shell({ title, children }: { title: string; children: React.ReactNode }
   )
 }
 
+function useGoogleSignIn(googleLogin: (credential: string) => Promise<void>, setErr: (m: string) => void, setBusy: (b: boolean) => void) {
+  return async (credential: string) => {
+    setBusy(true); setErr('')
+    try { await googleLogin(credential) } catch (x) { setErr(errorMessage(x)) } finally { setBusy(false) }
+  }
+}
+
 export function Login() {
   const t = useT()
-  const { user, login } = useAuth()
+  const { user, login, googleLogin } = useAuth()
   const nav = useNavigate()
   const loc = useLocation()
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [err, setErr] = useState('')
   const [busy, setBusy] = useState(false)
+  const onGoogle = useGoogleSignIn(googleLogin, setErr, setBusy)
   if (user) return <Navigate to={(loc.state as { from?: string } | null)?.from ?? '/dashboard'} replace />
   const submit = async (e: FormEvent) => {
     e.preventDefault(); setBusy(true); setErr('')
@@ -35,6 +44,7 @@ export function Login() {
     <Shell title={t('auth.welcome')}>
       <form className="col" onSubmit={submit}>
         {err && <Alert tone="error">{err}</Alert>}
+        <GoogleButton divider onCredential={(c) => void onGoogle(c)} text="signin_with" disabled={busy} />
         <label className="field">{t('auth.email')}<input className="input" type="email" autoComplete="username" required value={email} onChange={(e) => setEmail(e.target.value)} dir="ltr" /></label>
         <label className="field">{t('auth.password')}<input className="input" type="password" autoComplete="current-password" required value={password} onChange={(e) => setPassword(e.target.value)} dir="ltr" /></label>
         <button className="btn primary" disabled={busy}>{busy ? <Spinner /> : t('auth.login')}</button>
@@ -47,11 +57,12 @@ export function Login() {
 export function Register() {
   const t = useT()
   const { lang } = useUi()
-  const { user, register } = useAuth()
+  const { user, register, googleLogin } = useAuth()
   const nav = useNavigate()
   const [f, setF] = useState({ full_name: '', email: '', password: '', level: 'student' })
   const [err, setErr] = useState('')
   const [busy, setBusy] = useState(false)
+  const onGoogle = useGoogleSignIn(googleLogin, setErr, setBusy)
   if (user) return <Navigate to="/dashboard" replace />
   const submit = async (e: FormEvent) => {
     e.preventDefault(); setBusy(true); setErr('')
@@ -61,6 +72,7 @@ export function Register() {
     <Shell title={t('auth.createTitle')}>
       <form className="col" onSubmit={submit}>
         {err && <Alert tone="error">{err}</Alert>}
+        <GoogleButton divider onCredential={(c) => void onGoogle(c)} text="signup_with" disabled={busy} />
         <label className="field">{t('auth.fullName')}<input className="input" required maxLength={120} value={f.full_name} onChange={(e) => setF({ ...f, full_name: e.target.value })} autoComplete="name" /></label>
         <label className="field">{t('auth.email')}<input className="input" type="email" required value={f.email} onChange={(e) => setF({ ...f, email: e.target.value })} autoComplete="email" dir="ltr" /></label>
         <label className="field">{t('auth.password')}<input className="input" type="password" required minLength={10} value={f.password} onChange={(e) => setF({ ...f, password: e.target.value })} autoComplete="new-password" dir="ltr" /><span className="hint">{t('auth.passwordHint')}</span></label>

@@ -1,0 +1,61 @@
+# Accounts, Google sign-in, profile and explanation preferences
+
+## Sign-in methods
+
+| Method | How |
+|---|---|
+| Email + password | `POST /api/auth/register`, `/login` (unchanged) |
+| Continue with Google | `POST /api/auth/google {credential}`; the button is Google's own (Google Identity Services) |
+
+Both end in the same ANATOVA session: a short-lived access token plus the rotating httpOnly refresh cookie. Google is only used to prove who the person is.
+
+### Enabling Google sign-in (one-time, done by you)
+
+1. Google Cloud Console > **APIs & Services > OAuth consent screen**: create it (External), app name ANATOVA, your support email. While it is in *Testing* only the test users you list can sign in; publish it for everyone.
+2. **Credentials > Create credentials > OAuth client ID > Web application**.
+   * *Authorised JavaScript origins*: `http://localhost:5174`, `http://127.0.0.1:5174` for local work, plus your public `https://...` URL once deployed. No redirect URI is needed.
+3. Put the client ID in `.env`: `GOOGLE_CLIENT_ID=1234-abc.apps.googleusercontent.com`. There is **no client secret** in this flow.
+4. Restart the backend. `GET /api/auth/config` now returns the id and the login/register pages show the button. With the variable empty nothing about Google appears and no Google script is loaded.
+
+### What the server checks (`app/core/google.py`)
+
+RS256 signature against Google's published keys (cached 1 h, refetched at most every 10 s), `aud` equals your client ID, issuer is Google, not expired, `email_verified` is true. Only the claims of a verified token are used. The picture is kept only if it is served from `*.googleusercontent.com`; nobody can set an avatar URL through the profile API. HS256/`none` tokens and tokens signed by another key are rejected (tested).
+
+### Account rules
+
+* **First Google sign-in creates the account** (FREE plan, email marked verified, no password, `preferences.onboarded = false` so the UI shows the 2-step welcome screen). Respects `ALLOW_REGISTRATION`.
+* **An existing email/password account is never taken over.** If the Google email already exists without a Google link the answer is `409` asking the person to sign in with their password and connect Google in Settings. (Otherwise anyone could pre-register someone else's address with a password they know.)
+* **Connect / disconnect** in Settings: `POST /api/auth/google/link`, `DELETE /api/auth/google`. Disconnecting is refused while Google is the only way in.
+* **Google-only accounts can add a password** in Settings (no current password asked); until then the password login simply cannot succeed.
+* **Sign out on all devices**: `POST /api/auth/logout-all` revokes every refresh token and every access token issued so far.
+* Rate limits for the Google endpoints are the same as for login.
+* `GET /api/auth/me` now also returns `auth: {has_password, google_linked, email_verified}`; the profile has `university` and `avatar_url`.
+
+Security headers: while `GOOGLE_CLIENT_ID` is set the page CSP additionally allows `https://accounts.google.com/gsi/` (script, frame, style, connect) and images from `*.googleusercontent.com`; the opener policy for app pages is relaxed to `same-origin-allow-popups` (Google's popup needs it). API responses keep `same-origin`.
+
+## Profile page
+
+Header (photo or initials, name, email, plan, level, verified / Google badges, completeness meter) and three tabs: **Personal** (name, level, university, specialty, country), **How I learn** (explanation preferences, below), **Goals** (exam, exam date, daily minutes). Settings holds language/theme/voice, connected accounts, password and sessions.
+
+## Explanation preferences ("how ANATOVA explains to me")
+
+Stored in `Profile.preferences` (JSON) and `Profile.learning_style`; validated by `app/services/learner_prefs.py` (unknown keys and values are rejected with 422, `null` clears one).
+
+| Preference | Values | Effect on every answer |
+|---|---|---|
+| `answer_depth` | `quick` / `exam` / `deep` | depth instruction of the answer engine (Quick Review, Exam Ready, Deep Academic) |
+| `learning_style` | balanced, visual, concise, detailed, clinical | existing style guidance |
+| `tone` | friendly, professional, socratic | fixed tone sentence |
+| `analogies`, `mnemonics`, `clinical_examples`, `check_understanding` | true/false | one fixed sentence each |
+
+They are turned into text only through the fixed sentences in `app/ai/prompts.py` (`TEACHING_GUIDANCE`), never by inserting user text, and they apply on every plan. A setting chosen in the chat bar for a single question beats the saved one; the prompt tells the model that the answer mode's own rules win over the preferences (e.g. OSCE still withholds the model answer); that is an instruction, not a guarantee.
+
+## Database
+
+Migration `0008`: `users.google_sub` (unique), `users.password_set`, `users.email_verified`, `profiles.university`, `profiles.avatar_url`. Existing users keep `password_set = true`, `email_verified = false`. Verified on PostgreSQL (upgrade, downgrade, upgrade).
+
+## Not included (on purpose, listed honestly)
+
+* No email verification for password sign-ups (the app has no mail sender yet), so `email_verified` is only ever true through Google.
+* No Apple/Microsoft sign-in, no 2-factor authentication, no list of individual sessions, no account deletion/export screen. Each is a separate piece of work.
+* Google sign-in could not be exercised against Google itself without your client ID: the server side is tested with locally signed tokens and the browser side with a stand-in for Google's script. The first real sign-in is the final check.

@@ -6,6 +6,7 @@ from pydantic import BaseModel, Field
 from sqlalchemy import func, or_, select
 from sqlalchemy.orm import Session
 
+from app.ai.answer_engine import DEPTHS, FORMATS, MODE_TO_INTENT, PROMPT_VERSION, TEMPLATES
 from app.core.deps import feature_required, get_current_user
 from app.db.models import Bookmark, Conversation, Feedback, MedicalSource, Message, User
 from app.db.session import get_db
@@ -14,16 +15,27 @@ from app.services.chat import chat_events, citations_out, message_out, sse
 router = APIRouter(tags=["chat"])
 
 
+_MODE = "^(auto|disease|pharmacology|clinical_case|emergency|oral_exam|osce|lab_interpretation|evidence_based_medicine|mind_map|active_recall)$"
+_DEPTH = "^(quick|exam|deep)$"
+_FORMAT = "^(balanced|visual|concise|detailed|clinical)$"
+
+
 class ChatIn(BaseModel):
     message: str = Field(min_length=1, max_length=8000)
     conversation_id: str | None = None
     language: str | None = Field(default=None, pattern="^(en|ar|ru|de)$")
+    mode: str | None = Field(default=None, pattern=_MODE)  # answer mode; null/"auto" = classify the question
+    depth: str | None = Field(default=None, pattern=_DEPTH)
+    learning_format: str | None = Field(default=None, pattern=_FORMAT)
 
 
 class RegenerateIn(BaseModel):
     conversation_id: str
     message_id: str
     language: str | None = Field(default=None, pattern="^(en|ar|ru|de)$")
+    mode: str | None = Field(default=None, pattern=_MODE)
+    depth: str | None = Field(default=None, pattern=_DEPTH)
+    learning_format: str | None = Field(default=None, pattern=_FORMAT)
 
 
 class ConversationPatch(BaseModel):
@@ -58,15 +70,26 @@ def _stream(events):
     return StreamingResponse(gen(), media_type="text/event-stream", headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"})
 
 
+@router.get("/chat/modes")
+def chat_modes(user: User = Depends(get_current_user)):
+    """The answer modes the selector offers, with the prompt-template version in use. Public metadata only (no prompt text)."""
+    return {
+        "prompt_version": PROMPT_VERSION, "depths": list(DEPTHS), "formats": list(FORMATS),
+        "modes": [{"id": "auto", "intent": None, "template": None}] + [
+            {"id": m, "intent": i, "template": TEMPLATES[i].id} for m, i in MODE_TO_INTENT.items()
+        ],
+    }
+
+
 @router.post("/chat/stream")
 def chat_stream(body: ChatIn, user: User = Depends(feature_required("chat"))):
-    return _stream(chat_events(user.id, body.conversation_id, body.message, language=body.language))
+    return _stream(chat_events(user.id, body.conversation_id, body.message, language=body.language, answer_mode=body.mode, depth=body.depth, learning_format=body.learning_format))
 
 
 @router.post("/chat")
 def chat(body: ChatIn, user: User = Depends(feature_required("chat"))):
     last = None
-    for ev in chat_events(user.id, body.conversation_id, body.message, language=body.language):
+    for ev in chat_events(user.id, body.conversation_id, body.message, language=body.language, answer_mode=body.mode, depth=body.depth, learning_format=body.learning_format):
         if ev["type"] == "error":
             err = ev["error"] if isinstance(ev["error"], dict) else {}
             code = 429 if err.get("code") == "quota_exceeded" else 404 if err.get("message") == "Conversation not found" else 400
@@ -80,7 +103,7 @@ def chat(body: ChatIn, user: User = Depends(feature_required("chat"))):
 
 @router.post("/chat/regenerate/stream")
 def regenerate_stream(body: RegenerateIn, user: User = Depends(feature_required("chat"))):
-    return _stream(chat_events(user.id, body.conversation_id, "", language=body.language, regenerate_message_id=body.message_id))
+    return _stream(chat_events(user.id, body.conversation_id, "", language=body.language, regenerate_message_id=body.message_id, answer_mode=body.mode, depth=body.depth, learning_format=body.learning_format))
 
 
 @router.get("/conversations")

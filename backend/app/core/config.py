@@ -63,6 +63,9 @@ class Settings(BaseSettings):
     ADMIN_EMAIL: str = ""
     ADMIN_PASSWORD: str = ""
     ALLOW_REGISTRATION: bool = True
+    # "Continue with Google": the OAuth client ID of a *Web application* client from Google Cloud Console (APIs & Services > Credentials).
+    # Empty = Google sign-in is off and the button is hidden. It is public by design (it ships to the browser); there is no client secret here.
+    GOOGLE_CLIENT_ID: str = ""
     JWT_ISSUER: str = "anatova"
     JWT_AUDIENCE: str = "anatova-api"
     REFRESH_COOKIE_SAMESITE: str = "lax"  # lax | strict | none ("none" is only for a frontend on a different site; requires https)

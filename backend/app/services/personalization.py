@@ -9,6 +9,7 @@ from sqlalchemy.orm import Session
 
 from app.core.security import utcnow
 from app.db.models import Profile, Progress, QuestionAttempt, Subject
+from app.services.learner_prefs import teaching_prefs
 
 
 def learner_context(db: Session, user_id: str) -> dict:
@@ -19,6 +20,7 @@ def learner_context(db: Session, user_id: str) -> dict:
         "language": profile.language if profile else "en",
         "learning_style": profile.learning_style if profile else "balanced",
         "target_exam": profile.target_exam if profile else "",
+        "teaching": teaching_prefs(profile.preferences if profile else None),
         "weak_subjects": [],
         "accuracy": None,
         "attempts": 0,

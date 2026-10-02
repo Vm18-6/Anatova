@@ -9,6 +9,7 @@ from collections.abc import Iterator
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from app.ai.answer_engine import plan_answer
 from app.ai.prompts import detect_language
 from app.ai.providers import ChatMessage
 from app.core.config import settings
@@ -17,6 +18,7 @@ from app.db.models import Citation, Conversation, MedicalSource, Message, Profil
 from app.research.engine import ResearchOptions, research_events
 from app.research.repo import source_dict
 from app.services import entitlements as ent
+from app.services.learner_prefs import teaching_prefs
 from app.services.personalization import learner_context
 
 logger = logging.getLogger("anatova.chat")
@@ -30,7 +32,7 @@ def message_out(db: Session, m: Message, with_citations: bool = True) -> dict:
     d = {
         "id": m.id, "conversation_id": m.conversation_id, "role": m.role, "content": m.content, "provider": m.provider, "model": m.model,
         "latency_ms": m.latency_ms, "superseded": m.superseded, "created_at": m.created_at,
-        "meta": {k: v for k, v in (m.meta or {}).items() if k in ("plan", "conflicts", "source_verified", "citation", "degraded", "emergency", "role", "timings")},
+        "meta": {k: v for k, v in (m.meta or {}).items() if k in ("plan", "conflicts", "source_verified", "citation", "degraded", "emergency", "role", "timings", "answer", "quality")},
     }
     if with_citations and m.role == "assistant":
         d["citations"] = citations_out(db, m.id)
@@ -76,6 +78,9 @@ def chat_events(
     language: str | None = None,
     regenerate_message_id: str | None = None,
     mode: str = "chat",
+    answer_mode: str | None = None,
+    depth: str | None = None,
+    learning_format: str | None = None,
 ) -> Iterator[dict]:
     """Runs one chat turn with its own DB session (safe inside a StreamingResponse generator)."""
     from app.db import session as dbsession
@@ -125,12 +130,23 @@ def chat_events(
             lang = detect_language(text) or lang
         yield {"type": "meta", "conversation_id": conv.id, "user_message_id": user_msg.id if user_msg else None}
 
+        if old_assistant:  # regenerate keeps the mode/depth the original answer was produced with unless the caller says otherwise
+            prev_plan = (old_assistant.meta or {}).get("answer") or {}
+            answer_mode = answer_mode or prev_plan.get("requested_mode")
+            depth = depth or prev_plan.get("depth")
+            learning_format = learning_format or prev_plan.get("format")
+        aplan = plan_answer(text, mode=answer_mode, depth=depth, learning_format=learning_format, profile_prefs=(profile.preferences if profile else None))
+        yield {"type": "answer_plan", "answer": aplan.meta()}
+
         features = ent.user_features(db, user)
         plan = ent.user_plan(db, user)
+        learner = learner_context(db, user_id) if "personalization" in features else _basic_context(profile)
+        if aplan.learning_format:  # an explicit choice for this request beats the saved learning style
+            learner = {**learner, "learning_style": aplan.learning_format}
         opts = ResearchOptions(
             mode="chat", language=lang, allow_live="live_literature" in features and "chat" in features, plan_tier=plan,
             max_sources=3 if plan == "FREE" else 6, user_id=user_id, history=build_history(db, conv.id, before=user_msg),
-            learner=learner_context(db, user_id) if "personalization" in features else _basic_context(profile), conflicts=False,
+            learner=learner, conflicts=False, answer_plan=aplan,
         )
         if "advanced_ai" not in features:
             opts.plan_tier = "FREE"
@@ -158,6 +174,7 @@ def chat_events(
             latency_ms=diag["timings"].get("total", 0),
             meta={"plan": final["plan"], "conflicts": final["conflicts"], "source_verified": final["source_verified"], "citation": diag.get("citation"),
                   "degraded": diag.get("degraded"), "emergency": diag.get("emergency"), "role": diag.get("role"), "timings": diag["timings"],
+                  "answer": diag.get("answer_engine"), "quality": diag.get("quality"),
                   "regenerated_from": regenerate_message_id},
         )
         db.add(assistant)
@@ -170,7 +187,7 @@ def chat_events(
 def _basic_context(profile: Profile | None) -> dict:
     return {
         "level": profile.level if profile else "student", "language": profile.language if profile else "en",
-        "learning_style": profile.learning_style if profile else "balanced", "specialty": "", "weak_subjects": [], "accuracy": None, "attempts": 0,
+        "learning_style": profile.learning_style if profile else "balanced", "specialty": "", "teaching": teaching_prefs(profile.preferences if profile else None), "weak_subjects": [], "accuracy": None, "attempts": 0,
     }
 
 

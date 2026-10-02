@@ -36,10 +36,18 @@ def _origin(url: str) -> str:
 
 # script-src stays 'self' only: the application ships no inline scripts. connect-src also allows the API origin when the SPA is served
 # from a different host (split deployment) - set BACKEND_URL for that case.
-CSP = (
-    "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; "
-    f"img-src 'self' data:; connect-src 'self' {_origin(settings.BACKEND_URL)}; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'"
-).replace("  ", " ")
+_GSI = "https://accounts.google.com/gsi/"  # Google Identity Services (the "Continue with Google" button); allowed only while GOOGLE_CLIENT_ID is set
+
+
+def build_csp(google: bool) -> str:
+    return (
+        f"default-src 'self'; script-src 'self'{' ' + _GSI + 'client' if google else ''}; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com{' ' + _GSI + 'style' if google else ''}; "
+        f"font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.googleusercontent.com; connect-src 'self' {_origin(settings.BACKEND_URL)}{' ' + _GSI if google else ''}; "
+        f"{'frame-src ' + _GSI + '; ' if google else ''}frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'"
+    ).replace("  ", " ")
+
+
+CSP = build_csp(bool(settings.GOOGLE_CLIENT_ID))
 
 
 def ensure_admin() -> None:
@@ -92,7 +100,8 @@ class SecurityHeaders(BaseHTTPMiddleware):
         resp.headers.setdefault("X-Frame-Options", "DENY")
         resp.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
         resp.headers.setdefault("Permissions-Policy", "microphone=(self), camera=(), geolocation=(), payment=()")
-        resp.headers.setdefault("Cross-Origin-Opener-Policy", "same-origin")
+        # the Google sign-in popup needs the page that opens it to allow popups; API responses (and every page when Google sign-in is off) stay strict
+        resp.headers.setdefault("Cross-Origin-Opener-Policy", "same-origin-allow-popups" if settings.GOOGLE_CLIENT_ID and not request.url.path.startswith("/api") else "same-origin")
         resp.headers.setdefault("X-Permitted-Cross-Domain-Policies", "none")
         path = request.url.path
         if not path.startswith(("/api", "/docs", "/redoc", "/openapi.json")):

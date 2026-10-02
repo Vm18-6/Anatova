@@ -27,7 +27,7 @@ export const Badge = ({ children, tone = '' }: { children: ReactNode; tone?: '' 
 export const Alert = ({ children, tone = '' }: { children: ReactNode; tone?: '' | 'error' | 'warn' | 'ok' }) => <div className={`alert ${tone}`} role={tone === 'error' ? 'alert' : undefined}>{children}</div>
 
 export function Tabs<T extends string>({ tabs, value, onChange }: { tabs: { id: T; label: string }[]; value: T; onChange: (t: T) => void }) {
-  return <div className="tabs" role="tablist">{tabs.map((x) => <button key={x.id} role="tab" aria-selected={value === x.id} className={`tab ${value === x.id ? 'active' : ''}`} onClick={() => onChange(x.id)}>{x.label}</button>)}</div>
+  return <div className="tabs" role="tablist">{tabs.map((x) => <button key={x.id} type="button" role="tab" aria-selected={value === x.id} className={`tab ${value === x.id ? 'active' : ''}`} onClick={() => onChange(x.id)}>{x.label}</button>)}</div>
 }
 
 export function Modal({ title, onClose, children, wide = false }: { title: string; onClose: () => void; children: ReactNode; wide?: boolean }) {

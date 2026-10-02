@@ -51,6 +51,7 @@ export const useT = () => useUi().t
 interface AuthCtx {
   user: User | null; loading: boolean
   login: (email: string, password: string) => Promise<void>
+  googleLogin: (credential: string) => Promise<void>
   register: (data: { email: string; password: string; full_name: string; language: Lang; level: string }) => Promise<void>
   logout: () => Promise<void>; reload: () => Promise<void>
   has: (feature: string) => boolean; plan: Plan
@@ -58,7 +59,7 @@ interface AuthCtx {
 const Auth = createContext<AuthCtx | null>(null)
 
 export function AuthProvider({ children }: { children: ReactNode }) {
-  const { setLang, setTheme } = useUi()
+  const { lang, setLang, setTheme } = useUi()
   const [user, setUser] = useState<User | null>(null)
   const [loading, setLoading] = useState(true)
 
@@ -80,6 +81,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     const r = await api.post<AuthResponse>('/auth/login', { email, password })
     setAccessToken(r.access_token); adopt(r.user)
   }, [adopt])
+  const googleLogin = useCallback(async (credential: string) => {
+    const r = await api.post<AuthResponse>('/auth/google', { credential, language: lang })
+    setAccessToken(r.access_token); adopt(r.user)
+  }, [adopt, lang])
   const register = useCallback<AuthCtx['register']>(async (data) => {
     const r = await api.post<AuthResponse>('/auth/register', data)
     setAccessToken(r.access_token); adopt(r.user)
@@ -89,7 +94,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }, [])
 
   const has = useCallback((f: string) => !!user?.entitlements.features.includes(f), [user])
-  const value = useMemo(() => ({ user, loading, login, register, logout, reload, has, plan: (user?.entitlements.plan ?? 'FREE') as Plan }), [user, loading, login, register, logout, reload, has])
+  const value = useMemo(() => ({ user, loading, login, googleLogin, register, logout, reload, has, plan: (user?.entitlements.plan ?? 'FREE') as Plan }), [user, loading, login, googleLogin, register, logout, reload, has])
   return <Auth.Provider value={value}>{children}</Auth.Provider>
 }
 

@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
 import { useAuth, useT } from '../state/app'
 import type { Key } from '../i18n/dictionary'
+import { Avatar } from './Avatar'
 import { Icon, LangSwitch, ThemeSwitch, type IconName } from './ui'
 
 interface Item { to: string; key: Key; icon: IconName; feature?: string }
@@ -46,6 +47,7 @@ export default function Layout() {
           <button className="btn icon ghost burger" aria-label="menu" onClick={() => setOpen((v) => !v)}><Icon name="menu" /></button>
           <div className="grow" />
           <Link to="/subscription" className="badge brand" title={t('sub.current')}>{user?.entitlements.plan}</Link>
+          {user && <Link to="/profile" className="avatar-link" title={t('nav.profile')} aria-label={t('nav.profile')}><Avatar name={user.profile?.full_name ?? ''} email={user.email} src={user.profile?.avatar_url} size={34} /></Link>}
           <LangSwitch /><ThemeSwitch />
           <button className="btn sm" onClick={async () => { await logout(); nav('/') }}><Icon name="logout" size={16} /> <span className="hide-sm">{t('auth.logout')}</span></button>
         </header>

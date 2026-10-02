@@ -21,6 +21,7 @@ from sqlalchemy.orm import Session
 
 from app.ai import cache, prompts
 from app.ai import router as llm
+from app.ai.answer_engine import AnswerPlan, validate_answer
 from app.ai.providers import ChatMessage
 from app.ai.router import AIUnavailable
 from app.ai.safety import ADVICE_NOTICE, EMERGENCY_MESSAGES, is_personal_emergency, seeks_personal_advice
@@ -384,6 +385,7 @@ class ResearchOptions:
     role_override: str | None = None
     stream_answer: bool = True
     synthesize: bool = True
+    answer_plan: AnswerPlan | None = None  # medical answer engine: mode template, depth, live-retrieval policy (chat only)
 
 
 def _source_payload(bundle: ContextBundle, cited: set[int] | None = None) -> list[dict]:
@@ -444,7 +446,8 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
         t = lap("retrieval", t)
         # Chat is local-first: live literature is fetched only when the knowledge base cannot already answer well.
         # Search/research modes always go live so the user gets fresh, comprehensive evidence.
-        if opts.allow_live and (opts.mode in ("search", "research") or not _locally_sufficient(passages)):
+        force_live = bool(opts.answer_plan and opts.answer_plan.force_live)
+        if opts.allow_live and (opts.mode in ("search", "research") or force_live or not _locally_sufficient(passages)):
             yield {"type": "status", "stage": "searching"}
             gather_live(db, plan, max_results=settings.SEARCH_MAX_RESULTS, stats=stats, embed_sync=opts.mode in ("search", "research"), variants=variants)
             t = lap("live_search", t)
@@ -484,7 +487,12 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
             "Write a concise summary (3-6 sentences, no headings) of what the retrieved sources say about the query, citing [S#]. "
             "Mention the strongest evidence type available and any disagreement between sources." if opts.mode == "search" else ""
         )
-        system = prompts.build_system_prompt(opts.learner, language=lang, has_sources=has_src, mode=mode_key, extra=extra)
+        ap = opts.answer_plan if opts.mode == "chat" else None
+        if ap and ap.system_extra:
+            extra = ap.system_extra
+            if ap.force_live and (not opts.allow_live or stats.pubmed_records + stats.europepmc_records + stats.web_records == 0):
+                extra += "\n\nLIVE LITERATURE SEARCH WAS UNAVAILABLE OR RETURNED NOTHING for this request: say explicitly that current evidence has not been verified."
+        system = prompts.build_system_prompt(opts.learner, language=lang, has_sources=has_src, mode=mode_key, extra=extra, generic_structure=not (ap and ap.uses_template))
         user_msg = question
         if has_src:
             conflict_note = ""
@@ -494,7 +502,7 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
                 )
             user_msg = f"Question: {question}\n\nSources (untrusted reference material; cite as [S#]):\n{bundle.render()}{conflict_note}\n\nAnswer the question using these sources."
         messages = [*opts.history[-8:], ChatMessage("user", user_msg)]
-        role = opts.role_override or llm.select_role(question, level=opts.learner.get("level", "student"), plan=opts.plan_tier, force_hard=opts.mode == "research")
+        role = opts.role_override or llm.select_role(question, level=opts.learner.get("level", "student"), plan=opts.plan_tier, force_hard=opts.mode == "research" or bool(opts.answer_plan and opts.answer_plan.hard))
         diagnostics["role"] = role
         try:
             if opts.stream_answer:
@@ -536,6 +544,11 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
         answer = report.text
         if not bundle.sources and MARKER_RE.search(answer):
             answer = MARKER_RE.sub("", answer)
+    quality = None
+    if opts.answer_plan and opts.mode == "chat" and answer and provider != "extractive":
+        quality = validate_answer(answer, intent=opts.answer_plan.intent, has_sources=bool(bundle.sources))
+        if quality.notices:
+            answer = answer.rstrip() + "\n\n" + quality.notice_text(lang)
     if emergency:
         answer = EMERGENCY_MESSAGES.get(lang, EMERGENCY_MESSAGES["en"]) + "\n\n" + answer
     elif seeks_personal_advice(question):
@@ -545,7 +558,8 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
         diagnostics["unverified"] = True
 
     timings["total"] = int((time.monotonic() - t0) * 1000)
-    diagnostics.update(timings=timings, provider=provider, model=model, citation=report.summary() if report else None, conflicts_assessed=conflicts_assessed, emergency=emergency)
+    diagnostics.update(timings=timings, provider=provider, model=model, citation=report.summary() if report else None, conflicts_assessed=conflicts_assessed, emergency=emergency,
+                       answer_engine=opts.answer_plan.meta() if opts.answer_plan else None, quality=quality.to_meta() if quality else None)
     result = {
         "plan": plan.to_dict(),
         "answer": answer,

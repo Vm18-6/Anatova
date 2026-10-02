@@ -5,8 +5,10 @@ export interface Entitlements { plan: Plan; features: string[]; planned: string[
 export interface Profile {
   full_name: string; level: string; specialty: string; language: Lang; learning_style: string; country: string; target_exam: string
   exam_date: string | null; theme: 'light' | 'dark' | 'system'; daily_goal_minutes: number; preferences: Record<string, unknown>
+  university: string; avatar_url: string
 }
-export interface User { id: string; email: string; role: 'student' | 'editor' | 'admin'; profile: Profile | null; entitlements: Entitlements }
+export interface AuthInfo { has_password: boolean; google_linked: boolean; email_verified: boolean }
+export interface User { id: string; email: string; role: 'student' | 'editor' | 'admin'; profile: Profile | null; auth: AuthInfo; entitlements: Entitlements }
 export interface AuthResponse { access_token: string; user: User }
 
 export interface Source {
@@ -16,10 +18,14 @@ export interface Source {
   language?: string; country?: string; source_kind?: string; evidence_type?: string; updated_date?: string; retrieved_at?: string; pmcid?: string; citation_id?: string
 }
 export interface Conflict { topic: string; explanation: string; positions: { marker: number; title: string; published_date: string; publisher: string; stance: string }[] }
+export type AnswerMode = 'auto' | 'disease' | 'pharmacology' | 'clinical_case' | 'emergency' | 'oral_exam' | 'osce' | 'lab_interpretation' | 'evidence_based_medicine' | 'mind_map' | 'active_recall'
+export type AnswerDepth = 'quick' | 'exam' | 'deep'
+export type AnswerFormat = 'balanced' | 'visual' | 'concise' | 'detailed' | 'clinical'
+export interface AnswerMeta { requested_mode: string; intent: string; secondary?: string[]; templates?: string[]; depth?: string | null; prompt_version?: string; source?: string }
 export interface Message {
   id: string; conversation_id: string; role: 'user' | 'assistant'; content: string; provider: string; model: string; created_at: string
   citations?: Source[]; bookmarked?: boolean; feedback?: number
-  meta?: { source_verified?: boolean; degraded?: string | null; emergency?: boolean; role?: string; citation?: { citation_coverage?: number; invalid_markers_removed?: string[]; unverified_identifiers_removed?: string[] } }
+  meta?: { answer?: AnswerMeta | null; quality?: { warnings?: string[] } | null; source_verified?: boolean; degraded?: string | null; emergency?: boolean; role?: string; citation?: { citation_coverage?: number; invalid_markers_removed?: string[]; unverified_identifiers_removed?: string[] } }
 }
 export interface ConversationItem { id: string; title: string; language: string; updated_at: string; created_at: string; archived: boolean }
 

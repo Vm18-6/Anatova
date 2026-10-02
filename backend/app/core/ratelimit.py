@@ -49,7 +49,7 @@ class RateLimitMiddleware(BaseHTTPMiddleware):
             return await call_next(request)
         path = request.url.path
         ip = client_ip(request) or "unknown"
-        if path.startswith(("/api/auth/login", "/api/auth/register", "/api/auth/refresh", "/api/auth/password-reset")):
+        if path.startswith(("/api/auth/login", "/api/auth/register", "/api/auth/refresh", "/api/auth/password-reset", "/api/auth/google")):
             bucket, limit = "auth", settings.RATE_LIMIT_AUTH_PER_MIN
         elif path.startswith(AI_PATHS) and request.method in ("POST", "PUT"):
             bucket, limit = "ai", settings.RATE_LIMIT_AI_PER_MIN

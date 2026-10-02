@@ -15,6 +15,7 @@ from app.core.security import utcnow
 from app.db.models import Conversation, Flashcard, Profile, Progress, Question, StudyPlan, Subject, Subscription, Topic, User
 from app.db.session import get_db
 from app.services import entitlements as ent
+from app.services.learner_prefs import validate_preferences
 from app.services import manual_billing
 from app.services import progress as prog
 
@@ -35,6 +36,7 @@ class ProfileIn(BaseModel):
     learning_style: str | None = Field(default=None, pattern="^(visual|concise|detailed|clinical|balanced)$")
     country: str | None = Field(default=None, max_length=60)
     target_exam: str | None = Field(default=None, max_length=40)
+    university: str | None = Field(default=None, max_length=120)
     exam_date: date | None = None
     theme: str | None = Field(default=None, pattern="^(light|dark|system)$")
     daily_goal_minutes: int | None = Field(default=None, ge=5, le=960)
@@ -61,9 +63,12 @@ def update_profile(body: ProfileIn, user: User = Depends(get_current_user), db: 
     p = db.get(Profile, user.id)
     data = body.model_dump(exclude_unset=True)
     if "preferences" in data and data["preferences"] is not None:
-        if len(str(data["preferences"])) > 4000:
-            raise HTTPException(422, "Preferences too large")
-        data["preferences"] = {**(p.preferences or {}), **data["preferences"]}
+        try:
+            patch = validate_preferences(data["preferences"])
+        except ValueError as e:
+            raise HTTPException(422, str(e)) from e
+        merged = {**(p.preferences or {}), **patch}
+        data["preferences"] = {k: v for k, v in merged.items() if v is not None}  # null in the patch clears a preference
     for k, v in data.items():
         if v is not None or k == "exam_date":
             setattr(p, k, v.strip() if isinstance(v, str) else v)

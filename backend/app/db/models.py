@@ -16,6 +16,8 @@ from sqlalchemy import (
     String,
     Text,
     UniqueConstraint,
+    false,
+    true,
 )
 from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.types import TypeDecorator
@@ -72,6 +74,9 @@ class User(Base, TimestampMixin):
     locked_until: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
     token_version: Mapped[int] = mapped_column(Integer, default=0, server_default="0")  # bumped to revoke every access token at once
     last_login_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
+    google_sub: Mapped[str | None] = mapped_column(String(64), unique=True, index=True, nullable=True)  # Google's stable account id (never the email)
+    password_set: Mapped[bool] = mapped_column(Boolean, default=True, server_default=true())  # False for accounts created through Google: password_hash is then an unusable random value
+    email_verified: Mapped[bool] = mapped_column(Boolean, default=False, server_default=false())  # True once Google vouched for the address
 
     profile: Mapped[Profile] = relationship(back_populates="user", uselist=False, cascade="all, delete-orphan")
     subscription: Mapped[Subscription | None] = relationship(
@@ -92,6 +97,8 @@ class Profile(Base, TimestampMixin):
     exam_date: Mapped[date | None] = mapped_column(Date, nullable=True)
     theme: Mapped[str] = mapped_column(String(10), default="system")
     daily_goal_minutes: Mapped[int] = mapped_column(Integer, default=60)
+    university: Mapped[str] = mapped_column(String(120), default="", server_default="")
+    avatar_url: Mapped[str] = mapped_column(String(500), default="", server_default="")  # only ever set from a verified Google token
     preferences: Mapped[dict[str, Any]] = mapped_column(JSONType, default=dict)
     user: Mapped[User] = relationship(back_populates="profile")
 

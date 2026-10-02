@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import secrets
 from datetime import timedelta
 
 from fastapi import APIRouter, Cookie, Depends, HTTPException, Request, Response
@@ -9,6 +10,7 @@ from sqlalchemy.orm import Session
 
 from app.core.config import settings
 from app.core.deps import audit, get_current_user
+from app.core.google import GoogleAuthError, GoogleIdentity, verify_google_id_token
 from app.core.security import (
     create_access_token,
     hash_password,
@@ -46,8 +48,13 @@ class RefreshIn(BaseModel):
 
 
 class ChangePasswordIn(BaseModel):
-    current_password: str = Field(max_length=256)
+    current_password: str = Field(default="", max_length=256)  # not needed to set a first password on an account created through Google
     new_password: str = Field(max_length=256)
+
+
+class GoogleIn(BaseModel):
+    credential: str = Field(min_length=20, max_length=4096)  # the ID token from Google Identity Services
+    language: str = Field(default="en", pattern="^(en|ar|ru|de)$")  # only used when the sign-in creates a new account
 
 
 def user_out(db: Session, user: User) -> dict:
@@ -58,8 +65,13 @@ def user_out(db: Session, user: User) -> dict:
         "role": user.role,
         "created_at": user.created_at,
         "profile": profile_out(p) if p else None,
+        "auth": auth_out(user),
         "entitlements": ent.entitlement_summary(db, user),
     }
+
+
+def auth_out(user: User) -> dict:
+    return {"has_password": bool(user.password_set), "google_linked": bool(user.google_sub), "email_verified": bool(user.email_verified)}
 
 
 def profile_out(p: Profile) -> dict:
@@ -68,6 +80,7 @@ def profile_out(p: Profile) -> dict:
         "learning_style": p.learning_style, "country": p.country, "target_exam": p.target_exam,
         "exam_date": p.exam_date.isoformat() if p.exam_date else None, "theme": p.theme,
         "daily_goal_minutes": p.daily_goal_minutes, "preferences": p.preferences or {},
+        "university": p.university, "avatar_url": p.avatar_url,
     }
 
 
@@ -129,6 +142,84 @@ def login(body: LoginIn, request: Request, response: Response, db: Session = Dep
     db.commit()
     audit(db, request, user.id, "auth.login", "user", user.id)
     return _issue_tokens(db, user, request, response)
+
+
+@router.get("/config")
+def public_config():
+    """What the sign-in screens need before anyone is logged in. The Google client ID is public by design."""
+    return {"google_client_id": settings.GOOGLE_CLIENT_ID, "registration_enabled": settings.ALLOW_REGISTRATION}
+
+
+def _identity(credential: str) -> GoogleIdentity:
+    try:
+        return verify_google_id_token(credential)
+    except GoogleAuthError as e:
+        raise HTTPException(401, str(e)) from e
+
+
+def _adopt_picture(db: Session, user: User, ident: GoogleIdentity) -> None:
+    p = db.get(Profile, user.id)
+    if p and ident.picture and p.avatar_url != ident.picture:
+        p.avatar_url = ident.picture
+
+
+@router.post("/google")
+def google_sign_in(body: GoogleIn, request: Request, response: Response, db: Session = Depends(get_db)):
+    """Sign in with Google, creating the account on first use. An existing password account is never taken over silently: Google
+    cannot prove the person who registered that address with a password is the same one, so they must connect Google from Settings."""
+    ident = _identity(body.credential)
+    user = db.scalar(select(User).where(User.google_sub == ident.sub))
+    created = False
+    if user is None:
+        if db.scalar(select(User).where(User.email == ident.email)):
+            raise HTTPException(409, "An account with this email already exists. Sign in with your password, then connect Google in Settings.")
+        if not settings.ALLOW_REGISTRATION:
+            raise HTTPException(403, "Registration is disabled")
+        user = User(email=ident.email, password_hash=hash_password(secrets.token_urlsafe(48)), password_set=False, role="student", google_sub=ident.sub, email_verified=True)
+        db.add(user)
+        db.flush()
+        db.add(Profile(user_id=user.id, full_name=ident.name, language=body.language, avatar_url=ident.picture, preferences={"onboarded": False}))
+        db.add(Subscription(user_id=user.id, plan="FREE", status="active", source="default"))
+        db.commit()
+        created = True
+    elif not user.is_active:
+        audit(db, request, user.id, "auth.google_login_failed", "user", user.id)
+        raise HTTPException(401, "Account not found or disabled")
+    else:
+        _adopt_picture(db, user, ident)
+    user.last_login_at = utcnow()
+    db.commit()
+    audit(db, request, user.id, "auth.google_register" if created else "auth.google_login", "user", user.id)
+    return _issue_tokens(db, user, request, response)
+
+
+@router.post("/google/link")
+def google_link(body: GoogleIn, request: Request, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    ident = _identity(body.credential)
+    if user.google_sub:
+        raise HTTPException(409, "A Google account is already connected")
+    other = db.scalar(select(User).where(User.google_sub == ident.sub))
+    if other:
+        raise HTTPException(409, "This Google account is already connected to another ANATOVA account")
+    user.google_sub = ident.sub
+    if ident.email == user.email:
+        user.email_verified = True
+    _adopt_picture(db, user, ident)
+    db.commit()
+    audit(db, request, user.id, "auth.google_linked", "user", user.id)
+    return user_out(db, user)
+
+
+@router.delete("/google")
+def google_unlink(request: Request, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    if not user.google_sub:
+        raise HTTPException(404, "No Google account is connected")
+    if not user.password_set:
+        raise HTTPException(400, "Set a password first: Google is currently your only way to sign in")
+    user.google_sub = None
+    db.commit()
+    audit(db, request, user.id, "auth.google_unlinked", "user", user.id)
+    return user_out(db, user)
 
 
 def enforce_origin(request: Request) -> None:
@@ -195,14 +286,26 @@ def me(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
 
 @router.post("/change-password")
 def change_password(body: ChangePasswordIn, request: Request, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
-    if not verify_password(body.current_password, user.password_hash):
+    if user.password_set and not verify_password(body.current_password, user.password_hash):
         raise HTTPException(400, "Current password is incorrect")
     err = validate_password_strength(body.new_password)
     if err:
         raise HTTPException(422, err)
     user.password_hash = hash_password(body.new_password)
+    user.password_set = True
     db.execute(update(RefreshToken).where(RefreshToken.user_id == user.id, RefreshToken.revoked_at.is_(None)).values(revoked_at=utcnow()))
     user.token_version = (user.token_version or 0) + 1  # every access token issued before the change stops working immediately
     db.commit()
     audit(db, request, user.id, "auth.password_changed", "user", user.id)
+    return {"ok": True}
+
+
+@router.post("/logout-all")
+def logout_all(request: Request, response: Response, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    """Sign out everywhere: every refresh token is revoked and every access token issued so far stops working."""
+    db.execute(update(RefreshToken).where(RefreshToken.user_id == user.id, RefreshToken.revoked_at.is_(None)).values(revoked_at=utcnow()))
+    user.token_version = (user.token_version or 0) + 1
+    db.commit()
+    audit(db, request, user.id, "auth.logout_all", "user", user.id)
+    response.delete_cookie(COOKIE, path="/api/auth", domain=settings.COOKIE_DOMAIN or None)
     return {"ok": True}

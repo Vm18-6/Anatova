@@ -22,6 +22,7 @@ const StudyPlan = lazy(() => import('./pages/StudyPlan'))
 const Progress = lazy(() => import('./pages/Progress'))
 const Drugs = lazy(() => import('./pages/Drugs'))
 const Account = lazy(() => import('./pages/Account'))
+const Welcome = lazy(() => import('./pages/Welcome'))
 const Subscription = lazy(() => import('./pages/Subscription'))
 const Admin = lazy(() => import('./pages/Admin'))
 
@@ -30,6 +31,7 @@ function Protected({ children, admin }: { children: ReactNode; admin?: boolean }
   const loc = useLocation()
   if (loading) return <Loading />
   if (!user) return <Navigate to="/login" state={{ from: loc.pathname }} replace />
+  if (user.profile?.preferences.onboarded === false && loc.pathname !== '/welcome') return <Navigate to="/welcome" replace />  // new Google accounts finish a short setup first
   if (admin && user.role !== 'admin') return <Navigate to="/dashboard" replace />
   return <>{children}</>
 }
@@ -43,6 +45,7 @@ export default function App() {
         <Route path="/" element={<Landing />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
+        <Route path="/welcome" element={<Protected><Welcome /></Protected>} />
         <Route element={<Protected><Layout /></Protected>}>
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/tutor" element={<Tutor />} />

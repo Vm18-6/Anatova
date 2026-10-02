@@ -48,6 +48,18 @@ STYLE_GUIDANCE = {
     "balanced": "Balance brevity with explanation.",
 }
 
+# Fixed sentences for the explanation preferences a learner chose in their profile (see app/services/learner_prefs.py). answer_depth is
+# applied by the answer engine, not here. Nothing the user typed is ever interpolated into these.
+TEACHING_GUIDANCE = {
+    "tone:friendly": "Use a warm, encouraging tone.",
+    "tone:professional": "Use a formal, professional tone, like a senior colleague: no small talk or praise.",
+    "tone:socratic": "Teach Socratically: give a brief orientation, then guide with one to three targeted questions before the full explanation, unless the learner asks for the answer directly.",
+    "analogies": "Use short, accurate analogies to make mechanisms intuitive; an analogy never replaces the precise explanation.",
+    "mnemonics": "Add a well-known mnemonic or memory hook for lists and high-yield facts when an established one exists; do not invent obscure ones.",
+    "clinical_examples": "Tie each concept to a brief, typical clinical scenario.",
+    "check_understanding": "Finish with one or two short self-check questions; give their answers only after the learner replies.",
+}
+
 STRUCTURE_RULES = (
     "Structure the answer with Markdown headings (##) using ONLY the sections that are genuinely relevant to the question, "
     "chosen from: Definition, Mechanism, Pathophysiology, Clinical features, Diagnosis, Differential diagnosis, Investigations, "
@@ -82,6 +94,11 @@ def learner_block(ctx: dict) -> str:
         lines.append(f"The learner's specialty interest is {ctx['specialty']}; use specialty-relevant examples where natural.")
     if ctx.get("target_exam"):
         lines.append(f"They are preparing for {ctx['target_exam']}; highlight exam-relevant points when useful.")
+    teaching = ctx.get("teaching") or {}
+    keys = ([f"tone:{teaching['tone']}"] if teaching.get("tone") else []) + [k for k in ("analogies", "mnemonics", "clinical_examples", "check_understanding") if teaching.get(k)]
+    chosen = [TEACHING_GUIDANCE[k] for k in keys if k in TEACHING_GUIDANCE]
+    if chosen:
+        lines.append("Explanation preferences the learner chose (follow them unless the requested answer mode says otherwise): " + " ".join(chosen))
     weak = ctx.get("weak_subjects") or []
     if weak:
         lines.append(f"Their weaker areas (from practice performance) are: {', '.join(weak[:4])}. Reinforce fundamentals when the topic overlaps.")
@@ -99,7 +116,7 @@ def language_block(language: str) -> str:
     return f"Respond in {name}.{extra} Source markers like [S1] must stay in Latin characters."
 
 
-def build_system_prompt(ctx: dict, *, language: str, has_sources: bool, mode: str = "chat", extra: str = "") -> str:
+def build_system_prompt(ctx: dict, *, language: str, has_sources: bool, mode: str = "chat", extra: str = "", generic_structure: bool = True) -> str:
     role = {
         "chat": "You are ANATOVA, an expert medical tutor for medical students, interns, residents and doctors.",
         "research": "You are ANATOVA's medical research synthesizer. You produce evidence-grounded answers strictly from retrieved sources.",
@@ -108,7 +125,7 @@ def build_system_prompt(ctx: dict, *, language: str, has_sources: bool, mode: st
     }.get(mode, "You are ANATOVA, an expert medical tutor.")
     parts = [role, SYSTEM_GUARD, SAFETY_RULES, "Learner profile:\n" + learner_block(ctx), language_block(language)]
     parts.append(CITATION_RULES if has_sources else NO_SOURCES_RULES)
-    if mode in ("chat", "research"):
+    if mode in ("chat", "research") and generic_structure:  # an answer-engine template brings its own structure
         parts.append(STRUCTURE_RULES)
     if extra:
         parts.append(extra)
