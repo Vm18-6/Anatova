@@ -1,8 +1,7 @@
-"""Deployment helpers: deploy/stripe_webhook.py and the cost guard rails of deploy/gcp.sh. No network, no cloud."""
+"""Deployment helpers: the cost guard rails of deploy/gcp.sh. No network, no cloud."""
 
 from __future__ import annotations
 
-import importlib.util
 import re
 import shutil
 import subprocess
@@ -12,75 +11,6 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[2]
 SCRIPT = ROOT / "deploy" / "gcp.sh"
-_spec = importlib.util.spec_from_file_location("stripe_webhook", ROOT / "deploy" / "stripe_webhook.py")
-sw = importlib.util.module_from_spec(_spec)
-_spec.loader.exec_module(sw)
-
-URL = "https://anatova-123456789.us-central1.run.app/api/billing/webhook/stripe"
-KEY = "sk_test_" + "K" * 24
-
-
-class FakeStripe:
-    def __init__(self, existing=()):
-        self.calls, self.existing = [], list(existing)
-
-    def __call__(self, key, method, path, data=None):
-        self.calls.append((method, path, data))
-        if method == "GET":
-            return {"data": self.existing}
-        if method == "DELETE":
-            return {"deleted": True}
-        return {"id": "we_new", "secret": "whsec_" + "S" * 24}
-
-
-def test_it_creates_an_endpoint_and_returns_only_the_signing_secret(capsys):
-    fake = FakeStripe()
-    secret = sw.create(URL, KEY, call=fake)
-    assert secret.startswith("whsec_")
-    method, path, data = fake.calls[-1]
-    assert (method, path) == ("POST", "/webhook_endpoints") and ("url", URL) in data
-    assert {v for k, v in data if k == "enabled_events[]"} >= {"invoice.paid", "customer.subscription.updated", "checkout.session.completed", "charge.refunded"}
-    err = capsys.readouterr().err
-    assert secret not in err and KEY not in err  # neither the secret nor the key reaches a log line
-
-
-def test_live_keys_and_non_public_urls_are_refused():
-    for bad in ("sk_live_" + "K" * 24, "rk_live_" + "K" * 24, "pk_test_" + "K" * 24, ""):
-        with pytest.raises(sw.StripeError, match="TEST-mode"):
-            sw.create(URL, bad, call=FakeStripe())
-    for bad in ("http://x.run.app/api/billing/webhook/stripe", "https://localhost:8010/api/billing/webhook/stripe"):
-        with pytest.raises(sw.StripeError, match="public https"):
-            sw.create(bad, KEY, call=FakeStripe())
-
-
-def test_dry_run_contacts_nothing():
-    fake = FakeStripe()
-    assert sw.create(URL, KEY, dry_run=True, call=fake) == "" and fake.calls == []
-
-
-def test_an_existing_endpoint_is_not_duplicated_unless_replace_is_given():
-    fake = FakeStripe(existing=[{"id": "we_old", "url": URL}])
-    with pytest.raises(sw.StripeError, match="already exists"):
-        sw.create(URL, KEY, call=fake)
-    assert [c[0] for c in fake.calls] == ["GET"]  # nothing was changed
-    fake = FakeStripe(existing=[{"id": "we_old", "url": URL}, {"id": "we_other", "url": "https://elsewhere.example/hook"}])
-    assert sw.create(URL, KEY, replace=True, call=fake).startswith("whsec_")
-    assert ("DELETE", "/webhook_endpoints/we_old", None) in fake.calls and not any("we_other" in c[1] for c in fake.calls)
-
-
-def test_a_stripe_error_never_leaks_the_key(monkeypatch):
-    import io
-    import urllib.error
-
-    def boom(req, timeout=30):
-        raise urllib.error.HTTPError(req.full_url, 401, "x", {}, io.BytesIO(b'{"error":{"message":"Invalid API Key provided: ' + KEY.encode() + b'"}}'))
-
-    monkeypatch.setattr(sw.urllib.request, "urlopen", boom)
-    with pytest.raises(sw.StripeError) as e:
-        sw.request(KEY, "GET", "/webhook_endpoints")
-    assert KEY not in str(e.value) and "401" in str(e.value)
-
-
 # ----------------------------------------------------------------------------- gcp.sh guard rails (static checks of the script text)
 
 
@@ -110,25 +40,31 @@ def test_the_script_creates_no_paid_infrastructure():
         assert forbidden not in executable, forbidden
 
 
-def test_the_script_holds_no_secret_values_and_keeps_exactly_six_secrets():
+def test_the_script_holds_no_secret_values_and_keeps_four_secrets():
     s = _script()
     assert not re.search(r"(sk_(test|live)_|whsec_|gsk_|xai-)[A-Za-z0-9]{8,}", s)
     ids = re.findall(r"=(anatova-[a-z-]+)", s.split("declare -A SECRET_ID=(")[1].split(")")[0])
-    assert len(ids) == 6 == len(set(ids))  # Secret Manager's free allowance is 6 active versions
+    assert len(ids) == 4 == len(set(ids))  # within Secret Manager's free allowance of 6 active versions
 
 
 def test_the_cloud_run_environment_matches_the_free_architecture():
     s = _script()
-    for expected in ("EMBEDDING_PROVIDER=local", "STORE_UPLOADED_FILES=false", "OLLAMA_BASE_URL=", "AI_FALLBACK_ORDER=groq", "PAYMENT_PROVIDER=stripe", "AUTO_CREATE_TABLES=false", "ENVIRONMENT=production"):
+    for expected in ("EMBEDDING_PROVIDER=local", "STORE_UPLOADED_FILES=false", "OLLAMA_BASE_URL=", "AI_FALLBACK_ORDER=groq", "PAYMENTS_MODE=disabled", "MANUAL_BILLING_TELEGRAM_URL=$MANUAL_BILLING_TELEGRAM_URL", "AUTO_CREATE_TABLES=false", "ENVIRONMENT=production"):
         assert expected in s, expected
     assert "FRONTEND_URL=$url;BACKEND_URL=$url;CORS_ORIGINS=$url" in s  # one origin: the web app is served by the API
+
+
+def test_the_script_has_no_payment_processor_left():
+    s = _script().lower()
+    for gone in ("stripe", "paddle", "cloudpayments", "webhook", "payment_provider"):
+        assert gone not in s, gone
 
 
 def test_migrations_run_locally_against_the_direct_neon_endpoint_before_the_deploy():
     s = _script()
     assert "-pooler" in s and "alembic upgrade head" in s and "alembic check" in s
     order = next(m for m in re.findall(r"all\) (.*?) ;;", s) if "cmd_migrate" in m)  # the command sequence, not the PROJECT check
-    assert order.index("cmd_migrate") < order.index("cmd_deploy") and order.index("cmd_webhook") < order.index("cmd_secrets")
+    assert order.index("cmd_migrate") < order.index("cmd_deploy") and order.index("cmd_secrets") < order.index("cmd_deploy")
 
 
 def test_the_deploy_env_file_loader_reads_only_known_names_and_never_evaluates_anything(tmp_path):
@@ -136,16 +72,16 @@ def test_the_deploy_env_file_loader_reads_only_known_names_and_never_evaluates_a
     if not bash:
         pytest.skip("bash not available")
     (tmp_path / ".env.deploy").write_bytes(
-        b'NEON_DATABASE_URL="postgresql://u:p@ep-x.neon.tech/db?sslmode=require"\r\n# comment\r\nGROQ_API_KEY=gsk_x\r\nSTRIPE_PRICE_PRO=\'price_q\'\r\n'
+        b'NEON_DATABASE_URL="postgresql://u:p@ep-x.neon.tech/db?sslmode=require"\r\n# comment\r\nGROQ_API_KEY=gsk_x\r\nMANUAL_PRICE_PRO=\'990 RUB\'\r\n'
         b"EVIL=$(touch pwned)\r\nADMIN_EMAIL=ops@example.com\r\n"
     )
     script = (
         f'source <(sed -n "/^load_deploy_env() {{/,/^}}/p" "{SCRIPT.as_posix()}"); load_deploy_env; '
-        'echo "$NEON_DATABASE_URL|$GROQ_API_KEY|$STRIPE_PRICE_PRO|$ADMIN_EMAIL|${EVIL:-unset}"'
+        'echo "$NEON_DATABASE_URL|$GROQ_API_KEY|$MANUAL_PRICE_PRO|$ADMIN_EMAIL|${EVIL:-unset}"'
     )
-    env = {k: v for k, v in __import__("os").environ.items() if k not in ("NEON_DATABASE_URL", "GROQ_API_KEY", "STRIPE_PRICE_PRO", "ADMIN_EMAIL")}
+    env = {k: v for k, v in __import__("os").environ.items() if k not in ("NEON_DATABASE_URL", "GROQ_API_KEY", "MANUAL_PRICE_PRO", "ADMIN_EMAIL")}
     r = subprocess.run([bash, "-c", script], cwd=tmp_path, env=env, capture_output=True, text=True)
-    assert r.stdout.strip() == "postgresql://u:p@ep-x.neon.tech/db?sslmode=require|gsk_x|price_q|ops@example.com|unset", r.stderr
+    assert r.stdout.strip() == "postgresql://u:p@ep-x.neon.tech/db?sslmode=require|gsk_x|990 RUB|ops@example.com|unset", r.stderr
     assert not (tmp_path / "pwned").exists()
     r = subprocess.run([bash, "-c", script], cwd=tmp_path, env={**env, "GROQ_API_KEY": "ambient_value_from_another_project"}, capture_output=True, text=True)
     assert r.stdout.split("|")[1] == "gsk_x"  # the file wins over an unrelated ambient variable ...
@@ -159,7 +95,7 @@ def test_the_database_commands_need_no_google_project_but_the_cloud_commands_do(
     import os
 
     env = {k: v for k, v in os.environ.items() if k not in ("PROJECT", "NEON_DATABASE_URL")}
-    for cmd in ("setup", "webhook", "secrets", "build", "deploy", "budget", "verify", "all"):
+    for cmd in ("setup", "secrets", "build", "deploy", "budget", "verify", "all"):
         r = subprocess.run([bash, str(SCRIPT), cmd], cwd=tmp_path, env=env, capture_output=True, text=True)
         assert r.returncode != 0 and "PROJECT" in r.stderr, cmd
     for cmd in ("neon", "neon-verify", "migrate"):  # these stop at the missing database URL, not at a missing Google project
@@ -209,14 +145,14 @@ def test_the_service_environment_is_accepted_by_the_production_validator():
         ENVIRONMENT="production", LOG_FORMAT="json", STORE_UPLOADED_FILES=False, AUTO_CREATE_TABLES=False, FRONTEND_URL=url, BACKEND_URL=url, CORS_ORIGINS=url, TRUSTED_PROXY_COUNT=1,
         RATE_LIMIT_ENABLED=True,  # not set by gcp.sh: the service keeps the default (on); the test environment switches it off globally
         DB_POOL_SIZE=3, DB_MAX_OVERFLOW=3, DB_POOL_RECYCLE_SECONDS=240, DB_CONNECT_TIMEOUT_SECONDS=30, OLLAMA_BASE_URL="", EMBEDDING_PROVIDER="local", AI_FALLBACK_ORDER="groq",
-        SEARCH_PROVIDER="pubmed", PAYMENTS_MODE="disabled", PAYMENT_PROVIDER="stripe", STRIPE_PRICE_PRO="price_1ProAAAAAAAA", STRIPE_PRICE_PREMIUM="price_1PremBBBBBBB", ADMIN_EMAIL="ops@example.com",
-        # the six secrets, as Secret Manager would supply them
+        SEARCH_PROVIDER="pubmed", PAYMENTS_MODE="disabled", MANUAL_BILLING_TELEGRAM_URL="https://t.me/anatova_support", MANUAL_PRICE_PRO="990 RUB / month", MANUAL_PRICE_PREMIUM="1990 RUB / month",
+        ADMIN_EMAIL="ops@example.com",
+        # the four secrets, as Secret Manager would supply them
         DATABASE_URL="postgresql://neondb_owner:S3cr3t@ep-cool-darkness-a1b2c3d4.us-east-2.aws.neon.tech/neondb?sslmode=require", SECRET_KEY="k" * 64,
-        STRIPE_SECRET_KEY="sk_test_" + "K" * 24, STRIPE_WEBHOOK_SECRET="whsec_" + "W" * 24, GROQ_API_KEY="gsk_" + "G" * 24, ADMIN_PASSWORD="Str0ng-Adm1n-Passw0rd!",
+        GROQ_API_KEY="gsk_" + "G" * 24, ADMIN_PASSWORD="Str0ng-Adm1n-Passw0rd!",
     )
     assert "RATE_LIMIT_ENABLED" not in _script() and "AUTO_CREATE_TABLES=false" in _script()
-    assert production_problems(s) == [] and s.DB_CONNECT_TIMEOUT_SECONDS == 30 and s.EMBEDDING_PROVIDER == "local" and s.payment_provider_name == "stripe"
-    assert s.STRIPE_SECRET_KEY.startswith("sk_test_")  # Stripe stays in TEST mode
+    assert production_problems(s) == [] and s.DB_CONNECT_TIMEOUT_SECONDS == 30 and s.EMBEDDING_PROVIDER == "local"
 
 
 def _fake_gcloud(tmp_path):
@@ -265,7 +201,7 @@ def test_cloud_build_uses_the_machine_type_that_carries_the_free_minutes():
     assert "--machine-type e2-standard-2" in s  # the 2,500 free build-minutes per billing account are for e2-standard-2 in the default pool
 
 
-def test_secrets_can_be_stored_without_the_webhook_secret_only_when_explicitly_allowed_and_deploy_still_requires_it(tmp_path):
+def test_secrets_are_stored_and_deploy_requires_the_telegram_contact(tmp_path):
     bash = shutil.which("bash")
     if not bash:
         pytest.skip("bash not available")
@@ -279,18 +215,15 @@ def test_secrets_can_be_stored_without_the_webhook_secret_only_when_explicitly_a
         'case "$1 $2" in\n  "secrets describe") [ -f "$D/state_$3" ] || exit 1 ;;\n  "secrets create") cat > /dev/null; touch "$D/state_$3" ;;\n'
         '  "secrets versions") case "$3" in add) cat > /dev/null ;; list) echo 1 ;; esac ;;\n  "projects describe") echo 123456789 ;;\nesac\nexit 0\n'
     )
-    base = {k: v for k, v in os.environ.items() if k not in ("PROJECT", "ALLOW_MISSING_WEBHOOK_SECRET")}
+    base = {k: v for k, v in os.environ.items() if k not in ("PROJECT", "MANUAL_BILLING_TELEGRAM_URL")}
     env = {**base, "PATH": f"{bindir.as_posix()}{os.pathsep}{base['PATH']}", "PROJECT": "demo",
-           "NEON_DATABASE_URL": "postgresql://u:p@ep-x.us-east-2.aws.neon.tech/db?sslmode=require", "STRIPE_SECRET_KEY": "sk_test_dummydummy", "GROQ_API_KEY": "gsk_dummydummy", "ADMIN_PASSWORD": "Dummy-Passw0rd!"}
+           "NEON_DATABASE_URL": "postgresql://u:p@ep-x.us-east-2.aws.neon.tech/db?sslmode=require", "GROQ_API_KEY": "gsk_dummydummy", "ADMIN_PASSWORD": "Dummy-Passw0rd!"}
     r = subprocess.run([bash, str(SCRIPT), "secrets"], cwd=tmp_path, env=env, capture_output=True, text=True)
-    assert r.returncode != 0 and "webhook" in r.stderr  # default: still refuses
+    assert r.returncode == 0, r.stderr
     created = sorted(p.name.replace("state_", "") for p in tmp_path.glob("state_*"))
-    assert created == ["anatova-admin-password", "anatova-database-url", "anatova-groq-api-key", "anatova-secret-key", "anatova-stripe-secret-key"]  # the five were stored, the sixth was not invented
-    r = subprocess.run([bash, str(SCRIPT), "secrets"], cwd=tmp_path, env={**env, "ALLOW_MISSING_WEBHOOK_SECRET": "yes"}, capture_output=True, text=True)
-    assert r.returncode == 0 and "does not exist yet" in r.stdout
-    assert not (tmp_path / "state_anatova-stripe-webhook-secret").exists()
-    r = subprocess.run([bash, str(SCRIPT), "deploy"], cwd=tmp_path, env={**env, "STRIPE_PRICE_PRO": "price_a", "STRIPE_PRICE_PREMIUM": "price_b", "ADMIN_EMAIL": "a@b.example"}, capture_output=True, text=True)
-    assert r.returncode != 0 and "anatova-stripe-webhook-secret" in r.stderr and "run.googleapis" not in log.read_text()  # deploy refuses; nothing was deployed
+    assert created == ["anatova-admin-password", "anatova-database-url", "anatova-groq-api-key", "anatova-secret-key"]
+    r = subprocess.run([bash, str(SCRIPT), "deploy"], cwd=tmp_path, env={**env, "ADMIN_EMAIL": "a@b.example"}, capture_output=True, text=True)
+    assert r.returncode != 0 and "MANUAL_BILLING_TELEGRAM_URL" in r.stderr and "run deploy" not in log.read_text()  # deploy refuses; nothing was deployed
 
 
 def test_old_secret_versions_are_destroyed_even_when_gcloud_ends_its_lines_with_crlf(tmp_path):
@@ -307,7 +240,7 @@ def test_old_secret_versions_are_destroyed_even_when_gcloud_ends_its_lines_with_
         '  "secrets versions") case "$3" in add) cat > /dev/null ;; list) case "$*" in *--limit=1*) printf "2\r\n" ;; *) printf "2\r\n1\r\n" ;; esac ;; esac ;;\nesac\nexit 0\n'
     )
     env = {**os.environ, "PATH": f"{bindir.as_posix()}{os.pathsep}{os.environ['PATH']}", "PROJECT": "demo", "NEON_DATABASE_URL": "postgresql://u:p@ep-x.us-east-2.aws.neon.tech/db?sslmode=require",
-           "STRIPE_SECRET_KEY": "sk_test_dummydummy", "GROQ_API_KEY": "gsk_dummydummy", "ADMIN_PASSWORD": "Dummy-Passw0rd!", "ALLOW_MISSING_WEBHOOK_SECRET": "yes"}
+           "GROQ_API_KEY": "gsk_dummydummy", "ADMIN_PASSWORD": "Dummy-Passw0rd!"}
     r = subprocess.run([bash, str(SCRIPT), "secrets"], cwd=tmp_path, env=env, capture_output=True, text=True)
     assert r.returncode == 0, r.stderr
     destroys = [c for c in log.read_text().splitlines() if "versions destroy" in c]

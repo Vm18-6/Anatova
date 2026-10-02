@@ -64,7 +64,9 @@ export const en = {
   'sub.manualCta': 'Subscribe', 'sub.manualTitle': 'Contact to subscribe', 'sub.manualContact': 'Contact us', 'sub.manualMessage': 'Message (optional)',
   'sub.manualNote': 'After payment, let us know and your subscription will be activated manually.', 'sub.manualSend': 'Send request',
   'sub.manualSubmitted': 'Request sent. Contact us to complete payment.', 'sub.manualPending': 'Your request is pending review. We will contact you shortly.',
-  'sub.manualNoContact': 'No contact method is configured yet.', 'sub.manualPriceNote': 'Approx. {price} RUB / month, paid manually',
+  'sub.manualNoContact': 'No contact method is configured yet.', 'sub.manualPriceNote': '{price} / month, paid manually',
+  'sub.manualWithdraw': 'Withdraw request', 'sub.manualWithdrawConfirm': 'Withdraw your subscription request?',
+  'sub.activeUntil': 'Active until {date}', 'sub.endedOn': 'Ended on {date}', 'sub.renewManual': 'To renew, send a new request before this date.',
 } as const
 
 export type Key = keyof typeof en
@@ -111,6 +113,13 @@ export const ar: Dict = {
   'gate.title': 'هذه الميزة ضمن باقة {plan}', 'gate.body': 'قم بترقية باقتك لفتح {feature}.', 'emergency': 'إذا كانت حالة طارئة فاتصل بخدمات الطوارئ المحلية فوراً.',
   'src.provenance': 'مسار المصدر', 'src.language': 'اللغة', 'src.retrieved': 'تاريخ الجلب', 'src.updated': 'آخر تحديث', 'src.kind': 'نوع الناشر', 'src.passage': 'المقطع المستخدم', 'src.document': 'المستند المخزّن', 'src.original': 'المصدر الأصلي', 'src.answerSentence': 'مُستشهَد به في هذه الإجابة', 'research.variants': 'استعلامات البحث حسب اللغة', 'research.expanded': 'بحث مترجم',
   'sub.status.active': 'نشط', 'sub.status.trialing': 'تجريبي', 'sub.status.past_due': 'فشل الدفع', 'sub.status.canceled': 'ملغى', 'sub.status.refunded': 'مسترد', 'sub.status.none': 'لا يوجد اشتراك', 'sub.renews': 'يتجدد في {date}', 'sub.cancelsOn': 'يُلغى في {date} ويستمر الوصول حتى ذلك الحين', 'sub.accessUntil': 'الوصول حتى {date}', 'sub.manage': 'إدارة الفوترة', 'sub.cancel': 'إلغاء الاشتراك', 'sub.resume': 'الإبقاء على اشتراكي', 'sub.changePlan': 'التحويل إلى هذه الباقة', 'sub.testMode': 'وضع الاختبار: لا يتم خصم أي مبالغ حقيقية.', 'sub.notEnabled': 'الدفع الإلكتروني غير مفعّل على هذا الخادم.', 'sub.waiting': 'تم استلام الدفعة، بانتظار تأكيد مزوّد الدفع...', 'sub.confirmed': 'تم تفعيل باقتك.', 'sub.checkoutCancelled': 'تم إلغاء عملية الدفع. لم يتم خصم أي مبلغ.', 'sub.pastDueNote': 'فشلت آخر دفعة. حدّث وسيلة الدفع للحفاظ على الوصول.', 'sub.confirmCancel': 'هل تريد الإلغاء في نهاية فترة الفوترة الحالية؟', 'sub.pending': 'تم طلب التغيير، بانتظار التأكيد...', 'sub.provider': 'مزوّد الفوترة',
+  'sub.status.expired': 'منتهي',
+  'sub.manualCta': 'اشترك', 'sub.manualTitle': 'تواصل معنا للاشتراك', 'sub.manualContact': 'تواصل معنا', 'sub.manualMessage': 'رسالة (اختياري)',
+  'sub.manualNote': 'بعد الدفع أبلغنا وسيتم تفعيل اشتراكك يدوياً.', 'sub.manualSend': 'إرسال الطلب',
+  'sub.manualSubmitted': 'تم إرسال الطلب. تواصل معنا لإتمام الدفع.', 'sub.manualPending': 'طلبك قيد المراجعة وسنتواصل معك قريباً.',
+  'sub.manualNoContact': 'لم يتم إعداد وسيلة تواصل بعد.', 'sub.manualPriceNote': '{price} / شهرياً، الدفع يدوي',
+  'sub.manualWithdraw': 'إلغاء الطلب', 'sub.manualWithdrawConfirm': 'هل تريد إلغاء طلب الاشتراك؟',
+  'sub.activeUntil': 'نشط حتى {date}', 'sub.endedOn': 'انتهى في {date}', 'sub.renewManual': 'للتجديد أرسل طلباً جديداً قبل هذا التاريخ.',
 }
 
 export const ru: Dict = {
@@ -152,7 +161,9 @@ export const ru: Dict = {
   'sub.manualCta': 'Оформить подписку', 'sub.manualTitle': 'Связаться для оформления', 'sub.manualContact': 'Связаться с нами', 'sub.manualMessage': 'Сообщение (необязательно)',
   'sub.manualNote': 'После оплаты сообщите нам, и подписка будет активирована вручную.', 'sub.manualSend': 'Отправить заявку',
   'sub.manualSubmitted': 'Заявка отправлена. Свяжитесь с нами для завершения оплаты.', 'sub.manualPending': 'Ваша заявка на рассмотрении. Мы скоро с вами свяжемся.',
-  'sub.manualNoContact': 'Способ связи пока не настроен.', 'sub.manualPriceNote': 'Примерно {price} ₽/мес., оплата вручную',
+  'sub.manualNoContact': 'Способ связи пока не настроен.', 'sub.manualPriceNote': '{price} / мес., оплата вручную',
+  'sub.manualWithdraw': 'Отозвать заявку', 'sub.manualWithdrawConfirm': 'Отозвать заявку на подписку?',
+  'sub.activeUntil': 'Активна до {date}', 'sub.endedOn': 'Закончилась {date}', 'sub.renewManual': 'Чтобы продлить, отправьте новую заявку до этой даты.',
 }
 
 export const de: Dict = {
@@ -191,4 +202,11 @@ export const de: Dict = {
   'gate.title': 'Diese Funktion gehört zu {plan}', 'gate.body': 'Upgrade deinen Tarif, um {feature} freizuschalten.', 'emergency': 'Im Notfall wende dich sofort an den örtlichen Rettungsdienst.',
   'src.provenance': 'Herkunft', 'src.language': 'Sprache', 'src.retrieved': 'Abgerufen', 'src.updated': 'Aktualisiert', 'src.kind': 'Herausgebertyp', 'src.passage': 'Verwendete Passage', 'src.document': 'Gespeichertes Dokument', 'src.original': 'Originalquelle', 'src.answerSentence': 'In dieser Antwort zitiert', 'research.variants': 'Suchanfragen nach Sprache', 'research.expanded': 'Übersetzte Suche',
   'sub.status.active': 'Aktiv', 'sub.status.trialing': 'Testphase', 'sub.status.past_due': 'Zahlung fehlgeschlagen', 'sub.status.canceled': 'Gekündigt', 'sub.status.refunded': 'Erstattet', 'sub.status.none': 'Kein Abonnement', 'sub.renews': 'Verlängerung am {date}', 'sub.cancelsOn': 'Endet am {date}, Zugang bleibt bis dahin bestehen', 'sub.accessUntil': 'Zugang bis {date}', 'sub.manage': 'Abrechnung verwalten', 'sub.cancel': 'Abonnement kündigen', 'sub.resume': 'Abonnement behalten', 'sub.changePlan': 'Zu diesem Tarif wechseln', 'sub.testMode': 'Testmodus: Es werden keine echten Zahlungen abgebucht.', 'sub.notEnabled': 'Online-Zahlungen sind auf diesem Server nicht aktiviert.', 'sub.waiting': 'Zahlung erhalten, warte auf Bestätigung des Zahlungsanbieters...', 'sub.confirmed': 'Ihr Tarif ist jetzt aktiv.', 'sub.checkoutCancelled': 'Bezahlvorgang abgebrochen. Es wurde nichts abgebucht.', 'sub.pastDueNote': 'Die letzte Zahlung ist fehlgeschlagen. Aktualisieren Sie Ihre Zahlungsmethode, um den Zugang zu behalten.', 'sub.confirmCancel': 'Zum Ende des aktuellen Abrechnungszeitraums kündigen?', 'sub.pending': 'Änderung angefordert, warte auf Bestätigung...', 'sub.provider': 'Abrechnung über',
+  'sub.status.expired': 'Abgelaufen',
+  'sub.manualCta': 'Abonnieren', 'sub.manualTitle': 'Kontakt zum Abonnieren', 'sub.manualContact': 'Kontaktiere uns', 'sub.manualMessage': 'Nachricht (optional)',
+  'sub.manualNote': 'Gib uns nach der Zahlung Bescheid, dann wird dein Abonnement manuell aktiviert.', 'sub.manualSend': 'Anfrage senden',
+  'sub.manualSubmitted': 'Anfrage gesendet. Kontaktiere uns, um die Zahlung abzuschließen.', 'sub.manualPending': 'Deine Anfrage wird geprüft. Wir melden uns in Kürze.',
+  'sub.manualNoContact': 'Noch keine Kontaktmöglichkeit eingerichtet.', 'sub.manualPriceNote': '{price} / Monat, manuelle Zahlung',
+  'sub.manualWithdraw': 'Anfrage zurückziehen', 'sub.manualWithdrawConfirm': 'Abonnement-Anfrage zurückziehen?',
+  'sub.activeUntil': 'Aktiv bis {date}', 'sub.endedOn': 'Beendet am {date}', 'sub.renewManual': 'Zum Verlängern sende vor diesem Datum eine neue Anfrage.',
 }

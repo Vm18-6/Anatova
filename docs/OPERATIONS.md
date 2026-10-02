@@ -18,7 +18,8 @@ All settings are environment variables (or `.env` at the repository root). `.env
 | `NCBI_API_KEY`, `NCBI_EMAIL` | empty | higher PubMed rate limit; recommended by NCBI |
 | `RATE_LIMIT_*_PER_MIN` | 20 / 30 / 240 | auth / AI / default, per client address, per process |
 | `TRUSTED_PROXY_COUNT` | `0` | proxies you control in front of the app (Cloud Run: 1); verify with `GET /api/admin/diagnostics/request` |
-| `PAYMENT_PROVIDER`, `PAYMENTS_MODE` | empty, `simulated` | `stripe` / `paddle` (see docs/PAYMENTS.md); `simulated` is development-only, `disabled` turns purchasing off |
+| `MANUAL_BILLING_TELEGRAM_URL` / `_WHATSAPP_URL` / `_EMAIL`, `MANUAL_PRICE_PRO` / `_PREMIUM` | empty | where students contact you to subscribe (at least one required in production) and display-only prices (docs/PAYMENTS.md) |
+| `PAYMENTS_MODE` | `simulated` | `simulated` (development only: switch plans without paying) or `disabled` |
 | `MULTILINGUAL_EXPANSION` | `auto` | `off` / `auto` / `always`: add translated query variants for retrieval (docs/MEDICAL_SOURCES.md) |
 | `DB_POOL_SIZE`, `DB_MAX_OVERFLOW`, `DB_STATEMENT_TIMEOUT_MS` | 10, 20, 30000 | instances x (pool+overflow) must stay below PostgreSQL `max_connections` |
 | `LOG_FORMAT`, `METRICS_TOKEN` | `text`, empty | `json` for Cloud Logging; `/api/metrics` needs the bearer token (disabled when empty) |
@@ -56,7 +57,6 @@ All settings are environment variables (or `.env` at the repository root). `.env
 | `pg_ctl` cannot start | check `.data\pg.log`; port 5433 taken -> set `ANATOVA_PG_PORT` and `DATABASE_URL` |
 | Every user hits the rate limit together / audit IPs are the proxy's | `TRUSTED_PROXY_COUNT` too low |
 | `unsafe configuration` at start-up in production | the production validator; the message lists the problems |
-| Webhook rejected (400/401) | wrong signing secret, modified body, or clock skew; see the `payment_events` rows and docs/PAYMENTS.md |
 | Search takes minutes locally | CPU embeddings (`bge-m3` via Ollama) for new records; use a hosted `EMBEDDING_PROVIDER` |
 | Europe PMC 503 | transient upstream error; retried automatically, results fall back to PubMed + local knowledge |
 | Arabic/Cyrillic text garbled in source files after scripted edits | edit with UTF-8-aware tools; avoid PowerShell 5.1 `Get-Content`/`Set-Content` round-trips |

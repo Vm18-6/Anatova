@@ -145,8 +145,7 @@ function Knowledge() {
 }
 
 // ---------------------------------------------------------------- billing
-interface BillingOverview { providers: Record<string, { configured: boolean; webhook_ready: boolean; mode: string }>; active_provider: string | null; subscriptions: { source: string; plan: string; status: string; count: number }[]; events: Record<string, number>; manual_requests_pending: number }
-interface BillingEvent { id: string; provider: string; event_id: string; event_type: string; status: string; outcome: string; error: string; user_id: string | null; attempts: number; received_at: string }
+interface BillingOverview { contacts: Record<string, string>; subscriptions: { source: string; plan: string; status: string; count: number }[]; manual_requests_pending: number; expiring_within_7_days: number }
 interface ManualReq {
   id: string; user_id: string; email: string | null; requested_plan: string; status: string; contact_channel: string; message: string
   created_at: string; reviewed_at: string | null; reviewed_by: string | null; admin_note: string; payment_reference: string
@@ -248,28 +247,21 @@ function ActivateDialog({ req, onClose, onDone }: { req: ManualReq; onClose: () 
 }
 
 function BillingTab() {
-  const toast = useToast()
-  const [status, setStatus] = useState('failed')
   const ov = useAsync(() => api.get<BillingOverview>('/admin/billing/overview'), [])
-  const ev = useAsync(() => api.get<{ items: BillingEvent[]; total: number }>('/admin/billing/events', { status, limit: 50 }), [status])
-  const reprocess = async (id: string) => { try { await api.post(`/admin/billing/events/${id}/reprocess`); toast('Reprocessed'); ev.reload(); ov.reload() } catch (e) { toast(errorMessage(e)) } }
   if (ov.loading && !ov.data) return <Loading />
   if (!ov.data) return <Alert tone="error">{ov.error}</Alert>
   const d = ov.data
+  const contacts = Object.entries(d.contacts)
   return (
     <div className="col">
-      {!d.active_provider && <Alert tone="warn">No payment provider is active (PAYMENT_PROVIDER is empty). Paid plans can only be granted by administrators.</Alert>}
+      {contacts.length === 0 && <Alert tone="error">No contact channel is configured (MANUAL_BILLING_TELEGRAM_URL / _WHATSAPP_URL / _EMAIL): users cannot request a paid plan.</Alert>}
       {d.manual_requests_pending > 0 && <Alert tone="warn">{d.manual_requests_pending} manual subscription request(s) awaiting review below.</Alert>}
-      <div className="card"><h3>Providers</h3>
-        <table className="tbl"><thead><tr><th>Provider</th><th>API key</th><th>Webhook secret</th><th>Mode</th><th /></tr></thead><tbody>{Object.entries(d.providers).map(([n, p]) => <tr key={n}><td><strong>{n}</strong></td><td>{p.configured ? <Badge tone="ok">configured</Badge> : <Badge>missing</Badge>}</td><td>{p.webhook_ready ? <Badge tone="ok">configured</Badge> : <Badge tone={p.configured ? 'bad' : ''}>missing</Badge>}</td><td>{p.configured ? <Badge tone={p.mode === 'live' ? 'brand' : 'warn'}>{p.mode}</Badge> : '-'}</td><td>{d.active_provider === n && <Badge tone="brand">active</Badge>}</td></tr>)}</tbody></table>
-        <p className="tiny muted mt-s">Keys and secrets are never displayed. Webhook URL: <code>{'<BACKEND_URL>/api/billing/webhook/<provider>'}</code></p>
-      </div>
+      {d.expiring_within_7_days > 0 && <Alert tone="warn">{d.expiring_within_7_days} paid subscription(s) expire within 7 days.</Alert>}
       <div className="grid g2" style={{ alignItems: 'start' }}>
-        <div className="card"><h3>Subscriptions</h3><table className="tbl"><tbody>{d.subscriptions.map((s, i) => <tr key={i}><td>{s.source}</td><td>{s.plan}</td><td><Badge tone={s.status === 'active' ? 'ok' : s.status === 'past_due' ? 'warn' : ''}>{s.status}</Badge></td><td>{s.count}</td></tr>)}</tbody></table></div>
-        <div className="card"><h3>Webhook events</h3><div className="row">{Object.entries(d.events).map(([k, v]) => <Badge key={k} tone={k === 'failed' ? 'bad' : k === 'processed' ? 'ok' : ''}>{k}: {v}</Badge>)}{Object.keys(d.events).length === 0 && <span className="muted small">none yet</span>}</div></div>
-      </div>
-      <div className="card"><div className="row between"><h3 style={{ margin: 0 }}>Events</h3><select className="input" style={{ width: 'auto' }} value={status} onChange={(e) => setStatus(e.target.value)} aria-label="status">{['failed', 'received', 'processed', 'ignored', ''].map((s) => <option key={s} value={s}>{s || 'all'}</option>)}</select></div>
-        {ev.loading && !ev.data ? <Loading /> : !ev.data?.items.length ? <Empty /> : <div className="table-wrap mt"><table className="tbl"><thead><tr><th>Received</th><th>Type</th><th>Status</th><th>Outcome / error</th><th /></tr></thead><tbody>{ev.data.items.map((e) => <tr key={e.id}><td className="small">{new Date(e.received_at).toLocaleString()}</td><td className="small">{e.provider}: {e.event_type}</td><td><Badge tone={e.status === 'failed' ? 'bad' : e.status === 'processed' ? 'ok' : ''}>{e.status}</Badge> <span className="tiny muted">x{e.attempts}</span></td><td className="tiny muted">{e.error || e.outcome}</td><td>{e.status !== 'processed' && <button className="btn sm" onClick={() => void reprocess(e.id)}>Reprocess</button>}</td></tr>)}</tbody></table></div>}
+        <div className="card"><h3>Subscriptions</h3>{d.subscriptions.length === 0 ? <p className="muted small">none yet</p> : <table className="tbl"><tbody>{d.subscriptions.map((s, i) => <tr key={i}><td>{s.source}</td><td>{s.plan}</td><td><Badge tone={s.status === 'active' ? 'ok' : ''}>{s.status}</Badge></td><td>{s.count}</td></tr>)}</tbody></table>}</div>
+        <div className="card"><h3>Contact channels</h3>{contacts.length === 0 ? <p className="muted small">none configured</p> : <table className="tbl"><tbody>{contacts.map(([ch, v]) => <tr key={ch}><td><strong>{ch}</strong></td><td className="small">{v}</td></tr>)}</tbody></table>}
+          <p className="tiny muted mt-s">Users pay outside ANATOVA through these channels; approve the request below to activate the plan.</p>
+        </div>
       </div>
       <ManualRequestsSection />
     </div>

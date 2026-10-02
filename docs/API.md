@@ -14,8 +14,11 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | POST | `/admin/ai/validate` | admin | Ai Validate |
 | GET | `/admin/analytics` | admin | Analytics |
 | GET | `/admin/audit-logs` | admin | Audit Logs |
-| GET | `/admin/billing/events` | admin | Billing Events |
-| POST | `/admin/billing/events/{event_id}/reprocess` | admin | Billing Reprocess |
+| GET | `/admin/billing/manual-requests` | admin | List Manual Requests |
+| GET | `/admin/billing/manual-requests/{req_id}` | admin | Get Manual Request |
+| POST | `/admin/billing/manual-requests/{req_id}/activate` | admin | Manual Request Activate |
+| POST | `/admin/billing/manual-requests/{req_id}/reject` | admin | Manual Request Reject |
+| POST | `/admin/billing/manual-requests/{req_id}/status` | admin | Manual Request Status |
 | GET | `/admin/billing/overview` | admin | Billing Overview |
 | POST | `/admin/cache/purge` | admin | Purge Cache |
 | GET | `/admin/cases` | admin | Admin Cases |
@@ -81,13 +84,9 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 
 | Method | Path | Access | Summary |
 |---|---|---|---|
-| POST | `/billing/cancel` | signed-in | Cancel |
-| POST | `/billing/change-plan` | signed-in | Change Plan |
-| POST | `/billing/checkout` | signed-in | Checkout |
 | GET | `/billing/config` | signed-in | Config |
-| POST | `/billing/portal` | signed-in | Portal |
-| POST | `/billing/resume` | signed-in | Resume |
-| POST | `/billing/webhook/{provider}` | signed-in | Webhook |
+| POST | `/billing/manual/request` | signed-in | Manual Request |
+| POST | `/billing/manual/request/cancel` | signed-in | Manual Request Cancel |
 
 ## cases
 

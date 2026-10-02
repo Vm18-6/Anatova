@@ -55,6 +55,7 @@ def prod(**over) -> Settings:
         ENVIRONMENT="production", SECRET_KEY="k" * 48, DATABASE_URL="postgresql+psycopg://svc:S3cr3t-Pw@db.internal:5432/anatova",
         CORS_ORIGINS="https://app.anatova.com", FRONTEND_URL="https://app.anatova.com", BACKEND_URL="https://api.anatova.com",
         ADMIN_EMAIL="ops@anatova.com", ADMIN_PASSWORD="Str0ng-Adm1n-Passw0rd!", AUTO_CREATE_TABLES=False, RATE_LIMIT_ENABLED=True,
+        MANUAL_BILLING_TELEGRAM_URL="https://t.me/anatova_support",
     )
     base.update(over)
     return Settings(**base)
@@ -79,8 +80,6 @@ def test_a_correct_production_configuration_has_no_problems():
         (dict(RATE_LIMIT_ENABLED=False), "RATE_LIMIT_ENABLED"),
         (dict(AUTO_CREATE_TABLES=True), "AUTO_CREATE_TABLES"),
         (dict(ADMIN_PASSWORD="password"), "ADMIN_PASSWORD"),
-        (dict(PAYMENT_PROVIDER="stripe", STRIPE_WEBHOOK_SECRET=""), "STRIPE_WEBHOOK_SECRET"),
-        (dict(PAYMENT_PROVIDER="paddle", PADDLE_WEBHOOK_SECRET=""), "PADDLE_WEBHOOK_SECRET"),
         (dict(REFRESH_COOKIE_SAMESITE="weird"), "REFRESH_COOKIE_SAMESITE"),
         (dict(BACKEND_URL="http://api.anatova.com"), "BACKEND_URL"),
     ],
@@ -89,55 +88,20 @@ def test_unsafe_production_settings_are_reported(over, fragment):
     assert any(fragment in p for p in production_problems(prod(**over)))
 
 
-STRIPE_PROD = dict(PAYMENT_PROVIDER="stripe", STRIPE_SECRET_KEY="sk_live_" + "K" * 24, STRIPE_WEBHOOK_SECRET="whsec_" + "W" * 24, STRIPE_PRICE_PRO="price_1ProAAAAAAAA", STRIPE_PRICE_PREMIUM="price_1PremBBBBBBB")
+def test_production_needs_a_way_for_students_to_subscribe():
+    problems = production_problems(prod(MANUAL_BILLING_TELEGRAM_URL=""))
+    assert any("MANUAL_BILLING_TELEGRAM_URL" in p for p in problems)
+    assert production_problems(prod(MANUAL_BILLING_TELEGRAM_URL="", MANUAL_BILLING_EMAIL="billing@anatova.com")) == []  # any one channel is enough
 
 
-def test_a_complete_stripe_configuration_passes_in_production():
-    assert production_problems(prod(**STRIPE_PROD)) == []
-    assert production_problems(prod(**{**STRIPE_PROD, "STRIPE_SECRET_KEY": "sk_test_" + "K" * 24})) == []  # a sandbox key is allowed (staging), it is reported as test mode
-    assert production_problems(prod(**{**STRIPE_PROD, "STRIPE_SECRET_KEY": "rk_live_" + "K" * 24})) == []  # restricted keys are allowed
-
-
-@pytest.mark.parametrize("missing", ["STRIPE_SECRET_KEY", "STRIPE_WEBHOOK_SECRET", "STRIPE_PRICE_PRO", "STRIPE_PRICE_PREMIUM"])
-def test_startup_fails_in_production_when_any_stripe_requirement_is_missing(missing):
-    problems = production_problems(prod(**{**STRIPE_PROD, missing: ""}))
-    assert len(problems) == 1 and problems[0].startswith(f"{missing} is required")
-    text = " ".join(problems)
-    assert all(v not in text for k, v in STRIPE_PROD.items() if k != "PAYMENT_PROVIDER")  # names and shapes only, never values
-
-
-def test_every_missing_stripe_setting_is_reported_at_once():
-    problems = production_problems(prod(PAYMENT_PROVIDER="stripe"))
-    for name in ("STRIPE_SECRET_KEY", "STRIPE_WEBHOOK_SECRET", "STRIPE_PRICE_PRO", "STRIPE_PRICE_PREMIUM"):
-        assert any(name in p for p in problems)
-
-
-@pytest.mark.parametrize(
-    "over,fragment",
-    [
-        (dict(STRIPE_SECRET_KEY="pk_live_" + "K" * 24), "STRIPE_SECRET_KEY is not a Stripe secret key"),  # publishable key pasted by mistake
-        (dict(STRIPE_SECRET_KEY="whsec_" + "K" * 24), "STRIPE_SECRET_KEY is not a Stripe secret key"),
-        (dict(STRIPE_WEBHOOK_SECRET="sk_live_" + "W" * 24), "STRIPE_WEBHOOK_SECRET is malformed"),
-        (dict(STRIPE_PRICE_PRO="prod_ABC123"), "STRIPE_PRICE_PRO is malformed"),  # a product id, not a price id
-        (dict(STRIPE_PRICE_PREMIUM="prod_ABC123"), "STRIPE_PRICE_PREMIUM is malformed"),
-        (dict(STRIPE_PRICE_PREMIUM=STRIPE_PROD["STRIPE_PRICE_PRO"]), "must be different prices"),
-    ],
-)
-def test_malformed_stripe_settings_are_reported_without_echoing_them(over, fragment):
-    problems = production_problems(prod(**{**STRIPE_PROD, **over}))
-    assert any(fragment in p for p in problems)
-    assert all(v not in " ".join(problems) for v in over.values())
-
-
-def test_a_misspelled_payment_provider_does_not_silently_disable_billing():
-    assert any("PAYMENT_PROVIDER" in p for p in production_problems(prod(PAYMENT_PROVIDER="strip")))
-    assert production_problems(prod(PAYMENT_PROVIDER="")) == []
-
+@pytest.mark.parametrize("name", ["MANUAL_BILLING_TELEGRAM_URL", "MANUAL_BILLING_WHATSAPP_URL", "SUPPORT_TELEGRAM_URL"])
+def test_contact_links_must_be_https(name):
+    assert any(name in p and "https" in p for p in production_problems(prod(**{name: "t.me/anatova"})))
 
 def _fresh_import(extra_env: dict) -> subprocess.CompletedProcess:
     env = {**os.environ, "ENVIRONMENT": "production", "SECRET_KEY": "s" * 48, "DATABASE_URL": "postgresql+psycopg://svc_app:Zk3n-Vq9x-Lm2p-Tr7w@/anatova?host=/cloudsql/p:r:i",
            "CORS_ORIGINS": "https://app.example.com", "FRONTEND_URL": "https://app.example.com", "BACKEND_URL": "https://app.example.com", "AUTO_CREATE_TABLES": "false",
-           "RATE_LIMIT_ENABLED": "true", "PAYMENT_PROVIDER": "", "STRIPE_SECRET_KEY": "", "STRIPE_WEBHOOK_SECRET": "", "STRIPE_PRICE_PRO": "", "STRIPE_PRICE_PREMIUM": "", **extra_env}
+           "RATE_LIMIT_ENABLED": "true", "MANUAL_BILLING_TELEGRAM_URL": "https://t.me/anatova_support", **extra_env}
     return subprocess.run([sys.executable, "-c", "import app.main"], cwd=Path(__file__).resolve().parents[1], env=env, capture_output=True, text=True, timeout=120)
 
 
@@ -156,18 +120,18 @@ def test_simulated_billing_is_never_a_fallback_in_production(monkeypatch):
 
     env = dict(ENVIRONMENT="production", SECRET_KEY="p" * 48, DATABASE_URL="postgresql+psycopg://svc:S3cr3t-Pw@db.internal:5432/anatova", CORS_ORIGINS="https://app.anatova.com",
                FRONTEND_URL="https://app.anatova.com", BACKEND_URL="https://api.anatova.com", ADMIN_EMAIL="ops@anatova.com", ADMIN_PASSWORD="Str0ng-Adm1n-Passw0rd!",
-               AUTO_CREATE_TABLES="false", RATE_LIMIT_ENABLED="true", PAYMENT_PROVIDER="", PAYMENTS_MODE="simulated")
+               AUTO_CREATE_TABLES="false", RATE_LIMIT_ENABLED="true", MANUAL_BILLING_TELEGRAM_URL="https://t.me/anatova_support", PAYMENTS_MODE="simulated")
     for k, v in env.items():
         monkeypatch.setenv(k, v)
     config.get_settings.cache_clear()
     try:
         s = config.get_settings()
-        assert s.PAYMENTS_MODE == "disabled" and s.payment_provider_name == ""
-        monkeypatch.setenv("PAYMENT_PROVIDER", "stripe")  # a provider that is selected but incomplete stops the start-up
+        assert s.PAYMENTS_MODE == "disabled"
+        monkeypatch.setenv("MANUAL_BILLING_TELEGRAM_URL", "")  # no way to subscribe stops the start-up
         config.get_settings.cache_clear()
         with pytest.raises(RuntimeError) as e:
             config.get_settings()
-        assert "STRIPE_SECRET_KEY" in str(e.value) and "STRIPE_PRICE_PREMIUM" in str(e.value)
+        assert "MANUAL_BILLING_TELEGRAM_URL" in str(e.value)
     finally:
         monkeypatch.undo()
         config.get_settings.cache_clear()
@@ -215,6 +179,7 @@ def test_simulated_payments_are_forced_off_in_production(monkeypatch):
         ENVIRONMENT="production", SECRET_KEY="p" * 48, PAYMENTS_MODE="simulated", DATABASE_URL="postgresql+psycopg://svc:S3cr3t-Pw@db.internal:5432/anatova",
         CORS_ORIGINS="https://app.anatova.com", FRONTEND_URL="https://app.anatova.com", AUTO_CREATE_TABLES="false", ADMIN_EMAIL="", ADMIN_PASSWORD="",
         RATE_LIMIT_ENABLED="true",  # (the test-suite disables rate limiting through the environment)
+        MANUAL_BILLING_TELEGRAM_URL="https://t.me/anatova_admin",  # production refuses to start without a way to subscribe
     )
     for k, v in env.items():
         monkeypatch.setenv(k, v)
@@ -573,7 +538,6 @@ def test_database_engine_uses_configured_pool_and_statement_timeout(monkeypatch)
 PUBLIC = {
     ("POST", "/api/auth/register"), ("POST", "/api/auth/login"), ("POST", "/api/auth/refresh"), ("POST", "/api/auth/logout"),
     ("GET", "/api/health"), ("GET", "/api/health/live"), ("GET", "/api/health/ready"), ("GET", "/api/metrics"),
-    ("POST", "/api/billing/webhook/{provider}"), ("POST", "/api/billing/webhook/{provider}/{notification}"),
 }
 
 

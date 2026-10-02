@@ -1,8 +1,5 @@
-"""Manual subscription MVP: user requests, admin review/activation/rejection, entitlement effects, security and audit trail.
-
-This flow is independent of PAYMENT_PROVIDER and of Stripe/Paddle/CloudPayments (see app/services/manual_billing.py);
-these tests never touch any payment-provider config or make any provider API call.
-"""
+"""Manual billing (the only way to buy a plan): user requests, admin review/activation/rejection, entitlement effects,
+security and audit trail. There is no payment processor and no provider API call anywhere."""
 
 from __future__ import annotations
 
@@ -210,14 +207,15 @@ def test_non_admin_cannot_list_or_act_on_requests(client, student, pro):
 
 def test_a_user_cannot_target_another_users_id_because_no_such_endpoint_exists():
     """There is no user-facing 'read/act on request by id' endpoint at all (IDOR-by-design elimination): users only ever
-    see their OWN latest active request, via /api/subscription. This documents that the attack surface does not exist."""
+    see their OWN latest active request, via /api/subscription, and withdraw it without naming it. This documents that
+    the attack surface does not exist."""
     import re
 
     from app.main import app
 
     paths = app.openapi()["paths"]
-    user_manual_paths = [p for p in paths if p.startswith("/api/billing/manual") and "admin" not in p]
-    assert user_manual_paths == ["/api/billing/manual/request"]
+    user_manual_paths = sorted(p for p in paths if p.startswith("/api/billing/manual") and "admin" not in p)
+    assert user_manual_paths == ["/api/billing/manual/request", "/api/billing/manual/request/cancel"]
     assert not any(re.search(r"\{.*id.*\}", p) for p in user_manual_paths)  # no id-parameterised user route to attack
 
 
@@ -296,9 +294,42 @@ def test_status_change_creates_an_audit_row_with_old_and_new_status(client, stud
         assert row is not None and row.meta["old"] == "pending" and row.meta["new"] == "contacted"
 
 
-def test_stripe_paddle_cloudpayments_providers_are_unaffected_by_manual_billing(client, student):
-    from app.payments import PROVIDERS
+def test_there_is_no_payment_processor_endpoint_left(client, student):
+    paths = set(client.app.openapi()["paths"])
+    assert not any(p.startswith(("/api/billing/checkout", "/api/billing/webhook", "/api/billing/portal", "/api/billing/cancel", "/api/billing/resume")) for p in paths)
+    assert client.post("/api/billing/checkout", json={"plan": "PRO"}, headers=student["headers"]).status_code in (404, 405)
 
-    assert set(PROVIDERS) == {"stripe", "paddle", "cloudpayments"}  # manual billing registers no new "provider"
-    client.post("/api/billing/manual/request", json={"plan": "PRO", "preferred_contact": "email"}, headers=student["headers"])
-    assert client.get("/api/billing/config", headers=student["headers"]).json()["provider"] is None  # PAYMENT_PROVIDER untouched
+
+def test_billing_config_returns_contacts_and_display_prices(client, student, monkeypatch):
+    from app.core.config import settings
+
+    monkeypatch.setattr(settings, "MANUAL_BILLING_TELEGRAM_URL", "https://t.me/anatova_billing")
+    monkeypatch.setattr(settings, "MANUAL_PRICE_PRO", "990 RUB / month")
+    monkeypatch.setattr(settings, "MANUAL_PRICE_PREMIUM", "")
+    cfg = client.get("/api/billing/config", headers=student["headers"]).json()
+    assert cfg["contacts"] == {"telegram": "https://t.me/anatova_billing"} and cfg["prices"] == {"PRO": "990 RUB / month", "PREMIUM": None}
+    plans = {p["plan"]: p for p in client.get("/api/subscription", headers=student["headers"]).json()["plans"]}
+    assert plans["PRO"]["price"] == "990 RUB / month"
+
+
+def test_a_user_can_withdraw_their_own_open_request(client, student, admin):
+    rid = client.post("/api/billing/manual/request", json={"plan": "PRO", "preferred_contact": "telegram"}, headers=student["headers"]).json()["id"]
+    r = client.post("/api/billing/manual/request/cancel", headers=student["headers"])
+    assert r.status_code == 200 and r.json()["status"] == "cancelled" and req_row(rid).status == "cancelled"
+    assert client.post("/api/billing/manual/request/cancel", headers=student["headers"]).status_code == 404  # nothing open any more
+    assert client.post("/api/billing/manual/request", json={"plan": "PRO", "preferred_contact": "telegram"}, headers=student["headers"]).status_code == 201  # can ask again
+
+
+# ============================================================================= contract with the frontend
+
+
+def test_subscription_and_admin_overview_keep_the_shape_the_frontend_reads(client, student, admin):
+    """frontend/src/pages/Subscription.tsx and Admin.tsx (BillingTab) read exactly these keys. The 2026-09 removal of the
+    payment processors renamed several of them and broke both pages without any backend test noticing."""
+    sub = client.get("/api/subscription", headers=student["headers"]).json()
+    assert {"current", "billing", "plans", "payments_mode", "planned_features", "manual_billing", "manual_request"} <= set(sub)
+    assert set(sub["billing"]) == {"status", "plan", "source", "expires_at", "started_at"}
+    assert set(sub["manual_billing"]) == {"contacts", "prices"} and set(sub["manual_billing"]["prices"]) == {"PRO", "PREMIUM"}
+    assert all({"plan", "price", "tagline", "highlights", "features"} <= set(p) for p in sub["plans"])
+    ov = client.get("/api/admin/billing/overview", headers=admin["headers"]).json()
+    assert set(ov) == {"contacts", "subscriptions", "manual_requests_pending", "expiring_within_7_days"}

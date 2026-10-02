@@ -153,8 +153,6 @@ class BodySizeLimitMiddleware:
     def _limit(self, path: str) -> int:
         if path.startswith("/api/admin/documents"):
             return (settings.MAX_UPLOAD_MB + 1) * 1024 * 1024
-        if path.startswith("/api/billing/webhook"):
-            return 1_000_000
         return settings.MAX_REQUEST_BYTES
 
     async def __call__(self, scope: Scope, receive: Receive, send: Send) -> None:

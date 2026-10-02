@@ -2,14 +2,13 @@
 
 from __future__ import annotations
 
-from datetime import date, timedelta
+from datetime import date
 
 from fastapi import HTTPException
 from sqlalchemy import select, update
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
-from app.core.config import settings
 from app.core.security import utcnow
 from app.db.models import Entitlement, Subscription, UsageCounter, User
 
@@ -84,42 +83,19 @@ def user_plan(db: Session, user: User) -> str:
 
 
 def has_access(sub: Subscription, now=None) -> bool:  # noqa: ANN001
-    """Does this subscription row currently grant its plan? The rules live in one place so every code path agrees.
-
-    * admin / simulated grants: status active and not past `expires_at`;
-    * provider subscriptions: active or trialing until the paid period ends (plus a small slack for a delayed renewal webhook);
-      past_due keeps access only during the grace window; canceled (incl. cancel-at-period-end once the period has ended), unpaid,
-      paused, incomplete, expired and refunded grant nothing.
-    """
+    """Does this subscription row currently grant its plan? Active and not past `expires_at` (None = no expiry)."""
     now = now or utcnow()
-    if sub.status not in ("active", "trialing", "past_due"):
-        return False
-    if sub.provider:
-        if sub.status == "past_due":
-            return bool(sub.grace_until and now < sub.grace_until)
-        end = sub.current_period_end
-        return not (end and now > end + timedelta(days=settings.BILLING_PERIOD_SLACK_DAYS))
-    if sub.status == "past_due":
+    if sub.status != "active":
         return False
     return not (sub.expires_at and sub.expires_at < now)
 
 
 def billing_summary(db: Session, user: User) -> dict:
-    """Subscription state shown on the billing page (never contains provider secrets or card data)."""
+    """Subscription state shown on the subscription page."""
     sub = db.scalar(select(Subscription).where(Subscription.user_id == user.id))
     if not sub:
-        return {"status": "none", "plan": "FREE", "provider": None, "renews_at": None, "cancel_at_period_end": False, "grace_until": None, "manageable": False}
-    from app.payments import PROVIDERS  # local import: avoids a hard dependency of every entitlements caller on the payments package
-
-    prov = PROVIDERS.get(sub.provider or "")
-    return {
-        "status": sub.status, "plan": user_plan(db, user), "provider": sub.provider, "source": sub.source,
-        "renews_at": sub.current_period_end if sub.provider else sub.expires_at, "current_period_start": sub.current_period_start,
-        "cancel_at_period_end": bool(sub.cancel_at_period_end), "canceled_at": sub.canceled_at, "grace_until": sub.grace_until if sub.status == "past_due" else None,
-        # A provider without a self-service billing portal (e.g. CloudPayments: create_portal() has nothing to call) never
-        # reports "manageable", so the frontend does not offer a "manage billing" button that would only error when clicked.
-        "manageable": bool(sub.provider and sub.provider_customer_id and prov and prov.supports_portal), "started_at": sub.started_at,
-    }
+        return {"status": "none", "plan": "FREE", "source": "default", "expires_at": None, "started_at": None}
+    return {"status": sub.status, "plan": user_plan(db, user), "source": sub.source, "expires_at": sub.expires_at, "started_at": sub.started_at}
 
 
 def user_features(db: Session, user: User) -> set[str]:

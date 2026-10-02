@@ -64,7 +64,8 @@ def test_statement_timeout_can_be_disabled(monkeypatch):
 
 def test_the_production_validator_accepts_a_neon_url_and_still_refuses_development_credentials():
     ok = dict(ENVIRONMENT="production", SECRET_KEY="k" * 48, CORS_ORIGINS="https://anatova-x.a.run.app", FRONTEND_URL="https://anatova-x.a.run.app", BACKEND_URL="https://anatova-x.a.run.app",
-              ADMIN_EMAIL="ops@example.com", ADMIN_PASSWORD="Str0ng-Adm1n-Passw0rd!", AUTO_CREATE_TABLES=False, RATE_LIMIT_ENABLED=True)
+              ADMIN_EMAIL="ops@example.com", ADMIN_PASSWORD="Str0ng-Adm1n-Passw0rd!", AUTO_CREATE_TABLES=False, RATE_LIMIT_ENABLED=True,
+              MANUAL_BILLING_TELEGRAM_URL="https://t.me/anatova_support")
     assert production_problems(Settings(**ok, DATABASE_URL=NEON_DIRECT)) == []
     assert production_problems(Settings(**ok, DATABASE_URL=NEON_POOLED)) == []
     assert any("DATABASE_URL" in p for p in production_problems(Settings(**ok, DATABASE_URL="postgresql://anatova:anatova@localhost:5433/anatova")))  # the dev default is still caught after normalisation
@@ -74,6 +75,6 @@ def test_the_application_starts_in_production_with_a_neon_style_url():
     """Fresh interpreter (import-order and driver-selection bugs only show there): a bare postgresql:// URL must not need psycopg2."""
     env = {**os.environ, "ENVIRONMENT": "production", "SECRET_KEY": "s" * 48, "DATABASE_URL": NEON_DIRECT, "CORS_ORIGINS": "https://anatova-x.a.run.app",
            "FRONTEND_URL": "https://anatova-x.a.run.app", "BACKEND_URL": "https://anatova-x.a.run.app", "AUTO_CREATE_TABLES": "false", "RATE_LIMIT_ENABLED": "true",
-           "ADMIN_EMAIL": "", "ADMIN_PASSWORD": "", "PAYMENT_PROVIDER": "", "STRIPE_SECRET_KEY": "", "STRIPE_WEBHOOK_SECRET": "", "STRIPE_PRICE_PRO": "", "STRIPE_PRICE_PREMIUM": ""}
+           "ADMIN_EMAIL": "", "ADMIN_PASSWORD": "", "MANUAL_BILLING_TELEGRAM_URL": "https://t.me/anatova_support"}
     r = subprocess.run([sys.executable, "-c", "import app.main, app.db.session as s; print(s.engine.dialect.driver)"], cwd=Path(__file__).resolve().parents[1], env=env, capture_output=True, text=True, timeout=120)
     assert r.returncode == 0 and r.stdout.strip().endswith("psycopg"), r.stderr[-500:]

@@ -168,43 +168,21 @@ class Settings(BaseSettings):
     STORE_UPLOADED_FILES: bool = True  # keep the original file on disk; set false on stateless hosts (extracted text + embeddings live in the database)
     MAX_UPLOAD_MB: int = 15
 
-    # --- Billing ---
-    # PAYMENT_PROVIDER selects the real processor: "" (none) | stripe | paddle. PAYMENTS_MODE=simulated is a development-only shortcut that
-    # switches plans without any payment; it is ignored when a provider is configured and forced to "disabled" in production.
+    # --- Billing (manual only) ---
+    # There is no payment processor. A user requests PRO/PREMIUM, contacts the admin through one of the channels below (Telegram
+    # first), pays outside ANATOVA, and an admin activates the plan by hand (app/services/manual_billing.py).
+    # PAYMENTS_MODE=simulated is a development-only shortcut that switches plans without any payment; forced to "disabled" in production.
     PAYMENTS_MODE: str = "simulated"  # simulated | disabled
-    PAYMENT_PROVIDER: str = ""
-    PAYMENT_TIMEOUT_SECONDS: float = 20.0
-    FRONTEND_URL: str = ""  # public URL of the web app (checkout return URLs, CORS); e.g. https://app.anatova.com
-    BACKEND_URL: str = ""  # public URL of the API (webhook endpoints are <BACKEND_URL>/api/billing/webhook/<provider>)
-    STRIPE_SECRET_KEY: str = ""  # sk_test_... (test mode) or sk_live_...
-    STRIPE_WEBHOOK_SECRET: str = ""  # whsec_...
-    STRIPE_PRICE_PRO: str = ""  # price_... of the recurring PRO price
-    STRIPE_PRICE_PREMIUM: str = ""
-    STRIPE_API_VERSION: str = ""  # blank = the account's default API version
-    PADDLE_API_KEY: str = ""
-    PADDLE_WEBHOOK_SECRET: str = ""
-    PADDLE_PRICE_PRO: str = ""  # pri_...
-    PADDLE_PRICE_PREMIUM: str = ""
-    PADDLE_ENVIRONMENT: str = "sandbox"  # sandbox | production
-    # CloudPayments (https://cloudpayments.ru): primary processor for the Russian market. One PublicId/ApiSecret pair serves both
-    # test and live cards (there is no separate test key prefix); CLOUDPAYMENTS_TEST_MODE only affects what /api/billing/config reports.
-    CLOUDPAYMENTS_PUBLIC_ID: str = ""  # pk_...  (safe to expose to the browser; kept server-side anyway since ANATOVA never renders the widget)
-    CLOUDPAYMENTS_API_SECRET: str = ""  # HTTP Basic Auth password for api.cloudpayments.ru, and the HMAC key for Content-HMAC webhook signatures
-    CLOUDPAYMENTS_PRICE_PRO: str = ""  # recurring monthly amount for PRO, e.g. "990.00" (CloudPayments has no price-id catalogue: the amount is the price)
-    CLOUDPAYMENTS_PRICE_PREMIUM: str = ""
-    CLOUDPAYMENTS_CURRENCY: str = "RUB"  # RUB | USD | EUR | GBP
-    CLOUDPAYMENTS_TEST_MODE: bool = True  # cosmetic only (shown by /api/billing/config); CloudPayments itself does not key test vs live by credential
-    # Manual subscription MVP: a user requests PRO/PREMIUM, contacts the admin through one of these channels, pays outside
-    # ANATOVA, and an admin activates the plan by hand. Independent of PAYMENT_PROVIDER; usable even when it is empty.
-    MANUAL_BILLING_TELEGRAM_URL: str = ""
+    FRONTEND_URL: str = ""  # public URL of the web app (password-reset links, CORS); e.g. https://app.anatova.com
+    BACKEND_URL: str = ""  # public URL of the API
+    MANUAL_BILLING_TELEGRAM_URL: str = ""  # e.g. https://t.me/anatova_support
     MANUAL_BILLING_WHATSAPP_URL: str = ""
     MANUAL_BILLING_EMAIL: str = ""
-    MANUAL_PRICE_PRO_RUB: str = ""  # shown to the user in the contact dialog only; never used to grant anything by itself
-    MANUAL_PRICE_PREMIUM_RUB: str = ""
-    BILLING_GRACE_DAYS: int = 7  # access kept after a failed renewal payment while the provider retries
-    BILLING_PERIOD_SLACK_DAYS: int = 2  # tolerated delay of a renewal webhook past the period end before access lapses
-    WEBHOOK_TOLERANCE_SECONDS: int = 300  # replay protection window for webhook signature timestamps
-    REFUND_REVOKES_ACCESS: bool = True  # a full refund ends access immediately
+    # Display-only monthly prices, free text including the currency, e.g. "990 RUB" or "300 EGP" (the UI adds "/ month"). Never used to grant anything.
+    MANUAL_PRICE_PRO: str = ""
+    MANUAL_PRICE_PREMIUM: str = ""
+    SUPPORT_TELEGRAM_URL: str = ""  # where "forgot password" and other help requests go; falls back to MANUAL_BILLING_TELEGRAM_URL
+    PASSWORD_RESET_HOURS: int = 24  # lifetime of an admin-issued password-reset link
 
     @property
     def is_production(self) -> bool:
@@ -232,9 +210,8 @@ class Settings(BaseSettings):
         return (self.FRONTEND_URL or (self.cors_origin_list[0] if self.cors_origin_list else "")).rstrip("/")
 
     @property
-    def payment_provider_name(self) -> str:
-        p = self.PAYMENT_PROVIDER.strip().lower()
-        return p if p in ("stripe", "paddle", "cloudpayments") else ""
+    def support_telegram_url(self) -> str:
+        return self.SUPPORT_TELEGRAM_URL or self.MANUAL_BILLING_TELEGRAM_URL
 
     @property
     def multilingual_languages(self) -> list[str]:
@@ -243,56 +220,6 @@ class Settings(BaseSettings):
     @property
     def fallback_order(self) -> list[str]:
         return [p.strip().lower() for p in self.AI_FALLBACK_ORDER.split(",") if p.strip()]
-
-
-def stripe_config_problems(s: Settings) -> list[str]:
-    """What is missing or malformed for PAYMENT_PROVIDER=stripe. Names and expected shapes only - never the configured values."""
-    p: list[str] = []
-    key, whsec, pro, prem = s.STRIPE_SECRET_KEY.strip(), s.STRIPE_WEBHOOK_SECRET.strip(), s.STRIPE_PRICE_PRO.strip(), s.STRIPE_PRICE_PREMIUM.strip()
-    if not key:
-        p.append("STRIPE_SECRET_KEY is required when PAYMENT_PROVIDER=stripe (sk_test_... for the sandbox, sk_live_... for live).")
-    elif not key.startswith(("sk_", "rk_")):
-        p.append("STRIPE_SECRET_KEY is not a Stripe secret key (expected sk_test_/sk_live_ or a restricted rk_ key; a publishable pk_ key cannot create checkouts).")
-    if not whsec:
-        p.append("STRIPE_WEBHOOK_SECRET is required when PAYMENT_PROVIDER=stripe (the whsec_... signing secret of your webhook endpoint); without it no webhook can be trusted.")
-    elif not whsec.startswith("whsec_"):
-        p.append("STRIPE_WEBHOOK_SECRET is malformed (expected the whsec_... signing secret, not an API key).")
-    for name, val in (("STRIPE_PRICE_PRO", pro), ("STRIPE_PRICE_PREMIUM", prem)):
-        if not val:
-            p.append(f"{name} is required when PAYMENT_PROVIDER=stripe (the price_... id of the recurring monthly price).")
-        elif not val.startswith("price_"):
-            p.append(f"{name} is malformed (expected a price_... id, not a product prod_... id).")
-    if pro and pro == prem:
-        p.append("STRIPE_PRICE_PRO and STRIPE_PRICE_PREMIUM must be different prices.")
-    return p
-
-
-def _positive_amount(val: str) -> bool:
-    try:
-        return float(val) > 0
-    except ValueError:
-        return False
-
-
-def cloudpayments_config_problems(s: Settings) -> list[str]:
-    """What is missing or malformed for PAYMENT_PROVIDER=cloudpayments. Names and expected shapes only - never the configured values."""
-    p: list[str] = []
-    pub, secret = s.CLOUDPAYMENTS_PUBLIC_ID.strip(), s.CLOUDPAYMENTS_API_SECRET.strip()
-    pro, prem = s.CLOUDPAYMENTS_PRICE_PRO.strip(), s.CLOUDPAYMENTS_PRICE_PREMIUM.strip()
-    if not pub:
-        p.append("CLOUDPAYMENTS_PUBLIC_ID is required when PAYMENT_PROVIDER=cloudpayments (Back Office > API keys > Public ID).")
-    if not secret:
-        p.append("CLOUDPAYMENTS_API_SECRET is required when PAYMENT_PROVIDER=cloudpayments (Back Office > API keys > API Secret).")
-    for name, val in (("CLOUDPAYMENTS_PRICE_PRO", pro), ("CLOUDPAYMENTS_PRICE_PREMIUM", prem)):
-        if not val:
-            p.append(f"{name} is required when PAYMENT_PROVIDER=cloudpayments (the recurring monthly amount, e.g. '990.00').")
-        elif not _positive_amount(val):
-            p.append(f"{name} is malformed (expected a positive decimal amount such as '990.00', not a price id: CloudPayments has no price catalogue).")
-    if pro and prem and _positive_amount(pro) and _positive_amount(prem) and float(pro) == float(prem):
-        p.append("CLOUDPAYMENTS_PRICE_PRO and CLOUDPAYMENTS_PRICE_PREMIUM must be different amounts.")
-    if s.CLOUDPAYMENTS_CURRENCY not in ("RUB", "USD", "EUR", "GBP"):
-        p.append("CLOUDPAYMENTS_CURRENCY must be one of RUB, USD, EUR, GBP.")
-    return p
 
 
 def production_problems(s: Settings) -> list[str]:
@@ -318,17 +245,12 @@ def production_problems(s: Settings) -> list[str]:
         err = validate_password_strength(s.ADMIN_PASSWORD)
         if err:
             p.append(f"ADMIN_PASSWORD is too weak: {err}")
-    if s.PAYMENT_PROVIDER.strip() and not s.payment_provider_name:
-        p.append("PAYMENT_PROVIDER must be 'stripe', 'paddle', 'cloudpayments' or empty (a misspelling would silently disable billing).")
-    if s.payment_provider_name == "stripe":
-        p += stripe_config_problems(s)
-    elif s.payment_provider_name == "paddle":
-        if not s.PADDLE_WEBHOOK_SECRET:
-            p.append("PADDLE_WEBHOOK_SECRET is required when PAYMENT_PROVIDER=paddle.")
-        if s.PADDLE_ENVIRONMENT not in ("sandbox", "production"):
-            p.append("PADDLE_ENVIRONMENT must be 'sandbox' or 'production'.")
-    elif s.payment_provider_name == "cloudpayments":
-        p += cloudpayments_config_problems(s)
+    if not (s.MANUAL_BILLING_TELEGRAM_URL or s.MANUAL_BILLING_WHATSAPP_URL or s.MANUAL_BILLING_EMAIL):
+        p.append("Set at least one of MANUAL_BILLING_TELEGRAM_URL / MANUAL_BILLING_WHATSAPP_URL / MANUAL_BILLING_EMAIL: otherwise nobody can subscribe.")
+    for name in ("MANUAL_BILLING_TELEGRAM_URL", "MANUAL_BILLING_WHATSAPP_URL", "SUPPORT_TELEGRAM_URL"):
+        val = getattr(s, name)
+        if val and not val.startswith("https://"):
+            p.append(f"{name} must be an https:// link (e.g. https://t.me/<username>).")
     if s.REFRESH_COOKIE_SAMESITE.lower() not in ("lax", "strict", "none"):
         p.append("REFRESH_COOKIE_SAMESITE must be lax, strict or none.")
     if s.BACKEND_URL and urlparse(s.BACKEND_URL).scheme != "https":

@@ -49,9 +49,7 @@ class RateLimitMiddleware(BaseHTTPMiddleware):
             return await call_next(request)
         path = request.url.path
         ip = client_ip(request) or "unknown"
-        if path.startswith("/api/billing/webhook"):
-            bucket, limit = "webhook", max(settings.RATE_LIMIT_DEFAULT_PER_MIN * 4, 600)  # provider retries can burst; signatures are verified before any work
-        elif path.startswith("/api/auth/login") or path.startswith("/api/auth/register") or path.startswith("/api/auth/refresh"):
+        if path.startswith(("/api/auth/login", "/api/auth/register", "/api/auth/refresh", "/api/auth/password-reset")):
             bucket, limit = "auth", settings.RATE_LIMIT_AUTH_PER_MIN
         elif path.startswith(AI_PATHS) and request.method in ("POST", "PUT"):
             bucket, limit = "ai", settings.RATE_LIMIT_AI_PER_MIN

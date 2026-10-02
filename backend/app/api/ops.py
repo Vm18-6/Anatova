@@ -17,7 +17,7 @@ from app.db.session import get_db
 
 router = APIRouter(tags=["ops"])
 
-REQUIRED_TABLES = ("users", "subscriptions", "medical_sources", "payment_events")
+REQUIRED_TABLES = ("users", "subscriptions", "medical_sources", "manual_subscription_requests")
 
 
 def expected_head() -> str | None:

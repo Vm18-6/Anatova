@@ -813,43 +813,17 @@ def audit_logs(action: str | None = None, user_id: str | None = None, limit: int
     return {"total": total, "items": [{"id": a.id, "user_id": a.user_id, "action": a.action, "entity": a.entity, "entity_id": a.entity_id, "ip": a.ip, "meta": a.meta, "created_at": a.created_at} for a in rows]}
 
 
-@router.get("/billing/events")
-def billing_events(status: str | None = None, provider: str | None = None, limit: int = Query(50, le=200), offset: int = 0, db: Session = Depends(get_db)):
-    from app.db.models import PaymentEvent
-
-    stmt = select(PaymentEvent)
-    if status:
-        stmt = stmt.where(PaymentEvent.status == status)
-    if provider:
-        stmt = stmt.where(PaymentEvent.provider == provider)
-    total, rows = _page(db, stmt.order_by(PaymentEvent.received_at.desc()), limit, offset)
-    return {"total": total, "items": [{
-        "id": e.id, "provider": e.provider, "event_id": e.event_id, "event_type": e.event_type, "status": e.status, "outcome": e.outcome, "error": e.error,
-        "user_id": e.user_id, "attempts": e.attempts, "received_at": e.received_at, "processed_at": e.processed_at,
-    } for e in rows]}
-
-
 @router.get("/billing/overview")
 def billing_overview(db: Session = Depends(get_db)):
-    from app.core.config import cloudpayments_config_problems, stripe_config_problems
-    from app.db.models import PaymentEvent
-    from app.payments import PROVIDERS
-
     subs = db.execute(select(Subscription.source, Subscription.plan, Subscription.status, func.count()).group_by(Subscription.source, Subscription.plan, Subscription.status)).all()
-    events = dict(db.execute(select(PaymentEvent.status, func.count()).group_by(PaymentEvent.status)).all())
-    config_problems: list[str] = []  # names/shapes only, never values
-    if settings.payment_provider_name == "stripe":
-        config_problems = stripe_config_problems(settings)
-    elif settings.payment_provider_name == "cloudpayments":
-        config_problems = cloudpayments_config_problems(settings)
     manual_pending = db.scalar(select(func.count()).select_from(ManualSubscriptionRequest).where(ManualSubscriptionRequest.status.in_(manual_billing.ACTIVE_STATUSES))) or 0
+    soon = utcnow() + timedelta(days=7)
+    expiring = db.scalar(select(func.count()).select_from(Subscription).where(Subscription.status == "active", Subscription.plan != "FREE", Subscription.expires_at.is_not(None), Subscription.expires_at <= soon, Subscription.expires_at >= utcnow())) or 0
     return {
-        "providers": {n: {"configured": p.configured(), "webhook_ready": p.webhook_configured(), "mode": p.mode()} for n, p in PROVIDERS.items()},
-        "active_provider": settings.payment_provider_name or None,
-        "config_problems": config_problems,
+        "contacts": manual_billing.contact_options(),
         "subscriptions": [{"source": s, "plan": p, "status": st, "count": c} for s, p, st, c in subs],
-        "events": events,
         "manual_requests_pending": manual_pending,
+        "expiring_within_7_days": expiring,
     }
 
 
@@ -940,23 +914,6 @@ def manual_request_reject(req_id: str, body: ManualRejectIn, request: Request, a
         raise _manual_http(e) from e
     audit(db, request, admin.id, "admin.manual_billing_rejected", "manual_subscription_request", req.id, user=req.user_id, old=old, new="rejected")
     return manual_billing.admin_detail(req, db.get(User, req.user_id))
-
-
-@router.post("/billing/events/{event_id}/reprocess")
-def billing_reprocess(event_id: str, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
-    from app.db.models import PaymentEvent
-    from app.payments import BillingError
-    from app.payments import service as billing
-
-    row = db.get(PaymentEvent, event_id)
-    if not row:
-        raise HTTPException(404, "Event not found")
-    try:
-        res = billing.reprocess_event(db, row)
-    except BillingError as e:
-        raise HTTPException(e.status_code, str(e)) from e
-    audit(db, request, admin.id, "admin.billing_reprocess", "payment_event", event_id, outcome=res["outcome"])
-    return res
 
 
 @router.get("/feedback")

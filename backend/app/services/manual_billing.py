@@ -1,13 +1,12 @@
-"""Manual subscription MVP: a user requests PRO/PREMIUM, contacts the admin outside ANATOVA (Telegram/WhatsApp/email,
-configured by MANUAL_BILLING_*), pays outside ANATOVA, and an admin verifies the payment themselves and activates the
-plan by hand. This is independent of PAYMENT_PROVIDER/StripeProvider/PaddleProvider/CloudPaymentsProvider - none of those
-are touched by anything here - and works even when no automated provider is configured.
+"""Manual billing - the only way to buy a plan. A user requests PRO/PREMIUM, contacts the admin outside ANATOVA
+(Telegram first, or WhatsApp/email; configured by MANUAL_BILLING_*), pays outside ANATOVA, and an admin verifies the
+payment themselves and activates the plan by hand. ANATOVA never handles card or bank data.
 
 `subscriptions` (see app/db/models.Subscription) remains the single source of truth for entitlements: activation here
-writes to that same table through the same fields Stripe/Paddle/CloudPayments webhooks and the admin's own manual
-`PUT /admin/users/{uid}/subscription` already use (plan, status, source, started_at, expires_at), so entitlement checks,
-quota enforcement and expiration all keep working unchanged (app/services/entitlements.has_access / user_plan).
-`ManualSubscriptionRequest` is only the request/review trail around that one action; it never grants access by itself.
+writes to that same table through the same fields the admin's own `PUT /admin/users/{uid}/subscription` uses (plan,
+status, source, started_at, expires_at), so entitlement checks, quota enforcement and expiration all keep working
+unchanged (app/services/entitlements.has_access / user_plan). `ManualSubscriptionRequest` is only the request/review
+trail around that one action; it never grants access by itself.
 """
 
 from __future__ import annotations
@@ -20,7 +19,7 @@ from sqlalchemy.orm import Session
 from app.core.config import settings
 from app.core.security import utcnow
 from app.db.models import ManualSubscriptionRequest, Subscription, User
-from app.payments.base import PAID_PLANS
+from app.services.entitlements import PAID as PAID_PLANS
 
 ACTIVE_STATUSES = ("pending", "contacted", "payment_pending")
 ALL_STATUSES = ("pending", "contacted", "payment_pending", "approved", "rejected", "cancelled")
@@ -49,7 +48,7 @@ def contact_options() -> dict:
 def config_for_user() -> dict:
     return {
         "contacts": contact_options(),
-        "prices_rub": {"PRO": settings.MANUAL_PRICE_PRO_RUB or None, "PREMIUM": settings.MANUAL_PRICE_PREMIUM_RUB or None},
+        "prices": {"PRO": settings.MANUAL_PRICE_PRO or None, "PREMIUM": settings.MANUAL_PRICE_PREMIUM or None},
     }
 
 

@@ -18,12 +18,13 @@ const PLANS = [
 const ME = { id: 'u1', email: 'a@b.c', role: 'student', profile: { language: 'en', theme: 'light' }, entitlements: { plan: 'FREE', features: ['chat'], planned: [], quotas: {} } }
 const ADMIN_ME = { id: 'admin1', email: 'admin@b.c', role: 'admin', profile: { language: 'en', theme: 'light' }, entitlements: { plan: 'PREMIUM', features: [], planned: [], quotas: {} } }
 
-function billingWithManual(manualBilling: Record<string, unknown>, manualRequest: unknown = null) {
+// mirrors GET /api/subscription (app/api/profile.py + entitlements.billing_summary + manual_billing.config_for_user)
+function billingWithManual(manualBilling: Record<string, unknown>, manualRequest: unknown = null, billing: Record<string, unknown> = {}, paymentsMode = 'disabled') {
   return {
-    current: { plan: 'FREE', features: ['chat'], planned: [], quotas: { chat: { limit: 15, used: 2 } }, status: 'active', source: 'default' },
-    billing: { status: 'none', plan: 'FREE', provider: null, renews_at: null, cancel_at_period_end: false, grace_until: null, manageable: false, provider_enabled: false, mode: 'unconfigured', provider_name: null },
-    plans: PLANS, payments_mode: 'disabled', planned_features: [],
-    manual_billing: { contacts: {}, prices_rub: { PRO: null, PREMIUM: null }, ...manualBilling }, manual_request: manualRequest,
+    current: { plan: billing.plan ?? 'FREE', features: ['chat'], planned: [], quotas: { chat: { limit: 15, used: 2 } }, status: 'active', source: 'default' },
+    billing: { status: 'none', plan: 'FREE', source: 'default', expires_at: null, started_at: null, ...billing },
+    plans: PLANS, payments_mode: paymentsMode, planned_features: [],
+    manual_billing: { contacts: {}, prices: { PRO: null, PREMIUM: null }, ...manualBilling }, manual_request: manualRequest,
   }
 }
 
@@ -64,7 +65,7 @@ describe('manual subscription - user side', () => {
 
   it('falls back to a disabled Upgrade button when no contact channel is configured at all', async () => {
     setupSub({ '/subscription': () => json(billingWithManual({})) })
-    expect(await screen.findByText(/Online payments are not enabled/)).toBeInTheDocument()
+    expect(await screen.findByText(/No contact method is configured/)).toBeInTheDocument()
     for (const b of screen.getAllByRole('button', { name: 'Upgrade' })) expect(b).toBeDisabled()
     expect(screen.queryByRole('button', { name: 'Subscribe' })).toBeNull()
   })
@@ -96,6 +97,41 @@ describe('manual subscription - user side', () => {
     const proCard = screen.getByText('PRO', { selector: 'h2' }).closest('.plan-card') as HTMLElement
     expect(within(proCard).getByRole('button', { name: /pending review/i })).toBeDisabled()
   })
+
+  it('a user can withdraw their own pending request', async () => {
+    vi.spyOn(window, 'confirm').mockReturnValue(true)
+    let withdrawn = false
+    const pendingReq = { id: 'req1', plan: 'PRO', status: 'pending', contact_channel: 'telegram', created_at: new Date().toISOString() }
+    const { calls } = setupSub({
+      '/billing/manual/request/cancel': () => { withdrawn = true; return json({ ...pendingReq, status: 'cancelled' }) },
+      '/subscription': () => json(billingWithManual({ contacts: { telegram: 'https://t.me/anatova' } }, withdrawn ? null : pendingReq)),
+    })
+    await userEvent.click(await screen.findByRole('button', { name: 'Withdraw request' }))
+    await waitFor(() => expect(calls.some((c) => c.url.endsWith('/billing/manual/request/cancel') && c.method === 'POST')).toBe(true))
+    await waitFor(() => expect(screen.queryByRole('button', { name: 'Withdraw request' })).toBeNull())
+    expect(screen.getAllByRole('button', { name: 'Subscribe' }).length).toBeGreaterThan(0)
+  })
+
+  it('an admin-activated plan shows its end date and how to renew; no processor controls exist', async () => {
+    const until = new Date(Date.now() + 20 * 86400000).toISOString()
+    setupSub({ '/subscription': () => json(billingWithManual({ contacts: { telegram: 'https://t.me/anatova' } }, null, { status: 'active', plan: 'PRO', source: 'manual', expires_at: until })) })
+    expect(await screen.findByText(/Active until/)).toBeInTheDocument()
+    expect(screen.getByText(/send a new request before this date/)).toBeInTheDocument()
+    for (const name of ['Manage billing', 'Cancel subscription', 'Keep my subscription', 'Switch to this plan']) expect(screen.queryByRole('button', { name })).toBeNull()
+  })
+
+  it('shows the admin-configured price as written (currency included) in the request dialog', async () => {
+    setupSub({ '/subscription': () => json(billingWithManual({ contacts: { telegram: 'https://t.me/anatova' }, prices: { PRO: '990 ₽', PREMIUM: null } })) })
+    await userEvent.click((await screen.findAllByRole('button', { name: 'Subscribe' }))[0])
+    expect(await screen.findByText(/990 ₽ \/ month, paid manually/)).toBeInTheDocument()
+  })
+
+  it('development-only simulated mode is clearly labelled and uses the simulated endpoint', async () => {
+    const { calls } = setupSub({ '/subscription/change': () => json({}), '/subscription': () => json(billingWithManual({}, null, {}, 'simulated')) })
+    expect(await screen.findByText(/plan changes are simulated/)).toBeInTheDocument()
+    await userEvent.click(screen.getAllByRole('button', { name: 'Upgrade' })[0])
+    await waitFor(() => expect(calls.some((c) => c.url.endsWith('/subscription/change'))).toBe(true))
+  })
 })
 
 describe('manual subscription - admin side', () => {
@@ -106,8 +142,7 @@ describe('manual subscription - admin side', () => {
 
   it('the admin billing tab lists pending manual requests', async () => {
     setupAdmin({
-      '/admin/billing/overview': () => json({ providers: {}, active_provider: null, subscriptions: [], events: {}, manual_requests_pending: 1 }),
-      '/admin/billing/events': () => json({ items: [], total: 0 }),
+      '/admin/billing/overview': () => json({ contacts: { telegram: 'https://t.me/anatova_admin' }, subscriptions: [], manual_requests_pending: 1, expiring_within_7_days: 0 }),
       '/admin/billing/manual-requests': () => json({ items: [ROW], total: 1 }),
     })
     await userEvent.click(await screen.findByRole('tab', { name: 'Subscriptions' }))
@@ -118,8 +153,7 @@ describe('manual subscription - admin side', () => {
 
   it('activating a request confirms the plan/duration and shows a clear success result, never a broken silent action', async () => {
     const { calls } = setupAdmin({
-      '/admin/billing/overview': () => json({ providers: {}, active_provider: null, subscriptions: [], events: {}, manual_requests_pending: 1 }),
-      '/admin/billing/events': () => json({ items: [], total: 0 }),
+      '/admin/billing/overview': () => json({ contacts: { telegram: 'https://t.me/anatova_admin' }, subscriptions: [], manual_requests_pending: 1, expiring_within_7_days: 0 }),
       '/admin/billing/manual-requests': () => json({ items: [ROW], total: 1 }),
       '/activate': () => json({ request: { ...ROW, status: 'approved', activated_plan: 'PRO' }, entitlements: { plan: 'PRO' } }),
     })
@@ -133,8 +167,7 @@ describe('manual subscription - admin side', () => {
 
   it('rejecting a request requires going through the reject dialog', async () => {
     const { calls } = setupAdmin({
-      '/admin/billing/overview': () => json({ providers: {}, active_provider: null, subscriptions: [], events: {}, manual_requests_pending: 1 }),
-      '/admin/billing/events': () => json({ items: [], total: 0 }),
+      '/admin/billing/overview': () => json({ contacts: { telegram: 'https://t.me/anatova_admin' }, subscriptions: [], manual_requests_pending: 1, expiring_within_7_days: 0 }),
       '/admin/billing/manual-requests': () => json({ items: [ROW], total: 1 }),
       '/reject': () => json({ ...ROW, status: 'rejected' }),
     })

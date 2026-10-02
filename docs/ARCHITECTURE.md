@@ -6,7 +6,7 @@ React SPA ──HTTP/SSE──► FastAPI ──► services ──► PostgreSQ
                           │            ├─► rag/        chunking, hybrid retrieval (BM25 + vectors), rerank
                           │            ├─► research/   PubMed + Europe PMC clients, source ranking, citation validation, conflicts
                           │            └─► ai/         provider router ─► xAI | Groq | Gemini | OpenAI | Anthropic | Ollama(embeddings)
-                          ├─► payments/   Stripe | Paddle  <-- signed webhooks --> subscriptions --> entitlements
+                          ├─► billing     manual requests --(admin approves)--> subscriptions --> entitlements
                           └─ core/     settings, JWT/bcrypt, rate limiting, SSRF-safe fetch, dependency guards
 ```
 
@@ -14,9 +14,8 @@ React SPA ──HTTP/SSE──► FastAPI ──► services ──► PostgreSQ
 
 | Package | Responsibility |
 |---|---|
-| `api/` | HTTP routers: `auth`, `profile` (profile, subjects, subscription, dashboards), `chat`, `research` (search + research + history), `sources`, `provenance`, `billing` (checkout, portal, webhooks), `ops` (health, readiness, metrics), `mcq`, `cases`, `osce`, `flashcards`, `studyplan`, `drugs`, `admin` |
-| `payments/` | `PaymentProvider` abstraction (`base`), `stripe_provider`, `paddle_provider` (httpx only, signature verification), `service` (webhook -> normalised event -> idempotent state machine -> entitlements) |
-| `services/` | Business logic: chat orchestration, entitlements and quotas, question generation and validation, case engine, OSCE engine, SM-2 (`srs`), study-plan generator, progress analytics, personalization |
+| `api/` | HTTP routers: `auth`, `profile` (profile, subjects, subscription, dashboards), `chat`, `research` (search + research + history), `sources`, `provenance`, `billing` (manual subscription requests), `ops` (health, readiness, metrics), `mcq`, `cases`, `osce`, `flashcards`, `studyplan`, `drugs`, `admin` |
+| `services/` | Business logic: chat orchestration, entitlements and quotas, manual billing (`manual_billing`), question generation and validation, case engine, OSCE engine, SM-2 (`srs`), study-plan generator, progress analytics, personalization |
 | `ai/` | `providers.py` (HTTP clients, redaction), `router.py` (discovery, tiers, fallback, circuit breakers, cost-aware role selection), `prompts.py`, `safety.py`, `embeddings.py`, `cache.py` |
 | `rag/` | `textproc` (PDF/DOCX/HTML/TXT extraction, sanitising), `multilingual` (Arabic/Russian/German stemming, compound splitting, language detection), `ingest` (chunk, dedupe, embed), `index` (in-process vector + BM25 snapshot), `retrieval` (language-aware hybrid search, RRF, rerank, context assembly) |
 | `research/` | `literature` + `connectors` (PubMed, Europe PMC, OpenAlex, WHO IRIS), `source_registry` (domain rules: tier, kind, country, language), `source_ranking` (7-factor rank), `multilingual` (query planning/expansion), `citations`, `engine` (the research pipeline), `openfda`, `repo` |
@@ -65,7 +64,7 @@ The UI shows each source's tier, evidence label, date, the passages used, and wh
 * **Rate limiting** - per-client sliding windows: auth 20/min, AI 30/min, default 240/min (configurable), per process. The client address comes from `X-Forwarded-For` only when `TRUSTED_PROXY_COUNT` says how many proxies you control (counted from the right, so a client cannot choose its own address). Daily plan quotas are enforced with an atomic conditional `UPDATE`, so concurrent requests cannot overshoot.
 * **Input handling** - Pydantic validation everywhere; uploads are extension- and magic-byte-checked, size-limited and text-extracted; retrieved documents and user text are treated as **untrusted data** and passed through a prompt-injection sanitiser before entering prompts; the model is instructed to ignore instructions inside sources.
 * **SSRF** - all server-side fetches of user-influenced URLs go through `core/ssrf.safe_fetch`: scheme allow-list, public-IP only (DNS resolved, re-checked after redirects and the connection pinned to the vetted address; pinning is skipped when an egress proxy is configured), size and time limits, authoritative-domain requirement.
-* **Billing** - webhooks are authenticated by HMAC signature over the raw body with a timestamp tolerance (replay protection), deduplicated by a unique `(provider, event_id)` row, applied in a transaction, ordered by the provider's own timestamp (stale events ignored) and audited; failed events are kept for admin re-processing. The browser is never trusted to grant a plan.
+* **Billing** - manual only: a plan is granted solely by an admin endpoint (`require_admin`), always to the request's own user; users have no endpoint that takes a request id; every review action is audited. The browser is never trusted to grant a plan (docs/PAYMENTS.md).
 * **Request hardening** - body-size limits (413), optional `Host` allow-list, request ids on every log line and response, JSON logs with secrets redacted, statement timeouts and pooled connections on PostgreSQL.
 * **HTTP hardening** - CSP, `X-Frame-Options: DENY`, `nosniff`, Referrer/Permissions policy, HSTS in production, `Cache-Control: no-store` on the API, CORS allow-list. React escapes output; Markdown from models is rendered without raw HTML and with a `cite:`/`https:` link allow-list.
 * **Audit log** - authentication, plan changes, admin actions, uploads. Secrets are redacted from log text.
@@ -79,6 +78,6 @@ Chat: `conversations`, `messages`, `feedback`, `bookmarks`.
 Curriculum: `subjects`, `topics`, `exams`, `questions`, `question_exams`, `practice_sessions`, `question_attempts`.
 Interactive: `clinical_cases`, `case_attempts`, `osce_stations`, `osce_attempts`, `flashcards`, `flashcard_reviews`.
 Planning: `study_plans`, `study_plan_tasks`, `study_sessions`, `progress`, `goals`. Reference: `drugs`.
-Billing: `payment_customers`, `payment_events` (webhook ledger: unique per provider event id), plus provider/period/status columns on `subscriptions`.
+Billing: `subscriptions` (plan, status, source, expires_at - the only source of truth for entitlements), `manual_subscription_requests` (request/review trail).
 
 Timestamps are timezone-aware UTC on both PostgreSQL and SQLite (custom `UTCDateTime` type); JSON columns use JSONB on PostgreSQL.

@@ -21,9 +21,9 @@ from app.services import progress as prog
 router = APIRouter(tags=["profile"])
 
 PLAN_INFO = {
-    "FREE": {"price": "0", "tagline": "Start learning with the AI tutor", "highlights": ["AI medical chat (basic answers)", "Chat history", "Language selection (EN / AR / RU / DE)"]},
-    "PRO": {"price": "19", "tagline": "Exam preparation with trusted sources", "highlights": ["Everything in Free", "Medical search & research mode", "Cited answers from authoritative sources", "Exam preparation & advanced question banks", "Live PubMed / Europe PMC retrieval"]},
-    "PREMIUM": {"price": "39", "tagline": "The complete ANATOVA experience", "highlights": ["Everything in Pro", "Advanced AI (strongest reasoning model)", "Adaptive & AI-generated MCQs", "Interactive clinical cases", "OSCE with AI patient", "Flashcards & spaced repetition", "Study plans, progress analytics, voice, personalization", "Anatomy module (planned)"]},
+    "FREE": {"tagline": "Start learning with the AI tutor", "highlights": ["AI medical chat (basic answers)", "Chat history", "Language selection (EN / AR / RU / DE)"]},
+    "PRO": {"tagline": "Exam preparation with trusted sources", "highlights": ["Everything in Free", "Medical search & research mode", "Cited answers from authoritative sources", "Exam preparation & advanced question banks", "Live PubMed / Europe PMC retrieval"]},
+    "PREMIUM": {"tagline": "The complete ANATOVA experience", "highlights": ["Everything in Pro", "Advanced AI (strongest reasoning model)", "Adaptive & AI-generated MCQs", "Interactive clinical cases", "OSCE with AI patient", "Flashcards & spaced repetition", "Study plans, progress analytics, voice, personalization", "Anatomy module (planned)"]},
 }
 
 
@@ -93,24 +93,22 @@ def subscription(user: User = Depends(get_current_user), db: Session = Depends(g
     plans = []
     for name in ent.PLANS:
         feats = [f for f, mp in ent.FEATURE_MIN_PLAN.items() if ent.PLAN_RANK[name] >= ent.PLAN_RANK[mp]]
-        plans.append({"plan": name, **PLAN_INFO[name], "features": [{"key": f, "label": ent.FEATURE_LABELS[f]} for f in feats], "quotas": ent.QUOTAS[name]})
-    from app.payments import PROVIDERS
-
-    prov = PROVIDERS.get(settings.payment_provider_name)
+        price = {"PRO": settings.MANUAL_PRICE_PRO, "PREMIUM": settings.MANUAL_PRICE_PREMIUM}.get(name, "")
+        plans.append({"plan": name, **PLAN_INFO[name], "price": price, "features": [{"key": f, "label": ent.FEATURE_LABELS[f]} for f in feats], "quotas": ent.QUOTAS[name]})
     my_manual = manual_billing.my_active_request(db, user)
     return {
         "current": {**ent.entitlement_summary(db, user), "status": sub.status if sub else "active", "source": sub.source if sub else "default", "started_at": sub.started_at if sub else None},
-        "billing": {**ent.billing_summary(db, user), "provider_enabled": bool(prov and prov.configured()), "mode": prov.mode() if prov else "unconfigured", "provider_name": settings.payment_provider_name or None},
-        "plans": plans, "payments_mode": "disabled" if settings.payment_provider_name else settings.PAYMENTS_MODE, "planned_features": ent.PLANNED_FEATURES,
+        "billing": ent.billing_summary(db, user),
+        "plans": plans, "payments_mode": settings.PAYMENTS_MODE, "planned_features": ent.PLANNED_FEATURES,
         "manual_billing": manual_billing.config_for_user(), "manual_request": manual_billing.user_summary(my_manual) if my_manual else None,
     }
 
 
 @router.post("/subscription/change")
 def change_plan(body: PlanChangeIn, request: Request, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
-    """No payment processor is integrated. In 'simulated' mode a plan switch is recorded directly (development/demo)."""
-    if settings.payment_provider_name or settings.is_production or settings.PAYMENTS_MODE != "simulated":
-        raise HTTPException(501, "Plan changes require a payment: use the checkout on the subscription page.")
+    """Development/demo only ('simulated' mode): records a plan switch directly. Real plans are activated by an admin."""
+    if settings.is_production or settings.PAYMENTS_MODE != "simulated":
+        raise HTTPException(501, "Plans are activated by an administrator after payment: send a subscription request from the subscription page.")
     sub = db.scalar(select(Subscription).where(Subscription.user_id == user.id))
     old = sub.plan if sub else "FREE"
     if not sub:

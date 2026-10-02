@@ -34,15 +34,9 @@ def http_client(timeout: float | None = None) -> httpx.Client:
 
 
 def redact(text: str) -> str:
-    """Remove any configured API key from text that may end up in logs, exceptions or API responses.
-
-    Also covers the payment provider secrets (BillingError.__init__ redacts every message through this same function,
-    for all three providers): a provider's own error response can otherwise echo its key/secret back verbatim (seen in
-    practice with a CloudPayments 401 body), and Stripe/Paddle keys are only caught below by an accidental prefix match.
-    """
+    """Remove any configured API key from text that may end up in logs, exceptions or API responses."""
     for secret in (
         settings.XAI_API_KEY, settings.GROQ_API_KEY, settings.GEMINI_API_KEY, settings.OPENAI_API_KEY, settings.ANTHROPIC_API_KEY, settings.TAVILY_API_KEY, settings.BRAVE_API_KEY, settings.NCBI_API_KEY,
-        settings.STRIPE_SECRET_KEY, settings.STRIPE_WEBHOOK_SECRET, settings.PADDLE_API_KEY, settings.PADDLE_WEBHOOK_SECRET, settings.CLOUDPAYMENTS_API_SECRET,
     ):
         if secret and len(secret) >= 8:
             text = text.replace(secret, "***")
