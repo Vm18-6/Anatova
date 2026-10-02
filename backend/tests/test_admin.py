@@ -156,3 +156,16 @@ def test_seed_content_integrity(db):
     for q in db.scalars(select(Question).where(Question.origin == "seed")):
         keys = [o["key"] for o in q.options]
         assert q.correct_key in keys and len(set(o["text"] for o in q.options)) == len(keys) and len(q.explanation) > 40
+
+
+def test_admin_user_list_shows_when_a_granted_plan_ends(client, admin, student):
+    def row():
+        items = client.get("/api/admin/users", headers=admin["headers"], params={"q": student["email"]}).json()["items"]
+        return next(u for u in items if u["id"] == student["id"])
+
+    assert row()["plan"] == "FREE" and row()["plan_expires_at"] is None
+    client.put(f"/api/admin/users/{student['id']}/subscription", headers=admin["headers"], json={"plan": "PRO", "days": 30})
+    r = row()
+    assert r["plan"] == "PRO" and r["plan_expires_at"] is not None
+    client.put(f"/api/admin/users/{student['id']}/subscription", headers=admin["headers"], json={"plan": "PREMIUM"})  # no days = no end date
+    assert row()["plan"] == "PREMIUM" and row()["plan_expires_at"] is None

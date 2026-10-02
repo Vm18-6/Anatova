@@ -134,6 +134,33 @@ describe('manual subscription - user side', () => {
   })
 })
 
+describe('admin users tab - setting a plan', () => {
+  const USER = { id: 'u7', email: 'gift@example.com', role: 'student', is_active: true, plan: 'FREE', plan_expires_at: null, name: '', last_login_at: null }
+  const putBodies = (calls: { url: string; method: string; body?: string }[]) => calls.filter((c) => c.method === 'PUT' && c.url.endsWith('/admin/users/u7/subscription')).map((c) => JSON.parse(c.body!))
+
+  it('a paid plan asks for a duration (default 30 days) before anything is saved', async () => {
+    const { calls } = setupAdmin({ '/admin/users/u7/subscription': () => json({}), '/admin/users': () => json({ items: [USER], total: 1 }) })
+    await userEvent.selectOptions(await screen.findByLabelText('plan of gift@example.com'), 'PRO')
+    expect(await screen.findByText('Set plan - gift@example.com')).toBeInTheDocument()
+    expect(putBodies(calls)).toEqual([])  // nothing granted by just picking from the list
+    await userEvent.click(screen.getByRole('button', { name: 'Confirm' }))
+    await waitFor(() => expect(putBodies(calls)).toEqual([{ plan: 'PRO', days: 30 }]))
+  })
+
+  it('"no end date" grants the plan without a duration', async () => {
+    const { calls } = setupAdmin({ '/admin/users/u7/subscription': () => json({}), '/admin/users': () => json({ items: [USER], total: 1 }) })
+    await userEvent.selectOptions(await screen.findByLabelText('plan of gift@example.com'), 'PREMIUM')
+    await userEvent.click(await screen.findByRole('checkbox', { name: /No end date/ }))
+    await userEvent.click(screen.getByRole('button', { name: 'Confirm' }))
+    await waitFor(() => expect(putBodies(calls)).toEqual([{ plan: 'PREMIUM' }]))
+  })
+
+  it('shows when a paid plan ends', async () => {
+    setupAdmin({ '/admin/users': () => json({ items: [{ ...USER, plan: 'PRO', plan_expires_at: '2030-01-15T00:00:00Z' }], total: 1 }) })
+    expect(await screen.findByText(/^until /)).toBeInTheDocument()
+  })
+})
+
 describe('manual subscription - admin side', () => {
   const ROW = {
     id: 'req1', user_id: 'u1', email: 'student@example.com', requested_plan: 'PRO', status: 'pending', contact_channel: 'telegram', message: 'please help',

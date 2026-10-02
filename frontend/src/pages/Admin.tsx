@@ -8,13 +8,16 @@ const STATUSES = ['draft', 'pending_review', 'validated', 'approved', 'rejected'
 const statusTone = (s: string) => (s === 'approved' ? 'ok' : s === 'rejected' ? 'bad' : s === 'pending_review' ? 'warn' : 'blue') as 'ok' | 'bad' | 'warn' | 'blue'
 
 // ---------------------------------------------------------------- users
-interface AUser { id: string; email: string; role: string; is_active: boolean; plan: string; name: string; last_login_at: string | null }
+interface AUser { id: string; email: string; role: string; is_active: boolean; plan: string; plan_expires_at: string | null; name: string; last_login_at: string | null }
 function Users() {
   const toast = useToast()
   const { user: me } = useAuth()
   const [q, setQ] = useState('')
+  const [planFor, setPlanFor] = useState<{ user: AUser; plan: string } | null>(null)
   const { data, loading, reload } = useAsync(() => api.get<{ items: AUser[]; total: number }>('/admin/users', { q, limit: 100 }), [q])
   const run = async (fn: () => Promise<unknown>) => { try { await fn(); reload() } catch (e) { toast(errorMessage(e)) } }
+  // FREE needs no duration; a paid plan always goes through the dialog so it is never granted forever by accident.
+  const pickPlan = (u: AUser, plan: string) => (plan === 'FREE' ? void run(() => api.put(`/admin/users/${u.id}/subscription`, { plan })) : setPlanFor({ user: u, plan }))
   return (
     <>
       <input className="input mb" placeholder="Search email" value={q} onChange={(e) => setQ(e.target.value)} />
@@ -23,13 +26,41 @@ function Users() {
           <tr key={u.id}>
             <td>{u.email}<div className="tiny muted">{u.name}</div></td>
             <td><select className="input" style={{ minHeight: 32, paddingBlock: 2 }} value={u.role} disabled={u.id === me?.id} onChange={(e) => void run(() => api.patch(`/admin/users/${u.id}`, { role: e.target.value }))}>{['student', 'editor', 'admin'].map((r) => <option key={r}>{r}</option>)}</select></td>
-            <td>{u.plan === 'ADMIN' ? <Badge tone="warn">ADMIN</Badge> : <select className="input" style={{ minHeight: 32, paddingBlock: 2 }} value={u.plan} onChange={(e) => void run(() => api.put(`/admin/users/${u.id}/subscription`, { plan: e.target.value }))}>{['FREE', 'PRO', 'PREMIUM'].map((r) => <option key={r}>{r}</option>)}</select>}</td>
+            <td>{u.plan === 'ADMIN' ? <Badge tone="warn">ADMIN</Badge> : <>
+              <select className="input" style={{ minHeight: 32, paddingBlock: 2 }} value={u.plan} aria-label={`plan of ${u.email}`} onChange={(e) => pickPlan(u, e.target.value)}>{['FREE', 'PRO', 'PREMIUM'].map((r) => <option key={r}>{r}</option>)}</select>
+              {u.plan !== 'FREE' && <div className="tiny muted">{u.plan_expires_at ? `until ${new Date(u.plan_expires_at).toLocaleDateString()}` : 'no end date'}</div>}
+            </>}</td>
             <td className="small muted">{u.last_login_at ? new Date(u.last_login_at).toLocaleString() : '-'}</td>
             <td><div className="row" style={{ flexWrap: 'nowrap' }}>
               <button className={`btn sm ${u.is_active ? 'danger' : ''}`} disabled={u.id === me?.id} onClick={() => void run(() => api.patch(`/admin/users/${u.id}`, { is_active: !u.is_active }))}>{u.is_active ? 'Disable' : 'Enable'}</button>
               <button className="btn sm" onClick={() => void run(async () => { const r = await api.post<{ revoked: number }>(`/admin/users/${u.id}/revoke-sessions`); toast(`${r.revoked} session(s) revoked`) })}>Revoke sessions</button></div></td>
           </tr>))}</tbody></table><p className="tiny muted" style={{ margin: '.5rem' }}>{data.total} users</p></div>)}
+      {planFor && <PlanDialog user={planFor.user} plan={planFor.plan} onClose={() => setPlanFor(null)} onDone={() => { setPlanFor(null); reload() }} />}
     </>
+  )
+}
+
+function PlanDialog({ user, plan, onClose, onDone }: { user: AUser; plan: string; onClose: () => void; onDone: () => void }) {
+  const toast = useToast()
+  const [days, setDays] = useState(30)
+  const [forever, setForever] = useState(false)
+  const [busy, setBusy] = useState(false)
+  const valid = forever || (Number.isInteger(days) && days >= 1 && days <= 3650)
+  const save = async () => {
+    setBusy(true)
+    try { await api.put(`/admin/users/${user.id}/subscription`, forever ? { plan } : { plan, days }); toast(`${user.email}: ${plan} ${forever ? 'with no end date' : `for ${days} days`}`); onDone() }
+    catch (e) { toast(errorMessage(e)) } finally { setBusy(false) }
+  }
+  return (
+    <Modal title={`Set plan - ${user.email}`} onClose={onClose}>
+      <div className="col">
+        <p style={{ margin: 0 }}><strong>{plan}</strong></p>
+        <label className="field">Duration (days)<input className="input" type="number" min={1} max={3650} value={days} disabled={forever} onChange={(e) => setDays(Number(e.target.value))} /></label>
+        <label className="row small" style={{ gap: '.4rem' }}><input type="checkbox" checked={forever} onChange={(e) => setForever(e.target.checked)} /> No end date (gift / staff account)</label>
+        <p className="tiny muted">{forever ? 'The plan stays until you change it.' : valid ? `Expires on ${new Date(Date.now() + days * 86400000).toLocaleDateString()}, then the account returns to FREE.` : 'Enter 1 to 3650 days.'}</p>
+        <div className="row end"><button className="btn" onClick={onClose}>Cancel</button><button className="btn primary" disabled={busy || !valid} onClick={() => void save()}>{busy ? 'Saving...' : 'Confirm'}</button></div>
+      </div>
+    </Modal>
   )
 }
 

@@ -75,7 +75,10 @@ def list_users(q: str | None = None, role: str | None = None, plan: str | None =
     items = []
     for u in rows:
         p = db.get(Profile, u.id)
-        items.append({"id": u.id, "email": u.email, "role": u.role, "is_active": u.is_active, "created_at": u.created_at, "last_login_at": u.last_login_at, "plan": ent.user_plan(db, u) if u.role != "admin" else "ADMIN", "name": p.full_name if p else ""})
+        plan_now = ent.user_plan(db, u) if u.role != "admin" else "ADMIN"
+        sub = db.scalar(select(Subscription).where(Subscription.user_id == u.id)) if plan_now not in ("FREE", "ADMIN") else None
+        items.append({"id": u.id, "email": u.email, "role": u.role, "is_active": u.is_active, "created_at": u.created_at, "last_login_at": u.last_login_at, "plan": plan_now,
+                      "plan_expires_at": sub.expires_at if sub else None, "name": p.full_name if p else ""})
     return {"total": total, "items": items}
 
 
