@@ -178,6 +178,7 @@ class Settings(BaseSettings):
     PAYMENTS_MODE: str = "simulated"  # simulated | disabled
     FRONTEND_URL: str = ""  # public URL of the web app (password-reset links, CORS); e.g. https://app.anatova.com
     BACKEND_URL: str = ""  # public URL of the API
+    RENDER_EXTERNAL_URL: str = ""  # set by Render itself (https://<service>.onrender.com); used when FRONTEND_URL / CORS_ORIGINS were not configured
     MANUAL_BILLING_TELEGRAM_URL: str = ""  # e.g. https://t.me/anatova_support
     MANUAL_BILLING_WHATSAPP_URL: str = ""
     MANUAL_BILLING_EMAIL: str = ""
@@ -271,6 +272,12 @@ def get_settings() -> Settings:
         logger.warning("SECRET_KEY not set; using an ephemeral key (tokens are invalidated on restart).")
     elif s.is_production and len(s.SECRET_KEY) < 32:
         raise RuntimeError("SECRET_KEY must be at least 32 characters in production.")
+    if s.RENDER_EXTERNAL_URL:  # Render knows its public address only after the service exists, so it is taken from there unless set explicitly
+        own = s.RENDER_EXTERNAL_URL.rstrip("/")
+        s.FRONTEND_URL = s.FRONTEND_URL or own
+        s.BACKEND_URL = s.BACKEND_URL or own
+        if s.CORS_ORIGINS == Settings.model_fields["CORS_ORIGINS"].default:
+            s.CORS_ORIGINS = own
     if s.is_production:
         problems = production_problems(s)
         if problems:
