@@ -30,9 +30,9 @@ export function Tabs<T extends string>({ tabs, value, onChange }: { tabs: { id: 
   return <div className="tabs" role="tablist">{tabs.map((x) => <button key={x.id} role="tab" aria-selected={value === x.id} className={`tab ${value === x.id ? 'active' : ''}`} onClick={() => onChange(x.id)}>{x.label}</button>)}</div>
 }
 
-export function Modal({ title, onClose, children }: { title: string; onClose: () => void; children: ReactNode }) {
+export function Modal({ title, onClose, children, wide = false }: { title: string; onClose: () => void; children: ReactNode; wide?: boolean }) {
   useEffect(() => { const h = (e: KeyboardEvent) => e.key === 'Escape' && onClose(); window.addEventListener('keydown', h); return () => window.removeEventListener('keydown', h) }, [onClose])
-  return <div className="modal-back" onMouseDown={(e) => e.target === e.currentTarget && onClose()}><div className="modal" role="dialog" aria-modal="true" aria-label={title}><div className="row between mb"><h2 style={{ margin: 0 }}>{title}</h2><button className="btn icon ghost" onClick={onClose} aria-label="close"><Icon name="x" /></button></div>{children}</div></div>
+  return <div className="modal-back" onMouseDown={(e) => e.target === e.currentTarget && onClose()}><div className={`modal${wide ? ' wide' : ''}`} role="dialog" aria-modal="true" aria-label={title}><div className="row between mb"><h2 style={{ margin: 0 }}>{title}</h2><button className="btn icon ghost" onClick={onClose} aria-label="close"><Icon name="x" /></button></div>{children}</div></div>
 }
 
 // ------------------------------------------------------------ toasts

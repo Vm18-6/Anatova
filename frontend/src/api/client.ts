@@ -80,6 +80,22 @@ export const api = {
   patch: <T,>(p: string, body?: unknown) => request<T>(p, { method: 'PATCH', body: body ?? {} }),
   del: <T = void,>(p: string, params?: Opts['params']) => request<T>(p, { method: 'DELETE', params }),
   upload: <T,>(p: string, form: FormData) => request<T>(p, { method: 'POST', form }),
+  download: (p: string, filename: string) => download(p, filename),
+}
+
+/** Fetches an authenticated binary response (e.g. an Excel template) and hands it to the browser as a file to save. */
+async function download(path: string, filename: string, retry = true): Promise<void> {
+  const res = await fetch(url(path), { credentials: 'include', headers: headers({}) })
+  if (res.status === 401 && retry) {
+    if (await refreshSession()) return download(path, filename, false)
+    onAuthLost?.()
+  }
+  if (!res.ok) throw new ApiError(res.status, (await parse(res) as { detail?: unknown } | null)?.detail ?? res.statusText)
+  const href = URL.createObjectURL(await res.blob())
+  const a = document.createElement('a')
+  a.href = href; a.download = filename
+  document.body.appendChild(a); a.click(); a.remove()
+  setTimeout(() => URL.revokeObjectURL(href), 1000)
 }
 
 export interface StreamEvent { type: string; [k: string]: unknown }

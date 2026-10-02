@@ -11,7 +11,7 @@
 #
 # Order:  neon (check) -> project (once, dry run first) -> setup -> secrets -> build -> migrate -> deploy -> verify        (or: all)
 # Values come from the environment or from the git-ignored file .env.deploy (NEON_DATABASE_URL, GROQ_API_KEY, ADMIN_EMAIL, ADMIN_PASSWORD,
-# MANUAL_BILLING_TELEGRAM_URL, optional MANUAL_PRICE_PRO, MANUAL_PRICE_PREMIUM, NCBI_EMAIL, BILLING_ACCOUNT). Billing is manual: there is no payment processor.
+# MANUAL_BILLING_TELEGRAM_URL, optional MANUAL_PRICE_PRO, MANUAL_PRICE_PREMIUM, GEMINI_API_KEY, NCBI_EMAIL, BILLING_ACCOUNT). Billing is manual: there is no payment processor.
 set -euo pipefail
 
 # Optional git-ignored file (default .env.deploy) with NAME=value lines, so secrets never have to be typed or pasted. Only these names are read;
@@ -26,7 +26,7 @@ load_deploy_env() {
     name="${line%%=*}"; val="${line#*=}"
     if [[ "$val" == \"*\" || "$val" == \'*\' ]]; then val="${val:1:${#val}-2}"; fi   # strip one pair of surrounding quotes
     case "$name" in
-      PROJECT|NEON_DATABASE_URL|GROQ_API_KEY|ADMIN_EMAIL|ADMIN_PASSWORD|MANUAL_BILLING_TELEGRAM_URL|MANUAL_PRICE_PRO|MANUAL_PRICE_PREMIUM|NCBI_EMAIL|BILLING_ACCOUNT)
+      PROJECT|NEON_DATABASE_URL|GROQ_API_KEY|GEMINI_API_KEY|ADMIN_EMAIL|ADMIN_PASSWORD|MANUAL_BILLING_TELEGRAM_URL|MANUAL_PRICE_PRO|MANUAL_PRICE_PREMIUM|NCBI_EMAIL|BILLING_ACCOUNT)
         [ -n "$val" ] || continue
         if [ -n "${!name:-}" ] && [ "${!name}" != "$val" ]; then echo "NOTE: $name is also set in your environment with a different value; the value in $f is used." >&2; fi
         export "$name=$val" ;;
@@ -60,6 +60,8 @@ declare -A SECRET_ID=(
 declare -A SECRET_SOURCE=(
   [DATABASE_URL]=NEON_DATABASE_URL [GROQ_API_KEY]=GROQ_API_KEY [ADMIN_PASSWORD]=ADMIN_PASSWORD
 )
+# Optional 5th secret (still inside the free 6): Google Gemini as a second AI provider behind Groq. Stored only when GEMINI_API_KEY is set.
+GEMINI_SECRET_ID=anatova-gemini-api-key
 
 
 need_project() { [ -n "$PROJECT" ] || { printf 'ERROR: set PROJECT to your Google Cloud project id
@@ -129,6 +131,7 @@ cmd_secrets() {
     if [ -n "${!src:-}" ]; then put_secret "${SECRET_ID[$name]}" "${!src}"; echo "  stored ${SECRET_ID[$name]}"
     elif ! secret_exists "${SECRET_ID[$name]}"; then die "missing: export $src (needed for ${SECRET_ID[$name]})"; fi
   done
+  if [ -n "${GEMINI_API_KEY:-}" ]; then put_secret "$GEMINI_SECRET_ID" "$GEMINI_API_KEY"; echo "  stored $GEMINI_SECRET_ID (optional)"; fi
 }
 
 cmd_build() {
@@ -170,10 +173,12 @@ cmd_deploy() {
   say "Deploying $SERVICE: min-instances=$MIN_INSTANCES max-instances=$MAX_INSTANCES, CPU throttled outside requests, $MEMORY, $REGION"
   local sa="$RUNTIME_SA_NAME@$PROJECT.iam.gserviceaccount.com" secrets="" name
   for name in "${!SECRET_ID[@]}"; do secrets="$secrets${secrets:+,}$name=${SECRET_ID[$name]}:latest"; done
+  local ai_order="groq"
+  if secret_exists "$GEMINI_SECRET_ID"; then secrets="$secrets,GEMINI_API_KEY=$GEMINI_SECRET_ID:latest"; ai_order="groq,gemini"; fi
   local env="ENVIRONMENT=production;LOG_FORMAT=json;LOG_LEVEL=INFO;STORE_UPLOADED_FILES=false;AUTO_CREATE_TABLES=false"
   env="$env;FRONTEND_URL=$url;BACKEND_URL=$url;CORS_ORIGINS=$url;TRUSTED_PROXY_COUNT=1"
   env="$env;DB_POOL_SIZE=$DB_POOL_SIZE;DB_MAX_OVERFLOW=$DB_MAX_OVERFLOW;DB_POOL_RECYCLE_SECONDS=$DB_POOL_RECYCLE_SECONDS;DB_CONNECT_TIMEOUT_SECONDS=$DB_CONNECT_TIMEOUT_SECONDS"
-  env="$env;OLLAMA_BASE_URL=;EMBEDDING_PROVIDER=local;AI_FALLBACK_ORDER=groq;SEARCH_PROVIDER=pubmed;NCBI_EMAIL=${NCBI_EMAIL:-}"
+  env="$env;OLLAMA_BASE_URL=;EMBEDDING_PROVIDER=local;AI_FALLBACK_ORDER=$ai_order;SEARCH_PROVIDER=pubmed;NCBI_EMAIL=${NCBI_EMAIL:-}"
   env="$env;PAYMENTS_MODE=disabled;MANUAL_BILLING_TELEGRAM_URL=$MANUAL_BILLING_TELEGRAM_URL;MANUAL_PRICE_PRO=${MANUAL_PRICE_PRO:-};MANUAL_PRICE_PREMIUM=${MANUAL_PRICE_PREMIUM:-};ADMIN_EMAIL=$ADMIN_EMAIL"
   gcloud run deploy "$SERVICE" --image "$IMAGE" --region "$REGION" --project "$PROJECT" --service-account "$sa" --allow-unauthenticated \
     --port 8080 --cpu 1 --memory "$MEMORY" --cpu-throttling --min-instances "$MIN_INSTANCES" --max-instances "$MAX_INSTANCES" --concurrency "$CONCURRENCY" --timeout 300 \

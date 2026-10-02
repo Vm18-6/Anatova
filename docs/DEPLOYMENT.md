@@ -61,6 +61,7 @@ The Cloud Run URL is deterministic (`https://<service>-<project-number>.<region>
 | `anatova-secret-key` | generated (64 random characters) |
 | `anatova-groq-api-key` | `GROQ_API_KEY` |
 | `anatova-admin-password` | `ADMIN_PASSWORD` |
+| `anatova-gemini-api-key` *(optional 5th)* | `GEMINI_API_KEY`; when present, `deploy` sets `AI_FALLBACK_ORDER=groq,gemini` |
 
 Older versions are destroyed after each update, so a rotation never exceeds the 6 free versions (Secret Manager counts *enabled and disabled* versions as active; destroyed ones are free).
 

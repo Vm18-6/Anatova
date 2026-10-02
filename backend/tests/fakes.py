@@ -56,6 +56,8 @@ class FakeLLM(Provider):
             return json.dumps(self.mcq_payload or _default_mcq(last))
         if "flashcards" in s:
             return json.dumps({"cards": [{"front": "First-line treatment of anaphylaxis?", "back": "Intramuscular adrenaline (epinephrine)"}, {"front": "Site of IM adrenaline injection?", "back": "Anterolateral thigh"}]})
+        if "create an osce station" in last.lower():
+            return json.dumps(_default_station())
         if "osce examiner" in s and json_mode:
             ids = re.findall(r"^(c\d+):", last, re.M)
             return json.dumps({"results": {i: True for i in ids}})
@@ -109,4 +111,25 @@ def _default_mcq(prompt: str) -> dict:
                 "difficulty": 3, "specialty": "Cardiology", "source_markers": [1],
             }
         ]
+    }
+
+
+def _default_station() -> dict:
+    return {
+        "title": "Headache - focused history", "specialty": "Neurology", "duration_min": 8,
+        "candidate_instructions": "Take a focused history from Ms Lee, 32, who has a headache.",
+        "patient_state": {
+            "persona": {"name": "Ms Lee", "age": 32, "sex": "female", "occupation": "teacher", "demeanor": "worried"},
+            "opening": "Doctor, I have had this headache for two days.",
+            "default_reply": "I'm not sure.",
+            "facts": [
+                {"id": "f1", "topic": "onset", "keywords": ["when", "start", "onset"], "reveal": "It started suddenly two days ago."},
+                {"id": "f2", "topic": "red-flags", "keywords": ["fever", "neck", "vision"], "reveal": "No fever, no stiff neck."},
+            ],
+        },
+        "checklist": [
+            {"id": "c1", "domain": "history", "text": "Establishes onset", "points": 1, "topic": "onset"},
+            {"id": "c2", "domain": "history", "text": "Screens for red flags", "points": 2, "topic": "red-flags", "critical": True},
+        ],
+        "common_mistakes": ["Not asking about red flags"], "model_approach": "Open question, then SOCRATES and red flags.",
     }

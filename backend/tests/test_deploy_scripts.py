@@ -44,12 +44,12 @@ def test_the_script_holds_no_secret_values_and_keeps_four_secrets():
     s = _script()
     assert not re.search(r"(sk_(test|live)_|whsec_|gsk_|xai-)[A-Za-z0-9]{8,}", s)
     ids = re.findall(r"=(anatova-[a-z-]+)", s.split("declare -A SECRET_ID=(")[1].split(")")[0])
-    assert len(ids) == 4 == len(set(ids))  # within Secret Manager's free allowance of 6 active versions
+    assert len(ids) == 4 == len(set(ids))  # within Secret Manager's free allowance of 6 active versions (+ the optional Gemini key = 5)
 
 
 def test_the_cloud_run_environment_matches_the_free_architecture():
     s = _script()
-    for expected in ("EMBEDDING_PROVIDER=local", "STORE_UPLOADED_FILES=false", "OLLAMA_BASE_URL=", "AI_FALLBACK_ORDER=groq", "PAYMENTS_MODE=disabled", "MANUAL_BILLING_TELEGRAM_URL=$MANUAL_BILLING_TELEGRAM_URL", "AUTO_CREATE_TABLES=false", "ENVIRONMENT=production"):
+    for expected in ("EMBEDDING_PROVIDER=local", "STORE_UPLOADED_FILES=false", "OLLAMA_BASE_URL=", "AI_FALLBACK_ORDER=$ai_order", "local ai_order=\"groq\"", "PAYMENTS_MODE=disabled", "MANUAL_BILLING_TELEGRAM_URL=$MANUAL_BILLING_TELEGRAM_URL", "AUTO_CREATE_TABLES=false", "ENVIRONMENT=production"):
         assert expected in s, expected
     assert "FRONTEND_URL=$url;BACKEND_URL=$url;CORS_ORIGINS=$url" in s  # one origin: the web app is served by the API
 
@@ -253,3 +253,29 @@ def test_the_script_has_no_raw_carriage_returns_and_strips_gcloud_line_endings_w
     assert b"\r" not in raw  # a stray CR inside a quoted string silently changes what the command does
     backslash_r = bytes([92, 114])  # the two characters \ and r, written out because a plain escape would be read as a carriage return
     assert raw.count(b"tr -d '" + backslash_r + b"'") >= 2
+
+
+def test_optional_gemini_key_becomes_a_fifth_secret_and_a_fallback_provider(tmp_path):
+    bash = shutil.which("bash")
+    if not bash:
+        pytest.skip("bash not available")
+    import os
+
+    bindir, log = _fake_gcloud(tmp_path)
+    g = bindir / "gcloud"
+    g.write_text(
+        '#!/usr/bin/env bash\nD="' + tmp_path.as_posix() + '"\necho "gcloud $*" >> "$D/calls.log"\n'
+        'case "$1 $2" in\n  "secrets describe") [ -f "$D/state_$3" ] || exit 1 ;;\n  "secrets create") cat > /dev/null; touch "$D/state_$3" ;;\n'
+        '  "secrets versions") case "$3" in add) cat > /dev/null ;; list) echo 1 ;; esac ;;\n  "projects describe") echo 123456789 ;;\n'
+        '  "run services") echo "https://anatova-123456789.us-central1.run.app" ;;\nesac\nexit 0\n'
+    )
+    base = {k: v for k, v in os.environ.items() if k not in ("PROJECT", "GEMINI_API_KEY")}
+    env = {**base, "PATH": f"{bindir.as_posix()}{os.pathsep}{base['PATH']}", "PROJECT": "demo", "NEON_DATABASE_URL": "postgresql://u:p@ep-x.us-east-2.aws.neon.tech/db?sslmode=require",
+           "GROQ_API_KEY": "gsk_dummydummy", "ADMIN_PASSWORD": "Dummy-Passw0rd!", "GEMINI_API_KEY": "AIza-dummy-gemini-key", "ADMIN_EMAIL": "a@b.example",
+           "MANUAL_BILLING_TELEGRAM_URL": "https://t.me/anatova_admin"}
+    r = subprocess.run([bash, str(SCRIPT), "secrets"], cwd=tmp_path, env=env, capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    assert (tmp_path / "state_anatova-gemini-api-key").exists() and "AIza-dummy" not in r.stdout + r.stderr + log.read_text()
+    r = subprocess.run([bash, str(SCRIPT), "deploy"], cwd=tmp_path, env=env, capture_output=True, text=True)
+    deploy = next(line for line in log.read_text().splitlines() if line.startswith("gcloud run deploy"))
+    assert "GEMINI_API_KEY=anatova-gemini-api-key:latest" in deploy and "AI_FALLBACK_ORDER=groq,gemini" in deploy

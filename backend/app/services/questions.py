@@ -134,10 +134,16 @@ def _coerce_question(raw: dict, difficulty: int) -> dict | None:
 
 def generate_questions(
     db: Session, user_id: str, *, topic_text: str, subject_id: str | None = None, topic_id: str | None = None, difficulty: int = 3,
-    count: int = 3, language: str = "en", exam_name: str = "",
+    count: int = 3, language: str = "en", exam_name: str = "", source_ids: list[str] | None = None, require_review: bool = False,
 ) -> dict:
-    """Retrieve sources for the topic, generate grounded questions, validate, and persist with an honest status."""
-    passages = hybrid_search(db, topic_text, k=12, filters={"user_id": user_id}, candidates=40)
+    """Retrieve sources for the topic, generate grounded questions, validate, and persist with an honest status.
+
+    `source_ids` restricts retrieval to those sources (e.g. one guideline an admin uploaded). `require_review` keeps even
+    fully validated questions at 'pending_review' so a human approves them before learners see them."""
+    filters: dict = {"user_id": user_id}
+    if source_ids:
+        filters["source_ids"] = source_ids
+    passages = hybrid_search(db, topic_text, k=12, filters=filters, candidates=40)
     bundle = assemble_context(db, passages, max_sources=4, per_source=3, budget_chars=9000)
     system = (
         "You write high-quality single-best-answer (SBA) medical exam questions. " + prompts.language_block(language) + " "
@@ -175,6 +181,8 @@ def generate_questions(
         if report["status"] == "rejected":
             rejected.append({"reason": "; ".join(report["structure_issues"]), "stem": q["stem"][:120]})
             continue
+        if require_review and report["status"] == "validated":
+            report["status"] = "pending_review"
         row = Question(
             stem=q["stem"], options=q["options"], correct_key=q["correct_key"], explanation=q["explanation"], difficulty=max(1, min(5, q["difficulty"])),
             subject_id=subject_id, topic_id=topic_id, specialty=q["specialty"], source=f"AI-generated ({res.provider}/{res.model})" if res else "AI-generated", references=refs,

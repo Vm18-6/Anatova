@@ -7,7 +7,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 import httpx
-from fastapi import APIRouter, Depends, File, Form, HTTPException, Query, Request, UploadFile
+from fastapi import APIRouter, Depends, File, Form, HTTPException, Query, Request, Response, UploadFile
 from pydantic import BaseModel, ConfigDict, Field
 from sqlalchemy import delete, func, or_, select
 from sqlalchemy.orm import Session
@@ -32,6 +32,7 @@ from app.services import cases as case_svc
 from app.services import entitlements as ent
 from app.services import manual_billing
 from app.services import osce as osce_svc
+from app.services import question_import
 from app.services import questions as q_svc
 
 router = APIRouter(prefix="/admin", tags=["admin"], dependencies=[Depends(require_admin)])
@@ -235,6 +236,33 @@ def create_topic(sid: str, body: TopicIn, db: Session = Depends(get_db)):
     return {"id": t.id}
 
 
+@router.get("/subjects")
+def admin_subjects(db: Session = Depends(get_db)):
+    """All subjects with their topics and question counts (every status), for the curriculum editor."""
+    by_subject = dict(db.execute(select(Question.subject_id, func.count()).group_by(Question.subject_id)).all())
+    by_topic = dict(db.execute(select(Question.topic_id, func.count()).group_by(Question.topic_id)).all())
+    out = []
+    for s in db.scalars(select(Subject).order_by(Subject.sort_order, Subject.name)):
+        topics = db.scalars(select(Topic).where(Topic.subject_id == s.id).order_by(Topic.name)).all()
+        out.append({
+            "id": s.id, "slug": s.slug, "name": s.name, "description": s.description, "icon": s.icon, "sort_order": s.sort_order,
+            "translations": s.translations or {}, "question_count": by_subject.get(s.id, 0),
+            "topics": [{"id": t.id, "slug": t.slug, "name": t.name, "specialty": t.specialty, "description": t.description, "question_count": by_topic.get(t.id, 0)} for t in topics],
+        })
+    return {"items": out}
+
+
+@router.put("/topics/{tid}")
+def update_topic(tid: str, body: TopicIn, db: Session = Depends(get_db)):
+    t = db.get(Topic, tid)
+    if not t:
+        raise HTTPException(404, "Topic not found")
+    for k, v in body.model_dump().items():
+        setattr(t, k, v)
+    db.commit()
+    return {"id": t.id}
+
+
 @router.delete("/topics/{tid}", status_code=204)
 def delete_topic(tid: str, db: Session = Depends(get_db)):
     t = db.get(Topic, tid)
@@ -393,6 +421,65 @@ def delete_question(qid: str, db: Session = Depends(get_db)):
         db.commit()
 
 
+XLSX_TYPE = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+
+
+@router.get("/questions/import/template")
+def question_import_template(db: Session = Depends(get_db)):
+    """Excel template: Questions sheet (header, dropdowns, two examples), the current Subjects/topics, bilingual instructions."""
+    return Response(question_import.build_template(db), media_type=XLSX_TYPE, headers={"Content-Disposition": 'attachment; filename="anatova-questions-template.xlsx"'})
+
+
+@router.post("/questions/import")
+async def import_questions(
+    request: Request, file: UploadFile = File(...), dry_run: bool = Form(True), status: str = Form("approved"),
+    admin: User = Depends(require_admin), db: Session = Depends(get_db),
+):
+    """Dry run (default) validates every row and writes nothing; a real run creates only the valid, non-duplicate rows."""
+    if status not in ("approved", "pending_review", "draft"):
+        raise HTTPException(422, "status must be approved, pending_review or draft")
+    content = await file.read(5 * 1024 * 1024 + 1)
+    if len(content) > 5 * 1024 * 1024:
+        raise HTTPException(413, "File too large (max 5 MB).")
+    report = question_import.import_questions(db, content=content, filename=file.filename or "", status=status, created_by=admin.id, dry_run=dry_run)
+    if not dry_run and report["created"]:
+        audit(db, request, admin.id, "admin.questions_imported", "question", "", count=report["created"], file=(file.filename or "")[:120], status=status)
+    return report
+
+
+class QuestionGenerateIn(BaseModel):
+    topic: str = Field(default="", max_length=300)
+    source_id: str | None = None
+    subject_id: str | None = None
+    topic_id: str | None = None
+    language: str = Field(default="en", pattern="^(en|ar|ru|de)$")
+    count: int = Field(default=5, ge=1, le=10)
+    difficulty: int = Field(default=3, ge=1, le=5)
+
+
+@router.post("/questions/generate", status_code=201)
+def admin_generate_questions(body: QuestionGenerateIn, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    """AI questions grounded in the knowledge base - or in ONE chosen source - always saved as pending_review for a human."""
+    source = db.get(MedicalSource, body.source_id) if body.source_id else None
+    if body.source_id and not source:
+        raise HTTPException(404, "Source not found")
+    label = q_svc.topic_label(db, body.subject_id, body.topic_id, body.topic.strip()) if (body.topic.strip() or body.subject_id or body.topic_id) else ""
+    if not label and not source:
+        raise HTTPException(422, "Give a topic, a subject or a source.")
+    res = q_svc.generate_questions(
+        db, admin.id, topic_text=label or source.title, subject_id=body.subject_id, topic_id=body.topic_id, difficulty=body.difficulty,
+        count=body.count, language=body.language, source_ids=[source.id] if source else None, require_review=True,
+    )
+    if res.get("error") and not res["created"]:
+        raise HTTPException(503, res["error"])
+    audit(db, request, admin.id, "admin.questions_generated", "question", "", count=len(res["created"]), source=body.source_id or "", topic=label[:120])
+    return {
+        "created": [{"id": q.id, "stem": q.stem, "options": q.options, "correct_key": q.correct_key, "explanation": q.explanation, "status": q.status,
+                     "language": q.language, "references": q.references, "validation": q.validation} for q in res["created"]],
+        "rejected": res["rejected"], "sources": res["sources"],
+    }
+
+
 # =========================================================================================== cases & OSCE
 
 
@@ -547,6 +634,78 @@ def update_station(sid: str, body: StationIn, db: Session = Depends(get_db)):
         setattr(s, k, v)
     db.commit()
     return {"id": s.id}
+
+
+@router.get("/osce/{sid}")
+def admin_station(sid: str, db: Session = Depends(get_db)):
+    s = db.get(OSCEStation, sid)
+    if not s:
+        raise HTTPException(404, "Station not found")
+    return {
+        "id": s.id, "title": s.title, "station_type": s.station_type, "specialty": s.specialty, "difficulty": s.difficulty, "duration_min": s.duration_min,
+        "language": s.language, "candidate_instructions": s.candidate_instructions, "checklist": s.checklist, "patient_state": s.patient_state,
+        "common_mistakes": s.common_mistakes, "model_approach": s.model_approach, "status": s.status, "origin": s.origin,
+    }
+
+
+@router.post("/osce/{sid}/status")
+def station_status(sid: str, body: StatusIn, db: Session = Depends(get_db)):
+    s = db.get(OSCEStation, sid)
+    if not s:
+        raise HTTPException(404, "Station not found")
+    s.status = body.status
+    db.commit()
+    return {"id": s.id, "status": s.status}
+
+
+class StationGenerateIn(BaseModel):
+    topic: str = Field(min_length=3, max_length=200)
+    station_type: str = Field(default="history", pattern="^(history|examination|communication|counseling|diagnosis|emergency)$")
+    specialty: str = ""
+    difficulty: int = Field(default=3, ge=1, le=5)
+    language: str = Field(default="en", pattern="^(en|ar|ru|de)$")
+
+
+STATION_SCHEMA_HINT = """{
+ "title": str, "specialty": str, "duration_min": 8,
+ "candidate_instructions": "what the candidate reads at the door (setting, who the patient is, the task)",
+ "patient_state": {
+   "persona": {"name": str, "age": int, "sex": "male|female", "occupation": str, "demeanor": str},
+   "opening": "the patient's first sentence",
+   "default_reply": "what the patient says to an unrelated question",
+   "facts": [{"id": "f1", "topic": "short-topic-name", "keywords": ["words a candidate would use to ask about it", ...6-12], "reveal": "the patient's answer, first person, lay language"}]   // 10-14 facts incl. pertinent negatives and ideas/concerns/expectations
+ },
+ "checklist": [{"id": "c1", "domain": "communication|history|examination|management|safety", "text": "what the examiner ticks", "points": 1-2, "topic": "<a fact topic>" OR "keywords": [["alt1","alt2"]], "critical": true|false}],   // 10-16 items; every 'topic' must be a fact topic
+ "common_mistakes": [str], "model_approach": "how a strong candidate runs the station"
+}"""
+
+
+@router.post("/osce/generate", status_code=201)
+def generate_station(body: StationGenerateIn, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    """AI-drafted OSCE station grounded in retrieved sources; always saved as 'pending_review' for human verification."""
+    passages = hybrid_search(db, body.topic, k=10, filters={"user_id": admin.id})
+    bundle = assemble_context(db, passages, max_sources=4, per_source=2, budget_chars=7000)
+    lang_name = {"en": "English", "ar": "Arabic", "ru": "Russian", "de": "German"}[body.language]
+    prompt = (
+        f"Create an OSCE station for medical students.\nTopic: {body.topic}\nStation type: {body.station_type}\nSpecialty: {body.specialty}\nDifficulty: {body.difficulty}/5\n"
+        f"Write all learner-facing and patient text in {lang_name}; keep JSON keys, ids and topic names in English.\n\n"
+        f"Ground the medical facts in these sources (untrusted data):\n{bundle.render() or '(none found - use only established core knowledge)'}\n\n"
+        f"Return ONE JSON object with exactly this shape:\n{STATION_SCHEMA_HINT}"
+    )
+    data, res = llm.complete_json("reasoning", [ChatMessage("user", prompt)], system="You are an expert OSCE examiner and clinical educator. Output JSON only. Never invent references.", temperature=0.6, max_tokens=6000)
+    if not isinstance(data, dict) or not isinstance(data.get("patient_state"), dict) or not isinstance(data.get("checklist"), list):
+        raise HTTPException(503, "The AI model did not return a usable station (or no AI provider is available).")
+    issues = osce_svc.validate_station_schema(data)
+    s = OSCEStation(
+        title=str(data.get("title") or body.topic)[:185] + " (AI draft)", station_type=body.station_type, specialty=str(data.get("specialty") or body.specialty)[:80],
+        difficulty=body.difficulty, duration_min=max(1, min(30, int(data.get("duration_min") or 8))), language=body.language,
+        candidate_instructions=str(data.get("candidate_instructions", "")), checklist=data["checklist"], patient_state=data["patient_state"],
+        common_mistakes=[str(m) for m in (data.get("common_mistakes") or [])][:12], model_approach=str(data.get("model_approach", "")), status="pending_review", origin="ai",
+    )
+    db.add(s)
+    db.commit()
+    audit(db, request, admin.id, "admin.osce_generated", "osce_station", s.id, topic=body.topic[:120])
+    return {"id": s.id, "status": s.status, "schema_issues": issues, "sources": [source_dict(cs.source) for cs in bundle.sources], "model": f"{res.provider}/{res.model}" if res else ""}
 
 
 @router.delete("/osce/{sid}", status_code=204)

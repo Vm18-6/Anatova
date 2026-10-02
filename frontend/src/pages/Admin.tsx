@@ -2,8 +2,9 @@ import { useState, type FormEvent } from 'react'
 import { api, errorMessage } from '../api/client'
 import { Alert, Badge, Empty, Loading, Modal, PageHeader, Tabs, pct, useAsync, useToast } from '../components/ui'
 import { useAuth, useT } from '../state/app'
+import { CurriculumTab, GenerateDialog, ImportDialog, OsceTab, QuestionDialog, type EditableQuestion } from './AdminContent'
 
-type Tab = 'users' | 'content' | 'knowledge' | 'billing' | 'analytics' | 'audit' | 'ai'
+type Tab = 'users' | 'content' | 'curriculum' | 'osce' | 'knowledge' | 'billing' | 'analytics' | 'audit' | 'ai'
 const STATUSES = ['draft', 'pending_review', 'validated', 'approved', 'rejected'] as const
 const statusTone = (s: string) => (s === 'approved' ? 'ok' : s === 'rejected' ? 'bad' : s === 'pending_review' ? 'warn' : 'blue') as 'ok' | 'bad' | 'warn' | 'blue'
 
@@ -65,7 +66,7 @@ function PlanDialog({ user, plan, onClose, onDone }: { user: AUser; plan: string
 }
 
 // ---------------------------------------------------------------- content review
-interface AQ { id: string; stem: string; options: { key: string; text: string }[]; correct_key: string; explanation: string; status: string; origin: string; validation: { llm_checked?: boolean; warnings?: string[]; llm?: { verdict?: string; issues?: string[] } } | null }
+interface AQ { id: string; stem: string; options: { key: string; text: string }[]; correct_key: string; explanation: string; status: string; origin: string; difficulty: number; subject_id: string | null; topic_id: string | null; language: string; references: unknown[]; validation: { llm_checked?: boolean; warnings?: string[]; llm?: { verdict?: string; issues?: string[] } } | null }
 interface ACase { id: string; title: string; specialty: string; difficulty: number; status: string; origin: string; issues: string[] }
 function Content() {
   const toast = useToast()
@@ -74,6 +75,8 @@ function Content() {
   const [topic, setTopic] = useState('')
   const [specialty, setSpecialty] = useState('')
   const [busy, setBusy] = useState(false)
+  const [tool, setTool] = useState<'new' | 'import' | 'generate' | null>(null)
+  const [editQ, setEditQ] = useState<EditableQuestion | null>(null)
   const qs = useAsync(() => api.get<{ items: AQ[]; total: number }>('/admin/questions', { status, limit: 50 }), [status])
   const cases = useAsync(() => api.get<{ items: ACase[] }>('/admin/cases'), [])
   const act = async (fn: () => Promise<unknown>, after: () => void) => { try { await fn(); after() } catch (e) { toast(errorMessage(e)) } }
@@ -81,7 +84,9 @@ function Content() {
   return (
     <div className="col">
       <div className="card">
-        <div className="row between"><h3 style={{ margin: 0 }}>Questions ({qs.data?.total ?? 0})</h3><select className="input" style={{ width: 'auto' }} value={status} onChange={(e) => setStatus(e.target.value)}>{STATUSES.map((s) => <option key={s}>{s}</option>)}</select></div>
+        <div className="row between"><h3 style={{ margin: 0 }}>Questions ({qs.data?.total ?? 0})</h3>
+          <div className="row"><button className="btn sm" onClick={() => setTool('new')}>+ New question</button><button className="btn sm" onClick={() => setTool('import')}>Import from Excel</button><button className="btn sm primary" onClick={() => setTool('generate')}>Generate with AI</button>
+            <select className="input" style={{ width: 'auto' }} value={status} onChange={(e) => setStatus(e.target.value)} aria-label="question status">{STATUSES.map((s) => <option key={s}>{s}</option>)}</select></div></div>
         {qs.loading && !qs.data ? <Loading /> : !qs.data?.items.length ? <Empty /> : <div className="col mt">{qs.data.items.map((q) => (
           <div key={q.id} className="source">
             <div className="row between"><strong dir="auto">{q.stem}</strong><div className="row"><Badge tone={statusTone(q.status)}>{q.status}</Badge><Badge>{q.origin}</Badge></div></div>
@@ -92,6 +97,8 @@ function Content() {
               <button className="btn sm primary" onClick={() => void act(() => api.post(`/admin/questions/${q.id}/status`, { status: 'approved' }), qs.reload)}>Approve</button>
               <button className="btn sm danger" onClick={() => void act(() => api.post(`/admin/questions/${q.id}/status`, { status: 'rejected' }), qs.reload)}>Reject</button>
               <button className="btn sm" onClick={() => void act(() => api.post(`/admin/questions/${q.id}/validate`), qs.reload)}>Re-validate</button>
+              <button className="btn sm" onClick={() => setEditQ({ id: q.id, stem: q.stem, options: q.options, correct_key: q.correct_key, explanation: q.explanation, difficulty: q.difficulty, subject_id: q.subject_id, topic_id: q.topic_id, language: q.language, status: q.status, references: q.references })}>Edit</button>
+              <button className="btn sm danger" onClick={() => { if (confirm('Delete this question?')) void act(() => api.del(`/admin/questions/${q.id}`), qs.reload) }}>Delete</button>
             </div>
           </div>))}</div>}
       </div>
@@ -101,6 +108,10 @@ function Content() {
           <tr key={c.id}><td dir="auto">{c.title}{c.issues.length > 0 && <div className="tiny" style={{ color: 'var(--bad)' }}>{c.issues.join('; ')}</div>}</td><td><Badge>{c.origin}</Badge></td>
             <td><select className="input" style={{ minHeight: 32, paddingBlock: 2 }} value={c.status} onChange={(e) => void act(() => api.post(`/admin/cases/${c.id}/status`, { status: e.target.value }), cases.reload)}>{STATUSES.map((s) => <option key={s}>{s}</option>)}</select></td></tr>))}</tbody></table>}
       </div>
+      {tool === 'new' && <QuestionDialog onClose={() => setTool(null)} onSaved={() => { setTool(null); qs.reload() }} />}
+      {editQ && <QuestionDialog initial={editQ} onClose={() => setEditQ(null)} onSaved={() => { setEditQ(null); qs.reload() }} />}
+      {tool === 'import' && <ImportDialog onClose={() => setTool(null)} onDone={qs.reload} />}
+      {tool === 'generate' && <GenerateDialog onClose={() => setTool(null)} onDone={qs.reload} />}
       {genOpen && <Modal title="AI case draft" onClose={() => setGenOpen(false)}><div className="col">
         <label className="field">Topic<input className="input" value={topic} onChange={(e) => setTopic(e.target.value)} maxLength={200} /></label>
         <label className="field">Specialty<input className="input" value={specialty} onChange={(e) => setSpecialty(e.target.value)} /></label>
@@ -361,8 +372,8 @@ export default function Admin() {
   return (
     <>
       <PageHeader title={t('admin.title')} />
-      <Tabs tabs={[{ id: 'users', label: t('admin.users') }, { id: 'content', label: t('admin.content') }, { id: 'knowledge', label: t('admin.knowledge') }, { id: 'billing', label: t('admin.subs') }, { id: 'analytics', label: t('admin.analytics') }, { id: 'audit', label: t('admin.audit') }, { id: 'ai', label: t('admin.ai') }]} value={tab} onChange={setTab} />
-      {tab === 'users' && <Users />}{tab === 'content' && <Content />}{tab === 'knowledge' && <Knowledge />}{tab === 'billing' && <BillingTab />}{tab === 'analytics' && <AnalyticsTab />}{tab === 'audit' && <AuditTab />}{tab === 'ai' && <AiTab />}
+      <Tabs tabs={[{ id: 'users', label: t('admin.users') }, { id: 'content', label: t('admin.content') }, { id: 'curriculum', label: t('admin.curriculum') }, { id: 'osce', label: t('admin.osce') }, { id: 'knowledge', label: t('admin.knowledge') }, { id: 'billing', label: t('admin.subs') }, { id: 'analytics', label: t('admin.analytics') }, { id: 'audit', label: t('admin.audit') }, { id: 'ai', label: t('admin.ai') }]} value={tab} onChange={setTab} />
+      {tab === 'users' && <Users />}{tab === 'content' && <Content />}{tab === 'curriculum' && <CurriculumTab />}{tab === 'osce' && <OsceTab />}{tab === 'knowledge' && <Knowledge />}{tab === 'billing' && <BillingTab />}{tab === 'analytics' && <AnalyticsTab />}{tab === 'audit' && <AuditTab />}{tab === 'ai' && <AiTab />}
     </>
   )
 }
