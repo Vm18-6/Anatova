@@ -41,15 +41,16 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .main { min-width: 0; display: flex; flex-direction: column; }
 .topbar { display: flex; align-items: center; gap: .75rem; padding: .7rem 1.25rem; border-block-end: 1px solid var(--border); background: color-mix(in srgb, var(--surface) 88%, transparent); backdrop-filter: blur(8px); position: sticky; top: 0; z-index: 20; }
 .content { padding: 1.5rem 1.5rem 3rem; width: 100%; max-width: 1180px; margin-inline: auto; }
-.burger { display: none; }
+.btn.burger { display: none; }  /* .btn sets display later in the file: the extra class keeps this winning on wide screens */
+.scrim { display: none; }
 @media (max-width: 900px) {
   .app { grid-template-columns: 1fr; }
   .sidebar { position: fixed; inset-block: 0; inset-inline-start: 0; width: 280px; z-index: 40; transform: translateX(-105%); transition: transform .2s; box-shadow: var(--shadow); }
   [dir='rtl'] .sidebar { transform: translateX(105%); }
   .sidebar.open { transform: none; }
-  .burger { display: inline-flex; }
+  .btn.burger { display: inline-flex; }
   .content { padding: 1rem 1rem 3rem; }
-  .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.4); z-index: 30; }
+  .scrim { display: block; position: fixed; inset: 0; background: rgba(0,0,0,.4); z-index: 30; }
 }
 
 /* ------------------------------------------------------------ primitives */

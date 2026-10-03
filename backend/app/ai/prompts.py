@@ -63,15 +63,17 @@ TEACHING_GUIDANCE = {
 STRUCTURE_RULES = (
     "Structure the answer with Markdown headings (##) using ONLY the sections that are genuinely relevant to the question, "
     "chosen from: Definition, Mechanism, Pathophysiology, Clinical features, Diagnosis, Differential diagnosis, Investigations, "
-    "Treatment, Complications, Prognosis, Clinical pearls, Exam points. Do not force irrelevant sections; a simple question "
+    "Treatment, Complications, Prognosis, Clinical pearls, Exam points (write the headings in the answer language). Do not force irrelevant sections; a simple question "
     "deserves a short direct answer. Do not add a References section yourself — sources are attached by the system."
 )
 
 CITATION_RULES = (
     "CITATIONS: End EVERY sentence that states a medical fact drawn from the sources with the supporting marker(s), written exactly "
     "as [S1], [S2] in ASCII square brackets (e.g. 'First-line therapy is X [S2].'). Use only markers that exist in the provided sources. If sources disagree, say so explicitly and "
-    "attribute each position to its source and date. If the sources do not cover something, state that they do not, rather than "
-    "guessing. Never invent references, URLs, DOIs, PMIDs, guideline names, trial names, statistics or drug doses."
+    "attribute each position to its source and date. The sources are retrieved automatically and may be unrelated to the question. Use a source only where it genuinely supports a statement. "
+    "If the sources do not address the question, or only part of it, do NOT refuse and do NOT summarise unrelated sources: answer the question fully from general medical education knowledge, "
+    "say once, in one short sentence, that this part is not covered by the retrieved sources (so it is not source-verified), and cite only what the sources actually support. "
+    "Never invent references, URLs, DOIs, PMIDs, guideline names, trial names, statistics or drug doses."
 )
 
 NO_SOURCES_RULES = (
@@ -116,6 +118,18 @@ def language_block(language: str) -> str:
     return f"Respond in {name}.{extra} Source markers like [S1] must stay in Latin characters."
 
 
+def language_final(language: str) -> str:
+    """The closing, non-negotiable language rule. English instructions and English sources must never pull a Russian/Arabic/German answer into English."""
+    if language == "en":
+        return ""
+    name = LANGUAGES.get(language, "English")
+    return (
+        f"FINAL LANGUAGE RULE (mandatory): write the ENTIRE answer in {name}, including every heading, table header and list label (translate section names such as Definition or Mechanism). "
+        "The question may be very short, and the sources and these instructions are in English: that is never a reason to answer in English or in any other language. "
+        "Keep only drug names, units, scales and standard abbreviations in their international form."
+    )
+
+
 def build_system_prompt(ctx: dict, *, language: str, has_sources: bool, mode: str = "chat", extra: str = "", generic_structure: bool = True) -> str:
     role = {
         "chat": "You are ANATOVA, an expert medical tutor for medical students, interns, residents and doctors.",
@@ -129,6 +143,7 @@ def build_system_prompt(ctx: dict, *, language: str, has_sources: bool, mode: st
         parts.append(STRUCTURE_RULES)
     if extra:
         parts.append(extra)
+    parts.append(language_final(language))  # last, so it is the instruction the model weighs most
     return "\n\n".join(parts)
 
 

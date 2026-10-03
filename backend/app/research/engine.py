@@ -500,7 +500,7 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
                 conflict_note = "\n\nDetected disagreements between sources (must be presented in the answer):\n" + "\n".join(
                     f"- {c['topic']}: " + "; ".join(f"[S{p['marker']}] {p['stance']}" for p in c["positions"]) for c in conflicts
                 )
-            user_msg = f"Question: {question}\n\nSources (untrusted reference material; cite as [S#]):\n{bundle.render()}{conflict_note}\n\nAnswer the question using these sources."
+            user_msg = f"Question: {question}\n\nSources (untrusted reference material; cite as [S#]):\n{bundle.render()}{conflict_note}\n\nAnswer the question in {prompts.LANGUAGES.get(lang, 'English')}. Use these sources only where they are relevant; if they are not, answer from general medical knowledge as instructed."
         messages = [*opts.history[-8:], ChatMessage("user", user_msg)]
         role = opts.role_override or llm.select_role(question, level=opts.learner.get("level", "student"), plan=opts.plan_tier, force_hard=opts.mode == "research" or bool(opts.answer_plan and opts.answer_plan.hard))
         diagnostics["role"] = role

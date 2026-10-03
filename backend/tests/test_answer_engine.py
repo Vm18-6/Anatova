@@ -392,3 +392,36 @@ def test_answers_can_be_requested_in_each_supported_language(client, premium, fa
     for lang, needle in (("ar", "Arabic"), ("ru", "Russian"), ("de", "German"), ("en", "English")):
         _chat(client, premium, language=lang, mode="mind_map")
         assert f"Respond in {needle}" in _system_of_last_answer(fake_llm)
+
+
+# ------------------------------------------------------------------ answers follow the learner's language and are never refused for lack of sources
+
+
+@pytest.mark.parametrize("lang,name", [("ru", "Russian"), ("ar", "Arabic"), ("de", "German")])
+def test_the_final_language_rule_is_the_last_instruction_of_the_system_prompt(client, premium, fake_llm, lang, name):
+    _chat(client, premium, language=lang)
+    system = _system_of_last_answer(fake_llm)
+    last = system.strip().split("\n\n")[-1]
+    assert last.startswith("FINAL LANGUAGE RULE") and f"in {name}" in last and "heading" in last
+
+
+def test_english_answers_add_no_language_rule(client, premium, fake_llm):
+    _chat(client, premium, language="en")
+    assert "FINAL LANGUAGE RULE" not in _system_of_last_answer(fake_llm)
+
+
+def test_irrelevant_sources_do_not_turn_the_answer_into_a_refusal(client, premium, fake_llm):
+    _chat(client, premium, language="ru")
+    call = [c for c in fake_llm.calls if not c["json"]][-1]
+    if "CITATIONS:" in call["system"]:  # sources were retrieved
+        assert "do NOT refuse" in call["system"] and "general medical education knowledge" in call["system"]
+        text = call["messages"][-1]
+        assert "in Russian" in text and "only where they are relevant" in text
+
+
+def test_prompt_with_sources_tells_the_model_to_ignore_unrelated_ones_and_still_answer():
+    from app.ai import prompts
+
+    system = prompts.build_system_prompt({"level": "student"}, language="ru", has_sources=True)
+    assert "do NOT refuse" in system and "not covered by the retrieved sources" in system
+    assert system.strip().split("\n\n")[-1].startswith("FINAL LANGUAGE RULE") and "write the headings in the answer language" in system
