@@ -67,9 +67,11 @@ FEATURE_LABELS = {
 
 # daily quotas per plan; None = unlimited
 QUOTAS: dict[str, dict[str, int | None]] = {
-    "FREE": {"chat": 15, "research": 0, "ai_generate": 0},
-    "PRO": {"chat": 100, "research": 20, "ai_generate": 0},
-    "PREMIUM": {"chat": 500, "research": 80, "ai_generate": 60},
+    # Deliberately modest: one answer costs a real model call, and the platform also has a shared daily budget (GLOBAL_DAILY_LLM_CALLS).
+    # Raise them only once the measured cost per active learner is known.
+    "FREE": {"chat": 10, "research": 0, "ai_generate": 0},
+    "PRO": {"chat": 60, "research": 10, "ai_generate": 0},
+    "PREMIUM": {"chat": 150, "research": 30, "ai_generate": 20},
 }
 
 

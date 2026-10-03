@@ -361,7 +361,13 @@ def extractive_answer(question: str, bundle: ContextBundle, language: str) -> st
         "de": "_KI-Modell nicht verfügbar — es wird eine extraktive Zusammenfassung der gefundenen Quellen angezeigt (keine Synthese)._",
     }.get(language, "")
     if not bundle.sources:
-        return note + "\n\nNo sources matching the question were found."
+        none = {
+            "en": "No sources matching the question were found.",
+            "ar": "لم يتم العثور على مصادر مطابقة للسؤال.",
+            "ru": "Источники, соответствующие вопросу, не найдены.",
+            "de": "Es wurden keine zur Frage passenden Quellen gefunden.",
+        }.get(language, "No sources matching the question were found.")
+        return f"{note}\n\n{none}"
     lines = [note, ""]
     for it in extract_evidence([(question, language)], bundle, per_source=2)[:8]:
         lines.append(f"- {it['quote']} [S{it['marker']}]")

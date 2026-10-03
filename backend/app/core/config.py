@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import logging
+import os
 import secrets
 from functools import lru_cache
 from pathlib import Path
@@ -52,7 +53,7 @@ class Settings(BaseSettings):
     DB_STATEMENT_TIMEOUT_MS: int = 30000  # PostgreSQL only; 0 disables
     VECTOR_DATABASE_URL: str = ""  # empty -> same database as DATABASE_URL
     AUTO_CREATE_TABLES: bool = False  # dev/test convenience; production uses Alembic
-    AUTO_MIGRATE: bool = False  # run `alembic upgrade head` when the app starts (for hosts with no pre-deploy step, e.g. Render's free plan)
+    AUTO_MIGRATE: bool = False  # run `alembic upgrade head` when the app starts (for hosts with no pre-deploy step, e.g. Render's free plan); always on when running on Render
 
     # --- Auth ---
     SECRET_KEY: str = ""
@@ -109,6 +110,10 @@ class Settings(BaseSettings):
     RESEARCH_PROVIDER: str = ""
     FAST_PROVIDER: str = ""
     EMBEDDING_PROVIDER: str = ""  # "" -> auto; "local" -> offline hashing embeddings
+    # Across all users, how many AI calls one UTC day may make (0 = no cap). Past the cap, answers fall back to an extractive summary of the
+    # retrieved sources instead of calling a provider, so a free-tier key or a paid budget cannot be burnt through by a burst of traffic.
+    GLOBAL_DAILY_LLM_CALLS: int = 0
+    SUPPORT_EMAIL: str = ""  # shown on the privacy and terms pages as the contact for data requests; empty = the pages do not name one
 
     XAI_API_KEY: str = ""
     XAI_BASE_URL: str = "https://api.x.ai/v1"
@@ -227,6 +232,12 @@ class Settings(BaseSettings):
     @property
     def is_test(self) -> bool:
         return self.ENVIRONMENT.lower() == "test"
+
+    @property
+    def auto_migrate(self) -> bool:
+        """Render has no pre-deploy step on its free plan and sets RENDER=true in every service, so the schema is brought up to date at start-up there
+        without anyone having to remember the AUTO_MIGRATE variable."""
+        return self.AUTO_MIGRATE or os.environ.get("RENDER", "").lower() == "true"
 
     @property
     def cors_origin_list(self) -> list[str]:

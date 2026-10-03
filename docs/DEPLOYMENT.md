@@ -1,6 +1,6 @@
 # Deployment ($0-first)
 
-> **Status: IMPLEMENTED — NOT DEPLOYED.** Nothing here has run against a Google Cloud project, a Neon database or a container registry. What *was* verified locally is listed in [Verified and not verified](#verified-and-not-verified). Do not describe the application as deployed until the [post-deploy checks](#post-deploy-checks) pass on the public URL.
+> **Status of THIS file: the Google Cloud Run route was never deployed** (the billing account of the project was closed). ANATOVA is live on **Render + Neon** instead: see [DEPLOYMENT_RENDER.md](DEPLOYMENT_RENDER.md), which is the current procedure. What follows describes the Cloud Run alternative and what was verified locally for it ([Verified and not verified](#verified-and-not-verified)); do not describe that route as deployed until its [post-deploy checks](#post-deploy-checks) pass on a public URL.
 
 ## Architecture
 

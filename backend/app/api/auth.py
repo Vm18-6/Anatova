@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import logging
 import secrets
 from datetime import timedelta
 
@@ -24,9 +25,11 @@ from app.core.security import (
 )
 from app.db.models import Profile, RefreshToken, Subscription, User
 from app.db.session import get_db
+from app.services import account as account_delete
 from app.services import entitlements as ent
 from app.services import mailer, verification
 
+logger = logging.getLogger("anatova.auth")
 router = APIRouter(prefix="/auth", tags=["auth"])
 
 COOKIE = "anatova_rt"
@@ -57,6 +60,11 @@ class ChangePasswordIn(BaseModel):
 
 class VerifyEmailIn(BaseModel):
     token: str = Field(min_length=20, max_length=2000)
+
+
+class DeleteAccountIn(BaseModel):
+    email: str = Field(min_length=3, max_length=254)  # must equal the account's address
+    password: str = Field(default="", max_length=256)  # required when the account has a password (not for Google-only accounts)
 
 
 class GoogleIn(BaseModel):
@@ -159,6 +167,7 @@ def public_config():
     return {
         "google_client_id": settings.GOOGLE_CLIENT_ID, "registration_enabled": settings.ALLOW_REGISTRATION,
         "email_enabled": mailer.configured(), "email_verification_required": settings.REQUIRE_EMAIL_VERIFICATION and mailer.configured(),
+        "support_email": settings.SUPPORT_EMAIL,
     }
 
 
@@ -339,6 +348,24 @@ def change_password(body: ChangePasswordIn, request: Request, user: User = Depen
     user.token_version = (user.token_version or 0) + 1  # every access token issued before the change stops working immediately
     db.commit()
     audit(db, request, user.id, "auth.password_changed", "user", user.id)
+    return {"ok": True}
+
+
+@router.post("/delete-account")
+def delete_my_account(body: DeleteAccountIn, request: Request, response: Response, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    """Permanently delete the signed-in account and everything it created. The learner must type their e-mail address (and, when the account has a
+    password, the password), so a stolen session or an accidental click cannot erase an account."""
+    if user.role == "admin":
+        raise HTTPException(403, "Administrator accounts cannot be deleted here")
+    if body.email.strip().lower() != user.email:
+        raise HTTPException(400, "The e-mail address you typed does not match this account")
+    if user.password_set and not verify_password(body.password, user.password_hash):
+        raise HTTPException(400, "Current password is incorrect")
+    user_id = user.id
+    account_delete.delete_account(db, user)
+    audit(db, None, None, "auth.account_deleted", "user", "")  # no identity, IP or browser is kept: only the fact that an account was deleted
+    response.delete_cookie(COOKIE, path="/api/auth", domain=settings.COOKIE_DOMAIN or None)
+    logger.info("account %s deleted by its owner", user_id[:8])
     return {"ok": True}
 
 

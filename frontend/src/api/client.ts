@@ -26,6 +26,21 @@ export const setAccessToken = (t: string | null) => { accessToken = t }
 export const getAccessToken = () => accessToken
 export const setAuthLostHandler = (fn: () => void) => { onAuthLost = fn }
 
+// "The server is taking longer than usual": the free host sleeps after 15 quiet minutes and the first request afterwards needs up to a minute.
+// A request still waiting for its response after SLOW_MS counts as slow; the UI shows a notice while any is.
+const SLOW_MS = 8000
+let slowCount = 0
+const slowListeners = new Set<() => void>()
+export const isServerSlow = () => slowCount > 0
+export const subscribeSlow = (fn: () => void) => { slowListeners.add(fn); return () => { slowListeners.delete(fn) } }
+const emitSlow = () => slowListeners.forEach((fn) => fn())
+
+async function timed(run: () => Promise<Response>): Promise<Response> {
+  let slow = false
+  const timer = setTimeout(() => { slow = true; slowCount++; emitSlow() }, SLOW_MS)
+  try { return await run() } finally { clearTimeout(timer); if (slow) { slowCount--; emitSlow() } }
+}
+
 async function parse(res: Response): Promise<unknown> {
   const text = await res.text()
   if (!text) return null
@@ -36,7 +51,7 @@ export async function refreshSession(): Promise<boolean> {
   if (!refreshing) {
     refreshing = (async () => {
       try {
-        const res = await fetch(`${API_BASE}/auth/refresh`, { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: '{}' })
+        const res = await timed(() => fetch(`${API_BASE}/auth/refresh`, { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: '{}' }))
         if (!res.ok) return false
         const data = (await res.json()) as { access_token: string }
         accessToken = data.access_token
@@ -63,7 +78,7 @@ function headers(o: Opts): HeadersInit {
 }
 
 export async function request<T = unknown>(path: string, o: Opts = {}, retry = true): Promise<T> {
-  const res = await fetch(url(path, o.params), { method: o.method ?? 'GET', credentials: 'include', headers: headers(o), body: o.form ?? (o.body !== undefined ? JSON.stringify(o.body) : undefined), signal: o.signal })
+  const res = await timed(() => fetch(url(path, o.params), { method: o.method ?? 'GET', credentials: 'include', headers: headers(o), body: o.form ?? (o.body !== undefined ? JSON.stringify(o.body) : undefined), signal: o.signal }))
   if (res.status === 401 && retry && !path.startsWith('/auth/')) {
     if (await refreshSession()) return request<T>(path, o, false)
     onAuthLost?.()
@@ -105,7 +120,7 @@ export interface StreamEvent { type: string; [k: string]: unknown }
 
 /** POST + Server-Sent-Events. Calls onEvent for each event; resolves when the stream ends. */
 export async function stream(path: string, body: unknown, onEvent: (e: StreamEvent) => void, signal?: AbortSignal, retry = true): Promise<void> {
-  const res = await fetch(url(path), { method: 'POST', credentials: 'include', headers: headers({ body }), body: JSON.stringify(body), signal })
+  const res = await timed(() => fetch(url(path), { method: 'POST', credentials: 'include', headers: headers({ body }), body: JSON.stringify(body), signal }))
   if (res.status === 401 && retry && (await refreshSession())) return stream(path, body, onEvent, signal, false)
   if (!res.ok || !res.body) {
     const data = await parse(res)
@@ -143,6 +158,7 @@ const KNOWN: [string, Key][] = [
   ['This confirmation link is invalid', 'err.verifyLink'], ['A confirmation e-mail was sent recently', 'err.verifyWait'], ['E-mail is not available', 'err.emailUnavailable'],
   ['Invalid or expired Google', 'err.googleFailed'], ['Google sign-in', 'err.googleFailed'], ['Your Google email', 'err.googleFailed'], ['Unsupported token', 'err.googleFailed'],
   ['Unknown signing key', 'err.googleFailed'], ['Invalid issuer', 'err.googleFailed'], ['Invalid credential', 'err.googleFailed'],
+  ['The e-mail address you typed does not match', 'err.deleteEmail'], ['Administrator accounts cannot be deleted', 'err.deleteAdmin'],
 ]
 
 function localized(e: ApiError): string | null {

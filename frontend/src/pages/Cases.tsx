@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
+import { PatientDataNotice } from '../components/LegalLinks'
 import { Alert, Badge, Bar, Empty, ContentNote, Icon, Loading, PageHeader, pct, useAsync } from '../components/ui'
 import type { Key } from '../i18n/dictionary'
 import { useFmtDate, useT, useTr, useUi } from '../state/app'
@@ -112,6 +113,7 @@ function Attempt({ id, onExit }: { id: string; onExit: () => void }) {
     <>
       <PageHeader title={tr(v.title)} sub={`${v.patient.age ?? ''} ${v.patient.age != null ? t('common.yShort') : ''} ${tr(v.patient.sex ?? '')}`.trim()} actions={<button className="btn" onClick={onExit}>{t('common.back')}</button>} />
       <ContentNote />
+      <PatientDataNotice />
       <div className="stepper mb">{v.stages.map((s, i) => <div key={s.id} className={`step ${i < v.stage_index || done ? 'done' : i === v.stage_index ? 'cur' : ''}`}>{s.title}</div>)}</div>
       <div className="grid" style={{ gridTemplateColumns: 'minmax(0,1fr) 320px', alignItems: 'start' }}>
         <div className="col">

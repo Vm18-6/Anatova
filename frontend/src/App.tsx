@@ -10,6 +10,8 @@ import { Login, Register } from './pages/Auth'
 import Dashboard from './pages/Dashboard'
 import Tutor from './pages/Tutor'
 import VerifyEmail, { VerifyPending } from './pages/VerifyEmail'
+import Legal from './pages/Legal'
+import { SlowNotice } from './components/SlowNotice'
 
 const SearchPage = lazy(() => import('./pages/SearchResearch').then((m) => ({ default: m.SearchPage })))
 const ResearchPage = lazy(() => import('./pages/SearchResearch').then((m) => ({ default: m.ResearchPage })))
@@ -49,11 +51,14 @@ const G = (feature: string, plan: 'PRO' | 'PREMIUM', labelKey: Key, el: ReactNod
 export default function App() {
   return (
     <Suspense fallback={<Loading />}>
+      <SlowNotice />
       <Routes>
         <Route path="/" element={<Landing />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
         <Route path="/verify-email" element={<VerifyEmail />} />
+        <Route path="/privacy" element={<Legal kind="privacy" />} />
+        <Route path="/terms" element={<Legal kind="terms" />} />
         <Route path="/welcome" element={<Protected><Welcome /></Protected>} />
         <Route element={<Protected><Layout /></Protected>}>
           <Route path="/dashboard" element={<Dashboard />} />

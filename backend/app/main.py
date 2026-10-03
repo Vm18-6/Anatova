@@ -100,7 +100,7 @@ def _background_translations() -> None:
 async def lifespan(app: FastAPI):
     if settings.AUTO_CREATE_TABLES:
         Base.metadata.create_all(dbsession.engine)
-    if settings.AUTO_MIGRATE and not settings.is_test:
+    if settings.auto_migrate and not settings.is_test:
         from app.db.migrate import upgrade_to_head
 
         upgrade_to_head()  # a failing migration stops the start-up: better a visible error than a half-migrated schema

@@ -6,6 +6,7 @@ import { INTENT_TO_MODE, loadPrefs, prefsBody, savePrefs, type AnswerPrefs } fro
 import { AnswerOptions } from '../components/AnswerOptions'
 import { Markdown } from '../components/Markdown'
 import { SourceList, scrollToSource } from '../components/Sources'
+import { PatientDataNotice } from '../components/LegalLinks'
 import { Alert, Badge, Icon, Spinner, useToast } from '../components/ui'
 import { useAuth, useT, useUi } from '../state/app'
 import { EXAMPLES, MODE_EXAMPLES } from '../i18n/examples'
@@ -174,6 +175,7 @@ export default function Tutor() {
         {has('voice') && <button type="button" className="btn icon" onClick={dictate} aria-pressed={listening} title={t('chat.dictate')} style={{ color: listening ? 'var(--bad)' : undefined }}><Icon name="mic" /></button>}
         {live ? <button type="button" className="btn" onClick={() => abort.current?.abort()}>{t('chat.stop')}</button> : <button className="btn primary" disabled={!input.trim()}><Icon name="send" size={16} /> <span className="hide-sm">{t('chat.send')}</span></button>}
       </form>
+      <PatientDataNotice />
     </div>
   )
 }

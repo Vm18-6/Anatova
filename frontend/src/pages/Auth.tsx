@@ -3,6 +3,7 @@ import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom'
 import { errorMessage } from '../api/client'
 import type { Lang } from '../api/types'
 import { GoogleButton } from '../components/GoogleButton'
+import { LegalNotice } from '../components/LegalLinks'
 import { Alert, Icon, LangSwitch, Spinner, ThemeSwitch } from '../components/ui'
 import { useAuth, useT, useUi } from '../state/app'
 
@@ -49,6 +50,7 @@ export function Login() {
         <label className="field">{t('auth.password')}<input className="input" type="password" autoComplete="current-password" required value={password} onChange={(e) => setPassword(e.target.value)} dir="ltr" /></label>
         <button className="btn primary" disabled={busy}>{busy ? <Spinner /> : t('auth.login')}</button>
         <p className="small muted center" style={{ margin: 0 }}>{t('auth.noAccount')} <Link to="/register">{t('auth.register')}</Link></p>
+        <LegalNotice />
       </form>
     </Shell>
   )
@@ -82,6 +84,7 @@ export function Register() {
           </select>
         </label>
         <button className="btn primary" disabled={busy}>{busy ? <Spinner /> : t('auth.register')}</button>
+        <LegalNotice />
         <p className="small muted center" style={{ margin: 0 }}>{t('auth.haveAccount')} <Link to="/login">{t('auth.login')}</Link></p>
       </form>
     </Shell>

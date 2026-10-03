@@ -58,11 +58,11 @@ Check what is live: sign in as admin -> **Admin -> AI health** (providers, reach
 
 | | FREE | PRO | PREMIUM |
 |---|---|---|---|
-| AI tutor chat | 15 / day | 100 / day | 500 / day |
-| Medical search, research, sources, question banks, exams, live PubMed/Europe PMC | - | yes (research 20/day) | yes (80/day) |
-| Adaptive & AI-generated MCQs, clinical cases, OSCE + AI patient, flashcards, study plan, progress, voice, personalization | - | - | yes (60 AI generations/day) |
+| AI tutor chat | 10 / day | 60 / day | 150 / day |
+| Medical search, research, sources, question banks, exams, live PubMed/Europe PMC | - | yes (research 10/day) | yes (30/day) |
+| Adaptive & AI-generated MCQs, clinical cases, OSCE + AI patient, flashcards, study plan, progress, voice, personalization | - | - | yes (20 AI generations/day) |
 
-Enforcement is server-side (entitlements + daily quotas); the UI merely mirrors it. Administrators can grant per-user entitlements and plans.
+Enforcement is server-side (entitlements + daily quotas); the UI merely mirrors it. Administrators can grant per-user entitlements and plans. The quotas are deliberately modest (`services/entitlements.QUOTAS`), and `GLOBAL_DAILY_LLM_CALLS` caps the AI calls of the whole platform per UTC day: past it, answers fall back to an extractive summary of the sources.
 
 Paid plans are **manual**: a student clicks Subscribe, contacts the admin on Telegram (`MANUAL_BILLING_TELEGRAM_URL`, optionally WhatsApp/e-mail), pays outside ANATOVA, and the admin approves the request in **Admin -> Subscriptions** for a number of days. There is no payment processor; card data never touches ANATOVA. Production refuses to start without a contact channel. See [docs/PAYMENTS.md](docs/PAYMENTS.md). `PAYMENTS_MODE=simulated` (development only, refused in production) switches plans without paying for demos.
 
@@ -83,7 +83,11 @@ For e2e, start the stack with a higher auth rate limit (20 auth calls/min/IP by 
 * [docs/API.md](docs/API.md) - all 152 endpoints (generated)
 * [docs/TESTING.md](docs/TESTING.md) - test layers, evaluation methodology and measured results
 * [docs/OPERATIONS.md](docs/OPERATIONS.md) - configuration reference, production notes, backup, troubleshooting
-* [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) - $0-first deployment (Cloud Run scale-to-zero + Neon Free + Groq free tier), costs, migrations, what is and is not verified
+* [docs/DEPLOYMENT_RENDER.md](docs/DEPLOYMENT_RENDER.md) - the live deployment: Render free web service + Neon Free + GitHub (`render.yaml`), env vars, migrations on start-up
+* [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) - the Google Cloud Run alternative (not deployed), costs, what is and is not verified
+* [docs/ACCOUNTS.md](docs/ACCOUNTS.md) - Google sign-in, e-mail confirmation, profiles, account deletion
+* [docs/I18N.md](docs/I18N.md) - the four languages: interface, study material, answers, admin console
+* [docs/LEGAL.md](docs/LEGAL.md) - what the privacy policy and terms say, which data goes to whom, and what a lawyer must still review
 * [docs/PAYMENTS.md](docs/PAYMENTS.md) - manual subscriptions: flow, admin review, security, configuration
 * [docs/MEDICAL_SOURCES.md](docs/MEDICAL_SOURCES.md) - multilingual source policy, authority tiers, ranking, provenance
 
@@ -91,8 +95,11 @@ For e2e, start the stack with a higher auth rate limit (20 auth calls/min/IP by 
 
 * The bundled knowledge base is a small set of **educational summaries** (clearly labelled "ANATOVA educational"), not clinical guidelines. Authoritative answers come from live PubMed / Europe PMC retrieval and from documents an administrator uploads (PDF, DOCX, TXT, MD, HTML).
 * Vector search runs in-process (numpy) over embeddings stored in PostgreSQL; `pgvector` is not required. Fine to tens of thousands of chunks; use a dedicated vector store beyond that (`VECTOR_DATABASE_URL` already separates the database).
-* Tavily/Brave web search, the Docker image build, the CI workflow and any cloud deployment have **not been executed** (no credentials, Docker or cloud project in the development environment) - see the status table in docs/DEPLOYMENT.md.
-* No email delivery (no password-reset e-mail flow - administrators can revoke sessions and reset via the database).
+* Tavily/Brave web search has **not been executed** (no key). The service runs on Render + Neon and CI runs on GitHub; the Google Cloud Run route in docs/DEPLOYMENT.md was never deployed.
+* E-mail is used for address confirmation only (Brevo/Resend over HTTPS). There is no password-reset e-mail flow and no two-factor sign-in; administrators can revoke sessions and reset via the database.
+* The free Render plan sleeps after 15 minutes without traffic: the first request afterwards takes up to a minute (the app says so while it waits).
+* Study-material translations (Arabic, Russian, German) are machine-made and have had no medical review; the accuracy evaluation (`backend/eval`) has 12 questions written by the developer, not an independent test set.
+* The privacy policy and terms are a general template: have them reviewed for the country the service operates from (docs/LEGAL.md).
 * Rate limiting is per process; behind several instances use Cloud Armor or a shared limiter for hard limits.
 * No direct connectors for AWMF, RKI, BfArM, Minzdrav, eLIBRARY etc. (no public APIs): those sources are recognised, classified and ranked when they appear via web search or admin import, but are not crawled.
 * Seed content for cases/OSCE/questions is largely English; the UI and AI answers are localised.

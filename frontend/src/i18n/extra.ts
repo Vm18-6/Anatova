@@ -235,6 +235,42 @@ const T = {
   'err.network': ['Cannot reach the server. Check your connection and try again.', 'تعذّر الوصول إلى الخادم. تحقق من اتصالك وحاول مرة أخرى.', 'Не удаётся связаться с сервером. Проверьте соединение и повторите попытку.', 'Der Server ist nicht erreichbar. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.'],
   'err.server': ['Something went wrong on our side. Please try again.', 'حدث خطأ من جانبنا. يرجى المحاولة مرة أخرى.', 'Произошла ошибка на нашей стороне. Повторите попытку.', 'Auf unserer Seite ist etwas schiefgelaufen. Bitte versuchen Sie es erneut.'],
   'err.generic': ['Something went wrong. Please try again.', 'حدث خطأ ما. يرجى المحاولة مرة أخرى.', 'Что-то пошло не так. Повторите попытку.', 'Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.'],
+
+  // ---- legal pages, patient-data warning, account deletion, slow server
+  'legal.privacy': ['Privacy Policy', 'سياسة الخصوصية', 'Политика конфиденциальности', 'Datenschutzerklärung'],
+  'legal.terms': ['Terms of Use', 'شروط الاستخدام', 'Условия использования', 'Nutzungsbedingungen'],
+  'legal.privacyLink': ['Privacy Policy', 'سياسة الخصوصية', 'Политику конфиденциальности', 'Datenschutzerklärung'],
+  'legal.termsLink': ['Terms of Use', 'شروط الاستخدام', 'Условия использования', 'Nutzungsbedingungen'],
+  'legal.agree': ['By continuing you accept the {terms} and the {privacy}.', 'بمتابعتك فإنك توافق على {terms} و{privacy}.', 'Продолжая, вы принимаете {terms} и {privacy}.', 'Wenn Sie fortfahren, akzeptieren Sie die {terms} und die {privacy}.'],
+  'legal.updated': ['Last updated: {date}', 'آخر تحديث: {date}', 'Последнее обновление: {date}', 'Zuletzt aktualisiert: {date}'],
+  'legal.contact': ['Questions or data requests: {email}', 'للأسئلة أو طلبات البيانات: {email}', 'Вопросы и запросы по данным: {email}', 'Fragen oder Datenanfragen: {email}'],
+  'legal.contactNone': ['Questions or data requests: use the account settings (you can delete your account there) or contact the person who runs this service.', 'للأسئلة أو طلبات البيانات: استخدم إعدادات الحساب (يمكنك حذف حسابك من هناك) أو تواصل مع القائم على هذه الخدمة.', 'Вопросы и запросы по данным: используйте настройки аккаунта (там можно удалить аккаунт) или свяжитесь с тем, кто ведёт этот сервис.', 'Fragen oder Datenanfragen: nutzen Sie die Kontoeinstellungen (dort können Sie Ihr Konto löschen) oder wenden Sie sich an den Betreiber dieses Dienstes.'],
+  'legal.back': ['Back to the site', 'العودة إلى الموقع', 'Назад на сайт', 'Zurück zur Website'],
+  'patient.warn': [
+    'Never enter real patient data: names, ID numbers, dates of birth, contact details, photos or anything else that could identify a person. Use invented or fully anonymised cases.',
+    'لا تُدخل أبداً بيانات مرضى حقيقيين: أسماء أو أرقام هوية أو تواريخ ميلاد أو بيانات اتصال أو صوراً أو أي شيء يمكن أن يحدد هوية شخص. استخدم حالات مُتخيَّلة أو مجهولة الهوية تماماً.',
+    'Никогда не вводите данные реальных пациентов: имена, номера документов, даты рождения, контакты, фотографии и всё, что позволяет узнать человека. Используйте вымышленные или полностью обезличенные случаи.',
+    'Geben Sie niemals echte Patientendaten ein: Namen, Ausweisnummern, Geburtsdaten, Kontaktdaten, Fotos oder alles, was eine Person identifizieren könnte. Verwenden Sie erfundene oder vollständig anonymisierte Fälle.',
+  ],
+  'del.title': ['Delete my account', 'حذف حسابي', 'Удалить аккаунт', 'Konto löschen'],
+  'del.warn': [
+    'This permanently deletes your account and everything you created: conversations, progress, flashcards, study plans, bookmarks and uploaded notes. It cannot be undone. A paid plan ends with the account.',
+    'سيؤدي هذا إلى حذف حسابك وكل ما أنشأته نهائياً: المحادثات والتقدم والبطاقات وخطط الدراسة والإشارات المرجعية والملاحظات المرفوعة. لا يمكن التراجع عن ذلك. وتنتهي الخطة المدفوعة بانتهاء الحساب.',
+    'Это навсегда удалит ваш аккаунт и всё, что вы создали: беседы, прогресс, карточки, планы занятий, закладки и загруженные заметки. Отменить это нельзя. Платный тариф заканчивается вместе с аккаунтом.',
+    'Dadurch werden Ihr Konto und alles, was Sie erstellt haben, endgültig gelöscht: Unterhaltungen, Fortschritt, Karteikarten, Lernpläne, Lesezeichen und hochgeladene Notizen. Das lässt sich nicht rückgängig machen. Ein bezahlter Tarif endet mit dem Konto.',
+  ],
+  'del.start': ['Delete my account…', 'حذف حسابي…', 'Удалить аккаунт…', 'Konto löschen …'],
+  'del.typeEmail': ['Type your email address to confirm', 'اكتب بريدك الإلكتروني للتأكيد', 'Введите адрес электронной почты для подтверждения', 'Geben Sie zur Bestätigung Ihre E-Mail-Adresse ein'],
+  'del.confirm': ['Delete permanently', 'حذف نهائي', 'Удалить навсегда', 'Endgültig löschen'],
+  'del.done': ['Your account was deleted.', 'تم حذف حسابك.', 'Ваш аккаунт удалён.', 'Ihr Konto wurde gelöscht.'],
+  'err.deleteEmail': ['The email address you typed does not match this account.', 'عنوان البريد الذي كتبته لا يطابق هذا الحساب.', 'Введённый адрес не совпадает с адресом этого аккаунта.', 'Die eingegebene E-Mail-Adresse passt nicht zu diesem Konto.'],
+  'err.deleteAdmin': ['Administrator accounts cannot be deleted here.', 'لا يمكن حذف حسابات المسؤولين من هنا.', 'Аккаунты администраторов нельзя удалить здесь.', 'Administratorkonten können hier nicht gelöscht werden.'],
+  'wake.msg': [
+    'The server is taking longer than usual. After a quiet period it needs up to a minute to wake up; your request will go through, please wait.',
+    'الخادم يستغرق وقتاً أطول من المعتاد. بعد فترة من عدم الاستخدام يحتاج إلى دقيقة ليستيقظ، وسيتم تنفيذ طلبك، يرجى الانتظار.',
+    'Сервер отвечает дольше обычного. После простоя ему нужно до минуты, чтобы запуститься; ваш запрос будет выполнен, пожалуйста, подождите.',
+    'Der Server braucht länger als gewöhnlich. Nach einer ruhigen Phase benötigt er bis zu eine Minute zum Aufwachen; Ihre Anfrage wird ausgeführt, bitte warten Sie.',
+  ],
 } as const satisfies Record<string, Row>
 
 const column = (i: 0 | 1 | 2 | 3) => Object.fromEntries(Object.entries(T).map(([k, v]) => [k, v[i]])) as Record<keyof typeof T, string>

@@ -24,10 +24,9 @@ services:
       - { key: DB_CONNECT_TIMEOUT_SECONDS, value: "30" }
       - { key: OLLAMA_BASE_URL, value: "" }
       - { key: EMBEDDING_PROVIDER, value: local }
-      - { key: AI_FALLBACK_ORDER, value: "groq,gemini" }
-      - { key: GEMINI_REASONING_MODEL, value: gemini-3.5-flash }
-      - { key: GEMINI_RESEARCH_MODEL, value: gemini-3.5-flash }
-      - { key: GEMINI_FAST_MODEL, value: gemini-3.5-flash }
+      - { key: AI_PROVIDER, value: groq }                     # what learners type is sent to Groq only (docs/LEGAL.md); no other provider sees it
+      - { key: AI_FALLBACK_ORDER, value: groq }
+      - { key: GLOBAL_DAILY_LLM_CALLS, value: "1500" }        # platform-wide AI calls per UTC day; past it answers become source summaries. Match it to your Groq limits
       - { key: SEARCH_PROVIDER, value: pubmed }
       - { key: PAYMENTS_MODE, value: disabled }
       - { key: SECRET_KEY, generateValue: true }
@@ -36,6 +35,7 @@ services:
       - { key: MANUAL_PRICE_PRO, value: "" }
       - { key: MANUAL_PRICE_PREMIUM, value: "" }
       - { key: NCBI_EMAIL, value: "" }
+      - { key: SUPPORT_EMAIL, value: "" }                     # contact address shown on the privacy and terms pages
       # e-mail confirmation: fill these in the dashboard, check one real sign-up, then set REQUIRE_EMAIL_VERIFICATION to true (docs/ACCOUNTS.md)
       - { key: EMAIL_PROVIDER, value: "" }                    # brevo | resend
       - { key: EMAIL_FROM, value: "" }
@@ -43,7 +43,6 @@ services:
       # secrets and personal values: you type them into the Render dashboard
       - { key: DATABASE_URL, sync: false }                    # Neon DIRECT connection string (not the -pooler one)
       - { key: GROQ_API_KEY, sync: false }
-      - { key: GEMINI_API_KEY, sync: false }
       - { key: EMAIL_API_KEY, sync: false }                   # Brevo / Resend API key (leave empty until e-mail is set up)
       - { key: ADMIN_EMAIL, sync: false }
       - { key: ADMIN_PASSWORD, sync: false }

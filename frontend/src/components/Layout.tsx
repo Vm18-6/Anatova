@@ -3,6 +3,7 @@ import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-do
 import { useAuth, useT, useUi } from '../state/app'
 import type { Key } from '../i18n/dictionary'
 import { Avatar } from './Avatar'
+import { LegalLinks } from './LegalLinks'
 import { VerifyBanner } from './VerifyBanner'
 import { Icon, LangSwitch, ThemeSwitch, type IconName } from './ui'
 
@@ -42,6 +43,7 @@ export default function Layout() {
             ))}
           </div>
         ))}
+        <div className="tiny muted side-legal"><LegalLinks /></div>
       </aside>
       {open && <div className="scrim" onClick={close} />}
       <div className="main">

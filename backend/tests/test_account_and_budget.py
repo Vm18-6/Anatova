@@ -1,0 +1,152 @@
+"""Account deletion (right to erasure), the platform-wide daily AI budget and the Render auto-migrate default."""
+
+from __future__ import annotations
+
+import pytest
+from sqlalchemy import String, Text, func, select
+
+from app.ai import router as llm
+from app.core.config import Settings, settings
+from app.db import session as dbsession
+from app.db.session import Base
+from app.db.models import AuditLog, Document, GlobalUsage, Question, User
+from app.services import ai_budget
+from tests.conftest import PASSWORD, make_user
+
+
+def leftovers(uid: str, email: str) -> dict[str, int]:
+    """Every row of every table whose text columns still contain the user's id or e-mail address (the audit trail is checked separately)."""
+    found: dict[str, int] = {}
+    with dbsession.SessionLocal() as s:
+        for table in Base.metadata.sorted_tables:
+            cols = [c for c in table.columns if isinstance(c.type, (String, Text))]
+            if not cols:
+                continue
+            n = 0
+            for c in cols:
+                n += s.scalar(select(func.count()).select_from(table).where(c.in_([uid, email]))) or 0
+            if n:
+                found[table.name] = n
+    return found
+
+
+def test_deleting_an_account_removes_everything_the_learner_created(client, fake_llm):
+    u = make_user(client, "PREMIUM")
+    h = u["headers"]
+    email = client.get("/api/auth/me", headers=h).json()["email"]
+    chat = client.post("/api/chat", headers=h, json={"message": "What is anaphylaxis?"}).json()
+    client.post("/api/bookmarks", headers=h, json={"kind": "message", "ref_id": chat["message"]["id"]})
+    with dbsession.SessionLocal() as s:
+        s.add(Document(owner_id=u["id"], title="My private notes", visibility="private"))
+        s.add(Question(stem="Generated for me", options=[{"key": "A", "text": "x"}, {"key": "B", "text": "y"}], correct_key="A", status="validated", origin="ai", created_by=u["id"]))
+        s.commit()
+    assert leftovers(u["id"], email)  # the account does own data to begin with
+
+    assert client.post("/api/auth/delete-account", headers=h, json={"email": "someone.else@example.com", "password": PASSWORD}).status_code == 400
+    assert client.post("/api/auth/delete-account", headers=h, json={"email": email, "password": "not-the-password"}).status_code == 400
+    assert client.get("/api/auth/me", headers=h).status_code == 200  # a refused request deletes nothing
+
+    r = client.post("/api/auth/delete-account", headers=h, json={"email": email.upper(), "password": PASSWORD})
+    assert r.status_code == 200 and r.json() == {"ok": True}
+
+    assert client.get("/api/auth/me", headers=h).status_code == 401  # the old session is useless
+    assert client.post("/api/auth/login", json={"email": email, "password": PASSWORD}).status_code == 401
+    assert leftovers(u["id"], email) == {}
+    with dbsession.SessionLocal() as s:
+        assert s.scalar(select(Document).where(Document.title == "My private notes")) is None
+        assert s.scalar(select(Question).where(Question.stem == "Generated for me")) is None
+        trail = list(s.scalars(select(AuditLog).where(AuditLog.action == "auth.account_deleted")))
+        assert trail and all(a.user_id is None and a.ip == "" and a.user_agent == "" for a in trail)
+        assert not [a for a in s.scalars(select(AuditLog)) if a.user_id == u["id"] or a.entity_id == u["id"]]  # nothing in the trail points at the person any more
+
+
+def test_other_learners_are_untouched(client, fake_llm):
+    gone, stays = make_user(client, "PREMIUM"), make_user(client, "PREMIUM")
+    client.post("/api/chat", headers=stays["headers"], json={"message": "What is sepsis?"})
+    email = client.get("/api/auth/me", headers=gone["headers"]).json()["email"]
+    assert client.post("/api/auth/delete-account", headers=gone["headers"], json={"email": email, "password": PASSWORD}).status_code == 200
+    assert client.get("/api/auth/me", headers=stays["headers"]).status_code == 200
+    assert client.get("/api/conversations", headers=stays["headers"]).json()["total"] == 1
+
+
+def test_a_google_only_account_confirms_with_its_address_alone(client):
+    u = make_user(client, "FREE")
+    email = client.get("/api/auth/me", headers=u["headers"]).json()["email"]
+    with dbsession.SessionLocal() as s:
+        s.get(User, u["id"]).password_set = False
+        s.commit()
+    assert client.post("/api/auth/delete-account", headers=u["headers"], json={"email": "wrong@example.com"}).status_code == 400
+    assert client.post("/api/auth/delete-account", headers=u["headers"], json={"email": email}).status_code == 200
+
+
+def test_an_administrator_cannot_delete_the_account_through_the_api(client):
+    a = make_user(client, "PREMIUM", role="admin")
+    email = client.get("/api/auth/me", headers=a["headers"]).json()["email"]
+    assert client.post("/api/auth/delete-account", headers=a["headers"], json={"email": email, "password": PASSWORD}).status_code == 403
+    assert client.get("/api/auth/me", headers=a["headers"]).status_code == 200
+
+
+def test_deleting_an_account_needs_a_session(client):
+    assert client.post("/api/auth/delete-account", json={"email": "x@example.com", "password": "y"}).status_code == 401
+
+
+# ------------------------------------------------------------------ platform-wide AI budget
+
+
+@pytest.fixture
+def clean_budget():
+    with dbsession.SessionLocal() as s:
+        s.query(GlobalUsage).delete()
+        s.commit()
+    yield
+
+
+def test_the_budget_is_off_by_default_and_never_counts(clean_budget):
+    assert settings.GLOBAL_DAILY_LLM_CALLS == 0
+    assert all(ai_budget.try_consume() for _ in range(5))
+    assert ai_budget.used_today() == 0
+
+
+def test_the_budget_stops_calls_at_the_cap_and_answers_fall_back_to_sources(client, premium, fake_llm, monkeypatch, clean_budget):
+    monkeypatch.setattr(settings, "GLOBAL_DAILY_LLM_CALLS", 3)
+    assert [ai_budget.try_consume() for _ in range(5)] == [True, True, True, False, False]
+    assert ai_budget.used_today() == 3
+    with pytest.raises(llm.AIUnavailable):
+        llm.complete("fast", [llm.ChatMessage("user", "hello")])
+    r = client.post("/api/chat", headers=premium["headers"], json={"message": "What is anaphylaxis?"})
+    assert r.status_code == 200
+    assert "extractive summary" in r.json()["message"]["content"]  # no model was called: the answer is a summary of the retrieved sources
+    assert not [c for c in fake_llm.calls if not c["json"]]  # and the model was never asked to write one
+
+
+def test_a_cached_answer_does_not_spend_the_budget(monkeypatch, fake_llm, clean_budget):
+    monkeypatch.setattr(settings, "GLOBAL_DAILY_LLM_CALLS", 10)
+    msg = [llm.ChatMessage("user", "cache me")]
+    llm.complete("fast", msg, cache_ttl=60)
+    llm.complete("fast", msg, cache_ttl=60)
+    assert ai_budget.used_today() == 1
+
+
+def test_the_budget_counter_fails_open(monkeypatch):
+    monkeypatch.setattr(settings, "GLOBAL_DAILY_LLM_CALLS", 1)
+    monkeypatch.setattr(dbsession, "SessionLocal", lambda: (_ for _ in ()).throw(RuntimeError("database down")))
+    assert ai_budget.try_consume() is True  # a database problem must not switch the AI off for everyone
+
+
+# ------------------------------------------------------------------ Render
+
+
+def test_migrations_run_by_themselves_on_render(monkeypatch):
+    monkeypatch.delenv("RENDER", raising=False)
+    assert Settings(_env_file=None).auto_migrate is False
+    monkeypatch.setenv("RENDER", "true")
+    assert Settings(_env_file=None).auto_migrate is True
+    monkeypatch.delenv("RENDER")
+    monkeypatch.setenv("AUTO_MIGRATE", "true")
+    assert Settings(_env_file=None).auto_migrate is True
+
+
+def test_the_quotas_are_modest():
+    from app.services.entitlements import QUOTAS
+
+    assert QUOTAS["FREE"]["chat"] <= 10 and QUOTAS["PRO"]["chat"] <= 60 and QUOTAS["PREMIUM"]["chat"] <= 150

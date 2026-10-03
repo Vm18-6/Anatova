@@ -130,6 +130,46 @@ function ConnectedAccounts() {
   )
 }
 
+function DeleteAccount() {
+  const t = useT()
+  const toast = useToast()
+  const nav = useNavigate()
+  const { user, logout } = useAuth()
+  const [open, setOpen] = useState(false)
+  const [email, setEmail] = useState('')
+  const [pw, setPw] = useState('')
+  const [err, setErr] = useState('')
+  const [busy, setBusy] = useState(false)
+  if (user!.role === 'admin') return null  // an administrator account is removed by another administrator, never by a stray click
+  const hasPw = user!.auth.has_password
+  const ready = email.trim().toLowerCase() === user!.email.toLowerCase() && (!hasPw || pw.length > 0)
+  const submit = async (e: FormEvent) => {
+    e.preventDefault(); setBusy(true); setErr('')
+    try {
+      await api.post('/auth/delete-account', { email: email.trim(), password: pw })
+      try { await logout() } catch { /* the session died with the account */ }
+      toast(t('del.done')); nav('/', { replace: true })
+    } catch (x) { setErr(errorMessage(x)) } finally { setBusy(false) }
+  }
+  return (
+    <section className="card col" aria-labelledby="delete-h" style={{ borderColor: 'var(--bad)' }}>
+      <h3 id="delete-h">{t('del.title')}</h3>
+      <p className="small muted" style={{ margin: 0 }}>{t('del.warn')}</p>
+      {!open ? <div><button className="btn danger" type="button" onClick={() => setOpen(true)}>{t('del.start')}</button></div> : (
+        <form className="col" onSubmit={(e) => void submit(e)}>
+          {err && <Alert tone="error">{err}</Alert>}
+          <label className="field">{t('del.typeEmail')}<input className="input" type="email" dir="ltr" autoComplete="off" value={email} onChange={(e) => setEmail(e.target.value)} placeholder={user!.email} /></label>
+          {hasPw && <label className="field">{t('auth.password')}<input className="input" type="password" dir="ltr" autoComplete="current-password" value={pw} onChange={(e) => setPw(e.target.value)} /></label>}
+          <div className="row">
+            <button className="btn danger" disabled={!ready || busy}>{t('del.confirm')}</button>
+            <button className="btn" type="button" onClick={() => { setOpen(false); setEmail(''); setPw(''); setErr('') }}>{t('common.cancel')}</button>
+          </div>
+        </form>
+      )}
+    </section>
+  )
+}
+
 function SettingsForm() {
   const t = useT()
   const toast = useToast()
@@ -181,6 +221,7 @@ function SettingsForm() {
           <button className="btn danger" type="button" onClick={async () => { await logout(); nav('/') }}>{t('auth.logout')}</button>
         </div>
       </section>
+      <DeleteAccount />
     </div>
   )
 }

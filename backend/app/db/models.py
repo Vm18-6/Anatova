@@ -181,6 +181,14 @@ class UsageCounter(Base):
     count: Mapped[int] = mapped_column(Integer, default=0)
 
 
+class GlobalUsage(Base):
+    """AI calls made by the whole platform on one UTC day: the shared budget behind GLOBAL_DAILY_LLM_CALLS."""
+
+    __tablename__ = "global_usage"
+    day: Mapped[date] = mapped_column(Date, primary_key=True)
+    count: Mapped[int] = mapped_column(Integer, default=0)
+
+
 class AuditLog(Base):
     __tablename__ = "audit_logs"
     id: Mapped[str] = _pk()

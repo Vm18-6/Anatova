@@ -292,6 +292,14 @@ def _role_chain(role: str, allow_downgrade: bool) -> list[ModelChoice]:
     return chain
 
 
+def _spend_budget() -> None:
+    if settings.GLOBAL_DAILY_LLM_CALLS > 0:
+        from app.services import ai_budget  # imported here: the service needs the database, the router must stay importable without it
+
+        if not ai_budget.try_consume():
+            raise AIUnavailable("The platform's daily AI capacity is used up; it renews at 00:00 UTC.")
+
+
 def complete(
     role: str,
     messages: list[ChatMessage],
@@ -312,6 +320,7 @@ def complete(
         hit = cache.cache_get("llm", *ckey)
         if hit:
             return LLMResult(hit["text"], hit["provider"], hit["model"], 0, {"cached": True})
+    _spend_budget()
     last: Exception | None = None
     for choice in chain:
         try:
@@ -353,9 +362,10 @@ def stream(
     chain = _role_chain(role, allow_downgrade)
     if not chain:
         raise AIUnavailable("No AI provider is configured or reachable.")
+    _spend_budget()
     last: Exception | None = None
     for choice in chain:
-        gen = PROVIDERS[choice.provider].stream(choice.model, messages, system=system, temperature=temperature, max_tokens=max_tokens)
+        gen =PROVIDERS[choice.provider].stream(choice.model, messages, system=system, temperature=temperature, max_tokens=max_tokens)
         try:
             first = next(gen)
             return StreamHandle(gen, choice, first)

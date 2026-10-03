@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { LegalLinks } from '../components/LegalLinks'
 import { Icon, LangSwitch, ThemeSwitch, type IconName } from '../components/ui'
 import { useAuth, useT } from '../state/app'
 import type { Key } from '../i18n/dictionary'
@@ -36,6 +37,7 @@ export default function Landing() {
           ))}
         </div>
         <p className="center muted small mt">{t('chat.disclaimer')}</p>
+        <p className="center small"><LegalLinks /></p>
       </div>
     </>
   )
