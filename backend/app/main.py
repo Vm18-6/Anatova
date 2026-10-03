@@ -83,13 +83,31 @@ def _background_reindex() -> None:
         logger.warning("background reindex skipped: %s", e)
 
 
+def _background_translations() -> None:
+    """Load the shipped study-content translations into the database (only the missing ones are inserted)."""
+    try:
+        from app.services.translate import load_bundle
+
+        with dbsession.SessionLocal() as db:
+            added = load_bundle(db)
+            if any(added.values()):
+                logger.info("Loaded study-content translations: %s", added)
+    except Exception as e:  # noqa: BLE001
+        logger.warning("translation bundle not loaded: %s", e)
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     if settings.AUTO_CREATE_TABLES:
         Base.metadata.create_all(dbsession.engine)
+    if settings.AUTO_MIGRATE and not settings.is_test:
+        from app.db.migrate import upgrade_to_head
+
+        upgrade_to_head()  # a failing migration stops the start-up: better a visible error than a half-migrated schema
     ensure_admin()
     if not settings.is_test:
         threading.Thread(target=_background_reindex, daemon=True).start()
+        threading.Thread(target=_background_translations, daemon=True).start()
     yield
 
 
@@ -122,7 +140,7 @@ def create_app() -> FastAPI:
     app.add_middleware(RateLimitMiddleware)
     app.add_middleware(
         CORSMiddleware, allow_origins=settings.cors_origin_list, allow_credentials=True, allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-        allow_headers=["Authorization", "Content-Type", "X-Request-ID"], expose_headers=["X-Request-ID", "Retry-After"], max_age=600,
+        allow_headers=["Authorization", "Content-Type", "X-Request-ID", "X-Content-Language"], expose_headers=["X-Request-ID", "Retry-After"], max_age=600,
     )
     if settings.ALLOWED_HOSTS.strip():
         from starlette.middleware.trustedhost import TrustedHostMiddleware

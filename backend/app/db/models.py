@@ -412,6 +412,20 @@ class CacheEntry(Base):
     expires_at: Mapped[datetime] = mapped_column(UTCDateTime, index=True)
 
 
+class ContentTranslation(Base):
+    """Machine translation of one English study-content string into one language, looked up by the SHA-256 of the English text.
+    Filled from the reviewed bundle shipped with the app (app/seed/translations/) and, for content that has none yet, on first use."""
+
+    __tablename__ = "content_translations"
+    __table_args__ = (UniqueConstraint("text_hash", "lang", name="uq_content_translation"),)
+    id: Mapped[str] = _pk()
+    text_hash: Mapped[str] = mapped_column(String(64), index=True)
+    lang: Mapped[str] = mapped_column(String(5))
+    text: Mapped[str] = mapped_column(Text)
+    model: Mapped[str] = mapped_column(String(60), default="")
+    created_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow)
+
+
 # ---------------------------------------------------------------- Question bank & exams
 
 

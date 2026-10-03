@@ -58,6 +58,7 @@ function headers(o: Opts): HeadersInit {
   const h: Record<string, string> = {}
   if (accessToken) h.Authorization = `Bearer ${accessToken}`
   if (o.body !== undefined) h['Content-Type'] = 'application/json'
+  if (translateLang !== 'en') h['X-Content-Language'] = translateLang
   return h
 }
 
@@ -130,7 +131,7 @@ export async function stream(path: string, body: unknown, onEvent: (e: StreamEve
 
 type Translate = (key: Key, vars?: Record<string, string | number>) => string
 let translate: Translate | null = null
-let translateLang = 'en'
+let translateLang = 'en'  // also the language the server translates study content into (X-Content-Language)
 /** Set by the UI provider so that API errors are shown in the interface language. */
 export const setErrorTranslator = (fn: Translate | null, lang = 'en') => { translate = fn; translateLang = lang }
 

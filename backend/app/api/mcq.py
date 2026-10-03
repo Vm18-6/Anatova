@@ -8,16 +8,17 @@ from pydantic import BaseModel, Field
 from sqlalchemy import and_, func, or_, select
 from sqlalchemy.orm import Session
 
+from app.api.localize import LocalizedRoute
 from app.core.deps import feature_required, get_current_user
 from app.core.security import utcnow
-from app.db.models import Exam, PracticeSession, Progress, Question, QuestionAttempt, QuestionExam, Subject, Topic, User
+from app.db.models import Exam, PracticeSession, Profile, Progress, Question, QuestionAttempt, QuestionExam, Subject, Topic, User
 from app.db.session import get_db
 from app.services import entitlements as ent
 from app.services import progress as prog
 from app.services.personalization import learner_context, recommended_difficulty
 from app.services.questions import generate_questions, topic_label
 
-router = APIRouter(tags=["mcq"])
+router = APIRouter(tags=["mcq"], route_class=LocalizedRoute)
 
 
 # ----------------------------------------------------------------------------- helpers
@@ -60,6 +61,14 @@ def list_exams(user: User = Depends(get_current_user), db: Session = Depends(get
     return {"items": out}
 
 
+def _content_languages(db: Session, user: User) -> list[str]:
+    """Questions a learner is shown when they did not pick a language: English (translated for them by the content layer) and the ones
+    written in their own language. A Russian learner is never handed German or Arabic questions."""
+    prof = db.get(Profile, user.id)
+    lang = prof.language if prof and prof.language in ("ar", "ru", "de") else "en"
+    return ["en"] if lang == "en" else ["en", lang]
+
+
 @router.get("/questions")
 def list_questions(
     subject_id: str | None = None, topic_id: str | None = None, exam: str | None = None, difficulty: int | None = Query(None, ge=1, le=5),
@@ -73,8 +82,7 @@ def list_questions(
         stmt = stmt.where(Question.topic_id == topic_id)
     if difficulty:
         stmt = stmt.where(Question.difficulty == difficulty)
-    if language:
-        stmt = stmt.where(Question.language == language)
+    stmt = stmt.where(Question.language == language) if language else stmt.where(Question.language.in_(_content_languages(db, user)))
     if q:
         stmt = stmt.where(Question.stem.ilike(f"%{q}%"))
     if exam:
@@ -159,8 +167,7 @@ def _select_questions(db: Session, user: User, body: SessionIn, exam: Exam | Non
         stmt = stmt.where(Question.subject_id == body.subject_id)
     if body.topic_id:
         stmt = stmt.where(Question.topic_id == body.topic_id)
-    if body.language:
-        stmt = stmt.where(Question.language == body.language)
+    stmt = stmt.where(Question.language == body.language) if body.language else stmt.where(Question.language.in_(_content_languages(db, user)))
     if exam:
         stmt = stmt.where(Question.id.in_(select(QuestionExam.question_id).where(QuestionExam.exam_id == exam.id)))
     if body.mode == "review":

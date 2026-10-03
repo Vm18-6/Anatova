@@ -5,6 +5,7 @@ from pydantic import BaseModel, Field
 from sqlalchemy import or_, select
 from sqlalchemy.orm import Session
 
+from app.api.localize import LocalizedRoute
 from app.core.deps import feature_required
 from app.db.models import CaseAttempt, ClinicalCase, Profile, User
 from app.db.session import get_db
@@ -12,7 +13,7 @@ from app.services import cases as svc
 from app.services import entitlements as ent
 from app.services.personalization import learner_context
 
-router = APIRouter(tags=["cases"])
+router = APIRouter(tags=["cases"], route_class=LocalizedRoute)
 
 
 def _visible(user: User):

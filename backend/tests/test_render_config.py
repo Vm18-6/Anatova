@@ -46,3 +46,8 @@ def test_http_render_style_url_is_still_refused_in_production(monkeypatch):
     with pytest.raises(RuntimeError, match="FRONTEND_URL"):
         fresh(monkeypatch, RENDER_EXTERNAL_URL="http://insecure.onrender.com", ENVIRONMENT="production", SECRET_KEY="k" * 48, AUTO_CREATE_TABLES="false",
               DATABASE_URL="postgresql://u:pw@ep-x.neon.tech/db", MANUAL_BILLING_TELEGRAM_URL="https://t.me/someone")
+
+
+def test_the_service_only_migrates_itself_when_asked(monkeypatch):
+    assert fresh(monkeypatch).AUTO_MIGRATE is False
+    assert fresh(monkeypatch, AUTO_MIGRATE="true").AUTO_MIGRATE is True

@@ -38,7 +38,7 @@ const T = {
   'a11y.range': ['Period', 'الفترة', 'Период', 'Zeitraum'],
   'common.done': ['done', 'تم', 'готово', 'erledigt'],
   'common.commaSeparated': ['Comma-separated', 'مفصولة بفواصل', 'Через запятую', 'Durch Kommas getrennt'],
-  'content.englishOnly': ['This study material is currently available in English only.', 'هذه المادة الدراسية متاحة حالياً بالإنجليزية فقط.', 'Этот учебный материал пока доступен только на английском языке.', 'Dieses Lernmaterial ist derzeit nur auf Englisch verfügbar.'],
+  'content.autoTranslated': ['This study material is translated automatically and may contain mistakes: check important details against an authoritative source.', 'هذه المادة الدراسية مترجمة آلياً وقد تحتوي على أخطاء: تحقّق من التفاصيل المهمة في مصدر موثوق.', 'Этот учебный материал переведён автоматически и может содержать ошибки: проверяйте важные детали по авторитетным источникам.', 'Dieses Lernmaterial wurde automatisch übersetzt und kann Fehler enthalten: Prüfen Sie wichtige Angaben in einer maßgeblichen Quelle.'],
 
   // ---- dashboard, quotas
   'dash.chart': ['Questions per day', 'الأسئلة يومياً', 'Вопросов в день', 'Fragen pro Tag'],

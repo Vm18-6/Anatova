@@ -2,7 +2,7 @@ import { useState, type FormEvent } from 'react'
 import { api, errorMessage } from '../api/client'
 import type { Source } from '../api/types'
 import { SourceCard } from '../components/Sources'
-import { Alert, Badge, Empty, EnglishOnlyNote, Loading, PageHeader, useAsync, useToast } from '../components/ui'
+import { Alert, Badge, Empty, ContentNote, Loading, PageHeader, useAsync, useToast } from '../components/ui'
 import type { Key } from '../i18n/dictionary'
 import { useT, useTr } from '../state/app'
 
@@ -52,7 +52,7 @@ export default function Drugs() {
           {detail.error && <Alert tone="error">{detail.error}</Alert>}
           {d && (
             <div className="card">
-              <EnglishOnlyNote />
+              <ContentNote />
               <div className="row between"><h2 style={{ margin: 0, textTransform: 'capitalize' }}>{tr(d.generic_name)}</h2><Badge tone={d.status === 'approved' ? 'ok' : 'blue'}>{d.status === 'approved' ? t('drug.curated') : t('drug.fdaLabel')}</Badge></div>
               <div className="row mt-s">{d.brand_names.map((b) => <Badge key={b}>{b}</Badge>)}{d.drug_class && <Badge tone="brand">{tr(d.drug_class)}</Badge>}</div>
               {d.mechanism && <><h4 className="mt">{t('drug.mechanism')}</h4><p dir="auto" style={{ margin: 0 }}>{d.mechanism.slice(0, 900)}</p></>}

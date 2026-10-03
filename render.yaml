@@ -11,13 +11,12 @@ services:
     dockerContext: .
     healthCheckPath: /api/health/live
     autoDeploy: true
-    # The schema is brought to the latest revision before the server starts (Render's free plan has no pre-deploy command). Safe to repeat.
-    dockerCommand: sh -c 'alembic upgrade head && exec uvicorn app.main:app --host 0.0.0.0 --port "$PORT" --no-server-header'
     envVars:
       - { key: ENVIRONMENT, value: production }
       - { key: LOG_FORMAT, value: json }
       - { key: STORE_UPLOADED_FILES, value: "false" }
       - { key: AUTO_CREATE_TABLES, value: "false" }
+      - { key: AUTO_MIGRATE, value: "true" }                  # the service upgrades the database schema itself at start-up (Render's free plan has no pre-deploy command)
       - { key: TRUSTED_PROXY_COUNT, value: "1" }              # Render's load balancer
       - { key: DB_POOL_SIZE, value: "3" }
       - { key: DB_MAX_OVERFLOW, value: "3" }

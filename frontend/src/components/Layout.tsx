@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
-import { useAuth, useT } from '../state/app'
+import { useAuth, useT, useUi } from '../state/app'
 import type { Key } from '../i18n/dictionary'
 import { Avatar } from './Avatar'
 import { VerifyBanner } from './VerifyBanner'
@@ -21,6 +21,7 @@ const GROUPS: { label: Key; items: Item[] }[] = [
 export default function Layout() {
   const { user, has, logout } = useAuth()
   const t = useT()
+  const { lang } = useUi()
   const [open, setOpen] = useState(false)
   const nav = useNavigate()
   const loc = useLocation()
@@ -52,7 +53,7 @@ export default function Layout() {
           <LangSwitch /><ThemeSwitch />
           <button className="btn sm" onClick={async () => { await logout(); nav('/') }}><Icon name="logout" size={16} /> <span className="hide-sm">{t('auth.logout')}</span></button>
         </header>
-        <main className="content" id="main"><VerifyBanner /><Outlet /></main>
+        <main className="content" id="main" key={lang}>  {/* a language change reloads the page content, so study material is fetched again in the new language */}<VerifyBanner /><Outlet /></main>
       </div>
     </div>
   )

@@ -7,6 +7,7 @@ from pydantic import BaseModel, Field
 from sqlalchemy import or_, select
 from sqlalchemy.orm import Session
 
+from app.api.localize import LocalizedRoute
 from app.core.deps import feature_required
 from app.core.security import utcnow
 from app.db.models import OSCEAttempt, OSCEStation, Profile, User
@@ -15,7 +16,7 @@ from app.services import entitlements as ent
 from app.services import osce as svc
 from app.services.personalization import learner_context
 
-router = APIRouter(prefix="/osce", tags=["osce"])
+router = APIRouter(prefix="/osce", tags=["osce"], route_class=LocalizedRoute)
 
 
 class MessageIn(BaseModel):

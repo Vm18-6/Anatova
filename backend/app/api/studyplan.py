@@ -7,6 +7,7 @@ from pydantic import BaseModel, Field
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from app.api.localize import LocalizedRoute
 from app.core.deps import feature_required
 from app.core.security import utcnow
 from app.db.models import Exam, Goal, Profile, StudyPlan, StudyPlanTask, StudySession, User
@@ -14,7 +15,7 @@ from app.db.session import get_db
 from app.services import progress as prog
 from app.services import studyplan as svc
 
-router = APIRouter(tags=["study"])
+router = APIRouter(tags=["study"], route_class=LocalizedRoute)
 dep = feature_required("study_plan")
 
 

@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
 import type { Question } from '../api/types'
 import { QuestionCard, type Feedback } from '../components/Question'
-import { Alert, Badge, Bar, EnglishOnlyNote, Icon, Loading, PageHeader, pct } from '../components/ui'
+import { Alert, Badge, Bar, ContentNote, Icon, Loading, PageHeader, pct } from '../components/ui'
 import type { Key } from '../i18n/dictionary'
 import { useT } from '../state/app'
 
@@ -110,7 +110,7 @@ export default function McqSession() {
                 : <button className="btn primary" onClick={() => setCur(cur + 1)}>{t('common.next')}</button>}
           </div>
         </div>
-        <EnglishOnlyNote />
+        <ContentNote />
         <div className="card tight"><div className="navgrid">{data.questions.map((x, i) => <button key={x.id} className={`${done.has(x.id) ? 'done' : ''} ${i === cur ? 'cur' : ''}`} onClick={() => setCur(i)} aria-label={t('mcq.questionN', { n: i + 1 })}>{i + 1}</button>)}</div></div>
       </div>
     </>

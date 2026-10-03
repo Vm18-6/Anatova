@@ -12,11 +12,11 @@ One Render **web service** runs the Docker image from this repository. It serves
 |---|---|---|
 | 1 | Create the GitHub repo and push `main` (the repository contains no secrets: `.env*` is ignored, history scanned) | assistant, after your OK |
 | 2 | Render > **New > Blueprint** > pick the repo. It reads `render.yaml`, shows the service and asks for the 6 secret values | you |
-| 3 | First deploy: Render builds the image (about 5-8 min), then on start runs `alembic upgrade head` on Neon (0005 -> 0008) and starts the server. The admin account is created from `ADMIN_EMAIL` / `ADMIN_PASSWORD` | Render |
+| 3 | First deploy: Render builds the image (about 5-8 min). With `AUTO_MIGRATE=true` the service runs `alembic upgrade head` on Neon itself before it serves traffic. The admin account is created from `ADMIN_EMAIL` / `ADMIN_PASSWORD` | Render |
 | 4 | Open `https://<service>.onrender.com`, check `/api/health/ready`, log in as admin | you / assistant |
 | 5 | Optional: put the Render URL into your Google OAuth client's *Authorised JavaScript origins*, set `GOOGLE_CLIENT_ID` in Render > Environment | you |
 
-Updates: every push to `main` redeploys (`autoDeploy`). The migration runs again on each start (no-op when current).
+Updates: every push to `main` redeploys (`autoDeploy`). `AUTO_MIGRATE=true` (add it in Environment if the service was not created from the Blueprint) applies new migrations at start-up; a failing migration stops the start so the error is visible in the log. Without it, run `bash deploy/gcp.sh migrate` from your machine before deploying a release that adds a migration.
 
 ## Free plan facts
 * The service **sleeps after 15 minutes** without requests; the next visitor waits about a minute while it wakes (and Neon wakes in 4-7 s). Paid "Starter" keeps it awake.

@@ -65,11 +65,11 @@ export function ThemeSwitch() {
   return <button className="btn icon ghost" aria-label={t('a11y.themeTo', { mode: nextName })} title={nextName} onClick={() => setTheme(next)}><Icon name={theme === 'dark' ? 'sun' : 'moon'} /></button>
 }
 
-/** Honest notice on screens whose study material is stored in English only, shown to learners who use another interface language. */
-export function EnglishOnlyNote() {
+/** Honest notice on screens that show study material, which is machine-translated for learners who use another interface language. */
+export function ContentNote() {
   const { lang, t } = useUi()
   if (lang === 'en') return null
-  return <p className="tiny muted" role="note" style={{ margin: '0 0 .6rem' }}>{t('content.englishOnly')}</p>
+  return <p className="tiny muted" role="note" style={{ margin: '0 0 .6rem' }}>{t('content.autoTranslated')}</p>
 }
 
 // ------------------------------------------------------------ entitlement gate

@@ -52,6 +52,7 @@ class Settings(BaseSettings):
     DB_STATEMENT_TIMEOUT_MS: int = 30000  # PostgreSQL only; 0 disables
     VECTOR_DATABASE_URL: str = ""  # empty -> same database as DATABASE_URL
     AUTO_CREATE_TABLES: bool = False  # dev/test convenience; production uses Alembic
+    AUTO_MIGRATE: bool = False  # run `alembic upgrade head` when the app starts (for hosts with no pre-deploy step, e.g. Render's free plan)
 
     # --- Auth ---
     SECRET_KEY: str = ""
@@ -75,6 +76,10 @@ class Settings(BaseSettings):
     TRUSTED_PROXY_COUNT: int = 0
     ALLOWED_HOSTS: str = ""  # optional comma-separated Host header allow-list (e.g. api.anatova.com)
     MAX_REQUEST_BYTES: int = 2_000_000  # JSON request bodies; file uploads use MAX_UPLOAD_MB
+
+    # --- Study-content translation (drugs, cases, OSCE, questions into ru / de / ar; see app/services/translate.py) ---
+    CONTENT_TRANSLATION: bool = True  # serve stored translations when the web app asks for another language
+    CONTENT_TRANSLATION_RUNTIME: bool = True  # also translate on first use when no stored translation exists (needs an AI provider)
 
     # --- E-mail (verification links) ---
     # EMAIL_PROVIDER: "" (off) | brevo | resend (both HTTPS APIs: free hosts such as Render's free plan block SMTP ports) | smtp

@@ -6,6 +6,7 @@ from sqlalchemy import cast, func, or_, select
 from sqlalchemy.orm import Session
 from sqlalchemy.types import String
 
+from app.api.localize import LocalizedRoute
 from app.core.deps import feature_required
 from app.db.models import Drug, MedicalSource, User
 from app.db.session import get_db
@@ -13,7 +14,7 @@ from app.research import openfda
 from app.research.repo import find_existing, source_dict
 from app.research.source_ranking import EVIDENCE_RANK
 
-router = APIRouter(prefix="/drugs", tags=["drugs"])
+router = APIRouter(prefix="/drugs", tags=["drugs"], route_class=LocalizedRoute)
 dep = feature_required("sources")
 
 DOSING_NOTE = "Dosing is shown only when it comes from an authoritative source. Always verify against the current national formulary or product label."
