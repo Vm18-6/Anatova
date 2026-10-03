@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import { api, errorMessage } from '../api/client'
 import { Alert, Badge, Empty, Loading, Modal, useAsync, useToast } from '../components/ui'
+import { ta } from '../i18n/adminTexts'
 
 const LANGS = ['en', 'ar', 'ru', 'de'] as const
 const KEYS = ['A', 'B', 'C', 'D', 'E']
@@ -21,8 +22,8 @@ function SubjectTopicPicker({ subjects, subjectId, topicId, onChange }: { subjec
   const topics = subjects.find((s) => s.id === subjectId)?.topics ?? []
   return (
     <>
-      <label className="field">Subject<select className="input" value={subjectId} onChange={(e) => onChange(e.target.value, '')}><option value="">-</option>{subjects.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}</select></label>
-      <label className="field">Topic<select className="input" value={topicId} disabled={!subjectId} onChange={(e) => onChange(subjectId, e.target.value)}><option value="">-</option>{topics.map((t) => <option key={t.id} value={t.id}>{t.name}</option>)}</select></label>
+      <label className="field">{ta('Subject')}<select className="input" value={subjectId} onChange={(e) => onChange(e.target.value, '')}><option value="">-</option>{subjects.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}</select></label>
+      <label className="field">{ta('Topic')}<select className="input" value={topicId} disabled={!subjectId} onChange={(e) => onChange(subjectId, e.target.value)}><option value="">-</option>{topics.map((t) => <option key={t.id} value={t.id}>{t.name}</option>)}</select></label>
     </>
   )
 }
@@ -44,32 +45,32 @@ export function QuestionDialog({ initial, onClose, onSaved }: { initial?: Editab
     const body = { stem: q.stem.trim(), options: filled.map((o, i) => ({ key: KEYS[i], text: o.text.trim() })), correct_key: q.correct_key, explanation: q.explanation.trim(), difficulty: q.difficulty,
       subject_id: q.subject_id || null, topic_id: q.topic_id || null, language: q.language, status: q.status, specialty: q.specialty ?? '', references: q.references ?? [] }
     setBusy(true); setIssues([])
-    try { await (q.id ? api.put(`/admin/questions/${q.id}`, body) : api.post('/admin/questions', body)); toast(q.id ? 'Question saved' : 'Question added'); onSaved() }
+    try { await (q.id ? api.put(`/admin/questions/${q.id}`, body) : api.post('/admin/questions', body)); toast(q.id ? ta('Question saved') : ta('Question added')); onSaved() }
     catch (e) { setIssues(issuesOf(e)) } finally { setBusy(false) }
   }
   return (
-    <Modal title={q.id ? 'Edit question' : 'New question'} onClose={onClose} wide>
+    <Modal title={q.id ? ta('Edit question') : ta('New question')} onClose={onClose} wide>
       <div className="col">
         {issues.length > 0 && <Alert tone="error"><ul style={{ margin: 0, paddingInlineStart: '1.1rem' }}>{issues.map((i) => <li key={i}>{i}</li>)}</ul></Alert>}
-        <label className="field">Question (at least 30 characters)<textarea className="input" rows={3} dir="auto" value={q.stem} onChange={(e) => setQ({ ...q, stem: e.target.value })} /></label>
+        <label className="field">{ta('Question (at least 30 characters)')}<textarea className="input" rows={3} dir="auto" value={q.stem} onChange={(e) => setQ({ ...q, stem: e.target.value })} /></label>
         <div className="col" style={{ gap: '.4rem' }}>
-          <span className="small muted">Options (A-D required, E optional) - pick the correct one</span>
+          <span className="small muted">{ta('Options (A-D required, E optional) - pick the correct one')}</span>
           {opts.map((o, i) => (
             <label key={o.key} className="row" style={{ flexWrap: 'nowrap', gap: '.5rem' }}>
-              <input type="radio" name="correct" checked={q.correct_key === o.key} onChange={() => setQ({ ...q, correct_key: o.key })} aria-label={`correct ${o.key}`} />
+              <input type="radio" name="correct" checked={q.correct_key === o.key} onChange={() => setQ({ ...q, correct_key: o.key })} aria-label={ta('correct {key}', { key: o.key })} />
               <strong style={{ width: 18 }}>{o.key}</strong>
-              <input className="input" dir="auto" value={o.text} onChange={(e) => setOpt(i, e.target.value)} aria-label={`option ${o.key}`} />
+              <input className="input" dir="auto" value={o.text} onChange={(e) => setOpt(i, e.target.value)} aria-label={ta('option {key}', { key: o.key })} />
             </label>
           ))}
         </div>
-        <label className="field">Explanation (at least 40 characters; say why the others are wrong)<textarea className="input" rows={3} dir="auto" value={q.explanation} onChange={(e) => setQ({ ...q, explanation: e.target.value })} /></label>
+        <label className="field">{ta('Explanation (at least 40 characters; say why the others are wrong)')}<textarea className="input" rows={3} dir="auto" value={q.explanation} onChange={(e) => setQ({ ...q, explanation: e.target.value })} /></label>
         <div className="grid g3">
           {subjects.data && <SubjectTopicPicker subjects={subjects.data.items} subjectId={q.subject_id ?? ''} topicId={q.topic_id ?? ''} onChange={(s, t) => setQ({ ...q, subject_id: s || null, topic_id: t || null })} />}
-          <label className="field">Language<select className="input" value={q.language} onChange={(e) => setQ({ ...q, language: e.target.value })}>{LANGS.map((l) => <option key={l}>{l}</option>)}</select></label>
-          <label className="field">Difficulty<select className="input" value={q.difficulty} onChange={(e) => setQ({ ...q, difficulty: Number(e.target.value) })}>{[1, 2, 3, 4, 5].map((d) => <option key={d}>{d}</option>)}</select></label>
-          <label className="field">Status<select className="input" value={q.status} onChange={(e) => setQ({ ...q, status: e.target.value })}>{STATUSES.map((s) => <option key={s}>{s}</option>)}</select></label>
+          <label className="field">{ta('Language')}<select className="input" value={q.language} onChange={(e) => setQ({ ...q, language: e.target.value })}>{LANGS.map((l) => <option key={l}>{l}</option>)}</select></label>
+          <label className="field">{ta('Difficulty')}<select className="input" value={q.difficulty} onChange={(e) => setQ({ ...q, difficulty: Number(e.target.value) })}>{[1, 2, 3, 4, 5].map((d) => <option key={d}>{d}</option>)}</select></label>
+          <label className="field">{ta('Status')}<select className="input" value={q.status} onChange={(e) => setQ({ ...q, status: e.target.value })}>{STATUSES.map((s) => <option key={s} value={s}>{ta(s)}</option>)}</select></label>
         </div>
-        <div className="row end"><button className="btn" onClick={onClose}>Cancel</button><button className="btn primary" disabled={busy} onClick={() => void save()}>{busy ? 'Saving...' : 'Save'}</button></div>
+        <div className="row end"><button className="btn" onClick={onClose}>{ta('Cancel')}</button><button className="btn primary" disabled={busy} onClick={() => void save()}>{busy ? ta('Saving...') : ta('Save')}</button></div>
       </div>
     </Modal>
   )
@@ -96,49 +97,49 @@ export function ImportDialog({ onClose, onDone }: { onClose: () => void; onDone:
       const f = new FormData(); f.append('file', file); f.append('dry_run', String(dryRun)); f.append('status', status)
       const r = await api.upload<ImportReport>('/admin/questions/import', f)
       if (dryRun) setReport(r)
-      else { setDone(r); toast(`${r.created} question(s) imported`); onDone() }
+      else { setDone(r); toast(ta('{n} question(s) imported', { n: r.created })); onDone() }
     } catch (e) { setErr(errorMessage(e)) } finally { setBusy(false) }
   }
   const template = async () => { try { await api.download('/admin/questions/import/template', 'anatova-questions-template.xlsx') } catch (e) { setErr(errorMessage(e)) } }
   const rows = report?.rows.filter((r) => !onlyProblems || !r.ok || r.warnings.length) ?? []
   return (
-    <Modal title="Import questions from Excel" onClose={onClose} wide>
+    <Modal title={ta('Import questions from Excel')} onClose={onClose} wide>
       {done ? (
-        <div className="col"><Alert tone="ok">{done.created} question(s) imported as "{status}". {done.total - done.valid > 0 ? `${done.total - done.valid} row(s) with problems were skipped.` : ''}</Alert>
-          <div className="row end"><button className="btn primary" onClick={onClose}>Close</button></div></div>
+        <div className="col"><Alert tone="ok">{ta('{n} question(s) imported as "{status}".', { n: done.created, status })} {done.total - done.valid > 0 ? ta('{n} row(s) with problems were skipped.', { n: done.total - done.valid }) : ''}</Alert>
+          <div className="row end"><button className="btn primary" onClick={onClose}>{ta('Close')}</button></div></div>
       ) : (
         <div className="col">
           <ol className="small" style={{ margin: 0, paddingInlineStart: '1.2rem' }}>
-            <li>Download the template, fill one question per row (the <em>Subjects</em> sheet lists the subjects you can use; the <em>Instructions</em> sheet explains every column in English and Arabic).</li>
-            <li>Choose the file and press <strong>Check file</strong>: every row is validated and nothing is saved yet.</li>
-            <li>Press <strong>Import</strong> to save the valid rows. Duplicates and rows with problems are skipped.</li>
+            <li>{ta('Download the template and fill in one question per row. The "{subjects}" sheet lists the subjects you can use; the "{instructions}" sheet explains every column in English and Arabic.', { subjects: ta('Subjects'), instructions: ta('Instructions') })}</li>
+            <li>{ta('Choose the file and press "{button}": every row is validated and nothing is saved yet.', { button: ta('Check file') })}</li>
+            <li>{ta('Press "{button}" to save the valid rows. Duplicates and rows with problems are skipped.', { button: ta('Import') })}</li>
           </ol>
-          <div className="row"><button className="btn" onClick={() => void template()}>Download template (.xlsx)</button></div>
+          <div className="row"><button className="btn" onClick={() => void template()}>{ta('Download template (.xlsx)')}</button></div>
           {err && <Alert tone="error">{err}</Alert>}
           <div className="grid g2">
-            <label className="field">File (.xlsx or .csv)<input className="input" type="file" accept=".xlsx,.csv" onChange={(e) => { setFile(e.target.files?.[0] ?? null); setReport(null) }} /></label>
-            <label className="field">Save imported questions as<select className="input" value={status} onChange={(e) => setStatus(e.target.value)}>
-              <option value="approved">approved (students see them now)</option><option value="pending_review">pending_review (I review them first)</option><option value="draft">draft</option></select></label>
+            <label className="field">{ta('File (.xlsx or .csv)')}<input className="input" type="file" accept=".xlsx,.csv" onChange={(e) => { setFile(e.target.files?.[0] ?? null); setReport(null) }} /></label>
+            <label className="field">{ta('Save imported questions as')}<select className="input" value={status} onChange={(e) => setStatus(e.target.value)}>
+              <option value="approved">{ta('approved (students see them now)')}</option><option value="pending_review">{ta('pending_review (I review them first)')}</option><option value="draft">{ta('draft')}</option></select></label>
           </div>
           {report && !report.ok && <Alert tone="error">{report.problems.join(' ')}</Alert>}
           {report?.ok && (
             <>
               <div className="row between">
-                <div className="row"><Badge>{report.total} rows</Badge><Badge tone="ok">{report.valid} ready</Badge>{report.total - report.valid > 0 && <Badge tone="bad">{report.total - report.valid} with problems</Badge>}</div>
-                <label className="row small" style={{ gap: '.35rem' }}><input type="checkbox" checked={onlyProblems} onChange={(e) => setOnlyProblems(e.target.checked)} /> only rows with problems or warnings</label>
+                <div className="row"><Badge>{report.total}  {ta('rows')}</Badge><Badge tone="ok">{report.valid}  {ta('ready')}</Badge>{report.total - report.valid > 0 && <Badge tone="bad">{report.total - report.valid}  {ta('with problems')}</Badge>}</div>
+                <label className="row small" style={{ gap: '.35rem' }}><input type="checkbox" checked={onlyProblems} onChange={(e) => setOnlyProblems(e.target.checked)} />  {ta('only rows with problems or warnings')}</label>
               </div>
-              <div className="table-wrap" style={{ maxHeight: 340, overflowY: 'auto' }}><table className="tbl"><thead><tr><th>Row</th><th>Question</th><th>Lang</th><th>Result</th></tr></thead><tbody>
+              <div className="table-wrap" style={{ maxHeight: 340, overflowY: 'auto' }}><table className="tbl"><thead><tr><th>{ta('Row')}</th><th>{ta('Question')}</th><th>{ta('Lang')}</th><th>{ta('Result')}</th></tr></thead><tbody>
                 {rows.map((r) => (
                   <tr key={r.row}><td>{r.row}</td><td className="small" dir="auto">{r.stem}</td><td>{r.language}</td>
-                    <td className="small">{r.ok ? <Badge tone="ok">ok</Badge> : <Badge tone="bad">skipped</Badge>}
+                    <td className="small">{r.ok ? <Badge tone="ok">{ta('ok')}</Badge> : <Badge tone="bad">{ta('skipped')}</Badge>}
                       {r.issues.map((i) => <div key={i} style={{ color: 'var(--bad)' }}>{i}</div>)}{r.warnings.map((w) => <div key={w} className="muted">{w}</div>)}</td></tr>))}
               </tbody></table>{rows.length === 0 && <Empty />}</div>
             </>
           )}
           <div className="row end">
-            <button className="btn" onClick={onClose}>Cancel</button>
-            <button className="btn" disabled={!file || busy} onClick={() => void send(true)}>{busy && !report ? 'Checking...' : 'Check file'}</button>
-            <button className="btn primary" disabled={!file || busy || !report?.ok || report.valid === 0} onClick={() => void send(false)}>{busy && report ? 'Importing...' : `Import ${report?.valid ?? ''} question(s)`}</button>
+            <button className="btn" onClick={onClose}>{ta('Cancel')}</button>
+            <button className="btn" disabled={!file || busy} onClick={() => void send(true)}>{busy && !report ? ta('Checking...') : ta('Check file')}</button>
+            <button className="btn primary" disabled={!file || busy || !report?.ok || report.valid === 0} onClick={() => void send(false)}>{busy && report ? ta('Importing...') : `Import ${report?.valid ?? ''} question(s)`}</button>
           </div>
         </div>
       )}
@@ -175,40 +176,40 @@ export function GenerateDialog({ onClose, onDone }: { onClose: () => void; onDon
     } catch (e) { setErr(errorMessage(e)) } finally { setBusy(false) }
   }
   return (
-    <Modal title="Generate questions with AI" onClose={onClose} wide>
+    <Modal title={ta('Generate questions with AI')} onClose={onClose} wide>
       {res ? (
         <div className="col">
-          <Alert tone="ok">{res.created.length} question(s) created as <strong>pending_review</strong>: they appear for students only after you approve them in the list below.{res.rejected.length > 0 && ` ${res.rejected.length} were rejected automatically.`}</Alert>
-          {res.sources.length > 0 && <p className="small muted" style={{ margin: 0 }}>Based on: {res.sources.map((s) => s.title).join(' · ')}</p>}
+          <Alert tone="ok">{ta('{n} question(s) created as "{status}": they appear for students only after you approve them in the list below.', { n: res.created.length, status: ta('pending_review') })}{res.rejected.length > 0 && ` ${ta('{n} were rejected automatically.', { n: res.rejected.length })}`}</Alert>
+          {res.sources.length > 0 && <p className="small muted" style={{ margin: 0 }}>{ta('Based on:')} {res.sources.map((s) => s.title).join(' · ')}</p>}
           <div className="col" style={{ maxHeight: 420, overflowY: 'auto' }}>{res.created.map((q) => (
             <div key={q.id} className="source"><strong dir="auto">{q.stem}</strong>
               <ol type="A" className="small" style={{ margin: '.3rem 0' }}>{q.options.map((o) => <li key={o.key} dir="auto" style={{ fontWeight: o.key === q.correct_key ? 700 : 400 }}>{o.text}</li>)}</ol>
               <div className="tiny muted" dir="auto">{q.explanation}</div>
-              {(q.validation.problems?.length ?? 0) > 0 && <div className="tiny" style={{ color: 'var(--warn)' }}>AI check: {q.validation.problems!.join('; ')}</div>}
+              {(q.validation.problems?.length ?? 0) > 0 && <div className="tiny" style={{ color: 'var(--warn)' }}>{ta('AI check:')} {q.validation.problems!.join('; ')}</div>}
             </div>))}</div>
-          <div className="row end"><button className="btn" onClick={() => setRes(null)}>Generate more</button><button className="btn primary" onClick={onClose}>Close</button></div>
+          <div className="row end"><button className="btn" onClick={() => setRes(null)}>{ta('Generate more')}</button><button className="btn primary" onClick={onClose}>{ta('Close')}</button></div>
         </div>
       ) : (
         <div className="col">
-          <div className="row"><button className={`btn sm ${mode === 'topic' ? 'primary' : ''}`} onClick={() => setMode('topic')}>From a topic</button><button className={`btn sm ${mode === 'source' ? 'primary' : ''}`} onClick={() => setMode('source')}>From one source</button></div>
+          <div className="row"><button className={`btn sm ${mode === 'topic' ? 'primary' : ''}`} onClick={() => setMode('topic')}>{ta('From a topic')}</button><button className={`btn sm ${mode === 'source' ? 'primary' : ''}`} onClick={() => setMode('source')}>{ta('From one source')}</button></div>
           {mode === 'topic' ? (
-            <label className="field">Topic (searches the whole knowledge base)<input className="input" dir="auto" value={topic} onChange={(e) => setTopic(e.target.value)} placeholder="e.g. management of diabetic ketoacidosis" maxLength={300} /></label>
+            <label className="field">{ta('Topic (searches the whole knowledge base)')}<input className="input" dir="auto" value={topic} onChange={(e) => setTopic(e.target.value)} placeholder={ta('e.g. management of diabetic ketoacidosis')} maxLength={300} /></label>
           ) : (
             <div className="col" style={{ gap: '.4rem' }}>
-              <label className="field">Source (upload or import it first in "Knowledge &amp; sources")<input className="input" value={srcQ} onChange={(e) => { setSrcQ(e.target.value); setSource(null) }} placeholder="Search source title" /></label>
-              {source ? <div className="row"><Badge tone="ok">selected</Badge><span className="small" dir="auto">{source.title}</span><button className="btn sm ghost" onClick={() => setSource(null)}>change</button></div>
+              <label className="field">{ta('Source (upload or import it first in "Knowledge & sources")')}<input className="input" value={srcQ} onChange={(e) => { setSrcQ(e.target.value); setSource(null) }} placeholder={ta('Search source title')} /></label>
+              {source ? <div className="row"><Badge tone="ok">{ta('selected')}</Badge><span className="small" dir="auto">{source.title}</span><button className="btn sm ghost" onClick={() => setSource(null)}>{ta('change')}</button></div>
                 : <div className="col" style={{ maxHeight: 200, overflowY: 'auto', gap: '.25rem' }}>{sources.data?.items.map((s) => <button key={s.id} className="btn sm" style={{ justifyContent: 'flex-start', textAlign: 'start' }} onClick={() => setSource(s)}><span dir="auto">{s.title}</span> <span className="tiny muted">T{s.authority_tier} {s.publisher}</span></button>)}</div>}
             </div>
           )}
           <div className="grid g3">
             {subjects.data && <SubjectTopicPicker subjects={subjects.data.items} subjectId={subjectId} topicId={topicId} onChange={(s, t) => { setSubjectId(s); setTopicId(t) }} />}
-            <label className="field">Language of the questions<select className="input" value={language} onChange={(e) => setLanguage(e.target.value)}>{LANGS.map((l) => <option key={l}>{l}</option>)}</select></label>
-            <label className="field">How many (1-10)<input className="input" type="number" min={1} max={10} value={count} onChange={(e) => setCount(Math.max(1, Math.min(10, Number(e.target.value) || 1)))} /></label>
-            <label className="field">Difficulty<select className="input" value={difficulty} onChange={(e) => setDifficulty(Number(e.target.value))}>{[1, 2, 3, 4, 5].map((d) => <option key={d}>{d}</option>)}</select></label>
+            <label className="field">{ta('Language of the questions')}<select className="input" value={language} onChange={(e) => setLanguage(e.target.value)}>{LANGS.map((l) => <option key={l}>{l}</option>)}</select></label>
+            <label className="field">{ta('How many (1-10)')}<input className="input" type="number" min={1} max={10} value={count} onChange={(e) => setCount(Math.max(1, Math.min(10, Number(e.target.value) || 1)))} /></label>
+            <label className="field">{ta('Difficulty')}<select className="input" value={difficulty} onChange={(e) => setDifficulty(Number(e.target.value))}>{[1, 2, 3, 4, 5].map((d) => <option key={d}>{d}</option>)}</select></label>
           </div>
-          <p className="tiny muted" style={{ margin: 0 }}>Questions are written only from the retrieved source text, checked automatically (an independent AI answers each one blind and a reviewer checks it), linked to their source, and always saved for your review.</p>
+          <p className="tiny muted" style={{ margin: 0 }}>{ta('Questions are written only from the retrieved source text, checked automatically (an independent AI answers each one blind and a reviewer checks it), linked to their source, and always saved for your review.')}</p>
           {err && <Alert tone="error">{err}</Alert>}
-          <div className="row end"><button className="btn" onClick={onClose}>Cancel</button><button className="btn primary" disabled={!ready || busy} onClick={() => void run()}>{busy ? 'Generating (can take a minute)...' : 'Generate'}</button></div>
+          <div className="row end"><button className="btn" onClick={onClose}>{ta('Cancel')}</button><button className="btn primary" disabled={!ready || busy} onClick={() => void run()}>{busy ? ta('Generating (can take a minute)...') : ta('Generate')}</button></div>
         </div>
       )}
     </Modal>
@@ -224,33 +225,33 @@ export function CurriculumTab() {
   const [topicEdit, setTopicEdit] = useState<{ subject: ASubject; topic: Partial<ATopic> } | null>(null)
   const [open, setOpen] = useState<string | null>(null)
   const removeSubject = async (s: ASubject) => {
-    if (!confirm(`Delete subject "${s.name}" and its ${s.topics.length} topic(s)? Its ${s.question_count} question(s) are kept but lose their subject.`)) return
-    try { await api.del(`/admin/subjects/${s.id}`); toast('Subject deleted'); reload() } catch (e) { toast(errorMessage(e)) }
+    if (!confirm(ta('Delete subject "{name}" and its {topics} topic(s)? Its {questions} question(s) are kept but lose their subject.', { name: s.name, topics: s.topics.length, questions: s.question_count }))) return
+    try { await api.del(`/admin/subjects/${s.id}`); toast(ta('Subject deleted')); reload() } catch (e) { toast(errorMessage(e)) }
   }
   const removeTopic = async (t: ATopic) => {
-    if (!confirm(`Delete topic "${t.name}"? Its ${t.question_count} question(s) are kept.`)) return
-    try { await api.del(`/admin/topics/${t.id}`); toast('Topic deleted'); reload() } catch (e) { toast(errorMessage(e)) }
+    if (!confirm(ta('Delete topic "{name}"? Its {questions} question(s) are kept.', { name: t.name, questions: t.question_count }))) return
+    try { await api.del(`/admin/topics/${t.id}`); toast(ta('Topic deleted')); reload() } catch (e) { toast(errorMessage(e)) }
   }
   if (loading && !data) return <Loading />
   return (
     <div className="col">
-      <div className="row between"><p className="small muted" style={{ margin: 0 }}>Subjects group the question bank, the AI generator and the study plan; topics are the chapters inside a subject.</p>
-        <button className="btn primary" onClick={() => setSubjectEdit({ sort_order: (data?.items.length ?? 0) * 10, translations: {} })}>+ New subject</button></div>
+      <div className="row between"><p className="small muted" style={{ margin: 0 }}>{ta('Subjects group the question bank, the AI generator and the study plan; topics are the chapters inside a subject.')}</p>
+        <button className="btn primary" onClick={() => setSubjectEdit({ sort_order: (data?.items.length ?? 0) * 10, translations: {} })}>{ta('+ New subject')}</button></div>
       {!data?.items.length ? <Empty /> : data.items.map((s) => (
         <div key={s.id} className="card">
           <div className="row between">
             <button className="btn ghost" style={{ padding: 0 }} onClick={() => setOpen(open === s.id ? null : s.id)} aria-expanded={open === s.id}>
               <strong>{s.name}</strong>{s.translations?.ar?.name && <span className="muted small" style={{ marginInlineStart: '.5rem' }} dir="rtl">{s.translations.ar.name}</span>}
             </button>
-            <div className="row"><Badge>{s.topics.length} topics</Badge><Badge>{s.question_count} questions</Badge>
-              <button className="btn sm" onClick={() => setSubjectEdit(s)}>Edit</button><button className="btn sm danger" onClick={() => void removeSubject(s)}>Delete</button></div>
+            <div className="row"><Badge>{s.topics.length}  {ta('topics')}</Badge><Badge>{s.question_count}  {ta('questions')}</Badge>
+              <button className="btn sm" onClick={() => setSubjectEdit(s)}>{ta('Edit')}</button><button className="btn sm danger" onClick={() => void removeSubject(s)}>{ta('Delete')}</button></div>
           </div>
           {open === s.id && (
             <div className="mt">
               <table className="tbl"><tbody>{s.topics.map((t) => (
                 <tr key={t.id}><td dir="auto">{t.name}{t.specialty && <div className="tiny muted">{t.specialty}</div>}</td><td><Badge>{t.question_count} q</Badge></td>
-                  <td style={{ textAlign: 'end' }}><button className="btn sm" onClick={() => setTopicEdit({ subject: s, topic: t })}>Edit</button> <button className="btn sm danger" onClick={() => void removeTopic(t)}>Delete</button></td></tr>))}</tbody></table>
-              <button className="btn sm mt-s" onClick={() => setTopicEdit({ subject: s, topic: {} })}>+ Add topic</button>
+                  <td style={{ textAlign: 'end' }}><button className="btn sm" onClick={() => setTopicEdit({ subject: s, topic: t })}>{ta('Edit')}</button> <button className="btn sm danger" onClick={() => void removeTopic(t)}>{ta('Delete')}</button></td></tr>))}</tbody></table>
+              <button className="btn sm mt-s" onClick={() => setTopicEdit({ subject: s, topic: {} })}>{ta('+ Add topic')}</button>
             </div>
           )}
         </div>
@@ -278,15 +279,15 @@ function SubjectDialog({ initial, onClose, onSaved }: { initial: Partial<ASubjec
     try { await (initial.id ? api.put(`/admin/subjects/${initial.id}`, body) : api.post('/admin/subjects', body)); onSaved() } catch (e) { setErr(errorMessage(e)) } finally { setBusy(false) }
   }
   return (
-    <Modal title={initial.id ? `Edit subject - ${initial.name}` : 'New subject'} onClose={onClose}>
+    <Modal title={initial.id ? `Edit subject - ${initial.name}` : ta('New subject')} onClose={onClose}>
       <div className="col">
         {err && <Alert tone="error">{err}</Alert>}
-        <label className="field">Name (English)<input className="input" value={name} onChange={(e) => setName(e.target.value)} /></label>
-        <label className="field">Short id (letters, numbers, dashes)<input className="input" dir="ltr" value={effSlug} onChange={(e) => setSlug(slugify(e.target.value))} disabled={!!initial.id} /></label>
-        <div className="grid g3">{(['ar', 'ru', 'de'] as const).map((l) => <label key={l} className="field">Name ({l})<input className="input" dir="auto" value={tr[l]} onChange={(e) => setTr({ ...tr, [l]: e.target.value })} /></label>)}</div>
-        <label className="field">Description<textarea className="input" rows={2} value={description} onChange={(e) => setDescription(e.target.value)} /></label>
-        <label className="field">Order in lists<input className="input" type="number" value={order} onChange={(e) => setOrder(Number(e.target.value))} /></label>
-        <div className="row end"><button className="btn" onClick={onClose}>Cancel</button><button className="btn primary" disabled={busy || name.trim().length < 2 || effSlug.length < 2} onClick={() => void save()}>Save</button></div>
+        <label className="field">{ta('Name (English)')}<input className="input" value={name} onChange={(e) => setName(e.target.value)} /></label>
+        <label className="field">{ta('Short id (letters, numbers, dashes)')}<input className="input" dir="ltr" value={effSlug} onChange={(e) => setSlug(slugify(e.target.value))} disabled={!!initial.id} /></label>
+        <div className="grid g3">{(['ar', 'ru', 'de'] as const).map((l) => <label key={l} className="field">{ta('Name (')}{l})<input className="input" dir="auto" value={tr[l]} onChange={(e) => setTr({ ...tr, [l]: e.target.value })} /></label>)}</div>
+        <label className="field">{ta('Description')}<textarea className="input" rows={2} value={description} onChange={(e) => setDescription(e.target.value)} /></label>
+        <label className="field">{ta('Order in lists')}<input className="input" type="number" value={order} onChange={(e) => setOrder(Number(e.target.value))} /></label>
+        <div className="row end"><button className="btn" onClick={onClose}>{ta('Cancel')}</button><button className="btn primary" disabled={busy || name.trim().length < 2 || effSlug.length < 2} onClick={() => void save()}>{ta('Save')}</button></div>
       </div>
     </Modal>
   )
@@ -302,13 +303,13 @@ function TopicDialog({ subject, initial, onClose, onSaved }: { subject: ASubject
     try { await (initial.id ? api.put(`/admin/topics/${initial.id}`, body) : api.post(`/admin/subjects/${subject.id}/topics`, body)); onSaved() } catch (e) { setErr(errorMessage(e)) }
   }
   return (
-    <Modal title={`${initial.id ? 'Edit' : 'New'} topic - ${subject.name}`} onClose={onClose}>
+    <Modal title={initial.id ? ta('Edit topic - {name}', { name: subject.name }) : ta('New topic - {name}', { name: subject.name })} onClose={onClose}>
       <div className="col">
         {err && <Alert tone="error">{err}</Alert>}
-        <label className="field">Name<input className="input" dir="auto" value={name} onChange={(e) => setName(e.target.value)} /></label>
-        <label className="field">Specialty (optional)<input className="input" value={specialty} onChange={(e) => setSpecialty(e.target.value)} /></label>
-        <label className="field">Description (optional)<textarea className="input" rows={2} value={description} onChange={(e) => setDescription(e.target.value)} /></label>
-        <div className="row end"><button className="btn" onClick={onClose}>Cancel</button><button className="btn primary" disabled={name.trim().length < 2} onClick={() => void save()}>Save</button></div>
+        <label className="field">{ta('Name')}<input className="input" dir="auto" value={name} onChange={(e) => setName(e.target.value)} /></label>
+        <label className="field">{ta('Specialty (optional)')}<input className="input" value={specialty} onChange={(e) => setSpecialty(e.target.value)} /></label>
+        <label className="field">{ta('Description (optional)')}<textarea className="input" rows={2} value={description} onChange={(e) => setDescription(e.target.value)} /></label>
+        <div className="row end"><button className="btn" onClick={onClose}>{ta('Cancel')}</button><button className="btn primary" disabled={name.trim().length < 2} onClick={() => void save()}>{ta('Save')}</button></div>
       </div>
     </Modal>
   )
@@ -334,16 +335,16 @@ export function OsceTab() {
   const [genOpen, setGenOpen] = useState(false)
   const open = async (id: string) => { try { setEdit(await api.get<Station>(`/admin/osce/${id}`)) } catch (e) { toast(errorMessage(e)) } }
   const blank: Station = { title: '', station_type: 'history', specialty: '', difficulty: 3, duration_min: 8, language: 'en', candidate_instructions: '', checklist: [], patient_state: { persona: { name: '', age: '', sex: 'female', occupation: '', demeanor: '' }, opening: '', default_reply: "I'm not sure.", facts: [] }, common_mistakes: [], model_approach: '', status: 'draft' }
-  const remove = async (s: StationRow) => { if (confirm(`Delete station "${s.title}" and its attempts?`)) { try { await api.del(`/admin/osce/${s.id}`); reload() } catch (e) { toast(errorMessage(e)) } } }
+  const remove = async (s: StationRow) => { if (confirm(ta('Delete station "{title}" and its attempts?', { title: s.title }))) { try { await api.del(`/admin/osce/${s.id}`); reload() } catch (e) { toast(errorMessage(e)) } } }
   if (loading && !data) return <Loading />
   return (
     <div className="col">
-      <div className="row between"><p className="small muted" style={{ margin: 0 }}>A station = what the student reads at the door, a simulated patient (hidden facts revealed only when asked about), and the examiner's checklist.</p>
-        <div className="row"><button className="btn" onClick={() => setGenOpen(true)}>AI draft</button><button className="btn primary" onClick={() => setEdit(blank)}>+ New station</button></div></div>
-      <div className="card table-wrap">{!data?.items.length ? <Empty /> : <table className="tbl"><thead><tr><th>Station</th><th>Type</th><th>Status</th><th /></tr></thead><tbody>{data.items.map((s) => (
-        <tr key={s.id}><td dir="auto">{s.title}{s.issues.length > 0 && <div className="tiny" style={{ color: 'var(--bad)' }}>{s.issues.join('; ')}</div>}</td><td><Badge>{s.station_type}</Badge></td>
-          <td><select className="input" style={{ minHeight: 32, paddingBlock: 2 }} value={s.status} aria-label={`status of ${s.title}`} onChange={async (e) => { try { await api.post(`/admin/osce/${s.id}/status`, { status: e.target.value }); reload() } catch (x) { toast(errorMessage(x)) } }}>{STATUSES.map((x) => <option key={x}>{x}</option>)}</select></td>
-          <td style={{ textAlign: 'end', whiteSpace: 'nowrap' }}><button className="btn sm" onClick={() => void open(s.id)}>Edit</button> <button className="btn sm danger" onClick={() => void remove(s)}>Delete</button></td></tr>))}</tbody></table>}</div>
+      <div className="row between"><p className="small muted" style={{ margin: 0 }}>{ta('A station = what the student reads at the door, a simulated patient (hidden facts revealed only when asked about), and the examiner\'s checklist.')}</p>
+        <div className="row"><button className="btn" onClick={() => setGenOpen(true)}>{ta('AI draft')}</button><button className="btn primary" onClick={() => setEdit(blank)}>{ta('+ New station')}</button></div></div>
+      <div className="card table-wrap">{!data?.items.length ? <Empty /> : <table className="tbl"><thead><tr><th>{ta('Station')}</th><th>{ta('Type')}</th><th>{ta('Status')}</th><th /></tr></thead><tbody>{data.items.map((s) => (
+        <tr key={s.id}><td dir="auto">{s.title}{s.issues.length > 0 && <div className="tiny" style={{ color: 'var(--bad)' }}>{s.issues.join('; ')}</div>}</td><td><Badge>{ta(s.station_type)}</Badge></td>
+          <td><select className="input" style={{ minHeight: 32, paddingBlock: 2, minWidth: 140 }} value={s.status} aria-label={ta('status of {title}', { title: s.title })} onChange={async (e) => { try { await api.post(`/admin/osce/${s.id}/status`, { status: e.target.value }); reload() } catch (x) { toast(errorMessage(x)) } }}>{STATUSES.map((x) => <option key={x} value={x}>{ta(x)}</option>)}</select></td>
+          <td style={{ textAlign: 'end', whiteSpace: 'nowrap' }}><button className="btn sm" onClick={() => void open(s.id)}>{ta('Edit')}</button> <button className="btn sm danger" onClick={() => void remove(s)}>{ta('Delete')}</button></td></tr>))}</tbody></table>}</div>
       {edit && <StationEditor initial={edit} onClose={() => setEdit(null)} onSaved={() => { setEdit(null); reload() }} />}
       {genOpen && <StationGenerateDialog onClose={() => setGenOpen(false)} onDone={(id) => { setGenOpen(false); reload(); void open(id) }} />}
     </div>
@@ -362,17 +363,17 @@ function StationGenerateDialog({ onClose, onDone }: { onClose: () => void; onDon
     try { const r = await api.post<{ id: string }>('/admin/osce/generate', { topic: topic.trim(), station_type: type, specialty, language }); onDone(r.id) } catch (e) { setErr(errorMessage(e)) } finally { setBusy(false) }
   }
   return (
-    <Modal title="AI OSCE station draft" onClose={onClose}>
+    <Modal title={ta('AI OSCE station draft')} onClose={onClose}>
       <div className="col">
         {err && <Alert tone="error">{err}</Alert>}
-        <label className="field">Topic<input className="input" dir="auto" value={topic} onChange={(e) => setTopic(e.target.value)} placeholder="e.g. chest pain, breaking bad news, knee examination" maxLength={200} /></label>
+        <label className="field">{ta('Topic')}<input className="input" dir="auto" value={topic} onChange={(e) => setTopic(e.target.value)} placeholder={ta('e.g. chest pain, breaking bad news, knee examination')} maxLength={200} /></label>
         <div className="grid g3">
-          <label className="field">Type<select className="input" value={type} onChange={(e) => setType(e.target.value)}>{STATION_TYPES.map((x) => <option key={x}>{x}</option>)}</select></label>
-          <label className="field">Specialty<input className="input" value={specialty} onChange={(e) => setSpecialty(e.target.value)} /></label>
-          <label className="field">Language<select className="input" value={language} onChange={(e) => setLanguage(e.target.value)}>{LANGS.map((l) => <option key={l}>{l}</option>)}</select></label>
+          <label className="field">{ta('Type')}<select className="input" value={type} onChange={(e) => setType(e.target.value)}>{STATION_TYPES.map((x) => <option key={x} value={x}>{ta(x)}</option>)}</select></label>
+          <label className="field">{ta('Specialty')}<input className="input" value={specialty} onChange={(e) => setSpecialty(e.target.value)} /></label>
+          <label className="field">{ta('Language')}<select className="input" value={language} onChange={(e) => setLanguage(e.target.value)}>{LANGS.map((l) => <option key={l}>{l}</option>)}</select></label>
         </div>
-        <p className="tiny muted" style={{ margin: 0 }}>The draft opens in the editor, saved as pending_review: check the patient facts and the checklist before approving it.</p>
-        <div className="row end"><button className="btn" onClick={onClose}>Cancel</button><button className="btn primary" disabled={busy || topic.trim().length < 3} onClick={() => void run()}>{busy ? 'Writing the station (up to a minute)...' : 'Generate'}</button></div>
+        <p className="tiny muted" style={{ margin: 0 }}>{ta('The draft opens in the editor, saved as pending_review: check the patient facts and the checklist before approving it.')}</p>
+        <div className="row end"><button className="btn" onClick={onClose}>{ta('Cancel')}</button><button className="btn primary" disabled={busy || topic.trim().length < 3} onClick={() => void run()}>{busy ? ta('Writing the station (up to a minute)...') : ta('Generate')}</button></div>
       </div>
     </Modal>
   )
@@ -400,58 +401,58 @@ export function StationEditor({ initial, onClose, onSaved }: { initial: Station;
     setBusy(true); setIssues([])
     const { id, ...rest } = st
     const body = { ...rest, common_mistakes: st.common_mistakes.map((m) => m.trim()).filter(Boolean) }
-    try { await (id ? api.put(`/admin/osce/${id}`, body) : api.post('/admin/osce', body)); toast('Station saved'); onSaved() } catch (e) { setIssues(issuesOf(e)) } finally { setBusy(false) }
+    try { await (id ? api.put(`/admin/osce/${id}`, body) : api.post('/admin/osce', body)); toast(ta('Station saved')); onSaved() } catch (e) { setIssues(issuesOf(e)) } finally { setBusy(false) }
   }
   return (
-    <Modal title={st.id ? `Edit station - ${initial.title}` : 'New OSCE station'} onClose={onClose} wide>
+    <Modal title={st.id ? `Edit station - ${initial.title}` : ta('New OSCE station')} onClose={onClose} wide>
       <div className="col">
         {issues.length > 0 && <Alert tone="error"><ul style={{ margin: 0, paddingInlineStart: '1.1rem' }}>{issues.map((i) => <li key={i}>{i}</li>)}</ul></Alert>}
-        <h3 style={{ margin: 0 }}>Station</h3>
+        <h3 style={{ margin: 0 }}>{ta('Station')}</h3>
         <div className="grid g3">
-          <label className="field">Title<input className="input" dir="auto" value={st.title} onChange={(e) => setSt({ ...st, title: e.target.value })} /></label>
-          <label className="field">Type<select className="input" value={st.station_type} onChange={(e) => setSt({ ...st, station_type: e.target.value })}>{STATION_TYPES.map((x) => <option key={x}>{x}</option>)}</select></label>
-          <label className="field">Specialty<input className="input" value={st.specialty} onChange={(e) => setSt({ ...st, specialty: e.target.value })} /></label>
-          <label className="field">Language<select className="input" value={st.language} onChange={(e) => setSt({ ...st, language: e.target.value })}>{LANGS.map((l) => <option key={l}>{l}</option>)}</select></label>
-          <label className="field">Difficulty<select className="input" value={st.difficulty} onChange={(e) => setSt({ ...st, difficulty: Number(e.target.value) })}>{[1, 2, 3, 4, 5].map((d) => <option key={d}>{d}</option>)}</select></label>
-          <label className="field">Minutes<input className="input" type="number" min={1} max={30} value={st.duration_min} onChange={(e) => setSt({ ...st, duration_min: Number(e.target.value) })} /></label>
+          <label className="field">{ta('Title')}<input className="input" dir="auto" value={st.title} onChange={(e) => setSt({ ...st, title: e.target.value })} /></label>
+          <label className="field">{ta('Type')}<select className="input" value={st.station_type} onChange={(e) => setSt({ ...st, station_type: e.target.value })}>{STATION_TYPES.map((x) => <option key={x} value={x}>{ta(x)}</option>)}</select></label>
+          <label className="field">{ta('Specialty')}<input className="input" value={st.specialty} onChange={(e) => setSt({ ...st, specialty: e.target.value })} /></label>
+          <label className="field">{ta('Language')}<select className="input" value={st.language} onChange={(e) => setSt({ ...st, language: e.target.value })}>{LANGS.map((l) => <option key={l}>{l}</option>)}</select></label>
+          <label className="field">{ta('Difficulty')}<select className="input" value={st.difficulty} onChange={(e) => setSt({ ...st, difficulty: Number(e.target.value) })}>{[1, 2, 3, 4, 5].map((d) => <option key={d}>{d}</option>)}</select></label>
+          <label className="field">{ta('Minutes')}<input className="input" type="number" min={1} max={30} value={st.duration_min} onChange={(e) => setSt({ ...st, duration_min: Number(e.target.value) })} /></label>
         </div>
-        <label className="field">Instructions the student reads at the door<textarea className="input" rows={3} dir="auto" value={st.candidate_instructions} onChange={(e) => setSt({ ...st, candidate_instructions: e.target.value })} /></label>
+        <label className="field">{ta('Instructions the student reads at the door')}<textarea className="input" rows={3} dir="auto" value={st.candidate_instructions} onChange={(e) => setSt({ ...st, candidate_instructions: e.target.value })} /></label>
 
-        <h3 style={{ margin: '.5rem 0 0' }}>Simulated patient (hidden from the student)</h3>
+        <h3 style={{ margin: '.5rem 0 0' }}>{ta('Simulated patient (hidden from the student)')}</h3>
         <div className="grid g3">
           {(['name', 'age', 'sex', 'occupation', 'demeanor'] as const).map((k) => <label key={k} className="field">{k}<input className="input" dir="auto" value={String(persona[k] ?? '')} onChange={(e) => setPs({ persona: { ...persona, [k]: k === 'age' ? Number(e.target.value) || e.target.value : e.target.value } })} /></label>)}
         </div>
-        <label className="field">First sentence of the patient<input className="input" dir="auto" value={ps.opening ?? ''} onChange={(e) => setPs({ opening: e.target.value })} /></label>
-        <label className="field">Reply to anything not covered below<input className="input" dir="auto" value={ps.default_reply ?? ''} onChange={(e) => setPs({ default_reply: e.target.value })} /></label>
-        <div className="small muted">Facts: the patient reveals a fact only when the student's question contains one of its keywords.</div>
-        <div className="table-wrap"><table className="tbl"><thead><tr><th style={{ width: 120 }}>Topic</th><th>Keywords (comma separated)</th><th>Patient's answer</th><th /></tr></thead><tbody>
+        <label className="field">{ta('First sentence of the patient')}<input className="input" dir="auto" value={ps.opening ?? ''} onChange={(e) => setPs({ opening: e.target.value })} /></label>
+        <label className="field">{ta('Reply to anything not covered below')}<input className="input" dir="auto" value={ps.default_reply ?? ''} onChange={(e) => setPs({ default_reply: e.target.value })} /></label>
+        <div className="small muted">{ta('Facts: the patient reveals a fact only when the student\'s question contains one of its keywords.')}</div>
+        <div className="table-wrap"><table className="tbl"><thead><tr><th style={{ width: 120 }}>{ta('Topic')}</th><th>{ta('Keywords (comma separated)')}</th><th>{ta('Patient\'s answer')}</th><th /></tr></thead><tbody>
           {facts.map((f, i) => (
-            <tr key={f.id}><td><input className="input" value={f.topic} onChange={(e) => setFact(i, { topic: e.target.value })} aria-label={`fact ${i + 1} topic`} /></td>
-              <td><input className="input" dir="auto" value={csv(f.keywords)} onChange={(e) => setFact(i, { keywords: uncsv(e.target.value) })} aria-label={`fact ${i + 1} keywords`} /></td>
-              <td><textarea className="input" rows={2} dir="auto" value={f.reveal} onChange={(e) => setFact(i, { reveal: e.target.value })} aria-label={`fact ${i + 1} answer`} /></td>
-              <td><button className="btn sm danger" onClick={() => setPs({ facts: facts.filter((_, j) => j !== i) })} aria-label="remove fact">×</button></td></tr>))}
+            <tr key={f.id}><td><input className="input" value={f.topic} onChange={(e) => setFact(i, { topic: e.target.value })} aria-label={ta('fact {n} topic', { n: i + 1 })} /></td>
+              <td><input className="input" dir="auto" value={csv(f.keywords)} onChange={(e) => setFact(i, { keywords: uncsv(e.target.value) })} aria-label={ta('fact {n} keywords', { n: i + 1 })} /></td>
+              <td><textarea className="input" rows={2} dir="auto" value={f.reveal} onChange={(e) => setFact(i, { reveal: e.target.value })} aria-label={ta('fact {n} answer', { n: i + 1 })} /></td>
+              <td><button className="btn sm danger" onClick={() => setPs({ facts: facts.filter((_, j) => j !== i) })} aria-label={ta('remove fact')}>×</button></td></tr>))}
         </tbody></table></div>
-        <div><button className="btn sm" onClick={() => setPs({ facts: [...facts, { id: nextId('f', facts.map((f) => f.id)), topic: '', keywords: [], reveal: '' }] })}>+ Add fact</button></div>
+        <div><button className="btn sm" onClick={() => setPs({ facts: [...facts, { id: nextId('f', facts.map((f) => f.id)), topic: '', keywords: [], reveal: '' }] })}>{ta('+ Add fact')}</button></div>
 
-        <h3 style={{ margin: '.5rem 0 0' }}>Examiner checklist</h3>
-        <div className="small muted">An item is ticked when the student asked about its linked fact, or (without a link) when their words contain one of its keywords.</div>
-        <div className="table-wrap"><table className="tbl"><thead><tr><th>What the examiner ticks</th><th style={{ width: 120 }}>Domain</th><th style={{ width: 70 }}>Points</th><th style={{ width: 150 }}>Linked fact / keywords</th><th>Critical</th><th /></tr></thead><tbody>
+        <h3 style={{ margin: '.5rem 0 0' }}>{ta('Examiner checklist')}</h3>
+        <div className="small muted">{ta('An item is ticked when the student asked about its linked fact, or (without a link) when their words contain one of its keywords.')}</div>
+        <div className="table-wrap"><table className="tbl"><thead><tr><th>{ta('What the examiner ticks')}</th><th style={{ width: 120 }}>{ta('Domain')}</th><th style={{ width: 70 }}>{ta('Points')}</th><th style={{ width: 150 }}>{ta('Linked fact / keywords')}</th><th>{ta('Critical')}</th><th /></tr></thead><tbody>
           {st.checklist.map((c, i) => (
-            <tr key={c.id}><td><input className="input" dir="auto" value={c.text} onChange={(e) => setItem(i, { text: e.target.value })} aria-label={`item ${i + 1}`} /></td>
-              <td><select className="input" value={c.domain ?? 'history'} onChange={(e) => setItem(i, { domain: e.target.value })}>{DOMAINS.map((d) => <option key={d}>{d}</option>)}</select></td>
+            <tr key={c.id}><td><input className="input" dir="auto" value={c.text} onChange={(e) => setItem(i, { text: e.target.value })} aria-label={ta('item {n}', { n: i + 1 })} /></td>
+              <td><select className="input" value={c.domain ?? 'history'} onChange={(e) => setItem(i, { domain: e.target.value })}>{DOMAINS.map((d) => <option key={d} value={d}>{ta(d)}</option>)}</select></td>
               <td><input className="input" type="number" min={1} max={5} value={c.points ?? 1} onChange={(e) => setItem(i, { points: Number(e.target.value) })} /></td>
-              <td><select className="input" value={c.topic ?? ''} onChange={(e) => setItem(i, { topic: e.target.value || undefined })} aria-label={`item ${i + 1} fact`}><option value="">(keywords)</option>{facts.filter((f) => f.topic).map((f) => <option key={f.id} value={f.topic}>{f.topic}</option>)}</select>
-                {!c.topic && <input className="input mt-s" dir="auto" placeholder="a, b | c, d" title="comma = any of these words; | = and also one of these" value={groupsText(c.keywords)} onChange={(e) => setItem(i, { keywords: parseGroups(e.target.value) })} aria-label={`item ${i + 1} keywords`} />}</td>
-              <td><input type="checkbox" checked={!!c.critical} onChange={(e) => setItem(i, { critical: e.target.checked })} aria-label={`item ${i + 1} critical`} /></td>
-              <td><button className="btn sm danger" onClick={() => setSt({ ...st, checklist: st.checklist.filter((_, j) => j !== i) })} aria-label="remove item">×</button></td></tr>))}
+              <td><select className="input" value={c.topic ?? ''} onChange={(e) => setItem(i, { topic: e.target.value || undefined })} aria-label={ta('item {n} fact', { n: i + 1 })}><option value="">{ta('(keywords)')}</option>{facts.filter((f) => f.topic).map((f) => <option key={f.id} value={f.topic}>{f.topic}</option>)}</select>
+                {!c.topic && <input className="input mt-s" dir="auto" placeholder="a, b | c, d" title={ta('comma = any of these words; | = and also one of these')} value={groupsText(c.keywords)} onChange={(e) => setItem(i, { keywords: parseGroups(e.target.value) })} aria-label={ta('item {n} keywords', { n: i + 1 })} />}</td>
+              <td><input type="checkbox" checked={!!c.critical} onChange={(e) => setItem(i, { critical: e.target.checked })} aria-label={ta('item {n} critical', { n: i + 1 })} /></td>
+              <td><button className="btn sm danger" onClick={() => setSt({ ...st, checklist: st.checklist.filter((_, j) => j !== i) })} aria-label={ta('remove item')}>×</button></td></tr>))}
         </tbody></table></div>
-        <div><button className="btn sm" onClick={() => setSt({ ...st, checklist: [...st.checklist, { id: nextId('c', st.checklist.map((c) => c.id)), domain: 'history', text: '', points: 1 }] })}>+ Add checklist item</button></div>
+        <div><button className="btn sm" onClick={() => setSt({ ...st, checklist: [...st.checklist, { id: nextId('c', st.checklist.map((c) => c.id)), domain: 'history', text: '', points: 1 }] })}>{ta('+ Add checklist item')}</button></div>
 
-        <label className="field">Common mistakes (one per line)<textarea className="input" rows={3} dir="auto" value={st.common_mistakes.join('\n')} onChange={(e) => setSt({ ...st, common_mistakes: e.target.value.split('\n') })} /></label>
-        <label className="field">Model approach (shown after the attempt)<textarea className="input" rows={3} dir="auto" value={st.model_approach} onChange={(e) => setSt({ ...st, model_approach: e.target.value })} /></label>
+        <label className="field">{ta('Common mistakes (one per line)')}<textarea className="input" rows={3} dir="auto" value={st.common_mistakes.join('\n')} onChange={(e) => setSt({ ...st, common_mistakes: e.target.value.split('\n') })} /></label>
+        <label className="field">{ta('Model approach (shown after the attempt)')}<textarea className="input" rows={3} dir="auto" value={st.model_approach} onChange={(e) => setSt({ ...st, model_approach: e.target.value })} /></label>
         <div className="row between">
-          <label className="field" style={{ minWidth: 200 }}>Status<select className="input" value={st.status} onChange={(e) => setSt({ ...st, status: e.target.value })}>{STATUSES.map((s) => <option key={s}>{s}</option>)}</select></label>
-          <div className="row"><button className="btn" onClick={onClose}>Cancel</button><button className="btn primary" disabled={busy || st.title.trim().length < 3} onClick={() => void save()}>{busy ? 'Saving...' : 'Save station'}</button></div>
+          <label className="field" style={{ minWidth: 200 }}>{ta('Status')}<select className="input" value={st.status} onChange={(e) => setSt({ ...st, status: e.target.value })}>{STATUSES.map((s) => <option key={s} value={s}>{ta(s)}</option>)}</select></label>
+          <div className="row"><button className="btn" onClick={onClose}>{ta('Cancel')}</button><button className="btn primary" disabled={busy || st.title.trim().length < 3} onClick={() => void save()}>{busy ? ta('Saving...') : ta('Save station')}</button></div>
         </div>
       </div>
     </Modal>

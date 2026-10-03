@@ -1,4 +1,6 @@
 import { describe, expect, it } from 'vitest'
+import { ADMIN_TABLE } from '../i18n/adminTable'
+import { setTextLang, ta } from '../i18n/adminTexts'
 import { ar, de, en, ru } from '../i18n/dictionary'
 import { MODE_EXAMPLES, EXAMPLES } from '../i18n/examples'
 import { labelFor } from '../i18n/labels'
@@ -67,5 +69,42 @@ describe('tutor examples and content labels', () => {
     expect(labelFor('amlodipine', 'de')).toBe('Amlodipin')
     expect(labelFor('Heart failure', 'en')).toBe('Heart failure')
     expect(labelFor('A teacher-made station', 'ru')).toBe('A teacher-made station')
+  })
+})
+
+describe('admin console texts', () => {
+  const files = import.meta.glob('../pages/Admin*.tsx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>
+  const source = Object.values(files).join('\n')
+  const used = [...new Set([...source.matchAll(/\bta\('((?:[^'\\]|\\.)*)'/g)].map((m) => m[1].replace(/\\'/g, "'")))]
+  const NAMES = new Set(['Email', 'URL', 'PRO', 'PREMIUM', 'pubmed', 'europepmc', 'openalex', 'who_iris'])  // identifiers that stay as they are
+
+  it('every text of the admin pages has an Arabic, Russian and German translation', () => {
+    const missing = used.filter((t) => !NAMES.has(t) && !(t in ADMIN_TABLE))
+    expect(missing).toEqual([])
+    expect(used.length).toBeGreaterThan(200)
+  })
+
+  it('translations keep the placeholders and use the right script', () => {
+    const ph = (s: string) => (s.match(/\{[a-zA-Z]+\}/g) ?? []).sort().join()
+    const bad: string[] = []
+    for (const [en, [ar, ru, de]] of Object.entries(ADMIN_TABLE)) {
+      for (const tr of [ar, ru, de]) if (ph(tr) !== ph(en)) bad.push(`placeholder: ${en}`)
+      if (/[\u0400-\u04FF]/.test(ar) || /[\u0400-\u04FF]/.test(de)) bad.push(`cyrillic outside ru: ${en}`)
+      if (/[\u0600-\u06FF]/.test(ru) || /[\u0600-\u06FF]/.test(de)) bad.push(`arabic outside ar: ${en}`)
+      if (/[A-Za-z]{4,}/.test(en.replace(/\{[a-zA-Z]+\}|[A-Z][A-Z0-9_]{3,}/g, '')) && !/[\u0400-\u04FF]/.test(ru)) bad.push(`ru not translated: ${en}`)
+    }
+    expect(bad).toEqual([])
+  })
+
+  it('ta() translates by language, fills placeholders and falls back to English', () => {
+    setTextLang('ru')
+    expect(ta('Cancel')).toBe(ADMIN_TABLE['Cancel'][1])
+    expect(ta('{n} session(s) revoked', { n: 3 })).toContain('3')
+    expect(ta('A text that has no entry')).toBe('A text that has no entry')
+    setTextLang('en')
+    expect(ta('Cancel')).toBe('Cancel')
+    setTextLang('de')
+    expect(ta('Cancel')).toBe(ADMIN_TABLE['Cancel'][2])
+    setTextLang('en')
   })
 })

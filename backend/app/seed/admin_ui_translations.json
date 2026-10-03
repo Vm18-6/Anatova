@@ -1,0 +1,1609 @@
+{
+ "Search email": {
+  "ar": "البحث عن البريد الإلكتروني",
+  "ru": "Поиск по email",
+  "de": "E-Mail suchen"
+ },
+ "Email": {
+  "ar": "البريد الإلكتروني",
+  "de": "E-Mail",
+  "ru": "Эл. почта"
+ },
+ "Role": {
+  "ar": "الدور",
+  "ru": "Роль",
+  "de": "Rolle"
+ },
+ "Plan": {
+  "ar": "الخطة",
+  "ru": "Тариф",
+  "de": "Tarif"
+ },
+ "Last login": {
+  "ar": "آخر تسجيل دخول",
+  "ru": "Последний вход",
+  "de": "Letzter Login"
+ },
+ "ADMIN": {
+  "ar": "ADMIN",
+  "ru": "АДМИНИСТРАТОР",
+  "de": "ADMIN"
+ },
+ "plan of {email}": {
+  "ar": "خطة {email}",
+  "ru": "тариф {email}",
+  "de": "Tarif von {email}"
+ },
+ "no end date": {
+  "ar": "بلا تاريخ انتهاء",
+  "ru": "без даты окончания",
+  "de": "kein Enddatum"
+ },
+ "Disable": {
+  "ar": "تعطيل",
+  "ru": "Отключить",
+  "de": "Deaktivieren"
+ },
+ "Enable": {
+  "ar": "تمكين",
+  "ru": "Включить",
+  "de": "Aktivieren"
+ },
+ "{n} session(s) revoked": {
+  "ar": "تم إلغاء {n} جلسة",
+  "ru": "Отозвано сессий: {n}",
+  "de": "{n} Sitzung(en) widerrufen"
+ },
+ "Revoke sessions": {
+  "ar": "إلغاء الجلسات",
+  "ru": "Отозвать сессии",
+  "de": "Sitzungen widerrufen"
+ },
+ "users": {
+  "ar": "المستخدمون",
+  "ru": "пользователи",
+  "de": "Benutzer"
+ },
+ "{email}: {plan} with no end date": {
+  "ar": "{email}: {plan} بلا تاريخ انتهاء",
+  "ru": "{email}: {plan} без даты окончания",
+  "de": "{email}: {plan} ohne Enddatum"
+ },
+ "{email}: {plan} for {days} days": {
+  "ar": "{email}: {plan} لمدة {days} يومًا",
+  "ru": "{email}: {plan} на {days} дней",
+  "de": "{email}: {plan} für {days} Tage"
+ },
+ "Set plan - {email}": {
+  "ar": "تعيين الخطة - {email}",
+  "ru": "Установить тариф — {email}",
+  "de": "Tarif festlegen - {email}"
+ },
+ "Duration (days)": {
+  "ar": "المدة (بالأيام)",
+  "ru": "Длительность (дней)",
+  "de": "Dauer (Tage)"
+ },
+ "No end date (gift / staff account)": {
+  "ar": "بلا تاريخ انتهاء (هدية / حساب موظف)",
+  "ru": "Без даты окончания (подарок / аккаунт сотрудника)",
+  "de": "Kein Enddatum (Geschenk- / Mitarbeiterkonto)"
+ },
+ "The plan stays until you change it.": {
+  "ar": "تبقى الخطة حتى تقوم بتغييرها.",
+  "ru": "Тариф действует, пока вы его не измените.",
+  "de": "Der Tarif bleibt bestehen, bis Sie ihn ändern."
+ },
+ "Expires on {date}, then the account returns to FREE.": {
+  "ar": "تنتهي الصلاحية في {date}، ثم يعود الحساب إلى FREE.",
+  "ru": "Истекает {date}, после чего аккаунт возвращается на FREE.",
+  "de": "Läuft am {date} ab, danach kehrt das Konto zu FREE zurück."
+ },
+ "Enter 1 to 3650 days.": {
+  "ar": "أدخل من 1 إلى 3650 يومًا.",
+  "ru": "Введите от 1 до 3650 дней.",
+  "de": "Geben Sie 1 bis 3650 Tage ein."
+ },
+ "Cancel": {
+  "ar": "إلغاء",
+  "ru": "Отмена",
+  "de": "Abbrechen"
+ },
+ "Saving...": {
+  "ar": "جاري الحفظ...",
+  "ru": "Сохранение...",
+  "de": "Wird gespeichert..."
+ },
+ "Confirm": {
+  "ar": "تأكيد",
+  "ru": "Подтвердить",
+  "de": "Bestätigen"
+ },
+ "Draft saved for review": {
+  "ar": "تم حفظ المسودة للمراجعة",
+  "ru": "Черновик сохранен для проверки",
+  "de": "Entwurf zur Prüfung gespeichert"
+ },
+ "Questions (": {
+  "ar": "الأسئلة (",
+  "ru": "Вопросы (",
+  "de": "Fragen ("
+ },
+ "+ New question": {
+  "ar": "+ سؤال جديد",
+  "ru": "+ Новый вопрос",
+  "de": "+ Neue Frage"
+ },
+ "Import from Excel": {
+  "ar": "استيراد من Excel",
+  "ru": "Импорт из Excel",
+  "de": "Aus Excel importieren"
+ },
+ "Generate with AI": {
+  "ar": "توليد باستخدام الذكاء الاصطناعي",
+  "ru": "Сгенерировать с помощью ИИ",
+  "de": "Mit KI generieren"
+ },
+ "question status": {
+  "ar": "حالة السؤال",
+  "ru": "статус вопроса",
+  "de": "Fragenstatus"
+ },
+ "AI-checked": {
+  "ar": "مفحوص بالذكاء الاصطناعي",
+  "ru": "Проверено ИИ",
+  "de": "KI-geprüft"
+ },
+ "not AI-checked": {
+  "ar": "غير مفحوص بالذكاء الاصطناعي",
+  "ru": "Не проверено ИИ",
+  "de": "nicht KI-geprüft"
+ },
+ "Approve": {
+  "ar": "اعتماد",
+  "ru": "Одобрить",
+  "de": "Freigeben"
+ },
+ "Reject": {
+  "ar": "رفض",
+  "ru": "Отклонить",
+  "de": "Ablehnen"
+ },
+ "Re-validate": {
+  "ar": "إعادة التحقق",
+  "ru": "Перепроверить",
+  "de": "Neu validieren"
+ },
+ "Edit": {
+  "ar": "تعديل",
+  "ru": "Редактировать",
+  "de": "Bearbeiten"
+ },
+ "Delete this question?": {
+  "ar": "هل تريد حذف هذا السؤال؟",
+  "ru": "Удалить этот вопрос?",
+  "de": "Diese Frage löschen?"
+ },
+ "Delete": {
+  "ar": "حذف",
+  "ru": "Удалить",
+  "de": "Löschen"
+ },
+ "Clinical cases": {
+  "ar": "الحالات السريرية",
+  "ru": "Клинические случаи",
+  "de": "Klinische Fälle"
+ },
+ "AI draft": {
+  "ar": "مسودة الذكاء الاصطناعي",
+  "ru": "Черновик ИИ",
+  "de": "KI-Entwurf"
+ },
+ "AI case draft": {
+  "ar": "مسودة حالة بالذكاء الاصطناعي",
+  "ru": "Черновик ИИ-кейса",
+  "de": "KI-Fallentwurf"
+ },
+ "Topic": {
+  "ar": "الموضوع",
+  "ru": "Тема",
+  "de": "Thema"
+ },
+ "Specialty": {
+  "ar": "التخصص",
+  "ru": "Специальность",
+  "de": "Fachgebiet"
+ },
+ "Drafts are grounded in retrieved sources and saved as pending review - never published automatically.": {
+  "ar": "تستند المسودات إلى المصادر المسترجعة وتُحفظ كـ بانتظار المراجعة - ولا تُنشر تلقائيًا أبدًا.",
+  "ru": "Черновики основаны на извлеченных источниках и сохраняются на проверке — они никогда не публикуются автоматически.",
+  "de": "Entwürfe basieren auf abgerufenen Quellen und werden als zur Prüfung gespeichert – niemals automatisch veröffentlicht."
+ },
+ "Working...": {
+  "ar": "جاري العمل...",
+  "ru": "Обработка...",
+  "de": "In Arbeit..."
+ },
+ "Generate": {
+  "ar": "توليد",
+  "ru": "Сгенерировать",
+  "de": "Generieren"
+ },
+ "Imported: tier {tier}, {kind}, {lang}, {chunks} chunks": {
+  "ar": "تم الاستيراد: المستوى {tier}، {kind}، {lang}، {chunks} أجزاء",
+  "ru": "Импортировано: уровень {tier}, {kind}, {lang}, фрагментов: {chunks}",
+  "de": "Importiert: Ebene {tier}, {kind}, {lang}, {chunks} Chunks"
+ },
+ "Duplicate document - skipped": {
+  "ar": "مستند مكرر - تم التخطي",
+  "ru": "Дубликат документа — пропущено",
+  "de": "Doppeltes Dokument - übersprungen"
+ },
+ "Upload knowledge document": {
+  "ar": "تحميل مستند معرفي",
+  "ru": "Загрузить документ базы знаний",
+  "de": "Wissensdokument hochladen"
+ },
+ "File (PDF, DOCX, TXT, MD)": {
+  "ar": "ملف (PDF, DOCX, TXT, MD)",
+  "ru": "Файл (PDF, DOCX, TXT, MD)",
+  "de": "Datei (PDF, DOCX, TXT, MD)"
+ },
+ "Title": {
+  "ar": "العنوان",
+  "ru": "Название",
+  "de": "Titel"
+ },
+ "Type": {
+  "ar": "النوع",
+  "ru": "Тип",
+  "de": "Typ"
+ },
+ "Authority tier (1 best)": {
+  "ar": "مستوى الموثوقية (1 هو الأفضل)",
+  "ru": "Уровень авторитетности (1 — лучший)",
+  "de": "Autoritätsebene (1 am besten)"
+ },
+ "Publisher": {
+  "ar": "الناشر",
+  "ru": "Издатель",
+  "de": "Herausgeber"
+ },
+ "Indexing...": {
+  "ar": "جاري الفهرسة...",
+  "ru": "Индексирование...",
+  "de": "Indizierung..."
+ },
+ "Upload & index": {
+  "ar": "تحميل وفهرسة",
+  "ru": "Загрузить и индексировать",
+  "de": "Hochladen & indizieren"
+ },
+ "Re-index missing embeddings": {
+  "ar": "إعادة فهرسة التضمينات المفقودة",
+  "ru": "Переиндексировать недостающие эмбеддинги",
+  "de": "Fehlende Embeddings neu indizieren"
+ },
+ "Import an official document by URL": {
+  "ar": "استيراد مستند رسمي عبر URL",
+  "ru": "Импортировать официальный документ по URL",
+  "de": "Offizielles Dokument über URL importieren"
+ },
+ "Guideline pages or PDFs from listed authoritative domains (AWMF, RKI, BfArM, Russian Ministry of Health, WHO, national ministries, ...). Authority tier and publisher type are assigned by the source registry, not by the language of the page.": {
+  "ar": "صفحات الإرشادات التوجيهية أو ملفات PDF من النطاقات الموثوقة المدرجة (AWMF, RKI, BfArM, Russian Ministry of Health, WHO، الوزارات الوطنية، ...). يتم تعيين مستوى الموثوقية ونوع الناشر بواسطة سجل المصدر، وليس لغة الصفحة.",
+  "ru": "Страницы руководств или PDF-файлы из перечисленных авторитетных доменов (AWMF, RKI, BfArM, Минздрав РФ, ВОЗ, национальные министерства и т. д.). Уровень авторитетности и тип издателя присваиваются реестром источников, а не языком страницы.",
+  "de": "Leitlinienseiten oder PDFs von aufgelisteten autorisierten Domains (AWMF, RKI, BfArM, Russisches Gesundheitsministerium, WHO, nationale Ministerien, ...). Die Autoritätsebene und der Herausgebertyp werden durch das Quellenregister zugewiesen, nicht durch die Sprache der Seite."
+ },
+ "auto": {
+  "ar": "تلقائي",
+  "ru": "авто",
+  "de": "automatisch"
+ },
+ "Import": {
+  "ar": "استيراد",
+  "ru": "Импортировать",
+  "de": "Importieren"
+ },
+ "Documents (": {
+  "ar": "المستندات (",
+  "ru": "Документы (",
+  "de": "Dokumente ("
+ },
+ "chars": {
+  "ar": "حرف",
+  "ru": "симв.",
+  "de": "Zeichen"
+ },
+ "Delete document and its chunks?": {
+  "ar": "هل تريد حذف المستند وأجزائه؟",
+  "ru": "Удалить документ и его фрагменты?",
+  "de": "Dokument und seine Chunks löschen?"
+ },
+ "Sources (": {
+  "ar": "المصادر (",
+  "ru": "Источники (",
+  "de": "Quellen ("
+ },
+ "Search title": {
+  "ar": "البحث في العنوان",
+  "ru": "Поиск по названию",
+  "de": "Titel suchen"
+ },
+ "PMID": {
+  "ar": "PMID",
+  "ru": "PMID",
+  "de": "PMID"
+ },
+ "Rejected": {
+  "ar": "مرفوض",
+  "ru": "Отклонено",
+  "de": "Abgelehnt"
+ },
+ "Manual subscription requests": {
+  "ar": "طلبات الاشتراك اليدوية",
+  "ru": "Запросы на подписку вручную",
+  "de": "Manuelle Abonnementsanfragen"
+ },
+ "all": {
+  "ar": "الكل",
+  "ru": "все",
+  "de": "alle"
+ },
+ "all plans": {
+  "ar": "جميع الخطط",
+  "ru": "все тарифы",
+  "de": "alle Tarife"
+ },
+ "PREMIUM": {
+  "ar": "PREMIUM",
+  "ru": "PREMIUM",
+  "de": "PREMIUM"
+ },
+ "User": {
+  "ar": "المستخدم",
+  "ru": "Пользователь",
+  "de": "Benutzer"
+ },
+ "Status": {
+  "ar": "الحالة",
+  "ru": "Статус",
+  "de": "Status"
+ },
+ "Requested": {
+  "ar": "تم الطلب",
+  "ru": "Запрошено",
+  "de": "Angefordert"
+ },
+ "Contact": {
+  "ar": "جهة الاتصال",
+  "ru": "Контакт",
+  "de": "Kontakt"
+ },
+ "Note": {
+  "ar": "ملاحظة",
+  "ru": "Примечание",
+  "de": "Notiz"
+ },
+ "Payment ref": {
+  "ar": "مرجع الدفع",
+  "ru": "Номер платежа",
+  "de": "Zahlungsreferenz"
+ },
+ "Contacted": {
+  "ar": "تم التواصل",
+  "ru": "Связались",
+  "de": "Kontaktiert"
+ },
+ "Payment pending": {
+  "ar": "الدفع معلق",
+  "ru": "Ожидает оплаты",
+  "de": "Zahlung ausstehend"
+ },
+ "Reject request - {who}": {
+  "ar": "رفض الطلب - {who}",
+  "ru": "Отклонить запрос - {who}",
+  "de": "Anfrage ablehnen - {who}"
+ },
+ "Reason (optional, shown only to admins)": {
+  "ar": "السبب (اختياري، يظهر للمشرفين فقط)",
+  "ru": "Причина (необязательно, видна только администраторам)",
+  "de": "Grund (optional, nur für Admins sichtbar)"
+ },
+ "Activate subscription - {who}": {
+  "ar": "تفعيل الاشتراك - {who}",
+  "ru": "Активировать подписку - {who}",
+  "de": "Abonnement aktivieren - {who}"
+ },
+ "Activated:": {
+  "ar": "تم التفعيل:",
+  "ru": "Активировано:",
+  "de": "Aktiviert:"
+ },
+ "until": {
+  "ar": "حتى",
+  "ru": "до",
+  "de": "bis"
+ },
+ "Close": {
+  "ar": "إغلاق",
+  "ru": "Закрыть",
+  "de": "Schließen"
+ },
+ "Expires on": {
+  "ar": "تنتهي الصلاحية في",
+  "ru": "Истекает",
+  "de": "Läuft ab am"
+ },
+ "Payment reference (optional)": {
+  "ar": "مرجع الدفع (اختياري)",
+  "ru": "Ссылка на платеж (необязательно)",
+  "de": "Zahlungsreferenz (optional)"
+ },
+ "Admin note (optional)": {
+  "ar": "ملاحظة المشرف (اختياري)",
+  "ru": "Примечание администратора (необязательно)",
+  "de": "Admin-Notiz (optional)"
+ },
+ "Activating...": {
+  "ar": "جاري التفعيل...",
+  "ru": "Активация...",
+  "de": "Wird aktiviert..."
+ },
+ "Confirm activation": {
+  "ar": "تأكيد التفعيل",
+  "ru": "Подтвердить активацию",
+  "de": "Aktivierung bestätigen"
+ },
+ "No contact channel is configured (MANUAL_BILLING_TELEGRAM_URL / _WHATSAPP_URL / _EMAIL): users cannot request a paid plan.": {
+  "ar": "لم يتم إعداد أي قناة اتصال (MANUAL_BILLING_TELEGRAM_URL / _WHATSAPP_URL / _EMAIL): لا يمكن للمستخدمين طلب خطة مدفوعة.",
+  "ru": "Каналы связи не настроены (MANUAL_BILLING_TELEGRAM_URL / _WHATSAPP_URL / _EMAIL): пользователи не могут запросить платный тариф.",
+  "de": "Kein Kontaktkanal konfiguriert (MANUAL_BILLING_TELEGRAM_URL / _WHATSAPP_URL / _EMAIL): Benutzer können keinen kostenpflichtigen Tarif anfordern."
+ },
+ "manual subscription request(s) awaiting review below.": {
+  "ar": "طلب (طلبات) اشتراك يدوي بانتظار المراجعة أدناه.",
+  "ru": "запросов на подписку вручную на проверке ниже.",
+  "de": "manuelle Abonnementanfrage(n) zur Prüfung unten."
+ },
+ "paid subscription(s) expire within 7 days.": {
+  "ar": "تنتهي صلاحية الاشتراك (الاشتراكات) المدفوعة خلال 7 أيام.",
+  "ru": "платных подписок истекают в течение 7 дней.",
+  "de": "kostenpflichtige Abonnements laufen innerhalb von 7 Tagen ab."
+ },
+ "Subscriptions": {
+  "ar": "الاشتراكات",
+  "ru": "Подписки",
+  "de": "Abonnements"
+ },
+ "none yet": {
+  "ar": "لا يوجد بعد",
+  "ru": "пока нет",
+  "de": "noch keine"
+ },
+ "Contact channels": {
+  "ar": "قنوات الاتصال",
+  "ru": "Каналы связи",
+  "de": "Kontaktkanäle"
+ },
+ "none configured": {
+  "ar": "لم يتم إعداد أي منها",
+  "ru": "не настроены",
+  "de": "keine konfiguriert"
+ },
+ "Users pay outside ANATOVA through these channels; approve the request below to activate the plan.": {
+  "ar": "يدفع المستخدمون خارج ANATOVA عبر هذه القنوات؛ اعتمد الطلب أدناه لتفعيل الخطة.",
+  "ru": "Пользователи оплачивают подписку вне ANATOVA через эти каналы; одобрите запрос ниже, чтобы активировать тариф.",
+  "de": "Benutzer zahlen außerhalb von ANATOVA über diese Kanäle; geben Sie die Anfrage unten frei, um den Tarif zu aktivieren."
+ },
+ "Content": {
+  "ar": "المحتوى",
+  "ru": "Контент",
+  "de": "Inhalt"
+ },
+ "Top searches": {
+  "ar": "أبرز عمليات البحث",
+  "ru": "Популярные запросы",
+  "de": "Häufigste Suchanfragen"
+ },
+ "Filter by action prefix, e.g. auth. or admin.": {
+  "ar": "تصفية حسب بادئة الإجراء، مثل auth. أو admin.",
+  "ru": "Фильтр по префиксу действия, например, auth. или admin.",
+  "de": "Nach Aktions-Präfix filtern, z. B. auth. oder admin."
+ },
+ "Time": {
+  "ar": "الوقت",
+  "ru": "Время",
+  "de": "Zeit"
+ },
+ "Action": {
+  "ar": "الإجراء",
+  "ru": "Действие",
+  "de": "Aktion"
+ },
+ "Entity": {
+  "ar": "الكيان",
+  "ru": "Сущность",
+  "de": "Entität"
+ },
+ "IP": {
+  "ar": "IP",
+  "ru": "IP",
+  "de": "IP"
+ },
+ "Details": {
+  "ar": "التفاصيل",
+  "ru": "Детали",
+  "de": "Details"
+ },
+ "No AI model is reachable: answers are extractive summaries of retrieved sources.": {
+  "ar": "لا يمكن الوصول إلى أي نموذج ذكاء اصطناعي: الإجابات عبارة عن ملخصات مستخرجة من المصادر المستردة.",
+  "ru": "Нет доступных моделей ИИ: ответы представляют собой выдержки из найденных источников.",
+  "de": "Kein KI-Modell ist erreichbar: Antworten sind extraktive Zusammenfassungen der abgerufenen Quellen."
+ },
+ "Providers": {
+  "ar": "المزودون",
+  "ru": "Провайдеры",
+  "de": "Anbieter"
+ },
+ "Refresh": {
+  "ar": "تحديث",
+  "ru": "Обновить",
+  "de": "Aktualisieren"
+ },
+ "Testing...": {
+  "ar": "جاري الاختبار...",
+  "ru": "Тестирование...",
+  "de": "Testen..."
+ },
+ "Live test per role": {
+  "ar": "اختبار مباشر حسب الدور",
+  "ru": "Живой тест по ролям",
+  "de": "Live-Test pro Rolle"
+ },
+ "Provider": {
+  "ar": "المزود",
+  "ru": "Провайдер",
+  "de": "Anbieter"
+ },
+ "Configured": {
+  "ar": "تم إعداده",
+  "ru": "Настроено",
+  "de": "Konfiguriert"
+ },
+ "Reachable": {
+  "ar": "يمكن الوصول إليه",
+  "ru": "Доступно",
+  "de": "Erreichbar"
+ },
+ "Models": {
+  "ar": "النماذج",
+  "ru": "Модели",
+  "de": "Modelle"
+ },
+ "yes": {
+  "ar": "نعم",
+  "ru": "да",
+  "de": "ja"
+ },
+ "no": {
+  "ar": "لا",
+  "ru": "нет",
+  "de": "nein"
+ },
+ "circuit open": {
+  "ar": "الدائرة مفتوحة",
+  "ru": "цепь разомкнута",
+  "de": "Circuit geöffnet"
+ },
+ "API keys are never displayed: only whether a provider is configured.": {
+  "ar": "لا يتم عرض مفاتيح API أبداً: يتم فقط عرض ما إذا كان المزود مهيأً أم لا.",
+  "ru": "API-ключи никогда не отображаются: только то, настроен ли провайдер.",
+  "de": "API-Schlüssel werden niemals angezeigt: nur, ob ein Anbieter konfiguriert ist."
+ },
+ "Model routing (fallback order)": {
+  "ar": "توجيه النموذج (ترتيب الاحتياط)",
+  "ru": "Маршрутизация моделей (резервный порядок)",
+  "de": "Modell-Routing (Fallback-Reihenfolge)"
+ },
+ "none": {
+  "ar": "لا شيء",
+  "ru": "нет",
+  "de": "keine"
+ },
+ "ms": {
+  "ar": "ملي ثانية",
+  "ru": "мс",
+  "de": "ms"
+ },
+ "Embeddings:": {
+  "ar": "التمثيلات (Embeddings):",
+  "ru": "Эмбеддинги:",
+  "de": "Embeddings:"
+ },
+ "The active embedding model is not multilingual, so cross-language retrieval (Arabic / German / Russian questions against sources in other languages) relies on query translation only. Use a multilingual model such as bge-m3, Gemini or OpenAI embeddings.": {
+  "ar": "نموذج التمثيل (embedding) النشط ليس متعدد اللغات، لذا يعتمد استرداد المعلومات عابر اللغات (الأسئلة باللغة العربية / الألمانية / الروسية مقابل المصادر بلغات أخرى) على ترجمة الاستعلام فقط. استخدم نموذجاً متعدد اللغات مثل bge-m3 أو Gemini أو تمثيلات OpenAI.",
+  "ru": "Активная модель эмбеддингов не является мультиязычной, поэтому межъязыковой поиск (вопросы на арабском / немецком / русском языках по источникам на других языках) опирается только на перевод запросов. Используйте мультиязычную модель, такую как bge-m3, Gemini или эмбеддинги OpenAI.",
+  "de": "Das aktive Embedding-Modell ist nicht mehrsprachig, daher basiert die sprachübergreifende Suche (arabische / deutsche / russische Fragen im Vergleich zu Quellen in anderen Sprachen) nur auf der Übersetzung der Suchanfrage. Verwenden Sie ein mehrsprachiges Modell wie bge-m3, Gemini oder OpenAI-Embeddings."
+ },
+ "Subject": {
+  "ar": "الموضوع",
+  "ru": "Предмет",
+  "de": "Fach"
+ },
+ "Question saved": {
+  "ar": "تم حفظ السؤال",
+  "ru": "Вопрос сохранен",
+  "de": "Frage gespeichert"
+ },
+ "Question added": {
+  "ar": "تمت إضافة السؤال",
+  "ru": "Вопрос добавлен",
+  "de": "Frage hinzugefügt"
+ },
+ "Edit question": {
+  "ar": "تعديل السؤال",
+  "ru": "Редактировать вопрос",
+  "de": "Frage bearbeiten"
+ },
+ "New question": {
+  "ar": "سؤال جديد",
+  "ru": "Новый вопрос",
+  "de": "Neue Frage"
+ },
+ "Question (at least 30 characters)": {
+  "ar": "السؤال (30 حرفاً على الأقل)",
+  "ru": "Вопрос (не менее 30 символов)",
+  "de": "Frage (mindestens 30 Zeichen)"
+ },
+ "Options (A-D required, E optional) - pick the correct one": {
+  "ar": "الخيارات (A-D مطلوبة، E اختياري) - اختر الخيار الصحيح",
+  "ru": "Варианты ответов (A-D обязательно, E необязательно) — выберите правильный",
+  "de": "Optionen (A-D erforderlich, E optional) – wählen Sie die richtige aus"
+ },
+ "correct {key}": {
+  "ar": "صحيح {key}",
+  "ru": "правильный {key}",
+  "de": "richtig {key}"
+ },
+ "option {key}": {
+  "ar": "الخيار {key}",
+  "ru": "вариант {key}",
+  "de": "Option {key}"
+ },
+ "Explanation (at least 40 characters; say why the others are wrong)": {
+  "ar": "الشرح (40 حرفاً على الأقل؛ اذكر سبب خطأ الخيارات الأخرى)",
+  "ru": "Пояснение (не менее 40 символов; укажите, почему остальные варианты неверны)",
+  "de": "Erklärung (mindestens 40 Zeichen; begründen Sie, warum die anderen falsch sind)"
+ },
+ "Language": {
+  "ar": "اللغة",
+  "ru": "Язык",
+  "de": "Sprache"
+ },
+ "Difficulty": {
+  "ar": "الصعوبة",
+  "ru": "Сложность",
+  "de": "Schwierigkeitsgrad"
+ },
+ "Save": {
+  "ar": "حفظ",
+  "ru": "Сохранить",
+  "de": "Speichern"
+ },
+ "{n} question(s) imported": {
+  "ar": "تم استيراد {n} سؤال",
+  "ru": "Импортировано вопросов: {n}",
+  "de": "{n} Frage(n) importiert"
+ },
+ "Import questions from Excel": {
+  "ar": "استيراد الأسئلة من Excel",
+  "ru": "Импорт вопросов из Excel",
+  "de": "Fragen aus Excel importieren"
+ },
+ "{n} question(s) imported as \"{status}\".": {
+  "ar": "تم استيراد {n} سؤال كـ \"{status}\".",
+  "ru": "Импортировано вопросов: {n} со статусом «{status}».",
+  "de": "{n} Frage(n) als \"{status}\" importiert."
+ },
+ "{n} row(s) with problems were skipped.": {
+  "ar": "تم تخطي {n} من الصفوف التي بها مشكلات.",
+  "ru": "Пропущено строк с ошибками: {n}.",
+  "de": "{n} Zeile(n) mit Problemen wurden übersprungen."
+ },
+ "Download the template and fill in one question per row. The \"{subjects}\" sheet lists the subjects you can use; the \"{instructions}\" sheet explains every column in English and Arabic.": {
+  "ar": "قم بتنزيل النموذج وتعبئة سؤال واحد في كل صف. تعرض ورقة \"{subjects}\" الموضوعات التي يمكنك استخدامها؛ وتشرح ورقة \"{instructions}\" كل عمود باللغتين الإنجليزية والعربية.",
+  "ru": "Скачайте шаблон и заполните по одному вопросу в каждой строке. На листе «{subjects}» перечислены доступные предметы, а на листе «{instructions}» даны пояснения к каждому столбцу на английском и арабском языках.",
+  "de": "Laden Sie die Vorlage herunter und tragen Sie eine Frage pro Zeile ein. Das Blatt \"{subjects}\" listet die Fächer auf, die Sie verwenden können; das Blatt \"{instructions}\" erklärt jede Spalte auf Englisch und Arabisch."
+ },
+ "Subjects": {
+  "ar": "الموضوعات",
+  "ru": "Предметы",
+  "de": "Fächer"
+ },
+ "Instructions": {
+  "ar": "التعليمات",
+  "ru": "Инструкции",
+  "de": "Anweisungen"
+ },
+ "Choose the file and press \"{button}\": every row is validated and nothing is saved yet.": {
+  "ar": "اختر الملف واضغط على \"{button}\": يتم التحقق من صحة كل صف ولم يتم حفظ أي شيء بعد.",
+  "ru": "Выберите файл и нажмите «{button}»: каждая строка будет проверена, на этом этапе ничего не сохраняется.",
+  "de": "Wählen Sie die Datei aus und drücken Sie \"{button}\": Jede Zeile wird validiert und es wird noch nichts gespeichert."
+ },
+ "Check file": {
+  "ar": "افحص الملف",
+  "ru": "Проверить файл",
+  "de": "Datei prüfen"
+ },
+ "Press \"{button}\" to save the valid rows. Duplicates and rows with problems are skipped.": {
+  "ar": "اضغط على \"{button}\" لحفظ الصفوف الصالحة. سيتم تخطي التكرارات والصفوف التي بها مشكلات.",
+  "ru": "Нажмите «{button}», чтобы сохранить корректные строки. Дубликаты и строки с ошибками будут пропущены.",
+  "de": "Drücken Sie \"{button}\", um die gültigen Zeilen zu speichern. Duplikate und Zeilen mit Problemen werden übersprungen."
+ },
+ "Download template (.xlsx)": {
+  "ar": "تنزيل النموذج (.xlsx)",
+  "ru": "Скачать шаблон (.xlsx)",
+  "de": "Vorlage herunterladen (.xlsx)"
+ },
+ "File (.xlsx or .csv)": {
+  "ar": "الملف (.xlsx أو .csv)",
+  "ru": "Файл (.xlsx или .csv)",
+  "de": "Datei (.xlsx oder .csv)"
+ },
+ "Save imported questions as": {
+  "ar": "حفظ الأسئلة المستوردة كـ",
+  "ru": "Сохранить импортированные вопросы как",
+  "de": "Importierte Fragen speichern als"
+ },
+ "approved (students see them now)": {
+  "ar": "معتمد (يراها الطلاب الآن)",
+  "ru": "одобрено (студенты видят их сейчас)",
+  "de": "freigegeben (Studierende sehen sie jetzt)"
+ },
+ "pending_review (I review them first)": {
+  "ar": "بانتظار المراجعة (أراجعها أولاً)",
+  "ru": "на проверке (сначала я их проверю)",
+  "de": "zur Prüfung (ich prüfe sie zuerst)"
+ },
+ "draft": {
+  "ar": "مسودة",
+  "ru": "черновик",
+  "de": "Entwurf"
+ },
+ "rows": {
+  "ar": "صفوف",
+  "ru": "строки",
+  "de": "Zeilen"
+ },
+ "ready": {
+  "ar": "جاهز",
+  "ru": "готово",
+  "de": "bereit"
+ },
+ "with problems": {
+  "ar": "بها مشكلات",
+  "ru": "с ошибками",
+  "de": "mit Problemen"
+ },
+ "only rows with problems or warnings": {
+  "ar": "الصفوف التي بها مشكلات أو تحذيرات فقط",
+  "ru": "только строки с ошибками или предупреждениями",
+  "de": "nur Zeilen mit Problemen oder Warnungen"
+ },
+ "Row": {
+  "ar": "الصف",
+  "ru": "Строка",
+  "de": "Zeile"
+ },
+ "Question": {
+  "ar": "السؤال",
+  "ru": "Вопрос",
+  "de": "Frage"
+ },
+ "Lang": {
+  "ar": "اللغة",
+  "ru": "Язык",
+  "de": "Sprache"
+ },
+ "Result": {
+  "ar": "النتيجة",
+  "ru": "Результат",
+  "de": "Ergebnis"
+ },
+ "ok": {
+  "ar": "موافق",
+  "ru": "ок",
+  "de": "OK"
+ },
+ "skipped": {
+  "ar": "تم تخطيه",
+  "ru": "пропущено",
+  "de": "übersprungen"
+ },
+ "Checking...": {
+  "ar": "جاري التحقق...",
+  "ru": "Проверка...",
+  "de": "Wird geprüft..."
+ },
+ "Importing...": {
+  "ar": "جاري الاستيراد...",
+  "ru": "Импорт...",
+  "de": "Wird importiert..."
+ },
+ "Generate questions with AI": {
+  "ar": "توليد أسئلة بالذكاء الاصطناعي",
+  "ru": "Сгенерировать вопросы с помощью ИИ",
+  "de": "Fragen mit KI generieren"
+ },
+ "{n} question(s) created as \"{status}\": they appear for students only after you approve them in the list below.": {
+  "ar": "تم إنشاء {n} سؤال كـ \"{status}\": ستظهر للطلاب فقط بعد اعتمادها من القائمة أدناه.",
+  "ru": "Создано вопросов: {n} со статусом «{status}». Студенты увидят их только после того, как вы одобрите их в списке ниже.",
+  "de": "{n} Frage(n) als „{status}“ erstellt: Sie erscheinen für Studierende erst, nachdem Sie sie in der Liste unten freigegeben haben."
+ },
+ "pending_review": {
+  "ar": "بانتظار المراجعة",
+  "ru": "на проверке",
+  "de": "zur Prüfung"
+ },
+ "{n} were rejected automatically.": {
+  "ar": "تم رفض {n} تلقائيًا.",
+  "ru": "{n} были отклонены автоматически.",
+  "de": "{n} wurden automatisch abgelehnt."
+ },
+ "Based on:": {
+  "ar": "بناءً على:",
+  "ru": "На основе:",
+  "de": "Basierend auf:"
+ },
+ "AI check:": {
+  "ar": "فحص الذكاء الاصطناعي:",
+  "ru": "Проверка ИИ:",
+  "de": "KI-Prüfung:"
+ },
+ "Generate more": {
+  "ar": "توليد المزيد",
+  "ru": "Сгенерировать еще",
+  "de": "Mehr generieren"
+ },
+ "From a topic": {
+  "ar": "من موضوع",
+  "ru": "По теме",
+  "de": "Aus einem Thema"
+ },
+ "From one source": {
+  "ar": "من مصدر واحد",
+  "ru": "Из одного источника",
+  "de": "Aus einer Quelle"
+ },
+ "Topic (searches the whole knowledge base)": {
+  "ar": "الموضوع (يبحث في قاعدة المعرفة بأكملها)",
+  "ru": "Тема (поиск по всей базе знаний)",
+  "de": "Thema (durchsucht die gesamte Wissensbasis)"
+ },
+ "e.g. management of diabetic ketoacidosis": {
+  "ar": "مثال: علاج الحماض الكيتوني السكري",
+  "ru": "например, лечение диабетического кетоацидоза",
+  "de": "z. B. Management der diabetischen Ketoazidose"
+ },
+ "Source (upload or import it first in \"Knowledge & sources\")": {
+  "ar": "المصدر (قم برَفعه أو استيراده أولاً في \"المعرفة والمصادر\")",
+  "ru": "Источник (сначала загрузите или импортируйте его в разделе «Знания и источники»)",
+  "de": "Quelle (zuerst unter „Wissen & Quellen“ hochladen oder importieren)"
+ },
+ "Search source title": {
+  "ar": "البحث في عنوان المصدر",
+  "ru": "Поиск по названию источника",
+  "de": "Quellentitel suchen"
+ },
+ "selected": {
+  "ar": "محدد",
+  "ru": "выбрано",
+  "de": "ausgewählt"
+ },
+ "change": {
+  "ar": "تغيير",
+  "ru": "изменить",
+  "de": "ändern"
+ },
+ "Language of the questions": {
+  "ar": "لغة الأسئلة",
+  "ru": "Язык вопросов",
+  "de": "Sprache der Fragen"
+ },
+ "How many (1-10)": {
+  "ar": "العدد (1-10)",
+  "ru": "Сколько (1-10)",
+  "de": "Wie viele (1-10)"
+ },
+ "Questions are written only from the retrieved source text, checked automatically (an independent AI answers each one blind and a reviewer checks it), linked to their source, and always saved for your review.": {
+  "ar": "تُكتب الأسئلة فقط من نص المصدر المسترجع، ويتم التحقق منها تلقائيًا (يجيب ذكاء اصطناعي مستقل على كل منها دون معرفة مسبقة ويتحقق منها مراجع)، وتُربط بمصدرها، وتُحفظ دائمًا لمراجعتك.",
+  "ru": "Вопросы составляются только на основе извлеченного текста источника, проверяются автоматически (независимый ИИ отвечает на каждый вслепую, а рецензент проверяет его), связываются с источником и всегда сохраняются для вашей проверки.",
+  "de": "Fragen werden ausschließlich aus dem abgerufenen Quelltext erstellt, automatisch geprüft (eine unabhängige KI beantwortet jede Frage blind und ein Prüfer kontrolliert sie), mit ihrer Quelle verknüpft und immer zur Prüfung für Sie gespeichert."
+ },
+ "Generating (can take a minute)...": {
+  "ar": "جاري التوليد (قد يستغرق ذلك دقيقة)...",
+  "ru": "Генерация (может занять минуту)...",
+  "de": "Wird generiert (kann eine Minute dauern)..."
+ },
+ "Delete subject \"{name}\" and its {topics} topic(s)? Its {questions} question(s) are kept but lose their subject.": {
+  "ar": "هل تريد حذف المادة \"{name}\" ومواضيعها الـ {topics}؟ سيتم الاحتفاظ بأسئلتها الـ {questions} ولكنها ستفقد مادتها.",
+  "ru": "Удалить предмет «{name}» и его темы ({topics})? Вопросы ({questions}) будут сохранены, но потеряют связь с предметом.",
+  "de": "Fach „{name}“ und seine {topics} Thema/Themen löschen? Die {questions} Frage(n) bleiben erhalten, verlieren jedoch ihr Fach."
+ },
+ "Subject deleted": {
+  "ar": "تم حذف المادة",
+  "ru": "Предмет удален",
+  "de": "Fach gelöscht"
+ },
+ "Delete topic \"{name}\"? Its {questions} question(s) are kept.": {
+  "ar": "هل تريد حذف الموضوع \"{name}\"؟ سيتم الاحتفاظ بأسئلته الـ {questions}.",
+  "ru": "Удалить тему «{name}»? Вопросы ({questions}) будут сохранены.",
+  "de": "Thema „{name}“ löschen? Die {questions} Frage(n) bleiben erhalten."
+ },
+ "Topic deleted": {
+  "ar": "تم حذف الموضوع",
+  "ru": "Тема удалена",
+  "de": "Thema gelöscht"
+ },
+ "Subjects group the question bank, the AI generator and the study plan; topics are the chapters inside a subject.": {
+  "ar": "تجمع المواد بنك الأسئلة، ومولد الذكاء الاصطناعي، وخطة الدراسة؛ بينما تمثل المواضيع الفصول داخل المادة.",
+  "ru": "Предметы объединяют банк вопросов, ИИ-генератор и учебный план; темы — это разделы внутри предмета.",
+  "de": "Fächer gruppieren die Fragenbank, den KI-Generator und den Lernplan; Themen sind die Kapitel innerhalb eines Fachs."
+ },
+ "+ New subject": {
+  "ar": "+ مادة جديدة",
+  "ru": "+ Новый предмет",
+  "de": "+ Neues Fach"
+ },
+ "topics": {
+  "ar": "مواضيع",
+  "ru": "темы",
+  "de": "Themen"
+ },
+ "questions": {
+  "ar": "أسئلة",
+  "ru": "вопросы",
+  "de": "Fragen"
+ },
+ "+ Add topic": {
+  "ar": "+ إضافة موضوع",
+  "ru": "+ Добавить тему",
+  "de": "+ Thema hinzufügen"
+ },
+ "New subject": {
+  "ar": "مادة جديدة",
+  "ru": "Новый предмет",
+  "de": "Neues Fach"
+ },
+ "Name (English)": {
+  "ar": "الاسم (بالإنجليزية)",
+  "ru": "Название (английский)",
+  "de": "Name (Englisch)"
+ },
+ "Short id (letters, numbers, dashes)": {
+  "ar": "المعرف القصير (أحرف، أرقام، شرطات)",
+  "ru": "Короткий ID (буквы, цифры, дефисы)",
+  "de": "Kurz-ID (Buchstaben, Zahlen, Bindestriche)"
+ },
+ "Name (": {
+  "ar": "الاسم (",
+  "ru": "Название (",
+  "de": "Name ("
+ },
+ "Description": {
+  "ar": "الوصف",
+  "ru": "Описание",
+  "de": "Beschreibung"
+ },
+ "Order in lists": {
+  "ar": "الترتيب في القوائم",
+  "ru": "Порядок в списках",
+  "de": "Reihenfolge in Listen"
+ },
+ "Edit topic - {name}": {
+  "ar": "تعديل الموضوع - {name}",
+  "ru": "Редактировать тему — {name}",
+  "de": "Thema bearbeiten - {name}"
+ },
+ "New topic - {name}": {
+  "ar": "موضوع جديد - {name}",
+  "ru": "Новая тема — {name}",
+  "de": "Neues Thema - {name}"
+ },
+ "Name": {
+  "ar": "الاسم",
+  "ru": "Название",
+  "de": "Name"
+ },
+ "Specialty (optional)": {
+  "ar": "التخصص (اختياري)",
+  "ru": "Специальность (необязательно)",
+  "de": "Fachgebiet (optional)"
+ },
+ "Description (optional)": {
+  "ar": "الوصف (اختياري)",
+  "ru": "Описание (необязательно)",
+  "de": "Beschreibung (optional)"
+ },
+ "Delete station \"{title}\" and its attempts?": {
+  "ar": "هل تريد حذف المحطة \"{title}\" ومحاولاتها؟",
+  "ru": "Удалить станцию \"{title}\" и ее попытки?",
+  "de": "Station \"{title}\" und ihre Versuche löschen?"
+ },
+ "A station = what the student reads at the door, a simulated patient (hidden facts revealed only when asked about), and the examiner's checklist.": {
+  "ar": "المحطة = ما يقرأه الطالب عند الباب، ومريض محاكى (حقائق مخفية لا تُكشف إلا عند السؤال عنها)، وقائمة التحقق الخاصة بالممتحن.",
+  "ru": "Станция = то, что студент читает у двери, симулированный пациент (скрытые факты, раскрываемые только при расспросе) и чек-лист экзаменатора.",
+  "de": "Eine Station = was der Student an der Tür liest, ein simulierter Patient (versteckte Fakten, die nur auf Nachfrage offenbart werden) und die Checkliste des Prüfers."
+ },
+ "+ New station": {
+  "ar": "+ محطة جديدة",
+  "ru": "+ Новая станция",
+  "de": "+ Neue Station"
+ },
+ "Station": {
+  "ar": "المحطة",
+  "ru": "Станция",
+  "de": "Station"
+ },
+ "status of {title}": {
+  "ar": "حالة {title}",
+  "ru": "статус {title}",
+  "de": "Status von {title}"
+ },
+ "AI OSCE station draft": {
+  "ar": "مسودة محطة OSCE بالذكاء الاصطناعي",
+  "ru": "Черновик ИИ-станции OSCE",
+  "de": "KI-OSCE-Stationsentwurf"
+ },
+ "e.g. chest pain, breaking bad news, knee examination": {
+  "ar": "مثال: ألم في الصدر، نقل الأخبار السيئة، فحص الركبة",
+  "ru": "например, боль в груди, сообщение плохих новостей, осмотр колена",
+  "de": "z. B. Brustschmerz, Überbringen schlechter Nachrichten, Knieuntersuchung"
+ },
+ "The draft opens in the editor, saved as pending_review: check the patient facts and the checklist before approving it.": {
+  "ar": "تفتح المسودة في المحرر، وتُحفظ كـ بانتظار المراجعة: تحقق من حقائق المريض وقائمة التحقق قبل اعتمادها.",
+  "ru": "Черновик откроется в редакторе и сохранится со статусом «на проверке»: проверьте факты о пациенте и чек-лист перед одобрением.",
+  "de": "Der Entwurf öffnet sich im Editor, gespeichert als zur Prüfung: Überprüfen Sie die Patientenfakten und die Checkliste, bevor Sie ihn freigeben."
+ },
+ "Writing the station (up to a minute)...": {
+  "ar": "جاري كتابة المحطة (حتى دقيقة واحدة)...",
+  "ru": "Создание станции (до одной минуты)...",
+  "de": "Station wird geschrieben (bis zu einer Minute)..."
+ },
+ "Station saved": {
+  "ar": "تم حفظ المحطة",
+  "ru": "Станция сохранена",
+  "de": "Station gespeichert"
+ },
+ "New OSCE station": {
+  "ar": "محطة OSCE جديدة",
+  "ru": "Новая станция OSCE",
+  "de": "Neue OSCE-Station"
+ },
+ "Minutes": {
+  "ar": "دقائق",
+  "ru": "Минуты",
+  "de": "Minuten"
+ },
+ "Instructions the student reads at the door": {
+  "ar": "التعليمات التي يقرأها الطالب عند الباب",
+  "ru": "Инструкции, которые студент читает у двери",
+  "de": "Anweisungen, die der Student an der Tür liest"
+ },
+ "Simulated patient (hidden from the student)": {
+  "ar": "المريض المحاكى (مخفي عن الطالب)",
+  "ru": "Симулированный пациент (скрыт от студента)",
+  "de": "Simulierter Patient (vor dem Studenten verborgen)"
+ },
+ "First sentence of the patient": {
+  "ar": "الجملة الأولى للمريض",
+  "ru": "Первая фраза пациента",
+  "de": "Erster Satz des Patienten"
+ },
+ "Reply to anything not covered below": {
+  "ar": "الرد على أي شيء غير مغطى أدناه",
+  "ru": "Ответ на любые вопросы, не описанные ниже",
+  "de": "Antwort auf alles, was unten nicht abgedeckt ist"
+ },
+ "Facts: the patient reveals a fact only when the student's question contains one of its keywords.": {
+  "ar": "الحقائق: يكشف المريض عن حقيقة فقط عندما يحتوي سؤال الطالب على إحدى كلماتها المفتاحية.",
+  "ru": "Факты: пациент раскрывает факт только тогда, когда вопрос студента содержит одно из ключевых слов.",
+  "de": "Fakten: Der Patient offenbart ein Faktum nur, wenn die Frage des Studenten eines seiner Schlüsselwörter enthält."
+ },
+ "Keywords (comma separated)": {
+  "ar": "الكلمات المفتاحية (مفصولة بفاصلة)",
+  "ru": "Ключевые слова (через запятую)",
+  "de": "Schlüsselwörter (kommagetrennt)"
+ },
+ "Patient's answer": {
+  "ar": "إجابة المريض",
+  "ru": "Ответ пациента",
+  "de": "Antwort des Patienten"
+ },
+ "fact {n} topic": {
+  "ar": "موضوع الحقيقة {n}",
+  "ru": "тема факта {n}",
+  "de": "Fakt {n} Thema"
+ },
+ "fact {n} keywords": {
+  "ar": "الكلمات المفتاحية للحقيقة {n}",
+  "ru": "ключевые слова факта {n}",
+  "de": "Fakt {n} Schlüsselwörter"
+ },
+ "fact {n} answer": {
+  "ar": "إجابة الحقيقة {n}",
+  "ru": "ответ факта {n}",
+  "de": "Fakt {n} Antwort"
+ },
+ "remove fact": {
+  "ar": "إزالة الحقيقة",
+  "ru": "удалить факт",
+  "de": "Fakt entfernen"
+ },
+ "+ Add fact": {
+  "ar": "+ إضافة حقيقة",
+  "ru": "+ Добавить факт",
+  "de": "+ Fakt hinzufügen"
+ },
+ "Examiner checklist": {
+  "ar": "قائمة التحقق للممتحن",
+  "ru": "Чек-лист экзаменатора",
+  "de": "Prüfer-Checkliste"
+ },
+ "An item is ticked when the student asked about its linked fact, or (without a link) when their words contain one of its keywords.": {
+  "ar": "يتم تحديد العنصر عندما يسأل الطالب عن الحقيقة المرتبطة به، أو (بدون ارتباط) عندما تحتوي كلماته على إحدى كلماته المفتاحية.",
+  "ru": "Пункт отмечается галочкой, когда студент спросил о связанном с ним факте или (при отсутствии связи), когда его слова содержат одно из ключевых слов.",
+  "de": "Ein Punkt wird abgehakt, wenn der Student nach dem verknüpften Fakt gefragt hat, oder (ohne Verknüpfung), wenn seine Worte eines der Schlüsselwörter enthalten."
+ },
+ "What the examiner ticks": {
+  "ar": "ما يحدده الممتحن",
+  "ru": "Что отмечает экзаменатор",
+  "de": "Was der Prüfer abhakt"
+ },
+ "Domain": {
+  "ar": "المجال",
+  "ru": "Домен",
+  "de": "Bereich"
+ },
+ "Points": {
+  "ar": "النقاط",
+  "ru": "Баллы",
+  "de": "Punkte"
+ },
+ "Linked fact / keywords": {
+  "ar": "الحقيقة المرتبطة / الكلمات المفتاحية",
+  "ru": "Связанный факт / ключевые слова",
+  "de": "Verknüpfter Fakt / Schlüsselwörter"
+ },
+ "Critical": {
+  "ar": "حرج",
+  "ru": "Критический",
+  "de": "Kritisch"
+ },
+ "item {n}": {
+  "ar": "العنصر {n}",
+  "ru": "пункт {n}",
+  "de": "Punkt {n}"
+ },
+ "item {n} fact": {
+  "ar": "حقيقة العنصر {n}",
+  "ru": "факт пункта {n}",
+  "de": "Punkt {n} Fakt"
+ },
+ "(keywords)": {
+  "ar": "(الكلمات المفتاحية)",
+  "ru": "(ключевые слова)",
+  "de": "(Schlüsselwörter)"
+ },
+ "comma = any of these words; | = and also one of these": {
+  "ar": "فاصلة = أي من هذه الكلمات؛ | = وأيضاً واحدة من هذه",
+  "ru": "запятая = любое из этих слов; | = а также одно из этих",
+  "de": "Komma = eines dieser Wörter; | = und auch eines von diesen"
+ },
+ "item {n} keywords": {
+  "ar": "الكلمات المفتاحية للعنصر {n}",
+  "ru": "ключевые слова пункта {n}",
+  "de": "Punkt {n} Schlüsselwörter"
+ },
+ "item {n} critical": {
+  "ar": "العنصر {n} حرج",
+  "ru": "пункт {n} критический",
+  "de": "Punkt {n} kritisch"
+ },
+ "remove item": {
+  "ar": "إزالة العنصر",
+  "ru": "удалить пункт",
+  "de": "Punkt entfernen"
+ },
+ "+ Add checklist item": {
+  "ar": "+ إضافة عنصر لقائمة التحقق",
+  "ru": "+ Добавить пункт чек-листа",
+  "de": "+ Checklistenpunkt hinzufügen"
+ },
+ "Common mistakes (one per line)": {
+  "ar": "الأخطاء الشائعة (خطأ واحد في كل سطر)",
+  "ru": "Типичные ошибки (по одной на строку)",
+  "de": "Häufige Fehler (einer pro Zeile)"
+ },
+ "Model approach (shown after the attempt)": {
+  "ar": "النهج النموذجي (يظهر بعد المحاولة)",
+  "ru": "Эталонный подход (показывается после попытки)",
+  "de": "Musterlösung (wird nach dem Versuch angezeigt)"
+ },
+ "Save station": {
+  "ar": "حفظ المحطة",
+  "ru": "Сохранить станцию",
+  "de": "Station speichern"
+ },
+ "validated": {
+  "ar": "تم التحقق منه",
+  "ru": "проверено",
+  "de": "validiert"
+ },
+ "approved": {
+  "ar": "معتمد",
+  "ru": "одобрено",
+  "de": "freigegeben"
+ },
+ "rejected": {
+  "ar": "مرفوض",
+  "ru": "отклонено",
+  "de": "abgelehnt"
+ },
+ "student": {
+  "ar": "طالب",
+  "ru": "студент",
+  "de": "Student"
+ },
+ "editor": {
+  "ar": "محرر",
+  "ru": "редактор",
+  "de": "Editor"
+ },
+ "admin": {
+  "ar": "مسؤول",
+  "ru": "администратор",
+  "de": "Admin"
+ },
+ "pending": {
+  "ar": "قيد الانتظار",
+  "ru": "в ожидании",
+  "de": "ausstehend"
+ },
+ "contacted": {
+  "ar": "تم الاتصال به",
+  "ru": "связались",
+  "de": "kontaktiert"
+ },
+ "payment_pending": {
+  "ar": "بانتظار الدفع",
+  "ru": "ожидает оплаты",
+  "de": "Zahlung ausstehend"
+ },
+ "cancelled": {
+  "ar": "ملغى",
+  "ru": "отменено",
+  "de": "storniert"
+ },
+ "guideline": {
+  "ar": "دليل إرشادي",
+  "ru": "руководство",
+  "de": "Leitlinie"
+ },
+ "systematic_review": {
+  "ar": "مراجعة منهجية",
+  "ru": "систематический обзор",
+  "de": "Systematische Übersichtsarbeit"
+ },
+ "rct": {
+  "ar": "تجربة عشوائية محكومة",
+  "ru": "РКИ",
+  "de": "RCT"
+ },
+ "textbook": {
+  "ar": "كتاب مرجعي",
+  "ru": "учебник",
+  "de": "Lehrbuch"
+ },
+ "educational": {
+  "ar": "تعليمي",
+  "ru": "образовательный",
+  "de": "Lehrmaterial"
+ },
+ "drug_label": {
+  "ar": "ملصق الدواء",
+  "ru": "инструкция к препарату",
+  "de": "Fachinformation"
+ },
+ "other": {
+  "ar": "آخر",
+  "ru": "другое",
+  "de": "Sonstiges"
+ },
+ "history": {
+  "ar": "التاريخ المرضي",
+  "ru": "сбор анамнеза",
+  "de": "Anamnese"
+ },
+ "examination": {
+  "ar": "الفحص",
+  "ru": "обследование",
+  "de": "Untersuchung"
+ },
+ "communication": {
+  "ar": "التواصل",
+  "ru": "коммуникация",
+  "de": "Kommunikation"
+ },
+ "counseling": {
+  "ar": "الاستشارة",
+  "ru": "консультирование",
+  "de": "Beratung"
+ },
+ "diagnosis": {
+  "ar": "التشخيص",
+  "ru": "диагностика",
+  "de": "Diagnose"
+ },
+ "emergency": {
+  "ar": "طوارئ",
+  "ru": "неотложная помощь",
+  "de": "Notfall"
+ },
+ "management": {
+  "ar": "التدبير العلاجي",
+  "ru": "тактика ведения",
+  "de": "Management"
+ },
+ "seed": {
+  "ar": "مدمج",
+  "ru": "встроенный",
+  "de": "integriert"
+ },
+ "ai": {
+  "ar": "ذكاء اصطناعي",
+  "ru": "ИИ",
+  "de": "KI"
+ },
+ "manual": {
+  "ar": "يدوي",
+  "ru": "вручную",
+  "de": "manuell"
+ },
+ "upload": {
+  "ar": "رفع",
+  "ru": "загрузить",
+  "de": "Hochladen"
+ },
+ "import": {
+  "ar": "مستورد",
+  "ru": "импортирован",
+  "de": "importiert"
+ },
+ "default": {
+  "ar": "افتراضي",
+  "ru": "по умолчанию",
+  "de": "Standard"
+ },
+ "simulated": {
+  "ar": "محاكى",
+  "ru": "симулированный",
+  "de": "simuliert"
+ },
+ "admin_manual": {
+  "ar": "دليل المسؤول",
+  "ru": "Руководство администратора",
+  "de": "Admin-Handbuch"
+ },
+ "web": {
+  "ar": "الويب",
+  "ru": "Веб",
+  "de": "Web"
+ },
+ "active (7d)": {
+  "ar": "نشط (7 أيام)",
+  "ru": "Активные (7 дн.)",
+  "de": "Aktiv (7 Tage)"
+ },
+ "new (7d)": {
+  "ar": "جديد (7 أيام)",
+  "ru": "Новые (7 дн.)",
+  "de": "Neu (7 Tage)"
+ },
+ "thumbs up": {
+  "ar": "إعجاب",
+  "ru": "Палец вверх",
+  "de": "Daumen hoch"
+ },
+ "thumbs down": {
+  "ar": "عدم إعجاب",
+  "ru": "Палец вниз",
+  "de": "Daumen runter"
+ },
+ "assistant messages": {
+  "ar": "رسائل المساعد",
+  "ru": "Сообщения ассистента",
+  "de": "Assistenten-Nachrichten"
+ },
+ "source verified messages": {
+  "ar": "رسائل موثقة المصادر",
+  "ru": "Сообщения с проверенными источниками",
+  "de": "Quellenverifizierte Nachrichten"
+ },
+ "question attempts": {
+  "ar": "محاولات الأسئلة",
+  "ru": "Попытки ответов",
+  "de": "Fragenversuche"
+ },
+ "question accuracy": {
+  "ar": "دقة الأسئلة",
+  "ru": "Точность ответов",
+  "de": "Fragengenauigkeit"
+ },
+ "research runs": {
+  "ar": "عمليات البحث",
+  "ru": "Запуски исследований",
+  "de": "Recherche-Durchläufe"
+ },
+ "case attempts": {
+  "ar": "محاولات الحالات",
+  "ru": "Попытки прохождения кейсов",
+  "de": "Fallversuche"
+ },
+ "osce attempts": {
+  "ar": "محاولات OSCE",
+  "ru": "Попытки OSCE",
+  "de": "OSCE-Versuche"
+ },
+ "citations": {
+  "ar": "الاستشهادات",
+  "ru": "Цитирования",
+  "de": "Zitate"
+ },
+ "questions by status": {
+  "ar": "الأسئلة حسب الحالة",
+  "ru": "Вопросы по статусу",
+  "de": "Fragen nach Status"
+ },
+ "cases": {
+  "ar": "الحالات",
+  "ru": "Кейсы",
+  "de": "Fälle"
+ },
+ "osce stations": {
+  "ar": "محطات OSCE",
+  "ru": "Станции OSCE",
+  "de": "OSCE-Stationen"
+ },
+ "sources": {
+  "ar": "المصادر",
+  "ru": "Источники",
+  "de": "Quellen"
+ },
+ "documents": {
+  "ar": "المستندات",
+  "ru": "Документы",
+  "de": "Dokumente"
+ },
+ "drugs": {
+  "ar": "الأدوية",
+  "ru": "Препараты",
+  "de": "Medikamente"
+ },
+ "active": {
+  "ar": "نشط",
+  "ru": "Активен",
+  "de": "Aktiv"
+ },
+ "expired": {
+  "ar": "منتهي الصلاحية",
+  "ru": "Истек",
+  "de": "Abgelaufen"
+ },
+ "canceled": {
+  "ar": "ملغي",
+  "ru": "Отменен",
+  "de": "Gekündigt"
+ },
+ "trialing": {
+  "ar": "قيد التجربة",
+  "ru": "Пробный период",
+  "de": "Testphase"
+ },
+ "past due": {
+  "ar": "متأخر السداد",
+  "ru": "Просрочен",
+  "de": "Überfällig"
+ },
+ "processing": {
+  "ar": "قيد المعالجة",
+  "ru": "В обработке",
+  "de": "In Bearbeitung"
+ },
+ "failed": {
+  "ar": "فشل",
+  "ru": "Ошибка",
+  "de": "Fehlgeschlagen"
+ },
+ "private": {
+  "ar": "خاص",
+  "ru": "Приватный",
+  "de": "Privat"
+ },
+ "public": {
+  "ar": "عام",
+  "ru": "Публичный",
+  "de": "Öffentlich"
+ },
+ "global": {
+  "ar": "عالمي",
+  "ru": "Глобальный",
+  "de": "Global"
+ },
+ "URL": {
+  "de": "URL"
+ },
+ "PRO": {
+  "de": "PRO",
+  "ar": "محترف"
+ },
+ "pubmed": {
+  "de": "PubMed"
+ },
+ "europepmc": {
+  "de": "Europe PMC"
+ },
+ "openalex": {
+  "de": "OpenAlex"
+ },
+ "who_iris": {
+  "de": "WHO IRIS",
+  "ar": "منظمة الصحة العالمية إيريس"
+ },
+ "trusted": {
+  "ar": "موثوق",
+  "ru": "доверенный",
+  "de": "Vertrauenswürdig"
+ },
+ "untrusted": {
+  "ar": "غير موثوق",
+  "ru": "недоверенный",
+  "de": "Unvertrauenswürdig"
+ },
+ "observational": {
+  "ar": "رصدية",
+  "ru": "наблюдательное",
+  "de": "Beobachtend"
+ },
+ "case_report": {
+  "ar": "تقرير حالة",
+  "ru": "отчёт о случае",
+  "de": "Fallbericht"
+ },
+ "review": {
+  "ar": "مراجعة",
+  "ru": "обзор",
+  "de": "Übersicht"
+ },
+ "meta_analysis": {
+  "ar": "تحليل تلوي",
+  "ru": "мета‑анализ",
+  "de": "Meta-Analyse"
+ },
+ "clinical_trial": {
+  "ar": "تجربة سريرية",
+  "ru": "клиническое испытание",
+  "de": "Klinische Studie"
+ },
+ "stripe": {
+  "ar": "سترايب",
+  "de": "Stripe"
+ },
+ "telegram": {
+  "ar": "تيليجرام",
+  "de": "Telegram"
+ },
+ "whatsapp": {
+  "ar": "واتساب",
+  "de": "WhatsApp"
+ }
+}

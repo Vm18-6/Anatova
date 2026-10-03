@@ -2,6 +2,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, t
 import { api, refreshSession, setAccessToken, setAuthLostHandler, setErrorTranslator } from '../api/client'
 import type { AuthResponse, Lang, Plan, User } from '../api/types'
 import { ar, de, en, ru, type Key } from '../i18n/dictionary'
+import { setTextLang } from '../i18n/adminTexts'
 import { labelFor } from '../i18n/labels'
 
 const dicts: Record<Lang, Partial<Record<Key, string>>> = { en, ar, ru, de }
@@ -38,6 +39,7 @@ export function UiProvider({ children }: { children: ReactNode }) {
     if (vars) for (const [name, v] of Object.entries(vars)) s = s.replaceAll(`{${name}}`, String(v))
     return s
   }, [lang])
+  setTextLang(lang)  // the admin console's texts read the language from here (see i18n/adminTexts.ts)
   const tr = useCallback((text: string) => labelFor(text, lang), [lang])
   useEffect(() => { setErrorTranslator(t, lang); return () => setErrorTranslator(null) }, [t, lang])
   const value = useMemo(() => ({ lang, setLang, t, tr, theme, setTheme, dir }), [lang, setLang, t, tr, theme, setTheme, dir])
