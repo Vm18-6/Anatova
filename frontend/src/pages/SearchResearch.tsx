@@ -52,10 +52,10 @@ export function EvidenceView({ r, showPipeline }: { r: ResearchResult; showPipel
       {showPipeline && (
         <div className="card"><h3>{t('research.pipeline')}</h3>
           <table className="tbl"><tbody>
-            <tr><td>Question analysis</td><td className="muted small">{r.plan.analyzer ?? 'heuristic'} {r.plan.english_query && `- "${r.plan.english_query}"`}</td></tr>
+            <tr><td>{t('search.pipeline.analysis')}</td><td className="muted small">{r.plan.analyzer ?? 'heuristic'} {r.plan.english_query && `- "${r.plan.english_query}"`}</td></tr>
             {r.plan.variants && r.plan.variants.length > 0 && <tr><td>{t('research.variants')}</td><td className="small">{r.plan.variants.map((v, i) => <div key={i} dir="auto"><Badge tone={v.purpose === 'original' ? 'brand' : ''}>{v.lang.toUpperCase()}</Badge> {v.text} {v.purpose === 'expansion' && <span className="tiny muted">({t('research.expanded')})</span>}</div>)}</td></tr>}
             {Object.entries(r.diagnostics.timings ?? {}).map(([k, v]) => <tr key={k}><td>{k}</td><td className="muted small">{v} ms</td></tr>)}
-            {r.diagnostics.retrieval && <tr><td>Retrieval</td><td className="muted small">{JSON.stringify(r.diagnostics.retrieval)}</td></tr>}
+            {r.diagnostics.retrieval && <tr><td>{t('search.pipeline.retrieval')}</td><td className="muted small">{JSON.stringify(r.diagnostics.retrieval)}</td></tr>}
           </tbody></table>
         </div>
       )}
@@ -113,7 +113,7 @@ function EvidencePage({ mode }: { mode: 'search' | 'research' }) {
       {s.busy && <div className="card stage mb"><Spinner /> {s.stage ? t(s.stage as Key) : t('common.loading')}</div>}
       {s.err && <Alert tone="error">{errorMessage(s.err)}</Alert>}
       <div className="grid" style={{ gridTemplateColumns: 'minmax(0,1fr) 260px', alignItems: 'start' }}>
-        <div>{s.result && <EvidenceView r={s.result} showPipeline={mode === 'research'} />}{!s.result && !s.busy && !s.err && <div className="empty card">{mode === 'search' ? 'Search guidelines, papers and reviews with an AI summary and inspectable citations.' : 'Ask a research question. ANATOVA searches, retrieves, ranks, compares, synthesises and cites - and shows the evidence it used.'}</div>}</div>
+        <div>{s.result && <EvidenceView r={s.result} showPipeline={mode === 'research'} />}{!s.result && !s.busy && !s.err && <div className="empty card">{mode === 'search' ? t('search.emptyHint') : t('research.emptyHint')}</div>}</div>
         <aside className="card tight"><h3 style={{ fontSize: '.95rem' }}>{t('search.history')}</h3>
           {s.history.length === 0 ? <p className="muted small">{t('common.empty')}</p> : <div className="col" style={{ gap: '.25rem' }}>{s.history.map((h) => <button key={h.id} className="btn sm ghost" style={{ justifyContent: 'flex-start', textAlign: 'start' }} onClick={() => { s.setQ(h.query); void s.open(h.run_id) }} dir="auto">{h.query.slice(0, 60)}</button>)}</div>}
           {s.result && <button className="btn sm mt" onClick={() => { void navigator.clipboard.writeText(s.result!.answer); toast(t('common.copied')) }}><Icon name="copy" size={14} /> {t('common.copy')}</button>}

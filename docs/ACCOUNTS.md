@@ -33,6 +33,25 @@ RS256 signature against Google's published keys (cached 1 h, refetched at most e
 
 Security headers: while `GOOGLE_CLIENT_ID` is set the page CSP additionally allows `https://accounts.google.com/gsi/` (script, frame, style, connect) and images from `*.googleusercontent.com`; the opener policy for app pages is relaxed to `same-origin-allow-popups` (Google's popup needs it). API responses keep `same-origin`.
 
+## E-mail confirmation
+
+A password sign-up gets an e-mail with a link (`/verify-email?token=...`) in the account's language (en/ar/ru/de). The token is signed with `SECRET_KEY`, expires after `EMAIL_VERIFY_HOURS` (48), is bound to the user **and** the address, and cannot be used as an access token. Google sign-ups are verified by Google and never get a mail. Sending happens after the response, so a slow or failing provider never breaks registration.
+
+* `POST /api/auth/verify-email {token}` (public), `POST /api/auth/resend-verification` (signed in; one per minute, five per hour).
+* The web app shows a reminder banner while the address is unconfirmed (when e-mail works) and a "check your inbox" screen when confirmation is **required**.
+* `REQUIRE_EMAIL_VERIFICATION=true` makes the server refuse everything except `/api/auth/*` with `403 email_not_verified` until confirmed. Administrators are exempt. Startup refuses this setting without working e-mail. It is `false` by default.
+
+### Providers
+Render's free plan **blocks outbound SMTP**, so use an HTTPS provider:
+
+| `EMAIL_PROVIDER` | Needs | Notes |
+|---|---|---|
+| `brevo` | `EMAIL_API_KEY`, `EMAIL_FROM` | free 300 mails/day; `EMAIL_FROM` must be a verified *sender* in Brevo (a single address is enough, no domain needed). Mail from a free address such as gmail.com may land in spam; a domain you own with SPF/DKIM is better |
+| `resend` | `EMAIL_API_KEY`, `EMAIL_FROM` | free tier; sending to arbitrary users needs a verified domain |
+| `smtp` | `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `EMAIL_FROM` | only where outbound SMTP is allowed |
+
+Roll-out: set the provider variables, register a real test account, check the mail arrives (and the spam folder), then set `REQUIRE_EMAIL_VERIFICATION=true`.
+
 ## Profile page
 
 Header (photo or initials, name, email, plan, level, verified / Google badges, completeness meter) and three tabs: **Personal** (name, level, university, specialty, country), **How I learn** (explanation preferences, below), **Goals** (exam, exam date, daily minutes). Settings holds language/theme/voice, connected accounts, password and sessions.
@@ -56,6 +75,6 @@ Migration `0008`: `users.google_sub` (unique), `users.password_set`, `users.emai
 
 ## Not included (on purpose, listed honestly)
 
-* No email verification for password sign-ups (the app has no mail sender yet), so `email_verified` is only ever true through Google.
+* Changing the e-mail address of an account is not possible yet, so there is no re-confirmation flow; there is also no password-reset-by-mail (an administrator issues reset links).
 * No Apple/Microsoft sign-in, no 2-factor authentication, no list of individual sessions, no account deletion/export screen. Each is a separate piece of work.
 * Google sign-in could not be exercised against Google itself without your client ID: the server side is tested with locally signed tokens and the browser side with a stand-in for Google's script. The first real sign-in is the final check.

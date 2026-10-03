@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState, type FormEvent } from 'react'
 import { api, errorMessage } from '../api/client'
 import type { Exam, Subject } from '../api/types'
 import { Alert, Badge, Bar, Loading, PageHeader, useAsync, useToast } from '../components/ui'
-import { useAuth, useT, useUi } from '../state/app'
+import { useAuth, useFmtDate, useT, useTr, useUi } from '../state/app'
 
 interface Task { id: string; day: string; kind: string; subject: string; title: string; minutes: number; target_count: number; done: boolean }
 interface Plan { id: string; exam_name: string; exam_date: string; start_date: string; hours_per_weekday: number; hours_per_weekend_day: number; subjects: string[]; weak_areas: string[]; summary: Record<string, unknown> & { revision_starts?: string }; tasks: Task[]; progress: { done: number; total: number } }
@@ -13,6 +13,8 @@ const isoWeek = (d: string) => { const x = new Date(d + 'T00:00:00'); const day 
 
 export default function StudyPlan() {
   const t = useT()
+  const tr = useTr()
+  const fmt = useFmtDate()
   const toast = useToast()
   const { lang } = useUi()
   const { user } = useAuth()
@@ -71,8 +73,8 @@ export default function StudyPlan() {
           {err && <Alert tone="error">{err}</Alert>}
           <label className="field">{t('plan.exam')}<input className="input" dir="auto" list="exam-names" value={examName} onChange={(e) => setExamName(e.target.value)} required minLength={2} disabled={editing} /><datalist id="exam-names">{exams.data?.items.map((x) => <option key={x.id} value={x.name} />)}</datalist></label>
           <label className="field">{t('plan.date')}<input className="input" type="date" min={today} value={examDate} onChange={(e) => setExamDate(e.target.value)} required /></label>
-          <div className="field"><span style={{ fontWeight: 600, fontSize: '.9rem' }}>{t('plan.subjects')}</span><div className="row">{names.map((n) => <button type="button" key={n} className={`btn sm ${chosen.includes(n) ? 'primary' : ''}`} aria-pressed={chosen.includes(n)} onClick={() => setChosen((c) => (c.includes(n) ? c.filter((x) => x !== n) : [...c, n]))}>{n}</button>)}</div></div>
-          <label className="field">{t('plan.weak')}<input className="input" dir="auto" value={weak} onChange={(e) => setWeak(e.target.value)} placeholder="Acid-base, ECG interpretation" /><span className="hint">Comma-separated</span></label>
+          <div className="field"><span style={{ fontWeight: 600, fontSize: '.9rem' }}>{t('plan.subjects')}</span><div className="row">{names.map((n) => <button type="button" key={n} className={`btn sm ${chosen.includes(n) ? 'primary' : ''}`} aria-pressed={chosen.includes(n)} onClick={() => setChosen((c) => (c.includes(n) ? c.filter((x) => x !== n) : [...c, n]))}>{tr(n)}</button>)}</div></div>
+          <label className="field">{t('plan.weak')}<input className="input" dir="auto" value={weak} onChange={(e) => setWeak(e.target.value)} placeholder={t('plan.weakPlaceholder')} /><span className="hint">{t('common.commaSeparated')}</span></label>
           <div className="grid g2"><label className="field">{t('plan.weekday')}<input className="input" type="number" min={0} max={14} step={0.5} value={wd} onChange={(e) => setWd(Number(e.target.value))} /></label><label className="field">{t('plan.weekend')}<input className="input" type="number" min={0} max={16} step={0.5} value={we} onChange={(e) => setWe(Number(e.target.value))} /></label></div>
           <div><button className="btn primary" disabled={busy || chosen.length === 0 || !examDate}>{editing ? t('plan.adjust') : t('plan.create')}</button></div>
         </form>
@@ -84,7 +86,7 @@ export default function StudyPlan() {
   const todayTasks = plan.tasks.filter((x) => x.day === today)
   return (
     <>
-      <PageHeader title={plan.exam_name} sub={`${new Date(plan.exam_date + 'T00:00:00').toLocaleDateString()} - ${plan.progress.done}/${plan.progress.total} ${t('plan.done')}`} actions={<><button className="btn" onClick={startEdit}>{t('plan.adjust')}</button><button className="btn danger" onClick={async () => { if (confirm(t('common.delete') + '?')) { await api.del(`/study-plan/${plan.id}`); reload() } }}>{t('common.delete')}</button></>} />
+      <PageHeader title={tr(plan.exam_name)} sub={`${fmt(plan.exam_date + 'T00:00:00')} - ${plan.progress.done}/${plan.progress.total} ${t('plan.done')}`} actions={<><button className="btn" onClick={startEdit}>{t('plan.adjust')}</button><button className="btn danger" onClick={async () => { if (confirm(t('common.delete') + '?')) { await api.del(`/study-plan/${plan.id}`); reload() } }}>{t('common.delete')}</button></>} />
       <Bar value={pctDone} />
       <div className="grid g2 mt mb">
         <div className="card"><h3>{t('dash.todayPlan')}</h3>
@@ -98,7 +100,7 @@ export default function StudyPlan() {
       <div className="col">{weeks.map(([wk, tasks], idx) => (
         <details key={wk} className="card tight" open={wk === curWeek}>
           <summary style={{ cursor: 'pointer', fontWeight: 650 }}>{t('plan.week', { n: idx + 1 })} - {wk} <span className="muted small">({tasks.filter((x) => x.done).length}/{tasks.filter((x) => x.kind !== 'rest').length})</span></summary>
-          <div className="table-wrap mt-s"><table className="tbl"><tbody>{tasks.map((tk) => <tr key={tk.id} style={tk.day === today ? { background: 'var(--brand-soft)' } : undefined}><td style={{ width: 96 }}>{new Date(tk.day + 'T00:00:00').toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' })}</td><td><TaskRow tk={tk} onToggle={() => void toggle(tk)} /></td></tr>)}</tbody></table></div>
+          <div className="table-wrap mt-s"><table className="tbl"><tbody>{tasks.map((tk) => <tr key={tk.id} style={tk.day === today ? { background: 'var(--brand-soft)' } : undefined}><td style={{ width: 96 }}>{fmt(tk.day + 'T00:00:00', { weekday: 'short', day: 'numeric', month: 'short' })}</td><td><TaskRow tk={tk} onToggle={() => void toggle(tk)} /></td></tr>)}</tbody></table></div>
         </details>))}
       </div>
     </>

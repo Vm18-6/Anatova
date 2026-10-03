@@ -3,13 +3,15 @@ from __future__ import annotations
 import secrets
 from datetime import timedelta
 
-from fastapi import APIRouter, Cookie, Depends, HTTPException, Request, Response
+import jwt
+from fastapi import APIRouter, BackgroundTasks, Cookie, Depends, HTTPException, Request, Response
 from pydantic import BaseModel, EmailStr, Field
 from sqlalchemy import select, update
 from sqlalchemy.orm import Session
 
 from app.core.config import settings
 from app.core.deps import audit, get_current_user
+from app.core.ratelimit import limiter
 from app.core.google import GoogleAuthError, GoogleIdentity, verify_google_id_token
 from app.core.security import (
     create_access_token,
@@ -23,6 +25,7 @@ from app.core.security import (
 from app.db.models import Profile, RefreshToken, Subscription, User
 from app.db.session import get_db
 from app.services import entitlements as ent
+from app.services import mailer, verification
 
 router = APIRouter(prefix="/auth", tags=["auth"])
 
@@ -50,6 +53,10 @@ class RefreshIn(BaseModel):
 class ChangePasswordIn(BaseModel):
     current_password: str = Field(default="", max_length=256)  # not needed to set a first password on an account created through Google
     new_password: str = Field(max_length=256)
+
+
+class VerifyEmailIn(BaseModel):
+    token: str = Field(min_length=20, max_length=2000)
 
 
 class GoogleIn(BaseModel):
@@ -103,7 +110,7 @@ def _issue_tokens(db: Session, user: User, request: Request, response: Response)
 
 
 @router.post("/register", status_code=201)
-def register(body: RegisterIn, request: Request, response: Response, db: Session = Depends(get_db)):
+def register(body: RegisterIn, request: Request, response: Response, background: BackgroundTasks, db: Session = Depends(get_db)):
     if not settings.ALLOW_REGISTRATION:
         raise HTTPException(403, "Registration is disabled")
     err = validate_password_strength(body.password)
@@ -119,6 +126,8 @@ def register(body: RegisterIn, request: Request, response: Response, db: Session
     db.add(Subscription(user_id=user.id, plan="FREE", status="active", source="default"))
     db.commit()
     audit(db, request, user.id, "auth.register", "user", user.id)
+    if mailer.configured():  # after the response: a slow or failing mail provider never delays or breaks sign-up
+        background.add_task(verification.send_verification, user.id, user.email, body.full_name.strip(), body.language)
     return _issue_tokens(db, user, request, response)
 
 
@@ -147,7 +156,40 @@ def login(body: LoginIn, request: Request, response: Response, db: Session = Dep
 @router.get("/config")
 def public_config():
     """What the sign-in screens need before anyone is logged in. The Google client ID is public by design."""
-    return {"google_client_id": settings.GOOGLE_CLIENT_ID, "registration_enabled": settings.ALLOW_REGISTRATION}
+    return {
+        "google_client_id": settings.GOOGLE_CLIENT_ID, "registration_enabled": settings.ALLOW_REGISTRATION,
+        "email_enabled": mailer.configured(), "email_verification_required": settings.REQUIRE_EMAIL_VERIFICATION and mailer.configured(),
+    }
+
+
+@router.post("/verify-email")
+def verify_email(body: VerifyEmailIn, request: Request, db: Session = Depends(get_db)):
+    """Open the link from the confirmation e-mail. Public on purpose (the link is opened from a mail client, possibly on another device)."""
+    try:
+        user_id, email = verification.read_token(body.token)
+    except jwt.PyJWTError:
+        raise HTTPException(400, "This confirmation link is invalid or has expired") from None
+    user = db.get(User, user_id)
+    if not user or user.email != email or not user.is_active:  # the address was changed or the account is gone: the link no longer proves anything
+        raise HTTPException(400, "This confirmation link is invalid or has expired")
+    if not user.email_verified:
+        user.email_verified = True
+        db.commit()
+        audit(db, request, user.id, "auth.email_verified", "user", user.id)
+    return {"ok": True, "email": user.email}
+
+
+@router.post("/resend-verification")
+def resend_verification(background: BackgroundTasks, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    if user.email_verified:
+        return {"sent": False, "already_verified": True}
+    if not mailer.configured():
+        raise HTTPException(503, "E-mail is not available right now")
+    if not limiter.allow(f"verify-min:{user.id}", 1, 60)[0] or not limiter.allow(f"verify-hour:{user.id}", 5, 3600)[0]:
+        raise HTTPException(429, "A confirmation e-mail was sent recently. Please wait a minute before asking for another.", headers={"Retry-After": "60"})
+    p = db.get(Profile, user.id)
+    background.add_task(verification.send_verification, user.id, user.email, p.full_name if p else "", p.language if p else "en")
+    return {"sent": True}
 
 
 def _identity(credential: str) -> GoogleIdentity:

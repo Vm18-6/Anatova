@@ -25,7 +25,7 @@ function ProfileHeader({ user, ex }: { user: User; ex: ExplainValue }) {
         <div className="row" style={{ gap: '.4rem' }}>
           <Badge tone="brand">{user.entitlements.plan}</Badge>
           <Badge>{t(`level.${p.level}` as Key)}</Badge>
-          {user.role === 'admin' && <Badge tone="warn">admin</Badge>}
+          {user.role === 'admin' && <Badge tone="warn">{t('profile.adminBadge')}</Badge>}
           {user.auth.email_verified && <Badge tone="ok">{t('profile.verified')}</Badge>}
           {user.auth.google_linked && <Badge tone="blue">Google</Badge>}
         </div>

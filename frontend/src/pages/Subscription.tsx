@@ -3,7 +3,7 @@ import { api, errorMessage } from '../api/client'
 import type { Entitlements, Plan } from '../api/types'
 import { Alert, Badge, Bar, Icon, Loading, Modal, PageHeader, useAsync } from '../components/ui'
 import type { Key } from '../i18n/dictionary'
-import { useAuth, useT } from '../state/app'
+import { useAuth, useFmtDate, useT } from '../state/app'
 
 interface PlanInfo { plan: Plan; price: string; tagline: string; highlights: string[]; features: { key: string; label: string }[] }
 // Billing is manual only: the user requests a plan, pays the admin outside ANATOVA and an admin activates it for N days.
@@ -16,10 +16,17 @@ interface Data {
   manual_billing: ManualBillingConfig; manual_request: ManualRequest | null
 }
 const RANK: Record<Plan, number> = { FREE: 0, PRO: 1, PREMIUM: 2 }
-const fmtDate = (iso: string | null) => (iso ? new Date(iso).toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' }) : '')
+// What each plan includes, shown in the interface language (the server's English texts are only used by API clients).
+const HIGHLIGHTS: Record<Plan, Key[]> = {
+  FREE: ['feature.chat', 'feature.chat_history', 'hl.language'],
+  PRO: ['hl.everythingFree', 'hl.searchResearch', 'hl.cited', 'hl.examsBanks', 'hl.live'],
+  PREMIUM: ['hl.everythingPro', 'feature.advanced_ai', 'hl.mcq', 'feature.cases', 'hl.osce', 'hl.cards', 'hl.study', 'hl.anatomy'],
+}
 
 export default function Subscription() {
   const t = useT()
+  const fmtLong = useFmtDate()
+  const fmtDate = (iso: string | null) => (iso ? fmtLong(iso, { year: 'numeric', month: 'long', day: 'numeric' }) : '')
   const { reload, user } = useAuth()
   const { data, loading, error, reload: refetch } = useAsync(() => api.get<Data>('/subscription'), [])
   const [busy, setBusy] = useState<string | null>(null)
@@ -80,7 +87,7 @@ export default function Subscription() {
       {err && <Alert tone="error">{err}</Alert>}
 
       {paid && (
-        <div className="card mt" aria-label="billing status">
+        <div className="card mt" aria-label={t('a11y.billing')}>
           <div className="row"><h3 style={{ margin: 0 }}>{b.plan}</h3><Badge tone={statusTone}>{statusText}</Badge></div>
           {b.expires_at && <p className="muted mt-s" style={{ margin: 0 }}><Icon name="calendar" size={14} /> {t(b.status === 'active' ? 'sub.activeUntil' : 'sub.endedOn', { date: fmtDate(b.expires_at) })}</p>}
           {b.status === 'active' && b.expires_at && <p className="tiny muted" style={{ margin: '.4rem 0 0' }}>{t('sub.renewManual')}</p>}
@@ -95,8 +102,8 @@ export default function Subscription() {
             <div key={p.plan} className={`card plan-card ${isCurrent ? 'current' : ''}`}>
               <div className="row between"><h2 style={{ margin: 0 }}>{p.plan}</h2>{isCurrent && <Badge tone="brand">{t('sub.current')}</Badge>}</div>
               {p.price && <div><span className="price">{p.price}</span> <span className="muted">{t('sub.perMonth')}</span></div>}
-              <p className="muted small">{p.tagline}</p>
-              <ul className="small">{p.highlights.map((h) => <li key={h}>{h}</li>)}</ul>
+              <p className="muted small">{t(`plan.${p.plan}.tagline` as Key)}</p>
+              <ul className="small">{HIGHLIGHTS[p.plan].map((h) => <li key={h}>{t(h)}</li>)}</ul>
               <div style={{ marginTop: 'auto' }}>
                 {isCurrent ? <button className="btn" disabled>{t('sub.current')}</button>
                   : p.plan === 'FREE' ? null
@@ -112,11 +119,11 @@ export default function Subscription() {
 
       <div className="grid g2" style={{ alignItems: 'start' }}>
         <div className="card"><h3>{t('sub.usage')}</h3>
-          <div className="col" style={{ gap: '.7rem' }}>{Object.entries(data.current.quotas).map(([k, q]) => <div key={k}><div className="row between small"><span>{k.replaceAll('_', ' ')}</span><Badge>{q.used}/{q.limit ?? '∞'}</Badge></div>{q.limit ? <Bar value={q.used / q.limit} tone={q.used / q.limit > 0.85 ? 'bad' : ''} /> : null}</div>)}</div>
+          <div className="col" style={{ gap: '.7rem' }}>{Object.entries(data.current.quotas).map(([k, q]) => <div key={k}><div className="row between small"><span>{t(`quota.${k}` as Key)}</span><Badge>{q.used}/{q.limit ?? '∞'}</Badge></div>{q.limit ? <Bar value={q.used / q.limit} tone={q.used / q.limit > 0.85 ? 'bad' : ''} /> : null}</div>)}</div>
         </div>
         <div className="card"><h3>{t('nav.subscription')}</h3>
-          <ul className="checklist small">{data.plans.find((p) => p.plan === 'PREMIUM')?.features.map((f) => { const on = data.current.features.includes(f.key); return <li key={f.key}><span style={{ color: on ? 'var(--ok)' : 'var(--muted)' }}><Icon name={on ? 'check' : 'lock'} size={15} /></span>{f.label}</li> })}</ul>
-          {data.planned_features.length > 0 && <><h4 className="mt">{t('sub.planned')}</h4><div className="row">{data.planned_features.map((f) => <Badge key={f}>{f}</Badge>)}</div></>}
+          <ul className="checklist small">{data.plans.find((p) => p.plan === 'PREMIUM')?.features.map((f) => { const on = data.current.features.includes(f.key); return <li key={f.key}><span style={{ color: on ? 'var(--ok)' : 'var(--muted)' }}><Icon name={on ? 'check' : 'lock'} size={15} /></span>{t(`feature.${f.key}` as Key)}</li> })}</ul>
+          {data.planned_features.length > 0 && <><h4 className="mt">{t('sub.planned')}</h4><div className="row">{data.planned_features.map((f) => <Badge key={f}>{t(`feature.${f}` as Key)}</Badge>)}</div></>}
         </div>
       </div>
 

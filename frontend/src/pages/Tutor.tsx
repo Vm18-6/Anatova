@@ -1,30 +1,17 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { ApiError, api, errorMessage, stream, type StreamEvent } from '../api/client'
-import type { AnswerMode, Message, Source } from '../api/types'
+import type { Message, Source } from '../api/types'
 import { INTENT_TO_MODE, loadPrefs, prefsBody, savePrefs, type AnswerPrefs } from '../api/answerPrefs'
 import { AnswerOptions } from '../components/AnswerOptions'
 import { Markdown } from '../components/Markdown'
 import { SourceList, scrollToSource } from '../components/Sources'
 import { Alert, Badge, Icon, Spinner, useToast } from '../components/ui'
 import { useAuth, useT, useUi } from '../state/app'
+import { EXAMPLES, MODE_EXAMPLES } from '../i18n/examples'
 import type { Key } from '../i18n/dictionary'
 
 interface Live { text: string; stage: Key | ''; sources: Source[]; intent?: string }
-const EXAMPLES = ['What is the first-line treatment for anaphylaxis?', 'Explain the pathophysiology of diabetic ketoacidosis', 'Compare CURB-65 and PSI for pneumonia severity', 'ما هي أسباب التهاب البنكرياس الحاد؟']
-
-const MODE_EXAMPLES: Partial<Record<AnswerMode, string[]>> = {
-  disease: ['Heart failure', 'Rheumatoid arthritis', 'Diabetic ketoacidosis'],
-  pharmacology: ['Amiodarone: mechanism, adverse effects and interactions', 'Antibiotics active against Pseudomonas'],
-  clinical_case: ['A 58-year-old man presents with crushing chest pain radiating to the left arm and sweating for 40 minutes.'],
-  emergency: ['Management of anaphylaxis', 'ABCDE assessment of an unresponsive patient'],
-  oral_exam: ['Nephrotic syndrome', 'Thyrotoxicosis'],
-  osce: ['Chest pain history-taking station with a marking checklist'],
-  lab_interpretation: ['Hb 9.1 g/dL, MCV 68 fL, ferritin 6 ng/mL'],
-  evidence_based_medicine: ['SGLT2 inhibitors in heart failure: what do the trials show?'],
-  mind_map: ['Heart failure', 'Classes of antihypertensives'],
-  active_recall: ['10 MCQs on cardiology', 'Flashcards on the cranial nerves'],
-}
 
 function speak(text: string, lang: string) {
   if (!('speechSynthesis' in window)) return
@@ -62,7 +49,7 @@ export default function Tutor() {
     if (!id) { setMessages([]); return }
     void api.get<{ messages: Message[] }>(`/conversations/${id}`).then((c) => setMessages(c.messages)).catch((e) => setErr(errorMessage(e)))
   }, [id])
-  useEffect(() => { const a = params.get('ask'); if (a && !id) setInput(`Give me a high-yield overview of ${a.slice(0, 120)}`) }, [])  // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { const a = params.get('ask'); if (a && !id) setInput(t('chat.overviewPrompt', { topic: a.slice(0, 120) })) }, [])  // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { bottom.current?.scrollIntoView({ behavior: 'smooth', block: 'end' }) }, [messages, live?.text])
 
   const handle = useCallback((ev: StreamEvent, ctx: { tmpUser?: string }) => {
@@ -114,7 +101,7 @@ export default function Tutor() {
   const dictate = () => {
     const W = window as unknown as { SpeechRecognition?: new () => SR; webkitSpeechRecognition?: new () => SR }
     const Ctor = W.SpeechRecognition ?? W.webkitSpeechRecognition
-    if (!Ctor) { toast('Speech recognition is not supported in this browser'); return }
+    if (!Ctor) { toast(t('chat.speechUnsupported')); return }
     if (listening) { rec.current?.stop(); return }
     const r = new Ctor(); r.lang = { en: 'en-US', ar: 'ar-SA', ru: 'ru-RU', de: 'de-DE' }[lang] ?? 'en-US'; r.interimResults = false
     r.onresult = (e) => setInput((v) => `${v} ${e.results[0][0].transcript}`.trim()); r.onend = () => setListening(false)
@@ -135,7 +122,7 @@ export default function Tutor() {
             <div className="logo" style={{ margin: '0 auto 1rem' }}><Icon name="stetho" size={20} /></div>
             <h2>{t('app.tagline')}</h2><p className="muted small">{t('chat.disclaimer')}</p>
             <div className="muted small mb">{t('chat.examples')}</div>
-            <div className="col">{(MODE_EXAMPLES[prefs.mode] ?? EXAMPLES).map((x) => <button key={x} className="btn" onClick={() => void send(x)} dir="auto">{x}</button>)}</div>
+            <div className="col">{(MODE_EXAMPLES[lang][prefs.mode] ?? EXAMPLES[lang]).map((x) => <button key={x} className="btn" onClick={() => void send(x)} dir="auto">{x}</button>)}</div>
           </div>
         )}
         {messages.map((m) => (

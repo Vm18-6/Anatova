@@ -2,8 +2,9 @@ import { useState, type FormEvent } from 'react'
 import { api, errorMessage } from '../api/client'
 import type { Source } from '../api/types'
 import { SourceCard } from '../components/Sources'
-import { Alert, Badge, Empty, Loading, PageHeader, useAsync, useToast } from '../components/ui'
-import { useT } from '../state/app'
+import { Alert, Badge, Empty, EnglishOnlyNote, Loading, PageHeader, useAsync, useToast } from '../components/ui'
+import type { Key } from '../i18n/dictionary'
+import { useT, useTr } from '../state/app'
 
 interface DrugRow { id: string; generic_name: string; brand_names: string[]; drug_class: string; has_dosing: boolean; status: string }
 interface Drug extends DrugRow {
@@ -15,6 +16,7 @@ const Section = ({ title, items }: { title: string; items: string[] }) => items.
 
 export default function Drugs() {
   const t = useT()
+  const tr = useTr()
   const toast = useToast()
   const [q, setQ] = useState('')
   const [term, setTerm] = useState('')
@@ -28,7 +30,7 @@ export default function Drugs() {
     setImporting(true)
     try {
       const r = await api.post<{ drug: Drug; imported: boolean; note?: string }>('/drugs/import', undefined, { name: q.trim() })
-      toast(r.note ?? 'Imported'); setTerm(q.trim()); setSel(r.drug.id); list.reload()
+      toast(r.note ?? t('drug.imported')); setTerm(q.trim()); setSel(r.drug.id); list.reload()
     } catch (e) { toast(errorMessage(e)) } finally { setImporting(false) }
   }
   const d = detail.data
@@ -41,7 +43,7 @@ export default function Drugs() {
           <form className="row" style={{ flexWrap: 'nowrap' }} onSubmit={submit}><input className="input" dir="auto" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t('drugs.search')} /><button className="btn primary">{t('common.search')}</button></form>
           {list.loading && !list.data ? <Loading /> : !list.data?.items.length ? (
             <div className="col"><Empty />{q.trim().length >= 3 && <button className="btn" onClick={() => void doImport()} disabled={importing}>{importing ? t('common.loading') : t('drugs.import')}</button>}</div>
-          ) : <div className="col" style={{ gap: '.2rem' }}>{list.data.items.map((x) => <button key={x.id} className={`nav-link ${sel === x.id ? 'active' : ''}`} style={{ border: 0, background: sel === x.id ? undefined : 'transparent', cursor: 'pointer', textAlign: 'start' }} onClick={() => setSel(x.id)}><span className="grow"><strong style={{ textTransform: 'capitalize' }}>{x.generic_name}</strong><div className="tiny muted">{x.drug_class}</div></span>{x.status === 'imported' && <Badge tone="blue">FDA</Badge>}</button>)}</div>}
+          ) : <div className="col" style={{ gap: '.2rem' }}>{list.data.items.map((x) => <button key={x.id} className={`nav-link ${sel === x.id ? 'active' : ''}`} style={{ border: 0, background: sel === x.id ? undefined : 'transparent', cursor: 'pointer', textAlign: 'start' }} onClick={() => setSel(x.id)}><span className="grow"><strong style={{ textTransform: 'capitalize' }}>{tr(x.generic_name)}</strong><div className="tiny muted">{tr(x.drug_class)}</div></span>{x.status === 'imported' && <Badge tone="blue">FDA</Badge>}</button>)}</div>}
           {list.data && list.data.items.length > 0 && q.trim().length >= 3 && <button className="btn sm" onClick={() => void doImport()} disabled={importing}>{t('drugs.import')}</button>}
         </div>
         <div>
@@ -50,16 +52,17 @@ export default function Drugs() {
           {detail.error && <Alert tone="error">{detail.error}</Alert>}
           {d && (
             <div className="card">
-              <div className="row between"><h2 style={{ margin: 0, textTransform: 'capitalize' }}>{d.generic_name}</h2><Badge tone={d.status === 'approved' ? 'ok' : 'blue'}>{d.status === 'approved' ? 'curated' : 'FDA label'}</Badge></div>
-              <div className="row mt-s">{d.brand_names.map((b) => <Badge key={b}>{b}</Badge>)}{d.drug_class && <Badge tone="brand">{d.drug_class}</Badge>}</div>
-              {d.mechanism && <><h4 className="mt">Mechanism</h4><p dir="auto" style={{ margin: 0 }}>{d.mechanism.slice(0, 900)}</p></>}
-              <Section title="Indications" items={d.indications} />
-              <Section title="Contraindications" items={d.contraindications} />
-              <Section title="Adverse effects" items={d.adverse_effects} />
-              <Section title="Interactions" items={d.interactions} />
-              <Section title="Monitoring" items={d.monitoring} />
-              {Object.keys(d.special_populations).length > 0 && <div className="mt"><h4>Special populations</h4>{Object.entries(d.special_populations).map(([k, v]) => <p key={k} className="small" dir="auto"><strong style={{ textTransform: 'capitalize' }}>{k}: </strong>{v.length > 500 ? `${v.slice(0, 500)}...` : v}</p>)}</div>}
-              <div className="mt"><h4>Dosing</h4><Alert tone="warn">{d.dosing_note}</Alert>
+              <EnglishOnlyNote />
+              <div className="row between"><h2 style={{ margin: 0, textTransform: 'capitalize' }}>{tr(d.generic_name)}</h2><Badge tone={d.status === 'approved' ? 'ok' : 'blue'}>{d.status === 'approved' ? t('drug.curated') : t('drug.fdaLabel')}</Badge></div>
+              <div className="row mt-s">{d.brand_names.map((b) => <Badge key={b}>{b}</Badge>)}{d.drug_class && <Badge tone="brand">{tr(d.drug_class)}</Badge>}</div>
+              {d.mechanism && <><h4 className="mt">{t('drug.mechanism')}</h4><p dir="auto" style={{ margin: 0 }}>{d.mechanism.slice(0, 900)}</p></>}
+              <Section title={t('drug.indications')} items={d.indications} />
+              <Section title={t('drug.contraindications')} items={d.contraindications} />
+              <Section title={t('drug.adverse')} items={d.adverse_effects} />
+              <Section title={t('drug.interactions')} items={d.interactions} />
+              <Section title={t('drug.monitoring')} items={d.monitoring} />
+              {Object.keys(d.special_populations).length > 0 && <div className="mt"><h4>{t('drug.special')}</h4>{Object.entries(d.special_populations).map(([k, v]) => <p key={k} className="small" dir="auto"><strong>{['cardiac', 'children', 'elderly', 'hepatic', 'pregnancy', 'renal'].includes(k) ? t(`drug.pop.${k}` as Key) : k}: </strong>{v.length > 500 ? `${v.slice(0, 500)}...` : v}</p>)}</div>}
+              <div className="mt"><h4>{t('drug.dosing')}</h4><Alert tone="warn">{d.dosing.length ? t('drug.dosingQuoted') : t('drugs.dosingNote')}</Alert>
                 {d.dosing.map((x, i) => <div key={i} className="source mt-s"><div dir="auto">{x.text.length > 900 ? `${x.text.slice(0, 900)}...` : x.text}</div>{x.population && <div className="tiny muted">{x.population}</div>}</div>)}
               </div>
               {d.references.length > 0 && <div className="mt"><h4>{t('common.sources')}</h4><div className="sources-panel">{d.references.map((s) => <SourceCard key={s.id} s={s} id={`drug-${s.id}`} />)}</div></div>}

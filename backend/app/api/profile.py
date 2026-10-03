@@ -147,22 +147,22 @@ def recommendations(user: User = Depends(feature_required("personalization")), d
     dash = prog.dashboard(db, user.id, days=30)
     recs = []
     if dash["totals"]["cards_due"]:
-        recs.append({"kind": "flashcards", "priority": 1, "title": f"Review {dash['totals']['cards_due']} due flashcards", "reason": "Spaced repetition works best when reviews are on time."})
+        recs.append({"kind": "flashcards", "priority": 1, "title": f"Review {dash['totals']['cards_due']} due flashcards", "reason": "Spaced repetition works best when reviews are on time.", "code": "flashcards_due", "params": {"n": dash["totals"]["cards_due"]}})
     for t in dash["weak_topics"][:3]:
-        recs.append({"kind": "questions", "priority": 2, "title": f"Practice {t['name']}", "reason": f"Accuracy is {round(t['accuracy'] * 100)}% over {t['answered']} questions.", "topic_id": t["topic_id"]})
+        recs.append({"kind": "questions", "priority": 2, "title": f"Practice {t['name']}", "reason": f"Accuracy is {round(t['accuracy'] * 100)}% over {t['answered']} questions.", "topic_id": t["topic_id"], "code": "practice_topic", "params": {"name": t["name"], "pct": round(t["accuracy"] * 100), "answered": t["answered"]}})
     weak_subj = [s for s in dash["subjects"] if s["accuracy"] is not None and s["answered"] >= 5 and s["accuracy"] < 0.65]
     for s in weak_subj[:2]:
-        recs.append({"kind": "study", "priority": 3, "title": f"Revisit {s['name']} fundamentals", "reason": f"Subject accuracy is {round(s['accuracy'] * 100)}%.", "subject_id": s["subject_id"]})
+        recs.append({"kind": "study", "priority": 3, "title": f"Revisit {s['name']} fundamentals", "reason": f"Subject accuracy is {round(s['accuracy'] * 100)}%.", "subject_id": s["subject_id"], "code": "revisit_subject", "params": {"name": s["name"], "pct": round(s["accuracy"] * 100)}})
     if dash["totals"]["questions"] < 20:
-        recs.append({"kind": "questions", "priority": 4, "title": "Answer 20 adaptive questions", "reason": "More data lets ANATOVA personalise difficulty and revision priorities."})
+        recs.append({"kind": "questions", "priority": 4, "title": "Answer 20 adaptive questions", "reason": "More data lets ANATOVA personalise difficulty and revision priorities.", "code": "adaptive_questions", "params": {}})
     goal_gap = [g for g in dash["goals"] if not g["achieved"]]
     for g in goal_gap[:2]:
-        recs.append({"kind": g["kind"], "priority": 5, "title": f"{g['target'] - g['current']} more {g['kind']} to reach your {g['period']} goal", "reason": "Goal in progress."})
+        recs.append({"kind": g["kind"], "priority": 5, "title": f"{g['target'] - g['current']} more {g['kind']} to reach your {g['period']} goal", "reason": "Goal in progress.", "code": "goal_gap", "params": {"n": g["target"] - g["current"], "kind": g["kind"], "period": g["period"]}})
     if dash["exam"]["days_left"] is not None and dash["exam"]["days_left"] < 30:
-        recs.append({"kind": "mock", "priority": 2, "title": f"Take a timed mock exam ({dash['exam']['days_left']} days to {dash['exam']['name'] or 'your exam'})", "reason": "Exam is approaching."})
+        recs.append({"kind": "mock", "priority": 2, "title": f"Take a timed mock exam ({dash['exam']['days_left']} days to {dash['exam']['name'] or 'your exam'})", "reason": "Exam is approaching.", "code": "mock_exam", "params": {"days": dash["exam"]["days_left"], "exam": dash["exam"]["name"] or ""}})
     plan = db.scalar(select(StudyPlan).where(StudyPlan.user_id == user.id, StudyPlan.status == "active"))
     if not plan:
-        recs.append({"kind": "study_plan", "priority": 4, "title": "Create a study plan", "reason": "A schedule with daily targets improves consistency."})
+        recs.append({"kind": "study_plan", "priority": 4, "title": "Create a study plan", "reason": "A schedule with daily targets improves consistency.", "code": "create_plan", "params": {}})
     recs.sort(key=lambda r: r["priority"])
     return {"items": recs[:8]}
 

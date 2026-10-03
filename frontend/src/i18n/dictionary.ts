@@ -1,5 +1,7 @@
+import { extraAr, extraDe, extraEn, extraRu } from './extra'
+
 // UI strings. English is the source of truth; other languages fall back to English per key.
-export const en = {
+const baseEn = {
   'app.name': 'ANATOVA',
   'app.tagline': 'AI medical learning, grounded in evidence',
   'nav.dashboard': 'Dashboard', 'nav.tutor': 'AI Tutor', 'nav.search': 'Medical Search', 'nav.research': 'Research', 'nav.conversations': 'Conversations',
@@ -137,11 +139,12 @@ export const en = {
   'welcome.skip': 'Skip for now',
   'welcome.finish': 'Start learning',
 } as const
+export const en = { ...extraEn, ...baseEn } as const
 
 export type Key = keyof typeof en
 type Dict = Partial<Record<Key, string>>
 
-export const ar: Dict = {
+const baseAr: Dict = {
   'app.tagline': 'تعلّم طبي بالذكاء الاصطناعي مبني على الأدلة',
   'nav.dashboard': 'لوحة التحكم', 'nav.tutor': 'المعلّم الذكي', 'nav.search': 'البحث الطبي', 'nav.research': 'وضع البحث', 'nav.conversations': 'المحادثات', 'nav.subjects': 'المواد', 'nav.mcq': 'أسئلة الاختيار', 'nav.exams': 'الامتحانات',
   'nav.cases': 'الحالات السريرية', 'nav.osce': 'الأوسكي', 'nav.flashcards': 'البطاقات', 'nav.plan': 'خطة الدراسة', 'nav.progress': 'التقدّم', 'nav.drugs': 'الأدوية', 'nav.profile': 'الملف الشخصي', 'nav.settings': 'الإعدادات', 'nav.subscription': 'الاشتراك', 'nav.admin': 'الإدارة',
@@ -259,8 +262,9 @@ export const ar: Dict = {
   'welcome.skip': 'تخطَّ الآن',
   'welcome.finish': 'ابدأ التعلّم',
 }
+export const ar: Dict = { ...extraAr, ...baseAr }
 
-export const ru: Dict = {
+const baseRu: Dict = {
   'app.tagline': 'Медицинское обучение с ИИ на основе доказательств',
   'nav.dashboard': 'Панель', 'nav.tutor': 'ИИ-наставник', 'nav.search': 'Медицинский поиск', 'nav.research': 'Исследование', 'nav.conversations': 'Беседы', 'nav.subjects': 'Предметы', 'nav.mcq': 'Тесты', 'nav.exams': 'Экзамены', 'nav.cases': 'Клинические случаи', 'nav.osce': 'ОСКЭ',
   'nav.flashcards': 'Карточки', 'nav.plan': 'План обучения', 'nav.progress': 'Прогресс', 'nav.drugs': 'Лекарства', 'nav.profile': 'Профиль', 'nav.settings': 'Настройки', 'nav.subscription': 'Подписка', 'nav.admin': 'Админ', 'nav.learn': 'Учёба', 'nav.practice': 'Практика', 'nav.plan_group': 'План и прогресс', 'nav.account': 'Аккаунт',
@@ -318,7 +322,7 @@ export const ru: Dict = {
   'profile.verified': 'Email подтверждён',
   'profile.unsaved': 'Есть несохранённые изменения',
   'learn.title': 'Как ANATOVA должен вам объяснять?',
-  'learn.sub': 'Эти настройки определяют каждый ответ AI-тьютора. Для одного вопроса их можно изменить в панели чата.',
+  'learn.sub': 'Эти настройки определяют каждый ответ ИИ-тьютора. Для одного вопроса их можно изменить в панели чата.',
   'learn.depth': 'Глубина ответа',
   'learn.auto': 'Пусть решает ANATOVA',
   'learn.depth.auto.d': 'Глубина зависит от вопроса и вашего уровня.',
@@ -372,8 +376,9 @@ export const ru: Dict = {
   'welcome.skip': 'Пропустить',
   'welcome.finish': 'Начать обучение',
 }
+export const ru: Dict = { ...extraRu, ...baseRu }
 
-export const de: Dict = {
+const baseDe: Dict = {
   'app.tagline': 'KI-gestütztes Medizinlernen, belegt durch Evidenz',
   'nav.dashboard': 'Übersicht', 'nav.tutor': 'KI-Tutor', 'nav.search': 'Medizinische Suche', 'nav.research': 'Recherche', 'nav.conversations': 'Gespräche', 'nav.subjects': 'Fächer', 'nav.mcq': 'MCQs', 'nav.exams': 'Prüfungen', 'nav.cases': 'Klinische Fälle', 'nav.osce': 'OSCE', 'nav.flashcards': 'Karteikarten',
   'nav.plan': 'Lernplan', 'nav.progress': 'Fortschritt', 'nav.drugs': 'Arzneimittel', 'nav.profile': 'Profil', 'nav.settings': 'Einstellungen', 'nav.subscription': 'Abo', 'nav.admin': 'Admin', 'nav.learn': 'Lernen', 'nav.practice': 'Üben', 'nav.plan_group': 'Planen & verfolgen', 'nav.account': 'Konto',
@@ -486,3 +491,4 @@ export const de: Dict = {
   'welcome.skip': 'Vorerst überspringen',
   'welcome.finish': 'Lernen starten',
 }
+export const de: Dict = { ...extraDe, ...baseDe }

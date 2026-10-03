@@ -1,7 +1,8 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
-import { api, refreshSession, setAccessToken, setAuthLostHandler } from '../api/client'
+import { api, refreshSession, setAccessToken, setAuthLostHandler, setErrorTranslator } from '../api/client'
 import type { AuthResponse, Lang, Plan, User } from '../api/types'
 import { ar, de, en, ru, type Key } from '../i18n/dictionary'
+import { labelFor } from '../i18n/labels'
 
 const dicts: Record<Lang, Partial<Record<Key, string>>> = { en, ar, ru, de }
 export const LANGS: { code: Lang; label: string; native: string }[] = [
@@ -16,6 +17,8 @@ const safeSet = (k: string, v: string) => { try { localStorage.setItem(k, v) } c
 
 interface UiCtx {
   lang: Lang; setLang: (l: Lang) => void; t: (k: Key, vars?: Record<string, string | number>) => string
+  /** Display name of built-in study content (topics, case titles, drugs...) in the interface language; other text is returned unchanged. */
+  tr: (text: string) => string
   theme: 'light' | 'dark' | 'system'; setTheme: (t: 'light' | 'dark' | 'system') => void; dir: 'ltr' | 'rtl'
 }
 const Ui = createContext<UiCtx | null>(null)
@@ -35,7 +38,9 @@ export function UiProvider({ children }: { children: ReactNode }) {
     if (vars) for (const [name, v] of Object.entries(vars)) s = s.replaceAll(`{${name}}`, String(v))
     return s
   }, [lang])
-  const value = useMemo(() => ({ lang, setLang, t, theme, setTheme, dir }), [lang, setLang, t, theme, setTheme, dir])
+  const tr = useCallback((text: string) => labelFor(text, lang), [lang])
+  useEffect(() => { setErrorTranslator(t, lang); return () => setErrorTranslator(null) }, [t, lang])
+  const value = useMemo(() => ({ lang, setLang, t, tr, theme, setTheme, dir }), [lang, setLang, t, tr, theme, setTheme, dir])
   return <Ui.Provider value={value}>{children}</Ui.Provider>
 }
 
@@ -45,6 +50,11 @@ export function useUi(): UiCtx {
   return c
 }
 export const useT = () => useUi().t
+export const useTr = () => useUi().tr
+/** Date formatting in the interface language (month names included). */
+export const useFmtDate = () => { const { lang } = useUi(); return useCallback((v: string | Date, opts?: Intl.DateTimeFormatOptions) => new Date(v).toLocaleDateString(lang, opts), [lang]) }
+/** Label for loading spinners; works even where no UiProvider is mounted. */
+export const useLoadingLabel = () => { const c = useContext(Ui); return c ? c.t('a11y.loading') : 'Loading' }
 
 // ------------------------------------------------------------------ auth
 

@@ -76,6 +76,21 @@ class Settings(BaseSettings):
     ALLOWED_HOSTS: str = ""  # optional comma-separated Host header allow-list (e.g. api.anatova.com)
     MAX_REQUEST_BYTES: int = 2_000_000  # JSON request bodies; file uploads use MAX_UPLOAD_MB
 
+    # --- E-mail (verification links) ---
+    # EMAIL_PROVIDER: "" (off) | brevo | resend (both HTTPS APIs: free hosts such as Render's free plan block SMTP ports) | smtp
+    EMAIL_PROVIDER: str = ""
+    EMAIL_API_KEY: str = ""  # brevo / resend API key
+    EMAIL_FROM: str = ""  # sender address; with Brevo it must be a verified sender, with Resend an address on a verified domain
+    EMAIL_FROM_NAME: str = "ANATOVA"
+    SMTP_HOST: str = ""
+    SMTP_PORT: int = 587  # 587 = STARTTLS, 465 = implicit TLS
+    SMTP_USER: str = ""
+    SMTP_PASSWORD: str = ""
+    EMAIL_VERIFY_HOURS: int = 48  # lifetime of a verification link
+    # When true, a password account must confirm its e-mail address before it can use anything except the account screens
+    # (administrators and accounts verified through Google are exempt). Requires working e-mail, otherwise nobody could sign up.
+    REQUIRE_EMAIL_VERIFICATION: bool = False
+
     # --- Rate limiting (per client, sliding window) ---
     RATE_LIMIT_ENABLED: bool = True
     RATE_LIMIT_AUTH_PER_MIN: int = 20
@@ -189,6 +204,13 @@ class Settings(BaseSettings):
     PASSWORD_RESET_HOURS: int = 24  # lifetime of an admin-issued password-reset link
 
     @property
+    def email_enabled(self) -> bool:
+        p = self.EMAIL_PROVIDER.lower()
+        if not self.EMAIL_FROM:
+            return False
+        return (p in ("brevo", "resend") and bool(self.EMAIL_API_KEY)) or (p == "smtp" and bool(self.SMTP_HOST))
+
+    @property
     def is_production(self) -> bool:
         return self.ENVIRONMENT.lower() == "production"
 
@@ -255,6 +277,10 @@ def production_problems(s: Settings) -> list[str]:
         val = getattr(s, name)
         if val and not val.startswith("https://"):
             p.append(f"{name} must be an https:// link (e.g. https://t.me/<username>).")
+    if s.EMAIL_PROVIDER.lower() not in ("", "brevo", "resend", "smtp"):
+        p.append("EMAIL_PROVIDER must be brevo, resend or smtp (or empty to turn e-mail off).")
+    if s.REQUIRE_EMAIL_VERIFICATION and not s.email_enabled:
+        p.append("REQUIRE_EMAIL_VERIFICATION needs working e-mail: set EMAIL_PROVIDER, EMAIL_FROM and the provider's credentials, otherwise nobody can finish signing up.")
     if s.REFRESH_COOKIE_SAMESITE.lower() not in ("lax", "strict", "none"):
         p.append("REFRESH_COOKIE_SAMESITE must be lax, strict or none.")
     if s.BACKEND_URL and urlparse(s.BACKEND_URL).scheme != "https":

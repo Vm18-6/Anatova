@@ -1,10 +1,11 @@
 import { useState } from 'react'
 import { api, errorMessage } from '../api/client'
 import type { Source } from '../api/types'
+import type { Key } from '../i18n/dictionary'
 import { useT } from '../state/app'
 import { Alert, Badge, Icon } from './ui'
 
-const TIER_LABEL: Record<number, string> = { 1: 'Tier 1 - official / government / guideline body', 2: 'Tier 2 - peer-reviewed / society', 3: 'Tier 3 - recognised institution or index (quality varies)', 4: 'Tier 4 - general health info', 5: 'Tier 5 - unverified' }
+const EV_TYPES = ['guideline', 'systematic_review', 'meta_analysis', 'rct', 'clinical_trial', 'drug_label', 'observational', 'review', 'textbook', 'educational', 'case_report', 'opinion', 'other']
 const LANG_LABEL: Record<string, string> = { en: 'English', de: 'Deutsch', ru: 'Русский', ar: 'العربية' }
 
 interface Chain {
@@ -54,18 +55,18 @@ export function SourceCard({ s, open: initial = false, id, prov }: { s: Source; 
         <button className="btn sm ghost" onClick={() => setOpen((v) => !v)} aria-expanded={open}>{open ? '-' : '+'}</button>
       </div>
       <div className="meta">
-        <Badge tone={s.source_type === 'guideline' ? 'ok' : 'blue'}>{s.evidence_label}</Badge>
+        <Badge tone={s.source_type === 'guideline' ? 'ok' : 'blue'}>{s.evidence_type && EV_TYPES.includes(s.evidence_type) ? t(`ev.${s.evidence_type}` as Key) : s.evidence_label}</Badge>
         <Badge><span className={`tier tier-${s.authority_tier}`}>T{s.authority_tier}</span></Badge>
         {s.language && s.language !== 'en' && <Badge tone="brand">{LANG_LABEL[s.language] ?? s.language}</Badge>}
         {s.published_date && <Badge>{s.published_date}</Badge>}
         {s.cited === true && <Badge tone="brand">{t('src.cited')}</Badge>}
         {s.cited === false && <Badge>{t('src.notCited')}</Badge>}
-        {s.origin === 'seed' && <Badge tone="warn">ANATOVA educational</Badge>}
+        {s.origin === 'seed' && <Badge tone="warn">{t('src.educational')}</Badge>}
       </div>
       <div className="small muted" dir="auto">{[s.authors?.slice(0, 3).join(', '), s.journal || s.publisher].filter(Boolean).join(' - ')}</div>
       {open && (
         <div className="mt-s small">
-          <div className="muted">{TIER_LABEL[s.authority_tier]}</div>
+          <div className="muted">{t(`tier.${s.authority_tier}` as Key)}</div>
           <div className="tiny muted mt-s">
             {[s.source_kind && s.source_kind !== 'other' && `${t('src.kind')}: ${s.source_kind.replace('_', ' ')}`, s.language && `${t('src.language')}: ${LANG_LABEL[s.language] ?? s.language}`, s.country && s.country, s.updated_date && `${t('src.updated')}: ${s.updated_date}`, s.retrieved_at && `${t('src.retrieved')}: ${s.retrieved_at.slice(0, 10)}`].filter(Boolean).join(' - ')}
           </div>

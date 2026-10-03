@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { api } from '../api/client'
 import type { Dashboard as Dash, Entitlements } from '../api/types'
 import { Alert, Badge, Bar, Icon, Loading, PageHeader, pct, useAsync, type IconName } from '../components/ui'
-import { useAuth, useT } from '../state/app'
+import { useAuth, useFmtDate, useT } from '../state/app'
 import type { Key } from '../i18n/dictionary'
 
 interface Summary { entitlements: Entitlements; recent_conversations: { id: string; title: string; updated_at: string }[]; analytics?: Dash }
@@ -13,15 +13,18 @@ const ACTIONS: { to: string; k: Key; icon: IconName; feature?: string }[] = [
 ]
 
 export function MiniChart({ data }: { data: Dash['timeline'] }) {
+  const t = useT()
+  const fmt = useFmtDate()
+  const day = (d: string) => fmt(`${d}T00:00:00`, { day: 'numeric', month: 'short' })
   const max = Math.max(5, ...data.map((d) => d.questions))
   const w = 100 / Math.max(1, data.length)
   return (
-    <svg className="chart" viewBox="0 0 100 60" preserveAspectRatio="none" role="img" aria-label="questions per day">
+    <svg className="chart" viewBox="0 0 100 60" preserveAspectRatio="none" role="img" aria-label={t('dash.chart')}>
       <line className="axis" x1="0" y1="55" x2="100" y2="55" strokeWidth=".4" />
       {data.map((d, i) => (
         <g key={d.date}>
-          <rect className="bar-q" x={i * w + w * 0.15} width={w * 0.7} y={55 - (d.questions / max) * 50} height={(d.questions / max) * 50} opacity=".35"><title>{`${d.date}: ${d.questions}`}</title></rect>
-          <rect className="bar-c" x={i * w + w * 0.15} width={w * 0.7} y={55 - (d.correct / max) * 50} height={(d.correct / max) * 50}><title>{`${d.date}: ${d.correct} correct`}</title></rect>
+          <rect className="bar-q" x={i * w + w * 0.15} width={w * 0.7} y={55 - (d.questions / max) * 50} height={(d.questions / max) * 50} opacity=".35"><title>{`${day(d.date)}: ${d.questions}`}</title></rect>
+          <rect className="bar-c" x={i * w + w * 0.15} width={w * 0.7} y={55 - (d.correct / max) * 50} height={(d.correct / max) * 50}><title>{t('dash.correctTitle', { date: day(d.date), n: d.correct })}</title></rect>
         </g>
       ))}
     </svg>
@@ -63,7 +66,7 @@ export default function Dashboard() {
           <h3 className="mt">{t('dash.usage')}</h3>
           <div className="col" style={{ gap: '.6rem' }}>
             {Object.entries(data.entitlements.quotas).map(([k, q]) => (
-              <div key={k}><div className="row between small"><span>{k.replace('_', ' ')}</span><Badge>{q.used}/{q.limit ?? '∞'}</Badge></div>{q.limit ? <Bar value={q.used / q.limit} tone={q.used / q.limit > 0.85 ? 'bad' : ''} /> : null}</div>
+              <div key={k}><div className="row between small"><span>{t(`quota.${k}` as Key)}</span><Badge>{q.used}/{q.limit ?? '∞'}</Badge></div>{q.limit ? <Bar value={q.used / q.limit} tone={q.used / q.limit > 0.85 ? 'bad' : ''} /> : null}</div>
             ))}
           </div>
         </div>

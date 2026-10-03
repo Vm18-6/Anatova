@@ -1,9 +1,10 @@
 import { useState } from 'react'
+import type { Key } from '../i18n/dictionary'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
 import type { Question, Subject } from '../api/types'
 import { Alert, Badge, Empty, Loading, PageHeader, Tabs, pct, useAsync, useToast } from '../components/ui'
-import { useAuth, useT, useUi } from '../state/app'
+import { useAuth, useFmtDate, useT, useUi } from '../state/app'
 
 interface SessionRow { id: string; mode: string; total: number; score: number | null; started_at: string; finished_at: string | null }
 interface Generated { created: (Question & { validation?: { llm_checked?: boolean; warnings?: string[] } })[]; rejected: { reason?: string; stem?: string }[]; error?: string | null }
@@ -14,6 +15,8 @@ export default function Mcq() {
   const nav = useNavigate()
   const toast = useToast()
   const { lang } = useUi()
+  const fmt = useFmtDate()
+  const modeName = (m: string) => (['practice', 'exam', 'timed', 'review', 'adaptive'].includes(m) ? t(`mcq.${m}` as Key) : m)
   const { has } = useAuth()
   const [params] = useSearchParams()
   const [tab, setTab] = useState<'practice' | 'generate'>('practice')
@@ -86,7 +89,7 @@ export default function Mcq() {
                 <label className="field">{t('common.difficulty')}<select className="input" value={gDiff} onChange={(e) => setGDiff(Number(e.target.value))}>{[1, 2, 3, 4, 5].map((d) => <option key={d}>{d}</option>)}</select></label>
               </div>
               <button className="btn primary" onClick={() => void generate()} disabled={busy || (gTopic.trim().length < 3 && !subject)}>{busy ? t('common.loading') : t('common.generate')}</button>
-              <p className="tiny muted">Generated questions are grounded in retrieved sources, checked by a second AI pass and visible only to you until an editor approves them.</p>
+              <p className="tiny muted">{t('mcq.genNote')}</p>
             </>
           )}
         </div>
@@ -107,7 +110,7 @@ export default function Mcq() {
             <h3>{t('mcq.history')}</h3>
             {sessions.loading ? <Loading /> : !sessions.data?.items.length ? <p className="muted">{t('common.empty')}</p> : (
               <table className="tbl"><tbody>{sessions.data.items.map((s) => (
-                <tr key={s.id}><td><Link to={`/mcq/session/${s.id}`}>{new Date(s.started_at).toLocaleDateString()}</Link></td><td><Badge>{s.mode}</Badge></td><td>{s.total} Q</td><td>{s.finished_at ? pct(s.score) : <Badge tone="warn">open</Badge>}</td></tr>
+                <tr key={s.id}><td><Link to={`/mcq/session/${s.id}`}>{fmt(s.started_at)}</Link></td><td><Badge>{modeName(s.mode)}</Badge></td><td>{t('mcq.nQuestions', { n: s.total })}</td><td>{s.finished_at ? pct(s.score) : <Badge tone="warn">{t('cases.status.open')}</Badge>}</td></tr>
               ))}</tbody></table>
             )}
           </div>

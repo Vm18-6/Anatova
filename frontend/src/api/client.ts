@@ -1,3 +1,5 @@
+import type { Key } from '../i18n/dictionary'
+
 // Thin fetch wrapper: in-memory access token, transparent refresh via the httpOnly cookie, SSE streaming.
 
 export class ApiError extends Error {
@@ -126,12 +128,47 @@ export async function stream(path: string, body: unknown, onEvent: (e: StreamEve
   }
 }
 
+type Translate = (key: Key, vars?: Record<string, string | number>) => string
+let translate: Translate | null = null
+let translateLang = 'en'
+/** Set by the UI provider so that API errors are shown in the interface language. */
+export const setErrorTranslator = (fn: Translate | null, lang = 'en') => { translate = fn; translateLang = lang }
+
+// Messages the server sends in English that a learner can run into, by exact text or prefix.
+const KNOWN: [string, Key][] = [
+  ['Invalid email or password', 'err.invalidLogin'], ['Too many failed attempts', 'err.locked'], ['An account with this email already exists. Sign in', 'err.emailExistsGoogle'],
+  ['An account with this email already exists', 'err.emailExists'], ['Registration is disabled', 'err.regDisabled'], ['Current password is incorrect', 'err.wrongCurrent'],
+  ['Password must be at least', 'err.pwShort'], ['Password must contain at least three', 'err.pwWeak'], ['Not authenticated', 'err.notAuth'],
+  ['This confirmation link is invalid', 'err.verifyLink'], ['A confirmation e-mail was sent recently', 'err.verifyWait'], ['E-mail is not available', 'err.emailUnavailable'],
+  ['Invalid or expired Google', 'err.googleFailed'], ['Google sign-in', 'err.googleFailed'], ['Your Google email', 'err.googleFailed'], ['Unsupported token', 'err.googleFailed'],
+  ['Unknown signing key', 'err.googleFailed'], ['Invalid issuer', 'err.googleFailed'], ['Invalid credential', 'err.googleFailed'],
+]
+
+function localized(e: ApiError): string | null {
+  if (!translate) return null
+  const d = (typeof e.detail === 'object' && e.detail ? e.detail : {}) as { code?: string; required_plan?: string }
+  if (e.code === 'upgrade_required') return translate('err.upgrade', { plan: d.required_plan ?? 'PRO' })
+  if (e.code === 'quota_exceeded') return translate('err.quota')
+  if (e.code === 'email_not_verified') return translate('err.emailNotVerified')
+  const known = KNOWN.find(([prefix]) => e.message.startsWith(prefix))
+  if (known) return translate(known[1])
+  if (translateLang === 'en') return null  // English readers keep the server's own (more specific) wording for the generic cases below
+  if (e.status === 429) return translate('err.rateLimit')
+  if (e.status === 401 && /not authenticated|token|session/i.test(e.message)) return translate('err.notAuth')
+  if (e.status === 403 && /privileges|permission/i.test(e.message)) return translate('err.forbidden')
+  if (e.status >= 500) return translate('err.server')
+  return null
+}
+
 export function errorMessage(e: unknown): string {
   if (e instanceof ApiError) {
+    const local = localized(e)
+    if (local) return local
     const d = e.detail as { message?: string; issues?: string[] } | string
     if (typeof d === 'object' && d?.issues?.length) return d.issues.join(' ')
     if (Array.isArray(e.detail)) return (e.detail as { msg?: string }[]).map((x) => x.msg).filter(Boolean).join(' ')
     return e.message
   }
-  return e instanceof Error ? e.message : 'Unexpected error'
+  if (translate && e instanceof TypeError) return translate('err.network')
+  return e instanceof Error ? e.message : translate ? translate('err.generic') : 'Unexpected error'
 }

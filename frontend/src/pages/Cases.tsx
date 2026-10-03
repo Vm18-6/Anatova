@@ -1,8 +1,9 @@
 import { useState, type FormEvent } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
-import { Alert, Badge, Bar, Empty, Icon, Loading, PageHeader, pct, useAsync } from '../components/ui'
-import { useT, useUi } from '../state/app'
+import { Alert, Badge, Bar, Empty, EnglishOnlyNote, Icon, Loading, PageHeader, pct, useAsync } from '../components/ui'
+import type { Key } from '../i18n/dictionary'
+import { useFmtDate, useT, useTr, useUi } from '../state/app'
 
 interface CaseMeta { id: string; title: string; specialty: string; difficulty: number; patient: { age?: number; sex?: string }; best_score: number | null }
 interface Revealed { id: string; label: string; result: string }
@@ -19,6 +20,8 @@ interface Chat { role: 'user' | 'assistant'; text: string }
 
 const List = ({ onOpen }: { onOpen: (id: string) => void }) => {
   const t = useT()
+  const tr = useTr()
+  const fmt = useFmtDate()
   const [busy, setBusy] = useState('')
   const [err, setErr] = useState('')
   const cases = useAsync(() => api.get<{ items: CaseMeta[] }>('/cases'), [])
@@ -35,15 +38,15 @@ const List = ({ onOpen }: { onOpen: (id: string) => void }) => {
       {cases.data?.items.length === 0 ? <Empty /> : (
         <div className="grid g2 mb">{cases.data?.items.map((c) => (
           <div className="card" key={c.id}>
-            <div className="row between"><h3 style={{ margin: 0 }} dir="auto">{c.title}</h3>{c.best_score != null && <Badge tone="ok">{pct(c.best_score)}</Badge>}</div>
-            <div className="row mt-s"><Badge>{c.specialty}</Badge><Badge>{t('common.difficulty')} {c.difficulty}/5</Badge>{c.patient.age != null && <Badge>{c.patient.age}y {c.patient.sex}</Badge>}</div>
+            <div className="row between"><h3 style={{ margin: 0 }} dir="auto">{tr(c.title)}</h3>{c.best_score != null && <Badge tone="ok">{pct(c.best_score)}</Badge>}</div>
+            <div className="row mt-s"><Badge>{tr(c.specialty)}</Badge><Badge>{t('common.difficulty')} {c.difficulty}/5</Badge>{c.patient.age != null && <Badge>{c.patient.age} {t('common.yShort')} {tr(c.patient.sex ?? '')}</Badge>}</div>
             <button className="btn primary mt" onClick={() => void start(c.id)} disabled={!!busy}>{busy === c.id ? t('common.loading') : t('cases.start')}</button>
           </div>))}
         </div>)}
       {attempts.data && attempts.data.items.length > 0 && (
         <div className="card"><h3>{t('mcq.history')}</h3>
           <table className="tbl"><tbody>{attempts.data.items.map((a) => (
-            <tr key={a.id}><td dir="auto">{a.title}</td><td>{new Date(a.created_at).toLocaleDateString()}</td><td>{a.status === 'completed' ? pct(a.score) : <Badge tone="warn">open</Badge>}</td><td>{a.status !== 'completed' && <button className="btn sm" onClick={() => onOpen(a.id)}>{t('common.open')}</button>}</td></tr>
+            <tr key={a.id}><td dir="auto">{tr(a.title)}</td><td>{fmt(a.created_at)}</td><td>{a.status === 'completed' ? pct(a.score) : <Badge tone="warn">{t('cases.status.open')}</Badge>}</td><td>{a.status !== 'completed' && <button className="btn sm" onClick={() => onOpen(a.id)}>{t('common.open')}</button>}</td></tr>
           ))}</tbody></table>
         </div>)}
     </>
@@ -52,6 +55,7 @@ const List = ({ onOpen }: { onOpen: (id: string) => void }) => {
 
 function Attempt({ id, onExit }: { id: string; onExit: () => void }) {
   const t = useT()
+  const tr = useTr()
   const { lang } = useUi()
   const { data, loading, error, reload } = useAsync(() => api.get<View>(`/case-attempts/${id}`), [id])
   const [view, setView] = useState<View | null>(null)
@@ -106,7 +110,8 @@ function Attempt({ id, onExit }: { id: string; onExit: () => void }) {
 
   return (
     <>
-      <PageHeader title={v.title} sub={`${v.patient.age ?? ''} ${v.patient.sex ?? ''}`.trim()} actions={<button className="btn" onClick={onExit}>{t('common.back')}</button>} />
+      <PageHeader title={tr(v.title)} sub={`${v.patient.age ?? ''} ${v.patient.age != null ? t('common.yShort') : ''} ${tr(v.patient.sex ?? '')}`.trim()} actions={<button className="btn" onClick={onExit}>{t('common.back')}</button>} />
+      <EnglishOnlyNote />
       <div className="stepper mb">{v.stages.map((s, i) => <div key={s.id} className={`step ${i < v.stage_index || done ? 'done' : i === v.stage_index ? 'cur' : ''}`}>{s.title}</div>)}</div>
       <div className="grid" style={{ gridTemplateColumns: 'minmax(0,1fr) 320px', alignItems: 'start' }}>
         <div className="col">
@@ -116,10 +121,10 @@ function Attempt({ id, onExit }: { id: string; onExit: () => void }) {
           {done && v.final ? (
             <div className="card">
               <h2>{t('common.score')}: {pct(v.final.score)}</h2>
-              <table className="tbl"><tbody>{Object.entries(v.final.components).map(([k, x]) => <tr key={k}><td style={{ textTransform: 'capitalize' }}>{k}</td><td style={{ width: '50%' }}><Bar value={x} tone={x >= 0.7 ? '' : x >= 0.45 ? 'warn' : 'bad'} /></td><td>{pct(x)}</td></tr>)}</tbody></table>
-              {v.final.missed_key_history.length > 0 && <><h4 className="mt">Key history you did not ask</h4><ul className="small" dir="auto">{v.final.missed_key_history.map((x) => <li key={x}>{x}</li>)}</ul></>}
-              {v.final.missed_key_examination.length > 0 && <><h4>Key examination you did not perform</h4><ul className="small" dir="auto">{v.final.missed_key_examination.map((x) => <li key={x}>{x}</li>)}</ul></>}
-              {v.final.unnecessary_investigations.length > 0 && <><h4>Investigations that were not needed</h4><ul className="small" dir="auto">{v.final.unnecessary_investigations.map((x) => <li key={x}>{x}</li>)}</ul></>}
+              <table className="tbl"><tbody>{Object.entries(v.final.components).map(([k, x]) => <tr key={k}><td>{t(`cases.comp.${k}` as Key)}</td><td style={{ width: '50%' }}><Bar value={x} tone={x >= 0.7 ? '' : x >= 0.45 ? 'warn' : 'bad'} /></td><td>{pct(x)}</td></tr>)}</tbody></table>
+              {v.final.missed_key_history.length > 0 && <><h4 className="mt">{t('cases.missedHistory')}</h4><ul className="small" dir="auto">{v.final.missed_key_history.map((x) => <li key={x}>{x}</li>)}</ul></>}
+              {v.final.missed_key_examination.length > 0 && <><h4>{t('cases.missedExam')}</h4><ul className="small" dir="auto">{v.final.missed_key_examination.map((x) => <li key={x}>{x}</li>)}</ul></>}
+              {v.final.unnecessary_investigations.length > 0 && <><h4>{t('cases.unneededInv')}</h4><ul className="small" dir="auto">{v.final.unnecessary_investigations.map((x) => <li key={x}>{x}</li>)}</ul></>}
               <h4 className="mt">{t('cases.teaching')}</h4><ul dir="auto">{v.final.teaching_points.map((x) => <li key={x}>{x}</li>)}</ul>
               {v.followup?.text && <div className="alert"><strong>{t('cases.followup')}: </strong><span dir="auto">{v.followup.text}</span></div>}
             </div>
@@ -156,7 +161,7 @@ function Attempt({ id, onExit }: { id: string; onExit: () => void }) {
         <aside className="card tight col" style={{ position: 'sticky', top: 80 }}>
           <h3 style={{ margin: 0 }}><Icon name="stetho" size={16} /> {t('cases.tutor')}</h3>
           <div className="col" style={{ maxHeight: 340, overflowY: 'auto', gap: '.5rem' }}>
-            {chat.length === 0 && <p className="small muted">Ask for a hint. The tutor only knows what you have uncovered so far and will not reveal the answer.</p>}
+            {chat.length === 0 && <p className="small muted">{t('cases.hintEmpty')}</p>}
             {chat.map((c, i) => <div key={i} className={`alert ${c.role === 'user' ? '' : 'ok'}`} dir="auto" style={{ padding: '.5rem .7rem' }}>{c.text}</div>)}
             {asking && <div className="stage"><span className="spinner" /></div>}
           </div>

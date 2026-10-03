@@ -3,7 +3,8 @@ import { Link, useParams } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
 import type { Question } from '../api/types'
 import { QuestionCard, type Feedback } from '../components/Question'
-import { Alert, Badge, Bar, Icon, Loading, PageHeader, pct } from '../components/ui'
+import { Alert, Badge, Bar, EnglishOnlyNote, Icon, Loading, PageHeader, pct } from '../components/ui'
+import type { Key } from '../i18n/dictionary'
 import { useT } from '../state/app'
 
 interface Live { id: string; mode: string; time_limit_s: number | null; remaining_s: number | null; answered: string[]; questions: Question[] }
@@ -92,7 +93,7 @@ export default function McqSession() {
 
   return (
     <>
-      <PageHeader title={`${t('mcq.title')} - ${data.mode}`} actions={<>
+      <PageHeader title={`${t('mcq.title')} - ${(['practice', 'exam', 'timed', 'review', 'adaptive'].includes(data.mode) ? t(`mcq.${data.mode}` as Key) : data.mode)}`} actions={<>
         {left !== null && <Badge tone={left < 60 ? 'bad' : 'brand'}><Icon name="clock" size={13} /> {t('mcq.timeLeft')}: {fmt(Math.max(0, left))}</Badge>}
         <button className="btn" onClick={() => { if (!timed || confirmFinish(t('mcq.finishExam'))) void finish() }} disabled={busy}>{timed ? t('mcq.finishExam') : t('common.finish')}</button>
       </>} />
@@ -109,7 +110,8 @@ export default function McqSession() {
                 : <button className="btn primary" onClick={() => setCur(cur + 1)}>{t('common.next')}</button>}
           </div>
         </div>
-        <div className="card tight"><div className="navgrid">{data.questions.map((x, i) => <button key={x.id} className={`${done.has(x.id) ? 'done' : ''} ${i === cur ? 'cur' : ''}`} onClick={() => setCur(i)} aria-label={`Question ${i + 1}`}>{i + 1}</button>)}</div></div>
+        <EnglishOnlyNote />
+        <div className="card tight"><div className="navgrid">{data.questions.map((x, i) => <button key={x.id} className={`${done.has(x.id) ? 'done' : ''} ${i === cur ? 'cur' : ''}`} onClick={() => setCur(i)} aria-label={t('mcq.questionN', { n: i + 1 })}>{i + 1}</button>)}</div></div>
       </div>
     </>
   )

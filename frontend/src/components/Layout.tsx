@@ -3,6 +3,7 @@ import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-do
 import { useAuth, useT } from '../state/app'
 import type { Key } from '../i18n/dictionary'
 import { Avatar } from './Avatar'
+import { VerifyBanner } from './VerifyBanner'
 import { Icon, LangSwitch, ThemeSwitch, type IconName } from './ui'
 
 interface Item { to: string; key: Key; icon: IconName; feature?: string }
@@ -27,7 +28,7 @@ export default function Layout() {
   const groups = user?.role === 'admin' ? [...GROUPS, { label: 'nav.admin' as Key, items: [{ to: '/admin', key: 'nav.admin' as Key, icon: 'shield' as IconName }] }] : GROUPS
   return (
     <div className="app">
-      <aside className={`sidebar ${open ? 'open' : ''}`} aria-label="main navigation">
+      <aside className={`sidebar ${open ? 'open' : ''}`} aria-label={t('a11y.mainNav')}>
         <Link to="/dashboard" className="brand" onClick={close}><span className="logo"><Icon name="stetho" size={20} /></span>{t('app.name')}</Link>
         {groups.map((g) => (
           <div key={g.label}>
@@ -35,7 +36,7 @@ export default function Layout() {
             {g.items.map((i) => (
               <NavLink key={i.to} to={i.to} className={({ isActive }) => `nav-link ${isActive || (i.to !== '/dashboard' && loc.pathname.startsWith(i.to)) ? 'active' : ''}`} onClick={close}>
                 <Icon name={i.icon} /> <span>{t(i.key)}</span>
-                {i.feature && !has(i.feature) && <span className="lock" title="Upgrade required"><Icon name="lock" size={14} /></span>}
+                {i.feature && !has(i.feature) && <span className="lock" title={t('a11y.upgrade')}><Icon name="lock" size={14} /></span>}
               </NavLink>
             ))}
           </div>
@@ -44,14 +45,14 @@ export default function Layout() {
       {open && <div className="scrim" onClick={close} />}
       <div className="main">
         <header className="topbar">
-          <button className="btn icon ghost burger" aria-label="menu" onClick={() => setOpen((v) => !v)}><Icon name="menu" /></button>
+          <button className="btn icon ghost burger" aria-label={t('a11y.menu')} onClick={() => setOpen((v) => !v)}><Icon name="menu" /></button>
           <div className="grow" />
           <Link to="/subscription" className="badge brand" title={t('sub.current')}>{user?.entitlements.plan}</Link>
           {user && <Link to="/profile" className="avatar-link" title={t('nav.profile')} aria-label={t('nav.profile')}><Avatar name={user.profile?.full_name ?? ''} email={user.email} src={user.profile?.avatar_url} size={34} /></Link>}
           <LangSwitch /><ThemeSwitch />
           <button className="btn sm" onClick={async () => { await logout(); nav('/') }}><Icon name="logout" size={16} /> <span className="hide-sm">{t('auth.logout')}</span></button>
         </header>
-        <main className="content" id="main"><Outlet /></main>
+        <main className="content" id="main"><VerifyBanner /><Outlet /></main>
       </div>
     </div>
   )

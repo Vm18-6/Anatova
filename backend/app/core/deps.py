@@ -5,6 +5,7 @@ from fastapi import Depends, HTTPException, Request
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from sqlalchemy.orm import Session
 
+from app.core.config import settings
 from app.core.security import decode_access_token
 from app.db.models import AuditLog, User
 from app.db.session import get_db
@@ -17,7 +18,7 @@ from app.core.netutil import client_ip  # noqa: E402,F401  (re-exported: audit r
 
 
 def get_current_user(
-    creds: HTTPAuthorizationCredentials | None = Depends(bearer), db: Session = Depends(get_db)
+    request: Request, creds: HTTPAuthorizationCredentials | None = Depends(bearer), db: Session = Depends(get_db)
 ) -> User:
     if not creds or creds.scheme.lower() != "bearer":
         raise HTTPException(status_code=401, detail="Not authenticated", headers={"WWW-Authenticate": "Bearer"})
@@ -32,6 +33,9 @@ def get_current_user(
         raise HTTPException(status_code=401, detail="Account not found or disabled")
     if payload.get("tv", 0) != (user.token_version or 0):
         raise HTTPException(status_code=401, detail="Session revoked", headers={"WWW-Authenticate": "Bearer"})
+    if settings.REQUIRE_EMAIL_VERIFICATION and not user.email_verified and user.role != "admin" and not request.url.path.startswith(f"{settings.API_PREFIX}/auth/"):
+        # only the account screens work until the address is confirmed (the web app shows a "check your inbox" page)
+        raise HTTPException(status_code=403, detail={"code": "email_not_verified", "message": "Please confirm your e-mail address to continue."})
     return user
 
 

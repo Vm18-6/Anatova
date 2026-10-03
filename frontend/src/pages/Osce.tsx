@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
-import { Alert, Badge, Bar, Empty, Icon, Loading, PageHeader, pct, useAsync } from '../components/ui'
-import { useT, useUi } from '../state/app'
+import { Alert, Badge, Bar, Empty, EnglishOnlyNote, Icon, Loading, PageHeader, pct, useAsync } from '../components/ui'
+import type { Key } from '../i18n/dictionary'
+import { useT, useTr, useUi } from '../state/app'
 
 interface Station { id: string; title: string; station_type: string; specialty: string; difficulty: number; duration_min: number; candidate_instructions: string; interactive: boolean; written_response: boolean; best_score: number | null }
 interface Turn { role: 'student' | 'patient'; text: string }
@@ -15,8 +16,12 @@ interface Attempt { id: string; station: Station; status: string; transcript: Tu
 const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`
 const ratingTone = (r: string) => (r.includes('pass') || r === 'Pass' ? 'ok' : r === 'Borderline' ? 'warn' : 'bad') as 'ok' | 'warn' | 'bad'
 
+const OSCE_TYPES = ['history', 'examination', 'counseling', 'emergency', 'communication', 'diagnosis', 'management']
+
 function List({ onOpen }: { onOpen: (id: string) => void }) {
   const t = useT()
+  const tr = useTr()
+  const typeName = (k: string) => (OSCE_TYPES.includes(k) ? t(`osce.type.${k}` as Key) : k)
   const [err, setErr] = useState('')
   const [busy, setBusy] = useState('')
   const { data, loading } = useAsync(() => api.get<{ items: Station[] }>('/osce/stations'), [])
@@ -28,8 +33,8 @@ function List({ onOpen }: { onOpen: (id: string) => void }) {
       {err && <Alert tone="error">{err}</Alert>}
       {!data?.items.length ? <Empty /> : <div className="grid g2">{data.items.map((s) => (
         <div className="card" key={s.id}>
-          <div className="row between"><h3 style={{ margin: 0 }} dir="auto">{s.title}</h3>{s.best_score != null && <Badge tone="ok">{pct(s.best_score)}</Badge>}</div>
-          <div className="row mt-s"><Badge tone="brand">{s.station_type}</Badge><Badge>{s.specialty}</Badge><Badge><Icon name="clock" size={11} /> {s.duration_min} {t('common.minutes')}</Badge>{s.interactive && <Badge tone="blue">AI patient</Badge>}</div>
+          <div className="row between"><h3 style={{ margin: 0 }} dir="auto">{tr(s.title)}</h3>{s.best_score != null && <Badge tone="ok">{pct(s.best_score)}</Badge>}</div>
+          <div className="row mt-s"><Badge tone="brand">{typeName(s.station_type)}</Badge><Badge>{tr(s.specialty)}</Badge><Badge><Icon name="clock" size={11} /> {s.duration_min} {t('common.minutes')}</Badge>{s.interactive && <Badge tone="blue">{t('osce.aiPatient')}</Badge>}</div>
           <button className="btn primary mt" onClick={() => void start(s.id)} disabled={!!busy}>{t('osce.startStation')}</button>
         </div>))}</div>}
     </>
@@ -38,6 +43,8 @@ function List({ onOpen }: { onOpen: (id: string) => void }) {
 
 function Run({ id, onExit }: { id: string; onExit: () => void }) {
   const t = useT()
+  const tr = useTr()
+  const typeName = (k: string) => (OSCE_TYPES.includes(k) ? t(`osce.type.${k}` as Key) : k)
   const { lang } = useUi()
   const [a, setA] = useState<Attempt | null>(null)
   const [text, setText] = useState('')
@@ -78,10 +85,11 @@ function Run({ id, onExit }: { id: string; onExit: () => void }) {
 
   return (
     <>
-      <PageHeader title={st.title} actions={<>{!done && left !== null && <Badge tone={left < 60 ? 'bad' : 'brand'}><Icon name="clock" size={13} /> {t('osce.timeLeft')}: {fmt(Math.max(0, left))}</Badge>}<button className="btn" onClick={onExit}>{t('common.back')}</button></>} />
+      <PageHeader title={tr(st.title)} actions={<>{!done && left !== null && <Badge tone={left < 60 ? 'bad' : 'brand'}><Icon name="clock" size={13} /> {t('osce.timeLeft')}: {fmt(Math.max(0, left))}</Badge>}<button className="btn" onClick={onExit}>{t('common.back')}</button></>} />
       {err && <Alert tone="error">{err}</Alert>}
+      <EnglishOnlyNote />
       <div className="card mb"><h4>{t('osce.instructions')}</h4><p dir="auto" style={{ margin: 0 }}>{st.candidate_instructions}</p></div>
-      {!done && left !== null && left <= 0 && <Alert tone="warn">Time is up - submit your work for marking.</Alert>}
+      {!done && left !== null && left <= 0 && <Alert tone="warn">{t('osce.timeUp')}</Alert>}
       {!done ? (
         <div className="col">
           {st.interactive && (
@@ -105,11 +113,11 @@ function Run({ id, onExit }: { id: string; onExit: () => void }) {
             <div className="row between"><h2 style={{ margin: 0 }}>{pct(r.score)}</h2><Badge tone={ratingTone(r.rating)}>{t('osce.rating')}: {r.rating}</Badge></div>
             <p className="tiny muted">{r.earned}/{r.total} points{r.judged_by_ai ? ' - some items judged by the AI examiner' : ''}</p>
             {r.narrative && <p dir="auto">{r.narrative}</p>}
-            {r.critical_missed.length > 0 && <Alert tone="error">Critical items missed: {r.critical_missed.join('; ')}</Alert>}
-            <div className="grid g3 mt">{Object.entries(r.domains).map(([k, v]) => <div key={k}><div className="row between small"><span style={{ textTransform: 'capitalize' }}>{k}</span><span>{pct(v)}</span></div><Bar value={v} tone={v >= 0.7 ? '' : v >= 0.45 ? 'warn' : 'bad'} /></div>)}</div>
+            {r.critical_missed.length > 0 && <Alert tone="error">{t('osce.criticalMissed', { items: r.critical_missed.join('; ') })}</Alert>}
+            <div className="grid g3 mt">{Object.entries(r.domains).map(([k, v]) => <div key={k}><div className="row between small"><span>{typeName(k)}</span><span>{pct(v)}</span></div><Bar value={v} tone={v >= 0.7 ? '' : v >= 0.45 ? 'warn' : 'bad'} /></div>)}</div>
           </div>
           <div className="card"><h3>{t('osce.checklist')}</h3>
-            <ul className="checklist">{r.checklist.map((c) => <li key={c.id} dir="auto"><span style={{ color: c.achieved ? 'var(--ok)' : 'var(--bad)' }}><Icon name={c.achieved ? 'check' : 'x'} size={16} /></span><span className="grow">{c.text}{c.critical && <Badge tone="bad"> critical</Badge>} <span className="tiny muted">{c.points} pt {c.evidence && `- ${c.evidence}`}</span></span></li>)}</ul>
+            <ul className="checklist">{r.checklist.map((c) => <li key={c.id} dir="auto"><span style={{ color: c.achieved ? 'var(--ok)' : 'var(--bad)' }}><Icon name={c.achieved ? 'check' : 'x'} size={16} /></span><span className="grow">{c.text}{c.critical && <Badge tone="bad"> {t('osce.critical')}</Badge>} <span className="tiny muted">{c.points} pt {c.evidence && `- ${c.evidence}`}</span></span></li>)}</ul>
           </div>
           {r.common_mistakes.length > 0 && <div className="card"><h3>{t('osce.mistakes')}</h3><ul dir="auto">{r.common_mistakes.map((m) => <li key={m}>{m}</li>)}</ul></div>}
           {r.model_approach && <div className="card"><h3>{t('osce.model')}</h3><p dir="auto" style={{ whiteSpace: 'pre-wrap', margin: 0 }}>{r.model_approach}</p></div>}

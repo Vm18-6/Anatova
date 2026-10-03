@@ -357,6 +357,9 @@ def test_progress_dashboard_goals_and_recommendations(client, premium, db):
     assert d["goals"][0]["achieved"] and d["goals"][0]["current"] == 8
     recs = client.get("/api/progress/recommendations", headers=h).json()["items"]
     assert recs and all({"kind", "title", "reason"} <= set(r) for r in recs)
+    # machine-readable form, so the web app can show every recommendation in the learner's language
+    assert all(isinstance(r["code"], str) and isinstance(r["params"], dict) for r in recs)
+    assert {r["code"] for r in recs} <= {"flashcards_due", "practice_topic", "revisit_subject", "adaptive_questions", "goal_gap", "mock_exam", "create_plan"}
     assert client.get("/api/progress/dashboard", headers=make_user(client, "PRO")["headers"]).status_code == 403
 
 

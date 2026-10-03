@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
-import { useAuth, useT, useUi, LANGS } from '../state/app'
+import { useAuth, useLoadingLabel, useT, useUi, LANGS } from '../state/app'
 import type { Plan } from '../api/types'
 import type { Key } from '../i18n/dictionary'
 
@@ -20,7 +20,7 @@ export function Icon({ name, size = 18 }: { name: IconName; size?: number }) {
   return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" style={{ flex: 'none' }}><path d={P[name]} /></svg>
 }
 
-export const Spinner = () => <span className="spinner" role="status" aria-label="loading" />
+export function Spinner() { return <span className="spinner" role="status" aria-label={useLoadingLabel()} /> }
 export const Loading = () => { const t = useT(); return <div className="empty"><Spinner /> <span style={{ marginInlineStart: 8 }}>{t('common.loading')}</span></div> }
 export const Empty = ({ children }: { children?: ReactNode }) => { const t = useT(); return <div className="empty">{children ?? t('common.empty')}</div> }
 export const Badge = ({ children, tone = '' }: { children: ReactNode; tone?: '' | 'brand' | 'ok' | 'warn' | 'bad' | 'blue' }) => <span className={`badge ${tone}`}>{children}</span>
@@ -46,10 +46,10 @@ export function ToastProvider({ children }: { children: ReactNode }) {
 
 // ------------------------------------------------------------ language + theme
 export function LangSwitch() {
-  const { lang, setLang } = useUi()
+  const { lang, setLang, t } = useUi()
   const { user } = useAuth()
   return (
-    <select className="input" style={{ width: 'auto', minHeight: 36, paddingBlock: 4 }} aria-label="language" value={lang} onChange={async (e) => {
+    <select className="input" style={{ width: 'auto', minHeight: 36, paddingBlock: 4 }} aria-label={t('a11y.language')} value={lang} onChange={async (e) => {
       const l = e.target.value as typeof lang
       setLang(l)
       if (user) { try { const { api } = await import('../api/client'); await api.put('/profile', { language: l }) } catch { /* local switch still applies */ } }
@@ -59,13 +59,21 @@ export function LangSwitch() {
   )
 }
 export function ThemeSwitch() {
-  const { theme, setTheme } = useUi()
+  const { theme, setTheme, t } = useUi()
   const next = theme === 'dark' ? 'light' : 'dark'
-  return <button className="btn icon ghost" aria-label={`theme: ${next}`} title={next} onClick={() => setTheme(next)}><Icon name={theme === 'dark' ? 'sun' : 'moon'} /></button>
+  const nextName = t(`common.${next}` as Key)
+  return <button className="btn icon ghost" aria-label={t('a11y.themeTo', { mode: nextName })} title={nextName} onClick={() => setTheme(next)}><Icon name={theme === 'dark' ? 'sun' : 'moon'} /></button>
+}
+
+/** Honest notice on screens whose study material is stored in English only, shown to learners who use another interface language. */
+export function EnglishOnlyNote() {
+  const { lang, t } = useUi()
+  if (lang === 'en') return null
+  return <p className="tiny muted" role="note" style={{ margin: '0 0 .6rem' }}>{t('content.englishOnly')}</p>
 }
 
 // ------------------------------------------------------------ entitlement gate
-export function Gate({ feature, plan, label, children }: { feature: string; plan: Plan; label: string; children: ReactNode }) {
+export function Gate({ feature, plan, label, labelKey, children }: { feature: string; plan: Plan; label?: string; labelKey?: Key; children: ReactNode }) {
   const { has } = useAuth()
   const t = useT()
   if (has(feature)) return <>{children}</>
@@ -73,7 +81,7 @@ export function Gate({ feature, plan, label, children }: { feature: string; plan
     <div className="card gate">
       <div className="logo" style={{ margin: '0 auto 1rem' }}><Icon name="lock" size={20} /></div>
       <h2>{t('gate.title', { plan })}</h2>
-      <p className="muted">{t('gate.body', { feature: label })}</p>
+      <p className="muted">{t('gate.body', { feature: labelKey ? t(labelKey) : (label ?? feature) })}</p>
       <Link className="btn primary" to="/subscription">{t('common.upgrade')}</Link>
     </div>
   )

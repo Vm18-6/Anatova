@@ -27,7 +27,7 @@ function Review({ onDone }: { onDone: () => void }) {
   }, [shown, rate])
   if (err) return <Alert tone="error">{err}</Alert>
   if (!queue) return <Loading />
-  if (i >= queue.length) return <div className="card center"><h2>{queue.length === 0 ? t('cards.done') : `${reviewed} ${t('cards.review').toLowerCase()}ed`}</h2>{queue.length > 0 && <p className="muted">{t('cards.done')}</p>}<button className="btn primary" onClick={onDone}>{t('common.back')}</button></div>
+  if (i >= queue.length) return <div className="card center"><h2>{queue.length === 0 ? t('cards.done') : t('cards.reviewedN', { n: reviewed })}</h2>{queue.length > 0 && <p className="muted">{t('cards.done')}</p>}<button className="btn primary" onClick={onDone}>{t('common.back')}</button></div>
   const c = queue[i]
   return (
     <div className="col" style={{ maxWidth: 720, margin: '0 auto' }}>
@@ -40,7 +40,7 @@ function Review({ onDone }: { onDone: () => void }) {
           {([['cards.again', 1, 'bad'], ['cards.hard', 2, 'warn'], ['cards.good', 3, 'ok'], ['cards.easy', 4, 'blue']] as const).map(([k, r, tone]) => <button key={r} className="btn" onClick={() => void rate(r)}><Badge tone={tone}>{r}</Badge> {t(k)}</button>)}
         </div>
       )}
-      <p className="tiny muted center">Space = show answer, 1-4 = rate</p>
+      <p className="tiny muted center">{t('cards.shortcuts')}</p>
     </div>
   )
 }
@@ -81,7 +81,7 @@ export default function Flashcards() {
 
   return (
     <>
-      <PageHeader title={t('cards.title')} sub={stats.data ? `${t('cards.due', { n: stats.data.due })} - ${stats.data.total} total - ${stats.data.mature} mature` : undefined}
+      <PageHeader title={t('cards.title')} sub={stats.data ? t('cards.statsLine', { due: stats.data.due, total: stats.data.total, mature: stats.data.mature }) : undefined}
         actions={<><button className="btn" onClick={() => { setEdit({}); setErr('') }}><Icon name="plus" size={15} /> {t('cards.new')}</button>{user && <button className="btn primary" onClick={() => { setAiOpen(true); setErr('') }}>{t('common.generate')}</button>}</>} />
       <Tabs tabs={[{ id: 'review', label: `${t('cards.review')}${stats.data?.due ? ` (${stats.data.due})` : ''}` }, { id: 'library', label: t('cards.library') }]} value={tab} onChange={setTab} />
       {tab === 'review' && <Review key={String(stats.data?.total)} onDone={() => { stats.reload(); setTab('library') }} />}
@@ -92,7 +92,7 @@ export default function Flashcards() {
             <div className="col">{cards.data.items.map((c) => (
               <div key={c.id} className="card tight row" style={{ flexWrap: 'nowrap', alignItems: 'flex-start' }}>
                 <div className="grow"><strong dir="auto">{c.front}</strong><div className="muted small" dir="auto">{c.back}</div><div className="row tiny muted mt-s">{c.origin === 'ai' && <Badge tone="blue">AI</Badge>}<span>interval {c.interval_days}d</span><span>due {new Date(c.due_at).toLocaleDateString()}</span></div></div>
-                <button className="btn sm ghost" onClick={() => void bookmark(c)} style={{ color: c.bookmarked ? 'var(--warn)' : undefined }} aria-label="bookmark"><Icon name="bookmark" size={15} /></button>
+                <button className="btn sm ghost" onClick={() => void bookmark(c)} style={{ color: c.bookmarked ? 'var(--warn)' : undefined }} aria-label={t('a11y.bookmark')}><Icon name="bookmark" size={15} /></button>
                 <button className="btn sm ghost" onClick={() => { setEdit(c); setErr('') }} aria-label={t('common.edit')}><Icon name="file" size={15} /></button>
                 <button className="btn sm ghost danger" onClick={() => void remove(c)} aria-label={t('common.delete')}><Icon name="trash" size={15} /></button>
               </div>))}
