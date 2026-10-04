@@ -16,6 +16,7 @@ function Users() {
   const { user: me } = useAuth()
   const [q, setQ] = useState('')
   const [planFor, setPlanFor] = useState<{ user: AUser; plan: string } | null>(null)
+  const [deleting, setDeleting] = useState<AUser | null>(null)
   const { data, loading, reload } = useAsync(() => api.get<{ items: AUser[]; total: number }>('/admin/users', { q, limit: 100 }), [q])
   const run = async (fn: () => Promise<unknown>) => { try { await fn(); reload() } catch (e) { toast(errorMessage(e)) } }
   // FREE needs no duration; a paid plan always goes through the dialog so it is never granted forever by accident.
@@ -35,10 +36,29 @@ function Users() {
             <td className="small muted">{u.last_login_at ? new Date(u.last_login_at).toLocaleString() : '-'}</td>
             <td><div className="row" style={{ flexWrap: 'nowrap' }}>
               <button className={`btn sm ${u.is_active ? 'danger' : ''}`} disabled={u.id === me?.id} onClick={() => void run(() => api.patch(`/admin/users/${u.id}`, { is_active: !u.is_active }))}>{u.is_active ? ta('Disable') : ta('Enable')}</button>
-              <button className="btn sm" onClick={() => void run(async () => { const r = await api.post<{ revoked: number }>(`/admin/users/${u.id}/revoke-sessions`); toast(ta('{n} session(s) revoked', { n: r.revoked })) })}>{ta('Revoke sessions')}</button></div></td>
+              <button className="btn sm" onClick={() => void run(async () => { const r = await api.post<{ revoked: number }>(`/admin/users/${u.id}/revoke-sessions`); toast(ta('{n} session(s) revoked', { n: r.revoked })) })}>{ta('Revoke sessions')}</button>
+              <button className="btn sm danger" disabled={u.id === me?.id || u.role === 'admin'} onClick={() => setDeleting(u)}>{ta('Delete')}</button></div></td>
           </tr>))}</tbody></table><p className="tiny muted" style={{ margin: '.5rem' }}>{data.total}  {ta('users')}</p></div>)}
+      {deleting && <DeleteDialog user={deleting} onClose={() => setDeleting(null)} onDone={() => { setDeleting(null); reload() }} />}
       {planFor && <PlanDialog user={planFor.user} plan={planFor.plan} onClose={() => setPlanFor(null)} onDone={() => { setPlanFor(null); reload() }} />}
     </>
+  )
+}
+
+function DeleteDialog({ user, onClose, onDone }: { user: AUser; onClose: () => void; onDone: () => void }) {
+  const toast = useToast()
+  const [busy, setBusy] = useState(false)
+  const remove = async () => {
+    setBusy(true)
+    try { await api.del(`/admin/users/${user.id}`); toast(ta('Account deleted')); onDone() } catch (e) { toast(errorMessage(e)) } finally { setBusy(false) }
+  }
+  return (
+    <Modal title={ta('Delete account - {email}', { email: user.email })} onClose={onClose}>
+      <div className="col">
+        <p style={{ margin: 0 }}>{ta('This permanently deletes the account and everything its owner created: conversations, progress, flashcards and notes. It cannot be undone.')}</p>
+        <div className="row"><button className="btn danger" disabled={busy} onClick={() => void remove()}>{ta('Delete account')}</button><button className="btn" onClick={onClose}>{ta('Cancel')}</button></div>
+      </div>
+    </Modal>
   )
 }
 

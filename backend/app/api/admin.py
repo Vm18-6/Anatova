@@ -28,6 +28,7 @@ from app.rag import textproc
 from app.rag.retrieval import assemble_context, hybrid_search
 from app.research.repo import find_existing, normalize_doi, source_dict
 from app.research.source_ranking import EVIDENCE_RANK, classify_domain, domain_of, tier_score
+from app.services import account as account_service
 from app.services import cases as case_svc
 from app.services import entitlements as ent
 from app.services import manual_billing
@@ -154,6 +155,22 @@ def grant_entitlement(uid: str, body: EntitlementIn, request: Request, admin: Us
 def remove_entitlement(uid: str, feature: str, db: Session = Depends(get_db)):
     db.execute(delete(Entitlement).where(Entitlement.user_id == uid, Entitlement.feature == feature))
     db.commit()
+
+
+@router.delete("/users/{uid}")
+def delete_user(uid: str, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    """Permanently delete an account and everything its owner created (same erasure as a learner deleting their own account)."""
+    u = db.get(User, uid)
+    if not u:
+        raise HTTPException(404, "User not found")
+    if u.id == admin.id:
+        raise HTTPException(400, "You cannot delete your own account here; use Settings")
+    if u.role == "admin":
+        raise HTTPException(400, "Change this administrator's role before deleting the account")
+    role, plan = u.role, ent.user_plan(db, u)
+    account_service.delete_account(db, u)
+    audit(db, request, admin.id, "admin.user_deleted", "user", "", role=role, plan=plan)  # who did it is kept; who was deleted is not
+    return {"ok": True}
 
 
 @router.post("/users/{uid}/revoke-sessions")

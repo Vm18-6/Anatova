@@ -159,6 +159,17 @@ describe('admin users tab - setting a plan', () => {
     setupAdmin({ '/admin/users': () => json({ items: [{ ...USER, plan: 'PRO', plan_expires_at: '2030-01-15T00:00:00Z' }], total: 1 }) })
     expect(await screen.findByText(/^until /)).toBeInTheDocument()
   })
+
+  it('deleting an account asks first, then deletes only that account', async () => {
+    const { calls } = setupAdmin({ '/admin/users/u7': () => json({ ok: true }), '/admin/users': () => json({ items: [USER, { ...USER, id: 'u8', email: 'boss@example.com', role: 'admin' }], total: 2 }) })
+    const buttons = await screen.findAllByRole('button', { name: 'Delete' })
+    expect(buttons[1]).toBeDisabled()  // another administrator is demoted first, never deleted directly
+    await userEvent.click(buttons[0])
+    expect(await screen.findByText('Delete account - gift@example.com')).toBeInTheDocument()
+    expect(calls.some((c) => c.method === 'DELETE')).toBe(false)  // opening the dialog deletes nothing
+    await userEvent.click(screen.getByRole('button', { name: 'Delete account' }))
+    await waitFor(() => expect(calls.filter((c) => c.method === 'DELETE').map((c) => c.url.replace(/^.*\/api/, ''))).toEqual(['/admin/users/u7']))
+  })
 })
 
 describe('manual subscription - admin side', () => {

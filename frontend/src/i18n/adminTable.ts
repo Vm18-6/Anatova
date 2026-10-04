@@ -316,4 +316,8 @@ export const ADMIN_TABLE: Record<string, readonly [string, string, string]> = {
   "review": ["مراجعة", "обзор", "Übersicht"],
   "meta_analysis": ["تحليل تلوي", "мета‑анализ", "Meta-Analyse"],
   "clinical_trial": ["تجربة سريرية", "клиническое испытание", "Klinische Studie"],
+  "Account deleted": ["تم حذف الحساب", "Аккаунт удалён", "Konto gelöscht"],
+  "Delete account": ["حذف الحساب", "Удалить аккаунт", "Konto löschen"],
+  "Delete account - {email}": ["حذف الحساب - {email}", "Удаление аккаунта - {email}", "Konto löschen - {email}"],
+  "This permanently deletes the account and everything its owner created: conversations, progress, flashcards and notes. It cannot be undone.": ["سيؤدي هذا إلى حذف الحساب وكل ما أنشأه صاحبه نهائياً: المحادثات والتقدم والبطاقات والملاحظات. لا يمكن التراجع عن ذلك.", "Это навсегда удалит аккаунт и всё, что создал его владелец: беседы, прогресс, карточки и заметки. Отменить это нельзя.", "Dadurch werden das Konto und alles, was sein Inhaber erstellt hat, endgültig gelöscht: Unterhaltungen, Fortschritt, Karteikarten und Notizen. Das lässt sich nicht rückgängig machen."],
 }

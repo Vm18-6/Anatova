@@ -150,3 +150,30 @@ def test_the_quotas_are_modest():
     from app.services.entitlements import QUOTAS
 
     assert QUOTAS["FREE"]["chat"] <= 10 and QUOTAS["PRO"]["chat"] <= 60 and QUOTAS["PREMIUM"]["chat"] <= 150
+
+
+# ------------------------------------------------------------------ an administrator deleting an account
+
+
+def test_an_administrator_can_delete_a_learner_account_completely(client, admin, fake_llm):
+    u = make_user(client, "PREMIUM")
+    email = client.get("/api/auth/me", headers=u["headers"]).json()["email"]
+    client.post("/api/chat", headers=u["headers"], json={"message": "What is anaphylaxis?"})
+    assert leftovers(u["id"], email)
+    r = client.delete(f"/api/admin/users/{u['id']}", headers=admin["headers"])
+    assert r.status_code == 200 and r.json() == {"ok": True}
+    assert leftovers(u["id"], email) == {}
+    assert client.get("/api/auth/me", headers=u["headers"]).status_code == 401
+    with dbsession.SessionLocal() as s:
+        entry = s.scalars(select(AuditLog).where(AuditLog.action == "admin.user_deleted").order_by(AuditLog.created_at.desc())).first()
+        assert entry.user_id == admin["id"] and entry.entity_id == ""  # the trail says who deleted, not whom
+
+
+def test_only_administrators_can_delete_and_never_themselves_or_another_administrator(client, admin, student):
+    other = make_user(client, "PREMIUM", role="admin")
+    assert client.delete(f"/api/admin/users/{student['id']}", headers=student["headers"]).status_code == 403
+    assert client.delete(f"/api/admin/users/{admin['id']}", headers=admin["headers"]).status_code == 400
+    assert client.delete(f"/api/admin/users/{other['id']}", headers=admin["headers"]).status_code == 400
+    assert client.delete("/api/admin/users/does-not-exist", headers=admin["headers"]).status_code == 404
+    assert client.get("/api/auth/me", headers=other["headers"]).status_code == 200
+    assert client.get("/api/auth/me", headers=student["headers"]).status_code == 200
