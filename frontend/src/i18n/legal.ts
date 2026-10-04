@@ -19,6 +19,7 @@ const privacyEn: LegalDoc = {
     { h: '4. Who else handles it', p: [
       'To answer a question, the text of your question (and the source passages found for it) is sent to the AI provider the service uses. Search terms taken from your question may be sent to public literature services such as PubMed and Europe PMC.',
       'The service is hosted with Render and its database with Neon, both in the United States. If you sign in with Google, Google verifies your identity. If email is enabled, a mail provider delivers the confirmation message.',
+      'Some lessons show illustrations loaded directly from Wikimedia Commons, so the servers of Wikimedia see your IP address when such a page opens.',
       'Because your questions leave our servers, never type information about real patients (see the Terms).',
     ] },
     { h: '5. Cookies and local storage', p: ['One secure cookie keeps you signed in. Your browser also stores your language, theme and answer-style choices on your device. There are no advertising or tracking cookies.'] },
@@ -58,6 +59,7 @@ const privacyAr: LegalDoc = {
     { h: '4. من يتعامل معها غيرنا', p: [
       'للإجابة عن سؤال، يُرسل نص سؤالك (ومقاطع المصادر التي وُجدت له) إلى مزوّد الذكاء الاصطناعي الذي تستخدمه الخدمة. وقد تُرسل كلمات بحث مأخوذة من سؤالك إلى خدمات أدبيات علمية عامة مثل PubMed وEurope PMC.',
       'تُستضاف الخدمة لدى Render وقاعدة بياناتها لدى Neon، وكلاهما في الولايات المتحدة. وإن سجّلت الدخول عبر Google فإن Google تتحقق من هويتك. وإن كان البريد الإلكتروني مفعّلاً فإن مزوّد بريد يوصل رسالة التأكيد.',
+      'تعرض بعض الدروس رسوماً توضيحية تُحمَّل مباشرة من Wikimedia Commons، فترى خوادم Wikimedia عنوان IP الخاص بك عند فتح هذه الصفحة.',
       'ولأن أسئلتك تغادر خوادمنا، لا تكتب أبداً معلومات عن مرضى حقيقيين (انظر الشروط).',
     ] },
     { h: '5. ملفات الارتباط والتخزين المحلي', p: ['ملف ارتباط واحد آمن يُبقيك مسجّلاً الدخول. ويحفظ متصفحك أيضاً اختيارات اللغة والمظهر وأسلوب الإجابة على جهازك. لا توجد ملفات ارتباط للإعلانات أو التتبع.'] },
@@ -97,6 +99,7 @@ const privacyRu: LegalDoc = {
     { h: '4. Кто ещё получает данные', p: [
       'Чтобы ответить на вопрос, текст вашего вопроса (и найденные для него фрагменты источников) отправляется поставщику ИИ, которым пользуется сервис. Поисковые запросы, составленные из вашего вопроса, могут отправляться в открытые научные сервисы, такие как PubMed и Europe PMC.',
       'Сервис размещён на Render, а база данных — на Neon, оба в США. Если вы входите через Google, Google подтверждает вашу личность. Если включена электронная почта, письмо с подтверждением доставляет почтовый сервис.',
+      'В некоторых уроках показаны иллюстрации, загружаемые напрямую с Wikimedia Commons, поэтому серверы Wikimedia видят ваш IP-адрес при открытии такой страницы.',
       'Поскольку ваши вопросы покидают наши серверы, никогда не вводите сведения о реальных пациентах (см. Условия).',
     ] },
     { h: '5. Файлы cookie и локальное хранилище', p: ['Один защищённый файл cookie поддерживает ваш вход. Ваш браузер также хранит на устройстве выбранные язык, тему и стиль ответов. Рекламных и отслеживающих файлов cookie нет.'] },
@@ -136,6 +139,7 @@ const privacyDe: LegalDoc = {
     { h: '4. Wer sonst Daten verarbeitet', p: [
       'Um eine Frage zu beantworten, wird der Text Ihrer Frage (und die dazu gefundenen Quellenpassagen) an den KI-Anbieter gesendet, den der Dienst nutzt. Suchbegriffe aus Ihrer Frage können an öffentliche Literaturdienste wie PubMed und Europe PMC gehen.',
       'Der Dienst wird bei Render gehostet, seine Datenbank liegt bei Neon, beide in den USA. Wenn Sie sich mit Google anmelden, bestätigt Google Ihre Identität. Ist E-Mail aktiviert, stellt ein Maildienst die Bestätigungsnachricht zu.',
+      'Einige Lektionen zeigen Abbildungen, die direkt von Wikimedia Commons geladen werden; die Server von Wikimedia sehen daher Ihre IP-Adresse, wenn eine solche Seite geöffnet wird.',
       'Weil Ihre Fragen unsere Server verlassen, geben Sie niemals Informationen über echte Patientinnen oder Patienten ein (siehe Nutzungsbedingungen).',
     ] },
     { h: '5. Cookies und lokaler Speicher', p: ['Ein sicheres Cookie hält Sie angemeldet. Ihr Browser speichert außerdem Ihre Wahl von Sprache, Design und Antwortstil auf Ihrem Gerät. Es gibt keine Werbe- oder Tracking-Cookies.'] },

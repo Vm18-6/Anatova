@@ -1,0 +1,135 @@
+"""Interactive lessons whose every statement is tied to a verbatim sentence of an official source.
+
+A lesson (app/seed/lessons/*.json) is a list of steps; each step cites claims (`cite`). A claim is our English statement plus the exact words of the
+source it rests on (`quote`, in the source's own language) and, when the source gives one, the strength label of the recommendation (`class`).
+Nothing is trusted on the author's word: `check_offline` (run by the test suite) proves the structure is sound and that every number in a
+statement also occurs in its quote; `check_against_source` (run by `python -m app.seed.verify_lessons`) proves the quote really is in the
+published document. A lesson that fails either does not ship.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+from functools import lru_cache
+from pathlib import Path
+
+LESSON_DIR = Path(__file__).resolve().parents[1] / "seed" / "lessons"
+IMAGE_HOST = "https://upload.wikimedia.org/"  # the only image host the page security policy allows; keep in sync with build_csp in app/main.py
+_NUMBER = re.compile(r"\d+(?:[.,]\d+)?")
+
+
+def norm(text: str) -> str:
+    """Whitespace-insensitive, formatting-insensitive form used to compare a quote with a source (the source marks drugs with '**')."""
+    return re.sub(r"\s+", " ", text.replace("*", "").replace("\u00a0", " ")).strip()
+
+
+def numbers(text: str) -> set[str]:
+    return {n.replace(",", ".") for n in _NUMBER.findall(text)}
+
+
+@lru_cache(maxsize=1)
+def load_all() -> dict[str, dict]:
+    out: dict[str, dict] = {}
+    for p in sorted(LESSON_DIR.glob("*.json")):
+        if p.name.endswith(".i18n.json"):
+            continue  # curated translations of a lesson, not a lesson
+        lesson = json.loads(p.read_text(encoding="utf-8"))
+        out[lesson["slug"]] = lesson
+    return out
+
+
+def curated(slug: str) -> dict[str, list[str]]:
+    """Hand-written translations of a lesson ({"ru": [...], ...}), aligned with strings_for(); {} when there are none."""
+    p = LESSON_DIR / f"{slug.replace('-', '_')}.i18n.json"
+    return {k: v for k, v in json.loads(p.read_text(encoding="utf-8")).items() if isinstance(v, list)} if p.exists() else {}
+
+
+def strings_for(lesson: dict) -> list[str]:
+    """Every English string a learner can see in the lesson, in a fixed order: the order of the curated translation files (seed/lessons/<slug>.i18n.json)."""
+    from app.services import translate
+
+    explanations = [q["explanation"] for st in lesson["steps"] for q in st.get("checks", [])]
+    return list(dict.fromkeys(translate.strings_in(public_view(lesson)) + explanations))
+
+
+def check_offline(lesson: dict) -> list[str]:
+    """Problems that can be found without the source document. Empty list = sound."""
+    bad: list[str] = []
+    claims = lesson.get("claims", {})
+    for cid, c in claims.items():
+        if not c.get("text") or not c.get("quote"):
+            bad.append(f"claim {cid}: text and quote are both required")
+            continue
+        missing = numbers(c["text"]) - numbers(c["quote"])
+        if missing:
+            bad.append(f"claim {cid}: the numbers {sorted(missing)} are in the statement but not in the quoted source")
+    used: set[str] = set()
+    for st in lesson.get("steps", []):
+        fig = st.get("figure")
+        if fig:
+            if not fig.get("image_url", "").startswith(IMAGE_HOST):
+                bad.append(f"step {st['id']}: images must come from {IMAGE_HOST}")
+            for need in ("alt", "caption", "credit", "license", "license_url", "page_url"):
+                if not fig.get(need):
+                    bad.append(f"step {st['id']}: the figure needs {need} (an image is only used with its author, licence and page)")
+        for cid in st.get("cite", []):
+            used.add(cid)
+            if cid not in claims:
+                bad.append(f"step {st['id']}: unknown claim {cid}")
+        for q in st.get("checks", []):
+            keys = {o["key"] for o in q["options"]}
+            if q["correct"] not in keys:
+                bad.append(f"check {q['id']}: the correct key is not among the options")
+            if q.get("claim") not in claims:
+                bad.append(f"check {q['id']}: it must cite a claim")
+            if not q.get("explanation"):
+                bad.append(f"check {q['id']}: no explanation")
+        alg = st.get("algorithm")
+        if alg:
+            nodes = alg["nodes"]
+            if alg["start"] not in nodes:
+                bad.append(f"step {st['id']}: algorithm start is not a node")
+            for nid, n in nodes.items():
+                for o in n.get("options", []):
+                    if o["next"] not in nodes:
+                        bad.append(f"algorithm node {nid}: unknown next {o['next']}")
+                if "result" in n:
+                    if n.get("claim") not in claims:
+                        bad.append(f"algorithm result {nid}: it must cite a claim")
+                    else:
+                        used.add(n["claim"])
+                elif not n.get("options"):
+                    bad.append(f"algorithm node {nid}: neither a question nor a result")
+    for cid in claims:
+        if cid not in used:
+            used_by_check = any(q.get("claim") == cid for st in lesson["steps"] for q in st.get("checks", []))
+            if not used_by_check:
+                bad.append(f"claim {cid} is not used anywhere")
+    return bad
+
+
+def check_against_source(lesson: dict, source_text: str) -> list[str]:
+    """Every quote must occur in the published document, and its strength label (if given) must stand within 800 characters of it."""
+    bad: list[str] = []
+    doc = norm(source_text)
+    for cid, c in lesson.get("claims", {}).items():
+        q = norm(c["quote"])
+        i = doc.find(q)
+        if i < 0:
+            bad.append(f"claim {cid}: the quote is NOT in the source document")
+            continue
+        label = c.get("class")
+        if label and norm(label) not in doc[max(0, i - 800) : i + len(q) + 800]:
+            bad.append(f"claim {cid}: the strength label '{label}' is not next to the quote")
+    return bad
+
+
+def public_view(lesson: dict) -> dict:
+    """What the learner's browser gets: the correct answers of the checks stay on the server until the learner answers."""
+    out = json.loads(json.dumps(lesson))
+    for st in out["steps"]:
+        for q in st.get("checks", []):
+            q.pop("correct", None)
+            q.pop("explanation", None)
+    return out

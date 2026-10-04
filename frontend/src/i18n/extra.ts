@@ -272,6 +272,34 @@ const T = {
     'Сервер отвечает дольше обычного. После простоя ему нужно до минуты, чтобы запуститься; ваш запрос будет выполнен, пожалуйста, подождите.',
     'Der Server braucht länger als gewöhnlich. Nach einer ruhigen Phase benötigt er bis zu eine Minute zum Aufwachen; Ihre Anfrage wird ausgeführt, bitte warten Sie.',
   ],
+
+  // ---- interactive lessons
+  'nav.lessons': ['Lessons', 'الدروس التفاعلية', 'Интерактивные уроки', 'Interaktive Lektionen'],
+  'lesson.title': ['Interactive lessons', 'دروس تفاعلية', 'Интерактивные уроки', 'Interaktive Lektionen'],
+  'lesson.sub': ['Short lessons where every statement can be checked against the official recommendation it comes from.', 'دروس قصيرة يمكن التحقق من كل عبارة فيها في التوصية الرسمية التي أُخذت منها.', 'Короткие уроки, в которых каждое утверждение можно проверить по официальной рекомендации, из которой оно взято.', 'Kurze Lektionen, in denen sich jede Aussage an der offiziellen Empfehlung prüfen lässt, aus der sie stammt.'],
+  'lesson.notice': [
+    'Written with AI help and checked by a program against the official text (every quoted sentence and every number). A physician has not reviewed it yet: for study only, not for treating patients.',
+    'كُتب بمساعدة الذكاء الاصطناعي وتحقق منه برنامج مقابل النص الرسمي (كل جملة مقتبسة وكل رقم). لم يراجعه طبيب بعد: للدراسة فقط، وليس لعلاج المرضى.',
+    'Написано с помощью ИИ и проверено программой по официальному тексту (каждая цитата и каждое число). Врач его пока не проверял: только для учёбы, не для лечения пациентов.',
+    'Mit KI-Hilfe geschrieben und von einem Programm am offiziellen Text geprüft (jedes Zitat und jede Zahl). Eine Ärztin oder ein Arzt hat es noch nicht geprüft: nur zum Lernen, nicht zur Behandlung von Patienten.',
+  ],
+  'lesson.basedOn': ['Based on:', 'مبني على:', 'На основе:', 'Grundlage:'],
+  'lesson.minutes': ['{n} min', '{n} دقيقة', '{n} мин', '{n} Min.'],
+  'lesson.checks': ['{n} questions', '{n} أسئلة', '{n} вопросов', '{n} Fragen'],
+  'lesson.stepOf': ['Step {n} of {total}', 'الخطوة {n} من {total}', 'Шаг {n} из {total}', 'Schritt {n} von {total}'],
+  'lesson.score': ['Correct answers: {a} / {b}', 'الإجابات الصحيحة: {a} / {b}', 'Верных ответов: {a} / {b}', 'Richtige Antworten: {a} / {b}'],
+  'lesson.official': ['Official wording', 'النص الرسمي', 'Официальная формулировка', 'Offizieller Wortlaut'],
+  'lesson.officialHint': ['Quoted word for word in the original language.', 'مقتبس حرفياً باللغة الأصلية.', 'Дословная цитата на языке оригинала.', 'Wörtlich zitiert, in der Originalsprache.'],
+  'lesson.openSource': ['Open the document', 'افتح الوثيقة', 'Открыть документ', 'Dokument öffnen'],
+  'lesson.algorithm': ['Decision path', 'مسار القرار', 'Путь решения', 'Entscheidungsweg'],
+  'lesson.restartTree': ['Start again', 'ابدأ من جديد', 'Начать заново', 'Neu beginnen'],
+  'lesson.check': ['Check yourself', 'اختبر نفسك', 'Проверьте себя', 'Testen Sie sich'],
+  'lesson.correct': ['Correct.', 'صحيح.', 'Верно.', 'Richtig.'],
+  'lesson.wrong': ['Not quite.', 'ليس تماماً.', 'Не совсем.', 'Nicht ganz.'],
+  'lesson.finish': ['Finish', 'إنهاء', 'Завершить', 'Abschließen'],
+  'lesson.finishHint': ['Open the official wording behind any answer you missed, then try again.', 'افتح النص الرسمي وراء أي إجابة أخطأت فيها ثم حاول مرة أخرى.', 'Откройте официальную формулировку к ответу, в котором ошиблись, и попробуйте снова.', 'Öffnen Sie zu jeder falschen Antwort den offiziellen Wortlaut und versuchen Sie es erneut.'],
+  'lesson.restart': ['Try again', 'حاول مرة أخرى', 'Попробовать снова', 'Erneut versuchen'],
+  'lesson.all': ['All lessons', 'كل الدروس', 'Все уроки', 'Alle Lektionen'],
 } as const satisfies Record<string, Row>
 
 const column = (i: 0 | 1 | 2 | 3) => Object.fromEntries(Object.entries(T).map(([k, v]) => [k, v[i]])) as Record<keyof typeof T, string>

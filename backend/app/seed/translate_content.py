@@ -20,7 +20,7 @@ from sqlalchemy import select
 from app.api.drugs import drug_out
 from app.db import session as dbsession
 from app.db.models import ClinicalCase, Drug, Exam, OSCEStation, Question
-from app.services import translate
+from app.services import lessons, translate
 
 
 def collect(db) -> list[str]:  # noqa: ANN001
@@ -39,6 +39,11 @@ def collect(db) -> list[str]:  # noqa: ANN001
         add({"title": o.title, "candidate_instructions": o.candidate_instructions, "checklist": o.checklist, "common_mistakes": o.common_mistakes, "model_approach": o.model_approach})
     for q in db.scalars(select(Question)):
         add({"stem": q.stem, "options": q.options, "explanation": q.explanation})
+    for lesson in lessons.load_all().values():
+        add(lessons.public_view(lesson))
+        for st in lesson["steps"]:
+            for q in st.get("checks", []):
+                add({"explanation": q["explanation"]})
     for e in db.scalars(select(Exam)):
         add({"name": e.name, "description": e.description})
     return list(seen)

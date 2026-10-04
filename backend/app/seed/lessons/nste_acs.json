@@ -1,0 +1,465 @@
+{
+  "slug": "nste-acs",
+  "specialty": "cardiology",
+  "title": "Acute coronary syndrome without ST elevation (NSTE-ACS)",
+  "summary": "Recognise it, sort the patient by risk, time the angiography, choose the antithrombotic drugs and plan the lipid treatment - following the Russian Ministry of Health clinical recommendation.",
+  "minutes": 15,
+  "source": {
+    "title": "Клинические рекомендации «Острый коронарный синдром без подъема сегмента ST электрокардиограммы» (Минздрав России, 2024, ID 154, пересмотр не позднее 2026)",
+    "url": "https://legalacts.ru/doc/klinicheskie-rekomendatsii-ostryi-koronarnyi-sindrom-bez-podema-segmenta-st_1/",
+    "registry": "https://cr.minzdrav.gov.ru/",
+    "year": 2024
+  },
+  "claims": {
+    "def-acs": {
+      "text": "Acute coronary syndrome (ACS) is the term for any group of clinical signs or symptoms that make acute myocardial infarction or unstable angina suspected.",
+      "quote": "Острый коронарный синдром (ОКС) - термин, обозначающий любую группу клинических признаков или симптомов, позволяющих подозревать острый инфаркт миокарда или нестабильную стенокардию."
+    },
+    "def-nste": {
+      "text": "NSTE-ACS is acute symptoms or signs of myocardial ischaemia when the ECG shows no persistent ST-segment elevation (lasting more than 20 minutes) in at least two contiguous leads.",
+      "quote": "остро возникшие клинические признаки или симптомы ишемии миокарда, когда на ЭКГ отсутствует стойкий (длительностью более 20 минут) подъем сегмента ST как минимум в двух"
+    },
+    "ecg-10": {
+      "text": "A 12-lead ECG should be recorded at the place of first contact and interpreted by a qualified person within 10 minutes of the start of first medical contact with a patient suspected of ACS.",
+      "quote": "В течение 10 мин от начала первичного медицинского контакта с пациентом с подозрением на ОКС для определения типа ОКС и дифференциальной диагностики с иными заболеваниями рекомендуется регистрация ЭКГ в 12 отведениях на месте первичного контакта и интерпретация электрокардиографических данных квалифицированным специалистом",
+      "class": "ЕОК IB (УУР C , УДД 4)"
+    },
+    "troponin": {
+      "text": "Acute myocardial injury is a rise and/or fall of cardiac troponin that at least once exceeds the 99th percentile of the upper reference limit.",
+      "quote": "Острое повреждение миокарда - повышение и/или снижение концентрации сердечного тропонина в крови, которая как минимум однократно превышает 99-й перцентиль верхней референсной границы"
+    },
+    "strategies": {
+      "text": "Three invasive strategies exist: immediate (angiography intended to lead to revascularisation within the first 2 hours of hospitalisation), early (within the first 24 hours) and selective (drug treatment first; angiography only if ischaemia recurs, complications appear, or the probability of NSTE-ACS is high).",
+      "quote": "немедленная инвазивная (КГ с намерением выполнить реваскуляризацию миокарда в первые 2 часа после госпитализации), - ранняя инвазивная (КГ с намерением выполнить реваскуляризацию миокарда в первые 24 часа после госпитализации), - селективная (избирательная) инвазивная стратегия (первоначальное медикаментозное лечение, КГ с намерением выполнить реваскуляризацию миокарда только при возобновлении ишемии миокарда, появлении осложнений, а также у пациентов с высокой вероятностью наличия ОКСбпST)",
+      "class": "ЕОК IA (УУР A , УДД 1)"
+    },
+    "very-high-risk": {
+      "text": "Very-high-risk criteria: haemodynamic instability or cardiogenic shock; continuing or recurrent chest pain refractory to drug treatment; life-threatening arrhythmias or cardiac arrest; acute heart failure presumably caused by persisting ischaemia; mechanical complications of acute MI; recurrent dynamic ST (especially elevation) or T-wave changes suggesting ischaemia.",
+      "quote": "нестабильность гемодинамики, кардиогенный шок; продолжающаяся или повторяющаяся боль в грудной клетке, рефрактерная к медикаментозному лечению; угрожающие жизни аритмии или остановка кровообращения; ОСН, предположительно связанная с сохраняющейся ишемией миокарда; механические осложнения острого ИМ (разрыв свободной стенки ЛЖ, разрыв МЖП, разрыв папиллярных мышц или хорд створок митрального клапана); повторное динамические смещения (особенно подъем) сегмента ST или изменения зубца T, предполагающие наличие ишемии миокарда"
+    },
+    "very-high-action": {
+      "text": "With at least one very-high-risk criterion, angiography with the intention to revascularise is recommended as early as possible after admission (first 2 hours).",
+      "quote": "У пациентов с ОКСбпST и хотя бы одним критерием очень высокого риска рекомендуется проведение КГ с намерением выполнить реваскуляризацию миокарда в максимально ранние сроки после госпитализации (первые 2 часа)",
+      "class": "ЕОК IC (УУР C , УДД 5)"
+    },
+    "high-risk": {
+      "text": "High-risk criteria: NSTEMI; transient ST elevation; dynamic ST-segment shift or T-wave changes; GRACE 1.0 score above 140.",
+      "quote": "Критерии высокого риска неблагоприятного исхода: наличие ИМбпST; преходящий подъем сегмента ST; динамическое смещение сегмента ST или изменения зубца T; сумма баллов по шкале GRACE 1.0 > 140"
+    },
+    "high-risk-action": {
+      "text": "In high-risk patients angiography with the intention to revascularise is recommended before discharge from hospital (class I, level A).",
+      "quote": "У пациентов с ОКСбпST, относящихся к категории высокого риска, рекомендуется проведение КГ с намерением выполнить реваскуляризацию миокарда до выписки из стационара для снижения вероятности неблагоприятных исходов",
+      "class": "ЕОК IA (УУР A , УДД 1)"
+    },
+    "high-risk-24": {
+      "text": "In high-risk patients angiography within the first 24 hours of hospitalisation is also recommended, to reduce recurrent ischaemia and shorten hospital stay (class IIa, level A).",
+      "quote": "У пациентов с ОКСбпST, относящихся к категории высокого риска, рекомендуется проведение КГ с намерением выполнить реваскуляризацию миокарда в первые 24 часа после госпитализации для снижения вероятности рецидива ишемии миокарда и сокращения длительности госпитализации",
+      "class": "ЕОК IIaA (УУР A , УДД 1)"
+    },
+    "grace": {
+      "text": "The GRACE score is the recommended tool for estimating the prognosis in NSTE-ACS.",
+      "quote": "Для оценки прогноза при ОКСбпST (Приложение А3. Категории риска неблагоприятного исхода при ОКСбпST) рекомендуется использовать шкалу GRACE",
+      "class": "ЕОК IIaB (УУР A , УДД 2)"
+    },
+    "triple": {
+      "text": "At the start of treatment, aspirin, a P2Y12 platelet-receptor inhibitor and an anticoagulant are recommended together.",
+      "quote": "У пациентов с ОКСбпST в начале лечения рекомендуется сочетание АСК, ингибитора P2Y12-рецептора тромбоцитов и антикоагулянта",
+      "class": "ЕОК IA (УУР A , УДД 1)"
+    },
+    "aspirin": {
+      "text": "Aspirin: loading dose 150-300 mg (chewed and swallowed), then a continuous maintenance dose of 75-100 mg once daily from the second day.",
+      "quote": "Рекомендуется начальная (нагрузочная) доза АСК (группа B01AC - антиагреганты кроме гепарина) 150 - 300 мг (таблетку разжевать и проглотить); постоянная поддерживающая доза АСК 75 - 100 мг внутрь 1 раз в сутки со вторых суток лечения пациента"
+    },
+    "aspirin-prehospital": {
+      "text": "Starting aspirin in NSTE-ACS before hospital has no proven efficacy or safety advantage compared with starting it in hospital.",
+      "quote": "Начало использования АСК при ОКСбпST на догоспитальном этапе не имеет доказательств эффективности и безопасности (в сравнении с изученным использованием в стационаре)."
+    },
+    "ticagrelor": {
+      "text": "Ticagrelor: loading dose 180 mg, then 90 mg twice daily, added to aspirin for 12 months regardless of treatment strategy, if there is no contraindication (previous intracranial haemorrhage, ongoing bleeding).",
+      "quote": "Тикагрелор (нагрузочная доза 180 мг внутрь, поддерживающая 90 мг внутрь 2 раза в сутки) рекомендуется в добавление к АСК сроком на 12 месяцев у пациентов с ОКСбпST вне зависимости от стратегии лечения и предшествующего использования клопидогрела, если к нему нет противопоказаний (внутричерепное кровоизлияние в анамнезе, продолжающееся кровотечение)"
+    },
+    "prasugrel": {
+      "text": "Prasugrel: loading dose 60 mg, then 10 mg once daily, added to aspirin for 12 months in patients having coronary stenting who did not receive another P2Y12 inhibitor, if there is no contraindication.",
+      "quote": "Прасугрел (нагрузочная доза 60 мг внутрь, ежедневная поддерживающая доза 10 мг 1 раз в сутки внутрь) в добавление к АСК сроком на 12 месяцев рекомендуется при коронарном стентировании у больных с ОКСбпST, не получавших других ингибиторов P2Y12 рецепторов тромбоцитов, если к нему нет противопоказаний"
+    },
+    "prasugrel-early": {
+      "text": "With an early invasive strategy (angiography in the first hours with intent to perform PCI), prasugrel is preferred over ticagrelor in addition to aspirin (class IIa, level B).",
+      "quote": "При ранней инвазивной стратегии лечения ОКСбпST (КГ с намерением выполнить ЧКВ с первые часы после госпитализации) в добавление к АСК рекомендуется предпочесть прасугрел, а не тикагрелор",
+      "class": "ЕОК IIaB (УУР B , УДД 2)"
+    },
+    "anticoag": {
+      "text": "Parenteral anticoagulants are recommended in confirmed NSTE-ACS if there is no contraindication.",
+      "quote": "У пациентов с подтвержденным диагнозом ОКСбпST рекомендуется парентеральное введение антикоагулянтов (группа B01A - антитромботические средства), если к ним нет противопоказаний",
+      "class": "ЕОК IA (УУР A , УДД 1)"
+    },
+    "beta-caution": {
+      "text": "Early intravenous beta-blockers are not recommended in hypotension, cardiogenic shock, bradyarrhythmia, or suspected right-ventricular involvement in the ischaemic area.",
+      "quote": "Не рекомендуется раннее внутривенное введение бета-блокаторов при гипотензии, кардиогенном шоке, брадиаритмии, подозрении на вовлеченность в очаг ишемии правого желудочка."
+    },
+    "statin": {
+      "text": "Use the statins with the strongest lipid-lowering effect: atorvastatin 40-80 mg daily or rosuvastatin 20-40 mg daily.",
+      "quote": "Рекомендуется применение ингибиторов ГМГ-КоА-редуктазы с наиболее выраженным гиполипидемическим действием, в частности аторвастатина в суточной дозе 40 - 80 мг или розувастатина в суточной дозе 20 - 40 мг."
+    },
+    "lipid-24": {
+      "text": "A lipid profile (total cholesterol, LDL-C, HDL-C, triglycerides) should be taken as soon as possible after admission, preferably within the first 24 hours.",
+      "quote": "как можно быстрее после госпитализации, предпочтительно в первые 24 часа, рекомендуется выполнить анализ крови для оценки нарушений липидного обмена биохимический (исследование уровня ХС крови, уровня ХС ЛНП, уровня ХС ЛВП и триглицеридов)",
+      "class": "ЕОК IC (УУР C , УДД 5)"
+    },
+    "very-high-urgent": {
+      "text": "In such patients the urgent invasive strategy must be carried out regardless of the level of myocardial necrosis biomarkers, ECG changes and the points of the various risk scores.",
+      "quote": "Неотложная инвазивная стратегия должна быть реализована у таких пациентов независимо от уровня биомаркеров некроза миокарда в крови, изменений на ЭКГ и количества баллов по различным шкалам риска."
+    },
+    "very-high-transfer": {
+      "text": "Hospitals that cannot perform urgent PCI must transfer such patients to an invasive centre immediately.",
+      "quote": "Стационары без возможности выполнить экстренное ЧКВ должны немедленно переводить таких пациентов в инвазивные центры."
+    }
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "title": "1. Recognise it",
+      "kind": "text",
+      "body": [
+        "NSTE-ACS covers patients with ischaemic symptoms in whom the ECG does not show persistent ST elevation."
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "stem": "Within how long from first medical contact should a 12-lead ECG be recorded and interpreted in a patient suspected of ACS?",
+          "options": [
+            {
+              "key": "A",
+              "text": "10 minutes"
+            },
+            {
+              "key": "B",
+              "text": "30 minutes"
+            },
+            {
+              "key": "C",
+              "text": "60 minutes"
+            },
+            {
+              "key": "D",
+              "text": "2 hours"
+            }
+          ],
+          "correct": "A",
+          "claim": "ecg-10",
+          "explanation": "The recommendation says 10 minutes from the start of first medical contact, at the place of first contact."
+        }
+      ],
+      "cite": [
+        "def-acs",
+        "def-nste",
+        "troponin"
+      ],
+      "figure": {
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/E231_%28CardioNetworks_ECGpedia%29.jpg/960px-E231_%28CardioNetworks_ECGpedia%29.jpg",
+        "alt": "A 12-lead ECG with sinus rhythm and down-sloping ST depression of more than 1 mm in one lead group.",
+        "caption": "Example ECG: sinus rhythm with down-sloping ST depression of more than 1 mm, described by the image's author as highly suggestive of myocardial ischaemia. This is an illustration from a teaching collection, not part of the recommendation.",
+        "credit": "EKG World Encyclopedia, courtesy of Michael Rosengarten BEng, MD (McGill)",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page_url": "https://commons.wikimedia.org/wiki/File:E231_(CardioNetworks_ECGpedia).jpg"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "2. The first ECG",
+      "kind": "text",
+      "body": [
+        "The recommendation ties the ECG to the place of first contact, so that the type of ACS and the differential diagnosis can be settled early."
+      ],
+      "checks": [],
+      "cite": [
+        "ecg-10"
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "3. Sort by risk and time the angiography",
+      "kind": "algorithm",
+      "body": [
+        "Use the criteria below, then walk through the decision tree. The risk group decides how fast coronary angiography is done."
+      ],
+      "algorithm": {
+        "start": "n1",
+        "nodes": {
+          "n1": {
+            "q": "Does the patient have at least one very-high-risk criterion (shock or haemodynamic instability, refractory or recurrent chest pain, life-threatening arrhythmia, acute heart failure from ischaemia, mechanical complication, recurrent dynamic ST/T changes)?",
+            "options": [
+              {
+                "label": "Yes",
+                "next": "r1"
+              },
+              {
+                "label": "No, none of them",
+                "next": "n2"
+              }
+            ]
+          },
+          "n2": {
+            "q": "Does the patient have a high-risk criterion (NSTEMI, transient ST elevation, dynamic ST/T changes, GRACE above 140)?",
+            "options": [
+              {
+                "label": "Yes",
+                "next": "r2"
+              },
+              {
+                "label": "No, none of them",
+                "next": "r3"
+              }
+            ]
+          },
+          "r1": {
+            "result": "Immediate invasive strategy: angiography with intent to revascularise in the first 2 hours of hospitalisation.",
+            "claim": "very-high-action"
+          },
+          "r2": {
+            "result": "High risk: angiography with intent to revascularise before discharge (class I A); within the first 24 hours is also recommended (class IIa A).",
+            "claim": "high-risk-action"
+          },
+          "r3": {
+            "result": "Neither group: the selective strategy applies - start with drug treatment and do angiography if ischaemia recurs, complications appear, or the probability of NSTE-ACS is high.",
+            "claim": "strategies"
+          }
+        }
+      },
+      "checks": [
+        {
+          "id": "q2",
+          "stem": "A patient with NSTE-ACS has continuing chest pain that does not respond to drug treatment. When should coronary angiography with intent to revascularise be done?",
+          "options": [
+            {
+              "key": "A",
+              "text": "In the first 2 hours after admission"
+            },
+            {
+              "key": "B",
+              "text": "In the first 24 hours"
+            },
+            {
+              "key": "C",
+              "text": "Before discharge"
+            },
+            {
+              "key": "D",
+              "text": "Only if pain returns after treatment"
+            }
+          ],
+          "correct": "A",
+          "claim": "very-high-action",
+          "explanation": "Refractory chest pain is a very-high-risk criterion: the immediate invasive strategy (first 2 hours) applies, independent of troponin, ECG or scores."
+        },
+        {
+          "id": "q3",
+          "stem": "NSTEMI with a GRACE 1.0 score of 150 and no very-high-risk criterion. Which statement matches the recommendation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Angiography is not needed unless pain returns"
+            },
+            {
+              "key": "B",
+              "text": "Angiography before discharge is recommended (class I A); within 24 hours is also recommended (class IIa A)"
+            },
+            {
+              "key": "C",
+              "text": "Angiography must be done within 2 hours"
+            },
+            {
+              "key": "D",
+              "text": "Angiography is only recommended after a stress test"
+            }
+          ],
+          "correct": "B",
+          "claim": "high-risk-action",
+          "explanation": "NSTEMI and GRACE above 140 are high-risk criteria. The recommendation is angiography before discharge (class I A), and within the first 24 hours (class IIa A)."
+        }
+      ],
+      "cite": [
+        "very-high-risk",
+        "very-high-action",
+        "very-high-urgent",
+        "very-high-transfer",
+        "high-risk",
+        "high-risk-action",
+        "high-risk-24",
+        "strategies",
+        "grace"
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "4. Antithrombotic treatment",
+      "kind": "text",
+      "body": [
+        "Treatment starts with three groups of drugs together. The doses below are quoted from the recommendation: always check the current formulary and the patient's bleeding and renal risk before prescribing."
+      ],
+      "checks": [
+        {
+          "id": "q4",
+          "stem": "What is the recommended loading dose of aspirin in NSTE-ACS?",
+          "options": [
+            {
+              "key": "A",
+              "text": "75-100 mg"
+            },
+            {
+              "key": "B",
+              "text": "150-300 mg, chewed and swallowed"
+            },
+            {
+              "key": "C",
+              "text": "500-1000 mg"
+            },
+            {
+              "key": "D",
+              "text": "No loading dose"
+            }
+          ],
+          "correct": "B",
+          "claim": "aspirin",
+          "explanation": "150-300 mg is the loading dose; 75-100 mg once daily is the maintenance dose from the second day."
+        },
+        {
+          "id": "q5",
+          "stem": "Which loading dose goes with ticagrelor in this recommendation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "60 mg"
+            },
+            {
+              "key": "B",
+              "text": "90 mg"
+            },
+            {
+              "key": "C",
+              "text": "180 mg"
+            },
+            {
+              "key": "D",
+              "text": "300 mg"
+            }
+          ],
+          "correct": "C",
+          "claim": "ticagrelor",
+          "explanation": "Ticagrelor: 180 mg loading, then 90 mg twice daily. (60 mg is the prasugrel loading dose.)"
+        },
+        {
+          "id": "q6",
+          "stem": "With an early invasive strategy (angiography in the first hours with intent to perform PCI), which P2Y12 inhibitor does the recommendation prefer?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ticagrelor over prasugrel"
+            },
+            {
+              "key": "B",
+              "text": "Prasugrel over ticagrelor"
+            },
+            {
+              "key": "C",
+              "text": "Clopidogrel over both"
+            },
+            {
+              "key": "D",
+              "text": "None of them"
+            }
+          ],
+          "correct": "B",
+          "claim": "prasugrel-early",
+          "explanation": "In addition to aspirin, prasugrel is preferred to ticagrelor for early invasive treatment (class IIa, level B)."
+        }
+      ],
+      "cite": [
+        "triple",
+        "aspirin",
+        "aspirin-prehospital",
+        "ticagrelor",
+        "prasugrel",
+        "prasugrel-early",
+        "anticoag"
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "5. A caution: beta-blockers",
+      "kind": "text",
+      "body": [
+        "Not every guideline-recommended drug can be given early to every patient."
+      ],
+      "checks": [
+        {
+          "id": "q7",
+          "stem": "In which situation is early intravenous beta-blocker NOT recommended?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hypertension with tachycardia"
+            },
+            {
+              "key": "B",
+              "text": "Cardiogenic shock"
+            },
+            {
+              "key": "C",
+              "text": "Ongoing ischaemic pain with normal blood pressure"
+            },
+            {
+              "key": "D",
+              "text": "Ventricular tachycardia"
+            }
+          ],
+          "correct": "B",
+          "claim": "beta-caution",
+          "explanation": "Early intravenous beta-blockers are not recommended in hypotension, cardiogenic shock, bradyarrhythmia or suspected right-ventricular involvement."
+        }
+      ],
+      "cite": [
+        "beta-caution"
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "6. Lipids",
+      "kind": "text",
+      "body": [
+        "Lipid treatment starts in hospital."
+      ],
+      "checks": [
+        {
+          "id": "q8",
+          "stem": "Which statin regimen does the recommendation name as having the strongest lipid-lowering effect?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Atorvastatin 40-80 mg or rosuvastatin 20-40 mg daily"
+            },
+            {
+              "key": "B",
+              "text": "Simvastatin 10 mg daily"
+            },
+            {
+              "key": "C",
+              "text": "Pravastatin 20 mg daily"
+            },
+            {
+              "key": "D",
+              "text": "Rosuvastatin 5 mg daily"
+            }
+          ],
+          "correct": "A",
+          "claim": "statin",
+          "explanation": "The high-intensity regimens are atorvastatin 40-80 mg and rosuvastatin 20-40 mg a day."
+        }
+      ],
+      "cite": [
+        "lipid-24",
+        "statin"
+      ]
+    }
+  ]
+}

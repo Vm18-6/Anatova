@@ -24,7 +24,7 @@ import time
 from pathlib import Path
 from typing import Any
 
-from sqlalchemy import insert, select
+from sqlalchemy import insert, select, update
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
@@ -49,7 +49,7 @@ SKIP_KEYS = frozenset({
     "case_id", "attempt_id", "question_id", "subject_id", "topic_id", "session_id", "station_id", "exam_id", "source_id", "document_id", "run_id", "message_id",
     "url", "doi", "pmid", "pmcid", "link", "links", "email", "created_at", "updated_at", "started_at", "finished_at", "published_date", "retrieved_at",
     "references", "sources", "citations", "source", "publisher", "journal", "authors", "generic_name", "brand_names", "drug_class", "evidence_label", "evidence_type",
-    "code", "slug", "icon", "name_en", "unit", "units", "keywords", "keyword", "topic", "domain",
+    "code", "slug", "icon", "quote", "class", "image_url", "credit", "license", "license_url", "page_url", "registry", "claim", "cite", "check_id", "correct_key", "next", "start", "minutes", "name_en", "unit", "units", "keywords", "keyword", "topic", "domain",
 })
 
 _LATIN = re.compile(r"[A-Za-z]")
@@ -121,8 +121,13 @@ _THOUSANDS = re.compile(r"(?<=\d)[,   ](?=\d{3}(?!\d))")
 _DOT_THOUSANDS = re.compile(r"(?<=\d)\.(?=\d{3}(?!\d))")
 
 
-def _numbers(s: str, dot_thousands: bool = False) -> list[str]:
+_AR_DUAL_HOURS = re.compile("ساعتين|ساعتان")  # Arabic has a dual form: "ساعتين" is "2 hours" written as a word
+
+
+def _numbers(s: str, dot_thousands: bool = False, ar_dual: bool = False) -> list[str]:
     s = _THOUSANDS.sub("", s.translate(_ARABIC_DIGITS))  # 4,200 / 4 200 / 4 200 are the same number
+    if ar_dual:
+        s = _AR_DUAL_HOURS.sub(" 2 ", s)
     if dot_thousands:  # German writes 4.200 for four thousand two hundred
         s = _DOT_THOUSANDS.sub("", s)
     return sorted(n.replace(",", ".") for n in _NUMBER.findall(s))
@@ -136,7 +141,7 @@ def valid_translation(src: str, dst: str | None, lang: str) -> bool:
         return False
     if not (0.25 <= len(dst) / max(1, len(src.strip())) <= 4.5):
         return False
-    if _numbers(src) != _numbers(dst, dot_thousands=lang == "de"):  # every dose, value and date must survive untouched
+    if _numbers(src) != _numbers(dst, dot_thousands=lang == "de", ar_dual=lang == "ar"):  # every dose, value and date must survive untouched
         return False
     words = len(re.findall(r"[A-Za-z]{3,}", src))
     if lang == "ru" and words >= 3 and not re.search(r"[Ѐ-ӿ]", dst):
@@ -302,9 +307,13 @@ def load_bundle(db: Session) -> dict[str, int]:
         entries = read_bundle(lang)
         if not entries:
             continue
-        have = {r[0] for r in db.execute(select(ContentTranslation.text_hash).where(ContentTranslation.lang == lang))}
+        have_rows = {r[0]: r[1] for r in db.execute(select(ContentTranslation.text_hash, ContentTranslation.model).where(ContentTranslation.lang == lang))}
+        have = set(have_rows)
+        for h, e in entries.items():  # a hand-written (curated) translation replaces a machine one that reached the database first
+            if e.get("by") == "curated" and h in have_rows and have_rows[h] != "curated" and isinstance(e.get("t"), str) and valid_translation(e.get("en", ""), e["t"], lang):
+                db.execute(update(ContentTranslation).where(ContentTranslation.text_hash == h, ContentTranslation.lang == lang).values(text=e["t"], model="curated"))
         rows = [
-            {"id": new_id(), "text_hash": h, "lang": lang, "text": e["t"], "model": "bundle", "created_at": utcnow()}
+            {"id": new_id(), "text_hash": h, "lang": lang, "text": e["t"], "model": "curated" if e.get("by") == "curated" else "bundle", "created_at": utcnow()}
             for h, e in entries.items()
             if h not in have and isinstance(e, dict) and isinstance(e.get("en"), str) and isinstance(e.get("t"), str) and text_hash(e["en"]) == h and valid_translation(e["en"], e["t"], lang)
         ]

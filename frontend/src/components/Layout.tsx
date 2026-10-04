@@ -11,7 +11,7 @@ interface Item { to: string; key: Key; icon: IconName; feature?: string }
 const GROUPS: { label: Key; items: Item[] }[] = [
   { label: 'nav.learn', items: [
     { to: '/dashboard', key: 'nav.dashboard', icon: 'home' }, { to: '/tutor', key: 'nav.tutor', icon: 'chat', feature: 'chat' }, { to: '/search', key: 'nav.search', icon: 'search', feature: 'search' },
-    { to: '/research', key: 'nav.research', icon: 'flask', feature: 'research' }, { to: '/conversations', key: 'nav.conversations', icon: 'list', feature: 'chat_history' }, { to: '/drugs', key: 'nav.drugs', icon: 'pill', feature: 'sources' } ] },
+    { to: '/research', key: 'nav.research', icon: 'flask', feature: 'research' }, { to: '/conversations', key: 'nav.conversations', icon: 'list', feature: 'chat_history' }, { to: '/drugs', key: 'nav.drugs', icon: 'pill', feature: 'sources' }, { to: '/lessons', key: 'nav.lessons', icon: 'book' } ] },
   { label: 'nav.practice', items: [
     { to: '/subjects', key: 'nav.subjects', icon: 'book' }, { to: '/mcq', key: 'nav.mcq', icon: 'check', feature: 'question_bank' }, { to: '/exams', key: 'nav.exams', icon: 'clipboard', feature: 'exams' },
     { to: '/cases', key: 'nav.cases', icon: 'heart', feature: 'cases' }, { to: '/osce', key: 'nav.osce', icon: 'stetho', feature: 'osce' }, { to: '/flashcards', key: 'nav.flashcards', icon: 'cards', feature: 'flashcards' } ] },

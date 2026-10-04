@@ -12,7 +12,7 @@ from fastapi.staticfiles import StaticFiles
 from sqlalchemy import select
 from starlette.middleware.base import BaseHTTPMiddleware
 
-from app.api import admin, auth, billing, cases, chat, drugs, flashcards, mcq, ops, osce, profile, provenance, research, sources, studyplan
+from app.api import admin, auth, billing, cases, chat, drugs, flashcards, lessons, mcq, ops, osce, profile, provenance, research, sources, studyplan
 from app.core.config import ROOT_DIR, settings
 from app.core.observability import BodySizeLimitMiddleware, RequestContextMiddleware, configure_logging
 from app.core.ratelimit import RateLimitMiddleware
@@ -42,7 +42,7 @@ _GSI = "https://accounts.google.com/gsi/"  # Google Identity Services (the "Cont
 def build_csp(google: bool) -> str:
     return (
         f"default-src 'self'; script-src 'self'{' ' + _GSI + 'client' if google else ''}; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com{' ' + _GSI + 'style' if google else ''}; "
-        f"font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.googleusercontent.com; connect-src 'self' {_origin(settings.BACKEND_URL)}{' ' + _GSI if google else ''}; "
+        f"font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.googleusercontent.com https://upload.wikimedia.org; connect-src 'self' {_origin(settings.BACKEND_URL)}{' ' + _GSI if google else ''}; "
         f"{'frame-src ' + _GSI + '; ' if google else ''}frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'"
     ).replace("  ", " ")
 
@@ -148,7 +148,7 @@ def create_app() -> FastAPI:
         app.add_middleware(TrustedHostMiddleware, allowed_hosts=[h.strip() for h in settings.ALLOWED_HOSTS.split(",") if h.strip()])
     app.add_middleware(BodySizeLimitMiddleware)
     app.add_middleware(RequestContextMiddleware)  # outermost: every request gets an id, an access-log line and metrics
-    for r in (ops.router, auth.router, profile.router, chat.router, research.router, sources.router, provenance.router, billing.router, mcq.router, cases.router, osce.router, flashcards.router, studyplan.router, drugs.router, admin.router):
+    for r in (ops.router, auth.router, profile.router, chat.router, research.router, sources.router, provenance.router, billing.router, mcq.router, cases.router, osce.router, flashcards.router, studyplan.router, drugs.router, lessons.router, admin.router):
         app.include_router(r, prefix=settings.API_PREFIX)
 
     @app.exception_handler(Exception)
