@@ -35,6 +35,13 @@ class RateLimiter:
                     self._hits.pop(k, None)
             return True, 0
 
+    def refund(self, key: str) -> None:
+        """Give back the most recent hit of `key` (an attempt that failed through no fault of the caller must not start the cooldown)."""
+        with self._lock:
+            q = self._hits.get(key)
+            if q:
+                q.pop()
+
     def reset(self) -> None:
         with self._lock:
             self._hits.clear()

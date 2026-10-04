@@ -273,3 +273,16 @@ def test_smtp_uses_starttls_and_login(monkeypatch):
 def test_unconfigured_mailer_sends_nothing(monkeypatch):
     monkeypatch.setattr(settings, "EMAIL_PROVIDER", "")
     assert mailer.configured() is False and mailer.send("a@b.co", "s", "t", "h") is False
+
+
+def test_resend_tells_the_truth_when_the_provider_refuses_and_lets_the_learner_retry_at_once(client, mail, monkeypatch):
+    u = make_user(client)
+    mail.clear()
+    monkeypatch.setattr(mailer, "send", lambda *a, **k: False)  # the provider rejects every message
+    r = client.post("/api/auth/resend-verification", headers=u["headers"])
+    assert r.status_code == 502 and "could not be sent" in r.json()["detail"]
+    r = client.post("/api/auth/resend-verification", headers=u["headers"])
+    assert r.status_code == 502  # still the truth, not a 429 cooldown that would hide it
+    monkeypatch.setattr(mailer, "send", lambda to, subject, text, html: mail.append({"to": to, "text": text}) or True)
+    assert client.post("/api/auth/resend-verification", headers=u["headers"]).json() == {"sent": True}
+    assert len(mail) == 1

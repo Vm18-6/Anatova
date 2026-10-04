@@ -95,6 +95,13 @@ describe('inbox screen and reminder banner', () => {
     expect(await screen.findByRole('alert')).toHaveTextContent('Слишком много запросов')
   })
 
+  it('a refused message is reported (in the learner’s language) instead of "sent"', async () => {
+    setup({ route: '/pending', me: ME(false, 'ru'), ui: <VerifyPending />, handler: (c) => (c.path === '/auth/resend-verification' ? json({ detail: 'The confirmation e-mail could not be sent right now. Please try again in a few minutes.' }, 502) : undefined) })
+    await userEvent.click(await screen.findByRole('button', { name: 'Отправить ссылку ещё раз' }))
+    expect(await screen.findByRole('alert')).toHaveTextContent('Не удалось отправить письмо')
+    expect(screen.queryByText(/Link sent|Ссылка отправлена/)).toBeNull()
+  })
+
   it('the banner shows for an unconfirmed account when e-mail exists, and offers a resend', async () => {
     const calls = setup({ route: '/x', me: ME(false), ui: <VerifyBanner />, handler: (c) => (c.path === '/auth/resend-verification' ? json({ sent: true }) : undefined) })
     expect(await screen.findByText(/Please confirm your email address a@b\.co/)).toBeInTheDocument()

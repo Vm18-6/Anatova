@@ -189,7 +189,7 @@ def verify_email(body: VerifyEmailIn, request: Request, db: Session = Depends(ge
 
 
 @router.post("/resend-verification")
-def resend_verification(background: BackgroundTasks, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+def resend_verification(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     if user.email_verified:
         return {"sent": False, "already_verified": True}
     if not mailer.configured():
@@ -197,7 +197,10 @@ def resend_verification(background: BackgroundTasks, user: User = Depends(get_cu
     if not limiter.allow(f"verify-min:{user.id}", 1, 60)[0] or not limiter.allow(f"verify-hour:{user.id}", 5, 3600)[0]:
         raise HTTPException(429, "A confirmation e-mail was sent recently. Please wait a minute before asking for another.", headers={"Retry-After": "60"})
     p = db.get(Profile, user.id)
-    background.add_task(verification.send_verification, user.id, user.email, p.full_name if p else "", p.language if p else "en")
+    # sent before answering (unlike at sign-up): this is the person asking "did it work?", so the answer must be the truth, not "queued"
+    if not verification.send_verification(user.id, user.email, p.full_name if p else "", p.language if p else "en"):
+        limiter.refund(f"verify-min:{user.id}")  # a refused message is not the learner's doing: let them try again at once
+        raise HTTPException(502, "The confirmation e-mail could not be sent right now. Please try again in a few minutes.")
     return {"sent": True}
 
 
