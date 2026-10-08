@@ -277,6 +277,12 @@ const T = {
   'nav.lessons': ['Lessons', 'الدروس التفاعلية', 'Интерактивные уроки', 'Interaktive Lektionen'],
   'lesson.title': ['Interactive lessons', 'دروس تفاعلية', 'Интерактивные уроки', 'Interaktive Lektionen'],
   'lesson.sub': ['Short lessons where every statement can be checked against the official recommendation it comes from.', 'دروس قصيرة يمكن التحقق من كل عبارة فيها في التوصية الرسمية التي أُخذت منها.', 'Короткие уроки, в которых каждое утверждение можно проверить по официальной рекомендации, из которой оно взято.', 'Kurze Lektionen, in denen sich jede Aussage an der offiziellen Empfehlung prüfen lässt, aus der sie stammt.'],
+  'lesson.none': [
+    'There is no lesson yet. A lesson is published only after every statement in it has been tied to a sentence of an official recommendation and checked.',
+    'لا توجد دروس بعد. لا يُنشر الدرس إلا بعد ربط كل عبارة فيه بجملة من توصية رسمية والتحقق منها.',
+    'Пока нет ни одного урока. Урок публикуется только после того, как каждое утверждение в нём привязано к предложению официальной рекомендации и проверено.',
+    'Es gibt noch keine Lektion. Eine Lektion wird erst veröffentlicht, wenn jede Aussage darin an einen Satz einer offiziellen Empfehlung gebunden und geprüft ist.',
+  ],
   'lesson.notice': [
     'Written with AI help and checked by a program against the official text (every quoted sentence and every number). A physician has not reviewed it yet: for study only, not for treating patients.',
     'كُتب بمساعدة الذكاء الاصطناعي وتحقق منه برنامج مقابل النص الرسمي (كل جملة مقتبسة وكل رقم). لم يراجعه طبيب بعد: للدراسة فقط، وليس لعلاج المرضى.',

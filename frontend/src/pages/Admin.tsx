@@ -219,7 +219,7 @@ const MANUAL_STATUS_TONE: Record<string, 'ok' | 'bad' | 'warn' | 'blue'> = { pen
 
 function ManualRequestsSection() {
   const toast = useToast()
-  const [status, setStatus] = useState('pending')
+  const [status, setStatus] = useState('open')
   const [plan, setPlan] = useState('')
   const [activateFor, setActivateFor] = useState<ManualReq | null>(null)
   const [rejectFor, setRejectFor] = useState<ManualReq | null>(null)
@@ -235,7 +235,7 @@ function ManualRequestsSection() {
       <div className="row between"><h3 style={{ margin: 0 }}>{ta('Manual subscription requests')}</h3>
         <div className="row">
           <select className="input" style={{ width: 'auto' }} value={status} onChange={(e) => setStatus(e.target.value)} aria-label="status">
-            {['pending', 'contacted', 'payment_pending', 'approved', 'rejected', 'cancelled', ''].map((s) => <option key={s} value={s}>{s ? ta(s) : ta('all')}</option>)}
+            {['open', 'pending', 'contacted', 'payment_pending', 'approved', 'rejected', 'cancelled', ''].map((s) => <option key={s} value={s}>{s ? ta(s) : ta('all')}</option>)}
           </select>
           <select className="input" style={{ width: 'auto' }} value={plan} onChange={(e) => setPlan(e.target.value)} aria-label="plan">
             <option value="">{ta('all plans')}</option><option value="PRO">{ta('PRO')}</option><option value="PREMIUM">{ta('PREMIUM')}</option>
@@ -295,7 +295,7 @@ function ActivateDialog({ req, onClose, onDone }: { req: ManualReq; onClose: () 
   return (
     <Modal title={ta('Activate subscription - {who}', { who: req.email ?? req.user_id })} onClose={done ? onDone : onClose}>
       {done ? (
-        <div className="col"><Alert tone="ok">{ta('Activated:')} {plan}  {ta('until')} {expiresOn}.</Alert><div className="row end"><button className="btn primary" onClick={onDone}>{ta('Close')}</button></div></div>
+        <div className="col"><Alert tone="ok">{ta('Activated:')} {plan} {ta('until')} {expiresOn}.</Alert><div className="row end"><button className="btn primary" onClick={onDone}>{ta('Close')}</button></div></div>
       ) : (
         <div className="col">
           <label className="field">{ta('Plan')}<select className="input" value={plan} onChange={(e) => setPlan(e.target.value)}><option value="PRO">{ta('PRO')}</option><option value="PREMIUM">{ta('PREMIUM')}</option></select></label>

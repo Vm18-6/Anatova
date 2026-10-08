@@ -12,6 +12,7 @@ from dataclasses import dataclass
 
 from app.ai import cache
 from app.ai.providers import (
+    BudgetExceeded,
     PROVIDERS,
     ChatMessage,
     LLMResult,
@@ -269,8 +270,17 @@ def primary_is_local() -> bool:
 # --------------------------------------------------------------------------- calling with fallback
 
 
+BUDGET_WAIT_SECONDS = 10.0
+BUDGET_RETRY_EVERY = 1.5
+
+
 def _handle_failure(choice: ModelChoice, exc: ProviderError) -> None:
-    if exc.status == 429:
+    if isinstance(exc, BudgetExceeded):
+        logger.info("LLM budget spent on %s/%s: %s", choice.provider, choice.model, exc)
+        return  # no request was made and the budget refills as calls finish: the model is not broken, so it is not taken out of rotation
+    if exc.status == 413 or (exc.status == 429 and "too large" in str(exc).lower()):
+        pass  # this one request is too big for the model's per-minute limit; smaller requests to it are fine, so the model stays available
+    elif exc.status == 429:
         # Rate limits are per model/tier: back off just that model so the router tries a sibling model of the same provider first.
         registry.trip(choice.provider, choice.model, seconds=min(90.0, max(5.0, (exc.retry_after or 20.0) + 1)))
     elif isinstance(exc, ProviderUnavailable) or (exc.status and (exc.status >= 500 or exc.status in (401, 403))):
@@ -289,6 +299,31 @@ def _role_chain(role: str, allow_downgrade: bool) -> list[ModelChoice]:
         for r in order:
             chain += [c for c in registry.candidates(r) if all((c.provider, c.model) != (x.provider, x.model) for x in chain)]
     return chain
+
+
+def _retry_transient(fn):
+    """Run `fn`; if the connection to the provider dropped (a transient transport error), run it once more before giving up on that model."""
+    try:
+        return fn()
+    except ProviderError as e:
+        if not getattr(e, "transient", False):
+            raise
+        logger.info("transient connection error, retrying once: %s", e)
+        time.sleep(0.4)
+        return fn()
+
+
+def _budget_waits():
+    """Attempts at a call. When every model is only out of per-minute budget (calls in flight will free it within seconds), the call waits and
+    tries again for up to BUDGET_WAIT_SECONDS instead of dropping the learner to an extractive summary at once."""
+    deadline = time.monotonic() + BUDGET_WAIT_SECONDS
+    n = 0
+    while True:
+        yield n
+        n += 1
+        if time.monotonic() + BUDGET_RETRY_EVERY > deadline:
+            return
+        time.sleep(BUDGET_RETRY_EVERY)
 
 
 def _spend_budget() -> None:
@@ -321,19 +356,24 @@ def complete(
             return LLMResult(hit["text"], hit["provider"], hit["model"], 0, {"cached": True})
     _spend_budget()
     last: Exception | None = None
-    for choice in chain:
-        try:
-            res = PROVIDERS[choice.provider].generate(
-                choice.model, messages, system=system, temperature=temperature, max_tokens=max_tokens, json_mode=json_mode
-            )
-            if not res.text.strip():
-                raise ProviderError(choice.provider, "empty completion")
-            if ckey:
-                cache.cache_set("llm", *ckey, value={"text": res.text, "provider": res.provider, "model": res.model}, ttl=cache_ttl)
-            return res
-        except ProviderError as e:
-            _handle_failure(choice, e)
-            last = e
+    for attempt in _budget_waits():
+        failures: list[ProviderError] = []
+        for choice in chain:
+            try:
+                res = _retry_transient(lambda c=choice: PROVIDERS[c.provider].generate(
+                    c.model, messages, system=system, temperature=temperature, max_tokens=max_tokens, json_mode=json_mode
+                ))
+                if not res.text.strip():
+                    raise ProviderError(choice.provider, "empty completion")
+                if ckey:
+                    cache.cache_set("llm", *ckey, value={"text": res.text, "provider": res.provider, "model": res.model}, ttl=cache_ttl)
+                return res
+            except ProviderError as e:
+                _handle_failure(choice, e)
+                failures.append(e)
+        last = failures[-1] if failures else None
+        if not (failures and all(isinstance(e, BudgetExceeded) for e in failures)):
+            break  # a real failure: waiting would not help
     raise AIUnavailable(str(last) if last else "no provider")
 
 
@@ -363,16 +403,24 @@ def stream(
         raise AIUnavailable("No AI provider is configured or reachable.")
     _spend_budget()
     last: Exception | None = None
-    for choice in chain:
-        gen =PROVIDERS[choice.provider].stream(choice.model, messages, system=system, temperature=temperature, max_tokens=max_tokens)
-        try:
-            first = next(gen)
-            return StreamHandle(gen, choice, first)
-        except StopIteration:
-            last = ProviderError(choice.provider, "empty stream")
-        except ProviderError as e:
-            _handle_failure(choice, e)
-            last = e
+    for attempt in _budget_waits():
+        failures: list[Exception] = []
+        for choice in chain:
+            try:
+                def start(c=choice):
+                    g = PROVIDERS[c.provider].stream(c.model, messages, system=system, temperature=temperature, max_tokens=max_tokens)
+                    return g, next(g)
+
+                gen, first = _retry_transient(start)
+                return StreamHandle(gen, choice, first)
+            except StopIteration:
+                failures.append(ProviderError(choice.provider, "empty stream"))
+            except ProviderError as e:
+                _handle_failure(choice, e)
+                failures.append(e)
+        last = failures[-1] if failures else None
+        if not (failures and all(isinstance(e, BudgetExceeded) for e in failures)):
+            break
     raise AIUnavailable(str(last) if last else "no provider")
 
 

@@ -169,7 +169,7 @@ def _system(lang: str) -> str:
 def _llm_translate(texts: list[str], lang: str, role: str) -> list[str | None]:
     """One call for a chunk. Returns a list aligned with `texts` (None where the model failed or returned something unusable)."""
     msg = ChatMessage("user", json.dumps({"items": texts}, ensure_ascii=False))
-    data, _res = llm.complete_json(role, [msg], system=_system(lang), max_tokens=8000)
+    data, _res = llm.complete_json(role, [msg], system=_system(lang), max_tokens=min(8000, int(len(msg.content) * 0.8) + 300))
     items = data.get("t") if isinstance(data, dict) else (data if isinstance(data, list) else None)
     if not isinstance(items, list) or len(items) != len(texts):
         return [None] * len(texts)

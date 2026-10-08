@@ -35,7 +35,7 @@ describe('admin content tools', () => {
       { row: 2, ok: true, stem: 'Good question', language: 'en', issues: [], warnings: [] },
       { row: 3, ok: false, stem: 'Bad', language: '', issues: ['Explanation is missing or too brief.'], warnings: [] }] })
     const calls = setup({
-      '/admin/questions/import': (init) => report((init?.body as FormData).get('dry_run') === 'false' ? 1 : 0),
+      '/admin/questions/import': (init) => report((init!.body as FormData).get('dry_run') === 'false' ? 1 : 0),
       '/admin/questions': () => json({ items: [], total: 0 }), '/admin/cases': () => json({ items: [] }),
     })
     await userEvent.click(await screen.findByRole('tab', { name: 'Content review' }))

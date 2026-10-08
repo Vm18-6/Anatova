@@ -6,7 +6,7 @@
 | Backend LIVE | `test_live_llm.py`, `test_live_multilingual.py` (`ANATOVA_LIVE=1`, marker `live`) | real provider API, PubMed, Europe PMC, OpenAlex, WHO IRIS, Ollama `bge-m3` | connection, model discovery, simple question, hard reasoning, RAG, PubMed, Europe PMC, citation validation, Arabic, English, fallback on a rejected key |
 | Frontend unit | `frontend/src/test` (Vitest + Testing Library; 35 tests) | none | i18n integrity, citation rendering and XSS safety, API client (refresh, errors, SSE, `VITE_API_BASE_URL`), provenance panel, Subscription page and admin billing tab (manual flow), components |
 | Production build | `npm run build` (type-check + bundle); CI also builds the Docker image and probes the Compose stack (**CI never run**) | none | the shipped artefact compiles and boots |
-| Browser e2e | `frontend/e2e` (Playwright, 19 tests) | real backend + real AI | login, access gates, RTL, themes, mobile layout, MCQ/exam/case/OSCE/flashcards/plan flows, cited streaming answer, Arabic answer, search, admin console |
+| Browser e2e | `frontend/e2e` (Playwright, 27 tests) | real backend + real AI | login, access gates, RTL, themes, mobile layout, MCQ/exam/case/OSCE/flashcards/plan flows, cited streaming answer, Arabic answer, search, admin console |
 | AI evaluation | `backend/eval` | real model + retrieval | accuracy, retrieval quality, citation integrity, hallucination, language, consistency, latency |
 
 Run everything with `.\scripts\test.ps1 [-Live] [-E2E] [-Eval]`.
@@ -36,6 +36,16 @@ Reference run (final build; Groq free tier, PostgreSQL knowledge base, live lite
 
 Latency for the same chat pipeline, CPU-only local `qwen2.5:1.5b` via Ollama vs. hosted models: 68-240 s vs. 4-12 s per answer.
 
+## Load test
+
+`python scripts/load_test.py --base http://127.0.0.1:8010 --users 40 --seconds 60` (start the server with `RATE_LIMIT_ENABLED=false`, otherwise the per-IP limits answer 429). Every virtual learner registers and then loops through the everyday requests; `--ai N` also sends N tutor questions (spends provider quota). It prints requests per second, the error rate and p50/p95/p99 per endpoint, and exits non-zero above `--max-error-rate`.
+
+Measured 2026-10-08 (4 cores, local PostgreSQL 16, the load generator on the same machine): 40 learners for 60 s = 3040 requests (48.5/s), 0 errors, median 450-970 ms and p95 620-1430 ms per endpoint (the server was saturated); 40 simultaneous registrations took a median 4.9 s because a bcrypt hash costs 0.36 s of CPU. **Not representative of the Render free plan** (a fraction of a core, a Neon round trip per query): expect roughly ten times slower there, and set `BCRYPT_ROUNDS=11` if sign-in feels slow. With the Groq free tier the AI answers are the bottleneck (about 6-8 per minute for the whole platform, see `GROQ_TPM_LIMIT` in docs/OPERATIONS.md), not the API.
+
+## Type-check
+
+`npm run typecheck` is `tsc -b`. Do **not** use `tsc --noEmit` in `frontend`: the root `tsconfig.json` only references the real projects, so that command checks nothing and always passes. `npm run build` and CI use `tsc -b`.
+
 ## Browser e2e
 
 ```powershell
@@ -47,4 +57,4 @@ $env:E2E_ADMIN_EMAIL = "..."; $env:E2E_ADMIN_PASSWORD = "..."   # optional: enab
 npm run e2e
 ```
 
-Tests sign in through the API per test (refresh tokens rotate, so shared storage state cannot be reused). They need the demo users (`python -m app.seed --demo`).
+Tests sign in through the API per test (refresh tokens rotate, so shared storage state cannot be reused). They need the demo users (`python -m app.seed --demo`). Start the server with `NEW_USER_TRIAL_DAYS=0` (the access-gate tests expect FREE accounts to be FREE), `PAYMENTS_MODE=disabled` and a `MANUAL_BILLING_TELEGRAM_URL` (the subscription tests use the manual flow). Every test starts from an English, light-theme profile (`loginAs` resets it), so a run that was interrupted halfway does not poison the next one. Last run 2026-10-08, Edge, real Groq: 27 passed.

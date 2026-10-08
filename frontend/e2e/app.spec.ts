@@ -35,27 +35,27 @@ test.describe('auth and access control', () => {
 
   test('subscription page lists the three plans', async ({ page }) => {
     await loginAs(page, 'pro', '/subscription')
-    for (const plan of ['FREE', 'PRO', 'PREMIUM']) await expect(page.getByRole('heading', { name: plan, exact: true })).toBeVisible()
+    for (const plan of ['FREE', 'PRO', 'PREMIUM']) await expect(page.getByRole('heading', { level: 2, name: plan, exact: true })).toBeVisible()
   })
 })
 
 test.describe('internationalisation, theme and layout', () => {
   test('Arabic switches to RTL and back', async ({ page }) => {
     await loginAs(page, 'premium')
-    await page.getByLabel('language').selectOption('ar')
+    await page.locator('select.input').first().selectOption('ar')
     await expect(page.locator('html')).toHaveAttribute('dir', 'rtl')
     await expect(page.locator('html')).toHaveAttribute('lang', 'ar')
     await expect(page.getByRole('link', { name: 'لوحة التحكم' })).toBeVisible()
-    await page.getByLabel('language').selectOption('en')
+    await page.locator('select.input').first().selectOption('en')
     await expect(page.locator('html')).toHaveAttribute('dir', 'ltr')
   })
 
   test('dark and light themes can be toggled', async ({ page }) => {
     await loginAs(page, 'premium')
     const html = page.locator('html')
-    await page.getByRole('button', { name: /^theme:/ }).click()
+    await page.getByRole('button', { name: /^Switch theme:/ }).click()
     const first = await html.getAttribute('data-theme')
-    await page.getByRole('button', { name: /^theme:/ }).click()
+    await page.getByRole('button', { name: /^Switch theme:/ }).click()
     expect(await html.getAttribute('data-theme')).not.toBe(first)
   })
 
@@ -88,7 +88,7 @@ test.describe('learning modules', () => {
 
   test('timed exam hides answers until the block is finished', async ({ page }) => {
     await loginAs(page, 'premium', '/exams')
-    await page.getByRole('button', { name: 'Start timed block' }).first().click()
+    await page.locator('button:enabled', { hasText: 'Start timed block' }).first().click() // an exam with no question in the learner's language is disabled
     await page.getByLabel('Number of questions').fill('2')
     await page.getByRole('button', { name: 'Start', exact: true }).click()
     await page.waitForURL('**/mcq/session/**')

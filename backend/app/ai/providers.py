@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import logging
 import re
+import threading
 import time
 from abc import ABC, abstractmethod
 from collections.abc import Iterator
@@ -70,6 +71,18 @@ class ProviderError(Exception):
 
 class ProviderUnavailable(ProviderError):
     """Provider is not configured or cannot be reached."""
+
+
+def _unavailable(provider: str, exc: Exception) -> ProviderUnavailable:
+    """The provider could not be reached. A dropped or reset connection (the TLS 'unexpected EOF' a free host throws now and then) is marked
+    `transient`: the router asks once more before it takes the provider out of rotation. A timeout is not retried (it would double the wait)."""
+    err = ProviderUnavailable(provider, str(exc))
+    err.transient = isinstance(exc, httpx.TransportError) and not isinstance(exc, httpx.TimeoutException)  # type: ignore[attr-defined]
+    return err
+
+
+class BudgetExceeded(ProviderError):
+    """The model's per-minute token budget is spent (decided locally, no request was sent). It frees up as running calls finish."""
 
 
 @dataclass
@@ -217,7 +230,7 @@ class GeminiProvider(Provider):
                 try:
                     r = c.get(f"{settings.GEMINI_BASE_URL}/models", headers=self._headers(), params=params)
                 except httpx.HTTPError as e:
-                    raise ProviderUnavailable(self.name, str(e)) from e
+                    raise _unavailable(self.name, e) from e
                 self._raise_for(r)
                 data = r.json()
                 for m in data.get("models", []):
@@ -269,7 +282,7 @@ class GeminiProvider(Provider):
                     json=self._body(messages, system, temperature, max_tokens, json_mode),
                 )
         except httpx.HTTPError as e:
-            raise ProviderUnavailable(self.name, str(e)) from e
+            raise _unavailable(self.name, e) from e
         self._raise_for(r)
         data = r.json()
         return LLMResult(
@@ -298,7 +311,7 @@ class GeminiProvider(Provider):
                     if chunk:
                         yield chunk
         except httpx.HTTPError as e:
-            raise ProviderUnavailable(self.name, str(e)) from e
+            raise _unavailable(self.name, e) from e
 
     def embed(self, model, texts, *, task="document") -> list[list[float]]:
         if not self.configured():
@@ -317,7 +330,7 @@ class GeminiProvider(Provider):
                 try:
                     r = c.post(f"{settings.GEMINI_BASE_URL}/models/{model}:batchEmbedContents", headers=self._headers(), json=body)
                 except httpx.HTTPError as e:
-                    raise ProviderUnavailable(self.name, str(e)) from e
+                    raise _unavailable(self.name, e) from e
                 self._raise_for(r)
                 out.extend(e["values"] for e in r.json()["embeddings"])
         return out
@@ -353,7 +366,7 @@ class OpenAIProvider(Provider):
             with http_client(30) as c:
                 r = c.get(f"{self._base}/models", headers=self._headers())
         except httpx.HTTPError as e:
-            raise ProviderUnavailable(self.name, str(e)) from e
+            raise _unavailable(self.name, e) from e
         self._raise_for(r)
         return [{"id": m["id"], "methods": [], "created": m.get("created"), "context": m.get("context_window"), "active": m.get("active", True)} for m in r.json().get("data", [])]
 
@@ -397,7 +410,7 @@ class OpenAIProvider(Provider):
                         time.sleep(wait)
                         r = c.post(f"{self._base}/chat/completions", headers=self._headers(), json=body)
         except httpx.HTTPError as e:
-            raise ProviderUnavailable(self.name, str(e)) from e
+            raise _unavailable(self.name, e) from e
         self._raise_for(r)
         data = r.json()
         text = _strip_think((data["choices"][0]["message"].get("content") or "") if data.get("choices") else "")
@@ -428,7 +441,7 @@ class OpenAIProvider(Provider):
                 if tail:
                     yield tail
         except httpx.HTTPError as e:
-            raise ProviderUnavailable(self.name, str(e)) from e
+            raise _unavailable(self.name, e) from e
 
     def embed(self, model, texts, *, task="document") -> list[list[float]]:
         if not self.configured():
@@ -443,7 +456,7 @@ class OpenAIProvider(Provider):
                         json={"model": model, "input": [t[:8000] for t in texts[i : i + 96]]},
                     )
                 except httpx.HTTPError as e:
-                    raise ProviderUnavailable(self.name, str(e)) from e
+                    raise _unavailable(self.name, e) from e
                 self._raise_for(r)
                 out.extend(d["embedding"] for d in sorted(r.json()["data"], key=lambda d: d["index"]))
         return out
@@ -468,6 +481,54 @@ class XAIProvider(OpenAIProvider):
 # --------------------------------------------------------------------- Groq (GroqCloud, OpenAI-compatible; hosts open-weight models)
 
 
+def estimate_tokens(text: str) -> int:
+    """A slightly pessimistic token count, calibrated against Groq: ~3.9 characters per token in English, ~2.9 in German and Russian, ~2.5 in Arabic."""
+    ascii_chars = sum(1 for c in text if ord(c) < 128)
+    return int(ascii_chars / 3.0 + (len(text) - ascii_chars) / 2.2) + 4
+
+
+class _TokenWindow:
+    """Tokens spent on one model during the last 60 seconds. Groq's free tier allows about 8000 tokens per minute per model and counts the
+    requested output size as well, so a call that cannot fit is better refused here (and sent to a sibling model) than answered with a 429."""
+
+    def __init__(self) -> None:
+        self._events: dict[str, list[list[float]]] = {}
+        self._lock = threading.Lock()
+
+    def _live(self, key: str, now: float) -> list[list[float]]:
+        ev = [e for e in self._events.get(key, []) if now - e[0] < 60]
+        self._events[key] = ev
+        return ev
+
+    def reserve(self, key: str, tokens: int, limit: int) -> tuple[list[float] | None, float]:
+        """(event, 0) when the tokens fit into the window, (None, seconds_to_wait) when they do not."""
+        now = time.monotonic()
+        with self._lock:
+            ev = self._live(key, now)
+            used = sum(e[1] for e in ev)
+            if used + tokens > limit:
+                need, freed = used + tokens - limit, 0.0
+                for e in ev:  # oldest first: the wait is until enough of them are older than a minute
+                    freed += e[1]
+                    if freed >= need:
+                        return None, max(1.0, 60 - (now - e[0]) + 0.5)
+                return None, 60.0
+            event = [now, float(tokens)]
+            ev.append(event)
+            return event, 0.0
+
+    def used(self, key: str) -> int:
+        with self._lock:
+            return int(sum(e[1] for e in self._live(key, time.monotonic())))
+
+    def clear(self) -> None:
+        with self._lock:
+            self._events.clear()
+
+
+token_window = _TokenWindow()
+
+
 class GroqProvider(OpenAIProvider):
     name = "groq"
     supports_embeddings = False
@@ -478,12 +539,67 @@ class GroqProvider(OpenAIProvider):
 
     def _body(self, model, messages, system, temperature, max_tokens, json_mode, stream=False) -> dict:
         body = super()._body(model, messages, system, temperature, max_tokens, json_mode, stream)
+        wanted = body["max_completion_tokens"]
         if "gpt-oss" in model.lower():
             # gpt-oss spends completion tokens on hidden reasoning first; without headroom `content` can come back empty.
             small = re.search(r"(?<!\d)20b", model.lower()) is not None  # not "120b"
             body["reasoning_effort"] = "low" if small else "medium"
-            body["max_completion_tokens"] += 600 if small else 1500
+            wanted += 600 if small else 1500
+        limit = settings.GROQ_TPM_LIMIT
+        if limit > 0:
+            room = int(limit * 0.94) - self._prompt_cost(body)
+            if room < 300:  # the question alone is (nearly) the whole minute: no answer would fit on this model
+                raise ProviderError(self.name, f"request too large for the {limit}-token minute limit (~{limit * 0.94 - room:.0f} prompt tokens)", 413)
+            wanted = min(wanted, room)
+        body["max_completion_tokens"] = wanted
         return body
+
+    @staticmethod
+    def _prompt_cost(body: dict) -> int:
+        return sum(estimate_tokens(m["content"]) + 4 for m in body["messages"])
+
+    def _cost(self, model, messages, system, temperature, max_tokens, json_mode, stream=False) -> int:
+        body = self._body(model, messages, system, temperature, max_tokens, json_mode, stream)
+        return self._prompt_cost(body) + body["max_completion_tokens"]
+
+    def generate(self, model, messages, *, system="", temperature=0.3, max_tokens=None, json_mode=False) -> LLMResult:
+        if not self.configured():
+            raise ProviderUnavailable(self.name, f"{self._env}_API_KEY not set")
+        cost = self._cost(model, messages, system, temperature, max_tokens, json_mode)
+        event = None
+        if settings.GROQ_TPM_LIMIT > 0:
+            event, wait = token_window.reserve(f"groq:{model}", cost, settings.GROQ_TPM_LIMIT)
+            if event is None:
+                raise BudgetExceeded(self.name, f"local token budget for {model} is used up; try again in {wait:.0f}s", 429, wait)
+        res = super().generate(model, messages, system=system, temperature=temperature, max_tokens=max_tokens, json_mode=json_mode)
+        used = res.usage.get("total_tokens") if isinstance(res.usage, dict) else None
+        if event is not None and isinstance(used, int) and used > 0:
+            event[1] = float(used)  # replace the estimate by what the call really cost
+        return res
+
+    def stream(self, model, messages, *, system="", temperature=0.3, max_tokens=None) -> Iterator[str]:
+        if not self.configured():
+            raise ProviderUnavailable(self.name, f"{self._env}_API_KEY not set")
+        body = self._body(model, messages, system, temperature, max_tokens, False, True)
+        prompt = self._prompt_cost(body)
+        event = None
+        if settings.GROQ_TPM_LIMIT > 0:
+            event, wait = token_window.reserve(f"groq:{model}", prompt + body["max_completion_tokens"], settings.GROQ_TPM_LIMIT)
+            if event is None:
+                raise BudgetExceeded(self.name, f"local token budget for {model} is used up; try again in {wait:.0f}s", 429, wait)
+        return self._settled(super().stream(model, messages, system=system, temperature=temperature, max_tokens=max_tokens), event, prompt, 400 if "gpt-oss" in model.lower() else 0)
+
+    @staticmethod
+    def _settled(inner: Iterator[str], event: list[float] | None, prompt: int, hidden: int) -> Iterator[str]:
+        """Pass the text through, and when the stream ends replace the reservation (prompt + the whole answer allowance) by what was really produced."""
+        parts: list[str] = []
+        try:
+            for piece in inner:
+                parts.append(piece)
+                yield piece
+        finally:
+            if event is not None:
+                event[1] = float(prompt + estimate_tokens("".join(parts)) + hidden)
 
     def embed(self, model, texts, *, task="document"):  # noqa: ANN001
         raise ProviderError(self.name, "embeddings are not provided through Groq in ANATOVA")
@@ -511,7 +627,7 @@ class AnthropicProvider(Provider):
             with http_client(30) as c:
                 r = c.get(f"{settings.ANTHROPIC_BASE_URL}/v1/models", headers=self._headers(), params={"limit": 100})
         except httpx.HTTPError as e:
-            raise ProviderUnavailable(self.name, str(e)) from e
+            raise _unavailable(self.name, e) from e
         self._raise_for(r)
         return [{"id": m["id"], "methods": [], "created": m.get("created_at")} for m in r.json().get("data", [])]
 
@@ -542,7 +658,7 @@ class AnthropicProvider(Provider):
                     body.pop("temperature", None)
                     r = c.post(f"{settings.ANTHROPIC_BASE_URL}/v1/messages", headers=self._headers(), json=body)
         except httpx.HTTPError as e:
-            raise ProviderUnavailable(self.name, str(e)) from e
+            raise _unavailable(self.name, e) from e
         self._raise_for(r)
         data = r.json()
         text = "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text")
@@ -569,7 +685,7 @@ class AnthropicProvider(Provider):
                         if t:
                             yield t
         except httpx.HTTPError as e:
-            raise ProviderUnavailable(self.name, str(e)) from e
+            raise _unavailable(self.name, e) from e
 
 
 # --------------------------------------------------------------------- Ollama

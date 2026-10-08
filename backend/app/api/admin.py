@@ -1144,12 +1144,14 @@ def _manual_http(e: manual_billing.ManualBillingError) -> HTTPException:
 
 @router.get("/billing/manual-requests")
 def list_manual_requests(status: str | None = None, plan: str | None = None, limit: int = Query(50, le=200), offset: int = 0, db: Session = Depends(get_db)):
-    if status and status not in manual_billing.ALL_STATUSES:
-        raise HTTPException(422, f"status must be one of: {', '.join(manual_billing.ALL_STATUSES)}")
+    if status and status != "open" and status not in manual_billing.ALL_STATUSES:
+        raise HTTPException(422, f"status must be one of: open, {', '.join(manual_billing.ALL_STATUSES)}")
     if plan and plan not in ("PRO", "PREMIUM"):
         raise HTTPException(422, "plan must be PRO or PREMIUM")
     stmt = select(ManualSubscriptionRequest)
-    if status:
+    if status == "open":  # still to be decided: marking a request "contacted" must not make it disappear from the default list
+        stmt = stmt.where(ManualSubscriptionRequest.status.in_(("pending", "contacted", "payment_pending")))
+    elif status:
         stmt = stmt.where(ManualSubscriptionRequest.status == status)
     if plan:
         stmt = stmt.where(ManualSubscriptionRequest.requested_plan == plan)

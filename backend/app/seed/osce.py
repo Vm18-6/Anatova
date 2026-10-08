@@ -47,9 +47,9 @@ STATIONS = [
             {"id": "c13", "domain": "communication", "text": "Explores the patient's ideas, concerns and expectations", "points": 1, "topic": "ice"},
             {"id": "c14", "domain": "communication", "text": "Uses open questions and listens without interrupting", "points": 1, "keywords": OPEN_Q_KW, "judge": "llm"},
             {"id": "c15", "domain": "communication", "text": "Summarises the history back to the patient", "points": 1, "keywords": SUMMARY_KW, "judge": "llm"},
-            {"id": "c16", "domain": "diagnosis", "text": "States a working diagnosis of acute coronary syndrome / unstable angina", "points": 2, "critical": True, "keywords": [["acs", "acute coronary", "unstable angina", "angina", "myocardial infarction", "ischaemic heart", "ischemic heart", "coronary"]]},
+            {"id": "c16", "domain": "diagnosis", "text": "States a working diagnosis of acute coronary syndrome / unstable angina", "points": 2, "critical": True, "keywords": [["acs", "acute coronary", "unstable angina", "nstemi", "stemi", "myocardial infarction", "heart attack", "ischaemic heart", "ischemic heart"]]},
             {"id": "c17", "domain": "diagnosis", "text": "Gives a sensible differential (e.g. aortic dissection, PE, GORD, musculoskeletal)", "points": 1, "keywords": [["dissection", "pulmonary embolism", "pe", "gord", "reflux", "musculoskeletal", "pericarditis", "oesophageal", "esophageal"]]},
-            {"id": "c18", "domain": "management", "text": "Proposes urgent ECG and troponin / escalation to senior", "points": 1, "keywords": [["ecg", "electrocardiogram", "troponin", "senior", "cardiology", "escalate"]]},
+            {"id": "c18", "domain": "management", "text": "Proposes urgent ECG and troponin / escalation to senior", "points": 1, "keywords": [["ecg", "electrocardiogram", "troponin", "aspirin", "senior", "cardiology", "escalate"]]},
         ],
         "common_mistakes": [
             "Not asking whether the pain occurred at rest — rest pain lasting over 20 minutes changes stable angina into an acute coronary syndrome.",

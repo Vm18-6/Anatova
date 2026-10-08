@@ -29,7 +29,7 @@ def _prehash(password: str) -> bytes:
 
 
 def hash_password(password: str) -> str:
-    return bcrypt.hashpw(_prehash(password), bcrypt.gensalt(rounds=12)).decode("ascii")
+    return bcrypt.hashpw(_prehash(password), bcrypt.gensalt(rounds=max(10, min(15, settings.BCRYPT_ROUNDS)))).decode("ascii")
 
 
 def verify_password(password: str, hashed: str) -> bool:

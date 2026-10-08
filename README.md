@@ -69,9 +69,9 @@ Paid plans are **manual**: a student clicks Subscribe, contacts the admin on Tel
 ## Testing
 
 ```powershell
-.\scripts\test.ps1              # backend hermetic (no network; 961 tests) + frontend unit tests (128) + type-check/build
+.\scripts\test.ps1              # backend hermetic (no network; 992 tests) + frontend unit tests (128) + type-check/build
 .\scripts\test.ps1 -Live        # + real-API tests (provider keys in .env; PubMed, Europe PMC)
-.\scripts\test.ps1 -E2E         # + Playwright browser tests against the running stack
+.\scripts\test.ps1 -E2E         # + Playwright browser tests against the running stack (27 tests)
 .\scripts\test.ps1 -Eval        # + AI evaluation harness (writes backend\eval\reports)
 ```
 
@@ -89,6 +89,7 @@ For e2e, start the stack with a higher auth rate limit (20 auth calls/min/IP by 
 * [docs/I18N.md](docs/I18N.md) - the four languages: interface, study material, answers, admin console
 * [docs/FEEDBACK.md](docs/FEEDBACK.md) - the open-beta trial for new accounts, the feedback box and the public roadmap
 * [docs/LESSONS.md](docs/LESSONS.md) - interactive lessons: every statement tied to a verbatim sentence of an official source, how it is verified, how to add one
+* [docs/REVIEW.md](docs/REVIEW.md) - handing the study material to a physician and taking the corrections back
 * [docs/LEGAL.md](docs/LEGAL.md) - what the privacy policy and terms say, which data goes to whom, and what a lawyer must still review
 * [docs/PAYMENTS.md](docs/PAYMENTS.md) - manual subscriptions: flow, admin review, security, configuration
 * [docs/MEDICAL_SOURCES.md](docs/MEDICAL_SOURCES.md) - multilingual source policy, authority tiers, ranking, provenance

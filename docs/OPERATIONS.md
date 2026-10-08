@@ -22,6 +22,8 @@ All settings are environment variables (or `.env` at the repository root). `.env
 | `PAYMENTS_MODE` | `simulated` | `simulated` (development only: switch plans without paying) or `disabled` |
 | `MULTILINGUAL_EXPANSION` | `auto` | `off` / `auto` / `always`: add translated query variants for retrieval (docs/MEDICAL_SOURCES.md) |
 | `DB_POOL_SIZE`, `DB_MAX_OVERFLOW`, `DB_STATEMENT_TIMEOUT_MS` | 10, 20, 30000 | instances x (pool+overflow) must stay below PostgreSQL `max_connections` |
+| `GROQ_TPM_LIMIT` | `8000` | tokens per minute and model that Groq's **free tier** allows (the prompt plus the requested answer count). The app keeps a one-minute ledger per model: it cuts the answer size to fit, sends a call that cannot fit to a sibling model, waits up to 10 s when every model is momentarily full, and only then falls back to a source summary. `0` switches it off (paid tier) |
+| `BCRYPT_ROUNDS` | `12` | cost of a password hash, 10-15. 12 is about 0.35 s of one CPU core per sign-in or sign-up (`scripts/load_test.py`); on a very small host 11 halves it. Existing hashes keep working |
 | `LOG_FORMAT`, `METRICS_TOKEN` | `text`, empty | `json` for Cloud Logging; `/api/metrics` needs the bearer token (disabled when empty) |
 | `STORE_UPLOADED_FILES` | `true` | `false` on stateless hosts; text and embeddings stay in the database |
 | `COOKIE_DOMAIN`, `REFRESH_COOKIE_SAMESITE`, `ALLOWED_HOSTS`, `MAX_REQUEST_BYTES` | empty, `lax`, empty, 2 MB | split-domain cookies, Host allow-list, JSON body limit |

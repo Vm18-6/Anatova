@@ -27,7 +27,7 @@ ORDER = ["ar", "ru", "de"]
 BS = chr(92)
 
 ENUMS = [
-    "draft", "pending_review", "validated", "approved", "rejected", "student", "editor", "admin", "pending", "contacted", "payment_pending", "cancelled", "all",
+    "draft", "pending_review", "validated", "approved", "rejected", "student", "editor", "admin", "pending", "open", "contacted", "payment_pending", "cancelled", "all",
     "guideline", "systematic_review", "rct", "textbook", "educational", "drug_label", "other", "history", "examination", "communication", "counseling", "diagnosis", "emergency", "management",
     "seed", "ai", "manual", "upload", "import", "default", "simulated", "admin_manual", "pubmed", "europepmc", "openalex", "who_iris", "web",
     "users", "active (7d)", "new (7d)", "thumbs up", "thumbs down",

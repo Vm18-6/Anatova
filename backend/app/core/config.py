@@ -60,6 +60,7 @@ class Settings(BaseSettings):
     JWT_ALGORITHM: str = "HS256"
     ACCESS_TOKEN_MINUTES: int = 30
     REFRESH_TOKEN_DAYS: int = 14
+    BCRYPT_ROUNDS: int = 12  # 10-15; cost of a password hash: ~0.35 s of one CPU core at 12; each step down halves it, 10 is the lowest sensible value. Only new hashes change
     MAX_FAILED_LOGINS: int = 8
     LOCKOUT_MINUTES: int = 10
     ADMIN_EMAIL: str = ""
@@ -132,6 +133,7 @@ class Settings(BaseSettings):
     GROQ_REASONING_MODEL: str = ""
     GROQ_RESEARCH_MODEL: str = ""
     GROQ_FAST_MODEL: str = ""
+    GROQ_TPM_LIMIT: int = 8000  # tokens per minute and model on the Groq free tier (prompt + requested answer); 0 switches the local budget off on a paid tier
 
     GEMINI_API_KEY: str = ""
     GEMINI_BASE_URL: str = "https://generativelanguage.googleapis.com/v1beta"

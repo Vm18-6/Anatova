@@ -386,3 +386,9 @@ def test_a_pubmed_document_that_declares_entities_is_refused():
 
     bomb = '<?xml version="1.0"?><!DOCTYPE x [<!ENTITY a "aaaa"><!ENTITY b "&a;&a;&a;&a;">]><PubmedArticleSet><PubmedArticle><MedlineCitation><PMID>1</PMID></MedlineCitation></PubmedArticle></PubmedArticleSet>'
     assert literature.parse_pubmed_xml(bomb) == []
+
+
+def test_a_marker_with_spaces_inside_the_brackets_is_still_a_citation():
+    """gpt-oss sometimes writes '[ S1 ]' on a line of its own; shown as plain text it looked like a broken citation."""
+    rep = validate_citations("First claim.\n\n[ S1 ]\n\nSecond claim [ S2 ].", SOURCES)
+    assert rep.cited_markers == [1, 2] and "[S1]" in rep.text and "[ S1 ]" not in rep.text and rep.clean

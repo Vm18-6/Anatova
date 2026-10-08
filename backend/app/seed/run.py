@@ -3,11 +3,14 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
+import json
 import logging
 import re
 
 from sqlalchemy import select
 from sqlalchemy.orm import Session
+from sqlalchemy.orm.attributes import flag_modified
 
 from app.core.config import settings
 from app.core.security import hash_password
@@ -72,18 +75,58 @@ def seed_knowledge(db: Session, subj_ids: dict[str, str]) -> int:
     return n
 
 
+def _content_hash(options: list[dict], key: str, explanation: str, difficulty: int) -> str:
+    return hashlib.sha256(json.dumps([options, key, explanation, difficulty], ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()[:16]
+
+
+def _sync_seeded_question(row: Question, options: list[dict], key: str, explanation: str, difficulty: int) -> int:
+    """A correction made to the authored text (the keyed answer, an option, the explanation) must reach a database that already holds the question.
+    Only rows still holding what the seed last wrote are touched: the hash recorded at seeding time tells an administrator's edit from the seed's own text.
+    Rows seeded before the hash existed count as untouched. Returns 1 when the row was changed."""
+    if row.origin != "seed":
+        return 0
+    new_hash = _content_hash(options, key, explanation, difficulty)
+    have = (row.validation or {}).get("seed_hash")
+    current = _content_hash(row.options, row.correct_key, row.explanation, row.difficulty)
+    if have == new_hash or (have and have != current):  # up to date, or edited by a person since the seed wrote it
+        return 0
+    if current == new_hash:  # same text, hash just missing
+        row.validation = {**(row.validation or {}), "seed_hash": new_hash}
+        return 0
+    row.options, row.correct_key, row.explanation, row.difficulty = options, key, explanation, difficulty
+    row.validation = {**(row.validation or {}), "seed_hash": new_hash}
+    return 1
+
+
+def _refresh_untouched(row, fields: dict) -> int:
+    """Bring a seeded drug card or OSCE station up to date with a corrected seed text, but only if nobody has edited the row since it was created
+    (an edit moves `updated_at` away from `created_at`). Our own refresh puts `updated_at` back, so the next correction can be applied too."""
+    if row.updated_at is not None and row.created_at is not None and abs((row.updated_at - row.created_at).total_seconds()) > 2:
+        return 0
+    if all(getattr(row, k) == v for k, v in fields.items()):
+        return 0
+    for k, v in fields.items():
+        setattr(row, k, v)
+    row.updated_at = row.created_at
+    flag_modified(row, "updated_at")  # same value as before, so without this the column's onupdate would stamp "now" and the row would look edited
+    return 1
+
+
 def seed_questions(db: Session, subj_ids: dict[str, str]) -> int:
     exam_ids = {e.code: e.id for e in db.scalars(select(Exam))}
     n = 0
     for lang, items in questions.LANG_SETS:
         for subj, topic, diff, stem, opts, correct, expl, exams in items:
-            if db.scalar(select(Question.id).where(Question.stem == stem)):
+            options = [{"key": "ABCDE"[i], "text": t} for i, t in enumerate(opts)]
+            existing = db.scalar(select(Question).where(Question.stem == stem))
+            if existing:
+                n += _sync_seeded_question(existing, options, "ABCDE"[correct], expl, diff)
                 continue
             sid = subj_ids[subj]
             q = Question(
-                stem=stem, options=[{"key": "ABCDE"[i], "text": t} for i, t in enumerate(opts)], correct_key="ABCDE"[correct], explanation=expl, difficulty=diff, subject_id=sid,
+                stem=stem, options=options, correct_key="ABCDE"[correct], explanation=expl, difficulty=diff, subject_id=sid,
                 topic_id=_topic_id(db, sid, topic), specialty=curriculum_name(subj), source="ANATOVA authored question", references=[], language=lang, status="approved", origin="seed",
-                validation={"by": "seed", "structure_issues": [], "llm_checked": False},
+                validation={"by": "seed", "structure_issues": [], "llm_checked": False, "seed_hash": _content_hash(options, "ABCDE"[correct], expl, diff)},
             )
             db.add(q)
             db.flush()
@@ -122,11 +165,13 @@ def seed_osce(db: Session) -> int:
 
     n = 0
     for s in osce.STATIONS:
-        if db.scalar(select(OSCEStation.id).where(OSCEStation.title == s["title"])):
-            continue
         issues = validate_station_schema(s)
         if issues:
             raise RuntimeError(f"Seed station '{s['title']}' invalid: {issues}")
+        existing = db.scalar(select(OSCEStation).where(OSCEStation.title == s["title"]))
+        if existing:
+            n += _refresh_untouched(existing, {k: v for k, v in s.items() if k != "title"})
+            continue
         db.add(OSCEStation(**{k: v for k, v in s.items()}, status="approved", origin="seed"))
         n += 1
     db.commit()
@@ -136,7 +181,9 @@ def seed_osce(db: Session) -> int:
 def seed_drugs(db: Session) -> int:
     n = 0
     for d in drugs.DRUGS:
-        if db.scalar(select(Drug.id).where(Drug.generic_name == d["generic_name"])):
+        existing = db.scalar(select(Drug).where(Drug.generic_name == d["generic_name"]))
+        if existing:
+            n += _refresh_untouched(existing, {k: v for k, v in d.items() if k != "generic_name"})
             continue
         db.add(Drug(**d, dosing=[], references=[], status="approved"))
         n += 1

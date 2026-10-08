@@ -171,7 +171,7 @@ Q = [
     ("emergency-medicine", "Resuscitation", 2,
      "An adult is in cardiac arrest with ventricular fibrillation on the monitor; CPR is in progress and a defibrillator has just arrived. What is the next action?",
      ["Give adrenaline first", "Intubate the patient", "Deliver one shock and immediately resume CPR", "Pause CPR for a 30-second pulse check", "Give amiodarone before shocking"], 2,
-     "In a shockable rhythm early defibrillation is the priority: deliver a shock, immediately resume chest compressions for 2 minutes, then reassess. Adrenaline is given after the third shock in many protocols, and amiodarone after the third shock as well.", ["step2ck"]),
+     "In a shockable rhythm early defibrillation is the priority: deliver a shock, immediately resume chest compressions for 2 minutes, then reassess. Drugs come after the first shocks: the European (ERC) algorithm gives adrenaline 1 mg and amiodarone 300 mg after the third shock, the American (AHA) algorithm gives adrenaline after the second shock and amiodarone after the third.", ["step2ck"]),
     ("emergency-medicine", "Trauma", 3,
      "After a road traffic accident a man is hypotensive with tachycardia, distended neck veins, absent breath sounds on the right and tracheal deviation to the left. What is the most appropriate immediate action?",
      ["Portable chest X-ray", "Immediate needle or finger decompression of the right chest", "CT chest", "Endotracheal intubation only", "Intravenous fluids and observe"], 1,

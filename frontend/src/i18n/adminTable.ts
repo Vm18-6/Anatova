@@ -343,4 +343,5 @@ export const ADMIN_TABLE: Record<string, readonly [string, string, string]> = {
   "improvement": ["تحسين", "улучшение", "Verbesserung"],
   "fix": ["إصلاح", "исправление", "Fehlerbehebung"],
   "feature": ["ميزة جديدة", "новая функция", "neue Funktion"],
+  "open": ["المفتوحة", "Открытые", "Offen"],
 }

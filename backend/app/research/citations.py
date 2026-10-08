@@ -45,7 +45,7 @@ class ValidationReport:
         }
 
 
-_BRACKET_VARIANTS = re.compile(r"[【［〖〔⦗](?:\s*(?:S|source|Source)\s*\d+(?:\s*[,;،]\s*(?:S|source|Source)?\s*\d+)*\s*)[】］〗〕⦘]|[(（]\s*S\d+(?:\s*[,;]\s*S\d+)*\s*[)）]|\[\s*(?:S|Source|source)\s+(\d+(?:\s*[,;]\s*\d+)*)\s*\]")
+_BRACKET_VARIANTS = re.compile(r"[【［〖〔⦗](?:\s*(?:S|source|Source)\s*\d+(?:\s*[,;،]\s*(?:S|source|Source)?\s*\d+)*\s*)[】］〗〕⦘]|[(（]\s*S\d+(?:\s*[,;]\s*S\d+)*\s*[)）]|\[\s*(?:S|Source|source)\s*(\d+(?:\s*[,;]\s*\d+)*)\s*\]")
 
 
 def _canonical_marker(m: re.Match) -> str:

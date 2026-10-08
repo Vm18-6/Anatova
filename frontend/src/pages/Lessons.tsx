@@ -158,7 +158,7 @@ function List() {
       <PageHeader title={t('lesson.title')} sub={t('lesson.sub')} />
       {!!data?.items.length && <><Alert tone="warn">{t('lesson.notice')}</Alert><ContentNote /></>}
       {error && <Alert tone="error">{error}</Alert>}
-      {!data?.items.length ? <Empty /> : (
+      {!data?.items.length ? <Empty>{error ? undefined : t('lesson.none')}</Empty> : (
         <div className="grid g2 mt">
           {data.items.map((l) => (
             <Link key={l.slug} to={`/lessons/${l.slug}`} className="card lesson-card col" style={{ textDecoration: 'none', color: 'inherit' }}>

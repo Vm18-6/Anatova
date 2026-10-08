@@ -68,7 +68,7 @@ export function SourceCard({ s, open: initial = false, id, prov }: { s: Source; 
         <div className="mt-s small">
           <div className="muted">{t(`tier.${s.authority_tier}` as Key)}</div>
           <div className="tiny muted mt-s">
-            {[s.source_kind && s.source_kind !== 'other' && `${t('src.kind')}: ${s.source_kind.replace('_', ' ')}`, s.language && `${t('src.language')}: ${LANG_LABEL[s.language] ?? s.language}`, s.country && s.country, s.updated_date && `${t('src.updated')}: ${s.updated_date}`, s.retrieved_at && `${t('src.retrieved')}: ${s.retrieved_at.slice(0, 10)}`].filter(Boolean).join(' - ')}
+            {[s.source_kind && s.source_kind !== 'other' && `${t('src.kind')}: ${s.source_kind.replace('_', ' ')}`, s.language && `${t('src.language')}: ${LANG_LABEL[s.language] ?? s.language}`, s.country, s.updated_date && `${t('src.updated')}: ${s.updated_date}`, s.retrieved_at && `${t('src.retrieved')}: ${s.retrieved_at.slice(0, 10)}`].filter(Boolean).join(' - ')}
           </div>
           <div className="row mt-s">
             {s.pmid && <a className="btn sm" href={`https://pubmed.ncbi.nlm.nih.gov/${s.pmid}/`} target="_blank" rel="noopener noreferrer">PMID {s.pmid}</a>}

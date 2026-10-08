@@ -3,7 +3,7 @@ import { api, setErrorTranslator } from '../api/client'
 
 afterEach(() => { vi.restoreAllMocks(); setErrorTranslator(null, 'en') })
 
-const headersOfLastCall = (spy: ReturnType<typeof vi.spyOn>) => (spy.mock.calls.at(-1)?.[1] as RequestInit).headers as Record<string, string>
+const headersOfLastCall = (spy: ReturnType<typeof vi.spyOn>) => (spy.mock.calls.at(-1)![1] as RequestInit).headers as Record<string, string>
 
 describe('study-content language', () => {
   it('asks the server to translate study content into the interface language', async () => {

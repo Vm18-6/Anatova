@@ -159,7 +159,7 @@ def generate_questions(
         'Return JSON: {"questions": [{"stem": str, "options": [{"key":"A","text":str}, ... 5], "correct_key": "A-E", "explanation": str, "difficulty": 1-5, "specialty": str, "source_markers": [ints]}]}'
     )
     try:
-        data, res = llm.complete_json("reasoning", [ChatMessage("user", prompt)], system=system, temperature=0.5, max_tokens=4096)
+        data, res = llm.complete_json("reasoning", [ChatMessage("user", prompt)], system=system, temperature=0.5, max_tokens=min(4096, 500 + 450 * count))
     except AIUnavailable:
         data, res = None, None
     if not isinstance(data, dict) or not data.get("questions"):

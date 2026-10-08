@@ -136,3 +136,9 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: .92rem; } .tbl th
 .check { border: 1px solid var(--border); } .choice { text-align: start; display: flex; gap: .6rem; align-items: baseline; padding: .55rem .8rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); color: inherit; cursor: pointer; font: inherit; } .choice:hover:not(:disabled) { border-color: var(--brand); } .choice:disabled { cursor: default; } .choice.right { border-color: var(--ok); background: var(--ok-soft); } .choice.wrong { border-color: var(--bad); background: var(--bad-soft); } .choice-key { font-weight: 700; color: var(--muted); }
 .lesson-card:hover { border-color: var(--brand); }
 .lesson-figure { margin: 0; padding: .5rem; } .lesson-figure img { width: 100%; height: auto; border-radius: var(--radius-sm); background: #fff; } .lesson-figure figcaption { margin-top: .4rem; display: flex; flex-direction: column; gap: .2rem; }
+/* Phones: the top bar holds a burger, plan badge, avatar, language, theme and sign-out; it must fit 360 px or sign-out slides off-screen */
+@media (max-width: 480px) {
+  .topbar { gap: .4rem; padding-inline: .6rem; }
+  .topbar .input { max-width: 6.5rem; padding-inline: .5rem; }
+  .topbar .badge { padding-inline: .5rem; }
+}

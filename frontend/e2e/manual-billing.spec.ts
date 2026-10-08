@@ -28,7 +28,7 @@ test.describe('manual subscription MVP - user side', () => {
     await page.getByRole('button', { name: 'Send request' }).click()
     await expect(page.getByText(/Request sent\. Contact us/)).toBeVisible()
     await expect(page.getByText(/plan is now active/i)).toHaveCount(0)
-    await page.getByRole('button', { name: 'Close' }).click()
+    await page.getByRole('button', { name: 'Close', exact: true }).click()
 
     await page.reload()
     await expect(page.getByText(/pending review/i).first()).toBeVisible()
@@ -68,7 +68,7 @@ test.describe('manual subscription MVP - admin side', () => {
     await expect(page.getByRole('heading', { name: /Activate subscription/ })).toBeVisible()
     await page.getByRole('button', { name: 'Confirm activation' }).click()
     await expect(page.getByText(/Activated: PRO until/)).toBeVisible()
-    await page.getByRole('button', { name: 'Close' }).click()
+    await page.getByRole('button', { name: 'Close', exact: true }).click()
     await expect(page.locator('tr', { hasText: userEmail })).toHaveCount(0)  // left the "pending" filtered list
 
     await userPage.reload()

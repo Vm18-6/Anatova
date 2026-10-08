@@ -309,3 +309,41 @@ def test_admin_ai_health_does_not_expose_keys(client, admin, monkeypatch):
     prov.set_transport(transport({("GET", "/models"): (401, {"error": {"message": f"bad key {GROQ_KEY}"}})}))
     registry.reset()
     assert GROQ_KEY not in client.get("/api/admin/ai/health?refresh=true", headers=admin["headers"]).text
+
+
+def test_a_dropped_connection_is_retried_once_before_the_provider_is_given_up(monkeypatch):
+    """One TLS 'unexpected EOF' used to take the whole provider out of rotation for a minute: every learner got a source summary meanwhile."""
+    monkeypatch.setattr(settings, "GROQ_API_KEY", GROQ_KEY)
+    monkeypatch.setattr(settings, "AI_FALLBACK_ORDER", "groq")
+    calls = {"n": 0}
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.path.endswith("/models"):
+            return httpx.Response(200, json=GROQ_MODELS)
+        calls["n"] += 1
+        if calls["n"] == 1:
+            raise httpx.ConnectError("[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol")
+        return httpx.Response(200, json={"choices": [{"message": {"content": "answered after one retry"}}]})
+
+    prov.set_transport(httpx.MockTransport(handler))
+    registry.reset()
+    res = llm.complete("reasoning", [ChatMessage("user", "q")])
+    assert res.text == "answered after one retry" and calls["n"] == 2 and not registry.tripped("groq")
+
+
+def test_a_timeout_is_not_retried(monkeypatch):
+    monkeypatch.setattr(settings, "GROQ_API_KEY", GROQ_KEY)
+    monkeypatch.setattr(settings, "AI_FALLBACK_ORDER", "groq")
+    calls = {"n": 0}
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.path.endswith("/models"):
+            return httpx.Response(200, json=GROQ_MODELS)
+        calls["n"] += 1
+        raise httpx.ReadTimeout("slow")
+
+    prov.set_transport(httpx.MockTransport(handler))
+    registry.reset()
+    with pytest.raises(AIUnavailable):
+        llm.complete("reasoning", [ChatMessage("user", "q")], allow_downgrade=False)
+    assert calls["n"] == 1 and registry.tripped("groq")

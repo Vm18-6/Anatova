@@ -334,7 +334,29 @@ def test_the_shipped_translations_do_not_leave_drug_names_in_english(lang):
 
     bad = []
     for entry in translate.read_bundle(lang).values():
-        found = [w for w in LATIN_DRUGS if re.search(rf"\b{w}\b", entry["t"], re.I)]
+        found = [w for w in LATIN_DRUGS if re.search(rf"(?<![A-Za-z]){w}(?![A-Za-z])", entry["t"], re.I)]  # not \b: it finds no boundary between an Arabic letter and a Latin one
         if found:
             bad.append((found, entry["t"][:100]))
     assert bad == [], f"{lang}: {len(bad)} translations still contain English drug names or abbreviations"
+
+
+# Latin-script words that may stay inside Russian and Arabic text: organism names, eponymous and mnemonic terms, exam names, units and symbols.
+LATIN_OK = set(
+    "mmol mosm mol clostridioides difficile helicobacter pylori pseudomonas aeruginosa campylobacter jejuni listeria monocytogenes pneumocystis jirovecii mycobacterium avium complex "
+    "confusion urea respiratory rate blood pressure perception invitation knowledge emotions summarise strategy step lead hmg coa atpase marcumar rztliche fung physikum hammerexamen "
+    "crohn nstemi stemi paco nt-probnp na-k- hmg-coa".split()
+)
+
+
+@pytest.mark.parametrize("lang", ["ru", "ar"])
+def test_the_shipped_translations_keep_only_the_listed_latin_words(lang):
+    import re
+
+    stray = {}
+    for entry in translate.read_bundle(lang).values():
+        if len(entry["t"].split()) < 2:  # a lone token is an id or tag copied as it came
+            continue
+        for w in re.findall(r"(?<![A-Za-z])[A-Za-z][A-Za-z\-]{3,}(?![A-Za-z])", entry["t"]):
+            if w.lower() not in LATIN_OK and not w.isupper():
+                stray.setdefault(w, entry["t"][:80])
+    assert stray == {}, f"{lang}: Latin words left in the translation: {sorted(stray)}"

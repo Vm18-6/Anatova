@@ -671,6 +671,11 @@
 "en": "Abdominal inspection and palpation",
 "t": "Abdominelle Inspektion und Palpation"
 },
+"22d6d8cda00b27284481ab56e3da560e2f0578e3127a3b45eac6f5f227dcf909": {
+"en": "Epilepsy or previous seizures (lowers the seizure threshold; caution)",
+"t": "Epilepsie oder frühere Krampfanfälle (senkt die Krampfschwelle; Vorsicht)",
+"by": "curated"
+},
 "23956bc06899f00ea8304cd076744280cbb83eee8c6e89888861c06827289919": {
 "en": "Normal anion gap metabolic acidosis",
 "t": "Metabolische Azidose mit normaler Anionenlücke"
@@ -1287,6 +1292,11 @@
 "en": "Asking several questions at once so the patient answers only the last one.",
 "t": "Mehrere Fragen auf einmal stellen, sodass der Patient nur auf die letzte antwortet."
 },
+"441f553286e9d575b069946c70e6255dde20bb9bfdc6635eda764e2fa2d25156": {
+"en": "In a shockable rhythm early defibrillation is the priority: deliver a shock, immediately resume chest compressions for 2 minutes, then reassess. Drugs come after the first shocks: the European (ERC) algorithm gives adrenaline 1 mg and amiodarone 300 mg after the third shock, the American (AHA) algorithm gives adrenaline after the second shock and amiodarone after the third.",
+"t": "Bei einem schockbaren Rhythmus hat die frühe Defibrillation Vorrang: einen Schock abgeben, sofort die Thoraxkompressionen für 2 Minuten fortsetzen, dann neu beurteilen. Medikamente folgen nach den ersten Schocks: Der europäische Algorithmus (ERC) gibt Adrenalin 1 mg und Amiodaron 300 mg nach dem dritten Schock, der amerikanische (AHA) gibt Adrenalin nach dem zweiten Schock und Amiodaron nach dem dritten.",
+"by": "curated"
+},
 "44363ba9eb95c6fff40632856cf3ce5b8295ab2fa72b10fb52fa26f7c0ded939": {
 "en": "Gallstones and alcohol together account for roughly 70-80% of cases. Hypertriglyceridaemia, drugs, post-ERCP, hypercalcaemia and autoimmune causes are less common.",
 "t": "Gallensteine und Alkohol machen zusammen etwa 70-80 % der Fälle aus. Hypertriglyzeridämie, Medikamente, Post-ERCP, Hyperkalzämie und autoimmune Ursachen sind seltener."
@@ -1894,6 +1904,11 @@
 "en": "Hand hygiene",
 "t": "Händehygiene"
 },
+"63a81762dd63a669e1fb30e30505c0f77a3a652c60a61f888b428dbc05b12720": {
+"en": "Requires renal function assessment; contraindicated below eGFR 30, review the dose below 45.",
+"t": "Nierenfunktion beurteilen; bei eGFR unter 30 kontraindiziert, Dosis bei unter 45 überprüfen.",
+"by": "curated"
+},
 "63b9e300b1dc1d819bacddd6a186f0234de89a172c16cf3703f793d5880eb795": {
 "en": "Stop heparin and start a non-heparin anticoagulant",
 "t": "Heparin absetzen und ein heparinfreies Antikoagulans beginnen"
@@ -1942,6 +1957,11 @@
 "661cfe3190d2540ccd9952a52d34076e45af9eef3126f9ae57141992c6a63ebf": {
 "en": "gastroenteritis",
 "t": "Gastroenteritis"
+},
+"662d6a45f25574e2c665aa4563ea89b3de1a64aeef58d885486c0069d61d1351": {
+"en": "Acute or decompensated heart failure and other causes of tissue hypoxia",
+"t": "Akute oder dekompensierte Herzinsuffizienz und andere Ursachen einer Gewebehypoxie",
+"by": "curated"
 },
 "664cf2ab83e2d95b61b27158273ea31e50a7fb4125f60b7aeee6116936841820": {
 "en": "The recommendation ties the ECG to the place of first contact, so that the type of ACS and the differential diagnosis can be settled early.",
@@ -2432,6 +2452,11 @@
 "en": "Intravenous dexamethasone",
 "t": "Intravenöses Dexamethason"
 },
+"8393f91a39fe7b90c61bc50352b40450c6643a7d46981071c8641563b9e681fd": {
+"en": "eGFR below 30 mL/min/1.73 m² (contraindicated); review the dose when eGFR falls below 45",
+"t": "eGFR unter 30 ml/min/1,73 m² (kontraindiziert); Dosis überprüfen, wenn die eGFR unter 45 fällt",
+"by": "curated"
+},
 "83c39786d0889f389b1350b54b940c49f1c24a7a9df125a26fb4e67579944f2d": {
 "en": "Fluconazole",
 "t": "Fluconazol"
@@ -2509,6 +2534,11 @@
 "86f64414aadc47667b4895b6f2ce61675dd2ce23376ca4ff69ac0bb559f9ac72": {
 "en": "With at least one very-high-risk criterion, angiography with the intention to revascularise is recommended as early as possible after admission (first 2 hours).",
 "t": "Bei mindestens einem Kriterium für sehr hohes Risiko wird eine Koronarangiographie mit der Absicht der Revaskularisation so früh wie möglich nach Aufnahme empfohlen (in den ersten 2 Stunden).",
+"by": "curated"
+},
+"8776c77fdc2eb7134b65085cb15e62c2f9b6dda56679d6387ad32d10899509aa": {
+"en": "Severe hepatic impairment or excess alcohol intake",
+"t": "Schwere Leberfunktionsstörung oder übermäßiger Alkoholkonsum",
 "by": "curated"
 },
 "879e1552543746395a29999af1e1deebd015886ee3c3c07dbb489ea9b6dc8517": {
@@ -3231,6 +3261,11 @@
 "en": "Intravenous beta-blocker in a bradycardic, hypotensive patient",
 "t": "Intravenöser Betablocker bei einem bradykarden, hypotonen Patienten"
 },
+"ac8a698b0267d6bbfa257854cffa1e0d43bb1f3e4d7480feecb8174ee7afa4f3": {
+"en": "Used for gestational diabetes and, under specialist care, for type 2 diabetes in pregnancy.",
+"t": "Wird bei Gestationsdiabetes und unter fachärztlicher Betreuung bei Typ-2-Diabetes in der Schwangerschaft angewendet.",
+"by": "curated"
+},
 "acccae5faafeddebc0ab5c002494a1db50f074fa1423d0e9d034e945be2e4035": {
 "en": "A 62-year-old man with type 2 diabetes and previous myocardial infarction has HbA1c 64 mmol/mol (8.0%) on metformin. His eGFR is 70 mL/min. Which add-on drug has proven cardiovascular benefit?",
 "t": "Ein 62-jähriger Mann mit Typ-2-Diabetes und anamnestischem Myokardinfarkt hat unter Metformin einen HbA1c-Wert von 64 mmol/mol (8,0 %). Seine eGFR beträgt 70 mL/min. Welches Zusatzmedikament hat einen nachgewiesenen kardiovaskulären Nutzen?"
@@ -3463,6 +3498,11 @@
 "b6cce91a19fdce698015388c7671896b2d333f259760af07ca0ce50859203349": {
 "en": "diabetes mellitus",
 "t": "Diabetes mellitus"
+},
+"b6ef3ff9fbf2ef8de2bbe13867fdc1ffbbacf7c15bd9251c351800032c89bc2b": {
+"en": "Renal function (dose adjustment)",
+"t": "Nierenfunktion (zur Dosisanpassung)",
+"by": "curated"
 },
 "b7390153222eb625148b9ffe0337eff97dd42da141b1d1d2999cc4f3804b8a6f": {
 "en": "Discharging without an observation period, auto-injector, action plan or allergy referral.",
@@ -4727,6 +4767,11 @@
 "f90ed69ce7cac19817c165f2717c3b9b851cef5657170a89ef390e9cbd0c6b16": {
 "en": "new onset diabetes",
 "t": "Erstmanifestation eines Diabetes"
+},
+"f91301ccb4af30c82cd6ddb281c66efa1c240de7cc2c32b78fb60d2b33eb9208": {
+"en": "Known hypersensitivity to quinolones",
+"t": "Bekannte Überempfindlichkeit gegen Chinolone",
+"by": "curated"
 },
 "f92fd9dd40419ed8efdc30d5a88f776917a4d92b575ecb5d40add78065561e04": {
 "en": "Some gastrointestinal and bone/joint infections",

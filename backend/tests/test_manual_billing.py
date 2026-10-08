@@ -333,3 +333,14 @@ def test_subscription_and_admin_overview_keep_the_shape_the_frontend_reads(clien
     assert all({"plan", "price", "tagline", "highlights", "features"} <= set(p) for p in sub["plans"])
     ov = client.get("/api/admin/billing/overview", headers=admin["headers"]).json()
     assert set(ov) == {"contacts", "subscriptions", "manual_requests_pending", "expiring_within_7_days"}
+
+
+def test_open_filter_keeps_a_contacted_request_in_the_list_until_it_is_decided(client, student, admin):
+    rid = client.post("/api/billing/manual/request", json={"plan": "PRO", "preferred_contact": "email"}, headers=student["headers"]).json()["id"]
+    ids = lambda status: {x["id"] for x in client.get("/api/admin/billing/manual-requests", params={"status": status}, headers=admin["headers"]).json()["items"]}  # noqa: E731
+    assert rid in ids("open") and rid in ids("pending")
+    client.post(f"/api/admin/billing/manual-requests/{rid}/status", json={"status": "contacted"}, headers=admin["headers"])
+    assert rid in ids("open") and rid not in ids("pending")
+    client.post(f"/api/admin/billing/manual-requests/{rid}/reject", json={"admin_note": "x"}, headers=admin["headers"])
+    assert rid not in ids("open") and rid in ids("rejected")
+    assert client.get("/api/admin/billing/manual-requests", params={"status": "nonsense"}, headers=admin["headers"]).status_code == 422

@@ -82,7 +82,10 @@ def list_questions(
         stmt = stmt.where(Question.topic_id == topic_id)
     if difficulty:
         stmt = stmt.where(Question.difficulty == difficulty)
-    stmt = stmt.where(Question.language == language) if language else stmt.where(Question.language.in_(_content_languages(db, user)))
+    if language:
+        stmt = stmt.where(Question.language == language)
+    elif not exam:
+        stmt = stmt.where(Question.language.in_(_content_languages(db, user)))
     if q:
         stmt = stmt.where(Question.stem.ilike(f"%{q}%"))
     if exam:
@@ -167,7 +170,10 @@ def _select_questions(db: Session, user: User, body: SessionIn, exam: Exam | Non
         stmt = stmt.where(Question.subject_id == body.subject_id)
     if body.topic_id:
         stmt = stmt.where(Question.topic_id == body.topic_id)
-    stmt = stmt.where(Question.language == body.language) if body.language else stmt.where(Question.language.in_(_content_languages(db, user)))
+    if body.language:
+        stmt = stmt.where(Question.language == body.language)
+    elif not exam:  # an exam brings its own questions: the German state examination is German for an English-speaking learner too
+        stmt = stmt.where(Question.language.in_(_content_languages(db, user)))
     if exam:
         stmt = stmt.where(Question.id.in_(select(QuestionExam.question_id).where(QuestionExam.exam_id == exam.id)))
     if body.mode == "review":
