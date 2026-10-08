@@ -152,7 +152,8 @@ def parse_pubmed_xml(xml_text: str) -> list[LiteratureRecord]:
         logger.warning("PubMed XML refused: it declares entities")
         return []
     try:
-        root = ET.fromstring(xml_text)  # nosec B314 - entity declarations are refused just above; the document comes from NCBI over HTTPS
+        # entity declarations were refused above and the document comes from NCBI over HTTPS
+        root = ET.fromstring(xml_text)  # nosec B314
     except ET.ParseError as e:
         logger.warning("PubMed XML parse error: %s", e)
         return []
