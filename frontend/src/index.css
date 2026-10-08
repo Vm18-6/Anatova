@@ -142,3 +142,18 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: .92rem; } .tbl th
   .topbar .input { max-width: 6.5rem; padding-inline: .5rem; }
   .topbar .badge { padding-inline: .5rem; }
 }
+/* Phones: the home and legal pages' top row (brand, language, theme, sign-in, create account) wraps instead of pushing the page wider than the screen */
+@media (max-width: 560px) {
+  .landing-nav { flex-wrap: wrap; gap: .5rem; padding-inline: .9rem; }
+  .landing-nav .brand { flex: 1 1 100%; }
+  .landing-nav .grow { display: none; }
+  .landing-nav .input { max-width: 6.5rem; padding-inline: .5rem; }
+}
+/* Phones: the four answer options (mode, depth, language, format) and the patient-data note took 40% of the tutor screen */
+.opts-toggle { display: none; align-self: flex-start; }
+@media (max-width: 700px) {
+  .opts-toggle { display: inline-flex; }
+  .opts-body { display: none; }
+  .opts-body.open { display: block; }
+  .patient-note { font-size: .72rem; padding: .3rem .5rem; }
+}

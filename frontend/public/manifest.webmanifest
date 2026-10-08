@@ -1,0 +1,10 @@
+{
+  "name": "ANATOVA",
+  "short_name": "ANATOVA",
+  "description": "AI medical tutor with cited answers, MCQs, clinical cases, OSCE and study plans.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#f3f7f7",
+  "theme_color": "#0f766e",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

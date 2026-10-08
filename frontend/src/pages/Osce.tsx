@@ -101,7 +101,7 @@ function Run({ id, onExit }: { id: string; onExit: () => void }) {
                 {a.transcript.map((m, i) => <div key={i} className={`msg ${m.role === 'student' ? 'user' : 'assistant'}`}><div className="bubble" dir="auto" style={m.role === 'student' ? undefined : { padding: '.5rem .8rem' }}><span className="tiny" style={{ opacity: .7 }}>{m.role === 'student' ? t('osce.you') : t('osce.patient')}</span><div>{m.text}</div></div></div>)}
                 <div ref={end} />
               </div>
-              <form className="composer mt" onSubmit={(e) => void say(e)}><input className="input" dir="auto" value={text} onChange={(e) => setText(e.target.value)} maxLength={600} placeholder={t('chat.placeholder')} /><button className="btn primary" disabled={busy || !text.trim()}><Icon name="send" size={16} /></button></form>
+              <form className="composer mt" onSubmit={(e) => void say(e)}><input className="input" dir="auto" value={text} onChange={(e) => setText(e.target.value)} maxLength={600} placeholder={t('osce.askPatient')} aria-label={t('osce.askPatient')} /><button className="btn primary" disabled={busy || !text.trim()}><Icon name="send" size={16} /></button></form>
             </div>
           )}
           {(st.written_response || !st.interactive) && (

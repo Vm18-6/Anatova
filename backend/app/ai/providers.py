@@ -7,6 +7,7 @@ import logging
 import re
 import threading
 import time
+from urllib.parse import urlparse
 from abc import ABC, abstractmethod
 from collections.abc import Iterator
 from dataclasses import dataclass, field
@@ -696,7 +697,10 @@ class OllamaProvider(Provider):
     supports_embeddings = True
 
     def configured(self) -> bool:
-        return bool(settings.OLLAMA_BASE_URL)
+        url = settings.OLLAMA_BASE_URL
+        if settings.is_production and url and urlparse(url).hostname in ("localhost", "127.0.0.1", "::1"):
+            return False  # a hosted container has no Ollama on its own loopback: the default must not show up as a provider that is "down"
+        return bool(url)
 
     def list_models(self) -> list[dict]:
         try:

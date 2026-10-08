@@ -194,3 +194,40 @@ def test_a_drug_can_be_found_by_its_name_in_the_learners_language(client, pro, f
     assert client.get("/api/drugs", headers=pro["headers"], params={"q": "warfarin"}).json()["items"]
     assert asked == []  # a name that already matches costs no model call
     assert client.get("/api/drugs", headers=h, params={"q": "ничего-такого"}).json()["items"] == []  # and nothing is invented for an unknown word
+
+
+# ---- a question that asks two things gets both answered
+
+HISTORY = [
+    {"id": "h1", "question": "Do you have a fever?", "answer": "Yes, 38.5 at night.", "keywords": ["fever", "temperature"]},
+    {"id": "h2", "question": "When was your last period?", "answer": "Three weeks ago.", "keywords": ["period", "menstrual"]},
+    {"id": "h3", "question": "Any cough?", "answer": "No cough.", "keywords": ["cough"]},
+]
+
+
+def test_a_compound_question_matches_every_part():
+    from app.services import matching
+
+    both = matching.best_items("Do you have a fever and when was your last period?", HISTORY)
+    assert [i["id"] for i in both] == ["h1", "h2"] or [i["id"] for i in both] == ["h2", "h1"]
+    assert [i["id"] for i in matching.best_items("When was your last period?", HISTORY)] == ["h2"]  # a single question still gets a single answer
+    assert matching.is_compound("Any fever? Any cough?") and not matching.is_compound("Describe the pain")
+
+
+def test_the_osce_patient_answers_the_keyword_part_and_asks_the_model_for_the_rest(client, premium, db, fake_llm):
+    from app.services import osce
+
+    st = db.scalar(__import__("sqlalchemy").select(osce.OSCEStation).where(osce.OSCEStation.station_type == "history"))
+    facts = st.patient_state["facts"]
+    dur = next((f for f in facts if f.get("topic") in ("time course", "duration", "radiation")), facts[-1])
+    seen: dict = {}
+    real = osce.select_facts_llm
+    osce.select_facts_llm = lambda m, a, f, limit=3: (seen.setdefault("called", True) and [dur], False)
+    try:
+        class A:  # the attempt: only the transcript is read
+            transcript: list = []
+            revealed_topics: list = []
+        out = osce.patient_reply(st, A(), "When did it start and how long does it last?", "en", {})
+    finally:
+        osce.select_facts_llm = real
+    assert seen.get("called") and out["revealed_topics_count"] >= 1

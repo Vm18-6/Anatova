@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react'
-import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom'
-import { errorMessage } from '../api/client'
+import { Link, Navigate, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
+import { api, errorMessage } from '../api/client'
 import type { Lang } from '../api/types'
 import { BetaBanner } from '../components/BetaBanner'
 import { GoogleButton } from '../components/GoogleButton'
@@ -50,6 +50,7 @@ export function Login() {
         <label className="field">{t('auth.email')}<input className="input" type="email" autoComplete="username" required value={email} onChange={(e) => setEmail(e.target.value)} dir="ltr" /></label>
         <label className="field">{t('auth.password')}<input className="input" type="password" autoComplete="current-password" required value={password} onChange={(e) => setPassword(e.target.value)} dir="ltr" /></label>
         <button className="btn primary" disabled={busy}>{busy ? <Spinner /> : t('auth.login')}</button>
+        <p className="small center" style={{ margin: 0 }}><Link to="/forgot-password">{t('auth.forgot')}</Link></p>
         <p className="small muted center" style={{ margin: 0 }}>{t('auth.noAccount')} <Link to="/register">{t('auth.register')}</Link></p>
         <LegalNotice />
       </form>
@@ -89,6 +90,63 @@ export function Register() {
         <LegalNotice />
         <p className="small muted center" style={{ margin: 0 }}>{t('auth.haveAccount')} <Link to="/login">{t('auth.login')}</Link></p>
       </form>
+    </Shell>
+  )
+}
+
+export function ForgotPassword() {
+  const t = useT()
+  const [email, setEmail] = useState('')
+  const [err, setErr] = useState('')
+  const [sent, setSent] = useState(false)
+  const [busy, setBusy] = useState(false)
+  const submit = async (e: FormEvent) => {
+    e.preventDefault(); setBusy(true); setErr('')
+    try { await api.post('/auth/password-reset/request', { email: email.trim() }); setSent(true) } catch (x) { setErr(errorMessage(x)) } finally { setBusy(false) }
+  }
+  return (
+    <Shell title={t('auth.forgotTitle')}>
+      {sent ? (
+        <div className="col"><Alert tone="ok">{t('auth.forgotSent')}</Alert><Link className="btn" to="/login">{t('auth.backToLogin')}</Link></div>
+      ) : (
+        <form className="col" onSubmit={(e) => void submit(e)}>
+          <p className="small muted" style={{ margin: 0 }}>{t('auth.forgotHint')}</p>
+          {err && <Alert tone="error">{err}</Alert>}
+          <label className="field">{t('auth.email')}<input className="input" type="email" autoComplete="username" required value={email} onChange={(e) => setEmail(e.target.value)} dir="ltr" /></label>
+          <button className="btn primary" disabled={busy || !email.trim()}>{busy ? <Spinner /> : t('auth.sendLink')}</button>
+          <p className="small center" style={{ margin: 0 }}><Link to="/login">{t('auth.backToLogin')}</Link></p>
+        </form>
+      )}
+    </Shell>
+  )
+}
+
+export function ResetPassword() {
+  const t = useT()
+  const [params] = useSearchParams()
+  const token = params.get('token') ?? ''
+  const [password, setPassword] = useState('')
+  const [err, setErr] = useState('')
+  const [done, setDone] = useState(false)
+  const [busy, setBusy] = useState(false)
+  const submit = async (e: FormEvent) => {
+    e.preventDefault(); setBusy(true); setErr('')
+    try { await api.post('/auth/password-reset/confirm', { token, password }); setDone(true) } catch (x) { setErr(errorMessage(x)) } finally { setBusy(false) }
+  }
+  return (
+    <Shell title={t('auth.resetTitle')}>
+      {done ? (
+        <div className="col"><Alert tone="ok">{t('auth.resetDone')}</Alert><Link className="btn primary" to="/login">{t('auth.login')}</Link></div>
+      ) : !token ? (
+        <div className="col"><Alert tone="error">{t('auth.resetBad')}</Alert><Link className="btn" to="/forgot-password">{t('auth.forgotTitle')}</Link></div>
+      ) : (
+        <form className="col" onSubmit={(e) => void submit(e)}>
+          {err && <Alert tone="error">{err}</Alert>}
+          <label className="field">{t('auth.newPassword')}<input className="input" type="password" required minLength={10} autoComplete="new-password" value={password} onChange={(e) => setPassword(e.target.value)} dir="ltr" /></label>
+          <button className="btn primary" disabled={busy || password.length < 10}>{busy ? <Spinner /> : t('auth.resetTitle')}</button>
+          <p className="small center" style={{ margin: 0 }}><Link to="/forgot-password">{t('auth.forgotTitle')}</Link></p>
+        </form>
+      )}
     </Shell>
   )
 }

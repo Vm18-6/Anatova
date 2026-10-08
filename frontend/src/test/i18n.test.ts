@@ -9,7 +9,7 @@ const dicts = { ar, ru, de } as const
 const entries = (d: Record<string, string | undefined>) => Object.entries(d) as [string, string][]
 
 // Words that stay in Latin letters in Russian/Arabic text: product and organisation names, standards, units.
-const KEEP = ['ANATOVA', 'PubMed', 'Europe', 'PMC', 'FDA', 'USMLE', 'OSCE', 'Google', 'DOI', 'PMID', 'RTL', 'CURB', 'PSI', 'Tier', 'MCQ', 'MCQs', 'IMPP', 'DE', 'EN', 'RU', 'AR', 'ABCDE', 'SGLT', 'ACE', 'HIV', 'Hb', 'MCV', 'ng', 'mL', 'fL', 'dL', 'Pseudomonas', 'Hammerexamen', 'Physikum', 'PRO', 'FREE', 'PREMIUM', 'Free', 'Pro', 'Premium', 'AI', 'Admin', 'ECG', 'HMG', 'CoA', 'SABA', 'NSAID', 'Telegram', 'WhatsApp', 'Email', 'email', 'PDF', 'Ärztliche', 'Prüfung', 'M1', 'M2', 'RCT', 'CT', 'g', 'dl']
+const KEEP = ['ANATOVA', 'JSON', 'PubMed', 'Europe', 'PMC', 'FDA', 'USMLE', 'OSCE', 'Google', 'DOI', 'PMID', 'RTL', 'CURB', 'PSI', 'Tier', 'MCQ', 'MCQs', 'IMPP', 'DE', 'EN', 'RU', 'AR', 'ABCDE', 'SGLT', 'ACE', 'HIV', 'Hb', 'MCV', 'ng', 'mL', 'fL', 'dL', 'Pseudomonas', 'Hammerexamen', 'Physikum', 'PRO', 'FREE', 'PREMIUM', 'Free', 'Pro', 'Premium', 'AI', 'Admin', 'ECG', 'HMG', 'CoA', 'SABA', 'NSAID', 'Telegram', 'WhatsApp', 'Email', 'email', 'PDF', 'Ärztliche', 'Prüfung', 'M1', 'M2', 'RCT', 'CT', 'g', 'dl']
 const latinWords = (s: string) => (s.replace(/\{[a-zA-Z]+\}/g, ' ').match(/[A-Za-z][A-Za-z-]{2,}/g) ?? []).filter((w) => !KEEP.includes(w))
 
 describe('interface dictionaries', () => {

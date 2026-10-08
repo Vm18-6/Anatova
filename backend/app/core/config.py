@@ -186,9 +186,9 @@ class Settings(BaseSettings):
     NCBI_API_KEY: str = ""
     NCBI_EMAIL: str = ""
     NCBI_TOOL: str = "anatova"
-    SEARCH_TIMEOUT_SECONDS: float = 20.0
+    SEARCH_TIMEOUT_SECONDS: float = 8.0
     SEARCH_MAX_RESULTS: int = 8
-    LIVE_SEARCH_DEADLINE_SECONDS: float = 25.0  # slow connectors are dropped after this long instead of delaying the answer
+    LIVE_SEARCH_DEADLINE_SECONDS: float = 8.0  # slow connectors are dropped after this long instead of delaying the answer
     FETCH_MAX_BYTES: int = 1_500_000
     ALLOW_UNTRUSTED_WEB_SOURCES: bool = False  # if False, only allow-listed authoritative domains from web search
 

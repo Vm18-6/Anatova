@@ -6,7 +6,7 @@
 | Backend LIVE | `test_live_llm.py`, `test_live_multilingual.py` (`ANATOVA_LIVE=1`, marker `live`) | real provider API, PubMed, Europe PMC, OpenAlex, WHO IRIS, Ollama `bge-m3` | connection, model discovery, simple question, hard reasoning, RAG, PubMed, Europe PMC, citation validation, Arabic, English, fallback on a rejected key |
 | Frontend unit | `frontend/src/test` (Vitest + Testing Library; 35 tests) | none | i18n integrity, citation rendering and XSS safety, API client (refresh, errors, SSE, `VITE_API_BASE_URL`), provenance panel, Subscription page and admin billing tab (manual flow), components |
 | Production build | `npm run build` (type-check + bundle); CI also builds the Docker image and probes the Compose stack (**CI never run**) | none | the shipped artefact compiles and boots |
-| Browser e2e | `frontend/e2e` (Playwright, 27 tests) | real backend + real AI | login, access gates, RTL, themes, mobile layout, MCQ/exam/case/OSCE/flashcards/plan flows, cited streaming answer, Arabic answer, search, admin console |
+| Browser e2e | `frontend/e2e` (Playwright, 28 tests) | real backend + real AI | login, access gates, RTL, themes, mobile layout, MCQ/exam/case/OSCE/flashcards/plan flows, cited streaming answer, Arabic answer, search, admin console |
 | AI evaluation | `backend/eval` | real model + retrieval | accuracy, retrieval quality, citation integrity, hallucination, language, consistency, latency |
 
 Run everything with `.\scripts\test.ps1 [-Live] [-E2E] [-Eval]`.
@@ -57,4 +57,4 @@ $env:E2E_ADMIN_EMAIL = "..."; $env:E2E_ADMIN_PASSWORD = "..."   # optional: enab
 npm run e2e
 ```
 
-Tests sign in through the API per test (refresh tokens rotate, so shared storage state cannot be reused). They need the demo users (`python -m app.seed --demo`). Start the server with `NEW_USER_TRIAL_DAYS=0` (the access-gate tests expect FREE accounts to be FREE), `PAYMENTS_MODE=disabled` and a `MANUAL_BILLING_TELEGRAM_URL` (the subscription tests use the manual flow). Every test starts from an English, light-theme profile (`loginAs` resets it), so a run that was interrupted halfway does not poison the next one. Last run 2026-10-08, Edge, real Groq: 27 passed.
+Tests sign in through the API per test (refresh tokens rotate, so shared storage state cannot be reused). They need the demo users (`python -m app.seed --demo`). Start the server with `NEW_USER_TRIAL_DAYS=0` (the access-gate tests expect FREE accounts to be FREE), `PAYMENTS_MODE=disabled` and a `MANUAL_BILLING_TELEGRAM_URL` (the subscription tests use the manual flow). Every test starts from an English, light-theme profile (`loginAs` resets it), so a run that was interrupted halfway does not poison the next one. Last run 2026-10-08, Edge, real Groq: 28 passed.

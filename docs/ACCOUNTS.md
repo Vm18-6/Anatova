@@ -75,7 +75,7 @@ Migration `0008`: `users.google_sub` (unique), `users.password_set`, `users.emai
 
 ## Not included (on purpose, listed honestly)
 
-* Changing the e-mail address of an account is not possible yet, so there is no re-confirmation flow; there is also no password-reset-by-mail (an administrator issues reset links).
+* Changing the e-mail address of an account is not possible yet, so there is no re-confirmation flow; no two-factor sign-in either.
 * No Apple/Microsoft sign-in, no 2-factor authentication, no list of individual sessions, no account deletion/export screen. Each is a separate piece of work.
 * Google sign-in could not be exercised against Google itself without your client ID: the server side is tested with locally signed tokens and the browser side with a stand-in for Google's script. The first real sign-in is the final check.
 
@@ -84,3 +84,9 @@ Migration `0008`: `users.google_sub` (unique), `users.password_set`, `users.emai
 Settings > "Delete my account" (or `POST /api/auth/delete-account {email, password}`). The person must type their e-mail address and, when the account has a password, the password; a Google-only account confirms with the address alone. Administrator accounts cannot be deleted through the API (another administrator removes them).
 
 What is removed (`app/services/account.py`): the profile, subscription and plan requests, conversations and messages, bookmarks, question/exam/case/OSCE attempts, flashcards, study plans, progress, usage counters and sessions (database `ON DELETE CASCADE` from `users.id`), plus what does not cascade: private documents the person uploaded (with their chunks and vectors) and questions the person generated. The audit trail is kept as a security record but stripped: `user_id`, IP, browser and any `entity_id` pointing at the person are cleared, and the deletion itself is logged with no identity. A test (`tests/test_account_and_budget.py`) scans every text column of every table for the id and e-mail of a deleted account.
+
+## Forgotten password and your data
+
+* **Forgotten password** (`/forgot-password`, `POST /api/auth/password-reset/request` and `/confirm`). The request always answers the same thing, whether or not an address has an account (nobody can find out who is registered), and sends one message a minute per address at most. The link in the message carries a signed token (purpose `reset_password`, one hour) bound to the password hash at that moment, so it works **once**, and also stops working if the password changes in any other way. Confirming sets the new password, marks the address as confirmed (the link reached that mailbox), revokes every refresh token and invalidates every access token. It needs mail to work (`EMAIL_*`); without it the request answers 503 and the page says so.
+* **Download my data** (Settings, `GET /api/auth/export-data`): one JSON file with the account, the profile and every table that holds rows of the learner (conversations, attempts, flashcards, plans, progress, feedback, document metadata...). Password hash, session tokens and vectors are never in it. Five downloads an hour.
+* **Search engines and shares**: `/robots.txt`, `/sitemap.xml` (public pages only) and a real 404 status for pages the app does not have are served by the backend; `index.html` carries the canonical address and Open Graph tags (`frontend/public/og.png`, `manifest.webmanifest`). The list of pages in `backend/app/main.py` (`SPA_ROOTS`) is checked against `frontend/src/App.tsx` by a test.

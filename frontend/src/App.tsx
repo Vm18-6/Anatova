@@ -6,7 +6,8 @@ import { usePublicConfig } from './api/usePublicConfig'
 import type { Key } from './i18n/dictionary'
 import { useAuth } from './state/app'
 import Landing from './pages/Landing'
-import { Login, Register } from './pages/Auth'
+import { ForgotPassword, Login, Register, ResetPassword } from './pages/Auth'
+import NotFound from './pages/NotFound'
 import Dashboard from './pages/Dashboard'
 import Tutor from './pages/Tutor'
 import VerifyEmail, { VerifyPending } from './pages/VerifyEmail'
@@ -58,6 +59,8 @@ export default function App() {
         <Route path="/" element={<Landing />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
+        <Route path="/forgot-password" element={<ForgotPassword />} />
+        <Route path="/reset-password" element={<ResetPassword />} />
         <Route path="/verify-email" element={<VerifyEmail />} />
         <Route path="/privacy" element={<Legal kind="privacy" />} />
         <Route path="/terms" element={<Legal kind="terms" />} />
@@ -87,7 +90,7 @@ export default function App() {
           <Route path="/subscription" element={<Subscription />} />
           <Route path="/admin" element={<Protected admin><Admin /></Protected>} />
         </Route>
-        <Route path="*" element={<Navigate to="/" replace />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </Suspense>
   )

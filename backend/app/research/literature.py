@@ -201,7 +201,7 @@ def pubmed_search(query: str, *, max_results: int = 8, high_evidence_only: bool 
     if years:
         this_year = time.gmtime().tm_year
         term += f" AND ({this_year - years}:{this_year}[dp])"
-    term += " NOT retracted publication[pt]"
+    term += " NOT retracted publication[pt] NOT (animals[mh] NOT humans[mh])"  # a medical student asking about DKA is not served a veterinary paper
     ckey = ("pubmed", term, max_results)
     hit = cache.cache_get("search", *ckey)
     if hit is not None:

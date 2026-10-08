@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from sqlalchemy import select
+from sqlalchemy.orm.attributes import flag_modified
 
 from app.db.models import Question
 from app.seed import questions
@@ -73,6 +74,7 @@ def test_a_drug_card_nobody_edited_follows_the_corrected_seed_and_stays_refresha
     right = list(d.contraindications)
     d.contraindications = ["an older, incomplete list"]
     d.updated_at = d.created_at  # as left by the seed
+    flag_modified(d, "updated_at")  # same value: without this the column's onupdate stamps now
     db.commit()
     seed_drugs(db)
     db.expire_all()
@@ -88,6 +90,7 @@ def test_a_drug_card_nobody_edited_follows_the_corrected_seed_and_stays_refresha
     assert db.scalar(select(Drug).where(Drug.generic_name == "metformin")).contraindications == ["edited by the pharmacist"]
     d = db.scalar(select(Drug).where(Drug.generic_name == "metformin"))
     d.contraindications, d.updated_at = right, d.created_at  # leave the shared test database as it was
+    flag_modified(d, "updated_at")
     db.commit()
 
 
@@ -100,6 +103,7 @@ def test_an_osce_station_nobody_edited_follows_the_corrected_seed(db):
     st = db.scalar(select(OSCEStation).where(OSCEStation.title == title))
     st.model_approach = "an outdated approach"
     st.updated_at = st.created_at
+    flag_modified(st, "updated_at")
     db.commit()
     seed_osce(db)
     db.expire_all()

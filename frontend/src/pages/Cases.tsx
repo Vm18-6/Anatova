@@ -2,6 +2,7 @@ import { useState, type FormEvent } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
 import { PatientDataNotice } from '../components/LegalLinks'
+import { Markdown } from '../components/Markdown'
 import { Alert, Badge, Bar, Empty, ContentNote, Icon, Loading, PageHeader, pct, useAsync } from '../components/ui'
 import type { Key } from '../i18n/dictionary'
 import { useFmtDate, useT, useTr, useUi } from '../state/app'
@@ -118,7 +119,7 @@ function Attempt({ id, onExit }: { id: string; onExit: () => void }) {
       <div className="grid" style={{ gridTemplateColumns: 'minmax(0,1fr) 320px', alignItems: 'start' }}>
         <div className="col">
           {err && <Alert tone="error">{err}</Alert>}
-          <div className="card"><p dir="auto" style={{ marginBottom: '.4rem' }}>{v.presentation.text}</p>{v.presentation.prompt && !done && stage === 'presentation' && <p className="muted small" dir="auto">{v.presentation.prompt}</p>}</div>
+          <div className="card"><p dir="auto" style={{ marginBottom: '.4rem' }}>{v.presentation.text}</p>{v.presentation.prompt && !done && stage === 'presentation' && <p className="muted small" dir="auto"><strong>{t('cases.thinkFirst')}</strong> {v.presentation.prompt}</p>}</div>
 
           {done && v.final ? (
             <div className="card">
@@ -164,7 +165,7 @@ function Attempt({ id, onExit }: { id: string; onExit: () => void }) {
           <h3 style={{ margin: 0 }}><Icon name="stetho" size={16} /> {t('cases.tutor')}</h3>
           <div className="col" style={{ maxHeight: 340, overflowY: 'auto', gap: '.5rem' }}>
             {chat.length === 0 && <p className="small muted">{t('cases.hintEmpty')}</p>}
-            {chat.map((c, i) => <div key={i} className={`alert ${c.role === 'user' ? '' : 'ok'}`} dir="auto" style={{ padding: '.5rem .7rem' }}>{c.text}</div>)}
+            {chat.map((c, i) => <div key={i} className={`alert ${c.role === 'user' ? '' : 'ok'}`} dir="auto" style={{ padding: '.5rem .7rem', overflowWrap: 'anywhere' }}>{c.role === 'user' ? c.text : <Markdown text={c.text} />}</div>)}
             {asking && <div className="stage"><span className="spinner" /></div>}
           </div>
           <form className="row" style={{ flexWrap: 'nowrap' }} onSubmit={(e) => void tutor(e)}><input className="input" dir="auto" value={q} onChange={(e) => setQ(e.target.value)} maxLength={2000} /><button className="btn icon primary" disabled={asking || !q.trim()} aria-label={t('chat.send')}><Icon name="send" size={16} /></button></form>

@@ -392,3 +392,15 @@ def test_a_marker_with_spaces_inside_the_brackets_is_still_a_citation():
     """gpt-oss sometimes writes '[ S1 ]' on a line of its own; shown as plain text it looked like a broken citation."""
     rep = validate_citations("First claim.\n\n[ S1 ]\n\nSecond claim [ S2 ].", SOURCES)
     assert rep.cited_markers == [1, 2] and "[S1]" in rep.text and "[ S1 ]" not in rep.text and rep.clean
+
+
+def test_animal_papers_are_dropped_unless_the_question_is_about_animals():
+    from app.research.engine import ResearchPlan, _wrong_species
+    from app.research.literature import LiteratureRecord
+
+    cat = LiteratureRecord(title="Management of diabetic ketoacidosis in cats", abstract="x", pmid="1")
+    human = LiteratureRecord(title="Diabetic ketoacidosis in adults: ADA consensus", abstract="x", pmid="2")
+    plan = ResearchPlan(needs_research=True, original_query="How is DKA treated?", english_query="How is DKA treated?")
+    assert _wrong_species(cat, plan) and not _wrong_species(human, plan)
+    vet = ResearchPlan(needs_research=True, original_query="DKA in cats", english_query="DKA in cats")
+    assert not _wrong_species(cat, vet)

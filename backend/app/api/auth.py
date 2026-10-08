@@ -6,6 +6,7 @@ from datetime import timedelta
 
 import jwt
 from fastapi import APIRouter, BackgroundTasks, Cookie, Depends, HTTPException, Request, Response
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel, EmailStr, Field
 from sqlalchemy import select, update
 from sqlalchemy.orm import Session
@@ -27,7 +28,7 @@ from app.db.models import Profile, RefreshToken, User
 from app.db.session import get_db
 from app.services import account as account_delete
 from app.services import entitlements as ent
-from app.services import mailer, verification
+from app.services import mailer, password_reset, verification
 
 logger = logging.getLogger("anatova.auth")
 router = APIRouter(prefix="/auth", tags=["auth"])
@@ -60,6 +61,15 @@ class ChangePasswordIn(BaseModel):
 
 class VerifyEmailIn(BaseModel):
     token: str = Field(min_length=20, max_length=2000)
+
+
+class PasswordResetRequestIn(BaseModel):
+    email: str = Field(min_length=3, max_length=254)
+
+
+class PasswordResetConfirmIn(BaseModel):
+    token: str = Field(min_length=20, max_length=2000)
+    password: str = Field(min_length=1, max_length=256)
 
 
 class DeleteAccountIn(BaseModel):
@@ -203,6 +213,44 @@ def resend_verification(user: User = Depends(get_current_user), db: Session = De
         limiter.refund(f"verify-min:{user.id}")  # a refused message is not the learner's doing: let them try again at once
         raise HTTPException(502, "The confirmation e-mail could not be sent right now. Please try again in a few minutes.")
     return {"sent": True}
+
+
+@router.post("/password-reset/request")
+def password_reset_request(body: PasswordResetRequestIn, background: BackgroundTasks, db: Session = Depends(get_db)):
+    """Send a reset link to the address if an account has it. The answer is the same whether or not it does, so this cannot be used to find out who is registered."""
+    email = body.email.strip().lower()
+    reply = {"ok": True}
+    if not mailer.configured():
+        raise HTTPException(503, "E-mail is not available right now, so a reset link cannot be sent. Please contact support.")
+    if not limiter.allow(f"reset-min:{email}", 1, 60)[0] or not limiter.allow(f"reset-hour:{email}", 5, 3600)[0]:
+        return reply  # silent: the limit itself must not reveal anything either
+    user = db.scalar(select(User).where(User.email == email))
+    if user:
+        p = db.get(Profile, user.id)
+        background.add_task(password_reset.send_reset, user.id, user.email, user.password_hash, p.full_name if p else "", p.language if p else "en")
+    return reply
+
+
+@router.post("/password-reset/confirm")
+def password_reset_confirm(body: PasswordResetConfirmIn, request: Request, db: Session = Depends(get_db)):
+    try:
+        user_id, fp = password_reset.read_token(body.token)
+    except jwt.PyJWTError as e:
+        raise HTTPException(400, "This link is invalid or has expired. Ask for a new one.") from e
+    user = db.get(User, user_id)
+    if not user or not password_reset.still_valid(fp, user.password_hash):  # already used, or the password changed since
+        raise HTTPException(400, "This link is invalid or has expired. Ask for a new one.")
+    err = validate_password_strength(body.password)
+    if err:
+        raise HTTPException(422, err)
+    user.password_hash = hash_password(body.password)
+    user.password_set = True
+    user.email_verified = True  # the link reached the mailbox of this address
+    db.execute(update(RefreshToken).where(RefreshToken.user_id == user.id, RefreshToken.revoked_at.is_(None)).values(revoked_at=utcnow()))
+    user.token_version = (user.token_version or 0) + 1  # every session signed in with the old password ends
+    db.commit()
+    audit(db, request, user.id, "auth.password_reset", "user", user.id)
+    return {"ok": True}
 
 
 def _identity(credential: str) -> GoogleIdentity:
@@ -353,6 +401,14 @@ def change_password(body: ChangePasswordIn, request: Request, user: User = Depen
     db.commit()
     audit(db, request, user.id, "auth.password_changed", "user", user.id)
     return {"ok": True}
+
+
+@router.get("/export-data")
+def export_my_data(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    """Download everything the platform holds about the signed-in learner as one JSON file."""
+    if not limiter.allow(f"export:{user.id}", 5, 3600)[0]:
+        raise HTTPException(429, "You can download your data five times an hour.", headers={"Retry-After": "600"})
+    return JSONResponse(account_delete.export_account(db, user), headers={"Content-Disposition": 'attachment; filename="anatova-my-data.json"', "Cache-Control": "no-store"})
 
 
 @router.post("/delete-account")

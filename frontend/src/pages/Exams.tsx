@@ -40,6 +40,7 @@ export default function Exams() {
               <div className="row between"><h3 style={{ margin: 0 }} dir="auto">{tr(e.name)}</h3>{e.region && <Badge>{tr(e.region)}</Badge>}</div>
               <p className="small muted mt-s" dir="auto">{tr(e.description)}</p>
               <div className="row tiny muted">{e.config.question_count && <span>{t('exams.questions', { n: e.config.question_count })}</span>}{e.config.minutes && <span><Icon name="clock" size={12} /> {t('exams.minutes', { n: e.config.minutes })}</span>}<span>{t('exams.inBank', { n: e.question_count })}</span></div>
+              {e.config.question_count && e.question_count > 0 && e.question_count < e.config.question_count && <div className="tiny" style={{ color: 'var(--warn)' }}>{t('exams.shortBlock', { n: e.question_count })}</div>}
               <button className="btn primary mt" disabled={!e.accessible || e.question_count === 0} onClick={() => open(e)}>{t('exams.startBlock')}</button>
               {e.question_count === 0 && <span className="tiny muted" style={{ marginInlineStart: 8 }}>{t('common.empty')}</span>}
             </div>

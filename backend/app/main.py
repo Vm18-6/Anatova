@@ -7,7 +7,7 @@ from pathlib import Path
 
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse, JSONResponse
+from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, PlainTextResponse, Response
 from fastapi.staticfiles import StaticFiles
 from sqlalchemy import select
 from starlette.middleware.base import BaseHTTPMiddleware
@@ -24,6 +24,13 @@ from app.db.session import Base
 configure_logging()
 logger = logging.getLogger("anatova")
 
+# The first path segment of every page the web app knows (frontend/src/App.tsx; tests/test_site_files.py keeps the two lists in step).
+SPA_ROOTS = {
+    "", "login", "register", "forgot-password", "reset-password", "verify-email", "privacy", "terms", "welcome", "dashboard", "tutor", "search", "research", "conversations",
+    "subjects", "mcq", "exams", "cases", "osce", "flashcards", "plan", "progress", "feedback", "lessons", "drugs", "profile", "settings", "subscription", "admin",
+}
+NL = chr(10)
+PUBLIC_PAGES = ("/", "/login", "/register", "/privacy", "/terms")
 FRONTEND_DIST = Path(settings.FRONTEND_DIST_DIR) if settings.FRONTEND_DIST_DIR else ROOT_DIR / "frontend" / "dist"
 
 
@@ -170,14 +177,29 @@ def create_app() -> FastAPI:
     if FRONTEND_DIST.exists():
         app.mount("/assets", StaticFiles(directory=FRONTEND_DIST / "assets"), name="assets")
 
+        def site_url(request: Request) -> str:
+            return settings.frontend_url or str(request.base_url).rstrip("/")
+
+        @app.get("/robots.txt", include_in_schema=False)
+        def robots(request: Request):
+            return PlainTextResponse(NL.join(["User-agent: *","Allow: /", "Disallow: /api/", "Disallow: /admin", f"Sitemap: {site_url(request)}/sitemap.xml", ""]))
+
+        @app.get("/sitemap.xml", include_in_schema=False)
+        def sitemap(request: Request):
+            base = site_url(request)
+            urls = "".join(f"<url><loc>{base}{p}</loc></url>" for p in PUBLIC_PAGES)  # only what a visitor can see without signing in
+            return Response(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>', media_type="application/xml")
+
         @app.get("/{full_path:path}", include_in_schema=False)
-        def spa(full_path: str):
+        def spa(full_path: str, request: Request):
             if full_path.startswith("api/"):
                 return JSONResponse({"detail": "Not found"}, status_code=404)
             candidate = (FRONTEND_DIST / full_path).resolve()
             if full_path and FRONTEND_DIST.resolve() in candidate.parents and candidate.is_file():
                 return FileResponse(candidate)
-            return FileResponse(FRONTEND_DIST / "index.html")
+            html = (FRONTEND_DIST / "index.html").read_text(encoding="utf-8").replace("__SITE_URL__", site_url(request))
+            known = full_path.strip("/").split("/", 1)[0] in SPA_ROOTS
+            return HTMLResponse(html, status_code=200 if known else 404)  # the page says "not found"; search engines are told so too
 
     return app
 

@@ -20,6 +20,20 @@ test.describe('privacy, feedback and account deletion', () => {
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
   })
 
+  test('sign-in links to the password reset page, unknown pages are real 404s, robots and sitemap are files', async ({ page, request }) => {
+    await page.goto('/login')
+    await page.getByRole('link', { name: 'Forgot your password?' }).click()
+    await expect(page.getByRole('heading', { name: 'Reset your password' })).toBeVisible()
+    const robots = await request.get('/robots.txt')
+    expect(robots.headers()['content-type']).toContain('text/plain')
+    expect(await robots.text()).toContain('Sitemap:')
+    expect(await (await request.get('/sitemap.xml')).text()).toContain('/privacy')
+    const missing = await request.get('/no-such-page')
+    expect(missing.status()).toBe(404)
+    await page.goto('/no-such-page')
+    await expect(page.getByRole('heading', { name: 'Page not found' })).toBeVisible()
+  })
+
   test('a message sent through the feedback box shows up in the learner\'s own list', async ({ page }) => {
     await newUser(page, '/feedback')
     await page.locator('textarea').fill('The OSCE timer is hard to read on my phone.')

@@ -91,6 +91,7 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | POST | `/auth/change-password` | signed-in | Change Password |
 | GET | `/auth/config` | signed-in | Public Config |
 | POST | `/auth/delete-account` | signed-in | Delete My Account |
+| GET | `/auth/export-data` | signed-in | Export My Data |
 | DELETE | `/auth/google` | signed-in | Google Unlink |
 | POST | `/auth/google` | signed-in | Google Sign In |
 | POST | `/auth/google/link` | signed-in | Google Link |
@@ -98,6 +99,8 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | POST | `/auth/logout` | public | Logout |
 | POST | `/auth/logout-all` | signed-in | Logout All |
 | GET | `/auth/me` | signed-in | Me |
+| POST | `/auth/password-reset/confirm` | signed-in | Password Reset Confirm |
+| POST | `/auth/password-reset/request` | signed-in | Password Reset Request |
 | POST | `/auth/refresh` | public | Refresh |
 | POST | `/auth/register` | public | Register |
 | POST | `/auth/resend-verification` | signed-in | Resend Verification |

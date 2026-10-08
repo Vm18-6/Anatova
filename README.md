@@ -69,9 +69,9 @@ Paid plans are **manual**: a student clicks Subscribe, contacts the admin on Tel
 ## Testing
 
 ```powershell
-.\scripts\test.ps1              # backend hermetic (no network; 992 tests) + frontend unit tests (128) + type-check/build
+.\scripts\test.ps1              # backend hermetic (no network; 1010 tests) + frontend unit tests (135) + type-check/build
 .\scripts\test.ps1 -Live        # + real-API tests (provider keys in .env; PubMed, Europe PMC)
-.\scripts\test.ps1 -E2E         # + Playwright browser tests against the running stack (27 tests)
+.\scripts\test.ps1 -E2E         # + Playwright browser tests against the running stack (28 tests)
 .\scripts\test.ps1 -Eval        # + AI evaluation harness (writes backend\eval\reports)
 ```
 
@@ -80,7 +80,7 @@ For e2e, start the stack with a higher auth rate limit (20 auth calls/min/IP by 
 ## Documentation
 
 * [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) - components, RAG and research pipeline, provider router, security model, data model
-* [docs/API.md](docs/API.md) - all 182 endpoints (generated)
+* [docs/API.md](docs/API.md) - all 185 endpoints (generated)
 * [docs/TESTING.md](docs/TESTING.md) - test layers, evaluation methodology and measured results
 * [docs/OPERATIONS.md](docs/OPERATIONS.md) - configuration reference, production notes, backup, troubleshooting
 * [docs/DEPLOYMENT_RENDER.md](docs/DEPLOYMENT_RENDER.md) - the live deployment: Render free web service + Neon Free + GitHub (`render.yaml`), env vars, migrations on start-up
@@ -99,7 +99,7 @@ For e2e, start the stack with a higher auth rate limit (20 auth calls/min/IP by 
 * The bundled knowledge base is a small set of **educational summaries** (clearly labelled "ANATOVA educational"), not clinical guidelines. Authoritative answers come from live PubMed / Europe PMC retrieval and from documents an administrator uploads (PDF, DOCX, TXT, MD, HTML).
 * Vector search runs in-process (numpy) over embeddings stored in PostgreSQL; `pgvector` is not required. Fine to tens of thousands of chunks; use a dedicated vector store beyond that (`VECTOR_DATABASE_URL` already separates the database).
 * Tavily/Brave web search has **not been executed** (no key). The service runs on Render + Neon and CI runs on GitHub; the Google Cloud Run route in docs/DEPLOYMENT.md was never deployed.
-* E-mail is used for address confirmation only (Brevo/Resend over HTTPS). There is no password-reset e-mail flow and no two-factor sign-in; administrators can revoke sessions and reset via the database.
+* E-mail is used for address confirmation only (Brevo/Resend over HTTPS). A forgotten password is reset by e-mail (`/forgot-password`: a signed link, one hour, works once, ends every session); there is no two-factor sign-in.
 * The free Render plan sleeps after 15 minutes without traffic: the first request afterwards takes up to a minute (the app says so while it waits).
 * Study-material translations (Arabic, Russian, German) are machine-made and have had no medical review; the accuracy evaluation (`backend/eval`) has 12 questions written by the developer, not an independent test set.
 * The privacy policy and terms are a general template: have them reviewed for the country the service operates from (docs/LEGAL.md).

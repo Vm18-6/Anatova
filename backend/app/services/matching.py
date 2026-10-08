@@ -59,6 +59,31 @@ def match_groups(text: str, groups: list[list[str]]) -> bool:
     return all(any(contains_term(text, alt) for alt in group) for group in groups)
 
 
+_COMPOUND = re.compile(r"\b(and|also|plus|as well as|then)\b|\?.*\?", re.I | re.S)
+
+
+def is_compound(text: str) -> bool:
+    """Does the (English) message ask more than one thing? ('When did it start and how long does it last?', 'Any fever? Any cough?')"""
+    return bool(_COMPOUND.search(text or ""))
+
+
+def best_items(text: str, items: list[dict], fields: tuple[str, ...] = ("question", "topic", "label"), threshold: float = 0.34, limit: int = 2) -> list[dict]:
+    """The closest authored item and, when the message clearly asks several things, the next closest one(s) too."""
+    first = best_item(text, items, fields, threshold)
+    if not first:
+        return []
+    out = [first]
+    if limit > 1 and is_compound(text):
+        rest = [i for i in items if i is not first]
+        while rest and len(out) < limit:
+            nxt = best_item(text, rest, fields, max(threshold, 0.45))
+            if not nxt:
+                break
+            out.append(nxt)
+            rest = [i for i in rest if i is not nxt]
+    return out
+
+
 def best_item(text: str, items: list[dict], fields: tuple[str, ...] = ("question", "topic", "label"), threshold: float = 0.34) -> dict | None:
     """Map a free-text learner question/order to the closest authored item by token overlap."""
     tq = {_stem(w) for w in normalize(text).split() if len(w) > 2}

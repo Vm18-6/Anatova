@@ -50,7 +50,7 @@ class PlanChangeIn(BaseModel):
 @router.get("/health")
 def health(db: Session = Depends(get_db)):
     db.execute(select(1))
-    return {"status": "ok", "app": settings.APP_NAME, "environment": settings.ENVIRONMENT, "database": db.bind.dialect.name if db.bind else "unknown"}
+    return {"status": "ok", "app": settings.APP_NAME}  # public: no environment name, no database type (those are in the admin diagnostics)
 
 
 @router.get("/profile")

@@ -6,7 +6,7 @@ import type { Lang, Profile, User } from '../api/types'
 import { Avatar } from '../components/Avatar'
 import { ExplainPrefs } from '../components/ExplainPrefs'
 import { GoogleButton } from '../components/GoogleButton'
-import { Alert, Badge, Bar, PageHeader, Tabs, useToast } from '../components/ui'
+import { Alert, Badge, Bar, PageHeader, Spinner, Tabs, useToast } from '../components/ui'
 import type { Key } from '../i18n/dictionary'
 import { LANGS, useAuth, useT, useUi } from '../state/app'
 
@@ -130,6 +130,29 @@ function ConnectedAccounts() {
   )
 }
 
+function ExportData() {
+  const t = useT()
+  const toast = useToast()
+  const [busy, setBusy] = useState(false)
+  const download = async () => {
+    setBusy(true)
+    try {
+      const data = await api.get<object>('/auth/export-data')
+      const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }))
+      const a = document.createElement('a')
+      a.href = url; a.download = 'anatova-my-data.json'; a.click()
+      URL.revokeObjectURL(url)
+    } catch (x) { toast(errorMessage(x)) } finally { setBusy(false) }
+  }
+  return (
+    <section className="card col" aria-labelledby="export-h">
+      <h3 id="export-h">{t('exp.title')}</h3>
+      <p className="small muted" style={{ margin: 0 }}>{t('exp.text')}</p>
+      <div><button className="btn" type="button" disabled={busy} onClick={() => void download()}>{busy ? <Spinner /> : t('exp.button')}</button></div>
+    </section>
+  )
+}
+
 function DeleteAccount() {
   const t = useT()
   const toast = useToast()
@@ -140,7 +163,7 @@ function DeleteAccount() {
   const [pw, setPw] = useState('')
   const [err, setErr] = useState('')
   const [busy, setBusy] = useState(false)
-  if (user!.role === 'admin') return null  // an administrator account is removed by another administrator, never by a stray click
+  if (user!.role === 'admin') return <section className="card col"><h3>{t('del.title')}</h3><p className="small muted" style={{ margin: 0 }}>{t('del.adminNote')}</p></section>  // an administrator account is removed by another administrator, never by a stray click
   const hasPw = user!.auth.has_password
   const ready = email.trim().toLowerCase() === user!.email.toLowerCase() && (!hasPw || pw.length > 0)
   const submit = async (e: FormEvent) => {
@@ -221,6 +244,7 @@ function SettingsForm() {
           <button className="btn danger" type="button" onClick={async () => { await logout(); nav('/') }}>{t('auth.logout')}</button>
         </div>
       </section>
+      <ExportData />
       <DeleteAccount />
     </div>
   )

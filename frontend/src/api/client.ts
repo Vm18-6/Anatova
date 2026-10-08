@@ -22,7 +22,13 @@ let accessToken: string | null = null
 let refreshing: Promise<boolean> | null = null
 let onAuthLost: (() => void) | null = null
 
-export const setAccessToken = (t: string | null) => { accessToken = t }
+// Remembers (in this browser only, no secret) that the last visit ended signed out, so a visitor who never signed in is not sent to /auth/refresh
+// on every page load just to collect a 401 in the console. Unknown (no entry) means "try once".
+const HINT = 'anatova.session'
+const knownSignedOut = () => { try { return localStorage.getItem(HINT) === '0' } catch { return false } }
+const rememberSession = (on: boolean) => { try { localStorage.setItem(HINT, on ? '1' : '0') } catch { /* storage may be unavailable */ } }
+
+export const setAccessToken = (t: string | null) => { accessToken = t; rememberSession(t !== null) }
 export const getAccessToken = () => accessToken
 export const setAuthLostHandler = (fn: () => void) => { onAuthLost = fn }
 
@@ -49,12 +55,14 @@ async function parse(res: Response): Promise<unknown> {
 
 export async function refreshSession(): Promise<boolean> {
   if (!refreshing) {
+    if (knownSignedOut()) return false
     refreshing = (async () => {
       try {
         const res = await timed(() => fetch(`${API_BASE}/auth/refresh`, { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: '{}' }))
-        if (!res.ok) return false
+        if (!res.ok) { rememberSession(false); return false }
         const data = (await res.json()) as { access_token: string }
         accessToken = data.access_token
+        rememberSession(true)
         return true
       } catch { return false } finally { setTimeout(() => { refreshing = null }, 0) }
     })()

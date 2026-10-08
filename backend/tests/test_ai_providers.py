@@ -347,3 +347,14 @@ def test_a_timeout_is_not_retried(monkeypatch):
     with pytest.raises(AIUnavailable):
         llm.complete("reasoning", [ChatMessage("user", "q")], allow_downgrade=False)
     assert calls["n"] == 1 and registry.tripped("groq")
+
+
+def test_a_localhost_ollama_is_not_a_provider_in_production(monkeypatch):
+    ollama = prov.PROVIDERS["ollama"]
+    monkeypatch.setattr(settings, "OLLAMA_BASE_URL", "http://localhost:11434")
+    monkeypatch.setattr(settings, "ENVIRONMENT", "development")
+    assert ollama.configured()
+    monkeypatch.setattr(settings, "ENVIRONMENT", "production")
+    assert not ollama.configured()
+    monkeypatch.setattr(settings, "OLLAMA_BASE_URL", "http://ollama:11434")  # a sidecar container is a real configuration
+    assert ollama.configured()

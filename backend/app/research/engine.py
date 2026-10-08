@@ -213,6 +213,15 @@ def _live_jobs(plan: ResearchPlan, variants: list[QueryVariant], max_results: in
     return jobs
 
 
+_ANIMAL_WORDS = re.compile(r"\b(cats?|feline|dogs?|canine|cattle|bovine|equine|horses?|veterinar\w*|mice|murine|rats?|rodents?|pigs?|porcine|poultry|chickens?|sheep|ovine|zebrafish)\b", re.I)
+
+
+def _wrong_species(rec: literature.LiteratureRecord, plan: ResearchPlan) -> bool:
+    """A paper about animals is dropped unless the question itself is about animals."""
+    asked = f"{plan.original_query} {plan.english_query}"
+    return bool(_ANIMAL_WORDS.search(rec.title) and not _ANIMAL_WORDS.search(asked))
+
+
 def gather_live(
     db: Session, plan: ResearchPlan, *, max_results: int, stats: GatherStats, embed_sync: bool = True, variants: list[QueryVariant] | None = None,
 ) -> list[MedicalSource]:
@@ -247,14 +256,14 @@ def gather_live(
     finally:
         pool.shutdown(wait=False, cancel_futures=True)
     pm_query = plan.pubmed_query or plan.english_query
-    if stats.pubmed_records == 0 and pm_query and len(pm_query.split()) > 4:
+    if stats.pubmed_records == 0 and pm_query and len(pm_query.split()) > 4 and deadline - time.monotonic() > 2:  # no second slow round trip once the time is gone
         try:  # over-specific query: relax to the leading key terms
             relaxed = literature.pubmed_search(" ".join(pm_query.split()[:4]), max_results=max_results)
             stats.pubmed_records += len(relaxed)
             records.extend(relaxed)
         except (httpx.HTTPError, ValueError) as e:
             stats.errors.append(f"pubmed-relaxed: {type(e).__name__}")
-    usable = [r for r in records if r.abstract and (r.pmid or r.doi or r.url)]
+    usable = [r for r in records if r.abstract and (r.pmid or r.doi or r.url) and not _wrong_species(r, plan)]
     unique = dedupe_records(usable)
     stats.deduplicated = len(usable) - len(unique)
     sources: list[MedicalSource] = []

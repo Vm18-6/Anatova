@@ -3,12 +3,13 @@ import { Link } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
 import type { ConversationItem } from '../api/types'
 import { Alert, Badge, Empty, Icon, Loading, Modal, PageHeader, Tabs, useAsync, useToast } from '../components/ui'
-import { useT } from '../state/app'
+import { useT, useUi } from '../state/app'
 
 interface Bm { id: string; kind: string; ref_id: string; preview: string; conversation_id?: string }
 
 export default function Conversations() {
   const t = useT()
+  const { lang } = useUi()
   const toast = useToast()
   const [tab, setTab] = useState<'active' | 'archived' | 'bookmarks'>('active')
   const [q, setQ] = useState('')
@@ -27,7 +28,7 @@ export default function Conversations() {
       {tab !== 'bookmarks' && list.data && (list.data.items.length === 0 ? <Empty /> : (
         <div className="col">{list.data.items.map((c) => (
           <div key={c.id} className="card tight row" style={{ flexWrap: 'nowrap' }}>
-            <Link to={`/tutor/${c.id}`} className="grow" style={{ color: 'inherit' }} dir="auto"><strong>{c.title}</strong><div className="tiny muted">{new Date(c.updated_at).toLocaleString()}</div></Link>
+            <Link to={`/tutor/${c.id}`} className="grow" style={{ color: 'inherit' }} dir="auto"><strong>{c.title}</strong><div className="tiny muted">{new Date(c.updated_at).toLocaleString(lang)}</div></Link>
             <Badge>{c.language}</Badge>
             <button className="btn sm ghost" title={t('conv.rename')} onClick={() => { setRename(c); setTitle(c.title) }}><Icon name="file" size={15} /></button>
             <button className="btn sm ghost" title={t('conv.archive')} onClick={() => void act(() => api.patch(`/conversations/${c.id}`, { archived: tab !== 'archived' }))}><Icon name="list" size={15} /></button>

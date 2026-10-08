@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import json
+
 import pytest
 from sqlalchemy import String, Text, func, select
 
@@ -246,3 +248,20 @@ def test_releasing_quota_never_goes_below_zero(client, premium, db):
     u = db.get(User, premium["id"])
     ent_svc.release_quota(db, u, "ai_generate", 5)
     assert ent_svc.usage_today(db, u.id, "ai_generate") == 0
+
+
+def test_a_learner_can_download_everything_held_about_them(client, premium, student):
+    h = premium["headers"]
+    client.post("/api/feedback", json={"kind": "suggestion", "message": "Please add dark mode to the OSCE timer."}, headers=h)
+    client.post("/api/flashcards", json={"front": "Q?", "back": "A."}, headers=h)
+    r = client.get("/api/auth/export-data", headers=h)
+    assert r.status_code == 200 and "attachment" in r.headers["content-disposition"]
+    data = r.json()
+    assert data["account"]["email"] == premium["email"] and data["profile"]["language"]
+    assert any("dark mode" in f["message"] for f in data["user_feedback"])
+    assert any(c["front"] == "Q?" for c in data["flashcards"])
+    text = r.text
+    assert "password_hash" not in text and "token_hash" not in text and "refresh_tokens" not in data
+    other = client.get("/api/auth/export-data", headers=student["headers"]).json()
+    assert "dark mode" not in json.dumps(other)  # someone else's data is never in it
+    assert client.get("/api/auth/export-data").status_code == 401

@@ -25,9 +25,10 @@ function speak(text: string, lang: string) {
 type SR = { start: () => void; stop: () => void; onresult: ((e: { results: { 0: { transcript: string } }[] }) => void) | null; onend: (() => void) | null; lang: string; interimResults: boolean }
 
 export default function Tutor() {
+  const [optsOpen, setOptsOpen] = useState(false)  // on a phone the four answer options sit behind one button
   const t = useT()
   const { lang } = useUi()
-  const { has, reload } = useAuth()
+  const { has, reload, user } = useAuth()
   const toast = useToast()
   const { id } = useParams()
   const nav = useNavigate()
@@ -146,7 +147,7 @@ export default function Tutor() {
                   {has('voice') && <button className="btn sm ghost" onClick={() => speak(m.content, lang)} title={t('chat.listen')}><Icon name="speaker" size={15} /></button>}
                   {m.citations && m.citations.length > 0 && <button className="btn sm ghost" onClick={() => setOpenSources(openSources === m.id ? null : m.id)}><Icon name="link" size={15} /> {m.citations.length} {t('common.sources')}</button>}
                   {m.meta?.answer && INTENT_TO_MODE[m.meta.answer.intent] && <Badge tone="blue">{t(`mode.${INTENT_TO_MODE[m.meta.answer.intent]}` as Key)}</Badge>}
-                  <Badge>{m.provider === 'extractive' ? 'extractive' : `${m.model || m.provider}`}</Badge>
+                  {m.provider === 'extractive' ? <Badge>{t('chat.summaryBadge')}</Badge> : user?.role === 'admin' ? <Badge>{`${m.model || m.provider}`}</Badge> : null}
                 </div>
               </>
             )}
@@ -168,7 +169,8 @@ export default function Tutor() {
           {quota || upgrade ? <>{errorMessage(err)} <Link to="/subscription">{t('common.upgrade')}</Link></> : <>{typeof err === 'string' ? err : errorMessage(err)} {lastQ && !live && <button type="button" className="btn sm" onClick={() => void send(lastQ)}>{t('common.retry')}</button>}</>}
         </Alert>
       )}
-      <AnswerOptions value={prefs} onChange={(p) => { setPrefs(p); savePrefs(p) }} disabled={!!live} />
+      <button type="button" className="btn sm ghost opts-toggle" aria-expanded={optsOpen} onClick={() => setOptsOpen((v) => !v)}><Icon name="list" size={16} /> {t('chat.options')}</button>
+      <div className={`opts-body ${optsOpen ? 'open' : ''}`}><AnswerOptions value={prefs} onChange={(p) => { setPrefs(p); savePrefs(p) }} disabled={!!live} /></div>
       <form className="composer" onSubmit={(e) => { e.preventDefault(); void send(input) }}>
         <textarea className="input" dir="auto" rows={1} placeholder={t('chat.placeholder')} value={input} maxLength={8000} aria-label={t('chat.placeholder')}
           onChange={(e) => setInput(e.target.value)} onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); void send(input) } }} />

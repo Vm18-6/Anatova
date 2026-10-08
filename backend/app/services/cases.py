@@ -66,14 +66,15 @@ def _require_stage(att: CaseAttempt, stage: str) -> None:
 def ask_history(case: ClinicalCase, att: CaseAttempt, item_id: str | None, text: str | None, english: str | None = None) -> dict:
     _require_stage(att, "history")
     items = _items(case, "history")
-    item = next((i for i in items if i["id"] == item_id), None) if item_id else matching.best_item(english or text or "", items)
-    if not item:
+    chosen = [i for i in items if i["id"] == item_id][:1] if item_id else matching.best_items(english or text or "", items)  # a message asking two things gets both answered
+    if not chosen:
         return {"matched": False, "answer": "The patient has nothing relevant to add about that (or the question was not specific enough — try rephrasing).", "id": None}
     st = dict(att.state)
-    if item["id"] not in st["history"]:
-        st["history"] = [*st["history"], item["id"]]
-        att.state = st
-    return {"matched": True, "id": item["id"], "question": item["question"], "answer": item["answer"]}
+    for item in chosen:
+        if item["id"] not in st["history"]:
+            st["history"] = [*st["history"], item["id"]]
+    att.state = st
+    return {"matched": True, "id": chosen[0]["id"], "ids": [i["id"] for i in chosen], "question": chosen[0]["question"], "answer": " ".join(i["answer"] for i in chosen)}
 
 
 def reveal_item(case: ClinicalCase, att: CaseAttempt, stage: str, item_id: str | None, text: str | None, english: str | None = None) -> dict:
