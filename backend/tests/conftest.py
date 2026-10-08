@@ -26,6 +26,7 @@ os.environ.update(
     PAYMENTS_MODE="simulated",
     ALLOW_REGISTRATION="true",
     NEW_USER_TRIAL_DAYS="0",  # tests start on FREE unless they ask for the open-beta trial
+    REFRESH_TOKEN_IN_BODY="true",  # the existing tests drive the refresh flow through the body; test_login_throttle covers the production default
     GROQ_TPM_LIMIT="0",  # the per-minute token budget is switched on only by the tests that exercise it
 )
 if not LIVE:

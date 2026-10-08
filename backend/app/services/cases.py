@@ -15,6 +15,7 @@ from app.core.security import utcnow
 from app.db.models import CaseAttempt, ClinicalCase, Conversation, Message, StudySession
 from app.services import matching
 from app.services import progress as prog
+from app.services import translate
 
 logger = logging.getLogger("anatova.cases")
 
@@ -229,6 +230,28 @@ def _visible_facts(case: ClinicalCase, att: CaseAttempt) -> str:
     return "\n".join(lines)
 
 
+NL = chr(10)
+
+
+def diagnosis_terms(case: ClinicalCase) -> list[str]:
+    """Every way the authored case names its diagnosis (accepted, partly accepted, display name): none may appear in a hint before the diagnosis stage."""
+    spec = case.data.get("diagnosis", {})
+    terms = [*spec.get("accepted", []), *spec.get("partial", []), spec.get("display", "")]
+    return [t for t in dict.fromkeys(str(x).strip() for x in terms) if len(t) >= 3]
+
+
+def names_the_diagnosis(reply: str, terms: list[str], language: str = "en") -> bool:
+    """Does the reply say what the case's diagnosis is? A phrase must appear whole; a short abbreviation only as a word of its own."""
+    texts = [reply] if language == "en" else [reply, translate.to_english([reply], language)[0]]  # a reply in Arabic or Russian is checked in English too
+    for text in texts:
+        nt = f" {matching.normalize(text)} "
+        for term in terms:
+            nterm = matching.normalize(term)
+            if nterm and f" {nterm} " in nt:
+                return True
+    return False
+
+
 def tutor_reply(db: Session, case: ClinicalCase, att: CaseAttempt, message: str, language: str, learner: dict) -> dict:
     """Socratic tutor that only knows what the learner has legitimately uncovered so far."""
     conv = db.get(Conversation, att.conversation_id) if att.conversation_id else None
@@ -257,10 +280,16 @@ def tutor_reply(db: Session, case: ClinicalCase, att: CaseAttempt, message: str,
     try:
         res = llm.complete("research", [*history[:-1], ChatMessage("user", user_msg)], system=system, temperature=0.4)
         reply, provider, model = res.text, res.provider, res.model
+        terms = [] if revealed_answers else diagnosis_terms(case)
+        if terms and names_the_diagnosis(reply, terms, language):  # the model knows medicine and said it: ask once more, then fall back to the authored hint
+            again = llm.complete("research", [*history[:-1], ChatMessage("user", user_msg + NL + NL + "Your previous reply named the diagnosis. Rewrite it without naming any diagnosis or disease: ask a guiding question about what the findings so far could point to.")], system=system, temperature=0.4)
+            reply, provider, model = again.text, again.provider, again.model
+            if names_the_diagnosis(reply, terms, language):
+                raise AIUnavailable("the tutor kept naming the diagnosis")
     except AIUnavailable:
         hints = (case.data.get("hints") or {}).get(stage, [])
         n = att.state.get("hints_used", 0)
-        reply = ("(AI tutor unavailable — authored hint) " + hints[n % len(hints)]) if hints else "The AI tutor is unavailable right now. Review the findings you have collected and think about which condition explains all of them."
+        reply = ("(authored hint) " + hints[n % len(hints)]) if hints else "The AI tutor is unavailable right now. Review the findings you have collected and think about which condition explains all of them."
         st = dict(att.state)
         st["hints_used"] = n + 1
         att.state = st

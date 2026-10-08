@@ -37,6 +37,8 @@ services:
       - { key: MANUAL_PRICE_PRO, value: "" }
       - { key: MANUAL_PRICE_PREMIUM, value: "" }
       - { key: NCBI_EMAIL, value: "" }
+      - { key: TURNSTILE_SITE_KEY, value: "" }              # Cloudflare Turnstile (free CAPTCHA) for sign-up; leave both empty to switch it off
+      - { key: TURNSTILE_SECRET_KEY, sync: false }
       - { key: SUPPORT_EMAIL, value: "" }                     # contact address shown on the privacy and terms pages
       # e-mail confirmation: fill these in the dashboard, check one real sign-up, then set REQUIRE_EMAIL_VERIFICATION to true (docs/ACCOUNTS.md)
       - { key: EMAIL_PROVIDER, value: "" }                    # brevo | resend

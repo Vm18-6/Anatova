@@ -541,3 +541,34 @@ def test_openfda_import_builds_a_sourced_record(client, pro):
     assert d["generic_name"] == "testazole" and d["dosing"][0]["text"].startswith("2.1 Adults") and d["dosing"][0]["source_id"]
     assert d["references"][0]["publisher"] == "US FDA / DailyMed" and d["references"][0]["authority_tier"] == 1 and "BOXED WARNING" in d["monitoring"][0]
     assert "dailymed" in d["references"][0]["url"]
+
+
+def test_case_tutor_never_names_the_diagnosis_before_the_diagnosis_stage(client, premium, db, fake_llm, monkeypatch):
+    case = _stemi_case(db)
+    h = premium["headers"]
+    a = client.post(f"/api/cases/{case.id}/start", headers=h).json()["attempt_id"]
+    replies = ["This is highly suggestive of an inferior STEMI with right coronary artery occlusion."]  # what the model says, in order; the last one repeats
+    seen = []
+
+    def respond(system, messages, json_mode):
+        seen.append(messages[-1].content)
+        return replies[min(len(seen) - 1, len(replies) - 1)]
+
+    monkeypatch.setattr(fake_llm, "_respond", respond)
+    r = client.post(f"/api/case-attempts/{a}/tutor", headers=h, json={"message": "What is going on?"}).json()
+    assert len(seen) == 2 and "Your previous reply named the diagnosis" in seen[1]  # asked once more
+    assert "inferior stemi" not in r["reply"].lower() and r["provider"] == "authored"  # still named it: the authored hint is shown instead
+
+    seen.clear()
+    replies[:] = ["This is an inferior STEMI.", "What do the findings so far have in common? Which structures could produce pain like this?"]
+    ok = client.post(f"/api/case-attempts/{a}/tutor", headers=h, json={"message": "Any thoughts?"}).json()
+    assert ok["reply"].startswith("What do the findings") and ok["provider"] != "authored"  # the second try was clean
+
+
+def test_the_diagnosis_check_matches_whole_phrases_only():
+    from app.services.cases import names_the_diagnosis
+
+    terms = ["inferior STEMI", "acute myocardial infarction", "ACS"]
+    assert names_the_diagnosis("highly suggestive of acute myocardial infarction.", terms)
+    assert names_the_diagnosis("Think about ACS", terms) and not names_the_diagnosis("The pacsetter clinic called", terms)
+    assert not names_the_diagnosis("Which vessel supplies the inferior wall? Is the myocardium infarcted?", terms)

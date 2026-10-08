@@ -12,6 +12,8 @@ from sqlalchemy import select, update
 from sqlalchemy.orm import Session
 
 from app.core.config import settings
+from app.core.netutil import client_ip
+from app.core import captcha
 from app.core.deps import audit, get_current_user
 from app.core.ratelimit import limiter
 from app.core.google import GoogleAuthError, GoogleIdentity, verify_google_id_token
@@ -43,6 +45,7 @@ class RegisterIn(BaseModel):
     full_name: str = Field(default="", max_length=120)
     language: str = Field(default="en", pattern="^(en|ar|ru|de)$")
     level: str = Field(default="student", pattern="^(premed|student|intern|resident|doctor)$")
+    captcha_token: str | None = Field(default=None, max_length=4096)  # only when the CAPTCHA is on
 
 
 class LoginIn(BaseModel):
@@ -65,6 +68,7 @@ class VerifyEmailIn(BaseModel):
 
 class PasswordResetRequestIn(BaseModel):
     email: str = Field(min_length=3, max_length=254)
+    captcha_token: str | None = Field(default=None, max_length=4096)
 
 
 class PasswordResetConfirmIn(BaseModel):
@@ -124,13 +128,17 @@ def _issue_tokens(db: Session, user: User, request: Request, response: Response)
         COOKIE, raw, max_age=settings.REFRESH_TOKEN_DAYS * 86400, httponly=True, samesite=samesite, secure=settings.is_production or samesite == "none",
         path="/api/auth", domain=settings.COOKIE_DOMAIN or None,
     )
-    return {"access_token": access, "token_type": "bearer", "expires_at": exp, "refresh_token": raw, "user": user_out(db, user)}
+    out = {"access_token": access, "token_type": "bearer", "expires_at": exp, "user": user_out(db, user)}
+    if settings.REFRESH_TOKEN_IN_BODY:
+        out["refresh_token"] = raw
+    return out
 
 
 @router.post("/register", status_code=201)
 def register(body: RegisterIn, request: Request, response: Response, background: BackgroundTasks, db: Session = Depends(get_db)):
     if not settings.ALLOW_REGISTRATION:
         raise HTTPException(403, "Registration is disabled")
+    captcha.require(body.captcha_token, client_ip(request))
     err = validate_password_strength(body.password)
     if err:
         raise HTTPException(422, err)
@@ -151,7 +159,17 @@ def register(body: RegisterIn, request: Request, response: Response, background:
 
 @router.post("/login")
 def login(body: LoginIn, request: Request, response: Response, db: Session = Depends(get_db)):
-    user = db.scalar(select(User).where(User.email == body.email.lower()))
+    email = body.email.strip().lower()
+    keys = (f"login-email:{email}", f"login-ip:{client_ip(request)}")
+    if settings.RATE_LIMIT_ENABLED:  # attempts are counted per address (existing or not) and per client; a successful sign-in gives its attempt back
+        for key, limit in zip(keys, (settings.LOGIN_ATTEMPTS_PER_EMAIL, settings.LOGIN_ATTEMPTS_PER_IP), strict=True):
+            allowed, retry = limiter.allow(key, limit, 900)
+            if not allowed:
+                for k in keys[: keys.index(key)]:
+                    limiter.refund(k)
+                audit(db, request, None, "auth.login_throttled", "user", "")
+                raise HTTPException(429, "Too many sign-in attempts. Please wait a few minutes and try again.", headers={"Retry-After": str(max(1, retry))})
+    user = db.scalar(select(User).where(User.email == email))
     now = utcnow()
     if user and user.locked_until and user.locked_until > now:
         raise HTTPException(429, "Too many failed attempts. Try again later.")
@@ -167,6 +185,9 @@ def login(body: LoginIn, request: Request, response: Response, db: Session = Dep
         raise HTTPException(401, "Invalid email or password")
     user.failed_logins, user.locked_until, user.last_login_at = 0, None, now
     db.commit()
+    if settings.RATE_LIMIT_ENABLED:
+        for k in keys:
+            limiter.refund(k)
     audit(db, request, user.id, "auth.login", "user", user.id)
     return _issue_tokens(db, user, request, response)
 
@@ -177,7 +198,7 @@ def public_config():
     return {
         "google_client_id": settings.GOOGLE_CLIENT_ID, "registration_enabled": settings.ALLOW_REGISTRATION,
         "email_enabled": mailer.configured(), "email_verification_required": settings.REQUIRE_EMAIL_VERIFICATION and mailer.configured(),
-        "support_email": settings.SUPPORT_EMAIL,
+        "support_email": settings.SUPPORT_EMAIL, "captcha_site_key": settings.TURNSTILE_SITE_KEY if captcha.enabled() else "",
         "trial_days": settings.NEW_USER_TRIAL_DAYS if settings.NEW_USER_TRIAL_PLAN.upper() != "FREE" else 0,
     }
 
@@ -216,8 +237,9 @@ def resend_verification(user: User = Depends(get_current_user), db: Session = De
 
 
 @router.post("/password-reset/request")
-def password_reset_request(body: PasswordResetRequestIn, background: BackgroundTasks, db: Session = Depends(get_db)):
+def password_reset_request(body: PasswordResetRequestIn, request: Request, background: BackgroundTasks, db: Session = Depends(get_db)):
     """Send a reset link to the address if an account has it. The answer is the same whether or not it does, so this cannot be used to find out who is registered."""
+    captcha.require(body.captcha_token, client_ip(request))
     email = body.email.strip().lower()
     reply = {"ok": True}
     if not mailer.configured():

@@ -30,7 +30,7 @@ from app.db.models import MedicalSource
 from app.rag import ingest as rag_ingest
 from app.rag.retrieval import ContextBundle, Passage, assemble_context, hybrid_search, llm_rerank
 from app.rag.textproc import tokenize
-from app.research import connectors, literature
+from app.research import connectors, drug_check, literature
 from app.research.citations import MARKER_RE, validate_citations
 from app.research.multilingual import QueryVariant, build_variants, dedupe_records
 from app.research.repo import source_dict, upsert_from_record
@@ -447,6 +447,21 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
     expansion_langs = tuple(sorted({v.lang for v in variants} - {lang}))
     t = lap("analysis", t)
     yield {"type": "plan", "plan": plan.to_dict()}
+
+    # 1b. a medicine nobody has heard of is not explained: a model would invent its mechanism
+    unknown_drugs = drug_check.unverified(db, question)
+    if unknown_drugs:
+        answer = drug_check.refusal(unknown_drugs, lang)
+        diagnostics.update(unknown_drugs=unknown_drugs, provider="none", model="none", timings={"total": int((time.monotonic() - t0) * 1000)}, emergency=emergency)
+        yield {"type": "sources", "sources": [], "count": 0}
+        yield {"type": "token", "text": answer}
+        result = {
+            "plan": plan.to_dict(), "answer": answer, "sources": [], "evidence": [], "conflicts": [], "provider": "none", "model": "none", "source_verified": False,
+            "diagnostics": diagnostics, "bundle": ContextBundle(sources=[]),
+        }
+        yield {"type": "answer", "answer": answer}
+        yield {"type": "done", "result": result}
+        return
 
     # 2. retrieval
     bundle = ContextBundle(sources=[])

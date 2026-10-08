@@ -60,6 +60,9 @@ class Settings(BaseSettings):
     JWT_ALGORITHM: str = "HS256"
     ACCESS_TOKEN_MINUTES: int = 30
     REFRESH_TOKEN_DAYS: int = 14
+    REFRESH_TOKEN_IN_BODY: bool = False  # the browser app lives on the HttpOnly cookie; a script-readable copy in the JSON is only for API clients that cannot keep cookies
+    LOGIN_ATTEMPTS_PER_EMAIL: int = 8  # per 15 minutes, counted for unknown addresses too (so the limit says nothing about who has an account)
+    LOGIN_ATTEMPTS_PER_IP: int = 30  # per 15 minutes
     BCRYPT_ROUNDS: int = 12  # 10-15; cost of a password hash: ~0.35 s of one CPU core at 12; each step down halves it, 10 is the lowest sensible value. Only new hashes change
     MAX_FAILED_LOGINS: int = 8
     LOCKOUT_MINUTES: int = 10
@@ -72,6 +75,8 @@ class Settings(BaseSettings):
     NEW_USER_TRIAL_DAYS: int = 30
     # "Continue with Google": the OAuth client ID of a *Web application* client from Google Cloud Console (APIs & Services > Credentials).
     # Empty = Google sign-in is off and the button is hidden. It is public by design (it ships to the browser); there is no client secret here.
+    TURNSTILE_SITE_KEY: str = ""  # Cloudflare Turnstile (free CAPTCHA); both keys set = sign-up and password-reset requests need a solved challenge
+    TURNSTILE_SECRET_KEY: str = ""
     GOOGLE_CLIENT_ID: str = ""
     JWT_ISSUER: str = "anatova"
     JWT_AUDIENCE: str = "anatova-api"
@@ -169,6 +174,7 @@ class Settings(BaseSettings):
 
     # --- Search / research ---
     SEARCH_PROVIDER: str = "pubmed"  # pubmed | europepmc | tavily | brave | none (PubMed+EuropePMC always usable)
+    DRUG_NAME_CHECK: bool = True  # a question about a medicine whose name no drug card and no RxNorm entry knows is not answered (research/drug_check.py)
     SEARCH_ENABLE_PUBMED: bool = True
     SEARCH_ENABLE_EUROPEPMC: bool = True
     SEARCH_ENABLE_OPENALEX: bool = True  # scholarly index incl. Russian/German/Arabic journals (keyless)

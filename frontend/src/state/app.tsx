@@ -54,7 +54,7 @@ export function useUi(): UiCtx {
 export const useT = () => useUi().t
 export const useTr = () => useUi().tr
 /** Date formatting in the interface language (month names included). */
-export const useFmtDate = () => { const { lang } = useUi(); return useCallback((v: string | Date, opts?: Intl.DateTimeFormatOptions) => new Date(v).toLocaleDateString(lang, opts), [lang]) }
+export const useFmtDate = () => { const { lang } = useUi(); return useCallback((v: string | Date, opts?: Intl.DateTimeFormatOptions) => new Date(v).toLocaleDateString(lang, opts ?? { dateStyle: 'medium' }), [lang]) }  // '2/1/2027' is February in one country and January in another: always spell the month
 /** Label for loading spinners; works even where no UiProvider is mounted. */
 export const useLoadingLabel = () => { const c = useContext(Ui); return c ? c.t('a11y.loading') : 'Loading' }
 
@@ -64,7 +64,7 @@ interface AuthCtx {
   user: User | null; loading: boolean
   login: (email: string, password: string) => Promise<void>
   googleLogin: (credential: string) => Promise<void>
-  register: (data: { email: string; password: string; full_name: string; language: Lang; level: string }) => Promise<void>
+  register: (data: { email: string; password: string; full_name: string; language: Lang; level: string; captcha_token?: string }) => Promise<void>
   logout: () => Promise<void>; reload: () => Promise<void>
   has: (feature: string) => boolean; plan: Plan
 }

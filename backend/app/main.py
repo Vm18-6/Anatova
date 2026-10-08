@@ -46,15 +46,18 @@ def _origin(url: str) -> str:
 _GSI = "https://accounts.google.com/gsi/"  # Google Identity Services (the "Continue with Google" button); allowed only while GOOGLE_CLIENT_ID is set
 
 
-def build_csp(google: bool) -> str:
+_TURNSTILE = "https://challenges.cloudflare.com"
+
+
+def build_csp(google: bool, captcha: bool = False) -> str:
     return (
-        f"default-src 'self'; script-src 'self'{' ' + _GSI + 'client' if google else ''}; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com{' ' + _GSI + 'style' if google else ''}; "
+        f"default-src 'self'; script-src 'self'{' ' + _GSI + 'client' if google else ''}{' ' + _TURNSTILE if captcha else ''}; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com{' ' + _GSI + 'style' if google else ''}; "
         f"font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.googleusercontent.com https://upload.wikimedia.org; connect-src 'self' {_origin(settings.BACKEND_URL)}{' ' + _GSI if google else ''}; "
-        f"{'frame-src ' + _GSI + '; ' if google else ''}frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'"
+        f"{'frame-src ' + (_GSI if google else '') + (' ' + _TURNSTILE if captcha else '') + '; ' if (google or captcha) else ''}frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'"
     ).replace("  ", " ")
 
 
-CSP = build_csp(bool(settings.GOOGLE_CLIENT_ID))
+CSP = build_csp(bool(settings.GOOGLE_CLIENT_ID), bool(settings.TURNSTILE_SITE_KEY and settings.TURNSTILE_SECRET_KEY))
 
 
 def ensure_roadmap() -> None:

@@ -134,7 +134,6 @@ function Attempt({ id, onExit }: { id: string; onExit: () => void }) {
           ) : (
             <div className="card">
               <h3>{v.stages[v.stage_index]?.title}</h3>
-              {stage === 'presentation' && <p className="muted small">{t('cases.advance')}</p>}
               {stage === 'history' && <><form className="row" style={{ flexWrap: 'nowrap' }} onSubmit={(e) => void ask(e)}><input className="input" dir="auto" value={text} onChange={(e) => setText(e.target.value)} placeholder={t('cases.ask')} maxLength={300} /><button className="btn primary" disabled={busy || !text.trim()}>{t('chat.send')}</button></form>{feedback?.note != null && <p className="small muted mt-s">{String(feedback.note)}</p>}{list('history')}</>}
               {stage === 'examination' && <>{menu('examination')}{list('examination')}</>}
               {stage === 'investigations' && <>{menu('investigations')}{list('investigations')}</>}

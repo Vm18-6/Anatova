@@ -157,3 +157,9 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: .92rem; } .tbl th
   .opts-body.open { display: block; }
   .patient-note { font-size: .72rem; padding: .3rem .5rem; }
 }
+/* adjacent citation chips ([S1][S2]...) must not run together into one number */
+.cite { margin-inline: 1px; }
+.cite + .cite { margin-inline-start: 4px; }
+/* tables inside cards scroll on their own instead of widening the page */
+.card table.tbl { max-width: 100%; }
+.card:has(> table.tbl), .card .tbl-scroll { overflow-x: auto; }

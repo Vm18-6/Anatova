@@ -3,6 +3,7 @@ import { Link, Navigate, useLocation, useNavigate, useSearchParams } from 'react
 import { api, errorMessage } from '../api/client'
 import type { Lang } from '../api/types'
 import { BetaBanner } from '../components/BetaBanner'
+import { Captcha, useCaptchaKey } from '../components/Captcha'
 import { GoogleButton } from '../components/GoogleButton'
 import { LegalNotice } from '../components/LegalLinks'
 import { Alert, Icon, LangSwitch, Spinner, ThemeSwitch } from '../components/ui'
@@ -64,13 +65,16 @@ export function Register() {
   const { user, register, googleLogin } = useAuth()
   const nav = useNavigate()
   const [f, setF] = useState({ full_name: '', email: '', password: '', level: 'student' })
+  const captchaKey = useCaptchaKey()
+  const [captchaToken, setCaptchaToken] = useState('')
+  const [captchaReset, setCaptchaReset] = useState(0)
   const [err, setErr] = useState('')
   const [busy, setBusy] = useState(false)
   const onGoogle = useGoogleSignIn(googleLogin, setErr, setBusy)
   if (user) return <Navigate to="/dashboard" replace />
   const submit = async (e: FormEvent) => {
     e.preventDefault(); setBusy(true); setErr('')
-    try { await register({ ...f, email: f.email.trim(), language: lang as Lang }); nav('/dashboard', { replace: true }) } catch (x) { setErr(errorMessage(x)) } finally { setBusy(false) }
+    try { await register({ ...f, email: f.email.trim(), language: lang as Lang, ...(captchaKey ? { captcha_token: captchaToken } : {}) }); nav('/dashboard', { replace: true }) } catch (x) { setErr(errorMessage(x)); if (captchaKey) setCaptchaReset((n) => n + 1) } finally { setBusy(false) }
   }
   return (
     <Shell title={t('auth.createTitle')}>
@@ -86,7 +90,8 @@ export function Register() {
             {(['premed', 'student', 'intern', 'resident', 'doctor'] as const).map((l) => <option key={l} value={l}>{t(`level.${l}`)}</option>)}
           </select>
         </label>
-        <button className="btn primary" disabled={busy}>{busy ? <Spinner /> : t('auth.register')}</button>
+        {captchaKey && <Captcha siteKey={captchaKey} onToken={setCaptchaToken} resetKey={captchaReset} />}
+        <button className="btn primary" disabled={busy || (!!captchaKey && !captchaToken)}>{busy ? <Spinner /> : t('auth.register')}</button>
         <LegalNotice />
         <p className="small muted center" style={{ margin: 0 }}>{t('auth.haveAccount')} <Link to="/login">{t('auth.login')}</Link></p>
       </form>
@@ -97,12 +102,15 @@ export function Register() {
 export function ForgotPassword() {
   const t = useT()
   const [email, setEmail] = useState('')
+  const captchaKey = useCaptchaKey()
+  const [captchaToken, setCaptchaToken] = useState('')
+  const [captchaReset, setCaptchaReset] = useState(0)
   const [err, setErr] = useState('')
   const [sent, setSent] = useState(false)
   const [busy, setBusy] = useState(false)
   const submit = async (e: FormEvent) => {
     e.preventDefault(); setBusy(true); setErr('')
-    try { await api.post('/auth/password-reset/request', { email: email.trim() }); setSent(true) } catch (x) { setErr(errorMessage(x)) } finally { setBusy(false) }
+    try { await api.post('/auth/password-reset/request', { email: email.trim(), ...(captchaKey ? { captcha_token: captchaToken } : {}) }); setSent(true) } catch (x) { setErr(errorMessage(x)); if (captchaKey) setCaptchaReset((n) => n + 1) } finally { setBusy(false) }
   }
   return (
     <Shell title={t('auth.forgotTitle')}>
@@ -113,7 +121,8 @@ export function ForgotPassword() {
           <p className="small muted" style={{ margin: 0 }}>{t('auth.forgotHint')}</p>
           {err && <Alert tone="error">{err}</Alert>}
           <label className="field">{t('auth.email')}<input className="input" type="email" autoComplete="username" required value={email} onChange={(e) => setEmail(e.target.value)} dir="ltr" /></label>
-          <button className="btn primary" disabled={busy || !email.trim()}>{busy ? <Spinner /> : t('auth.sendLink')}</button>
+          {captchaKey && <Captcha siteKey={captchaKey} onToken={setCaptchaToken} resetKey={captchaReset} />}
+          <button className="btn primary" disabled={busy || !email.trim() || (!!captchaKey && !captchaToken)}>{busy ? <Spinner /> : t('auth.sendLink')}</button>
           <p className="small center" style={{ margin: 0 }}><Link to="/login">{t('auth.backToLogin')}</Link></p>
         </form>
       )}

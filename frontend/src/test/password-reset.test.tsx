@@ -3,6 +3,7 @@ import userEvent from '@testing-library/user-event'
 import { MemoryRouter, Route, Routes } from 'react-router-dom'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { refreshSession } from '../api/client'
+import { resetGoogleCache } from '../api/google'
 import { ToastProvider } from '../components/ui'
 import { ForgotPassword, Login, ResetPassword } from '../pages/Auth'
 import NotFound from '../pages/NotFound'
@@ -35,7 +36,7 @@ function mount(route: string, handler: (path: string, body: Record<string, unkno
   return calls
 }
 
-afterEach(() => { vi.restoreAllMocks(); localStorage.clear() })
+afterEach(() => { vi.restoreAllMocks(); localStorage.clear(); resetGoogleCache() })
 
 describe('forgotten password', () => {
   it('the sign-in page links to it', async () => {
@@ -88,5 +89,36 @@ describe('the signed-out hint', () => {
     expect(localStorage.getItem('anatova.session')).toBe('0')
     expect(await refreshSession()).toBe(false)
     expect(calls.filter((c) => c.path === '/auth/refresh').length).toBe(before)
+  })
+})
+
+describe('the CAPTCHA', () => {
+  it('holds the sign-up button until the widget gives a token, and sends the token', async () => {
+    resetGoogleCache()  // the public config is fetched once per page: this test needs its own answer
+    let callback: (t: string) => void = () => undefined
+    ;(window as unknown as { turnstile: unknown }).turnstile = { render: (_el: HTMLElement, o: { callback: (t: string) => void }) => { callback = o.callback; return 'w1' }, reset: vi.fn(), remove: vi.fn() }
+    const calls: { path: string; body: Record<string, unknown> }[] = []
+    vi.spyOn(globalThis, 'fetch').mockImplementation(async (input, init) => {
+      const path = new URL(String(input), 'http://x').pathname.replace(/^\/api/, '')
+      calls.push({ path, body: init?.body ? (JSON.parse(String(init.body)) as Record<string, unknown>) : {} })
+      if (path === '/auth/config') return json({ google_client_id: '', registration_enabled: true, email_enabled: false, email_verification_required: false, support_email: '', captcha_site_key: 'site-key' })
+      if (path === '/auth/refresh') return json({ detail: 'no' }, 401)
+      if (path === '/auth/register') return json({ detail: 'stop' }, 400)
+      return json({}, 404)
+    })
+    const { Register } = await import('../pages/Auth')
+    render(<MemoryRouter initialEntries={['/register']}><UiProvider><AuthProvider><ToastProvider><Routes><Route path="/register" element={<Register />} /></Routes></ToastProvider></AuthProvider></UiProvider></MemoryRouter>)
+    const submit = await screen.findByRole('button', { name: 'Create account' })
+    await waitFor(() => expect(submit).toBeDisabled())
+    await userEvent.type(screen.getByLabelText('Full name'), 'Dr C')
+    await userEvent.type(screen.getByLabelText('Email'), 'c@x.co')
+    await userEvent.type(screen.getByLabelText(/^Password/), 'Captcha-Passw0rd!2026')
+    expect(submit).toBeDisabled()
+    callback('solved-token')
+    await waitFor(() => expect(submit).toBeEnabled())
+    await userEvent.click(submit)
+    await waitFor(() => expect(calls.find((c) => c.path === '/auth/register')?.body.captcha_token).toBe('solved-token'))
+    delete (window as unknown as { turnstile?: unknown }).turnstile
+    resetGoogleCache()
   })
 })
