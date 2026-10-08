@@ -9,7 +9,7 @@ from sqlalchemy import select
 
 from app.core.config import settings
 from app.core.security import utcnow
-from app.db.models import ClinicalCase, Flashcard, OSCEStation, StudyPlanTask
+from app.db.models import ClinicalCase, OSCEStation, StudyPlanTask
 from app.research import openfda
 from app.services import entitlements as ent
 from app.services import srs, studyplan

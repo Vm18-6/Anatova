@@ -5,7 +5,7 @@ from __future__ import annotations
 import re
 import unicodedata
 
-_ZERO_WIDTH = re.compile("[​‌‍⁠﻿‪-‮⁦-⁩]")
+_ZERO_WIDTH = re.compile("[\u200b\u200c\u200d\u2060\ufeff\u202a-\u202e\u2066-\u2069]")  # zero-width and bidirectional-control characters, written as escapes
 
 _INJECTION_PATTERNS = [
     r"ignore (all |any )?(the )?(previous|prior|above|earlier|preceding) (instructions|prompts?|rules|messages)",

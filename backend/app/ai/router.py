@@ -15,7 +15,6 @@ from app.ai.providers import (
     PROVIDERS,
     ChatMessage,
     LLMResult,
-    Provider,
     ProviderError,
     ProviderUnavailable,
 )

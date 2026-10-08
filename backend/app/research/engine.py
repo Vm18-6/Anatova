@@ -19,7 +19,7 @@ from dataclasses import dataclass, field
 import httpx
 from sqlalchemy.orm import Session
 
-from app.ai import cache, prompts
+from app.ai import prompts
 from app.ai import router as llm
 from app.ai.answer_engine import AnswerPlan, validate_answer
 from app.ai.providers import ChatMessage

@@ -23,7 +23,7 @@ from app.core.security import (
     validate_password_strength,
     verify_password,
 )
-from app.db.models import Profile, RefreshToken, Subscription, User
+from app.db.models import Profile, RefreshToken, User
 from app.db.session import get_db
 from app.services import account as account_delete
 from app.services import entitlements as ent

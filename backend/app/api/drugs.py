@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 import httpx
-from fastapi import APIRouter, Depends, HTTPException, Query
+from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from sqlalchemy import cast, func, or_, select
 from sqlalchemy.orm import Session
 from sqlalchemy.types import String
@@ -12,6 +12,7 @@ from app.db.models import Drug, MedicalSource, User
 from app.db.session import get_db
 from app.research import openfda
 from app.research.repo import find_existing, source_dict
+from app.services import translate
 from app.research.source_ranking import EVIDENCE_RANK
 
 router = APIRouter(prefix="/drugs", tags=["drugs"], route_class=LocalizedRoute)
@@ -34,13 +35,23 @@ def drug_out(d: Drug, db: Session | None = None) -> dict:
     }
 
 
-@router.get("")
-def search(q: str | None = None, limit: int = Query(30, le=100), user: User = Depends(dep), db: Session = Depends(get_db)):
+def _find(db: Session, q: str | None, limit: int) -> list[Drug]:
     stmt = select(Drug).where(Drug.status.in_(["approved", "imported"]))
     if q:
         like = f"%{q.strip().lower()}%"
         stmt = stmt.where(or_(func.lower(Drug.generic_name).like(like), func.lower(cast(Drug.brand_names, String)).like(like), func.lower(Drug.drug_class).like(like)))
-    rows = db.scalars(stmt.order_by(Drug.generic_name).limit(limit)).all()
+    return list(db.scalars(stmt.order_by(Drug.generic_name).limit(limit)).all())
+
+
+@router.get("")
+def search(request: Request, q: str | None = None, limit: int = Query(30, le=100), user: User = Depends(dep), db: Session = Depends(get_db)):
+    rows = _find(db, q, limit)
+    wrote_elsewhere = bool(q) and (not q.isascii() or (request.headers.get("x-content-language") or "en").lower() != "en")
+    if q and not rows and wrote_elsewhere:
+        # the names in the database are English (INN and brand names): "аспирин" or "أسبرين" is rendered in English once, and only when nothing matched as typed
+        english = translate.to_english([q], "auto")[0].strip()
+        if english and english.lower() != q.strip().lower():
+            rows = _find(db, english, limit)
     return {"items": [{"id": d.id, "generic_name": d.generic_name, "brand_names": d.brand_names, "drug_class": d.drug_class, "has_dosing": bool(d.dosing), "status": d.status} for d in rows]}
 
 

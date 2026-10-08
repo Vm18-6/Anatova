@@ -212,7 +212,7 @@ Q_DE = [
     ("respiratory-medicine", "Pneumonia", 2,
      "Welche Parameter umfasst der CURB-65-Score?",
      ["Kreatinin, Urin, Rhythmus, Blutdruck, Alter", "Verwirrtheit, Harnstoff, Atemfrequenz, Blutdruck, Alter ≥ 65 Jahre", "Cholesterin, Ultraschall, Röntgen, Blutbild, Auskultation", "Kreislauf, Temperatur, Röntgen, Blutgase, Sauerstoff", "Husten, Sputum, Rasselgeräusche, Blutkultur, Antibiotika"], 1,
-     "CURB-65: Confusion, Urea (> 7 mmol/l), Respiratory rate (≥ 30/min), Blood pressure (systolisch < 90 oder diastolisch ≤ 60 mmHg), Alter ≥ 65 Jahre.", ["german"]),
+     "CURB-65 steht für Confusion (Verwirrtheit), Urea (Harnstoff > 7 mmol/l), Respiratory rate (Atemfrequenz ≥ 30/min), Blood pressure (Blutdruck systolisch < 90 oder diastolisch ≤ 60 mmHg) und Alter ≥ 65 Jahre.", ["german"]),
     ("neurology", "Stroke", 2,
      "Ein Patient mit akutem ischämischem Schlaganfall wird 90 Minuten nach Symptombeginn aufgenommen; im CT gibt es keinen Hinweis auf eine Blutung. Welche Therapie kommt in Betracht?",
      ["Intravenöse Lysetherapie", "Alleinige Gabe von ASS", "Sofortige Blutdrucksenkung auf unter 120 mmHg", "Heparin-Perfusor", "Abwarten bis zur MRT"], 0,

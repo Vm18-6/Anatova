@@ -60,7 +60,7 @@ _NUMBER = re.compile(r"\d+(?:[.,]\d+)?")
 _ARABIC_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
 
 _lock = threading.Lock()
-_failed_until = 0.0
+_failed_until: dict[str, float] = {}  # per language: until when runtime translation rests after the provider returned nothing usable
 
 
 def text_hash(text: str) -> str:
@@ -213,9 +213,8 @@ def to_english(texts: list[str], lang: str) -> list[str]:
 
 def translate_texts(texts: list[str], lang: str, role: str = "fast") -> dict[str, str]:
     """Translate and check English strings; returns {english: translation} for the ones that passed. Never raises."""
-    global _failed_until
     result: dict[str, str] = {}
-    if lang not in TARGET_LANGS or not texts or time.monotonic() < _failed_until:
+    if lang not in TARGET_LANGS or not texts or time.monotonic() < _failed_until.get(lang, 0.0):
         return result
     for chunk in _chunks(texts):
         try:
@@ -238,8 +237,10 @@ def translate_texts(texts: list[str], lang: str, role: str = "fast") -> dict[str
                     g = None
                 if valid_translation(t, g, lang):
                     result[t] = g.strip()  # type: ignore[union-attr]
-        if not result and len(chunk) == len(bad):
-            _failed_until = time.monotonic() + 120  # provider down or unusable: do not hammer it, show English for two minutes
+        if not result and len(chunk) == len(bad) and all(g is None for g in got):
+            # the provider is down or sent nothing usable: do not hammer it, show English for this language for a minute. A model that ANSWERED but
+            # whose answers failed the checks (one string with a changed number, say) is not an outage and must not switch translation off for everyone.
+            _failed_until[lang] = time.monotonic() + 60
             break
     return result
 

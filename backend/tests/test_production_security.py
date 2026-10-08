@@ -23,7 +23,7 @@ from app.ai.safety import detect_injection, sanitize_untrusted
 from app.core import ssrf
 from app.core.config import Settings, production_problems, settings
 from app.core.netutil import client_ip
-from app.core.security import create_access_token, decode_access_token, utcnow
+from app.core.security import create_access_token, utcnow
 from app.db import session as dbsession
 from app.db.models import AuditLog, User
 from app.main import app
@@ -487,7 +487,7 @@ def test_readiness_fails_when_the_database_is_down_or_the_schema_is_behind(clien
     finally:
         app.dependency_overrides.pop(ops.get_db, None)
     monkeypatch.setattr(ops, "expected_head", lambda: "9999")
-    with dbsession.SessionLocal() as s:  # SQLite test DB has no alembic_version table -> the schema check is skipped, tables check passes
+    with dbsession.SessionLocal():  # SQLite test DB has no alembic_version table -> the schema check is skipped, tables check passes
         pass
     assert client.get("/api/health/ready").status_code in (200, 503)
 

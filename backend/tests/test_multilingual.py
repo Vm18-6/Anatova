@@ -532,3 +532,14 @@ def test_multilingual_embedder_is_the_default_local_model():
 
 
 __all__ = ["Document", "dbsession"]
+
+
+def test_openalex_gets_plain_words_not_wildcards_or_operators(multi_mock, db):
+    """OpenAlex answers HTTP 400 to any query containing ? or * (wildcards), so every question ending in "?" silently lost this source."""
+    calls, _ = multi_mock
+    connectors.openalex_search("Какое лечение первой линии при анафилаксии?", lang="ru")
+    connectors.openalex_search('"sepsis" (adults) AND children* NOT neonates?')
+    searches = [dict(c.url.params)["search"] for c in calls if "openalex" in str(c.url)]
+    assert searches[0] == "Какое лечение первой линии при анафилаксии"
+    assert searches[1] == "sepsis adults and children not neonates"
+    assert connectors.openalex_query("???") == "" and connectors.openalex_search("???") == []

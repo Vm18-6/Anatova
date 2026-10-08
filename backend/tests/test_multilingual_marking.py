@@ -169,3 +169,28 @@ def test_a_patient_reply_in_arabic_that_leaks_an_unapproved_fact_is_still_caught
     monkeypatch.setattr(fake_llm, "_respond", respond)
     r = client.post(f"/api/osce/attempts/{aid}/message", headers={**h, **AR}, json={"text": "ما هي الأعراض؟", "language": "ar"}).json()
     assert r["reply"] != leak_ar and "ramipril" not in r["reply"].lower()
+
+
+# ------------------------------------------------------------------ drug search
+
+
+def test_a_drug_can_be_found_by_its_name_in_the_learners_language(client, pro, fake_llm, monkeypatch):
+    original = fake_llm._respond
+    asked: list[str] = []
+
+    def respond(system, messages, json_mode):
+        if "translate a medical learner" in system.lower():
+            items = json.loads(messages[-1].content)["items"]
+            asked.extend(items)
+            return json.dumps({"t": [{"варфарин": "warfarin", "وارفارين": "warfarin"}.get(i, i) for i in items]})
+        return original(system, messages, json_mode)
+
+    monkeypatch.setattr(fake_llm, "_respond", respond)
+    h = {**pro["headers"], "X-Content-Language": "ru"}
+    ru = client.get("/api/drugs", headers=h, params={"q": "варфарин"}).json()["items"]
+    ar = client.get("/api/drugs", headers={**pro["headers"], "X-Content-Language": "ar"}, params={"q": "وارفارين"}).json()["items"]
+    assert [d["generic_name"] for d in ru] == ["warfarin"] == [d["generic_name"] for d in ar]
+    asked.clear()
+    assert client.get("/api/drugs", headers=pro["headers"], params={"q": "warfarin"}).json()["items"]
+    assert asked == []  # a name that already matches costs no model call
+    assert client.get("/api/drugs", headers=h, params={"q": "ничего-такого"}).json()["items"] == []  # and nothing is invented for an unknown word

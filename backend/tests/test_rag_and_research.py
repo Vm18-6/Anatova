@@ -379,3 +379,10 @@ def test_citations_are_persisted_and_inspectable(client, premium, fake_llm, db):
     assert srcs and all({"title", "evidence_label", "authority_tier", "marker"} <= set(s) for s in srcs)
     run_count = db.scalar(select(ResearchRun.id))
     assert run_count is None or run_count
+
+
+def test_a_pubmed_document_that_declares_entities_is_refused():
+    from app.research import literature
+
+    bomb = '<?xml version="1.0"?><!DOCTYPE x [<!ENTITY a "aaaa"><!ENTITY b "&a;&a;&a;&a;">]><PubmedArticleSet><PubmedArticle><MedlineCitation><PMID>1</PMID></MedlineCitation></PubmedArticle></PubmedArticleSet>'
+    assert literature.parse_pubmed_xml(bomb) == []

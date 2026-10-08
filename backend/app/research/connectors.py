@@ -108,9 +108,21 @@ def parse_openalex(payload: dict) -> list[LiteratureRecord]:
     return out
 
 
+_OA_SYNTAX = re.compile(r"[?*\"()\[\]{}<>~^\\]")
+
+
+def openalex_query(query: str) -> str:
+    """OpenAlex reads ? and * as wildcards (HTTP 400 "Wildcards require exact search" for any question ending in ?) and quotes, brackets and the capitalised
+    AND / OR / NOT as operators: a natural-language question must reach it as plain words."""
+    plain = _OA_SYNTAX.sub(" ", query)
+    plain = re.sub(r"\b(AND|OR|NOT)\b", lambda m: m.group(1).lower(), plain)
+    return re.sub(r"\s+", " ", plain).strip()
+
+
 def openalex_search(query: str, *, lang: str | None = None, max_results: int = 6) -> list[LiteratureRecord]:
     """Medicine-field scholarly articles/reviews with abstracts, optionally restricted to one language."""
-    if not settings.SEARCH_ENABLE_OPENALEX or not query.strip():
+    query = openalex_query(query)
+    if not settings.SEARCH_ENABLE_OPENALEX or not query:
         return []
     flt = [f"primary_topic.field.id:{_MEDICINE_FIELD}", "has_abstract:true", "type:article|review"]
     if lang:

@@ -27,13 +27,13 @@ def fake_llm(texts, lang, role):
 @pytest.fixture(autouse=True)
 def _clean(monkeypatch):
     calls.clear()
-    translate._failed_until = 0.0
+    translate._failed_until.clear()
     monkeypatch.setattr(translate, "_llm_translate", fake_llm)
     with dbsession.SessionLocal() as s:
         s.execute(delete(ContentTranslation))
         s.commit()
     yield
-    translate._failed_until = 0.0
+    translate._failed_until.clear()
 
 
 def uniq(text: str) -> str:
@@ -126,7 +126,7 @@ def test_a_failed_or_invalid_translation_leaves_the_english_text_and_stores_noth
     monkeypatch.setattr(translate, "_llm_translate", lambda texts, lang, role: ["Вводить 50 мг каждые 8 часов" for _ in texts])  # the dose was changed
     assert translate.localize({"x": s}, "ru")["x"] == s
     monkeypatch.setattr(translate, "_llm_translate", lambda texts, lang, role: (_ for _ in ()).throw(ConnectionError("provider down")))
-    translate._failed_until = 0.0
+    translate._failed_until.clear()
     assert translate.localize({"x": s}, "ru")["x"] == s
     with dbsession.SessionLocal() as db:
         assert db.scalar(select(func.count()).select_from(ContentTranslation)) == 0
@@ -296,3 +296,45 @@ def test_english_learners_see_english_questions_and_an_explicit_language_still_w
     en = make_user(client, "PRO")
     assert {x["language"] for x in client.get("/api/questions", headers=en["headers"], params={"limit": 100}).json()["items"]} == {"en"}
     assert {x["language"] for x in client.get("/api/questions", headers=en["headers"], params={"limit": 100, "language": "de"}).json()["items"]} == {"de"}
+
+
+def test_a_translation_that_fails_the_checks_does_not_switch_translation_off_for_everyone(monkeypatch):
+    """One string whose dose the model changed is not an outage: the next learner must still get their translations."""
+    translate._failed_until.clear()
+    bad = uniq("Give 5 mg every 8 hours")
+    good = uniq("Take the tablet with food")
+    monkeypatch.setattr(translate, "_llm_translate", lambda texts, lang, role: ["Вводить 50 мг каждые 8 часов" for _ in texts])
+    assert translate.localize({"x": bad}, "ru")["x"] == bad
+    assert "ru" not in translate._failed_until
+    monkeypatch.setattr(translate, "_llm_translate", lambda texts, lang, role: [f"{RU}{t}" for t in texts])
+    assert translate.localize({"x": good}, "ru")["x"] == f"{RU}{good}"
+
+
+def test_the_provider_back_off_is_per_language(monkeypatch):
+    translate._failed_until.clear()
+    monkeypatch.setattr(translate, "_llm_translate", lambda texts, lang, role: (_ for _ in ()).throw(ConnectionError("down")))
+    translate.localize({"x": uniq("Sepsis is life-threatening organ dysfunction")}, "ru")
+    assert "ru" in translate._failed_until and "de" not in translate._failed_until
+    monkeypatch.setattr(translate, "_llm_translate", lambda texts, lang, role: [f"[de] {t}" for t in texts])
+    s = uniq("Asthma is a chronic airway disease")
+    assert translate.localize({"x": s}, "de")["x"] == f"[de] {s}"  # German is unaffected by the Russian outage
+
+
+# drug names and common terms that must be written in the learner's own language in Russian and Arabic text (a machine translation had left them in English)
+LATIN_DRUGS = (
+    "adrenaline epinephrine norepinephrine metformin warfarin phenytoin ceftriaxone rifampicin isoniazid ethambutol pyrazinamide ciprofloxacin acetazolamide azithromycin carbamazepine "
+    "simvastatin lorazepam levetiracetam ampicillin dopamine dobutamine vasopressin heparin theophylline rifabutin clarithromycin atorvastatin digoxin amiodarone vancomycin "
+    "dexamethasone metronidazole spironolactone eplerenone alteplase penicillin desmopressin propofol nsaids nsaid copd mmhg egfr"
+).split()
+
+
+@pytest.mark.parametrize("lang", ["ru", "ar"])
+def test_the_shipped_translations_do_not_leave_drug_names_in_english(lang):
+    import re
+
+    bad = []
+    for entry in translate.read_bundle(lang).values():
+        found = [w for w in LATIN_DRUGS if re.search(rf"\b{w}\b", entry["t"], re.I)]
+        if found:
+            bad.append((found, entry["t"][:100]))
+    assert bad == [], f"{lang}: {len(bad)} translations still contain English drug names or abbreviations"

@@ -148,8 +148,11 @@ def _pub_date(article: ET.Element) -> str:
 
 
 def parse_pubmed_xml(xml_text: str) -> list[LiteratureRecord]:
+    if "<!ENTITY" in xml_text:  # PubMed answers declare no entities; one that does is an entity-expansion attack, not a record
+        logger.warning("PubMed XML refused: it declares entities")
+        return []
     try:
-        root = ET.fromstring(xml_text)
+        root = ET.fromstring(xml_text)  # nosec B314 - entity declarations are refused just above; the document comes from NCBI over HTTPS
     except ET.ParseError as e:
         logger.warning("PubMed XML parse error: %s", e)
         return []
