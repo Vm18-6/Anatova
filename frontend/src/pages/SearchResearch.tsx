@@ -32,9 +32,9 @@ export function EvidenceView({ r, showPipeline }: { r: ResearchResult; showPipel
       {r.diagnostics?.degraded && <Alert tone="warn">{t('chat.degraded')}</Alert>}
       {!r.source_verified && <Alert tone="warn">{t('chat.unverified')}</Alert>}
       <div className="card">
-        <div className="row between"><h3 style={{ margin: 0 }}>{t('search.summary')}</h3><div className="row"><Badge tone="brand">{r.model || r.provider}</Badge>{cit?.citation_coverage != null && <Badge>citation coverage {pct(cit.citation_coverage)}</Badge>}</div></div>
+        <div className="row between"><h3 style={{ margin: 0 }}>{t('search.summary')}</h3><div className="row"><Badge tone="brand">{r.model || r.provider}</Badge>{cit?.citation_coverage != null && <Badge>{t('search.coverage', { n: pct(cit.citation_coverage) })}</Badge>}</div></div>
         <div className="mt-s"><Markdown text={r.answer} onCite={(n) => scrollToSource('rs', n)} /></div>
-        {(cit?.invalid_markers_removed?.length || cit?.unverified_identifiers_removed?.length) ? <p className="tiny muted mt-s"><Icon name="shield" size={12} /> {(cit.invalid_markers_removed?.length ?? 0) + (cit.unverified_identifiers_removed?.length ?? 0)} unverifiable reference(s) produced by the model were removed automatically.</p> : null}
+        {(cit?.invalid_markers_removed?.length || cit?.unverified_identifiers_removed?.length) ? <p className="tiny muted mt-s"><Icon name="shield" size={12} /> {t('search.removed', { n: (cit.invalid_markers_removed?.length ?? 0) + (cit.unverified_identifiers_removed?.length ?? 0) })}</p> : null}
       </div>
       {r.conflicts.length > 0 ? <div className="col"><h3 style={{ margin: 0 }}>{t('research.conflicts')}</h3>{r.conflicts.map((c, i) => <ConflictCard key={i} c={c} />)}</div> : r.sources.length > 1 && <p className="small muted" style={{ margin: 0 }}><Icon name="check" size={14} /> {t('research.noConflicts')}</p>}
       {r.evidence.length > 0 && (
@@ -54,7 +54,7 @@ export function EvidenceView({ r, showPipeline }: { r: ResearchResult; showPipel
           <table className="tbl"><tbody>
             <tr><td>{t('search.pipeline.analysis')}</td><td className="muted small">{r.plan.analyzer ?? 'heuristic'} {r.plan.english_query && `- "${r.plan.english_query}"`}</td></tr>
             {r.plan.variants && r.plan.variants.length > 0 && <tr><td>{t('research.variants')}</td><td className="small">{r.plan.variants.map((v, i) => <div key={i} dir="auto"><Badge tone={v.purpose === 'original' ? 'brand' : ''}>{v.lang.toUpperCase()}</Badge> {v.text} {v.purpose === 'expansion' && <span className="tiny muted">({t('research.expanded')})</span>}</div>)}</td></tr>}
-            {Object.entries(r.diagnostics.timings ?? {}).map(([k, v]) => <tr key={k}><td>{k}</td><td className="muted small">{v} ms</td></tr>)}
+            {Object.entries(r.diagnostics.timings ?? {}).map(([k, v]) => <tr key={k}><td>{k}</td><td className="muted small">{t('common.ms', { n: v })}</td></tr>)}
             {r.diagnostics.retrieval && <tr><td>{t('search.pipeline.retrieval')}</td><td className="muted small">{JSON.stringify(r.diagnostics.retrieval)}</td></tr>}
           </tbody></table>
         </div>

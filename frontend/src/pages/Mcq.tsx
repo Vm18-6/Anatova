@@ -96,7 +96,7 @@ export default function Mcq() {
         <div className="col">
           {tab === 'generate' && gen && (
             <div className="card">
-              <h3>{gen.created.length} {t('common.generate').toLowerCase()}d {gen.rejected.length > 0 && <Badge tone="warn">{gen.rejected.length} rejected by validation</Badge>}</h3>
+              <h3>{t('mcq.generated', { n: gen.created.length })} {gen.rejected.length > 0 && <Badge tone="warn">{t('mcq.rejected', { n: gen.rejected.length })}</Badge>}</h3>
               {gen.created.length === 0 ? <Empty /> : gen.created.map((q) => (
                 <div key={q.id} className="source"><div dir="auto"><strong>{q.stem}</strong></div>
                   <ol type="A" className="small" style={{ margin: '.4rem 0' }}>{q.options.map((o) => <li key={o.key} dir="auto" style={{ fontWeight: o.key === q.correct_key ? 700 : 400 }}>{o.text}</li>)}</ol>

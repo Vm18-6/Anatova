@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from fastapi import APIRouter, Depends, HTTPException, Query
+from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from pydantic import BaseModel, Field
 from sqlalchemy import or_, select
 from sqlalchemy.orm import Session
@@ -11,6 +11,7 @@ from app.db.models import CaseAttempt, ClinicalCase, Profile, User
 from app.db.session import get_db
 from app.services import cases as svc
 from app.services import entitlements as ent
+from app.services import translate
 from app.services.personalization import learner_context
 
 router = APIRouter(tags=["cases"], route_class=LocalizedRoute)
@@ -91,6 +92,21 @@ def get_attempt(aid: str, user: User = Depends(feature_required("cases")), db: S
     return svc.learner_view(case, att)
 
 
+def _lang(request: Request, db: Session, user: User) -> str:
+    """The language the learner writes in: what the web app sends (X-Content-Language), else the profile."""
+    h = (request.headers.get("x-content-language") or "").strip().lower()
+    if h in translate.TARGET_LANGS:
+        return h
+    p = db.get(Profile, user.id)
+    return p.language if p and p.language in translate.TARGET_LANGS else "en"
+
+
+def _english(request: Request, db: Session, user: User, texts: list[str]) -> list[str] | None:
+    """The learner's free text in English, for matching against the authored English keywords (None when they write English)."""
+    lang = _lang(request, db, user)
+    return translate.to_english(texts, lang) if lang != "en" else None
+
+
 def _wrap(fn):
     try:
         return fn()
@@ -99,49 +115,54 @@ def _wrap(fn):
 
 
 @router.post("/case-attempts/{aid}/history")
-def ask_history(aid: str, body: AskIn, user: User = Depends(feature_required("cases")), db: Session = Depends(get_db)):
+def ask_history(aid: str, body: AskIn, request: Request, user: User = Depends(feature_required("cases")), db: Session = Depends(get_db)):
     att, case = _attempt(db, user, aid)
-    out = _wrap(lambda: svc.ask_history(case, att, body.item_id, body.text))
+    en = _english(request, db, user, [body.text])[0] if body.text and not body.item_id and _lang(request, db, user) != "en" else None
+    out = _wrap(lambda: svc.ask_history(case, att, body.item_id, body.text, en))
     db.commit()
     return out
 
 
 @router.post("/case-attempts/{aid}/examination")
-def examine(aid: str, body: AskIn, user: User = Depends(feature_required("cases")), db: Session = Depends(get_db)):
+def examine(aid: str, body: AskIn, request: Request, user: User = Depends(feature_required("cases")), db: Session = Depends(get_db)):
     att, case = _attempt(db, user, aid)
-    out = _wrap(lambda: svc.reveal_item(case, att, "examination", body.item_id, body.text))
+    en = _english(request, db, user, [body.text])[0] if body.text and not body.item_id and _lang(request, db, user) != "en" else None
+    out = _wrap(lambda: svc.reveal_item(case, att, "examination", body.item_id, body.text, en))
     db.commit()
     return out
 
 
 @router.post("/case-attempts/{aid}/investigations")
-def investigate(aid: str, body: AskIn, user: User = Depends(feature_required("cases")), db: Session = Depends(get_db)):
+def investigate(aid: str, body: AskIn, request: Request, user: User = Depends(feature_required("cases")), db: Session = Depends(get_db)):
     att, case = _attempt(db, user, aid)
-    out = _wrap(lambda: svc.reveal_item(case, att, "investigations", body.item_id, body.text))
+    en = _english(request, db, user, [body.text])[0] if body.text and not body.item_id and _lang(request, db, user) != "en" else None
+    out = _wrap(lambda: svc.reveal_item(case, att, "investigations", body.item_id, body.text, en))
     db.commit()
     return out
 
 
 @router.post("/case-attempts/{aid}/differential")
-def differential(aid: str, body: DifferentialIn, user: User = Depends(feature_required("cases")), db: Session = Depends(get_db)):
+def differential(aid: str, body: DifferentialIn, request: Request, user: User = Depends(feature_required("cases")), db: Session = Depends(get_db)):
     att, case = _attempt(db, user, aid)
-    out = _wrap(lambda: svc.submit_differential(case, att, body.entries))
+    out = _wrap(lambda: svc.submit_differential(case, att, body.entries, _english(request, db, user, body.entries)))
     db.commit()
     return out
 
 
 @router.post("/case-attempts/{aid}/diagnosis")
-def diagnosis(aid: str, body: TextIn, user: User = Depends(feature_required("cases")), db: Session = Depends(get_db)):
+def diagnosis(aid: str, body: TextIn, request: Request, user: User = Depends(feature_required("cases")), db: Session = Depends(get_db)):
     att, case = _attempt(db, user, aid)
-    out = _wrap(lambda: svc.submit_diagnosis(case, att, body.text))
+    en = _english(request, db, user, [body.text])
+    out = _wrap(lambda: svc.submit_diagnosis(case, att, body.text, en[0] if en else None))
     db.commit()
     return out
 
 
 @router.post("/case-attempts/{aid}/management")
-def management(aid: str, body: TextIn, user: User = Depends(feature_required("cases")), db: Session = Depends(get_db)):
+def management(aid: str, body: TextIn, request: Request, user: User = Depends(feature_required("cases")), db: Session = Depends(get_db)):
     att, case = _attempt(db, user, aid)
-    out = _wrap(lambda: svc.submit_management(case, att, body.text))
+    en = _english(request, db, user, [body.text])
+    out = _wrap(lambda: svc.submit_management(case, att, body.text, en[0] if en else None))
     db.commit()
     return out
 

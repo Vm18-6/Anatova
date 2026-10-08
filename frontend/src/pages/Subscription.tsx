@@ -73,7 +73,7 @@ export default function Subscription() {
 
   return (
     <>
-      <PageHeader title={t('sub.title')} sub={`${t('sub.current')}: ${admin ? 'ADMIN (all features)' : cur}`} />
+      <PageHeader title={t('sub.title')} sub={`${t('sub.current')}: ${admin ? t('sub.adminAll') : cur}`} />
       {simulated && <Alert tone="warn">{t('sub.simulated')}</Alert>}
       {!simulated && contacts.length === 0 && !admin && <Alert tone="warn">{t('sub.manualNoContact')}</Alert>}
       {pending && (

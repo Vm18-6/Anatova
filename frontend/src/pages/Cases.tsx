@@ -148,10 +148,10 @@ function Attempt({ id, onExit }: { id: string; onExit: () => void }) {
                 <div className="alert mt">
                   {'score' in feedback && <strong>{t('common.score')}: {pct(feedback.score as number)}</strong>}
                   {'diagnosis' in feedback && <div dir="auto">{String(feedback.diagnosis)} - {String(feedback.explanation ?? '')}</div>}
-                  {strings(feedback.matched).length > 0 && <div className="small">Matched: {strings(feedback.matched).join(', ')}</div>}
-                  {strings(feedback.missed).length > 0 && <div className="small" dir="auto">Missed: {strings(feedback.missed).join('; ')}</div>}
-                  {strings(feedback.covered).length > 0 && <div className="small" dir="auto">Covered: {strings(feedback.covered).join('; ')}</div>}
-                  {strings(feedback.harmful).length > 0 && <div className="small" style={{ color: 'var(--bad)' }} dir="auto">Harmful: {strings(feedback.harmful).join('; ')}</div>}
+                  {strings(feedback.matched).length > 0 && <div className="small">{t('cases.matched')}: {strings(feedback.matched).join(', ')}</div>}
+                  {strings(feedback.missed).length > 0 && <div className="small" dir="auto">{t('cases.missed')}: {strings(feedback.missed).join('; ')}</div>}
+                  {strings(feedback.covered).length > 0 && <div className="small" dir="auto">{t('cases.covered')}: {strings(feedback.covered).join('; ')}</div>}
+                  {strings(feedback.harmful).length > 0 && <div className="small" style={{ color: 'var(--bad)' }} dir="auto">{t('cases.harmful')}: {strings(feedback.harmful).join('; ')}</div>}
                   {typeof feedback.explanation === 'string' && !('diagnosis' in feedback) && <div className="small mt-s" dir="auto">{feedback.explanation}</div>}
                 </div>)}
               <div className="row end mt">

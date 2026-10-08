@@ -158,7 +158,12 @@ const KNOWN: [string, Key][] = [
   ['This confirmation link is invalid', 'err.verifyLink'], ['A confirmation e-mail was sent recently', 'err.verifyWait'], ['E-mail is not available', 'err.emailUnavailable'], ['The confirmation e-mail could not be sent', 'err.mailFailed'], ['You have sent many messages today', 'err.fbLimit'],
   ['Invalid or expired Google', 'err.googleFailed'], ['Google sign-in', 'err.googleFailed'], ['Your Google email', 'err.googleFailed'], ['Unsupported token', 'err.googleFailed'],
   ['Unknown signing key', 'err.googleFailed'], ['Invalid issuer', 'err.googleFailed'], ['Invalid credential', 'err.googleFailed'],
-  ['The e-mail address you typed does not match', 'err.deleteEmail'], ['Administrator accounts cannot be deleted', 'err.deleteAdmin'],
+  ['The e-mail address you typed does not match', 'err.deleteEmail'],
+  ['Account not found or disabled', 'err.disabled'], ['This Google account is already connected', 'err.googleOther'], ['A Google account is already connected', 'err.googleLinked'],
+  ['No Google account is connected', 'err.noGoogle'], ['Set a password first', 'err.setPassword'], ['No refresh token', 'err.notAuth'], ['Invalid or expired refresh token', 'err.notAuth'],
+  ['Refresh token reuse', 'err.notAuth'], ['No questions match', 'err.noQuestions'], ['Time is over for this session', 'err.sessionOver'], ['Session already finished', 'err.sessionDone'],
+  ['Question already answered', 'err.answered'], ['This attempt is finished', 'err.attemptDone'], ['This station has no interactive patient', 'err.noPatient'],
+  ['The AI model could not generate cards', 'err.cardsFailed'], ['Plans are activated by an administrator', 'err.plansManual'], ['No FDA label found', 'err.noFda'], ['Administrator accounts cannot be deleted', 'err.deleteAdmin'],
 ]
 
 function localized(e: ApiError): string | null {
@@ -170,9 +175,13 @@ function localized(e: ApiError): string | null {
   const known = KNOWN.find(([prefix]) => e.message.startsWith(prefix))
   if (known) return translate(known[1])
   if (translateLang === 'en') return null  // English readers keep the server's own (more specific) wording for the generic cases below
+  // anything the server worded in English and this list does not know is still shown in the learner's language, by what kind of refusal it was
   if (e.status === 429) return translate('err.rateLimit')
-  if (e.status === 401 && /not authenticated|token|session/i.test(e.message)) return translate('err.notAuth')
-  if (e.status === 403 && /privileges|permission/i.test(e.message)) return translate('err.forbidden')
+  if (e.status === 401) return translate('err.notAuth')
+  if (e.status === 403) return translate('err.forbidden')
+  if (e.status === 404) return translate('err.notFound')
+  if (e.status === 409) return translate('err.conflict')
+  if (e.status === 400 || e.status === 422) return translate('err.invalid')
   if (e.status >= 500) return translate('err.server')
   return null
 }

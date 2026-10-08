@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { api, errorMessage } from '../api/client'
 import type { Flashcard, Subject } from '../api/types'
 import { Alert, Badge, Empty, Icon, Loading, Modal, PageHeader, Tabs, useAsync, useToast } from '../components/ui'
-import { useAuth, useT, useUi } from '../state/app'
+import { useAuth, useFmtDate, useT, useUi } from '../state/app'
 
 interface Stats { total: number; due: number; mature: number; new: number }
 
@@ -47,6 +47,7 @@ function Review({ onDone }: { onDone: () => void }) {
 
 export default function Flashcards() {
   const t = useT()
+  const fmtDate = useFmtDate()
   const toast = useToast()
   const { lang } = useUi()
   const { user } = useAuth()
@@ -73,7 +74,7 @@ export default function Flashcards() {
     setBusy(true); setErr('')
     try {
       const r = await api.post<{ created: Flashcard[]; source_grounded: boolean }>('/flashcards/generate', { topic: aiTopic, count: aiCount, language: lang, subject_id: subject || undefined })
-      toast(`${r.created.length} ${t('nav.flashcards')}${r.source_grounded ? '' : ' (no sources found - core knowledge only)'}`); setAiOpen(false); setAiTopic(''); reloadAll()
+      toast(`${r.created.length} ${t('nav.flashcards')}${r.source_grounded ? '' : ` (${t('fc.noSources')})`}`); setAiOpen(false); setAiTopic(''); reloadAll()
     } catch (e) { setErr(errorMessage(e)) } finally { setBusy(false) }
   }
   const bookmark = async (c: Flashcard) => { await api.post(`/flashcards/${c.id}/bookmark`); cards.reload() }
@@ -91,7 +92,7 @@ export default function Flashcards() {
           {cards.loading && !cards.data ? <Loading /> : !cards.data?.items.length ? <Empty /> : (
             <div className="col">{cards.data.items.map((c) => (
               <div key={c.id} className="card tight row" style={{ flexWrap: 'nowrap', alignItems: 'flex-start' }}>
-                <div className="grow"><strong dir="auto">{c.front}</strong><div className="muted small" dir="auto">{c.back}</div><div className="row tiny muted mt-s">{c.origin === 'ai' && <Badge tone="blue">AI</Badge>}<span>interval {c.interval_days}d</span><span>due {new Date(c.due_at).toLocaleDateString()}</span></div></div>
+                <div className="grow"><strong dir="auto">{c.front}</strong><div className="muted small" dir="auto">{c.back}</div><div className="row tiny muted mt-s">{c.origin === 'ai' && <Badge tone="blue">AI</Badge>}<span>{t('fc.interval', { n: c.interval_days })}</span><span>{t('fc.due', { date: fmtDate(c.due_at) })}</span></div></div>
                 <button className="btn sm ghost" onClick={() => void bookmark(c)} style={{ color: c.bookmarked ? 'var(--warn)' : undefined }} aria-label={t('a11y.bookmark')}><Icon name="bookmark" size={15} /></button>
                 <button className="btn sm ghost" onClick={() => { setEdit(c); setErr('') }} aria-label={t('common.edit')}><Icon name="file" size={15} /></button>
                 <button className="btn sm ghost danger" onClick={() => void remove(c)} aria-label={t('common.delete')}><Icon name="trash" size={15} /></button>

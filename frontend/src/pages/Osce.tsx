@@ -113,13 +113,13 @@ function Run({ id, onExit }: { id: string; onExit: () => void }) {
         <div className="col">
           <div className="card">
             <div className="row between"><h2 style={{ margin: 0 }}>{pct(r.score)}</h2><Badge tone={ratingTone(r.rating)}>{t('osce.rating')}: {r.rating}</Badge></div>
-            <p className="tiny muted">{r.earned}/{r.total} points{r.judged_by_ai ? ' - some items judged by the AI examiner' : ''}</p>
+            <p className="tiny muted">{t('osce.points', { a: r.earned, b: r.total })}{r.judged_by_ai ? ` - ${t('osce.aiJudged')}` : ''}</p>
             {r.narrative && <p dir="auto">{r.narrative}</p>}
             {r.critical_missed.length > 0 && <Alert tone="error">{t('osce.criticalMissed', { items: r.critical_missed.join('; ') })}</Alert>}
             <div className="grid g3 mt">{Object.entries(r.domains).map(([k, v]) => <div key={k}><div className="row between small"><span>{typeName(k)}</span><span>{pct(v)}</span></div><Bar value={v} tone={v >= 0.7 ? '' : v >= 0.45 ? 'warn' : 'bad'} /></div>)}</div>
           </div>
           <div className="card"><h3>{t('osce.checklist')}</h3>
-            <ul className="checklist">{r.checklist.map((c) => <li key={c.id} dir="auto"><span style={{ color: c.achieved ? 'var(--ok)' : 'var(--bad)' }}><Icon name={c.achieved ? 'check' : 'x'} size={16} /></span><span className="grow">{c.text}{c.critical && <Badge tone="bad"> {t('osce.critical')}</Badge>} <span className="tiny muted">{c.points} pt {c.evidence && `- ${c.evidence}`}</span></span></li>)}</ul>
+            <ul className="checklist">{r.checklist.map((c) => <li key={c.id} dir="auto"><span style={{ color: c.achieved ? 'var(--ok)' : 'var(--bad)' }}><Icon name={c.achieved ? 'check' : 'x'} size={16} /></span><span className="grow">{c.text}{c.critical && <Badge tone="bad"> {t('osce.critical')}</Badge>} <span className="tiny muted">{t('osce.pt', { n: c.points })} {c.evidence && `- ${c.evidence}`}</span></span></li>)}</ul>
           </div>
           {r.common_mistakes.length > 0 && <div className="card"><h3>{t('osce.mistakes')}</h3><ul dir="auto">{r.common_mistakes.map((m) => <li key={m}>{m}</li>)}</ul></div>}
           {r.model_approach && <div className="card"><h3>{t('osce.model')}</h3><p dir="auto" style={{ whiteSpace: 'pre-wrap', margin: 0 }}>{r.model_approach}</p></div>}

@@ -63,10 +63,10 @@ def _require_stage(att: CaseAttempt, stage: str) -> None:
         raise ValueError(f"This action belongs to the '{STAGE_TITLES[stage]}' stage; you are on '{STAGE_TITLES[STAGES[att.stage_index]]}'.")
 
 
-def ask_history(case: ClinicalCase, att: CaseAttempt, item_id: str | None, text: str | None) -> dict:
+def ask_history(case: ClinicalCase, att: CaseAttempt, item_id: str | None, text: str | None, english: str | None = None) -> dict:
     _require_stage(att, "history")
     items = _items(case, "history")
-    item = next((i for i in items if i["id"] == item_id), None) if item_id else matching.best_item(text or "", items)
+    item = next((i for i in items if i["id"] == item_id), None) if item_id else matching.best_item(english or text or "", items)
     if not item:
         return {"matched": False, "answer": "The patient has nothing relevant to add about that (or the question was not specific enough — try rephrasing).", "id": None}
     st = dict(att.state)
@@ -76,10 +76,10 @@ def ask_history(case: ClinicalCase, att: CaseAttempt, item_id: str | None, text:
     return {"matched": True, "id": item["id"], "question": item["question"], "answer": item["answer"]}
 
 
-def reveal_item(case: ClinicalCase, att: CaseAttempt, stage: str, item_id: str | None, text: str | None) -> dict:
+def reveal_item(case: ClinicalCase, att: CaseAttempt, stage: str, item_id: str | None, text: str | None, english: str | None = None) -> dict:
     _require_stage(att, stage)
     items = _items(case, stage)
-    item = next((i for i in items if i["id"] == item_id), None) if item_id else matching.best_item(text or "", items, ("label",))
+    item = next((i for i in items if i["id"] == item_id), None) if item_id else matching.best_item(english or text or "", items, ("label",))
     if not item:
         return {"matched": False, "message": "That item is not available in this case."}
     st = dict(att.state)
@@ -90,21 +90,23 @@ def reveal_item(case: ClinicalCase, att: CaseAttempt, stage: str, item_id: str |
     return {"matched": True, "id": item["id"], "label": item["label"], "result": item[key]}
 
 
-def submit_differential(case: ClinicalCase, att: CaseAttempt, entries: list[str]) -> dict:
+def submit_differential(case: ClinicalCase, att: CaseAttempt, entries: list[str], english: list[str] | None = None) -> dict:
     _require_stage(att, "differential")
     spec = case.data.get("differential", {})
     expected = spec.get("expected", [])
-    entries = [e.strip() for e in entries if e and e.strip()][: spec.get("max", 6)]
+    pairs = [(e.strip(), (english[i].strip() if english and i < len(english) else "")) for i, e in enumerate(entries) if e and e.strip()][: spec.get("max", 6)]
+    entries = [e for e, _ in pairs]
+    variants = [[e, en] if en and en != e else [e] for e, en in pairs]  # what they typed, and the same in English: either may match the authored English names
     found, missed = [], []
     for ex in expected:
         terms = [ex["name"], *ex.get("synonyms", [])]
-        hit = any(matching.match_any(e, terms) for e in entries)
+        hit = any(matching.match_any(v, terms) for vs in variants for v in vs)
         (found if hit else missed).append(ex)
     required = [e for e in expected if e.get("required")]
     req_hit = sum(1 for e in required if e in found)
     coverage = len(found) / max(1, len(expected))
     score = 0.6 * (req_hit / max(1, len(required)) if required else coverage) + 0.4 * coverage
-    unmatched = [e for e in entries if not any(matching.match_any(e, [ex["name"], *ex.get("synonyms", [])]) for ex in expected)]
+    unmatched = [e for e, vs in zip(entries, variants, strict=True) if not any(matching.match_any(v, [ex["name"], *ex.get("synonyms", [])]) for ex in expected for v in vs)]
     st = dict(att.state)
     st["differential"] = {"entries": entries, "score": round(score, 3)}
     att.state = st
@@ -114,11 +116,12 @@ def submit_differential(case: ClinicalCase, att: CaseAttempt, entries: list[str]
     }
 
 
-def submit_diagnosis(case: ClinicalCase, att: CaseAttempt, text: str) -> dict:
+def submit_diagnosis(case: ClinicalCase, att: CaseAttempt, text: str, english: str | None = None) -> dict:
     _require_stage(att, "diagnosis")
     spec = case.data.get("diagnosis", {})
-    ok = matching.match_any(text, spec.get("accepted", [])) is not None
-    partial = (not ok) and matching.match_any(text, spec.get("partial", [])) is not None
+    both = f"{text}\n{english}" if english and english != text else text  # typed text plus its English rendering
+    ok = matching.match_any(both, spec.get("accepted", [])) is not None
+    partial = (not ok) and matching.match_any(both, spec.get("partial", [])) is not None
     score = 1.0 if ok else 0.4 if partial else 0.0
     st = dict(att.state)
     st["diagnosis"] = {"text": text.strip()[:300], "correct": ok, "score": score}
@@ -126,19 +129,20 @@ def submit_diagnosis(case: ClinicalCase, att: CaseAttempt, text: str) -> dict:
     return {"correct": ok, "partial": partial, "score": score, "diagnosis": spec.get("display", ""), "explanation": spec.get("explanation", "")}
 
 
-def submit_management(case: ClinicalCase, att: CaseAttempt, text: str) -> dict:
+def submit_management(case: ClinicalCase, att: CaseAttempt, text: str, english: str | None = None) -> dict:
     _require_stage(att, "management")
     spec = case.data.get("management", {})
+    both = f"{text}\n{english}" if english and english != text else text
     hit, miss, pts, total = [], [], 0.0, 0.0
     for it in spec.get("checklist", []):
         w = it.get("points", 1)
         total += w
-        if matching.match_groups(text, it.get("keywords", [])):
+        if matching.match_groups(both, it.get("keywords", [])):
             hit.append(it["text"])
             pts += w
         else:
             miss.append({"text": it["text"], "critical": bool(it.get("critical"))})
-    harmful = [a["text"] for a in spec.get("avoid", []) if matching.match_groups(text, a.get("keywords", []))]
+    harmful = [a["text"] for a in spec.get("avoid", []) if matching.match_groups(both, a.get("keywords", []))]
     score = max(0.0, (pts / total if total else 0.0) - 0.15 * len(harmful))
     critical_missed = [m["text"] for m in miss if m["critical"]]
     st = dict(att.state)

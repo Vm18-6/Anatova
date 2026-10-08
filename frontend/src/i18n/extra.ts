@@ -335,6 +335,42 @@ const T = {
   'err.fbLimit': ['You have sent many messages today. Please try again tomorrow.', 'أرسلت رسائل كثيرة اليوم. حاول مرة أخرى غداً.', 'Вы отправили много сообщений за сегодня. Попробуйте завтра.', 'Sie haben heute viele Nachrichten gesendet. Bitte versuchen Sie es morgen wieder.'],
   'sub.trialNote': ['Free trial: every feature is included during the open beta. After the trial the account returns to the free plan.', 'تجربة مجانية: كل الميزات مشمولة خلال النسخة التجريبية المفتوحة. بعد انتهائها يعود الحساب إلى الخطة المجانية.', 'Бесплатный пробный период: во время открытого бета-тестирования доступны все функции. После него аккаунт возвращается на бесплатный тариф.', 'Kostenlose Testphase: Während der offenen Beta sind alle Funktionen enthalten. Danach kehrt das Konto zum kostenlosen Tarif zurück.'],
   'beta.banner': ['Open beta: every new account gets all features free for {n} days.', 'نسخة تجريبية مفتوحة: كل حساب جديد يحصل على كل الميزات مجاناً لمدة {n} يوماً.', 'Открытое бета-тестирование: каждый новый аккаунт получает все функции бесплатно на {n} дн.', 'Offene Beta: Jedes neue Konto erhält {n} Tage lang alle Funktionen kostenlos.'],
+
+  // ---- strings that were still English in the other languages
+  'cases.matched': ['Matched', 'تم تحقيقه', 'Совпало', 'Erfüllt'],
+  'cases.missed': ['Missed', 'فاتك', 'Пропущено', 'Verpasst'],
+  'cases.covered': ['Covered', 'تمت تغطيته', 'Охвачено', 'Abgedeckt'],
+  'cases.harmful': ['Harmful', 'ضار', 'Опасно', 'Schädlich'],
+  'fc.noSources': ['no sources found - core knowledge only', 'لم تُوجد مصادر - معرفة أساسية فقط', 'источники не найдены - только базовые знания', 'keine Quellen gefunden - nur Grundwissen'],
+  'fc.interval': ['interval {n}d', 'الفاصل {n} يوم', 'интервал {n} дн.', 'Intervall {n} T.'],
+  'fc.due': ['due {date}', 'موعدها {date}', 'срок {date}', 'fällig {date}'],
+  'mcq.generated': ['{n} generated', 'تم توليد {n}', 'создано: {n}', '{n} erzeugt'],
+  'mcq.rejected': ['{n} rejected by validation', '{n} مرفوضة بعد التحقق', '{n} отклонено проверкой', '{n} bei der Prüfung abgelehnt'],
+  'osce.points': ['{a}/{b} points', '{a}/{b} نقطة', '{a}/{b} баллов', '{a}/{b} Punkte'],
+  'osce.aiJudged': ['some items were judged by the AI examiner', 'بعض البنود قيّمها ممتحن الذكاء الاصطناعي', 'часть пунктов оценил ИИ-экзаменатор', 'einige Punkte wurden vom KI-Prüfer bewertet'],
+  'osce.pt': ['{n} pt', '{n} نقطة', '{n} б.', '{n} P.'],
+  'search.coverage': ['citation coverage {n}', 'تغطية الاستشهادات {n}', 'покрытие цитатами {n}', 'Zitatabdeckung {n}'],
+  'search.removed': ['{n} unverifiable reference(s) produced by the model were removed automatically.', 'أُزيل تلقائياً {n} من المراجع التي ولّدها النموذج وتعذّر التحقق منها.', 'Автоматически удалено ссылок, созданных моделью и не поддающихся проверке: {n}.', '{n} vom Modell erzeugte, nicht überprüfbare Verweise wurden automatisch entfernt.'],
+  'common.ms': ['{n} ms', '{n} مللي ثانية', '{n} мс', '{n} ms'],
+  'sub.adminAll': ['ADMIN (all features)', 'مسؤول (كل الميزات)', 'АДМИН (все функции)', 'ADMIN (alle Funktionen)'],
+
+  // ---- server messages a learner can meet (api/client.ts KNOWN) and generic refusals
+  'err.conflict': ['This action is not possible right now.', 'هذا الإجراء غير ممكن الآن.', 'Сейчас это действие невозможно.', 'Diese Aktion ist gerade nicht möglich.'],
+  'err.invalid': ['The request could not be processed. Please check what you entered.', 'تعذّرت معالجة الطلب. تحقق مما أدخلته.', 'Не удалось обработать запрос. Проверьте введённые данные.', 'Die Anfrage konnte nicht verarbeitet werden. Bitte prüfen Sie Ihre Eingaben.'],
+  'err.noQuestions': ['No questions match these filters.', 'لا توجد أسئلة مطابقة لهذه المرشحات.', 'Нет вопросов, подходящих под эти фильтры.', 'Keine Fragen passen zu diesen Filtern.'],
+  'err.sessionOver': ['Time is over for this session.', 'انتهى وقت هذه الجلسة.', 'Время этой сессии истекло.', 'Die Zeit für diese Sitzung ist abgelaufen.'],
+  'err.sessionDone': ['This session is already finished.', 'انتهت هذه الجلسة بالفعل.', 'Эта сессия уже завершена.', 'Diese Sitzung ist bereits beendet.'],
+  'err.answered': ['You already answered this question in this session.', 'أجبت عن هذا السؤال بالفعل في هذه الجلسة.', 'Вы уже ответили на этот вопрос в этой сессии.', 'Sie haben diese Frage in dieser Sitzung bereits beantwortet.'],
+  'err.attemptDone': ['This attempt is finished.', 'انتهت هذه المحاولة.', 'Эта попытка завершена.', 'Dieser Versuch ist beendet.'],
+  'err.noPatient': ['This station has no interactive patient: submit a written response instead.', 'هذه المحطة بلا مريض تفاعلي: أرسل إجابة مكتوبة بدلاً من ذلك.', 'В этой станции нет интерактивного пациента: отправьте письменный ответ.', 'Diese Station hat keinen interaktiven Patienten: Senden Sie stattdessen eine schriftliche Antwort.'],
+  'err.cardsFailed': ['The AI could not create cards right now. Try again, or create cards by hand.', 'تعذّر على الذكاء الاصطناعي إنشاء البطاقات الآن. حاول مرة أخرى أو أنشئها يدوياً.', 'ИИ сейчас не смог создать карточки. Повторите попытку или создайте карточки вручную.', 'Die KI konnte gerade keine Karten erstellen. Versuchen Sie es erneut oder erstellen Sie sie von Hand.'],
+  'err.plansManual': ['Plans are activated by an administrator after payment: send a request from the subscription page.', 'يفعّل المسؤول الخطط بعد الدفع: أرسل طلباً من صفحة الاشتراك.', 'Тарифы подключает администратор после оплаты: отправьте заявку на странице подписки.', 'Tarife werden nach der Zahlung von einem Administrator freigeschaltet: Senden Sie eine Anfrage auf der Abo-Seite.'],
+  'err.setPassword': ['Set a password first: Google is currently your only way to sign in.', 'عيّن كلمة مرور أولاً: Google هو طريقة الدخول الوحيدة لديك حالياً.', 'Сначала задайте пароль: сейчас единственный способ входа у вас — Google.', 'Legen Sie zuerst ein Passwort fest: Derzeit ist Google Ihre einzige Anmeldemöglichkeit.'],
+  'err.googleLinked': ['A Google account is already connected.', 'حساب Google متصل بالفعل.', 'Аккаунт Google уже подключён.', 'Ein Google-Konto ist bereits verbunden.'],
+  'err.googleOther': ['This Google account is already connected to another account.', 'حساب Google هذا متصل بحساب آخر بالفعل.', 'Этот аккаунт Google уже подключён к другому аккаунту.', 'Dieses Google-Konto ist bereits mit einem anderen Konto verbunden.'],
+  'err.noGoogle': ['No Google account is connected.', 'لا يوجد حساب Google متصل.', 'Аккаунт Google не подключён.', 'Es ist kein Google-Konto verbunden.'],
+  'err.noFda': ['No FDA label was found for that name.', 'لم يُعثر على نشرة FDA لهذا الاسم.', 'Для этого названия не найдена инструкция FDA.', 'Für diesen Namen wurde kein FDA-Label gefunden.'],
+  'err.disabled': ['This account was not found or is disabled.', 'هذا الحساب غير موجود أو معطّل.', 'Аккаунт не найден или отключён.', 'Dieses Konto wurde nicht gefunden oder ist deaktiviert.'],
 } as const satisfies Record<string, Row>
 
 const column = (i: 0 | 1 | 2 | 3) => Object.fromEntries(Object.entries(T).map(([k, v]) => [k, v[i]])) as Record<keyof typeof T, string>

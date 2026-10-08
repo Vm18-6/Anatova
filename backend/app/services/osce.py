@@ -13,7 +13,7 @@ from app.ai.providers import ChatMessage
 from app.ai.router import AIUnavailable
 from app.core.security import utcnow
 from app.db.models import OSCEAttempt, OSCEStation, StudySession
-from app.services import matching
+from app.services import matching, translate
 from app.services import progress as prog
 
 logger = logging.getLogger("anatova.osce")
@@ -113,11 +113,18 @@ def greet(message: str, attempt: OSCEAttempt, state: dict, language: str) -> tup
         )
         res = llm.complete("fast", [ChatMessage("user", f"Doctor says: {message[:300]}\n\nReply as the patient.")], system=system, temperature=0.4, max_tokens=60)
         candidate = res.text.strip().strip('"')
-        if candidate and len(candidate) < 200 and not _leaks(candidate, [], state.get("facts", [])):
+        if candidate and len(candidate) < 200 and not reply_leaks(candidate, [], state.get("facts", []), language):
             return candidate, f"{res.provider}/{res.model}"
     except AIUnavailable:
         pass
     return state.get("greeting_reply", GREETING_REPLY), "rule-based"
+
+
+def reply_leaks(candidate: str, allowed: list[dict], facts: list[dict], language: str) -> bool:
+    """The leak guard compares a reply with the authored (English) facts, so a reply in Arabic, Russian or German is checked in English too."""
+    if _leaks(candidate, allowed, facts):
+        return True
+    return language != "en" and _leaks(translate.to_english([candidate], language)[0], allowed, facts)
 
 
 def patient_reply(st: OSCEStation, attempt: OSCEAttempt, message: str, language: str, learner: dict) -> dict:
@@ -148,7 +155,7 @@ def patient_reply(st: OSCEStation, attempt: OSCEAttempt, message: str, language:
             )
             res = llm.complete("fast", [ChatMessage("user", f"Recent conversation:\n{recent}\n\nDoctor now says: {message}\n\nFACTS TO REVEAL:\n{facts_text}\n\nReply as the patient.")], system=system, temperature=0.3, max_tokens=200)
             candidate = res.text.strip().strip('"')
-            if candidate and not _leaks(candidate, hit, facts):
+            if candidate and not reply_leaks(candidate, hit, facts, language):
                 reply, provider = candidate, f"{res.provider}/{res.model}"
         except AIUnavailable:
             pass
@@ -186,6 +193,9 @@ def _judge_llm(st: OSCEStation, att: OSCEAttempt, items: list[dict], language: s
 
 def mark(db: Session, st: OSCEStation, att: OSCEAttempt, language: str = "en") -> dict:
     text = _student_text(att)
+    if language != "en":  # the checklist keywords are English: match what the candidate said and its English rendering
+        english = translate.to_english([text], language)[0]
+        text = f"{text}\n{english}" if english != text else text
     results, earned, total = [], 0.0, 0.0
     judge_items = [c for c in st.checklist if c.get("judge") == "llm"]
     judged = _judge_llm(st, att, judge_items, language) if judge_items else None
