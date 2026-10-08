@@ -44,7 +44,7 @@ export default function Progress() {
       <PageHeader title={t('progress.title')} actions={<select className="input" style={{ width: 'auto' }} value={days} onChange={(e) => setDays(Number(e.target.value))} aria-label={t('a11y.range')}>{[14, 30, 90, 180].map((x) => <option key={x} value={x}>{x} {t('common.dShort')}</option>)}</select>} />
       <div className="grid g4 mb">
         <div className="card stat"><span className="v">{d.totals.questions}</span><span className="l">{t('dash.questions')} ({pct(d.totals.accuracy)})</span></div>
-        <div className="card stat"><span className="v">{Math.round(d.totals.minutes / 6) / 10}h</span><span className="l">{t('dash.studytime')}</span></div>
+        <div className="card stat"><span className="v">{t('common.hours', { n: Math.round(d.totals.minutes / 6) / 10 })}</span><span className="l">{t('dash.studytime')}</span></div>
         <div className="card stat"><span className="v">{d.totals.streak_days}</span><span className="l">{t('dash.streak')}</span></div>
         <div className="card stat"><span className="v">{d.totals.cards_due}</span><span className="l">{t('dash.cards')} / {d.totals.cards_total}</span></div>
         <div className="card stat"><span className="v">{d.totals.cases_completed}</span><span className="l">{t('progress.cases')} {d.totals.avg_case_score != null && `(${pct(d.totals.avg_case_score)})`}</span></div>

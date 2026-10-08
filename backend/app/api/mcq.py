@@ -299,6 +299,8 @@ def generate(body: GenerateIn, user: User = Depends(feature_required("mcq_genera
     if body.exam_code:
         exam_name = _exam_by_code(db, body.exam_code).name
     res = generate_questions(db, user.id, topic_text=label, subject_id=body.subject_id, topic_id=body.topic_id, difficulty=body.difficulty, count=body.count, language=body.language, exam_name=exam_name)
+    if not res["created"] and res.get("error"):
+        ent.release_quota(db, user, "ai_generate", body.count)  # the model failed: nothing was produced, so nothing is spent
     return {
         "created": [{**question_out(q, reveal=True), "validation": q.validation} for q in res["created"]],
         "rejected": res["rejected"], "sources": res["sources"], "error": res.get("error"),

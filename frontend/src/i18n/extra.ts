@@ -371,6 +371,7 @@ const T = {
   'err.noGoogle': ['No Google account is connected.', 'لا يوجد حساب Google متصل.', 'Аккаунт Google не подключён.', 'Es ist kein Google-Konto verbunden.'],
   'err.noFda': ['No FDA label was found for that name.', 'لم يُعثر على نشرة FDA لهذا الاسم.', 'Для этого названия не найдена инструкция FDA.', 'Für diesen Namen wurde kein FDA-Label gefunden.'],
   'err.disabled': ['This account was not found or is disabled.', 'هذا الحساب غير موجود أو معطّل.', 'Аккаунт не найден или отключён.', 'Dieses Konto wurde nicht gefunden oder ist deaktiviert.'],
+  'common.hours': ['{n}h', '{n} س', '{n} ч', '{n} Std.'],
 } as const satisfies Record<string, Row>
 
 const column = (i: 0 | 1 | 2 | 3) => Object.fromEntries(Object.entries(T).map(([k, v]) => [k, v[i]])) as Record<keyof typeof T, string>

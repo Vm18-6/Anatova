@@ -156,6 +156,7 @@ def generate(body: GenerateIn, user: User = Depends(dep), db: Session = Depends(
     src = bundle.render() if bundle.sources else "(no sources found; use only universally established core knowledge)"
     data, res = llm.complete_json("research", [ChatMessage("user", f"Topic: {body.topic}\nCreate {body.count} flashcards.\n\nSources:\n{src}\n\nReturn JSON: {{\"cards\": [{{\"front\": str, \"back\": str}}]}}")], system=system, temperature=0.4, max_tokens=2500)
     if not isinstance(data, dict) or not data.get("cards"):
+        ent.release_quota(db, user, "ai_generate", 1)  # nothing was produced: the attempt does not count
         raise HTTPException(503, "The AI model could not generate cards right now. Please try again or create cards manually.")
     created = []
     if body.subject_id and not db.get(Subject, body.subject_id):

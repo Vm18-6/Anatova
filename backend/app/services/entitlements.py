@@ -171,6 +171,14 @@ def consume_quota(db: Session, user: User, kind: str, amount: int = 1) -> None:
     raise denied
 
 
+def release_quota(db: Session, user: User, kind: str, amount: int = 1) -> None:
+    """Give back quota that bought nothing (the model failed and no answer was produced): a learner must not lose a day's allowance to an outage."""
+    if user.role == "admin" or amount <= 0:
+        return
+    db.execute(update(UsageCounter).where(UsageCounter.user_id == user.id, UsageCounter.day == usage_day(), UsageCounter.kind == kind, UsageCounter.count >= amount).values(count=UsageCounter.count - amount))
+    db.commit()
+
+
 def entitlement_summary(db: Session, user: User) -> dict:
     plan = user_plan(db, user)
     feats = user_features(db, user)

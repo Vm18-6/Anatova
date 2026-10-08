@@ -156,8 +156,7 @@ function List() {
   return (
     <>
       <PageHeader title={t('lesson.title')} sub={t('lesson.sub')} />
-      <Alert tone="warn">{t('lesson.notice')}</Alert>
-      <ContentNote />
+      {!!data?.items.length && <><Alert tone="warn">{t('lesson.notice')}</Alert><ContentNote /></>}
       {error && <Alert tone="error">{error}</Alert>}
       {!data?.items.length ? <Empty /> : (
         <div className="grid g2 mt">

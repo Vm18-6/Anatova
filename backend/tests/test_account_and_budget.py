@@ -217,3 +217,32 @@ def test_the_trial_keeps_the_daily_quotas_of_its_plan(client, monkeypatch, fake_
     h = {"Authorization": "Bearer " + r.json()["access_token"]}
     assert client.post("/api/chat", headers=h, json={"message": "What is sepsis?"}).status_code == 200
     assert client.post("/api/chat", headers=h, json={"message": "What is asthma?"}).status_code == 429
+
+
+# ------------------------------------------------------------------ an outage must not eat the learner's daily allowance
+
+
+def test_a_failed_generation_gives_the_quota_back(client, premium, fake_llm, monkeypatch):
+    from app.services import entitlements as ent_svc
+
+    monkeypatch.setitem(ent_svc.QUOTAS["PREMIUM"], "ai_generate", 2)
+    h = premium["headers"]
+    fake_llm.fail = True
+    for _ in range(3):  # three failures in a row: none of them may count
+        assert client.post("/api/flashcards/generate", headers=h, json={"topic": "anaphylaxis", "count": 3}).status_code == 503
+    assert client.post("/api/mcq/generate", headers=h, json={"topic": "sepsis", "count": 2}).json()["error"]
+    quota = client.get("/api/auth/me", headers=h).json()["entitlements"]["quotas"]["ai_generate"]
+    assert quota["used"] == 0 and quota["limit"] == 2
+    fake_llm.fail = False
+    llm.registry.reset()  # the outage opened the circuit breaker
+    assert client.post("/api/flashcards/generate", headers=h, json={"topic": "anaphylaxis", "count": 2}).status_code == 201
+    assert client.get("/api/auth/me", headers=h).json()["entitlements"]["quotas"]["ai_generate"]["used"] == 1  # a successful one is spent
+
+
+def test_releasing_quota_never_goes_below_zero(client, premium, db):
+    from app.db.models import User
+    from app.services import entitlements as ent_svc
+
+    u = db.get(User, premium["id"])
+    ent_svc.release_quota(db, u, "ai_generate", 5)
+    assert ent_svc.usage_today(db, u.id, "ai_generate") == 0

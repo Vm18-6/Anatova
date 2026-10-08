@@ -40,28 +40,43 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | PUT | `/admin/exams/{eid}` | admin | Update Exam |
 | POST | `/admin/exams/{eid}/questions` | admin | Assign Questions |
 | GET | `/admin/feedback` | admin | Admin Feedback |
+| DELETE | `/admin/feedback/{fid}` | admin | Delete Feedback |
+| PATCH | `/admin/feedback/{fid}` | admin | Update Feedback |
 | POST | `/admin/knowledge/reindex` | admin | Reindex |
 | GET | `/admin/osce` | admin | Admin Osce |
 | POST | `/admin/osce` | admin | Create Station |
+| POST | `/admin/osce/generate` | admin | Generate Station |
 | DELETE | `/admin/osce/{sid}` | admin | Delete Station |
+| GET | `/admin/osce/{sid}` | admin | Admin Station |
 | PUT | `/admin/osce/{sid}` | admin | Update Station |
+| POST | `/admin/osce/{sid}/status` | admin | Station Status |
 | GET | `/admin/questions` | admin | Admin Questions |
 | POST | `/admin/questions` | admin | Create Question |
+| POST | `/admin/questions/generate` | admin | Admin Generate Questions |
+| POST | `/admin/questions/import` | admin | Import Questions |
+| GET | `/admin/questions/import/template` | admin | Question Import Template |
 | DELETE | `/admin/questions/{qid}` | admin | Delete Question |
 | PUT | `/admin/questions/{qid}` | admin | Update Question |
 | POST | `/admin/questions/{qid}/status` | admin | Set Question Status |
 | POST | `/admin/questions/{qid}/validate` | admin | Revalidate Question |
+| GET | `/admin/roadmap` | admin | Admin Roadmap |
+| POST | `/admin/roadmap` | admin | Add Roadmap |
+| DELETE | `/admin/roadmap/{rid}` | admin | Delete Roadmap |
+| PATCH | `/admin/roadmap/{rid}` | admin | Edit Roadmap |
 | GET | `/admin/sources` | admin | Admin Sources |
 | POST | `/admin/sources` | admin | Create Source |
 | POST | `/admin/sources/import-url` | admin | Import Source Url |
 | DELETE | `/admin/sources/{sid}` | admin | Delete Source |
 | PUT | `/admin/sources/{sid}` | admin | Update Source |
+| GET | `/admin/subjects` | admin | Admin Subjects |
 | POST | `/admin/subjects` | admin | Create Subject |
 | DELETE | `/admin/subjects/{sid}` | admin | Delete Subject |
 | PUT | `/admin/subjects/{sid}` | admin | Update Subject |
 | POST | `/admin/subjects/{sid}/topics` | admin | Create Topic |
 | DELETE | `/admin/topics/{tid}` | admin | Delete Topic |
+| PUT | `/admin/topics/{tid}` | admin | Update Topic |
 | GET | `/admin/users` | admin | List Users |
+| DELETE | `/admin/users/{uid}` | admin | Delete User |
 | GET | `/admin/users/{uid}` | admin | Get User |
 | PATCH | `/admin/users/{uid}` | admin | Patch User |
 | POST | `/admin/users/{uid}/entitlements` | admin | Grant Entitlement |
@@ -74,11 +89,19 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | Method | Path | Access | Summary |
 |---|---|---|---|
 | POST | `/auth/change-password` | signed-in | Change Password |
+| GET | `/auth/config` | signed-in | Public Config |
+| POST | `/auth/delete-account` | signed-in | Delete My Account |
+| DELETE | `/auth/google` | signed-in | Google Unlink |
+| POST | `/auth/google` | signed-in | Google Sign In |
+| POST | `/auth/google/link` | signed-in | Google Link |
 | POST | `/auth/login` | public | Login |
 | POST | `/auth/logout` | public | Logout |
+| POST | `/auth/logout-all` | signed-in | Logout All |
 | GET | `/auth/me` | signed-in | Me |
 | POST | `/auth/refresh` | public | Refresh |
 | POST | `/auth/register` | public | Register |
+| POST | `/auth/resend-verification` | signed-in | Resend Verification |
+| POST | `/auth/verify-email` | signed-in | Verify Email |
 
 ## billing
 
@@ -114,6 +137,7 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | GET | `/bookmarks` | signed-in | List Bookmarks |
 | POST | `/bookmarks` | signed-in | Add Bookmark |
 | POST | `/chat` | signed-in | Chat |
+| GET | `/chat/modes` | signed-in | Chat Modes |
 | POST | `/chat/regenerate/stream` | signed-in | Regenerate Stream |
 | POST | `/chat/stream` | signed-in | Chat Stream |
 | GET | `/conversations` | signed-in | List Conversations |
@@ -131,6 +155,13 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | POST | `/drugs/import` | signed-in; `sources` | Import From Label |
 | GET | `/drugs/{drug_id}` | signed-in; `sources` | Get Drug |
 
+## feedback
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| POST | `/feedback` | signed-in | Send Feedback |
+| GET | `/feedback/mine` | signed-in | My Feedback |
+
 ## flashcards
 
 | Method | Path | Access | Summary |
@@ -144,6 +175,14 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | PUT | `/flashcards/{cid}` | signed-in; `flashcards` | Edit Card |
 | POST | `/flashcards/{cid}/bookmark` | signed-in; `flashcards` | Toggle Bookmark |
 | POST | `/flashcards/{cid}/review` | signed-in; `flashcards` | Review |
+
+## lessons
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/lessons` | signed-in | List Lessons |
+| GET | `/lessons/{slug}` | signed-in | Get Lesson |
+| POST | `/lessons/{slug}/check` | signed-in | Check Answer |
 
 ## mcq
 
@@ -211,6 +250,12 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | GET | `/research/{run_id}` | signed-in; `research` | Get Run |
 | POST | `/search` | signed-in; `search` | Medical Search |
 | POST | `/search/stream` | signed-in; `search` | Medical Search Stream |
+
+## roadmap
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/roadmap` | signed-in | Roadmap |
 
 ## sources
 

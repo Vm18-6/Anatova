@@ -69,7 +69,7 @@ Paid plans are **manual**: a student clicks Subscribe, contacts the admin on Tel
 ## Testing
 
 ```powershell
-.\scripts\test.ps1              # backend hermetic (no network; 594 tests) + frontend unit tests (35) + type-check/build
+.\scripts\test.ps1              # backend hermetic (no network; 961 tests) + frontend unit tests (128) + type-check/build
 .\scripts\test.ps1 -Live        # + real-API tests (provider keys in .env; PubMed, Europe PMC)
 .\scripts\test.ps1 -E2E         # + Playwright browser tests against the running stack
 .\scripts\test.ps1 -Eval        # + AI evaluation harness (writes backend\eval\reports)
@@ -80,7 +80,7 @@ For e2e, start the stack with a higher auth rate limit (20 auth calls/min/IP by 
 ## Documentation
 
 * [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) - components, RAG and research pipeline, provider router, security model, data model
-* [docs/API.md](docs/API.md) - all 152 endpoints (generated)
+* [docs/API.md](docs/API.md) - all 182 endpoints (generated)
 * [docs/TESTING.md](docs/TESTING.md) - test layers, evaluation methodology and measured results
 * [docs/OPERATIONS.md](docs/OPERATIONS.md) - configuration reference, production notes, backup, troubleshooting
 * [docs/DEPLOYMENT_RENDER.md](docs/DEPLOYMENT_RENDER.md) - the live deployment: Render free web service + Neon Free + GitHub (`render.yaml`), env vars, migrations on start-up

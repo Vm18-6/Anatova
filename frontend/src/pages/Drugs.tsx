@@ -4,7 +4,7 @@ import type { Source } from '../api/types'
 import { SourceCard } from '../components/Sources'
 import { Alert, Badge, Empty, ContentNote, Loading, PageHeader, useAsync, useToast } from '../components/ui'
 import type { Key } from '../i18n/dictionary'
-import { useT, useTr } from '../state/app'
+import { useT, useTr, useUi } from '../state/app'
 
 interface DrugRow { id: string; generic_name: string; brand_names: string[]; drug_class: string; has_dosing: boolean; status: string }
 interface Drug extends DrugRow {
@@ -16,6 +16,7 @@ const Section = ({ title, items }: { title: string; items: string[] }) => items.
 
 export default function Drugs() {
   const t = useT()
+  const { lang } = useUi()
   const tr = useTr()
   const toast = useToast()
   const [q, setQ] = useState('')
@@ -43,7 +44,7 @@ export default function Drugs() {
           <form className="row" style={{ flexWrap: 'nowrap' }} onSubmit={submit}><input className="input" dir="auto" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t('drugs.search')} /><button className="btn primary">{t('common.search')}</button></form>
           {list.loading && !list.data ? <Loading /> : !list.data?.items.length ? (
             <div className="col"><Empty />{q.trim().length >= 3 && <button className="btn" onClick={() => void doImport()} disabled={importing}>{importing ? t('common.loading') : t('drugs.import')}</button>}</div>
-          ) : <div className="col" style={{ gap: '.2rem' }}>{list.data.items.map((x) => <button key={x.id} className={`nav-link ${sel === x.id ? 'active' : ''}`} style={{ border: 0, background: sel === x.id ? undefined : 'transparent', cursor: 'pointer', textAlign: 'start' }} onClick={() => setSel(x.id)}><span className="grow"><strong style={{ textTransform: 'capitalize' }}>{tr(x.generic_name)}</strong><div className="tiny muted">{tr(x.drug_class)}</div></span>{x.status === 'imported' && <Badge tone="blue">FDA</Badge>}</button>)}</div>}
+          ) : <div className="col" style={{ gap: '.2rem' }}>{list.data.items.map((x) => <button key={x.id} className={`nav-link ${sel === x.id ? 'active' : ''}`} style={{ border: 0, background: sel === x.id ? undefined : 'transparent', cursor: 'pointer', textAlign: 'start' }} onClick={() => setSel(x.id)}><span className="grow"><strong style={{ textTransform: lang === 'en' ? 'capitalize' : undefined }}>{tr(x.generic_name)}</strong><div className="tiny muted">{tr(x.drug_class)}</div></span>{x.status === 'imported' && <Badge tone="blue">FDA</Badge>}</button>)}</div>}
           {list.data && list.data.items.length > 0 && q.trim().length >= 3 && <button className="btn sm" onClick={() => void doImport()} disabled={importing}>{t('drugs.import')}</button>}
         </div>
         <div>
@@ -53,7 +54,7 @@ export default function Drugs() {
           {d && (
             <div className="card">
               <ContentNote />
-              <div className="row between"><h2 style={{ margin: 0, textTransform: 'capitalize' }}>{tr(d.generic_name)}</h2><Badge tone={d.status === 'approved' ? 'ok' : 'blue'}>{d.status === 'approved' ? t('drug.curated') : t('drug.fdaLabel')}</Badge></div>
+              <div className="row between"><h2 style={{ margin: 0, textTransform: lang === 'en' ? 'capitalize' : undefined }}>{tr(d.generic_name)}</h2><Badge tone={d.status === 'approved' ? 'ok' : 'blue'}>{d.status === 'approved' ? t('drug.curated') : t('drug.fdaLabel')}</Badge></div>
               <div className="row mt-s">{d.brand_names.map((b) => <Badge key={b}>{b}</Badge>)}{d.drug_class && <Badge tone="brand">{tr(d.drug_class)}</Badge>}</div>
               {d.mechanism && <><h4 className="mt">{t('drug.mechanism')}</h4><p dir="auto" style={{ margin: 0 }}>{d.mechanism.slice(0, 900)}</p></>}
               <Section title={t('drug.indications')} items={d.indications} />

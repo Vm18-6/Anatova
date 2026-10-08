@@ -54,7 +54,7 @@ export default function Dashboard() {
         <div className="grid g4 mb">
           <div className="card stat"><span className="v">{a.totals.questions}</span><span className="l">{t('dash.questions')}</span></div>
           <div className="card stat"><span className="v">{pct(a.totals.accuracy)}</span><span className="l">{t('dash.accuracy')}</span></div>
-          <div className="card stat"><span className="v">{Math.round(a.totals.minutes / 60 * 10) / 10}h</span><span className="l">{t('dash.studytime')}</span></div>
+          <div className="card stat"><span className="v">{t('common.hours', { n: Math.round(a.totals.minutes / 60 * 10) / 10 })}</span><span className="l">{t('dash.studytime')}</span></div>
           <div className="card stat"><span className="v">{a.totals.streak_days}</span><span className="l">{t('dash.streak')}</span></div>
         </div>
       )}
