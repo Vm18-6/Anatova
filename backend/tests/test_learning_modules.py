@@ -221,6 +221,52 @@ def test_a_misbehaving_model_cannot_make_the_patient_reveal_facts(client, premiu
     assert r["reply"] == st.patient_state["default_reply"]
 
 
+def test_the_patient_answers_a_greeting_in_character_and_reveals_nothing(client, premium, db, fake_llm, monkeypatch):
+    st = _station(db, "Chest tightness")
+    h = premium["headers"]
+    aid = client.post(f"/api/osce/stations/{st.id}/start", headers=h).json()["id"]
+    original = fake_llm._respond
+
+    def respond(system, messages, json_mode):
+        if "select which patient facts" in system.lower():
+            return json.dumps({"ids": [], "greeting": True})
+        if "greets you or says a polite phrase" in system.lower():
+            return "مرحباً يا دكتور، أهلاً بك."
+        return original(system, messages, json_mode)
+
+    monkeypatch.setattr(fake_llm, "_respond", respond)
+    r = client.post(f"/api/osce/attempts/{aid}/message", headers=h, json={"text": "مرحبا"}).json()
+    assert r["reply"] == "مرحباً يا دكتور، أهلاً بك." and r["revealed_topics_count"] == 0 and r["reply"] != st.patient_state["default_reply"]
+
+
+def test_a_greeting_reply_that_leaks_a_fact_is_replaced_by_the_plain_greeting(client, premium, db, fake_llm, monkeypatch):
+    st = _station(db, "Chest tightness")
+    h = premium["headers"]
+    aid = client.post(f"/api/osce/stations/{st.id}/start", headers=h).json()["id"]
+    original = fake_llm._respond
+
+    def respond(system, messages, json_mode):
+        if "select which patient facts" in system.lower():
+            return json.dumps({"ids": [], "greeting": True})
+        if "greets you or says a polite phrase" in system.lower():
+            return "Hello doctor, my father had a heart attack at sixty and I smoke fifteen cigarettes and take ramipril."
+        return original(system, messages, json_mode)
+
+    monkeypatch.setattr(fake_llm, "_respond", respond)
+    r = client.post(f"/api/osce/attempts/{aid}/message", headers=h, json={"text": "Good morning"}).json()
+    assert r["reply"] == "Hello, doctor." and "ramipril" not in r["reply"]
+
+
+def test_an_english_greeting_is_recognised_even_without_any_model(client, premium, db, fake_llm):
+    fake_llm.fail = True
+    st = _station(db, "Chest tightness")
+    aid = client.post(f"/api/osce/stations/{st.id}/start", headers=premium["headers"]).json()["id"]
+    r = client.post(f"/api/osce/attempts/{aid}/message", headers=premium["headers"], json={"text": "Good morning, I'm Dr Ali."}).json()
+    assert r["reply"] == "Hello, doctor." and r["engine"] == "rule-based"
+    r2 = client.post(f"/api/osce/attempts/{aid}/message", headers=premium["headers"], json={"text": "Do you keep any pets at home?"}).json()
+    assert r2["reply"] == st.patient_state["default_reply"]  # anything that is not a greeting still gets the default
+
+
 def test_examiner_stations_are_deterministic(client, premium, db, fake_llm):
     st = _station(db, "Abdominal examination")
     h = premium["headers"]
