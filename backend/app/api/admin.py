@@ -20,7 +20,7 @@ from app.core.deps import audit, require_admin
 from app.core.security import utcnow
 from app.db.models import (
     AuditLog, CaseAttempt, ClinicalCase, Citation, Conversation, Document, Drug, Entitlement, Exam, Feedback, ManualSubscriptionRequest, Message,
-    MedicalSource, OSCEAttempt, OSCEStation, Profile, Question, QuestionAttempt, QuestionExam, RefreshToken, SearchHistory, Subject, Subscription, Topic, User,
+    MedicalSource, OSCEAttempt, OSCEStation, Profile, RoadmapItem, UserFeedback, Question, QuestionAttempt, QuestionExam, RefreshToken, SearchHistory, Subject, Subscription, Topic, User,
 )
 from app.db.session import get_db
 from app.rag import ingest as rag_ingest
@@ -155,6 +155,112 @@ def grant_entitlement(uid: str, body: EntitlementIn, request: Request, admin: Us
 def remove_entitlement(uid: str, feature: str, db: Session = Depends(get_db)):
     db.execute(delete(Entitlement).where(Entitlement.user_id == uid, Entitlement.feature == feature))
     db.commit()
+
+
+# =========================================================================================== feedback and roadmap
+
+
+class FeedbackPatch(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    status: str | None = Field(default=None, pattern="^(new|in_progress|fixed|declined)$")
+    admin_reply: str | None = Field(default=None, max_length=2000)
+
+
+class RoadmapIn(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    title: str = Field(min_length=3, max_length=200)
+    description: str = Field(default="", max_length=1000)
+    status: str = Field(default="planned", pattern="^(planned|in_progress|done)$")
+    kind: str = Field(default="improvement", pattern="^(improvement|fix|feature)$")
+
+
+class RoadmapPatch(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    title: str | None = Field(default=None, min_length=3, max_length=200)
+    description: str | None = Field(default=None, max_length=1000)
+    status: str | None = Field(default=None, pattern="^(planned|in_progress|done)$")
+    kind: str | None = Field(default=None, pattern="^(improvement|fix|feature)$")
+
+
+@router.get("/feedback")
+def list_feedback(status: str | None = None, kind: str | None = None, limit: int = Query(50, le=200), offset: int = 0, db: Session = Depends(get_db)):
+    stmt = select(UserFeedback, User.email).join(User, User.id == UserFeedback.user_id)
+    if status:
+        stmt = stmt.where(UserFeedback.status == status)
+    if kind:
+        stmt = stmt.where(UserFeedback.kind == kind)
+    total = db.scalar(select(func.count()).select_from(stmt.subquery()))
+    rows = db.execute(stmt.order_by(UserFeedback.created_at.desc()).limit(limit).offset(offset)).all()
+    counts = dict(db.execute(select(UserFeedback.status, func.count()).group_by(UserFeedback.status)).all())
+    return {"total": total, "counts": counts, "items": [
+        {"id": f.id, "email": email, "kind": f.kind, "message": f.message, "page": f.page, "status": f.status, "admin_reply": f.admin_reply, "created_at": f.created_at, "replied_at": f.replied_at}
+        for f, email in rows
+    ]}
+
+
+@router.patch("/feedback/{fid}")
+def update_feedback(fid: str, body: FeedbackPatch, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    f = db.get(UserFeedback, fid)
+    if not f:
+        raise HTTPException(404, "Message not found")
+    changes = body.model_dump(exclude_unset=True)
+    if changes.get("status"):
+        f.status = changes["status"]
+    if changes.get("admin_reply") is not None and changes["admin_reply"].strip() != f.admin_reply:
+        f.admin_reply = changes["admin_reply"].strip()
+        f.replied_at = utcnow() if f.admin_reply else None
+    db.commit()
+    audit(db, request, admin.id, "admin.feedback_update", "feedback", fid, status=f.status, replied=bool(f.admin_reply))
+    return {"id": f.id, "status": f.status, "admin_reply": f.admin_reply, "replied_at": f.replied_at}
+
+
+@router.delete("/feedback/{fid}", status_code=204)
+def delete_feedback(fid: str, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    f = db.get(UserFeedback, fid)
+    if f:
+        db.delete(f)
+        db.commit()
+        audit(db, request, admin.id, "admin.feedback_delete", "feedback", fid)
+
+
+@router.get("/roadmap")
+def admin_roadmap(db: Session = Depends(get_db)):
+    rows = db.scalars(select(RoadmapItem).order_by(RoadmapItem.sort_order, RoadmapItem.created_at.desc())).all()
+    return {"items": [{"id": r.id, "title": r.title, "description": r.description, "status": r.status, "kind": r.kind, "done_at": r.done_at} for r in rows]}
+
+
+@router.post("/roadmap", status_code=201)
+def add_roadmap(body: RoadmapIn, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    top = db.scalar(select(func.max(RoadmapItem.sort_order))) or 0
+    r = RoadmapItem(title=body.title.strip(), description=body.description.strip(), status=body.status, kind=body.kind, sort_order=top + 1, done_at=utcnow() if body.status == "done" else None)
+    db.add(r)
+    db.commit()
+    audit(db, request, admin.id, "admin.roadmap_add", "roadmap", r.id)
+    return {"id": r.id}
+
+
+@router.patch("/roadmap/{rid}")
+def edit_roadmap(rid: str, body: RoadmapPatch, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    r = db.get(RoadmapItem, rid)
+    if not r:
+        raise HTTPException(404, "Item not found")
+    for k, v in body.model_dump(exclude_unset=True).items():
+        if v is not None:
+            setattr(r, k, v.strip() if isinstance(v, str) else v)
+    if body.status:
+        r.done_at = (r.done_at or utcnow()) if r.status == "done" else None
+    db.commit()
+    audit(db, request, admin.id, "admin.roadmap_edit", "roadmap", rid)
+    return {"id": r.id, "status": r.status}
+
+
+@router.delete("/roadmap/{rid}", status_code=204)
+def delete_roadmap(rid: str, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    r = db.get(RoadmapItem, rid)
+    if r:
+        db.delete(r)
+        db.commit()
+        audit(db, request, admin.id, "admin.roadmap_delete", "roadmap", rid)
 
 
 @router.delete("/users/{uid}")

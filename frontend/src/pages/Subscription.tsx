@@ -90,7 +90,8 @@ export default function Subscription() {
         <div className="card mt" aria-label={t('a11y.billing')}>
           <div className="row"><h3 style={{ margin: 0 }}>{b.plan}</h3><Badge tone={statusTone}>{statusText}</Badge></div>
           {b.expires_at && <p className="muted mt-s" style={{ margin: 0 }}><Icon name="calendar" size={14} /> {t(b.status === 'active' ? 'sub.activeUntil' : 'sub.endedOn', { date: fmtDate(b.expires_at) })}</p>}
-          {b.status === 'active' && b.expires_at && <p className="tiny muted" style={{ margin: '.4rem 0 0' }}>{t('sub.renewManual')}</p>}
+          {b.source === 'trial' && <p className="small" style={{ margin: '.4rem 0 0' }}>{t('sub.trialNote')}</p>}
+          {b.status === 'active' && b.expires_at && b.source !== 'trial' && <p className="tiny muted" style={{ margin: '.4rem 0 0' }}>{t('sub.renewManual')}</p>}
         </div>
       )}
 

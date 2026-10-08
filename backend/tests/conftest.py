@@ -25,6 +25,7 @@ os.environ.update(
     ADMIN_PASSWORD="",
     PAYMENTS_MODE="simulated",
     ALLOW_REGISTRATION="true",
+    NEW_USER_TRIAL_DAYS="0",  # tests start on FREE unless they ask for the open-beta trial
 )
 if not LIVE:
     for k in ("XAI_API_KEY", "GROQ_API_KEY", "GEMINI_API_KEY", "OPENAI_API_KEY", "ANTHROPIC_API_KEY", "TAVILY_API_KEY", "BRAVE_API_KEY", "NCBI_API_KEY"):

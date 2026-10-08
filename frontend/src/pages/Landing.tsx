@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { BetaBanner } from '../components/BetaBanner'
 import { LegalLinks } from '../components/LegalLinks'
 import { Icon, LangSwitch, ThemeSwitch, type IconName } from '../components/ui'
 import { useAuth, useT } from '../state/app'
@@ -23,6 +24,7 @@ export default function Landing() {
       <header className="hero">
         <h1>{t('landing.hero')}</h1>
         <p>{t('landing.sub')}</p>
+        {!user && <div style={{ maxWidth: 560, margin: '1rem auto 0' }}><BetaBanner /></div>}
         <div className="row" style={{ justifyContent: 'center', marginTop: '1.5rem' }}>
           <Link className="btn primary" style={{ padding: '.8rem 1.6rem', fontSize: '1.05rem' }} to={user ? '/dashboard' : '/register'}>{user ? t('landing.open') : t('landing.cta')}</Link>
         </div>

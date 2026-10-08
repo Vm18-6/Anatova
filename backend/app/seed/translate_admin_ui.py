@@ -19,7 +19,7 @@ from app.ai import router as llm
 from app.ai.providers import ChatMessage
 
 ROOT = Path(__file__).resolve().parents[3]
-PAGES = [ROOT / "frontend/src/pages/Admin.tsx", ROOT / "frontend/src/pages/AdminContent.tsx"]
+PAGES = [ROOT / "frontend/src/pages/Admin.tsx", ROOT / "frontend/src/pages/AdminContent.tsx", ROOT / "frontend/src/pages/AdminFeedback.tsx"]
 JSON_PATH = Path(__file__).resolve().parent / "admin_ui_translations.json"
 TS_PATH = ROOT / "frontend/src/i18n/adminTable.ts"
 LANGS = {"ar": "Arabic (Modern Standard Arabic)", "ru": "Russian", "de": "German"}
@@ -33,6 +33,7 @@ ENUMS = [
     "users", "active (7d)", "new (7d)", "thumbs up", "thumbs down",
     "assistant messages", "source verified messages", "question attempts", "question accuracy", "research runs", "case attempts", "osce attempts", "citations",
     "questions by status", "cases", "osce stations", "sources", "documents", "drugs", "active", "expired", "canceled", "trialing", "past due", "ready", "processing", "failed",
+    "complaint", "bug", "suggestion", "praise", "new", "in_progress", "fixed", "declined", "planned", "done", "improvement", "fix", "feature",
     "private", "public", "global", "trusted", "untrusted", "observational", "case_report", "review", "meta_analysis", "clinical_trial", "stripe", "telegram", "whatsapp", "yes", "no",
 ]
 

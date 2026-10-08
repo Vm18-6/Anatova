@@ -87,6 +87,7 @@ For e2e, start the stack with a higher auth rate limit (20 auth calls/min/IP by 
 * [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) - the Google Cloud Run alternative (not deployed), costs, what is and is not verified
 * [docs/ACCOUNTS.md](docs/ACCOUNTS.md) - Google sign-in, e-mail confirmation, profiles, account deletion
 * [docs/I18N.md](docs/I18N.md) - the four languages: interface, study material, answers, admin console
+* [docs/FEEDBACK.md](docs/FEEDBACK.md) - the open-beta trial for new accounts, the feedback box and the public roadmap
 * [docs/LESSONS.md](docs/LESSONS.md) - interactive lessons: every statement tied to a verbatim sentence of an official source, how it is verified, how to add one
 * [docs/LEGAL.md](docs/LEGAL.md) - what the privacy policy and terms say, which data goes to whom, and what a lawyer must still review
 * [docs/PAYMENTS.md](docs/PAYMENTS.md) - manual subscriptions: flow, admin review, security, configuration

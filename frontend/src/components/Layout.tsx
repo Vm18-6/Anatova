@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
 import { useAuth, useT, useUi } from '../state/app'
 import type { Key } from '../i18n/dictionary'
@@ -16,7 +16,7 @@ const GROUPS: { label: Key; items: Item[] }[] = [
     { to: '/subjects', key: 'nav.subjects', icon: 'book' }, { to: '/mcq', key: 'nav.mcq', icon: 'check', feature: 'question_bank' }, { to: '/exams', key: 'nav.exams', icon: 'clipboard', feature: 'exams' },
     { to: '/cases', key: 'nav.cases', icon: 'heart', feature: 'cases' }, { to: '/osce', key: 'nav.osce', icon: 'stetho', feature: 'osce' }, { to: '/flashcards', key: 'nav.flashcards', icon: 'cards', feature: 'flashcards' } ] },
   { label: 'nav.plan_group', items: [ { to: '/plan', key: 'nav.plan', icon: 'calendar', feature: 'study_plan' }, { to: '/progress', key: 'nav.progress', icon: 'chart', feature: 'progress' } ] },
-  { label: 'nav.account', items: [ { to: '/profile', key: 'nav.profile', icon: 'user' }, { to: '/settings', key: 'nav.settings', icon: 'cog' }, { to: '/subscription', key: 'nav.subscription', icon: 'card' } ] },
+  { label: 'nav.account', items: [ { to: '/profile', key: 'nav.profile', icon: 'user' }, { to: '/settings', key: 'nav.settings', icon: 'cog' }, { to: '/subscription', key: 'nav.subscription', icon: 'card' }, { to: '/feedback', key: 'nav.feedback', icon: 'chat' } ] },
 ]
 
 export default function Layout() {
@@ -27,6 +27,7 @@ export default function Layout() {
   const nav = useNavigate()
   const loc = useLocation()
   const close = () => setOpen(false)
+  useEffect(() => { if (loc.pathname !== '/feedback') { try { sessionStorage.setItem('anatova-last-page', loc.pathname) } catch { /* private window: the report simply has no page */ } } }, [loc.pathname])
   const groups = user?.role === 'admin' ? [...GROUPS, { label: 'nav.admin' as Key, items: [{ to: '/admin', key: 'nav.admin' as Key, icon: 'shield' as IconName }] }] : GROUPS
   return (
     <div className="app">

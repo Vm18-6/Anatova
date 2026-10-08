@@ -12,7 +12,7 @@ from fastapi.staticfiles import StaticFiles
 from sqlalchemy import select
 from starlette.middleware.base import BaseHTTPMiddleware
 
-from app.api import admin, auth, billing, cases, chat, drugs, flashcards, lessons, mcq, ops, osce, profile, provenance, research, sources, studyplan
+from app.api import admin, auth, billing, cases, chat, drugs, feedback, flashcards, lessons, mcq, ops, osce, profile, provenance, research, sources, studyplan
 from app.core.config import ROOT_DIR, settings
 from app.core.observability import BodySizeLimitMiddleware, RequestContextMiddleware, configure_logging
 from app.core.ratelimit import RateLimitMiddleware
@@ -48,6 +48,16 @@ def build_csp(google: bool) -> str:
 
 
 CSP = build_csp(bool(settings.GOOGLE_CLIENT_ID))
+
+
+def ensure_roadmap() -> None:
+    try:
+        from app.services import roadmap
+
+        with dbsession.SessionLocal() as db:
+            roadmap.ensure_defaults(db)
+    except Exception as e:  # noqa: BLE001 - a missing table (migration not applied yet) must not stop the service
+        logger.warning("roadmap not seeded: %s", e)
 
 
 def ensure_admin() -> None:
@@ -105,6 +115,7 @@ async def lifespan(app: FastAPI):
 
         upgrade_to_head()  # a failing migration stops the start-up: better a visible error than a half-migrated schema
     ensure_admin()
+    ensure_roadmap()
     if not settings.is_test:
         threading.Thread(target=_background_reindex, daemon=True).start()
         threading.Thread(target=_background_translations, daemon=True).start()
@@ -148,7 +159,7 @@ def create_app() -> FastAPI:
         app.add_middleware(TrustedHostMiddleware, allowed_hosts=[h.strip() for h in settings.ALLOWED_HOSTS.split(",") if h.strip()])
     app.add_middleware(BodySizeLimitMiddleware)
     app.add_middleware(RequestContextMiddleware)  # outermost: every request gets an id, an access-log line and metrics
-    for r in (ops.router, auth.router, profile.router, chat.router, research.router, sources.router, provenance.router, billing.router, mcq.router, cases.router, osce.router, flashcards.router, studyplan.router, drugs.router, lessons.router, admin.router):
+    for r in (ops.router, auth.router, profile.router, chat.router, research.router, sources.router, provenance.router, billing.router, mcq.router, cases.router, osce.router, flashcards.router, studyplan.router, drugs.router, lessons.router, feedback.router, feedback.roadmap_router, admin.router):
         app.include_router(r, prefix=settings.API_PREFIX)
 
     @app.exception_handler(Exception)

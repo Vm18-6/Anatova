@@ -15,6 +15,7 @@ The texts are in `frontend/src/i18n/legal.ts` (English, Arabic, Russian, German)
 | Account deletion removes everything; the audit log is anonymised | `services/account.py`, `docs/ACCOUNTS.md` |
 | The security log keeps IP and browser for sign-in and account events | `core/deps.audit`, `AuditLog` |
 | Lesson illustrations load from Wikimedia Commons (their servers see the IP) | `Lessons.tsx` figures, `build_csp` img-src, privacy text section 4 |
+| Feedback messages are stored with the account, read by the administrator (and e-mailed to SUPPORT_EMAIL when set) and deleted with the account | `api/feedback.py`, `user_feedback` (ON DELETE CASCADE), privacy text section 2 |
 | Not for children under 16, educational use only, no patient data | terms 1-2, `PatientDataNotice` in the tutor, cases and OSCE |
 
 If you add an analytics tool, a new AI or mail provider, file storage or advertising, update the texts first.

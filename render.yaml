@@ -26,6 +26,8 @@ services:
       - { key: EMBEDDING_PROVIDER, value: local }
       - { key: AI_PROVIDER, value: groq }                     # what learners type is sent to Groq only (docs/LEGAL.md); no other provider sees it
       - { key: AI_FALLBACK_ORDER, value: groq }
+      - { key: NEW_USER_TRIAL_PLAN, value: PREMIUM }          # open beta: every new account starts with this plan ...
+      - { key: NEW_USER_TRIAL_DAYS, value: "30" }             # ... for this many days (0 = new accounts start on FREE)
       - { key: GLOBAL_DAILY_LLM_CALLS, value: "1500" }        # platform-wide AI calls per UTC day; past it answers become source summaries. Match it to your Groq limits
       - { key: SEARCH_PROVIDER, value: pubmed }
       - { key: PAYMENTS_MODE, value: disabled }

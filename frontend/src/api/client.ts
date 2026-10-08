@@ -155,7 +155,7 @@ const KNOWN: [string, Key][] = [
   ['Invalid email or password', 'err.invalidLogin'], ['Too many failed attempts', 'err.locked'], ['An account with this email already exists. Sign in', 'err.emailExistsGoogle'],
   ['An account with this email already exists', 'err.emailExists'], ['Registration is disabled', 'err.regDisabled'], ['Current password is incorrect', 'err.wrongCurrent'],
   ['Password must be at least', 'err.pwShort'], ['Password must contain at least three', 'err.pwWeak'], ['Not authenticated', 'err.notAuth'],
-  ['This confirmation link is invalid', 'err.verifyLink'], ['A confirmation e-mail was sent recently', 'err.verifyWait'], ['E-mail is not available', 'err.emailUnavailable'], ['The confirmation e-mail could not be sent', 'err.mailFailed'],
+  ['This confirmation link is invalid', 'err.verifyLink'], ['A confirmation e-mail was sent recently', 'err.verifyWait'], ['E-mail is not available', 'err.emailUnavailable'], ['The confirmation e-mail could not be sent', 'err.mailFailed'], ['You have sent many messages today', 'err.fbLimit'],
   ['Invalid or expired Google', 'err.googleFailed'], ['Google sign-in', 'err.googleFailed'], ['Your Google email', 'err.googleFailed'], ['Unsupported token', 'err.googleFailed'],
   ['Unknown signing key', 'err.googleFailed'], ['Invalid issuer', 'err.googleFailed'], ['Invalid credential', 'err.googleFailed'],
   ['The e-mail address you typed does not match', 'err.deleteEmail'], ['Administrator accounts cannot be deleted', 'err.deleteAdmin'],

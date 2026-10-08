@@ -131,7 +131,7 @@ def register(body: RegisterIn, request: Request, response: Response, background:
     db.add(user)
     db.flush()
     db.add(Profile(user_id=user.id, full_name=body.full_name.strip(), language=body.language, level=body.level))
-    db.add(Subscription(user_id=user.id, plan="FREE", status="active", source="default"))
+    db.add(ent.new_user_subscription(user.id))
     db.commit()
     audit(db, request, user.id, "auth.register", "user", user.id)
     if mailer.configured():  # after the response: a slow or failing mail provider never delays or breaks sign-up
@@ -168,6 +168,7 @@ def public_config():
         "google_client_id": settings.GOOGLE_CLIENT_ID, "registration_enabled": settings.ALLOW_REGISTRATION,
         "email_enabled": mailer.configured(), "email_verification_required": settings.REQUIRE_EMAIL_VERIFICATION and mailer.configured(),
         "support_email": settings.SUPPORT_EMAIL,
+        "trial_days": settings.NEW_USER_TRIAL_DAYS if settings.NEW_USER_TRIAL_PLAN.upper() != "FREE" else 0,
     }
 
 
@@ -233,7 +234,7 @@ def google_sign_in(body: GoogleIn, request: Request, response: Response, db: Ses
         db.add(user)
         db.flush()
         db.add(Profile(user_id=user.id, full_name=ident.name, language=body.language, avatar_url=ident.picture, preferences={"onboarded": False}))
-        db.add(Subscription(user_id=user.id, plan="FREE", status="active", source="default"))
+        db.add(ent.new_user_subscription(user.id))
         db.commit()
         created = True
     elif not user.is_active:

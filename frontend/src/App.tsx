@@ -27,6 +27,7 @@ const StudyPlan = lazy(() => import('./pages/StudyPlan'))
 const Progress = lazy(() => import('./pages/Progress'))
 const Drugs = lazy(() => import('./pages/Drugs'))
 const Lessons = lazy(() => import('./pages/Lessons'))
+const Feedback = lazy(() => import('./pages/Feedback'))
 const Account = lazy(() => import('./pages/Account'))
 const Welcome = lazy(() => import('./pages/Welcome'))
 const Subscription = lazy(() => import('./pages/Subscription'))
@@ -77,6 +78,7 @@ export default function App() {
           <Route path="/flashcards" element={G('flashcards', 'PREMIUM', 'nav.flashcards', <Flashcards />)} />
           <Route path="/plan" element={G('study_plan', 'PREMIUM', 'nav.plan', <StudyPlan />)} />
           <Route path="/progress" element={G('progress', 'PREMIUM', 'nav.progress', <Progress />)} />
+          <Route path="/feedback" element={<Feedback />} />
           <Route path="/lessons" element={<Lessons />} />
           <Route path="/lessons/:slug" element={<Lessons />} />
           <Route path="/drugs" element={G('sources', 'PRO', 'nav.drugs', <Drugs />)} />

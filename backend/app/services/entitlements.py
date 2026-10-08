@@ -2,13 +2,14 @@
 
 from __future__ import annotations
 
-from datetime import date
+from datetime import date, timedelta
 
 from fastapi import HTTPException
 from sqlalchemy import select, update
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
+from app.core.config import settings
 from app.core.security import utcnow
 from app.db.models import Entitlement, Subscription, UsageCounter, User
 
@@ -73,6 +74,15 @@ QUOTAS: dict[str, dict[str, int | None]] = {
     "PRO": {"chat": 60, "research": 10, "ai_generate": 0},
     "PREMIUM": {"chat": 150, "research": 30, "ai_generate": 20},
 }
+
+
+def new_user_subscription(user_id: str) -> Subscription:
+    """The subscription row of a brand-new account: a time-limited trial of every feature during the open beta, otherwise FREE."""
+    plan, days = settings.NEW_USER_TRIAL_PLAN.upper(), settings.NEW_USER_TRIAL_DAYS
+    if days > 0 and plan in PLAN_RANK and plan != "FREE":
+        now = utcnow()
+        return Subscription(user_id=user_id, plan=plan, status="active", source="trial", started_at=now, expires_at=now + timedelta(days=days))
+    return Subscription(user_id=user_id, plan="FREE", status="active", source="default")
 
 
 def user_plan(db: Session, user: User) -> str:

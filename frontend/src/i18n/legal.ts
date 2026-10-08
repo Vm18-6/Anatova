@@ -12,7 +12,7 @@ const privacyEn: LegalDoc = {
     { h: '2. What we store', p: [
       'Account: your email address, your name, and either a password (stored only as a one-way hash) or the identifier of your Google account together with your Google profile picture address.',
       'Profile: the level, specialty, university, country, exam, goals, language, theme and explanation preferences you choose.',
-      'Your learning activity: the questions you ask and the answers you receive, bookmarks, question and exam attempts, case and OSCE attempts, flashcards, study plans, progress, notes you upload, and any message you add to a plan request.',
+      'Your learning activity: the questions you ask and the answers you receive, bookmarks, question and exam attempts, case and OSCE attempts, flashcards, study plans, progress, notes you upload, the messages you send through the feedback page (the administrator reads them and may reply), and any message you add to a plan request.',
       'Technical records: sign-in sessions, daily usage counters, and a security log with your IP address and browser type for sign-in and account events.',
     ] },
     { h: '3. How we use it', p: ['To run the service for you: sign you in, answer your questions, keep your progress, adapt explanations to your preferences, limit abuse and keep the service secure. We do not sell your data, we do not show advertising, and we do not use your questions to train models.'] },
@@ -52,7 +52,7 @@ const privacyAr: LegalDoc = {
     { h: '2. ما الذي نخزّنه', p: [
       'الحساب: بريدك الإلكتروني واسمك، وإمّا كلمة مرور (تُخزَّن فقط على هيئة بصمة لا يمكن عكسها) أو معرّف حسابك في Google مع عنوان صورتك الشخصية فيه.',
       'الملف الشخصي: المستوى والتخصص والجامعة والبلد والامتحان والأهداف واللغة والمظهر وتفضيلات الشرح التي تختارها.',
-      'نشاطك التعليمي: الأسئلة التي تطرحها والإجابات التي تصلك، والإشارات المرجعية، ومحاولات الأسئلة والامتحانات والحالات وOSCE، والبطاقات، وخطط الدراسة، والتقدم، والملاحظات التي ترفعها، وأي رسالة تضيفها إلى طلب خطة.',
+      'نشاطك التعليمي: الأسئلة التي تطرحها والإجابات التي تصلك، والإشارات المرجعية، ومحاولات الأسئلة والامتحانات والحالات وOSCE، والبطاقات، وخطط الدراسة، والتقدم، والملاحظات التي ترفعها، والرسائل التي ترسلها عبر صفحة الشكاوى (يقرؤها المسؤول وقد يردّ عليها)، وأي رسالة تضيفها إلى طلب خطة.',
       'سجلات تقنية: جلسات تسجيل الدخول، وعدّادات الاستخدام اليومية، وسجل أمني يضم عنوان IP ونوع المتصفح لأحداث الدخول والحساب.',
     ] },
     { h: '3. كيف نستخدمها', p: ['لتشغيل الخدمة لك: تسجيل دخولك والإجابة عن أسئلتك وحفظ تقدّمك وتكييف الشرح مع تفضيلاتك والحدّ من إساءة الاستخدام وحماية الخدمة. لا نبيع بياناتك ولا نعرض إعلانات ولا نستخدم أسئلتك لتدريب النماذج.'] },
@@ -92,7 +92,7 @@ const privacyRu: LegalDoc = {
     { h: '2. Что мы храним', p: [
       'Аккаунт: адрес электронной почты, имя и либо пароль (хранится только в виде необратимого хеша), либо идентификатор вашего аккаунта Google и адрес вашего фото профиля Google.',
       'Профиль: уровень, специальность, университет, страна, экзамен, цели, язык, тема и предпочтения объяснений, которые вы выбираете.',
-      'Ваша учебная активность: заданные вопросы и полученные ответы, закладки, попытки решения вопросов и экзаменов, случаев и OSCE, карточки, планы занятий, прогресс, загруженные заметки и сообщение, которое вы добавили к заявке на тариф.',
+      'Ваша учебная активность: заданные вопросы и полученные ответы, закладки, попытки решения вопросов и экзаменов, случаев и OSCE, карточки, планы занятий, прогресс, загруженные заметки, сообщения, которые вы отправляете через страницу отзывов (их читает администратор и может ответить), и сообщение, которое вы добавили к заявке на тариф.',
       'Технические записи: сеансы входа, ежедневные счётчики использования и журнал безопасности с IP-адресом и типом браузера для событий входа и аккаунта.',
     ] },
     { h: '3. Как мы это используем', p: ['Чтобы сервис работал для вас: выполнять вход, отвечать на вопросы, сохранять прогресс, подстраивать объяснения под ваши предпочтения, ограничивать злоупотребления и защищать сервис. Мы не продаём ваши данные, не показываем рекламу и не обучаем модели на ваших вопросах.'] },
@@ -132,7 +132,7 @@ const privacyDe: LegalDoc = {
     { h: '2. Was wir speichern', p: [
       'Konto: Ihre E-Mail-Adresse, Ihr Name und entweder ein Passwort (nur als nicht umkehrbarer Hash gespeichert) oder die Kennung Ihres Google-Kontos samt Adresse Ihres Google-Profilbilds.',
       'Profil: Niveau, Fachgebiet, Universität, Land, Prüfung, Ziele, Sprache, Design und die Erklärpräferenzen, die Sie wählen.',
-      'Ihre Lernaktivität: die Fragen, die Sie stellen, und die Antworten, die Sie erhalten, Lesezeichen, Versuche bei Fragen und Prüfungen, Fällen und OSCE, Karteikarten, Lernpläne, Fortschritt, hochgeladene Notizen und jede Nachricht, die Sie einer Tarifanfrage hinzufügen.',
+      'Ihre Lernaktivität: die Fragen, die Sie stellen, und die Antworten, die Sie erhalten, Lesezeichen, Versuche bei Fragen und Prüfungen, Fällen und OSCE, Karteikarten, Lernpläne, Fortschritt, hochgeladene Notizen, Nachrichten, die Sie über die Feedback-Seite senden (der Administrator liest sie und kann antworten), und jede Nachricht, die Sie einer Tarifanfrage hinzufügen.',
       'Technische Daten: Anmeldesitzungen, tägliche Nutzungszähler und ein Sicherheitsprotokoll mit IP-Adresse und Browsertyp für Anmelde- und Kontoereignisse.',
     ] },
     { h: '3. Wie wir sie nutzen', p: ['Um den Dienst für Sie zu betreiben: Sie anzumelden, Ihre Fragen zu beantworten, Ihren Fortschritt zu speichern, Erklärungen an Ihre Präferenzen anzupassen, Missbrauch zu begrenzen und den Dienst zu schützen. Wir verkaufen Ihre Daten nicht, zeigen keine Werbung und trainieren keine Modelle mit Ihren Fragen.'] },

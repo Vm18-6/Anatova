@@ -181,6 +181,33 @@ class UsageCounter(Base):
     count: Mapped[int] = mapped_column(Integer, default=0)
 
 
+class UserFeedback(Base, TimestampMixin):
+    """A complaint, bug report or suggestion sent by a learner from the Feedback page. Removed with the account."""
+
+    __tablename__ = "user_feedback"
+    id: Mapped[str] = _pk()
+    user_id: Mapped[str] = _fk("users.id")
+    kind: Mapped[str] = mapped_column(String(12), default="suggestion")  # complaint | bug | suggestion | praise | other
+    message: Mapped[str] = mapped_column(Text)
+    page: Mapped[str] = mapped_column(String(120), default="")  # the screen the learner was on, as they typed or the app sent it
+    status: Mapped[str] = mapped_column(String(12), default="new", index=True)  # new | in_progress | fixed | declined
+    admin_reply: Mapped[str] = mapped_column(Text, default="")
+    replied_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
+
+
+class RoadmapItem(Base, TimestampMixin):
+    """What has been fixed or added, what is being worked on and what is planned: shown to every signed-in learner."""
+
+    __tablename__ = "roadmap_items"
+    id: Mapped[str] = _pk()
+    title: Mapped[str] = mapped_column(String(200))
+    description: Mapped[str] = mapped_column(Text, default="")
+    status: Mapped[str] = mapped_column(String(12), default="planned", index=True)  # planned | in_progress | done
+    kind: Mapped[str] = mapped_column(String(12), default="improvement")  # improvement | fix | feature
+    sort_order: Mapped[int] = mapped_column(Integer, default=0)
+    done_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
+
+
 class GlobalUsage(Base):
     """AI calls made by the whole platform on one UTC day: the shared budget behind GLOBAL_DAILY_LLM_CALLS."""
 

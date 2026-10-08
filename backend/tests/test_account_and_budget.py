@@ -177,3 +177,43 @@ def test_only_administrators_can_delete_and_never_themselves_or_another_administ
     assert client.delete("/api/admin/users/does-not-exist", headers=admin["headers"]).status_code == 404
     assert client.get("/api/auth/me", headers=other["headers"]).status_code == 200
     assert client.get("/api/auth/me", headers=student["headers"]).status_code == 200
+
+
+# ------------------------------------------------------------------ open beta: every new account starts with a trial of all features
+
+
+def test_a_new_account_gets_the_trial_plan_for_the_configured_days_then_returns_to_free(client, monkeypatch):
+    from datetime import timedelta
+
+    from app.core.security import utcnow
+    from app.db.models import Subscription
+
+    monkeypatch.setattr(settings, "NEW_USER_TRIAL_DAYS", 30)
+    r = client.post("/api/auth/register", json={"email": "beta.tester@example.com", "password": PASSWORD, "full_name": "Beta", "language": "en", "level": "student"})
+    assert r.status_code == 201
+    ent_ = r.json()["user"]["entitlements"]
+    assert ent_["plan"] == "PREMIUM" and "osce" in ent_["features"] and "cases" in ent_["features"]
+    with dbsession.SessionLocal() as s:
+        sub = s.query(Subscription).filter_by(user_id=r.json()["user"]["id"]).one()
+        assert sub.source == "trial" and 29 <= (sub.expires_at - utcnow()).days <= 30
+        sub.expires_at = utcnow() - timedelta(days=1)  # the trial ends
+        s.commit()
+    me = client.get("/api/auth/me", headers={"Authorization": "Bearer " + r.json()["access_token"]}).json()
+    assert me["entitlements"]["plan"] == "FREE" and "osce" not in me["entitlements"]["features"]
+
+
+def test_the_trial_can_be_switched_off(client, monkeypatch):
+    monkeypatch.setattr(settings, "NEW_USER_TRIAL_DAYS", 0)
+    r = client.post("/api/auth/register", json={"email": "no.trial@example.com", "password": PASSWORD, "full_name": "N", "language": "en", "level": "student"})
+    assert r.json()["user"]["entitlements"]["plan"] == "FREE"
+
+
+def test_the_trial_keeps_the_daily_quotas_of_its_plan(client, monkeypatch, fake_llm):
+    from app.services import entitlements as ent_svc
+
+    monkeypatch.setattr(settings, "NEW_USER_TRIAL_DAYS", 30)
+    monkeypatch.setitem(ent_svc.QUOTAS["PREMIUM"], "chat", 1)
+    r = client.post("/api/auth/register", json={"email": "quota.tester@example.com", "password": PASSWORD, "full_name": "Q", "language": "en", "level": "student"})
+    h = {"Authorization": "Bearer " + r.json()["access_token"]}
+    assert client.post("/api/chat", headers=h, json={"message": "What is sepsis?"}).status_code == 200
+    assert client.post("/api/chat", headers=h, json={"message": "What is asthma?"}).status_code == 429

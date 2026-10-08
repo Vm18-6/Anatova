@@ -2,6 +2,7 @@ import { useState, type FormEvent } from 'react'
 import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom'
 import { errorMessage } from '../api/client'
 import type { Lang } from '../api/types'
+import { BetaBanner } from '../components/BetaBanner'
 import { GoogleButton } from '../components/GoogleButton'
 import { LegalNotice } from '../components/LegalLinks'
 import { Alert, Icon, LangSwitch, Spinner, ThemeSwitch } from '../components/ui'
@@ -74,6 +75,7 @@ export function Register() {
     <Shell title={t('auth.createTitle')}>
       <form className="col" onSubmit={submit}>
         {err && <Alert tone="error">{err}</Alert>}
+        <BetaBanner />
         <GoogleButton divider onCredential={(c) => void onGoogle(c)} text="signup_with" disabled={busy} />
         <label className="field">{t('auth.fullName')}<input className="input" required maxLength={120} value={f.full_name} onChange={(e) => setF({ ...f, full_name: e.target.value })} autoComplete="name" /></label>
         <label className="field">{t('auth.email')}<input className="input" type="email" required value={f.email} onChange={(e) => setF({ ...f, email: e.target.value })} autoComplete="email" dir="ltr" /></label>
