@@ -6,11 +6,17 @@ import { Alert, Badge, Bar, Empty, ContentNote, Icon, Loading, PageHeader, pct, 
 import type { Key } from '../i18n/dictionary'
 import { useT, useTr, useUi } from '../state/app'
 
-interface Station { id: string; title: string; station_type: string; specialty: string; difficulty: number; duration_min: number; candidate_instructions: string; interactive: boolean; written_response: boolean; best_score: number | null }
+interface Station { id: string; title: string; station_type: string; specialty: string; difficulty: number; duration_min: number; candidate_instructions: string; interactive: boolean; written_response: boolean; has_menu?: boolean; has_conclusion?: boolean; best_score: number | null }
 interface Turn { role: 'student' | 'patient'; text: string }
 interface Results {
   score: number; rating: string; earned: number; total: number; critical_missed: string[]; narrative: string; judged_by_ai: boolean; domains: Record<string, number>
   checklist: { id: string; domain: string; text: string; points: number; achieved: boolean; critical: boolean; evidence: string }[]; common_mistakes: string[]; model_approach: string
+  choice_penalty?: number
+  choices_review?: { distractors: { text: string; why: string }[]; conclusion: { label: string; chosen: { text: string; good: boolean; why: string }[]; missed: string[] }[] }
+}
+interface Menu {
+  groups: { title: string; options: { id: string; text: string; asked: boolean }[] }[]
+  conclusion: { id: string; label: string; multi: boolean; options: { id: string; text: string }[] }[]
 }
 interface Attempt { id: string; station: Station; status: string; transcript: Turn[]; remaining_s: number; submission: string; results: Results | null; score: number | null }
 
@@ -53,14 +59,17 @@ function Run({ id, onExit }: { id: string; onExit: () => void }) {
   const [left, setLeft] = useState<number | null>(null)
   const [busy, setBusy] = useState(false)
   const [err, setErr] = useState('')
+  const [menu, setMenu] = useState<Menu | null>(null)
+  const [picked, setPicked] = useState<Record<string, string[]>>({})  // the conclusion options chosen at the end: {group id: [option ids]}
   const end = useRef<HTMLDivElement>(null)
 
   useEffect(() => { void api.get<Attempt>(`/osce/attempts/${id}`).then((x) => { setA(x); setLeft(x.remaining_s); setSub(x.submission) }).catch((e) => setErr(errorMessage(e))) }, [id])
+  useEffect(() => { if (a?.station.has_menu && a.status === 'in_progress') void api.get<Menu>(`/osce/attempts/${id}/menu`).then(setMenu).catch((e) => setErr(errorMessage(e))) }, [id, a?.station.has_menu, a?.status, lang])
   useEffect(() => { end.current?.scrollIntoView({ block: 'end' }) }, [a?.transcript.length])
   const finish = async () => {
     if (!a) return
     setBusy(true); setErr('')
-    try { const r = await api.post<{ attempt: Attempt }>(`/osce/attempts/${id}/finish`, { submission: sub, language: lang }); setA(r.attempt) } catch (e) { setErr(errorMessage(e)) } finally { setBusy(false) }
+    try { const r = await api.post<{ attempt: Attempt }>(`/osce/attempts/${id}/finish`, { submission: sub, language: lang, ...(menu?.conclusion.length ? { choices: picked } : {}) }); setA(r.attempt) } catch (e) { setErr(errorMessage(e)) } finally { setBusy(false) }
   }
   useEffect(() => {
     if (left === null || !a || a.status !== 'in_progress') return
@@ -82,7 +91,22 @@ function Run({ id, onExit }: { id: string; onExit: () => void }) {
       setA((x) => x && { ...x, transcript: [...x.transcript, { role: 'patient', text: r.reply }] })
     } catch (x) { setErr(errorMessage(x)) } finally { setBusy(false) }
   }
+  const pick = async (optionId: string, text: string) => {
+    if (busy) return
+    setBusy(true); setErr('')
+    setA((x) => x && { ...x, transcript: [...x.transcript, { role: 'student', text }] })
+    setMenu((m) => m && { ...m, groups: m.groups.map((g) => ({ ...g, options: g.options.map((o) => (o.id === optionId ? { ...o, asked: true } : o)) })) })
+    try {
+      const res = await api.post<{ reply: string }>(`/osce/attempts/${id}/choose`, { option_id: optionId })
+      setA((x) => x && { ...x, transcript: [...x.transcript, { role: 'patient', text: res.reply }] })
+    } catch (x) { setErr(errorMessage(x)) } finally { setBusy(false) }
+  }
+  const togglePick = (group: string, optionId: string, multi: boolean) => setPicked((p) => {
+    const cur = p[group] ?? []
+    return { ...p, [group]: multi ? (cur.includes(optionId) ? cur.filter((x) => x !== optionId) : [...cur, optionId]) : [optionId] }
+  })
   const r = a.results
+  const choiceMode = !!st.has_menu && !!menu
 
   return (
     <>
@@ -101,10 +125,45 @@ function Run({ id, onExit }: { id: string; onExit: () => void }) {
                 {a.transcript.map((m, i) => <div key={i} className={`msg ${m.role === 'student' ? 'user' : 'assistant'}`}><div className="bubble" dir="auto" style={m.role === 'student' ? undefined : { padding: '.5rem .8rem' }}><span className="tiny" style={{ opacity: .7 }}>{m.role === 'student' ? t('osce.you') : t('osce.patient')}</span><div>{m.text}</div></div></div>)}
                 <div ref={end} />
               </div>
-              <form className="composer mt" onSubmit={(e) => void say(e)}><input className="input" dir="auto" value={text} onChange={(e) => setText(e.target.value)} maxLength={600} placeholder={t('osce.askPatient')} aria-label={t('osce.askPatient')} /><button className="btn primary" disabled={busy || !text.trim()}><Icon name="send" size={16} /></button></form>
+              {choiceMode ? <details className="mt"><summary className="small muted" style={{ cursor: 'pointer' }}>{t('osce.ownWords')}</summary><form className="composer mt" onSubmit={(e) => void say(e)}><input className="input" dir="auto" value={text} onChange={(e) => setText(e.target.value)} maxLength={600} placeholder={t('osce.askPatient')} aria-label={t('osce.askPatient')} /><button className="btn primary" disabled={busy || !text.trim()}><Icon name="send" size={16} /></button></form></details> : <form className="composer mt" onSubmit={(e) => void say(e)}><input className="input" dir="auto" value={text} onChange={(e) => setText(e.target.value)} maxLength={600} placeholder={t('osce.askPatient')} aria-label={t('osce.askPatient')} /><button className="btn primary" disabled={busy || !text.trim()}><Icon name="send" size={16} /></button></form>}
             </div>
           )}
-          {(st.written_response || !st.interactive) && (
+          {choiceMode && menu && (
+            <div className="col">
+              <p className="small muted" style={{ margin: 0 }}>{t('osce.pickHint')}</p>
+              {menu.groups.map((g) => (
+                <section className="card tight" key={g.title} aria-label={g.title}>
+                  <h4 style={{ margin: '0 0 .5rem' }} dir="auto">{g.title}</h4>
+                  <div className="col" style={{ gap: '.4rem' }}>
+                    {g.options.map((o) => (
+                      <button key={o.id} type="button" className={`btn ${o.asked ? 'ghost' : ''}`} disabled={o.asked || busy} onClick={() => void pick(o.id, o.text)} dir="auto"
+                        style={{ justifyContent: 'flex-start', textAlign: 'start', whiteSpace: 'normal', height: 'auto', minHeight: 40, paddingBlock: '.5rem', opacity: o.asked ? 0.55 : 1 }}>
+                        {o.asked && <Icon name="check" size={16} />}<span>{o.text}</span>
+                      </button>
+                    ))}
+                  </div>
+                </section>
+              ))}
+              {menu.conclusion.length > 0 && (
+                <section className="card tight" aria-label={t('osce.conclusion')}>
+                  <h4 style={{ margin: '0 0 .5rem' }}>{t('osce.conclusion')}</h4>
+                  <p className="small muted" style={{ margin: '0 0 .5rem' }}>{t('osce.conclusionHint')}</p>
+                  {menu.conclusion.map((c) => (
+                    <fieldset key={c.id} style={{ border: 0, padding: 0, margin: '0 0 .8rem' }}>
+                      <legend className="small" style={{ fontWeight: 600 }} dir="auto">{c.label}</legend>
+                      {c.options.map((o) => (
+                        <label key={o.id} className="row small" style={{ alignItems: 'flex-start', gap: '.5rem', padding: '.25rem 0' }} dir="auto">
+                          <input type={c.multi ? 'checkbox' : 'radio'} name={`osce-${c.id}`} checked={(picked[c.id] ?? []).includes(o.id)} onChange={() => togglePick(c.id, o.id, c.multi)} />
+                          <span>{o.text}</span>
+                        </label>
+                      ))}
+                    </fieldset>
+                  ))}
+                </section>
+              )}
+            </div>
+          )}
+          {!choiceMode && (st.written_response || !st.interactive) && (
             <label className="field card">{t('osce.written')}<textarea className="input" dir="auto" rows={8} value={sub} onChange={(e) => setSub(e.target.value)} maxLength={6000} /></label>
           )}
           <div className="row end"><button className="btn primary" onClick={() => void finish()} disabled={busy}>{t('osce.finish')}</button></div>
@@ -121,6 +180,20 @@ function Run({ id, onExit }: { id: string; onExit: () => void }) {
           <div className="card"><h3>{t('osce.checklist')}</h3>
             <ul className="checklist">{r.checklist.map((c) => <li key={c.id} dir="auto"><span style={{ color: c.achieved ? 'var(--ok)' : 'var(--bad)' }}><Icon name={c.achieved ? 'check' : 'x'} size={16} /></span><span className="grow">{c.text}{c.critical && <Badge tone="bad"> {t('osce.critical')}</Badge>} <span className="tiny muted">{t('osce.pt', { n: c.points })} {c.evidence && `- ${c.evidence}`}</span></span></li>)}</ul>
           </div>
+          {r.choices_review && (r.choices_review.distractors.length > 0 || r.choices_review.conclusion.length > 0) && (
+            <div className="card">
+              <h3>{t('osce.review')}</h3>
+              {!!r.choice_penalty && <p className="small" style={{ color: 'var(--bad)' }}>{t('osce.penalty', { p: pct(r.choice_penalty) })}</p>}
+              {r.choices_review.distractors.length > 0 && <><h4>{t('osce.poorPicks')}</h4><ul dir="auto">{r.choices_review.distractors.map((d) => <li key={d.text}><strong>{d.text}</strong><div className="small muted">{d.why}</div></li>)}</ul></>}
+              {r.choices_review.conclusion.map((c) => (
+                <div key={c.label} className="mt-s">
+                  <h4 dir="auto">{c.label}</h4>
+                  <ul dir="auto">{c.chosen.map((x) => <li key={x.text} style={{ color: x.good ? 'var(--ok)' : 'var(--bad)' }}><Icon name={x.good ? 'check' : 'x'} size={14} /> {x.text}{!x.good && x.why && <div className="small muted">{x.why}</div>}</li>)}</ul>
+                  {c.missed.length > 0 && <p className="small muted" dir="auto">{t('osce.missedGood')}: {c.missed.join('; ')}</p>}
+                </div>
+              ))}
+            </div>
+          )}
           {r.common_mistakes.length > 0 && <div className="card"><h3>{t('osce.mistakes')}</h3><ul dir="auto">{r.common_mistakes.map((m) => <li key={m}>{m}</li>)}</ul></div>}
           {r.model_approach && <div className="card"><h3>{t('osce.model')}</h3><p dir="auto" style={{ whiteSpace: 'pre-wrap', margin: 0 }}>{r.model_approach}</p></div>}
         </div>

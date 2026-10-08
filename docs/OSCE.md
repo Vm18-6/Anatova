@@ -1,0 +1,30 @@
+# OSCE stations: choosing instead of typing
+
+A station that has a **menu** lets the learner pick what to ask, examine, say or do. Typing stays available behind "Ask in your own words instead" (the AI patient as before); a station without a menu (one an administrator created or generated) is typed only.
+
+## Why choices
+
+* **No model in the loop.** A picked option is answered by the authored line (`facts[].reveal` or the option's own `reply`). Nothing can leak, nothing is invented, no AI quota is used, and the answer is the same in every language (the lines are translated like all study material).
+* **Marking is deterministic** and does not depend on translating what the learner typed.
+* The learner sees what a good consultation covers. To keep this from becoming "click everything", the menu holds **distractors** (low-value or harmful options), a distractor costs 4 % (a wrong conclusion option 3 %, together at most 30 %), a picked distractor is **never credited** even when it contains a checklist keyword, and the feedback says why each poor pick was poor.
+
+## The data (`backend/app/seed/osce_menus.py`)
+
+`MENUS[station title] = {"groups": [...], "conclusion": [...]}`, joined to `patient_state["menu"]` when the stations are seeded.
+
+* `Q(id, text, fact)`: reveals an authored fact (and so its checklist topic).
+* `S(id, text, reply)`: a statement the candidate makes, answered in character; its words count for the keyword items (introduction, summary, explanation...).
+* `X(id, text, reply, why)`: a distractor.
+* `conclusion`: groups chosen once at the end (working diagnosis, differential, plan). The chosen texts become the written answer the checklist keywords look at. `C(id, text, good, why)`.
+
+`validate_station_schema` checks the menu: unique ids, facts that exist, a `why` for every distractor and every wrong conclusion option, at least one good option per conclusion group. `tests/test_osce_menu.py` plays every station twice, picking all the sound options (must score at least 90 % with nothing critical missed) and only the poor ones (must fail), so a change to a checklist keyword or a menu text that breaks the match is caught.
+
+## API
+
+* `GET /api/osce/attempts/{id}/menu`: groups and options (id, text, asked) and the conclusion groups. Never says which option reveals a fact, which is a distractor or which conclusion is right; the order inside a group is shuffled per attempt.
+* `POST /api/osce/attempts/{id}/choose {option_id}`: `{reply, revealed_topics_count}`. Picking the same option again returns the same answer and counts once.
+* `POST /api/osce/attempts/{id}/finish {choices: {group id: [option ids]}, submission?, language?}`: results add `choices_review` (poor picks with the reason; per conclusion group what was chosen, whether it was sound, what was missed) and `choice_penalty`.
+
+## Adding or changing a menu
+
+Edit `osce_menus.py`, keep the words the checklist keywords look for in the sound options, run `tests/test_osce_menu.py`, then translate the new lines: `python -m app.seed.translate_content ru ar de` (needs an AI key; resumable) and have a native-speaking clinician review them (`docs/REVIEW.md`). Corrections reach a database that already holds the station by re-running the seed (`python -m app.seed`): a station nobody edited is refreshed.

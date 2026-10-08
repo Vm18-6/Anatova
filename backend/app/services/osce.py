@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import logging
+import random
 import re
 
 from sqlalchemy.orm import Session
@@ -21,12 +22,106 @@ logger = logging.getLogger("anatova.osce")
 RATINGS = [(0.85, "Good pass"), (0.65, "Pass"), (0.5, "Borderline"), (0.0, "Fail")]
 
 
+def _menu(st: OSCEStation) -> dict:
+    return (st.patient_state or {}).get("menu") or {}
+
+
+def has_menu(st: OSCEStation) -> bool:
+    return bool(_menu(st).get("groups"))
+
+
+def _options(st: OSCEStation) -> dict[str, dict]:
+    return {o["id"]: o for g in _menu(st).get("groups", []) for o in g["options"]}
+
+
+def menu_public(st: OSCEStation, att: OSCEAttempt) -> dict:
+    """What the learner may pick. Never says which option reveals a fact, which is a distractor, or which conclusion is right. The order inside a group is
+    shuffled per attempt so the list does not give the sequence of a good examination away."""
+    asked = {t["choice"] for t in att.transcript if t.get("choice")}
+    groups = []
+    for g in _menu(st).get("groups", []):
+        opts = [{"id": o["id"], "text": o["text"], "asked": o["id"] in asked} for o in g["options"]]
+        random.Random(f"{att.id}:{g['title']}").shuffle(opts)
+        groups.append({"title": g["title"], "options": opts})
+    conclusion = []
+    for c in _menu(st).get("conclusion", []):
+        opts = [{"id": o["id"], "text": o["text"]} for o in c["options"]]
+        random.Random(f"{att.id}:{c['id']}").shuffle(opts)
+        conclusion.append({"id": c["id"], "label": c["label"], "multi": bool(c.get("multi")), "options": opts})
+    return {"groups": groups, "conclusion": conclusion}
+
+
+def choose(st: OSCEStation, att: OSCEAttempt, option_id: str) -> dict:
+    """The learner picked an option: the patient or examiner answers with the authored line. No model is involved, so nothing can leak and no quota is used."""
+    opt = _options(st).get(option_id)
+    if not opt:
+        raise ValueError("Unknown option")
+    for i, t in enumerate(att.transcript):
+        if t.get("choice") == option_id:  # already picked: show the same answer again, do not count it twice
+            nxt = att.transcript[i + 1] if i + 1 < len(att.transcript) else {}
+            return {"reply": nxt.get("text", ""), "revealed_topics_count": len(att.revealed_topics), "engine": "menu", "repeated": True}
+    topics: list[str] = []
+    if opt.get("fact"):
+        fact = next((f for f in (st.patient_state or {}).get("facts", []) if f["id"] == opt["fact"]), None)
+        if not fact:
+            raise ValueError("Option refers to a missing fact")
+        reply, topics = fact["reveal"], [fact["topic"]]
+    else:
+        reply = opt["reply"]
+    new_topics = [t for t in topics if t not in att.revealed_topics]
+    att.transcript = [*att.transcript, {"role": "student", "text": opt["text"], "choice": option_id, "distractor": bool(opt.get("bad"))}, {"role": "patient", "text": reply, "topics": topics}]
+    att.revealed_topics = [*att.revealed_topics, *new_topics]
+    return {"reply": reply, "revealed_topics_count": len(att.revealed_topics), "engine": "menu"}
+
+
+def conclusion_text(st: OSCEStation, choices: dict[str, list[str]] | None) -> str:
+    """The chosen conclusion options as the written answer the checklist keywords look at."""
+    lines = []
+    for c in _menu(st).get("conclusion", []):
+        ids = [i for i in (choices or {}).get(c["id"], []) if any(o["id"] == i for o in c["options"])]
+        ids = ids if c.get("multi") else ids[:1]
+        lines += [o["text"] for o in c["options"] if o["id"] in ids]
+    return ". ".join(lines)
+
+
+PENALTY_PER_DISTRACTOR = 0.04
+PENALTY_PER_WRONG_CONCLUSION = 0.03
+PENALTY_CAP = 0.30
+
+
+def _choice_penalty(st: OSCEStation, att: OSCEAttempt, choices: dict[str, list[str]] | None) -> float:
+    """What a candidate loses for the options that were wrong to pick: a distractor (each) and a wrong option in the conclusion (each), up to a cap."""
+    if not has_menu(st):
+        return 0.0
+    opts = _options(st)
+    bad = sum(1 for t in att.transcript if t.get("choice") in opts and opts[t["choice"]].get("bad"))
+    wrong = 0
+    for c in _menu(st).get("conclusion", []):
+        ids = (choices or {}).get(c["id"], [])
+        ids = ids if c.get("multi") else ids[:1]
+        wrong += sum(1 for o in c["options"] if o["id"] in ids and not o.get("good"))
+    return min(PENALTY_CAP, PENALTY_PER_DISTRACTOR * bad + PENALTY_PER_WRONG_CONCLUSION * wrong)
+
+
+def _choices_review(st: OSCEStation, att: OSCEAttempt, choices: dict[str, list[str]] | None) -> dict:
+    opts = _options(st)
+    picked_bad = [{"text": opts[t["choice"]]["text"], "why": opts[t["choice"]].get("why", "")} for t in att.transcript if t.get("choice") in opts and opts[t["choice"]].get("bad")]
+    review = []
+    for c in _menu(st).get("conclusion", []):
+        ids = (choices or {}).get(c["id"], [])
+        ids = ids if c.get("multi") else ids[:1]
+        chosen = [{"text": o["text"], "good": bool(o.get("good")), "why": o.get("why", "")} for o in c["options"] if o["id"] in ids]
+        missed = [o["text"] for o in c["options"] if o.get("good") and o["id"] not in ids]
+        review.append({"label": c["label"], "chosen": chosen, "missed": missed})
+    return {"distractors": picked_bad, "conclusion": review}
+
+
 def station_public(st: OSCEStation) -> dict:
     """Learner-safe view: never includes patient_state facts, checklist keywords or the model approach."""
     return {
         "id": st.id, "title": st.title, "station_type": st.station_type, "specialty": st.specialty, "difficulty": st.difficulty,
         "duration_min": st.duration_min, "language": st.language, "candidate_instructions": st.candidate_instructions,
-        "interactive": bool((st.patient_state or {}).get("facts")), "written_response": (st.patient_state or {}).get("written_response", st.station_type in ("diagnosis", "emergency", "counseling")),
+        "interactive": bool((st.patient_state or {}).get("facts")), "has_menu": has_menu(st), "has_conclusion": bool(_menu(st).get("conclusion")), "written_response": (st.patient_state or {}).get("written_response", st.station_type in ("diagnosis", "emergency", "counseling")),
         "checklist_domains": sorted({c.get("domain", "") for c in st.checklist}),
     }
 
@@ -175,12 +270,25 @@ def patient_reply(st: OSCEStation, attempt: OSCEAttempt, message: str, language:
 # ----------------------------------------------------------------------------- marking
 
 
-def _student_text(att: OSCEAttempt) -> str:
-    return "\n".join(t["text"] for t in att.transcript if t["role"] == "student") + "\n" + (att.submission or "")
+def _student_text(att: OSCEAttempt, typed_only: bool = False, include_submission: bool = True) -> str:
+    """What the candidate said or wrote, for the keyword items. A distractor they picked is never counted; `typed_only` leaves out the authored
+    (English) texts of picked options, which need no translation."""
+    turns = [t["text"] for t in att.transcript if t["role"] == "student" and not t.get("distractor") and not (typed_only and t.get("choice"))]
+    return "\n".join(turns) + ("\n" + (att.submission or "") if include_submission else "")
 
 
 def _judge_llm(st: OSCEStation, att: OSCEAttempt, items: list[dict], language: str) -> dict[str, bool] | None:
-    convo = "\n".join(f"{'Candidate' if t['role'] == 'student' else 'Patient'}: {t['text']}" for t in att.transcript)[-6000:]
+    shown, skip_reply = [], False
+    for t in att.transcript:  # a distractor the candidate picked, and the patient's answer to it, are not evidence of anything
+        if t["role"] == "student" and t.get("distractor"):
+            skip_reply = True
+            continue
+        if t["role"] == "patient" and skip_reply:
+            skip_reply = False
+            continue
+        skip_reply = False
+        shown.append(t)
+    convo = "\n".join(f"{'Candidate' if t['role'] == 'student' else 'Patient'}: {t['text']}" for t in shown)[-6000:]
     listing = "\n".join(f"{c['id']}: {c['text']}" for c in items)
     data, _ = llm.complete_json(
         "reasoning",
@@ -193,11 +301,12 @@ def _judge_llm(st: OSCEStation, att: OSCEAttempt, items: list[dict], language: s
     return None
 
 
-def mark(db: Session, st: OSCEStation, att: OSCEAttempt, language: str = "en") -> dict:
+def mark(db: Session, st: OSCEStation, att: OSCEAttempt, language: str = "en", choices: dict[str, list[str]] | None = None, choice_submission: bool = False) -> dict:
     text = _student_text(att)
     if language != "en":  # the checklist keywords are English: match what the candidate said and its English rendering
-        english = translate.to_english([text], language)[0]
-        text = f"{text}\n{english}" if english != text else text
+        typed = _student_text(att, typed_only=True, include_submission=not choice_submission)  # picked options are already English
+        english = translate.to_english([typed], language)[0] if typed.strip() else typed
+        text = f"{text}\n{english}" if english != typed else text
     results, earned, total = [], 0.0, 0.0
     judge_items = [c for c in st.checklist if c.get("judge") == "llm"]
     judged = _judge_llm(st, att, judge_items, language) if judge_items else None
@@ -216,6 +325,8 @@ def mark(db: Session, st: OSCEStation, att: OSCEAttempt, language: str = "en") -
         earned += pts if done else 0.0
         results.append({"id": c["id"], "domain": c.get("domain", ""), "text": c["text"], "points": pts, "achieved": done, "critical": bool(c.get("critical")), "evidence": evidence})
     score = earned / total if total else 0.0
+    penalty = _choice_penalty(st, att, choices)  # picking everything on the menu must not be a winning strategy
+    score = max(0.0, score - penalty)
     critical_missed = [r["text"] for r in results if r["critical"] and not r["achieved"]]
     rating = next(label for th, label in RATINGS if score >= th)
     if critical_missed and rating in ("Good pass", "Pass"):
@@ -230,6 +341,9 @@ def mark(db: Session, st: OSCEStation, att: OSCEAttempt, language: str = "en") -
         "domains": {k: round(v[0] / v[1], 3) for k, v in by_domain.items() if v[1]}, "common_mistakes": st.common_mistakes, "model_approach": st.model_approach,
         "judged_by_ai": judged is not None, "narrative": "",
     }
+    if has_menu(st):
+        feedback["choices_review"] = _choices_review(st, att, choices)
+        feedback["choice_penalty"] = round(penalty, 3)
     try:
         res = llm.complete(
             "research",
@@ -265,6 +379,28 @@ def validate_station_schema(data: dict) -> list[str]:
     for f in facts:
         if not f.get("reveal") or not f.get("keywords"):
             issues.append(f"fact {f.get('id')} needs 'reveal' text and 'keywords'")
+    menu = (data.get("patient_state") or {}).get("menu") or {}
+    seen: set[str] = set()
+    fact_ids = {f.get("id") for f in facts}
+    for g in menu.get("groups", []):
+        for o in g.get("options", []):
+            if o.get("id") in seen:
+                issues.append(f"menu option id {o.get('id')} is repeated")
+            seen.add(o.get("id"))
+            if not o.get("text"):
+                issues.append(f"menu option {o.get('id')} has no text")
+            if o.get("fact") and o["fact"] not in fact_ids:
+                issues.append(f"menu option {o.get('id')} reveals unknown fact {o['fact']}")
+            if not o.get("fact") and not o.get("reply"):
+                issues.append(f"menu option {o.get('id')} needs a fact or a reply")
+            if o.get("bad") and not o.get("why"):
+                issues.append(f"distractor {o.get('id')} needs a 'why'")
+    for c in menu.get("conclusion", []):
+        if not any(o.get("good") for o in c.get("options", [])):
+            issues.append(f"conclusion group {c.get('id')} has no good option")
+        for o in c.get("options", []):
+            if not o.get("good") and not o.get("why"):
+                issues.append(f"conclusion option {o.get('id')} needs a 'why'")
     return issues
 
 

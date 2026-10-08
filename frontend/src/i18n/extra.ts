@@ -311,6 +311,20 @@ const T = {
   'nf.title': ['Page not found', 'الصفحة غير موجودة', 'Страница не найдена', 'Seite nicht gefunden'],
   'nf.text': ['The address may be mistyped, or the page has moved.', 'ربما كُتب العنوان خطأ أو نُقلت الصفحة.', 'Возможно, адрес набран с ошибкой или страница перемещена.', 'Die Adresse ist vielleicht falsch geschrieben oder die Seite wurde verschoben.'],
   'nf.home': ['Go to the home page', 'إلى الصفحة الرئيسية', 'На главную', 'Zur Startseite'],
+  // ---- OSCE by choosing
+  'osce.pickHint': [
+    'Choose what to ask, examine, say or do. Picking something that does not help costs marks, so choose with a reason.',
+    'اختر ما تسأل عنه أو تفحصه أو تقوله أو تفعله. اختيار ما لا يفيد يخصم درجات، فاختر بسبب.',
+    'Выбирайте, что спросить, осмотреть, сказать или сделать. Бесполезный выбор снижает баллы, поэтому выбирайте осознанно.',
+    'Wählen Sie, was Sie fragen, untersuchen, sagen oder tun. Eine unnütze Auswahl kostet Punkte: wählen Sie mit Grund.',
+  ],
+  'osce.ownWords': ['Ask in your own words instead', 'اسأل بكلماتك بدلاً من ذلك', 'Спросить своими словами', 'Stattdessen mit eigenen Worten fragen'],
+  'osce.conclusion': ['Your conclusion', 'استنتاجك', 'Ваше заключение', 'Ihre Schlussfolgerung'],
+  'osce.conclusionHint': ['Choose when you are ready, then press Finish.', 'اختر حين تكون جاهزاً ثم اضغط إنهاء.', 'Выберите, когда будете готовы, и нажмите «Завершить».', 'Wählen Sie, wenn Sie bereit sind, und drücken Sie dann Beenden.'],
+  'osce.review': ['Your choices', 'اختياراتك', 'Ваш выбор', 'Ihre Auswahl'],
+  'osce.penalty': ['Marks lost for poor choices: {p}', 'الدرجات المخصومة بسبب الاختيارات الضعيفة: {p}', 'Баллы, снятые за неудачный выбор: {p}', 'Punktabzug für schlechte Auswahl: {p}'],
+  'osce.poorPicks': ['Options that did not help', 'خيارات لم تفد', 'Варианты, которые не помогли', 'Optionen, die nicht geholfen haben'],
+  'osce.missedGood': ['You did not choose', 'لم تختر', 'Вы не выбрали', 'Nicht gewählt'],
   // ---- interactive lessons
   'nav.lessons': ['Lessons', 'الدروس التفاعلية', 'Интерактивные уроки', 'Interaktive Lektionen'],
   'lesson.title': ['Interactive lessons', 'دروس تفاعلية', 'Интерактивные уроки', 'Interaktive Lektionen'],

@@ -16,6 +16,7 @@ from app.services import entitlements as ent
 from app.services import osce as svc
 from app.services.personalization import learner_context
 
+NLC = chr(10)
 router = APIRouter(prefix="/osce", tags=["osce"], route_class=LocalizedRoute)
 
 
@@ -26,6 +27,7 @@ class MessageIn(BaseModel):
 
 class FinishIn(BaseModel):
     submission: str = Field(default="", max_length=6000)
+    choices: dict[str, list[str]] | None = Field(default=None)  # the conclusion options picked at the end of a menu station: {group id: [option ids]}
     language: str | None = Field(default=None, pattern="^(en|ar|ru|de)$")
 
 
@@ -106,13 +108,41 @@ def message(aid: str, body: MessageIn, user: User = Depends(feature_required("os
     return out
 
 
+class ChooseIn(BaseModel):
+    option_id: str = Field(min_length=1, max_length=40)
+
+
+@router.get("/attempts/{aid}/menu")
+def menu(aid: str, user: User = Depends(feature_required("osce")), db: Session = Depends(get_db)):
+    att, st = _attempt(db, user, aid)
+    if not svc.has_menu(st):
+        raise HTTPException(404, "This station has no choice menu")
+    return svc.menu_public(st, att)
+
+
+@router.post("/attempts/{aid}/choose")
+def choose(aid: str, body: ChooseIn, user: User = Depends(feature_required("osce")), db: Session = Depends(get_db)):
+    att, st = _attempt(db, user, aid)
+    if att.status != "in_progress":
+        raise HTTPException(409, "This attempt is finished")
+    if not svc.has_menu(st):
+        raise HTTPException(404, "This station has no choice menu")
+    try:
+        out = svc.choose(st, att, body.option_id)
+    except ValueError as e:
+        raise HTTPException(404, str(e)) from e
+    db.commit()
+    return out
+
+
 @router.post("/attempts/{aid}/finish")
 def finish(aid: str, body: FinishIn, user: User = Depends(feature_required("osce")), db: Session = Depends(get_db)):
     att, st = _attempt(db, user, aid)
     if att.status == "completed":
         return {"results": att.results, "attempt": _attempt_out(att, st)}
-    att.submission = body.submission
+    chosen = svc.conclusion_text(st, body.choices) if body.choices else ""
+    att.submission = NLC.join(x for x in (chosen, body.submission) if x)
     profile = db.get(Profile, user.id)
-    results = svc.mark(db, st, att, body.language or (profile.language if profile else "en"))
+    results = svc.mark(db, st, att, body.language or (profile.language if profile else "en"), choices=body.choices, choice_submission=bool(chosen) and not body.submission.strip())
     db.commit()
     return {"results": results, "attempt": _attempt_out(att, st)}

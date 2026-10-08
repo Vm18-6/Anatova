@@ -37,6 +37,13 @@ def collect(db) -> list[str]:  # noqa: ANN001
         add({"title": c.title, **(c.data or {})})
     for o in db.scalars(select(OSCEStation)):
         add({"title": o.title, "candidate_instructions": o.candidate_instructions, "checklist": o.checklist, "common_mistakes": o.common_mistakes, "model_approach": o.model_approach})
+        ps = o.patient_state or {}
+        add({"opening": ps.get("opening", ""), "default_reply": ps.get("default_reply", ""), "facts": [{"reveal": f.get("reveal", "")} for f in ps.get("facts", [])]})  # authored lines the choice menu shows as they are
+        menu = ps.get("menu") or {}
+        add({
+            "groups": [{"title": g["title"], "options": [{"text": x["text"], "reply": x.get("reply", ""), "why": x.get("why", "")} for x in g["options"]]} for g in menu.get("groups", [])],
+            "conclusion": [{"label": c["label"], "options": [{"text": x["text"], "why": x.get("why", "")} for x in c["options"]]} for c in menu.get("conclusion", [])],
+        })
     for q in db.scalars(select(Question)):
         add({"stem": q.stem, "options": q.options, "explanation": q.explanation})
     for lesson in lessons.load_all().values():

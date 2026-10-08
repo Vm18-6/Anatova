@@ -122,6 +122,19 @@ test.describe('learning modules', () => {
     await expect(page.getByRole('button', { name: 'Finish & mark' })).toBeVisible()
   })
 
+  test('OSCE by choosing: pick what to ask, get the authored answer, finish and see what the choices were worth', async ({ page }) => {
+    await loginAs(page, 'premium', '/osce')
+    await page.getByRole('button', { name: 'Start station' }).first().click()
+    await page.getByRole('button', { name: /Would you like me to tell you everything in detail/ }).click()
+    await expect(page.getByText("Yes, please tell me everything. I'd rather know.")).toBeVisible()
+    await expect(page.getByRole('button', { name: /Would you like me to tell you everything in detail/ })).toBeDisabled()  // asked once
+    await page.getByRole('button', { name: /You probably have about six months/ }).click()  // a poor pick
+    await page.getByRole('button', { name: 'Finish & mark' }).click()
+    await expect(page.getByRole('heading', { name: 'Your choices' })).toBeVisible()
+    await expect(page.getByText(/Guessing a figure before the diagnosis is confirmed is wrong/)).toBeVisible()
+    await expect(page.getByText(/Marks lost for poor choices/)).toBeVisible()
+  })
+
   test('flashcards: create a card, then review it', async ({ page }) => {
     const front = `E2E front ${Date.now()}`
     await loginAs(page, 'premium', '/flashcards')

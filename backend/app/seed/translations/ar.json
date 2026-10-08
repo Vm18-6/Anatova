@@ -11,6 +11,11 @@
 "en": "A 17-year-old girl is brought in by her mother with one day of vomiting and abdominal pain. She has been drinking huge amounts of water and passing urine very frequently for about three weeks. She is drowsy and breathing rapidly.",
 "t": "أحضرت أم ابنتها البالغة من العمر 17 عاماً وهي تعاني من القيء والألم البطني منذ يوم واحد. كانت تشرب كميات هائلة من الماء وتتبول بشكل متكرر للغاية منذ حوالي ثلاثة أسابيع. وهي تعاني من النعاس وتتنفس بسرعة."
 },
+"00d33f8200cc9c3ab53c1f8a67e5bf39c3eef42dedc424cdaa9aaaf1faf08e19": {
+"en": "Answer her questions",
+"t": "الإجابة عن أسئلتها",
+"by": "curated"
+},
 "00d560dd12c924c19e3fcb04dc7460ddaf78d29412e22d0e0ffb763acfe68dbc": {
 "en": "Intubate the patient",
 "t": "تنبيب المريض"
@@ -26,7 +31,8 @@
 },
 "01746a34628f78c059f24847a04db2ec1177b811beecf28a18f776cfbaa54cf3": {
 "en": "Ectopic pregnancy",
-"t": "الحمل خارج الرحم"
+"t": "الحمل خارج الرحم",
+"by": "curated"
 },
 "01c294ea92ac1e28f06fcea0c0d5891d2223d0930ee3046c44156fec6e573598": {
 "en": "Hypersensitivity to proton pump inhibitors",
@@ -57,6 +63,11 @@
 "031762a2f14722577f12e54c86a337a10c43928ed6d9c0954f63fce92fdaa453": {
 "en": "Ultrasound of the right iliac fossa and pelvis",
 "t": "تصوير بالموجات فوق الصوتية للحفرة الحرقفية اليمنى والحوض"
+},
+"0323da007fc2c79df03cd7727303ad329278c4ddd65793043c8f6370a4279ac9": {
+"en": "Examiner: The resuscitation team is on its way.",
+"t": "الممتحن: فريق الإنعاش في الطريق إليكم.",
+"by": "curated"
 },
 "037464b404ef72551ee024d5a5b5b53a2d9ebd2818143de9b498f270f59921e1": {
 "en": "School student",
@@ -120,6 +131,11 @@
 "en": "Addresses whether diabetes can go into remission or is lifelong",
 "t": "يتطرق إلى ما إذا كان من الممكن أن يدخل السكري في مرحلة الهجوع أو ما إذا كان مرضاً مدى الحياة"
 },
+"05b4b0cd1a63c1a2f6c59a501f3e6b5c141e539e5c91cebe0713a91aec089dea": {
+"en": "Auscultate for bowel sounds",
+"t": "أصغي إلى أصوات الأمعاء",
+"by": "curated"
+},
 "05d2e3e35bf213a32d27f99f1fa56a87f102875f803f9bd4f867ad6f7c9682bd": {
 "en": "Sodium 131 mmol/L, potassium 5.4 mmol/L, urea 8.2 mmol/L, creatinine 98 µmol/L, anion gap raised.",
 "t": "صوديوم 131 mmol/L، بوتاسيوم 5.4 mmol/L، يوريا 8.2 mmol/L، كرياتينين 98 µmol/L، الفجوة الأنيونية مرتفعة."
@@ -140,6 +156,11 @@
 "06628097c822219c81e406986ce79ecbe03173e25b58544ca55acc02db041d50": {
 "en": "Heparin-Perfusor",
 "t": "مضخة الهيبارين (مضخة الحقن)",
+"by": "curated"
+},
+"0669de25df812dbe18a9c48701b6c06823b3a47e0750bd683df5914cd1510218": {
+"en": "So if I look after myself I won't lose my foot like my mother?",
+"t": "يعني إن اعتنيت بنفسي فلن أفقد قدمي كما حدث لأمي؟",
 "by": "curated"
 },
 "0695e9f9401c13c12c4f67a240f85c8d994ab389f1c336b59230fa5804a4f5af": {
@@ -182,9 +203,24 @@
 "en": "Intravenous adenosine",
 "t": "أدينوزين وريدي"
 },
+"0801a852e214c9fddf69d58e8c8eb3c36e1f31898520184a4b457c9156bee689": {
+"en": "I'm sorry, I didn't understand any of that. Could you explain that a bit more simply, please?",
+"t": "آسفة، لم أفهم شيئاً من هذا. هل يمكنك أن تشرح ذلك ببساطة أكثر من فضلك؟",
+"by": "curated"
+},
 "082191fea0b965678f6e7e8cc2f0e36a0fbae9d260e530054c71e5b4174605f0": {
 "en": "Erect chest X-ray",
 "t": "صورة أشعة سينية للصدر في وضعية الوقوف"
+},
+"0824e30c8d95b81315ba346a3ac5358c657a218e3375dcee094ab0e4997938a3": {
+"en": "What happens now? Who will I see and how soon?",
+"t": "ماذا سيحدث الآن؟ من سأقابل وخلال كم من الوقت؟",
+"by": "curated"
+},
+"0851aadadcdf02ea8c6771671f6246d2af75ee3b5cd3131a94e3b5cf8887198a": {
+"en": "Examiner: She looks uncomfortable and lies still. Temperature 37.9 °C, heart rate 102/min, blood pressure 118/70 mmHg.",
+"t": "الممتحن: تبدو متألمة وترقد بلا حراك. الحرارة 37.9 درجة مئوية، النبض 102 في الدقيقة، ضغط الدم 118/70 ملم زئبق.",
+"by": "curated"
 },
 "0861adfcd12ed318d6c9c3f50055e8bcb3786a644fd680fe27fdafa32c9af43b": {
 "en": "Children and adolescents with viral illness (risk of Reye syndrome)",
@@ -198,6 +234,11 @@
 "en": "Echocardiography",
 "t": "تخطيط صدى القلب"
 },
+"0908630f8e353cab0d5cd1985fe31b1994772effccd05dbae096333990eef693": {
+"en": "A few weeks? I can't wait that long.",
+"t": "بضعة أسابيع؟ لا أستطيع الانتظار كل هذه المدة.",
+"by": "curated"
+},
 "0947ffb1ee17345ab8394f219e7c9079e6336bd07cc6347fe64c552898369ad1": {
 "en": "Pleuritic, positional pain with diffuse concave ST elevation and PR depression.",
 "t": "ألم جنبي، وضعي، مع ارتفاع ST مقعر منتشر وانخفاض PR."
@@ -206,9 +247,19 @@
 "en": "Gastrointestinal investigation for blood loss",
 "t": "استقصاء الجهاز الهضمي للبحث عن فقدان الدم"
 },
+"09dd1090694ff493e6ed6f67a369d27f021c3da673655844dd4d213d5938700d": {
+"en": "Leading diagnosis: urinary tract infection",
+"t": "التشخيص الأول: التهاب المسالك البولية",
+"by": "curated"
+},
 "0a0d256b20d879264a1b26cfd1fd3e15753b8af39aee185333644abceddd9a40": {
 "en": "Furosemide",
 "t": "فوروسيميد"
+},
+"0a11aea4dbd9ef510954c4764256804c19c147c4a7720d1760c395b863b34813": {
+"en": "Hello, I'm Dr Ali. Can you confirm your name and date of birth, and is it okay if I ask you some questions?",
+"t": "مرحباً، أنا الدكتور علي. هل يمكنك تأكيد اسمك وتاريخ ميلادك، وهل يناسبك أن أطرح عليك بعض الأسئلة؟",
+"by": "curated"
 },
 "0a4294d19d2b6557e7ed134ff6977c2efa1da02d18c8b6d72eb5c84956466038": {
 "en": "Lipid treatment starts in hospital.",
@@ -222,6 +273,21 @@
 "0a4b05a209819f24ea6d262774e870eecd7d690a128d01c1161b48f1dd4732a7": {
 "en": "Introduces self, confirms identity and ensures privacy/uninterrupted time",
 "t": "يُعرّف بنفسه، ويؤكد الهوية، ويضمن الخصوصية/الوقت دون مقاطعة"
+},
+"0a625aaba6541899c10d97582280040147a3df383873bfcf216ebde8fa1fe59d": {
+"en": "So I have type 2 diabetes, I can try diet and tablets first, and I can prevent problems with checks. I think that's right.",
+"t": "إذن أنا مصابة بالسكري من النوع 2، ويمكنني أن أجرب الحمية والأقراص أولاً، وأمنع المشاكل بالفحوص. أظن أن هذا صحيح.",
+"by": "curated"
+},
+"0a7d8f896635d34510155f0aa7ae9a1febc3d58bfd958f70b20cf3ca00ac4dad": {
+"en": "We will arrange a biopsy and see you urgently in the specialist multidisciplinary team clinic within days. I will make the referral today.",
+"t": "سنرتّب خزعة ونراكِ بشكل عاجل في عيادة الفريق متعدد التخصصات خلال أيام. سأقدّم الإحالة اليوم.",
+"by": "curated"
+},
+"0a86bf323660e6a5aabdfe8bddf0b72f3dcede1b1d0cfd8c81bf2ca03f0ecc7e": {
+"en": "Working diagnosis: acute coronary syndrome (unstable angina)",
+"t": "التشخيص العملي: متلازمة تاجية حادة (ذبحة صدرية غير مستقرة)",
+"by": "curated"
 },
 "0a977bf904f4302371e1879ad20b2024f1468e393a90023ec0b13850d04c5a11": {
 "en": "Hypotension with clear lungs and raised JVP in an inferior STEMI suggests right ventricular infarction, which is preload dependent. Cautious intravenous fluid is the treatment; nitrates, diuretics and opioids that reduce preload can precipitate profound hypotension, and beta-blockers are unsafe in acute hypotension.",
@@ -261,6 +327,11 @@
 "en": "Community-acquired pneumonia (mild)",
 "t": "الالتهاب الرئوي المكتسب من المجتمع (الخفيف)"
 },
+"0c46b5b15da489143c35f5dfaf144731ea50f7b1c0b3710c6f8d955133092cd5": {
+"en": "It comes on when I walk fast or climb stairs and eases in a few minutes if I stop. Last night it lasted about twenty minutes even though I was resting.",
+"t": "يأتي عندما أمشي بسرعة أو أصعد السلالم، ويخف خلال دقائق إن توقفت. وليلة أمس استمر نحو عشرين دقيقة مع أنني كنت مرتاحاً.",
+"by": "curated"
+},
 "0c5e097ff7f84c11f9935cbc1f66937cc971e29c771660f75f79d3716cba95bc": {
 "en": "Ventricular tachycardia",
 "t": "تسرع بطيني",
@@ -291,6 +362,11 @@
 "en": "reflux",
 "t": "ارتجاع"
 },
+"0e2efe6779cf546d9a2da2212b1df66f9bb722469f213e5b2f066373879725ee": {
+"en": "I have high blood pressure and my cholesterol is high. No diabetes, no operations.",
+"t": "عندي ضغط دم مرتفع وكوليسترول مرتفع. لا سكري ولا عمليات.",
+"by": "curated"
+},
 "0e2f21cf9d43f8e1b88fbc151466092136c79a35001a1d0c36ee66357ac8cff1": {
 "en": "About 5 kg in a month without trying, and she has been very tired.",
 "t": "حوالي 5 kg في غضون شهر دون محاولة منها، وكانت متعبة جداً."
@@ -299,6 +375,11 @@
 "en": "Intravenous neostigmine",
 "t": "النيوستجمين داخل الوريد"
 },
+"0e7510a803dd067979e926f85ee2540364edc6b0fb39d8ff75cd27c1b460bd64": {
+"en": "What medicines do you take, and do you have any allergies?",
+"t": "ما الأدوية التي تتناولها، وهل لديك حساسية من أي دواء؟",
+"by": "curated"
+},
 "0e8232ab643ff6af47afb7a2c47e2c4501bc8d0fd5cb0f8d3d0bb7821da829b7": {
 "en": "Cardiovascular risk reduction in high-risk patients",
 "t": "الحد من مخاطر القلب والأوعية الدموية لدى المرضى المعرضين لمخاطر عالية"
@@ -306,6 +387,11 @@
 "0e9c526eb0dd8d252c9f13ee28cc6e79d87e3cca9b6e7a2be59cf770ecf086a6": {
 "en": "Use the criteria below, then walk through the decision tree. The risk group decides how fast coronary angiography is done.",
 "t": "استخدم المعايير أدناه ثم اتبع شجرة القرار. تحدد فئة الخطورة مدى سرعة إجراء تصوير الشرايين التاجية.",
+"by": "curated"
+},
+"0eae7272275ba8a33ec87a78120253a6ee2b1f0624f7042c1ad86a0b30f91d9d": {
+"en": "False reassurance before the risk has been assessed. Exertional chest tightness can be a heart problem and reassurance may delay care.",
+"t": "طمأنة زائفة قبل تقييم الخطر. قد يكون ضيق الصدر عند الجهد مرضاً في القلب، وقد تؤخر الطمأنة العلاج.",
 "by": "curated"
 },
 "0ee5d5684bac7a619e0b0c8328be930022a9c8855c546c5ffbc1ebe4ba4bd0b8": {
@@ -340,6 +426,11 @@
 "0fdedab817fe649aa5365d6a31c58273c5476fb9a41a436d3b97cef465b5c076": {
 "en": "Malignant hyperthermia results from uncontrolled calcium release from the sarcoplasmic reticulum triggered by volatile agents or suxamethonium; treatment is to stop triggers, hyperventilate with 100% oxygen, give dantrolene, and cool the patient.",
 "t": "ينتج فرط الحرارة الخبيث عن إطلاق الكالسيوم غير المنضبط من الشبكة الساركوبلازمية المحفز بواسطة العوامل المتطايرة أو السوكساميثونيوم؛ ويتمثل العلاج في إيقاف المحفزات، وفرط التهوية بأكسجين 100%، وإعطاء الدانترولين، وتبريد المريض."
+},
+"0feb1f996c2bd24198c1594ca44ed5b0ebf25bb3a4e8f949b8ef9cb67ee62f6b": {
+"en": "Leading diagnosis: acute appendicitis",
+"t": "التشخيص الأول: التهاب الزائدة الدودية الحاد",
+"by": "curated"
 },
 "0ff73dd854142e56defee2ae553c8cfe7bd0cc0b43b26b1766170ce14f93f24b": {
 "en": "Oedema from renal or hepatic disease",
@@ -386,6 +477,11 @@
 "en": "Orale Antihistaminika",
 "t": "مضادات الهيستامين الفموية"
 },
+"11179b354e1dce7db1a12e737f5e4ca61c791909765b473d7aebaf2031904441": {
+"en": "My father had a heart attack when he was 60.",
+"t": "أبي أصيب بنوبة قلبية وهو في سن 60.",
+"by": "curated"
+},
 "11d7ff1e596cd678a1077f4c36a1b57ca0673f63683847d8194fc62816dbad04": {
 "en": "Wash your hands, introduce yourself, explain, gain consent, position the patient supine with the abdomen exposed from nipples to knees (respecting dignity). Inspect from the end of the bed, take observations, then palpate lightly in all nine regions starting away from the pain while watching the face, then deeply. Check for guarding and rebound, examine liver, spleen, kidneys and aorta, percuss, auscultate, and check the hernial orifices. Elicit Rovsing, psoas and obturator signs. Suggest urinalysis, a pregnancy test and further examination, then present findings with acute appendicitis as the leading diagnosis.",
 "t": "اغسل يديك، وعرّف بنفسك، واشرح الإجراء، واحصل على الموافقة، وضع المريض في وضعية الاستلقاء على الظهر مع كشف البطن من الحلمتين إلى الركبتين (مع احترام الكرامة). عاين من نهاية السرير، وخذ العلامات الحيوية، ثم جس بلطف في جميع المناطق التسع بدءاً من مكان بعيد عن الألم مع مراقبة الوجه، ثم جس بعمق. تحقق من الدفاع العضلي والألم الارتدادي، وافحص الكبد، والطحال، والكليتين، والأبهر، واقرع، وأصغِ، وافحص الفتحات الفتقية. استثر علامات روفسينغ والعضلة القطنية والعضلة السادّة. اقترح إجراء تحليل البول، واختبار الحمل، ومزيد من الفحص، ثم اعرض النتائج مع تحديد التهاب الزائدة الدودية الحاد كتشخيص رئيسي.",
@@ -394,6 +490,11 @@
 "11ed014b7db6c76576f8cfe056de9d9eaed5ccc46b6828b9305405c29d1afc8e": {
 "en": "Orales Vitamin K allein",
 "t": "فيتامين K الفموي وحده"
+},
+"11ff085fa8419fbd3519e165997e336a09732b4a2db94f9006e98b61e7528574": {
+"en": "Examiner: Adrenaline is drawn up and given as instructed. After 3 minutes there is some improvement in blood pressure but stridor persists.",
+"t": "الممتحن: يُسحب الأدرينالين ويُعطى كما أمرت. بعد 3 دقائق يتحسن ضغط الدم قليلاً لكن الصرير مستمر.",
+"by": "curated"
 },
 "1265df0445614b7d2c49b52b120cd361c74d989e0c04ba70255f8f0757e110dc": {
 "en": "Ethambutol",
@@ -407,6 +508,11 @@
 "12b9e407bcba8980b6146c295ae39a3718b8b618ed7445ba1ccab22071c1cd04": {
 "en": "Tremor",
 "t": "رعاش"
+},
+"1340bd02d8ca832e9b511670e6f2cc035c329904b20cdb86b70c64a14a030cbe": {
+"en": "Percuss, listen, complete",
+"t": "القرع والإصغاء والإكمال",
+"by": "curated"
 },
 "137e232c7608f6bbbe59eaa887c7ce40c5336927527da71b6efc193e212dc17b": {
 "en": "appendicitis",
@@ -490,9 +596,19 @@
 "en": "Has she had any headache, confusion or blurred vision?",
 "t": "هل عانت من أي صداع، أو تشوش ذهني، أو تشوش في الرؤية؟"
 },
+"16e7a86db73acbc48217fde77395a5afd34bd03d545425db327a8b9c1aad5e6c": {
+"en": "Examiner: Hernial orifices are clear; no cough impulse.",
+"t": "الممتحن: فتحات الفتق سليمة ولا توجد دفعة عند السعال.",
+"by": "curated"
+},
 "1705538d8a0cd56617d8b5ec049a4c5f786560f9482d83481bd55750036895b2": {
 "en": "Acute gastroenteritis with dehydration",
 "t": "التهاب المعدة والأمعاء الحاد مع التجفاف"
+},
+"172f66edff5cac8c48378214eddc10a60228973b587d77e39ac628bd9990b1ae": {
+"en": "Hello Mrs Petrova, I'm Dr Ali. Can you confirm your name and date of birth? Is it okay if we go through your blood results together?",
+"t": "مرحباً سيدة بيتروفا، أنا الدكتور علي. هل يمكنك تأكيد اسمك وتاريخ ميلادك؟ وهل يناسبك أن نراجع نتائج تحاليلك معاً؟",
+"by": "curated"
 },
 "175f34f1f411a9101967d17880c3ef18b37050cc976d8ff4a6a1cc4c7420db39": {
 "en": "Early intravenous beta-blockers are not recommended in hypotension, cardiogenic shock, bradyarrhythmia, or suspected right-ventricular involvement in the ischaemic area.",
@@ -506,6 +622,11 @@
 "17a98fc8a2177d5309a9d40a9c1b9cc452c0cf8db8f09dd82cc6e85540275d8c": {
 "en": "Used when needed; monitor for adverse effects.",
 "t": "يُستخدم عند الحاجة؛ يجب مراقبة الآثار الجانبية."
+},
+"1837adf2018058b199b1e301d8b26a0c2410105e91e84f5f177c622b9bf05779": {
+"en": "Reflux is a differential, but it must not be the working diagnosis while a cardiac cause is likely.",
+"t": "الارتجاع من التشخيصات التفريقية، لكنه لا يصلح تشخيصاً عملياً ما دام سبب قلبي محتملاً.",
+"by": "curated"
 },
 "186c027108b71904bcfd1eb9f03ee168ca574a18c2bbab7010a70f03c3e0725b": {
 "en": "Analgesia (for example titrated intravenous opioid)",
@@ -522,6 +643,11 @@
 "18d7cdcd173ee7cac055aa212873bcfe239b78ee8cf1a8d7dd88f33d27498882": {
 "en": "I'm drenched in sweat, feel sick and short of breath. I vomited once in the ambulance.",
 "t": "أنا غارق في العرق، وأشعر بالغثيان وضيق في التنفس. لقد تقيأت مرة واحدة في سيارة الإسعاف."
+},
+"18da9bdf3a0e4a61902d4d3e410357c57bb6cbb821ed47a65878b02d5cedbfb9": {
+"en": "The scan shows a mass in the head of your pancreas, which is worrying and may be a cancer. We cannot be sure until we have further tests.",
+"t": "يُظهر الفحص كتلة في رأس البنكرياس، وهذا مقلق وقد يكون سرطاناً. لا يمكننا التأكد حتى نجري مزيداً من الفحوص.",
+"by": "curated"
 },
 "18dbc9c6ca614f2529417b01c11ea275cc27f5e4a3bab6bab69b76d293d713a6": {
 "en": "Not raised.",
@@ -542,6 +668,11 @@
 "1a27a56a05a780e10f32f4193d0d3623330cd24126376154ae028a7d5e923dbb": {
 "en": "I feel sick, vomited once, and I have no appetite at all.",
 "t": "أشعر بالغثيان، وتقيأت مرة واحدة، وليس لدي شهية على الإطلاق."
+},
+"1a3ab03750a97ef4cb6f1da7ca3cd350bc8f126e0b4982bbfdc4a7e2cd8ee9d8": {
+"en": "A reasonable question, but it is low yield compared with the questions that separate cardiac pain from the alternatives, and the minutes are limited.",
+"t": "سؤال معقول لكن قيمته ضعيفة مقارنة بالأسئلة التي تفرّق بين ألم القلب وغيره، والوقت محدود.",
+"by": "curated"
 },
 "1a3ff9c556f916c05d52fadfbfcd6a57a7563159dd027875abbcf32c90919267": {
 "en": "Plain abdominal X-ray",
@@ -566,6 +697,11 @@
 "1a978a5ab08be95fb06c74aad067a545ee8e21a928379118319916754a2a73f0": {
 "en": "Tranexamic acid alone",
 "t": "حمض الترانيكساميك وحده"
+},
+"1acab8236725996ef3c5d2527ff85133df29043b410ad9e504789cf3edeb0a3e": {
+"en": "Tell me what has brought you in today, in your own words.",
+"t": "أخبرني بكلماتك أنت ما الذي جاء بك اليوم.",
+"by": "curated"
 },
 "1ad06dcfa751c7bfaa03256ed233636f45e19896e1c2e5555940f954438cd525": {
 "en": "myopericarditis",
@@ -598,6 +734,11 @@
 "en": "Yes, up into my jaw and down my left arm.",
 "t": "نعم، يمتد إلى فكي وإلى الأسفل في ذراعي اليسرى."
 },
+"1cabd273083207b8473cf6957fb2d30bd0948c8fa50f4d1b6cedb34d5dfd8375": {
+"en": "Anaphylaxis progresses within minutes; treat immediately.",
+"t": "الأنافيلاكسيس يتفاقم خلال دقائق: عالج فوراً.",
+"by": "curated"
+},
 "1d3e0be4be2a10b14ee931e34aca255ff0db4cf6fb0c31618169a32c94541cc1": {
 "en": "Kaliumsubstitution, Insulin erst bei Kalium über 3,3 mmol/l",
 "t": "تعويض البوتاسيوم، ولا يُعطى الأنسولين إلا عندما يكون البوتاسيوم فوق 3,3 mmol/l"
@@ -622,6 +763,11 @@
 "1db9095651c7d946203b5a0eb56bf10f13735d5421ef0a6ba5cbe1e4d28778a9": {
 "en": "Omitting ideas, concerns and expectations.",
 "t": "إغفال الأفكار والمخاوف والتوقعات."
+},
+"1dbd255d2ab80a553105568740ef3ad42eba3d0d4f4ac979896b824b436778b8": {
+"en": "Am I going to die? How long do I have? I need to know so I can tell my family.",
+"t": "هل سأموت؟ كم بقي لي؟ أحتاج أن أعرف لأخبر عائلتي.",
+"by": "curated"
 },
 "1dc7509d7c44ee599c68ba3b65a59f3ba08f07bd2f0c552fdd95e2250635f070": {
 "en": "Dry cough (bradykinin)",
@@ -653,9 +799,24 @@
 "t": "فينيتوين وريدياً",
 "by": "curated"
 },
+"1ecfba1b2d532cbc1ac4e1f5be7d5900a35d8ec058d78eeb12f1894d8b08a40a": {
+"en": "Acute cholecystitis",
+"t": "التهاب المرارة الحاد",
+"by": "curated"
+},
 "1eec2674c6b116374c113f9797495eccb21fd40760de445ae33e6d7b36b5899e": {
 "en": "Caution in arrhythmias, ischaemic heart disease and hyperthyroidism.",
 "t": "الحذر في حالات عدم انتظام ضربات القلب، ومرض القلب الإقفاري، وفرط نشاط الغدة الدرقية."
+},
+"1f3e33171488a2e810b10b62df996621caf1abdfccfac7f189169eed1b75ddc7": {
+"en": "(She gasps.) Six months? Is that all?",
+"t": "(تشهق.) ستة أشهر؟ هل هذا كل شيء؟",
+"by": "curated"
+},
+"1f5cdeb3d17e8ae9a524cc75bc4f5df61262d776df0b27d9016543aba8c8384b": {
+"en": "Do you get sweating, nausea, breathlessness or blackouts with it?",
+"t": "هل يصاحبه تعرّق أو غثيان أو ضيق تنفس أو إغماء؟",
+"by": "curated"
 },
 "1ff292c67dd1adf0ca458b6dea48166f41ea58106b452750c04a9cb383bced07": {
 "en": "Pyrazinamide",
@@ -687,6 +848,16 @@
 "t": "تيكاغريلور بدلاً من براسوغريل",
 "by": "curated"
 },
+"21c8ba863adbf6fa5c00b767e20cb9fa88462baa2aa78edfc0312fd5b7c80c34": {
+"en": "It's nothing to worry about; it is probably just gallstones.",
+"t": "لا يوجد ما يدعو للقلق، فهي على الأرجح حصوات في المرارة.",
+"by": "curated"
+},
+"21ef8a888977f2fac307305e915d1ab33dd4a2525f26c5ad317c1f6b61848331": {
+"en": "I can see this is a terrible shock. Take your time; I'm here and I'm sorry.",
+"t": "أرى أن هذا صدمة كبيرة. خذي وقتك، أنا هنا وأنا آسف.",
+"by": "curated"
+},
 "21f6a5cbd3c45902a5dad41680b10343bb7df573d12741d51ca01ff0a187fd6a": {
 "en": "HbA1c 118 mmol/mol (13.1%); anti-GAD antibodies positive.",
 "t": "HbA1c 118 mmol/mol (13.1%)؛ الأجسام المضادة لـ GAD إيجابية.",
@@ -712,6 +883,11 @@
 "22d6d8cda00b27284481ab56e3da560e2f0578e3127a3b45eac6f5f227dcf909": {
 "en": "Epilepsy or previous seizures (lowers the seizure threshold; caution)",
 "t": "الصرع أو نوبات تشنجية سابقة (يخفض عتبة النوبات؛ يلزم الحذر)",
+"by": "curated"
+},
+"22fa1fc62f479ee4c1bc0a69f05bf17f0cf281b178741201c8fa1c99dff230a6": {
+"en": "Oh... right. I still have so many questions.",
+"t": "آه... حسناً. ما زال لدي أسئلة كثيرة.",
 "by": "curated"
 },
 "23956bc06899f00ea8304cd076744280cbb83eee8c6e89888861c06827289919": {
@@ -750,6 +926,15 @@
 "2468d7dfdef7fd7916b3423bcafbdd52e9be0d1c6c74122e9dce43492ca8d586": {
 "en": "Fluoroquinolones such as ciprofloxacin and levofloxacin cause tendinopathy (especially the Achilles tendon), with risk increased in older adults and those taking corticosteroids. They also prolong the QT interval and lower seizure threshold.",
 "t": "تسبب الفلوروكينولونات مثل السيبروفلوكساسين والليفوفلوكساسين اعتلال الأوتار (خاصة وتر أخيل)، مع زيادة الخطر لدى كبار السن والذين يتناولون الكورتيكوستيرويدات. كما أنها تؤدي إلى إطالة فترة QT وخفض عتبة النوبات."
+},
+"247ae59a24584110c20a4fd51bbdaf2b0471d1ca780b40a8685b4d89857e6022": {
+"en": "Yes, of course. Go ahead, doctor.",
+"t": "نعم بالطبع، تفضّل يا دكتور.",
+"by": "curated"
+},
+"2485db9d55180cec97d6600e10a19c87b9c2c1cbedef9edf828dcedb9a100c7e": {
+"en": "Please be specific about what you are assessing or which treatment you are giving.",
+"t": "يرجى تحديد ما تقوم بتقييمه أو العلاج الذي تقدمه بدقة."
 },
 "24acc9693cf6814f34dae4f17521128bc26b6729a32158d998010e2168ee00c6": {
 "en": "Epinephrine bolus",
@@ -794,6 +979,11 @@
 "en": "Answers questions about prognosis honestly without guessing figures; acknowledges uncertainty",
 "t": "يجيب عن الأسئلة المتعلقة بالإنذار بصدق دون تخمين الأرقام؛ ويقر بعدم اليقين"
 },
+"265ce861eb52652e61296b0f4fb8f91e1c79303c8a878e6d697ac5f8b69493b9": {
+"en": "Examiner: The patient cries out and tightens her abdominal wall; she can no longer relax enough to be examined.",
+"t": "الممتحن: تصرخ المريضة وتشدّ جدار بطنها ولم تعد قادرة على الاسترخاء بما يكفي للفحص.",
+"by": "curated"
+},
 "269b77071d78cd2a044d48466acecb33a9666be18506f0df90510ceb0eacc15f": {
 "en": "Pauses, allows silence and responds empathically to emotion",
 "t": "يتوقف مؤقتاً، ويسمح بالصمت، ويستجيب للمشاعر بتعاطف"
@@ -835,6 +1025,16 @@
 "en": "Discharge, cervical excitation.",
 "t": "مفرزات، ومضض تحريك عنق الرحم."
 },
+"27f92c9dd789d8536ba4f13d0116c609676d968c758dd1690ec642f18307cb75": {
+"en": "Not a cause of central chest pain on exertion.",
+"t": "ليس سبباً لألم الصدر المركزي عند الجهد.",
+"by": "curated"
+},
+"28075b9d80966b064c4a2448acfb15cc19d7e052e165ddbafba1e6a96d273690": {
+"en": "Examiner: Liver and spleen not palpable, kidneys not ballotable, no expansile aortic pulsation.",
+"t": "الممتحن: الكبد والطحال غير مجسوسين، والكليتان غير مجسوستين، ولا يوجد نبض أبهري تمددي.",
+"by": "curated"
+},
 "282315b997361e4d704bcd322842f972910ce545a76a995f02bef97c154edd70": {
 "en": "Classic polyuria, polydipsia, weight loss, vomiting, Kussmaul breathing and ketotic breath.",
 "t": "بوال كلاسيكي، عطاش، فقدان الوزن، قيء، تنفس كوسماول، ونفس كيتوني.",
@@ -861,6 +1061,16 @@
 "en": "Bronchospasm in sensitive asthmatic patients",
 "t": "تشنج قصبي لدى مرضى الربو الحساسين"
 },
+"29287916de49cae58615c64d917582c9de44e2951dba0c3eacc0790e40098478": {
+"en": "Call for help early: put out a crash call and ask for the resuscitation team and a senior doctor",
+"t": "أطلب المساعدة مبكراً: أُطلق نداء الطوارئ وأستدعي فريق الإنعاش وطبيباً أقدم",
+"by": "curated"
+},
+"29640aef990ec35a5a5908fa3757af58b02c9eb9b4c4bf751b719105c414c858": {
+"en": "Have you noticed being thirstier than usual, passing more urine or feeling tired?",
+"t": "هل لاحظتِ عطشاً أكثر من المعتاد أو كثرة التبول أو التعب؟",
+"by": "curated"
+},
 "2995f08890f054a333c309ce1a9e5a9a6d76a3bc3af35a2f80860ec13b63a968": {
 "en": "Intravenous fluids alone",
 "t": "السوائل الوريدية وحدها"
@@ -877,13 +1087,33 @@
 "en": "Growth suppression with prolonged use.",
 "t": "تثبيط النمو مع الاستخدام المطول."
 },
+"2a2de0f8df0cec4666023c4d4af250bb76b64c899a7f72be993e5871425576a9": {
+"en": "What brings it on, what eases it, and does it come on at rest?",
+"t": "ما الذي يسببه وما الذي يخفّفه، وهل يأتي وأنت في حالة راحة؟",
+"by": "curated"
+},
+"2a48ecc006c2931b13f40a90968058eeedee6019dc3752de2277ee3e7d3a6e0e": {
+"en": "Examiner: Thank you. Please summarise your findings and give your differential diagnosis.",
+"t": "الممتحن: شكراً. يرجى تلخيص موجوداتك وذكر تشخيصك التفريقي.",
+"by": "curated"
+},
 "2a7621b2ecb75d36b1815ca5fb8b2264422942e19f126a8c1a5331168ab4bb05": {
 "en": "You are a doctor in the acute medical unit. Mr Karim, a 55-year-old taxi driver, has been referred with chest tightness. Take a focused history from him, then state your working diagnosis and differential.",
 "t": "أنت طبيب في وحدة الحالات الطبية الحادة. تم تحويل السيد كريم، وهو سائق سيارة أجرة يبلغ من العمر 55 عاماً، بسبب ضيق في الصدر. خذ منه قصة مرضية مركزة، ثم حدد تشخيصك المبدئي والتشخيص التفريقي."
 },
+"2a7eeaf1f62df0137230648f87b203df3cdc9b192465b787b6fc3c09fd402a70": {
+"en": "Ectopic pregnancy must be excluded (pregnancy test), but the pain that began centrally and moved to the right iliac fossa with fever and guarding points to appendicitis.",
+"t": "يجب استبعاد الحمل خارج الرحم باختبار الحمل، لكن الألم الذي بدأ مركزياً وانتقل إلى الحفرة الحرقفية اليمنى مع الحمى والدفاع العضلي يشير إلى التهاب الزائدة الدودية.",
+"by": "curated"
+},
 "2af55b6a7e9cd42eab34add16756cecf2d51f9c1102f12c4f76a2ce1fe8618bc": {
 "en": "Severe aortic stenosis",
 "t": "تضيق الصمام الأبهري الشديد"
+},
+"2b30244adb88a3ea0dc7722350fbc2e6aa6888af1eb8eeeea8277558723fc00d": {
+"en": "I don't know yet, and I won't guess numbers. We need more tests to know exactly what this is and what the options are, and I will be honest with you at every step.",
+"t": "لا أعرف بعد، ولن أخمّن أرقاماً. نحتاج إلى مزيد من الفحوص لنعرف بالضبط ما هذا وما الخيارات، وسأكون صريحاً معك في كل خطوة.",
+"by": "curated"
 },
 "2b74038941c342fc99e214f99dfda17bf31527992b4d7816d26426cd76641606": {
 "en": "Generally used if needed.",
@@ -896,6 +1126,11 @@
 "2bac7d5adfb84344c698ceffea895d733a5703ab25c4b3d0173d59263bc8edff": {
 "en": "3. Sort by risk and time the angiography",
 "t": "3. التصنيف حسب الخطورة وتوقيت تصوير الشرايين",
+"by": "curated"
+},
+"2bd912a5c164ce4e4938cd25cf39f9eebbfdfc9063759b20c313f6cf291a976a": {
+"en": "Yes, I understand. Thank you, doctor.",
+"t": "نعم، فهمت. شكراً لك يا دكتور.",
 "by": "curated"
 },
 "2bf6a439669ab8c2e7ce79be11f86da37c463a6d0a0d4ec2bf518de89c7177f6": {
@@ -914,9 +1149,29 @@
 "en": "heart attack",
 "t": "نوبة قلبية"
 },
+"2c67a9876d73fc9da785315e8036c5775c4c5fe003cca57164de13cc8e652767": {
+"en": "Crohn's disease",
+"t": "داء كرون",
+"by": "curated"
+},
 "2c969cd9b0a5b4502a4215db1e00b30750ffb805a5dab175369f98afc473b499": {
 "en": "Normal apart from mild dehydration.",
 "t": "طبيعي باستثناء جفاف خفيف."
+},
+"2ca4f1a04337204b5b44e5bcf5b15d9535e5748cf5e89b203fae40b978df4b53": {
+"en": "Find out",
+"t": "الاستكشاف",
+"by": "curated"
+},
+"2cb49911e5b7141bc28ff0582efbc6da7cf4fa30312372e82bd519fda4285727": {
+"en": "Elicit Rovsing's sign, the psoas sign and the obturator sign",
+"t": "أستخرج علامة روفسينغ وعلامة العضلة القطنية وعلامة السادّة",
+"by": "curated"
+},
+"2ce2ea49024c3b73e4ae6590a8701d9ea5d35ae71ee3ddeaeb830060f48be2b1": {
+"en": "I'm not sure that helps. I really am scared.",
+"t": "لا أظن أن هذا يفيدني. أنا خائفة فعلاً.",
+"by": "curated"
 },
 "2ce40f704700fb7d13884459ecb3a042efa1b0fbf2e5bc6598fc0e1271686013": {
 "en": "Hypotension, especially first dose",
@@ -939,6 +1194,11 @@
 "en": "Primary and secondary prevention of cardiovascular disease",
 "t": "الوقاية الأولية والثانوية من أمراض القلب والأوعية الدموية"
 },
+"2e6d4cd9e99ae8dd0a2a66a67d65c30779b288149432603f4fd910d73ef66309": {
+"en": "Examiner: Four minutes pass; his stridor and blood pressure get worse.",
+"t": "الممتحن: تمرّ أربع دقائق ويسوء الصرير ويهبط ضغط الدم أكثر.",
+"by": "curated"
+},
 "2e928917f3238d8e6dab99f75469540d5dde9ae9572fbe0dc6e13f2f35714023": {
 "en": "Does the pain change with breathing, position or movement?",
 "t": "هل يتغير الألم مع التنفس أو الوضعية أو الحركة؟"
@@ -954,6 +1214,11 @@
 "2f56b91257ecdcc790cf2c296e0d8764c1d25b1791fb7d98bd7e1cefb40cd31b": {
 "en": "Large-volume saline infusion",
 "t": "تسريب المحلول الملحي بكميات كبيرة"
+},
+"2fbe2818d3a1fd982cec14775396f24fb0cc190dce9b9b560a3db0a881ea83a1": {
+"en": "Inspect the abdomen for scars, distension, masses and movement with breathing",
+"t": "أفحص البطن بالنظر بحثاً عن ندبات وانتفاخ وكتل وحركته مع التنفس",
+"by": "curated"
 },
 "2fd3759b533e3c2f79a93402ab256a10e98327e3919aac5f20864a0df4f46f7d": {
 "en": "Proposes urgent ECG and troponin / escalation to senior",
@@ -975,6 +1240,10 @@
 "303a4386240646e26e0e1c2812fc2b49045fa7567a097bf83f45054fd78d3434": {
 "en": "General appearance",
 "t": "المظهر العام"
+},
+"3049af8dfdd2d20b1d89eda10526fd62fefeb5885a4cc773806edf2a0dbfecf9": {
+"en": "No, nothing like that. Is that important?",
+"t": "لا، لا شيء من هذا القبيل. هل هذا مهم؟"
 },
 "304b2cfdd2bb1ec9f2c99fe7c09b5e24d4c6f072b0495521446bdd3f8eba2c26": {
 "en": "ACE (kininase II) also degrades bradykinin, so ACE inhibitors cause bradykinin accumulation, producing cough and angioedema. ARBs do not affect bradykinin and are an alternative.",
@@ -1009,6 +1278,11 @@
 "30bc611bdc39224b774f30fa7ad42463b94bf8959d011b98398e812645342bf7": {
 "en": "Warfarin (altered INR)",
 "t": "وارفارين (تغير INR)",
+"by": "curated"
+},
+"30ff135b87cddea78e1b35aa537be50e0b86540f31d17d3b94784de534a7ae36": {
+"en": "Examiner: He is deteriorating: his voice has gone and his saturation is falling.",
+"t": "الممتحن: حالته تتدهور: اختفى صوته وإشباع الأكسجين ينخفض.",
 "by": "curated"
 },
 "3111fc4c89d2067e446f664546efb73166ec733a56f63df68a26b76853695efb": {
@@ -1068,6 +1342,10 @@
 "en": "Diabetic and other proteinuric kidney disease",
 "t": "اعتلال الكلية السكري وغيره من اعتلالات الكلية البيلية البروتينية"
 },
+"34012f2b329f8e0d438cd9c304eeb629f2f22cff49481da3377d466ee41fc7b1": {
+"en": "I'm not sure what you are asking me to examine. Please be specific about the part of the examination you are performing.",
+"t": "لست متأكداً مما تطلب مني فحصه. يرجى أن تكون محدداً بشأن جزء الفحص الذي تقوم به."
+},
 "342ad899f81a730f5dbbb4b76ab75f3b062fdd8a994d21f61274ffceab5477bc": {
 "en": "ruptured cyst",
 "t": "كيسة متمزقة"
@@ -1088,6 +1366,11 @@
 "3569bb3a8361e85904794abcb9c2ada6e9507655ff7bdc59fed4aee2b0fb0a2b": {
 "en": "pH 7.11, bicarbonate 8 mmol/L, pCO2 2.9 kPa, lactate 2.1 mmol/L.",
 "t": "pH 7.11، بيكربونات 8 mmol/L، pCO2 2.9 كيلو باسكال، لاكتات 2.1 mmol/L.",
+"by": "curated"
+},
+"356cfa12782faccb0a05943bc200ba07d3e0e426c55ee0c1499d1a5cc3fe68c6": {
+"en": "I eat quickly at work and I have a sweet tooth. I don't exercise much because I'm on my feet all day and I'm exhausted.",
+"t": "آكل بسرعة في العمل ولدي ولع بالحلويات. ولا أمارس الرياضة كثيراً لأنني واقفة طوال اليوم ومرهقة.",
 "by": "curated"
 },
 "359d021cbb282ba905c9cbe57d637a92138459bd98ad976afdea1a314c245a96": {
@@ -1120,9 +1403,19 @@
 "t": "الوظيفة الكلوية (معدل الترشيح الكبيبي المقدّر) سنوياً على الأقل",
 "by": "curated"
 },
+"3674d393ac20946742fc3d6889741480cc4819fcf23d26ee51b959ea729ed980": {
+"en": "Examiner: Heart rate 130/min, blood pressure 78/40 mmHg, capillary refill 4 seconds, cool peripheries.",
+"t": "الممتحن: النبض 130 في الدقيقة، ضغط الدم 78/40 ملم زئبق، زمن امتلاء الشعيرات 4 ثوانٍ، والأطراف باردة.",
+"by": "curated"
+},
 "369515159cd4a5a67334196eb68500ab4a23d50d3c902c556794052769640ee2": {
 "en": "Ein Patient mit Niereninsuffizienz hat ein Serumkalium von 7,1 mmol/l mit spitzen T-Wellen und verbreitertem QRS-Komplex im EKG. Welche Maßnahme ist zuerst indiziert?",
 "t": "مريض يعاني من قصور كلوي ولديه مستوى بوتاسيوم في المصل يبلغ 7,1 mmol/l مع موجات T مدببة ومركب QRS متسع في الـ ECG. ما هو الإجراء المستطب أولاً؟"
+},
+"36ac1ea3a2419da4a165e69aa6130ceb1c7293d4a788270671c94fe4a2ae4ed9": {
+"en": "Leading diagnosis: gastroenteritis",
+"t": "التشخيص الأول: التهاب المعدة والأمعاء",
+"by": "curated"
 },
 "36fd52ca6d0501598a5a131afa56c0169930f9dd3d58eccb55a55c3ef16632ee": {
 "en": "Prasugrel over ticagrelor",
@@ -1166,17 +1459,37 @@
 "en": "Intravenous insulin with dextrose",
 "t": "الأنسولين الوريدي مع الدكستروز"
 },
+"3981c469243d3c7c9e6fcc4efc0ed0e67c8bd1eb95bdab8b9c4f6eb02b24c013": {
+"en": "Your blood sugar has been higher than normal for some time, which means you have type 2 diabetes. Your body is not using insulin well, so sugar builds up in the blood.",
+"t": "سكر دمك أعلى من الطبيعي منذ فترة، وهذا يعني أنك مصابة بالسكري من النوع 2. جسمك لا يستخدم الإنسولين جيداً فيتراكم السكر في الدم.",
+"by": "curated"
+},
 "398eff5d6f04e2e13d9927d99cb69320d90db0a2936348dd21ef134ef5665e3c": {
 "en": "Deliver one shock and immediately resume CPR",
 "t": "إعطاء صدمة واحدة واستئناف CPR فوراً"
+},
+"39c564f3523ca2c2f38fe4e52abc6f5a71a7be9a4a6744e9fe53b317c8e735c1": {
+"en": "I have been thirstier than usual and tired, but I thought it was just work.",
+"t": "كنت أشعر بعطش أكثر من المعتاد وبتعب، لكنني ظننت أنه بسبب العمل.",
+"by": "curated"
 },
 "39daea0bbcfe4c4d7d8358f7fd84b7a287c9306dcfe112198f7d0141fd4a1fae": {
 "en": "hyperosmolar hyperglycaemic state",
 "t": "حالة فرط الأسمولية وفرط سكر الدم"
 },
+"3a96920f67a13bb7b9a58972a5f53367848b4ef1a9576f61acacf98ac8412cd0": {
+"en": "Look at the patient from the end of the bed and take her observations: temperature, pulse and blood pressure",
+"t": "أنظر إلى المريضة من نهاية السرير وأقيس علاماتها الحيوية: الحرارة والنبض وضغط الدم",
+"by": "curated"
+},
 "3b35db45a70fe271b407bceb5a5be206ed09434e4a981290384c53004df3b31f": {
 "en": "Chest pain with dyspnoea, but ECG pattern and pain quality favour ACS.",
 "t": "ألم في الصدر مع ضيق تنفس، لكن نمط ECG وطبيعة الألم يرجحان وجود ACS."
+},
+"3b61e4e9365235501dca9ed55c630b3e3950ca45b6cdc908c8d2f37880c71c57": {
+"en": "Explain",
+"t": "الشرح",
+"by": "curated"
 },
 "3b6beba7ef6b4055cce436512a6f6d7ad0b40d2466d1b3394ae44e8286fbfa27": {
 "en": "Sudden breathlessness after knee surgery",
@@ -1185,6 +1498,11 @@
 "3b6ed190ac7fbb383458dbc1d6d4c361485c05f41801b64985983178589e054f": {
 "en": "Cholesterin, Ultraschall, Röntgen, Blutbild, Auskultation",
 "t": "الكوليسترول، الموجات فوق الصوتية، الأشعة السينية، صورة الدم، الإصغاء"
+},
+"3b7626c7512672c12ab43c181f20a44c33ab5cf0381a55c8d48755cb6bce5ffa": {
+"en": "That's all I have time for. Please book at reception.",
+"t": "هذا كل ما يتسع له وقتي. يرجى الحجز عند الاستقبال.",
+"by": "curated"
 },
 "3b904950a2e4dfc4809a601b0cae29bd1b1525c87223db96ff89f87537ae5d20": {
 "en": "Rovsing, psoas and obturator signs",
@@ -1202,6 +1520,11 @@
 "3bad8e3d231e2122da051d6f57471a50d590665965e4917a7124643861727951": {
 "en": "Post-myocardial infarction",
 "t": "ما بعد احتشاء عضلة القلب"
+},
+"3bcc9aa961e3c14865b6bf7337399133264c6294deae0c99c4907b3d79150f3f": {
+"en": "Examiner: Tryptase sample is taken.",
+"t": "الممتحن: تم سحب عينة التريبتاز.",
+"by": "curated"
 },
 "3be3517cd329185195d500241e68cc6d9ac1d59fd456f1bee3cfc084976ec700": {
 "en": "Not asking whether the pain occurred at rest — rest pain lasting over 20 minutes changes stable angina into an acute coronary syndrome.",
@@ -1228,6 +1551,16 @@
 "en": "Testicular torsion",
 "t": "انفتال الخصية"
 },
+"3c810c9ddf0331ae5cb9b0ace7547284811282c9629f735072a55b77f31c5f29": {
+"en": "Not indicated. Treat the airway, breathing and circulation first.",
+"t": "غير مستطب. عالج المجرى الهوائي والتنفس والدورة الدموية أولاً.",
+"by": "curated"
+},
+"3cc8cc4b7ca844953ea4821ad1dbbf88718b2768e9fe131c03fb5cb1943caea2": {
+"en": "To complete: I would do urinalysis and a pregnancy test, and a pelvic or rectal examination if indicated",
+"t": "لإكمال الفحص: سأجري تحليل بول واختبار حمل، وفحصاً حوضياً أو شرجياً إن لزم",
+"by": "curated"
+},
 "3cf54a356ba1c92f4ac29672ed03ea1fec5f6d8f4590701d717966eb5e494ac0": {
 "en": "Elimination half-life",
 "t": "عمر نصف الإطراح"
@@ -1245,6 +1578,11 @@
 "t": "60 دقيقة",
 "by": "curated"
 },
+"3dab441dbfb3d4ff6bccd1c49739c49b3c99eac67cd4bfecfa270c7355af0bf0": {
+"en": "Examiner: Thank you — hand hygiene noted.",
+"t": "الممتحن: شكراً، تم تسجيل غسل اليدين.",
+"by": "curated"
+},
 "3db6f6c61e0aede0f8d7b1bc5c03dd8ed887e3f816fb67e12576caadb4a0c4be": {
 "en": "No acute pathology. (Not indicated: abdominal pain is explained by ketoacidosis.)",
 "t": "لا توجد حالة مرضية حادة. (غير مستطب: الألم البطني يفسره الحماض الكيتوني.)"
@@ -1256,6 +1594,11 @@
 "3e48989e2d60fc1849be7c580510d10f85cfbef276812ffddafcc974d2456641": {
 "en": "Mimics appendicitis, often after a viral illness.",
 "t": "يحاكي التهاب الزائدة الدودية، وغالباً ما يحدث بعد مرض فيروسي."
+},
+"3e7eb7a792a88ce2e535b04de0fd07945b33a71e1dacb3cb647a699594dd6bed": {
+"en": "Repeat the intramuscular adrenaline after five minutes if there is no improvement",
+"t": "أكرر الأدرينالين العضلي بعد خمس دقائق إذا لم يحدث تحسن",
+"by": "curated"
 },
 "3e96ba8c4e68503dde117df52d848fb604d9fad2f240384ae9865e8630e6cc8f": {
 "en": "Percussion (including for ascites)",
@@ -1294,6 +1637,11 @@
 "en": "Urinalysis and pregnancy test",
 "t": "تحليل البول واختبار الحمل"
 },
+"404a1d50225827847a78529ac7b833e2b9afd8d2e2d9ab43b80762ba22bb48a9": {
+"en": "What would you like to know about how treatment will work?",
+"t": "ماذا تودّين أن تعرفي عن كيفية عمل العلاج؟",
+"by": "curated"
+},
 "4097615d6646397cf9a39778560d57f193900a913eb0a403ac3fbc6752778a25": {
 "en": "What was the operation and how mobile have you been since?",
 "t": "ما هي العملية وكيف كانت قدرتكِ على الحركة منذ ذلك الحين؟"
@@ -1324,6 +1672,11 @@
 "t": "2. تخطيط القلب الأول",
 "by": "curated"
 },
+"41bef471564f083b751448c9aee3da3b3726375a49116d9fe5eabed3d73653cb": {
+"en": "I'm afraid I have some difficult news.",
+"t": "أخشى أن لدي أخباراً صعبة.",
+"by": "curated"
+},
 "41faf53f0b45bc677e2f336e4ca1548842e0b6f9e3f974e433821e707d472b15": {
 "en": "Uses open questions and listens without interrupting",
 "t": "يستخدم أسئلة مفتوحة ويستمع دون مقاطعة"
@@ -1341,6 +1694,16 @@
 "42bab57c3476a2175fb7e2b99feffc86d2b23544fd5b9b320348972ced10aeec": {
 "en": "Oral penicillin V",
 "t": "بنسلين V فموي",
+"by": "curated"
+},
+"42c731d93cda81e6faf515568e07558568b5b226666d1b27df2cac5a19ab50f2": {
+"en": "Treat",
+"t": "العلاج",
+"by": "curated"
+},
+"42eeabd89083a299e4c3d6e78173b8db895a25636cfb2ca854bf37f9a51cd1b9": {
+"en": "Tell me about your usual eating, your exercise and your weight.",
+"t": "حدثيني عن طعامك المعتاد ونشاطك ووزنك.",
 "by": "curated"
 },
 "431320377d4feee4318f4746f8d5c380b149c42b458efac303a78bbab8adbb54": {
@@ -1372,6 +1735,11 @@
 "t": "في الإيقاع القابل للصدم تكون الأولوية لإزالة الرجفان مبكراً: أعطِ صدمة واحدة ثم استأنف ضغطات الصدر فوراً لمدة 2 دقيقة، ثم أعد التقييم. تأتي الأدوية بعد الصدمات الأولى: تعطي خوارزمية المجلس الأوروبي للإنعاش (ERC) الأدرينالين 1 ملغ والأميودارون 300 ملغ بعد الصدمة الثالثة، بينما تعطي خوارزمية جمعية القلب الأمريكية (AHA) الأدرينالين بعد الصدمة الثانية والأميودارون بعد الثالثة.",
 "by": "curated"
 },
+"4426b788092e7592764f2a018d609cd774179382009b50d3fcca30dc2ee20f7f": {
+"en": "No, pressing on it doesn't change anything.",
+"t": "لا، الضغط عليه لا يغيّر شيئاً.",
+"by": "curated"
+},
 "44363ba9eb95c6fff40632856cf3ce5b8295ab2fa72b10fb52fa26f7c0ded939": {
 "en": "Gallstones and alcohol together account for roughly 70-80% of cases. Hypertriglyceridaemia, drugs, post-ERCP, hypercalcaemia and autoimmune causes are less common.",
 "t": "تشكل حصوات المرارة والكحول معاً حوالي 70-80% من الحالات. وتعد أسباب فرط ثلاثي غليسيريد الدم، والأدوية، وما بعد ERCP، وفرط كالسيوم الدم، والمناعة الذاتية أقل شيوعاً."
@@ -1379,6 +1747,11 @@
 "4461982b07d0c93f07d007467e6cb9da213689f01b61e89846ffb68f8c185b5a": {
 "en": "pneumothorax",
 "t": "استرواح الصدر"
+},
+"448c05f3e84db4273e01cad7bac01c608864dbc2e890a93ec096c5043f03f998": {
+"en": "Thank you. At least there is something I can do.",
+"t": "شكراً لك. على الأقل هناك شيء يمكنني فعله.",
+"by": "curated"
 },
 "44b04c8ff5558dd04fba491db13c90abb1bf70fb2da5c69722525772817e8e1f": {
 "en": "Histamine release",
@@ -1399,6 +1772,11 @@
 "44dc6e39579ec28014ccc01dd524fabc418ae004b8f49e1325392bc15d9ff6b5": {
 "en": "Venous blood gas",
 "t": "غازات الدم الوريدي"
+},
+"451121390ae1b47d3d4df8abc048dd85d3fd6b5b2b4820678afbfb9ad2ddb512": {
+"en": "Working diagnosis: gastro-oesophageal reflux",
+"t": "التشخيص العملي: الارتجاع المعدي المريئي",
+"by": "curated"
 },
 "45409dc3c0c122e311bca0d4bf3c29b3c35ccf2c8e06dbd6d230c1df62b09a1e": {
 "en": "Acetazolamide use",
@@ -1432,6 +1810,11 @@
 "45d29b126607994d166b726ade21c2fc937ff5217c04e7bed7435a79750a18af": {
 "en": "dvt and pe",
 "t": "DVT و PE"
+},
+"4653d4dfa7526a21ecdfc1f97432ae48178e86355d6831b801f38cd6589e720e": {
+"en": "Don't worry, it's very mild and you won't need any treatment.",
+"t": "لا تقلقي، الأمر بسيط جداً ولن تحتاجي إلى أي علاج.",
+"by": "curated"
 },
 "4692e2bf9088196967d5e46ef96838af926c76c9ad0db146c7719a6fa0539f89": {
 "en": "Gastrointestinal irritation, ulceration and bleeding",
@@ -1467,6 +1850,11 @@
 "en": "Abdominal pain that moved to the right lower quadrant",
 "t": "ألم بطني انتقل إلى الربع السفلي الأيمن"
 },
+"4817c9c4598e9ec7eb4fa779e8cbf181a4ed2b029f9d5a86cdbcd0ed8bfd3116": {
+"en": "So do I definitely need tablets? Will they make me ill?",
+"t": "هل أحتاج حتماً إلى أقراص؟ وهل ستتعبني؟",
+"by": "curated"
+},
 "4859ba67cd4a56b096cdd74259c942015eac51e18b62be1a983f283d99447c50": {
 "en": "About three weeks. She gets up several times every night to drink and go to the toilet.",
 "t": "حوالي ثلاثة أسابيع. تستيقظ عدة مرات كل ليلة لتشرب وتذهب إلى المرحاض."
@@ -1487,6 +1875,11 @@
 "en": "llm",
 "t": "llm"
 },
+"48b82eea121f6f41a512dc5c7da5996ae065faae1b79970606e086437c2452c4": {
+"en": "Give chlorphenamine and hydrocortisone first, then reassess",
+"t": "أعطي الكلورفينامين والهيدروكورتيزون أولاً ثم أعيد التقييم",
+"by": "curated"
+},
 "48e61581fbd9a8e25e25950de7ba14ff06380e8c7c6db6764002110715f6f5ca": {
 "en": "Gallstones and alcohol",
 "t": "حصوات المرارة والكحول"
@@ -1506,6 +1899,16 @@
 "49e3103e1aebd01470e38575332c3743e9dea01f1a776152adadf10a9ed2861e": {
 "en": "Silent chest",
 "t": "الصدر الصامت"
+},
+"49ffa3b9f178220d9f217716d94f11e056b84fdf00a145532f44467d917b3479": {
+"en": "Not a cause of this chest pain.",
+"t": "ليست سبباً لألم الصدر هذا.",
+"by": "curated"
+},
+"4a2c43b7feae213715c0aa10e4984e862c819b2fbf522b9bdd307c5a57367363": {
+"en": "There is no pleuritic pain, cough or leg swelling: this is on the differential, not the leading diagnosis.",
+"t": "لا يوجد ألم عند التنفس ولا سعال ولا تورّم في الساقين: هذا من التشخيصات التفريقية وليس التشخيص الأول.",
+"by": "curated"
 },
 "4a30d44a5ae7ef61ba47534c2b9d6fb99a23848b29ea9d210b86fa7fe9b0ca94": {
 "en": "Gives high-flow oxygen",
@@ -1528,6 +1931,11 @@
 "en": "Troponin and BNP",
 "t": "تروبونين وBNP"
 },
+"4ac995cdeac92151a2b4022839f34cd319e378e742fedbffde9bf687f7165c6d": {
+"en": "Examiner: Pain in the right iliac fossa when the left iliac fossa is palpated (Rovsing sign positive); psoas sign positive.",
+"t": "الممتحن: ألم في الحفرة الحرقفية اليمنى عند جس الحفرة الحرقفية اليسرى (علامة روفسينغ إيجابية)، وعلامة العضلة القطنية إيجابية.",
+"by": "curated"
+},
 "4acdffafca76fd25db780475f4ba6348fa01fcbe3b5b7091ed301dcb6deba72b": {
 "en": "Give intravenous potassium replacement and delay insulin until potassium is above 3.3 mmol/L",
 "t": "إعطاء بديل البوتاسيوم عن طريق الوريد وتأخير الإنسولين حتى يصبح البوتاسيوم أعلى من 3.3 mmol/L"
@@ -1545,9 +1953,15 @@
 "en": "Respiratory rate 25/min",
 "t": "معدل التنفس 25/min"
 },
+"4ba5cccb718829b49101175cab5406d3ecd6ddc2bbbae777accc0c1dd2363bd3": {
+"en": "There is no need to be scared of needles; everyone gets diabetes these days.",
+"t": "لا داعي للخوف من الإبر، فكل الناس يصابون بالسكري هذه الأيام.",
+"by": "curated"
+},
 "4bbb27d1e1185829f4ae0db722d20f41f36128c8abbf8bc3c743968af643b668": {
 "en": "Acute appendicitis",
-"t": "التهاب الزائدة الدودية الحاد"
+"t": "التهاب الزائدة الدودية الحاد",
+"by": "curated"
 },
 "4bce0e8d6c1522110f83cf3531223ed9a4aedddc9e9867813ab981c6cbe9b1a4": {
 "en": "Ceftriaxone alone",
@@ -1571,6 +1985,11 @@
 "en": "appendiceal abscess",
 "t": "خراج الزائدة الدودية"
 },
+"4caef09a11ecb910883224eb469effb3bd1d3709dda22a01ba5b5a3dfb5dc9ff": {
+"en": "Examiner: Bowel sounds are present but reduced. No bruits.",
+"t": "الممتحن: أصوات الأمعاء موجودة لكنها ضعيفة. لا يوجد لغط.",
+"by": "curated"
+},
 "4cc20351ef20fe05760d575c2495fa3b9ed1beaf754c8fd82028e7e52484ea88": {
 "en": "Non-compressible, blind-ending tubular structure of 9 mm with surrounding echogenic fat; normal ovaries and uterus, no free pelvic fluid.",
 "t": "بنية أنبوبية غير قابلة للانضغاط وذات نهاية مغلقة بقطر 9 مم مع دهون محيطة عالية الصدى؛ مبيضان ورحم طبيعيان، ولا يوجد سائل حر في الحوض."
@@ -1588,9 +2007,19 @@
 "en": "Beta-blockers antagonise the effect",
 "t": "حاصرات بيتا تضاد التأثير"
 },
+"4d6693938aef5ef8755317f4e448fecf6c449f2894132544ed56e489aee2fddc": {
+"en": "Airway: look for stridor and swelling of the tongue and lips, and ask him to speak",
+"t": "المجرى الهوائي: أبحث عن صرير وتورّم في اللسان والشفتين وأطلب منه أن يتكلم",
+"by": "curated"
+},
 "4d6fdc5ef5e8363cc381ddde123838d230d3c0af52157ac8f2edfbfdd60a38b4": {
 "en": "Crohn disease",
 "t": "داء كرون"
+},
+"4ecbfe8cc2d9231548c89e4a36bb424ae6d3f95d30a6a1d83b1f392901cf46dc": {
+"en": "Working diagnosis: pulmonary embolism",
+"t": "التشخيص العملي: انصمام رئوي",
+"by": "curated"
 },
 "4ee9c1931692c681b2090f9a25775d97f953f3ae4421f4a156a16c29fb4fa775": {
 "en": "None of them",
@@ -1600,6 +2029,11 @@
 "4f03ca27d97fef2b70adb1e21277f511b4620de34db72febaa68076370a79790": {
 "en": "Assesses disability (GCS/AVPU, glucose)",
 "t": "يقيم العجز (GCS/AVPU، الغلوكوز)"
+},
+"4f3d956eded77fea320e6b74d5c2ff4bfc5a80275076aeb0dd21d5aa25898a8a": {
+"en": "Press firmly over the most painful area first",
+"t": "أضغط بقوة أولاً على أكثر مكان مؤلم",
+"by": "curated"
 },
 "4f72635d81377d263dada506e45b770a4b17ecc66f963d238863ea4224668cbe": {
 "en": "New-onset diabetes (small increased risk)",
@@ -1615,9 +2049,24 @@
 "t": "NSTEMI وGRACE أعلى من 140 من معايير الخطورة العالية. المُوصى به تصوير الشرايين قبل الخروج (الفئة I، A) وخلال أول 24 ساعة (الفئة IIa، A).",
 "by": "curated"
 },
+"501e84dfb49fa4eca3c6120b5c8ee59055295c860ec6ed86c9e26743bbe58f5d": {
+"en": "Wash my hands",
+"t": "أغسل يديّ",
+"by": "curated"
+},
+"503b31d69f8a09654bd4dfeecd6fe1b9483a5eb9d59c6795851f47398a62c212": {
+"en": "Pain that is exertional, central, spreads to the arm and jaw with sweating is cardiac until proven otherwise.",
+"t": "الألم الذي يأتي مع الجهد في وسط الصدر وينتشر إلى الذراع والفك مع تعرّق هو ألم قلبي إلى أن يثبت العكس.",
+"by": "curated"
+},
 "5049827bf699b90bd347c5756f6a30c294036f94cf78bd5499938de7fa32898e": {
 "en": "Asks about medications and allergies",
 "t": "يسأل عن الأدوية والحساسية"
+},
+"506007676806341e2d49c65ebfa9fc12038e421edf3698af34fb035134c05196": {
+"en": "Low yield here: there is no fever or infection feature, and the time is better spent on risk factors and the pain itself.",
+"t": "قيمته ضعيفة هنا: لا توجد حمى ولا علامات عدوى، والأفضل صرف الوقت على عوامل الخطر وعلى الألم نفسه.",
+"by": "curated"
 },
 "50746c5894d5501b2be5691db0a9878a9df817cc65f5ec05c53b9c811ce6328f": {
 "en": "Bleeding disorders",
@@ -1635,6 +2084,11 @@
 "en": "Wait for MRI before any treatment",
 "t": "الانتظار لإجراء MRI قبل أي علاج"
 },
+"5156515cb15fc1631abae8e819dfd1b784cc52d1dfae6122b2d7cff3864ba330": {
+"en": "Examine the hernial orifices and the external genitalia",
+"t": "أفحص فتحات الفتق والأعضاء التناسلية الخارجية",
+"by": "curated"
+},
 "5158eb061df95cbd908b2bbb1b524af0aaac36875f8239e86b911868e35ba948": {
 "en": "Acute conditions with risk of lactic acidosis: sepsis, hypoxia, shock, acute kidney injury",
 "t": "الحالات الحادة المصحوبة بخطر الإصابة بالحماض اللبني: الإنتان، نقص الأكسجة، الصدمة، إصابة الكلى الحادة"
@@ -1648,6 +2102,16 @@
 "en": "No focal deficit, no neck stiffness.",
 "t": "لا يوجد عجز بؤري، لا يوجد صلابة في الرقبة."
 },
+"5192b3330529b65d4ae0f5725eaf4f267ad0536699cba95768e9cd7219261c8b": {
+"en": "(She stares at you, unable to speak.)",
+"t": "(تحدّق فيك ولا تستطيع الكلام.)",
+"by": "curated"
+},
+"51b23b0ed8a31096022c642c9cd3b0c0c5d5f0f4d8b31737ca2167849eb148bc": {
+"en": "Vague, delayed next steps leave the patient without a plan: explain the specific tests and the urgent specialist referral.",
+"t": "خطوات تالية غامضة ومتأخرة تترك المريضة بلا خطة: اشرح الفحوص المحددة والإحالة العاجلة إلى الفريق المتخصص.",
+"by": "curated"
+},
 "51cf2f9aeff6cdc6c0cb12122a575dd016782cd625ba58ffe2d9b36acfb64a5e": {
 "en": "Empagliflozin",
 "t": "إمباغليفلوزين"
@@ -1659,6 +2123,11 @@
 "5217dffe58a1be61fef4893d738106efbbd6c4f79f7df2d5d0f6774bb979e300": {
 "en": "Bleeding tendency",
 "t": "الأهبة النزفية"
+},
+"523877b650ab7ddb16afc372e017d89eb0c6a81f253b9c1ecc3be56412d6819a": {
+"en": "My mother had diabetes and lost part of her foot. I don't really know the details, but it frightened me.",
+"t": "أمي كانت مصابة بالسكري وفقدت جزءاً من قدمها. لا أعرف التفاصيل حقاً لكن ذلك أخافني.",
+"by": "curated"
 },
 "523f36b63df1b7d57c1bb94106b3ea890b80df0009432230b1abc1eca82e83b3": {
 "en": "Intramuscular adrenaline into the anterolateral thigh is the immediate first-line treatment and can be repeated after 5 minutes. Antihistamines, steroids and bronchodilators are adjuncts and must not delay adrenaline.",
@@ -1688,6 +2157,11 @@
 "534e156b1fc7179c65dce448e12fb39db0cda7d7b70b7fa3dc3bda12090f5498": {
 "en": "mesenteric adenitis",
 "t": "التهاب الغدد اللمفاوية المساريقية"
+},
+"5360138e37d7b0944f0909fa313545c97341c8a06f817c37826c8030eacd97ac": {
+"en": "How are you feeling about this? What worries you most?",
+"t": "كيف تشعرين تجاه هذا؟ وما الذي يقلقك أكثر؟",
+"by": "curated"
 },
 "539bdd4acf1ccba992f0d712606b7e7ed8c69bd6b33bfdf397c57d4ebf644103": {
 "en": "Requires renal function assessment; reduce or stop with reduced eGFR.",
@@ -1741,9 +2215,19 @@
 "en": "Which bedside tests establish the diagnosis in minutes?",
 "t": "ما هي الفحوصات بجانب السرير التي تؤكد التشخيص في غضون دقائق؟"
 },
+"557228c9f0d8d74c8b5175388d7d25cfe508dc63863bc6c93f064b01893fb137": {
+"en": "Have you travelled abroad recently?",
+"t": "هل سافرت إلى الخارج مؤخراً؟",
+"by": "curated"
+},
 "5585d2056715871cc2cb4e020f426440f012e1685aff4f760f22cff844f6a94d": {
 "en": "Mesenteric adenitis / terminal ileitis",
 "t": "التهاب الغدد اللمفاوية المساريقية / التهاب اللفائفي الانتهائي"
+},
+"559c54aa40f4f43582609d6877bd96435c17d417dc5d7aa07866dc15871cddbf": {
+"en": "I get a bit short of breath and clammy with it. No vomiting and I haven't fainted.",
+"t": "أشعر بضيق في النفس قليلاً وبعرق بارد معه. لا قيء ولم أُغمَ عليّ.",
+"by": "curated"
 },
 "563bf4651965e0110183a52bcc71f55718700d2dd145092ad159b7426d64a5b5": {
 "en": "1. Recognise it",
@@ -1844,6 +2328,11 @@
 "en": "Any heart disease in the family?",
 "t": "هل هناك أي تاريخ لأمراض القلب في العائلة؟"
 },
+"5c2f67a7c9b1863deb06952845ff0ddf4785b66bca6799b0c3fadae399307b09": {
+"en": "My husband and my son. I don't want to worry them, but I know I need to tell them.",
+"t": "زوجي وابني. لا أريد أن أقلقهما لكنني أعرف أنني يجب أن أخبرهما.",
+"by": "curated"
+},
 "5c3181b6180b0b0e603425cdac897f2ad72c343f1104154c3c6f44fb912d8cda": {
 "en": "5. A caution: beta-blockers",
 "t": "5. تنبيه: حاصرات بيتا",
@@ -1865,6 +2354,11 @@
 "5cc51766020e4ac4c14359b9d7fdca231884ace04d7ef59eff0578156301d603": {
 "en": "Typical ischaemic chest pain with sweating, a compatible risk profile, ST elevation in II, III and aVF with reciprocal changes in I and aVL, and a raised troponin. Bradycardia is common in inferior infarction because the RCA supplies the sinoatrial and atrioventricular nodes in most people.",
 "t": "ألم صدري إقفاري نموذجي مصحوب بالتعرق، مع ملف عوامل خطر متوافق، وارتفاع مقطع ST في الاتجاهات II وIII وaVF مع تغيرات متبادلة في I وaVL، وارتفاع التروبونين. يعد بطء القلب شائعًا في الاحتشاء السفلي لأن الشريان RCA يغذي العقدتين الجيبية الأذينية والأذينية البطينية لدى معظم الناس."
+},
+"5cc7a7f77f6002705c7fa7c0f72e973a1615978346779d6769c16cc392ddf244": {
+"en": "Does the pain spread anywhere, for example to your arm, jaw or neck?",
+"t": "هل ينتشر الألم إلى مكان آخر، مثل الذراع أو الفك أو الرقبة؟",
+"by": "curated"
 },
 "5ceedb35bf423b6106829a18520cc11c6b7790c51a60258b2bb1c93f8184e135": {
 "en": "Anaphylaxis — emergency management",
@@ -1902,13 +2396,24 @@
 "en": "Forgetting to check hernial orifices and to consider pregnancy in a woman of childbearing age.",
 "t": "نسيان فحص الفتحات الفتقية والنظر في احتمالية الحمل لدى امرأة في سن الإنجاب."
 },
+"5f4cb112c147c3e2edb93085f29bfd0d184b13b630ac1fd9b89df644759a11c9": {
+"en": "Cholecystitis causes right upper quadrant pain, not right iliac fossa pain.",
+"t": "التهاب المرارة يسبب ألماً في الربع العلوي الأيمن وليس في الحفرة الحرقفية اليمنى.",
+"by": "curated"
+},
 "5f4f40efbded9d7abb0ae76298d5bf0aa05220c7e3be9c9275102df7f6119db0": {
 "en": "Aortic dissection",
-"t": "سلخ الأبهر"
+"t": "تسلّخ الأبهر",
+"by": "curated"
 },
 "5f7ee7c2da9d49c764f8aea2469d18919337fa4aa419528b930208c877a69041": {
 "en": "Radioactive iodine",
 "t": "اليود المشع"
+},
+"5faf6a6009a1a1a5621c8e748a3c4cfc22b92e85d80c126c09446b8dcea7a59f": {
+"en": "Give adrenaline 0.5 mg (1 mg/mL, 1:1000) intramuscularly into the anterolateral thigh now",
+"t": "أعطي الأدرينالين 0.5 ملغ (1 ملغ/مل، 1:1000) عضلياً في الفخذ الأمامي الجانبي الآن",
+"by": "curated"
 },
 "5ff09c8c397595f2c79780b94a659f0326b34d8cfa178c672b859d4f72f37a88": {
 "en": "Weight loss",
@@ -1929,6 +2434,11 @@
 "60a90b70bd456d069e880bc019b52c1a3520eda84d4c086998e2273f9e2e1bdf": {
 "en": "Acute appendicitis / surgical abdomen",
 "t": "التهاب الزائدة الدودية الحاد / البطن الجراحية"
+},
+"60ca1439b19bcdb1c4213f93b9952a955a2809601999ef094ed357245cf58aad": {
+"en": "Examiner: No masses. Deep palpation is limited by pain in the right iliac fossa.",
+"t": "الممتحن: لا توجد كتل. الجس العميق محدود بسبب الألم في الحفرة الحرقفية اليمنى.",
+"by": "curated"
 },
 "6141784cb03374ec97e28504bea911d034435630b05db92ca7f10a6f6d0d3b6a": {
 "en": "Inferior wall hypokinesis, estimated ejection fraction about 50%, no pericardial effusion, no significant valve disease.",
@@ -1997,6 +2507,11 @@
 "en": "Hand hygiene",
 "t": "نظافة اليدين"
 },
+"63982b259943e0ed9d0c64cefcc661e6932bad173dff8e292e53caf4835e2361": {
+"en": "Your working diagnosis",
+"t": "تشخيصك العملي",
+"by": "curated"
+},
 "63a81762dd63a669e1fb30e30505c0f77a3a652c60a61f888b428dbc05b12720": {
 "en": "Requires renal function assessment; contraindicated below eGFR 30, review the dose below 45.",
 "t": "يتطلب تقييم وظائف الكلى؛ مضاد استطباب عند معدل ترشيح كبيبي مقدّر أقل من 30، وتُراجَع الجرعة عند أقل من 45.",
@@ -2010,9 +2525,19 @@
 "en": "INR at initiation and regularly thereafter",
 "t": "INR عند بدء العلاج وبشكل منتظم بعد ذلك"
 },
+"6408e6bcb821f919dac4e79da4df56801af66c33a8d2bdd1fe45eb17e2d72330": {
+"en": "Examiner: He is drowsy, GCS 13 (E3 V4 M6). Capillary glucose 6.1 mmol/L. Pupils equal and reactive.",
+"t": "الممتحن: هو نعسان، مقياس غلاسكو 13 (E3 V4 M6). سكر الدم الشعيري 6.1 ملي مول/لتر. الحدقتان متساويتان وتستجيبان.",
+"by": "curated"
+},
 "64b5f7242788cfea524b6cd5e7f896d400d94db77db1f4a3be5cfa109986d113": {
 "en": "Gives an intravenous fluid bolus and positions the patient (lying flat, legs raised)",
 "t": "يعطي دفعة سوائل وريدية ويضع المريض في الوضعية المناسبة (الاستلقاء بشكل مسطح مع رفع الساقين)"
+},
+"64f6d7013fdb1b27d5be3a7352ffa5df11ce13edcd0291bfa353f60d9325c186": {
+"en": "Pelvic inflammatory disease (PID)",
+"t": "مرض التهاب الحوض",
+"by": "curated"
 },
 "65094a6ebcb53b68e224cc3425ebedccccbc84e7ec8184d4d0855d94dc16de07": {
 "en": "Intravenöse Lysetherapie",
@@ -2095,6 +2620,11 @@
 "t": "أي نظام ستاتين تذكر التوصية أنه الأقوى تأثيراً في خفض الدهون؟",
 "by": "curated"
 },
+"67dba8d374a71da95298210e86df17384d13d61a707a46857b3b97cd094b1a34": {
+"en": "Urgent 12-lead ECG and troponin",
+"t": "تخطيط قلب كهربائي بـ12 اشتقاقاً وتروبونين بشكل عاجل",
+"by": "curated"
+},
 "67e7a3aa69df94907ca89e24f1a4eaeeae65ea6e080c83c67817d734d59b0cfd": {
 "en": "Oral carbamazepine",
 "t": "كاربامازيبين فموياً",
@@ -2122,6 +2652,11 @@
 "t": "سيمفاستاتين (تحديد جرعة سيمفاستاتين)",
 "by": "curated"
 },
+"69c171769a93a6a7ed17b8e0c68c72d41260383dca0c67e00bd87f9dabf62f75": {
+"en": "With good control and regular screening of your eyes, feet and kidneys, the complications can be prevented.",
+"t": "مع ضبط جيد للسكر وفحوص منتظمة للعينين والقدمين والكليتين يمكن الوقاية من المضاعفات.",
+"by": "curated"
+},
 "6a561d0e4a4287555dc50ff7e0baa554f4f0a6bc0c74838ed3dbaf8d5074c8ef": {
 "en": "Introduce yourself and confirm identity, then start with an open question. Characterise the pain with SOCRATES (site, onset, character, radiation, associated symptoms, time course, exacerbating/relieving factors, severity). Ask specifically about rest pain, then screen for pleuritic/positional features and DVT symptoms. Take cardiovascular risk factors, medications, allergies, family and social history. Explore ideas, concerns and expectations, summarise, and state a working diagnosis (acute coronary syndrome/unstable angina) with a differential and the immediate plan (ECG, troponin, senior review).",
 "t": "عرّف بنفسك وأكد الهوية، ثم ابدأ بسؤال مفتوح. صف الألم باستخدام SOCRATES (الموقع، البدء، الطبيعة، الانتشار، الأعراض المصاحبة، المسار الزمني، العوامل المؤهبة/المخففة، الشدة). اسأل تحديداً عن الألم أثناء الراحة، ثم تحرَّ عن الميزات الجنبية/الوضعية وأعراض DVT. خذ عوامل الخطر القلبية الوعائية، الأدوية، الحساسية، التاريخ العائلي والاجتماعي. استقصِ الأفكار والمخاوف والتوقعات، ولخّص، وحدد تشخيصاً مبدئياً (متلازمة الشريان التاجي الحادة/الذبحة الصدرية غير المستقرة) مع التشخيص التفريقي والخطة الفورية (ECG، التروبونين، مراجعة الطبيب الأخصائي).",
@@ -2130,6 +2665,11 @@
 "6a75fcdc2e0a47d6804ea4f3e4717909f37755c8ceb6c02cf21861779460cb4a": {
 "en": "Aminoglycosides",
 "t": "الأمينوغليكوزيدات"
+},
+"6ad2967d288977da08d1d3f80e7a4c419acb7fe9da3c6f2dd3243e9f0c2eca6c": {
+"en": "The chest pain",
+"t": "ألم الصدر",
+"by": "curated"
 },
 "6aed1f55348d8b751e4728b1b82e2c831a285fb47f1424d17a6e76bf8df0a0dc": {
 "en": "Avoid unless clearly needed.",
@@ -2174,6 +2714,11 @@
 "en": "Osteoporosis and avascular necrosis",
 "t": "هشاشة العظام والنخر اللاوعائي"
 },
+"6d1f7caa7cb27e4b11f7ac4b924f3d4ffd07a5c65683495419a339711c634ec4": {
+"en": "Can you describe the pain? What is it like?",
+"t": "هل يمكنك وصف الألم؟ كيف هو؟",
+"by": "curated"
+},
 "6d23e6d1a7f9c9fbd3d6617a9dc6c0dd05b9fe30aae6d9fd0e67aefe443f3218": {
 "en": "Jugular venous pressure",
 "t": "الضغط الوريدي الوداجي"
@@ -2206,6 +2751,11 @@
 "en": "new onset type 1 diabetes with dka",
 "t": "سكري حديث التشخيص من النوع 1 مصحوب بـ dka"
 },
+"6e56ab6e97336316521ba5a3774d826a0a67a0e140044f270c0e133d56960a2c": {
+"en": "Palpate for the liver, spleen, kidneys and aorta",
+"t": "أجسّ الكبد والطحال والكليتين والأبهر",
+"by": "curated"
+},
 "6e760a5634709846a21f325b1057e2dd86e24b5e11311a881833451fe2f9c7c7": {
 "en": "Have you had chest discomfort like this before?",
 "t": "هل عانيت من انزعاج في الصدر مثل هذا من قبل؟"
@@ -2231,6 +2781,15 @@
 "en": "Welche Parameter umfasst der CURB-65-Score?",
 "t": "ما هي المعايير التي يشملها مقياس CURB-65؟"
 },
+"70ae21c730db82a2de001b215959b8e4a65c57242e2fc11add728b22a3e69a91": {
+"en": "Hello doctor. My husband couldn't come today. Do you have the scan results? I'd like you to be straight with me.",
+"t": "مرحباً دكتور. زوجي لم يستطع الحضور اليوم. هل لديك نتائج الفحص؟ أود منك أن تكون صريحاً معي."
+},
+"70b6a20e01e9ef08156424dff4e0ca46c33268186ea66a312243da8764380aac": {
+"en": "It's a tightness in the middle of my chest, like a weight sitting on it.",
+"t": "إحساس بضيق في منتصف صدري، كأن ثقلاً جاثماً عليه.",
+"by": "curated"
+},
 "70b6af7a319e619646e796f330880c89004e24e114f5058aab89ad86b9d1a154": {
 "en": "Tension pneumothorax is a clinical diagnosis and requires immediate decompression (needle or finger thoracostomy) followed by a chest drain, without waiting for imaging.",
 "t": "استرواح الصدر الضاغط هو تشخيص سريري ويتطلب تخفيف الضغط الفوري (فغر الصدر بالإبرة أو الإصبع) يليه أنبوب صدري، دون انتظار التصوير."
@@ -2244,6 +2803,16 @@
 "en": "Tachyarrhythmia with haemodynamic instability (hypotension, ischaemic chest pain, altered consciousness or heart failure) requires immediate synchronised electrical cardioversion. Rate-control drugs would further lower blood pressure, and adenosine is for supraventricular tachycardia, not atrial fibrillation.",
 "t": "يتطلب اضطراب نظم القلب السريع المصحوب بعدم الاستقرار الديناميكي الدموي (انخفاض ضغط الدم، ألم الصدر الإقفاري، تغير مستوى الوعي أو قصور القلب) تقويم نظم القلب الكهربائي المتزامن الفوري. من شأن الأدوية التي تتحكم في معدل ضربات القلب أن تخفض ضغط الدم بشكل أكبر، ويُستخدم الأدينوزين لعلاج تسرع القلب فوق البطيني، وليس الرجفان الأذيني."
 },
+"70f1a7a338c5f5818709cf90be9fd78f660c69ee945080113b93ac4239876627": {
+"en": "Examiner: Widespread urticaria and facial swelling. Friend says he has a known peanut allergy and did not have his auto-injector.",
+"t": "الممتحن: شرى منتشر وتورّم في الوجه. يقول صديقه إن لديه حساسية معروفة من الفول السوداني ولم يكن معه حاقنته الذاتية.",
+"by": "curated"
+},
+"71293c7dac45ebe6503e5b243d7959384604d273e510b95f71950ae589389001": {
+"en": "Who do you live with, and who could support you with this?",
+"t": "مع من تعيشين، ومن يمكنه أن يدعمك في هذا؟",
+"by": "curated"
+},
 "7206a71dca036c3de81544b4bd250481074ccfa4975286932c675caf3abc4b0f": {
 "en": "Exposes and looks for rash/trigger; takes a focused allergy history",
 "t": "يكشف المريض ويبحث عن طفح جلدي/مثير للحساسية؛ ويأخذ قصة أرجية (حساسية) مركزة"
@@ -2255,6 +2824,11 @@
 "72915140c0e9b9926ccc247d208a7d55b30b9f0401ddb7f552e154b81d327653": {
 "en": "Stimulates beta-2 receptors on airway smooth muscle, increasing cyclic AMP and producing rapid bronchodilation.",
 "t": "يحفز مستقبلات بيتا-2 على العضلات الملساء للمجاري التنفسية، مما يزيد من أحادي الفوسفات الحلقي للأدينوزين ويؤدي إلى توسع قصبي سريع.",
+"by": "curated"
+},
+"7295c1f354eaa1ff4e3cc99d11f596d701f63f24bc2c24cb8b07da7f71f931ee": {
+"en": "That's a relief about the needles. I'd rather try the diet and tablets first.",
+"t": "ارتحت من ناحية الإبر. أفضّل أن أجرب الحمية والأقراص أولاً.",
 "by": "curated"
 },
 "72a8df6694d5ca048ceff27150a6513bf8b9077c214662b1736a2a6e92efcbd4": {
@@ -2272,6 +2846,11 @@
 "7365e1c5f90912d9628a83d3f016668570c39f6c8de6f4645de7a6fa46b2d0d7": {
 "en": "Helicobacter pylori eradication regimens",
 "t": "نظم استئصال Helicobacter pylori"
+},
+"736fa2fdf5ae0137538dd1dabd2fa04a4233f576ce377077f58ed0f6423e5882": {
+"en": "Do you support a football team?",
+"t": "هل تشجّع فريق كرة قدم؟",
+"by": "curated"
 },
 "7384a7e1b31b2c3b2f6e335cf96659e616aa88d8fff9e74ef08be7bff0defd41": {
 "en": "USMLE Step 2 CK",
@@ -2320,6 +2899,11 @@
 "en": "A silent chest, cyanosis, exhaustion, arrhythmia, hypotension, altered consciousness, oxygen saturation below 92% or peak flow below 33% of best are life-threatening features. Inability to complete sentences and a heart rate over 110 or respiratory rate over 25 indicate acute severe asthma.",
 "t": "الصدر الصامت، والزرقة، والإنهاك، واضطراب نظم القلب، وانخفاض ضغط الدم، وتغير مستوى الوعي، وتشبع الأكسجين الأقل من 92% أو ذروة التدفق الأقل من 33% من أفضل قيمة هي علامات مهددة للحياة. عدم القدرة على إكمال الجمل ومعدل ضربات القلب الذي يتجاوز 110 أو معدل التنفس الذي يتجاوز 25 يشير إلى ربو حاد شديد."
 },
+"7513893b365847fdf7a522f5b28f0e831358cb4ddd40c6a8c0cc8ce5b796858b": {
+"en": "What are you most worried about, and what were you hoping I could do for you today?",
+"t": "ما الذي يقلقك أكثر، وماذا كنت تأمل أن أفعله لك اليوم؟",
+"by": "curated"
+},
 "7518b4a0720670c5193b2e2ea8600a0e58ad8fe50608ddae65523add4537050f": {
 "en": "Immediate invasive strategy: angiography with intent to revascularise in the first 2 hours of hospitalisation.",
 "t": "الاستراتيجية التدخلية الفورية: تصوير الشرايين التاجية بنيّة إعادة التروية خلال أول ساعتين من الدخول إلى المستشفى.",
@@ -2367,6 +2951,11 @@
 "en": "Start therapeutic anticoagulation immediately (LMWH or a direct oral anticoagulant)",
 "t": "البدء في العلاج بمضادات التخثر فوراً (LMWH أو مضاد تخثر فموي مباشر)"
 },
+"77387f73a87a3f90fb5f0d600d83595aae7d23b12904012e361accce3b1ec08a": {
+"en": "Introduce myself, explain the examination, gain consent, position the patient flat and expose her abdomen from the nipples to the knees",
+"t": "أعرّف بنفسي وأشرح الفحص وأحصل على الموافقة وأضع المريضة مستلقية وأكشف بطنها من الحلمتين إلى الركبتين",
+"by": "curated"
+},
 "7790a952847c6633e2c4172fae89cbd8d9058025805be25ae41c7f596314d4a8": {
 "en": "Prothrombin complex concentrate plus intravenous vitamin K",
 "t": "مركز معقد البروثرومبين بالإضافة إلى فيتامين K الوريدي"
@@ -2383,9 +2972,19 @@
 "en": "USMLE Step 1",
 "t": "USMLE Step 1"
 },
+"7861820be704b772a4d2351b441f12bcf79a88e4480f51b77e83b2c47a3e8a81": {
+"en": "Ending without checking understanding or agreeing a follow-up leaves the patient anxious and without a plan.",
+"t": "إنهاء الزيارة دون التأكد من الفهم أو الاتفاق على متابعة يترك المريضة قلقة وبلا خطة.",
+"by": "curated"
+},
 "7893223bfaabe5d814a23702225e16d5ef597b18bc82e8c2794dff22f31b531a": {
 "en": "Shows empathy and acknowledges the family history",
 "t": "يظهر التعاطف ويقر بالتاريخ العائلي المرضي"
+},
+"7893db21444c4f6d872a3069024a6dc3500510041b75d0da483c6c8ee214e600": {
+"en": "Gastro-oesophageal reflux (GORD)",
+"t": "الارتجاع المعدي المريئي",
+"by": "curated"
 },
 "78a2e02a132104a029e5cd9d487523d7ac5d972df8bd45cefdfa88e6313f906b": {
 "en": "Tendon pain (stop at first symptoms)",
@@ -2437,6 +3036,11 @@
 "en": "Checks understanding (teach-back) and invites questions",
 "t": "يتحقق من الفهم (طريقة إعادة الشرح) ويدعو لطرح الأسئلة"
 },
+"7a2d845b33db99ea2769e2863e4474cc1bc74decd60d005e777401a83c6235f0": {
+"en": "Give chlorphenamine, hydrocortisone and a salbutamol nebuliser only as second-line adjuncts, after adrenaline",
+"t": "أعطي الكلورفينامين والهيدروكورتيزون ونبولايزر السالبوتامول كعلاجات مساعدة ثانوية فقط بعد الأدرينالين",
+"by": "curated"
+},
 "7a57a4c6f829cd9c363f7393d1f8b95c5a8c5c00e20d2b65b3455c2f3e22866f": {
 "en": "Blood pressure",
 "t": "ضغط الدم"
@@ -2448,6 +3052,11 @@
 "7ae7fa041653535e02666a804d6935b3c05d91f628f091b2b393bbbbffd59fec": {
 "en": "Chest X-ray",
 "t": "صورة الصدر الشعاعية",
+"by": "curated"
+},
+"7b328a27f418773445da95172f2fd75a2140625660cffd8e55804c98e7373c38": {
+"en": "Take blood for mast cell tryptase",
+"t": "آخذ دماً لقياس التريبتاز",
 "by": "curated"
 },
 "7b791af88327513e203434af146f36188d9131145fc5938468b9e76b983fcdd2": {
@@ -2475,6 +3084,11 @@
 "en": "Combine the history, signs, blood tests and ultrasound findings.",
 "t": "اجمع بين القصة المرضية، والعلامات، وفحوصات الدم، ونتائج التصوير بالموجات فوق الصوتية."
 },
+"7d3da164bf61b48d4fbf9189a2895e6486361a6ac1f3730022a1fd748519e936": {
+"en": "Low yield for a patient with 18 hours of abdominal pain: keep to the abdominal examination within the time.",
+"t": "قيمته ضعيفة لمريضة تشكو من ألم بطني منذ 18 ساعة: التزم بفحص البطن ضمن الوقت.",
+"by": "curated"
+},
 "7d4cf92d8066ba262ef27ec8101bcbe2085d17fb20d0dd88034b6dac07fe523c": {
 "en": "Overnight dexamethasone suppression test",
 "t": "اختبار تثبيط الديكساميثازون طوال الليل"
@@ -2492,6 +3106,11 @@
 "t": "رجل يبلغ من العمر 74 عاماً يتناول وارفارين يعاني من نزيف داخل الجمجمة مهدد للحياة وINR يبلغ 6.8. ما هو العلاج الأكثر ملاءمة؟",
 "by": "curated"
 },
+"7d9eb7acb13e24625c404401d8e88b2350e32162455885f18276cf802f7701ed": {
+"en": "Close",
+"t": "الختام",
+"by": "curated"
+},
 "7d9f0bd1388b0706197858089474e50468bba58471e30c6a5df049540edc66e4": {
 "en": "Intravenous lorazepam",
 "t": "لورازيبام وريدياً",
@@ -2500,6 +3119,11 @@
 "7e1226f21c43f8e8cd156c3fa4fc6abb1a7dcb563aec65eb734f94e075b7ee19": {
 "en": "ibd",
 "t": "IBD"
+},
+"7ece851e4bdbd6da769e591ae86610e2a3d47840320f6b9c08050eecd7ee2a97": {
+"en": "No, I haven't been out of the country for years.",
+"t": "لا، لم أغادر البلاد منذ سنوات.",
+"by": "curated"
 },
 "7f1584552d1e8991c0ff88043cc6f93565cd61bb1d584e4491799d737f4d772c": {
 "en": "Oligoclonal bands with raised lymphocytes",
@@ -2552,6 +3176,10 @@
 "en": "acute coronary syndrome",
 "t": "متلازمة الشريان التاجي الحادة"
 },
+"8185a120755378884bbfa6947b6150c8e35156f235dc70357fe6e4a57bb34cae": {
+"en": "The patient is lying on the couch. Please proceed with your examination and tell me what you are doing.",
+"t": "المريض مستلقٍ على الأريكة. يرجى المتابعة بفحصك وأخبرني بما تفعله."
+},
 "81a66dfb6986f1651386af13ae36e5ef1d23ea3f339c1aac783d2ec88e7a2a57": {
 "en": "Methotrexate (raised levels)",
 "t": "ميثوتريكسات (ارتفاع المستويات)"
@@ -2600,6 +3228,11 @@
 "en": "Anticoagulants and other antiplatelets (additive bleeding risk)",
 "t": "مضادات التخثر ومضادات الصفائح الأخرى (خطر نزف إضافي)"
 },
+"849f58acc1c2caecbc1c28bf1b5bc3d4ec0d37ce539166c26f9a3d22d5bd6af1": {
+"en": "The CT shows a pancreatic adenocarcinoma with probable hepatic involvement and we will stage it at the multidisciplinary meeting.",
+"t": "يُظهر التصوير المقطعي سرطاناً غدياً في البنكرياس مع احتمال انتشاره إلى الكبد وسنحدد مرحلته في اجتماع الفريق متعدد التخصصات.",
+"by": "curated"
+},
 "84d3dab8ee6f8a930ccb6e75a246e1669400aeaa92e6afe75eb12fd1b2f36567": {
 "en": "Palpates liver, spleen, kidneys and aorta",
 "t": "يجس الكبد، والطحال، والكليتين، والأبهر"
@@ -2641,6 +3274,11 @@
 "85fb6983de3ae1bec268a6ca6d224560414bfe84c15d596754e87a87d3481f52": {
 "en": "Infectious mononucleosis (risk of rash)",
 "t": "كثرة الوحيدات الخمجية (خطر حدوث طفح جلدي)"
+},
+"8613d7e2b0e6465fed546d78b359e472d8a182620c62fa5296ebda51459e38c2": {
+"en": "You definitely have cancer and it cannot be cured.",
+"t": "أنتِ مصابة بالسرطان بالتأكيد ولا يمكن شفاؤه.",
+"by": "curated"
 },
 "867324500c0c776e686c15c8ead797a315fc0c6e311aaff2bc63fadfbddf7b98": {
 "en": "With a high pre-test probability (clinical DVT signs, tachycardia, risk factor) D-dimer cannot exclude PE, so imaging is required. CT pulmonary angiography is the first-line test when renal function is normal; V/Q scanning is an alternative when contrast is contraindicated.",
@@ -2698,6 +3336,11 @@
 "en": "Nebulised salbutamol",
 "t": "السالبيوتامول بالإرذاذ"
 },
+"88fddcb2901b764c93dca9b224d9c5aa335eab14cc1f1ddb402be1cc34fa598a": {
+"en": "Escalate to the senior doctor and cardiology",
+"t": "تصعيد الأمر إلى الطبيب الأقدم وطبيب القلب",
+"by": "curated"
+},
 "89545f54d777a871efafb026429c848d62211694588b3ba12e8e72a668365d37": {
 "en": "Rosuvastatin 5 mg daily",
 "t": "روزوفاستاتين 5 ملغ يومياً",
@@ -2732,6 +3375,11 @@
 "en": "A 24-year-old man has 12 hours of periumbilical pain that has migrated to the right iliac fossa, with anorexia and a temperature of 37.9 °C. Which is the most likely diagnosis?",
 "t": "يعاني شاب يبلغ من العمر 24 عاماً من ألم حول السرة مستمر منذ 12 ساعة وانتقل إلى الحفرة الحرقفية اليمنى، مع فقدان الشهية ودرجة حرارة تبلغ 37.9 °C. ما هو التشخيص الأكثر احتمالاً؟"
 },
+"8a2cc6a363067c59fed73d607bcff5713cfd09095d1a0fb7c367711e2c1baf85": {
+"en": "Antihistamines and steroids are second-line. Delaying adrenaline is the commonest and most dangerous error.",
+"t": "مضادات الهيستامين والستيرويدات علاج من الدرجة الثانية، وتأخير الأدرينالين هو الخطأ الأشيع والأخطر.",
+"by": "curated"
+},
 "8a3fd121357ad0cddcc546b4660e6845821a1293c29f0557ef8a956fecae754f": {
 "en": "Methotrexate (reduced renal clearance)",
 "t": "الميثوتركسات (انخفاض التصفية الكلوية)"
@@ -2765,9 +3413,19 @@
 "en": "Gives a sensible differential (e.g. aortic dissection, PE, GORD, musculoskeletal)",
 "t": "يقدم تشخيصاً تفريقياً منهجياً (مثل: سلخ الأبهر، PE، GORD، العضلي الهيكلي)"
 },
+"8b2ea96b5d8bc4c4dc42d461dadba45542f57790c88d6612fb5dcddfa5ab3c2d": {
+"en": "Peptic ulcer perforation",
+"t": "انثقاب قرحة هضمية",
+"by": "curated"
+},
 "8b689f5f8f91a21658648952c4531a8a372e83508a067a39919bb1cb3124385c": {
 "en": "torsion",
 "t": "التواء"
+},
+"8b7214157cb1b6a3a23152e5a484f1e9df37389b299b17a89393f20fa009da58": {
+"en": "Examiner: He is hoarse with stridor and swelling of the lips and tongue.",
+"t": "الممتحن: صوته أجشّ مع صرير وتورّم في الشفتين واللسان.",
+"by": "curated"
 },
 "8bad31b988ecdd0a8fe5a8c4dd4c232eed402afc315cc4c142e72c9603269182": {
 "en": "Explores concerns and responds to the fear of needles and complications",
@@ -2781,6 +3439,11 @@
 "en": "Immediate needle or finger decompression of the right chest",
 "t": "تخفيف الضغط الفوري بالإبرة أو الإصبع للجانب الأيمن من الصدر"
 },
+"8c0301158b53decbb89c4bf06331de86db363c37f3d2334cac7993b4cba568ec": {
+"en": "Your differential diagnosis",
+"t": "تشخيصك التفريقي",
+"by": "curated"
+},
 "8c1d48eff29687bb99cdb848f0a4153a0d390b97179c3bef958bc128cdf8764d": {
 "en": "History of QT prolongation (caution)",
 "t": "تاريخ من إطالة فاصلة QT (حذر)"
@@ -2790,9 +3453,19 @@
 "t": "ليفيتيراسيتام وريدياً",
 "by": "curated"
 },
+"8cf4b5c80c48d694eb87ab2c9e8f570bc14a6f3c65684dc997d42ec0170c5316": {
+"en": "I can see this reminds you of your mother's illness and it is understandable that you are frightened. I'm sorry you have been through that.",
+"t": "أرى أن هذا يذكّرك بمرض أمك، ومن الطبيعي أن تخافي. أنا آسف لما مررتِ به.",
+"by": "curated"
+},
 "8d1a9fef22f71ef83b070159e8391eabf80125c879a5dcf80d22ba183c01104f": {
 "en": "Creatinine 70 µmol/L, platelets 280 ×10⁹/L, INR normal — safe for contrast and anticoagulation.",
 "t": "الكرياتينين 70 µmol/L، الصفائح الدموية 280 ×10⁹/L، وINR طبيعي — آمن لاستخدام المادة الظليلة ومضادات التخثر."
+},
+"8d8540815cf003a7975855057a9634b183c95d6b09ad399845c89b85622b7d0d": {
+"en": "I see... so I really have it. Is it going to be like my mother?",
+"t": "أرى... إذن أنا مصابة فعلاً. هل سيحدث لي ما حدث لأمي؟",
+"by": "curated"
 },
 "8d8a050b68c2197e943b085be08501298216f64cb8556bd37565d304ca188060": {
 "en": "Severe hypokalaemia or hyponatraemia",
@@ -2813,6 +3486,11 @@
 "8e56a14ef8b3fca04401e072d2774b8c3ab03c4515aecfebe0b80f1146bfecb6": {
 "en": "Mrs Ivanova, 62, has been jaundiced for two weeks. A CT scan today shows a mass in the head of the pancreas, suspicious for cancer, with the diagnosis not yet confirmed. She has come alone to hear the result. Share the news using an appropriate structure, respond to her emotions and explain the next steps.",
 "t": "تعاني السيدة إيفانوفا، البالغة من العمر 62 عاماً، من اليرقان منذ أسبوعين. يظهر تصوير الـ CT اليوم وجود كتلة في رأس البنكرياس، تثير الشبهة بالإصابة بالسرطان، مع عدم تأكيد التشخيص بعد. لقد جاءت بمفردها لمعرفة النتيجة. شارك الأخبار باستخدام هيكلية مناسبة، واستجب لمشاعرها واشرح الخطوات التالية."
+},
+"8e9003ca2e9f1d05f217269fb038f7583b5216451cb56bc1168a848e31a0e29d": {
+"en": "Plan to observe him for a biphasic reaction, refer to allergy services, prescribe an adrenaline auto-injector and give an action plan",
+"t": "أخطط لمراقبته بحثاً عن تفاعل ثنائي الطور، وأحيله إلى خدمات الحساسية، وأصف له حاقنة أدرينالين ذاتية وخطة عمل",
+"by": "curated"
 },
 "8ec76e95b3f89a4ccadda67dcf9d0d39b4018f18677a53e09687ea5db41c6d90": {
 "en": "Characterises the chest pain (nature/quality)",
@@ -2859,6 +3537,16 @@
 "en": "Look for risk factors for venous thromboembolism: surgery, immobility, hormones, family history.",
 "t": "ابحث عن عوامل الخطر للانصمام الخثاري الوريدي: الجراحة، عدم الحركة، الهرمونات، التاريخ العائلي."
 },
+"90dd31337a28c6e6d9dcf628aa1f2e9b7cc3c72ad941e460af5a158ad42bdb0a": {
+"en": "Yes, that's fine. I've been a bit anxious since the receptionist called.",
+"t": "نعم، لا بأس. أنا قلقة قليلاً منذ أن اتصلت بي موظفة الاستقبال.",
+"by": "curated"
+},
+"9116019100d88ba8fc798307253a41c305c4f3762d188129c4b30ea91808a448": {
+"en": "I'm terrified of needles. Will I have to inject myself like my mother did? And will I lose my foot?",
+"t": "أنا أخاف من الإبر جداً. هل سأضطر إلى حقن نفسي مثل أمي؟ وهل سأفقد قدمي؟",
+"by": "curated"
+},
 "913361c4a209effd676ce2b553d8d52b456d66d91d3fd5a790cddf41e5d63127": {
 "en": "Competitively inhibits HMG-CoA reductase, the rate-limiting enzyme in hepatic cholesterol synthesis, upregulating LDL receptors and lowering LDL cholesterol.",
 "t": "يثبط بشكل تنافسي إنزيم HMG-CoA ريدوكتاز، وهو الإنزيم المحدد للمعدل في تخليق الكوليسترول الكبدي، مما يزيد من تنظيم مستقبلات LDL ويخفض كوليسترول LDL.",
@@ -2872,6 +3560,11 @@
 "en": "cardiac chest pain",
 "t": "ألم صدري قلبي المنشأ"
 },
+"91a62ab60e138456c2375f63c77e97530cd8e866339e337f0c98d6e99955acfd": {
+"en": "Frightening a patient with her mother's fate is not constructive. Acknowledge the fear and explain how complications are prevented.",
+"t": "تخويف المريضة بمصير أمها ليس بنّاءً. اعترف بخوفها ثم اشرح كيف تُمنع المضاعفات.",
+"by": "curated"
+},
 "92556da10315b43823f7ca7fc49ab9473bf4e200f4ea183b3613c85d87a0171c": {
 "en": "Macrocytosis",
 "t": "كبر الكريات"
@@ -2880,6 +3573,11 @@
 "en": "ketoacidosis",
 "t": "الحماض الكيتوني"
 },
+"92f5a0f7b32b474a5f6964627fc24f80e839f21777feee6ce2eb896e99370a12": {
+"en": "Yes, please tell me everything. I'd rather know.",
+"t": "نعم، من فضلك أخبرني بكل شيء. أفضّل أن أعرف.",
+"by": "curated"
+},
 "93251e25988051fcff3867048ae085b3474bd17cffc3a33bc7df089e0f8f8257": {
 "en": "Have you had any previous operations or medical problems?",
 "t": "هل خضعتِ لأي عمليات جراحية سابقة أو هل تعانين من أي مشاكل طبية؟"
@@ -2887,6 +3585,21 @@
 "933ceb27cee1d8b80c091f9c0f9845245ec2d5e050acb11338220b33f9bc3630": {
 "en": "Treat empirically with anticoagulation while awaiting imaging in high-probability cases.",
 "t": "عالج تجريبياً بمضادات التخثر أثناء انتظار التصوير في الحالات ذات الاحتمالية العالية."
+},
+"934c559ea4fa7391275039b0f2996de2bdc0dcbf01cebf28b76e3cc17e12e355": {
+"en": "Circulation: pulse, blood pressure and capillary refill; obtain IV access and attach monitoring",
+"t": "الدورة الدموية: النبض وضغط الدم وزمن امتلاء الشعيرات؛ أؤمّن خطاً وريدياً وأضع المراقبة",
+"by": "curated"
+},
+"939512434d9626073eacaf6d05407b803f8b5e66511ddd32e66c8d46a2d8591c": {
+"en": "Examiner: Thank you. Please summarise your management and disposition.",
+"t": "الممتحن: شكراً. يرجى تلخيص تدبيرك ووجهة المريض بعد ذلك.",
+"by": "curated"
+},
+"9399f592bf3ff4e2f364f1533b0f786210d64ecd2178aabe49daab4ba73c013c": {
+"en": "Leading diagnosis: ectopic pregnancy",
+"t": "التشخيص الأول: الحمل خارج الرحم",
+"by": "curated"
 },
 "93ed7dbaf31568397a7f23afe47760238f0d910b2aa8e5f736ea94220f4f8606": {
 "en": "Resistant hypertension with hypokalaemia and alkalosis suggests primary aldosteronism. The aldosterone-to-renin ratio is the recommended screening test. Metanephrines are used for phaeochromocytoma (episodic headaches, sweating, palpitations), and dexamethasone suppression for Cushing syndrome.",
@@ -2912,6 +3625,11 @@
 "9528bf6b6319d10f1c187389c3f06606f03d96e340d5931374866de169f7a3bc": {
 "en": "What is the most common cause of small bowel obstruction in adults in developed countries?",
 "t": "ما هو السبب الأكثر شيوعاً لانسداد الأمعاء الدقيقة لدى البالغين في الدول المتقدمة؟"
+},
+"95412b46b40eabeb20bc6e7ad8402eeb2ffbf0173d7f1cda2e36764db93c12d5": {
+"en": "Offer to explain what happens next",
+"t": "أعرض أن أشرح لها ما سيحدث بعد ذلك",
+"by": "curated"
 },
 "95687dbf7c694ac82e330cc978192c9675296b9b5f7000b61e27049ed67afd66": {
 "en": "Vitamin B12 deficiency with long-term use",
@@ -2941,6 +3659,11 @@
 "965ead872ed2a92542362dc23bc954f7db22a1c5f0283701b77f4ea07d85e5a7": {
 "en": "A 24-year-old woman attends the emergency department with 18 hours of abdominal pain. It began around the umbilicus and has now moved to the right lower abdomen. She feels nauseous and has not eaten today.",
 "t": "امرأة تبلغ من العمر 24 عاماً تراجع قسم الطوارئ وهي تعاني من ألم في البطن مستمر منذ 18 ساعة. بدأ الألم حول السرة وانتقل الآن إلى أسفل الأيمن من البطن. تشعر بالغثيان ولم تأكل اليوم."
+},
+"96744960a57210cbb57ade47f1cc62d484c61f6d56be36e60500675a583ff727": {
+"en": "If you don't take this seriously you could lose your foot, just like your mother.",
+"t": "إن لم تأخذي هذا الأمر بجدية فقد تفقدين قدمك تماماً كما حدث لأمك.",
+"by": "curated"
 },
 "9707a439a6f495b4d5445cc9343e37f567a9c3c8263d16843251b53de70568d8": {
 "en": "Antiphospholipid syndrome",
@@ -2979,6 +3702,11 @@
 "en": "Hypokalaemia (especially with high doses, steroids and diuretics)",
 "t": "نقص بوتاسيوم الدم (خاصة مع الجرعات العالية، الستيرويدات ومدرات البول)"
 },
+"98abb8b63dab78d426623d9bde1b31b5164e3de37b2233906a922873f106ad85": {
+"en": "Jargon: use plain words. Also avoid certainty about the type and spread before the tests are done.",
+"t": "مصطلحات معقدة: استخدم كلمات بسيطة. وتجنّب الجزم بنوع الورم وانتشاره قبل اكتمال الفحوص.",
+"by": "curated"
+},
 "98c66a84b11383f977bec65b36976da14156251c81a68e95ce581681be9622f8": {
 "en": "Where did the pain start and where is it now?",
 "t": "أين بدأ الألم وأين هو الآن؟"
@@ -2990,6 +3718,10 @@
 "99039c47586ffc7e2510367b1ad15c2aeb76ae5cc331b54467364f35fbcefb12": {
 "en": "No, it's constant and doesn't change with breathing or lying forward.",
 "t": "لا، إنه مستمر ولا يتغير مع التنفس أو الانحناء إلى الأمام."
+},
+"991fe69fc0e02ab5b81b36a970aaa28bbdfa4d4b6ed4b16bf8f9425f2d6a9297": {
+"en": "A 30-year-old man has just collapsed 10 minutes after eating a meal containing peanuts. Staff have called you. Please begin.",
+"t": "رجل يبلغ من العمر 30 عامًا قد سقط للتو بعد 10 دقائق من تناول وجبة تحتوي على الفول السوداني. قام الطاقم باستدعائك. يرجى البدء."
 },
 "99484843c3a505a655f12f7ca1e6eaf224476ecd94ab0273ae166ffcfc1447d6": {
 "en": "States a working diagnosis of acute coronary syndrome / unstable angina",
@@ -3031,9 +3763,24 @@
 "en": "crohn",
 "t": "crohn"
 },
+"9a97ad29a30005d3c5b3a7df1edfb18eb720d64f5d2d441807f42cfed8040b09": {
+"en": "Overstates certainty: the diagnosis is not confirmed, and prognosis is not yet known.",
+"t": "مبالغة في اليقين: التشخيص غير مؤكد بعد، والإنذار غير معروف بعد.",
+"by": "curated"
+},
 "9ab42449738011b703a1a6885522afb52854f169b0d681248811dd4cd4cb7279": {
 "en": "hyperglycaemia",
 "t": "فرط سكر الدم"
+},
+"9b1293017192074adfd770995f7679ed9e3bc1ecbcd79587fae96d9aa429448c": {
+"en": "Assess: A to E",
+"t": "التقييم: من A إلى E",
+"by": "curated"
+},
+"9b2415ec071de01f64fb332428b0fc91b1b3ef03423b34d4f015f27c660bebcc": {
+"en": "Examiner: The abdomen is flat and moves poorly with respiration. No scars, distension or visible masses.",
+"t": "الممتحن: البطن مسطح ولا يتحرك جيداً مع التنفس. لا ندبات ولا انتفاخ ولا كتل مرئية.",
+"by": "curated"
 },
 "9b2a2787b2b6f2149d4c60e093d966ac4d43343f431e2efaed4feac31ac64c78": {
 "en": "Anuria not responding to trial dose",
@@ -3068,6 +3815,11 @@
 "t": "يسحب عينة لقياس تريبتيز الخلايا البدينة",
 "by": "curated"
 },
+"9d9100ecc665b3f9ff166627db9d267d2a3d5f685a6cbe31affe80aa9bd0b23d": {
+"en": "How severe is it, out of ten?",
+"t": "ما شدته من عشرة؟",
+"by": "curated"
+},
 "9d9b1d78071475fbc924b4c492bea984ab5d4122be94b9d5d0c9e273b3897b85": {
 "en": "Aspirin alone",
 "t": "الأسبرين بمفرده",
@@ -3085,6 +3837,11 @@
 "9e5e7007c8e76abfdb49ec54e94635d148fcfa0952a9506d78d8cb3fbe94f3af": {
 "en": "When was her last period and could she be pregnant?",
 "t": "متى كانت آخر دورة شهرية لها وهل يمكن أن تكون حاملاً؟"
+},
+"9eb0bb7c682f38225b87348c31d86816827e4d7f0ccfda472e7f4797e0ff6795": {
+"en": "Rest pain lasting twenty minutes needs urgent assessment, not discharge.",
+"t": "ألم الراحة الذي استمر عشرين دقيقة يحتاج إلى تقييم عاجل وليس إلى الخروج من المستشفى.",
+"by": "curated"
 },
 "9ecf39b321c06069e6607bfade1f3c51e88852ba554fe6cfb7e9e94b799e2697": {
 "en": "terminal ileitis",
@@ -3111,6 +3868,11 @@
 "en": "dehydration",
 "t": "تجفاف"
 },
+"9f990b43f5d89b83f38f3830e6d7bf6b8102201e44acacd65e1ca6fbfddaaa4d": {
+"en": "Share the news",
+"t": "إبلاغ الخبر",
+"by": "curated"
+},
 "9faba44bfac6f7ab23808c8de78cbff62f877e9f82cc824c24a90ef38c3f2b6c": {
 "en": "Very many: antibiotics (for example ciprofloxacin, metronidazole, macrolides), azole antifungals, amiodarone, NSAIDs and aspirin increase effect",
 "t": "كثيرة جداً: المضادات الحيوية (على سبيل المثال سيبروفلوكساسين، وميترونيدازول، والماكروليدات)، ومضادات الفطريات من فئة الأزول، وأميودارون، ومضادات الالتهاب غير الستيرويدية والأسبرين تزيد من التأثير",
@@ -3120,6 +3882,16 @@
 "en": "Inhibits vitamin K epoxide reductase, preventing regeneration of reduced vitamin K required for gamma-carboxylation of clotting factors II, VII, IX, X and proteins C and S.",
 "t": "يثبط إنزيم إيبوكسيد ريدوكتاز فيتامين K، مما يمنع تجديد فيتامين K المختزل اللازم لعملية غاما-كاربوكسيل لعوامل التجلط II و VII و IX و X وبروتينات C و S."
 },
+"9febbd71a3ebf2577ba371ec9ec31c55a6105605c2cd041c66a6499f13dd7747": {
+"en": "What do you already know about diabetes, and what have you heard about your results?",
+"t": "ما الذي تعرفينه عن السكري، وماذا سمعتِ عن نتائجك؟",
+"by": "curated"
+},
+"a00e9aec6a3a9d9aeebba54bfbd63ede61239d01ccda0fc2afa8578106152c62": {
+"en": "Percuss the abdomen, including for ascites",
+"t": "أقرع البطن بما في ذلك البحث عن استسقاء",
+"by": "curated"
+},
 "a07bc5f8db286e7a11da7d4dd72508bbc9a73c7475fb4793ba5aa8e2d69461d0": {
 "en": "Tetracyclines",
 "t": "التتراسيكلينات"
@@ -3127,6 +3899,11 @@
 "a0b8d830f2524d49407053491533b434a05c5c052035159a80043a3c5173e221": {
 "en": "Give intravenous 50% dextrose",
 "t": "إعطاء ديكستروز 50% عن طريق الوريد"
+},
+"a0de5719f595fbf5ffe3b6d594962c0a9c25083f1b13363efa57264ae21f93a0": {
+"en": "Look",
+"t": "النظر",
+"by": "curated"
 },
 "a128230836c64edc2b790f4d746d0f6651c41fecaa67343b8cc218d25e66c128": {
 "en": "Generally avoided.",
@@ -3155,6 +3932,11 @@
 "a20e9673401fddaf3ee0abaefac8a9665811528b136a9ca87dab18623379e57e": {
 "en": "Blocks L-type voltage-gated calcium channels in vascular smooth muscle, causing arterial vasodilation and lowering blood pressure, with less effect on cardiac conduction than non-dihydropyridines.",
 "t": "يغلق قنوات الكالسيوم ذات الجهد الكهربائي من النوع L في العضلات الملساء الوعائية، مما يسبب توسع الشرايين وخفض ضغط الدم، مع تأثير أقل على التوصيل القلبي مقارنة بحاصرات الكالسيوم غير الديهيدروبيريدينية.",
+"by": "curated"
+},
+"a21d5b1acf8a2d17f58c97dbf9953267463bcfae480d003e1600cddc0ff2c051": {
+"en": "Thank you. It has been on my mind since the call.",
+"t": "شكراً لك. هذا الأمر يشغل بالي منذ المكالمة.",
 "by": "curated"
 },
 "a2242dee34372009fad19f34f7d68f4e39d1de6df7c28fccd5749ffaddec4831": {
@@ -3216,6 +3998,11 @@
 "en": "Myalgia and, rarely, myopathy or rhabdomyolysis",
 "t": "ألم عضلي، ونادراً، اعتلال عضلي أو انحلال العضلات المخططة"
 },
+"a47f15bb09b833fdd2b930aa7a57b1299b7acb73d1c92da9f0e069392c6001f5": {
+"en": "Discharge with advice and GP follow-up",
+"t": "إخراجه من المستشفى مع نصائح ومتابعة عند الطبيب العام",
+"by": "curated"
+},
 "a52c0653d9e2666f90d4cf936de172148747f0e21f4531d301961fbc6a88b83d": {
 "en": "Pleuritic pain and haemoptysis are possible but there is no fever, sputum or crackles.",
 "t": "الألم الجنبوي ونفث الدم محتملان، ولكن لا توجد حمى أو بلغم أو خراخر."
@@ -3259,6 +4046,11 @@
 "a66a5d23faf7387c943eba154c97e7503d69f10525eb6f600dffd45c9b54de1c": {
 "en": "Intravenous sodium bicarbonate",
 "t": "بيكربونات الصوديوم الوريدية"
+},
+"a69737a82d2c3cd3a768177d69024c6bcf900d6ea44450f55b5c06a00e887a3e": {
+"en": "Examiner: Noted. The team asks what priority these adjuncts have.",
+"t": "الممتحن: مُسجَّل. يسأل الفريق عن أولوية هذه الأدوية المساعدة.",
+"by": "curated"
 },
 "a6bcdfb6ec986426847f18f4aafbec6725d63b46d7f8148a2e458b99cf610bd6": {
 "en": "Intravenous fluids and observe",
@@ -3380,6 +4172,11 @@
 "t": "ألوبيورينول (خطر متزايد للإصابة بالطفح الجلدي)",
 "by": "curated"
 },
+"aab3ec9772940f7a663d306ca7a3a15ef95ed9edff77e6aeceabf06f5e4f1ebf": {
+"en": "Sometimes it goes into my left arm and my jaw.",
+"t": "أحياناً ينتقل إلى ذراعي اليسرى وإلى فكي.",
+"by": "curated"
+},
 "aac5092950d38f7180d89964e1124a7e0e2cafcf10602ae7439483c019382821": {
 "en": "Hypercholesterolaemia",
 "t": "فرط كوليسترول الدم"
@@ -3404,6 +4201,16 @@
 "en": "Increased risk of Clostridioides difficile and pneumonia",
 "t": "زيادة خطر الإصابة بـ Clostridioides difficile والالتهاب الرئوي"
 },
+"ab3affda0cf9d61e383e35979f54ba36c8712ee36fae1c2d6b985e7fef7c8d6e": {
+"en": "Thank you. I just didn't expect this.",
+"t": "شكراً لك. لم أكن أتوقع هذا.",
+"by": "curated"
+},
+"ab61358e8c8b9a2c67a35de1208de3595a12b3691c9bd9df215e9cd978c54cb3": {
+"en": "You probably have about six months.",
+"t": "على الأرجح لديك نحو ستة أشهر.",
+"by": "curated"
+},
 "ac146ecbac1b050691b9a01abb3a668c5e50388cabbf775c9c7f7b4b3c511681": {
 "en": "6. Lipids",
 "t": "6. الدهون",
@@ -3423,6 +4230,16 @@
 "t": "رجل يبلغ من العمر 62 عاماً مصاب بداء السكري من النوع 2 واحتشاء عضلة القلب السابق، لديه HbA1c بمعدل 64 mmol/mol (8.0%) أثناء تناول الميتفورمين. معدل الترشيح الكبيبي المقدر معدل الترشيح الكبيبي المقدّر لديه هو 70 mL/min. أي دواء مضاف له فائدة مثبتة للقلب والأوعية الدموية؟",
 "by": "curated"
 },
+"acdd581d2837af301a4d400f9eb1630a05431af800c0171ea6573f0693e9b356": {
+"en": "Do you smoke or drink alcohol? What is your job?",
+"t": "هل تدخّن أو تشرب الكحول؟ وما عملك؟",
+"by": "curated"
+},
+"ad1995f036a5e027dc327bf8f19f892dbc4fe3f28fc91f26260a542890dc78be": {
+"en": "Examiner: Percussion note is normal with no shifting dullness.",
+"t": "الممتحن: صوت القرع طبيعي ولا توجد كتامة متنقلة.",
+"by": "curated"
+},
 "ad2cfc78bbc13cb6abc7579c99bd559f1e64d05be08aa7c78a067ddc69c37b5b": {
 "en": "inferior stemi",
 "t": "احتشاء سفلي (STEMI)",
@@ -3431,6 +4248,10 @@
 "ad2e4b8a147b6022c3f5af747bbea4862cd076c9531355f1b6ac654100e44422": {
 "en": "Which antithyroid drug is preferred in the first trimester of pregnancy?",
 "t": "أي دواء مضاد للدرق يفضل استخدامه في الثلث الأول من الحمل؟"
+},
+"ad7f174958c985c047d60137ebe17e306fa4c109bca02d6fbb73645da403b13c": {
+"en": "Hello doctor. The receptionist said you had my blood results. Is something wrong?",
+"t": "مرحبًا دكتور. قالت الاستقبال أنك حصلت على نتائج دمي. هل هناك شيء خاطئ؟"
 },
 "adaa52ce39cdc65dcfea61eec9fa4cb6d2c9b9b83fcf127d0b7532b1cadfddbb": {
 "en": "Diabetic ketoacidosis (new-onset type 1 diabetes)",
@@ -3443,6 +4264,11 @@
 "ae689ed28656ee62ac32052f530bc87237136d8492d8675dbc25ba5bd6ce06f6": {
 "en": "Dry mucous membranes, reduced skin turgor, sunken eyes.",
 "t": "أغشية مخاطية جافة، انخفاض مرونة الجلد، عيون غائرة."
+},
+"ae983cc6f3ca523c0038567c181c2c1138e3ec552e8092957bd02d74a923943d": {
+"en": "Your GP will sort the next steps and you will hear in a few weeks.",
+"t": "طبيبك العام سيرتّب الخطوات التالية وستسمعين منه بعد بضعة أسابيع.",
+"by": "curated"
 },
 "aefa678e881502e69019237747db1b4edcf4c954a7db4eaa9cf7663e8213d28b": {
 "en": "Unstable angina (relative)",
@@ -3474,9 +4300,19 @@
 "en": "Give intravenous sodium bicarbonate",
 "t": "إعطاء بيكربونات الصوديوم عن طريق الوريد"
 },
+"afc0d92e0d7073ee8eb69ecf37de1e0346767c49ca8e5072fc1eacbfff52d1af": {
+"en": "To summarise what you have told me so far: have I got that right?",
+"t": "لألخّص ما أخبرتني به حتى الآن: هل فهمت ذلك بشكل صحيح؟",
+"by": "curated"
+},
 "afd5192d7823dc21108a9ff9d77a3bc9cf53210642f2eee1e37b423d4ad6cf95": {
 "en": "Ein Patient unter Phenprocoumon (Marcumar) hat eine lebensbedrohliche Blutung bei einem INR von 6,8. Welche Therapie ist angezeigt?",
 "t": "مريض يتناول الفينبروكومون (Marcumar) يعاني من نزيف مهدد للحياة مع INR يبلغ 6,8. ما هو العلاج الموصى به؟"
+},
+"afdbd3907d7c17f7db3ddf930d382a2cb8a6cdbabb21b6ae3ed86d70788c741d": {
+"en": "I live with my husband and my daughter. I do most of the cooking.",
+"t": "أعيش مع زوجي وابنتي. وأنا من يطبخ في معظم الأحيان.",
+"by": "curated"
 },
 "affb5ceae6cbc37f7ee1afeb6e6d7fd4ccd8671b67bcd1decf8d48bcbf50608f": {
 "en": "Tendinopathy and tendon rupture",
@@ -3523,6 +4359,11 @@
 "en": "Intravenous fluid resuscitation with 0.9% saline (careful, guideline-based volumes)",
 "t": "الإنعاش بالسوائل الوريدية باستخدام محلول ملحي 0.9% (أحجام حذرة ومبنية على الإرشادات التوجيهية)"
 },
+"b1a189c679f5b52ff62b9561d53730526ddbaef2ecc416e71dcbf6a316002431": {
+"en": "Examine the chest and heart",
+"t": "أفحص الصدر والقلب",
+"by": "curated"
+},
 "b1ae91702bfbfa4d149d120bcd93b506442a2030a6678b57448375ca5bee1d6b": {
 "en": "Sick-day rules and steroid card in prolonged use",
 "t": "قواعد أيام المرض وبطاقة الستيرويد عند الاستخدام المطول"
@@ -3531,9 +4372,24 @@
 "en": "Mechanical heart valves",
 "t": "صمامات القلب الميكانيكية"
 },
+"b1f1877690e4862c620517706d24cecd15cb2b04aa9736e3c8f78db6d92fce09": {
+"en": "False reassurance: type 2 diabetes needs treatment and monitoring, and the patient will lose trust when she finds out.",
+"t": "طمأنة زائفة: السكري من النوع 2 يحتاج إلى علاج ومتابعة، وستفقد المريضة ثقتها عندما تكتشف ذلك.",
+"by": "curated"
+},
 "b223e703e26c6940c96bfb8a0e88ddba4dd341552c5d62daa64dbf954df7cde0": {
 "en": "Hypercalcaemia and autoimmune disease",
 "t": "فرط كالسيوم الدم وأمراض المناعة الذاتية"
+},
+"b22e5d6c6feb0ce381a4ab89e380d381b8a02121600c0e0d61f75b5cfb0a14cf": {
+"en": "Wait and see whether he improves on his own",
+"t": "أنتظر لأرى هل يتحسن من تلقاء نفسه",
+"by": "curated"
+},
+"b252162caba549a4a311ddaa8daaeaf1fceba36f32f16d4cc9d62e7397e74108": {
+"en": "Palpate deeply for masses",
+"t": "أجسّ بعمق بحثاً عن كتل",
+"by": "curated"
 },
 "b25bf4ac648e7109bae297a269663d32ba44f1c5a5a12046093cb6728f86f93d": {
 "en": "Bone protection in long-term use",
@@ -3621,6 +4477,11 @@
 "en": "Correct sodium for glucose when interpreting hyponatraemia.",
 "t": "يجب تصحيح الصوديوم بالنسبة للغلوكوز عند تفسير نقص صوديوم الدم."
 },
+"b598d34f2f312e7a931d9642e933ec0e07043c8d0fc40448700d5dbba2e95b7f": {
+"en": "Before I tell you the results, what have you been told so far, and what do you understand about why you had the scan?",
+"t": "قبل أن أخبرك بالنتائج، ماذا قيل لك حتى الآن، وماذا فهمتِ عن سبب إجراء الفحص؟",
+"by": "curated"
+},
 "b5cbf651c0cbdedf81fe5bc4a26070e4a04a5ac83441cf7ce456dcaef10a5273": {
 "en": "Renal artery duplex ultrasound",
 "t": "تصوير الشريان الكلوي بالموجات فوق الصوتية المزدوجة (دوبلكس)"
@@ -3636,6 +4497,11 @@
 "b5f9108e9302a38b7095fa83789cb462e62a493a4c49eaa3a1002e15e657b98a": {
 "en": "Clostridioides difficile-associated diarrhoea",
 "t": "الإسهال المرتبط بـ Clostridioides difficile"
+},
+"b660ed07045b5c32940fe7f55b2e66b9b45cb59fbd014e6825cf315678fd63c0": {
+"en": "A urine infection would not cause rebound tenderness and guarding.",
+"t": "التهاب البول لا يسبب مضضاً مرتداً ودفاعاً عضلياً.",
+"by": "curated"
 },
 "b67003c739b0287cccb0c7837615dba5dff87ab492d63ec8a3cbf1510a1294e7": {
 "en": "Corticosteroids (tendon rupture risk)",
@@ -3669,14 +4535,34 @@
 "en": "Discharging without an observation period, auto-injector, action plan or allergy referral.",
 "t": "تخريج المريض دون فترة مراقبة، أو حقنة ذاتية، أو خطة عمل، أو إحالة إلى عيادة الحساسية."
 },
+"b739beb8bf2eb2f61be976637dda10c03b3a1457edcb191148d4859b59b2f528": {
+"en": "Examiner: Rebound tenderness and localised guarding in the right iliac fossa; no generalised rigidity.",
+"t": "الممتحن: مضض مرتد ودفاع عضلي موضعي في الحفرة الحرقفية اليمنى، ولا يوجد تصلب معمم.",
+"by": "curated"
+},
 "b76be3c099c56e98cf489bb3ff69b4927bf078870d958a7a94d0f28e7b6852ac": {
 "en": "Binds penicillin-binding proteins and inhibits peptidoglycan cross-linking, causing bacterial cell wall lysis; bactericidal. Susceptible to beta-lactamases unless combined with clavulanate.",
 "t": "يرتبط بالبروتينات الرابطة للبنسلين ويثبط الترابط المتقاطع للببتيدوجليكان، مما يسبب تحلل الجدار الخلوي البكتيري؛ قاتل للبكتيريا. حساس للبيتا-لاكتاماز ما لم يُدمج مع كلافولانات.",
 "by": "curated"
 },
+"b79cac926e0b2e347e72cc91d5174037c9e17ae7733fd7bdb570f71b10cd7bfc": {
+"en": "Help",
+"t": "الاستعانة",
+"by": "curated"
+},
 "b827e28783edddb811924d51167af5c63ba4009ce2063992e299f6879df4be53": {
 "en": "Ongoing ischaemic pain with normal blood pressure",
 "t": "ألم إقفاري مستمر مع ضغط دم طبيعي",
+"by": "curated"
+},
+"b82da3fa056476dc0f41393320f64fd5d174e966035da581012c34bef09f7aab": {
+"en": "I... I don't know what to say. I was expecting gallstones. I feel numb. Is it cancer?",
+"t": "أنا... لا أعرف ماذا أقول. كنت أتوقع حصوات. أشعر بالخدر. هل هو سرطان؟",
+"by": "curated"
+},
+"b843a315fac423a27332436f74a3f9d7be2982de1381a2fa27ebb00ab4c83166": {
+"en": "Yes, that's right.",
+"t": "نعم، هذا صحيح.",
 "by": "curated"
 },
 "b896996f3c29e2c431b792ff383f29763daae01a0a4c55e5ab3b3e317c121206": {
@@ -3692,6 +4578,11 @@
 "t": "خضع لـ التدخل التاجي عبر الجلد الأولي مع تركيب دعامة لشريان تاجي أيمن مسدود قريبًا في غضون 70 دقيقة من وصوله. وتماثل للشفاء دون مضاعفات، وخرج في اليوم 3 وأتم إعادة التأهيل القلبي.",
 "by": "curated"
 },
+"b93e5b589649457fd1644a7c3aeefc969d6e14774b770c6668c2d1e76e442ef7": {
+"en": "There are no diarrhoea or vomiting features and she has peritonism: gastroenteritis does not explain it.",
+"t": "لا توجد أعراض إسهال أو قيء، وتوجد علامات التهاب الصفاق: التهاب المعدة والأمعاء لا يفسّر الحالة.",
+"by": "curated"
+},
 "b9524a04b154b80d8ca97228423df09cb2728e686f5bde78e3ca67e74d35f27e": {
 "en": "Euvolaemic hyponatraemia with inappropriately concentrated urine and high urinary sodium is SIADH. Mild symptoms are managed with fluid restriction and treatment of the cause; hypertonic saline is reserved for severe symptoms (seizures, coma), and isotonic saline can worsen SIADH.",
 "t": "نقص صوديوم الدم سوي الحجم مع بول مركز بشكل غير ملائم وصوديوم بول مرتفع هو SIADH. يتم تدبير الأعراض الخفيفة بتحديد السوائل وعلاج السبب؛ ويُحتفظ بالمحلول الملحي عالي التوتر للأعراض الشديدة (النوبات، الغيبوبة)، ويمكن للمحلول الملحي متساوي التوتر أن يفاقم SIADH."
@@ -3703,6 +4594,11 @@
 "b97a0449de083828c11ddbdc76ce2ee659cc973d306ab374cf6a5149a5a2dad3": {
 "en": "Normal. (Not indicated: no neurological symptoms.)",
 "t": "طبيعي. (غير مستطب: لا توجد أعراض عصبية.)"
+},
+"b9f3cd1576eaad4667b86ab8ddc2b09df6d5cfa4b4615e97e6b3af1d38a45266": {
+"en": "Oh good... but my mother said it was serious. Are you sure?",
+"t": "آه جيد... لكن أمي قالت إنه خطير. هل أنت متأكد؟",
+"by": "curated"
 },
 "b9ff3f954f1824c0333996513e6c1eac94d6e2c270e51640ea813ccf0bcdb08f": {
 "en": "Ticagrelor: loading dose 180 mg, then 90 mg twice daily, added to aspirin for 12 months regardless of treatment strategy, if there is no contraindication (previous intracranial haemorrhage, ongoing bleeding).",
@@ -3733,6 +4629,11 @@
 "en": "musculoskeletal",
 "t": "عضلي هيكلي"
 },
+"bb2819548cdea5ba0f042603d07523e5f06d56a8087e7a284809834f63fd1500": {
+"en": "Examiner: Please examine the patient first; a scan is not a substitute for examination.",
+"t": "الممتحن: افحص المريضة أولاً، فالتصوير ليس بديلاً عن الفحص.",
+"by": "curated"
+},
 "bb2ba40fbb403e48a6510d9ca16bb84d2165d8f2910a685066aabddfb14a11a2": {
 "en": "gerd",
 "t": "GERD"
@@ -3740,6 +4641,11 @@
 "bb668407346500d6654d11488738a22e21ce3394b5e2008a9617c1c16fb3e057": {
 "en": "No cough or fever, my legs are fine and it doesn't go through to my back.",
 "t": "لا يوجد سعال أو حمى، ساقاي بخير والألم لا يمتد إلى ظهري."
+},
+"bba7fbcd9d76870f047b2418b37fa7059de3f49e951fa43462ad868925c66808": {
+"en": "Your immediate plan",
+"t": "خطتك العاجلة",
+"by": "curated"
 },
 "bc3334965652f3e5a9414ac109f6d3babdb817f56afef2ddad7b80426e3db650": {
 "en": "Intramuskuläres Adrenalin",
@@ -3760,6 +4666,11 @@
 "bd0e2419c79ef12ea614217cb18d58bf248dc861f1eb8a43839fe3a4b14835c3": {
 "en": "Concurrent rilpivirine",
 "t": "الاستخدام المتزامن لريلبيفيرين",
+"by": "curated"
+},
+"bd2bf4a7ff69cfd5e8d8b8eb41c0cc2023a35be5021a13f4232f0f498551f947": {
+"en": "Do you have any medical conditions, such as high blood pressure, high cholesterol or diabetes? Any operations?",
+"t": "هل لديك أمراض مزمنة مثل ارتفاع ضغط الدم أو الكوليسترول أو السكري؟ وهل أجريت عمليات؟",
 "by": "curated"
 },
 "bd422893c01036c71c5ba4a60f53240c5828bd5a7bef4287c2a9d5177f2e1612": {
@@ -3815,6 +4726,10 @@
 "en": "Which of the following features indicates life-threatening acute asthma?",
 "t": "أي من الميزات التالية تشير إلى ربو حاد مهدد للحياة؟"
 },
+"bf6264accb71d0319a33f36aabbf1d4e6df7b08ad99dc3d2d971ebb78655dcf9": {
+"en": "Hello doctor. My GP said I should come in about this chest thing.",
+"t": "مرحبًا يا دكتور. قال لي طبيبي العام إن عليّ أن آتي إليك بخصوص هذه المشكلة في الصدر."
+},
 "bf8cb4480784b7cdaea7e31d409fb4e02800db2910d29d886758d783ae629f11": {
 "en": "Soft, non-tender, no pulsatile mass.",
 "t": "لين، غير مؤلم بالجس، لا توجد كتلة نابضة."
@@ -3826,6 +4741,11 @@
 "c00cf606efc1f92bd63b471e54a73d65e1783ad7e8dd6996fa9ac56c9fb33f1b": {
 "en": "Warfarin (INR may rise)",
 "t": "وارفارين (قد يرتفع INR)",
+"by": "curated"
+},
+"c02854db2bc352b709a031b0ffb1fe00c98dd2ca80ee05fb725dee407e9c7ddd": {
+"en": "Examiner: The chest is clear and the heart sounds are normal. Please return to the abdomen.",
+"t": "الممتحن: الصدر سليم وأصوات القلب طبيعية. يرجى العودة إلى البطن.",
 "by": "curated"
 },
 "c02ac82a248f5cf71cbb0e79bd4c74ac6708158e4854570e96f8c75e466dd696": {
@@ -3893,14 +4813,39 @@
 "en": "Endotracheal intubation only",
 "t": "التنبيب الرغامي فقط"
 },
+"c2fbfc71b5176a3fb6dca3e187419244b7300e68bcfca026755905be102b82af": {
+"en": "Not consistent with the localised right iliac fossa findings.",
+"t": "لا يتفق مع الموجودات الموضعية في الحفرة الحرقفية اليمنى.",
+"by": "curated"
+},
 "c341d6851612c7e6b510f655ae018a677fa8c14587c631d4c24c2a6e3bc000f7": {
 "en": "Aspirin or NSAID hypersensitivity, including aspirin-exacerbated respiratory disease",
 "t": "فرط الحساسية للأسبرين أو مضادات الالتهاب غير الستيروئيدية (مضاد التهاب غير ستيرويدي)، بما في ذلك المرض التنفسي المتفاقم بالأسبرين",
 "by": "curated"
 },
+"c359dad7b92b15d49c2edaaf11b754f3038d4ddd53c411fefdbf6b89a25292be": {
+"en": "Let's agree a plan: I will refer you to the dietitian and the diabetes education programme, we will repeat your tests and review you in three months.",
+"t": "لنتفق على خطة: سأحيلك إلى أخصائية التغذية وبرنامج تثقيف السكري، وسنعيد تحاليلك ونراجعك بعد ثلاثة أشهر.",
+"by": "curated"
+},
 "c35c303fe9b7c0385c4a07e48aa3f77bd63eb8bf041b4d07d8bef63c2ec9014f": {
 "en": "Very-high-risk criteria: haemodynamic instability or cardiogenic shock; continuing or recurrent chest pain refractory to drug treatment; life-threatening arrhythmias or cardiac arrest; acute heart failure presumably caused by persisting ischaemia; mechanical complications of acute MI; recurrent dynamic ST (especially elevation) or T-wave changes suggesting ischaemia.",
 "t": "معايير الخطورة الشديدة: عدم استقرار الدورة الدموية أو الصدمة القلبية المنشأ؛ ألم صدري مستمر أو متكرر لا يستجيب للعلاج الدوائي؛ اضطرابات نظم مهددة للحياة أو توقف القلب؛ فشل قلب حاد يُفترض أنه ناتج عن إقفار مستمر؛ مضاعفات ميكانيكية لاحتشاء العضلة القلبية الحاد؛ تغيرات ديناميكية متكررة في القطعة ST (خاصة الارتفاع) أو في الموجة T توحي بالإقفار.",
+"by": "curated"
+},
+"c3a2941a284c92eeefdbefd52630379eb10bc92c4351503a5634e68fe8e4bd30": {
+"en": "Musculoskeletal pain",
+"t": "ألم عضلي هيكلي",
+"by": "curated"
+},
+"c40d7a1e6c2d30f778b3a4330905f708bfe20771b798738875fa0bbc3b959d90": {
+"en": "Oh... please go on.",
+"t": "آه... تفضل من فضلك.",
+"by": "curated"
+},
+"c4216d1f771b4488b67e82336a5d0f360533f9213e5518a3aacfb9c4e4e22709": {
+"en": "Respond to her feelings",
+"t": "التجاوب مع مشاعرها",
 "by": "curated"
 },
 "c46a64f1524cf7a000eaf68b8a9d9b86802eb0393d97c33ded3bce0ff590b910": {
@@ -3919,6 +4864,11 @@
 "en": "Megaloblastic anaemia",
 "t": "فقر الدم الضخم الأرومات"
 },
+"c5a0665d419ad4eaab039a0eaee222787f2af55b85ae57ebb52ecc620fd593e1": {
+"en": "Does heart disease run in your family?",
+"t": "هل يوجد مرض في القلب في عائلتك؟",
+"by": "curated"
+},
 "c5d52854802af0fe39334bb6a8ad503f5a4966166eac43698e8fa19abc0ba6b7": {
 "en": "Delivers the news clearly and honestly in plain language, without jargon or false reassurance, and states that the diagnosis is not yet confirmed",
 "t": "ينقل الخبر بوضوح وصدق بلغة مبسطة، دون مصطلحات معقدة أو طمأنينة كاذبة، ويوضح أن التشخيص لم يتأكد بعد"
@@ -3931,6 +4881,11 @@
 "c60ff359a7ad92d2db90b196748707b69762b195f3962932e5e615e6f8b5cda6": {
 "en": "Abdominal examination",
 "t": "فحص البطن"
+},
+"c61a6028ec7c06f142f2e46875f9c8b7b087f88b6a92fa1c17609fe629ecc432": {
+"en": "Examine and take a history first: the examination decides what imaging, if any, is needed.",
+"t": "افحص واسأل أولاً: الفحص هو الذي يقرر أي تصوير تحتاج إليه، إن احتاجت.",
+"by": "curated"
 },
 "c61fcd5a5518f8227feddcb766d190587d2db7611b434f064e2a5248f80e9060": {
 "en": "Assesses circulation (pulse, BP, capillary refill) and obtains IV access/monitoring",
@@ -3961,9 +4916,24 @@
 "t": "الفيبرات والنياسين (خطر الاعتلال العضلي)",
 "by": "curated"
 },
+"c763230c0d17314c98b06533eace39af484b84b58c185f24c9bab1776b62d332": {
+"en": "Pericarditis",
+"t": "التهاب التامور",
+"by": "curated"
+},
+"c777ec193f3251a712a2be3e7a055e18dfdef3ff03a7eea4746deabbaa7b00a0": {
+"en": "Your leading diagnosis",
+"t": "تشخيصك الأول",
+"by": "curated"
+},
 "c797f071c10368b98b2c9f7fd7495bfd3962b2b13a214a2cf4534c3ebfa6da48": {
 "en": "Left anterior descending artery",
 "t": "الشريان الأمامي الأيسر النازل"
+},
+"c7a9075ca02a3d73a6436737c491c477a1d61266fb0560c403e7d03f19aaf697": {
+"en": "Request an urgent CT scan before examining her",
+"t": "أطلب تصويراً مقطعياً عاجلاً قبل فحصها",
+"by": "curated"
 },
 "c7fe6130cb302603cca40cf67ce5f6f6397dc1418d8a58736eb8c09e063dbadb": {
 "en": "Dual antiplatelet therapy for the recommended duration, high-intensity statin, beta-blocker and ACE inhibitor",
@@ -4006,6 +4976,11 @@
 "en": "Severe hypovolaemia or dehydration",
 "t": "نقص حجم الدم الشديد أو الجفاف"
 },
+"c917b71c6ea5f4162c1204110e01f84b4344f93f5ce96d3915e325c4ce601bc3": {
+"en": "Thank you for being honest. I'd rather know that than be given a number.",
+"t": "شكراً على صراحتك. أفضّل أن أعرف هذا على أن أُعطى رقماً.",
+"by": "curated"
+},
 "c97e8d0a60ac811696f19469be2b35de60faae5131e6996a587a681c85df740d": {
 "en": "Adhesions",
 "t": "الالتصاقات"
@@ -4013,6 +4988,11 @@
 "c994f9d41338e9a54acbbea3c98b2185371cecc48684d53ac911a00ab24ff9e3": {
 "en": "The loading dose is the target concentration multiplied by the volume of distribution (adjusted for bioavailability). Maintenance dose rate depends on clearance.",
 "t": "جرعة التحميل هي التركيز المستهدف مضروباً في حجم التوزع (المعدل وفقاً للتوافر الحيوي). ويعتمد معدل جرعة الصيانة على التصفية."
+},
+"c9a253724469dd0f93aa74e5f0e47a46db7b672c95859d828aee06f6c933e9ff": {
+"en": "Not an appropriate response to a possible acute coronary syndrome.",
+"t": "ليس استجابة مناسبة لمتلازمة تاجية حادة محتملة.",
+"by": "curated"
 },
 "c9d485935a0d7af21e548bc8c024ad9de8a44aed3c196139e6e745bda8a7ed32": {
 "en": "Agrees a plan and follow-up (dietitian/education programme, review, repeat tests)",
@@ -4052,6 +5032,11 @@
 "en": "Dosing is shown only when it comes from an authoritative source. Always verify against the current national formulary or product label.",
 "t": "تُعرض الجرعات فقط عندما تكون صادرة عن مصدر موثوق. تحقق دائماً من الدليل الدوائي الوطني الحالي أو النشرة الداخلية للمنتج."
 },
+"cb201dbf6aaf51f09a3d3da7b7eaf896856660200818b9e633d0d585387b20cb": {
+"en": "When did it start, and how has it changed since?",
+"t": "متى بدأ، وكيف تغيّر منذ ذلك الحين؟",
+"by": "curated"
+},
 "cb2e775bcf9e38a53142d1436c7986fb2b1d118ee03a9841e7f19a9df89aafcc": {
 "en": "Which finding is specific to Graves disease as a cause of thyrotoxicosis?",
 "t": "أي من النتائج التالية نوعية لداء غريفز كسبب للانسمام الدرقي؟"
@@ -4064,6 +5049,11 @@
 "cb4e36a10ec1aa7c27d4c4e23a0fe2919afc8f64a4550c686f6e99b851812d1b": {
 "en": "Risk-stratify severity (haemodynamics, troponin, right ventricular strain)",
 "t": "تصنيف شدة الخطورة (الديناميكا الدموية، التروبونين، إجهاد البطين الأيمن)"
+},
+"cb84fd7aff3c299b7b4537428ab2b0761c443714def5d37c87778de1231b0c93": {
+"en": "Ovarian pathology (torsion or cyst)",
+"t": "أمراض المبيض (التواء أو كيسة)",
+"by": "curated"
 },
 "cb8c1102683c23f7f83df8b5de2a0eca8228566d4f0c13b4efc753027a3108ef": {
 "en": "In such patients the urgent invasive strategy must be carried out regardless of the level of myocardial necrosis biomarkers, ECG changes and the points of the various risk scores.",
@@ -4119,6 +5109,11 @@
 "en": "Vitamin K-rich foods, alcohol, herbal products",
 "t": "الأطعمة الغنية بفيتامين K، والكحول، والمنتجات العشبية"
 },
+"cd1e238763196901faf9f2a3b94c84ab16def1568c45d2d35e994409a04d74ed": {
+"en": "Feel",
+"t": "الجس",
+"by": "curated"
+},
 "cd7d0c40cb7ad001ec55a7ac63f07298bad8facb39a33b076280ff65149c5f9e": {
 "en": "Screens for alternative causes (pleuritic, positional, cough/fever, calf swelling)",
 "t": "يتحرى عن الأسباب البديلة (ألم جنبوي، وضعي، سعال/حمى، تورم ربلة الساق)"
@@ -4130,6 +5125,11 @@
 "cddbcafa308122c6f0888365e7c434e32f89fb390ad7f415652328d11b15ac47": {
 "en": "Otitis media and sinusitis",
 "t": "التهاب الأذن الوسطى والتهاب الجيوب الأنفية"
+},
+"cddf116bc756bab95366dbb43fefe0e0b9fdf5734d314cad793355f8467a4064": {
+"en": "CURB-65 steht für Confusion (Verwirrtheit), Urea (Harnstoff > 7 mmol/l), Respiratory rate (Atemfrequenz ≥ 30/min), Blood pressure (Blutdruck systolisch < 90 oder diastolisch ≤ 60 mmHg) und Alter ≥ 65 Jahre.",
+"t": "يرمز CURB-65 إلى: الارتباك (Confusion)، اليوريا (Urea > 7 mmol/l)، معدل التنفس (Respiratory rate ≥ 30/min)، ضغط الدم (Blood pressure: الانقباضي < 90 أو الانبساطي ≤ 60 ملم زئبق)، والعمر ≥ 65 عاماً.",
+"by": "curated"
 },
 "ce0e068e6f05ab0fca134b0d5b1c1f4bb301eaa07ad8d4fbaf499a776aafdcee": {
 "en": "Periumbilical pain migrating to the right iliac fossa with anorexia, vomiting, low-grade fever, localised peritonism, a raised white cell count and CRP, a negative pregnancy test and an ultrasound showing a non-compressible 9 mm appendix.",
@@ -4147,6 +5147,10 @@
 "en": "pid",
 "t": "pid"
 },
+"ce745f2b6005d28d894f6c2ebe16d77354d3aed6c9ca8d8419c3054047ada07c": {
+"en": "I see. Could you explain that a bit more simply, please?",
+"t": "أرى. هل يمكنك شرح ذلك ببساطة أكثر، من فضلك؟"
+},
 "ce91099396745b769ef7df656030b99085015a78ac7b747187292c837c2aa4c5": {
 "en": "Tachycardia, JVP not elevated, loud second heart sound not appreciated, no murmurs.",
 "t": "تسارع ضربات القلب، عدم ارتفاع JVP، لم يُسمع صوت قلب ثانٍ مرتفع، لا توجد نفخات."
@@ -4162,6 +5166,11 @@
 "cefa29af3d4df11cb72717a9f52c837d26b0daf8495c02488489338dfd8ea9cb": {
 "en": "Explains complications can be prevented with good control and regular screening (eyes, feet, kidneys)",
 "t": "يشرح أنه يمكن الوقاية من المضاعفات من خلال التحكم الجيد والفحص الدوري (العيون، القدمين، الكليتين)"
+},
+"cf2befb0f1a62829287ee4fda7df90334ccdc12a1ba046fff131fb81381e3bbd": {
+"en": "Preparation",
+"t": "التحضير",
+"by": "curated"
 },
 "cf3b25c4aef512c815800eb421978ec866aa897951355a2771ace155566b29d3": {
 "en": "Acyclovir",
@@ -4209,6 +5218,11 @@
 "en": "Inhalatives Salbutamol",
 "t": "السالبوتامول المستنشق"
 },
+"d0405e670731d4313060ed262acbbd00d605a712e156ca1baf6397be41f1f6ee": {
+"en": "Breathing: respiratory rate, oxygen saturation, and listen for wheeze",
+"t": "التنفس: معدل التنفس وإشباع الأكسجين، وأصغي إلى الأزيز",
+"by": "curated"
+},
 "d06c9f1c97c15862584cdcbec59feead1810cfb4dc7d1e35ecce79af77d7531e": {
 "en": "Hypertriglyceridaemia and drugs",
 "t": "فرط ثلاثي غليسيريد الدم والأدوية"
@@ -4222,6 +5236,11 @@
 "t": "متلازمة الشريان التاجي الحادة (ACS) مصطلح يشمل أي مجموعة من العلامات أو الأعراض السريرية التي تثير الاشتباه باحتشاء عضلة القلب الحاد أو الذبحة الصدرية غير المستقرة.",
 "by": "curated"
 },
+"d0e3a533ecedc428cb2666db4158cae62594320d71568fc73c47bfd1d3c71ad6": {
+"en": "Examiner: He develops a very fast, irregular pulse and chest pain and the team stops you.",
+"t": "الممتحن: يصاب بنبض سريع وغير منتظم جداً وألم في الصدر ويوقفك الفريق.",
+"by": "curated"
+},
 "d0ffb21b57c385728eb30ef1fe4d638435254af1d2f66b67b3c1ece105f0cbe2": {
 "en": "Diuretics (hypokalaemia)",
 "t": "مدرات البول (نقص بوتاسيوم الدم)"
@@ -4229,6 +5248,11 @@
 "d10ca198381de348acfe9303963f67125eedcb4db4dd517f6ed7d125475ec086": {
 "en": "Sofortiger Beginn der Insulininfusion",
 "t": "البدء الفوري بتسريب الأنسولين"
+},
+"d116a5d2478342e094c8396a119c856d479d350c8d26466bc67a522a8b312ddd": {
+"en": "Disability: AVPU or GCS, and capillary glucose",
+"t": "الحالة العصبية: مقياس AVPU أو غلاسكو، وسكر الدم الشعيري",
+"by": "curated"
 },
 "d16426493b9e768f017eae542dd6d8f0842777b6b340cb744b4d966afffe3fc7": {
 "en": "Explains next steps (further tests/biopsy, urgent specialist team referral)",
@@ -4246,6 +5270,11 @@
 "d28d4b1ae96b4e76829b2ed829ac52d0e3e9ff1e06501e7edd2e7f6b61d91ad0": {
 "en": "I don't smoke. No previous clots. My mother had a clot in her leg after a long flight.",
 "t": "أنا لا أدخن. لا توجد جلطات سابقة. أصيبت والدتي بجلطة في ساقها بعد رحلة طيران طويلة."
+},
+"d2e1cdda7c70de7cb31dbca36c0adf2fa544167b54f9ad9c51004d22fdb7e3b1": {
+"en": "Working diagnosis: musculoskeletal chest pain",
+"t": "التشخيص العملي: ألم عضلي هيكلي في الصدر",
+"by": "curated"
 },
 "d2edcbfe23fda7e43cd9a064e14d8530faeb84c82d1189a3c1b5a9b99bbee7a4": {
 "en": "Early intravenous beta-blockers are not recommended in hypotension, cardiogenic shock, bradyarrhythmia or suspected right-ventricular involvement.",
@@ -4293,6 +5322,11 @@
 "en": "Mildly raised at 620 ng/mL — non-specific and unhelpful in this setting.",
 "t": "مرتفع قليلاً عند 620 ng/mL — غير نوعي وغير مفيد في هذا السياق."
 },
+"d679c97a38b0ce473357f3b9416bd2b2eccbc80dcfa55b8223867b8358102590": {
+"en": "Palpate lightly and start away from the pain, watching the face. Pressing on the painful area first causes guarding and spoils the rest of the examination.",
+"t": "اجسّ بلطف وابدأ بعيداً عن الألم وراقب الوجه. الضغط على المكان المؤلم أولاً يسبب الدفاع العضلي ويفسد بقية الفحص.",
+"by": "curated"
+},
 "d680ec2cca5d902d66e5dc27aba3b0a94c73d7a53bafb2df9cec47a60fc2b961": {
 "en": "What is the mechanism of the dry cough associated with ACE inhibitors?",
 "t": "ما هي آلية السعال الجاف المرتبط بمثبطات ACE؟"
@@ -4300,6 +5334,11 @@
 "d6c224de8c6f833b34b8387ecea2992925b97718cf43944164baa50ab2b6f63a": {
 "en": "Sinus tachycardia, no arrhythmia, T waves of normal height.",
 "t": "تسرع قلب جيبي، لا يوجد اضطراب في نظم القلب، موجات T ذات ارتفاع طبيعي."
+},
+"d6c8001cb9501fd088f494f031b56097c1ccd1a4135cf38e2723437a55a0c214": {
+"en": "Migraine",
+"t": "الشقيقة",
+"by": "curated"
 },
 "d6d5423e715950b3436af04f1bee6b9b72c01e0c86f4fd17552ecfdc36f1233d": {
 "en": "Hypertonic saline bolus",
@@ -4317,6 +5356,16 @@
 "en": "pulmonary embolism",
 "t": "الانصمام الرئوي"
 },
+"d7381993f61617174f5a39a12f15fd958352a14c97e529dc7df2cd901274f998": {
+"en": "I'm worried it's my heart, like my dad. I didn't want to make a fuss.",
+"t": "أخشى أن يكون قلبي، مثل أبي. ولم أرد أن أتسبب بإزعاج.",
+"by": "curated"
+},
+"d74404ecafc5ce2dfcf6f8b147e52045b9ce98dbad8a24bac0ac78704f222250": {
+"en": "Many people start with healthy eating, more activity and tablets such as metformin. Insulin is not automatically needed, and most people with type 2 diabetes do not need injections at the start.",
+"t": "يبدأ كثيرون بالأكل الصحي وزيادة النشاط وأقراص مثل الميتفورمين. الإنسولين ليس مطلوباً تلقائياً، ومعظم المصابين بالسكري من النوع 2 لا يحتاجون إلى حقن في البداية.",
+"by": "curated"
+},
 "d7a9e8f8695291aad8068c324d3a95ae5f4e68398129c2c2fbf3ddd339fdb018": {
 "en": "Diabetic ketoacidosis as the first presentation of type 1 diabetes",
 "t": "الحماض الكيتوني السكري كأول تظاهر للسكري من النوع 1"
@@ -4333,6 +5382,11 @@
 "d881f7e46c1aea90814e5f1bb7efeb53e350e7ed6c7df21c875130c7733c4ca4": {
 "en": "Right-sided ECG leads (V4R)",
 "t": "مساري ECG اليمنى (V4R)"
+},
+"d8c5aa6979865f7f1e1c238ae563bf0de879801ce191f3ad678ef58b60f458a3": {
+"en": "Arrange a routine chest X-ray in six weeks",
+"t": "ترتيب أشعة سينية روتينية للصدر بعد ستة أسابيع",
+"by": "curated"
 },
 "d935768731ba128223d54e0d6b35c886baea92034f41db9f614c2c35a0d2bfd9": {
 "en": "What is your initial approach? What would you like to ask, examine and order first?",
@@ -4357,6 +5411,16 @@
 "d9771e98ae0095b82db0d0d6564bec5a8181d3f9cb8efbf9b1bec8274bfb146a": {
 "en": "No hernias.",
 "t": "لا توجد فتق."
+},
+"d993d62d25613955a4e90526174cf5f3383f7617f509e0e9bfc86ecd06147273": {
+"en": "An exercise test is unsafe and too slow when an acute coronary syndrome is suspected.",
+"t": "اختبار الجهد غير آمن وبطيء جداً عند الاشتباه بمتلازمة تاجية حادة.",
+"by": "curated"
+},
+"d99e2114a1317377a51bb2739db43d6090c7edf5a0e510ea9737486676669876": {
+"en": "Examiner: After the second dose his stridor improves and blood pressure rises to 95/60 mmHg.",
+"t": "الممتحن: بعد الجرعة الثانية يتحسن الصرير ويرتفع ضغط الدم إلى 95/60 ملم زئبق.",
+"by": "curated"
 },
 "d9c7ca6a704e29d6224d14b10591fc793271019903f1d571b6e6efeeae1f86a5": {
 "en": "Digoxin (hypokalaemia increases toxicity)",
@@ -4387,6 +5451,11 @@
 "en": "A 58-year-old man is brought to the emergency department by ambulance with central chest pain that started about 50 minutes ago. He looks pale and sweaty and is clutching his chest.",
 "t": "يُحضر رجل يبلغ من العمر 58 عاماً إلى قسم الطوارئ بواسطة سيارة الإسعاف وهو يعاني من ألم في وسط الصدر بدأ قبل حوالي 50 دقيقة. يبدو شاحباً ومتعرقاً ويمسك بصدره."
 },
+"dacc621d1baf23bb2524167fc9b75b9425ecf13e36636a4ddfc34a1621f39a23": {
+"en": "Palpate lightly in all regions, starting away from the pain and watching her face",
+"t": "أجسّ بلطف في كل المناطق بادئاً بعيداً عن الألم وأراقب وجهها",
+"by": "curated"
+},
 "db056ad926f937be9b98491cf62bf11a4b6412f19d06d4dba1e03c4507e8e53d": {
 "en": "Intravenöses Hydrocortison",
 "t": "الهيدروكورتيزون داخل الوريد"
@@ -4411,6 +5480,11 @@
 "en": "Giving antihistamines or steroids first and delaying adrenaline.",
 "t": "إعطاء مضادات الهيستامين أو الستيرويدات أولاً وتأخير الأدرينالين."
 },
+"dbd2fc378ddba6274980ee88494b3bd3eda37d4e8219da7e83ed9a12d73dfb5b": {
+"en": "Send him for a CT scan of his head",
+"t": "أرسله لإجراء أشعة مقطعية للرأس",
+"by": "curated"
+},
 "dbd7472002a87e34c032818229c7b43499be160aab6ff8f8d4db9336b8e8ee11": {
 "en": "Urea and electrolytes",
 "t": "اليوريا والشوارد"
@@ -4422,6 +5496,11 @@
 "dc0be302d3b344e933718320054abab9088d80d7a6e67b06361c5fabce58a619": {
 "en": "CT chest",
 "t": "CT للصدر"
+},
+"dc215cea184930db85d57034163430e6e0c624fffdcc8a486ade8ad2f9205569": {
+"en": "Your HbA1c of 58 mmol/mol indicates chronic hyperglycaemia consistent with type 2 diabetes mellitus due to insulin resistance and relative beta-cell dysfunction.",
+"t": "قيمة HbA1c لديك 58 mmol/mol تدل على فرط سكر الدم المزمن بما يتفق مع داء السكري من النوع 2 الناجم عن مقاومة الإنسولين وقصور نسبي في خلايا بيتا.",
+"by": "curated"
 },
 "dc23656e0445a354ea43104bce2b7247550c39826d1cd47e37fef59f7b8835c5": {
 "en": "Metabolic alkalosis",
@@ -4452,9 +5531,19 @@
 "t": "يُوصى بمضادات التخثر الحقنية في NSTE-ACS المؤكدة إذا لم تكن هناك موانع استعمال.",
 "by": "curated"
 },
+"dd9b6a924d66f7215e85454bc9b921e4431d21f29ec2cadde308f0a99795179d": {
+"en": "Check for peritonism: guarding and rebound tenderness",
+"t": "أبحث عن علامات التهاب الصفاق: الدفاع العضلي والمضض المرتد",
+"by": "curated"
+},
 "dddf48380403d094235f41781363f7ca63649759c6638f02e48158fcba9f267c": {
 "en": "Insulin drives potassium into cells and can precipitate dangerous hypokalaemia and arrhythmia. If potassium is below about 3.3 mmol/L, potassium replacement is given first and insulin is delayed until it rises. Bicarbonate is not routinely given, and fluid resuscitation continues in parallel.",
 "t": "يدفع الإنسولين البوتاسيوم إلى داخل الخلايا ويمكن أن يؤدي إلى نقص بوتاسيوم الدم الخطير واضطراب نظم القلب. إذا كان البوتاسيوم أقل من حوالي 3.3 mmol/L، يتم إعطاء بديل البوتاسيوم أولاً ويؤخر الإنسولين حتى يرتفع. لا تُعطى البيكربونات بشكل روتيني، ويستمر إنعاش السوائل بالتوازي."
+},
+"dde3c276a3d48b3137ed13663106b5a5af98bd5c3cfc52c06a820b25cffe2164": {
+"en": "No cough or fever, my legs aren't swollen, and it doesn't hurt when I breathe or change position.",
+"t": "لا سعال ولا حمى، وساقاي غير متورمتين، ولا يؤلمني عندما أتنفس أو أغيّر وضعيتي.",
+"by": "curated"
 },
 "de1b4c0138b2650a20b6b649ab8332abbbacf4e4282e5872bd21afe6be476552": {
 "en": "Recent neurosurgery or haemorrhagic stroke",
@@ -4472,6 +5561,16 @@
 "en": "Acute interstitial nephritis (rare)",
 "t": "التهاب الكلية الخلالي الحاد (نادر)"
 },
+"de8b605973f151412a6a638eb1217c94ed1469cb28d679e7d53f0b00037a222f": {
+"en": "What would you like to know about what diabetes will mean for you in the future?",
+"t": "ماذا تودّين أن تعرفي عما يعنيه السكري لك في المستقبل؟",
+"by": "curated"
+},
+"dea4522919ee567f84e5f8a5d03f8f189dc6bc179da5f2d6b05d2415f828b251": {
+"en": "I smoke about 15 a day, a few beers at weekends. I drive a taxi so I sit most of the day.",
+"t": "أدخّن نحو 15 سيجارة في اليوم، وأشرب بعض البيرة في عطلة الأسبوع. أعمل سائق سيارة أجرة فأجلس معظم اليوم.",
+"by": "curated"
+},
 "dec510d4a6f1062d4ca41afd9856f9108a68fea97ad826b3e2f18af599ffaa65": {
 "en": "In which situation is early intravenous beta-blocker NOT recommended?",
 "t": "في أي حالة لا يُوصى بإعطاء حاصر بيتا وريدياً مبكراً؟",
@@ -4484,6 +5583,11 @@
 "df95461fab8d5f3b4f9724f7d54a12eae26354c52e3df6cb7e9c97d6cbe8123a": {
 "en": "Respiratory acidosis (pH below 7.35 with raised PaCO2) persisting after initial medical therapy is the classic indication for non-invasive (bilevel) ventilation, which reduces intubation and mortality. High-flow oxygen can worsen hypercapnia; intubation is reserved for NIV failure.",
 "t": "الحماض التنفسي (pH أقل من 7.35 مع ارتفاع PaCO2) المستمر بعد العلاج الطبي الأولي هو المؤشر الكلاسيكي للتهوية غير الغازية (ثنائية المستوى)، والتي تقلل من الحاجة للتنبيب والوفيات. يمكن للأكسجين عالي التدفق أن يفاقم فرط ثنائي أكسيد الكربون في الدم؛ ويُحتفظ بالتنبيب لحالات فشل التهوية غير الغازية (NIV)."
+},
+"dfb8698bef57ad2cf1ab0e46c364700e9446cd1540c39528b0455a0e24c80776": {
+"en": "Intramuscular adrenaline into the thigh is the first-line route. An intravenous bolus of this strength is dangerous and is reserved for experts with monitoring.",
+"t": "الحقن العضلي في الفخذ هو الطريق الأول. أما الجرعة الوريدية السريعة بهذا التركيز فخطرة وتُترك للخبراء مع المراقبة.",
+"by": "curated"
 },
 "e025406cd0110a1fd0ed3ca8979643684c8d4989fa59b65cd23aec4be3a5fba8": {
 "en": "Delivering the news with too much preamble or, conversely, without any warning shot.",
@@ -4505,6 +5609,16 @@
 "e0a992f7e7d81f46fc1fa11c3856925e96e740bb3e7282440190bede8f40813e": {
 "en": "Furosemide alone",
 "t": "فوروسيميد بمفرده",
+"by": "curated"
+},
+"e0e52f14859a3fbaedc7726ed08551d6cfbeca087519378f0d4d0d9e26addcb7": {
+"en": "Thank you, doctor. Yes, I'm Mrs Ivanova.",
+"t": "شكراً لك يا دكتور. نعم، أنا السيدة إيفانوفا.",
+"by": "curated"
+},
+"e13a1a6640ec28bb9c5f613be7bc6c218e8a0494c70eb3b3f733b0b788176665": {
+"en": "Any cough, fever, leg swelling, or pain when you breathe in or change position?",
+"t": "هل لديك سعال أو حمى أو تورّم في الساقين، أو ألم عند الشهيق أو عند تغيير وضعيتك؟",
 "by": "curated"
 },
 "e169334f6fa625a423c80a3d739e4be04aab9bdf4ccd62257c262b79cd7341a8": {
@@ -4537,9 +5651,19 @@
 "en": "Clear breath sounds bilaterally, no crackles.",
 "t": "أصوات تنفس صافية في الجانبين، لا توجد خراخر."
 },
+"e2c437e6286db86d77f1e1fe6a2ed646e41d3f1e623b14cb8e524f54a56a22bc": {
+"en": "Oh, thank goodness. But then why was the scan so urgent?",
+"t": "الحمد لله. لكن لماذا كان الفحص عاجلاً إذن؟",
+"by": "curated"
+},
 "e2eb2c83386c1b33911cf07b26e01e756575d232fcf0207b4ff93079177d4e68": {
 "en": "Add glucose (dextrose) when glucose falls, continue insulin until ketones clear",
 "t": "إضافة الجلوكوز (الدكستروز) عندما ينخفض الجلوكوز، والاستمرار في الأنسولين حتى تختفي الكيتونات"
+},
+"e2f92118c5638dd8320c4a2ef705b3720c977022a8537eb25ac92970e2d5e34b": {
+"en": "Thank you. That's quick. I appreciate it.",
+"t": "شكراً لك. هذا سريع. أقدّر ذلك.",
+"by": "curated"
 },
 "e300afcaaa7c268377731fd28316791be7c1d07416c0b219e94a14f394c8550d": {
 "en": "st elevation myocardial infarction",
@@ -4573,9 +5697,19 @@
 "en": "Daily weight and fluid balance",
 "t": "الوزن اليومي وتوازن السوائل"
 },
+"e4af8598375a0622a528a60a5d3a7ad071a729504ef868267fac313f3b13c606": {
+"en": "Can you tell me in your own words what we have discussed, and what questions do you have for me?",
+"t": "هل يمكنك أن تخبريني بكلماتك ما الذي ناقشناه، وما الأسئلة التي لديك؟",
+"by": "curated"
+},
 "e4b7030438c2e6c7efa9c711421484e4667e094ff3673cb42c9d9a29165ee1e7": {
 "en": "A 30-year-old woman taking the combined oral contraceptive presents with sudden pleuritic chest pain, heart rate 112/min and oxygen saturation 92% on air. She has a swollen left calf. She is haemodynamically stable and has normal renal function. What is the most appropriate diagnostic test?",
 "t": "امرأة تبلغ من العمر 30 عامًا تتناول حبوب منع الحمل الفموية المركبة تعاني من ألم صدري جنببي مفاجئ، ومعدل ضربات القلب 112/min، وتشبع الأكسجين 92% في هواء الغرفة. تعاني من تورم في ربلة الساق اليسرى. وهي مستقرة ديناميكيًا دمويًا ووظائف الكلى لديها طبيعية. ما هو الاختبار التشخيصي الأكثر ملاءمة؟"
+},
+"e4b92ea3458248c76a48728c3527d0405d4500cf112c5fea3496cea1af2dca28": {
+"en": "For some people, losing weight and changing eating habits can bring the sugar back to normal, called remission, but it needs monitoring for life.",
+"t": "لدى بعض الناس يمكن أن يعيد خفض الوزن وتغيير عادات الأكل السكر إلى الطبيعي، وهذا يسمى الهدأة، لكنه يحتاج إلى متابعة مدى الحياة.",
+"by": "curated"
 },
 "e4c7d722d9ab4e2290579ca5f06cb07b0ad7358294fa74c3e3349f595b07428f": {
 "en": "Definitive treatment plus resuscitation and supportive care — and check the allergy.",
@@ -4585,17 +5719,42 @@
 "en": "CT pulmonary angiogram",
 "t": "تصوير الأوعية الرئوية بالـ CT"
 },
+"e508ae5820863ded0c0693ddb2402dcf319c43f2978f336f4e659eddb5d39741": {
+"en": "Er... what has that got to do with my chest?",
+"t": "آه... وما علاقة هذا بصدري؟",
+"by": "curated"
+},
 "e53c104ac48f3b48d177825e39e4e54f27da967e44e7b2bf8c44493a91644bc6": {
 "en": "Reduces hepatic gluconeogenesis and improves peripheral insulin sensitivity, mainly via AMP-activated protein kinase activation; does not stimulate insulin secretion.",
 "t": "يقلل من استحداث السكر في الكبد ويحسن حساسية الأنسولين المحيطية، بشكل أساسي عبر تنشيط بروتين كيناز المنشط بـ AMP؛ ولا يحفز إفراز الأنسولين."
+},
+"e54dccd694db9f2865ab4ada4150664d7a2735bb0e65ad564a466c9e6b858abf": {
+"en": "It started about three weeks ago walking uphill to the depot. Last night it came on while I was watching television.",
+"t": "بدأ قبل نحو ثلاثة أسابيع وأنا أصعد المرتفع نحو المستودع. وليلة أمس جاء وأنا أشاهد التلفاز.",
+"by": "curated"
 },
 "e58f7493191f08ea567bb33b546d9af395d13e5d17eb091ee4d2a8a9fd10a35d": {
 "en": "Ophthalmopathy with exophthalmos",
 "t": "اعتلال العين مع جحوظ العينين"
 },
+"e59e5cc629d05c916944ea2969c2f30f3bf66c7863f735cffbc9756d8fed081e": {
+"en": "Yes, that sounds good. Thank you, doctor.",
+"t": "نعم، هذا جيد. شكراً لك يا دكتور.",
+"by": "curated"
+},
+"e5c5e20884ff5868963c3584755d1304fd7019dcf42a8b18973762ab9df8293f": {
+"en": "False reassurance: it contradicts the scan and will have to be taken back, which destroys trust.",
+"t": "طمأنة زائفة: تناقض نتيجة الفحص وسيضطر الطبيب إلى التراجع عنها، وهذا يهدم الثقة.",
+"by": "curated"
+},
 "e5cf1ceab6431750cf5dc777f6ca044e1ebd0a77e13410b0cce4e333c3dbffa9": {
 "en": "Angioedema (rare, serious)",
 "t": "وذمة وعائية (نادرة، خطيرة)"
+},
+"e5f585bf2845ddf0da0516ee59a3ab511e2e1afbdd3e7efc040b380bf2b512d3": {
+"en": "Examiner: Respiratory rate 28/min, audible wheeze bilaterally, oxygen saturation 91% on air.",
+"t": "الممتحن: معدل التنفس 28 في الدقيقة، أزيز مسموع في الجهتين، وإشباع الأكسجين 91% على الهواء.",
+"by": "curated"
 },
 "e626c21b861956198ad1ab6c98610ae7d220ff8dcd3086aaf5c3458ab160c79c": {
 "en": "She's been drowsy today and complained of blurry vision for a few weeks; no headache.",
@@ -4665,6 +5824,11 @@
 "en": "Avoid analgesic doses late in pregnancy; low-dose aspirin is used in selected cases under specialist advice.",
 "t": "تجنب الجرعات المسكنة في أواخر الحمل؛ يُستخدم الأسبرين بجرعة منخفضة في حالات محددة بناءً على استشارة أخصائي."
 },
+"e8a9972ad88585bda80b95db2e32abba73793c2a8fcb2e5ab72f0041854eb1f7": {
+"en": "Examiner: Marked tenderness with guarding in the right iliac fossa; the rest of the abdomen is soft.",
+"t": "الممتحن: ألم واضح عند الجس مع دفاع عضلي في الحفرة الحرقفية اليمنى، وبقية البطن لين.",
+"by": "curated"
+},
 "e8c876c085b861528f94b5d6803226013d60c5b1401d65f68875ca803b526a1c": {
 "en": "Call for help, use ABCDE, give intramuscular adrenaline into the anterolateral thigh as soon as anaphylaxis is recognised and repeat after five minutes if there is no improvement. Give high-flow oxygen, lay the patient flat with legs raised and give an intravenous fluid bolus. Take tryptase. Antihistamines, corticosteroids and bronchodilators are adjuncts only. Observe for a biphasic reaction, prescribe an adrenaline auto-injector with training, give an allergy action plan and refer to allergy services.",
 "t": "اطلب المساعدة، واستخدم نهج ABCDE، وأعطِ الأدرينالين عضلياً في الجانب الأمامي الوحشي للفخذ بمجرد تشخيص التأق (الحساسية المفرطة) وكرره بعد خمس دقائق إذا لم يحدث تحسن. أعطِ أكسجيناً عالي التدفق، وضع المريض مستلقياً بشكل مسطح مع رفع الساقين وأعطِ دفعة سوائل وريدية. اسحب عينة لقياس التريبتيز. تعتبر مضادات الهيستامين، والكورتيكوستيرويدات، وموسعات الشعب الهوائية علاجات مساعدة فقط. راقب المريض تحسباً لحدوث تفاعل ثنائي الطور، واصرف حقنة أدرينالين ذاتية مع التدريب على استخدامها، وقدم خطة عمل للحساسية، وأحل المريض إلى خدمات الحساسية."
@@ -4690,6 +5854,21 @@
 "en": "No regular medicines. Allergic to penicillin (rash).",
 "t": "لا أتناول أدوية منتظمة. لدي حساسية من البنسلين (طفح جلدي)."
 },
+"e9eb05841aa8eafb9b94056482d9d9dd4cfa949912eff1600df1e9fa35ba264c": {
+"en": "Give adrenaline 1 mg (1:1000) as an intravenous bolus",
+"t": "أعطي الأدرينالين 1 ملغ (1:1000) وريدياً دفعة واحدة",
+"by": "curated"
+},
+"ea2b8a878841df5955c78edc6cae47446483b86e3f5ccb04e1a8d940cf7e59fd": {
+"en": "Background",
+"t": "الخلفية المرضية",
+"by": "curated"
+},
+"ea500372d10cb1c6191a9f75eafb5b8dfb87e8d0c8b2d8813419656e2039a514": {
+"en": "Arrange an outpatient exercise test",
+"t": "ترتيب اختبار جهد في العيادة الخارجية",
+"by": "curated"
+},
 "ea560944f08cca0c2ab2cb4ce3e59a6558c852759ea4054ec886809ad6a3b3a1": {
 "en": "sepsis",
 "t": "الإنتان"
@@ -4706,6 +5885,11 @@
 "eaf0736338ea707e89af684110ca14f36556a8f8f5aec95238eddd651f9e42bb": {
 "en": "Protamin",
 "t": "بروتامين"
+},
+"eb2aa293e4de57ffa2da09c2f39bf2786fb217162eb778052378d5f53147bd23": {
+"en": "The GP said the yellow skin might be gallstones, but then they ordered an urgent scan so I've been worried it's more serious.",
+"t": "قال لي الطبيب العام إن اصفرار جلدي قد يكون بسبب حصوات، لكنهم طلبوا بعد ذلك فحصاً عاجلاً فقلقت أن يكون الأمر أخطر.",
+"by": "curated"
 },
 "eb4a0c9aafc25b28386519467884bb5c8b86ceb36ee44ac1166390e85d24a2a6": {
 "en": "Sepsis or pneumonia as precipitant",
@@ -4729,9 +5913,19 @@
 "t": "سيفترياكسون بالإضافة إلى أمبيسلين",
 "by": "curated"
 },
+"ec268499aa32af1156c95a024c15b4c01291973a9afd2ac5e6ceee68ab7e99c5": {
+"en": "Give aspirin 300 mg unless contraindicated",
+"t": "إعطاء الأسبرين 300 ملغ ما لم يكن هناك مانع",
+"by": "curated"
+},
 "ec425605bd4c5d636cd671a944648f2d86c85b5032f888c914c7d5bf89f1adb4": {
 "en": "How are your bowels and urine?",
 "t": "كيف هي حركة الأمعاء والتبول لديكِ؟"
+},
+"ec6ba71c32bcb2d03f9cbbb17120bd66a28cb9a42e852a26e6bb86d1aca7afe1": {
+"en": "Let me summarise: the scan shows a mass that we need to investigate urgently with a biopsy, I am referring you to the specialist team, and a nurse will call you. Is that clear? Here is my contact number.",
+"t": "دعيني ألخّص: يُظهر الفحص كتلة نحتاج إلى فحصها بشكل عاجل بخزعة، وسأحيلك إلى الفريق المتخصص، وستتصل بك ممرضة. هل هذا واضح؟ وهذا رقمي للتواصل.",
+"by": "curated"
 },
 "ecb0f77e67aec914cc70d2e94924674955a44477a68330902d91146245fa0220": {
 "en": "The GRACE score is the recommended tool for estimating the prognosis in NSTE-ACS.",
@@ -4750,6 +5944,11 @@
 "en": "Chest pain and tachycardia; pleuritic nature and DVT signs favour PE.",
 "t": "ألم في الصدر وتسرع القلب؛ الطبيعة الجنبية وعلامات DVT ترجح PE."
 },
+"ed3c223e68ed983da276656cdc87fb21aa2f1927edcbcb49b9b147ff07906ebb": {
+"en": "Ramipril and atorvastatin. No allergies.",
+"t": "راميبريل وأتورفاستاتين. لا حساسية.",
+"by": "curated"
+},
 "ed463a1667affdd7cc9ea250481fd7b8c4b2a5454c84cb7032459b77276be550": {
 "en": "Accumulation of the unmeasured anions beta-hydroxybutyrate and acetoacetate causes a raised anion gap metabolic acidosis. Kussmaul breathing is the respiratory compensation that lowers PaCO2.",
 "t": "يؤدي تراكم الأنيونات غير المقاسة بيتا-هيدروكسي بيوتيرات والأسيتوأسيتات إلى حماض استقلابي مرتفع الفجوة الأنيونية. تنفس كوسماول هو التعويض التنفسي الذي يخفض PaCO2."
@@ -4759,9 +5958,19 @@
 "t": "رجل يبلغ من العمر 68 عاماً أصيب بضعف في الجانب الأيمن وحبسة كلامية قبل 90 دقيقة. الغلوكوز طبيعي، وتصوير CT للرأس لا يظهر أي نزيف، وضغط الدم 170/95 ملم زئبق. ما هو العلاج الأكثر ملاءمة؟",
 "by": "curated"
 },
+"ed50a8b1a627b355e45069398c8ff8440efba25a7f2ba0d6af344b9fdcb53376": {
+"en": "Who is at home with you, and who can support you? Would you like me to arrange for a specialist nurse to call you?",
+"t": "من يوجد معك في البيت، ومن يمكنه دعمك؟ هل تودّين أن أرتّب أن تتصل بك ممرضة متخصصة؟",
+"by": "curated"
+},
 "ed6fcbe506335a6aee3a17c8299b7b98fe0dc114dc1fdda14645649a5f81371f": {
 "en": "Creatine kinase if muscle symptoms occur",
 "t": "كرياتين كيناز في حال حدوث أعراض عضلية",
+"by": "curated"
+},
+"ed72853538d47fe62fd6fbd380a5abcc2ef20b50e1ddac1a0635b5287582a8f0": {
+"en": "Examiner: The patient consents and is lying flat with the abdomen appropriately exposed. She says the pain is in the lower right.",
+"t": "الممتحن: توافق المريضة وهي مستلقية على ظهرها وبطنها مكشوف بشكل لائق. تقول إن الألم في الجهة السفلية اليمنى.",
 "by": "curated"
 },
 "ed95cd65b91363a3516994eb608e3e69fc5bfbf91dfa007cdd3220bbdfd071e8": {
@@ -4789,9 +5998,29 @@
 "en": "Bilateral renal artery stenosis",
 "t": "تضيق الشريان الكلوي الثنائي"
 },
+"ee820467e916f34adbe23745074ab6f6159cb14fd112654c8117a194a6dd650c": {
+"en": "Prepare",
+"t": "التهيئة",
+"by": "curated"
+},
 "ee9e24ab33c02bc6b8a9f08f9801908b4ce7b011399c183dbc48436cdb687921": {
 "en": "Myasthenia gravis (may worsen)",
 "t": "الوهن العضلي الوبيل (قد يتفاقم)"
+},
+"eea2134b0645633672ec7e03e6e504d4c9bf40f32fc71c0178b271c867e9ddc0": {
+"en": "The pain has come on at rest and lasted twenty minutes: that is an acute coronary syndrome until proven otherwise, not stable angina.",
+"t": "حدث الألم أثناء الراحة واستمر عشرين دقيقة: هذا متلازمة تاجية حادة إلى أن يثبت العكس، وليس ذبحة مستقرة.",
+"by": "curated"
+},
+"eed4e95a122dd7266601dc0ef4c70035c1b6bf017b4d93eb6d65631b6d910110": {
+"en": "Oh, that's a relief. But my dad... are you sure?",
+"t": "آه، ارتحت. لكن والدي... هل أنت متأكد؟",
+"by": "curated"
+},
+"eee626e837bdb0359fc702214818f7bc8717b38bab468b247051c0a3577aab14": {
+"en": "Not relevant to the problem. Each question should help you decide what is wrong or how dangerous it is.",
+"t": "لا علاقة له بالمشكلة. يجب أن يساعدك كل سؤال على تحديد ما الخطب أو مدى خطورته.",
+"by": "curated"
 },
 "ef3473b6d09a2022843904e7e533e782adc8fe99179be1e1f61939f87a745ab6": {
 "en": "Trace protein, no nitrites, no leucocytes, no blood.",
@@ -4802,14 +6031,39 @@
 "t": "30 دقيقة",
 "by": "curated"
 },
+"f03118ce01e97a42e7c605f4817247acb1c5cb82553b3949881ebfb6be6ffc22": {
+"en": "Guessing a figure before the diagnosis is confirmed is wrong and frightening. Acknowledge the uncertainty honestly.",
+"t": "التخمين برقم قبل تأكيد التشخيص خطأ ومخيف. اعترف بعدم اليقين بصدق.",
+"by": "curated"
+},
+"f0a7c81ad5a8805f0b1afb0bdd904f3f2e6375f5150e18a8d55bdca7484f9046": {
+"en": "(She looks stricken.) I don't know what to say.",
+"t": "(تبدو مصدومة.) لا أعرف ماذا أقول.",
+"by": "curated"
+},
 "f0d9080c020b6d5a212ba27e93f77c6f56a0a7f60084c99da3da8227494b95c4": {
 "en": "Sofortige Blutdrucksenkung auf unter 120 mmHg",
 "t": "خفض ضغط الدم الفوري إلى أقل من 120 ملم زئبق",
 "by": "curated"
 },
+"f0f02d306ea3bc10391958008da8f8adc8d48c2734da99b3b3545fb66dc38734": {
+"en": "Give high-flow oxygen by a non-rebreather mask and a rapid intravenous fluid bolus of 0.9% saline, with him lying flat and his legs raised",
+"t": "أعطي أكسجيناً عالي التدفق بقناع غير معيد للتنفس وجرعة سريعة من المحلول الملحي 0.9% وريدياً، والمريض مستلقٍ وساقاه مرفوعتان",
+"by": "curated"
+},
+"f1052c60d15ef1ca0503c5e4c20700e5fa74a95af02d3a13372a1d411d81901c": {
+"en": "I'm sorry, I'm finding it hard to take this in. Could you say that again?",
+"t": "آسفة، من الصعب عليّ استيعاب هذا. هل يمكنك أن تعيد ما قلته؟",
+"by": "curated"
+},
 "f111668b5dd3b554224a29bd5ed0a4b824aa7e995a71192df7828f256e19d43f": {
 "en": "Methimazole",
 "t": "ميثيمازول"
+},
+"f1394cebd5f1a669c6fbeed0b2b93afacac05e3d014da17abb80d1df8685546e": {
+"en": "Dismissing a fear is not empathy. Name the feeling, then address it with facts.",
+"t": "تجاهل الخوف ليس تعاطفاً. سمِّ الشعور أولاً ثم عالجه بالمعلومات.",
+"by": "curated"
 },
 "f16066f5ae267a21148ffa61a55923520524d886b5fd497a49f99a26eae52fef": {
 "en": "Bei einem Patienten mit diabetischer Ketoazidose beträgt das Serumkalium bei Aufnahme 3,0 mmol/l. Was ist vor Beginn der Insulintherapie erforderlich?",
@@ -4880,6 +6134,11 @@
 "en": "Left knee arthroscopy 12 days ago. I've mostly been sitting with my leg up because of the pain.",
 "t": "تنظير مفصل الركبة اليسرى قبل 12 يوماً. كنت أجلس غالباً مع رفع ساقي بسبب الألم."
 },
+"f4b13e93df077dc3a418d320cacafa55a95f0b2b4aa0bd5a5f229ca096ddbf37": {
+"en": "Opening",
+"t": "البداية",
+"by": "curated"
+},
 "f4c1c6d76f104003c69470245a66b9b242c123a5717f530cce2e4601a0941ff4": {
 "en": "My last period was 12 days ago, it was normal. I use condoms; I suppose I can't be completely sure.",
 "t": "كانت آخر دورة شهرية لي قبل 12 يوماً، وكانت طبيعية. أستخدم الواقي الذكري؛ وأعتقد أنني لا أستطيع التأكد تماماً."
@@ -4949,11 +6208,17 @@
 },
 "f789969f1fa202a09debe4c57173f0a8376a3acce57bd0468e9d900fb5061d26": {
 "en": "Mesenteric adenitis",
-"t": "التهاب الغدد اللمفاوية المساريقية"
+"t": "التهاب العقد المساريقية",
+"by": "curated"
 },
 "f7955ef44f982790b6563e2c83113465443f6b5d7d53542af6bca32eb7cc92f0": {
 "en": "For major bleeding on warfarin, rapid reversal with four-factor prothrombin complex concentrate plus intravenous vitamin K is recommended. Protamine reverses heparin, not warfarin.",
 "t": "في حالات النزيف الشديد الناتج عن الوارفارين، يُوصى بالعكس السريع باستخدام مركز معقد البروثرومبين رباعي العوامل بالإضافة إلى فيتامين K الوريدي. يعكس البروتامين تأثير الهيبارين، وليس الوارفارين."
+},
+"f79ebae4aae33f4f2094f7c2dad419c1a342649ed2131ef58ae938f732a6f6a7": {
+"en": "Closing",
+"t": "الختام",
+"by": "curated"
 },
 "f8080a12f891120da96f4143b589e2e88aedf47164f2046cf7cf20527ba1255f": {
 "en": "Lipid profile",
@@ -4970,6 +6235,11 @@
 "f84684de5a47536bb610ebe422d4438b6aae09b1a09800b47555639b847e3b7e": {
 "en": "NSAIDs (renal impairment, reduced effect)",
 "t": "مضادات الالتهاب غير الستيرويدية (القصور الكلوي، انخفاض التأثير)",
+"by": "curated"
+},
+"f890fb125f57554b6830c2515098da3d82524a8229feff6b71a8be5845bc041f": {
+"en": "Does the pain get worse when you press on your chest wall?",
+"t": "هل يزداد الألم عند الضغط على جدار صدرك؟",
 "by": "curated"
 },
 "f8d87329265d46d41f2d732b6f98420690af04cce8ce6dc8dd15312acc2ed198": {
@@ -4998,14 +6268,29 @@
 "en": "CT abdomen",
 "t": "CT للبطن"
 },
+"f94f2144b8b003b3b42bef1e930e5a9d95b37ef3248794550fcbef5f4c70719f": {
+"en": "Pause, allow a silence, offer a tissue and wait for her to speak",
+"t": "أصمت قليلاً وأتيح لها الصمت وأقدّم منديلاً وأنتظر أن تتكلم",
+"by": "curated"
+},
 "f96ef4fbe20c29bf9adb4f6040b6e6ca8c7cb71758a77a422471f92be176daf8": {
 "en": "Dobutamine",
 "t": "دوبيوتامين",
 "by": "curated"
 },
+"f97b1c10d1e900c9acb5415f7e2866107ff8a4416cb67e9fb8779c22b40ac4da": {
+"en": "About six out of ten when it comes on.",
+"t": "نحو ست درجات من عشر عندما يأتي.",
+"by": "curated"
+},
 "f9819f9de742e1ade022cae286dd7fd49d33072277897e29e8bd5ab4c2da59d1": {
 "en": "Inhibits conversion of angiotensin I to angiotensin II and reduces bradykinin breakdown, causing vasodilation, reduced aldosterone secretion and reduced afterload.",
 "t": "يثبط تحويل أنجيوتنسين I إلى أنجيوتنسين II ويقلل من تكسير البراديكينين، مما يسبب توسع الأوعية الدموية، وتقليل إفراز الألدوستيرون وتقليل الحمل البعدي.",
+"by": "curated"
+},
+"f9b9bed98da64bfb6579ae48143a80cf95cb0fffa383da5ab7ba5b7bf190620a": {
+"en": "Exposure: expose him, look for a rash, and take a focused allergy history from his friend",
+"t": "التعريض: أكشف جسمه وأبحث عن طفح، وآخذ قصة حساسية مركّزة من صديقه",
 "by": "curated"
 },
 "f9cba2419f6e8777087f9aa368e2aea8b960c6b656ded6cd33a26fd894052ac3": {
@@ -5016,6 +6301,11 @@
 "f9f160551536e39fbfed4f9e2c25dcc0eeede1389c6626cdf2bd7dcc19decc95": {
 "en": "Which is the antidote for paracetamol (acetaminophen) overdose?",
 "t": "ما هو الترياق لجرعة زائدة من الباراسيتامول (الأسيتامينوفين)؟"
+},
+"fa09ffa5f19142a9e2ab73a056952c6d1cdff95a8c30a59d2fdd3396e372cf79": {
+"en": "Can it go away if I lose weight? Or is this for life?",
+"t": "هل يمكن أن يزول إذا خسرت وزناً؟ أم هذا مدى الحياة؟",
+"by": "curated"
 },
 "fa14439456ff51d85d12ebf6229db91719ecb126eb524cc28bec6ef17fe7775e": {
 "en": "ovarian cyst",
@@ -5033,9 +6323,20 @@
 "en": "Parenteral anticoagulation (heparin)",
 "t": "مضاد تخثر حقني (هيبارين)"
 },
+"fa85a655dffcbc7c4f16f74b27c9624dd757895ef582b657e38dd61cdf1d8f4f": {
+"en": "Good morning Mrs Ivanova, I'm Dr Ali. Can I confirm your name? Let's sit in this private room; I have asked that we are not interrupted.",
+"t": "صباح الخير سيدة إيفانوفا، أنا الدكتور علي. هل يمكنني تأكيد اسمك؟ لنجلس في هذه الغرفة الخاصة، وقد طلبت ألا يقاطعنا أحد.",
+"by": "curated"
+},
+"fa8ed0bdabdd6bcb1c0746f1d3e15212f7f3439d74339fbaaf16c60c0a80fb8e": {
+"en": "Plan",
+"t": "الخطة",
+"by": "curated"
+},
 "fa91c8336b788ed8ee5a387ae92faef47b2d001658c6cf336a848775b71d2b45": {
 "en": "Pulmonary embolism",
-"t": "الانصمام الرئوي"
+"t": "انصمام رئوي",
+"by": "curated"
 },
 "fabb599560f5be37e66787e513c4ac1f5ce3c822c206f09f1b3b4b988fb3f267": {
 "en": "Gastrointestinal upset, headache",
@@ -5061,6 +6362,16 @@
 "en": "Graded-compression ultrasound",
 "t": "الموجات فوق الصوتية بالضغط المتدرج"
 },
+"fb97632812a5e4b4d3a588188a30d0a852563b85760e4e1d300ca01237904441": {
+"en": "Working diagnosis: stable angina",
+"t": "التشخيص العملي: ذبحة صدرية مستقرة",
+"by": "curated"
+},
+"fbab9383848cda8d46d50b43583cdde06e1fd038ce11f46a8f8023bf9714ed99": {
+"en": "Examiner: He is too unstable to leave the department.",
+"t": "الممتحن: حالته غير مستقرة جداً لمغادرة القسم.",
+"by": "curated"
+},
 "fbb18850594e2ab7718a353b5f45f677e371659999cfbe442b483214b807b476": {
 "en": "She undergoes laparoscopic appendicectomy the same evening; the appendix is inflamed without perforation. She is discharged the next day with advice on wound care and activity.",
 "t": "خضعت لاستئصال الزائدة الدودية بالمنظار في نفس المساء؛ وكانت الزائدة ملتهبة دون انثقاب. وخرجت من المستشفى في اليوم التالي مع تقديم نصائح حول العناية بالجرح والنشاط البدني."
@@ -5068,6 +6379,11 @@
 "fbc0152a2166234307fdf01f2b820278dc9ff6e66014ddc50e9e876c20b16c89": {
 "en": "White cell count 15.2 ×10⁹/L with neutrophilia; CRP 62 mg/L.",
 "t": "تعداد خلايا الدم البيضاء 15.2 ×10⁹/L مع كثرة العدلات؛ CRP 62 mg/L."
+},
+"fbf8b2296587120839ceb05e08c189604ccb791a94febd58751e987dc839d101": {
+"en": "Examiner: Oxygen saturation now 97% on high-flow oxygen; blood pressure responds to the fluid bolus.",
+"t": "الممتحن: إشباع الأكسجين الآن 97% مع الأكسجين عالي التدفق، ويستجيب ضغط الدم لجرعة السوائل.",
+"by": "curated"
 },
 "fbfd02253faff5b9e85f46408fc78a47eceb5d259693e761aff224d62a7f87d2": {
 "en": "Bleeding (major cause of harm)",
@@ -5099,13 +6415,28 @@
 "t": "ألم في الحفرة الحرقفية اليمنى عند جس الحفرة الحرقفية اليسرى (علامة روفسينغ إيجابية). علامة العضلة القطنية إيجابية.",
 "by": "curated"
 },
+"fd365cee8a442d5c5825df27eb6f6d7048e827b18cae14dd56191cdaaafce252": {
+"en": "It's probably just a muscle strain, so there is nothing to worry about.",
+"t": "على الأرجح هو شدّ عضلي فلا داعي للقلق.",
+"by": "curated"
+},
 "fd39bc3b42a2e9adeb3b756cb0137940e5d0ca6fc16b99119f5bee564d03a1b5": {
 "en": "Erythromycin",
 "t": "الإريثروميسين"
 },
+"fd55c846ae084204eeb64256c91e7539f069aa828fb9c500923bb816623c347e": {
+"en": "Would you like me to tell you everything in detail, or would you prefer less detail?",
+"t": "هل تحبين أن أخبرك بكل التفاصيل أم تفضلين تفاصيل أقل؟",
+"by": "curated"
+},
 "fd667f41af545d5ebdd5ff95570070a0f977c70fcde252fd03e5a11882e0b7e0": {
 "en": "Explaining a new diagnosis of type 2 diabetes",
 "t": "شرح تشخيص جديد لمرض السكري من النوع 2"
+},
+"fd911aae223ce9ea121e8c9f51e67e839931a9198766052d90258dc7a0961f12": {
+"en": "It's this chest thing. It's been bothering me for a few weeks and my GP wanted it checked.",
+"t": "هذا الأمر في صدري. يزعجني منذ بضعة أسابيع وأراد طبيبي أن يتم فحصه.",
+"by": "curated"
 },
 "fdc9a228d4b96eabf25f2e1c2ad965f4a2eecfe3522ced2148f0b36e8d09bfe0": {
 "en": "Which first-line antituberculous drug is most associated with optic neuritis?",
@@ -5114,6 +6445,16 @@
 "fe20cd3b6bcd85920a2578fec4403fd2b73f9517cc6049953ef3faf19654dac9": {
 "en": "Orale Flüssigkeitszufuhr",
 "t": "إعطاء السوائل عن طريق الفم"
+},
+"febfed76f438699cb4abdfffb3556dec75662b058117516443399309bbfb2e40": {
+"en": "Jargon: explain in plain language the patient can follow, and check she has understood.",
+"t": "مصطلحات معقدة: اشرح بلغة بسيطة تفهمها المريضة، ثم تأكد من أنها فهمت.",
+"by": "curated"
+},
+"ff72d2f38ccd6a691b2f232a928f7f263098aeda18c0d7c33f20a760cedd4e7c": {
+"en": "Respond",
+"t": "التجاوب",
+"by": "curated"
 },
 "ffaeb643ddaa87d08706a16f15a38eb84ae3649f183c4d2e7b215a933bbb1ca4": {
 "en": "Hypomagnesaemia and vitamin B12 deficiency with long-term use",

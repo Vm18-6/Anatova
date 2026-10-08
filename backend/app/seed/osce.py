@@ -234,3 +234,14 @@ STATIONS = [
         "model_approach": "Use the SPIKES structure: prepare a private setting; ask what she understands (Perception) and how much she wants to know (Invitation); give a warning shot and then the Knowledge in short, plain sentences (the CT shows a mass in the pancreas that is very likely to be a cancer; further tests are needed to confirm); acknowledge Emotions with silence and empathy; be honest about uncertainty when she asks about outlook; then Summarise and agree the Strategy: urgent referral to the specialist team, further investigations, and a specialist nurse contact. Offer to involve her family.",
     },
 ]
+
+
+def _attach_menus() -> None:
+    """Every station gets its choice menu (app/seed/osce_menus.py): the learner can pick what to ask, examine or say instead of typing it."""
+    from app.seed.osce_menus import MENUS
+
+    for st in STATIONS:
+        st["patient_state"]["menu"] = MENUS[st["title"]]
+
+
+_attach_menus()
