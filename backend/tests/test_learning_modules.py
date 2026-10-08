@@ -181,6 +181,46 @@ def test_ai_patient_works_without_any_llm_using_authored_facts(client, premium, 
     assert "three weeks" in r["reply"] and r["engine"] == "rule-based"
 
 
+def test_a_question_in_another_language_still_reaches_the_right_fact(client, premium, db, fake_llm, monkeypatch):
+    """The authored keywords are English: a doctor asking in Arabic used to get the same 'no, nothing like that' to every question."""
+    st = _station(db, "Chest tightness")
+    h = premium["headers"]
+    aid = client.post(f"/api/osce/stations/{st.id}/start", headers=h).json()["id"]
+    original = fake_llm._respond
+    seen: list[str] = []
+
+    def chooser(system, messages, json_mode):
+        if "select which patient facts" in system.lower():
+            seen.append(messages[-1].content)
+            return json.dumps({"ids": ["f1", "not-a-fact", "f1"]})  # an invented id is ignored, a repeated one counts once
+        return original(system, messages, json_mode)
+
+    monkeypatch.setattr(fake_llm, "_respond", chooser)
+    r = client.post(f"/api/osce/attempts/{aid}/message", headers=h, json={"text": "ما هي الأعراض التي تشعر بها؟"}).json()
+    assert "tightness" in r["reply"].lower() and r["reply"] != st.patient_state["default_reply"]
+    assert seen and "f1 |" in seen[0] and "arm" in seen[0].lower()  # the model saw the authored facts to choose from
+
+
+def test_when_the_model_picks_nothing_the_patient_still_invents_nothing(client, premium, db, fake_llm, monkeypatch):
+    st = _station(db, "Chest tightness")
+    h = premium["headers"]
+    aid = client.post(f"/api/osce/stations/{st.id}/start", headers=h).json()["id"]
+    original = fake_llm._respond
+    monkeypatch.setattr(fake_llm, "_respond", lambda system, messages, json_mode: json.dumps({"ids": []}) if "select which patient facts" in system.lower() else original(system, messages, json_mode))
+    r = client.post(f"/api/osce/attempts/{aid}/message", headers=h, json={"text": "Какая у вас любимая музыка?"}).json()
+    assert r["reply"] == st.patient_state["default_reply"] and r["revealed_topics_count"] == 0
+
+
+def test_a_misbehaving_model_cannot_make_the_patient_reveal_facts(client, premium, db, fake_llm, monkeypatch):
+    st = _station(db, "Chest tightness")
+    h = premium["headers"]
+    aid = client.post(f"/api/osce/stations/{st.id}/start", headers=h).json()["id"]
+    original = fake_llm._respond
+    monkeypatch.setattr(fake_llm, "_respond", lambda system, messages, json_mode: "not json at all" if "select which patient facts" in system.lower() else original(system, messages, json_mode))
+    r = client.post(f"/api/osce/attempts/{aid}/message", headers=h, json={"text": "Wie lange haben Sie das schon?"}).json()
+    assert r["reply"] == st.patient_state["default_reply"]
+
+
 def test_examiner_stations_are_deterministic(client, premium, db, fake_llm):
     st = _station(db, "Abdominal examination")
     h = premium["headers"]
