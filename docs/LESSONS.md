@@ -2,6 +2,8 @@
 
 Short lessons (Learn > Lessons) in which **every statement can be traced to a sentence of an official source**, with decision-path explorers, checkpoint questions with immediate feedback, and illustrations that always carry their author and licence. The first lesson is *Acute coronary syndrome without ST elevation* (cardiology), built from the Russian Ministry of Health clinical recommendation (2024, rubricator ID 154, revision due 2026).
 
+> **Status (2026-10-08): the first lesson is unpublished** (`"published": false` in `app/seed/lessons/nste_acs.json`): it is not listed or served, the Lessons page is empty, and the lesson stays in the repository and in the test suite. Delete the flag (and the test `test_an_unpublished_lesson_is_neither_listed_nor_served`) to publish it again; a lesson without the flag is published.
+
 ## Why this design
 A medical learning product is only as good as its facts. Instead of asking people to trust the author, each statement is stored next to **the exact words it rests on**, and a program checks that the words are really in the published document.
 

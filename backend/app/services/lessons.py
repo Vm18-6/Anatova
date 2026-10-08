@@ -39,6 +39,11 @@ def load_all() -> dict[str, dict]:
     return out
 
 
+def published() -> dict[str, dict]:
+    """The lessons learners can see. A lesson with `"published": false` stays in the repository (and keeps being checked by the tests) but is not served."""
+    return {slug: l for slug, l in load_all().items() if l.get("published", True)}
+
+
 def curated(slug: str) -> dict[str, list[str]]:
     """Hand-written translations of a lesson ({"ru": [...], ...}), aligned with strings_for(); {} when there are none."""
     p = LESSON_DIR / f"{slug.replace('-', '_')}.i18n.json"

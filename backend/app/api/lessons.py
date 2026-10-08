@@ -17,7 +17,7 @@ class CheckIn(BaseModel):
 
 
 def _lesson(slug: str) -> dict:
-    lesson = lessons.load_all().get(slug)
+    lesson = lessons.published().get(slug)
     if not lesson:
         raise HTTPException(404, "Lesson not found")
     return lesson
@@ -28,7 +28,7 @@ def list_lessons(user: User = Depends(get_current_user)):
     return {"items": [
         {"slug": s, "title": x["title"], "summary": x["summary"], "specialty": x["specialty"], "minutes": x["minutes"], "steps": len(x["steps"]),
          "checks": sum(len(st.get("checks", [])) for st in x["steps"]), "source": x["source"]}
-        for s, x in lessons.load_all().items()
+        for s, x in lessons.published().items()
     ]}
 
 

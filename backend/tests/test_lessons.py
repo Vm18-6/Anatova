@@ -67,12 +67,26 @@ def test_the_learner_view_has_no_answers():
 # ------------------------------------------------------------------ API
 
 
+@pytest.fixture
+def shown(monkeypatch):
+    """Publish the shipped lesson for one test (it is currently unpublished: see \"published\" in its file)."""
+    monkeypatch.setitem(lessons.load_all()["nste-acs"], "published", True)
+
+
+def test_an_unpublished_lesson_is_neither_listed_nor_served(client, student):
+    h = student["headers"]
+    assert lessons.load_all()["nste-acs"]["published"] is False  # remove this test together with the flag when the lesson goes live again
+    assert client.get("/api/lessons", headers=h).json() == {"items": []}
+    assert client.get("/api/lessons/nste-acs", headers=h).status_code == 404
+    assert client.post("/api/lessons/nste-acs/check", headers=h, json={"check_id": "q1", "choice": "A"}).status_code == 404
+
+
 def test_lessons_need_a_signed_in_user(client):
     assert client.get("/api/lessons").status_code == 401
     assert client.get("/api/lessons/nste-acs").status_code == 401
 
 
-def test_list_get_and_check(client, student):
+def test_list_get_and_check(client, student, shown):
     h = student["headers"]
     items = client.get("/api/lessons", headers=h).json()["items"]
     assert [i["slug"] for i in items] == ["nste-acs"] and items[0]["checks"] == 8 and "cr.minzdrav" not in items[0]["source"]["url"]
@@ -84,7 +98,7 @@ def test_list_get_and_check(client, student):
     assert wrong["correct"] is False and wrong["correct_key"] == "A"  # learning feedback: the right answer is shown after answering
 
 
-def test_unknown_lesson_or_checkpoint(client, student):
+def test_unknown_lesson_or_checkpoint(client, student, shown):
     h = student["headers"]
     assert client.get("/api/lessons/nope", headers=h).status_code == 404
     assert client.post("/api/lessons/nste-acs/check", headers=h, json={"check_id": "zz", "choice": "A"}).status_code == 404
@@ -93,7 +107,7 @@ def test_unknown_lesson_or_checkpoint(client, student):
 
 
 @pytest.mark.parametrize("lang", ["ru", "de", "ar"])
-def test_translation_never_touches_the_official_wording(client, student, lang):
+def test_translation_never_touches_the_official_wording(client, student, lang, shown):
     en = client.get("/api/lessons/nste-acs", headers=student["headers"]).json()
     tr = client.get("/api/lessons/nste-acs", headers={**student["headers"], "X-Content-Language": lang}).json()
     for cid, c in en["claims"].items():
