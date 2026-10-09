@@ -59,3 +59,34 @@ def test_off_topic_questions_are_dropped_and_asked_for_again(client, admin, fake
     stems = [q["stem"] for q in body["created"]] if "created" in body else []
     assert calls["gen"] == 2  # the first attempt and one more for the dropped question
     assert any("off_topic" == x.get("reason") for x in body.get("rejected", [])) and all("pregnant woman" not in s for s in stems) and json.dumps(stems).count("empagliflozin") == 2
+
+
+def test_flashcards_off_the_topic_are_dropped_and_asked_for_again(client, premium, fake_llm, monkeypatch):
+    from app.api import flashcards as fc
+
+    asked = []
+    drift = {"cards": [{"front": "How does Ebola virus spread between people?", "back": "Through contact with body fluids of an infected person."},
+                       {"front": "What is the first-line fluid in diabetic ketoacidosis?", "back": "Isotonic saline, given quickly at first."}]}
+    again = {"cards": [{"front": "Which electrolyte is checked before starting insulin in diabetic ketoacidosis?", "back": "Potassium."}]}
+
+    def fake_json(role, messages, **kw):
+        text = messages[0].content if messages else ""
+        if "Topic requested" in text:  # the judge
+            return {"on_topic": False}, None
+        asked.append("strict" if "drifted" in text else "first")
+        return (again if "drifted" in text else drift), None
+
+    monkeypatch.setattr(fc.llm, "complete_json", fake_json)
+    r = client.post("/api/flashcards/generate", headers=premium["headers"], json={"topic": "diabetic ketoacidosis", "count": 2})
+    assert r.status_code == 201, r.text
+    fronts = [c["front"] for c in r.json()["created"]]
+    assert asked == ["first", "strict"] and r.json()["off_topic_dropped"] == 1
+    assert fronts == ["What is the first-line fluid in diabetic ketoacidosis?", "Which electrolyte is checked before starting insulin in diabetic ketoacidosis?"]
+
+
+def test_flashcards_with_no_card_on_the_topic_do_not_cost_a_generation(client, premium, fake_llm, monkeypatch):
+    from app.api import flashcards as fc
+
+    monkeypatch.setattr(fc.llm, "complete_json", lambda role, messages, **kw: ({"on_topic": False}, None) if "Topic requested" in messages[0].content else ({"cards": [{"front": "How does Ebola spread?", "back": "Body fluids."}]}, None))
+    r = client.post("/api/flashcards/generate", headers=premium["headers"], json={"topic": "pulmonary embolism", "count": 1})
+    assert r.status_code == 503

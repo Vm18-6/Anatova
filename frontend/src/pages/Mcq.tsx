@@ -44,6 +44,11 @@ export default function Mcq() {
   const [gCount, setGCount] = useState(3)
   const [gDiff, setGDiff] = useState(3)
   const [gen, setGen] = useState<Generated | null>(null)
+  const noneWhy = (g: Generated) => {  // why nothing was kept: the model's error, or what the checks dropped
+    if (g.error) return g.error
+    const why = [...new Set(g.rejected.map((x) => (x.reason === 'off_topic' ? t('mcq.why.offTopic') : x.reason === 'malformed' ? t('mcq.why.malformed') : (x.reason ?? ''))).filter(Boolean))].slice(0, 3)
+    return `${t('mcq.none')}${why.length ? ` ${why.join('; ')}` : ''}`
+  }
   const generate = async () => {
     setBusy(true); setErr(''); setGen(null)
     try {
@@ -97,7 +102,7 @@ export default function Mcq() {
           {tab === 'generate' && gen && (
             <div className="card">
               <h3>{t('mcq.generated', { n: gen.created.length })} {gen.rejected.length > 0 && <Badge tone="warn">{t('mcq.rejected', { n: gen.rejected.length })}</Badge>}</h3>
-              {gen.created.length === 0 ? <Empty /> : gen.created.map((q) => (
+              {gen.created.length === 0 ? <><Empty /><p className="small" dir="auto" data-testid="mcq-none-why">{noneWhy(gen)}</p></> : gen.created.map((q) => (
                 <div key={q.id} className="source"><div dir="auto"><strong>{q.stem}</strong></div>
                   <ol type="A" className="small" style={{ margin: '.4rem 0' }}>{q.options.map((o) => <li key={o.key} dir="auto" style={{ fontWeight: o.key === q.correct_key ? 700 : 400 }}>{o.text}</li>)}</ol>
                   <div className="tiny muted" dir="auto">{q.explanation}</div>

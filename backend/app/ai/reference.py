@@ -136,6 +136,24 @@ DOSES: list[dict] = [
         "review": {"status": "pending", "open_questions": []},
     },
     {
+        "id": "aspirin-prevention",
+        "drugs": ["aspirin", "أسبرين", "اسبرين", "الأسبرين", "аспирин", "acetylsalicyl"],
+        # only the long-term context; the acute loading dose has its own entry (which excludes these words)
+        "situations": ["prevent", "secondary", "long-term", "long term", "maintenance", "daily", "every day", "prophylaxis",
+                       "وقاية", "الوقاية", "وقائي", "يومي", "يوميا", "صيانة", "مزمن", "بعد الذبحة", "بعد الجلطة",
+                       "профилактик", "ежедневн", "поддерживающ", "prävention", "prophylaxe", "täglich", "dauer"],
+        "excludes": ["suspected", "right now", "chest pain", "loading", "emergency", "ambulance", "الان", "دلوقتي", "طوارئ", "сейчас", "неотложн", "jetzt", "notfall"],
+        "text": {
+            "en": "Long-term (secondary) prevention after a myocardial infarction or in established coronary disease: aspirin **75–100 mg once daily**, lifelong unless it is not tolerated. After an acute coronary syndrome it is combined with a P2Y12 inhibitor (dual antiplatelet therapy) for **12 months**, then aspirin alone; the exact duration is adjusted to the bleeding risk. The 300 mg dose is only the one-off loading dose in the acute event.",
+            "ar": "الوقاية طويلة الأمد (الثانوية) بعد احتشاء عضلة القلب أو في مرض الشريان التاجي المثبت: الأسبرين **75 إلى 100 mg مرة يومياً** مدى الحياة ما لم لا يُتحمَّل. وبعد المتلازمة التاجية الحادة يُعطى مع مثبّط P2Y12 (علاج مضاد للصفيحات المزدوج) لمدة **12 شهراً** ثم الأسبرين وحده؛ وتُعدَّل المدة بحسب خطر النزف. أما 300 mg فهي جرعة التحميل لمرة واحدة في الحدث الحاد فقط.",
+            "ru": "Длительная (вторичная) профилактика после инфаркта миокарда или при установленной ишемической болезни сердца: аспирин **75–100 мг один раз в сутки**, пожизненно, если он переносится. После острого коронарного синдрома его сочетают с ингибитором P2Y12 (двойная антитромбоцитарная терапия) в течение **12 месяцев**, затем аспирин один; срок корректируют с учётом риска кровотечения. 300 мг — это только разовая нагрузочная доза при остром событии.",
+            "de": "Langzeitprophylaxe (sekundär) nach Myokardinfarkt oder bei gesicherter koronarer Herzkrankheit: Acetylsalicylsäure **75–100 mg einmal täglich**, lebenslang, sofern verträglich. Nach einem akuten Koronarsyndrom wird sie für **12 Monate** mit einem P2Y12-Hemmer kombiniert (duale Plättchenhemmung), danach Aspirin allein; die Dauer wird dem Blutungsrisiko angepasst. 300 mg ist nur die einmalige Aufsättigungsdosis im akuten Ereignis.",
+        },
+        "source": "ESC ACS Guidelines 2023; ESC chronic coronary syndromes 2024; AHA/ACC secondary prevention",
+        "allowed": {"mass": [75, 81, 100, 150, 162, 300, 325]},
+        "review": {"status": "pending", "open_questions": ["Duration of dual antiplatelet therapy (12 months, or shorter with a high bleeding risk)."]},
+    },
+    {
         "id": "amiodarone-vf",
         "drugs": ["amiodarone", "أميودارون", "اميودارون", "амиодарон", "amiodaron"],
         # only the arrest context. NOT "fibrillation" alone (atrial fibrillation) and NOT "shock" alone (septic shock).

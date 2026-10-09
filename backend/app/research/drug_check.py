@@ -61,7 +61,7 @@ def about_a_medicine(question: str) -> bool:
 def extract_names(question: str) -> list[str]:
     """Product names the question mentions, as written. [] when there are none or no model is available."""
     try:
-        data, _ = llm.complete_json("fast", [ChatMessage("user", question[:600])], system=_SYSTEM, max_tokens=80, cache_ttl=86400, allow_downgrade=False)
+        data, _ = llm.complete_json("fast", [ChatMessage("user", question[:600])], system=_SYSTEM, max_tokens=80, cache_ttl=86400, allow_downgrade=True)  # a tiny call: when the fast model is out of budget another one answers, rather than the check failing open
     except Exception:  # noqa: BLE001 - this check must never be the reason a question fails
         return []
     names = data.get("drugs") if isinstance(data, dict) else None
@@ -72,6 +72,24 @@ def extract_names(question: str) -> list[str]:
         if isinstance(n, str) and 2 <= len(n.strip()) <= 60 and n.strip().lower() in question.lower() and n.strip() not in out:  # only words that are really in the question
             out.append(n.strip())
     return out[:3]
+
+
+_LATIN_LETTER = re.compile(r"[A-Za-z]")
+
+
+def latin_spelling(name: str) -> str | None:
+    """A name written in Arabic or Cyrillic letters, spelled with Latin letters (RxNorm and the drug cards are in Latin letters; asked of RxNorm, an Arabic
+    string returns unrelated matches). None when no model answers."""
+    if _LATIN_LETTER.search(name):
+        return name
+    try:
+        data, _ = llm.complete_json("fast", [ChatMessage("user", name[:60])], system=(
+            'Write this medicine name with Latin letters, the way the international (INN or brand) name would be spelled. Do not describe the medicine and do not '
+            'correct it into a different name: transliterate it. Return ONLY JSON {"latin": "..."}.'), max_tokens=40, cache_ttl=86400, allow_downgrade=True)
+    except Exception:  # noqa: BLE001
+        return None
+    latin = data.get("latin") if isinstance(data, dict) else None
+    return latin.strip() if isinstance(latin, str) and _LATIN_LETTER.search(latin) and len(latin.strip()) <= 60 else None
 
 
 def _in_cards(db: Session, name: str) -> bool:
@@ -114,7 +132,10 @@ def unverified(db: Session, question: str) -> list[str]:
     for name in extract_names(question):
         if _in_cards(db, name):
             continue
-        if _rxnorm(name) is False:
+        latin = latin_spelling(name)
+        if not latin or (latin != name and _in_cards(db, latin)):
+            continue  # cannot be checked in Latin letters (or the platform's own card has it): not judged
+        if _rxnorm(latin) is False:
             unknown.append(name)
     return unknown
 

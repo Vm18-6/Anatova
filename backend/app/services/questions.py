@@ -149,8 +149,13 @@ def _salient(text: str) -> list[str]:
 def topic_relevance(topic_text: str, q: dict) -> float:
     """How much of the requested topic a generated question shows: the share of the topic's salient words found in its stem, options or explanation.
     1.0 when the topic has none, or when the question is in another script than the topic (the words cannot be compared)."""
+    return text_relevance(topic_text, " ".join([q["stem"], q["explanation"], *(o["text"] for o in q["options"])]))
+
+
+def text_relevance(topic_text: str, text: str) -> float:
+    """The share of the topic's salient words found in `text` (1.0 when the topic has none, or the text is in another script than the topic)."""
     words = _salient(topic_text)
-    body = " ".join([q["stem"], q["explanation"], *(o["text"] for o in q["options"])]).lower()
+    body = text.lower()
     if not words or (bool(re.search(r"[A-Za-z]", topic_text)) != bool(re.search(r"[A-Za-z]", body))):
         return 1.0
     return sum(1 for w in words if w in body) / len(words)

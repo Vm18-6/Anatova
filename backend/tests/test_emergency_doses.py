@@ -34,7 +34,8 @@ def test_amiodarone_arrest_found(q):
     "ежедневная доза аспирина после инфаркта",
 ])
 def test_aspirin_prevention_not_loading_dose(q):
-    assert ids(q) == []
+    assert "aspirin-acs" not in ids(q)  # the loading dose is never the answer to a prevention question
+    assert ids(q) == ["aspirin-prevention"]  # it is answered with the long-term dose (75-100 mg, with the 12 months of dual therapy after an ACS)
 
 
 def test_aspirin_acute_found_and_states_it_is_loading():

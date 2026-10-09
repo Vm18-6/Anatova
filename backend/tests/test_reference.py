@@ -99,3 +99,31 @@ def test_a_childs_dose_is_never_answered_with_the_adult_number(client, premium, 
     assert r.status_code == 200, r.text
     text = r.json()["message"]["content"]
     assert "adult" in text.lower() and "0.3" not in text
+
+
+def test_a_stream_that_breaks_midway_keeps_what_was_shown_and_adds_no_second_text(client, premium, fake_llm, monkeypatch):
+    from app.ai import router as llm
+
+    def broken():
+        yield "and then potassium "
+        raise RuntimeError("connection dropped")
+
+    monkeypatch.setattr(llm, "stream", lambda role, messages, **kw: llm.StreamHandle(broken(), llm.ModelChoice("groq", "m", role), "Step 1: fluids "))
+    r = client.post("/api/chat", headers=premium["headers"], json={"message": "Explain the stepwise management of diabetic ketoacidosis", "language": "en"})
+    text = r.json()["message"]["content"]
+    assert text.count("Step 1: fluids") == 1 and "extractive" not in text.lower() and "AI model unavailable" not in text and "length limit" in text
+
+
+def test_a_fixed_answer_is_not_marked_as_unverified(client, premium, fake_llm):
+    for q in ("I have chest pain right now and I take warfarin, what should I do?", "What is the dose of adrenaline in anaphylaxis?", "What is the mechanism of action of zorvaxil?"):
+        m = client.post("/api/chat", headers=premium["headers"], json={"message": q, "language": "en"}).json()["message"]
+        assert m["meta"]["source_verified"] is True, q
+
+
+def test_the_long_term_aspirin_dose_after_a_heart_attack_comes_from_the_table():
+    ids = [e["id"] for e in reference.dose_entries("What is the daily aspirin dose for secondary prevention after myocardial infarction?")]
+    assert ids == ["aspirin-prevention"]
+    text = reference.dose_answer(reference.dose_entries("aspirin dose for prevention after a heart attack"), "en")
+    assert "75" in text and "100" in text and "12 months" in text
+    assert reference.unsupported_doses("Aspirin 500 mg daily for secondary prevention after MI")
+    assert not reference.unsupported_doses("Aspirin 75 mg daily for secondary prevention after MI, with a P2Y12 inhibitor for 12 months")

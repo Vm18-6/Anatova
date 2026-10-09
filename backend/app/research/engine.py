@@ -478,7 +478,8 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
         yield {"type": "sources", "sources": [], "count": 0}
         yield {"type": "token", "text": canned}
         result = {
-            "plan": plan.to_dict(), "answer": canned, "sources": [], "evidence": [], "conflicts": [], "provider": "none", "model": "none", "source_verified": canned_kind == "reference_dose",
+            "plan": plan.to_dict(), "answer": canned, "sources": [], "evidence": [], "conflicts": [], "provider": "none", "model": "none", "source_verified": True,  # a fixed answer (card, table, refusal) is not a retrieval result: no "not source-verified" warning under it
+            
             "diagnostics": diagnostics, "bundle": ContextBundle(sources=[]),
         }
         yield {"type": "answer", "answer": canned}
@@ -571,11 +572,11 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
         messages = [*opts.history[-8:], ChatMessage("user", user_msg)]
         role = opts.role_override or llm.select_role(question, level=opts.learner.get("level", "student"), plan=opts.plan_tier, force_hard=opts.mode == "research" or bool(opts.answer_plan and opts.answer_plan.hard))
         diagnostics["role"] = role
+        parts: list[str] = []
         try:
             if opts.stream_answer:
                 handle = llm.stream(role, messages, system=system, max_tokens=settings.LLM_MAX_OUTPUT_TOKENS)
                 provider, model = handle.provider, handle.model
-                parts: list[str] = []
                 for delta in handle:
                     if CUT_MARK in delta:
                         cut_off, delta = True, delta.replace(CUT_MARK, "")
@@ -597,7 +598,10 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
         except Exception as e:  # noqa: BLE001 - mid-stream failure: keep what we have
             logger.exception("stream failed")
             diagnostics["errors"].append(f"stream: {e}")
-            if not answer:
+            answer = "".join(parts)  # what the learner already saw stays the answer (marked as cut): a second text is never laid over it
+            if answer:
+                cut_off = True
+            else:
                 answer = extractive_answer(question, bundle, lang)
                 provider, model = "extractive", "none"
         t = lap("synthesis", t)

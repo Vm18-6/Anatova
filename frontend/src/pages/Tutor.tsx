@@ -148,7 +148,7 @@ export default function Tutor() {
                   {has('voice') && <button className="btn sm ghost" onClick={() => speak(m.content, lang)} title={t('chat.listen')}><Icon name="speaker" size={15} /></button>}
                   {m.citations && m.citations.length > 0 && <button className="btn sm ghost" onClick={() => setOpenSources(openSources === m.id ? null : m.id)}><Icon name="link" size={15} /> {m.citations.length} {t('common.sources')}</button>}
                   {m.meta?.answer && INTENT_TO_MODE[m.meta.answer.intent] && <Badge tone="blue">{t(`mode.${INTENT_TO_MODE[m.meta.answer.intent]}` as Key)}</Badge>}
-                  {m.provider === 'extractive' ? <Badge>{t('chat.summaryBadge')}</Badge> : user?.role === 'admin' ? <Badge>{`${m.model || m.provider}`}</Badge> : null}
+                  {m.provider === 'extractive' ? <Badge>{t('chat.summaryBadge')}</Badge> : user?.role === 'admin' && m.provider !== 'none' ? <Badge>{`${m.model || m.provider}`}</Badge> : null}
                 </div>
               </>
             )}

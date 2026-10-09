@@ -107,13 +107,31 @@ export default function StudyPlan() {
   )
 }
 
+/** The server writes a task's title in English ("Practice questions — Cardiology"); it is shown in the learner's language, subject and topic names included. */
+export function taskTitle(title: string, t: ReturnType<typeof useT>, tr: ReturnType<typeof useTr>): string {
+  const rules: [RegExp, (m: RegExpMatchArray) => string][] = [
+    [/^Practice questions — (.+)$/, (m) => t('plan.t.practice', { s: tr(m[1]) })],
+    [/^Questions on weak areas — (.+)$/, (m) => t('plan.t.weak', { s: m[1].split(', ').map(tr).join(', ') })],
+    [/^High-yield revision: (.+)$/, (m) => t('plan.t.revision', { s: tr(m[1]) })],
+    [/^Flashcard review \(due cards \+ new\)$/, () => t('plan.t.flashDue')],
+    [/^Flashcard review$/, () => t('plan.t.flash')],
+    [/^Timed mock exam \(mixed subjects\) \+ error review$/, () => t('plan.t.mock')],
+    [/^Rest day$/, () => t('plan.t.rest')],
+    [/^([^:]+): (.+)$/, (m) => `${tr(m[1])}: ${tr(m[2])}`],
+  ]
+  for (const [re, f] of rules) { const m = title.match(re); if (m) return f(m) }
+  return tr(title)
+}
+
 function TaskRow({ tk, onToggle }: { tk: Task; onToggle: () => void }) {
   const t = useT()
+  const tr = useTr()
+  const title = taskTitle(tk.title, t, tr)
   return (
     <label className="row" style={{ flexWrap: 'nowrap', cursor: tk.kind === 'rest' ? 'default' : 'pointer' }}>
-      {tk.kind !== 'rest' && <input type="checkbox" checked={tk.done} onChange={onToggle} aria-label={tk.title} />}
+      {tk.kind !== 'rest' && <input type="checkbox" checked={tk.done} onChange={onToggle} aria-label={title} />}
       <Badge tone={KIND_TONE[tk.kind] ?? ''}>{tk.kind}</Badge>
-      <span className="grow" dir="auto" style={{ textDecoration: tk.done ? 'line-through' : 'none', opacity: tk.done ? 0.65 : 1 }}>{tk.title}</span>
+      <span className="grow" dir="auto" style={{ textDecoration: tk.done ? 'line-through' : 'none', opacity: tk.done ? 0.65 : 1 }}>{title}</span>
       {tk.minutes > 0 && <span className="tiny muted">{tk.minutes} {t('common.minutes')}</span>}
     </label>
   )

@@ -90,3 +90,13 @@ def test_the_chat_answers_with_the_refusal_and_calls_no_model_for_the_answer(cli
 def test_the_refusal_is_in_the_learners_language():
     for lang, word in (("ru", "RxNorm"), ("ar", "RxNorm"), ("de", "RxNorm")):
         assert word in drug_check.refusal(["zorvaxil"], lang) and "zorvaxil" in drug_check.refusal(["zorvaxil"], lang)
+
+
+def test_a_name_in_arabic_letters_is_looked_up_in_latin_letters(db, rxnorm, monkeypatch):
+    """RxNorm answers an Arabic string with unrelated ids, so the name is spelled in Latin letters first."""
+    names(monkeypatch, "زورفاكسيل", "إيبوبروفين")
+    monkeypatch.setattr(drug_check, "latin_spelling", lambda n: {"زورفاكسيل": "zorvaxil", "إيبوبروفين": "ibuprofen"}[n])
+    assert drug_check.unverified(db, "ما هي آلية عمل دواء زورفاكسيل وإيبوبروفين؟") == ["زورفاكسيل"]
+    assert not any("%D8%B2" in c for c in rxnorm)  # the Arabic string itself was never sent
+    monkeypatch.setattr(drug_check, "latin_spelling", lambda n: None)
+    assert drug_check.unverified(db, "ما هي آلية عمل دواء زورفاكسيل؟") == []  # no spelling: not judged (fails open)
