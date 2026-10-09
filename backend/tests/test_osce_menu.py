@@ -148,3 +148,12 @@ def test_every_line_of_every_menu_has_a_shipped_translation(lang):
                 texts += [o["text"], o.get("why", "")]
         missing += [t for t in texts if t and translate.text_hash(t) not in entries]
     assert missing == [], f"{lang}: {len(missing)} menu lines without a translation, e.g. {missing[:2]}"
+
+
+def test_a_typed_question_with_two_parts_tells_the_patient_to_answer_both(client, premium, db, fake_llm):
+    h = premium["headers"]
+    aid = start(client, h, station(db, TITLES[0]))
+    client.post(f"/api/osce/attempts/{aid}/message", headers=h, json={"text": "Does heart disease run in your family? And do you smoke?", "language": "en"})
+    prompts_seen = [c["messages"][-1] for c in fake_llm.calls if "FACTS TO REVEAL" in c["messages"][-1]]
+    assert prompts_seen and "asked 2 separate things" in prompts_seen[-1]
+    assert "1. Does heart disease run in your family?" in prompts_seen[-1] and "2. do you smoke?" in prompts_seen[-1].replace("2. And do you smoke?", "2. do you smoke?")

@@ -28,3 +28,11 @@ A station that has a **menu** lets the learner pick what to ask, examine, say or
 ## Adding or changing a menu
 
 Edit `osce_menus.py`, keep the words the checklist keywords look for in the sound options, run `tests/test_osce_menu.py`, then translate the new lines: `python -m app.seed.translate_content ru ar de` (needs an AI key; resumable) and have a native-speaking clinician review them (`docs/REVIEW.md`). Corrections reach a database that already holds the station by re-running the seed (`python -m app.seed`): a station nobody edited is refreshed.
+
+## In the station (2026-10-09)
+
+* The station ends when its time ends: what was chosen or written so far is marked, as in the real examination.
+* The page shows how many options have been chosen (not which ones matter).
+* The result page has "Try this station again", which starts a new attempt of the same station.
+* A question typed in two parts ("Do you smoke, and what medicines do you take?") is answered in both parts.
+* More stations need authored clinical content (checklist, patient facts, menu, distractors with reasons) and a physician's review; they are not generated automatically.

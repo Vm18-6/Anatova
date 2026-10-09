@@ -572,3 +572,19 @@ def test_the_diagnosis_check_matches_whole_phrases_only():
     assert names_the_diagnosis("highly suggestive of acute myocardial infarction.", terms)
     assert names_the_diagnosis("Think about ACS", terms) and not names_the_diagnosis("The pacsetter clinic called", terms)
     assert not names_the_diagnosis("Which vessel supplies the inferior wall? Is the myocardium infarcted?", terms)
+
+
+def test_the_first_impression_written_at_the_presentation_stage_is_kept(client, premium, db):
+    from app.db.models import CaseAttempt
+
+    case = _stemi_case(db)
+    h = premium["headers"]
+    a = client.post(f"/api/cases/{case.id}/start", headers=h).json()["attempt_id"]
+    r = client.post(f"/api/case-attempts/{a}/advance", headers=h, json={"note": "Central crushing chest pain in a smoker: ACS first, then dissection."})
+    assert r.status_code == 200 and r.json()["stage"] == "history"
+    db.expire_all()
+    assert db.get(CaseAttempt, a).state["presentation_note"].startswith("Central crushing chest pain")
+    again = client.post(f"/api/case-attempts/{a}/advance", headers=h, json={"note": "changed my mind"})  # only the presentation stage records it
+    assert again.status_code in (200, 409, 422)
+    db.expire_all()
+    assert db.get(CaseAttempt, a).state["presentation_note"].startswith("Central crushing")

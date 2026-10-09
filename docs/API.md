@@ -215,7 +215,9 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 |---|---|---|---|
 | GET | `/osce/attempts` | signed-in; `osce` | Attempts |
 | GET | `/osce/attempts/{aid}` | signed-in; `osce` | Get Attempt |
+| POST | `/osce/attempts/{aid}/choose` | signed-in; `osce` | Choose |
 | POST | `/osce/attempts/{aid}/finish` | signed-in; `osce` | Finish |
+| GET | `/osce/attempts/{aid}/menu` | signed-in; `osce` | Menu |
 | POST | `/osce/attempts/{aid}/message` | signed-in; `osce` | Message |
 | GET | `/osce/stations` | signed-in; `osce` | List Stations |
 | POST | `/osce/stations/{sid}/start` | signed-in; `osce` | Start |

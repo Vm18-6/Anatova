@@ -10,7 +10,7 @@ def test_dataset_is_well_formed():
     assert len(data) >= 10 and len({d["id"] for d in data}) == len(data)
     assert {"en", "ar", "de"} <= {d["language"] for d in data}
     for d in data:
-        assert d["question"] and d["gold_sources"] and isinstance(d["key_facts"], list) and isinstance(d["must_not"], list)
+        assert d["question"] and (d["gold_sources"] or d["id"].startswith("golden-")) and isinstance(d["key_facts"], list) and isinstance(d["must_not"], list)
 
 
 def test_harness_measures_all_dimensions_and_writes_reports(fake_llm, tmp_path):

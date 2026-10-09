@@ -116,6 +116,21 @@ def _background_translations() -> None:
         logger.warning("translation bundle not loaded: %s", e)
 
 
+def warn_about_placeholder_admins() -> None:
+    """An administrator account on a reserved or example domain (admin@anatova.local, @example.com) is a leftover from setup, not a person: say so
+    in the log of a production start, so it is disabled or given a strong password."""
+    if not settings.is_production:
+        return
+    try:
+        with dbsession.SessionLocal() as db:
+            odd = [u.email for u in db.scalars(select(User).where(User.role == "admin")) if u.email.rsplit("@", 1)[-1].lower().endswith((".local", ".test", ".invalid", ".example")) or u.email.lower().endswith("@example.com")]
+    except Exception as e:  # noqa: BLE001
+        logger.warning("admin account check skipped: %s", e)
+        return
+    if odd:
+        logger.warning("Production has administrator account(s) on a placeholder domain: %s. Disable them (Admin > Users) or give them a strong, unique password.", ", ".join(odd))
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     if settings.AUTO_CREATE_TABLES:
@@ -126,6 +141,7 @@ async def lifespan(app: FastAPI):
         upgrade_to_head()  # a failing migration stops the start-up: better a visible error than a half-migrated schema
     ensure_admin()
     ensure_roadmap()
+    warn_about_placeholder_admins()
     if not settings.is_test:
         threading.Thread(target=_background_reindex, daemon=True).start()
         threading.Thread(target=_background_translations, daemon=True).start()

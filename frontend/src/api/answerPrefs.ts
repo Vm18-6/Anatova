@@ -12,6 +12,15 @@ export const INTENT_TO_MODE: Record<string, AnswerMode> = {
   lab_interpretation: 'lab_interpretation', evidence_based_medicine: 'evidence_based_medicine', mind_map: 'mind_map', active_recall: 'active_recall',
 }
 
+/** The language a question is written in when its script says so (Arabic or Cyrillic letters); null when it cannot tell (Latin script is English or German). */
+export const detectScriptLang = (text: string): Lang | null => {
+  const ar = (text.match(/[\u0600-\u06FF]/g) ?? []).length
+  const ru = (text.match(/[\u0400-\u04FF]/g) ?? []).length
+  if (ar >= 4 && ar >= ru) return 'ar'
+  if (ru >= 4) return 'ru'
+  return null
+}
+
 export interface AnswerPrefs { mode: AnswerMode; depth: AnswerDepth | ''; lang: Lang | ''; format: AnswerFormat | '' }
 export const DEFAULT_PREFS: AnswerPrefs = { mode: 'auto', depth: '', lang: '', format: '' }
 const STORE = 'anatova.answerPrefs'

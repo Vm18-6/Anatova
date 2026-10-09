@@ -99,6 +99,7 @@ class LLMResult:
     model: str
     latency_ms: int = 0
     usage: dict = field(default_factory=dict)
+    truncated: bool = False  # the model stopped because it reached the output limit, not because it had finished
 
 
 class Provider(ABC):
@@ -147,6 +148,9 @@ class Provider(ABC):
             except Exception:  # noqa: BLE001
                 msg = resp.text[:300]
             raise ProviderError(self.name, f"HTTP {resp.status_code}: {str(msg)[:300]}", resp.status_code, _retry_after(resp))
+
+
+CUT_MARK = "\u2063[length-limit]\u2063"  # a stream ends with this when the model was cut off by the output limit; the router's caller removes it and says so
 
 
 _THINK_RE = re.compile(r"<think>.*?</think>\s*", re.S)
@@ -415,7 +419,8 @@ class OpenAIProvider(Provider):
         self._raise_for(r)
         data = r.json()
         text = _strip_think((data["choices"][0]["message"].get("content") or "") if data.get("choices") else "")
-        return LLMResult(text, self.name, model, int((time.monotonic() - t0) * 1000), data.get("usage", {}))
+        cut = bool(data.get("choices")) and data["choices"][0].get("finish_reason") == "length"
+        return LLMResult(text, self.name, model, int((time.monotonic() - t0) * 1000), data.get("usage", {}), truncated=cut)
 
     def stream(self, model, messages, *, system="", temperature=0.3, max_tokens=None) -> Iterator[str]:
         if not self.configured():
@@ -429,9 +434,12 @@ class OpenAIProvider(Provider):
                     r.read()
                     self._raise_for(r)
                 think = _ThinkFilter()
+                cut = False
                 for payload in _sse_data_lines(r):
                     try:
-                        delta = json.loads(payload)["choices"][0]["delta"].get("content")
+                        choice = json.loads(payload)["choices"][0]
+                        delta = choice["delta"].get("content")
+                        cut = cut or choice.get("finish_reason") == "length"
                     except (KeyError, IndexError, json.JSONDecodeError):
                         continue
                     if delta:
@@ -441,6 +449,8 @@ class OpenAIProvider(Provider):
                 tail = think.flush()
                 if tail:
                     yield tail
+                if cut:
+                    yield CUT_MARK
         except httpx.HTTPError as e:
             raise _unavailable(self.name, e) from e
 

@@ -103,6 +103,7 @@ export default function Subscription() {
             <div key={p.plan} className={`card plan-card ${isCurrent ? 'current' : ''}`}>
               <div className="row between"><h2 style={{ margin: 0 }}>{p.plan}</h2>{isCurrent && <Badge tone="brand">{t('sub.current')}</Badge>}</div>
               {p.price && <div><span className="price">{p.price}</span> <span className="muted">{t('sub.perMonth')}</span></div>}
+              {!p.price && p.plan !== 'FREE' && <div className="small muted">{t('sub.priceAsk')}</div>}
               <p className="muted small">{t(`plan.${p.plan}.tagline` as Key)}</p>
               <ul className="small">{HIGHLIGHTS[p.plan].map((h) => <li key={h}>{t(h)}</li>)}</ul>
               <div style={{ marginTop: 'auto' }}>

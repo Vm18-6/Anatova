@@ -30,6 +30,8 @@ from app.db.models import MedicalSource
 from app.rag import ingest as rag_ingest
 from app.rag.retrieval import ContextBundle, Passage, assemble_context, hybrid_search, llm_rerank
 from app.rag.textproc import tokenize
+from app.ai import reference
+from app.ai.providers import CUT_MARK
 from app.research import connectors, drug_check, literature
 from app.research.citations import MARKER_RE, validate_citations
 from app.research.multilingual import QueryVariant, build_variants, dedupe_records
@@ -96,6 +98,25 @@ def _heuristic_plan(question: str, language: str = "en") -> ResearchPlan:
         # searching (below) still runs, and a model-planned English variant is added when one is available.
         return ResearchPlan(needs, intent, "", [q] + ([core] if core != q else []), "", tokens[:6], "standard", "keyword heuristic", language=language, original_query=q)
     return ResearchPlan(needs, intent, q, [q] + ([core] if core != q else []), core, tokens[:6], "standard", "keyword heuristic", language=language, original_query=q)
+
+
+NL = chr(10)
+CUT_NOTICE = {
+    "en": "_The answer reached the length limit and stopped here. Ask me to continue, or ask about the next part._",
+    "ar": "_بلغت الإجابة الحد الأقصى للطول وتوقفت هنا. اطلب مني المتابعة أو اسأل عن الجزء التالي._",
+    "ru": "_Ответ достиг предельной длины и остановился здесь. Попросите продолжить или спросите о следующей части._",
+    "de": "_Die Antwort hat das Längenlimit erreicht und endet hier. Bitten Sie mich fortzufahren oder fragen Sie nach dem nächsten Teil._",
+}
+
+
+_BR = re.compile(r"<br\s*/?>", re.I)
+
+
+def clean_markup(answer: str) -> str:
+    """Models write <br> for a line break. In a Markdown table cell it becomes " / " (a real line break would end the row), elsewhere a line break."""
+    if "<" not in answer:
+        return answer
+    return "\n".join(_BR.sub(" / " if line.lstrip().startswith("|") else "\n", line) for line in answer.split("\n"))
 
 
 def analyze_question(question: str, language: str = "en", history: list[str] | None = None, use_llm: bool = True) -> ResearchPlan:
@@ -223,7 +244,7 @@ def _wrong_species(rec: literature.LiteratureRecord, plan: ResearchPlan) -> bool
 
 
 def gather_live(
-    db: Session, plan: ResearchPlan, *, max_results: int, stats: GatherStats, embed_sync: bool = True, variants: list[QueryVariant] | None = None,
+    db: Session, plan: ResearchPlan, *, max_results: int, stats: GatherStats, embed_sync: bool = True, variants: list[QueryVariant] | None = None, deadline_seconds: float | None = None,
 ) -> list[MedicalSource]:
     """Search external literature in every query language, de-duplicate, persist real records as sources and ingest their text."""
     variants = variants if variants is not None else [QueryVariant(plan.original_query or plan.english_query, plan.language, "original")]
@@ -232,7 +253,7 @@ def gather_live(
     # independent network calls run concurrently (the NCBI client serialises itself to respect the rate limit); a deadline keeps a slow
     # connector from delaying the answer - its results are simply left out.
     pool = ThreadPoolExecutor(max_workers=max(1, min(len(jobs), 12)))
-    deadline = time.monotonic() + settings.LIVE_SEARCH_DEADLINE_SECONDS
+    deadline = time.monotonic() + (deadline_seconds if deadline_seconds is not None else settings.LIVE_SEARCH_DEADLINE_SECONDS)
     try:
         futures = [(label, pool.submit(fn)) for label, fn in jobs]
         for label, fut in futures:
@@ -435,6 +456,34 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
     lang = opts.language
     emergency = is_personal_emergency(question)
 
+    # 0. answers a model must not improvise: the chest-pain first-aid card, doses from the reference table, a medicine nobody has heard of.
+    #    Decided before the (model-planned) analysis: no model call is spent on them, and they come back at once.
+    canned, canned_kind, canned_extra = None, "", {}
+    if emergency:
+        canned, canned_kind = reference.chest_pain_card(question, lang), "chest_pain_card"
+    if not canned:
+        entries = reference.dose_entries(question)
+        if entries:
+            canned, canned_kind, canned_extra = reference.dose_answer(entries, lang), "reference_dose", {"reference_doses": [e["id"] for e in entries]}
+    if not canned:
+        unknown_drugs = drug_check.unverified(db, question)
+        if unknown_drugs:
+            canned, canned_kind, canned_extra = drug_check.refusal(unknown_drugs, lang), "unknown_drug", {"unknown_drugs": unknown_drugs}
+    if canned:
+        diagnostics.update(canned=canned_kind, provider="none", model="none", timings={"total": int((time.monotonic() - t0) * 1000)}, emergency=emergency, **canned_extra)
+        plan = _heuristic_plan(question, lang)
+        yield {"type": "plan", "plan": plan.to_dict()}
+        yield {"type": "sources", "sources": [], "count": 0}
+        yield {"type": "token", "text": canned}
+        result = {
+            "plan": plan.to_dict(), "answer": canned, "sources": [], "evidence": [], "conflicts": [], "provider": "none", "model": "none", "source_verified": canned_kind == "reference_dose",
+            "diagnostics": diagnostics, "bundle": ContextBundle(sources=[]),
+        }
+        yield {"type": "answer", "answer": canned}
+        yield {"type": "done", "result": result}
+        return
+
+    cut_off = False
     # 1. analysis
     yield {"type": "status", "stage": "analyzing"}
     t = time.monotonic()
@@ -447,21 +496,6 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
     expansion_langs = tuple(sorted({v.lang for v in variants} - {lang}))
     t = lap("analysis", t)
     yield {"type": "plan", "plan": plan.to_dict()}
-
-    # 1b. a medicine nobody has heard of is not explained: a model would invent its mechanism
-    unknown_drugs = drug_check.unverified(db, question)
-    if unknown_drugs:
-        answer = drug_check.refusal(unknown_drugs, lang)
-        diagnostics.update(unknown_drugs=unknown_drugs, provider="none", model="none", timings={"total": int((time.monotonic() - t0) * 1000)}, emergency=emergency)
-        yield {"type": "sources", "sources": [], "count": 0}
-        yield {"type": "token", "text": answer}
-        result = {
-            "plan": plan.to_dict(), "answer": answer, "sources": [], "evidence": [], "conflicts": [], "provider": "none", "model": "none", "source_verified": False,
-            "diagnostics": diagnostics, "bundle": ContextBundle(sources=[]),
-        }
-        yield {"type": "answer", "answer": answer}
-        yield {"type": "done", "result": result}
-        return
 
     # 2. retrieval
     bundle = ContextBundle(sources=[])
@@ -479,7 +513,8 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
         force_live = bool(opts.answer_plan and opts.answer_plan.force_live)
         if opts.allow_live and (opts.mode in ("search", "research") or force_live or not _locally_sufficient(passages)):
             yield {"type": "status", "stage": "searching"}
-            gather_live(db, plan, max_results=settings.SEARCH_MAX_RESULTS, stats=stats, embed_sync=opts.mode in ("search", "research"), variants=variants)
+            gather_live(db, plan, max_results=settings.SEARCH_MAX_RESULTS, stats=stats, embed_sync=opts.mode in ("search", "research"), variants=variants,
+                        deadline_seconds=None if opts.mode in ("search", "research") else settings.CHAT_LIVE_SEARCH_DEADLINE_SECONDS)
             t = lap("live_search", t)
             passages = hybrid_search(db, query, **hs)
             t = lap("retrieval_2", t)
@@ -540,12 +575,16 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
                 provider, model = handle.provider, handle.model
                 parts: list[str] = []
                 for delta in handle:
-                    parts.append(delta)
-                    yield {"type": "token", "text": delta}
+                    if CUT_MARK in delta:
+                        cut_off, delta = True, delta.replace(CUT_MARK, "")
+                    if delta:
+                        parts.append(delta)
+                        yield {"type": "token", "text": delta}
                 answer = "".join(parts)
             else:
                 res = llm.complete(role, messages, system=system, temperature=0.2, cache_ttl=settings.CACHE_TTL_SECONDS if opts.mode in ("research", "search") else None)
                 provider, model, answer = res.provider, res.model, res.text
+                cut_off = cut_off or res.truncated
             diagnostics["llm_calls"] = timings.get("llm_calls", 0) + 1
         except AIUnavailable as e:
             diagnostics["errors"].append(f"llm: {e}")
@@ -579,6 +618,14 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
         quality = validate_answer(answer, intent=opts.answer_plan.intent, has_sources=bool(bundle.sources))
         if quality.notices:
             answer = answer.rstrip() + "\n\n" + quality.notice_text(lang)
+    answer = clean_markup(answer) if answer else answer
+    if cut_off and answer:
+        answer = answer.rstrip() + NL + NL + CUT_NOTICE.get(lang, CUT_NOTICE["en"])
+        diagnostics["truncated"] = True
+    wrong_doses = reference.unsupported_doses(answer) if answer else []
+    if wrong_doses:  # the model gave a dose for a table drug that the table does not allow: the table's dose is shown, and the answer says so
+        answer = answer.rstrip() + "\n\n---\n\n" + reference.dose_answer(wrong_doses, lang)
+        diagnostics["dose_corrected"] = [e["id"] for e in wrong_doses]
     if emergency:
         answer = EMERGENCY_MESSAGES.get(lang, EMERGENCY_MESSAGES["en"]) + "\n\n" + answer
     elif seeks_personal_advice(question):

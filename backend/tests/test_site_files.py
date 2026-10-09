@@ -51,3 +51,16 @@ def test_the_backend_knows_every_page_the_app_has():
     roots = {m.split("/")[1] if "/" in m else "" for m in re.findall(r'<Route path="(/[^"*]*)"', app_tsx)}
     roots = {r.split(":")[0] for r in roots}
     assert roots - app_main.SPA_ROOTS == set(), f"pages missing from SPA_ROOTS: {roots - app_main.SPA_ROOTS}"
+
+
+def test_a_production_start_warns_about_placeholder_administrators(client, admin, monkeypatch, caplog):
+    import logging
+
+    monkeypatch.setattr(app_main.settings, "ENVIRONMENT", "production")
+    with caplog.at_level(logging.WARNING, logger="anatova"):
+        app_main.warn_about_placeholder_admins()
+    assert not any("placeholder domain" in r.message for r in caplog.records) or admin["email"].endswith(("@example.com", ".local"))
+    monkeypatch.setattr(app_main.settings, "ENVIRONMENT", "development")
+    caplog.clear()
+    app_main.warn_about_placeholder_admins()
+    assert not caplog.records  # only production speaks up

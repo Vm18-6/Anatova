@@ -5,7 +5,7 @@ import type { Conflict, ResearchResult, Source } from '../api/types'
 import { Markdown } from '../components/Markdown'
 import { SourceCard, SourceList, scrollToSource } from '../components/Sources'
 import { Alert, Badge, Icon, PageHeader, Spinner, pct, useToast } from '../components/ui'
-import { useT } from '../state/app'
+import { useAuth, useT } from '../state/app'
 import type { Key } from '../i18n/dictionary'
 
 interface HistoryItem { id: string; query: string; mode: string; run_id: string }
@@ -24,6 +24,7 @@ function ConflictCard({ c }: { c: Conflict }) {
 
 export function EvidenceView({ r, showPipeline }: { r: ResearchResult; showPipeline?: boolean }) {
   const t = useT()
+  const { user } = useAuth()  // the name of the model is for administrators; a learner sees no model name and never the word "none"
   const [tab, setTab] = useState<'all' | 'guidelines' | 'papers' | 'other'>('all')
   const list: Source[] = tab === 'all' ? r.sources : r.groups[tab]
   const cit = r.diagnostics?.citation
@@ -32,7 +33,7 @@ export function EvidenceView({ r, showPipeline }: { r: ResearchResult; showPipel
       {r.diagnostics?.degraded && <Alert tone="warn">{t('chat.degraded')}</Alert>}
       {!r.source_verified && <Alert tone="warn">{t('chat.unverified')}</Alert>}
       <div className="card">
-        <div className="row between"><h3 style={{ margin: 0 }}>{t('search.summary')}</h3><div className="row"><Badge tone="brand">{r.model || r.provider}</Badge>{cit?.citation_coverage != null && <Badge>{t('search.coverage', { n: pct(cit.citation_coverage) })}</Badge>}</div></div>
+        <div className="row between"><h3 style={{ margin: 0 }}>{t('search.summary')}</h3><div className="row">{user?.role === 'admin' && r.provider !== 'none' && <Badge tone="brand">{r.model || r.provider}</Badge>}{cit?.citation_coverage != null && <Badge>{t('search.coverage', { n: pct(cit.citation_coverage) })}</Badge>}</div></div>
         <div className="mt-s"><Markdown text={r.answer} onCite={(n) => scrollToSource('rs', n)} /></div>
         {(cit?.invalid_markers_removed?.length || cit?.unverified_identifiers_removed?.length) ? <p className="tiny muted mt-s"><Icon name="shield" size={12} /> {t('search.removed', { n: (cit.invalid_markers_removed?.length ?? 0) + (cit.unverified_identifiers_removed?.length ?? 0) })}</p> : null}
       </div>

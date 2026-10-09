@@ -360,3 +360,26 @@ def test_the_shipped_translations_keep_only_the_listed_latin_words(lang):
             if w.lower() not in LATIN_OK and not w.isupper():
                 stray.setdefault(w, entry["t"][:80])
     assert stray == {}, f"{lang}: Latin words left in the translation: {sorted(stray)}"
+
+
+def test_translations_with_an_english_word_left_in_them_or_a_known_wrong_term_are_refused():
+    assert translate.looks_wrong("وضع المريض supine مع كشف البطن", "ar")
+    assert translate.looks_wrong("Lagern Sie den Patienten supine mit entblößtem Bauch", "de")
+    assert not translate.looks_wrong("Lagern Sie den Patienten in Rückenlage (supine)", "de")  # an English term in brackets next to its translation is fine
+    assert translate.looks_wrong("المريض يعاني من رفرف البطين", "ar")
+    assert not translate.looks_wrong("المريض يعاني من الرجفان البطيني", "ar")
+
+
+def test_a_machine_translation_stored_earlier_that_fails_the_checks_is_dropped_when_the_bundle_loads(db):
+    from sqlalchemy import select as sql_select
+
+    from app.db.models import ContentTranslation
+
+    text = "Wash your hands and lay the patient supine"
+    h = translate.text_hash(text)
+    db.add(ContentTranslation(text_hash=h, lang="de", text="Waschen Sie sich die Hände und lagern Sie den patient supine", model="gemini"))
+    db.commit()
+    translate.load_bundle(db)
+    assert db.scalar(sql_select(ContentTranslation).where(ContentTranslation.text_hash == h, ContentTranslation.lang == "de")) is None
+    db.execute(__import__("sqlalchemy").delete(ContentTranslation).where(ContentTranslation.text_hash == h))
+    db.commit()

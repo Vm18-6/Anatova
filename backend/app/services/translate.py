@@ -24,7 +24,7 @@ import time
 from pathlib import Path
 from typing import Any
 
-from sqlalchemy import insert, select, update
+from sqlalchemy import delete, insert, select, update
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
@@ -133,10 +133,27 @@ def _numbers(s: str, dot_thousands: bool = False, ar_dual: bool = False) -> list
     return sorted(n.replace(",", ".") for n in _NUMBER.findall(s))
 
 
+# English words that must not survive inside a Russian, Arabic or German sentence (a model sometimes leaves a word untranslated: "supine")
+_ENGLISH_LEFTOVER = re.compile(r"\b(supine|prone|auscultate|palpate|palpation)\b")
+# Known wrong renderings of medical terms, per language: (pattern, why). "ventricular flutter" is not "ventricular fibrillation" (رجفان البطين).
+_KNOWN_WRONG = {
+    "ar": [(re.compile("\u0631\u0641\u0631\u0641\\w*\\s+\u0627\u0644\u0628\u0637\u064a\u0646"), "ventricular fibrillation written as flutter")],
+}
+
+
+def looks_wrong(dst: str, lang: str) -> bool:
+    """Problems visible in the translation alone, without the English: an English word left in the sentence, or a rendering known to be wrong."""
+    if lang in ("ru", "ar", "de") and _ENGLISH_LEFTOVER.search(re.sub(r"\([^)]*\)", " ", dst)):  # inside parentheses an English term next to its translation is allowed
+        return True
+    return any(pat.search(dst) for pat, _ in _KNOWN_WRONG.get(lang, []))
+
+
 def valid_translation(src: str, dst: str | None, lang: str) -> bool:
     if not dst or not dst.strip():
         return False
     dst = dst.strip()
+    if looks_wrong(dst, lang):
+        return False
     if "```" in dst and "```" not in src:
         return False
     if not (0.25 <= len(dst) / max(1, len(src.strip())) <= 4.5):
@@ -329,6 +346,10 @@ def load_bundle(db: Session) -> dict[str, int]:
         if not entries:
             continue
         have_rows = {r[0]: r[1] for r in db.execute(select(ContentTranslation.text_hash, ContentTranslation.model).where(ContentTranslation.lang == lang))}
+        bad = [h for h, (txt) in {r[0]: r[1] for r in db.execute(select(ContentTranslation.text_hash, ContentTranslation.text).where(ContentTranslation.lang == lang, ContentTranslation.model != "curated"))}.items() if looks_wrong(txt, lang)]
+        for i in range(0, len(bad), 400):  # machine translations stored earlier that fail today's checks are dropped: the shipped one (or a fresh translation) replaces them
+            db.execute(delete(ContentTranslation).where(ContentTranslation.lang == lang, ContentTranslation.text_hash.in_(bad[i : i + 400])))
+        have_rows = {h: m for h, m in have_rows.items() if h not in set(bad)}
         have = set(have_rows)
         for h, e in entries.items():  # a hand-written (curated) translation replaces a machine one that reached the database first
             if e.get("by") == "curated" and h in have_rows and have_rows[h] != "curated" and isinstance(e.get("t"), str) and valid_translation(e.get("en", ""), e["t"], lang):

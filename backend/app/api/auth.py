@@ -160,34 +160,35 @@ def register(body: RegisterIn, request: Request, response: Response, background:
 @router.post("/login")
 def login(body: LoginIn, request: Request, response: Response, db: Session = Depends(get_db)):
     email = body.email.strip().lower()
-    keys = (f"login-email:{email}", f"login-ip:{client_ip(request)}")
-    if settings.RATE_LIMIT_ENABLED:  # attempts are counted per address (existing or not) and per client; a successful sign-in gives its attempt back
-        for key, limit in zip(keys, (settings.LOGIN_ATTEMPTS_PER_EMAIL, settings.LOGIN_ATTEMPTS_PER_IP), strict=True):
-            allowed, retry = limiter.allow(key, limit, 900)
-            if not allowed:
-                for k in keys[: keys.index(key)]:
-                    limiter.refund(k)
-                audit(db, request, None, "auth.login_throttled", "user", "")
-                raise HTTPException(429, "Too many sign-in attempts. Please wait a few minutes and try again.", headers={"Retry-After": str(max(1, retry))})
+    ip = client_ip(request)
+    # Attempts are counted, never a stored "locked" flag on the account: a stranger who types a victim's address ten times must not lock the victim out.
+    #  - per address AND client: the lock a person guessing hits (their own device only; the account owner on another connection is not affected)
+    #  - per client: someone cycling through many addresses
+    #  - per address (any client), generous: a slow, distributed guess is still slowed down
+    # Counted for addresses that do not exist too, so the limit says nothing about who has an account. A successful sign-in gives its attempt back.
+    checks = (
+        (f"login-pair:{email}|{ip}", settings.MAX_FAILED_LOGINS, settings.LOCKOUT_MINUTES * 60),
+        (f"login-ip:{ip}", settings.LOGIN_ATTEMPTS_PER_IP, 900),
+        (f"login-email:{email}", settings.LOGIN_ATTEMPTS_PER_EMAIL, 3600),
+    )
+    taken: list[str] = []
+    for key, limit, window in checks:
+        allowed, retry = limiter.allow(key, limit, window)
+        if not allowed:
+            for k in taken:
+                limiter.refund(k)
+            audit(db, request, None, "auth.login_throttled", "user", "")
+            raise HTTPException(429, "Too many sign-in attempts. Please wait a few minutes and try again.", headers={"Retry-After": str(max(1, retry))})
+        taken.append(key)
     user = db.scalar(select(User).where(User.email == email))
-    now = utcnow()
-    if user and user.locked_until and user.locked_until > now:
-        raise HTTPException(429, "Too many failed attempts. Try again later.")
     ok = verify_password(body.password, user.password_hash if user else _DUMMY_HASH)
     if not user or not ok or not user.is_active:
-        if user:
-            user.failed_logins += 1
-            if user.failed_logins >= settings.MAX_FAILED_LOGINS:
-                user.locked_until = now + timedelta(minutes=settings.LOCKOUT_MINUTES)
-                user.failed_logins = 0
-            db.commit()
         audit(db, request, user.id if user else None, "auth.login_failed", "user", user.id if user else "")
         raise HTTPException(401, "Invalid email or password")
-    user.failed_logins, user.locked_until, user.last_login_at = 0, None, now
+    for k in taken:
+        limiter.refund(k)
+    user.last_login_at = utcnow()
     db.commit()
-    if settings.RATE_LIMIT_ENABLED:
-        for k in keys:
-            limiter.refund(k)
     audit(db, request, user.id, "auth.login", "user", user.id)
     return _issue_tokens(db, user, request, response)
 

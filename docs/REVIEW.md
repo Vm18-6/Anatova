@@ -51,3 +51,8 @@ When a reviewer has gone through a file, write it down in this table in a commit
 ## Automated second opinion (2026-10-08)
 
 Every seed question, drug card and OSCE station was sent to two different Groq models (`gpt-oss-120b` and `qwen3.8-27b`) with the instruction to act as a strict consultant checking against ESC, AHA/ACC, NICE, BTS, IDSA, WHO, KDIGO and ADA. The result and what was done about it is in `docs/AUDIT_REPORT_2026-10-08.md`, section "Part 2".
+
+## The emergency dose table needs a physician (2026-10-09)
+
+`backend/app/ai/reference.py` holds the doses the platform answers from a fixed table instead of from a model (adrenaline in anaphylaxis, aspirin in ACS, amiodarone in VF, GTN, insulin in DKA, calcium in hyperkalaemia, dantrolene, naloxone), the chest-pain emergency card, and the emergency numbers. A model answer that states an amount the table does not allow is corrected from the table. Every entry carries its source, but **no physician has checked the table against the current local guideline**; answers show that. A physician should read `DOSES` and `CHEST_CARD` line by line, edit them, and only then clear `NOT_REVIEWED`.
+Questions drafted by `python -m app.seed.generate_drafts` are `pending_review` and must be read in Admin > Content review before they count.

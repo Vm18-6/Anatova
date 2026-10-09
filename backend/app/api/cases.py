@@ -167,10 +167,14 @@ def management(aid: str, body: TextIn, request: Request, user: User = Depends(fe
     return out
 
 
+class AdvanceIn(BaseModel):
+    note: str | None = Field(default=None, max_length=1500)  # the learner's first impression, written at the presentation stage (not marked)
+
+
 @router.post("/case-attempts/{aid}/advance")
-def advance(aid: str, user: User = Depends(feature_required("cases")), db: Session = Depends(get_db)):
+def advance(aid: str, body: AdvanceIn | None = None, user: User = Depends(feature_required("cases")), db: Session = Depends(get_db)):
     att, case = _attempt(db, user, aid)
-    _wrap(lambda: svc.advance(case, att))
+    _wrap(lambda: svc.advance(case, att, body.note if body else None))
     db.commit()
     return svc.learner_view(case, att)
 

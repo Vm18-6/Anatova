@@ -6,7 +6,6 @@ Usage:  python -m eval.live_check [--base http://127.0.0.1:8010/api] [--email ..
 from __future__ import annotations
 
 import argparse
-import json
 import re
 import sys
 import time

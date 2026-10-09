@@ -67,6 +67,22 @@ def is_compound(text: str) -> bool:
     return bool(_COMPOUND.search(text or ""))
 
 
+_SPLIT = re.compile(r"(?<=[?\u061f])\s+|\s+(?:and also|and|then|и|а также|و|und|sowie)\s+", re.I)
+
+
+def split_parts(text: str) -> list[str]:
+    """The separate questions in one message ('What is your weight? Any family history?', 'when did it start and how long does it last'). A piece
+    of fewer than two words is not a question of its own and stays with its neighbour."""
+    pieces = [p.strip(" ,;") for p in _SPLIT.split(text.strip()) if p and p.strip(" ,;")]
+    merged: list[str] = []
+    for p in pieces:
+        if merged and len(p.split()) < 2:
+            merged[-1] = f"{merged[-1]} {p}"
+        else:
+            merged.append(p)
+    return merged
+
+
 def best_items(text: str, items: list[dict], fields: tuple[str, ...] = ("question", "topic", "label"), threshold: float = 0.34, limit: int = 2) -> list[dict]:
     """The closest authored item and, when the message clearly asks several things, the next closest one(s) too."""
     first = best_item(text, items, fields, threshold)

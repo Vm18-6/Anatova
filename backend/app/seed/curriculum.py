@@ -25,6 +25,27 @@ SUBJECTS = [
      "topics": ["Appendicitis", "Bowel obstruction", "Hernia", "Perioperative care"]},
 ]
 
+# Basic and clinical subjects the question bank does not cover yet. They are NOT seeded: `python -m app.seed.generate_drafts --subjects <slug>` creates
+# a subject (with these topics) only when it also produces draft questions for it, so a learner never opens an empty subject.
+EXTRA_SUBJECTS = [
+    {"slug": "anatomy", "name": "Anatomy", "icon": "bone", "tr": {"ar": "التشريح", "ru": "Анатомия", "de": "Anatomie"},
+     "topics": ["Brachial plexus and upper limb", "Lower limb nerves and vessels", "Thorax and mediastinum", "Abdominal wall and peritoneum", "Head and neck", "Cranial nerves", "Pelvis and perineum", "Embryology"]},
+    {"slug": "physiology", "name": "Physiology", "icon": "activity", "tr": {"ar": "علم وظائف الأعضاء", "ru": "Физиология", "de": "Physiologie"},
+     "topics": ["Cardiac cycle and output", "Renal physiology", "Respiratory mechanics and gas exchange", "Acid-base balance", "Endocrine feedback loops", "Neurophysiology and action potentials", "Gastrointestinal physiology", "Muscle physiology"]},
+    {"slug": "biochemistry", "name": "Biochemistry", "icon": "flask", "tr": {"ar": "الكيمياء الحيوية", "ru": "Биохимия", "de": "Biochemie"},
+     "topics": ["Glycolysis and gluconeogenesis", "Lipid metabolism", "Amino acid metabolism and urea cycle", "Vitamins and cofactors", "Enzyme kinetics", "Inborn errors of metabolism", "Purine and pyrimidine metabolism", "Molecular genetics"]},
+    {"slug": "pathology", "name": "Pathology", "icon": "microscope", "tr": {"ar": "علم الأمراض", "ru": "Патология", "de": "Pathologie"},
+     "topics": ["Cell injury and necrosis", "Inflammation and repair", "Neoplasia", "Haemodynamic disorders", "Atherosclerosis", "Amyloidosis", "Genetic disorders", "Immunopathology"]},
+    {"slug": "microbiology", "name": "Microbiology", "icon": "bug", "tr": {"ar": "الأحياء الدقيقة", "ru": "Микробиология", "de": "Mikrobiologie"},
+     "topics": ["Gram-positive cocci", "Gram-negative rods", "Mycobacteria", "Viral hepatitis", "HIV and retroviruses", "Fungal infections", "Parasitic infections", "Antimicrobial resistance"]},
+    {"slug": "pediatrics", "name": "Paediatrics", "icon": "baby", "tr": {"ar": "طب الأطفال", "ru": "Педиатрия", "de": "Pädiatrie"},
+     "topics": ["Neonatal jaundice", "Childhood immunisation", "Bronchiolitis and croup", "Developmental milestones", "Paediatric fever and sepsis", "Congenital heart disease", "Childhood diarrhoea and dehydration", "Kawasaki disease"]},
+    {"slug": "obstetrics-gynaecology", "name": "Obstetrics & Gynaecology", "icon": "heart", "tr": {"ar": "النساء والتوليد", "ru": "Акушерство и гинекология", "de": "Geburtshilfe & Gynäkologie"},
+     "topics": ["Pre-eclampsia", "Antepartum haemorrhage", "Postpartum haemorrhage", "Ectopic pregnancy", "Gestational diabetes", "Contraception", "Menstrual disorders", "Cervical screening"]},
+    {"slug": "psychiatry", "name": "Psychiatry", "icon": "brain", "tr": {"ar": "الطب النفسي", "ru": "Психиатрия", "de": "Psychiatrie"},
+     "topics": ["Depression", "Schizophrenia", "Bipolar disorder", "Anxiety disorders", "Substance use and withdrawal", "Delirium and dementia", "Suicide risk assessment", "Psychotropic drug adverse effects"]},
+]
+
 EXAMS = [
     {
         "code": "usmle-step1", "name": "USMLE Step 1", "category": "USMLE", "region": "United States",

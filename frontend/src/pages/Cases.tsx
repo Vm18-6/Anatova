@@ -16,6 +16,7 @@ interface View {
   submitted: { differential: { entries: string[]; score: number } | null; diagnosis: { text: string; score: number } | null; management: { text: string; score: number } | null }
   followup?: { text?: string; key_points?: string[] }
   final?: Final
+  presentation_note?: string
 }
 interface Final { score: number; components: Record<string, number>; missed_key_history: string[]; missed_key_examination: string[]; unnecessary_investigations: string[]; teaching_points: string[] }
 interface Chat { role: 'user' | 'assistant'; text: string }
@@ -68,6 +69,7 @@ function Attempt({ id, onExit }: { id: string; onExit: () => void }) {
   const [busy, setBusy] = useState(false)
   const [chat, setChat] = useState<Chat[]>([])
   const [q, setQ] = useState('')
+  const [note, setNote] = useState('')  // the first impression written at the presentation stage
   const [asking, setAsking] = useState(false)
   const v = view ?? data
   if (loading && !v) return <Loading />
@@ -78,7 +80,7 @@ function Attempt({ id, onExit }: { id: string; onExit: () => void }) {
     try { return await api.post<T>(`/case-attempts/${id}/${path}`, body) } catch (e) { setErr(errorMessage(e)); return null } finally { setBusy(false) }
   }
   const refresh = async () => { setView(await api.get<View>(`/case-attempts/${id}`)); reload() }
-  const advance = async () => { const r = await call<View>('advance'); if (r) { setView(r); setFeedback(null); setText('') } }
+  const advance = async () => { const r = await call<View>('advance', stage === 'presentation' && note.trim() ? { note: note.trim() } : undefined); if (r) { setView(r); setFeedback(null); setText('') } }
   const finish = async () => { const r = await call<{ attempt: View }>('finish'); if (r) setView(r.attempt) }
   const ask = async (e: FormEvent) => { e.preventDefault(); if (!text.trim()) return; const r = await call<{ matched: boolean; answer: string }>('history', { text }); if (r) { setText(''); if (!r.matched) setFeedback({ note: r.answer }); else setFeedback(null); await refresh() } }
   const reveal = async (stage: 'examination' | 'investigations', item: string) => { if (await call(stage, { item_id: item })) await refresh() }
@@ -128,12 +130,14 @@ function Attempt({ id, onExit }: { id: string; onExit: () => void }) {
               {v.final.missed_key_history.length > 0 && <><h4 className="mt">{t('cases.missedHistory')}</h4><ul className="small" dir="auto">{v.final.missed_key_history.map((x) => <li key={x}>{x}</li>)}</ul></>}
               {v.final.missed_key_examination.length > 0 && <><h4>{t('cases.missedExam')}</h4><ul className="small" dir="auto">{v.final.missed_key_examination.map((x) => <li key={x}>{x}</li>)}</ul></>}
               {v.final.unnecessary_investigations.length > 0 && <><h4>{t('cases.unneededInv')}</h4><ul className="small" dir="auto">{v.final.unnecessary_investigations.map((x) => <li key={x}>{x}</li>)}</ul></>}
+              {v.presentation_note && <><h4 className="mt">{t('cases.yourImpression')}</h4><p dir="auto" className="small" style={{ whiteSpace: 'pre-wrap' }}>{v.presentation_note}</p></>}
               <h4 className="mt">{t('cases.teaching')}</h4><ul dir="auto">{v.final.teaching_points.map((x) => <li key={x}>{x}</li>)}</ul>
               {v.followup?.text && <div className="alert"><strong>{t('cases.followup')}: </strong><span dir="auto">{v.followup.text}</span></div>}
             </div>
           ) : (
             <div className="card">
               <h3>{v.stages[v.stage_index]?.title}</h3>
+              {stage === 'presentation' && <label className="field">{t('cases.firstImpression')}<textarea className="input" dir="auto" rows={3} maxLength={1500} value={note} onChange={(e) => setNote(e.target.value)} placeholder={t('cases.firstImpressionHint')} /></label>}
               {stage === 'history' && <><form className="row" style={{ flexWrap: 'nowrap' }} onSubmit={(e) => void ask(e)}><input className="input" dir="auto" value={text} onChange={(e) => setText(e.target.value)} placeholder={t('cases.ask')} maxLength={300} /><button className="btn primary" disabled={busy || !text.trim()}>{t('chat.send')}</button></form>{feedback?.note != null && <p className="small muted mt-s">{String(feedback.note)}</p>}{list('history')}</>}
               {stage === 'examination' && <>{menu('examination')}{list('examination')}</>}
               {stage === 'investigations' && <>{menu('investigations')}{list('investigations')}</>}

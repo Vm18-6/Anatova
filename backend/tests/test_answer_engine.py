@@ -385,7 +385,7 @@ def test_free_plan_chat_still_works_with_modes_and_never_gets_the_strongest_mode
 
 def test_emergency_banner_still_precedes_the_answer_for_a_real_emergency(client, premium, fake_llm):
     m = _chat(client, premium, message="I can't breathe and I have crushing chest pain right now").json()["message"]
-    assert m["meta"]["emergency"] is True and m["content"].lstrip().startswith("**If this is happening now")
+    assert m["meta"]["emergency"] is True and m["content"].lstrip().startswith(("**If this is happening now", "**STOP: chest pain may be a heart attack"))
 
 
 def test_answers_can_be_requested_in_each_supported_language(client, premium, fake_llm):

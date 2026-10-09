@@ -61,8 +61,8 @@ class Settings(BaseSettings):
     ACCESS_TOKEN_MINUTES: int = 30
     REFRESH_TOKEN_DAYS: int = 14
     REFRESH_TOKEN_IN_BODY: bool = False  # the browser app lives on the HttpOnly cookie; a script-readable copy in the JSON is only for API clients that cannot keep cookies
-    LOGIN_ATTEMPTS_PER_EMAIL: int = 8  # per 15 minutes, counted for unknown addresses too (so the limit says nothing about who has an account)
-    LOGIN_ATTEMPTS_PER_IP: int = 30  # per 15 minutes
+    LOGIN_ATTEMPTS_PER_EMAIL: int = 60  # per hour for one address from any client: a slow distributed guess is still slowed (the lock a person hits is MAX_FAILED_LOGINS per address and client)
+    LOGIN_ATTEMPTS_PER_IP: int = 10  # per 15 minutes for one client, whatever the addresses
     BCRYPT_ROUNDS: int = 12  # 10-15; cost of a password hash: ~0.35 s of one CPU core at 12; each step down halves it, 10 is the lowest sensible value. Only new hashes change
     MAX_FAILED_LOGINS: int = 8
     LOCKOUT_MINUTES: int = 10
@@ -168,7 +168,7 @@ class Settings(BaseSettings):
     OLLAMA_EMBEDDING_MODEL: str = "bge-m3"  # multilingual (100+ languages); nomic-embed-text is English-centric
 
     LLM_TIMEOUT_SECONDS: float = 180.0
-    LLM_MAX_OUTPUT_TOKENS: int = 2048
+    LLM_MAX_OUTPUT_TOKENS: int = 3000  # a long answer (a management table) was cut off at 2048
     MODEL_DISCOVERY_TTL_SECONDS: int = 900
     CACHE_TTL_SECONDS: int = 3600
 
@@ -194,7 +194,8 @@ class Settings(BaseSettings):
     NCBI_TOOL: str = "anatova"
     SEARCH_TIMEOUT_SECONDS: float = 8.0
     SEARCH_MAX_RESULTS: int = 8
-    LIVE_SEARCH_DEADLINE_SECONDS: float = 8.0  # slow connectors are dropped after this long instead of delaying the answer
+    LIVE_SEARCH_DEADLINE_SECONDS: float = 8.0
+    CHAT_LIVE_SEARCH_DEADLINE_SECONDS: float = 3.0  # in the tutor chat a slow literature service is left out after this long: the answer starts from the stored sources (search and research modes wait for the full deadline)  # slow connectors are dropped after this long instead of delaying the answer
     FETCH_MAX_BYTES: int = 1_500_000
     ALLOW_UNTRUSTED_WEB_SOURCES: bool = False  # if False, only allow-listed authoritative domains from web search
 

@@ -300,6 +300,13 @@ const T = {
   'cases.thinkFirst': ['Think first:', 'فكّر أولاً:', 'Сначала подумайте:', 'Überlegen Sie zuerst:'],
   'osce.askPatient': ['Ask the patient...', 'اسأل المريض...', 'Задайте вопрос пациенту...', 'Fragen Sie den Patienten ...'],
   'exams.shortBlock': ['Only {n} questions are available for now, so a block here has {n}.', 'المتاح حالياً {n} سؤالاً فقط، لذا تضم الكتلة هنا {n} سؤالاً.', 'Сейчас доступно вопросов: {n}, поэтому блок здесь — {n}.', 'Derzeit sind nur {n} Fragen verfügbar, ein Block hat hier daher {n}.'],
+  'sub.priceAsk': ['Price: ask the administrator (Contact to subscribe)', 'السعر: اسأل المسؤول (تواصل للاشتراك)', 'Цена: уточните у администратора (связаться для подписки)', 'Preis: bei der Administration erfragen (Kontakt zum Abonnieren)'],
+  'chat.langWarnUi': ['Answers are set to {a} while the interface is in {b}.', 'لغة الإجابات مضبوطة على {a} بينما الواجهة بـ{b}.', 'Язык ответов задан как {a}, а интерфейс — на языке «{b}».', 'Die Antwortsprache ist auf {a} gestellt, die Oberfläche ist auf {b}.'],
+  'chat.langWarnQuestion': ['Your question looks like {b}, but answers are set to {a}.', 'سؤالك يبدو بلغة {b} لكن لغة الإجابات مضبوطة على {a}.', 'Ваш вопрос похож на {b}, но язык ответов задан как {a}.', 'Ihre Frage scheint auf {b} zu sein, die Antwortsprache ist aber auf {a} gestellt.'],
+  'chat.langSwitchAuto': ['Switch to Auto', 'التبديل إلى تلقائي', 'Переключить на авто', 'Auf Auto stellen'],
+  'cases.firstImpression': ['Your first impression (optional, not marked)', 'انطباعك الأول (اختياري ولا يُقيَّم)', 'Ваше первое впечатление (необязательно, не оценивается)', 'Ihr erster Eindruck (optional, wird nicht bewertet)'],
+  'cases.firstImpressionHint': ['What problems do you see, and how would you approach this patient?', 'ما المشاكل التي ترى وكيف تتعامل مع هذا المريض؟', 'Какие проблемы вы видите и как бы вы подошли к этому пациенту?', 'Welche Probleme sehen Sie, und wie würden Sie bei diesem Patienten vorgehen?'],
+  'cases.yourImpression': ['Your first impression', 'انطباعك الأول', 'Ваше первое впечатление', 'Ihr erster Eindruck'],
   'exp.title': ['Download my data', 'تنزيل بياناتي', 'Скачать мои данные', 'Meine Daten herunterladen'],
   'exp.text': [
     'A JSON file with everything the platform holds about you: profile, conversations, attempts, flashcards, plans, messages you sent. Passwords and sign-in tokens are not in it.',
@@ -324,6 +331,8 @@ const T = {
   'osce.review': ['Your choices', 'اختياراتك', 'Ваш выбор', 'Ihre Auswahl'],
   'osce.penalty': ['Marks lost for poor choices: {p}', 'الدرجات المخصومة بسبب الاختيارات الضعيفة: {p}', 'Баллы, снятые за неудачный выбор: {p}', 'Punktabzug für schlechte Auswahl: {p}'],
   'osce.poorPicks': ['Options that did not help', 'خيارات لم تفد', 'Варианты, которые не помогли', 'Optionen, die nicht geholfen haben'],
+  'osce.chosenCount': ['{n} chosen', 'تم اختيار {n}', 'Выбрано: {n}', '{n} gewählt'],
+  'osce.tryAgain': ['Try this station again', 'أعد هذه المحطة', 'Пройти станцию ещё раз', 'Station erneut versuchen'],
   'osce.missedGood': ['You did not choose', 'لم تختر', 'Вы не выбрали', 'Nicht gewählt'],
   // ---- interactive lessons
   'nav.lessons': ['Lessons', 'الدروس التفاعلية', 'Интерактивные уроки', 'Interaktive Lektionen'],

@@ -73,7 +73,9 @@ CITATION_RULES = (
     "attribute each position to its source and date. The sources are retrieved automatically and may be unrelated to the question. Use a source only where it genuinely supports a statement. "
     "If the sources do not address the question, or only part of it, do NOT refuse and do NOT summarise unrelated sources: answer the question fully from general medical education knowledge, "
     "say once, in one short sentence, that this part is not covered by the retrieved sources (so it is not source-verified), and cite only what the sources actually support. "
-    "Never invent references, URLs, DOIs, PMIDs, guideline names, trial names, statistics or drug doses."
+    "Never invent references, URLs, DOIs, PMIDs, guideline names, trial names, statistics or drug doses. Never invent conditions, thresholds or rules "
+    "(\"only if the glucose is below...\", \"give a bolus when...\") that the sources or established guidelines do not state: if you are not sure of a rule, leave it out. "
+    "Finish every list or table you start; if the answer would be too long, shorten each part rather than stopping in the middle. Do not use HTML tags such as <br>; use plain Markdown."
 )
 
 NO_SOURCES_RULES = (

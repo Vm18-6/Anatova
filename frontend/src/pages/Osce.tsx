@@ -48,7 +48,7 @@ function List({ onOpen }: { onOpen: (id: string) => void }) {
   )
 }
 
-function Run({ id, onExit }: { id: string; onExit: () => void }) {
+function Run({ id, onExit, onOpen }: { id: string; onExit: () => void; onOpen: (id: string) => void }) {
   const t = useT()
   const tr = useTr()
   const typeName = (k: string) => (OSCE_TYPES.includes(k) ? t(`osce.type.${k}` as Key) : k)
@@ -62,6 +62,7 @@ function Run({ id, onExit }: { id: string; onExit: () => void }) {
   const [menu, setMenu] = useState<Menu | null>(null)
   const [picked, setPicked] = useState<Record<string, string[]>>({})  // the conclusion options chosen at the end: {group id: [option ids]}
   const end = useRef<HTMLDivElement>(null)
+  const autoFinished = useRef(false)
 
   useEffect(() => { void api.get<Attempt>(`/osce/attempts/${id}`).then((x) => { setA(x); setLeft(x.remaining_s); setSub(x.submission) }).catch((e) => setErr(errorMessage(e))) }, [id])
   useEffect(() => { if (a?.station.has_menu && a.status === 'in_progress') void api.get<Menu>(`/osce/attempts/${id}/menu`).then(setMenu).catch((e) => setErr(errorMessage(e))) }, [id, a?.station.has_menu, a?.status, lang])
@@ -73,10 +74,13 @@ function Run({ id, onExit }: { id: string; onExit: () => void }) {
   }
   useEffect(() => {
     if (left === null || !a || a.status !== 'in_progress') return
-    if (left <= 0) return
+    if (left <= 0) {  // the station ends when the time does, as in the real examination: what was done so far is marked
+      if (!autoFinished.current && !busy) { autoFinished.current = true; void finish() }
+      return
+    }
     const h = setTimeout(() => setLeft((x) => (x === null ? x : x - 1)), 1000)
     return () => clearTimeout(h)
-  }, [left, a])
+  }, [left, a, busy])  // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!a) return err ? <Alert tone="error">{err}</Alert> : <Loading />
   const st = a.station
@@ -106,6 +110,8 @@ function Run({ id, onExit }: { id: string; onExit: () => void }) {
     return { ...p, [group]: multi ? (cur.includes(optionId) ? cur.filter((x) => x !== optionId) : [...cur, optionId]) : [optionId] }
   })
   const r = a.results
+  const asked = menu ? menu.groups.reduce((n, g) => n + g.options.filter((o) => o.asked).length, 0) : 0
+  const again = async () => { setBusy(true); setErr(''); try { const x = await api.post<Attempt>(`/osce/stations/${st.id}/start`); onOpen(x.id) } catch (e) { setErr(errorMessage(e)) } finally { setBusy(false) } }
   const choiceMode = !!st.has_menu && !!menu
 
   return (
@@ -130,7 +136,7 @@ function Run({ id, onExit }: { id: string; onExit: () => void }) {
           )}
           {choiceMode && menu && (
             <div className="col">
-              <p className="small muted" style={{ margin: 0 }}>{t('osce.pickHint')}</p>
+              <p className="small muted" style={{ margin: 0 }}>{t('osce.pickHint')} <Badge>{t('osce.chosenCount', { n: asked })}</Badge></p>
               {menu.groups.map((g) => (
                 <section className="card tight" key={g.title} aria-label={g.title}>
                   <h4 style={{ margin: '0 0 .5rem' }} dir="auto">{g.title}</h4>
@@ -194,6 +200,7 @@ function Run({ id, onExit }: { id: string; onExit: () => void }) {
               ))}
             </div>
           )}
+          <div className="row end"><button className="btn primary" onClick={() => void again()} disabled={busy}>{t('osce.tryAgain')}</button></div>
           {r.common_mistakes.length > 0 && <div className="card"><h3>{t('osce.mistakes')}</h3><ul dir="auto">{r.common_mistakes.map((m) => <li key={m}>{m}</li>)}</ul></div>}
           {r.model_approach && <div className="card"><h3>{t('osce.model')}</h3><p dir="auto" style={{ whiteSpace: 'pre-wrap', margin: 0 }}>{r.model_approach}</p></div>}
         </div>
@@ -205,5 +212,5 @@ function Run({ id, onExit }: { id: string; onExit: () => void }) {
 export default function Osce() {
   const [params, setParams] = useSearchParams()
   const attempt = params.get('attempt')
-  return attempt ? <Run id={attempt} onExit={() => setParams({})} /> : <List onOpen={(id) => setParams({ attempt: id })} />
+  return attempt ? <Run id={attempt} onExit={() => setParams({})} onOpen={(x) => setParams({ attempt: x })} /> : <List onOpen={(id) => setParams({ attempt: id })} />
 }

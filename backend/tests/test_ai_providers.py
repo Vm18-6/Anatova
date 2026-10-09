@@ -358,3 +358,17 @@ def test_a_localhost_ollama_is_not_a_provider_in_production(monkeypatch):
     assert not ollama.configured()
     monkeypatch.setattr(settings, "OLLAMA_BASE_URL", "http://ollama:11434")  # a sidecar container is a real configuration
     assert ollama.configured()
+
+
+def test_an_answer_cut_off_by_the_output_limit_is_reported_not_passed_off_as_complete(monkeypatch):
+    monkeypatch.setattr(settings, "GROQ_API_KEY", GROQ_KEY)
+    monkeypatch.setattr(settings, "GROQ_TPM_LIMIT", 0)
+    sse = 'data: {"choices":[{"delta":{"content":"Step 1: potassium"},"finish_reason":null}]}\n\ndata: {"choices":[{"delta":{},"finish_reason":"length"}]}\n\ndata: [DONE]\n\n'
+    prov.set_transport(transport({("POST", "/chat/completions"): (200, sse, {"content-type": "text/event-stream"})}))
+    pieces = list(prov.PROVIDERS["groq"].stream("openai/gpt-oss-120b", [ChatMessage("user", "q")]))
+    assert pieces[0] == "Step 1: potassium" and pieces[-1] == prov.CUT_MARK
+    prov.set_transport(transport({("POST", "/chat/completions"): (200, {"choices": [{"message": {"content": "partial"}, "finish_reason": "length"}]})}))
+    res = prov.PROVIDERS["groq"].generate("openai/gpt-oss-120b", [ChatMessage("user", "q")])
+    assert res.truncated and res.text == "partial"
+    prov.set_transport(transport({("POST", "/chat/completions"): (200, {"choices": [{"message": {"content": "done"}, "finish_reason": "stop"}]})}))
+    assert not prov.PROVIDERS["groq"].generate("openai/gpt-oss-120b", [ChatMessage("user", "q")]).truncated

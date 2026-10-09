@@ -54,6 +54,7 @@ def learner_view(case: ClinicalCase, att: CaseAttempt) -> dict:
         view["followup"] = d.get("followup", {})
     if att.status == "completed":
         view["final"] = att.state.get("final")
+        view["presentation_note"] = att.state.get("presentation_note", "")
     return view
 
 
@@ -153,10 +154,12 @@ def submit_management(case: ClinicalCase, att: CaseAttempt, text: str, english: 
     return {"score": round(score, 3), "covered": hit, "missed": miss, "harmful": harmful, "critical_missed": critical_missed, "explanation": spec.get("explanation", "")}
 
 
-def advance(case: ClinicalCase, att: CaseAttempt) -> None:
+def advance(case: ClinicalCase, att: CaseAttempt, note: str | None = None) -> None:
     if att.status != "in_progress":
         raise ValueError("This attempt is finished.")
     stage = STAGES[att.stage_index]
+    if stage == "presentation" and note and note.strip():  # a first impression: kept to show beside the teaching points at the end, never marked
+        att.state = {**att.state, "presentation_note": note.strip()[:1500]}
     if stage in ("differential", "diagnosis", "management") and not att.state.get(stage):
         raise ValueError(f"Submit your {stage} before moving on.")
     if att.stage_index < len(STAGES) - 1:

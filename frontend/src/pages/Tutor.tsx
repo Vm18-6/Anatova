@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { ApiError, api, errorMessage, stream, type StreamEvent } from '../api/client'
 import type { Message, Source } from '../api/types'
-import { INTENT_TO_MODE, loadPrefs, prefsBody, savePrefs, type AnswerPrefs } from '../api/answerPrefs'
+import { INTENT_TO_MODE, LANG_NAMES, detectScriptLang, loadPrefs, prefsBody, savePrefs, type AnswerPrefs } from '../api/answerPrefs'
 import { AnswerOptions } from '../components/AnswerOptions'
 import { Markdown } from '../components/Markdown'
 import { SourceList, scrollToSource } from '../components/Sources'
@@ -36,6 +36,7 @@ export default function Tutor() {
   const [convId, setConvId] = useState<string | null>(id ?? null)
   const [messages, setMessages] = useState<Message[]>([])
   const [input, setInput] = useState('')
+  const typed = detectScriptLang(input)
   const [live, setLive] = useState<Live | null>(null)
   const [err, setErr] = useState<ApiError | string | null>(null)
   const [listening, setListening] = useState(false)
@@ -167,6 +168,12 @@ export default function Tutor() {
       {err && (
         <Alert tone="error">
           {quota || upgrade ? <>{errorMessage(err)} <Link to="/subscription">{t('common.upgrade')}</Link></> : <>{typeof err === 'string' ? err : errorMessage(err)} {lastQ && !live && <button type="button" className="btn sm" onClick={() => void send(lastQ)}>{t('common.retry')}</button>}</>}
+        </Alert>
+      )}
+      {prefs.lang && (prefs.lang !== lang || (typed && typed !== prefs.lang)) && (
+        <Alert tone="warn">
+          {typed && typed !== prefs.lang ? t('chat.langWarnQuestion', { a: LANG_NAMES[prefs.lang], b: LANG_NAMES[typed] }) : t('chat.langWarnUi', { a: LANG_NAMES[prefs.lang], b: LANG_NAMES[lang] })}{' '}
+          <button type="button" className="btn sm" onClick={() => { const p = { ...prefs, lang: '' as const }; setPrefs(p); savePrefs(p) }}>{t('chat.langSwitchAuto')}</button>
         </Alert>
       )}
       <button type="button" className="btn sm ghost opts-toggle" aria-expanded={optsOpen} onClick={() => setOptsOpen((v) => !v)}><Icon name="list" size={16} /> {t('chat.options')}</button>

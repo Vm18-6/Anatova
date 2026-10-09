@@ -93,7 +93,7 @@ _PERSONAL = re.compile(
 _EDU = re.compile(r"^\s*(what|how|why|explain|define|describe|list|when|which|compare|outline|discuss|ما|كيف|لماذا|что|как|почему|was|wie|warum)\b", re.I)
 
 EMERGENCY_MESSAGES = {
-    "en": "**If this is happening now, this may be an emergency. Call your local emergency number (e.g. 112 / 911 / 999) or go to the nearest emergency department immediately. ANATOVA is an educational platform and cannot provide emergency or individual medical care.**",
+    "en": "**If this is happening now, this may be an emergency. Call your local emergency number (Egypt 123, Russia 103 or 112, Germany and the EU 112) or go to the nearest emergency department immediately. ANATOVA is an educational platform and cannot provide emergency or individual medical care.**",
     "ar": "**إذا كان هذا يحدث الآن فقد تكون حالة طارئة. اتصل برقم الطوارئ المحلي فوراً أو توجه إلى أقرب قسم طوارئ. أناتوفا منصة تعليمية ولا يمكنها تقديم رعاية طبية طارئة أو فردية.**",
     "ru": "**Если это происходит сейчас, это может быть неотложное состояние. Немедленно позвоните в местную службу экстренной помощи (112 / 103) или обратитесь в ближайшее отделение неотложной помощи. ANATOVA — образовательная платформа и не оказывает экстренную или индивидуальную медицинскую помощь.**",
     "de": "**Wenn das gerade passiert, kann es ein Notfall sein. Rufen Sie sofort den Notruf (112) an oder suchen Sie die nächste Notaufnahme auf. ANATOVA ist eine Lernplattform und leistet keine Notfall- oder individuelle medizinische Versorgung.**",
