@@ -61,12 +61,12 @@ def _topic_id(db: Session, subject_id: str, name: str) -> str:
 
 def seed_knowledge(db: Session, subj_ids: dict[str, str]) -> int:
     n = 0
-    for d in knowledge.DOCS:
+    for d in [*knowledge.DOCS, *knowledge.load_packs()]:
         if db.scalar(select(MedicalSource).where(MedicalSource.title == d["title"], MedicalSource.origin == "seed")):
             continue
         src = MedicalSource(
             title=d["title"], source_type="educational", evidence_rank=EVIDENCE_RANK["educational"], authority_tier=3, authority_score=tier_score(3), publisher=knowledge.PUBLISHER,
-            published_date="2026", origin="seed", is_trusted=True, source_kind="reference", language="en", abstract=d["text"][:400].replace("## ", ""), extra={"note": "Curated educational summary; not a guideline or primary literature."},
+            published_date="2026", origin="seed", is_trusted=True, source_kind="reference", language="en", abstract=d["text"][:400].replace("## ", ""), extra={"note": "Curated educational summary; not a guideline or primary literature.", **d.get("extra", {})},
         )
         db.add(src)
         db.flush()

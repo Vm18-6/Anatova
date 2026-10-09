@@ -1,0 +1,87 @@
+{
+  "id": "CPH-003",
+  "slug": "beta-lactam-antibiotics",
+  "title": "Beta-Lactam Antibiotics: Penicillins, Cephalosporins, Carbapenems and Monobactams",
+  "summary": "Mechanism, spectrum logic, resistance, safety and clinical use of beta-lactam antibiotics.",
+  "sections": {
+    "Learning objectives": [
+      "Explain beta-lactam inhibition of bacterial cell-wall synthesis.",
+      "Classify major beta-lactam groups and describe broad spectrum tendencies without treating them as absolute rules.",
+      "Recognize beta-lactamase-mediated resistance and the role/limits of inhibitor combinations.",
+      "Identify major safety concerns and factors influencing agent selection."
+    ],
+    "Mechanism and classification": [
+      "Beta-lactams contain a beta-lactam ring and bind penicillin-binding proteins (PBPs), inhibiting peptidoglycan cross-linking and cell-wall synthesis. They are generally bactericidal against susceptible, actively growing bacteria.",
+      "Penicillins include natural penicillins, anti-staphylococcal penicillins, aminopenicillins and antipseudomonal penicillins; their spectra vary substantially.",
+      "Cephalosporins are often grouped by generations, but generation labels are imperfect shorthand. Individual agents differ in gram-positive, gram-negative, anaerobic and Pseudomonas activity.",
+      "Carbapenems have broad activity against many gram-positive and gram-negative organisms and anaerobes, but they do not reliably cover every resistant organism; ertapenem lacks reliable Pseudomonas activity.",
+      "Aztreonam, a monobactam, mainly targets aerobic gram-negative bacteria, including some Pseudomonas isolates, but susceptibility must be confirmed.",
+      "Beta-lactamase inhibitors (for example clavulanate, tazobactam, sulbactam, avibactam, vaborbactam and relebactam) differ in which enzymes they inhibit. No inhibitor neutralizes every beta-lactamase."
+    ],
+    "Pharmacodynamics and resistance": [
+      "Beta-lactam efficacy is commonly associated with the fraction of the dosing interval during which free drug concentration remains above the MIC (fT>MIC).",
+      "Resistance mechanisms include beta-lactamases, altered PBPs, reduced permeability and efflux; the relative importance depends on organism and agent.",
+      "Susceptibility testing and current local guidance are important when resistant organisms are possible."
+    ],
+    "Clinical use and selection": [
+      "Use beta-lactams for infections where the suspected or confirmed organism and infection site are covered by the specific agent.",
+      "Selection depends on site penetration, severity, likely organism, culture results, local resistance, allergy history, renal function, pregnancy status and formulation/route.",
+      "Combination with a beta-lactamase inhibitor may restore activity against certain enzyme-producing organisms, but it does not overcome all resistance mechanisms."
+    ],
+    "Adverse effects and monitoring": [
+      "Hypersensitivity reactions range from mild rash to anaphylaxis; clarify the drug, timing, symptoms and severity of any reported allergy.",
+      "Other possible effects include gastrointestinal symptoms, antibiotic-associated diarrhea, interstitial nephritis, cytopenias or neurotoxicity in susceptible patients, especially when exposure accumulates.",
+      "Many beta-lactams require renal dose adjustment; specific recommendations differ by drug and indication.",
+      "Monitor clinical response and relevant laboratory parameters for prolonged courses or high-risk patients."
+    ],
+    "Exam pearls": [
+      "Target: PBPs and cell-wall cross-linking.",
+      "Beta-lactams are usually time-dependent in their killing behavior.",
+      "Cephalosporin generation is not a complete substitute for knowing the specific drug's spectrum.",
+      "Carbapenem exposure should be guided by indication, microbiology and stewardship."
+    ],
+    "Knowledge gaps / update flags": [
+      "Resistance epidemiology and local susceptibility patterns change over time.",
+      "Exact dosing, infusion strategy, allergy cross-reactivity and renal adjustment require drug-specific references and clinical context."
+    ]
+  },
+  "source_ids": [
+    "S05",
+    "S03",
+    "S04"
+  ],
+  "evidence_status": "Mechanism and major class properties are established; spectrum and treatment recommendations must be checked at the individual-agent and local-guideline level.",
+  "schema_version": "anatova.medical_topic.v1",
+  "language": "en",
+  "specialty": "Clinical Pharmacology",
+  "content_type": "medical_summary",
+  "last_reviewed": "2026-10-09",
+  "review_status": "editorial_review_required",
+  "clinical_use_notice": "Educational reference only. Not a substitute for clinical judgment, local protocols, current prescribing information, or specialist advice. Do not use this summary alone to prescribe or calculate an individual patient's dose.",
+  "references": [
+    {
+      "source_id": "S05",
+      "title": "Beta-Lactam Antibiotics",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK545311/",
+      "type": "Clinical reference chapter",
+      "notes": "Mechanism, indications, adverse effects, resistance and monitoring considerations."
+    },
+    {
+      "source_id": "S03",
+      "title": "The WHO AWaRe (Access, Watch, Reserve) antibiotic book",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/publications/i/item/9789240062382",
+      "type": "WHO technical guidance, 2022",
+      "notes": "Evidence-informed antibiotic selection, dose, route and duration for common infections; consult newer disease-specific WHO guidance where available."
+    },
+    {
+      "source_id": "S04",
+      "title": "WHO AWaRe system for antimicrobial stewardship",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/teams/surveillance-prevention-control-AMR/control-and-response-strategies/AWaRe",
+      "type": "WHO antimicrobial stewardship resource",
+      "notes": "AWaRe framework and antimicrobial stewardship resources; page includes newer 2025 classification materials."
+    }
+  ]
+}

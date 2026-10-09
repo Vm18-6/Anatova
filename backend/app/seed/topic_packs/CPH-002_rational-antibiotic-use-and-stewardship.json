@@ -1,0 +1,78 @@
+{
+  "id": "CPH-002",
+  "slug": "rational-antibiotic-use-and-stewardship",
+  "title": "Rational Antibiotic Use and Antimicrobial Stewardship",
+  "summary": "Principles for choosing, starting, reviewing and stopping antibacterial therapy responsibly.",
+  "sections": {
+    "Learning objectives": [
+      "Distinguish bacterial infections likely to benefit from antibiotics from viral or noninfectious syndromes.",
+      "Describe empiric versus targeted treatment and the role of cultures and susceptibility testing.",
+      "Apply the principles of antibiotic spectrum, source control, route, duration and reassessment.",
+      "Explain the WHO AWaRe framework and antimicrobial resistance."
+    ],
+    "Core concepts": [
+      "Antibiotics treat susceptible bacterial infections; they do not treat viral illnesses such as uncomplicated influenza or most common colds.",
+      "Empiric therapy is selected before the causative organism is fully known, using the syndrome, severity, likely pathogens, local resistance patterns, prior microbiology, allergies, organ function and patient factors.",
+      "Where clinically appropriate and without delaying urgent therapy, obtain relevant cultures before the first antibiotic dose. Cultures should be interpreted with specimen quality and the possibility of colonization or contamination in mind.",
+      "Targeted therapy narrows or changes treatment according to microbiology, susceptibility, clinical response and the infection site.",
+      "Source control—such as drainage of an abscess or removal of an infected device when indicated—may be as important as antimicrobial selection.",
+      "Antibiotic pharmacodynamics matter: beta-lactams are generally time-dependent; aminoglycosides are concentration-dependent; other classes may be best described by exposure-to-MIC relationships. These are class-level concepts and individual drugs differ.",
+      "WHO AWaRe categorizes antibiotics as Access, Watch or Reserve to support stewardship and monitoring. It is not a substitute for diagnosis or local treatment guidelines."
+    ],
+    "Practical prescribing workflow": [
+      "1. Confirm a plausible bacterial syndrome and assess severity, sepsis risk and need for urgent referral or admission.",
+      "2. Identify infection site, likely pathogens, host factors, allergy history and relevant local antibiogram/guideline.",
+      "3. Obtain appropriate specimens when indicated and feasible.",
+      "4. Choose the narrowest effective agent with suitable penetration, route and safety profile.",
+      "5. Check dose, interval, renal/hepatic adjustment, interactions and duration against current guidance.",
+      "6. Reassess within an appropriate interval: diagnosis, cultures, clinical response, toxicity and whether IV-to-oral switch or de-escalation is suitable.",
+      "7. Document indication, intended duration/stop date and the reason for continuing broad-spectrum therapy."
+    ],
+    "Safety and common errors": [
+      "Do not use a single universal duration for all infections; duration depends on syndrome, severity, source control, pathogen and response.",
+      "Do not treat colonization or a positive culture automatically without a compatible clinical syndrome.",
+      "Do not assume broader-spectrum therapy is always better; unnecessary broad coverage increases harms and resistance pressure.",
+      "Check allergy phenotype and severity rather than recording every historical symptom as equivalent to anaphylaxis.",
+      "Local resistance patterns and newly updated disease-specific guidelines may supersede general summaries."
+    ],
+    "Exam pearls": [
+      "Empiric = before full pathogen identification; targeted = adjusted to organism and susceptibility data.",
+      "Stewardship includes the right drug, dose, route, timing and duration, plus review/de-escalation.",
+      "Antibiotics can cause adverse effects, interactions, C. difficile infection and selection of resistance."
+    ],
+    "Knowledge gaps / update flags": [
+      "WHO AWaRe antibiotic book (2022) is being updated; the WHO page notes newer disease-specific guidance published in 2024–2025.",
+      "Empiric regimens must be checked against current national/local guidelines and local susceptibility data before clinical use."
+    ]
+  },
+  "source_ids": [
+    "S03",
+    "S04"
+  ],
+  "evidence_status": "Stewardship principles are well established; individual empiric regimens and duration are guideline- and locality-dependent.",
+  "schema_version": "anatova.medical_topic.v1",
+  "language": "en",
+  "specialty": "Clinical Pharmacology",
+  "content_type": "medical_summary",
+  "last_reviewed": "2026-10-09",
+  "review_status": "editorial_review_required",
+  "clinical_use_notice": "Educational reference only. Not a substitute for clinical judgment, local protocols, current prescribing information, or specialist advice. Do not use this summary alone to prescribe or calculate an individual patient's dose.",
+  "references": [
+    {
+      "source_id": "S03",
+      "title": "The WHO AWaRe (Access, Watch, Reserve) antibiotic book",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/publications/i/item/9789240062382",
+      "type": "WHO technical guidance, 2022",
+      "notes": "Evidence-informed antibiotic selection, dose, route and duration for common infections; consult newer disease-specific WHO guidance where available."
+    },
+    {
+      "source_id": "S04",
+      "title": "WHO AWaRe system for antimicrobial stewardship",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/teams/surveillance-prevention-control-AMR/control-and-response-strategies/AWaRe",
+      "type": "WHO antimicrobial stewardship resource",
+      "notes": "AWaRe framework and antimicrobial stewardship resources; page includes newer 2025 classification materials."
+    }
+  ]
+}

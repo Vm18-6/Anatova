@@ -1,0 +1,129 @@
+{
+  "id": "CPH-007",
+  "slug": "antiplatelet-drugs",
+  "title": "Antiplatelet Drugs: Aspirin and P2Y12 Inhibitors",
+  "summary": "Platelet inhibition in atherosclerotic disease and PCI, with emphasis on bleeding and treatment context.",
+  "sections": {
+    "Learning objectives": [
+      "Explain the difference between platelet inhibition and anticoagulation.",
+      "Describe aspirin and P2Y12 inhibitor mechanisms and the main differences between clopidogrel, prasugrel and ticagrelor.",
+      "Recognize the role of dual antiplatelet therapy in selected acute coronary syndrome and PCI contexts.",
+      "Identify major bleeding risks, key drug-specific contraindications and interactions, and the need for individualized duration decisions."
+    ],
+    "Mechanisms": [
+      "Aspirin irreversibly inhibits platelet cyclooxygenase-1 (COX-1), reducing thromboxane A2 synthesis and platelet activation for the life of the affected platelet.",
+      "Clopidogrel and prasugrel are thienopyridine prodrugs that need hepatic activation and then irreversibly inhibit the platelet P2Y12 ADP receptor. Clopidogrel response is more variable (for example with CYP2C19 loss-of-function variants); prasugrel gives a more potent and more consistent effect.",
+      "Ticagrelor is a non-thienopyridine, directly acting, reversible P2Y12 inhibitor with a different pharmacokinetic and interaction profile. Its dyspnea is thought to be related to adenosine-mediated effects.",
+      "Other antiplatelet agents used in specific settings include cangrelor (intravenous, reversible P2Y12 inhibitor), glycoprotein IIb/IIIa inhibitors (abciximab, eptifibatide, tirofiban), cilostazol (PDE3 inhibitor) and dipyridamole.",
+      "Antiplatelets primarily reduce platelet-mediated arterial thrombosis; anticoagulants target the coagulation cascade. They are not interchangeable."
+    ],
+    "Clinical use": [
+      "Antiplatelet therapy is used in selected patients with atherosclerotic cardiovascular disease and after certain coronary interventions.",
+      "Dual antiplatelet therapy (DAPT) commonly combines aspirin with a P2Y12 inhibitor after PCI or in selected acute coronary syndrome situations.",
+      "Choice of agent and duration depend on indication, ischemic risk, bleeding risk, intervention details, comorbidities and current guideline recommendations.",
+      "The ACC/AHA/SCAI revascularization guideline recommends aspirin and a P2Y12 inhibitor in relevant PCI settings; the exact strategy should be checked against the latest ACS/PCI guidance.",
+      "Prescribed antiplatelet therapy after stenting must not be stopped without urgent prescriber/cardiology guidance, because stent thrombosis can be catastrophic."
+    ],
+    "Adverse effects and interactions": [
+      "Bleeding is the principal class risk. Aspirin may cause dyspepsia, ulceration and gastrointestinal bleeding; hypersensitivity and bronchospasm can occur in susceptible people.",
+      "Aspirin is generally avoided in children and adolescents with viral illness because of the risk of Reye syndrome.",
+      "Combining antiplatelets with anticoagulants or NSAIDs may increase bleeding risk."
+    ],
+    "Drug-specific label warnings": [
+      "Prasugrel: contraindicated with a history of stroke or TIA and with active pathological bleeding; generally not recommended at age 75 years or older; a reduced maintenance dose is considered when body weight is below 60 kg (check the label).",
+      "Ticagrelor: carries a bleeding warning; maintenance aspirin doses above about 100 mg reduce its effectiveness; contraindicated with a history of intracranial hemorrhage and active bleeding; avoid strong CYP3A inhibitors and inducers; dyspnea and bradyarrhythmias (including ventricular pauses) can occur.",
+      "Clopidogrel: avoid concomitant omeprazole or esomeprazole because of CYP2C19 inhibition; other proton pump inhibitors have weaker effects but the label should be checked.",
+      "Before elective surgery, interruption times differ by drug (labels indicate about 5 days for clopidogrel and ticagrelor and about 7 days for prasugrel) and must be coordinated with cardiology, especially after recent stenting."
+    ],
+    "Monitoring and counseling": [
+      "Assess bleeding history, concurrent medicines, planned procedures and adherence.",
+      "Use gastroprotection or other risk mitigation when indicated by guideline and patient risk; choose the proton pump inhibitor with the clopidogrel interaction in mind."
+    ],
+    "Exam pearls": [
+      "Aspirin → COX-1/thromboxane A2; clopidogrel/prasugrel/ticagrelor → P2Y12 pathway.",
+      "Prasugrel is contraindicated after prior stroke/TIA. Ticagrelor loses effect with high-dose aspirin. Clopidogrel should not be combined with omeprazole/esomeprazole.",
+      "DAPT is a context-dependent strategy, not a universal lifelong combination.",
+      "Antiplatelets and anticoagulants target different parts of hemostasis."
+    ],
+    "Knowledge gaps / update flags": [
+      "Recommended DAPT duration and agent selection have evolved and vary by ACS, stable disease, PCI strategy and bleeding risk. Verify whether a newer ACS-specific guideline supersedes the 2021 revascularization guideline for ACS decisions.",
+      "Routine aspirin for primary prevention is no longer broadly recommended, especially in older adults; check current guidance.",
+      "Short DAPT after minor ischemic stroke or high-risk TIA is used in selected patients; no stroke source is mapped in this batch.",
+      "Use current local guideline and product labeling for contraindications, perioperative interruption and dosing."
+    ]
+  },
+  "source_ids": [
+    "S13",
+    "S19",
+    "S24",
+    "S25",
+    "S26"
+  ],
+  "evidence_status": "Mechanisms are established; selection and duration are guideline-dependent and individualized to ischemic and bleeding risks. Drug-specific warnings are taken from product labeling and must be re-checked against the current label.",
+  "schema_version": "anatova.medical_topic.v1",
+  "language": "en",
+  "specialty": "Clinical Pharmacology",
+  "content_type": "medical_summary",
+  "last_reviewed": "2026-10-09",
+  "review_status": "medical_review_required",
+  "clinical_use_notice": "Educational reference only. Not a substitute for clinical judgment, local protocols, current prescribing information, or specialist advice. Do not use this summary alone to prescribe or calculate an individual patient's dose.",
+  "references": [
+    {
+      "source_id": "S13",
+      "title": "Antiplatelet Medications",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537062/",
+      "type": "Clinical reference chapter (updated 2022)",
+      "notes": "Mechanisms and general pharmacology of aspirin, P2Y12 inhibitors and other antiplatelet classes."
+    },
+    {
+      "source_id": "S19",
+      "title": "2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization",
+      "publisher": "American College of Cardiology / American Heart Association / Society for Cardiovascular Angiography and Interventions",
+      "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2021.09.006",
+      "type": "Clinical practice guideline (2021)",
+      "notes": "Includes antiplatelet therapy in PCI and selected DAPT strategies; check newer ACS-specific guidance before clinical use."
+    },
+    {
+      "source_id": "S24",
+      "title": "Prasugrel: product labeling (DailyMed search)",
+      "publisher": "DailyMed / U.S. National Library of Medicine",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=prasugrel",
+      "type": "Official US drug labeling (search page; open a current label and record its set ID)",
+      "notes": "Contraindications, age/weight precautions, bleeding warnings and perioperative interruption for prasugrel. Labels apply to the listed product and may change."
+    },
+    {
+      "source_id": "S25",
+      "title": "Ticagrelor: product labeling (DailyMed search)",
+      "publisher": "DailyMed / U.S. National Library of Medicine",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ticagrelor",
+      "type": "Official US drug labeling (search page; open a current label and record its set ID)",
+      "notes": "Boxed warnings, aspirin-dose interaction, CYP3A interactions, dyspnea and bradyarrhythmia warnings for ticagrelor. Labels may change."
+    },
+    {
+      "source_id": "S26",
+      "title": "Clopidogrel: product labeling (DailyMed search)",
+      "publisher": "DailyMed / U.S. National Library of Medicine",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=clopidogrel",
+      "type": "Official US drug labeling (search page; open a current label and record its set ID)",
+      "notes": "CYP2C19 variability, omeprazole/esomeprazole interaction and perioperative interruption for clopidogrel. Labels may change."
+    }
+  ],
+  "section_sources": {
+    "Mechanisms": [
+      "S13"
+    ],
+    "Clinical use": [
+      "S19"
+    ],
+    "Adverse effects and interactions": [
+      "S13"
+    ],
+    "Drug-specific label warnings": [
+      "S24",
+      "S25",
+      "S26"
+    ],
+    "Monitoring and counseling": []
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "CPH-004",
+  "slug": "macrolide-antibiotics",
+  "title": "Macrolide Antibiotics",
+  "summary": "Azithromycin, clarithromycin and erythromycin: mechanism, uses, interactions and cardiac safety.",
+  "sections": {
+    "Learning objectives": [
+      "Describe macrolide inhibition of bacterial protein synthesis.",
+      "Recognize common clinical roles and spectrum limitations.",
+      "Identify QT prolongation and drug-interaction concerns.",
+      "Explain why class-level pharmacokinetic assumptions should not be applied identically to every macrolide."
+    ],
+    "Mechanism and pharmacology": [
+      "Macrolides bind the 50S ribosomal subunit and inhibit bacterial protein synthesis; they are generally bacteriostatic, although effects may vary with organism, concentration and drug.",
+      "Examples include azithromycin, clarithromycin and erythromycin. Their half-lives, tissue distribution, metabolism and interaction profiles differ.",
+      "Macrolides may be used for selected respiratory infections and infections caused by susceptible atypical pathogens, among other indication-specific uses. Resistance and local guidelines strongly influence whether they are appropriate.",
+      "PK/PD relationships vary: conventional macrolides may be associated with time-above-MIC measures, while azithromycin's prolonged exposure and persistent effects make AUC/MIC concepts relevant. Do not treat this as a dosing formula."
+    ],
+    "Clinical selection": [
+      "Confirm that a macrolide is recommended for the suspected syndrome and local resistance setting; avoid using it solely because a patient has cough or fever.",
+      "Review pathogen susceptibility, allergy history, pregnancy status, hepatic function, concomitant medicines and the risk of QT prolongation.",
+      "Check whether an alternative antibiotic with a better benefit-risk profile is appropriate."
+    ],
+    "Adverse effects and interactions": [
+      "Common effects include gastrointestinal upset; hepatotoxicity and hearing effects can occur in selected circumstances.",
+      "QT prolongation can predispose susceptible patients to torsades de pointes, particularly with baseline QT prolongation, bradycardia, electrolyte abnormalities, structural heart disease or other QT-prolonging drugs.",
+      "Erythromycin and clarithromycin inhibit CYP3A4 to clinically important degrees and can interact with multiple medicines. Azithromycin has fewer CYP3A4 interactions but is not free of cardiac or other risks.",
+      "Review interactions with statins, antiarrhythmics, anticoagulants and other relevant medicines using a current interaction resource and product label."
+    ],
+    "Monitoring and counseling": [
+      "Assess cardiac risk and interacting medicines when clinically relevant.",
+      "Advise patients to seek urgent assessment for syncope, sustained palpitations, severe allergic symptoms or signs of significant hepatic injury.",
+      "Reassess antibiotic need and response; avoid unnecessary or prolonged courses."
+    ],
+    "Exam pearls": [
+      "Target: 50S ribosomal subunit.",
+      "Macrolide class is not pharmacokinetically uniform.",
+      "QT risk and CYP-mediated interactions are high-yield safety issues."
+    ],
+    "Knowledge gaps / update flags": [
+      "Resistance patterns differ by region and pathogen and may change quickly.",
+      "Indication-specific recommendations and treatment duration must be verified against current guidelines."
+    ]
+  },
+  "source_ids": [
+    "S16",
+    "S03",
+    "S04"
+  ],
+  "evidence_status": "Mechanism and major safety signals are established; use for a particular infection depends on current resistance data, patient risk and local guidelines.",
+  "schema_version": "anatova.medical_topic.v1",
+  "language": "en",
+  "specialty": "Clinical Pharmacology",
+  "content_type": "medical_summary",
+  "last_reviewed": "2026-10-09",
+  "review_status": "medical_review_required",
+  "clinical_use_notice": "Educational reference only. Not a substitute for clinical judgment, local protocols, current prescribing information, or specialist advice. Do not use this summary alone to prescribe or calculate an individual patient's dose.",
+  "references": [
+    {
+      "source_id": "S16",
+      "title": "Azithromycin Tablets: Full Prescribing Information",
+      "publisher": "DailyMed / U.S. National Library of Medicine",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b88f5839-8e8b-4bf6-a577-5c8b7cffeec6",
+      "type": "Official US drug labeling",
+      "notes": "Product-label safety information including QT prolongation; this label applies to the listed product and may change."
+    },
+    {
+      "source_id": "S03",
+      "title": "The WHO AWaRe (Access, Watch, Reserve) antibiotic book",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/publications/i/item/9789240062382",
+      "type": "WHO technical guidance, 2022",
+      "notes": "Evidence-informed antibiotic selection, dose, route and duration for common infections; consult newer disease-specific WHO guidance where available."
+    },
+    {
+      "source_id": "S04",
+      "title": "WHO AWaRe system for antimicrobial stewardship",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/teams/surveillance-prevention-control-AMR/control-and-response-strategies/AWaRe",
+      "type": "WHO antimicrobial stewardship resource",
+      "notes": "WHO AWaRe system and classification resource; consolidated entry for the AWaRe classification page. Check the page for current classification and newer disease-specific guidance."
+    }
+  ],
+  "section_sources": {
+    "Mechanism and pharmacology": [
+      "S16"
+    ],
+    "Clinical selection": [
+      "S03",
+      "S04"
+    ],
+    "Adverse effects and interactions": [
+      "S16"
+    ],
+    "Monitoring and counseling": [
+      "S16"
+    ]
+  }
+}

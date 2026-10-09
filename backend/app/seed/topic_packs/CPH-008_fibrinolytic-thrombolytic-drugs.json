@@ -1,0 +1,140 @@
+{
+  "id": "CPH-008",
+  "slug": "fibrinolytic-thrombolytic-drugs",
+  "title": "Fibrinolytic (Thrombolytic) Drugs",
+  "summary": "Mechanism of fibrin clot breakdown, selected emergency indications and the critical bleeding-risk assessment.",
+  "sections": {
+    "Learning objectives": [
+      "Differentiate fibrinolytics from anticoagulants and antiplatelet agents.",
+      "Explain plasminogen activation and fibrin degradation, and compare fibrin-specific agents with streptokinase.",
+      "Recognize that indications and contraindications are time-critical and condition-specific.",
+      "Identify major bleeding risks, key contraindications, characteristic adverse effects and the need for protocol-based use."
+    ],
+    "Mechanism and examples": [
+      "Fibrinolytics promote conversion of plasminogen to plasmin, which degrades fibrin within clots.",
+      "Examples include alteplase, tenecteplase and reteplase (fibrin-selective) and streptokinase and urokinase (older agents).",
+      "Streptokinase is not fibrin-specific, so it causes systemic plasmin generation and fibrinogen depletion; it is antigenic (streptococcal antibodies), can cause allergic reactions and hypotension, and is avoided for repeat use.",
+      "Alteplase has a very short half-life and is given as a bolus plus infusion; tenecteplase and reteplase have longer half-lives, allowing bolus administration.",
+      "Fibrinolytic drugs differ in fibrin specificity, half-life, administration method, antigenicity and approved indications."
+    ],
+    "Clinical contexts": [
+      "Stroke: intravenous thrombolysis is used in eligible patients with acute ischemic stroke within the guideline time window and after imaging exclusion of hemorrhage (S14).",
+      "STEMI: fibrinolysis is considered when primary PCI cannot be performed within the guideline time target (ESC: about 120 minutes from diagnosis; confirm in S22) and should be given as early as possible if criteria are met.",
+      "Pulmonary embolism: systemic thrombolysis is used mainly in hemodynamically unstable (high-risk) PE and selected patients who deteriorate on anticoagulation (S21).",
+      "Eligibility depends on diagnosis, symptom-onset or last-known-well time, imaging, hemodynamic status, blood pressure, recent surgery/trauma, bleeding history, anticoagulant exposure and other contraindications.",
+      "Fibrinolysis is not appropriate for every ischemic event and can cause devastating intracranial or other bleeding."
+    ],
+    "Contraindications (concept level)": [
+      "Lists differ by indication and guideline; the following are commonly treated as absolute or near-absolute: any prior intracranial hemorrhage, ischemic stroke within the previous 3 months (other than the acute stroke being treated), intracranial neoplasm, arteriovenous malformation or structural vascular lesion, active internal bleeding, suspected aortic dissection, and significant closed-head or facial trauma or intracranial/spinal surgery within the previous 3 months.",
+      "Commonly listed relative contraindications include severe uncontrolled hypertension, recent major surgery or trauma, anticoagulant therapy with raised INR, pregnancy, active peptic ulcer, prolonged traumatic CPR and a bleeding diathesis.",
+      "For streptokinase, previous exposure is an additional reason to choose another agent."
+    ],
+    "Adverse effects and bleeding management": [
+      "Major bleeding including intracranial hemorrhage; in stroke, symptomatic hemorrhagic transformation.",
+      "Orolingual angioedema can occur, particularly with alteplase and in patients taking ACE inhibitors; airway monitoring is needed.",
+      "Reperfusion arrhythmias can occur after successful coronary reperfusion; hypotension and allergic reactions are characteristic of streptokinase.",
+      "For serious bleeding, protocols generally include stopping the infusion, local measures and supportive care, checking coagulation and fibrinogen, and considering fibrinogen replacement (for example cryoprecipitate), tranexamic acid and blood products according to the local protocol."
+    ],
+    "Safety and workflow": [
+      "Use only within an established emergency protocol by trained clinicians; do not delay time-critical imaging or specialist assessment.",
+      "Screen for absolute and relative contraindications using the current condition-specific guideline and product label.",
+      "Monitor closely for neurologic change, bleeding, hemodynamic instability and reperfusion-related complications.",
+      "After fibrinolysis for STEMI, transfer to a PCI-capable centre for angiography within a guideline time window (pharmaco-invasive strategy; commonly about 2 to 24 hours) is recommended, with adjunctive antithrombotic therapy per protocol (S22).",
+      "After intravenous thrombolysis for stroke, anticoagulant and antiplatelet therapy is generally delayed (commonly about 24 hours) until follow-up imaging excludes hemorrhage (S14; verify)."
+    ],
+    "Exam pearls": [
+      "Fibrinolytics break down fibrin via plasmin; anticoagulants reduce coagulation/clot propagation; antiplatelets inhibit platelet activation/aggregation.",
+      "Major danger: serious bleeding, including intracranial hemorrhage. Prior intracranial hemorrhage is an absolute contraindication.",
+      "Streptokinase: antigenic, non-fibrin-specific, not repeated. Alteplase: short half-life, orolingual angioedema (ACE inhibitors).",
+      "Time windows and contraindications are indication-specific; memorize from the current guideline used by the training program."
+    ],
+    "Knowledge gaps / update flags": [
+      "This is a conceptual summary, not a thrombolysis checklist.",
+      "Eligibility windows, blood pressure thresholds, anticoagulant exclusions and post-treatment care must be verified in the latest stroke/ACS/PE protocol.",
+      "The 2026 stroke and PE guideline entries (S14, S21) must be opened and their title, year and content verified by the reviewer; they were not verifiable at drafting."
+    ]
+  },
+  "source_ids": [
+    "S20",
+    "S14",
+    "S21",
+    "S22",
+    "S27"
+  ],
+  "evidence_status": "Mechanism is established; emergency eligibility and protocols are highly indication-specific and require current specialist guidelines. Stroke, PE and STEMI statements are supported only by the matching condition-specific source.",
+  "schema_version": "anatova.medical_topic.v1",
+  "language": "en",
+  "specialty": "Clinical Pharmacology",
+  "content_type": "medical_summary",
+  "last_reviewed": "2026-10-09",
+  "review_status": "medical_review_required",
+  "clinical_use_notice": "Educational reference only. Not a substitute for clinical judgment, local protocols, current prescribing information, or specialist advice. Do not use this summary alone to prescribe or calculate an individual patient's dose.",
+  "references": [
+    {
+      "source_id": "S20",
+      "title": "Thrombolytic Therapy",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557411/",
+      "type": "Clinical reference chapter",
+      "notes": "General thrombolytic mechanisms, major bleeding risks, contraindication concepts and monitoring. Condition-specific current guidelines supersede generic lists."
+    },
+    {
+      "source_id": "S14",
+      "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+      "publisher": "American Heart Association / American Stroke Association",
+      "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513",
+      "type": "Clinical practice guideline (2026)",
+      "notes": "Current US guideline for acute ischemic stroke, including IV thrombolysis eligibility and agents. Does not cover every thrombolysis indication."
+    },
+    {
+      "source_id": "S21",
+      "title": "2026 Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
+      "publisher": "American College of Cardiology / American Heart Association and partner societies",
+      "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.005",
+      "type": "Clinical practice guideline (2026)",
+      "notes": "Current adult acute PE guideline, including systemic and catheter-directed thrombolysis in selected severity categories."
+    },
+    {
+      "source_id": "S22",
+      "title": "2023 ESC Guidelines for the management of acute coronary syndromes",
+      "publisher": "European Society of Cardiology",
+      "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/acute-coronary-syndromes",
+      "type": "Clinical practice guideline (2023; correction published 2024)",
+      "notes": "Includes fibrinolysis and pharmaco-invasive strategy in STEMI; confirm local/current recommendations."
+    },
+    {
+      "source_id": "S27",
+      "title": "Alteplase: product labeling (DailyMed search)",
+      "publisher": "DailyMed / U.S. National Library of Medicine",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=alteplase",
+      "type": "Official US drug labeling (search page; open a current label and record its set ID)",
+      "notes": "Bleeding and orolingual angioedema warnings for alteplase. Indication-specific contraindications are in the label and current guidelines."
+    }
+  ],
+  "section_sources": {
+    "Mechanism and examples": [
+      "S20"
+    ],
+    "Clinical contexts": [
+      "S14",
+      "S21",
+      "S22"
+    ],
+    "Contraindications (concept level)": [
+      "S20",
+      "S14",
+      "S21",
+      "S22"
+    ],
+    "Adverse effects and bleeding management": [
+      "S20",
+      "S27"
+    ],
+    "Safety and workflow": [
+      "S20",
+      "S14",
+      "S21",
+      "S22"
+    ]
+  }
+}

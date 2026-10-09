@@ -1,0 +1,126 @@
+{
+  "id": "CPH-009",
+  "slug": "antiarrhythmic-drugs",
+  "title": "Antiarrhythmic Drugs: Classes, Uses and Proarrhythmia",
+  "summary": "A practical overview of Vaughan Williams classes, clinical selection and monitoring hazards.",
+  "sections": {
+    "Learning objectives": [
+      "Describe the Vaughan Williams classification and its limitations.",
+      "Connect common drug classes to ion channels or autonomic effects and to their effect on action potential duration.",
+      "Recognize QT prolongation, bradycardia, conduction effects and proarrhythmia.",
+      "Explain why structural heart disease, ventricular function, renal function and ECG findings affect selection, and name the key drug-specific contraindications."
+    ],
+    "Classification and mechanisms": [
+      "Class I agents block fast sodium channels in a use-dependent way: IA (quinidine, procainamide, disopyramide) prolong action potential duration and QT; IB (lidocaine, mexiletine) shorten it and act mainly on depolarized or ischemic tissue; IC (flecainide, propafenone) slow conduction markedly (QRS widening) with little effect on action potential duration.",
+      "Class II agents are beta blockers (for example metoprolol, propranolol, esmolol); they reduce sympathetic effects and slow AV nodal conduction.",
+      "Class III agents mainly prolong repolarization through potassium-channel block (amiodarone, sotalol, dofetilide, ibutilide; dronedarone is related to amiodarone). Amiodarone also has class I, II and IV effects, and sotalol is also a non-selective beta blocker.",
+      "Class IV agents are non-dihydropyridine calcium-channel blockers (verapamil and diltiazem), which slow AV nodal conduction.",
+      "Other agents: adenosine (very short-acting transient AV nodal block, used for SVT; caution in asthma/bronchospasm), digoxin (vagotonic, slows AV conduction) and magnesium (used for torsades de pointes).",
+      "The Vaughan Williams scheme is useful for teaching but does not fully capture the multi-channel effects of many drugs."
+    ],
+    "Clinical selection and monitoring": [
+      "Treatment depends on the rhythm documented on ECG, symptoms, hemodynamic stability, underlying cause, structural heart disease, ventricular function, renal/hepatic function, QT interval and interactions.",
+      "Antiarrhythmic medicines can cause new or worsened arrhythmias (proarrhythmia), bradycardia, AV block, hypotension or organ toxicity.",
+      "Torsades de pointes risk is highest with dofetilide, sotalol, ibutilide and class IA drugs; amiodarone prolongs QT but causes torsades less often.",
+      "Dofetilide is renally cleared (dose depends on creatinine clearance) and several interacting drugs, including verapamil, cimetidine, trimethoprim and ketoconazole, are contraindicated; it must be started in a facility with continuous ECG monitoring for at least 3 days (S29).",
+      "US labeling for sotalol requires initiation and re-initiation in a facility with continuous ECG monitoring and creatinine clearance calculation; confirm the specific product label (S30).",
+      "Amiodarone has multiple clinically important toxicities, including thyroid (hypo- or hyperthyroidism), pulmonary fibrosis, hepatic, ocular (corneal deposits, optic neuropathy), skin (photosensitivity, blue-grey discolouration), neurologic and bradycardic effects. It has a very long half-life, inhibits CYP and P-glycoprotein substrates (raising INR with warfarin and digoxin levels) and needs baseline and periodic thyroid, liver, pulmonary and ECG monitoring plus eye assessment (S28).",
+      "Dronedarone is contraindicated in permanent atrial fibrillation and in symptomatic or recently decompensated heart failure (NYHA class IV) because of increased mortality and heart-failure events; hepatotoxicity is also a warning (S31).",
+      "Class IC drugs such as flecainide and propafenone are inappropriate in structural heart disease, prior myocardial infarction or ischemic heart disease (CAST); in AF they are often combined with an AV-nodal blocker to reduce the risk of 1:1 conduction of atrial flutter (S18).",
+      "Correct potassium and magnesium abnormalities and review QT-prolonging or rate-slowing concomitant medicines where relevant."
+    ],
+    "Atrial fibrillation-specific notes": [
+      "Rate control and rhythm control are distinct strategies and are selected according to symptoms, comorbidities, risks and patient goals.",
+      "The 2023 ACC/AHA/ACCP/HRS AF guideline notes that most antiarrhythmics, except amiodarone and dofetilide, are generally unsuitable in HFrEF because of worsening heart failure and/or mortality concerns; sotalol is often avoided in HFrEF. Verify the exact wording of this statement in the guideline.",
+      "Starting or reloading dofetilide requires at least 3 days of monitored hospitalization (product label and guideline); sotalol initiation also requires monitored care because of proarrhythmia and bradycardia risk."
+    ],
+    "Acute and special situations": [
+      "Adenosine is first-line for terminating AV-nodal-dependent SVT; amiodarone (or lidocaine) is used for shock-refractory VF/pulseless VT according to resuscitation protocols; magnesium is used for torsades de pointes.",
+      "In pre-excited atrial fibrillation (WPW), AV-nodal blockers (verapamil, diltiazem, digoxin, beta blockers, adenosine) can accelerate conduction over the accessory pathway and are avoided; sodium-channel blockers can unmask a Brugada pattern and are avoided in Brugada syndrome."
+    ],
+    "Exam pearls": [
+      "Class I: Na+ channel block (IA prolong APD, IB shorten, IC no change); II: beta blockade; III: K+ channel/repolarization effects; IV: non-DHP Ca2+ channel block.",
+      "QT prolongation can precipitate torsades de pointes.",
+      "Amiodarone: long half-life, thyroid/lung/liver/eye/skin toxicity, raises INR and digoxin. Dronedarone: contraindicated in permanent AF and decompensated HF. IC drugs: avoid after MI (CAST).",
+      "Always identify the rhythm and underlying cardiac substrate before selecting an antiarrhythmic."
+    ],
+    "Knowledge gaps / update flags": [
+      "The class-level framework and mechanisms are textbook-level and have no verified general pharmacology reference mapped in this batch; add one before production use.",
+      "Guidance differs by arrhythmia type and country; this summary emphasizes principles and atrial fibrillation safety, with only brief ventricular and SVT notes.",
+      "Specific ECG thresholds, loading regimens and monitoring schedules must come from current drug labeling and local protocols."
+    ]
+  },
+  "source_ids": [
+    "S18",
+    "S28",
+    "S29",
+    "S30",
+    "S31"
+  ],
+  "evidence_status": "Class framework is established but simplified; clinical choices and monitoring are guideline-dependent and require ECG- and patient-specific assessment. The class-level framework has no verified general pharmacology reference yet.",
+  "schema_version": "anatova.medical_topic.v1",
+  "language": "en",
+  "specialty": "Clinical Pharmacology",
+  "content_type": "medical_summary",
+  "last_reviewed": "2026-10-09",
+  "review_status": "medical_review_required",
+  "clinical_use_notice": "Educational reference only. Not a substitute for clinical judgment, local protocols, current prescribing information, or specialist advice. Do not use this summary alone to prescribe or calculate an individual patient's dose.",
+  "references": [
+    {
+      "source_id": "S18",
+      "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+      "publisher": "American College of Cardiology / American Heart Association / Heart Rhythm Society",
+      "url": "https://www.jacc.org/doi/10.1016/j.jacc.2023.08.017",
+      "type": "Clinical practice guideline (2023; correction published 2024)",
+      "notes": "Atrial fibrillation rhythm control and antiarrhythmic selection/monitoring. Check correction and subsequent updates."
+    },
+    {
+      "source_id": "S28",
+      "title": "Amiodarone: product labeling (DailyMed search)",
+      "publisher": "DailyMed / U.S. National Library of Medicine",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=amiodarone",
+      "type": "Official US drug labeling (search page; open a current label and record its set ID)",
+      "notes": "Toxicity, interactions and monitoring for amiodarone. Labels may change."
+    },
+    {
+      "source_id": "S29",
+      "title": "Dofetilide: product labeling (DailyMed search)",
+      "publisher": "DailyMed / U.S. National Library of Medicine",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dofetilide",
+      "type": "Official US drug labeling (search page; open a current label and record its set ID)",
+      "notes": "Facility initiation with ECG monitoring, renal dosing and contraindicated interactions for dofetilide. Labels may change."
+    },
+    {
+      "source_id": "S30",
+      "title": "Sotalol: product labeling (DailyMed search)",
+      "publisher": "DailyMed / U.S. National Library of Medicine",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=sotalol",
+      "type": "Official US drug labeling (search page; open a current label and record its set ID)",
+      "notes": "Initiation setting, QT/proarrhythmia and renal considerations for sotalol. Verify the specific product label."
+    },
+    {
+      "source_id": "S31",
+      "title": "Dronedarone: product labeling (DailyMed search)",
+      "publisher": "DailyMed / U.S. National Library of Medicine",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dronedarone",
+      "type": "Official US drug labeling (search page; open a current label and record its set ID)",
+      "notes": "Boxed warning and contraindications in heart failure and permanent atrial fibrillation for dronedarone. Labels may change."
+    }
+  ],
+  "section_sources": {
+    "Classification and mechanisms": [],
+    "Clinical selection and monitoring": [
+      "S18",
+      "S28",
+      "S29",
+      "S30",
+      "S31"
+    ],
+    "Atrial fibrillation-specific notes": [
+      "S18",
+      "S29",
+      "S30"
+    ],
+    "Acute and special situations": []
+  }
+}

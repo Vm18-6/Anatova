@@ -1,0 +1,78 @@
+{
+  "id": "CPH-006",
+  "slug": "anticoagulants",
+  "title": "Anticoagulants: Heparins, Vitamin K Antagonists and Direct Oral Anticoagulants",
+  "summary": "Mechanisms, indications, monitoring, reversal considerations and major safety trade-offs.",
+  "sections": {
+    "Learning objectives": [
+      "Distinguish anticoagulants from antiplatelet agents and fibrinolytics.",
+      "Compare UFH, LMWH, warfarin and direct oral anticoagulants (DOACs).",
+      "Identify bleeding risk, interactions, organ-function considerations and monitoring requirements.",
+      "Recognize situations in which general DOAC preferences may not apply."
+    ],
+    "Mechanisms and classes": [
+      "Unfractionated heparin (UFH) potentiates antithrombin and inhibits thrombin (IIa) and factor Xa. LMWH has relatively greater anti-Xa activity. Monitoring and reversal differ between products.",
+      "Warfarin inhibits vitamin K epoxide reductase, reducing functional synthesis of vitamin K-dependent clotting factors II, VII, IX and X and proteins C and S. INR is used to monitor its anticoagulant effect.",
+      "DOACs include direct factor Xa inhibitors (for example apixaban, rivaroxaban and edoxaban) and a direct thrombin inhibitor (dabigatran). Routine INR does not quantify their effect reliably.",
+      "Anticoagulants reduce clot formation/extension; they do not directly dissolve an established clot in the way fibrinolytics do."
+    ],
+    "Clinical use and selection": [
+      "Common indications include treatment/prevention of venous thromboembolism and prevention of embolic stroke in selected patients with atrial fibrillation; other indications have specific criteria.",
+      "ASH guidance for DVT/PE generally suggests DOACs over vitamin K antagonists for many patients, but this may not apply with severe renal impairment, moderate-to-severe liver disease, antiphospholipid syndrome, high bleeding risk, relevant interactions or absorption problems.",
+      "Choice depends on indication, renal/hepatic function, pregnancy, body weight, cancer status, adherence, cost/access, interactions, ability to monitor INR and planned procedures.",
+      "Mechanical heart valves and some other conditions require specific anticoagulation strategies; do not extrapolate a DOAC recommendation to all indications."
+    ],
+    "Safety and monitoring": [
+      "Major risk: bleeding. Assess active bleeding, prior bleeding, anemia, renal/hepatic function, age, concomitant antiplatelets/NSAIDs, alcohol use and interacting drugs.",
+      "UFH may require aPTT or anti-Xa monitoring depending on the protocol; LMWH is often not routinely monitored but selected patients may require anti-Xa assessment.",
+      "Warfarin requires INR monitoring and is affected by diet, illness and many drug interactions.",
+      "DOAC use requires checking renal function, dose criteria, adherence, interactions and product-specific peri-procedural guidance.",
+      "Reversal strategies are agent-specific and depend on the clinical situation, availability and local protocols."
+    ],
+    "Common errors": [
+      "Do not stop anticoagulation abruptly or alter doses without clinician review; thrombosis risk may rise.",
+      "Do not use INR as a measure of DOAC intensity.",
+      "Do not assume all DOACs have identical renal clearance, dosing schedules, food requirements or reversal options.",
+      "Do not use a generic bleeding-risk score as the only basis for withholding indicated anticoagulation."
+    ],
+    "Exam pearls": [
+      "Heparins act through antithrombin; warfarin reduces vitamin K-dependent factors; DOACs directly inhibit factor Xa or thrombin.",
+      "Anticoagulants prevent clot propagation and new clot formation; fibrinolytics lyse fibrin.",
+      "Renal function, interactions, indication and bleeding risk are central to agent selection."
+    ],
+    "Knowledge gaps / update flags": [
+      "Guidelines and reversal-agent availability can change; verify current local protocols.",
+      "Exact initiation, interruption, bridging and reversal instructions are indication- and procedure-specific."
+    ]
+  },
+  "source_ids": [
+    "S08",
+    "S18"
+  ],
+  "evidence_status": "Mechanisms are established; treatment recommendations are guideline-dependent and must be individualized by indication, organ function, interactions and bleeding risk.",
+  "schema_version": "anatova.medical_topic.v1",
+  "language": "en",
+  "specialty": "Clinical Pharmacology",
+  "content_type": "medical_summary",
+  "last_reviewed": "2026-10-09",
+  "review_status": "editorial_review_required",
+  "clinical_use_notice": "Educational reference only. Not a substitute for clinical judgment, local protocols, current prescribing information, or specialist advice. Do not use this summary alone to prescribe or calculate an individual patient's dose.",
+  "references": [
+    {
+      "source_id": "S08",
+      "title": "American Society of Hematology 2020 guidelines for management of venous thromboembolism: treatment of DVT and PE",
+      "publisher": "Blood Advances / American Society of Hematology",
+      "url": "https://ashpublications.org/bloodadvances/article/4/19/4693/463998/American-Society-of-Hematology-2020-guidelines-for",
+      "type": "Clinical practice guideline, 2020",
+      "notes": "Anticoagulant selection for VTE and important exceptions; check later updates and local guidance."
+    },
+    {
+      "source_id": "S18",
+      "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+      "publisher": "American College of Cardiology / American Heart Association / Heart Rhythm Society",
+      "url": "https://www.jacc.org/doi/10.1016/j.jacc.2023.08.017",
+      "type": "Clinical practice guideline (2023; correction published 2024)",
+      "notes": "Atrial fibrillation rhythm control and antiarrhythmic selection/monitoring. Check correction and subsequent updates."
+    }
+  ]
+}

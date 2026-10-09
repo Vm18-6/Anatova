@@ -1,0 +1,92 @@
+{
+  "id": "CPH-010",
+  "slug": "nonsteroidal-anti-inflammatory-drugs",
+  "title": "Nonsteroidal Anti-Inflammatory Drugs (NSAIDs)",
+  "summary": "COX inhibition, analgesic/anti-inflammatory effects and gastrointestinal, renal and cardiovascular risks.",
+  "sections": {
+    "Learning objectives": [
+      "Explain the COX/prostaglandin mechanism of NSAIDs.",
+      "Compare nonselective NSAIDs with COX-2 selective agents at a high level.",
+      "Recognize gastrointestinal, renal, blood-pressure, fluid-retention and cardiovascular risks.",
+      "Identify common interactions and principles for risk mitigation."
+    ],
+    "Mechanism and effects": [
+      "NSAIDs inhibit cyclooxygenase enzymes and reduce prostaglandin synthesis. This produces analgesic, antipyretic and anti-inflammatory effects.",
+      "Nonselective agents inhibit COX-1 and COX-2 to differing degrees; COX-2 selective agents have a different gastrointestinal profile but are not free of cardiovascular or renal risks.",
+      "Aspirin irreversibly inhibits platelet COX-1 at antiplatelet doses; most other NSAIDs inhibit COX reversibly and should not be treated as substitutes for prescribed antiplatelet therapy."
+    ],
+    "Clinical use": [
+      "NSAIDs may be used for selected acute pain, inflammatory conditions and dysmenorrhea, depending on patient factors and local product labeling.",
+      "Use the lowest effective dose for the shortest appropriate duration, after considering non-drug and alternative options.",
+      "Choice depends on age, pregnancy, renal function, ulcer/bleeding history, cardiovascular disease, blood pressure, heart failure, asthma/hypersensitivity and concurrent medicines."
+    ],
+    "Adverse effects": [
+      "Gastrointestinal: dyspepsia, ulceration and potentially serious bleeding or perforation.",
+      "Renal: reduced renal perfusion, acute kidney injury, sodium retention and worsening of hypertension or heart failure in susceptible patients.",
+      "Cardiovascular: non-aspirin NSAIDs can increase the risk of myocardial infarction and stroke; risk may occur early and may rise with dose and duration.",
+      "Hypersensitivity reactions, bronchospasm in susceptible patients, and fluid retention can occur.",
+      "NSAIDs can interfere with the effects of some antihypertensives and increase bleeding risk when combined with anticoagulants, antiplatelets or corticosteroids."
+    ],
+    "Monitoring and counseling": [
+      "Review renal function, blood pressure, volume status and bleeding risk when relevant, especially with prolonged use or in high-risk patients.",
+      "Avoid duplicate NSAID products and check combination cold/pain medicines for hidden ingredients.",
+      "Patients with chest pain, focal neurologic symptoms, black stools, vomiting blood, severe allergic symptoms or markedly reduced urine output need urgent assessment.",
+      "Pregnancy-related restrictions vary by gestational age and jurisdiction; check current regulatory guidance and product labeling."
+    ],
+    "Exam pearls": [
+      "NSAIDs reduce prostaglandin synthesis through COX inhibition.",
+      "Major safety domains: GI bleeding, renal injury/fluid retention and cardiovascular thrombotic risk.",
+      "Risk depends on the specific drug, dose, duration and patient factors."
+    ],
+    "Knowledge gaps / update flags": [
+      "FDA communications and product labels should be checked for current warnings; regulatory wording may differ by country.",
+      "Do not generalize the risk profile of one NSAID to every other agent or to low-dose aspirin used for antiplatelet indications."
+    ]
+  },
+  "source_ids": [
+    "S23",
+    "S15"
+  ],
+  "evidence_status": "Mechanism and major class risks are established; agent choice and regulatory warnings require current product labeling and patient-specific assessment.",
+  "schema_version": "anatova.medical_topic.v1",
+  "language": "en",
+  "specialty": "Clinical Pharmacology",
+  "content_type": "medical_summary",
+  "last_reviewed": "2026-10-09",
+  "review_status": "medical_review_required",
+  "clinical_use_notice": "Educational reference only. Not a substitute for clinical judgment, local protocols, current prescribing information, or specialist advice. Do not use this summary alone to prescribe or calculate an individual patient's dose.",
+  "references": [
+    {
+      "source_id": "S23",
+      "title": "Nonsteroidal Anti-Inflammatory Drugs (NSAIDs)",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK547742/",
+      "type": "Clinical reference chapter",
+      "notes": "General NSAID mechanisms and GI, renal, cardiovascular and other adverse effects; use product labeling and jurisdiction-specific warnings."
+    },
+    {
+      "source_id": "S15",
+      "title": "FDA Drug Safety Communication: FDA strengthens warning that non-aspirin nonsteroidal anti-inflammatory drugs (NSAIDs) can cause heart attacks or strokes",
+      "publisher": "U.S. Food and Drug Administration",
+      "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-strengthens-warning-non-aspirin-nonsteroidal-anti-inflammatory-drugs-nsaids",
+      "type": "Regulatory safety communication (2015; verify current label)",
+      "notes": "Regulatory warning on cardiovascular thrombotic risk of non-aspirin NSAIDs. Not a complete review of all NSAID risks."
+    }
+  ],
+  "section_sources": {
+    "Mechanism and effects": [
+      "S23"
+    ],
+    "Clinical use": [
+      "S23"
+    ],
+    "Adverse effects": [
+      "S23",
+      "S15"
+    ],
+    "Monitoring and counseling": [
+      "S23",
+      "S15"
+    ]
+  }
+}

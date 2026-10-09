@@ -1,0 +1,81 @@
+{
+  "id": "CPH-005",
+  "slug": "aminoglycoside-antibiotics",
+  "title": "Aminoglycoside Antibiotics",
+  "summary": "Gentamicin, tobramycin and amikacin: concentration-dependent activity, toxicity and drug-level monitoring.",
+  "sections": {
+    "Learning objectives": [
+      "Explain aminoglycoside action at the 30S ribosomal subunit.",
+      "Recognize common use cases and limitations.",
+      "Describe nephrotoxicity, ototoxicity and neuromuscular blockade risks.",
+      "Explain why renal function and therapeutic drug monitoring matter."
+    ],
+    "Mechanism and spectrum": [
+      "Aminoglycosides bind the 30S ribosomal subunit, disrupt protein synthesis and promote mistranslation. They are bactericidal and have activity primarily against aerobic gram-negative bacilli; uptake is oxygen-dependent, so they are not useful as sole therapy for anaerobic infections.",
+      "Examples include gentamicin, tobramycin and amikacin. Local susceptibility and the infection site determine likely usefulness.",
+      "Synergy with selected cell-wall-active agents may be used in specific infections, but combination treatment increases toxicity and must be indication-specific."
+    ],
+    "Pharmacodynamics": [
+      "Aminoglycosides show concentration-dependent killing and a post-antibiotic effect. Peak-to-MIC and AUC/MIC concepts can inform dosing strategies.",
+      "Many regimens use extended-interval dosing in appropriate patients, but this is not universal. Drug-specific protocols, renal function, indication and local monitoring methods determine the regimen.",
+      "Therapeutic drug monitoring is used to optimize exposure and limit toxicity; sample timing must match the local protocol."
+    ],
+    "Adverse effects": [
+      "Nephrotoxicity, often related to cumulative exposure and patient risk factors, may be reversible but can be serious.",
+      "Ototoxicity may affect cochlear hearing or vestibular function and can be irreversible.",
+      "Neuromuscular blockade is uncommon but important, especially in patients with neuromuscular disorders or interacting drugs.",
+      "Risk may rise with renal impairment, dehydration, prolonged treatment, high exposure and concurrent nephrotoxic or ototoxic medicines."
+    ],
+    "Monitoring and practice": [
+      "Assess baseline and serial renal function; monitor drug concentrations according to the selected protocol.",
+      "Ask about tinnitus, hearing change, imbalance or vertigo; consider audiology monitoring when treatment duration/risk warrants it.",
+      "Review concurrent nephrotoxic medicines and hydration status.",
+      "Reassess the need for ongoing aminoglycoside therapy promptly and use the shortest effective duration supported by the clinical situation."
+    ],
+    "Exam pearls": [
+      "Target: 30S ribosomal subunit.",
+      "Concentration-dependent killing; monitoring can be essential.",
+      "Not effective against anaerobes as oxygen-dependent uptake is required.",
+      "Nephrotoxicity and ototoxicity are the key dose-limiting toxicities."
+    ],
+    "Knowledge gaps / update flags": [
+      "No single monitoring target or regimen applies to every aminoglycoside, infection or patient group.",
+      "Pregnancy, critical illness, burns, obesity, dialysis and major fluid shifts require specialist protocol-based assessment."
+    ]
+  },
+  "source_ids": [
+    "S17"
+  ],
+  "evidence_status": "Class mechanism and major toxicities are well established; dosing and monitoring are protocol-dependent and require current drug-specific guidance.",
+  "schema_version": "anatova.medical_topic.v1",
+  "language": "en",
+  "specialty": "Clinical Pharmacology",
+  "content_type": "medical_summary",
+  "last_reviewed": "2026-10-09",
+  "review_status": "medical_review_required",
+  "clinical_use_notice": "Educational reference only. Not a substitute for clinical judgment, local protocols, current prescribing information, or specialist advice. Do not use this summary alone to prescribe or calculate an individual patient's dose.",
+  "references": [
+    {
+      "source_id": "S17",
+      "title": "Aminoglycosides",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK541105/",
+      "type": "Clinical reference chapter",
+      "notes": "Mechanism, toxicity, monitoring and therapeutic drug monitoring; regimen selection remains protocol-specific."
+    }
+  ],
+  "section_sources": {
+    "Mechanism and spectrum": [
+      "S17"
+    ],
+    "Pharmacodynamics": [
+      "S17"
+    ],
+    "Adverse effects": [
+      "S17"
+    ],
+    "Monitoring and practice": [
+      "S17"
+    ]
+  }
+}

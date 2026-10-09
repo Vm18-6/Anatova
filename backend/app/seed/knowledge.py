@@ -354,3 +354,44 @@ Warfarin: vitamin K and prothrombin complex concentrate for major bleeding. Unfr
 Pregnancy: use low-molecular-weight heparin rather than warfarin. Mechanical heart valves require warfarin rather than direct oral anticoagulants. Renal impairment increases accumulation of low-molecular-weight heparin and most direct oral anticoagulants.""",
     },
 ]
+
+
+# ---------------------------------------------------------------------------------------------------------------------------- topic packs
+# Topic summaries delivered as JSON (`anatova.medical_topic.v1`, see app/seed/topic_packs/BATCH_README.md). They enter the knowledge base as the same kind of
+# "educational" source as the documents above, with their review status and intended references kept in the source's `extra` (never shown as a citation:
+# a reference list names the intended support, not proof for each sentence).
+import json  # noqa: E402
+from pathlib import Path  # noqa: E402
+
+PACK_DIR = Path(__file__).parent / "topic_packs"
+PACK_SUBJECTS = {"Clinical Pharmacology": "pharmacology"}
+
+
+def _pack_text(topic: dict) -> str:
+    parts = []
+    for heading, items in topic["sections"].items():
+        parts.append(f"## {heading}\n" + "\n".join(f"- {x}" for x in items))
+    if topic.get("evidence_status"):
+        parts.append("## Evidence status\n" + topic["evidence_status"])
+    return "\n\n".join(parts)
+
+
+def load_packs() -> list[dict]:
+    """The topic packs as knowledge documents: {subject, title, text, extra}. A pack file that is not valid JSON or lacks sections is skipped (and logged)."""
+    docs: list[dict] = []
+    for path in sorted(PACK_DIR.glob("*.json")):
+        try:
+            t = json.loads(path.read_text(encoding="utf-8"))
+            sections = t["sections"]
+            assert isinstance(sections, dict) and sections and t["title"] and t["id"]
+        except (OSError, ValueError, KeyError, AssertionError):
+            import logging
+
+            logging.getLogger("anatova.seed").warning("topic pack skipped (unreadable or incomplete): %s", path.name)
+            continue
+        docs.append({
+            "subject": PACK_SUBJECTS.get(t.get("specialty", ""), "pharmacology"), "title": f"{t['title']} — ANATOVA educational summary", "text": _pack_text(t),
+            "extra": {"topic_id": t["id"], "review_status": t.get("review_status", "medical_review_required"), "last_reviewed": t.get("last_reviewed"),
+                      "references": t.get("references", []), "section_sources": t.get("section_sources", {}), "clinical_use_notice": t.get("clinical_use_notice", "")},
+        })
+    return docs

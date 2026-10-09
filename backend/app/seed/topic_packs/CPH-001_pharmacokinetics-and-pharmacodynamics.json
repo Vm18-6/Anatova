@@ -1,0 +1,75 @@
+{
+  "id": "CPH-001",
+  "slug": "pharmacokinetics-and-pharmacodynamics",
+  "title": "Clinical Pharmacokinetics and Pharmacodynamics",
+  "summary": "A practical framework for understanding drug exposure, response, dose individualization and monitoring.",
+  "sections": {
+    "Learning objectives": [
+      "Differentiate pharmacokinetics (what the body does to a drug) from pharmacodynamics (what the drug does to the body).",
+      "Explain bioavailability, volume of distribution, clearance, half-life and steady state.",
+      "Recognize when renal/hepatic function, age, pregnancy, body composition or interactions may change drug exposure.",
+      "Use therapeutic drug monitoring when indicated rather than assuming that a standard dose fits every patient."
+    ],
+    "Core concepts": [
+      "Absorption describes movement from the administration site into systemic circulation. Oral bioavailability may be reduced by incomplete absorption or first-pass metabolism; IV administration has 100% systemic bioavailability.",
+      "Distribution describes reversible movement between plasma and tissues. Volume of distribution (Vd) is an apparent volume, not necessarily an anatomical space; protein binding, perfusion, lipophilicity and body composition influence distribution.",
+      "Metabolism commonly involves hepatic enzymes, including CYP enzymes, but many drugs also undergo non-CYP metabolism. Enzyme inhibition can increase exposure to substrates; induction can reduce exposure. The net effect depends on the drug and pathway.",
+      "Elimination occurs through renal, biliary, pulmonary and other routes. Clearance is the volume of plasma cleared of drug per unit time.",
+      "Half-life is related to Vd and clearance: t½ ≈ 0.693 × Vd / CL in a simple linear, one-compartment model. Real drugs may have multi-compartment kinetics or nonlinear elimination.",
+      "With first-order kinetics, steady state is commonly approached after about 4–5 half-lives. A loading dose may reach a target concentration faster; maintenance dosing is primarily determined by clearance and the target exposure.",
+      "Pharmacodynamics links concentration to effect. Relevant concepts include potency, efficacy, therapeutic window, receptor agonism/antagonism, tolerance and concentration-response relationships."
+    ],
+    "Clinical application": [
+      "Review renal function, hepatic function, age, pregnancy/lactation status, body weight/composition and concomitant medicines before prescribing high-risk or narrow-therapeutic-index drugs.",
+      "Do not use serum creatinine alone without considering the patient's context; use the renal-function estimate specified by the drug label or guideline.",
+      "Therapeutic drug monitoring may be appropriate for selected agents such as aminoglycosides, vancomycin, lithium, digoxin and some antiseizure medicines, according to local protocols.",
+      "Consider both the total dose and dosing interval. A similar daily dose delivered in different intervals may produce different peak and trough concentrations."
+    ],
+    "Safety and common errors": [
+      "Do not assume oral and IV doses are interchangeable; bioavailability differs by medicine and formulation.",
+      "Do not assume all drugs follow simple first-order kinetics at all concentrations.",
+      "Do not interpret a total plasma concentration without considering protein binding, sampling time and the clinical context where relevant.",
+      "Drug-interaction checkers support, but do not replace, clinical assessment and product-label review."
+    ],
+    "Exam pearls": [
+      "PK = ADME: absorption, distribution, metabolism, excretion/elimination.",
+      "t½ increases when Vd increases or clearance decreases, in the simple model.",
+      "Loading dose is primarily influenced by target concentration and Vd; maintenance dose rate is primarily influenced by clearance and target exposure.",
+      "Four to five half-lives is a rule of thumb for near steady state, not a universal guarantee."
+    ],
+    "Knowledge gaps / update flags": [
+      "Equations assume simplified models; multi-compartment behavior and nonlinear kinetics can materially alter estimates.",
+      "Specific dose adjustments are medicine-, indication-, formulation- and jurisdiction-specific; do not infer them from this summary."
+    ]
+  },
+  "source_ids": [
+    "S01",
+    "S02"
+  ],
+  "evidence_status": "Core pharmacokinetic principles are established; application to a particular medicine requires product-specific and patient-specific review.",
+  "schema_version": "anatova.medical_topic.v1",
+  "language": "en",
+  "specialty": "Clinical Pharmacology",
+  "content_type": "medical_summary",
+  "last_reviewed": "2026-10-09",
+  "review_status": "editorial_review_required",
+  "clinical_use_notice": "Educational reference only. Not a substitute for clinical judgment, local protocols, current prescribing information, or specialist advice. Do not use this summary alone to prescribe or calculate an individual patient's dose.",
+  "references": [
+    {
+      "source_id": "S01",
+      "title": "Pharmacokinetics",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557744/",
+      "type": "Clinical reference chapter",
+      "notes": "Overview of absorption, distribution, metabolism, elimination, half-life and steady state."
+    },
+    {
+      "source_id": "S02",
+      "title": "Drug Bioavailability",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557852/",
+      "type": "Clinical reference chapter",
+      "notes": "Bioavailability and how route and formulation affect systemic exposure."
+    }
+  ]
+}
