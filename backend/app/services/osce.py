@@ -52,7 +52,7 @@ def menu_public(st: OSCEStation, att: OSCEAttempt) -> dict:
     return {"groups": groups, "conclusion": conclusion}
 
 
-def choose(st: OSCEStation, att: OSCEAttempt, option_id: str) -> dict:
+def choose(st: OSCEStation, att: OSCEAttempt, option_id: str, coach: bool = False) -> dict:
     """The learner picked an option: the patient or examiner answers with the authored line. No model is involved, so nothing can leak and no quota is used."""
     opt = _options(st).get(option_id)
     if not opt:
@@ -72,7 +72,10 @@ def choose(st: OSCEStation, att: OSCEAttempt, option_id: str) -> dict:
     new_topics = [t for t in topics if t not in att.revealed_topics]
     att.transcript = [*att.transcript, {"role": "student", "text": opt["text"], "choice": option_id, "distractor": bool(opt.get("bad"))}, {"role": "patient", "text": reply, "topics": topics}]
     att.revealed_topics = [*att.revealed_topics, *new_topics]
-    return {"reply": reply, "revealed_topics_count": len(att.revealed_topics), "engine": "menu"}
+    out = {"reply": reply, "revealed_topics_count": len(att.revealed_topics), "engine": "menu"}
+    if coach and opt.get("bad"):  # practice mode: the mistake is named at once (in the exam mode it is only in the review at the end)
+        out["mistake"] = opt.get("why", "")
+    return out
 
 
 def conclusion_text(st: OSCEStation, choices: dict[str, list[str]] | None) -> str:

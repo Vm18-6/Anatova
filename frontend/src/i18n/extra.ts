@@ -338,6 +338,8 @@ const T = {
   'osce.review': ['Your choices', 'اختياراتك', 'Ваш выбор', 'Ihre Auswahl'],
   'osce.penalty': ['Marks lost for poor choices: {p}', 'الدرجات المخصومة بسبب الاختيارات الضعيفة: {p}', 'Баллы, снятые за неудачный выбор: {p}', 'Punktabzug für schlechte Auswahl: {p}'],
   'osce.poorPicks': ['Options that did not help', 'خيارات لم تفد', 'Варианты, которые не помогли', 'Optionen, die nicht geholfen haben'],
+  'osce.coach': ['Practice mode: show my mistakes as I go', 'وضع التدريب: أظهر لي أخطائي فور حدوثها', 'Режим тренировки: показывать ошибки сразу', 'Übungsmodus: Fehler sofort anzeigen'],
+  'osce.mistake': ['Not a good choice:', 'اختيار غير جيد:', 'Неудачный выбор:', 'Keine gute Wahl:'],
   'osce.chosenCount': ['{n} chosen', 'تم اختيار {n}', 'Выбрано: {n}', '{n} gewählt'],
   'osce.tryAgain': ['Try this station again', 'أعد هذه المحطة', 'Пройти станцию ещё раз', 'Station erneut versuchen'],
   'osce.missedGood': ['You did not choose', 'لم تختر', 'Вы не выбрали', 'Nicht gewählt'],

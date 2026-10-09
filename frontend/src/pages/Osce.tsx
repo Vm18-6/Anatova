@@ -7,7 +7,7 @@ import type { Key } from '../i18n/dictionary'
 import { useT, useTr, useUi } from '../state/app'
 
 interface Station { id: string; title: string; station_type: string; specialty: string; difficulty: number; duration_min: number; candidate_instructions: string; interactive: boolean; written_response: boolean; has_menu?: boolean; has_conclusion?: boolean; best_score: number | null }
-interface Turn { role: 'student' | 'patient'; text: string }
+interface Turn { role: 'student' | 'patient'; text: string; note?: string }  // `note`: why a poor choice was poor (practice mode)
 interface Results {
   score: number; rating: string; earned: number; total: number; critical_missed: string[]; narrative: string; judged_by_ai: boolean; domains: Record<string, number>
   checklist: { id: string; domain: string; text: string; points: number; achieved: boolean; critical: boolean; evidence: string }[]; common_mistakes: string[]; model_approach: string
@@ -63,6 +63,8 @@ function Run({ id, onExit, onOpen }: { id: string; onExit: () => void; onOpen: (
   const [picked, setPicked] = useState<Record<string, string[]>>({})  // the conclusion options chosen at the end: {group id: [option ids]}
   const end = useRef<HTMLDivElement>(null)
   const autoFinished = useRef(false)
+  const [coach, setCoach] = useState(() => { try { return localStorage.getItem('osce.coach') !== '0' } catch { return true } })  // practice mode by default
+  const setCoachPref = (v: boolean) => { setCoach(v); try { localStorage.setItem('osce.coach', v ? '1' : '0') } catch { /* private window: the choice lasts for this page */ } }
 
   useEffect(() => { void api.get<Attempt>(`/osce/attempts/${id}`).then((x) => { setA(x); setLeft(x.remaining_s); setSub(x.submission) }).catch((e) => setErr(errorMessage(e))) }, [id])
   useEffect(() => { if (a?.station.has_menu && a.status === 'in_progress') void api.get<Menu>(`/osce/attempts/${id}/menu`).then(setMenu).catch((e) => setErr(errorMessage(e))) }, [id, a?.station.has_menu, a?.status, lang])
@@ -101,8 +103,8 @@ function Run({ id, onExit, onOpen }: { id: string; onExit: () => void; onOpen: (
     setA((x) => x && { ...x, transcript: [...x.transcript, { role: 'student', text }] })
     setMenu((m) => m && { ...m, groups: m.groups.map((g) => ({ ...g, options: g.options.map((o) => (o.id === optionId ? { ...o, asked: true } : o)) })) })
     try {
-      const res = await api.post<{ reply: string }>(`/osce/attempts/${id}/choose`, { option_id: optionId })
-      setA((x) => x && { ...x, transcript: [...x.transcript, { role: 'patient', text: res.reply }] })
+      const res = await api.post<{ reply: string; mistake?: string }>(`/osce/attempts/${id}/choose`, { option_id: optionId, coach })
+      setA((x) => x && { ...x, transcript: [...x.transcript, { role: 'patient', text: res.reply, ...(res.mistake ? { note: res.mistake } : {}) }] })
     } catch (x) { setErr(errorMessage(x)) } finally { setBusy(false) }
   }
   const togglePick = (group: string, optionId: string, multi: boolean) => setPicked((p) => {
@@ -128,15 +130,16 @@ function Run({ id, onExit, onOpen }: { id: string; onExit: () => void; onOpen: (
             <div className="card">
               <div className="col" style={{ maxHeight: 380, overflowY: 'auto', gap: '.5rem' }} aria-live="polite">
                 {a.transcript.length === 0 && <p className="muted small">{t('osce.patient')}</p>}
-                {a.transcript.map((m, i) => <div key={i} className={`msg ${m.role === 'student' ? 'user' : 'assistant'}`}><div className="bubble" dir="auto" style={m.role === 'student' ? undefined : { padding: '.5rem .8rem' }}><span className="tiny" style={{ opacity: .7 }}>{m.role === 'student' ? t('osce.you') : t('osce.patient')}</span><div>{m.text}</div></div></div>)}
+                {a.transcript.map((m, i) => <div key={i} className={`msg ${m.role === 'student' ? 'user' : 'assistant'}`}><div className="bubble" dir="auto" style={m.role === 'student' ? undefined : { padding: '.5rem .8rem' }}><span className="tiny" style={{ opacity: .7 }}>{m.role === 'student' ? t('osce.you') : t('osce.patient')}</span><div>{m.text}</div>{m.note && <div className="small" role="note" style={{ marginTop: '.4rem', color: 'var(--bad)' }}><Icon name="x" size={13} /> <strong>{t('osce.mistake')}</strong> {m.note}</div>}</div></div>)}
                 <div ref={end} />
               </div>
-              {choiceMode ? <details className="mt"><summary className="small muted" style={{ cursor: 'pointer' }}>{t('osce.ownWords')}</summary><form className="composer mt" onSubmit={(e) => void say(e)}><input className="input" dir="auto" value={text} onChange={(e) => setText(e.target.value)} maxLength={600} placeholder={t('osce.askPatient')} aria-label={t('osce.askPatient')} /><button className="btn primary" disabled={busy || !text.trim()}><Icon name="send" size={16} /></button></form></details> : <form className="composer mt" onSubmit={(e) => void say(e)}><input className="input" dir="auto" value={text} onChange={(e) => setText(e.target.value)} maxLength={600} placeholder={t('osce.askPatient')} aria-label={t('osce.askPatient')} /><button className="btn primary" disabled={busy || !text.trim()}><Icon name="send" size={16} /></button></form>}
+              {!st.has_menu && <form className="composer mt" onSubmit={(e) => void say(e)}><input className="input" dir="auto" value={text} onChange={(e) => setText(e.target.value)} maxLength={600} placeholder={t('osce.askPatient')} aria-label={t('osce.askPatient')} /><button className="btn primary" disabled={busy || !text.trim()}><Icon name="send" size={16} /></button></form>}
             </div>
           )}
           {choiceMode && menu && (
             <div className="col">
               <p className="small muted" style={{ margin: 0 }}>{t('osce.pickHint')} <Badge>{t('osce.chosenCount', { n: asked })}</Badge></p>
+              <label className="row small" style={{ gap: '.5rem' }}><input type="checkbox" checked={coach} onChange={(e) => setCoachPref(e.target.checked)} /> {t('osce.coach')}</label>
               {menu.groups.map((g) => (
                 <section className="card tight" key={g.title} aria-label={g.title}>
                   <h4 style={{ margin: '0 0 .5rem' }} dir="auto">{g.title}</h4>

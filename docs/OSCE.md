@@ -36,3 +36,8 @@ Edit `osce_menus.py`, keep the words the checklist keywords look for in the soun
 * The result page has "Try this station again", which starts a new attempt of the same station.
 * A question typed in two parts ("Do you smoke, and what medicines do you take?") is answered in both parts.
 * More stations need authored clinical content (checklist, patient facts, menu, distractors with reasons) and a physician's review; they are not generated automatically.
+
+## Answering by choosing only; practice mode (2026-10-09)
+
+* A station with a menu has no typing box: the patient speaks (the opening line, then the authored answer to each pick) and the candidate replies by choosing. Typing remains only for a station without a menu.
+* **Practice mode** (a checkbox above the menu, on by default, remembered in the browser): a poor choice is explained under the patient's answer at once ("Not a good choice: ..."). `POST /attempts/{id}/choose` takes `coach: true` for it and answers `{mistake}` only then, so with it off the examination stays silent and the reasons appear only in "Your choices" at the end.

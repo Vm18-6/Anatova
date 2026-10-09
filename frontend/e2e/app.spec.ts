@@ -129,9 +129,10 @@ test.describe('learning modules', () => {
     await expect(page.getByText("Yes, please tell me everything. I'd rather know.")).toBeVisible()
     await expect(page.getByRole('button', { name: /Would you like me to tell you everything in detail/ })).toBeDisabled()  // asked once
     await page.getByRole('button', { name: /You probably have about six months/ }).click()  // a poor pick
+    await expect(page.getByRole('note').filter({ hasText: 'Not a good choice' })).toContainText(/Guessing a figure/)  // practice mode names the mistake at once
     await page.getByRole('button', { name: 'Finish & mark' }).click()
     await expect(page.getByRole('heading', { name: 'Your choices' })).toBeVisible()
-    await expect(page.getByText(/Guessing a figure before the diagnosis is confirmed is wrong/)).toBeVisible()
+    await expect(page.getByText(/Guessing a figure before the diagnosis is confirmed is wrong/).last()).toBeVisible()
     await expect(page.getByText(/Marks lost for poor choices/)).toBeVisible()
   })
 

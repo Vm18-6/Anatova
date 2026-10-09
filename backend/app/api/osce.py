@@ -110,6 +110,7 @@ def message(aid: str, body: MessageIn, user: User = Depends(feature_required("os
 
 class ChooseIn(BaseModel):
     option_id: str = Field(min_length=1, max_length=40)
+    coach: bool = False  # practice mode: a poor choice is explained at once
 
 
 @router.get("/attempts/{aid}/menu")
@@ -128,7 +129,7 @@ def choose(aid: str, body: ChooseIn, user: User = Depends(feature_required("osce
     if not svc.has_menu(st):
         raise HTTPException(404, "This station has no choice menu")
     try:
-        out = svc.choose(st, att, body.option_id)
+        out = svc.choose(st, att, body.option_id, coach=body.coach)
     except ValueError as e:
         raise HTTPException(404, str(e)) from e
     db.commit()

@@ -157,3 +157,16 @@ def test_a_typed_question_with_two_parts_tells_the_patient_to_answer_both(client
     prompts_seen = [c["messages"][-1] for c in fake_llm.calls if "FACTS TO REVEAL" in c["messages"][-1]]
     assert prompts_seen and "asked 2 separate things" in prompts_seen[-1]
     assert "1. Does heart disease run in your family?" in prompts_seen[-1] and "2. do you smoke?" in prompts_seen[-1].replace("2. And do you smoke?", "2. do you smoke?")
+
+
+def test_a_poor_choice_is_named_at_once_only_in_practice_mode(client, premium, db, fake_llm):
+    h = premium["headers"]
+    title = "Anaphylaxis — emergency management"
+    aid = start(client, h, station(db, title))
+    exam = client.post(f"/api/osce/attempts/{aid}/choose", headers=h, json={"option_id": "t6"}).json()
+    assert "mistake" not in exam  # the examination does not tell you while it runs
+    aid2 = start(client, h, station(db, title))
+    practice = client.post(f"/api/osce/attempts/{aid2}/choose", headers=h, json={"option_id": "t6", "coach": True}).json()
+    assert practice["mistake"] and practice["reply"]
+    good = client.post(f"/api/osce/attempts/{aid2}/choose", headers=h, json={"option_id": "t1", "coach": True}).json()
+    assert "mistake" not in good
