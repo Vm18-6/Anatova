@@ -15,7 +15,8 @@ from sqlalchemy.orm.attributes import flag_modified
 from app.core.config import settings
 from app.core.security import hash_password
 from app.db import session as dbsession
-from app.db.models import ClinicalCase, Drug, Exam, MedicalSource, OSCEStation, Profile, Question, QuestionExam, Subject, Subscription, Topic, User
+from app.db.models import ClinicalCase, Drug, DocumentChunk, Exam, MedicalSource, OSCEStation, Profile, Question, QuestionExam, Subject, Subscription, Topic, User
+from app.rag import index as rag_index
 from app.rag import ingest as rag_ingest
 from app.research.source_ranking import EVIDENCE_RANK, tier_score
 from app.seed import cases as case_data
@@ -59,10 +60,28 @@ def _topic_id(db: Session, subject_id: str, name: str) -> str:
     return t.id
 
 
+def _sync_review_hold(db: Session, src: MedicalSource) -> None:
+    """A topic pack seeded before the review hold existed (or whose status was edited) gets its chunks' hold flag brought in line with the source's status."""
+    if not (src.extra or {}).get("topic_id"):
+        return
+    want = (src.extra or {}).get("review_status") == "medical_review_required"
+    changed = False
+    for c in db.scalars(select(DocumentChunk).where(DocumentChunk.source_id == src.id)):
+        if bool((c.meta or {}).get("review_hold")) != want:
+            c.meta = {**(c.meta or {}), "review_hold": want}
+            flag_modified(c, "meta")
+            changed = True
+    if changed:
+        db.commit()
+        rag_index.invalidate()
+
+
 def seed_knowledge(db: Session, subj_ids: dict[str, str]) -> int:
     n = 0
     for d in [*knowledge.DOCS, *knowledge.load_packs()]:
-        if db.scalar(select(MedicalSource).where(MedicalSource.title == d["title"], MedicalSource.origin == "seed")):
+        have = db.scalar(select(MedicalSource).where(MedicalSource.title == d["title"], MedicalSource.origin == "seed"))
+        if have:
+            _sync_review_hold(db, have)
             continue
         src = MedicalSource(
             title=d["title"], source_type="educational", evidence_rank=EVIDENCE_RANK["educational"], authority_tier=3, authority_score=tier_score(3), publisher=knowledge.PUBLISHER,

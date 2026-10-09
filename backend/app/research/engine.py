@@ -101,6 +101,14 @@ def _heuristic_plan(question: str, language: str = "en") -> ResearchPlan:
 
 
 NL = chr(10)
+UNREVIEWED_STATUSES = ("editorial_review_required", "medical_review_required")
+DRAFT_NOTICE = {
+    "en": "_Part of this answer draws on ANATOVA teaching summaries that a physician has not reviewed yet. Check the drug label and your local protocol before relying on it._",
+    "ar": "_جزء من هذه الإجابة مبني على ملخصات تعليمية من أناتوفا لم يراجعها طبيب بعد. راجع نشرة الدواء وبروتوكولك المحلي قبل الاعتماد عليها._",
+    "ru": "_Часть этого ответа основана на учебных конспектах ANATOVA, которые врач ещё не проверил. Сверьтесь с инструкцией к препарату и местным протоколом, прежде чем на него опираться._",
+    "de": "_Ein Teil dieser Antwort stützt sich auf Lernzusammenfassungen von ANATOVA, die noch nicht von einer Ärztin oder einem Arzt geprüft wurden. Prüfen Sie Fachinformation und lokales Protokoll, bevor Sie sich darauf verlassen._",
+}
+
 CUT_NOTICE = {
     "en": "_The answer reached the length limit and stopped here. Ask me to continue, or ask about the next part._",
     "ar": "_بلغت الإجابة الحد الأقصى للطول وتوقفت هنا. اطلب مني المتابعة أو اسأل عن الجزء التالي._",
@@ -628,6 +636,9 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
     if cut_off and answer:
         answer = answer.rstrip() + NL + NL + CUT_NOTICE.get(lang, CUT_NOTICE["en"])
         diagnostics["truncated"] = True
+    if answer and any((cs.source.extra or {}).get("review_status") in UNREVIEWED_STATUSES for cs in bundle.sources):  # said in the answer itself, not only stored on the source
+        answer = answer.rstrip() + NL + NL + DRAFT_NOTICE.get(lang, DRAFT_NOTICE["en"])
+        diagnostics["draft_sources"] = True
     wrong_doses = reference.unsupported_doses(answer) if answer else []
     if wrong_doses:  # the model gave a dose for a table drug that the table does not allow: the table's dose is shown, and the answer says so
         answer = answer.rstrip() + "\n\n---\n\n" + reference.dose_answer(wrong_doses, lang)

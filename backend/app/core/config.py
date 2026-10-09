@@ -195,6 +195,7 @@ class Settings(BaseSettings):
     SEARCH_TIMEOUT_SECONDS: float = 8.0
     SEARCH_MAX_RESULTS: int = 8
     LIVE_SEARCH_DEADLINE_SECONDS: float = 8.0
+    HOLD_UNREVIEWED_SOURCES: bool = True  # a teaching summary marked `medical_review_required` is not retrieved for answers until a physician approves it (app.seed.approve_topic)
     CHAT_LIVE_SEARCH_DEADLINE_SECONDS: float = 3.0  # in the tutor chat a slow literature service is left out after this long: the answer starts from the stored sources (search and research modes wait for the full deadline)  # slow connectors are dropped after this long instead of delaying the answer
     FETCH_MAX_BYTES: int = 1_500_000
     ALLOW_UNTRUSTED_WEB_SOURCES: bool = False  # if False, only allow-listed authoritative domains from web search

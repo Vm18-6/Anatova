@@ -57,6 +57,8 @@ def chunk_meta(source: MedicalSource | None, doc: Document) -> dict:
         "source_type": source.source_type if source else "other",
         "authority_tier": source.authority_tier if source else 5,
         "published_date": source.published_date if source else "",
+        # a summary that still needs a physician (the high-risk drug topics) is kept out of retrieval until it is approved
+        "review_hold": bool(source and (source.extra or {}).get("review_status") == "medical_review_required"),
     }
 
 

@@ -136,6 +136,8 @@ def match_filter(meta: dict, f: dict | None) -> bool:
     vis = meta.get("visibility", "global")
     if vis != "global" and (not f or meta.get("owner_id") != f.get("user_id")):
         return False
+    if meta.get("review_hold") and settings.HOLD_UNREVIEWED_SOURCES:
+        return False
     if not f:
         return True
     for key in ("subject_id", "topic_id", "language"):

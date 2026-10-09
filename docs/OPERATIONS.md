@@ -27,6 +27,7 @@ All settings are environment variables (or `.env` at the repository root). `.env
 | `MAX_FAILED_LOGINS`, `LOCKOUT_MINUTES` | 8, 10 | failed sign-ins for one address **from one client** before that pair is refused for the lock time (429 with `Retry-After`); a stranger cannot lock the real owner out |
 | `LOGIN_ATTEMPTS_PER_IP`, `LOGIN_ATTEMPTS_PER_EMAIL` | 10 per 15 min, 60 per hour | failed attempts from one client across all addresses (stops trying many e-mails), and for one address from all clients (slows a distributed guess); a successful sign-in gives its attempt back |
 | `CHAT_LIVE_SEARCH_DEADLINE_SECONDS` | 3.0 | in the tutor chat a slow literature service is left out after this long and the answer starts from stored sources; search and research modes wait for the full deadline |
+| `HOLD_UNREVIEWED_SOURCES` | true | a teaching summary marked `medical_review_required` is not retrieved for answers until a physician approves it (`python -m app.seed.approve_topic`); see `docs/REVIEW.md` |
 | `LLM_MAX_OUTPUT_TOKENS` | 3000 | longest model answer; one cut by this limit is marked as incomplete |
 | `REFRESH_TOKEN_IN_BODY` | `false` | the refresh token lives only in the HttpOnly cookie; `true` also returns it in the JSON for API clients that cannot keep cookies |
 | `DRUG_NAME_CHECK` | `true` | a question about a medicine whose name no drug card and no RxNorm entry knows is answered with "could not find it", not with an invented mechanism (`research/drug_check.py`) |
