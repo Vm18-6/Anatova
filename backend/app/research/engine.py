@@ -459,12 +459,14 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
     # 0. answers a model must not improvise: the chest-pain first-aid card, doses from the reference table, a medicine nobody has heard of.
     #    Decided before the (model-planned) analysis: no model call is spent on them, and they come back at once.
     canned, canned_kind, canned_extra = None, "", {}
-    if emergency:
-        canned, canned_kind = reference.chest_pain_card(question, lang), "chest_pain_card"
+    canned = reference.chest_pain_card(question, lang)  # decides for itself: a personal, current chest pain only (a case or a definition is a study question)
+    canned_kind = "chest_pain_card" if canned else ""
     if not canned:
         entries = reference.dose_entries(question)
         if entries:
             canned, canned_kind, canned_extra = reference.dose_answer(entries, lang), "reference_dose", {"reference_doses": [e["id"] for e in entries]}
+        elif (child := reference.pediatric_notice(question, lang)):  # a child's dose is never answered with the adult number
+            canned, canned_kind = child, "pediatric_dose"
     if not canned:
         unknown_drugs = drug_check.unverified(db, question)
         if unknown_drugs:
@@ -628,6 +630,8 @@ def research_events(db: Session, question: str, opts: ResearchOptions) -> Iterat
         diagnostics["dose_corrected"] = [e["id"] for e in wrong_doses]
     if emergency:
         answer = EMERGENCY_MESSAGES.get(lang, EMERGENCY_MESSAGES["en"]) + "\n\n" + answer
+    elif (banner := reference.chest_pain_banner(question, lang)):  # an ambiguous chest-pain mention: one line above the normal answer
+        answer = banner + "\n\n" + answer
     elif seeks_personal_advice(question):
         answer = answer.rstrip() + "\n\n" + ADVICE_NOTICE.get(lang, ADVICE_NOTICE["en"])
     cited = set(report.cited_markers) if report else set()

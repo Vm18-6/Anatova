@@ -92,3 +92,10 @@ def test_html_line_breaks_from_a_model_become_plain_markdown():
     out = clean_markup("| Step | Action |\n|---|---|\n| 1 | Fluids<br>Insulin<br/>Potassium |\n\nFirst<br>second")
     assert "<br" not in out and "Fluids / Insulin / Potassium" in out and "First\nsecond" in out
     assert clean_markup("no tags here") == "no tags here"
+
+
+def test_a_childs_dose_is_never_answered_with_the_adult_number(client, premium, fake_llm):
+    r = client.post("/api/chat", headers=premium["headers"], json={"message": "What is the dose of adrenaline in anaphylaxis in a 10 kg child?", "language": "en"})
+    assert r.status_code == 200, r.text
+    text = r.json()["message"]["content"]
+    assert "adult" in text.lower() and "0.3" not in text
