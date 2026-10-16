@@ -478,9 +478,9 @@ def test_plan_feature_matrix_matches_the_specification(db):
     free = {f for f, p in ent.FEATURE_MIN_PLAN.items() if p == "FREE"}
     pro = {f for f, p in ent.FEATURE_MIN_PLAN.items() if p == "PRO"}
     premium = {f for f, p in ent.FEATURE_MIN_PLAN.items() if p == "PREMIUM"}
-    assert free == {"chat", "chat_history", "language"}
-    assert {"exams", "sources", "question_bank", "research", "search"} <= pro
-    assert {"advanced_ai", "cases", "mcq", "osce", "flashcards", "study_plan", "progress", "voice", "personalization"} <= premium
+    assert free == {"chat", "chat_history", "language", "challenge"}
+    assert {"exams", "sources", "question_bank", "research", "search", "notebook"} <= pro
+    assert {"advanced_ai", "cases", "mcq", "osce", "flashcards", "study_plan", "progress", "voice", "personalization", "fsp"} <= premium
 
 
 def test_admin_entitlement_overrides_and_plan_expiry(client, admin, student, db):

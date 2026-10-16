@@ -24,6 +24,9 @@ const McqSession = lazy(() => import('./pages/McqSession'))
 const Exams = lazy(() => import('./pages/Exams'))
 const Cases = lazy(() => import('./pages/Cases'))
 const Osce = lazy(() => import('./pages/Osce'))
+const Fsp = lazy(() => import('./pages/Fsp'))
+const Challenge = lazy(() => import('./pages/Challenge'))
+const Notebook = lazy(() => import('./pages/Notebook'))
 const Flashcards = lazy(() => import('./pages/Flashcards'))
 const StudyPlan = lazy(() => import('./pages/StudyPlan'))
 const Progress = lazy(() => import('./pages/Progress'))
@@ -79,6 +82,9 @@ export default function App() {
           <Route path="/exams" element={G('exams', 'PRO', 'nav.exams', <Exams />)} />
           <Route path="/cases" element={G('cases', 'PREMIUM', 'nav.cases', <Cases />)} />
           <Route path="/osce" element={G('osce', 'PREMIUM', 'nav.osce', <Osce />)} />
+          <Route path="/fsp" element={<Fsp />} />
+          <Route path="/challenge" element={G('challenge', 'PRO', 'nav.challenge', <Challenge />)} />
+          <Route path="/notebook" element={G('notebook', 'PRO', 'nav.notebook', <Notebook />)} />
           <Route path="/flashcards" element={G('flashcards', 'PREMIUM', 'nav.flashcards', <Flashcards />)} />
           <Route path="/plan" element={G('study_plan', 'PREMIUM', 'nav.plan', <StudyPlan />)} />
           <Route path="/progress" element={G('progress', 'PREMIUM', 'nav.progress', <Progress />)} />

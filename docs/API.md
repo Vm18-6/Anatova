@@ -132,6 +132,15 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | GET | `/cases` | signed-in; `cases` | List Cases |
 | POST | `/cases/{case_id}/start` | signed-in; `cases` | Start Case |
 
+## challenge
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/challenge/current` | signed-in | Current |
+| GET | `/challenge/leaderboard` | signed-in | Leaderboard |
+| POST | `/challenge/start` | signed-in | Start |
+| POST | `/challenge/submit` | signed-in | Submit |
+
 ## chat
 
 | Method | Path | Access | Summary |
@@ -179,6 +188,16 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | POST | `/flashcards/{cid}/bookmark` | signed-in; `flashcards` | Toggle Bookmark |
 | POST | `/flashcards/{cid}/review` | signed-in; `flashcards` | Review |
 
+## fsp
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/fsp/attempts/{aid}` | signed-in | Get Attempt |
+| POST | `/fsp/attempts/{aid}/answer` | signed-in | Answer |
+| POST | `/fsp/attempts/{aid}/finish` | signed-in | Finish |
+| GET | `/fsp/stations` | signed-in | Stations |
+| POST | `/fsp/stations/{station_id}/start` | signed-in | Start |
+
 ## lessons
 
 | Method | Path | Access | Summary |
@@ -200,6 +219,13 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | GET | `/questions` | signed-in; `question_bank` | List Questions |
 | GET | `/questions/{qid}` | signed-in; `question_bank` | Get Question |
 | POST | `/questions/{qid}/answer` | signed-in; `question_bank` | Answer Question |
+
+## notebook
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/notebook` | signed-in | Notebook |
+| POST | `/notebook/practice` | signed-in | Practice |
 
 ## ops
 

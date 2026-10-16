@@ -726,3 +726,47 @@ class Drug(Base, TimestampMixin):
     monitoring: Mapped[list[str]] = mapped_column(JSONType, default=list)
     references: Mapped[list[Any]] = mapped_column(JSONType, default=list)
     status: Mapped[str] = mapped_column(String(15), default="validated")
+
+
+# ---------------------------------------------------------------- German interview practice, weekly challenge
+
+
+class FspAttempt(Base):
+    """One run through a German conversation station (app/seed/fsp.py): which sentence was chosen at each step."""
+
+    __tablename__ = "fsp_attempts"
+    __table_args__ = (Index("ix_fsp_user_station", "user_id", "station_id"),)
+    id: Mapped[str] = _pk()
+    user_id: Mapped[str] = _fk("users.id")
+    station_id: Mapped[str] = mapped_column(String(60))
+    answers: Mapped[dict[str, str]] = mapped_column(JSONType, default=dict)  # {"0": "o2", ...}: step index -> chosen option id
+    status: Mapped[str] = mapped_column(String(12), default="in_progress")  # in_progress | completed
+    score: Mapped[float | None] = mapped_column(Float, nullable=True)
+    created_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow, nullable=False)
+    finished_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
+
+
+class ChallengeWeek(Base):
+    """The ten questions of one ISO week, fixed when the first learner of the week opens the challenge, so that everyone answers the same ones."""
+
+    __tablename__ = "challenge_weeks"
+    week_key: Mapped[str] = mapped_column(String(10), primary_key=True)  # 2026-W42
+    question_ids: Mapped[list[str]] = mapped_column(JSONType, default=list)
+    created_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow, nullable=False)
+
+
+class ChallengeEntry(Base):
+    """A learner's one attempt at the weekly challenge. The server measures the time (start to submit); the nickname is what the leaderboard shows."""
+
+    __tablename__ = "challenge_entries"
+    __table_args__ = (UniqueConstraint("week_key", "user_id", name="uq_challenge_week_user"), Index("ix_challenge_rank", "week_key", "correct"))
+    id: Mapped[str] = _pk()
+    week_key: Mapped[str] = mapped_column(String(10))
+    user_id: Mapped[str] = _fk("users.id")
+    nickname: Mapped[str] = mapped_column(String(30), default="")
+    started_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow, nullable=False)
+    finished_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
+    correct: Mapped[int] = mapped_column(Integer, default=0)
+    total: Mapped[int] = mapped_column(Integer, default=0)
+    time_s: Mapped[int] = mapped_column(Integer, default=0)
+    answers: Mapped[dict[str, str]] = mapped_column(JSONType, default=dict)

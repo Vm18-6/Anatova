@@ -1,0 +1,26 @@
+# Three features that set ANATOVA apart (2026-10-16)
+
+| Feature | Who | Plan | Where |
+|---|---|---|---|
+| **German for doctors**: practise the conversations of the German medical language examination by choosing the best German sentence, with English/Arabic glosses and a reason for every choice | doctors and students aiming at Germany | first station free for everyone, all stations **PREMIUM** (`fsp`) | `/fsp`, `app/seed/fsp.py`, `app/services/fsp.py`, `app/api/fsp.py` |
+| **Mistake notebook**: the questions you got wrong until you answer them right twice in a row, the topics where you lose points, a practice session made of them (topped up from the same topics) | every student | **PRO** (`notebook`) | `/notebook`, `app/api/notebook.py` |
+| **Weekly challenge**: ten questions, the same for everyone, one attempt, ranked by score then time, a nickname on the board | every student (acquisition) | **FREE** (`challenge`) | `/challenge`, `app/api/challenge.py` |
+
+## German for doctors: what it is and what it is not
+* Three stations: history taking for chest pain (the free preview), history taking for abdominal pain, and a doctor-to-doctor handover for pneumonia. Each is a script: the patient or colleague speaks, the learner chooses among three or four German sentences (one best, others acceptable or poor), the other person's next line follows the model conversation. Score = share of best sentences.
+* Practice mode (on by default) explains each choice at once; off, the reasons appear only in the step-by-step review. The learner can hide the translation.
+* **The German is a draft.** It was written for practice, not by a native-speaking physician: the page says so, and `app/seed/fsp.py` marks `REVIEW = language_review_required`. Before the stations are sold, a German-speaking physician or teacher must read `docs/review_packets/FSP_german_review.md` (every sentence numbered; regenerate with `python -m app.seed.fsp_review_pack`). It is practice in the style of the examination, not the examination's own content, and the page does not say otherwise.
+* Not built yet: writing the doctor's letter (Arztbrief), more stations, free-text answers.
+* The route is a plain one (no content translation): German must never be machine-translated into another language. Glosses are authored in English and Arabic; Russian and German interfaces show the English gloss.
+
+## Mistake notebook
+A question is **open** when it was answered wrong at least once and the last two answers are not both right. Answers of a timed/exam block that is still running are not shown (they would reveal the answers). `POST /api/notebook/practice` starts a normal review session (`/mcq/session/{id}`), filled with the open mistakes (optionally of one subject or topic) and, when there are fewer than asked, unseen approved questions of the same topics.
+
+## Weekly challenge
+The ten questions of an ISO week are fixed when the first learner of the week opens it (`challenge_weeks`), so everyone answers the same; correct answers are sent only after the attempt is submitted; the server measures the time (start to submit, capped at 30 minutes); one attempt per learner per week; the leaderboard shows only the nickname the learner chose (2-24 characters, no addresses or links) and never the name or the e-mail address. Answers also feed the progress and the notebook. It needs at least five approved English questions.
+
+## Release notes
+* New tables (migration `0012`: `fsp_attempts`, `challenge_weeks`, `challenge_entries`). On Render the migration runs at start-up; no seed step is needed (the stations are static).
+* New features in the plans: `challenge` (FREE), `notebook` (PRO), `fsp` (PREMIUM, first station free). Prices stay manual.
+* Tests: `tests/test_fsp.py`, `tests/test_challenge_and_notebook.py`, `frontend/e2e/growth-features.spec.ts`.
+* Cost: none of the three calls a model, so none uses the Groq budget.

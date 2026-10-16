@@ -15,7 +15,8 @@ const GROUPS: { label: Key; items: Item[] }[] = [
     { to: '/research', key: 'nav.research', icon: 'flask', feature: 'research' }, { to: '/conversations', key: 'nav.conversations', icon: 'list', feature: 'chat_history' }, { to: '/drugs', key: 'nav.drugs', icon: 'pill', feature: 'sources' }, { to: '/lessons', key: 'nav.lessons', icon: 'book' } ] },
   { label: 'nav.practice', items: [
     { to: '/subjects', key: 'nav.subjects', icon: 'book' }, { to: '/mcq', key: 'nav.mcq', icon: 'check', feature: 'question_bank' }, { to: '/exams', key: 'nav.exams', icon: 'clipboard', feature: 'exams' },
-    { to: '/cases', key: 'nav.cases', icon: 'heart', feature: 'cases' }, { to: '/osce', key: 'nav.osce', icon: 'stetho', feature: 'osce' }, { to: '/flashcards', key: 'nav.flashcards', icon: 'cards', feature: 'flashcards' } ] },
+    { to: '/cases', key: 'nav.cases', icon: 'heart', feature: 'cases' }, { to: '/osce', key: 'nav.osce', icon: 'stetho', feature: 'osce' }, { to: '/fsp', key: 'nav.fsp', icon: 'globe' },
+    { to: '/challenge', key: 'nav.challenge', icon: 'chart', feature: 'challenge' }, { to: '/notebook', key: 'nav.notebook', icon: 'clipboard', feature: 'notebook' }, { to: '/flashcards', key: 'nav.flashcards', icon: 'cards', feature: 'flashcards' } ] },
   { label: 'nav.plan_group', items: [ { to: '/plan', key: 'nav.plan', icon: 'calendar', feature: 'study_plan' }, { to: '/progress', key: 'nav.progress', icon: 'chart', feature: 'progress' } ] },
   { label: 'nav.account', items: [ { to: '/profile', key: 'nav.profile', icon: 'user' }, { to: '/settings', key: 'nav.settings', icon: 'cog' }, { to: '/subscription', key: 'nav.subscription', icon: 'card' }, { to: '/feedback', key: 'nav.feedback', icon: 'chat' } ] },
 ]

@@ -49,7 +49,7 @@ SKIP_KEYS = frozenset({
     "case_id", "attempt_id", "question_id", "subject_id", "topic_id", "session_id", "station_id", "exam_id", "source_id", "document_id", "run_id", "message_id",
     "url", "doi", "pmid", "pmcid", "link", "links", "email", "created_at", "updated_at", "started_at", "finished_at", "published_date", "retrieved_at",
     "references", "sources", "citations", "source", "publisher", "journal", "authors", "generic_name", "brand_names", "drug_class", "evidence_label", "evidence_type",
-    "code", "slug", "icon", "quote", "class", "image_url", "credit", "license", "license_url", "page_url", "registry", "claim", "cite", "check_id", "correct_key", "next", "start", "minutes", "name_en", "unit", "units", "keywords", "keyword", "topic", "domain",
+    "code", "slug", "icon", "quote", "class", "image_url", "credit", "license", "license_url", "page_url", "registry", "claim", "cite", "check_id", "correct_key", "next", "start", "minutes", "name_en", "unit", "units", "keywords", "keyword", "topic", "domain", "nickname",
 })
 
 _LATIN = re.compile(r"[A-Za-z]")

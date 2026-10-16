@@ -23,7 +23,9 @@ FEATURE_MIN_PLAN: dict[str, str] = {
     "chat": "FREE",
     "chat_history": "FREE",
     "language": "FREE",
+    "challenge": "FREE",
     # PRO
+    "notebook": "PRO",
     "exams": "PRO",
     "sources": "PRO",
     "search": "PRO",
@@ -41,6 +43,7 @@ FEATURE_MIN_PLAN: dict[str, str] = {
     "progress": "PREMIUM",
     "voice": "PREMIUM",
     "personalization": "PREMIUM",
+    "fsp": "PREMIUM",  # German doctor conversations; the first station is a free preview for everyone
 }
 PLANNED_FEATURES = ["anatomy"]  # announced, not yet built
 
@@ -64,6 +67,9 @@ FEATURE_LABELS = {
     "progress": "Progress analytics",
     "voice": "Voice input & read-aloud",
     "personalization": "Advanced personalization",
+    "challenge": "Weekly challenge",
+    "notebook": "Mistake notebook",
+    "fsp": "German doctor conversations (FSP practice)",
 }
 
 # daily quotas per plan; None = unlimited
