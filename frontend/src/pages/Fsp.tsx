@@ -5,7 +5,7 @@ import { Alert, Badge, Icon, Loading, PageHeader, pct, useAsync } from '../compo
 import { useAuth, useT, useUi } from '../state/app'
 
 interface Loc { de: string; en: string; ar: string }
-interface StationItem { id: string; kind: string; title: Loc; minutes: number; steps: number; free: boolean; locked: boolean; best_score: number | null }
+interface StationItem { id: string; kind: string; title: Loc; minutes: number; steps: number; free: boolean; locked: boolean; best_score: number | null; review?: { status?: string; by?: string } }
 interface Option { id: string; de: string; gloss: { en: string; ar: string } }
 interface Step { index: number; phase?: Loc; prompt: Loc; other: Loc; options: Option[] }
 interface Station { id: string; title: Loc; intro: Loc; steps: Step[]; glossary: { de: string; ar: string; en: string }[] }
@@ -138,14 +138,14 @@ export default function Fsp() {
   return (
     <>
       <PageHeader title={t('fsp.title')} sub={t('fsp.sub')} />
-      <Alert tone="warn">{t('fsp.draft')}</Alert>
+      {list.data?.items.some((s) => s.review?.status !== 'reviewed') && <Alert tone="warn">{t('fsp.draft')}</Alert>}
       {err && <Alert tone="error">{err}</Alert>}
       <div className="grid g2 mt">
         {list.data?.items.map((s) => (
           <div className="card" key={s.id}>
             <div className="row between"><h3 style={{ margin: 0 }} lang="de" dir="ltr">{s.title.de}</h3>{s.best_score != null && <Badge tone="ok">{pct(s.best_score)}</Badge>}</div>
             <p className="small muted" dir="auto" style={{ margin: '.3rem 0' }}>{s.title[g]}</p>
-            <div className="row mt-s"><Badge tone="brand">{s.free ? t('fsp.free') : t('fsp.locked')}</Badge><Badge><Icon name="clock" size={11} /> {t('fsp.min', { n: s.minutes })}</Badge><Badge>{t('fsp.steps', { n: s.steps })}</Badge></div>
+            <div className="row mt-s"><Badge tone="brand">{s.free ? t('fsp.free') : t('fsp.locked')}</Badge><Badge><Icon name="clock" size={11} /> {t('fsp.min', { n: s.minutes })}</Badge><Badge>{t('fsp.steps', { n: s.steps })}</Badge>{s.review?.status === 'reviewed' && <Badge tone="ok">{t('fsp.reviewed')}</Badge>}</div>
             {s.locked && !has('fsp')
               ? <Link className="btn primary mt" to="/subscription"><Icon name="lock" size={15} /> {t('fsp.unlock')}</Link>
               : <button className="btn primary mt" onClick={() => void start(s.id)} disabled={!!busy}>{t('fsp.start')}</button>}

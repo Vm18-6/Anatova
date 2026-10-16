@@ -12,15 +12,108 @@ from __future__ import annotations
 import hashlib
 import random
 
-from app.db.models import FspAttempt
+import re
+
+from sqlalchemy import select
+from sqlalchemy.orm import Session
+
+from app.db.models import FspAttempt, FspStation
 from app.seed.fsp import REVIEW, STATIONS
 
-BY_ID = {s["id"]: s for s in STATIONS}
 RATINGS = ((0.85, "strong"), (0.65, "good"), (0.0, "needs_practice"))
+ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{2,58}[a-z0-9]$")
+KINDS = ("anamnese", "arzt-arzt", "aufklaerung", "other")
+LANGS = ("de", "en", "ar")
 
 
-def station(station_id: str) -> dict | None:
-    return BY_ID.get(station_id)
+# ------------------------------------------------------------------------------------------------------------------------------ storage
+
+
+def ensure_seeded(db: Session) -> None:
+    """Copy the shipped stations into the table when they are missing (never touches a row an administrator has edited or unpublished)."""
+    have = set(db.scalars(select(FspStation.id)))
+    added = False
+    for n, st in enumerate(STATIONS):
+        if st["id"] not in have:
+            data = {k: v for k, v in st.items() if k != "id"}
+            db.add(FspStation(id=st["id"], data=data, published=True, review=dict(REVIEW, status="draft"), origin="seed", sort_order=n))
+            added = True
+    if added:
+        db.commit()
+
+
+def as_station(row: FspStation) -> dict:
+    """The station as the rest of this module uses it: the script plus its id, publication state and review state."""
+    return {**row.data, "id": row.id, "published": row.published, "review": row.review or dict(REVIEW, status="draft"), "origin": row.origin}
+
+
+def get_station(db: Session, station_id: str, *, include_unpublished: bool = False) -> dict | None:
+    ensure_seeded(db)
+    row = db.get(FspStation, station_id)
+    if not row or (not row.published and not include_unpublished):
+        return None
+    return as_station(row)
+
+
+def all_stations(db: Session, *, include_unpublished: bool = False) -> list[dict]:
+    ensure_seeded(db)
+    rows = db.scalars(select(FspStation).order_by(FspStation.sort_order, FspStation.created_at))
+    return [as_station(r) for r in rows if r.published or include_unpublished]
+
+
+# ------------------------------------------------------------------------------------------------------------------------------ validation
+
+
+def _loc(node, where: str, issues: list[str], need=LANGS) -> None:
+    if not isinstance(node, dict) or any(not isinstance(node.get(k), str) or not node[k].strip() for k in need):
+        issues.append(f"{where}: needs a text in {', '.join(need)}")
+
+
+def validate_station(data) -> list[str]:  # noqa: ANN001
+    """Problems that make a station unusable or unfair (an empty list = valid). The rules are the ones the shipped stations are tested against."""
+    issues: list[str] = []
+    if not isinstance(data, dict):
+        return ["the station must be a JSON object"]
+    if data.get("kind") not in KINDS:
+        issues.append(f"kind must be one of {', '.join(KINDS)}")
+    if not isinstance(data.get("free"), bool):
+        issues.append("free must be true or false")
+    if not isinstance(data.get("minutes"), int) or not 1 <= data["minutes"] <= 60:
+        issues.append("minutes must be a whole number from 1 to 60")
+    _loc(data.get("title"), "title", issues)
+    _loc(data.get("intro"), "intro", issues)
+    steps = data.get("steps")
+    if not isinstance(steps, list) or not 3 <= len(steps) <= 30:
+        return issues + ["steps must be a list of 3 to 30 steps"]
+    for i, step in enumerate(steps, 1):
+        w = f"step {i}"
+        if not isinstance(step, dict):
+            issues.append(f"{w}: must be an object")
+            continue
+        _loc(step.get("prompt"), f"{w} prompt", issues)
+        _loc(step.get("other"), f"{w} other", issues)
+        if step.get("phase") is not None:
+            _loc(step["phase"], f"{w} phase", issues)
+        opts = step.get("options")
+        if not isinstance(opts, list) or not 3 <= len(opts) <= 4:
+            issues.append(f"{w}: 3 or 4 options are needed")
+            continue
+        scores = [o.get("score") if isinstance(o, dict) else None for o in opts]
+        if any(sc not in (0, 1, 2) for sc in scores) or scores.count(2) != 1 or 0 not in scores:
+            issues.append(f"{w}: exactly one option with score 2, none other than 0, 1 or 2, and at least one with score 0")
+        for k, o in enumerate(opts, 1):
+            if not isinstance(o, dict) or not isinstance(o.get("de"), str) or not o["de"].strip():
+                issues.append(f"{w} option {k}: the German sentence is missing")
+                continue
+            _loc(o.get("gloss"), f"{w} option {k} gloss", issues, need=("en", "ar"))
+            if o.get("score") in (0, 1):
+                _loc(o.get("why"), f"{w} option {k} why", issues, need=("en", "ar"))
+        if all(isinstance(o, dict) and isinstance(o.get("de"), str) for o in opts) and len({o["de"].strip() for o in opts}) != len(opts):
+            issues.append(f"{w}: two options are identical")
+    gl = data.get("glossary")
+    if not isinstance(gl, list) or not gl or any(not isinstance(g, dict) or not all(isinstance(g.get(k), str) and g[k].strip() for k in ("de", "ar", "en")) for g in gl):
+        issues.append("glossary: a list of words, each with de, ar and en")
+    return issues
 
 
 def option_token(attempt_id: str, step_index: int, option_index: int) -> str:
@@ -38,11 +131,11 @@ def _best_index(step: dict) -> int:
     return max(range(len(step["options"])), key=lambda i: step["options"][i]["score"])
 
 
-def listing(best: dict[str, float], unlocked: bool) -> list[dict]:
+def listing(db: Session, best: dict[str, float], unlocked: bool) -> list[dict]:
     return [
         {"id": s["id"], "kind": s["kind"], "title": s["title"], "minutes": s["minutes"], "steps": len(s["steps"]), "free": bool(s["free"]), "locked": not (s["free"] or unlocked),
-         "best_score": best.get(s["id"]), "review": REVIEW}
-        for s in STATIONS
+         "best_score": best.get(s["id"]), "review": s["review"]}
+        for s in all_stations(db)
     ]
 
 
@@ -56,7 +149,7 @@ def public_station(st: dict, attempt: FspAttempt) -> dict:
         if step.get("phase"):
             out["phase"] = step["phase"]
         steps.append(out)
-    return {"id": st["id"], "kind": st["kind"], "title": st["title"], "intro": st["intro"], "minutes": st["minutes"], "steps": steps, "glossary": st["glossary"], "review": REVIEW}
+    return {"id": st["id"], "kind": st["kind"], "title": st["title"], "intro": st["intro"], "minutes": st["minutes"], "steps": steps, "glossary": st["glossary"], "review": st["review"]}
 
 
 def answer(st: dict, attempt: FspAttempt, step_index: int, token: str) -> dict:
@@ -95,4 +188,4 @@ def result(st: dict, attempt: FspAttempt) -> dict:
         })
     frac = got / total if total else 0.0
     return {"score": round(frac, 3), "points": got, "total": total, "rating": next(r for t, r in RATINGS if frac >= t), "review": review, "glossary": st["glossary"],
-            "answered": len(attempt.answers), "steps": len(st["steps"]), "review_note": REVIEW}
+            "answered": len(attempt.answers), "steps": len(st["steps"]), "review_note": st["review"]}

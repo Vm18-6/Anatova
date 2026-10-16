@@ -19,8 +19,8 @@ from app.services import fsp as svc
 router = APIRouter(prefix="/fsp", tags=["fsp"])
 
 
-def _station_or_404(station_id: str) -> dict:
-    st = svc.station(station_id)
+def _station_or_404(db: Session, user: User, station_id: str) -> dict:
+    st = svc.get_station(db, station_id, include_unpublished=user.role == "admin")
     if not st:
         raise HTTPException(404, "Station not found")
     return st
@@ -30,18 +30,18 @@ def _attempt(db: Session, user: User, aid: str) -> tuple[FspAttempt, dict]:
     att = db.get(FspAttempt, aid)
     if not att or att.user_id != user.id:
         raise HTTPException(404, "Attempt not found")
-    return att, _station_or_404(att.station_id)
+    return att, _station_or_404(db, user, att.station_id)
 
 
 @router.get("/stations")
 def stations(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     rows = db.execute(select(FspAttempt.station_id, func.max(FspAttempt.score)).where(FspAttempt.user_id == user.id, FspAttempt.status == "completed").group_by(FspAttempt.station_id))
-    return {"items": svc.listing({sid: sc for sid, sc in rows if sc is not None}, ent.has_feature(db, user, "fsp"))}
+    return {"items": svc.listing(db, {sid: sc for sid, sc in rows if sc is not None}, ent.has_feature(db, user, "fsp"))}
 
 
 @router.post("/stations/{station_id}/start", status_code=201)
 def start(station_id: str, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
-    st = _station_or_404(station_id)
+    st = _station_or_404(db, user, station_id)
     if not st["free"]:
         ent.require_feature(db, user, "fsp")
     att = FspAttempt(user_id=user.id, station_id=station_id, answers={})

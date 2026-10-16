@@ -24,3 +24,11 @@ The ten questions of an ISO week are fixed when the first learner of the week op
 * New features in the plans: `challenge` (FREE), `notebook` (PRO), `fsp` (PREMIUM, first station free). Prices stay manual.
 * Tests: `tests/test_fsp.py`, `tests/test_challenge_and_notebook.py`, `frontend/e2e/growth-features.spec.ts`.
 * Cost: none of the three calls a model, so none uses the Groq budget.
+
+## Administrator: add or edit the German stations
+Admin console > **German stations** (`/admin`, tab "German stations"; API `/api/admin/fsp/...`):
+* **Edit** a script (JSON editor with a *Check* button that lists every problem: exactly one best sentence per step, 3-4 options, a reason and a gloss in English and Arabic for each weaker sentence, a glossary). **Hide / Publish** a station. **Copy** a station to start a new one (the id must be lower-case letters, digits and dashes). There is no delete: a hidden station is simply not shown, and attempts keep their station.
+* The three shipped stations are copied into the table `fsp_stations` the first time they are needed (no seed step); a change by an administrator is never overwritten by the shipped text.
+* **Review:** a station is a *draft* until an administrator saves it with "Save and mark as reviewed" and the name of the German-speaking reviewer; learners then see "Reviewed by a physician" on that station, and the draft notice disappears when every station is reviewed. **Any edit makes the station a draft again.**
+* Every save is written to the audit log (`admin.fsp_station_saved` / `admin.fsp_station_created`).
+* New table (migration `0013`, `fsp_stations`); on Render it runs at start-up. Tests: `tests/test_fsp_admin.py`.

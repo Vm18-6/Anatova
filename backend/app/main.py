@@ -12,7 +12,7 @@ from fastapi.staticfiles import StaticFiles
 from sqlalchemy import select
 from starlette.middleware.base import BaseHTTPMiddleware
 
-from app.api import admin, auth, billing, cases, challenge, chat, drugs, feedback, flashcards, fsp, lessons, mcq, notebook, ops, osce, profile, provenance, research, sources, studyplan
+from app.api import admin, admin_fsp, auth, billing, cases, challenge, chat, drugs, feedback, flashcards, fsp, lessons, mcq, notebook, ops, osce, profile, provenance, research, sources, studyplan
 from app.core.config import ROOT_DIR, settings
 from app.core.observability import BodySizeLimitMiddleware, RequestContextMiddleware, configure_logging
 from app.core.ratelimit import RateLimitMiddleware
@@ -185,7 +185,7 @@ def create_app() -> FastAPI:
         app.add_middleware(TrustedHostMiddleware, allowed_hosts=[h.strip() for h in settings.ALLOWED_HOSTS.split(",") if h.strip()])
     app.add_middleware(BodySizeLimitMiddleware)
     app.add_middleware(RequestContextMiddleware)  # outermost: every request gets an id, an access-log line and metrics
-    for r in (ops.router, auth.router, profile.router, chat.router, research.router, sources.router, provenance.router, billing.router, mcq.router, cases.router, osce.router, fsp.router, challenge.router, notebook.router, flashcards.router, studyplan.router, drugs.router, lessons.router, feedback.router, feedback.roadmap_router, admin.router):
+    for r in (ops.router, auth.router, profile.router, chat.router, research.router, sources.router, provenance.router, billing.router, mcq.router, cases.router, osce.router, fsp.router, challenge.router, notebook.router, flashcards.router, studyplan.router, drugs.router, lessons.router, feedback.router, feedback.roadmap_router, admin.router, admin_fsp.router):
         app.include_router(r, prefix=settings.API_PREFIX)
 
     @app.exception_handler(Exception)

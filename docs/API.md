@@ -42,6 +42,10 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | GET | `/admin/feedback` | admin | Admin Feedback |
 | DELETE | `/admin/feedback/{fid}` | admin | Delete Feedback |
 | PATCH | `/admin/feedback/{fid}` | admin | Update Feedback |
+| GET | `/admin/fsp/stations` | admin | List Stations |
+| GET | `/admin/fsp/stations/{station_id}` | admin | Read Station |
+| PUT | `/admin/fsp/stations/{station_id}` | admin | Save Station |
+| POST | `/admin/fsp/validate` | admin | Validate |
 | POST | `/admin/knowledge/reindex` | admin | Reindex |
 | GET | `/admin/osce` | admin | Admin Osce |
 | POST | `/admin/osce` | admin | Create Station |

@@ -770,3 +770,16 @@ class ChallengeEntry(Base):
     total: Mapped[int] = mapped_column(Integer, default=0)
     time_s: Mapped[int] = mapped_column(Integer, default=0)
     answers: Mapped[dict[str, str]] = mapped_column(JSONType, default=dict)
+
+
+class FspStation(Base, TimestampMixin):
+    """A German conversation station. The three shipped stations are copied here the first time they are needed (origin 'seed'); an administrator can edit them,
+    unpublish them and add others (origin 'admin') from the admin console. `data` holds the whole script (see app/seed/fsp.py for the shape)."""
+
+    __tablename__ = "fsp_stations"
+    id: Mapped[str] = mapped_column(String(60), primary_key=True)
+    data: Mapped[dict[str, Any]] = mapped_column(JSONType, default=dict)
+    published: Mapped[bool] = mapped_column(Boolean, default=True, server_default=true())
+    review: Mapped[dict[str, Any]] = mapped_column(JSONType, default=dict)  # {"status": "draft"|"reviewed", "by": "...", "on": "YYYY-MM-DD", "note": "..."}
+    origin: Mapped[str] = mapped_column(String(10), default="seed")  # seed | admin
+    sort_order: Mapped[int] = mapped_column(Integer, default=0)

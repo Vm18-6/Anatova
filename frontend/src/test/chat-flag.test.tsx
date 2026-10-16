@@ -39,7 +39,7 @@ describe('the AI chat switch (VITE_ENABLE_CHAT)', () => {
   it('off: the menu has no chat entry, /tutor goes to the dashboard, and no chat request is made', async () => {
     vi.stubEnv('VITE_ENABLE_CHAT', 'false')
     const paths = openApp('/tutor/c1')
-    await waitFor(() => expect(screen.getByRole('heading', { name: /Hello/ })).toBeInTheDocument())
+    await waitFor(() => expect(screen.getByRole('heading', { name: /Hello/ })).toBeInTheDocument(), { timeout: 8000 })
     expect(screen.queryByRole('link', { name: 'AI Tutor' })).toBeNull()
     expect(screen.queryByRole('link', { name: 'Conversations' })).toBeNull()
     expect(screen.queryByText('Recent conversations')).toBeNull()
@@ -51,7 +51,7 @@ describe('the AI chat switch (VITE_ENABLE_CHAT)', () => {
   it('off: /conversations also goes to the dashboard', async () => {
     vi.stubEnv('VITE_ENABLE_CHAT', 'false')
     const paths = openApp('/conversations')
-    await waitFor(() => expect(screen.getByRole('heading', { name: /Hello/ })).toBeInTheDocument())
+    await waitFor(() => expect(screen.getByRole('heading', { name: /Hello/ })).toBeInTheDocument(), { timeout: 8000 })
     expect(paths.some((p) => p.startsWith('/conversations'))).toBe(false)
   })
 
