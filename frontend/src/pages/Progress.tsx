@@ -6,9 +6,10 @@ import { Alert, Badge, Bar, Empty, Loading, Modal, PageHeader, masteryTone, pct,
 import type { Key } from '../i18n/dictionary'
 import { useAuth, useT, useTr } from '../state/app'
 import { MiniChart } from './Dashboard'
+import { chatEnabled } from '../features'
 
 interface Rec { kind: string; priority: number; title: string; reason: string; topic_id?: string; subject_id?: string; code?: string; params?: Record<string, string | number> }
-const RECO_LINK: Record<string, string> = { flashcards: '/flashcards', questions: '/mcq', study: '/tutor', mock: '/exams', study_plan: '/plan', cases: '/cases', osce: '/osce', minutes: '/plan', cards: '/flashcards' }
+const RECO_LINK: Record<string, string> = { flashcards: '/flashcards', questions: '/mcq', study: chatEnabled() ? '/tutor' : '/subjects', mock: '/exams', study_plan: '/plan', cases: '/cases', osce: '/osce', minutes: '/plan', cards: '/flashcards' }
 const GOAL_KINDS = ['questions', 'minutes', 'cards', 'cases', 'osce'] as const
 
 export default function Progress() {
@@ -64,7 +65,7 @@ export default function Progress() {
           {d.goals.length === 0 ? <p className="muted mt-s">{t('common.empty')}</p> : <div className="col mt" style={{ gap: '.7rem' }}>{d.goals.map((g) => <div key={g.id}><div className="row between small"><span>{t(`goal.${g.kind}` as Key)} / {t(`period.${g.period}` as Key)}</span><span>{g.current}/{g.target} {g.achieved && <Badge tone="ok">{t('common.done')}</Badge>} <button className="btn sm ghost" onClick={() => void delGoal(g.id)} aria-label={t('common.delete')}>x</button></span></div><Bar value={Math.min(1, g.current / g.target)} tone={g.achieved ? '' : 'warn'} /></div>)}</div>}
         </div>
         <div className="card"><h3>{t('progress.recs')}</h3>
-          {!recs.data?.items.length ? <p className="muted">{t('common.empty')}</p> : <div className="col" style={{ gap: '.6rem' }}>{recs.data.items.map((r, i) => <Link key={i} to={RECO_LINK[r.kind] ?? '/tutor'} className="source" style={{ color: 'inherit' }}><strong dir="auto">{recText(r).title}</strong><div className="tiny muted" dir="auto">{recText(r).reason}</div></Link>)}</div>}
+          {!recs.data?.items.length ? <p className="muted">{t('common.empty')}</p> : <div className="col" style={{ gap: '.6rem' }}>{recs.data.items.map((r, i) => <Link key={i} to={RECO_LINK[r.kind] ?? (chatEnabled() ? '/tutor' : '/subjects')} className="source" style={{ color: 'inherit' }}><strong dir="auto">{recText(r).title}</strong><div className="tiny muted" dir="auto">{recText(r).reason}</div></Link>)}</div>}
         </div>
       </div>
       {goalOpen && (

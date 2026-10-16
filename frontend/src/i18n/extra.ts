@@ -338,6 +338,9 @@ const T = {
   'osce.review': ['Your choices', 'اختياراتك', 'Ваш выбор', 'Ihre Auswahl'],
   'osce.penalty': ['Marks lost for poor choices: {p}', 'الدرجات المخصومة بسبب الاختيارات الضعيفة: {p}', 'Баллы, снятые за неудачный выбор: {p}', 'Punktabzug für schlechte Auswahl: {p}'],
   'osce.poorPicks': ['Options that did not help', 'خيارات لم تفد', 'Варианты, которые не помогли', 'Optionen, die nicht geholfen haben'],
+  // the landing page while the AI chat is switched off (src/features.ts)
+  'landing.heroNoChat': ['Medical exam preparation built on evidence', 'التحضير للامتحانات الطبية المبني على الأدلة', 'Подготовка к медицинским экзаменам на основе доказательств', 'Medizinische Prüfungsvorbereitung auf Basis von Evidenz'],
+  'landing.subNoChat': ['ANATOVA trains you with MCQs, exams, clinical cases, OSCE and spaced repetition, and ranks medical sources by authority and evidence level.', 'تتدرّب في أناتوفا على أسئلة الاختيار المتعدد والامتحانات والحالات السريرية والأوسكي والمراجعة المتباعدة، مع ترتيب المصادر الطبية حسب سلطتها ومستوى الدليل.', 'В ANATOVA вы тренируетесь на тестах, экзаменах, клинических случаях, ОСКЭ и интервальном повторении; медицинские источники ранжируются по авторитетности и уровню доказательств.', 'ANATOVA trainiert Sie mit MCQs, Prüfungen, klinischen Fällen, OSCE und verteiltem Wiederholen und ordnet medizinische Quellen nach Autorität und Evidenzgrad.'],
   'osce.coach': ['Practice mode: show my mistakes as I go', 'وضع التدريب: أظهر لي أخطائي فور حدوثها', 'Режим тренировки: показывать ошибки сразу', 'Übungsmodus: Fehler sofort anzeigen'],
   'osce.mistake': ['Not a good choice:', 'اختيار غير جيد:', 'Неудачный выбор:', 'Keine gute Wahl:'],
   'osce.chosenCount': ['{n} chosen', 'تم اختيار {n}', 'Выбрано: {n}', '{n} gewählt'],

@@ -188,6 +188,7 @@ test.describe('learning modules', () => {
 
 test.describe('AI tutor with real retrieval', () => {
   test('streams a cited answer and never leaks provider secrets', async ({ page }) => {
+    test.skip(process.env.E2E_CHAT !== 'on', 'the AI chat is hidden unless the web app was built with VITE_ENABLE_CHAT=true: run with E2E_CHAT=on against such a build')
     await loginAs(page, 'premium', '/tutor')
     await page.getByPlaceholder('Ask a medical question...').fill('What is the first-line treatment for anaphylaxis?')
     await page.keyboard.press('Enter')
@@ -202,6 +203,7 @@ test.describe('AI tutor with real retrieval', () => {
   })
 
   test('Arabic question gets an Arabic answer', async ({ page }) => {
+    test.skip(process.env.E2E_CHAT !== 'on', 'the AI chat is hidden unless the web app was built with VITE_ENABLE_CHAT=true: run with E2E_CHAT=on against such a build')
     await loginAs(page, 'premium', '/tutor')
     await page.getByPlaceholder('Ask a medical question...').fill('ما هي أعراض السكري من النوع الأول؟')
     await page.keyboard.press('Enter')

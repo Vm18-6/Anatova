@@ -13,6 +13,7 @@ import Tutor from './pages/Tutor'
 import VerifyEmail, { VerifyPending } from './pages/VerifyEmail'
 import Legal from './pages/Legal'
 import { SlowNotice } from './components/SlowNotice'
+import { chatEnabled } from './features'
 
 const SearchPage = lazy(() => import('./pages/SearchResearch').then((m) => ({ default: m.SearchPage })))
 const ResearchPage = lazy(() => import('./pages/SearchResearch').then((m) => ({ default: m.ResearchPage })))
@@ -67,11 +68,11 @@ export default function App() {
         <Route path="/welcome" element={<Protected><Welcome /></Protected>} />
         <Route element={<Protected><Layout /></Protected>}>
           <Route path="/dashboard" element={<Dashboard />} />
-          <Route path="/tutor" element={<Tutor />} />
-          <Route path="/tutor/:id" element={<Tutor />} />
+          <Route path="/tutor" element={chatEnabled() ? <Tutor /> : <Navigate to="/dashboard" replace />} />
+          <Route path="/tutor/:id" element={chatEnabled() ? <Tutor /> : <Navigate to="/dashboard" replace />} />
           <Route path="/search" element={G('search', 'PRO', 'nav.search', <SearchPage />)} />
           <Route path="/research" element={G('research', 'PRO', 'nav.research', <ResearchPage />)} />
-          <Route path="/conversations" element={<Conversations />} />
+          <Route path="/conversations" element={chatEnabled() ? <Conversations /> : <Navigate to="/dashboard" replace />} />
           <Route path="/subjects" element={<Subjects />} />
           <Route path="/mcq" element={G('question_bank', 'PRO', 'nav.mcq', <Mcq />)} />
           <Route path="/mcq/session/:id" element={G('question_bank', 'PRO', 'nav.mcq', <McqSession />)} />

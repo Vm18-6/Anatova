@@ -69,7 +69,7 @@ Paid plans are **manual**: a student clicks Subscribe, contacts the admin on Tel
 ## Testing
 
 ```powershell
-.\scripts\test.ps1              # backend hermetic (no network; 1153 tests) + frontend unit tests (141) + type-check/build
+.\scripts\test.ps1              # backend hermetic (no network; 1153 tests) + frontend unit tests (145) + type-check/build
 .\scripts\test.ps1 -Live        # + real-API tests (provider keys in .env; PubMed, Europe PMC)
 .\scripts\test.ps1 -E2E         # + Playwright browser tests against the running stack (29 tests)
 .\scripts\test.ps1 -Eval        # + AI evaluation harness (writes backend\eval\reports)

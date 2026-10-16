@@ -4,6 +4,7 @@ import { LegalLinks } from '../components/LegalLinks'
 import { Icon, LangSwitch, ThemeSwitch, type IconName } from '../components/ui'
 import { useAuth, useT } from '../state/app'
 import type { Key } from '../i18n/dictionary'
+import { chatEnabled } from '../features'
 
 const FEATURES: { icon: IconName; t: Key; d: Key }[] = [
   { icon: 'link', t: 'landing.f1', d: 'landing.f1d' }, { icon: 'search', t: 'landing.f2', d: 'landing.f2d' }, { icon: 'clipboard', t: 'landing.f3', d: 'landing.f3d' },
@@ -22,8 +23,8 @@ export default function Landing() {
         {user ? <Link className="btn primary" to="/dashboard">{t('landing.open')}</Link> : <><Link className="btn" to="/login">{t('auth.login')}</Link><Link className="btn primary" to="/register">{t('auth.register')}</Link></>}
       </nav>
       <header className="hero">
-        <h1>{t('landing.hero')}</h1>
-        <p>{t('landing.sub')}</p>
+        <h1>{t(chatEnabled() ? 'landing.hero' : 'landing.heroNoChat')}</h1>
+        <p>{t(chatEnabled() ? 'landing.sub' : 'landing.subNoChat')}</p>
         {!user && <div style={{ maxWidth: 560, margin: '1rem auto 0' }}><BetaBanner /></div>}
         <div className="row" style={{ justifyContent: 'center', marginTop: '1.5rem' }}>
           <Link className="btn primary" style={{ padding: '.8rem 1.6rem', fontSize: '1.05rem' }} to={user ? '/dashboard' : '/register'}>{user ? t('landing.open') : t('landing.cta')}</Link>
@@ -31,7 +32,7 @@ export default function Landing() {
       </header>
       <div className="landing">
         <div className="grid g3">
-          {FEATURES.map((f) => (
+          {FEATURES.filter((f) => chatEnabled() || f.t !== 'landing.f1').map((f) => (  // f1 = "Cited answers" (the chat)
             <div className="card" key={f.t}>
               <div className="logo" style={{ marginBottom: '.75rem' }}><Icon name={f.icon} size={20} /></div>
               <h3>{t(f.t)}</h3><p className="muted small" style={{ margin: 0 }}>{t(f.d)}</p>

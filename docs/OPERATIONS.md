@@ -70,3 +70,10 @@ All settings are environment variables (or `.env` at the repository root). `.env
 | Search takes minutes locally | CPU embeddings (`bge-m3` via Ollama) for new records; use a hosted `EMBEDDING_PROVIDER` |
 | Europe PMC 503 | transient upstream error; retried automatically, results fall back to PubMed + local knowledge |
 | Arabic/Cyrillic text garbled in source files after scripted edits | edit with UTF-8-aware tools; avoid PowerShell 5.1 `Get-Content`/`Set-Content` round-trips |
+
+## The AI chat switch (`VITE_ENABLE_CHAT`)
+
+The AI chat (the "AI Tutor" page, the conversation history and every shortcut to them) is shown only when the **web app was built** with `VITE_ENABLE_CHAT=true`; any other value, or none, hides it. It is a build-time switch of the front end (`frontend/src/features.ts`): nothing of the chat was removed, and the backend (`/api/chat`, `/api/conversations`, the prompts, the saved conversations) is untouched and keeps answering.
+With the switch off: the menu entries, the dashboard shortcut, "Recent conversations", the chat row in the daily usage, "Ask the tutor" on the subjects page, the chat lines in the plan comparison and the chat sentences of the landing page are not shown; `/tutor`, `/tutor/:id` and `/conversations` redirect to the dashboard; the page that calls the chat API is never mounted, so the browser sends no chat request.
+**Render:** the service builds the Docker image, which reads the variable at build time. Add `VITE_ENABLE_CHAT` = `true` in the service's Environment, then **Manual Deploy > Clear build cache & deploy** (a plain restart is not enough: the value is baked into the build). Remove the variable (or set anything else) and redeploy to hide the chat again. Locally: `VITE_ENABLE_CHAT=true npm run dev` or `... npm run build`. Browser tests: `E2E_CHAT=on` against a build made with the switch on.
+Not hidden on purpose (they are not the chat): medical search and research, the clinical-case helper (`/case-attempts/{id}/tutor`), the OSCE patient, and the privacy texts that name conversations as stored data.

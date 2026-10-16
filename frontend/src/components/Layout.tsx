@@ -6,6 +6,7 @@ import { Avatar } from './Avatar'
 import { LegalLinks } from './LegalLinks'
 import { VerifyBanner } from './VerifyBanner'
 import { Icon, LangSwitch, ThemeSwitch, type IconName } from './ui'
+import { chatEnabled } from '../features'
 
 interface Item { to: string; key: Key; icon: IconName; feature?: string }
 const GROUPS: { label: Key; items: Item[] }[] = [
@@ -28,7 +29,8 @@ export default function Layout() {
   const loc = useLocation()
   const close = () => setOpen(false)
   useEffect(() => { if (loc.pathname !== '/feedback') { try { sessionStorage.setItem('anatova-last-page', loc.pathname) } catch { /* private window: the report simply has no page */ } } }, [loc.pathname])
-  const groups = user?.role === 'admin' ? [...GROUPS, { label: 'nav.admin' as Key, items: [{ to: '/admin', key: 'nav.admin' as Key, icon: 'shield' as IconName }] }] : GROUPS
+  const base = chatEnabled() ? GROUPS : GROUPS.map((g) => ({ ...g, items: g.items.filter((i) => i.to !== '/tutor' && i.to !== '/conversations') }))  // the chat is switched off (src/features.ts)
+  const groups = user?.role === 'admin' ? [...base, { label: 'nav.admin' as Key, items: [{ to: '/admin', key: 'nav.admin' as Key, icon: 'shield' as IconName }] }] : base
   return (
     <div className="app">
       <aside className={`sidebar ${open ? 'open' : ''}`} aria-label={t('a11y.mainNav')}>

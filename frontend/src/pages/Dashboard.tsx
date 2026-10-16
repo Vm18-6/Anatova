@@ -4,6 +4,7 @@ import type { Dashboard as Dash, Entitlements } from '../api/types'
 import { Alert, Badge, Bar, Icon, Loading, PageHeader, pct, useAsync, type IconName } from '../components/ui'
 import { useAuth, useFmtDate, useT } from '../state/app'
 import type { Key } from '../i18n/dictionary'
+import { chatEnabled } from '../features'
 
 interface Summary { entitlements: Entitlements; recent_conversations: { id: string; title: string; updated_at: string }[]; analytics?: Dash }
 
@@ -43,7 +44,7 @@ export default function Dashboard() {
     <>
       <PageHeader title={t('dash.greeting', { name })} sub={a?.exam.days_left != null ? t('dash.examIn', { days: a.exam.days_left, exam: a.exam.name || '' }) : t('app.tagline')} />
       <div className="grid g3 mb">
-        {ACTIONS.map((x) => (
+        {ACTIONS.filter((x) => chatEnabled() || x.to !== '/tutor').map((x) => (
           <Link key={x.to} to={x.to} className="card tight row" style={{ color: 'inherit' }}>
             <span className="logo"><Icon name={x.icon} /></span><strong className="grow">{t(x.k)}</strong>
             {x.feature && !has(x.feature) && <Icon name="lock" size={16} />}
@@ -61,11 +62,13 @@ export default function Dashboard() {
       <div className="grid g2">
         {a && <div className="card"><h3>{t('progress.timeline')}</h3><MiniChart data={a.timeline} />{a.today.tasks.length > 0 && <><h3 className="mt">{t('dash.todayPlan')}</h3><ul style={{ paddingInlineStart: '1.1rem', margin: 0 }}>{a.today.tasks.map((x) => <li key={x.id} style={{ textDecoration: x.done ? 'line-through' : 'none' }}>{x.title} <span className="muted small">({x.minutes} {t('common.minutes')})</span></li>)}</ul></>}</div>}
         <div className="card">
-          <h3>{t('dash.recent')}</h3>
-          {data.recent_conversations.length === 0 ? <p className="muted">{t('common.empty')}</p> : <div className="col" style={{ gap: '.4rem' }}>{data.recent_conversations.map((c) => <Link key={c.id} to={`/tutor/${c.id}`} className="nav-link" dir="auto"><Icon name="chat" /> <span className="grow">{c.title}</span></Link>)}</div>}
+          {chatEnabled() && <>
+            <h3>{t('dash.recent')}</h3>
+            {data.recent_conversations.length === 0 ? <p className="muted">{t('common.empty')}</p> : <div className="col" style={{ gap: '.4rem' }}>{data.recent_conversations.map((c) => <Link key={c.id} to={`/tutor/${c.id}`} className="nav-link" dir="auto"><Icon name="chat" /> <span className="grow">{c.title}</span></Link>)}</div>}
+          </>}
           <h3 className="mt">{t('dash.usage')}</h3>
           <div className="col" style={{ gap: '.6rem' }}>
-            {Object.entries(data.entitlements.quotas).map(([k, q]) => (
+            {Object.entries(data.entitlements.quotas).filter(([k]) => chatEnabled() || k !== 'chat').map(([k, q]) => (
               <div key={k}><div className="row between small"><span>{t(`quota.${k}` as Key)}</span><Badge>{q.used}/{q.limit ?? '∞'}</Badge></div>{q.limit ? <Bar value={q.used / q.limit} tone={q.used / q.limit > 0.85 ? 'bad' : ''} /> : null}</div>
             ))}
           </div>

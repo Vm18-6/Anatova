@@ -3,6 +3,7 @@ import { api } from '../api/client'
 import type { Subject } from '../api/types'
 import { Alert, Badge, Icon, Loading, PageHeader, useAsync } from '../components/ui'
 import { useAuth, useT, useTr, useUi } from '../state/app'
+import { chatEnabled } from '../features'
 
 export default function Subjects() {
   const t = useT()
@@ -25,7 +26,7 @@ export default function Subjects() {
               </span>
             ))}</div>
             <div className="row mt">
-              <Link className="btn sm" to={`/tutor?ask=${encodeURIComponent(s.name)}`}><Icon name="chat" size={14} /> {t('subjects.ask')}</Link>
+              {chatEnabled() && <Link className="btn sm" to={`/tutor?ask=${encodeURIComponent(s.name)}`}><Icon name="chat" size={14} /> {t('subjects.ask')}</Link>}
               {has('question_bank') && <Link className="btn sm primary" to={`/mcq?subject=${s.id}`}><Icon name="check" size={14} /> {t('subjects.practice')}</Link>}
             </div>
           </div>

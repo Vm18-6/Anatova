@@ -4,6 +4,7 @@ import type { Entitlements, Plan } from '../api/types'
 import { Alert, Badge, Bar, Icon, Loading, Modal, PageHeader, useAsync } from '../components/ui'
 import type { Key } from '../i18n/dictionary'
 import { useAuth, useFmtDate, useT } from '../state/app'
+import { chatEnabled } from '../features'
 
 interface PlanInfo { plan: Plan; price: string; tagline: string; highlights: string[]; features: { key: string; label: string }[] }
 // Billing is manual only: the user requests a plan, pays the admin outside ANATOVA and an admin activates it for N days.
@@ -105,7 +106,7 @@ export default function Subscription() {
               {p.price && <div><span className="price">{p.price}</span> <span className="muted">{t('sub.perMonth')}</span></div>}
               {!p.price && p.plan !== 'FREE' && <div className="small muted">{t('sub.priceAsk')}</div>}
               <p className="muted small">{t(`plan.${p.plan}.tagline` as Key)}</p>
-              <ul className="small">{HIGHLIGHTS[p.plan].map((h) => <li key={h}>{t(h)}</li>)}</ul>
+              <ul className="small">{HIGHLIGHTS[p.plan].filter((h) => chatEnabled() || (h !== 'feature.chat' && h !== 'feature.chat_history')).map((h) => <li key={h}>{t(h)}</li>)}</ul>
               <div style={{ marginTop: 'auto' }}>
                 {isCurrent ? <button className="btn" disabled>{t('sub.current')}</button>
                   : p.plan === 'FREE' ? null
@@ -121,10 +122,10 @@ export default function Subscription() {
 
       <div className="grid g2" style={{ alignItems: 'start' }}>
         <div className="card"><h3>{t('sub.usage')}</h3>
-          <div className="col" style={{ gap: '.7rem' }}>{Object.entries(data.current.quotas).map(([k, q]) => <div key={k}><div className="row between small"><span>{t(`quota.${k}` as Key)}</span><Badge>{q.used}/{q.limit ?? '∞'}</Badge></div>{q.limit ? <Bar value={q.used / q.limit} tone={q.used / q.limit > 0.85 ? 'bad' : ''} /> : null}</div>)}</div>
+          <div className="col" style={{ gap: '.7rem' }}>{Object.entries(data.current.quotas).filter(([k]) => chatEnabled() || k !== 'chat').map(([k, q]) => <div key={k}><div className="row between small"><span>{t(`quota.${k}` as Key)}</span><Badge>{q.used}/{q.limit ?? '∞'}</Badge></div>{q.limit ? <Bar value={q.used / q.limit} tone={q.used / q.limit > 0.85 ? 'bad' : ''} /> : null}</div>)}</div>
         </div>
         <div className="card"><h3>{t('nav.subscription')}</h3>
-          <ul className="checklist small">{data.plans.find((p) => p.plan === 'PREMIUM')?.features.map((f) => { const on = data.current.features.includes(f.key); return <li key={f.key}><span style={{ color: on ? 'var(--ok)' : 'var(--muted)' }}><Icon name={on ? 'check' : 'lock'} size={15} /></span>{t(`feature.${f.key}` as Key)}</li> })}</ul>
+          <ul className="checklist small">{data.plans.find((p) => p.plan === 'PREMIUM')?.features.filter((f) => chatEnabled() || (f.key !== 'chat' && f.key !== 'chat_history')).map((f) => { const on = data.current.features.includes(f.key); return <li key={f.key}><span style={{ color: on ? 'var(--ok)' : 'var(--muted)' }}><Icon name={on ? 'check' : 'lock'} size={15} /></span>{t(`feature.${f.key}` as Key)}</li> })}</ul>
           {data.planned_features.length > 0 && <><h4 className="mt">{t('sub.planned')}</h4><div className="row">{data.planned_features.map((f) => <Badge key={f}>{t(`feature.${f}` as Key)}</Badge>)}</div></>}
         </div>
       </div>

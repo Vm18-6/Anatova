@@ -15,6 +15,9 @@ RUN npm ci --no-audit --no-fund
 COPY frontend/ ./
 ARG VITE_API_BASE_URL=""
 ENV VITE_API_BASE_URL=${VITE_API_BASE_URL}
+# the AI chat is hidden unless this is exactly "true" (frontend/src/features.ts); on Render set it as an environment variable and redeploy
+ARG VITE_ENABLE_CHAT=""
+ENV VITE_ENABLE_CHAT=${VITE_ENABLE_CHAT}
 RUN npm run build
 
 # ---------------------------------------------------------------- stage 2: Python dependencies in an isolated venv
