@@ -580,9 +580,8 @@ ENTITLED = [
 
 
 def test_feature_gates_are_enforced_by_the_server_for_every_paid_route(client, student, pro):
-    premium_only = [("GET", "/api/cases"), ("GET", "/api/osce/stations"), ("GET", "/api/flashcards"), ("GET", "/api/study-plan"), ("GET", "/api/progress/dashboard"),
-                    ("GET", "/api/progress/recommendations"), ("POST", "/api/mcq/generate")]
-    pro_only = [("GET", "/api/questions"), ("GET", "/api/drugs"), ("GET", "/api/sources")]
+    premium_only = [("GET", "/api/cases"), ("GET", "/api/osce/stations"), ("GET", "/api/progress/recommendations"), ("POST", "/api/mcq/generate")]
+    pro_only = [("GET", "/api/questions"), ("GET", "/api/drugs"), ("GET", "/api/sources"), ("GET", "/api/flashcards"), ("GET", "/api/study-plan"), ("GET", "/api/progress/dashboard"), ("GET", "/api/notebook")]
     for m, p in premium_only:
         for u, name in ((student, "FREE"), (pro, "PRO")):
             r = client.request(m, p, json={} if m == "POST" else None, headers=u["headers"])

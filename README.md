@@ -56,11 +56,14 @@ Check what is live: sign in as admin -> **Admin -> AI health** (providers, reach
 
 ## Plans and access
 
-| | FREE | PRO | PREMIUM |
+| | FREE "Start" | PRO "Study" | PREMIUM "Clinical" |
 |---|---|---|---|
-| AI tutor chat | 10 / day | 60 / day | 150 / day |
-| Medical search, research, sources, question banks, exams, live PubMed/Europe PMC | - | yes (research 10/day) | yes (30/day) |
-| Adaptive & AI-generated MCQs, clinical cases, OSCE + AI patient, flashcards, study plan, progress, voice, personalization | - | - | yes (20 AI generations/day) |
+| Weekly challenge, study groups, case of the day with a streak, first free station of each doctor conversation | yes | yes | yes |
+| Question banks, exams, adaptive and review practice, mistake notebook (with flashcards from mistakes), flashcards, study plan, progress, medical search, research (10/day), sources, live PubMed/Europe PMC | - | yes | yes (research 30/day) |
+| Clinical cases, OSCE + AI patient, all doctor conversations (German, Russian), AI-generated questions (20/day), strongest AI model, voice, personalization | - | - | yes |
+| AI tutor chat (currently hidden, `VITE_ENABLE_CHAT`) | 10 / day | 60 / day | 150 / day |
+
+The idea of the three plans: FREE brings a student back every day and brings the next student (challenge, groups, daily case); PRO is everything to pass the written exams; PREMIUM turns knowledge into practice (cases, OSCE, doctor-language conversations). The mapping is `FEATURE_MIN_PLAN` in `services/entitlements.py`.
 
 Enforcement is server-side (entitlements + daily quotas); the UI merely mirrors it. Administrators can grant per-user entitlements and plans. The quotas are deliberately modest (`services/entitlements.QUOTAS`), and `GLOBAL_DAILY_LLM_CALLS` caps the AI calls of the whole platform per UTC day: past it, answers fall back to an extractive summary of the sources.
 
@@ -69,7 +72,7 @@ Paid plans are **manual**: a student clicks Subscribe, contacts the admin on Tel
 ## Testing
 
 ```powershell
-.\scripts\test.ps1              # backend hermetic (no network; 1212 tests) + frontend unit tests (145) + type-check/build
+.\scripts\test.ps1              # backend hermetic (no network; 1231 tests) + frontend unit tests (145) + type-check/build
 .\scripts\test.ps1 -Live        # + real-API tests (provider keys in .env; PubMed, Europe PMC)
 .\scripts\test.ps1 -E2E         # + Playwright browser tests against the running stack (38 tests)
 .\scripts\test.ps1 -Eval        # + AI evaluation harness (writes backend\eval\reports)

@@ -24,6 +24,20 @@ RATINGS = ((0.85, "strong"), (0.65, "good"), (0.0, "needs_practice"))
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{2,58}[a-z0-9]$")
 KINDS = ("anamnese", "arzt-arzt", "aufklaerung", "other")
 LANGS = ("de", "en", "ar")
+TARGET_LANGS = ("de", "ru")  # the language a station teaches; its texts are stored under that code ("de" or "ru"), shown to the web app under "de"
+
+
+def target_lang(data: dict) -> str:
+    return data.get("lang") if data.get("lang") in TARGET_LANGS else "de"
+
+
+def _view(node, code: str):  # noqa: ANN001, ANN202
+    """A station's texts under the key of its own language (`ru`) are handed to the rest of the code and to the web app under `de`: one code path for every language."""
+    if isinstance(node, dict):
+        return {("de" if k == code else k): _view(v, code) for k, v in node.items()}
+    if isinstance(node, list):
+        return [_view(v, code) for v in node]
+    return node
 
 
 # ------------------------------------------------------------------------------------------------------------------------------ storage
@@ -44,7 +58,9 @@ def ensure_seeded(db: Session) -> None:
 
 def as_station(row: FspStation) -> dict:
     """The station as the rest of this module uses it: the script plus its id, publication state and review state."""
-    return {**row.data, "id": row.id, "published": row.published, "review": row.review or dict(REVIEW, status="draft"), "origin": row.origin}
+    code = target_lang(row.data)
+    data = row.data if code == "de" else _view(row.data, code)
+    return {**data, "lang": code, "id": row.id, "published": row.published, "review": row.review or dict(REVIEW, status="draft"), "origin": row.origin}
 
 
 def get_station(db: Session, station_id: str, *, include_unpublished: bool = False) -> dict | None:
@@ -74,14 +90,18 @@ def validate_station(data) -> list[str]:  # noqa: ANN001
     issues: list[str] = []
     if not isinstance(data, dict):
         return ["the station must be a JSON object"]
+    if data.get("lang", "de") not in TARGET_LANGS:
+        issues.append("lang must be de or ru")
+    tk = target_lang(data)
+    langs = (tk, "en", "ar")
     if data.get("kind") not in KINDS:
         issues.append(f"kind must be one of {', '.join(KINDS)}")
     if not isinstance(data.get("free"), bool):
         issues.append("free must be true or false")
     if not isinstance(data.get("minutes"), int) or not 1 <= data["minutes"] <= 60:
         issues.append("minutes must be a whole number from 1 to 60")
-    _loc(data.get("title"), "title", issues)
-    _loc(data.get("intro"), "intro", issues)
+    _loc(data.get("title"), "title", issues, need=langs)
+    _loc(data.get("intro"), "intro", issues, need=langs)
     steps = data.get("steps")
     if not isinstance(steps, list) or not 3 <= len(steps) <= 30:
         return issues + ["steps must be a list of 3 to 30 steps"]
@@ -90,10 +110,10 @@ def validate_station(data) -> list[str]:  # noqa: ANN001
         if not isinstance(step, dict):
             issues.append(f"{w}: must be an object")
             continue
-        _loc(step.get("prompt"), f"{w} prompt", issues)
-        _loc(step.get("other"), f"{w} other", issues)
+        _loc(step.get("prompt"), f"{w} prompt", issues, need=langs)
+        _loc(step.get("other"), f"{w} other", issues, need=langs)
         if step.get("phase") is not None:
-            _loc(step["phase"], f"{w} phase", issues)
+            _loc(step["phase"], f"{w} phase", issues, need=langs)
         opts = step.get("options")
         if not isinstance(opts, list) or not 3 <= len(opts) <= 4:
             issues.append(f"{w}: 3 or 4 options are needed")
@@ -102,16 +122,16 @@ def validate_station(data) -> list[str]:  # noqa: ANN001
         if any(sc not in (0, 1, 2) for sc in scores) or scores.count(2) != 1 or 0 not in scores:
             issues.append(f"{w}: exactly one option with score 2, none other than 0, 1 or 2, and at least one with score 0")
         for k, o in enumerate(opts, 1):
-            if not isinstance(o, dict) or not isinstance(o.get("de"), str) or not o["de"].strip():
-                issues.append(f"{w} option {k}: the German sentence is missing")
+            if not isinstance(o, dict) or not isinstance(o.get(tk), str) or not o[tk].strip():
+                issues.append(f"{w} option {k}: the sentence in {tk} is missing")
                 continue
             _loc(o.get("gloss"), f"{w} option {k} gloss", issues, need=("en", "ar"))
             if o.get("score") in (0, 1):
                 _loc(o.get("why"), f"{w} option {k} why", issues, need=("en", "ar"))
-        if all(isinstance(o, dict) and isinstance(o.get("de"), str) for o in opts) and len({o["de"].strip() for o in opts}) != len(opts):
+        if all(isinstance(o, dict) and isinstance(o.get(tk), str) for o in opts) and len({o[tk].strip() for o in opts}) != len(opts):
             issues.append(f"{w}: two options are identical")
     gl = data.get("glossary")
-    if not isinstance(gl, list) or not gl or any(not isinstance(g, dict) or not all(isinstance(g.get(k), str) and g[k].strip() for k in ("de", "ar", "en")) for g in gl):
+    if not isinstance(gl, list) or not gl or any(not isinstance(g, dict) or not all(isinstance(g.get(k), str) and g[k].strip() for k in (tk, "ar", "en")) for g in gl):
         issues.append("glossary: a list of words, each with de, ar and en")
     return issues
 
@@ -133,7 +153,7 @@ def _best_index(step: dict) -> int:
 
 def listing(db: Session, best: dict[str, float], unlocked: bool) -> list[dict]:
     return [
-        {"id": s["id"], "kind": s["kind"], "title": s["title"], "minutes": s["minutes"], "steps": len(s["steps"]), "free": bool(s["free"]), "locked": not (s["free"] or unlocked),
+        {"id": s["id"], "kind": s["kind"], "title": s["title"], "minutes": s["minutes"], "steps": len(s["steps"]), "free": bool(s["free"]), "lang": s["lang"], "locked": not (s["free"] or unlocked),
          "best_score": best.get(s["id"]), "review": s["review"]}
         for s in all_stations(db)
     ]
@@ -149,7 +169,7 @@ def public_station(st: dict, attempt: FspAttempt) -> dict:
         if step.get("phase"):
             out["phase"] = step["phase"]
         steps.append(out)
-    return {"id": st["id"], "kind": st["kind"], "title": st["title"], "intro": st["intro"], "minutes": st["minutes"], "steps": steps, "glossary": st["glossary"], "review": st["review"]}
+    return {"id": st["id"], "kind": st["kind"], "lang": st["lang"], "title": st["title"], "intro": st["intro"], "minutes": st["minutes"], "steps": steps, "glossary": st["glossary"], "review": st["review"]}
 
 
 def answer(st: dict, attempt: FspAttempt, step_index: int, token: str) -> dict:

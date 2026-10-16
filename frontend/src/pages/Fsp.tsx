@@ -5,10 +5,10 @@ import { Alert, Badge, Icon, Loading, PageHeader, pct, useAsync } from '../compo
 import { useAuth, useT, useUi } from '../state/app'
 
 interface Loc { de: string; en: string; ar: string }
-interface StationItem { id: string; kind: string; title: Loc; minutes: number; steps: number; free: boolean; locked: boolean; best_score: number | null; review?: { status?: string; by?: string } }
+interface StationItem { id: string; lang?: string; kind: string; title: Loc; minutes: number; steps: number; free: boolean; locked: boolean; best_score: number | null; review?: { status?: string; by?: string } }
 interface Option { id: string; de: string; gloss: { en: string; ar: string } }
 interface Step { index: number; phase?: Loc; prompt: Loc; other: Loc; options: Option[] }
-interface Station { id: string; title: Loc; intro: Loc; steps: Step[]; glossary: { de: string; ar: string; en: string }[] }
+interface Station { id: string; lang?: string; title: Loc; intro: Loc; steps: Step[]; glossary: { de: string; ar: string; en: string }[] }
 interface Feedback { step: number; option: string; score: number; why: { en: string; ar: string }; best_option: string; best_de: string; best_gloss: { en: string; ar: string } }
 interface ReviewRow { step: number; prompt: Loc; other: Loc; chosen: { de: string; gloss: { en: string; ar: string }; score: number; why: { en: string; ar: string } } | null; best: { de: string; gloss: { en: string; ar: string } } }
 interface Results { score: number; points: number; total: number; rating: 'strong' | 'good' | 'needs_practice'; review: ReviewRow[]; glossary: Station['glossary'] }
@@ -60,15 +60,15 @@ function Run({ first, onExit }: { first: { attempt_id: string; station: Station 
         <div className="card mt"><h3>{t('fsp.review')}</h3>
           <div className="col" style={{ gap: '1rem' }}>{res.review.map((r) => (
             <div key={r.step}>
-              <div className="small muted" lang="de" dir="ltr">{t('fsp.other')}: {r.other.de}</div>
-              {r.chosen ? <div className="row" style={{ alignItems: 'flex-start', flexWrap: 'nowrap' }}><Badge tone={TONE[r.chosen.score as 0 | 1 | 2]}>{r.chosen.score}/2</Badge><div><div lang="de" dir="ltr">{r.chosen.de}</div><div className="small muted" dir="auto">{r.chosen.gloss[g]}</div>{r.chosen.score < 2 && <div className="small" dir="auto" style={{ color: 'var(--bad)' }}>{r.chosen.why[g]}</div>}</div></div>
+              <div className="small muted" lang={st.lang ?? 'de'} dir="ltr">{t('fsp.other')}: {r.other.de}</div>
+              {r.chosen ? <div className="row" style={{ alignItems: 'flex-start', flexWrap: 'nowrap' }}><Badge tone={TONE[r.chosen.score as 0 | 1 | 2]}>{r.chosen.score}/2</Badge><div><div lang={st.lang ?? 'de'} dir="ltr">{r.chosen.de}</div><div className="small muted" dir="auto">{r.chosen.gloss[g]}</div>{r.chosen.score < 2 && <div className="small" dir="auto" style={{ color: 'var(--bad)' }}>{r.chosen.why[g]}</div>}</div></div>
                 : <Badge>{t('fsp.notAnswered')}</Badge>}
-              {(!r.chosen || r.chosen.score < 2) && <div className="small mt-s" style={{ color: 'var(--ok)' }}><Icon name="check" size={13} /> <span lang="de" dir="ltr" style={{ display: 'block' }}>{r.best.de}</span><div className="muted" dir="auto">{r.best.gloss[g]}</div></div>}
+              {(!r.chosen || r.chosen.score < 2) && <div className="small mt-s" style={{ color: 'var(--ok)' }}><Icon name="check" size={13} /> <span lang={st.lang ?? 'de'} dir="ltr" style={{ display: 'block' }}>{r.best.de}</span><div className="muted" dir="auto">{r.best.gloss[g]}</div></div>}
             </div>
           ))}</div>
         </div>
         <div className="card mt"><h3>{t('fsp.glossary')}</h3>
-          <div className="table-wrap"><table className="tbl"><tbody>{res.glossary.map((w) => <tr key={w.de}><td lang="de" dir="ltr"><strong>{w.de}</strong></td><td dir="auto">{w.ar}</td><td className="muted">{w.en}</td></tr>)}</tbody></table></div>
+          <div className="table-wrap"><table className="tbl"><tbody>{res.glossary.map((w) => <tr key={w.de}><td lang={st.lang ?? 'de'} dir="ltr"><strong>{w.de}</strong></td><td dir="auto">{w.ar}</td><td className="muted">{w.en}</td></tr>)}</tbody></table></div>
         </div>
         <div className="row end mt"><button className="btn primary" onClick={onExit}>{t('fsp.again')}</button></div>
       </>
@@ -79,7 +79,7 @@ function Run({ first, onExit }: { first: { attempt_id: string; station: Station 
     <>
       <PageHeader title={st.title.de} sub={st.title[g]} actions={<button className="btn" onClick={onExit}>{t('common.back')}</button>} />
       {err && <Alert tone="error">{err}</Alert>}
-      <div className="card mb"><p lang="de" dir="ltr" style={{ margin: 0 }}>{st.intro.de}</p>{show && <p className="small muted" dir="auto" style={{ margin: '.4rem 0 0' }}>{st.intro[g]}</p>}</div>
+      <div className="card mb"><p lang={st.lang ?? 'de'} dir="ltr" style={{ margin: 0 }}>{st.intro.de}</p>{show && <p className="small muted" dir="auto" style={{ margin: '.4rem 0 0' }}>{st.intro[g]}</p>}</div>
       <div className="row mb">
         <label className="row small" style={{ gap: '.4rem' }}><input type="checkbox" checked={show} onChange={(e) => setShow(e.target.checked)} /> {t('fsp.showGloss')}</label>
         <label className="row small" style={{ gap: '.4rem' }}><input type="checkbox" checked={coach} onChange={(e) => setCoachPref(e.target.checked)} /> {t('fsp.coach')}</label>
@@ -88,10 +88,10 @@ function Run({ first, onExit }: { first: { attempt_id: string; station: Station 
       <div className="col" style={{ gap: '.6rem' }}>
         {st.steps.slice(0, cur).map((s) => {
           const o = s.options.find((x) => x.id === chosen[s.index])
-          return <div key={s.index} className="small muted" style={{ opacity: 0.8 }}><div lang="de" dir="ltr">{t('fsp.other')}: {s.other.de}</div>{o && <div lang="de" dir="ltr">{t('fsp.you')}: {o.de}</div>}</div>
+          return <div key={s.index} className="small muted" style={{ opacity: 0.8 }}><div lang={st.lang ?? 'de'} dir="ltr">{t('fsp.other')}: {s.other.de}</div>{o && <div lang={st.lang ?? 'de'} dir="ltr">{t('fsp.you')}: {o.de}</div>}</div>
         })}
         <div className="card">
-          <div className="msg assistant"><div className="bubble"><span className="tiny" style={{ opacity: 0.7 }}>{t('fsp.other')}</span><div lang="de" dir="ltr" style={{ fontWeight: 600 }}>{step.other.de}</div>{show && <div className="small muted" dir="auto">{step.other[g]}</div>}</div></div>
+          <div className="msg assistant"><div className="bubble"><span className="tiny" style={{ opacity: 0.7 }}>{t('fsp.other')}</span><div lang={st.lang ?? 'de'} dir="ltr" style={{ fontWeight: 600 }}>{step.other.de}</div>{show && <div className="small muted" dir="auto">{step.other[g]}</div>}</div></div>
           {step.phase && <Badge tone="blue">{step.phase.de}</Badge>}<p className="small mt-s" dir="auto"><strong>{t('fsp.task')}:</strong> {step.prompt[g]}</p>
           <div className="col" style={{ gap: '.4rem' }}>
             {step.options.map((o) => {
@@ -100,7 +100,7 @@ function Run({ first, onExit }: { first: { attempt_id: string; station: Station 
               return (
                 <button key={o.id} type="button" className={`btn ${mine ? 'primary' : ''}`} disabled={busy || !!chosen[cur]} onClick={() => void pick(o)}
                   style={{ justifyContent: 'flex-start', textAlign: 'start', whiteSpace: 'normal', height: 'auto', paddingBlock: '.55rem', outline: best ? '2px solid var(--ok)' : undefined }}>
-                  <span><span lang="de" dir="ltr" style={{ display: 'block' }}>{o.de}</span>{show && <span className="small" style={{ display: 'block', opacity: 0.75 }} dir="auto">{o.gloss[g]}</span>}</span>
+                  <span><span lang={st.lang ?? 'de'} dir="ltr" style={{ display: 'block' }}>{o.de}</span>{show && <span className="small" style={{ display: 'block', opacity: 0.75 }} dir="auto">{o.gloss[g]}</span>}</span>
                 </button>
               )
             })}
@@ -109,7 +109,7 @@ function Run({ first, onExit }: { first: { attempt_id: string; station: Station 
             <div className="mt" role="note">
               <Badge tone={TONE[fb.score as 0 | 1 | 2]}>{fb.score}/2</Badge>
               {fb.score < 2 && <p className="small" dir="auto" style={{ margin: '.4rem 0', color: 'var(--bad)' }}>{fb.why[g]}</p>}
-              {fb.score < 2 && <p className="small" style={{ margin: '.2rem 0', color: 'var(--ok)' }}><strong>{t('fsp.bestSentence')}:</strong> <span lang="de" dir="ltr" style={{ display: 'block' }}>{fb.best_de}</span><span className="muted" dir="auto" style={{ display: 'block' }}>{fb.best_gloss[g]}</span></p>}
+              {fb.score < 2 && <p className="small" style={{ margin: '.2rem 0', color: 'var(--ok)' }}><strong>{t('fsp.bestSentence')}:</strong> <span lang={st.lang ?? 'de'} dir="ltr" style={{ display: 'block' }}>{fb.best_de}</span><span className="muted" dir="auto" style={{ display: 'block' }}>{fb.best_gloss[g]}</span></p>}
               <div className="row end"><button className="btn primary" onClick={next} disabled={busy}>{last ? t('fsp.finish') : t('fsp.next')}</button></div>
             </div>
           )}
@@ -143,9 +143,9 @@ export default function Fsp() {
       <div className="grid g2 mt">
         {list.data?.items.map((s) => (
           <div className="card" key={s.id}>
-            <div className="row between"><h3 style={{ margin: 0 }} lang="de" dir="ltr">{s.title.de}</h3>{s.best_score != null && <Badge tone="ok">{pct(s.best_score)}</Badge>}</div>
+            <div className="row between"><h3 style={{ margin: 0 }} lang={s.lang ?? 'de'} dir="ltr">{s.title.de}</h3>{s.best_score != null && <Badge tone="ok">{pct(s.best_score)}</Badge>}</div>
             <p className="small muted" dir="auto" style={{ margin: '.3rem 0' }}>{s.title[g]}</p>
-            <div className="row mt-s"><Badge tone="brand">{s.free ? t('fsp.free') : t('fsp.locked')}</Badge><Badge><Icon name="clock" size={11} /> {t('fsp.min', { n: s.minutes })}</Badge><Badge>{t('fsp.steps', { n: s.steps })}</Badge>{s.review?.status === 'reviewed' && <Badge tone="ok">{t('fsp.reviewed')}</Badge>}</div>
+            <div className="row mt-s"><Badge tone="blue">{(s.lang ?? 'de').toUpperCase()}</Badge><Badge tone="brand">{s.free ? t('fsp.free') : t('fsp.locked')}</Badge><Badge><Icon name="clock" size={11} /> {t('fsp.min', { n: s.minutes })}</Badge><Badge>{t('fsp.steps', { n: s.steps })}</Badge>{s.review?.status === 'reviewed' && <Badge tone="ok">{t('fsp.reviewed')}</Badge>}</div>
             {s.locked && !has('fsp')
               ? <Link className="btn primary mt" to="/subscription"><Icon name="lock" size={15} /> {t('fsp.unlock')}</Link>
               : <button className="btn primary mt" onClick={() => void start(s.id)} disabled={!!busy}>{t('fsp.start')}</button>}

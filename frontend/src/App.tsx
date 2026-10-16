@@ -26,6 +26,8 @@ const Cases = lazy(() => import('./pages/Cases'))
 const Osce = lazy(() => import('./pages/Osce'))
 const Fsp = lazy(() => import('./pages/Fsp'))
 const Challenge = lazy(() => import('./pages/Challenge'))
+const Daily = lazy(() => import('./pages/Daily'))
+const Groups = lazy(() => import('./pages/Groups'))
 const Notebook = lazy(() => import('./pages/Notebook'))
 const Flashcards = lazy(() => import('./pages/Flashcards'))
 const StudyPlan = lazy(() => import('./pages/StudyPlan'))
@@ -37,8 +39,9 @@ const Account = lazy(() => import('./pages/Account'))
 const Welcome = lazy(() => import('./pages/Welcome'))
 const Subscription = lazy(() => import('./pages/Subscription'))
 const Admin = lazy(() => import('./pages/Admin'))
+const EditorTools = lazy(() => import('./pages/EditorTools'))
 
-function Protected({ children, admin }: { children: ReactNode; admin?: boolean }) {
+function Protected({ children, admin, editor }: { children: ReactNode; admin?: boolean; editor?: boolean }) {
   const { user, loading } = useAuth()
   const loc = useLocation()
   const cfg = usePublicConfig()
@@ -50,6 +53,7 @@ function Protected({ children, admin }: { children: ReactNode; admin?: boolean }
   }
   if (user.profile?.preferences.onboarded === false && loc.pathname !== '/welcome') return <Navigate to="/welcome" replace />  // new Google accounts finish a short setup first
   if (admin && user.role !== 'admin') return <Navigate to="/dashboard" replace />
+  if (editor && user.role !== 'admin' && user.role !== 'editor') return <Navigate to="/dashboard" replace />
   return <>{children}</>
 }
 
@@ -83,11 +87,14 @@ export default function App() {
           <Route path="/cases" element={G('cases', 'PREMIUM', 'nav.cases', <Cases />)} />
           <Route path="/osce" element={G('osce', 'PREMIUM', 'nav.osce', <Osce />)} />
           <Route path="/fsp" element={<Fsp />} />
-          <Route path="/challenge" element={G('challenge', 'PRO', 'nav.challenge', <Challenge />)} />
+          <Route path="/challenge" element={<Challenge />} />
+          <Route path="/daily" element={<Daily />} />
+          <Route path="/groups" element={<Groups />} />
+          <Route path="/editor" element={<Protected editor><EditorTools /></Protected>} />
           <Route path="/notebook" element={G('notebook', 'PRO', 'nav.notebook', <Notebook />)} />
-          <Route path="/flashcards" element={G('flashcards', 'PREMIUM', 'nav.flashcards', <Flashcards />)} />
-          <Route path="/plan" element={G('study_plan', 'PREMIUM', 'nav.plan', <StudyPlan />)} />
-          <Route path="/progress" element={G('progress', 'PREMIUM', 'nav.progress', <Progress />)} />
+          <Route path="/flashcards" element={G('flashcards', 'PRO', 'nav.flashcards', <Flashcards />)} />
+          <Route path="/plan" element={G('study_plan', 'PRO', 'nav.plan', <StudyPlan />)} />
+          <Route path="/progress" element={G('progress', 'PRO', 'nav.progress', <Progress />)} />
           <Route path="/feedback" element={<Feedback />} />
           <Route path="/lessons" element={<Lessons />} />
           <Route path="/lessons/:slug" element={<Lessons />} />

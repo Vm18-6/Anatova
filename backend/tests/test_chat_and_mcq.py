@@ -162,10 +162,11 @@ def test_timed_session_rejects_late_answers(client, pro, db):
     assert late.status_code == 409 and "Time is over" in late.text
 
 
-def test_practice_mode_requires_only_question_bank_but_review_and_adaptive_need_premium(client, pro, premium):
+def test_practice_review_and_adaptive_are_part_of_the_pro_plan_and_a_free_learner_has_none_of_them(client, pro, premium, student):
     assert client.post("/api/practice/sessions", headers=pro["headers"], json={"mode": "practice", "count": 3}).status_code == 201
-    assert client.post("/api/practice/sessions", headers=pro["headers"], json={"mode": "adaptive", "count": 3}).status_code == 403
-    assert client.post("/api/practice/sessions", headers=pro["headers"], json={"mode": "review", "count": 3}).status_code == 403
+    assert client.post("/api/practice/sessions", headers=pro["headers"], json={"mode": "adaptive", "count": 3}).status_code == 201
+    for mode in ("practice", "adaptive", "review"):
+        assert client.post("/api/practice/sessions", headers=student["headers"], json={"mode": mode, "count": 3}).status_code == 403
     assert client.post("/api/practice/sessions", headers=premium["headers"], json={"mode": "adaptive", "count": 3}).status_code == 201
 
 

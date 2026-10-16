@@ -163,6 +163,13 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | POST | `/messages/{message_id}/feedback` | signed-in | Message Feedback |
 | GET | `/messages/{message_id}/sources` | signed-in | Message Sources |
 
+## daily
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/daily` | signed-in | Get Today |
+| POST | `/daily/answer` | signed-in | Answer |
+
 ## drugs
 
 | Method | Path | Access | Summary |
@@ -202,6 +209,17 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | GET | `/fsp/stations` | signed-in | Stations |
 | POST | `/fsp/stations/{station_id}/start` | signed-in | Start |
 
+## groups
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/groups` | signed-in | My Groups |
+| POST | `/groups` | signed-in | Create |
+| POST | `/groups/join` | signed-in | Join |
+| DELETE | `/groups/{gid}` | signed-in | Remove |
+| GET | `/groups/{gid}/leaderboard` | signed-in | Leaderboard |
+| POST | `/groups/{gid}/leave` | signed-in | Leave |
+
 ## lessons
 
 | Method | Path | Access | Summary |
@@ -229,6 +247,7 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | Method | Path | Access | Summary |
 |---|---|---|---|
 | GET | `/notebook` | signed-in | Notebook |
+| POST | `/notebook/cards` | signed-in | Make Cards |
 | POST | `/notebook/practice` | signed-in | Practice |
 
 ## ops

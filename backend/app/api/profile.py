@@ -22,9 +22,9 @@ from app.services import progress as prog
 router = APIRouter(tags=["profile"])
 
 PLAN_INFO = {
-    "FREE": {"tagline": "Start learning with the AI tutor", "highlights": ["AI medical chat (basic answers)", "Chat history", "Language selection (EN / AR / RU / DE)"]},
-    "PRO": {"tagline": "Exam preparation with trusted sources", "highlights": ["Everything in Free", "Medical search & research mode", "Cited answers from authoritative sources", "Exam preparation & advanced question banks", "Live PubMed / Europe PMC retrieval"]},
-    "PREMIUM": {"tagline": "The complete ANATOVA experience", "highlights": ["Everything in Pro", "Advanced AI (strongest reasoning model)", "Adaptive & AI-generated MCQs", "Interactive clinical cases", "OSCE with AI patient", "Flashcards & spaced repetition", "Study plans, progress analytics, voice, personalization", "Anatomy module (planned)"]},
+    "FREE": {"tagline": "Start: play, compete, come back every day", "highlights": ["Weekly challenge and study groups", "Case of the day with a streak", "A free first station of each doctor-language conversation", "Language selection (EN / AR / RU / DE)"]},
+    "PRO": {"tagline": "Study: everything for the written exams", "highlights": ["Everything in Free", "Question banks, exams, adaptive and review practice", "Mistake notebook with flashcards made from your mistakes", "Study plan and progress analytics", "Medical search, research mode and cited sources"]},
+    "PREMIUM": {"tagline": "Clinical: turn knowledge into practice", "highlights": ["Everything in Pro", "Interactive clinical cases and OSCE", "All doctor-language conversations (German, Russian)", "AI-generated questions and the strongest AI model", "Voice and personalization", "Anatomy module (planned)"]},
 }
 
 

@@ -9,6 +9,7 @@ import { chatEnabled } from '../features'
 interface Summary { entitlements: Entitlements; recent_conversations: { id: string; title: string; updated_at: string }[]; analytics?: Dash }
 
 const ACTIONS: { to: string; k: Key; icon: IconName; feature?: string }[] = [
+  { to: '/daily', k: 'nav.daily', icon: 'calendar', feature: 'daily' }, { to: '/challenge', k: 'nav.challenge', icon: 'chart', feature: 'challenge' },
   { to: '/tutor', k: 'nav.tutor', icon: 'chat' }, { to: '/search', k: 'nav.search', icon: 'search', feature: 'search' }, { to: '/mcq', k: 'nav.mcq', icon: 'check', feature: 'question_bank' },
   { to: '/cases', k: 'nav.cases', icon: 'heart', feature: 'cases' }, { to: '/flashcards', k: 'nav.flashcards', icon: 'cards', feature: 'flashcards' }, { to: '/plan', k: 'nav.plan', icon: 'calendar', feature: 'study_plan' },
 ]

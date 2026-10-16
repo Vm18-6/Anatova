@@ -18,32 +18,40 @@ PLAN_RANK = {p: i for i, p in enumerate(PLANS)}
 PAID = ("PRO", "PREMIUM")
 
 # feature -> minimum plan
+#   FREE    "Start":    what brings a student back every day and brings the next student: the weekly challenge, study groups, a daily case with a streak, and a free
+#                       first station of each German / Russian doctor conversation.
+#   PRO     "Study":    everything for the written exams: question banks, exams, adaptive and review practice, the mistake notebook (with flashcards made from the
+#                       mistakes), study plan, progress, medical sources and search.
+#   PREMIUM "Clinical": what turns knowledge into practice: clinical cases, OSCE, all the doctor-language conversations (German, Russian), AI-generated questions,
+#                       the strongest AI model, voice and personalization.
 FEATURE_MIN_PLAN: dict[str, str] = {
     # FREE
     "chat": "FREE",
     "chat_history": "FREE",
     "language": "FREE",
     "challenge": "FREE",
+    "groups": "FREE",
+    "daily": "FREE",
     # PRO
-    "notebook": "PRO",
     "exams": "PRO",
     "sources": "PRO",
     "search": "PRO",
     "research": "PRO",
     "question_bank": "PRO",
     "live_literature": "PRO",
+    "notebook": "PRO",
+    "mcq": "PRO",
+    "flashcards": "PRO",
+    "study_plan": "PRO",
+    "progress": "PRO",
     # PREMIUM
     "advanced_ai": "PREMIUM",
-    "mcq": "PREMIUM",
     "mcq_generate": "PREMIUM",
     "cases": "PREMIUM",
     "osce": "PREMIUM",
-    "flashcards": "PREMIUM",
-    "study_plan": "PREMIUM",
-    "progress": "PREMIUM",
+    "fsp": "PREMIUM",  # German and Russian doctor conversations; the first station of each language is a free preview for everyone
     "voice": "PREMIUM",
     "personalization": "PREMIUM",
-    "fsp": "PREMIUM",  # German doctor conversations; the first station is a free preview for everyone
 }
 PLANNED_FEATURES = ["anatomy"]  # announced, not yet built
 
@@ -69,7 +77,9 @@ FEATURE_LABELS = {
     "personalization": "Advanced personalization",
     "challenge": "Weekly challenge",
     "notebook": "Mistake notebook",
-    "fsp": "German doctor conversations (FSP practice)",
+    "fsp": "Doctor-language conversations (German, Russian)",
+    "groups": "Study groups",
+    "daily": "Case of the day",
 }
 
 # daily quotas per plan; None = unlimited

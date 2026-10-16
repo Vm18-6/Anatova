@@ -1,10 +1,10 @@
 import { expect, test } from '@playwright/test'
 import { DEMO_PASSWORD, USERS, loginAs } from './helpers'
 
-test.describe('German for doctors', () => {
+test.describe('Doctor conversations (German, Russian)', () => {
   test('a free learner plays the free station, sees the explanation of a poor choice and the result; the others are locked', async ({ page }) => {
     await loginAs(page, 'free', '/fsp')
-    await expect(page.getByRole('heading', { name: 'German for doctors' })).toBeVisible()
+    await expect(page.getByRole('heading', { name: 'Doctor conversations' })).toBeVisible()
     await expect(page.getByText(/practice drafts/)).toBeVisible()  // the honest draft notice
     await expect(page.getByRole('link', { name: 'Unlock all stations' }).first()).toBeVisible()
     await page.getByRole('button', { name: 'Start' }).first().click()
@@ -80,5 +80,49 @@ test.describe('mistake notebook', () => {
   test('a free learner sees the upgrade gate', async ({ page }) => {
     await loginAs(page, 'free', '/notebook')
     await expect(page.getByText(/part of PRO/)).toBeVisible()
+  })
+})
+
+test.describe('case of the day and study groups', () => {
+  test('a new learner answers the case of the day once and sees the streak', async ({ page }) => {
+    const email = `daily${Date.now()}@example.com`
+    const res = await page.request.post('/api/auth/register', { data: { email, password: DEMO_PASSWORD, full_name: 'Daily Test', language: 'en', level: 'student' } })
+    expect(res.ok(), await res.text()).toBeTruthy()
+    await page.goto('/daily')
+    await expect(page.getByRole('heading', { name: 'Case of the day' })).toBeVisible()
+    await page.locator('input[name="daily"]').first().check()
+    await page.getByRole('button', { name: 'Check my answer' }).click()
+    await expect(page.getByRole('status')).toContainText(/Correct|Not quite/)
+    await expect(page.getByText(/Come back tomorrow/)).toBeVisible()
+    await page.reload()
+    await expect(page.getByRole('button', { name: 'Check my answer' })).toHaveCount(0)  // once a day
+  })
+
+  test('a learner creates a group, gets a code and a share link, and can join with the code from another account', async ({ page, browser }) => {
+    const email = `group${Date.now()}@example.com`
+    await page.request.post('/api/auth/register', { data: { email, password: DEMO_PASSWORD, full_name: 'Group Owner', language: 'en', level: 'student' } })
+    await page.goto('/groups')
+    await page.getByLabel('Create a group').fill('E2E class of 2028')
+    await page.getByRole('button', { name: 'Create', exact: true }).click()
+    await expect(page.getByRole('heading', { name: 'E2E class of 2028' })).toBeVisible()
+    const code = (await page.locator('code').first().textContent())!.trim()
+    expect(code).toMatch(/^[A-Z2-9]{6}$/)
+    await expect(page.getByRole('link', { name: 'WhatsApp' })).toHaveAttribute('href', /wa\.me\/\?text=.*groups%3Fjoin%3D/)
+    const ctx2 = await browser.newContext({ baseURL: page.url().split('/groups')[0] })
+    const p2 = await ctx2.newPage()
+    await p2.request.post('/api/auth/register', { data: { email: `group2${Date.now()}@example.com`, password: DEMO_PASSWORD, full_name: 'Group Member', language: 'en', level: 'student' } })
+    await p2.goto(`/groups?join=${code}`)
+    await expect(p2.getByLabel('Join with a code')).toHaveValue(code)
+    await p2.getByRole('button', { name: 'Join', exact: true }).click()
+    await expect(p2.getByRole('heading', { name: 'E2E class of 2028' })).toBeVisible()
+    await expect(p2.getByText('2 members')).toBeVisible()
+    await ctx2.close()
+  })
+
+  test('the plans are described as Start, Study and Clinical', async ({ page }) => {
+    await loginAs(page, 'free', '/subscription')
+    await expect(page.getByText(/Start: play, compete/)).toBeVisible()
+    await expect(page.getByText(/Study: everything for the written exams/)).toBeVisible()
+    await expect(page.getByText(/Clinical: turn knowledge into practice/)).toBeVisible()
   })
 })

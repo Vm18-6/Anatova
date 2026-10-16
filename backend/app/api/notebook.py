@@ -17,7 +17,8 @@ from sqlalchemy.orm import Session
 from app.api.localize import LocalizedRoute
 from app.api.mcq import question_out, visible_filter
 from app.core.deps import feature_required
-from app.db.models import PracticeSession, Question, QuestionAttempt, Subject, Topic, User
+from app.core.security import utcnow
+from app.db.models import Flashcard, PracticeSession, Question, QuestionAttempt, Subject, Topic, User
 from app.db.session import get_db
 
 router = APIRouter(prefix="/notebook", tags=["notebook"], route_class=LocalizedRoute)
@@ -106,3 +107,37 @@ def practice(body: PracticeIn, user: User = Depends(feature_required("notebook")
     db.commit()
     rows = {q.id: q for q in db.scalars(select(Question).where(Question.id.in_(ids)))}
     return {"id": sess.id, "mode": sess.mode, "time_limit_s": None, "started_at": sess.started_at, "questions": [question_out(rows[i]) for i in ids if i in rows]}
+
+
+class CardsIn(BaseModel):
+    subject_id: str | None = None
+    topic_id: str | None = None
+    count: int = Field(default=30, ge=1, le=60)
+
+
+@router.post("/cards", status_code=201)
+def make_cards(body: CardsIn, user: User = Depends(feature_required("notebook")), db: Session = Depends(get_db)):
+    """One flashcard for each open mistake (the question on the front, the right answer and the explanation on the back), for the spaced repetition of the
+    flashcards page. A question that already has a card from the notebook is not made again."""
+    hist = _history(db, user)
+    qs = {q.id: q for q in db.scalars(select(Question).where(Question.id.in_(list(hist) or [""]), visible_filter(user)))}
+    have = {c.front for c in db.scalars(select(Flashcard).where(Flashcard.user_id == user.id))}
+    made = skipped = 0
+    for qid, att in hist.items():
+        q = qs.get(qid)
+        if not q or not _is_open(att) or (body.subject_id and q.subject_id != body.subject_id) or (body.topic_id and q.topic_id != body.topic_id):
+            continue
+        if made >= body.count:
+            break
+        nl = chr(10)
+        front = q.stem.strip() + nl + nl + nl.join(f"{o['key']}. {o['text']}" for o in q.options)
+        if front in have:
+            skipped += 1
+            continue
+        right = next((o["text"] for o in q.options if o["key"] == q.correct_key), "")
+        back = f"{q.correct_key}. {right}" + (nl + nl + q.explanation.strip() if q.explanation.strip() else "")
+        db.add(Flashcard(user_id=user.id, front=front, back=back, subject_id=q.subject_id, topic_id=q.topic_id, tags=["notebook"], origin="notebook", due_at=utcnow()))
+        have.add(front)
+        made += 1
+    db.commit()
+    return {"created": made, "already_had": skipped}

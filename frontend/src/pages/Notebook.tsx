@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
 import { Alert, Badge, Bar, Empty, Loading, PageHeader, pct, useAsync } from '../components/ui'
 import { useFmtDate, useT, useTr } from '../state/app'
+import { useToast } from '../components/ui'
 
 interface Item { id: string; stem: string; options: { key: string; text: string }[]; correct_key: string; explanation: string; my_key: string; wrong_count: number; attempts: number; last_wrong_at: string; subject_id: string | null; topic_id: string | null }
 interface Weak { subject_id: string | null; topic_id: string | null; subject: string; topic: string; open: number; attempts: number; accuracy: number }
@@ -13,11 +14,16 @@ export default function Notebook() {
   const tr = useTr()
   const fmt = useFmtDate()
   const nav = useNavigate()
+  const toast = useToast()
   const { data, loading, error } = useAsync(() => api.get<Data>('/notebook'), [])
   const [busy, setBusy] = useState(false)
   const [err, setErr] = useState('')
   const [openId, setOpenId] = useState<string | null>(null)
 
+  const cards = async () => {
+    setBusy(true); setErr('')
+    try { const r = await api.post<{ created: number; already_had: number }>('/notebook/cards', {}); toast(t('notebook.cardsDone', { n: r.created, m: r.already_had })) } catch (e) { setErr(errorMessage(e)) } finally { setBusy(false) }
+  }
   const drill = async (filters: { subject_id?: string | null; topic_id?: string | null } = {}) => {
     setBusy(true); setErr('')
     try {
@@ -30,7 +36,7 @@ export default function Notebook() {
   const s = data.summary
   return (
     <>
-      <PageHeader title={t('nav.notebook')} sub={t('notebook.sub')} actions={s.open > 0 && <button className="btn primary" disabled={busy} onClick={() => void drill()}>{t('notebook.drill')}</button>} />
+      <PageHeader title={t('nav.notebook')} sub={t('notebook.sub')} actions={s.open > 0 && <><button className="btn" disabled={busy} onClick={() => void cards()}>{t('notebook.cards')}</button><button className="btn primary" disabled={busy} onClick={() => void drill()}>{t('notebook.drill')}</button></>} />
       {err && <Alert tone="error">{err}</Alert>}
       <div className="grid g3 mb">
         <div className="card stat"><span className="v">{s.open}</span><span className="l">{t('notebook.open')}</span></div>

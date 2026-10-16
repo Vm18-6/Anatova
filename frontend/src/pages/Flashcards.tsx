@@ -50,7 +50,7 @@ export default function Flashcards() {
   const fmtDate = useFmtDate()
   const toast = useToast()
   const { lang } = useUi()
-  const { user } = useAuth()
+  const { user, has } = useAuth()
   const [tab, setTab] = useState<'review' | 'library'>('review')
   const [q, setQ] = useState('')
   const [edit, setEdit] = useState<Partial<Flashcard> | null>(null)
@@ -83,7 +83,7 @@ export default function Flashcards() {
   return (
     <>
       <PageHeader title={t('cards.title')} sub={stats.data ? t('cards.statsLine', { due: stats.data.due, total: stats.data.total, mature: stats.data.mature }) : undefined}
-        actions={<><button className="btn" onClick={() => { setEdit({}); setErr('') }}><Icon name="plus" size={15} /> {t('cards.new')}</button>{user && <button className="btn primary" onClick={() => { setAiOpen(true); setErr('') }}>{t('common.generate')}</button>}</>} />
+        actions={<><button className="btn" onClick={() => { setEdit({}); setErr('') }}><Icon name="plus" size={15} /> {t('cards.new')}</button>{user && has('mcq_generate') && <button className="btn primary" onClick={() => { setAiOpen(true); setErr('') }}>{t('common.generate')}</button>}</>} />
       <Tabs tabs={[{ id: 'review', label: `${t('cards.review')}${stats.data?.due ? ` (${stats.data.due})` : ''}` }, { id: 'library', label: t('cards.library') }]} value={tab} onChange={setTab} />
       {tab === 'review' && <Review key={String(stats.data?.total)} onDone={() => { stats.reload(); setTab('library') }} />}
       {tab === 'library' && (

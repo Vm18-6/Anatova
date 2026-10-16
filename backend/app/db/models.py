@@ -783,3 +783,35 @@ class FspStation(Base, TimestampMixin):
     review: Mapped[dict[str, Any]] = mapped_column(JSONType, default=dict)  # {"status": "draft"|"reviewed", "by": "...", "on": "YYYY-MM-DD", "note": "..."}
     origin: Mapped[str] = mapped_column(String(10), default="seed")  # seed | admin
     sort_order: Mapped[int] = mapped_column(Integer, default=0)
+
+
+class DailyAnswer(Base):
+    """A learner's answer to the case of the day (one per learner per UTC day); the days in a row make the streak."""
+
+    __tablename__ = "daily_answers"
+    __table_args__ = (UniqueConstraint("user_id", "day", name="uq_daily_user_day"),)
+    id: Mapped[str] = _pk()
+    user_id: Mapped[str] = _fk("users.id")
+    day: Mapped[date] = mapped_column(Date)
+    question_id: Mapped[str] = mapped_column(String(36))
+    selected_key: Mapped[str] = mapped_column(String(2), default="")
+    is_correct: Mapped[bool] = mapped_column(Boolean, default=False)
+    created_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow, nullable=False)
+
+
+class StudyGroup(Base):
+    """A study group (a class, a faculty chat): members share a code and see each other's weekly-challenge results under their nicknames."""
+
+    __tablename__ = "study_groups"
+    id: Mapped[str] = _pk()
+    name: Mapped[str] = mapped_column(String(60))
+    code: Mapped[str] = mapped_column(String(8), unique=True, index=True)
+    owner_id: Mapped[str] = _fk("users.id")
+    created_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow, nullable=False)
+
+
+class GroupMember(Base):
+    __tablename__ = "group_members"
+    group_id: Mapped[str] = mapped_column(String(36), ForeignKey("study_groups.id", ondelete="CASCADE"), primary_key=True)
+    user_id: Mapped[str] = mapped_column(String(36), ForeignKey("users.id", ondelete="CASCADE"), primary_key=True, index=True)
+    joined_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow, nullable=False)

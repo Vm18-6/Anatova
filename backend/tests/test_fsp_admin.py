@@ -23,7 +23,7 @@ def _cleanup(db):
 
 
 def seed_copy(title_de="Anamnese: Kopfschmerzen"):
-    data = copy.deepcopy({k: v for k, v in STATIONS[0].items() if k != "id"})
+    data = copy.deepcopy({k: v for k, v in next(s for s in STATIONS if s["id"] == "anamnese-brustschmerz").items() if k != "id"})
     data["title"]["de"] = title_de
     data["free"] = False
     return data
@@ -121,3 +121,23 @@ def test_an_administrator_edit_of_a_shipped_station_is_not_overwritten(client, a
         row = db.get(FspStation, "anamnese-bauchschmerz")
         row.data, row.review = original, {"status": "draft", "by": "", "note": "", "on": ""}
         db.commit()
+
+
+def test_a_physician_editor_can_edit_and_review_the_stations_but_nothing_else_of_the_console(client, admin, premium, db):
+    from tests.conftest import make_user
+
+    editor = make_user(client, "FREE", role="editor")
+    assert client.get("/api/admin/fsp/stations", headers=editor["headers"]).status_code == 200
+    assert client.get("/api/admin/users", headers=editor["headers"]).status_code == 403  # the rest of the console stays closed
+    assert put_as(client, editor, NEW_ID, seed_copy()).status_code == 200
+    done = put_as(client, editor, NEW_ID, seed_copy(), review={"status": "reviewed", "by": "Dr Weber, Innere Medizin"})
+    assert done.status_code == 200 and done.json()["review"]["status"] == "reviewed"
+    row = db.get(FspStation, NEW_ID)
+    db.refresh(row)
+    assert row.review["by_user"] == editor["id"]  # who did it is recorded, not only the name that was typed
+    shown = next(s for s in client.get("/api/fsp/stations", headers=premium["headers"]).json()["items"] if s["id"] == NEW_ID)
+    assert shown["review"]["by"].startswith("Dr Weber")
+
+
+def put_as(client, user, sid, data, **extra):
+    return client.put(f"/api/admin/fsp/stations/{sid}", headers=user["headers"], json={"data": data, **extra})

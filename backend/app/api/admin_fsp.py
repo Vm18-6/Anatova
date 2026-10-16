@@ -13,12 +13,12 @@ from pydantic import BaseModel, Field
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from app.core.deps import audit, require_admin
+from app.core.deps import audit, require_editor
 from app.db.models import FspAttempt, FspStation, User
 from app.db.session import get_db
 from app.services import fsp as svc
 
-router = APIRouter(prefix="/admin/fsp", tags=["admin"], dependencies=[Depends(require_admin)])
+router = APIRouter(prefix="/admin/fsp", tags=["admin"], dependencies=[Depends(require_editor)])  # administrators and physician editors
 
 MAX_BYTES = 200_000
 
@@ -74,7 +74,7 @@ def validate(body: ValidateIn):
 
 
 @router.put("/stations/{station_id}")
-def save_station(station_id: str, body: StationIn, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+def save_station(station_id: str, body: StationIn, request: Request, admin: User = Depends(require_editor), db: Session = Depends(get_db)):
     _check_id(station_id)
     if len(json.dumps(body.data, ensure_ascii=False)) > MAX_BYTES:
         raise HTTPException(413, "The station is too large")
@@ -94,11 +94,11 @@ def save_station(station_id: str, body: StationIn, request: Request, admin: User
     if body.review is not None:
         if body.review.status == "reviewed" and not body.review.by.strip():
             raise HTTPException(422, "Say who reviewed it (by).")
-        row.review = {"status": body.review.status, "by": body.review.by.strip(), "note": body.review.note, "on": date.today().isoformat() if body.review.status == "reviewed" else ""}
+        row.review = {"status": body.review.status, "by": body.review.by.strip(), "note": body.review.note, "on": date.today().isoformat() if body.review.status == "reviewed" else "", "by_user": admin.id if body.review.status == "reviewed" else ""}
     elif changed:
         row.review = {"status": "draft", "by": "", "note": "Changed after the last review.", "on": ""}  # an edit makes the station a draft again
     elif not row.review:
         row.review = {"status": "draft", "by": "", "note": "", "on": ""}
     db.commit()
-    audit(db, request, admin.id, "admin.fsp_station_created" if created else "admin.fsp_station_saved", "fsp_station", station_id, published=row.published, review=row.review.get("status"), changed=changed)
+    audit(db, request, admin.id, "admin.fsp_station_created" if created else "admin.fsp_station_saved", "fsp_station", station_id, published=row.published, review=row.review.get("status"), changed=changed, role=admin.role)
     return _row_out(row)

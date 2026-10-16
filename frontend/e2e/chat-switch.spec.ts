@@ -7,8 +7,8 @@ const ON = process.env.E2E_CHAT === 'on'
 test.describe(ON ? 'AI chat switched on' : 'AI chat switched off', () => {
   test('the menu, the dashboard and the subjects page', async ({ page }) => {
     await loginAs(page, 'premium', '/dashboard')
-    const tutor = page.getByRole('link', { name: 'AI Tutor' })
-    const history = page.getByRole('link', { name: 'Conversations' })
+    const tutor = page.getByRole('link', { name: 'AI Tutor', exact: true })
+    const history = page.getByRole('link', { name: 'Conversations', exact: true })
     if (ON) { await expect(tutor.first()).toBeVisible(); await expect(history).toBeVisible(); return }
     await expect(page.getByRole('heading', { name: /Hello, Premium/ })).toBeVisible()
     await expect(tutor).toHaveCount(0)

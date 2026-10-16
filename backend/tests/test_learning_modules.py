@@ -361,8 +361,10 @@ def test_flashcard_crud_review_bookmark_and_stats(client, premium):
     assert client.get("/api/flashcards", headers=h).json()["total"] == 0
 
 
-def test_flashcards_are_premium_and_ai_generation_is_grounded(client, pro, premium, fake_llm):
-    assert client.get("/api/flashcards", headers=pro["headers"]).status_code == 403
+def test_flashcards_are_part_of_pro_and_ai_generation_is_premium_and_grounded(client, student, pro, premium, fake_llm):
+    assert client.get("/api/flashcards", headers=student["headers"]).status_code == 403
+    assert client.get("/api/flashcards", headers=pro["headers"]).status_code == 200
+    assert client.post("/api/flashcards/generate", headers=pro["headers"], json={"topic": "anaphylaxis treatment", "count": 5}).status_code in (402, 403, 429)  # no AI generation on PRO
     r = client.post("/api/flashcards/generate", headers=premium["headers"], json={"topic": "anaphylaxis treatment", "count": 5})
     assert r.status_code == 201 and r.json()["created"] and r.json()["source_grounded"] and all(c["origin"] == "ai" for c in r.json()["created"])
     again = client.post("/api/flashcards/generate", headers=premium["headers"], json={"topic": "anaphylaxis treatment", "count": 5}).json()
@@ -446,7 +448,7 @@ def test_progress_dashboard_goals_and_recommendations(client, premium, db):
     # machine-readable form, so the web app can show every recommendation in the learner's language
     assert all(isinstance(r["code"], str) and isinstance(r["params"], dict) for r in recs)
     assert {r["code"] for r in recs} <= {"flashcards_due", "practice_topic", "revisit_subject", "adaptive_questions", "goal_gap", "mock_exam", "create_plan"}
-    assert client.get("/api/progress/dashboard", headers=make_user(client, "PRO")["headers"]).status_code == 403
+    assert client.get("/api/progress/dashboard", headers=make_user(client, "FREE")["headers"]).status_code == 403  # progress is part of PRO
 
 
 def test_dashboard_summary_is_available_to_every_plan(client, student):
@@ -478,9 +480,9 @@ def test_plan_feature_matrix_matches_the_specification(db):
     free = {f for f, p in ent.FEATURE_MIN_PLAN.items() if p == "FREE"}
     pro = {f for f, p in ent.FEATURE_MIN_PLAN.items() if p == "PRO"}
     premium = {f for f, p in ent.FEATURE_MIN_PLAN.items() if p == "PREMIUM"}
-    assert free == {"chat", "chat_history", "language", "challenge"}
-    assert {"exams", "sources", "question_bank", "research", "search", "notebook"} <= pro
-    assert {"advanced_ai", "cases", "mcq", "osce", "flashcards", "study_plan", "progress", "voice", "personalization", "fsp"} <= premium
+    assert free == {"chat", "chat_history", "language", "challenge", "groups", "daily"}
+    assert {"exams", "sources", "question_bank", "research", "search", "notebook", "mcq", "flashcards", "study_plan", "progress"} <= pro
+    assert premium == {"advanced_ai", "mcq_generate", "cases", "osce", "fsp", "voice", "personalization"}
 
 
 def test_admin_entitlement_overrides_and_plan_expiry(client, admin, student, db):

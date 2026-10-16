@@ -3,6 +3,7 @@ import { api, errorMessage } from '../api/client'
 import type { Question } from '../api/types'
 import { Alert, Badge, Loading, PageHeader, useAsync } from '../components/ui'
 import { useFmtDate, useT } from '../state/app'
+import { shareLinks } from './Groups'
 
 interface Current { week: string; closes_at: string; total: number; state: 'not_started' | 'in_progress' | 'done'; my: { correct: number; total: number; time_s: number } | null; rank: number | null; participants: number; nickname: string }
 interface Board { week: string; top: { rank: number; nickname: string; correct: number; total: number; time_s: number; me: boolean }[]; me: { rank: number } | null }
@@ -76,6 +77,7 @@ export default function Challenge() {
         )}
       </div>
 
+      {done && (() => { const s = shareLinks(t('challenge.shareText', { c: done.correct, t: done.total }), `${window.location.origin}/challenge`); return <div className="row mb"><span className="small">{t('challenge.share')}:</span><a className="btn sm" href={s.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp</a><a className="btn sm" href={s.telegram} target="_blank" rel="noopener noreferrer">Telegram</a></div> })()}
       {done && (
         <div className="card mb"><h3>{t('challenge.review')}</h3>
           <div className="col" style={{ gap: '.9rem' }}>{done.review.map((r, i) => (

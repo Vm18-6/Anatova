@@ -504,3 +504,183 @@ STATIONS: list[dict] = [
         ],
     },
 ]
+
+
+def Lr(ru: str, en: str, ar: str) -> dict:  # noqa: N802
+    return {"ru": ru, "en": en, "ar": ar}
+
+
+def Or(score: int, ru: str, en: str, ar: str, why_en: str = "", why_ar: str = "") -> dict:  # noqa: N802
+    return {"score": score, "ru": ru, "gloss": {"en": en, "ar": ar}, "why": {"en": why_en, "ar": why_ar}}
+
+
+def Tr(ru: str, ar: str, en: str) -> dict:  # noqa: N802
+    return {"ru": ru, "ar": ar, "en": en}
+
+
+# A station in Russian (lang "ru"): the texts of the language taught are stored under "ru" (the web app receives them under "de", see app/services/fsp.py).
+STATIONS.append({
+    "id": "anamnez-golovnaya-bol", "kind": "anamnese", "lang": "ru", "free": True, "minutes": 10,
+    "title": Lr("Сбор анамнеза: головная боль", "History: headache", "أخذ التاريخ المرضي: الصداع"),
+    "intro": Lr(
+        "Вы врач приёмного отделения. Иван Сергеевич, 34 года, пришёл с сильной головной болью. Проведите сбор анамнеза.",
+        "You are a doctor in the admissions department. Ivan Sergeevich, 34, comes with a severe headache. Take the history.",
+        "أنت طبيب في قسم الاستقبال. جاء إيفان سيرجييفيتش (34 سنة) بصداع شديد. اجرِ معه مقابلة أخذ التاريخ المرضي.",
+    ),
+    "steps": [
+        {
+            "prompt": Lr("Поприветствуйте пациента, представьтесь и предложите ему рассказать своими словами.", "Greet the patient, introduce yourself and invite him to tell it in his own words.", "رحّب بالمريض وعرّف بنفسك وادعه ليحكي بكلماته."),
+            "other": Lr("Здравствуйте, доктор. У меня со вчерашнего дня очень сильно болит голова.", "Hello, doctor. Since yesterday I have had a very severe headache.", "مرحباً يا دكتور. منذ أمس عندي صداع شديد جداً."),
+            "options": [
+                Or(2, "Здравствуйте, Иван Сергеевич, меня зовут доктор Хасан, сегодня я занимаюсь Вами. Мне жаль, что Вам плохо. Расскажите, пожалуйста, своими словами, что именно Вы чувствуете.",
+                   "Hello, Ivan Sergeevich, my name is Dr Hassan, I am looking after you today. I am sorry you feel unwell. Please tell me in your own words what exactly you feel.",
+                   "مرحباً إيفان سيرجييفيتش، اسمي د. حسن وأنا أتولى أمرك اليوم. آسف لأنك متعب. أخبرني من فضلك بكلماتك ما تشعر به بالضبط."),
+                Or(1, "Здравствуйте, я доктор Хасан, дежурный врач. Где именно болит и когда это началось? Принимали ли Вы уже что-нибудь от боли? Это поможет мне быстрее составить общую картину Вашего состояния.",
+                   "Hello, I am Dr Hassan, the doctor on duty. Where exactly does it hurt and when did it start? Have you already taken anything for the pain? This will help me form a picture of your condition faster.",
+                   "مرحباً، أنا د. حسن الطبيب المناوب. أين بالضبط الألم ومتى بدأ؟ وهل أخذت شيئاً له؟ وهذا يساعدني على تكوين صورة عن حالتك بسرعة أكبر.",
+                   "A good introduction, but the questions are narrow and come three at once: first invite the patient to speak freely.", "تعريف جيد، لكن الأسئلة ضيقة وتأتي ثلاثة معاً: ادعُ المريض أولاً ليتكلم بحرية."),
+                Or(0, "Здравствуйте. Сегодня у нас много пациентов, поэтому, пожалуйста, говорите коротко и только о самом главном, без лишних подробностей.",
+                   "Hello. We have many patients today, so please speak briefly and only about the most important thing, without unnecessary details.",
+                   "مرحباً. عندنا مرضى كثيرون اليوم، فتكلم باختصار وعن الأهم فقط دون تفاصيل زائدة.",
+                   "Pressure on the patient closes him up; the history is the main tool.", "الضغط على المريض يجعله ينغلق؛ والتاريخ المرضي هو الأداة الأساسية."),
+                Or(0, "Привет, Иван! Это наверняка просто переутомление, у молодых это бывает часто. Выпейте таблетку и отдохните, и всё пройдёт. Дома пара дней покоя, и Вы снова будете в полном порядке.",
+                   "Hi, Ivan! It is surely just tiredness, it happens often in young people. Take a tablet and rest, and it will pass. At home a couple of days of rest, and you will be in perfect shape again.",
+                   "أهلاً إيفان! هذا بالتأكيد مجرد إرهاق وهو شائع عند الشباب. خذ قرصاً واسترح وسيزول. في البيت يومان من الراحة وستعود إلى حالتك الطبيعية تماماً.",
+                   "Informal 'ty' register, and a reassurance and a conclusion before any facts.", "صيغة غير رسمية (ты) وطمأنة واستنتاج قبل أي معطيات."),
+            ],
+        },
+        {
+            "prompt": Lr("Спросите о характере и силе боли.", "Ask about the character and the strength of the pain.", "اسأل عن طبيعة الألم وشدته."),
+            "other": Lr("Болит вся голова, как будто сдавливает обручем. Началось вчера вечером, постепенно.", "My whole head hurts, as if squeezed by a hoop. It started yesterday evening, gradually.", "الرأس كله يؤلمني كأن طوقاً يضغط عليه. بدأ مساء أمس تدريجياً."),
+            "options": [
+                Or(2, "Как бы Вы описали боль: давящая, пульсирующая или колющая? Насколько она сильна по шкале от нуля до десяти, и менялась ли она со временем?",
+                   "How would you describe the pain: pressing, throbbing or stabbing? How strong is it on a scale from zero to ten, and has it changed over time?",
+                   "كيف تصف الألم: ضاغط أم نابض أم طاعن؟ وما شدته من صفر إلى عشرة، وهل تغيّر مع الوقت؟"),
+                Or(1, "Боль давящая или пульсирующая? И как часто это у Вас бывает: раз в месяц, раз в неделю или каждый день, как давно это повторяется?",
+                   "Is the pain pressing or throbbing? And how often do you have it: once a month, once a week or every day, how long has it been recurring?",
+                   "هل الألم ضاغط أم نابض؟ وكم مرة يحدث: مرة في الشهر أم في الأسبوع أم يومياً، ومنذ متى يتكرر؟",
+                   "Good, but there is no number for the strength, and it asks about the past before the present.", "جيد، لكن لا رقم للشدة ويسأل عن الماضي قبل الحاضر."),
+                Or(0, "Скорее всего, это мигрень или обычная головная боль напряжения. Скажите, у Вас в семье тоже у всех болит голова, или только у Вас?",
+                   "It is most likely a migraine or an ordinary tension headache. Tell me, does everyone in your family have headaches too, or only you?",
+                   "على الأرجح هو شقيقة أو صداع توتري عادي. قل لي، هل يعاني كل أفراد عائلتك من الصداع أم أنت فقط؟",
+                   "A diagnosis said aloud leads the answers.", "ذكر التشخيص بصوت عالٍ يوجّه الإجابات."),
+                Or(0, "Как Вы себя чувствуете? Сильно ли болит? Очень сильно? Можно ли это терпеть, или это уже совсем невыносимо, как Вам кажется?",
+                   "How do you feel? Does it hurt a lot? Very much? Can you bear it, or is it already quite unbearable, do you think?",
+                   "كيف تشعر؟ هل يؤلم كثيراً؟ كثيراً جداً؟ هل يمكن تحمله أم صار لا يُحتمل برأيك؟",
+                   "Vague repeated questions; ask for the character and a number.", "أسئلة غامضة متكررة؛ اسأل عن الطبيعة وعن رقم."),
+            ],
+        },
+        {
+            "prompt": Lr("Спросите о тревожных признаках.", "Ask about warning signs (red flags).", "اسأل عن علامات الخطر."),
+            "other": Lr("Давящая, примерно шесть из десяти. Резко не начиналась, нарастала постепенно.", "Pressing, about six out of ten. It did not start suddenly, it grew gradually.", "ضاغط، نحو ست من عشر. لم يبدأ فجأة بل تزايد تدريجياً."),
+            "options": [
+                Or(2, "Была ли травма головы, внезапная боль «самая сильная в жизни», рвота, нарушение зрения, слабость в руках и ногах, онемение или судороги?",
+                   "Was there a head injury, a sudden 'worst in my life' pain, vomiting, visual disturbance, weakness in the arms or legs, numbness or seizures?",
+                   "هل حدثت إصابة في الرأس، أو ألم مفاجئ هو «الأسوأ في حياتك»، أو قيء، أو اضطراب رؤية، أو ضعف في الأطراف، أو خدر، أو تشنجات؟"),
+                Or(1, "Были ли у Вас рвота, тошнота или нарушения зрения, например, мушки перед глазами или двоение, пока болит голова?",
+                   "Have you had vomiting, nausea or visual disturbances, for example spots before the eyes or double vision, while the head hurts?",
+                   "هل حدث قيء أو غثيان أو اضطراب في الرؤية، مثل ذباب أمام العينين أو ازدواج الرؤية، أثناء الصداع؟",
+                   "Useful, but you miss the injury, the sudden onset, the weakness and the seizures.", "مفيد لكنك تفوّت الإصابة والبدء المفاجئ والضعف والتشنجات."),
+                Or(0, "Наверняка нет ничего опасного, ведь начиналась постепенно. Поэтому такие вопросы про слабость и судороги задавать не будем, они только пугают.",
+                   "Surely nothing dangerous, since it began gradually. So we will not ask such questions about weakness and seizures, they only frighten.",
+                   "لا شيء خطير بالتأكيد فقد بدأ تدريجياً. لذلك لن نسأل عن الضعف والتشنجات فهي تخيف فقط.",
+                   "Skipping the red-flag questions because the onset was gradual is how meningitis and bleeding are missed.", "تخطي أسئلة علامات الخطر لأن البدء تدريجي هو ما يؤدي إلى إغفال التهاب السحايا والنزف."),
+                Or(0, "Не падали ли Вы сегодня, не пили ли лишнего, и не ссорились ли с кем-нибудь на работе? Стресс часто объясняет такие боли у молодых людей. Ведь у людей в таком возрасте всё обычно объясняется образом жизни.",
+                   "Did you fall today, did you drink too much, or quarrel with someone at work? Stress often explains such pain in young people. After all, in people of that age everything is usually explained by lifestyle.",
+                   "هل سقطت اليوم، أو شربت أكثر من اللازم، أو تشاجرت مع أحد في العمل؟ الإجهاد يفسر غالباً هذا الألم عند الشباب. فعند الناس في هذا العمر يُفسَّر كل شيء عادة بنمط الحياة.",
+                   "Leads towards a harmless explanation, with a judging tone.", "يقود نحو تفسير غير خطير بنبرة حكم."),
+            ],
+        },
+        {
+            "prompt": Lr("Спросите о температуре и менингеальных признаках.", "Ask about fever and signs of meningeal irritation.", "اسأل عن الحرارة وعلامات تهيّج السحايا."),
+            "other": Lr("Рвоты нет, зрение нормальное, слабости нет. Но вчера была температура 38, и шея немного болит при наклоне вперёд.", "No vomiting, vision is normal, no weakness. But yesterday I had a temperature of 38, and my neck hurts a little when I bend forward.", "لا قيء والرؤية طبيعية ولا ضعف. لكن أمس كانت حرارتي 38 وعنقي يؤلمني قليلاً عند الانحناء للأمام."),
+            "options": [
+                Or(2, "Это важно, спасибо. Была ли температура выше 38, озноб, сыпь на коже, и трудно ли Вам прижать подбородок к груди?",
+                   "That is important, thank you. Was the temperature higher than 38, were there chills, a rash on the skin, and is it hard for you to press your chin to your chest?",
+                   "هذا مهم، شكراً. هل كانت الحرارة أعلى من 38، وهل كانت هناك قشعريرة أو طفح جلدي، وهل يصعب عليك ضم ذقنك إلى صدرك؟"),
+                Or(1, "Температура 38 — это немного. Принимали ли Вы жаропонижающее, например парацетамол, и помогло ли оно от головной боли?",
+                   "A temperature of 38 is not much. Did you take an antipyretic, for example paracetamol, and did it help the headache?",
+                   "حرارة 38 ليست كثيرة. هل أخذت خافضاً للحرارة مثل الباراسيتامول، وهل خفف الصداع؟",
+                   "Treats the fever as minor and misses the neck and the rash.", "يعامل الحرارة كأمر بسيط ويفوّت العنق والطفح."),
+                Or(0, "Шея болит, наверное, от неудобной позы на работе. С температурой и шеей это обычно простуда, так что волноваться не о чем.",
+                   "The neck hurts, probably from an awkward posture at work. With a temperature and the neck it is usually a cold, so there is nothing to worry about.",
+                   "العنق يؤلمك غالباً من وضعية غير مريحة في العمل. مع الحرارة والعنق يكون عادة زكاماً فلا داعي للقلق.",
+                   "Explaining away neck pain with fever and headache is dangerous.", "تبرير ألم العنق مع الحرارة والصداع أمر خطر."),
+                Or(0, "Температура и боль в шее у Вас впервые? Раньше с Вами ничего такого не случалось? Не было ли аллергии на лекарства или на пыльцу?",
+                   "Is this the first time you have a temperature and neck pain? Has nothing like this happened to you before? Was there an allergy to medicines or pollen?",
+                   "هل هذه أول مرة تصاب فيها بالحرارة وألم العنق؟ ألم يحدث لك شيء كهذا من قبل؟ هل لديك حساسية من أدوية أو غبار الطلع؟",
+                   "Off the point: it does not ask for the signs that decide the urgency.", "خارج الموضوع: لا يسأل عن العلامات التي تحدد الاستعجال."),
+            ],
+        },
+        {
+            "prompt": Lr("Спросите о поездках, контактах и прививках.", "Ask about travel, contacts and vaccinations.", "اسأل عن السفر والمخالطين والتطعيمات."),
+            "other": Lr("Температура была до 38,5, озноба нет, сыпи нет. Подбородок прижать к груди мне трудно.", "The temperature was up to 38.5, no chills, no rash. It is hard for me to press my chin to my chest.", "الحرارة وصلت 38.5 ولا قشعريرة ولا طفح. يصعب عليّ ضم ذقني إلى صدري."),
+            "options": [
+                Or(2, "Были ли Вы за последние недели в поездках, контактировали ли с больными, и делали ли Вам прививки, в том числе от менингококка? Есть ли хронические болезни?",
+                   "Have you travelled in the last weeks, had contact with sick people, and have you been vaccinated, including against meningococcus? Do you have chronic illnesses?",
+                   "هل سافرت في الأسابيع الماضية، أو خالطت مرضى، وهل تلقيت تطعيمات منها ضد المكورات السحائية؟ وهل لديك أمراض مزمنة؟"),
+                Or(1, "Есть ли у Вас хронические заболевания, принимаете ли Вы постоянно какие-нибудь лекарства, и есть ли аллергия на препараты?",
+                   "Do you have chronic diseases, do you take any medicines regularly, and are you allergic to any drugs?",
+                   "هل لديك أمراض مزمنة، وهل تأخذ أدوية بانتظام، وهل لديك حساسية من أدوية؟",
+                   "Right questions, but travel, contacts and vaccinations are missing.", "أسئلة صحيحة لكن يفوتك السفر والمخالطون والتطعيمات."),
+                Or(0, "Ничего себе, у Вас, возможно, менингит. Почему Вы не пришли вчера вечером, когда появилась температура? Нужно было сразу вызвать скорую помощь. Теперь придётся делать всё быстро и без лишних разговоров, иначе будет поздно.",
+                   "Good heavens, you may have meningitis. Why did you not come yesterday evening when the temperature appeared? You should have called an ambulance at once. Now we will have to do everything quickly and without more talk, otherwise it will be too late.",
+                   "يا إلهي، ربما عندك التهاب سحايا. لماذا لم تأتِ أمس مساءً عندما ظهرت الحرارة؟ كان عليك طلب الإسعاف فوراً. الآن علينا أن نفعل كل شيء بسرعة ودون كلام زائد وإلا فسيفوت الأوان.",
+                   "Alarming, and a reproach; no more history is taken.", "مخيف ولوم؛ ولا يكمل أخذ التاريخ."),
+                Or(0, "Давайте не будем уходить в сторону. Расскажите мне лучше, как Вы спите, сколько работаете и сколько кофе пьёте, так как это главное. Именно с этого мы начнём, а остальное обсудим потом, если останется время.",
+                   "Let us not stray. Tell me rather how you sleep, how much you work and how much coffee you drink, because that is the main thing. That is where we will start, and we will discuss the rest later if there is time.",
+                   "لا نبتعد عن الموضوع. أخبرني بالأحرى كيف تنام وكم تعمل وكم قهوة تشرب فهذا هو الأهم. من هنا سنبدأ وسنناقش الباقي لاحقاً إن بقي وقت.",
+                   "Steers away from the red flags towards lifestyle.", "يبتعد عن علامات الخطر نحو نمط الحياة."),
+            ],
+        },
+        {
+            "prompt": Lr("Объясните, что нужно сделать срочно, и успокойте пациента.", "Explain what must be done urgently and reassure the patient.", "اشرح ما يجب فعله بشكل عاجل وطمئن المريض."),
+            "other": Lr("Месяц назад был в Египте, прививок от менингита не делал. Хронических болезней нет, лекарств не принимаю, аллергии нет.", "A month ago I was in Egypt, I had no meningitis vaccination. No chronic diseases, I take no medicines, no allergies.", "كنت في مصر قبل شهر ولم أتلقَّ تطعيماً ضد التهاب السحايا. لا أمراض مزمنة ولا أدوية ولا حساسية."),
+            "options": [
+                Or(2, "Спасибо, это очень важная информация. Я понимаю, что Вам тревожно. Нужно срочно осмотреть Вас и взять анализ крови, а возможно, и сделать пункцию, чтобы исключить менингит. Вы будете под наблюдением.",
+                   "Thank you, that is very important information. I understand that you are anxious. We must examine you urgently and take a blood test, and perhaps do a lumbar puncture, to exclude meningitis. You will be under observation.",
+                   "شكراً، هذه معلومة مهمة جداً. أتفهّم قلقك. يجب أن نفحصك عاجلاً ونسحب دماً وربما نجري بزلاً قطنياً لنستبعد التهاب السحايا. ستكون تحت المراقبة."),
+                Or(1, "Спасибо. Мы сейчас сделаем несколько обследований, анализ крови и осмотр, а потом решим, что делать дальше, когда будут результаты. Если у Вас появятся вопросы по ходу, просто позовите медсестру в любой момент.",
+                   "Thank you. We will now do a few examinations, a blood test and an examination, and then decide what to do next when the results are there. If you have questions along the way, just call the nurse at any time.",
+                   "شكراً. سنجري الآن بعض الفحوص وتحليل دم وفحصاً سريرياً ثم نقرر ما يلي عندما تظهر النتائج. إن كانت لديك أسئلة في أثناء ذلك فاستدعِ الممرضة في أي وقت.",
+                   "Calm, but it does not say what is suspected or that you will be monitored.", "هادئ لكنه لا يقول ما المشتبه به ولا أنك ستكون تحت المراقبة."),
+                Or(0, "Не волнуйтесь, скорее всего, это просто вирус. Идите домой, пейте больше жидкости, принимайте парацетамол и приходите, если станет хуже через неделю.",
+                   "Do not worry, it is most likely just a virus. Go home, drink more fluids, take paracetamol and come back if it gets worse in a week.",
+                   "لا تقلق، غالباً هو مجرد فيروس. اذهب إلى البيت واشرب سوائل أكثر وخذ باراسيتامول وعد إذا ساء الحال بعد أسبوع.",
+                   "Dangerous: fever, headache, neck stiffness and no vaccination need urgent assessment.", "خطر: الحرارة والصداع وتيبّس العنق وعدم التطعيم تتطلب تقييماً عاجلاً."),
+                Or(0, "У Вас, судя по всему, менингит, и это очень серьёзно. Некоторые люди от этого умирают, поэтому нам нужно действовать быстро, и Вам придётся потерпеть.",
+                   "You apparently have meningitis, and that is very serious. Some people die of it, so we must act quickly, and you will have to bear with it.",
+                   "يبدو أنك مصاب بالتهاب سحايا وهذا خطير جداً. بعض الناس يموتون منه لذلك علينا التصرف بسرعة وعليك أن تتحمل.",
+                   "A firm diagnosis and a threat before the tests; it frightens without explaining.", "تشخيص جازم وتهديد قبل الفحوص؛ يخيف دون أن يشرح."),
+            ],
+        },
+        {
+            "prompt": Lr("Подведите итог и спросите, есть ли вопросы.", "Summarise and ask whether there are questions.", "لخّص واسأل هل هناك أسئلة."),
+            "other": Lr("Хорошо. Мне придётся остаться в больнице?", "Good. Will I have to stay in hospital?", "حسناً. هل سأضطر للبقاء في المستشفى؟"),
+            "options": [
+                Or(2, "Скорее всего, да, до выяснения причины Вы останетесь у нас под наблюдением. Подведу итог: сильная головная боль, температура и боль в шее, поездка в Египет. Я ничего не упустил? Есть ли у Вас вопросы?",
+                   "Most likely yes, you will stay with us under observation until the cause is clear. Let me summarise: severe headache, temperature and neck pain, a trip to Egypt. Have I missed anything? Do you have questions?",
+                   "غالباً نعم، ستبقى عندنا تحت المراقبة حتى يتضح السبب. ألخّص: صداع شديد وحرارة وألم في العنق وسفر إلى مصر. هل فاتني شيء؟ هل لديك أسئلة؟"),
+                Or(1, "Это зависит от результатов, но, скорее всего, Вам понадобится наблюдение. Если у Вас потом появятся вопросы, обратитесь, пожалуйста, к медсестре. Пока можете позвонить родным и сказать, что пробудете у нас некоторое время.",
+                   "That depends on the results, but most likely you will need observation. If you have questions later, please turn to the nurse. Meanwhile you can call your family and say that you will be with us for a while.",
+                   "هذا يتوقف على النتائج لكنك على الأرجح ستحتاج إلى مراقبة. إن كانت لديك أسئلة لاحقاً فتوجّه من فضلك إلى الممرضة. في هذه الأثناء يمكنك الاتصال بأهلك وإخبارهم أنك ستبقى عندنا بعض الوقت.",
+                   "No summary, and the questions are postponed instead of asked now.", "بلا تلخيص وتُؤجَّل الأسئلة بدل أن تُطرح الآن."),
+                Or(0, "Это решаю не я и не Вы, а заведующий отделением. Подождите, пожалуйста, в коридоре, пока Вас вызовут, и не задавайте лишних вопросов.",
+                   "That is decided neither by me nor by you but by the head of the department. Please wait in the corridor until you are called, and do not ask unnecessary questions.",
+                   "هذا لا أقرره أنا ولا أنت بل رئيس القسم. انتظر من فضلك في الممر حتى يُنادى عليك ولا تطرح أسئلة زائدة.",
+                   "It ignores the right to be informed.", "يتجاهل حق المريض في أن يُعلَم."),
+                Or(0, "Подведу итог: у Вас болит голова. Мне всё понятно, обсуждать больше нечего, спасибо, что пришли. До свидания, всего хорошего.",
+                   "To sum up: you have a headache. I have understood everything, there is nothing more to discuss, thank you for coming. Goodbye, all the best.",
+                   "ألخّص: عندك صداع. فهمت كل شيء ولا شيء آخر للنقاش، شكراً لمجيئك. مع السلامة وكل خير.",
+                   "A summary that says nothing, and closing without asking for questions.", "تلخيص لا يقول شيئاً وإنهاء دون سؤال عن أسئلته."),
+            ],
+        },
+    ],
+    "glossary": [
+        Tr("головная боль", "الصداع", "headache"), Tr("давящая боль", "ألم ضاغط", "pressing pain"), Tr("пульсирующая боль", "ألم نابض", "throbbing pain"),
+        Tr("рвота", "قيء", "vomiting"), Tr("тошнота", "غثيان", "nausea"), Tr("нарушение зрения", "اضطراب الرؤية", "visual disturbance"),
+        Tr("слабость в конечностях", "ضعف في الأطراف", "weakness of the limbs"), Tr("судороги", "تشنجات", "seizures"), Tr("температура", "حرارة", "fever / temperature"),
+        Tr("озноб", "قشعريرة", "chills"), Tr("сыпь", "طفح جلدي", "rash"), Tr("ригидность затылочных мышц", "تيبّس الرقبة", "neck stiffness"),
+        Tr("менингит", "التهاب السحايا", "meningitis"), Tr("прививка", "تطعيم", "vaccination"), Tr("люмбальная пункция", "بزل قطني", "lumbar puncture"), Tr("анамнез", "التاريخ المرضي", "history"),
+    ],
+})

@@ -16,7 +16,7 @@ const GROUPS: { label: Key; items: Item[] }[] = [
   { label: 'nav.practice', items: [
     { to: '/subjects', key: 'nav.subjects', icon: 'book' }, { to: '/mcq', key: 'nav.mcq', icon: 'check', feature: 'question_bank' }, { to: '/exams', key: 'nav.exams', icon: 'clipboard', feature: 'exams' },
     { to: '/cases', key: 'nav.cases', icon: 'heart', feature: 'cases' }, { to: '/osce', key: 'nav.osce', icon: 'stetho', feature: 'osce' }, { to: '/fsp', key: 'nav.fsp', icon: 'globe' },
-    { to: '/challenge', key: 'nav.challenge', icon: 'chart', feature: 'challenge' }, { to: '/notebook', key: 'nav.notebook', icon: 'clipboard', feature: 'notebook' }, { to: '/flashcards', key: 'nav.flashcards', icon: 'cards', feature: 'flashcards' } ] },
+    { to: '/daily', key: 'nav.daily', icon: 'calendar', feature: 'daily' }, { to: '/challenge', key: 'nav.challenge', icon: 'chart', feature: 'challenge' }, { to: '/groups', key: 'nav.groups', icon: 'user', feature: 'groups' }, { to: '/notebook', key: 'nav.notebook', icon: 'clipboard', feature: 'notebook' }, { to: '/flashcards', key: 'nav.flashcards', icon: 'cards', feature: 'flashcards' } ] },
   { label: 'nav.plan_group', items: [ { to: '/plan', key: 'nav.plan', icon: 'calendar', feature: 'study_plan' }, { to: '/progress', key: 'nav.progress', icon: 'chart', feature: 'progress' } ] },
   { label: 'nav.account', items: [ { to: '/profile', key: 'nav.profile', icon: 'user' }, { to: '/settings', key: 'nav.settings', icon: 'cog' }, { to: '/subscription', key: 'nav.subscription', icon: 'card' }, { to: '/feedback', key: 'nav.feedback', icon: 'chat' } ] },
 ]
@@ -31,7 +31,8 @@ export default function Layout() {
   const close = () => setOpen(false)
   useEffect(() => { if (loc.pathname !== '/feedback') { try { sessionStorage.setItem('anatova-last-page', loc.pathname) } catch { /* private window: the report simply has no page */ } } }, [loc.pathname])
   const base = chatEnabled() ? GROUPS : GROUPS.map((g) => ({ ...g, items: g.items.filter((i) => i.to !== '/tutor' && i.to !== '/conversations') }))  // the chat is switched off (src/features.ts)
-  const groups = user?.role === 'admin' ? [...base, { label: 'nav.admin' as Key, items: [{ to: '/admin', key: 'nav.admin' as Key, icon: 'shield' as IconName }] }] : base
+  const groups = user?.role === 'admin' ? [...base, { label: 'nav.admin' as Key, items: [{ to: '/admin', key: 'nav.admin' as Key, icon: 'shield' as IconName }] }]
+    : user?.role === 'editor' ? [...base, { label: 'nav.admin' as Key, items: [{ to: '/editor', key: 'nav.editor' as Key, icon: 'shield' as IconName }] }] : base
   return (
     <div className="app">
       <aside className={`sidebar ${open ? 'open' : ''}`} aria-label={t('a11y.mainNav')}>

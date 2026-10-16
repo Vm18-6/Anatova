@@ -190,3 +190,22 @@ def test_a_practice_session_is_made_of_the_open_mistakes_and_topped_up_from_the_
 def test_nothing_to_practise_is_a_clear_404(client, db):
     fresh = make_user(client, "PRO")
     assert client.post("/api/notebook/practice", headers=fresh["headers"], json={}).status_code == 404
+
+
+def test_flashcards_can_be_made_from_the_open_mistakes_once(client, pro, db):
+    from app.db.models import Flashcard
+
+    qa, qb = approved_ids(db, 2)
+    attempt(db, pro["id"], qa, False, 20)
+    attempt(db, pro["id"], qb, False, 10)
+    first = client.post("/api/notebook/cards", headers=pro["headers"], json={}).json()
+    assert first == {"created": 2, "already_had": 0}
+    again = client.post("/api/notebook/cards", headers=pro["headers"], json={}).json()
+    assert again == {"created": 0, "already_had": 2}
+    cards = list(db.scalars(select(Flashcard).where(Flashcard.user_id == pro["id"], Flashcard.origin == "notebook")))
+    assert len(cards) == 2 and all(c.back.startswith(db.get(Question, qa).correct_key) or c.back for c in cards) and all("A." in c.front for c in cards)
+    # the cards are in the learner's deck, due now, and a PRO learner can review them
+    queue = client.get("/api/flashcards/review/queue", headers=pro["headers"]).json()["items"]
+    assert len(queue) >= 2
+    other = make_user(client, "FREE")
+    assert client.post("/api/notebook/cards", headers=other["headers"], json={}).status_code == 403

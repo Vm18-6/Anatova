@@ -1,6 +1,6 @@
 0001  # German conversation stations: review copy
 0002  
-0003  Check every German sentence (register Sie, idiom, medical wording) and whether the best sentence (score 2) is really best and the weaker ones (1, 0) really weaker.
+0003  Check every German sentence (formal register, idiom, medical wording) and whether the best sentence (score 2) is really best and the weaker ones (1, 0) really weaker.
 0004  Return corrections as: `Line 0042 - replace ... with ... because ...`.
 0005  
 0006  ## anamnese-brustschmerz: Anamnese: Brustschmerzen

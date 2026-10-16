@@ -60,7 +60,7 @@ describe('the AI chat switch (VITE_ENABLE_CHAT)', () => {
     openApp('/dashboard')
     await waitFor(() => expect(screen.getByText('An old chat')).toBeInTheDocument())
     expect(screen.getAllByRole('link', { name: 'AI Tutor' }).length).toBeGreaterThan(0)
-    expect(screen.getByRole('link', { name: 'Conversations' })).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Conversations', exact: true })).toBeInTheDocument()
   })
 })
 

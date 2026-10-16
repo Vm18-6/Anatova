@@ -8,9 +8,13 @@ from statistics import mean
 from sqlalchemy import select
 
 from app.db.models import FspAttempt
-from app.seed.fsp import STATIONS
-from app.services.fsp import option_token
+from app.seed.fsp import STATIONS as RAW
+from app.services.fsp import _view, option_token, target_lang
 from tests.conftest import make_user
+
+
+STATIONS = [s if target_lang(s) == "de" else _view(s, target_lang(s)) for s in RAW]  # the stations as the code and the web app see them (the language taught under "de")
+GERMAN = [s for s in RAW if target_lang(s) == "de"]
 
 
 def start(client, headers, sid):
@@ -24,8 +28,8 @@ def token_of(st, aid, step_index, score):
 
 
 def test_every_station_is_complete_and_has_exactly_one_best_sentence():
-    assert len(STATIONS) >= 3 and len({s["id"] for s in STATIONS}) == len(STATIONS)
-    assert sum(1 for s in STATIONS if s["free"]) == 1  # one free preview
+    assert len(STATIONS) >= 4 and len({s["id"] for s in STATIONS}) == len(STATIONS)
+    assert sum(1 for s in RAW if s["free"] and target_lang(s) == "de") == 1 and sum(1 for s in RAW if s["free"] and target_lang(s) == "ru") == 1  # one free preview per language
     for s in STATIONS:
         for lang in ("de", "en", "ar"):
             assert s["title"][lang] and s["intro"][lang], s["id"]
@@ -64,9 +68,9 @@ def test_the_best_sentence_cannot_be_found_by_its_length():
 
 def test_the_weaker_sentences_are_not_marked_by_a_pattern_in_their_form():
     """A few of the mistakes real candidates make must actually be in the options: informal 'du', jargon, a reproach, a diagnosis said aloud."""
-    text = " ".join(o["de"] for s in STATIONS for step in s["steps"] for o in step["options"] if o["score"] == 0)
+    text = " ".join(o["de"] for s in GERMAN for step in s["steps"] for o in step["options"] if o["score"] == 0)
     assert re.search(r"\bdu\b|\bhast du\b|\bdich\b", text) and "Dyspnoe" in text and "Warum" in text
-    best = " ".join(o["de"] for s in STATIONS for step in s["steps"] for o in step["options"] if o["score"] == 2)
+    best = " ".join(o["de"] for s in GERMAN for step in s["steps"] for o in step["options"] if o["score"] == 2)
     assert not re.search(r"\bdu\b|\bdich\b|\bdein", best)  # the best sentences are in the formal register
 
 
@@ -174,3 +178,17 @@ def test_the_content_is_never_sent_through_the_translation_layer(client, student
     """German must stay German for an Arabic-speaking learner: the route is a plain one."""
     body = client.post("/api/fsp/stations/anamnese-brustschmerz/start", headers={**student["headers"], "X-Content-Language": "ar"}).json()
     assert "Guten Tag" in str(body["station"]["steps"][0]["options"])
+
+
+def test_a_russian_station_is_played_like_the_others_with_its_language_marked(client, student, premium):
+    items = {s["id"]: s for s in client.get("/api/fsp/stations", headers=student["headers"]).json()["items"]}
+    ru = items["anamnez-golovnaya-bol"]
+    assert ru["lang"] == "ru" and ru["locked"] is False and items["anamnese-brustschmerz"]["lang"] == "de"
+    body = start(client, student["headers"], "anamnez-golovnaya-bol").json()
+    assert body["station"]["lang"] == "ru" and re.search("[А-Яа-я]", body["station"]["steps"][0]["other"]["de"])  # the Russian text reaches the web app under the key it already reads
+    st = next(s for s in STATIONS if s["id"] == "anamnez-golovnaya-bol")
+    aid = body["attempt_id"]
+    for i in range(len(st["steps"])):
+        client.post(f"/api/fsp/attempts/{aid}/answer", headers=student["headers"], json={"step": i, "option": token_of(st, aid, i, 2)})
+    res = client.post(f"/api/fsp/attempts/{aid}/finish", headers=student["headers"]).json()["results"]
+    assert res["rating"] == "strong" and res["points"] == res["total"] and res["glossary"][0]["de"] == "головная боль"
