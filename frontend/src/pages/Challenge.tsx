@@ -4,6 +4,7 @@ import type { Question } from '../api/types'
 import { Alert, Badge, Loading, PageHeader, useAsync } from '../components/ui'
 import { useFmtDate, useT } from '../state/app'
 import { shareLinks } from './Groups'
+import { ReportQuestion } from '../components/ReportQuestion'
 
 interface Current { week: string; closes_at: string; total: number; state: 'not_started' | 'in_progress' | 'done'; my: { correct: number; total: number; time_s: number } | null; rank: number | null; participants: number; nickname: string }
 interface Board { week: string; top: { rank: number; nickname: string; correct: number; total: number; time_s: number; me: boolean }[]; me: { rank: number } | null }
@@ -85,6 +86,7 @@ export default function Challenge() {
               <p dir="auto" style={{ margin: 0 }}><Badge tone={r.correct ? 'ok' : 'bad'}>{r.correct ? '✓' : '✗'}</Badge> <strong>{i + 1}. {r.stem}</strong></p>
               <ol type="A" className="small" style={{ margin: '.3rem 0' }}>{r.options.map((o) => <li key={o.key} dir="auto" style={{ fontWeight: o.key === r.correct_key ? 700 : 400, color: o.key === r.correct_key ? 'var(--ok)' : o.key === r.your_key ? 'var(--bad)' : undefined }}>{o.text}</li>)}</ol>
               {r.explanation && <p className="small muted" dir="auto" style={{ margin: 0 }}>{r.explanation}</p>}
+              <ReportQuestion id={r.id} />
             </div>
           ))}</div>
         </div>

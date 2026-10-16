@@ -40,7 +40,7 @@ export default function Landing() {
           ))}
         </div>
         <p className="center muted small mt">{t('chat.disclaimer')}</p>
-        <p className="center small"><LegalLinks /></p>
+        <p className="center small"><a href="/glossary">{t('landing.glossary')}</a> · <LegalLinks /></p>
       </div>
     </>
   )

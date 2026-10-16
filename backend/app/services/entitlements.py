@@ -32,6 +32,7 @@ FEATURE_MIN_PLAN: dict[str, str] = {
     "challenge": "FREE",
     "groups": "FREE",
     "daily": "FREE",
+    "referral": "FREE",
     # PRO
     "exams": "PRO",
     "sources": "PRO",
@@ -80,6 +81,7 @@ FEATURE_LABELS = {
     "fsp": "Doctor-language conversations (German, Russian)",
     "groups": "Study groups",
     "daily": "Case of the day",
+    "referral": "Invite a friend",
 }
 
 # daily quotas per plan; None = unlimited

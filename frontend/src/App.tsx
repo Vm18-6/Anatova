@@ -1,4 +1,4 @@
-import { lazy, Suspense, type ReactNode } from 'react'
+import { lazy, Suspense, useEffect, type ReactNode } from 'react'
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import Layout from './components/Layout'
 import { Gate, Loading } from './components/ui'
@@ -28,6 +28,7 @@ const Fsp = lazy(() => import('./pages/Fsp'))
 const Challenge = lazy(() => import('./pages/Challenge'))
 const Daily = lazy(() => import('./pages/Daily'))
 const Groups = lazy(() => import('./pages/Groups'))
+const Invite = lazy(() => import('./pages/Invite'))
 const Notebook = lazy(() => import('./pages/Notebook'))
 const Flashcards = lazy(() => import('./pages/Flashcards'))
 const StudyPlan = lazy(() => import('./pages/StudyPlan'))
@@ -60,6 +61,9 @@ function Protected({ children, admin, editor }: { children: ReactNode; admin?: b
 const G = (feature: string, plan: 'PRO' | 'PREMIUM', labelKey: Key, el: ReactNode) => <Gate feature={feature} plan={plan} labelKey={labelKey}>{el}</Gate>
 
 export default function App() {
+  useEffect(() => {  // a link with ?ref=CODE: keep the code until the learner has an account (Layout sends it)
+    try { const r = new URLSearchParams(window.location.search).get('ref'); if (r && /^[A-Za-z0-9]{4,12}$/.test(r)) localStorage.setItem('anatova-ref', r) } catch { /* no storage */ }
+  }, [])
   return (
     <Suspense fallback={<Loading />}>
       <SlowNotice />
@@ -90,6 +94,7 @@ export default function App() {
           <Route path="/challenge" element={<Challenge />} />
           <Route path="/daily" element={<Daily />} />
           <Route path="/groups" element={<Groups />} />
+          <Route path="/invite" element={<Invite />} />
           <Route path="/editor" element={<Protected editor><EditorTools /></Protected>} />
           <Route path="/notebook" element={G('notebook', 'PRO', 'nav.notebook', <Notebook />)} />
           <Route path="/flashcards" element={G('flashcards', 'PRO', 'nav.flashcards', <Flashcards />)} />

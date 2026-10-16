@@ -126,3 +126,63 @@ test.describe('case of the day and study groups', () => {
     await expect(page.getByText(/Clinical: turn knowledge into practice/)).toBeVisible()
   })
 })
+
+test.describe('round three', () => {
+  test('a learner reports a problem with the case of the day', async ({ page }) => {
+    const email = `report${Date.now()}@example.com`
+    await page.request.post('/api/auth/register', { data: { email, password: DEMO_PASSWORD, full_name: 'Report Test', language: 'en', level: 'student' } })
+    await page.goto('/daily')
+    await page.locator('input[name="daily"]').first().check()
+    await page.getByRole('button', { name: 'Check my answer' }).click()
+    await page.getByRole('button', { name: 'Report a problem' }).click()
+    await page.getByLabel('Tell the editors more (optional)').fill('The explanation does not match option B')
+    await page.getByRole('button', { name: 'Send report' }).click()
+    await expect(page.getByText(/an editor will look at it/)).toBeVisible()
+  })
+
+  test('the invitation page shows a code and a link, and the glossary is public', async ({ page }) => {
+    const email = `invite${Date.now()}@example.com`
+    await page.request.post('/api/auth/register', { data: { email, password: DEMO_PASSWORD, full_name: 'Invite Test', language: 'en', level: 'student' } })
+    await page.goto('/invite')
+    await expect(page.getByRole('heading', { name: 'Invite a friend' })).toBeVisible()
+    await expect(page.locator('code').first()).toHaveText(/^[A-Z2-9]{6}$/)
+    await expect(page.getByRole('link', { name: 'WhatsApp' })).toHaveAttribute('href', /register%3Fref%3D/)
+    const anon = await page.context().browser()!.newContext()
+    const p = await anon.newPage()
+    await p.goto(page.url().replace('/invite', '/glossary/myocardial-infarction'))
+    await expect(p.getByRole('heading', { level: 1 })).toHaveText('Myocardial infarction (heart attack)')
+    await expect(p.getByText('احتشاء عضلة القلب (النوبة القلبية)').first()).toBeVisible()
+    await p.goto(page.url().replace('/invite', '/glossary?q=schlag'))
+    await expect(p.getByRole('link', { name: 'Stroke' })).toBeVisible()
+    await anon.close()
+  })
+
+  test('the notebook exports an Anki file', async ({ page }) => {
+    const login = await page.request.post('/api/auth/login', { data: { email: USERS.pro, password: DEMO_PASSWORD } })
+    const token = (await login.json()).access_token as string
+    const auth = { Authorization: `Bearer ${token}` }
+    const list = await (await page.request.get('/api/questions?limit=1', { headers: auth })).json()
+    const q = await (await page.request.get(`/api/questions/${list.items[0].id}`, { headers: auth })).json()
+    for (const o of q.options) {
+      const r = await (await page.request.post(`/api/questions/${q.id}/answer`, { headers: auth, data: { selected_key: o.key } })).json()
+      if (!r.correct) break
+    }
+    await loginAs(page, 'pro', '/notebook')
+    const download = page.waitForEvent('download')
+    await page.getByRole('button', { name: 'Export for Anki' }).click()
+    expect((await download).suggestedFilename()).toBe('anatova-mistakes-anki.txt')
+  })
+
+})
+
+test.describe('administrator growth numbers', () => {
+  test.skip(!process.env.E2E_ADMIN_EMAIL, 'needs E2E_ADMIN_EMAIL / E2E_ADMIN_PASSWORD')
+  test('the administrator sees the growth numbers', async ({ page }) => {
+    const res = await page.request.post('/api/auth/login', { data: { email: process.env.E2E_ADMIN_EMAIL, password: process.env.E2E_ADMIN_PASSWORD } })
+    expect(res.ok()).toBeTruthy()
+    await page.goto('/admin')
+    await page.getByRole('tab', { name: 'Growth' }).click()
+    await expect(page.getByText(/Signed up/)).toBeVisible()
+    await expect(page.getByText('Active in 7 days')).toBeVisible()
+  })
+})

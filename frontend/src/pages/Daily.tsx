@@ -2,6 +2,8 @@ import { useState } from 'react'
 import { api, errorMessage } from '../api/client'
 import type { Question } from '../api/types'
 import { Alert, Badge, Loading, PageHeader, useAsync } from '../components/ui'
+import { ReportQuestion } from '../components/ReportQuestion'
+import { TelegramCard } from '../components/TelegramCard'
 import { useT } from '../state/app'
 
 interface Today {
@@ -30,6 +32,7 @@ export default function Daily() {
     <>
       <PageHeader title={t('daily.title')} sub={t('daily.sub')} />
       {err && <Alert tone="error">{err}</Alert>}
+      <TelegramCard />
       <div className="grid g3 mb">
         <div className="card stat"><span className="v">{done ? done.streak : data.streak}</span><span className="l">{t('daily.streak')}</span></div>
         <div className="card stat"><span className="v">{done ? done.best_streak : data.best_streak}</span><span className="l">{t('daily.best')}</span></div>
@@ -52,6 +55,7 @@ export default function Daily() {
             <Badge tone={done.correct ? 'ok' : 'bad'}>{done.correct ? t('daily.right') : t('daily.wrong')}</Badge>
             {done.explanation && <p className="small" dir="auto" style={{ marginBottom: 0 }}>{done.explanation}</p>}
             <p className="small muted">{t('daily.comeBack')}</p>
+            <ReportQuestion id={q.id} />
           </div>
         )}
       </div>

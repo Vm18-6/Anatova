@@ -6,7 +6,10 @@ Only attempts whose answers the learner has already been shown count: a timed or
 
 from __future__ import annotations
 
+import csv
+import io
 import random
+import re
 from collections import defaultdict
 
 from fastapi import APIRouter, Depends, HTTPException, Query
@@ -141,3 +144,39 @@ def make_cards(body: CardsIn, user: User = Depends(feature_required("notebook"))
         made += 1
     db.commit()
     return {"created": made, "already_had": skipped}
+
+
+def _export_rows(db: Session, user: User, subject_id: str | None, topic_id: str | None) -> list[dict]:
+    hist = _history(db, user)
+    qs = {q.id: q for q in db.scalars(select(Question).where(Question.id.in_(list(hist) or [""]), visible_filter(user)))}
+    topics = {t.id: t.name for t in db.scalars(select(Topic))}
+    nl = chr(10)
+    rows = []
+    for qid, att in hist.items():
+        q = qs.get(qid)
+        if not q or not _is_open(att) or (subject_id and q.subject_id != subject_id) or (topic_id and q.topic_id != topic_id):
+            continue
+        right = next((o["text"] for o in q.options if o["key"] == q.correct_key), "")
+        front = q.stem.strip() + nl + nl + nl.join(f"{o['key']}. {o['text']}" for o in q.options)
+        back = f"{q.correct_key}. {right}" + (nl + nl + q.explanation.strip() if q.explanation.strip() else "")
+        tag = re.sub(r"\W+", "_", topics.get(q.topic_id or "", "") or "notebook", flags=re.UNICODE).strip("_") or "notebook"
+        rows.append({"front": front, "back": back, "tag": tag})
+    return rows
+
+
+@router.get("/export")
+def export(format: str = Query("anki", pattern="^(anki|csv)$"), subject_id: str | None = None, topic_id: str | None = None,
+           user: User = Depends(feature_required("notebook")), db: Session = Depends(get_db)):
+    """The open mistakes as a file: `anki` is a tab-separated text Anki imports (HTML line breaks, the topic as a tag), `csv` opens in a spreadsheet.
+    The web app makes the download; the answer carries the text."""
+    rows = _export_rows(db, user, subject_id, topic_id)
+    if format == "csv":
+        buf = io.StringIO()
+        w = csv.writer(buf)
+        w.writerow(["front", "back", "tag"])
+        for r in rows:
+            w.writerow([r["front"], r["back"], r["tag"]])
+        return {"filename": "anatova-mistakes.csv", "mime": "text/csv;charset=utf-8", "content": "\ufeff" + buf.getvalue(), "count": len(rows)}
+    html = lambda s: s.replace("\t", " ").replace("\r", "").replace(chr(10), "<br>")  # noqa: E731
+    lines = ["#separator:tab", "#html:true", "#tags column:3"] + [f"{html(r['front'])}\t{html(r['back'])}\t{r['tag']}" for r in rows]
+    return {"filename": "anatova-mistakes-anki.txt", "mime": "text/plain;charset=utf-8", "content": chr(10).join(lines) + chr(10), "count": len(rows)}

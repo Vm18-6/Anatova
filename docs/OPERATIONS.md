@@ -77,3 +77,14 @@ The AI chat (the "AI Tutor" page, the conversation history and every shortcut to
 With the switch off: the menu entries, the dashboard shortcut, "Recent conversations", the chat row in the daily usage, "Ask the tutor" on the subjects page, the chat lines in the plan comparison and the chat sentences of the landing page are not shown; `/tutor`, `/tutor/:id` and `/conversations` redirect to the dashboard; the page that calls the chat API is never mounted, so the browser sends no chat request.
 **Render:** the service builds the Docker image, which reads the variable at build time. Add `VITE_ENABLE_CHAT` = `true` in the service's Environment, then **Manual Deploy > Clear build cache & deploy** (a plain restart is not enough: the value is baked into the build). Remove the variable (or set anything else) and redeploy to hide the chat again. Locally: `VITE_ENABLE_CHAT=true npm run dev` or `... npm run build`. Browser tests: `E2E_CHAT=on` against a build made with the switch on.
 Not hidden on purpose (they are not the chat): medical search and research, the clinical-case helper (`/case-attempts/{id}/tutor`), the OSCE patient, and the privacy texts that name conversations as stored data.
+
+## The case of the day on Telegram (optional)
+
+Off until all four settings exist: `TELEGRAM_BOT_TOKEN` (from @BotFather), `TELEGRAM_BOT_USERNAME` (without the @), `TELEGRAM_WEBHOOK_SECRET` and `TELEGRAM_CRON_SECRET` (two long random strings you make up; never reuse a password). Steps:
+1. Make the bot with @BotFather and put the four values in the Render environment, then redeploy.
+2. Sign in as administrator and call `POST /api/telegram/admin/set-webhook` once (it tells Telegram the address and the secret; the answer is `{"ok": true}`).
+3. The daily push: Render free has no scheduler, so use an outside one (cron-job.org, GitHub Actions, UptimeRobot): `POST https://<your site>/api/telegram/cron/<TELEGRAM_CRON_SECRET>` once a day at the hour you want (UTC). It sends the case of the day to each linked chat that has not answered today (once a day per chat) and answers `{"sent": n, "skipped": m}`.
+A learner links a chat on the Case of the day page (a one-time code, valid 15 minutes) and can pause (`/stop`) or unlink at any time; only the chat id is stored; nothing is sent to a chat the owner did not link. The webhook and the cron address answer 404 without the right secret.
+
+## Other settings added with the growth features
+Nothing new is needed for the growth dashboard (Admin > Growth), question reports and the editors' queue (Editor tools, role `editor`), the friend invitations (a week of PRO for both after 10 answers; the reward row has source `referral`) or the public glossary (`/glossary`, in the sitemap). New tables are created by migration `0015` at start-up.

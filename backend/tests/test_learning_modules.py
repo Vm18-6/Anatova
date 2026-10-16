@@ -480,7 +480,7 @@ def test_plan_feature_matrix_matches_the_specification(db):
     free = {f for f, p in ent.FEATURE_MIN_PLAN.items() if p == "FREE"}
     pro = {f for f, p in ent.FEATURE_MIN_PLAN.items() if p == "PRO"}
     premium = {f for f, p in ent.FEATURE_MIN_PLAN.items() if p == "PREMIUM"}
-    assert free == {"chat", "chat_history", "language", "challenge", "groups", "daily"}
+    assert free == {"chat", "chat_history", "language", "challenge", "groups", "daily", "referral"}
     assert {"exams", "sources", "question_bank", "research", "search", "notebook", "mcq", "flashcards", "study_plan", "progress"} <= pro
     assert premium == {"advanced_ai", "mcq_generate", "cases", "osce", "fsp", "voice", "personalization"}
 

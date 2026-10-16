@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
+import { api } from '../api/client'
 import { useAuth, useT, useUi } from '../state/app'
 import type { Key } from '../i18n/dictionary'
 import { Avatar } from './Avatar'
@@ -18,7 +19,7 @@ const GROUPS: { label: Key; items: Item[] }[] = [
     { to: '/cases', key: 'nav.cases', icon: 'heart', feature: 'cases' }, { to: '/osce', key: 'nav.osce', icon: 'stetho', feature: 'osce' }, { to: '/fsp', key: 'nav.fsp', icon: 'globe' },
     { to: '/daily', key: 'nav.daily', icon: 'calendar', feature: 'daily' }, { to: '/challenge', key: 'nav.challenge', icon: 'chart', feature: 'challenge' }, { to: '/groups', key: 'nav.groups', icon: 'user', feature: 'groups' }, { to: '/notebook', key: 'nav.notebook', icon: 'clipboard', feature: 'notebook' }, { to: '/flashcards', key: 'nav.flashcards', icon: 'cards', feature: 'flashcards' } ] },
   { label: 'nav.plan_group', items: [ { to: '/plan', key: 'nav.plan', icon: 'calendar', feature: 'study_plan' }, { to: '/progress', key: 'nav.progress', icon: 'chart', feature: 'progress' } ] },
-  { label: 'nav.account', items: [ { to: '/profile', key: 'nav.profile', icon: 'user' }, { to: '/settings', key: 'nav.settings', icon: 'cog' }, { to: '/subscription', key: 'nav.subscription', icon: 'card' }, { to: '/feedback', key: 'nav.feedback', icon: 'chat' } ] },
+  { label: 'nav.account', items: [ { to: '/invite', key: 'nav.invite', icon: 'user', feature: 'referral' }, { to: '/profile', key: 'nav.profile', icon: 'user' }, { to: '/settings', key: 'nav.settings', icon: 'cog' }, { to: '/subscription', key: 'nav.subscription', icon: 'card' }, { to: '/feedback', key: 'nav.feedback', icon: 'chat' } ] },
 ]
 
 export default function Layout() {
@@ -29,6 +30,12 @@ export default function Layout() {
   const nav = useNavigate()
   const loc = useLocation()
   const close = () => setOpen(false)
+  useEffect(() => {  // the friend code kept from the invitation link is claimed once, after the first sign-in
+    let code: string | null = null
+    try { code = localStorage.getItem('anatova-ref') } catch { /* no storage */ }
+    if (!code || !user) return
+    void api.post('/referrals/claim', { code }).catch(() => undefined).finally(() => { try { localStorage.removeItem('anatova-ref') } catch { /* no storage */ } })
+  }, [user?.id])  // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (loc.pathname !== '/feedback') { try { sessionStorage.setItem('anatova-last-page', loc.pathname) } catch { /* private window: the report simply has no page */ } } }, [loc.pathname])
   const base = chatEnabled() ? GROUPS : GROUPS.map((g) => ({ ...g, items: g.items.filter((i) => i.to !== '/tutor' && i.to !== '/conversations') }))  // the chat is switched off (src/features.ts)
   const groups = user?.role === 'admin' ? [...base, { label: 'nav.admin' as Key, items: [{ to: '/admin', key: 'nav.admin' as Key, icon: 'shield' as IconName }] }]

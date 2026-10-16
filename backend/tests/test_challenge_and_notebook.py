@@ -209,3 +209,22 @@ def test_flashcards_can_be_made_from_the_open_mistakes_once(client, pro, db):
     assert len(queue) >= 2
     other = make_user(client, "FREE")
     assert client.post("/api/notebook/cards", headers=other["headers"], json={}).status_code == 403
+
+
+def test_the_open_mistakes_can_be_exported_for_anki_and_for_a_spreadsheet(client, pro, db):
+    import csv as csvlib
+    import io
+
+    qa, qb = approved_ids(db, 2)
+    attempt(db, pro["id"], qa, False, 20)
+    attempt(db, pro["id"], qb, False, 10)
+    anki = client.get("/api/notebook/export", headers=pro["headers"]).json()
+    assert anki["count"] == 2 and anki["filename"].endswith(".txt") and anki["content"].startswith("#separator:tab")
+    data_lines = [ln for ln in anki["content"].splitlines() if ln and not ln.startswith("#")]
+    assert len(data_lines) == 2 and all(ln.count(chr(9)) == 2 and "<br>" in ln for ln in data_lines)  # three fields, line breaks as HTML
+    sheet = client.get("/api/notebook/export", headers=pro["headers"], params={"format": "csv"}).json()
+    assert sheet["content"].startswith("\ufeff") and sheet["mime"].startswith("text/csv")
+    rows = list(csvlib.reader(io.StringIO(sheet["content"].lstrip("\ufeff"))))
+    assert rows[0] == ["front", "back", "tag"] and len(rows) == 3 and "A." in rows[1][0]
+    assert client.get("/api/notebook/export", headers=pro["headers"], params={"format": "pdf"}).status_code == 422
+    assert client.get("/api/notebook/export", headers=make_user(client, "FREE")["headers"]).status_code == 403

@@ -163,3 +163,12 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: .92rem; } .tbl th
 /* tables inside cards scroll on their own instead of widening the page */
 .card table.tbl { max-width: 100%; }
 .card:has(> table.tbl), .card .tbl-scroll { overflow-x: auto; }
+
+/* printing a page (the mistake notebook "Print / PDF"): only the content, without the menus and the buttons */
+@media print {
+  .sidebar, .topbar, .toasts, .no-print, .btn, .tabs, .beta-banner { display: none !important; }
+  .app, .main { display: block !important; }
+  .content { padding: 0 !important; max-width: none !important; }
+  .card { box-shadow: none !important; break-inside: avoid; border: 1px solid #ccc; }
+  body { background: #fff !important; color: #000 !important; }
+}

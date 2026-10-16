@@ -1,6 +1,7 @@
 import type { Question } from '../api/types'
 import { Badge, Icon } from './ui'
 import { useT } from '../state/app'
+import { ReportQuestion } from './ReportQuestion'
 
 export interface Feedback { correct: boolean; correct_key: string; explanation: string; references?: Question['references'] }
 
@@ -30,6 +31,7 @@ export function QuestionCard({ q, selected, onSelect, feedback, locked, index, t
         <div className={`alert mt ${feedback.correct ? 'ok' : 'error'}`}>
           <strong>{feedback.correct ? t('mcq.correct') : t('mcq.incorrect')}</strong>
           {feedback.explanation && <div className="mt-s" dir="auto" style={{ color: 'var(--text)' }}><strong>{t('mcq.explanation')}: </strong>{feedback.explanation}</div>}
+          <div className="mt-s"><ReportQuestion id={q.id} /></div>
           {feedback.references && feedback.references.length > 0 && (
             <ul className="small" style={{ margin: '.5rem 0 0', paddingInlineStart: '1.1rem', color: 'var(--text)' }}>
               {feedback.references.map((r, i) => <li key={i}>{r.url ? <a href={r.url} target="_blank" rel="noopener noreferrer">{r.title || r.url}</a> : r.title}{r.pmid && <span className="muted"> PMID {r.pmid}</span>}</li>)}

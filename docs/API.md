@@ -46,6 +46,7 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | GET | `/admin/fsp/stations/{station_id}` | admin | Read Station |
 | PUT | `/admin/fsp/stations/{station_id}` | admin | Save Station |
 | POST | `/admin/fsp/validate` | admin | Validate |
+| GET | `/admin/growth` | admin | Growth Report |
 | POST | `/admin/knowledge/reindex` | admin | Reindex |
 | GET | `/admin/osce` | admin | Admin Osce |
 | POST | `/admin/osce` | admin | Create Station |
@@ -54,6 +55,8 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | GET | `/admin/osce/{sid}` | admin | Admin Station |
 | PUT | `/admin/osce/{sid}` | admin | Update Station |
 | POST | `/admin/osce/{sid}/status` | admin | Station Status |
+| GET | `/admin/question-reports` | admin | Queue |
+| PATCH | `/admin/question-reports/{rid}` | admin | Resolve |
 | GET | `/admin/questions` | admin | Admin Questions |
 | POST | `/admin/questions` | admin | Create Question |
 | POST | `/admin/questions/generate` | admin | Admin Generate Questions |
@@ -248,6 +251,7 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 |---|---|---|---|
 | GET | `/notebook` | signed-in | Notebook |
 | POST | `/notebook/cards` | signed-in | Make Cards |
+| GET | `/notebook/export` | signed-in | Export |
 | POST | `/notebook/practice` | signed-in | Practice |
 
 ## ops
@@ -293,6 +297,19 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | GET | `/provenance` | signed-in | By Marker |
 | GET | `/provenance/{citation_id}` | signed-in | By Citation |
 
+## referrals
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| GET | `/referrals` | signed-in | Mine |
+| POST | `/referrals/claim` | signed-in | Claim |
+
+## reports
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| POST | `/questions/{qid}/report` | signed-in; `question_bank` | Report Question |
+
 ## research
 
 | Method | Path | Access | Summary |
@@ -331,3 +348,15 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | DELETE | `/study-plan/{pid}` | signed-in; `study_plan` | Delete |
 | POST | `/study-plan/{pid}/adjust` | signed-in; `study_plan` | Adjust |
 | POST | `/study-sessions` | signed-in; `study_plan` | Log Session |
+
+## telegram
+
+| Method | Path | Access | Summary |
+|---|---|---|---|
+| POST | `/telegram/admin/set-webhook` | signed-in | Set Webhook |
+| POST | `/telegram/cron/{secret}` | signed-in | Cron |
+| POST | `/telegram/link-code` | signed-in | Link Code |
+| POST | `/telegram/notify` | signed-in | Notify |
+| GET | `/telegram/status` | signed-in | Status |
+| POST | `/telegram/unlink` | signed-in | Unlink |
+| POST | `/telegram/webhook/{secret}` | signed-in | Webhook |

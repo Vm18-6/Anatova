@@ -123,6 +123,10 @@ class Settings(BaseSettings):
     # Across all users, how many AI calls one UTC day may make (0 = no cap). Past the cap, answers fall back to an extractive summary of the
     # retrieved sources instead of calling a provider, so a free-tier key or a paid budget cannot be burnt through by a burst of traffic.
     GLOBAL_DAILY_LLM_CALLS: int = 0
+    TELEGRAM_BOT_TOKEN: str = ""  # the case of the day on Telegram: token of the bot made with @BotFather; empty = the feature is off
+    TELEGRAM_BOT_USERNAME: str = ""  # without the @
+    TELEGRAM_WEBHOOK_SECRET: str = ""  # a long random string: the webhook address and the secret header Telegram sends both carry it
+    TELEGRAM_CRON_SECRET: str = ""  # a long random string for the daily push, called by an outside scheduler (POST /api/telegram/cron/<secret>)
     SUPPORT_EMAIL: str = ""  # shown on the privacy and terms pages as the contact for data requests; empty = the pages do not name one
 
     XAI_API_KEY: str = ""

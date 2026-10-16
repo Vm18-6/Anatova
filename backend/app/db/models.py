@@ -124,7 +124,7 @@ class Subscription(Base, TimestampMixin):
     )
     plan: Mapped[str] = mapped_column(String(10), default="FREE")  # FREE|PRO|PREMIUM
     status: Mapped[str] = mapped_column(String(20), default="active")  # active | canceled | expired
-    source: Mapped[str] = mapped_column(String(20), default="default")  # default | simulated | admin | admin_manual
+    source: Mapped[str] = mapped_column(String(20), default="default")  # default | simulated | admin | admin_manual | trial | referral
     started_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow)
     expires_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)  # None = does not expire
     user: Mapped[User] = relationship(back_populates="subscription")
@@ -815,3 +815,59 @@ class GroupMember(Base):
     group_id: Mapped[str] = mapped_column(String(36), ForeignKey("study_groups.id", ondelete="CASCADE"), primary_key=True)
     user_id: Mapped[str] = mapped_column(String(36), ForeignKey("users.id", ondelete="CASCADE"), primary_key=True, index=True)
     joined_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow, nullable=False)
+
+
+# ---------------------------------------------------------------- question reports, referrals, Telegram
+
+
+class QuestionReport(Base):
+    """A learner reports that a question is wrong, unclear, out of date or misspelt, for the editors to resolve."""
+
+    __tablename__ = "question_reports"
+    __table_args__ = (Index("ix_qreport_status_created", "status", "created_at"),)
+    id: Mapped[str] = _pk()
+    question_id: Mapped[str] = _fk("questions.id")
+    user_id: Mapped[str | None] = _fk("users.id", nullable=True, ondelete="SET NULL")
+    kind: Mapped[str] = mapped_column(String(12))  # wrong_answer | unclear | outdated | typo | other
+    message: Mapped[str] = mapped_column(String(500), default="")
+    status: Mapped[str] = mapped_column(String(10), default="open")  # open | accepted | rejected | fixed
+    reviewer_id: Mapped[str | None] = mapped_column(String(36), nullable=True)  # no FK: the trail survives account changes
+    reviewer_note: Mapped[str] = mapped_column(String(500), default="")
+    created_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow, nullable=False)
+    resolved_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
+
+
+class ReferralCode(Base):
+    __tablename__ = "referral_codes"
+    user_id: Mapped[str] = mapped_column(String(36), ForeignKey("users.id", ondelete="CASCADE"), primary_key=True)
+    code: Mapped[str] = mapped_column(String(8), unique=True, index=True)
+
+
+class Referral(Base):
+    """Someone signed up with a friend code. Both get a week of PRO once the invitee is a real learner (see app/services/referrals.py)."""
+
+    __tablename__ = "referrals"
+    id: Mapped[str] = _pk()
+    inviter_id: Mapped[str] = _fk("users.id")
+    invitee_id: Mapped[str] = mapped_column(String(36), ForeignKey("users.id", ondelete="CASCADE"), unique=True, index=True)
+    status: Mapped[str] = mapped_column(String(10), default="pending")  # pending | rewarded
+    created_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow, nullable=False)
+    rewarded_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
+
+
+class TelegramLink(Base):
+    """A Telegram chat linked by the learner with a one-time code; the case of the day goes there only while `notify` is on."""
+
+    __tablename__ = "telegram_links"
+    user_id: Mapped[str] = mapped_column(String(36), ForeignKey("users.id", ondelete="CASCADE"), primary_key=True)
+    chat_id: Mapped[str] = mapped_column(String(24), unique=True, index=True)
+    notify: Mapped[bool] = mapped_column(Boolean, default=True, server_default=true())
+    linked_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow, nullable=False)
+    last_sent_day: Mapped[date | None] = mapped_column(Date, nullable=True)
+
+
+class TelegramLinkCode(Base):
+    __tablename__ = "telegram_link_codes"
+    code: Mapped[str] = mapped_column(String(16), primary_key=True)
+    user_id: Mapped[str] = _fk("users.id")
+    expires_at: Mapped[datetime] = mapped_column(UTCDateTime)

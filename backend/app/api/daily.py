@@ -86,17 +86,17 @@ class AnswerIn(BaseModel):
     selected_key: str = Field(pattern="^[A-E]$")
 
 
-@router.post("/answer")
-def answer(body: AnswerIn, user: User = Depends(feature_required("daily")), db: Session = Depends(get_db)):
+def record(db: Session, user: User, key: str) -> dict:
+    """Record today's answer of `user` (the web app and the Telegram bot both use this). Raises 422 for an unknown option, 409 when already answered."""
     now = today()
     q = question_of(db, now)
-    if not q or not any(o["key"] == body.selected_key for o in q.options):
+    if not q or not any(o["key"] == key for o in q.options):
         raise HTTPException(422, "Unknown option")
     if db.scalar(select(DailyAnswer.id).where(DailyAnswer.user_id == user.id, DailyAnswer.day == now)):
         raise HTTPException(409, "You have already answered today's case")
-    ok = body.selected_key == q.correct_key
-    db.add(DailyAnswer(user_id=user.id, day=now, question_id=q.id, selected_key=body.selected_key, is_correct=ok))
-    db.add(QuestionAttempt(user_id=user.id, question_id=q.id, selected_key=body.selected_key, is_correct=ok, mode="daily"))
+    ok = key == q.correct_key
+    db.add(DailyAnswer(user_id=user.id, day=now, question_id=q.id, selected_key=key, is_correct=ok))
+    db.add(QuestionAttempt(user_id=user.id, question_id=q.id, selected_key=key, is_correct=ok, mode="daily"))
     prog.record_question(db, user.id, q, ok)
     try:
         db.commit()
@@ -104,3 +104,8 @@ def answer(body: AnswerIn, user: User = Depends(feature_required("daily")), db: 
         db.rollback()
         raise HTTPException(409, "You have already answered today's case") from None
     return {"correct": ok, "correct_key": q.correct_key, "explanation": q.explanation, **_state(db, user)}
+
+
+@router.post("/answer")
+def answer(body: AnswerIn, user: User = Depends(feature_required("daily")), db: Session = Depends(get_db)):
+    return record(db, user, body.selected_key)

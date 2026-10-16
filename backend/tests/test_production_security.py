@@ -539,6 +539,7 @@ PUBLIC = {
     ("POST", "/api/auth/register"), ("POST", "/api/auth/login"), ("POST", "/api/auth/refresh"), ("POST", "/api/auth/logout"),
     ("GET", "/api/auth/config"), ("POST", "/api/auth/google"), ("POST", "/api/auth/verify-email"), ("POST", "/api/auth/password-reset/request"), ("POST", "/api/auth/password-reset/confirm"),  # the Google credential in the body is verified by the server; config only exposes the public client id
     ("GET", "/api/health"), ("GET", "/api/health/live"), ("GET", "/api/health/ready"), ("GET", "/api/metrics"),
+    ("POST", "/api/telegram/webhook/{secret}"), ("POST", "/api/telegram/cron/{secret}"),  # no sign-in: Telegram and the outside scheduler call them; a long secret in the address (and the header) is the key, tests/test_telegram.py
 }
 
 

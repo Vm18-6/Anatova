@@ -19,7 +19,7 @@ interface Data {
 const RANK: Record<Plan, number> = { FREE: 0, PRO: 1, PREMIUM: 2 }
 // What each plan includes, shown in the interface language (the server's English texts are only used by API clients).
 const HIGHLIGHTS: Record<Plan, Key[]> = {
-  FREE: ['feature.chat', 'feature.chat_history', 'feature.challenge', 'feature.groups', 'feature.daily', 'hl.fspPreview', 'hl.language'],
+  FREE: ['feature.chat', 'feature.chat_history', 'feature.challenge', 'feature.groups', 'feature.daily', 'feature.referral', 'hl.fspPreview', 'hl.language'],
   PRO: ['hl.everythingFree', 'hl.examsBanks', 'hl.adaptive', 'feature.notebook', 'hl.plans', 'hl.searchResearch', 'hl.cited', 'hl.live'],
   PREMIUM: ['hl.everythingPro', 'hl.clinical', 'hl.doctorLang', 'feature.mcq_generate', 'feature.advanced_ai', 'hl.voicePers', 'hl.anatomy'],
 }
