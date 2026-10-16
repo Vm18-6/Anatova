@@ -52,7 +52,7 @@ def start(station_id: str, user: User = Depends(get_current_user), db: Session =
 
 class AnswerIn(BaseModel):
     step: int = Field(ge=0, le=60)
-    option: str = Field(min_length=2, max_length=4)
+    option: str = Field(min_length=4, max_length=16)
     coach: bool = True  # practice mode: the reason is shown at once
 
 

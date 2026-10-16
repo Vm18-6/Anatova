@@ -8,14 +8,14 @@ test.describe('German for doctors', () => {
     await expect(page.getByText(/practice drafts/)).toBeVisible()  // the honest draft notice
     await expect(page.getByRole('link', { name: 'Unlock all stations' }).first()).toBeVisible()
     await page.getByRole('button', { name: 'Start' }).first().click()
-    await expect(page.getByText(/Step 1 of 8/)).toBeVisible()
-    for (let i = 0; i < 8; i++) {
+    await expect(page.getByText(/Step 1 of 9/)).toBeVisible()
+    for (let i = 0; i < 9; i++) {
       await page.locator('button[lang], .col button').filter({ hasText: /./ }).locator('span[lang="de"]').first().click()  // always the first listed sentence
       const next = page.getByRole('button', { name: /^(Next|Finish and see the result)$/ })
       await expect(next).toBeVisible()  // practice mode explains each choice at once
       await next.click()
     }
-    await expect(page.getByText(/of 16 points/)).toBeVisible()
+    await expect(page.getByText(/of 18 points/)).toBeVisible()
     await expect(page.getByRole('heading', { name: 'Words to learn' })).toBeVisible()
     await expect(page.getByText('der Herzinfarkt')).toBeVisible()
   })
