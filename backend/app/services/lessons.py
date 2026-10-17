@@ -16,6 +16,7 @@ from pathlib import Path
 
 LESSON_DIR = Path(__file__).resolve().parents[1] / "seed" / "lessons"
 IMAGE_HOST = "https://upload.wikimedia.org/"  # the only image host the page security policy allows; keep in sync with build_csp in app/main.py
+_WEB = re.compile(r"^https?://[^\s<>\"']+$", re.I)
 _NUMBER = re.compile(r"\d+(?:[.,]\d+)?")
 
 
@@ -70,6 +71,9 @@ def check_offline(lesson: dict) -> list[str]:
         if missing:
             bad.append(f"claim {cid}: the numbers {sorted(missing)} are in the statement but not in the quoted source")
     used: set[str] = set()
+    src_url = (lesson.get("source") or {}).get("url", "")
+    if src_url and not _WEB.match(src_url):
+        bad.append("source.url must be an http(s) address")
     for st in lesson.get("steps", []):
         fig = st.get("figure")
         if fig:
@@ -78,6 +82,9 @@ def check_offline(lesson: dict) -> list[str]:
             for need in ("alt", "caption", "credit", "license", "license_url", "page_url"):
                 if not fig.get(need):
                     bad.append(f"step {st['id']}: the figure needs {need} (an image is only used with its author, licence and page)")
+            for link in ("license_url", "page_url"):
+                if fig.get(link) and not _WEB.match(str(fig[link])):
+                    bad.append(f"step {st['id']}: {link} must be an http(s) address")
         for cid in st.get("cite", []):
             used.add(cid)
             if cid not in claims:
@@ -160,7 +167,7 @@ def ensure_seeded(db) -> None:
             db.add(Lesson(slug=slug, data=data, published=bool(data.get("published", True)), origin="seed"))
             added = True
     if added:
-        db.commit()
+        tombstones.commit_seed(db)
 
 
 def catalog(db) -> dict[str, dict]:

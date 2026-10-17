@@ -62,6 +62,8 @@ class RateLimitMiddleware(BaseHTTPMiddleware):
             bucket, limit = "ai", settings.RATE_LIMIT_AI_PER_MIN
         elif path.startswith("/api"):
             bucket, limit = "default", settings.RATE_LIMIT_DEFAULT_PER_MIN
+        elif path.startswith(("/glossary", "/sitemap.xml")):  # public pages that read the database: a script must not be able to keep it busy
+            bucket, limit = "public", settings.RATE_LIMIT_DEFAULT_PER_MIN
         else:
             return await call_next(request)
         ok, retry = limiter.allow(f"{bucket}:{ip}", limit)

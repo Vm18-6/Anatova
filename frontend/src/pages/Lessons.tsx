@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
 import { Alert, Badge, Bar, ContentNote, Empty, Icon, Loading, PageHeader, useAsync } from '../components/ui'
+import { safeHref } from '../lib/safeUrl'
 import { useT, useTr } from '../state/app'
 
 interface Claim { text: string; quote: string; class?: string }
@@ -28,7 +29,7 @@ function FigureView({ fig }: { fig: Figure }) {
       <img src={fig.image_url} alt={fig.alt} loading="lazy" referrerPolicy="no-referrer" />
       <figcaption className="small">
         <span>{fig.caption}</span>
-        <span className="tiny muted" dir="ltr"> {fig.credit} · <a href={fig.license_url} target="_blank" rel="noreferrer noopener">{fig.license}</a> · <a href={fig.page_url} target="_blank" rel="noreferrer noopener">Wikimedia Commons</a></span>
+        <span className="tiny muted" dir="ltr"> {fig.credit} · <a href={safeHref(fig.license_url)} target="_blank" rel="noreferrer noopener">{fig.license}</a> · <a href={safeHref(fig.page_url)} target="_blank" rel="noreferrer noopener">Wikimedia Commons</a></span>
       </figcaption>
     </figure>
   )
@@ -43,7 +44,7 @@ function ClaimCard({ claim, source }: { claim: Claim; source: Source }) {
       <details className="claim-source">
         <summary>{t('lesson.official')}{cls && <> <Badge tone="blue"><span title={cls.title}>{cls.text}</span></Badge></>}</summary>
         <blockquote lang="ru" dir="ltr">{claim.quote}</blockquote>
-        <p className="tiny muted" style={{ margin: 0 }}>{t('lesson.officialHint')} <a href={source.url} target="_blank" rel="noreferrer noopener">{t('lesson.openSource')} <Icon name="link" size={12} /></a></p>
+        <p className="tiny muted" style={{ margin: 0 }}>{t('lesson.officialHint')} <a href={safeHref(source.url)} target="_blank" rel="noreferrer noopener">{t('lesson.openSource')} <Icon name="link" size={12} /></a></p>
       </details>
     </div>
   )
@@ -118,7 +119,7 @@ function LessonView() {
       <PageHeader title={lesson.title} sub={lesson.summary} actions={<button className="btn" onClick={() => nav('/lessons')}>{t('common.back')}</button>} />
       <Alert tone="warn">{t('lesson.notice')}</Alert>
       <ContentNote />
-      <p className="small muted" dir="auto">{t('lesson.basedOn')} <a href={lesson.source.url} target="_blank" rel="noreferrer noopener" lang="ru">{lesson.source.title}</a></p>
+      <p className="small muted" dir="auto">{t('lesson.basedOn')} <a href={safeHref(lesson.source.url)} target="_blank" rel="noreferrer noopener" lang="ru">{lesson.source.title}</a></p>
       <div className="row between"><span className="small muted">{done ? t('lesson.finish') : t('lesson.stepOf', { n: i + 1, total: lesson.steps.length })}</span><span className="small muted">{t('lesson.score', { a: right, b: total })}</span></div>
       <Bar value={(done ? lesson.steps.length : i) / lesson.steps.length} />
       {!done && (

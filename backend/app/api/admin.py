@@ -8,7 +8,7 @@ from pathlib import Path
 
 import httpx
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Query, Request, Response, UploadFile
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, field_validator
 from sqlalchemy import delete, func, or_, select
 from sqlalchemy.orm import Session
 
@@ -468,6 +468,14 @@ class QuestionIn(BaseModel):
     exam_codes: list[str] = Field(default_factory=list)
     status: str = Field(default="approved", pattern="^(draft|pending_review|validated|approved|rejected)$")
 
+    @field_validator("references")
+    @classmethod
+    def _references(cls, refs: list[dict]) -> list[dict]:
+        for r in refs:
+            if isinstance(r, dict) and r.get("url"):
+                r["url"] = web_address(str(r["url"]))
+        return refs
+
 
 class StatusIn(BaseModel):
     status: str = Field(pattern="^(draft|pending_review|validated|approved|rejected)$")
@@ -852,6 +860,14 @@ def delete_station(sid: str, db: Session = Depends(get_db)):
         db.commit()
 
 
+def web_address(value: str) -> str:
+    """An address that is shown as a link to learners must be a plain http(s) address: `javascript:` and `data:` run code when clicked."""
+    v = (value or "").strip()
+    if v and not re.match(r"^https?://[^\s<>\"']+$", v, re.I):
+        raise ValueError("The address must start with http:// or https:// and contain no spaces")
+    return v
+
+
 # =========================================================================================== sources / documents / knowledge
 
 
@@ -868,6 +884,11 @@ class SourceIn(BaseModel):
     published_date: str = Field(default="", max_length=20)
     abstract: str = ""
     language: str = "en"
+
+    @field_validator("url")
+    @classmethod
+    def _url(cls, v: str) -> str:
+        return web_address(v)
     is_trusted: bool = True
 
 
@@ -981,6 +1002,10 @@ async def upload_document(
 ):
     if source_type not in EVIDENCE_RANK:
         raise HTTPException(422, "Unknown source_type")
+    try:
+        url = web_address(url)
+    except ValueError as e:
+        raise HTTPException(422, str(e)) from e
     data = await file.read(settings.MAX_UPLOAD_MB * 1024 * 1024 + 1)
     safe_name = re.sub(r"[^\w.\- ]", "_", os.path.basename(file.filename or "upload"))[:120]
     try:

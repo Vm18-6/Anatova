@@ -25,7 +25,7 @@ def ensure_seeded(db: Session) -> None:
             db.add(GlossaryTerm(slug=t["slug"], data=t, published=True, origin="seed", sort_order=n))
             added = True
     if added:
-        db.commit()
+        tombstones.commit_seed(db)
 
 
 def all_terms(db: Session, *, include_hidden: bool = False) -> list[dict]:

@@ -74,6 +74,19 @@ def ensure_roadmap() -> None:
         logger.warning("roadmap not seeded: %s", e)
 
 
+def ensure_editable_content() -> None:
+    """Copy the shipped lessons, glossary terms and conversation stations into the database at start-up, so the first visitors do not all do it at once."""
+    try:
+        from app.services import fsp, glossary, lessons
+
+        with dbsession.SessionLocal() as db:
+            lessons.ensure_seeded(db)
+            glossary.ensure_seeded(db)
+            fsp.ensure_seeded(db)
+    except Exception as e:  # noqa: BLE001 - a missing table (migration not applied yet) must not stop the service
+        logger.warning("editable content not copied: %s", e)
+
+
 def ensure_admin() -> None:
     if not (settings.ADMIN_EMAIL and settings.ADMIN_PASSWORD):
         return
@@ -145,6 +158,7 @@ async def lifespan(app: FastAPI):
         upgrade_to_head()  # a failing migration stops the start-up: better a visible error than a half-migrated schema
     ensure_admin()
     ensure_roadmap()
+    ensure_editable_content()
     try:
         with dbsession.SessionLocal() as db:
             runtime_settings.apply_overrides(db)  # what the administrator set in the console wins over the environment

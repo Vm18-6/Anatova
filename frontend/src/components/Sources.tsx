@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { api, errorMessage } from '../api/client'
 import type { Source } from '../api/types'
 import type { Key } from '../i18n/dictionary'
+import { safeHref } from '../lib/safeUrl'
 import { useT } from '../state/app'
 import { Alert, Badge, Icon } from './ui'
 
@@ -39,7 +40,7 @@ function Provenance({ s, refx }: { s: Source; refx: ProvenanceRef }) {
       {step(`[S${chain.citation.marker}]`, `${t('src.cited')}: ${chain.citation.cited_in_text ? t('common.yes') : t('common.no')} - relevance ${chain.citation.relevance}`)}
       {chain.passage && step(t('src.passage'), <>{chain.passage.section && <em>{chain.passage.section}: </em>}{chain.passage.text.slice(0, 600)}{chain.passage.text.length > 600 ? '...' : ''}</>)}
       {chain.document && step(t('src.document'), `${chain.document.title} (${chain.document.language}, ${chain.document.char_count} chars, sha256 ${chain.document.text_hash.slice(0, 12)}...)`)}
-      {chain.source && step(t('src.original'), <>{[chain.source.links.pubmed && <a key="p" href={chain.source.links.pubmed} target="_blank" rel="noopener noreferrer">PubMed</a>, chain.source.links.doi && <a key="d" href={chain.source.links.doi} target="_blank" rel="noopener noreferrer">DOI</a>, chain.source.links.pmc && <a key="c" href={chain.source.links.pmc} target="_blank" rel="noopener noreferrer">PMC</a>, chain.source.links.original && <a key="o" href={chain.source.links.original} target="_blank" rel="noopener noreferrer">{chain.source.links.original}</a>].filter(Boolean).reduce<React.ReactNode[]>((a, x, i) => (i ? [...a, ' | ', x] : [x]), [])} - {t('src.retrieved')} {chain.source.retrieved_at.slice(0, 10)}</>)}
+      {chain.source && step(t('src.original'), <>{[chain.source.links.pubmed && <a key="p" href={safeHref(chain.source.links.pubmed)} target="_blank" rel="noopener noreferrer">PubMed</a>, chain.source.links.doi && <a key="d" href={safeHref(chain.source.links.doi)} target="_blank" rel="noopener noreferrer">DOI</a>, chain.source.links.pmc && <a key="c" href={safeHref(chain.source.links.pmc)} target="_blank" rel="noopener noreferrer">PMC</a>, chain.source.links.original && <a key="o" href={safeHref(chain.source.links.original)} target="_blank" rel="noopener noreferrer">{chain.source.links.original}</a>].filter(Boolean).reduce<React.ReactNode[]>((a, x, i) => (i ? [...a, ' | ', x] : [x]), [])} - {t('src.retrieved')} {chain.source.retrieved_at.slice(0, 10)}</>)}
     </ol>
   )
 }
@@ -47,7 +48,7 @@ function Provenance({ s, refx }: { s: Source; refx: ProvenanceRef }) {
 export function SourceCard({ s, open: initial = false, id, prov }: { s: Source; open?: boolean; id?: string; prov?: ProvenanceRef }) {
   const t = useT()
   const [open, setOpen] = useState(initial)
-  const ext = s.url || (s.doi ? `https://doi.org/${s.doi}` : '')
+  const ext = safeHref(s.url) || (s.doi ? `https://doi.org/${encodeURIComponent(s.doi).replace(/%2F/g, '/')}` : '')
   return (
     <article className="source" id={id}>
       <div className="row between" style={{ alignItems: 'flex-start', flexWrap: 'nowrap' }}>

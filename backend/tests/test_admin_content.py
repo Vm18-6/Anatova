@@ -235,3 +235,57 @@ def test_an_administrator_can_list_edit_and_delete_any_drug_whatever_its_status(
     db.expire_all()
     assert db.get(Drug, did) is None
     assert client.get(f"/api/admin/drugs/{did}", headers=h).status_code == 404
+
+
+# ------------------------------------------------------------------ links that run code
+
+
+@pytest.mark.parametrize("bad", ["javascript:alert(1)", "data:text/html,<script>1</script>", "vbscript:x", "//evil.example/x", "https://a.example/x y"])
+def test_a_link_that_is_not_a_plain_web_address_is_refused_everywhere(client, admin, bad):
+    h = admin["headers"]
+    d = a_lesson()
+    d["source"]["url"] = bad
+    r = client.put("/api/admin/lessons/heart-failure-basics", headers=h, json={"data": d, "published": True})
+    assert r.status_code == 422 and any("source.url" in p for p in r.json()["detail"]["problems"])
+    assert client.post("/api/admin/sources", headers=h, json={"title": "A source title", "url": bad}).status_code == 422
+    q = {"stem": "Which drug is first line for anaphylaxis?", "options": [{"key": k, "text": t} for k, t in zip("ABCD", ("Adrenaline", "Aspirin", "Atropine", "Amoxicillin"))],
+         "correct_key": "A", "explanation": "Intramuscular adrenaline is first line.", "references": [{"title": "Guideline", "url": bad}]}
+    assert client.post("/api/admin/questions", headers=h, json=q).status_code == 422
+    files = {"file": ("note.txt", b"A short educational note about adrenaline in anaphylaxis, long enough to be read.", "text/plain")}
+    assert client.post("/api/admin/documents", headers=h, files=files, data={"title": "Note", "url": bad}).status_code == 422
+
+
+def test_ordinary_https_addresses_are_still_accepted(client, admin):
+    h = admin["headers"]
+    d = a_lesson()
+    d["source"]["url"] = "https://cr.minzdrav.gov.ru/recomend/1"
+    assert client.put("/api/admin/lessons/heart-failure-basics", headers=h, json={"data": d, "published": True}).status_code == 200
+
+
+# ------------------------------------------------------------------ the first visitors
+
+
+def test_two_requests_that_copy_the_shipped_content_at_once_do_not_fail(db):
+    """Found by the load test: the first visitors of a fresh database all copy the shipped terms together; the loser of the race must not get an error."""
+    from sqlalchemy.orm import Session
+
+    from app.db.session import SessionLocal
+
+    db.execute(delete(GlossaryTerm))
+    db.commit()
+    a, b = SessionLocal(), SessionLocal()
+    try:
+        for s in (a, b):  # both see an empty table, as two simultaneous requests do
+            assert not list(s.query(GlossaryTerm.slug).limit(1))
+        glossary.ensure_seeded(a)
+        # b already decided that nothing is there: it inserts the same keys, and must survive the clash
+        from app.seed.terms import TERMS
+        for n, t in enumerate(TERMS):
+            b.add(GlossaryTerm(slug=t["slug"], data=t, published=True, origin="seed", sort_order=n))
+        from app.services import tombstones
+
+        tombstones.commit_seed(b)
+        assert isinstance(b, Session) and b.query(GlossaryTerm).count() == len(TERMS)
+    finally:
+        a.close()
+        b.close()

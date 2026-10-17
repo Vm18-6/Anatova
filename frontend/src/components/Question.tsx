@@ -1,5 +1,6 @@
 import type { Question } from '../api/types'
 import { Badge, Icon } from './ui'
+import { safeHref } from '../lib/safeUrl'
 import { useT } from '../state/app'
 import { ReportQuestion } from './ReportQuestion'
 
@@ -34,7 +35,7 @@ export function QuestionCard({ q, selected, onSelect, feedback, locked, index, t
           <div className="mt-s"><ReportQuestion id={q.id} /></div>
           {feedback.references && feedback.references.length > 0 && (
             <ul className="small" style={{ margin: '.5rem 0 0', paddingInlineStart: '1.1rem', color: 'var(--text)' }}>
-              {feedback.references.map((r, i) => <li key={i}>{r.url ? <a href={r.url} target="_blank" rel="noopener noreferrer">{r.title || r.url}</a> : r.title}{r.pmid && <span className="muted"> PMID {r.pmid}</span>}</li>)}
+              {feedback.references.map((r, i) => <li key={i}>{safeHref(r.url) ? <a href={safeHref(r.url)} target="_blank" rel="noopener noreferrer">{r.title || r.url}</a> : r.title}{r.pmid && <span className="muted"> PMID {r.pmid}</span>}</li>)}
             </ul>
           )}
         </div>

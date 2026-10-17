@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import re
 
+from app.core.config import settings
 from app.seed.terms import TERMS
 
 
@@ -55,3 +56,18 @@ def test_the_sitemap_lists_the_glossary_and_robots_does_not_hide_it(client):
     robots = client.get("/robots.txt")
     if robots.status_code == 200:
         assert "Disallow: /glossary" not in robots.text
+
+
+def test_the_public_pages_are_rate_limited_per_address(client, monkeypatch):
+    """Found by the stress test: /glossary reads the database and had no limit, so one script could keep the site busy."""
+    from app.core.ratelimit import limiter
+
+    monkeypatch.setattr(settings, "RATE_LIMIT_ENABLED", True)
+    monkeypatch.setattr(settings, "RATE_LIMIT_DEFAULT_PER_MIN", 5)
+    limiter.reset()
+    try:
+        codes = [client.get("/glossary/stroke").status_code for _ in range(8)]
+        assert codes[:5] == [200] * 5 and codes[5:] == [429] * 3
+        assert client.get("/api/health/live").status_code == 200  # other addresses are not affected by the bucket of the pages
+    finally:
+        limiter.reset()

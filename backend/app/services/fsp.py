@@ -54,7 +54,7 @@ def ensure_seeded(db: Session) -> None:
             db.add(FspStation(id=st["id"], data=data, published=True, review=dict(REVIEW, status="draft"), origin="seed", sort_order=n))
             added = True
     if added:
-        db.commit()
+        tombstones.commit_seed(db)
 
 
 def as_station(row: FspStation) -> dict:

@@ -58,3 +58,14 @@ npm run e2e
 ```
 
 Tests sign in through the API per test (refresh tokens rotate, so shared storage state cannot be reused). They need the demo users (`python -m app.seed --demo`). Start the server with `NEW_USER_TRIAL_DAYS=0` (the access-gate tests expect FREE accounts to be FREE), `PAYMENTS_MODE=disabled` and a `MANUAL_BILLING_TELEGRAM_URL` (the subscription tests use the manual flow). Every test starts from an English, light-theme profile (`loginAs` resets it), so a run that was interrupted halfway does not poison the next one. Last run 2026-10-09, Edge, real Groq: 29 passed.
+
+## Security and stress check, 2026-10-17
+
+Automated: `bandit` (medium and above) and `pip-audit` found nothing, `npm audit --omit=dev` found 0 vulnerabilities, no secret in the code or its git history (the only match is a fake password in a test). The sweep tests (every non-public endpoint rejects anonymous calls, every admin endpoint rejects non-admins) cover the new endpoints too.
+
+Found and fixed by the review and the stress test:
+1. **Links that run code.** A lesson, source or question reference with a `javascript:` or `data:` address would run code in a learner's browser when clicked. The server now accepts only `http(s)` addresses (lessons, sources, document uploads, question references) and the web app only ever puts an `http(s)` address in a link (`frontend/src/lib/safeUrl.ts`).
+2. **First-visit race (500 errors).** Many visitors on a fresh database all copied the shipped glossary terms at once and the losers got an error page. The copy is now at start-up, and a lost race is ignored.
+3. **No limit on the public pages.** `/glossary` and `/sitemap.xml` read the database and had no rate limit; they now share the default per-address limit.
+
+Stress (local PostgreSQL 16, one worker, the load generator on the same 4-core machine, so only a rough guide): 40 learners for 60 s = 2635 to 2770 requests (about 40/s), 0 errors; median 640-1000 ms and p95 0.9-1.8 s per endpoint with the machine saturated. 40 simultaneous registrations: median 5.7 s (bcrypt). A login flood of 254 attempts: 246 answered 429. 60 simultaneous visitors on an empty glossary: all 200. Migrations 0001 to 0016 run cleanly on an empty PostgreSQL. Not representative of the Render free plan.

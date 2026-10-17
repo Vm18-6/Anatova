@@ -6,6 +6,7 @@ next start, so its id is kept in a small list (in `app_settings`, key `deleted.<
 
 from __future__ import annotations
 
+from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from app.db.models import AppSetting
@@ -37,3 +38,12 @@ def unmark(db: Session, kind: str, item_id: str) -> None:
     if row:
         row.value = sorted(ids)
         db.flush()
+
+
+def commit_seed(db: Session) -> None:
+    """Commit freshly copied shipped content. Two requests can arrive together on the first visit and both try to copy it; the second one loses the race, which is fine:
+    the content is there, so its failed insert is rolled back instead of becoming an error page."""
+    try:
+        db.commit()
+    except IntegrityError:
+        db.rollback()
