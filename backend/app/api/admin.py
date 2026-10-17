@@ -424,6 +424,18 @@ def update_exam(eid: str, body: ExamIn, db: Session = Depends(get_db)):
     return {"id": e.id}
 
 
+@router.delete("/exams/{eid}", status_code=204)
+def delete_exam(eid: str, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    """Delete an exam definition. Its questions stay in the bank; practice sessions that used it keep their results."""
+    e = db.get(Exam, eid)
+    if not e:
+        raise HTTPException(404, "Exam not found")
+    code = e.code
+    db.delete(e)
+    db.commit()
+    audit(db, request, admin.id, "admin.exam_deleted", "exam", eid, code=code)
+
+
 @router.post("/exams/{eid}/questions")
 def assign_questions(eid: str, question_ids: list[str], db: Session = Depends(get_db)):
     if not db.get(Exam, eid):
@@ -1029,6 +1041,24 @@ def _check_dosing(db: Session, dosing: list[dict]) -> None:
         sid = d.get("source_id")
         if not d.get("text") or not sid or not db.get(MedicalSource, sid):
             raise HTTPException(422, "Every dosing entry needs 'text' and a valid 'source_id' — dosing must never be unsourced.")
+
+
+@router.get("/drugs")
+def admin_drugs(q: str | None = None, db: Session = Depends(get_db)):
+    """Every drug whatever its status (the learners' search shows only approved and imported ones)."""
+    stmt = select(Drug).order_by(Drug.generic_name).limit(200)
+    if q:
+        stmt = select(Drug).where(func.lower(Drug.generic_name).like(f"%{q.strip().lower()}%")).order_by(Drug.generic_name).limit(200)
+    return {"items": [{"id": d.id, "generic_name": d.generic_name, "drug_class": d.drug_class, "status": d.status, "has_dosing": bool(d.dosing)} for d in db.scalars(stmt)]}
+
+
+@router.get("/drugs/{did}")
+def admin_drug(did: str, db: Session = Depends(get_db)):
+    d = db.get(Drug, did)
+    if not d:
+        raise HTTPException(404, "Drug not found")
+    fields = ("generic_name", "brand_names", "drug_class", "mechanism", "indications", "contraindications", "adverse_effects", "interactions", "dosing", "special_populations", "monitoring", "references", "status")
+    return {"id": d.id, "data": {k: getattr(d, k) for k in fields}}
 
 
 @router.post("/drugs", status_code=201)

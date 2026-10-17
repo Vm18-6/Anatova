@@ -123,6 +123,9 @@ class Settings(BaseSettings):
     # Across all users, how many AI calls one UTC day may make (0 = no cap). Past the cap, answers fall back to an extractive summary of the
     # retrieved sources instead of calling a provider, so a free-tier key or a paid budget cannot be burnt through by a burst of traffic.
     GLOBAL_DAILY_LLM_CALLS: int = 0
+    CHAT_ENABLED: bool = False  # show the AI chat in the web app (changeable from the admin console: Admin > Settings)
+    ANNOUNCEMENT_TEXT: str = ""  # a banner shown to everyone (Admin > Settings)
+    ANNOUNCEMENT_TONE: str = "info"  # info | warn
     TELEGRAM_BOT_TOKEN: str = ""  # the case of the day on Telegram: token of the bot made with @BotFather; empty = the feature is off
     TELEGRAM_BOT_USERNAME: str = ""  # without the @
     TELEGRAM_WEBHOOK_SECRET: str = ""  # a long random string: the webhook address and the secret header Telegram sends both carry it

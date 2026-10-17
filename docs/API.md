@@ -28,26 +28,42 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | GET | `/admin/cases/{cid}` | admin | Admin Case |
 | PUT | `/admin/cases/{cid}` | admin | Update Case |
 | POST | `/admin/cases/{cid}/status` | admin | Case Status |
+| GET | `/admin/community/challenge` | admin | Challenge |
+| DELETE | `/admin/community/challenge/{entry_id}` | admin | Delete Entry |
+| GET | `/admin/community/groups` | admin | Groups |
+| DELETE | `/admin/community/groups/{group_id}` | admin | Delete Group |
 | GET | `/admin/diagnostics/request` | admin | Request Diagnostics |
 | GET | `/admin/documents` | admin | Admin Documents |
 | POST | `/admin/documents` | admin | Upload Document |
 | DELETE | `/admin/documents/{did}` | admin | Delete Document |
+| GET | `/admin/drugs` | admin | Admin Drugs |
 | POST | `/admin/drugs` | admin | Create Drug |
 | DELETE | `/admin/drugs/{did}` | admin | Delete Drug |
+| GET | `/admin/drugs/{did}` | admin | Admin Drug |
 | PUT | `/admin/drugs/{did}` | admin | Update Drug |
 | GET | `/admin/exams` | admin | Admin Exams |
 | POST | `/admin/exams` | admin | Create Exam |
+| DELETE | `/admin/exams/{eid}` | admin | Delete Exam |
 | PUT | `/admin/exams/{eid}` | admin | Update Exam |
 | POST | `/admin/exams/{eid}/questions` | admin | Assign Questions |
 | GET | `/admin/feedback` | admin | Admin Feedback |
 | DELETE | `/admin/feedback/{fid}` | admin | Delete Feedback |
 | PATCH | `/admin/feedback/{fid}` | admin | Update Feedback |
 | GET | `/admin/fsp/stations` | admin | List Stations |
+| DELETE | `/admin/fsp/stations/{station_id}` | admin | Delete Station |
 | GET | `/admin/fsp/stations/{station_id}` | admin | Read Station |
 | PUT | `/admin/fsp/stations/{station_id}` | admin | Save Station |
 | POST | `/admin/fsp/validate` | admin | Validate |
+| GET | `/admin/glossary` | admin | List Terms |
+| DELETE | `/admin/glossary/{slug}` | admin | Delete Term |
+| GET | `/admin/glossary/{slug}` | admin | Read Term |
+| PUT | `/admin/glossary/{slug}` | admin | Save Term |
 | GET | `/admin/growth` | admin | Growth Report |
 | POST | `/admin/knowledge/reindex` | admin | Reindex |
+| GET | `/admin/lessons` | admin | List Lessons |
+| DELETE | `/admin/lessons/{slug}` | admin | Delete Lesson |
+| GET | `/admin/lessons/{slug}` | admin | Read Lesson |
+| PUT | `/admin/lessons/{slug}` | admin | Save Lesson |
 | GET | `/admin/osce` | admin | Admin Osce |
 | POST | `/admin/osce` | admin | Create Station |
 | POST | `/admin/osce/generate` | admin | Generate Station |
@@ -70,6 +86,11 @@ Streaming endpoints (`/chat/stream`, `/chat/regenerate/stream`, `/search/stream`
 | POST | `/admin/roadmap` | admin | Add Roadmap |
 | DELETE | `/admin/roadmap/{rid}` | admin | Delete Roadmap |
 | PATCH | `/admin/roadmap/{rid}` | admin | Edit Roadmap |
+| GET | `/admin/settings` | admin | Read |
+| DELETE | `/admin/settings/plans/all` | admin | Reset Plans |
+| PUT | `/admin/settings/plans/all` | admin | Save Plans |
+| DELETE | `/admin/settings/{key}` | admin | Reset Value |
+| PUT | `/admin/settings/{key}` | admin | Set Value |
 | GET | `/admin/sources` | admin | Admin Sources |
 | POST | `/admin/sources` | admin | Create Source |
 | POST | `/admin/sources/import-url` | admin | Import Source Url |

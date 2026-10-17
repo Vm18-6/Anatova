@@ -10,6 +10,7 @@ from app.core.security import decode_access_token
 from app.db.models import AuditLog, User
 from app.db.session import get_db
 from app.services import entitlements as ent
+from app.services import runtime_settings
 
 bearer = HTTPBearer(auto_error=False)
 
@@ -28,6 +29,7 @@ def get_current_user(
         raise HTTPException(status_code=401, detail="Token expired", headers={"WWW-Authenticate": "Bearer"}) from None
     except jwt.PyJWTError:
         raise HTTPException(status_code=401, detail="Invalid token", headers={"WWW-Authenticate": "Bearer"}) from None
+    runtime_settings.maybe_refresh(db)  # changes made in the admin console reach every worker within seconds
     user = db.get(User, payload.get("sub"))
     if not user or not user.is_active:
         raise HTTPException(status_code=401, detail="Account not found or disabled")

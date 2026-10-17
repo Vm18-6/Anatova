@@ -871,3 +871,37 @@ class TelegramLinkCode(Base):
     code: Mapped[str] = mapped_column(String(16), primary_key=True)
     user_id: Mapped[str] = _fk("users.id")
     expires_at: Mapped[datetime] = mapped_column(UTCDateTime)
+
+
+# ---------------------------------------------------------------- settings and content an administrator manages from the console
+
+
+class AppSetting(Base):
+    """A platform setting an administrator changed from the console (see app/services/runtime_settings.py). Absent = the value of the environment."""
+
+    __tablename__ = "app_settings"
+    key: Mapped[str] = mapped_column(String(80), primary_key=True)
+    value: Mapped[Any] = mapped_column(JSONType)
+    updated_by: Mapped[str | None] = mapped_column(String(36), nullable=True)
+    updated_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow, onupdate=utcnow, nullable=False)
+
+
+class Lesson(Base, TimestampMixin):
+    """An interactive lesson (the shipped ones are copied here the first time they are needed; an administrator can edit, hide, add and delete)."""
+
+    __tablename__ = "lessons"
+    slug: Mapped[str] = mapped_column(String(60), primary_key=True)
+    data: Mapped[dict[str, Any]] = mapped_column(JSONType, default=dict)
+    published: Mapped[bool] = mapped_column(Boolean, default=True, server_default=true())
+    origin: Mapped[str] = mapped_column(String(10), default="seed")  # seed | admin
+
+
+class GlossaryTerm(Base, TimestampMixin):
+    """A term of the public glossary (the shipped ones are copied here the first time they are needed)."""
+
+    __tablename__ = "glossary_terms"
+    slug: Mapped[str] = mapped_column(String(80), primary_key=True)
+    data: Mapped[dict[str, Any]] = mapped_column(JSONType, default=dict)
+    published: Mapped[bool] = mapped_column(Boolean, default=True, server_default=true())
+    origin: Mapped[str] = mapped_column(String(10), default="seed")
+    sort_order: Mapped[int] = mapped_column(Integer, default=0)

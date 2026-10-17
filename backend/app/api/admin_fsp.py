@@ -1,7 +1,7 @@
 """Administrator tools for the German conversation stations: list, read, validate, create or change, publish or hide, mark as reviewed.
 
-The shipped stations are copied into the table on first use; an administrator's change is never overwritten by the shipped text. There is no delete: a station
-is hidden (unpublished) instead, so that a shipped station is not copied back in and the attempts that refer to it keep their station."""
+The shipped stations are copied into the table on first use; an administrator's change is never overwritten by the shipped text. An administrator can also delete a station
+(a shipped one is remembered as deleted so it is not copied back in); an editor can only hide it."""
 
 from __future__ import annotations
 
@@ -17,6 +17,7 @@ from app.core.deps import audit, require_editor
 from app.db.models import FspAttempt, FspStation, User
 from app.db.session import get_db
 from app.services import fsp as svc
+from app.services import tombstones
 
 router = APIRouter(prefix="/admin/fsp", tags=["admin"], dependencies=[Depends(require_editor)])  # administrators and physician editors
 
@@ -84,6 +85,7 @@ def save_station(station_id: str, body: StationIn, request: Request, admin: User
     svc.ensure_seeded(db)
     row = db.get(FspStation, station_id)
     created = row is None
+    tombstones.unmark(db, "fsp", station_id)
     changed = created or row.data != body.data
     if created:
         row = FspStation(id=station_id, data=body.data, origin="admin", sort_order=int(db.scalar(select(func.coalesce(func.max(FspStation.sort_order), 0))) or 0) + 1)
@@ -102,3 +104,19 @@ def save_station(station_id: str, body: StationIn, request: Request, admin: User
     db.commit()
     audit(db, request, admin.id, "admin.fsp_station_created" if created else "admin.fsp_station_saved", "fsp_station", station_id, published=row.published, review=row.review.get("status"), changed=changed, role=admin.role)
     return _row_out(row)
+
+
+@router.delete("/stations/{station_id}", status_code=204)
+def delete_station(station_id: str, request: Request, admin: User = Depends(require_editor), db: Session = Depends(get_db)):
+    """Delete a station for good. Its attempts stay (learners keep their history numbers) but can no longer be opened. A shipped station is remembered as deleted so it does not come back."""
+    if admin.role != "admin":
+        raise HTTPException(403, "Only an administrator can delete a station; an editor can hide it")
+    svc.ensure_seeded(db)
+    row = db.get(FspStation, station_id)
+    if not row:
+        raise HTTPException(404, "Station not found")
+    if row.origin == "seed":
+        tombstones.mark(db, "fsp", station_id)
+    db.delete(row)
+    db.commit()
+    audit(db, request, admin.id, "admin.fsp_station_deleted", "fsp_station", station_id, origin=row.origin)

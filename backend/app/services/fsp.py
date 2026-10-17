@@ -19,6 +19,7 @@ from sqlalchemy.orm import Session
 
 from app.db.models import FspAttempt, FspStation
 from app.seed.fsp import REVIEW, STATIONS
+from app.services import tombstones
 
 RATINGS = ((0.85, "strong"), (0.65, "good"), (0.0, "needs_practice"))
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{2,58}[a-z0-9]$")
@@ -45,7 +46,7 @@ def _view(node, code: str):  # noqa: ANN001, ANN202
 
 def ensure_seeded(db: Session) -> None:
     """Copy the shipped stations into the table when they are missing (never touches a row an administrator has edited or unpublished)."""
-    have = set(db.scalars(select(FspStation.id)))
+    have = set(db.scalars(select(FspStation.id))) | tombstones.deleted(db, "fsp")
     added = False
     for n, st in enumerate(STATIONS):
         if st["id"] not in have:

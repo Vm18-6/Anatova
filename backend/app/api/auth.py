@@ -28,6 +28,7 @@ from app.core.security import (
 )
 from app.db.models import Profile, RefreshToken, User
 from app.db.session import get_db
+from app.services import runtime_settings
 from app.services import account as account_delete
 from app.services import entitlements as ent
 from app.services import mailer, password_reset, verification
@@ -194,9 +195,11 @@ def login(body: LoginIn, request: Request, response: Response, db: Session = Dep
 
 
 @router.get("/config")
-def public_config():
+def public_config(db: Session = Depends(get_db)):
     """What the sign-in screens need before anyone is logged in. The Google client ID is public by design."""
+    runtime_settings.maybe_refresh(db)
     return {
+        "chat_enabled": settings.CHAT_ENABLED, "announcement": {"text": settings.ANNOUNCEMENT_TEXT, "tone": settings.ANNOUNCEMENT_TONE} if settings.ANNOUNCEMENT_TEXT else None,
         "google_client_id": settings.GOOGLE_CLIENT_ID, "registration_enabled": settings.ALLOW_REGISTRATION,
         "email_enabled": mailer.configured(), "email_verification_required": settings.REQUIRE_EMAIL_VERIFICATION and mailer.configured(),
         "support_email": settings.SUPPORT_EMAIL, "captcha_site_key": settings.TURNSTILE_SITE_KEY if captcha.enabled() else "",

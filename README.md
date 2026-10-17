@@ -72,7 +72,7 @@ Paid plans are **manual**: a student clicks Subscribe, contacts the admin on Tel
 ## Testing
 
 ```powershell
-.\scripts\test.ps1              # backend hermetic (no network; 1279 tests) + frontend unit tests (145) + type-check/build
+.\scripts\test.ps1              # backend hermetic (no network; 1344 tests) + frontend unit tests (150) + type-check/build
 .\scripts\test.ps1 -Live        # + real-API tests (provider keys in .env; PubMed, Europe PMC)
 .\scripts\test.ps1 -E2E         # + Playwright browser tests against the running stack (45 tests)
 .\scripts\test.ps1 -Eval        # + AI evaluation harness (writes backend\eval\reports)
@@ -89,6 +89,7 @@ For e2e, start the stack with a higher auth rate limit (20 auth calls/min/IP by 
 * [docs/DEPLOYMENT_RENDER.md](docs/DEPLOYMENT_RENDER.md) - the live deployment: Render free web service + Neon Free + GitHub (`render.yaml`), env vars, migrations on start-up
 * [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) - the Google Cloud Run alternative (not deployed), costs, what is and is not verified
 * [docs/ACCOUNTS.md](docs/ACCOUNTS.md) - Google sign-in, e-mail confirmation, profiles, account deletion
+* [docs/RENDER_SETTINGS.md](docs/RENDER_SETTINGS.md) - every Render setting explained (Arabic), and what the administrator now changes from Admin -> Settings and Admin -> Library
 * [docs/I18N.md](docs/I18N.md) - the four languages: interface, study material, answers, admin console
 * [docs/FEEDBACK.md](docs/FEEDBACK.md) - the open-beta trial for new accounts, the feedback box and the public roadmap
 * [docs/LESSONS.md](docs/LESSONS.md) - interactive lessons: every statement tied to a verbatim sentence of an official source, how it is verified, how to add one

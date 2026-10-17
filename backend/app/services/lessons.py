@@ -138,3 +138,68 @@ def public_view(lesson: dict) -> dict:
             q.pop("correct", None)
             q.pop("explanation", None)
     return out
+
+
+# ---- the database copy: what learners see, and what an administrator edits ----
+
+SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{2,58}[a-z0-9]$")
+MAX_BYTES = 400_000
+
+
+def ensure_seeded(db) -> None:
+    """Copy the shipped lessons into the table the first time (an administrator's edit, or deletion, is never overwritten by the shipped text)."""
+    from sqlalchemy import select
+
+    from app.db.models import Lesson
+    from app.services import tombstones
+
+    have = set(db.scalars(select(Lesson.slug))) | tombstones.deleted(db, "lessons")
+    added = False
+    for slug, data in load_all().items():
+        if slug not in have:
+            db.add(Lesson(slug=slug, data=data, published=bool(data.get("published", True)), origin="seed"))
+            added = True
+    if added:
+        db.commit()
+
+
+def catalog(db) -> dict[str, dict]:
+    """The lessons learners can see, from the database."""
+    from sqlalchemy import select
+
+    from app.db.models import Lesson
+
+    ensure_seeded(db)
+    return {r.slug: r.data for r in db.scalars(select(Lesson).where(Lesson.published.is_(True)).order_by(Lesson.created_at, Lesson.slug))}
+
+
+def validate(slug: str, data: dict, *, publish: bool) -> list[str]:
+    """Problems with a lesson an administrator typed. The structure is always checked; publishing also needs every claim to be backed by its quote (`check_offline`)."""
+    bad: list[str] = []
+    if not SLUG_RE.match(slug):
+        return ["The lesson id must be 4-60 characters: lower-case letters, digits and dashes (for example heart-failure-basics)."]
+    if len(json.dumps(data)) > MAX_BYTES:
+        return ["The lesson is too large."]
+    if data.get("slug") != slug:
+        bad.append(f"slug must be '{slug}'")
+    for k in ("title", "summary", "specialty"):
+        if not isinstance(data.get(k), str) or not data[k].strip():
+            bad.append(f"{k} is required")
+    if not isinstance(data.get("minutes"), int) or not 1 <= data["minutes"] <= 240:
+        bad.append("minutes must be a whole number between 1 and 240")
+    if not isinstance(data.get("source"), dict) or not data["source"].get("title"):
+        bad.append("source (the official document) with a title is required")
+    if not isinstance(data.get("claims"), dict):
+        bad.append("claims must be an object")
+    steps = data.get("steps")
+    if not isinstance(steps, list) or not steps:
+        bad.append("steps must be a non-empty list")
+    elif any(not isinstance(s, dict) or not s.get("id") for s in steps):
+        bad.append("every step needs an id")
+    if bad:
+        return bad
+    try:
+        problems = check_offline(data)
+    except (KeyError, TypeError, AttributeError) as e:
+        return [f"the structure is not valid ({type(e).__name__}: {e})"]
+    return problems if publish else []

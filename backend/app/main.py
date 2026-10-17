@@ -5,20 +5,23 @@ import threading
 from contextlib import asynccontextmanager
 from pathlib import Path
 
-from fastapi import FastAPI, Request
+from fastapi import Depends, FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, PlainTextResponse, Response
 from fastapi.staticfiles import StaticFiles
 from sqlalchemy import select
+from sqlalchemy.orm import Session
 from starlette.middleware.base import BaseHTTPMiddleware
 
 from app.api import public_glossary
-from app.api import admin, admin_fsp, admin_growth, auth, billing, cases, challenge, chat, daily, drugs, feedback, flashcards, fsp, groups, lessons, mcq, notebook, ops, osce, profile, provenance, referrals, reports, research, sources, studyplan, telegram
+from app.services import runtime_settings
+from app.api import admin, admin_community, admin_content, admin_fsp, admin_growth, admin_settings, auth, billing, cases, challenge, chat, daily, drugs, feedback, flashcards, fsp, groups, lessons, mcq, notebook, ops, osce, profile, provenance, referrals, reports, research, sources, studyplan, telegram
 from app.core.config import ROOT_DIR, settings
 from app.core.observability import BodySizeLimitMiddleware, RequestContextMiddleware, configure_logging
 from app.core.ratelimit import RateLimitMiddleware
 from app.core.security import hash_password, validate_password_strength
 from app.db import session as dbsession
+from app.db.session import get_db
 from app.db.models import Profile, Subscription, User
 from app.db.session import Base
 
@@ -142,6 +145,11 @@ async def lifespan(app: FastAPI):
         upgrade_to_head()  # a failing migration stops the start-up: better a visible error than a half-migrated schema
     ensure_admin()
     ensure_roadmap()
+    try:
+        with dbsession.SessionLocal() as db:
+            runtime_settings.apply_overrides(db)  # what the administrator set in the console wins over the environment
+    except Exception as e:  # noqa: BLE001 - the table does not exist yet during a rollout
+        logger.warning("settings overrides not applied: %s", type(e).__name__)
     warn_about_placeholder_admins()
     if not settings.is_test:
         threading.Thread(target=_background_reindex, daemon=True).start()
@@ -186,7 +194,7 @@ def create_app() -> FastAPI:
         app.add_middleware(TrustedHostMiddleware, allowed_hosts=[h.strip() for h in settings.ALLOWED_HOSTS.split(",") if h.strip()])
     app.add_middleware(BodySizeLimitMiddleware)
     app.add_middleware(RequestContextMiddleware)  # outermost: every request gets an id, an access-log line and metrics
-    for r in (ops.router, auth.router, profile.router, chat.router, research.router, sources.router, provenance.router, billing.router, mcq.router, cases.router, osce.router, fsp.router, challenge.router, notebook.router, daily.router, groups.router, referrals.router, telegram.router, reports.router, reports.editor_router, flashcards.router, studyplan.router, drugs.router, lessons.router, feedback.router, feedback.roadmap_router, admin.router, admin_fsp.router, admin_growth.router):
+    for r in (ops.router, auth.router, profile.router, chat.router, research.router, sources.router, provenance.router, billing.router, mcq.router, cases.router, osce.router, fsp.router, challenge.router, notebook.router, daily.router, groups.router, referrals.router, telegram.router, reports.router, reports.editor_router, flashcards.router, studyplan.router, drugs.router, lessons.router, feedback.router, feedback.roadmap_router, admin.router, admin_fsp.router, admin_growth.router, admin_settings.router, admin_content.router, admin_community.router):
         app.include_router(r, prefix=settings.API_PREFIX)
 
     app.include_router(public_glossary.router)  # /glossary: public pages that search engines can read (before the single-page-app fallback)
@@ -207,9 +215,9 @@ def create_app() -> FastAPI:
             return PlainTextResponse(NL.join(["User-agent: *","Allow: /", "Disallow: /api/", "Disallow: /admin", f"Sitemap: {site_url(request)}/sitemap.xml", ""]))
 
         @app.get("/sitemap.xml", include_in_schema=False)
-        def sitemap(request: Request):
+        def sitemap(request: Request, db: Session = Depends(get_db)):
             base = site_url(request)
-            urls = "".join(f"<url><loc>{base}{p}</loc></url>" for p in [*PUBLIC_PAGES, *public_glossary.paths()])  # only what a visitor can see without signing in
+            urls = "".join(f"<url><loc>{base}{p}</loc></url>" for p in [*PUBLIC_PAGES, *public_glossary.paths(db)])  # only what a visitor can see without signing in
             return Response(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>', media_type="application/xml")
 
         @app.get("/{full_path:path}", include_in_schema=False)

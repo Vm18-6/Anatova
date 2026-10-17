@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { api, errorMessage } from '../api/client'
+import { useAuth } from '../state/app'
 import { Alert, Badge, Empty, Loading, Modal, useAsync, useToast } from '../components/ui'
 
 // The administrator's tool for the German conversation stations: add, change, hide, mark as reviewed. English only (an internal tool).
@@ -67,6 +68,7 @@ function Editor({ initial, isNew, onClose, onSaved }: { initial: Full; isNew: bo
 
 export function FspTab() {
   const toast = useToast()
+  const { user } = useAuth()
   const { data, loading, reload } = useAsync(() => api.get<{ items: Row[] }>('/admin/fsp/stations'), [])
   const [edit, setEdit] = useState<{ full: Full; isNew: boolean } | null>(null)
   const open = async (id: string) => { try { setEdit({ full: await api.get<Full>(`/admin/fsp/stations/${id}`), isNew: false }) } catch (e) { toast(errorMessage(e)) } }
@@ -86,7 +88,7 @@ export function FspTab() {
   return (
     <div className="col">
       <div className="row between">
-        <p className="small muted" style={{ margin: 0, maxWidth: 640 }}>German conversation stations: the patient or colleague speaks, the learner chooses the best German sentence. Edit a script, hide it, or add a new one by copying an existing station. A hidden station is not shown to learners; there is no delete.</p>
+        <p className="small muted" style={{ margin: 0, maxWidth: 640 }}>German conversation stations: the patient or colleague speaks, the learner chooses the best German sentence. Edit a script, hide it, or add a new one by copying an existing station. A hidden station is not shown to learners; only an administrator can delete one.</p>
         {data?.items.length ? <button className="btn primary" onClick={() => void copyOf(data.items[0].id)}>+ New station (copy of the first)</button> : null}
       </div>
       <div className="card table-wrap">{!data?.items.length ? <Empty /> : (
@@ -100,6 +102,7 @@ export function FspTab() {
               <button className="btn sm" onClick={() => void toggle(s)}>{s.published ? 'Hide' : 'Publish'}</button>{' '}
               <button className="btn sm" onClick={() => void copyOf(s.id)}>Copy</button>{' '}
               <button className="btn sm primary" onClick={() => void open(s.id)}>Edit</button>
+              {user?.role === 'admin' && <>{' '}<button className="btn sm danger" onClick={() => { if (confirm(`Delete the station "${s.title.de ?? s.id}"?` + (s.attempts ? ` ${s.attempts} attempt(s) keep their numbers.` : ''))) void api.del(`/admin/fsp/stations/${s.id}`).then(reload).catch((e: unknown) => toast(errorMessage(e))) }}>Delete</button></>}
             </td>
           </tr>))}</tbody></table>
       )}</div>

@@ -198,8 +198,9 @@ export function errorMessage(e: unknown): string {
   if (e instanceof ApiError) {
     const local = localized(e)
     if (local) return local
-    const d = e.detail as { message?: string; issues?: string[] } | string
+    const d = e.detail as { message?: string; issues?: string[]; problems?: string[] } | string
     if (typeof d === 'object' && d?.issues?.length) return d.issues.join(' ')
+    if (typeof d === 'object' && d?.problems?.length) return d.problems.join(' ')
     if (Array.isArray(e.detail)) return (e.detail as { msg?: string }[]).map((x) => x.msg).filter(Boolean).join(' ')
     return e.message
   }

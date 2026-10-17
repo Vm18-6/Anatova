@@ -11,11 +11,14 @@ import re
 import unicodedata
 from html import escape
 
-from fastapi import APIRouter, HTTPException, Request
+from fastapi import APIRouter, Depends, HTTPException, Request
 from fastapi.responses import HTMLResponse
 
 from app.core.config import settings
-from app.seed.terms import BY_SLUG, TERMS
+from sqlalchemy.orm import Session
+
+from app.db.session import get_db
+from app.services import glossary
 
 router = APIRouter(include_in_schema=False)
 
@@ -32,9 +35,9 @@ def base(request: Request) -> str:
     return (settings.frontend_url or str(request.base_url)).rstrip("/")
 
 
-def paths() -> list[str]:
+def paths(db: Session) -> list[str]:
     """The public addresses of the glossary (for the sitemap)."""
-    return ["/glossary"] + [f"/glossary/{t['slug']}" for t in TERMS]
+    return ["/glossary"] + [f"/glossary/{t['slug']}" for t in glossary.all_terms(db)]
 
 
 def _norm(s: str) -> str:
@@ -53,8 +56,9 @@ def _page(title: str, description: str, body: str, canonical: str, extra_head: s
 
 
 @router.get("/glossary", response_class=HTMLResponse)
-def index(request: Request, q: str = ""):
+def index(request: Request, q: str = "", db: Session = Depends(get_db)):
     q = q.strip()[:60]
+    TERMS = glossary.all_terms(db)
     terms = [t for t in TERMS if not q or any(_norm(q) in _norm(t[k]) for k, _, _ in LANGS)]
     rows = "".join(
         f'<tr><td><a href="/glossary/{t["slug"]}">{escape(t["en"])}</a></td><td dir="rtl" lang="ar">{escape(t["ar"])}</td><td lang="de">{escape(t["de"])}</td><td lang="ru">{escape(t["ru"])}</td></tr>'
@@ -68,8 +72,8 @@ def index(request: Request, q: str = ""):
 
 
 @router.get("/glossary/{slug}", response_class=HTMLResponse)
-def term(slug: str, request: Request):
-    t = BY_SLUG.get(slug)
+def term(slug: str, request: Request, db: Session = Depends(get_db)):
+    t = glossary.get(db, slug)
     if not t:
         raise HTTPException(404, "Term not found")
     rows = "".join(f'<tr><th scope="row">{n}</th><td lang="{c}" dir="{d}">{escape(t[c])}</td></tr>' for c, n, d in LANGS)

@@ -68,9 +68,19 @@ def test_the_learner_view_has_no_answers():
 
 
 @pytest.fixture
-def shown(monkeypatch):
+def shown(db):
     """Publish the shipped lesson for one test (it is currently unpublished: see \"published\" in its file)."""
-    monkeypatch.setitem(lessons.load_all()["nste-acs"], "published", True)
+    from app.db.models import Lesson
+
+    lessons.ensure_seeded(db)
+    row = db.get(Lesson, "nste-acs")
+    row.published = True
+    db.commit()
+    yield
+    db.rollback()
+    row = db.get(Lesson, "nste-acs")
+    row.published = False
+    db.commit()
 
 
 def test_an_unpublished_lesson_is_neither_listed_nor_served(client, student):

@@ -6,9 +6,11 @@ import { useAuth, useT } from '../state/app'
 import { FeedbackTab } from './AdminFeedback'
 import { FspTab } from './AdminFsp'
 import { GrowthTab } from './AdminGrowth'
+import { LibraryTab } from './AdminLibrary'
+import { SettingsTab } from './AdminSettings'
 import { CurriculumTab, GenerateDialog, ImportDialog, OsceTab, QuestionDialog, type EditableQuestion } from './AdminContent'
 
-type Tab = 'users' | 'content' | 'curriculum' | 'osce' | 'fsp' | 'growth' | 'knowledge' | 'billing' | 'feedback' | 'analytics' | 'audit' | 'ai'
+type Tab = 'users' | 'content' | 'curriculum' | 'osce' | 'fsp' | 'library' | 'growth' | 'settings' | 'knowledge' | 'billing' | 'feedback' | 'analytics' | 'audit' | 'ai'
 const STATUSES = ['draft', 'pending_review', 'validated', 'approved', 'rejected'] as const
 const statusTone = (s: string) => (s === 'approved' ? 'ok' : s === 'rejected' ? 'bad' : s === 'pending_review' ? 'warn' : 'blue') as 'ok' | 'bad' | 'warn' | 'blue'
 
@@ -396,8 +398,8 @@ export default function Admin() {
   return (
     <>
       <PageHeader title={t('admin.title')} />
-      <Tabs tabs={[{ id: 'users', label: t('admin.users') }, { id: 'content', label: t('admin.content') }, { id: 'curriculum', label: t('admin.curriculum') }, { id: 'osce', label: t('admin.osce') }, { id: 'fsp', label: 'Doctor conversations' }, { id: 'growth', label: 'Growth' }, { id: 'knowledge', label: t('admin.knowledge') }, { id: 'billing', label: t('admin.subs') }, { id: 'feedback', label: t('admin.feedback') }, { id: 'analytics', label: t('admin.analytics') }, { id: 'audit', label: t('admin.audit') }, { id: 'ai', label: t('admin.ai') }]} value={tab} onChange={setTab} />
-      {tab === 'users' && <Users />}{tab === 'content' && <Content />}{tab === 'curriculum' && <CurriculumTab />}{tab === 'osce' && <OsceTab />}{tab === 'fsp' && <FspTab />}{tab === 'growth' && <GrowthTab />}{tab === 'knowledge' && <Knowledge />}{tab === 'billing' && <BillingTab />}{tab === 'feedback' && <FeedbackTab />}{tab === 'analytics' && <AnalyticsTab />}{tab === 'audit' && <AuditTab />}{tab === 'ai' && <AiTab />}
+      <Tabs tabs={[{ id: 'users', label: t('admin.users') }, { id: 'content', label: t('admin.content') }, { id: 'curriculum', label: t('admin.curriculum') }, { id: 'osce', label: t('admin.osce') }, { id: 'fsp', label: 'Doctor conversations' }, { id: 'library', label: 'Library' }, { id: 'growth', label: 'Growth' }, { id: 'settings', label: 'Settings' }, { id: 'knowledge', label: t('admin.knowledge') }, { id: 'billing', label: t('admin.subs') }, { id: 'feedback', label: t('admin.feedback') }, { id: 'analytics', label: t('admin.analytics') }, { id: 'audit', label: t('admin.audit') }, { id: 'ai', label: t('admin.ai') }]} value={tab} onChange={setTab} />
+      {tab === 'users' && <Users />}{tab === 'content' && <Content />}{tab === 'curriculum' && <CurriculumTab />}{tab === 'osce' && <OsceTab />}{tab === 'fsp' && <FspTab />}{tab === 'library' && <LibraryTab />}{tab === 'growth' && <GrowthTab />}{tab === 'settings' && <SettingsTab />}{tab === 'knowledge' && <Knowledge />}{tab === 'billing' && <BillingTab />}{tab === 'feedback' && <FeedbackTab />}{tab === 'analytics' && <AnalyticsTab />}{tab === 'audit' && <AuditTab />}{tab === 'ai' && <AiTab />}
     </>
   )
 }

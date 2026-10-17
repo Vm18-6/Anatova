@@ -13,7 +13,8 @@ import Tutor from './pages/Tutor'
 import VerifyEmail, { VerifyPending } from './pages/VerifyEmail'
 import Legal from './pages/Legal'
 import { SlowNotice } from './components/SlowNotice'
-import { chatEnabled } from './features'
+import { chatEnabled, setChatFromServer } from './features'
+import { Announcement } from './components/Announcement'
 
 const SearchPage = lazy(() => import('./pages/SearchResearch').then((m) => ({ default: m.SearchPage })))
 const ResearchPage = lazy(() => import('./pages/SearchResearch').then((m) => ({ default: m.ResearchPage })))
@@ -61,12 +62,16 @@ function Protected({ children, admin, editor }: { children: ReactNode; admin?: b
 const G = (feature: string, plan: 'PRO' | 'PREMIUM', labelKey: Key, el: ReactNode) => <Gate feature={feature} plan={plan} labelKey={labelKey}>{el}</Gate>
 
 export default function App() {
+  const cfg = usePublicConfig()
+  setChatFromServer(cfg?.chat_enabled === true)  // the page then renders again with the setting the administrator chose
+  const chatRoute = (el: ReactNode) => (chatEnabled() ? el : cfg ? <Navigate to="/dashboard" replace /> : <Loading />)
   useEffect(() => {  // a link with ?ref=CODE: keep the code until the learner has an account (Layout sends it)
     try { const r = new URLSearchParams(window.location.search).get('ref'); if (r && /^[A-Za-z0-9]{4,12}$/.test(r)) localStorage.setItem('anatova-ref', r) } catch { /* no storage */ }
   }, [])
   return (
     <Suspense fallback={<Loading />}>
       <SlowNotice />
+      <Announcement cfg={cfg} />
       <Routes>
         <Route path="/" element={<Landing />} />
         <Route path="/login" element={<Login />} />
@@ -79,11 +84,11 @@ export default function App() {
         <Route path="/welcome" element={<Protected><Welcome /></Protected>} />
         <Route element={<Protected><Layout /></Protected>}>
           <Route path="/dashboard" element={<Dashboard />} />
-          <Route path="/tutor" element={chatEnabled() ? <Tutor /> : <Navigate to="/dashboard" replace />} />
-          <Route path="/tutor/:id" element={chatEnabled() ? <Tutor /> : <Navigate to="/dashboard" replace />} />
+          <Route path="/tutor" element={chatRoute(<Tutor />)} />
+          <Route path="/tutor/:id" element={chatRoute(<Tutor />)} />
           <Route path="/search" element={G('search', 'PRO', 'nav.search', <SearchPage />)} />
           <Route path="/research" element={G('research', 'PRO', 'nav.research', <ResearchPage />)} />
-          <Route path="/conversations" element={chatEnabled() ? <Conversations /> : <Navigate to="/dashboard" replace />} />
+          <Route path="/conversations" element={chatRoute(<Conversations />)} />
           <Route path="/subjects" element={<Subjects />} />
           <Route path="/mcq" element={G('question_bank', 'PRO', 'nav.mcq', <Mcq />)} />
           <Route path="/mcq/session/:id" element={G('question_bank', 'PRO', 'nav.mcq', <McqSession />)} />
