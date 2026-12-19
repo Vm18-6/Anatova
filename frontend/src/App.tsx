@@ -16,6 +16,7 @@ import { SlowNotice } from './components/SlowNotice'
 import { chatEnabled, setChatFromServer } from './features'
 import { Announcement } from './components/Announcement'
 
+const Preview = lazy(() => import('./pages/Preview'))
 const SearchPage = lazy(() => import('./pages/SearchResearch').then((m) => ({ default: m.SearchPage })))
 const ResearchPage = lazy(() => import('./pages/SearchResearch').then((m) => ({ default: m.ResearchPage })))
 const Conversations = lazy(() => import('./pages/Conversations'))
@@ -74,6 +75,7 @@ export default function App() {
       <Announcement cfg={cfg} />
       <Routes>
         <Route path="/" element={<Landing />} />
+        <Route path="/preview" element={<Preview />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
         <Route path="/forgot-password" element={<ForgotPassword />} />

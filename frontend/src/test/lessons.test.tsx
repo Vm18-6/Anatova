@@ -23,15 +23,15 @@ const LESSON = {
   ],
 }
 
-function setup(route: string) {
+function setup(route: string, { empty = false, fail = false, features = [] as string[] } = {}) {
   const calls: { method: string; path: string; body: Record<string, unknown> }[] = []
   vi.spyOn(globalThis, 'fetch').mockImplementation(async (input, init) => {
     const path = new URL(String(input), 'http://x').pathname.replace(/^\/api/, '')
     const body = init?.body ? (JSON.parse(String(init.body)) as Record<string, unknown>) : {}
     calls.push({ method: init?.method ?? 'GET', path, body })
     if (path === '/auth/refresh') return json({ access_token: 't' })
-    if (path === '/auth/me') return json({ id: 'u1', email: 'a@b.co', role: 'student', profile: { language: 'en', theme: 'light', preferences: {} }, auth: { has_password: true, google_linked: false, email_verified: true }, entitlements: { plan: 'FREE', features: [], planned: [], quotas: {} } })
-    if (path === '/lessons') return json({ items: [{ slug: 'nste-acs', title: LESSON.title, summary: LESSON.summary, specialty: 'cardiology', minutes: 15, steps: 2, checks: 1, source: SOURCE }] })
+    if (path === '/auth/me') return json({ id: 'u1', email: 'a@b.co', role: 'student', profile: { language: 'en', theme: 'light', preferences: {} }, auth: { has_password: true, google_linked: false, email_verified: true }, entitlements: { plan: features.length ? 'PREMIUM' : 'FREE', features, planned: [], quotas: {} } })
+    if (path === '/lessons') return fail ? json({ detail: 'Unavailable' }, 500) : json({ items: empty ? [] : [{ slug: 'nste-acs', title: LESSON.title, summary: LESSON.summary, specialty: 'cardiology', minutes: 15, steps: 2, checks: 1, source: SOURCE }] })
     if (path === '/lessons/nste-acs') return json(LESSON)
     if (path === '/lessons/nste-acs/check') return json({ check_id: 'q1', correct: body.choice === 'A', correct_key: 'A', explanation: 'The recommendation says 10 minutes.', claim: 'ecg' })
     return json({ detail: 'not mocked' }, 404)
@@ -54,6 +54,26 @@ describe('interactive lessons', () => {
     expect(screen.getByText(/A physician has not reviewed it yet/)).toBeInTheDocument()
     expect(screen.getByText(/Клинические рекомендации/)).toBeInTheDocument()
     expect(screen.getByRole('link', { name: /NSTE-ACS/ })).toHaveAttribute('href', '/lessons/nste-acs')
+  })
+
+  it('points learners to active practice when there are no published lessons', async () => {
+    setup('/lessons', { empty: true, features: ['cases', 'question_bank'] })
+    expect(await screen.findByText('Coming soon')).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Clinical Cases' })).toHaveAttribute('href', '/cases')
+    expect(screen.getByRole('link', { name: 'MCQ practice' })).toHaveAttribute('href', '/mcq')
+  })
+
+  it('offers the public question if the learner has neither practice feature', async () => {
+    setup('/lessons', { empty: true })
+    expect(await screen.findByRole('link', { name: 'Try a sample question' })).toHaveAttribute('href', '/preview')
+    expect(screen.queryByRole('link', { name: 'Clinical Cases' })).not.toBeInTheDocument()
+    expect(screen.queryByRole('link', { name: 'MCQ practice' })).not.toBeInTheDocument()
+  })
+
+  it('does not confuse a loading failure with an empty catalog', async () => {
+    setup('/lessons', { fail: true })
+    expect(await screen.findByRole('alert')).toBeInTheDocument()
+    expect(screen.queryByText('Coming soon')).not.toBeInTheDocument()
   })
 
   it('shows the official wording behind a statement, with its class and a link to the document', async () => {
