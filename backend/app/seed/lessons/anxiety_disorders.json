@@ -1,0 +1,304 @@
+{
+  "slug": "anxiety-disorders",
+  "subject_slug": "psychiatry",
+  "topic_slug": "anxiety-disorders",
+  "title": "Generalised anxiety disorder in adults",
+  "summary": "Recognise persistent worry, assess its impact and comorbidities, and select the next step in care.",
+  "minutes": 9,
+  "sources": {
+    "pattern": {
+      "title": "Минздрав России: Генерализованное тревожное расстройство, 457_3 (2024)",
+      "url": "https://medvestnik.ru/cr/457_3.html",
+      "language": "ru",
+      "section": "Термины и определения, распространённая и устойчивая тревога"
+    },
+    "duration": {
+      "title": "Минздрав России: Генерализованное тревожное расстройство, 457_3 (2024)",
+      "url": "https://medvestnik.ru/cr/457_3.html",
+      "language": "ru",
+      "section": "2.1, длительность симптомов в диагностической оценке"
+    },
+    "gad2": {
+      "title": "NICE CG113: Generalised anxiety disorder and panic disorder in adults",
+      "url": "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.2, GAD-2 as an identification aid"
+    },
+    "impact": {
+      "title": "NICE CG113: Generalised anxiety disorder and panic disorder in adults",
+      "url": "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.6, distress and impairment"
+    },
+    "comorbidity": {
+      "title": "NICE CG113: Generalised anxiety disorder and panic disorder in adults",
+      "url": "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.7, psychiatric, substance-related and medical comorbidity"
+    },
+    "monitor": {
+      "title": "NICE CG113: Generalised anxiety disorder and panic disorder in adults",
+      "url": "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.10, education and active monitoring"
+    },
+    "low": {
+      "title": "NICE CG113: Generalised anxiety disorder and panic disorder in adults",
+      "url": "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "language": "en",
+      "section": "Stepped-care table, step 2 low-intensity care"
+    },
+    "step3": {
+      "title": "NICE CG113: Generalised anxiety disorder and panic disorder in adults",
+      "url": "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.17, step 3 options based on impairment or response"
+    },
+    "preference": {
+      "title": "NICE CG113: Generalised anxiety disorder and panic disorder in adults",
+      "url": "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.17, choice follows informed preference"
+    },
+    "cbt": {
+      "title": "NICE CG113: Generalised anxiety disorder and panic disorder in adults",
+      "url": "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.18, CBT or applied relaxation"
+    },
+    "benzo": {
+      "title": "NICE CG113: Generalised anxiety disorder and panic disorder in adults",
+      "url": "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.26, no routine benzodiazepines"
+    },
+    "specialist": {
+      "title": "NICE CG113: Generalised anxiety disorder and panic disorder in adults",
+      "url": "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.37, consider specialist referral with severe anxiety, impairment and additional risk"
+    }
+  },
+  "claims": {
+    "pattern": {
+      "text": "GAD involves persistent widespread anxiety not chiefly tied to a particular situation.",
+      "quote": "распространенная и устойчивая тревога и напряжение, не ограниченные или не вызванные преимущественно какими-либо особыми окружающими обстоятельствами («свободно плавающая тревога»).",
+      "source_id": "pattern"
+    },
+    "duration": {
+      "text": "The Russian adult guideline assesses whether anxiety has lasted at least six months when considering GAD.",
+      "quote": "рекомендуется оценить длительность тревожных состояний (не менее 6 месяцев для генерализованного тревожного расстройства)",
+      "source_id": "duration"
+    },
+    "gad2": {
+      "text": "NICE considers GAD-2 for initial questions about anxiety and the ability to control worry.",
+      "quote": "Consider asking the person about their feelings of anxiety and their ability to stop or control worry, using the 2-item Generalized Anxiety Disorder scale (GAD-2).",
+      "source_id": "gad2"
+    },
+    "impact": {
+      "text": "Comprehensive assessment includes distress and functioning, not symptom count, severity and duration alone.",
+      "quote": "For people who may have GAD, conduct a comprehensive assessment that does not rely solely on the number, severity and duration of symptoms, but also considers the degree of distress and functional impairment.",
+      "source_id": "impact"
+    },
+    "comorbidity": {
+      "text": "Assess coexisting depression or other anxiety, substance misuse, medical conditions and mental health history.",
+      "quote": "- any comorbid depressive disorder or other anxiety disorder\n- any comorbid substance misuse\n- any comorbid medical condition\n- a history of mental health disorders",
+      "source_id": "comorbidity"
+    },
+    "monitor": {
+      "text": "After assessment and diagnosis, explain GAD and treatment options and actively monitor both symptoms and functioning.",
+      "quote": "provide education about the nature of GAD and the options for treatment, including NICE's information for the public\n- monitor the person's symptoms and functioning (known as active monitoring).",
+      "source_id": "monitor"
+    },
+    "low": {
+      "text": "If education and active monitoring are insufficient, NICE offers self-help, guided self-help or psychoeducational groups.",
+      "quote": "Low-intensity psychological interventions: individual non-facilitated self-help, individual guided self-help and psychoeducational groups",
+      "source_id": "low"
+    },
+    "step3": {
+      "text": "With marked impairment or inadequate response to step 2, offer high-intensity psychological treatment or drug treatment.",
+      "quote": "with GAD and marked functional impairment, or those whose symptoms have not responded adequately to step 2 interventions:\n\n- Offer either \n\n- an individual high-intensity psychological intervention (see recommendations 1.2.18 to 1.2.22) or\n- drug treatment",
+      "source_id": "step3"
+    },
+    "preference": {
+      "text": "Choose between individual high-intensity psychological treatment and medication according to the person’s preference.",
+      "quote": "Base the choice of treatment on the person's preference as there is no evidence that either mode of treatment (individual high-intensity psychological intervention or drug treatment) is better.",
+      "source_id": "preference"
+    },
+    "cbt": {
+      "text": "NICE offers CBT or applied relaxation if high-intensity psychological treatment is chosen.",
+      "quote": "If a person with GAD chooses a high-intensity psychological intervention, offer either CBT or applied relaxation.",
+      "source_id": "cbt"
+    },
+    "benzo": {
+      "text": "Do not routinely offer benzodiazepines for GAD; NICE limits the exception to short-term use during crises.",
+      "quote": "Do not offer a benzodiazepine for the treatment of GAD in primary or secondary care except as a short-term measure during crises.",
+      "source_id": "benzo"
+    },
+    "specialist": {
+      "text": "Consider specialist care with severe anxiety and marked functional impairment plus self-harm risk, significant comorbidity, self-neglect or inadequate response to step 3.",
+      "quote": "severe anxiety with marked functional impairment in conjunction with:\n\n- a risk of self-harm or suicide or\n- significant comorbidity, such as substance misuse, personality disorder or complex physical health problems or\n- self-neglect or\n- an inadequate response to step 3 interventions.",
+      "source_id": "specialist"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise sustained worry across situations",
+      "body": [
+        "Consider GAD when sustained worry spans several everyday concerns rather than one situation. Ask how long it has persisted. The cited 2024 Russian adult guideline uses at least six months in its GAD assessment; duration by itself does not establish the diagnosis."
+      ],
+      "cite": [
+        "pattern",
+        "duration",
+        "impact"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "assess",
+      "title": "Use a screen to start, not finish, assessment",
+      "body": [
+        "NICE uses questions about anxiety and control of worry, with GAD-2 as an option. Assess distress and effects on daily functioning and check for medical conditions, depression, other anxiety disorders and substance use that can change the plan.",
+        "Identification questions open the assessment. A questionnaire score by itself does not establish GAD or determine treatment."
+      ],
+      "cite": [
+        "gad2",
+        "impact",
+        "comorbidity"
+      ],
+      "checks": [
+        {
+          "id": "screen",
+          "stem": "A GAD-2 screen raises concern. What comes next?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Use the score as the diagnosis"
+            },
+            {
+              "key": "B",
+              "text": "Assess distress, functioning and other possible contributors"
+            },
+            {
+              "key": "C",
+              "text": "Choose treatment without further assessment"
+            }
+          ],
+          "correct": "B",
+          "explanation": "A screen helps identify who needs assessment; it does not replace it.",
+          "claim": "impact"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "start",
+      "title": "Explain the diagnosis and monitor actively",
+      "body": [
+        "After diagnosis, discuss what GAD means and the available options. Monitor both symptoms and functioning rather than leaving the patient without a plan."
+      ],
+      "cite": [
+        "monitor"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "low-intensity",
+      "title": "Offer low-intensity support if the first step is insufficient",
+      "body": [
+        "If education and active monitoring have not helped, NICE step 2 includes self-help, guided self-help or a psychoeducational group."
+      ],
+      "cite": [
+        "low",
+        "monitor"
+      ],
+      "checks": [
+        {
+          "id": "step2",
+          "stem": "Confirmed GAD has not improved with education and monitoring, without marked impairment. Which option fits NICE step 2?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Offer guided self-help"
+            },
+            {
+              "key": "B",
+              "text": "Start long-term benzodiazepines routinely"
+            },
+            {
+              "key": "C",
+              "text": "End follow-up"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Low-intensity psychological options are the next step in this situation.",
+          "claim": "low"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step3",
+      "title": "Escalate for marked impairment or inadequate response",
+      "body": [
+        "NICE step 3 offers a choice of high-intensity psychological care such as CBT or applied relaxation, or drug treatment. Make the decision with the patient; benzodiazepines are not routine treatment."
+      ],
+      "cite": [
+        "step3",
+        "preference",
+        "cbt",
+        "benzo"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "specialist",
+      "title": "Recognise when specialist care is needed",
+      "body": [
+        "Severe anxiety with marked impairment plus self-harm risk, significant comorbidity, self-neglect or inadequate response to step 3 warrants considering specialist care. Do not treat a safety concern as routine symptom monitoring."
+      ],
+      "cite": [
+        "specialist"
+      ],
+      "checks": [
+        {
+          "id": "refer",
+          "stem": "Severe GAD is accompanied by marked impairment and significant self-neglect. Which pathway should be considered?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No further care"
+            },
+            {
+              "key": "B",
+              "text": "Education alone indefinitely"
+            },
+            {
+              "key": "C",
+              "text": "Specialist step-4 care"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Marked impairment with self-neglect is a NICE reason to consider step 4.",
+          "claim": "specialist"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "psychiatry",
+  "source": {
+    "title": "Минздрав России: Генерализованное тревожное расстройство, 457_3 (2024)",
+    "url": "https://medvestnik.ru/cr/457_3.html",
+    "language": "ru",
+    "section": "Термины и определения, распространённая и устойчивая тревога"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

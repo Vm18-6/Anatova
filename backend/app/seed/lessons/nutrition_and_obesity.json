@@ -1,0 +1,306 @@
+{
+  "slug": "nutrition-and-obesity",
+  "subject_slug": "internal-medicine",
+  "topic_slug": "nutrition-and-obesity",
+  "title": "Adult obesity: assessment and first steps",
+  "summary": "Discuss weight with permission, assess adiposity and related health risks, and agree practical first steps.",
+  "minutes": 8,
+  "sources": {
+    "permission": {
+      "title": "NICE NG246: Identifying and assessing overweight, obesity and central adiposity",
+      "url": "https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity",
+      "language": "en",
+      "section": "1.9.2, ask permission before discussing and measuring"
+    },
+    "overshadow": {
+      "title": "NICE NG246: Identifying and assessing overweight, obesity and central adiposity",
+      "url": "https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity",
+      "language": "en",
+      "section": "1.9.1, avoid diagnostic overshadowing"
+    },
+    "ru-bmi": {
+      "title": "Минздрав России: Ожирение, 28_3 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=28_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2, критерий ИМТ для ожирения у взрослых"
+    },
+    "ru-waist": {
+      "title": "Минздрав России: Ожирение, 28_3 (2024), раздел диагностики",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_496759/03a77a1e9b6fca7139a65507e5d9dd9824a5706b/",
+      "language": "ru",
+      "section": "2, совместная оценка ИМТ и окружности талии"
+    },
+    "bmi-limit": {
+      "title": "NICE NG246: Identifying and assessing overweight, obesity and central adiposity",
+      "url": "https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity",
+      "language": "en",
+      "section": "1.9.7, BMI is not a direct central adiposity measure"
+    },
+    "ratio": {
+      "title": "NICE NG246: Identifying and assessing overweight, obesity and central adiposity",
+      "url": "https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity",
+      "language": "en",
+      "section": "1.9.8, add waist-to-height ratio with BMI below 35"
+    },
+    "central": {
+      "title": "NICE NG246: Identifying and assessing overweight, obesity and central adiposity",
+      "url": "https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity",
+      "language": "en",
+      "section": "1.9.14, increased and high central adiposity"
+    },
+    "uk-groups": {
+      "title": "NICE NG246: Identifying and assessing overweight, obesity and central adiposity",
+      "url": "https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity",
+      "language": "en",
+      "section": "1.9.11, lower thresholds for specified backgrounds"
+    },
+    "uk-threshold": {
+      "title": "NICE NG246: Identifying and assessing overweight, obesity and central adiposity",
+      "url": "https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity",
+      "language": "en",
+      "section": "1.9.11, obesity threshold in specified backgrounds"
+    },
+    "conditions": {
+      "title": "NICE NG246: Identifying and assessing overweight, obesity and central adiposity",
+      "url": "https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity",
+      "language": "en",
+      "section": "1.9.17, treat comorbidities without waiting for weight loss"
+    },
+    "goals": {
+      "title": "NICE NG246: Discussing results and referral",
+      "url": "https://www.nice.org.uk/guidance/ng246/chapter/discussing-results-and-referral",
+      "language": "en",
+      "section": "1.11.4, practical person-centred goals and sustainable behaviour change"
+    },
+    "services": {
+      "title": "NICE NG246: Discussing results and referral",
+      "url": "https://www.nice.org.uk/guidance/ng246/chapter/discussing-results-and-referral",
+      "language": "en",
+      "section": "1.11.2, discuss advice and referral by individual needs and preferences"
+    }
+  },
+  "claims": {
+    "permission": {
+      "text": "Ask permission each time before discussing weight or central adiposity and before taking measurements.",
+      "quote": "Ask for permission each time before discussing overweight, obesity or central adiposity and before taking measurements.",
+      "source_id": "permission"
+    },
+    "overshadow": {
+      "text": "Address the presenting problem first rather than attributing all symptoms to weight.",
+      "quote": "Avoid attributing all symptoms to overweight or obesity (diagnostic overshadowing). If the person is presenting with another health problem or condition (such as hip pain), address this problem or condition first before deciding whether it is appropriate to ask permission to discuss weight.",
+      "source_id": "overshadow"
+    },
+    "ru-bmi": {
+      "text": "The Russian guideline uses BMI at least 30 kg/m² as the general adult diagnostic threshold.",
+      "quote": "Критерии установления диагноза: на основании данных физикального обследования – значение ИМТ ≥ 30 кг/м 2.",
+      "source_id": "ru-bmi"
+    },
+    "ru-waist": {
+      "text": "Russian guidance jointly assesses BMI and waist circumference to improve risk prediction.",
+      "quote": "Рекомендуется проводить совместную оценку ИМТ и ОТ, так как комбинация этих показателей является более точным предиктором рисков для здоровья",
+      "source_id": "ru-waist"
+    },
+    "bmi-limit": {
+      "text": "BMI is practical but does not directly measure central adiposity.",
+      "quote": "Use BMI as a practical measure of overweight and obesity (see the NHS BMI calculator for adults). Interpret it with caution because it is not a direct measure of central adiposity.",
+      "source_id": "bmi-limit"
+    },
+    "ratio": {
+      "text": "NICE adds waist-to-height ratio to BMI in adults with BMI below 35 kg/m² to assess central adiposity and health risks.",
+      "quote": "In adults with BMI below 35 kg/m<sup>2</sup>, measure and use their waist-to-height ratio, as well as their BMI, as a practical estimate of central adiposity and use these measurements to help to assess and predict health risks (for example, type 2 diabetes, hypertension or cardiovascular disease).",
+      "source_id": "ratio"
+    },
+    "central": {
+      "text": "A waist-to-height ratio of 0.5–0.59 indicates increased central adiposity, and 0.6 or more indicates high central adiposity in the applicable group.",
+      "quote": "increased central adiposity: waist-to-height ratio 0.5 to 0.59, indicating increased health risks\n- high central adiposity: waist-to-height ratio 0.6 or more, indicating further increased health risks.",
+      "source_id": "central"
+    },
+    "uk-groups": {
+      "text": "NICE uses lower BMI thresholds for specified South Asian, Chinese, other Asian, Middle Eastern, Black African or African–Caribbean backgrounds because risk occurs at lower BMI.",
+      "quote": "People with a South Asian, Chinese, other Asian, Middle Eastern, Black African or African–Caribbean background are prone to central adiposity and their cardiometabolic risk occurs at lower BMI, so use lower BMI thresholds as a practical measure of overweight and obesity:",
+      "source_id": "uk-groups"
+    },
+    "uk-threshold": {
+      "text": "For the groups listed in NICE, the practical obesity threshold is BMI 27.5 kg/m² or more.",
+      "quote": "obesity: BMI 27.5 kg/m<sup>2</sup> or above.",
+      "source_id": "uk-threshold"
+    },
+    "conditions": {
+      "text": "Begin management of identified comorbidities without waiting for weight loss.",
+      "quote": "Start managing comorbidities as soon as they are identified; do not wait until the person has lost weight.",
+      "source_id": "conditions"
+    },
+    "goals": {
+      "text": "Agree realistic personal health goals and discuss sustainable dietary behaviours and physical activity.",
+      "quote": "Include the importance and wider benefits of making sustainable, long-term changes to dietary behaviours and increasing physical activity levels.",
+      "source_id": "goals"
+    },
+    "services": {
+      "text": "Offer advice and discuss referral to a weight-management service based on individual needs and preferences.",
+      "quote": "Offer advice and discuss the possibility of referral to an overweight and obesity management service with the person, taking into account their individual needs and preferences",
+      "source_id": "services"
+    }
+  },
+  "steps": [
+    {
+      "id": "consent",
+      "title": "Ask before you discuss or measure",
+      "body": [
+        "Deal with the reason for the visit first. NICE asks for permission before discussing weight or central adiposity and before taking measurements. Do not assume weight explains every symptom."
+      ],
+      "cite": [
+        "permission",
+        "overshadow"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "interpret",
+      "title": "Interpret BMI in the relevant population",
+      "body": [
+        "The general adult threshold in the Russian guideline is BMI at least 30 kg/m². NICE uses lower cutoffs in specific backgrounds, including a practical obesity threshold of 27.5 kg/m² for those listed in recommendation 1.9.11. These are guideline-specific thresholds for the relevant population, not interchangeable cutoffs."
+      ],
+      "cite": [
+        "ru-bmi",
+        "uk-groups",
+        "uk-threshold"
+      ],
+      "checks": [
+        {
+          "id": "threshold",
+          "stem": "NICE is being applied to an adult of South Asian background. What is its practical BMI threshold for obesity in this group?",
+          "options": [
+            {
+              "key": "A",
+              "text": "35 kg/m²"
+            },
+            {
+              "key": "B",
+              "text": "27.5 kg/m²"
+            },
+            {
+              "key": "C",
+              "text": "40 kg/m²"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The NICE lower threshold applies to the backgrounds listed in 1.9.11.",
+          "claim": "uk-threshold"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "waist",
+      "title": "Measure central adiposity as well",
+      "body": [
+        "BMI does not measure central fat directly. In adults with BMI below 35 kg/m², NICE adds waist-to-height ratio: 0.5–0.59 suggests increased central adiposity and 0.6 or higher indicates greater risk. The Russian guideline separately uses waist circumference with BMI.",
+        "NICE uses a ratio of two measurements; the cited Russian assessment uses waist circumference alongside BMI. Do not apply a NICE ratio cutoff to a waist circumference in centimetres."
+      ],
+      "cite": [
+        "bmi-limit",
+        "ratio",
+        "central",
+        "ru-waist"
+      ],
+      "checks": [
+        {
+          "id": "ratio",
+          "stem": "An adult with BMI 31 kg/m² has a waist-to-height ratio of 0.56. What does NICE indicate?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Increased central adiposity and risk"
+            },
+            {
+              "key": "B",
+              "text": "The result is normal because the BMI is below 35"
+            },
+            {
+              "key": "C",
+              "text": "Waist-to-height ratio should never be used in adults"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The 0.5–0.59 band indicates increased central adiposity in the applicable BMI range.",
+          "claim": "central"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "risk",
+      "title": "Act on associated health risks now",
+      "body": [
+        "Assess associated health risks, such as hypertension, type 2 diabetes and cardiovascular disease. Start managing conditions when identified; do not make care conditional on first losing weight."
+      ],
+      "cite": [
+        "ratio",
+        "conditions"
+      ],
+      "checks": [
+        {
+          "id": "condition",
+          "stem": "Hypertension is identified during a weight assessment. When should its management start?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Only after the patient reaches a target BMI"
+            },
+            {
+              "key": "B",
+              "text": "Only after the weight service has discharged the patient"
+            },
+            {
+              "key": "C",
+              "text": "As soon as it is identified"
+            }
+          ],
+          "correct": "C",
+          "explanation": "NICE advises managing comorbidity without waiting for weight loss.",
+          "claim": "conditions"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "goals",
+      "title": "Agree achievable first changes",
+      "body": [
+        "Choose realistic goals meaningful to the person. Discuss dietary and activity changes that can be maintained, including wider health and daily-life benefits."
+      ],
+      "cite": [
+        "goals",
+        "services"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "referral",
+      "title": "Offer support that fits needs and preferences",
+      "body": [
+        "Offer practical advice and discuss referral to a weight-management service when appropriate. Build the plan around the person’s priorities and associated conditions; this initial assessment does not itself select a medicine or an operation."
+      ],
+      "cite": [
+        "services",
+        "goals",
+        "conditions"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "internal medicine and primary care",
+  "source": {
+    "title": "Минздрав России: Ожирение, 28_3 (2024)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=28_3&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "2, критерий ИМТ для ожирения у взрослых"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
