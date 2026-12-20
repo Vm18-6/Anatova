@@ -96,6 +96,9 @@ def subjects(lang: str | None = None, db: Session = Depends(get_db), user: User 
             topic_counts[tid] = topic_counts.get(tid, 0) + value
     for topic in db.scalars(select(Topic).order_by(Topic.name)):
         topics_by_subject.setdefault(topic.subject_id, []).append(topic)
+    from app.services.lessons import published_topics
+
+    lesson_slugs = published_topics(db)
     out = []
     for s in db.scalars(select(Subject).order_by(Subject.sort_order, Subject.name)):
         tr = (s.translations or {}).get(selected, {})
@@ -104,7 +107,7 @@ def subjects(lang: str | None = None, db: Session = Depends(get_db), user: User 
                 "id": s.id, "slug": s.slug, "name": tr.get("name", s.name), "name_en": s.name, "description": tr.get("description", s.description), "icon": s.icon,
                 "question_count": counts.get(s.id, 0), "guidance": guidance_for(s.slug),
                 "topics": [{"id": t.id, "name": t.name, "name_ru": TOPIC_RU.get(s.slug, {}).get(t.name), "slug": t.slug,
-                            "specialty": t.specialty, "question_count": topic_counts.get(t.id, 0)} for t in topics_by_subject.get(s.id, [])],
+                            "specialty": t.specialty, "question_count": topic_counts.get(t.id, 0), "lesson_slug": lesson_slugs.get((s.slug, t.slug))} for t in topics_by_subject.get(s.id, [])],
             }
         )
     return {"items": out}

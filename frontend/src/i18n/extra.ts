@@ -350,6 +350,7 @@ const T = {
   'subjects.ready': ['Ready for practice', 'جاهز للتدريب', 'Есть вопросы', 'Bereit zum Üben'],
   'subjects.planned': ['In progress', 'قيد الإعداد', 'В разработке', 'In Arbeit'],
   'subjects.guides': ['Guideline directories', 'فهارس الإرشادات', 'Каталоги рекомендаций', 'Leitlinienverzeichnisse'],
+  'subjects.lesson': ['Open lesson', 'افتح الدرس', 'Открыть урок', 'Lektion öffnen'],
   'subjects.guideNote': ['These links help you find guidance by region. They do not mean every question has been reviewed against each guideline.', 'هذه روابط للبحث عن الإرشادات حسب المنطقة.', 'Ссылки помогают найти рекомендации по региону. Они не означают, что каждый вопрос проверен по каждому руководству.', 'Regionale Verzeichnisse. Fragen wurden nicht nach allen Leitlinien geprüft.'],
   // ---- German for doctors, mistake notebook, weekly challenge
   'nav.fsp': ['Doctor conversations', 'محادثات الأطباء', 'Разговоры врачей', 'Ärztliche Gespräche'],

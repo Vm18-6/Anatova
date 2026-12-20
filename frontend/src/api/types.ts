@@ -40,7 +40,7 @@ export interface Option { key: string; text: string }
 export interface CitationReference { title?: string; url?: string; pmid?: string; section?: string; [extra: string]: unknown }
 export interface Question { id: string; stem: string; options: Option[]; difficulty: number; subject_id: string | null; topic_id: string | null; specialty: string; language: string; status: string; origin: string; correct_key?: string; explanation?: string; references?: CitationReference[] }
 export interface CurriculumGuidance { title: string; title_ru?: string; url: string }
-export interface Subject { id: string; slug: string; name: string; name_en: string; description: string; icon: string; question_count: number; guidance?: CurriculumGuidance[]; topics: { id: string; name: string; name_ru?: string | null; slug: string; question_count?: number }[] }
+export interface Subject { id: string; slug: string; name: string; name_en: string; description: string; icon: string; question_count: number; guidance?: CurriculumGuidance[]; topics: { id: string; name: string; name_ru?: string | null; slug: string; question_count?: number; lesson_slug?: string | null }[] }
 export interface Exam { id: string; code: string; name: string; category: string; region: string; description: string; config: { question_count?: number; minutes?: number }; question_count: number; accessible: boolean }
 
 export interface Flashcard { id: string; front: string; back: string; tags: string[]; bookmarked: boolean; origin: string; interval_days: number; repetitions: number; lapses: number; due_at: string; subject_id: string | null }
