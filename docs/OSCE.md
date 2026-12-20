@@ -49,3 +49,7 @@ This authored simulation is staged as a draft by migration 0066. Use the ordinar
 - Opening and patient priorities: [NICE NG197](https://www.nice.org.uk/guidance/ng197/chapter/Recommendations), 1.2.7 to 1.2.9.
 - Accessible explanation of purpose, options, risks and consequences: [Russian Federal Law 323-FZ, Article 20](https://www.consultant.ru/document/cons_doc_LAW_121895/0b1cadf39ebeb0f1fed2ef0b8ebab5973197d7f1/); [Minzdrav order 1051n](https://www.consultant.ru/document/cons_doc_LAW_401231/69a96aae9ca30c9e8ce3c3db1706cefca9238c0e/), point 4 within the order's scope; NICE NG197, 1.2.10.
 - Teach-back, time to decide and agreement on the next discussion: NICE NG197, 1.2.11 to 1.2.13. The case is elective, with deferral reasonable by design. No exception to the need for consent in a real emergency is tested.
+
+## Suspected acute stroke: first assessment and escalation (2026-12-20)
+
+Migration 0069 stages a second bilingual, authored station as a draft. It tests activating the local stroke team, focused signs, observed onset or last known well, glucose, swallowing safety, urgent imaging and handover. It does not test a drug choice or provide a patient-specific treatment plan. See the Russian Ministry's stroke sections 2.1 and 2.4.1 and NICE NG128 sections 1.1, 1.3 and 1.6. The station carries the same guideline-based editorial review and no-physician-sign-off disclosure as the elective consent simulation.
