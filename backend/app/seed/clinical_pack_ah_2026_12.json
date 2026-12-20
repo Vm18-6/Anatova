@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "anaesthesia-postoperative-hypoactive-delirium",
+    "subject": "anaesthesia-critical-care",
+    "topic": "postoperative-complications",
+    "skill": "Recognise quiet postoperative delirium and investigate reversible contributors",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Делирий у лиц пожилого и старческого возраста",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=742_2&op=GetClinrecPdf",
+        "section": "Клиническая картина, гипоактивный подтип",
+        "version": "742_2",
+        "region": "RU",
+        "evidence": "Hypoactive delirium can present with lethargy, confusion, reduced psychomotor activity and slow responses."
+      },
+      {
+        "title": "NICE CG103: Delirium",
+        "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+        "section": "1.3.2, 1.6.1 and 1.7.1, Recognition, assessment and management",
+        "version": "CG103, updated 2023",
+        "region": "UK",
+        "evidence": "Watch for quiet signs of delirium, use the setting-appropriate assessment tool, and identify and manage underlying causes."
+      }
+    ],
+    "en": {
+      "stem": "On the surgical ward the day after an operation, an older adult who was previously alert becomes unusually quiet, slow to answer and intermittently unable to follow a conversation. Attention varies over a few hours. Which action is most appropriate?",
+      "options": [
+        "Assume this is normal ageing because there is no agitation",
+        "Assess promptly for hypoactive delirium and look for underlying contributors",
+        "Diagnose established dementia from this single day of symptoms",
+        "Wait for agitation before assessing for delirium"
+      ],
+      "explanation": "Delirium can present with withdrawal, slow responses and fluctuating inattention instead of agitation. Assess promptly and look for contributing factors such as medicines, pain, hypoxia or infection. Use the screening tool appropriate to the care setting."
+    },
+    "ru": {
+      "stem": "На следующий день после операции в хирургическом отделении пожилой пациент, который до этого был бодрым и внимательным, стал необычно тихим, медленно отвечает и временами не может следить за разговором. Внимание меняется в течение нескольких часов. Какая тактика наиболее обоснована?",
+      "options": [
+        "Считать это нормальным старением, поскольку возбуждения нет",
+        "Срочно оценить вероятность гипоактивного делирия и искать его возможные причины",
+        "Поставить диагноз деменции по симптомам за один день",
+        "Дождаться возбуждения и только тогда оценивать вероятность делирия"
+      ],
+      "explanation": "Делирий может проявляться замкнутостью, замедленными ответами и колебаниями внимания без возбуждения. Нужна своевременная оценка возможных причин, в том числе лекарств, боли, гипоксии или инфекции. Для скрининга выбирают инструмент, подходящий для данного отделения."
+    }
+  },
+  {
+    "concept": "general-surgery-suspected-surgical-site-infection-review",
+    "subject": "general-surgery",
+    "topic": "surgical-infection-and-wounds",
+    "skill": "Recognise worsening signs of a surgical site infection and arrange prompt clinical review",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "НАСКИ: Профилактика инфекций области хирургического вмешательства",
+        "url": "https://nasci.confreg.org/libs/files/2._mr_profilaktika_infekciy_oblasti_hirurgicheskogo_vmeshateljstva__2023.pdf",
+        "section": "Критерии инфекции хирургической раны и контроль очага",
+        "version": "2023 methodological guideline",
+        "region": "RU",
+        "evidence": "Purulent wound drainage is a sign of surgical site infection; assess for the need for early surgical source control."
+      },
+      {
+        "title": "NICE NG125: Surgical site infections",
+        "url": "https://www.nice.org.uk/guidance/NG125/chapter/recommendations",
+        "section": "1.1.3, 1.4 and terms, Recognition and treatment",
+        "version": "NG125",
+        "region": "UK",
+        "evidence": "Wound redness, heat, increasing pain and swelling suggest infection. Advise people how to recognise it and whom to contact."
+      }
+    ],
+    "en": {
+      "stem": "Five days after surgery, an adult has increasing incisional pain, spreading redness and new purulent drainage. The patient calls the surgical service about it. What is the best next step?",
+      "options": [
+        "Reassure that worsening redness and pus are normal until sutures are removed",
+        "Advise only a dressing change and a routine visit in two weeks",
+        "Arrange prompt clinical assessment for a surgical site infection and whether deeper involvement is present",
+        "Wait for a high fever before assessing the wound"
+      ],
+      "explanation": "Spreading redness, worsening pain and pus after an operation suggest surgical site infection. Do not wait for fever. Prompt assessment helps determine severity and whether treatment or source control is needed."
+    },
+    "ru": {
+      "stem": "Через пять дней после операции у взрослого усилилась боль в области разреза, покраснение распространяется и появилось гнойное отделяемое. Пациент связался с хирургическим отделением. Каков следующий шаг?",
+      "options": [
+        "Успокоить пациента, сообщив, что нарастающее покраснение и гной нормальны до снятия швов",
+        "Порекомендовать только смену повязки и плановый осмотр через две недели",
+        "Организовать своевременный осмотр для оценки инфекции области вмешательства и возможного поражения глубоких тканей",
+        "Отложить осмотр раны до появления высокой температуры"
+      ],
+      "explanation": "Распространяющееся покраснение, усиление боли и гной после операции позволяют заподозрить инфекцию области хирургического вмешательства. Не следует дожидаться лихорадки. Своевременный осмотр нужен для оценки тяжести и выбора лечения, в том числе контроля очага инфекции по показаниям."
+    }
+  },
+  {
+    "concept": "infectious-diseases-uncomplicated-acute-bronchitis-no-routine-antibiotic",
+    "subject": "infectious-diseases",
+    "topic": "antimicrobial-stewardship",
+    "skill": "Avoid routine antibiotics for uncomplicated acute bronchitis in a low-risk adult",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Острый бронхит",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=891_1&op=GetClinrecPdf",
+        "section": "3.1, Антибактериальные препараты системного действия",
+        "version": "891_1, 2024",
+        "region": "RU",
+        "evidence": "Systemic antibiotics are not recommended routinely in acute bronchitis; the guideline describes exceptions."
+      },
+      {
+        "title": "NICE NG120: Cough (acute), antimicrobial prescribing",
+        "url": "https://www.nice.org.uk/guidance/ng120/chapter/Recommendations",
+        "section": "1.1.9–1.1.10, Acute bronchitis",
+        "version": "NG120",
+        "region": "UK",
+        "evidence": "Do not routinely prescribe antibiotics for acute bronchitis in people without severe systemic illness or higher complication risk."
+      }
+    ],
+    "en": {
+      "stem": "An otherwise healthy adult has a cough for six days. Breathing and oxygenation are normal, there is no focal chest finding, and the patient is not systemically unwell. The clinician diagnoses uncomplicated acute bronchitis. What is the best antibiotic plan?",
+      "options": [
+        "Start a broad-spectrum antibiotic because the cough lasted more than three days",
+        "Select two antibiotics to prevent future pneumonia",
+        "Prescribe an antibiotic until the cough has completely resolved",
+        "Do not routinely prescribe an antibiotic; give advice on symptom care and when to return"
+      ],
+      "explanation": "People with uncomplicated acute bronchitis who are not systemically very unwell or at higher risk generally do not benefit enough from antibiotics to justify routine use. Explain the expected course and when worsening symptoms need reassessment."
+    },
+    "ru": {
+      "stem": "У взрослого без значимых сопутствующих заболеваний кашель шесть дней. Дыхание и насыщение крови кислородом в норме, локальных изменений при осмотре лёгких нет, общее состояние удовлетворительное. Врач диагностировал неосложнённый острый бронхит. Какова тактика в отношении антибиотиков?",
+      "options": [
+        "Назначить антибиотик широкого спектра, потому что кашель длится больше трёх дней",
+        "Назначить два антибиотика для профилактики пневмонии",
+        "Назначить антибиотик до полного исчезновения кашля",
+        "Не назначать антибиотик рутинно; объяснить, как облегчить симптомы и когда снова обратиться за помощью"
+      ],
+      "explanation": "При неосложнённом остром бронхите без тяжёлого общего состояния или высокого риска осложнений польза антибиотиков не оправдывает их рутинное назначение. Важно объяснить ожидаемое течение и признаки ухудшения, при которых нужен повторный осмотр."
+    }
+  }
+]
