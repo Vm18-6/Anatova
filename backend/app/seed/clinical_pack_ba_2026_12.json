@@ -1,0 +1,102 @@
+[
+  {
+    "concept": "acute-pancreatitis-escalate-organ-dysfunction-without-delay",
+    "subject": "gastroenterology",
+    "topic": "pancreatitis",
+    "skill": "Escalate organ dysfunction before the later duration-based severity classification",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "WSES 2019: Management of severe acute pancreatitis",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6567462/",
+        "region": "International",
+        "version": "WSES 2019",
+        "section": "Intensive care: statement (monitoring)",
+        "evidence": "Continuous vital signs monitoring in high dependency care unit is needed if organ dysfunction occurs. Persistent organ dysfunction or organ failure occurrence despite adequate fluid resuscitation is an indication for ICU admission"
+      },
+      {
+        "title": "NICE NG104: Pancreatitis",
+        "url": "https://www.nice.org.uk/guidance/ng104/chapter/Recommendations",
+        "region": "UK",
+        "version": "NICE NG104",
+        "section": "Terms used: severe acute pancreatitis",
+        "evidence": "Severe acute pancreatitis is characterised by single or multiple organ failure that persists for more than 48 hours (persistent organ failure; as defined by the revised Atlanta classification)."
+      },
+      {
+        "title": "Минздрав России: Острый панкреатит",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=903_1&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "2024, 903_1",
+        "section": "2.4.1: первичная диагностика и направление в отделение интенсивной терапии",
+        "evidence": "позволяет диагностировать среднетяжёлый (тяжёлый) ОП, который подлежит обязательному направлению в отделение реанимации и интенсивной терапии."
+      }
+    ],
+    "en": {
+      "stem": "An adult was admitted with acute pancreatitis earlier today. Despite appropriate initial volume resuscitation, the patient has worsening hypoxaemia and hypotension. What should the team do while reassessing?",
+      "options": [
+        "Wait until organ failure has lasted 48 hours before calling critical care",
+        "Use the current lipase trend to decide whether escalation is needed",
+        "Arrange urgent critical care assessment and continue monitoring and support",
+        "Transfer to routine care because severe pancreatitis cannot yet be formally classified"
+      ],
+      "explanation": "Worsening organ dysfunction after appropriate initial resuscitation warrants urgent critical care assessment. The duration of organ failure helps classify severity later; it is not a waiting period for additional care."
+    },
+    "ru": {
+      "stem": "Взрослый поступил с острым панкреатитом сегодня. Несмотря на адекватное начальное восполнение объёма, нарастают гипоксемия и артериальная гипотензия. Что следует сделать на фоне повторной оценки?",
+      "options": [
+        "Дождаться 48 часов органной недостаточности, прежде чем вызвать специалиста по интенсивной терапии",
+        "Решить вопрос об усилении помощи только по динамике липазы",
+        "Организовать срочную оценку специалистом по интенсивной терапии, продолжая мониторинг и поддержку",
+        "Перевести на плановое наблюдение, поскольку тяжесть ещё нельзя классифицировать формально"
+      ],
+      "explanation": "Нарастающая органная дисфункция несмотря на адекватные первичные мероприятия требует срочной оценки специалистом по интенсивной терапии. Длительность органной недостаточности помогает позднее определить тяжесть, но не задаёт срок ожидания помощи."
+    }
+  },
+  {
+    "concept": "antithyroid-fever-sore-throat-urgent-blood-count",
+    "subject": "endocrinology",
+    "topic": "thyroid-disease",
+    "skill": "Recognise possible agranulocytosis during antithyroid treatment and obtain an urgent blood count",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "2018 European Thyroid Association Guideline for the Management of Graves’ Hyperthyroidism",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/",
+        "region": "Europe",
+        "version": "ETA Graves 2018",
+        "section": "Adverse Events, advice on possible agranulocytosis",
+        "evidence": "Patients should be given written instructions regarding the symptoms of possible agranulocytosis (e.g., sore throat, fever, mouth ulcers) and the need to stop treatment pending a complete blood count."
+      },
+      {
+        "title": "Минздрав России: Тиреотоксикоз с диффузным или узловым зобом",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_508416/fe7f74e35872dab1060006bd036b3e403e233904/",
+        "region": "RU",
+        "version": "2025, 270_2",
+        "section": "3.1.1: консервативное лечение, анализ крови при лихорадке и фарингите",
+        "evidence": "Рекомендуется определять общий (клинический) анализ крови развернутый с дифференцированным подсчетом лейкоцитов (лейкоцитарной формулы) у всех пациентов, получающих антитиреоидные препараты, при фебрильных состояниях, фарингите и ангине"
+      }
+    ],
+    "en": {
+      "stem": "An adult who recently started an antithyroid medicine for Graves’ disease develops fever and a new sore throat. Which immediate safety advice matches the European Thyroid Association guideline?",
+      "options": [
+        "Continue the dose unchanged and wait until the next routine thyroid function test",
+        "Stop the antithyroid medicine and seek urgent assessment and a blood count",
+        "Increase the dose because fever proves thyroid hormone levels have risen",
+        "Continue treatment and check liver function only"
+      ],
+      "explanation": "Fever or sore throat during antithyroid treatment can signal agranulocytosis. The ETA advises stopping the drug pending a blood count. The Russian guideline also recommends a full blood count with differential for fever or pharyngitis on these medicines."
+    },
+    "ru": {
+      "stem": "У взрослого, недавно начавшего принимать тиреостатик по поводу болезни Грейвса, появились лихорадка и боль в горле. Какое срочное действие соответствует рекомендациям Европейской тиреоидной ассоциации?",
+      "options": [
+        "Продолжить прежнюю дозу до следующей плановой проверки функции щитовидной железы",
+        "Прекратить приём тиреостатика и срочно обратиться для оценки состояния и анализа крови",
+        "Увеличить дозу, поскольку лихорадка доказывает рост уровня гормонов",
+        "Продолжить приём и проверить только функцию печени"
+      ],
+      "explanation": "Лихорадка или боль в горле на фоне тиреостатиков могут быть признаками агранулоцитоза. Европейская тиреоидная ассоциация рекомендует прекратить приём до анализа крови. Российские рекомендации также предусматривают общий анализ крови с лейкоцитарной формулой при лихорадке или фарингите на фоне этих препаратов."
+    }
+  }
+]
