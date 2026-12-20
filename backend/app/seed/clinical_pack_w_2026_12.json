@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "pharmacology-rheumatoid-arthritis-methotrexate-weekly-frequency-check",
+    "subject": "pharmacology",
+    "topic": "prescribing-safety",
+    "skill": "Catch an inadvertent daily instead of weekly methotrexate order for rheumatoid arthritis",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Ассоциация ревматологов России: Применение метотрексата при ревматоидном артрите",
+        "url": "https://rsp.mediar-press.net/rsp/article/download/3398/2303",
+        "section": "Принципы применения метотрексата при ревматоидном артрите",
+        "version": "Russian rheumatology recommendations",
+        "region": "RU",
+        "evidence": "Methotrexate is taken once weekly in rheumatoid arthritis; frequency errors can cause serious or fatal harm."
+      },
+      {
+        "title": "European Medicines Agency: Measures to avoid methotrexate dosing errors",
+        "url": "https://www.ema.europa.eu/en/news/new-measures-avoid-potentially-fatal-dosing-errors-methotrexate-inflammatory-diseases",
+        "section": "Information for healthcare professionals",
+        "version": "EMA safety communication",
+        "region": "Europe",
+        "evidence": "Methotrexate for inflammatory conditions is intended for once-weekly use. Confirm understanding and specify the weekly day."
+      }
+    ],
+    "en": {
+      "stem": "A discharge prescription for an adult with stable rheumatoid arthritis mistakenly lists their usual low-dose methotrexate as daily. They have not taken any of the new prescription. What should the clinician do?",
+      "options": [
+        "Continue the daily order because the total written dose is unchanged",
+        "Stop the incorrect order, verify the once-weekly schedule and counsel on the agreed day",
+        "Ask the patient to infer the intended schedule from the number of tablets",
+        "Wait until the next routine blood test before correcting the order"
+      ],
+      "explanation": "Low-dose methotrexate for rheumatoid arthritis is taken once a week, not daily. Correct an erroneous frequency before dispensing, agree the day of the week and check patient understanding. This teaching point concerns inflammatory disease, not oncology schedules."
+    },
+    "ru": {
+      "stem": "В выписном рецепте взрослому со стабильным ревматоидным артритом ошибочно указано принимать привычную низкую дозу метотрексата ежедневно. Пациент ещё не принимал препарат по новому рецепту. Что следует сделать?",
+      "options": [
+        "Сохранить ежедневное назначение, поскольку указанная доза не изменилась",
+        "Отменить ошибочное назначение, проверить еженедельную схему и обсудить с пациентом конкретный день приёма",
+        "Предложить пациенту самому определить частоту приёма по числу таблеток",
+        "Дождаться планового анализа крови, прежде чем исправлять рецепт"
+      ],
+      "explanation": "При ревматоидном артрите низкие дозы метотрексата принимают один раз в неделю, а не ежедневно. Ошибку исправляют до выдачи препарата, согласуют день недели и проверяют, понял ли пациент схему. Это относится к лечению воспалительного заболевания, а не к онкологическим схемам."
+    }
+  },
+  {
+    "concept": "public-health-randomisation-allocation-by-chance",
+    "subject": "public-health-biostats",
+    "topic": "epidemiology-and-study-design",
+    "skill": "Identify allocation by chance as randomisation in a controlled clinical trial",
+    "difficulty": 1,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Евразийская экономическая комиссия: требования к исследованию медицинских изделий",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_367090/21e353a228295317a04638df2f6926012f630007/",
+        "section": "Рандомизация, пункт 45",
+        "version": "EAEU guidance applicable in Russia",
+        "region": "RU",
+        "evidence": "A randomisation plan documents chance allocation of interventions to participants."
+      },
+      {
+        "title": "NICE glossary: Randomisation",
+        "url": "https://www.nice.org.uk/glossary?letter=r",
+        "section": "Randomisation",
+        "version": "Current NICE glossary, reviewed December 2026",
+        "region": "UK",
+        "evidence": "Randomisation allocates research participants to groups by chance, not by choice or a predictable rule."
+      }
+    ],
+    "en": {
+      "stem": "A trial compares two rehabilitation programmes. Which method is random allocation to the trial groups?",
+      "options": [
+        "The therapist assigns each patient to the programme they prefer",
+        "Participants alternate between programmes in order of enrolment",
+        "A prespecified random sequence assigns participants to the programmes",
+        "The first half of the participants receive one programme and the second half another"
+      ],
+      "explanation": "Randomisation assigns participants by chance, for example from a prespecified random sequence. A predictable rule such as alternation is not random. Randomisation helps reduce systematic baseline differences between groups but does not guarantee exact balance."
+    },
+    "ru": {
+      "stem": "В исследовании сравнивают две программы реабилитации. Какой способ распределения участников по группам является рандомизацией?",
+      "options": [
+        "Специалист назначает каждому пациенту предпочтительную для него программу",
+        "Программы чередуют по порядку включения участников",
+        "Участников распределяют по заранее заданной случайной последовательности",
+        "Первая половина участников получает одну программу, вторая — другую"
+      ],
+      "explanation": "При рандомизации участников распределяют случайным образом, например по заранее сформированной случайной последовательности. Предсказуемое чередование не случайно. Рандомизация помогает уменьшить систематические исходные различия между группами, но не гарантирует их полного совпадения."
+    }
+  },
+  {
+    "concept": "public-health-absolute-risk-reduction-percentage-points",
+    "subject": "public-health-biostats",
+    "topic": "risk-effect-sizes-and-confidence-intervals",
+    "skill": "Calculate absolute risk reduction and distinguish it from relative risk reduction",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Базисные принципы и методология доказательной медицины",
+        "url": "https://cyberleninka.ru/article/n/bazisnye-printsipy-i-metodologiya-dokazatelnoy-meditsiny",
+        "section": "Снижение абсолютного риска",
+        "version": "Russian evidence-based medicine methods",
+        "region": "RU",
+        "evidence": "Absolute risk reduction is the arithmetic difference in event rates: control rate minus intervention rate."
+      },
+      {
+        "title": "NICE database of treatment effects user guide",
+        "url": "https://www.nice.org.uk/guidance/ng56/resources/database-of-treatment-effects-user-guide-pdf-2610552206",
+        "section": "Numbers needed to treat and absolute risk reduction",
+        "version": "NICE NG56 support material",
+        "region": "UK",
+        "evidence": "Subtract the event risk on treatment from the event risk in the comparison arm over the same follow-up period."
+      }
+    ],
+    "en": {
+      "stem": "Over one year, an adverse outcome occurs in 12% of the control group and 8% of the intervention group. What is the absolute risk reduction over that year?",
+      "options": [
+        "About 33%",
+        "8 percentage points",
+        "12 percentage points",
+        "4 percentage points"
+      ],
+      "explanation": "Absolute risk reduction is 12% minus 8%, or 4 percentage points over one year. Dividing that difference by the control risk gives a relative reduction of about 33%, which answers a different question."
+    },
+    "ru": {
+      "stem": "За год неблагоприятный исход произошёл у 12% участников контрольной группы и у 8% участников группы вмешательства. Каково абсолютное снижение риска за этот год?",
+      "options": [
+        "Около 33%",
+        "8 процентных пунктов",
+        "12 процентных пунктов",
+        "4 процентных пункта"
+      ],
+      "explanation": "Абсолютное снижение риска составляет 12% минус 8%, то есть 4 процентных пункта за год. Деление этой разницы на риск в контрольной группе даёт относительное снижение примерно на 33%, это другой показатель."
+    }
+  }
+]
