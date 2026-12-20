@@ -30,11 +30,11 @@ logger = logging.getLogger("anatova")
 
 # The first path segment of every page the web app knows (frontend/src/App.tsx; tests/test_site_files.py keeps the two lists in step).
 SPA_ROOTS = {
-    "", "login", "register", "forgot-password", "reset-password", "verify-email", "privacy", "terms", "welcome", "dashboard", "tutor", "search", "research", "conversations",
+    "", "login", "register", "preview", "forgot-password", "reset-password", "verify-email", "privacy", "terms", "welcome", "dashboard", "tutor", "search", "research", "conversations",
     "subjects", "mcq", "exams", "cases", "osce", "fsp", "challenge", "notebook", "daily", "groups", "invite", "editor", "flashcards", "plan", "progress", "feedback", "lessons", "drugs", "profile", "settings", "subscription", "admin",
 }
 NL = chr(10)
-PUBLIC_PAGES = ("/", "/login", "/register", "/privacy", "/terms")
+PUBLIC_PAGES = ("/", "/preview", "/login", "/register", "/privacy", "/terms")
 FRONTEND_DIST = Path(settings.FRONTEND_DIST_DIR) if settings.FRONTEND_DIST_DIR else ROOT_DIR / "frontend" / "dist"
 
 

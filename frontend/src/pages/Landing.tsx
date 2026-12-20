@@ -28,6 +28,7 @@ export default function Landing() {
         {!user && <div style={{ maxWidth: 560, margin: '1rem auto 0' }}><BetaBanner /></div>}
         <div className="row" style={{ justifyContent: 'center', marginTop: '1.5rem' }}>
           <Link className="btn primary" style={{ padding: '.8rem 1.6rem', fontSize: '1.05rem' }} to={user ? '/dashboard' : '/register'}>{user ? t('landing.open') : t('landing.cta')}</Link>
+          <Link className="btn" style={{ padding: '.8rem 1.6rem', fontSize: '1.05rem' }} to="/preview">{t('preview.try')}</Link>
         </div>
       </header>
       <div className="landing">

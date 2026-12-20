@@ -40,6 +40,11 @@ def test_a_page_the_app_does_not_have_is_a_404_but_still_shows_the_app(site):
     assert site.get("/privacy").status_code == 200 and site.get("/tutor/abc123").status_code == 200 and site.get("/").status_code == 200
 
 
+def test_preview_is_a_directly_accessible_public_page(site):
+    assert site.get("/preview").status_code == 200
+    assert "<loc>https://learn.example.org/preview</loc>" in site.get("/sitemap.xml").text
+
+
 def test_the_share_tags_carry_the_public_address(site):
     html = site.get("/").text
     assert 'href="https://learn.example.org/"' in html and "https://learn.example.org/og.png" in html and "__SITE_URL__" not in html

@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
-import { Alert, Badge, Bar, ContentNote, Empty, Icon, Loading, PageHeader, useAsync } from '../components/ui'
+import { Alert, Badge, Bar, ContentNote, Icon, Loading, PageHeader, useAsync } from '../components/ui'
 import { safeHref } from '../lib/safeUrl'
-import { useT, useTr } from '../state/app'
+import { useAuth, useT, useTr } from '../state/app'
 
 interface Claim { text: string; quote: string; class?: string }
 interface Option { key: string; text: string }
@@ -152,14 +152,28 @@ function LessonView() {
 function List() {
   const t = useT()
   const tr = useTr()
+  const { has } = useAuth()
+  const canPractice = has('cases') || has('question_bank')
   const { data, loading, error } = useAsync(() => api.get<{ items: Summary[] }>('/lessons'), [])
   if (loading) return <Loading />
+  const comingSoon = data?.items.length === 0
   return (
     <>
-      <PageHeader title={t('lesson.title')} sub={t('lesson.sub')} />
+      <PageHeader actions={comingSoon && <Badge tone="brand">{t('lesson.comingSoon')}</Badge>} title={t('lesson.title')} sub={t('lesson.sub')} />
       {!!data?.items.length && <><Alert tone="warn">{t('lesson.notice')}</Alert><ContentNote /></>}
       {error && <Alert tone="error">{error}</Alert>}
-      {!data?.items.length ? <Empty>{error ? undefined : t('lesson.none')}</Empty> : (
+      {comingSoon && (
+        <section className="card col mt">
+          <p style={{ margin: 0 }}>{t('lesson.none')}</p>
+          <p className="muted" style={{ margin: 0 }}>{t('lesson.practiceInstead')}</p>
+          <div className="row">
+            {has('cases') && <Link className="btn primary" to="/cases">{t('nav.cases')}</Link>}
+            {has('question_bank') && <Link className={has('cases') ? 'btn' : 'btn primary'} to="/mcq">{t('mcq.title')}</Link>}
+            {!canPractice && <Link className="btn primary" to="/preview">{t('preview.try')}</Link>}
+          </div>
+        </section>
+      )}
+      {!!data?.items.length && (
         <div className="grid g2 mt">
           {data.items.map((l) => (
             <Link key={l.slug} to={`/lessons/${l.slug}`} className="card lesson-card col" style={{ textDecoration: 'none', color: 'inherit' }}>
