@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "infectious-diseases-remove-unneeded-indwelling-catheter",
+    "subject": "infectious-diseases",
+    "topic": "healthcare-associated-infections",
+    "skill": "Prevent catheter-associated infection by removing an indwelling urinary catheter when no longer indicated",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Зайцев и соавт.: Инфекции мочевыводящих путей, часть 2",
+        "url": "https://uroweb.ru/sites/default/files/imvp.pdf",
+        "section": "Профилактика катетер-ассоциированных инфекций",
+        "version": "Russian methodological recommendations no. 78, 2018",
+        "region": "RU",
+        "evidence": "Remove the urethral catheter when there is no further need for it."
+      },
+      {
+        "title": "NICE QS61: Urinary catheters",
+        "url": "https://www.nice.org.uk/guidance/QS61/chapter/quality-statement-4-urinary-catheters",
+        "section": "Quality statement 4, Ongoing need and removal",
+        "version": "QS61",
+        "region": "UK",
+        "evidence": "Review the clinical indication and remove an indwelling catheter as soon as it is no longer needed."
+      }
+    ],
+    "en": {
+      "stem": "An inpatient has an indwelling urinary catheter placed for short-term monitoring. Accurate hourly output is no longer needed, and there is no urinary retention or other continuing indication. What is the best step to reduce catheter-associated infection risk?",
+      "options": [
+        "Leave it until discharge for convenience",
+        "Replace it with another indwelling catheter on a fixed schedule despite no indication",
+        "Use routine antibiotics to allow the catheter to stay in place",
+        "Remove it promptly and monitor voiding if clinically indicated"
+      ],
+      "explanation": "Urinary catheter exposure should be limited to the time it is needed. Review the indication regularly and remove the catheter once that indication no longer applies."
+    },
+    "ru": {
+      "stem": "Стационарному пациенту установили постоянный мочевой катетер для кратковременного наблюдения. Почасовой контроль диуреза больше не нужен; задержки мочи и других показаний нет. Как лучше снизить риск катетер-ассоциированной инфекции?",
+      "options": [
+        "Оставить катетер до выписки для удобства ухода",
+        "Заменить его другим постоянным катетером по графику, несмотря на отсутствие показаний",
+        "Назначить рутинную антибиотикопрофилактику, чтобы оставить катетер",
+        "Своевременно удалить катетер и наблюдать за мочеиспусканием по показаниям"
+      ],
+      "explanation": "Мочевой катетер должен оставаться только на время, когда он нужен. Показания регулярно пересматривают и удаляют катетер, когда необходимость в нём отпадает."
+    }
+  },
+  {
+    "concept": "internal-medicine-uncomplicated-low-back-pain-no-routine-imaging",
+    "subject": "internal-medicine",
+    "topic": "clinical-reasoning-in-primary-care",
+    "skill": "Avoid routine imaging at initial primary-care assessment of uncomplicated acute low back pain",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Скелетно-мышечные (неспецифические) боли в нижней части спины",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_463947/0a25843893dd966befef3247b81e4e23a74873cf/",
+        "section": "2.4, Инструментальные диагностические исследования",
+        "version": "Russian clinical recommendations",
+        "region": "RU",
+        "evidence": "Do not routinely image typical acute nonspecific low back pain in adults aged 18 to 50 if no red flags are present."
+      },
+      {
+        "title": "NICE NG59: Low back pain and sciatica",
+        "url": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations/",
+        "section": "1.1.4, Imaging",
+        "version": "NG59",
+        "region": "UK",
+        "evidence": "Do not routinely offer imaging for low back pain in a non-specialist setting."
+      }
+    ],
+    "en": {
+      "stem": "A 37-year-old has five days of low back pain after lifting. History and examination fit uncomplicated mechanical pain, with no red flags or neurological deficit. What is the most appropriate initial imaging plan in primary care?",
+      "options": [
+        "Order MRI to document every abnormality before giving advice",
+        "Do not arrange routine imaging now; provide appropriate care and advice on when to return",
+        "Order CT and lumbar radiographs for all patients at the first visit",
+        "Repeat imaging at short intervals regardless of symptoms"
+      ],
+      "explanation": "Imaging is not routinely needed for uncomplicated acute low back pain after an appropriate assessment. Give a plan for symptoms and reassessment, and reconsider investigation if new red flags or a concerning change develops."
+    },
+    "ru": {
+      "stem": "У человека 37 лет пять дней болит поясница после подъёма тяжести. Анамнез и осмотр соответствуют неосложнённой механической боли, тревожных признаков и неврологического дефицита нет. Какова первоначальная тактика в отношении визуализации в первичном звене?",
+      "options": [
+        "Назначить МРТ для регистрации всех изменений до выдачи рекомендаций",
+        "Не назначать рутинную визуализацию; обсудить помощь и признаки, при которых следует обратиться повторно",
+        "Всем пациентам на первом приёме назначать КТ и рентгенографию поясницы",
+        "Повторять визуализацию через короткие интервалы независимо от симптомов"
+      ],
+      "explanation": "При неосложнённой острой боли в пояснице после подходящего клинического осмотра рутинная визуализация не нужна. Определяют план помощи и повторного обращения, а при появлении тревожных признаков или изменении состояния пересматривают необходимость обследования."
+    }
+  },
+  {
+    "concept": "internal-medicine-elevated-screening-bp-confirm-out-of-office",
+    "subject": "internal-medicine",
+    "topic": "preventive-visits-and-screening",
+    "skill": "Confirm a non-severe elevated office screening blood pressure before assigning a diagnosis",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Артериальная гипертензия у взрослых",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-arterialnaia-gipertenziia-u-vzroslykh-odobreny/klinicheskie-rekomendatsii/2/2.3/",
+        "section": "2.3, Принципы измерения АД",
+        "version": "Russian clinical recommendations",
+        "region": "RU",
+        "evidence": "Use repeat clinic measurements and consider out-of-office monitoring for confirmation in indicated situations."
+      },
+      {
+        "title": "NICE NG136: Hypertension in adults",
+        "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+        "section": "1.2.3–1.2.4, Confirming diagnosis",
+        "version": "NG136",
+        "region": "UK",
+        "evidence": "Offer ambulatory monitoring for non-severe elevated clinic blood pressure, with home monitoring if ambulatory monitoring is unsuitable."
+      }
+    ],
+    "en": {
+      "stem": "At a prevention visit, an asymptomatic adult without known hypertension has properly measured clinic blood pressure around 152/94 mmHg on repeat readings during the visit. No feature calls for same-day referral. What is the best next step to clarify whether hypertension is sustained?",
+      "options": [
+        "Arrange diagnostic confirmation, using ambulatory monitoring or a validated home series when appropriate under the local pathway",
+        "Diagnose sustained hypertension from the first measurement alone",
+        "Ignore the finding because the person feels well",
+        "Replace further blood pressure assessment with a cholesterol test"
+      ],
+      "explanation": "Elevated clinic blood pressure can vary by setting and over time. Confirm whether it is sustained using the local diagnostic pathway. NICE generally prefers ambulatory monitoring in this range when feasible."
+    },
+    "ru": {
+      "stem": "На профилактическом приёме у взрослого без известной артериальной гипертензии и без жалоб при правильных повторных измерениях давление составляет около 152/94 мм рт. ст. Показаний к направлению в тот же день нет. Как лучше выяснить, устойчиво ли повышено давление?",
+      "options": [
+        "Подтвердить диагноз по местному алгоритму с помощью суточного мониторирования или правильно организованных домашних измерений по показаниям",
+        "Поставить диагноз устойчивой гипертензии только по первому измерению",
+        "Не учитывать повышенное давление, поскольку жалоб нет",
+        "Заменить дальнейшую оценку давления анализом холестерина"
+      ],
+      "explanation": "Офисное давление может зависеть от условий измерения и меняться со временем. Устойчивое повышение подтверждают по местному диагностическому алгоритму. В таком диапазоне NICE при возможности предпочитает амбулаторное суточное мониторирование."
+    }
+  }
+]
