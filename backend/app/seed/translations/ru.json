@@ -81,6 +81,11 @@
 "en": "Intubate the patient",
 "t": "Интубировать пациента"
 },
+"00f3938bee9e571ac009fd6421d45b2d468782aca68f404fa9f8c408451d5a92": {
+"en": "Increase the antidepressant as the only intervention",
+"t": "Только увеличить дозу антидепрессанта",
+"by": "curated"
+},
 "00fed5b38fb7d7c8f69ae774fdbd45a8ba664af5496b764c13e85f5477f059b2": {
 "en": "Use clinical probability to choose D-dimer or ultrasound first, distinguish suspected from confirmed thrombosis, and follow local scan timing.",
 "t": "Выбирайте первый тест по клинической вероятности, отличайте подозрение от подтверждённого тромбоза и соблюдайте местные сроки УЗИ.",
@@ -153,6 +158,16 @@
 "en": "Hypersensitivity to proton pump inhibitors",
 "t": "Гиперчувствительность к ингибиторам протонной помпы"
 },
+"01d01230ba1b62bba89279f00898d95a28d8f58b8b448d1fc552ab7f46e6507e": {
+"en": "NICE does not use a risk tool for designated high-risk groups including type 1 diabetes, kidney impairment with eGFR below 60 and/or albuminuria, and familial hypercholesterolaemia.",
+"t": "NICE не применяет шкалу риска в отдельных группах высокого риска, включая пациентов с диабетом 1-го типа, нарушением функции почек при рСКФ ниже 60 и/или альбуминурии и семейной гиперхолестеринемией.",
+"by": "curated"
+},
+"01ea454c8ce0d993ffdb26b71991f1f048079045326f6887c14c275c74476512": {
+"en": "Wait for a depressive episode before reassessing",
+"t": "Дождаться депрессивного эпизода, затем пересмотреть лечение",
+"by": "curated"
+},
 "01ede278ecb5edf14603279bf6a6a9c5a31749fc0b894dccc269a2b049fd1644": {
 "en": "An adult has 7 bloody stools in 24 hours and a pulse of 105/min. How does the Russian Truelove-Witts table classify this combination?",
 "t": "У взрослого за 24 часа 7 дефекаций с кровью и пульс 105/мин. Как эта комбинация оценивается по российской таблице Трулава и Уиттса?",
@@ -215,6 +230,11 @@
 "en": "Purple toe syndrome (rare)",
 "t": "Синдром фиолетового пальца (редко)"
 },
+"02f8baa2689211347f8d5eb346673c2d44685bb042aa6abd3144971bb1c95a4d": {
+"en": "Refer urgently for specialist mental health assessment if mania is suspected.",
+"t": "При подозрении на манию необходимо срочно направить пациента на специализированную психиатрическую оценку.",
+"by": "curated"
+},
 "02ff0d9bdf969323a978c1bc15667c859529a88e74d314183e49ac22e149338f": {
 "en": "DKA can mimic an acute abdomen; treat DKA first and reassess the abdomen.",
 "t": "DKA может симулировать картину острого живота; сначала проведите лечение DKA, затем повторно оцените состояние живота."
@@ -241,6 +261,11 @@
 "0357191e184c1ebda55ca8114af2182aa6603fabbd3e1432265ae767b5420d35": {
 "en": "NICE offers early laparoscopic cholecystectomy within 1 week of diagnosis of acute cholecystitis. The Minzdrav gallstone recommendation for acute calculous cholecystitis calls for early surgery, preferably laparoscopic, in the first 72 hours from onset when arrangements are ready. Do not equate time from diagnosis with time from symptom onset.",
 "t": "NICE рекомендует раннюю лапароскопическую холецистэктомию в течение 1 недели после постановки диагноза острого холецистита. При остром калькулёзном холецистите Минздрав России рекомендует раннюю операцию, предпочтительно лапароскопическую, в первые 72 часа от начала болезни при готовности к вмешательству. Не смешивайте отсчёт от диагноза и от начала симптомов.",
+"by": "curated"
+},
+"035918808fef6b3b94f4669e3018d9ba06bd2112daf76b248c2bc0d4e52f5b6d": {
+"en": "NICE baseline evaluation includes full lipids, diabetes status, renal function and liver transaminases.",
+"t": "По NICE исходная оценка включает полный липидный профиль, наличие диабета, функцию почек и печёночные трансаминазы.",
 "by": "curated"
 },
 "03593f24daecf90be22e3531e9cd6c214949be8736371a61ec2cf257ea9ae80c": {
@@ -325,6 +350,11 @@
 "047f748d63f62e40b1b11536f404ead9694d1a42591d6f8b698bcaa2234d903e": {
 "en": "The midwife asks what other causes still need to be assessed.",
 "t": "Акушерка спрашивает, какие другие причины ещё нужно проверить.",
+"by": "curated"
+},
+"048233fa66a6c59db437bc6737144337bb52832ffcc915cca32f621c0de3050d": {
+"en": "Check the separate pathways for high-risk groups before using the general risk score.",
+"t": "Перед применением общей шкалы проверьте, не относится ли пациент к группе высокого риска с отдельным маршрутом.",
 "by": "curated"
 },
 "04894b9e6ba737af5ff7536a8a057801383c4a407de4282a528306695dff4820": {
@@ -424,6 +454,11 @@
 "en": "Sodium 131 mmol/L, potassium 5.4 mmol/L, urea 8.2 mmol/L, creatinine 98 µmol/L, anion gap raised.",
 "t": "Натрий 131 ммоль/л, калий 5.4 ммоль/л, мочевина 8.2 ммоль/л, креатинин 98 мкмоль/л, анионный интервал повышен."
 },
+"05db3cc795d17ee09ba64fb93cb5fe00aa5c7dbf9ba530d91e4d7cc6d444cc95": {
+"en": "Wait for the pH to normalise before considering NIV",
+"t": "Подождать нормализации pH, затем рассмотреть НИВЛ",
+"by": "curated"
+},
 "05ecf840661cae7412aa3481376475478e218d3543925fd4978f36054a250a30": {
 "en": "Alleinige Gabe von ASS",
 "t": "Применение только АСК"
@@ -456,6 +491,11 @@
 "06260f5b9d6955f5d1354a635d84d56fec52efe1330199ee724d7752d7b91693": {
 "en": "Prophylaxis starts only after the patient becomes acutely unwell",
 "t": "Профилактику начинают только после резкого ухудшения",
+"by": "curated"
+},
+"063a3d14ef81fd157d7006e1bcf6cc5523c3c5ec84b882306339a2c94f1e700e": {
+"en": "Consider lifestyle changes, patient preferences, comorbidities, other medicines, frailty and life expectancy when deciding about statins.",
+"t": "При решении о статинах учитывайте пользу изменения образа жизни, предпочтения пациента, сопутствующие заболевания, приём других лекарств, старческую астению и ожидаемую продолжительность жизни.",
 "by": "curated"
 },
 "06511fdaab3b393b4301f7a3c799599494571b6a90811a8502cf58424f8768f9": {
@@ -542,6 +582,11 @@
 "06fdf47c30c2198fa6be3bef67301d0f77d99160c0fe708039157ef1305abf23": {
 "en": "Stridor is now continuous",
 "t": "Стридор стал постоянным",
+"by": "curated"
+},
+"07091f02594f4520b7ad2ddbcf179dac72baf8a495c20e65669534123e0a3531": {
+"en": "First distinguish primary from secondary prevention",
+"t": "Сначала отличите первичную профилактику от вторичной",
 "by": "curated"
 },
 "070a0cba289aeb7cdd3317d1adcb835f2c142b28e0110285ced2b71889815d56": {
@@ -722,6 +767,11 @@
 "t": "Несколько недель? Я не могу ждать так долго.",
 "by": "curated"
 },
+"09195de87369e1e45192a62278c2a0d28e37be715575026b41ceb1864967cdc8": {
+"en": "First suspected mania in adults",
+"t": "Первое подозрение на манию у взрослого",
+"by": "curated"
+},
 "092e6235c5e85e8e0f6a955d03425eb3f022a4a16fe9cb3cbb5e4eab3e4e99eb": {
 "en": "Decide solely from the previous creatinine value.",
 "t": "Принять решение только по предыдущему уровню креатинина.",
@@ -815,6 +865,11 @@
 "0a4c9823228e5af620afc11eba6171a3158c08ad4d43ee48bebd198af9ab9236": {
 "en": "In the BTS pH algorithm a pH ≥7.4 points to lower risk without an indication for immediate drainage on that basis.",
 "t": "По алгоритму BTS pH ≥7,4 указывает на меньший риск и сам по себе не служит показанием к немедленному дренированию.",
+"by": "curated"
+},
+"0a5552e666ca86bde7af33b4d26cc030da70db8b3be8d0d90f0107cd96668e44": {
+"en": "Assess immediate safety and functional harms, including self-neglect, suicidal thoughts, risks to others and unsafe driving or spending.",
+"t": "Оцените непосредственную безопасность и риски повседневной жизни, включая пренебрежение уходом за собой, суицидальные мысли, риск для окружающих, опасное вождение или чрезмерные траты.",
 "by": "curated"
 },
 "0a612572cdb82a13cd98512c70e599a2ccc4971c3124e0da338ccf30ba2bf4a3": {
@@ -1026,6 +1081,11 @@
 "en": "oesophageal spasm",
 "t": "спазм пищевода"
 },
+"0ce95b114caea77e920887dd114f20e15fa4e0a7f55706cf89fbfa6dc11d4360": {
+"en": "Russian recommendations use SCORE2 in asymptomatic adults over 40 without known CVD, diabetes, CKD or familial hypercholesterolaemia when LDL-C is below 4.9 mmol/L. A Russian moderate-risk primary prevention LDL-C goal of below 2.6 mmol/L is a treatment target, not a score.",
+"t": "В российских рекомендациях SCORE2 используют у бессимптомных взрослых старше 40 лет без известных ССЗ, диабета, хронической болезни почек или семейной гиперхолестеринемии, если ХС ЛНП ниже 4,9 ммоль/л. Целевой ХС ЛНП ниже 2,6 ммоль/л при умеренном риске относится к лечению, а не к шкале риска.",
+"by": "curated"
+},
 "0d068747d46c22003d9da97daf33dd9f6a6e783602e237432d774bbd3d3fd591": {
 "en": "Minzdrav classifies thyroid storm as an indication for emergency admission.",
 "t": "По рекомендациям Минздрава России тиреотоксический криз требует экстренной госпитализации.",
@@ -1102,6 +1162,11 @@
 "en": "About 5 kg in a month without trying, and she has been very tired.",
 "t": "Около 5 кг за месяц без усилий, и она чувствует сильную усталость."
 },
+"0e4c27d56c1708f18f2e9a4c73ff5857d6fa931ba726c4af6c88fe4e17a0a59a": {
+"en": "Suspicion of mania is itself a reason for urgent specialist assessment.",
+"t": "Само подозрение на манию служит основанием для срочной специализированной оценки.",
+"by": "curated"
+},
 "0e619cc2dac6c88557357a27c3704a71c6ecf99eb05fdf74ba4ed6dd337387ce": {
 "en": "Distinguish overproduction from release of stored hormone",
 "t": "Отличите усиленную выработку от высвобождения запасённых гормонов",
@@ -1138,6 +1203,11 @@
 "0eae7272275ba8a33ec87a78120253a6ee2b1f0624f7042c1ad86a0b30f91d9d": {
 "en": "False reassurance before the risk has been assessed. Exertional chest tightness can be a heart problem and reassurance may delay care.",
 "t": "Ложное успокоение до оценки риска. Сдавление в груди при нагрузке может быть болезнью сердца, и успокоение способно задержать лечение.",
+"by": "curated"
+},
+"0ec82af813acbbef2e4dbcffe88bd75b59d53c194f2adbf3fbcf5e4d71a39d6c": {
+"en": "Measure arterial blood gases before and after starting NIV.",
+"t": "Исследуйте газы артериальной крови до и после начала НИВЛ.",
 "by": "curated"
 },
 "0edeadead4cffe5dd1608b47becc940787a51ae7f812fc00b509289b559e3082": {
@@ -1713,6 +1783,11 @@
 "t": "Высокий суицидальный риск по российским рекомендациям служит показанием к стационарной помощи независимо от тяжести депрессии.",
 "by": "curated"
 },
+"166aea01d948424884886ac176e566a00e56718fab0f3d8f34ac506f0573ee86": {
+"en": "Consider stopping the antidepressant and offer an antipsychotic",
+"t": "Рассмотреть отмену антидепрессанта и предложить антипсихотик",
+"by": "curated"
+},
 "167e5989894622b2ca93123ed37cf49de280af91b0b679c8954cd18092fb1f5f": {
 "en": "NICE recommends ambulatory recording before considering tilt testing in this pathway.",
 "t": "В этом алгоритме NICE рекомендует начать с амбулаторного мониторирования ЭКГ.",
@@ -1850,6 +1925,11 @@
 "en": "Analgesia (for example titrated intravenous opioid)",
 "t": "Анальгезия (например, титрованный внутривенный опиоид)"
 },
+"18896ce510c96c4f035c830ee026513636f58d9a95ad455863054592b3ef9a81": {
+"en": "An adult has established atherosclerotic cardiovascular disease. Should SCORE2 determine whether they enter a prevention pathway?",
+"t": "У взрослого установлено атеросклеротическое сердечно-сосудистое заболевание. Нужно ли по SCORE2 решать вопрос о профилактике?",
+"by": "curated"
+},
 "188d9fb20d32b0d13864ec82ade11061e1b3799f3d85bd6b3f630066d5b3a3a3": {
 "en": "Immediate diagnostic laparotomy",
 "t": "Немедленная диагностическая лапаротомия"
@@ -1884,6 +1964,11 @@
 "18e55df6d8ea1f5161f9d2318166635dfc2e423a5e970533a7f286e5da474bc0": {
 "en": "NICE specifies immediate wound excision for highly contaminated injuries, within 12 hours of injury for other high-energy open fractures, and within 24 hours of injury for all others in scope.",
 "t": "NICE указывает сроки хирургического иссечения тканей: немедленно при сильном загрязнении, в течение 12 часов от травмы при других высокоэнергетических открытых переломах и в течение 24 часов при остальных переломах в пределах этого раздела.",
+"by": "curated"
+},
+"18ec484aebc154f5f875aba74be3f3eb82cf6ad6a4632bb70bfbb11622171903": {
+"en": "Withhold statins until risk reaches 20%",
+"t": "Не предлагать статины до риска 20%",
 "by": "curated"
 },
 "19077ac7235f5c703c24ab02c5236199457c9b5cea7ae337f4f81841ae518772": {
@@ -2031,6 +2116,11 @@
 "t": "Отличайте показания к вмешательству от выбора метода",
 "by": "curated"
 },
+"1abdf7b7d7858f8579f010f0db5f50f0fba525371c70aac44509c97b20c7dfdb": {
+"en": "Encourage the patient to invite a relative or carer to provide a corroborative history",
+"t": "Предложить пациенту пригласить близкого или ухаживающего человека, чтобы дополнить анамнез",
+"by": "curated"
+},
 "1ac9a505cf20d6e91d417b5a702e1033e82de666b687b1f6e1bc3da69029a2f8": {
 "en": "Sudden focal symptoms warrant urgent assessment; observation alone may delay time-sensitive care.",
 "t": "Внезапные очаговые симптомы требуют срочной оценки: одно наблюдение может задержать помощь, зависящую от времени.",
@@ -2163,6 +2253,11 @@
 "1cb2227449ef0c6a87180866f89b1277eb0d6103f7405c5049bcd44abd13d00a": {
 "en": "If DVT is unlikely, NICE starts with a D-dimer result within 4 hours, or interim therapeutic anticoagulation if the result cannot be obtained in that time.",
 "t": "Если тромбоз маловероятен, NICE рекомендует начать с Д-димера с результатом в течение 4 часов. Если результат задерживается, предусмотрена временная антикоагуляция в лечебной дозе.",
+"by": "curated"
+},
+"1d05fbd45981adbeff1a80d5c92df78e6efa5bce693b17e89479bcb963c5e2be": {
+"en": "Severe acidosis alone need not exclude an NIV trial in an appropriate area with immediate access to staff able to intubate.",
+"t": "Тяжёлый ацидоз сам по себе не исключает пробу НИВЛ в подходящем отделении, где сразу доступны специалисты, способные безопасно выполнить интубацию.",
 "by": "curated"
 },
 "1d35039a4fd6c080e707a9ed0d7e77649499001c8ba506a67d6e39816dde7c28": {
@@ -2746,6 +2841,11 @@
 "en": "Pregnancy and children (generally avoided, with exceptions)",
 "t": "Беременность и детский возраст (обычно избегают, за исключением особых случаев)"
 },
+"25afca030bd75ed4df1869e9e73c73769852b9941ad7e8e8445085764e122b6d": {
+"en": "Only if cholesterol is above normal",
+"t": "Только при повышенном холестерине",
+"by": "curated"
+},
 "25b14c278aa7ebf45e2d6319394153fe293efd588929efb9497e2d77162e6edd": {
 "en": "Assess for gallbladder inflammation",
 "t": "Оцените признаки воспаления жёлчного пузыря",
@@ -2839,6 +2939,11 @@
 "26b7c1cfd9c760dd76c40f9fff9655dc2ccf0542ff73828a56dfbd7f71e767cc": {
 "en": "Only if pain returns after treatment",
 "t": "Только если боль возобновится после лечения",
+"by": "curated"
+},
+"26b7ded714904fa21b5db62e8260d4a858642861f10d5e51281c3afc8b765067": {
+"en": "Check baseline measures before starting",
+"t": "Оцените исходные показатели до начала лечения",
 "by": "curated"
 },
 "26be8ecbd650f251005f39927d7a491ee3c993cb5449b1d566688f1df49b380f": {
@@ -2966,6 +3071,11 @@
 "289fb48c75b2c13a7fb0347b597ea31e628210c37aa89c7aa2fe511692b33a1c": {
 "en": "An adult with severe upper gastrointestinal bleeding is haemodynamically unstable. How does NICE time endoscopy?",
 "t": "У взрослого с тяжёлым кровотечением из верхних отделов желудочно-кишечного тракта нестабильная гемодинамика. Когда NICE рекомендует эндоскопию?",
+"by": "curated"
+},
+"28ab09245d9d571fc8f1c4457874162cc5c072ba0c1d24415f350ca3459cbcfd": {
+"en": "Offer a calm, low-stimulation environment and advise deferring important decisions while unwell.",
+"t": "Обеспечьте спокойную обстановку с минимумом раздражителей и предложите отложить важные решения до улучшения состояния.",
 "by": "curated"
 },
 "28ab3d48bdf549d5e50441fef47727cb72f1a51ded487b4eae468b737b4e9a16": {
@@ -3150,6 +3260,11 @@
 "t": "Пока я не знаю и не буду гадать цифрами. Нам нужны дополнительные исследования, чтобы точно знать, что это и какие есть варианты, и я буду честен с вами на каждом шаге.",
 "by": "curated"
 },
+"2b6b0ea1291aa9816d4ba30332c97bbc018e01069ac41f23386731d01f13745c": {
+"en": "Review promptly and consider escalation, including intubation",
+"t": "Срочно переоценить состояние и рассмотреть усиление поддержки, включая интубацию",
+"by": "curated"
+},
 "2b7081cc84363c40f6d6c2a105bc79d6686138763067fff85d251a963e1635fb": {
 "en": "The WSES guideline summary reports that clinical risk scores and imaging improve diagnosis and reduce negative appendectomy rates.",
 "t": "В резюме рекомендаций WSES отмечено, что шкалы риска и визуализация повышают точность диагностики и уменьшают число необоснованных аппендэктомий.",
@@ -3213,6 +3328,16 @@
 "2c200509feda6d82f5ac9271de13855cf18989a78213b5bd5ccc1f871749a51e": {
 "en": "heart attack",
 "t": "сердечный приступ"
+},
+"2c2a13021f7629d8b2b01355ab6ba04ded9500893af64fe5adda42118b94afc1": {
+"en": "Document sustained behaviour change, overactivity, disinhibition and symptoms between episodes. With the patient, invite a relative or carer who can describe their usual behaviour, onset and changes.",
+"t": "Документируйте стойкие изменения поведения, чрезмерную активность, расторможенность и симптомы между эпизодами. Предложите пациенту пригласить близкого или ухаживающего за ним человека, который может описать обычное поведение, начало и развитие изменений.",
+"by": "curated"
+},
+"2c2ce5a4b94cbbbb81bbce8349ee2a02968c3a4991567e618b0f8d920e954625": {
+"en": "If pH below 7.35 and PaCO₂ above 6.5 kPa persist or develop despite optimal medical treatment, BTS/ICS recommends starting NIV for a COPD exacerbation. The Russian guideline lists PaCO₂ above 45 mmHg and pH below 7.35 among gas exchange signs alongside clinical criteria. Do not treat the two PaCO₂ cutoffs as equivalent.",
+"t": "Если при обострении ХОБЛ pH ниже 7,35 и PaCO₂ выше 6,5 кПа сохраняются или возникают несмотря на оптимальную медикаментозную терапию, BTS/ICS рекомендует НИВЛ. Российское руководство указывает PaCO₂ выше 45 мм рт. ст. и pH ниже 7,35 среди признаков нарушения газообмена наряду с клиническими критериями. Не считайте два порога PaCO₂ равнозначными.",
+"by": "curated"
 },
 "2c2f8274d5363affc9e44d272462c6ecab999225d0811325ba30581552969d7d": {
 "en": "Agree an individual goal accounting for hypoglycaemia risk and functional status.",
@@ -3369,6 +3494,11 @@
 "en": "Primary and secondary prevention of cardiovascular disease",
 "t": "Первичная и вторичная профилактика сердечно-сосудистых заболеваний"
 },
+"2e116f5383ebf401efa26ade2b24ecb0f0321501f461abbfabc2fde4ee6bd025": {
+"en": "After optimal medical treatment of a COPD exacerbation, arterial pH is 7.31 and PaCO₂ remains 7.0 kPa. What does BTS/ICS recommend?",
+"t": "После оптимальной медикаментозной терапии обострения ХОБЛ артериальный pH равен 7,31, а PaCO₂ остаётся 7,0 кПа. Что рекомендует BTS/ICS?",
+"by": "curated"
+},
 "2e11c93053b4aee548370f7782c77242b15774490bf17a3b9faf0b8c78ec360f": {
 "en": "A suspected acute severe attack needs hospital assessment rather than routine outpatient follow-up. BSG directs adults who meet the Truelove and Witts criteria for acute severe UC to hospital. NICE calls for collaboration between gastroenterology and colorectal surgery.",
 "t": "Подозрение на острую тяжёлую атаку требует оценки в стационаре, а не планового амбулаторного наблюдения. BSG рекомендует госпитализацию взрослых, отвечающих критериям Трулава и Уиттса для тяжёлой атаки. NICE предусматривает совместное ведение гастроэнтерологом и колоректальным хирургом.",
@@ -3481,6 +3611,11 @@
 "2ff68bbdad6dddbe6397128c93943e04a8c4b30169fb79fe378944b85a635622": {
 "en": "The international guideline calls for early endoscopic intervention when acute cholangitis coexists.",
 "t": "Международные рекомендации предусматривают раннее эндоскопическое вмешательство при сопутствующем остром холангите.",
+"by": "curated"
+},
+"3007da968e6809240bbd05ab598ae8dcab691bc548a0f98fb96d8de53d5fc6d1": {
+"en": "Measure arterial gases before and after starting NIV. Record what escalation would be appropriate if NIV fails and discuss this with the patient if possible. Severe acidosis may still allow an NIV trial where skilled intubation is immediately available.",
+"t": "Исследуйте газы артериальной крови до и после начала НИВЛ. Зафиксируйте план усиления поддержки при её неэффективности и по возможности обсудите его с пациентом. При тяжёлом ацидозе проба НИВЛ возможна там, где можно сразу выполнить интубацию.",
 "by": "curated"
 },
 "301e304816ca2b63fd43fe605dde5873bc25e5be0fbd56f35cf0a497ec14344e": {
@@ -3877,6 +4012,11 @@
 "t": "Подтвердить диагноз только по связи с положением тела",
 "by": "curated"
 },
+"347e4ca2b9954a76d15ced76db5cf632cb55c2bf02b4cb8665ee05e37acf1604": {
+"en": "Only benefits and no possible harms",
+"t": "Только пользу, не обсуждая риски",
+"by": "curated"
+},
 "3489dfdad26bbff456482612e3518ef2a684357ff20ebbbd32f20788f663b091": {
 "en": "A patient with gout continues to have frequent flares despite serum urate below 360 micromol/L. What lower target does NICE advise considering?",
 "t": "У пациента с подагрой сохраняются частые приступы, несмотря на уровень уратов ниже 360 мкмоль/л. Какую более низкую цель NICE предлагает рассмотреть?",
@@ -4265,6 +4405,11 @@
 "t": "Типичные симптомы ауры полностью обратимы, развиваются постепенно в течение не менее 5 минут и длятся 5–60 минут.",
 "by": "curated"
 },
+"396ae42330aa134ab39ff3a44e0315fb587cb03f45d6156dead2c8251b0268d8": {
+"en": "Atorvastatin 20 mg after discussion",
+"t": "Аторвастатин 20 мг после обсуждения",
+"by": "curated"
+},
 "3973a306322289f848f115ccec0b335a848f9fe43304509afa5ed53e07bc2b19": {
 "en": "If the pulse is irregular in a person with suspected atrial fibrillation, obtain a 12-lead ECG even if they have no symptoms.",
 "t": "При подозрении на фибрилляцию предсердий и нерегулярном пульсе запишите ЭКГ в 12 отведениях даже при отсутствии симптомов.",
@@ -4471,6 +4616,11 @@
 "3bad8e3d231e2122da051d6f57471a50d590665965e4917a7124643861727951": {
 "en": "Post-myocardial infarction",
 "t": "Состояние после инфаркта миокарда"
+},
+"3baf4b6f0afdf30f110af9227a053f273f4d9daaa3221401ed0491ad34535bd7": {
+"en": "Offer a calm setting with less stimulation and advise postponing important decisions. In secondary care, NICE recommends antipsychotic treatment when mania is present and no antipsychotic or mood stabiliser is being used, with clinical context and preferences guiding the choice.",
+"t": "Обеспечьте спокойную обстановку с минимумом раздражителей и предложите отложить важные решения. На специализированном этапе NICE рекомендует антипсихотик при мании, если пациент не получает антипсихотик или нормотимик. При выборе учитывают клиническую ситуацию и предпочтения пациента.",
+"by": "curated"
 },
 "3bb45d1f9704d82ad3ad55ca0ed0bb1b74cb7c6d80a3232d6d538a94f7af7c44": {
 "en": "Replace adrenaline with an antihistamine",
@@ -4856,6 +5006,11 @@
 "t": "Запланируйте повторные измерения и передачу пациента",
 "by": "curated"
 },
+"40d2749e0413ef8533654595c19bc339ef164a5838a5bb6f34a2f75d389a489e": {
+"en": "With mania or hypomania developing on antidepressant monotherapy, NICE secondary care guidance considers stopping the antidepressant and offers an antipsychotic whether or not the antidepressant is stopped.",
+"t": "При развитии мании или гипомании на фоне монотерапии антидепрессантом NICE рекомендует на специализированном этапе рассмотреть отмену антидепрессанта и предложить антипсихотик независимо от решения об отмене.",
+"by": "curated"
+},
 "40d4b5c7ce135abe4ca11fe21b9bf9f72141e8b476ae46b8635521917734e6ea": {
 "en": "NICE recommends cardiotocography at diagnosis. When conservative management is planned, add ultrasound assessment of growth and amniotic fluid and umbilical artery Doppler. A reassuring fetal assessment does not remove the need to respond to severe maternal findings.",
 "t": "NICE рекомендует кардиотокографию при постановке диагноза. При выжидательной тактике дополнительно оцените по УЗИ рост плода и количество околоплодных вод и проведите допплерометрию артерии пуповины. Нормальные показатели у плода не отменяют срочной помощи при тяжёлом состоянии матери.",
@@ -5191,6 +5346,11 @@
 "t": "Спасибо. По крайней мере, я что-то могу сделать.",
 "by": "curated"
 },
+"448ca25e3e573d47958da07c2cbebecdc2e9bc2b6a1047574a0b73448a9e802e": {
+"en": "Recognise manic features, seek urgent specialist assessment and gather a reliable history while maintaining safety.",
+"t": "Распознайте признаки мании, организуйте срочную консультацию и соберите достоверный анамнез, обеспечивая безопасность.",
+"by": "curated"
+},
 "44b04c8ff5558dd04fba491db13c90abb1bf70fb2da5c69722525772817e8e1f": {
 "en": "Histamine release",
 "t": "Высвобождение гистамина"
@@ -5323,9 +5483,19 @@
 "t": "Ищите устранимые причины, например гипогликемию или отмену алкоголя, при которых может понадобиться дополнительное неотложное лечение.",
 "by": "curated"
 },
+"466ba4c18ea393c257f444216d459fc77c5522a1e56a5a2acf9ea0ce5ca693e5": {
+"en": "Worsening pH or respiratory rate during NIV warrants clinical reassessment, adjustment as indicated, and consideration of intubation.",
+"t": "Ухудшение pH или частоты дыхания на фоне НИВЛ требует повторной оценки, изменения поддержки по показаниям и рассмотрения интубации.",
+"by": "curated"
+},
 "46760ff4860adcecaf03d29af5885c863dd493cb14e360093398c2568b1ab68b": {
 "en": "Suspected small-bowel obstruction in adults",
 "t": "Подозрение на тонкокишечную непроходимость у взрослых",
+"by": "curated"
+},
+"4683e86e80d77cf3a94afd7b1bcf10ebaf352a2fbbb95c1180acd995955071b1": {
+"en": "A QRISK3 score below 10% does not rule out atorvastatin if the patient prefers it after discussion or risk may be underestimated.",
+"t": "При QRISK3 ниже 10% аторвастатин не исключают, если пациент выбирает его после информированного обсуждения или риск может быть недооценён.",
 "by": "curated"
 },
 "4692e2bf9088196967d5e46ef96838af926c76c9ad0db146c7719a6fa0539f89": {
@@ -6066,6 +6236,11 @@
 "t": "Судороги, глубокая сонливость и кома относятся к тяжёлым проявлениям, если их причина связана с гипонатриемией.",
 "by": "curated"
 },
+"50a8109e2c8a9ad9449da42bc343ffc3deff83082da9e3e141880a24ab033405": {
+"en": "Discuss absolute risk and likely absolute benefits and harms over ten years, and ask what matters to the person. Consider lifestyle measures, other conditions, medicines and frailty.",
+"t": "Обсудите абсолютный риск, а также вероятную абсолютную пользу и риски за десять лет. Спросите, что важно для пациента. Учитывайте меры по изменению образа жизни, сопутствующие заболевания, другие лекарства и старческую астению.",
+"by": "curated"
+},
 "50b304105db8686f81313945c6decca83a8a0fc1434b7b6a10f2fb9324588df0": {
 "en": "Check allergies before prescribing peri-operative antibiotics.",
 "t": "Проверьте наличие аллергии перед назначением периоперационных антибиотиков."
@@ -6161,9 +6336,19 @@
 "t": "Расплывчатые и отложенные дальнейшие шаги оставляют пациентку без плана: объясните конкретные исследования и срочное направление к специалистам.",
 "by": "curated"
 },
+"51c1fe52612cb5b32d3bd42704537322a57e24d27929ef87e8b945ad8f90e279": {
+"en": "Use SCORE2 or SCORE2-OP in the ESC framework",
+"t": "Используйте SCORE2 или SCORE2-OP в системе ESC",
+"by": "curated"
+},
 "51ce8550d2e735007d2951ccda8ee2a11f7550d85d433d9d564d6a310b861eef": {
 "en": "You are with a triage nurse and a family witness in the emergency department. An adult has new speech difficulty and arm weakness. Demonstrate the initial assessment and handover while urgent help is arranged. No brain imaging or treatment decision has yet been made. Do not prescribe drugs or give actual patient care in this simulation. Checked against guidance; not independently reviewed by a physician.",
 "t": "Вы находитесь в приёмном отделении вместе с медсестрой сортировки и близким пациента. У взрослого внезапно появились нарушение речи и слабость руки. Покажите, как начать оценку и передать информацию, пока организуют срочную помощь. Нейровизуализация ещё не проведена, решение о лечении не принято. Не назначайте препараты и не оказывайте реальную медицинскую помощь в этой симуляции. Материал сверен с рекомендациями; независимой врачебной проверки не было.",
+"by": "curated"
+},
+"51cf2b5c642d314cb33737b656f837137cd7da6d7c863494eceb8b3bdeaf65a4": {
+"en": "BTS repeats blood gases after 30–60 minutes, or earlier with deterioration, even if the initial carbon dioxide was normal in COPD or other at-risk patients.",
+"t": "При ХОБЛ или других факторах риска гиперкапнии BTS рекомендует повторить анализ газов через 30–60 минут или раньше при ухудшении, даже если исходный уровень CO₂ был нормальным.",
 "by": "curated"
 },
 "51cf2f9aeff6cdc6c0cb12122a575dd016782cd625ba58ffe2d9b36acfb64a5e": {
@@ -6214,6 +6399,11 @@
 "52691d742696144e4a74854300c751870387c68186ae98f840ec7b53b4203a00": {
 "en": "Start insulin therapy under the Russian pathway",
 "t": "Начать инсулинотерапию по российскому алгоритму",
+"by": "curated"
+},
+"529b5233987574773c771df7e93eeb14fcdaa1014192e44190aa2110ab6ef7f0": {
+"en": "Urgent specialist mental health assessment",
+"t": "Срочную специализированную психиатрическую оценку",
 "by": "curated"
 },
 "52a1300ccd942095f2957c4343cbb9c3211524cace54b1f57145f87780167351": {
@@ -6403,6 +6593,11 @@
 "t": "Экссудат соответствует хотя бы одному критерию Лайта: отношение белка плевральной жидкости к сывороточному >0,5, отношение ЛДГ плевральной жидкости к сывороточной >0,6 или ЛДГ в плевральной жидкости >2/3 верхней границы нормы сывороточной ЛДГ.",
 "by": "curated"
 },
+"555c22264ec06ca49c37ce46359fd9c28d3c1b61167d877d9a48a9790c459a45": {
+"en": "An adult with a COPD exacerbation on NIV has a falling pH and increasing respiratory rate. What should happen?",
+"t": "У взрослого с обострением ХОБЛ на фоне НИВЛ pH падает, а частота дыхания растёт. Что следует сделать?",
+"by": "curated"
+},
 "55634c8bae528a7cd8e625c3ede239f639e3b597bed2d4cb5c070ddce0df8970": {
 "en": "Which bedside tests establish the diagnosis in minutes?",
 "t": "Какие экспресс-тесты у постели больного позволяют установить диагноз за считанные минуты?"
@@ -6541,6 +6736,11 @@
 "t": "Подозрение на тромбоз глубоких вен нижней конечности у взрослых",
 "by": "curated"
 },
+"573763ce5e10ed238eebb8168cb327ce326c80d8b4e623cba9f46ab2f16d5f87": {
+"en": "The development of mania changes management and calls for specialist review of antidepressant monotherapy.",
+"t": "Развитие мании меняет тактику и требует пересмотра монотерапии антидепрессантом специалистом.",
+"by": "curated"
+},
 "5737c67fc6c1619c6dad3a0edf9d54faed10a645e22b7075fe32c2739708e372": {
 "en": "Ask what changed over hours or days. Check with a relative or carer who knows the person’s usual state. Watch for new inattention, slow responses and withdrawal as well as agitation. A quiet patient can have hypoactive delirium.",
 "t": "Уточните, что изменилось за последние часы или дни. Спросите близкого или ухаживающего человека, который знает обычное состояние пациента. Помимо возбуждения обращайте внимание на снижение внимания, замедленные ответы и замкнутость. У тихого пациента тоже может быть делирий, в том числе гипоактивный.",
@@ -6583,6 +6783,11 @@
 "t": "При подозрении на нейтропенический сепсис немедленно направьте пациента на оценку в стационар или специализированный центр.",
 "by": "curated"
 },
+"5820c73bce955d0dc13dc7f8160fd2e6282ba51bd46491a48fdb208a8831ece1": {
+"en": "Share the decision and explain the absolute effect",
+"t": "Примите совместное решение и объясните абсолютный эффект",
+"by": "curated"
+},
 "583bc4b64db438a25ed3d4bfdda5773da78636f1b36eddf8f8d7b32aa7f1f256": {
 "en": "crohn disease",
 "t": "болезнь Крона"
@@ -6614,6 +6819,11 @@
 "58643e9fae8322e8609adf5b20ef9dabb3b1ea884faa742327ab041fc1a5b473": {
 "en": "Ultrasound avoids ionising radiation and is the first-line imaging in pregnancy; MRI is used if ultrasound is inconclusive. CT is reserved for cases where MRI is unavailable.",
 "t": "УЗИ позволяет избежать ионизирующего излучения и является методом визуализации первой линии при беременности; МРТ используется, если результаты УЗИ неубедительны. КТ применяется в случаях, когда МРТ недоступна.",
+"by": "curated"
+},
+"5865339f317b5c4d7eb78828ee438fef182a25400503a9b2c2f0f6e1171464be": {
+"en": "Absolute baseline risk and absolute benefits and harms",
+"t": "Исходный абсолютный риск, абсолютную пользу и риски лечения",
 "by": "curated"
 },
 "5876b0d67316259a9be314225ba68ddd5b63ece7799f2d326828e68df548eaa3": {
@@ -6746,6 +6956,11 @@
 "t": "У пациента резко повышено давление, но нет тревожных признаков для оценки в тот же день. При обследовании поражение органов-мишеней не выявлено. Что рекомендует NICE?",
 "by": "curated"
 },
+"5a6f4c9609a5407781318df39bec77efd137e3436b5a4f13c2ec5819d10b2ba0": {
+"en": "NICE offers atorvastatin 20 mg for primary prevention at 10-year QRISK3 risk of 10% or more.",
+"t": "При 10-летнем риске QRISK3 от 10% NICE предлагает аторвастатин 20 мг для первичной профилактики.",
+"by": "curated"
+},
 "5a94be71c1ee086efb74873f7f6eb0f9f2bd26d27af28a5b69b7039e7e25f295": {
 "en": "What must be started immediately, and what should be reviewed about her medication?",
 "t": "Что необходимо начать немедленно и что следует пересмотреть в ее медикаментозной терапии?"
@@ -6808,6 +7023,11 @@
 "t": "После введения инсулина с глюкозой регулярно измеряйте уровень глюкозы крови.",
 "by": "curated"
 },
+"5b5f399ff686a92d0a2baa9141eb1cb279bc24d5ace448c933fba60294b0b958": {
+"en": "Record mood history, overactivity, disinhibition and other episodic changes, including symptoms between episodes.",
+"t": "Уточняйте анамнез настроения, чрезмерной активности, расторможенности и других эпизодических изменений, в том числе симптомы между эпизодами.",
+"by": "curated"
+},
 "5b68af9575835c0a581760ff6c084d17662977135ed42434621728da7c72bfc2": {
 "en": "The Russian guideline recommends maintaining serum urate below 360 micromol/L in all patients with gout.",
 "t": "Российские рекомендации предусматривают поддержание уровня мочевой кислоты ниже 360 мкмоль/л у всех пациентов с подагрой.",
@@ -6830,6 +7050,11 @@
 "5bc24cbdf62cec3bb4f9a6af3d8c7f09ec937c195df782dd1b86a058f8264967": {
 "en": "NICE refers adults with chronic kidney disease if the four-variable equation estimates a greater than 5% five-year risk of needing kidney replacement therapy, with preferences and comorbidities taken into account.",
 "t": "По NICE взрослого с хронической болезнью почек направляют к специалисту, если четырёхфакторная формула оценивает пятилетний риск потребности в заместительной почечной терапии выше 5%. Учитывают предпочтения пациента и сопутствующие заболевания.",
+"by": "curated"
+},
+"5bc4fd273b22c212f40a60b71447f53fa43735b5610af4dc2ebf0da53d38a635": {
+"en": "NICE includes specialist crisis services for people with bipolar disorder in crisis. Immediate danger during an acute episode requires the local emergency safety pathway.",
+"t": "NICE предусматривает помощь специализированной кризисной службы при кризисе у пациента с биполярным расстройством. При непосредственной опасности в остром эпизоде применяйте местный экстренный маршрут.",
 "by": "curated"
 },
 "5bd9ec56c3b82aa0e81423411652cd7a3eb5db4e597c22d8a700c166d2801151": {
@@ -6887,6 +7112,11 @@
 "5c6ea55ef3de6dceca8c7f3731ba34c139144facece831cd6b068e9b25162abf": {
 "en": "Strong CYP3A4 inhibitors (clarithromycin, azole antifungals, protease inhibitors) raise levels",
 "t": "Мощные ингибиторы CYP3A4 (кларитромицин, азольные противогрибковые препараты, ингибиторы протеазы) повышают концентрацию"
+},
+"5c76d6b14f9ca67d7cb8bd8e43030655421b26067332bb34437418961f089019": {
+"en": "Reassess only when the planned treatment period ends",
+"t": "Переоценить только после окончания запланированного курса",
+"by": "curated"
 },
 "5cc51766020e4ac4c14359b9d7fdca231884ace04d7ef59eff0578156301d603": {
 "en": "Typical ischaemic chest pain with sweating, a compatible risk profile, ST elevation in II, III and aVF with reciprocal changes in I and aVL, and a raised troponin. Bradycardia is common in inferior infarction because the RCA supplies the sinoatrial and atrioventricular nodes in most people.",
@@ -7340,6 +7570,11 @@
 "en": "Clinical knowledge: diagnosis, next best step in management and prevention. ANATOVA practice format: timed 40-question blocks.",
 "t": "Клинические знания: диагностика, следующий наиболее целесообразный шаг в ведении пациента и профилактика. Формат практики ANATOVA: блоки из 40 вопросов на время."
 },
+"6287c404ffd9613bb6d6fa257883de4d10a679da109c418ce0cb44858cc52f00": {
+"en": "Consider mania when mood becomes unusually elevated or irritable and the patient needs much less sleep. Establish how behaviour has changed from baseline. These clues help recognise possible mania; none alone establishes a bipolar diagnosis.",
+"t": "Подозревайте манию при непривычно повышенном или раздражительном настроении, если пациенту требуется заметно меньше сна. Уточните, чем поведение отличается от обычного. Эти признаки помогают заподозрить манию, но ни один из них сам по себе не устанавливает диагноз биполярного расстройства.",
+"by": "curated"
+},
 "62946262eb4eb89b6b1f2f4f6a278b063b6a5a8288b581b86aad51d091b47dc8": {
 "en": "Consider escalation now with the specialist team",
 "t": "Обсудить усиление лечения со специалистами сейчас",
@@ -7469,6 +7704,11 @@
 "642dd1ac04121c23b1b14bc91f7ce52b2c46c10410c83784faed92d135468296": {
 "en": "Assess circulation and obtain IV access and send blood for a full blood count, coagulation testing and crossmatch. Prepare blood products under the major haemorrhage pathway when indicated.",
 "t": "Оцените кровообращение, обеспечьте венозный доступ, возьмите кровь на общий анализ, исследование гемостаза и пробы на совместимость. По показаниям подготовьте компоненты крови по протоколу массивного кровотечения.",
+"by": "curated"
+},
+"6435236d88f04e5d8a39d776ed709aaf2c7eed6b615a767dea2b08df1bfbbef0": {
+"en": "Apply the COPD-specific NIV criteria",
+"t": "Используйте критерии начала НИВЛ для обострения ХОБЛ",
 "by": "curated"
 },
 "64387f2c3fbf98f373a6c55b0a1dce77857bbf7800b0c6d4dff4f3e6915b0827": {
@@ -7642,6 +7882,11 @@
 "t": "Рекомендация привязывает ЭКГ к месту первичного контакта, чтобы тип ОКС и дифференциальный диагноз можно было определить как можно раньше.",
 "by": "curated"
 },
+"66564d83aede913b59460a1055d8dd57bd44aedc37b01102ea20af8020f93a19": {
+"en": "Worsening pH or breathing rate on NIV requires prompt review and correction of reversible problems, with consideration of intubation. NIV must not delay invasive ventilation when it is the better option.",
+"t": "Ухудшение pH или частоты дыхания на фоне НИВЛ требует срочной оценки, коррекции обратимых причин и рассмотрения интубации. Не задерживайте инвазивную вентиляцию, если она предпочтительна.",
+"by": "curated"
+},
 "6665a9a8357aab440dd08d4f8a23bc09cb97775255df77d91d3cbcf8500de234": {
 "en": "vte",
 "t": "ВТЭО"
@@ -7807,6 +8052,11 @@
 "t": "Независимо от предыдущего результата анализа на хорионический гонадотропин дайте письменные указания, что делать при новых или усиливающихся симптомах и как круглосуточно обратиться за экстренной помощью.",
 "by": "curated"
 },
+"68bad113149b7b3832c93ed9d95c0da704a812b63be9b3bc20f2c63f47a384f1": {
+"en": "NICE uses QRISK3 in its eligible population aged 25–84 without CVD. At a 10-year risk of at least 10%, offer atorvastatin 20 mg. A lower score does not rule out treatment if the person makes an informed choice or risk may be underestimated.",
+"t": "NICE использует QRISK3 у подходящих пациентов 25–84 лет без установленных ССЗ. При 10-летнем риске от 10% предлагают аторвастатин 20 мг. Более низкий результат не исключает лечение при информированном выборе пациента или возможной недооценке риска.",
+"by": "curated"
+},
 "68c7eb2adb95cc35a2ebc0f0a5b64264c8885a914be50cc9a0af7774d8f4194e": {
 "en": "In high-risk suspected sepsis, refer to the senior clinical decision maker as soon as possible.",
 "t": "При высоком риске на фоне подозрения на сепсис как можно скорее обратитесь к старшему врачу, принимающему клинические решения.",
@@ -7817,6 +8067,11 @@
 "t": "Оставить прежнюю категорию риска.",
 "by": "curated"
 },
+"694439d7dff6ba2bcc3a9494109c0fafc2ca3a171c2a30521cb3c6b485ffbd97": {
+"en": "Reduce stimulation and support safe specialist care",
+"t": "Уменьшите стимуляцию и обеспечьте безопасную специализированную помощь",
+"by": "curated"
+},
 "69652dac78da7c0a9d3c3f7142690c986d1badb10b808ded0a7cd96df5169ca0": {
 "en": "Prophylaxis reduces future risk; it is not a substitute for immediate assessment and treatment of suspected sepsis.",
 "t": "Профилактика снижает будущий риск, но не заменяет немедленную оценку и лечение при подозрении на сепсис.",
@@ -7825,6 +8080,11 @@
 "6982f53fe1eda6c783eddeb6ec1a021a438cac066810cc340778a7c602870a04": {
 "en": "Persistent organ failure, not enzyme magnitude, defines severe disease in this framework.",
 "t": "Тяжесть по этой классификации определяет стойкая органная недостаточность, а не степень повышения ферментов.",
+"by": "curated"
+},
+"698ae3cf7be14aae76231efe131b8c7aebfe14f6b10d8247de29b92bde04a368": {
+"en": "Consider other psychiatric disorders, substance or alcohol use, and physical causes such as thyroid dysfunction.",
+"t": "Учитывайте другие психические расстройства, употребление психоактивных веществ или алкоголя и соматические причины, например нарушения функции щитовидной железы.",
 "by": "curated"
 },
 "69bb8caeb91a2b6743de1734bba46dcac08e4089e4f20582f3977ae90e296c53": {
@@ -8145,6 +8405,11 @@
 "en": "Acute interstitial nephritis",
 "t": "Острый интерстициальный нефрит"
 },
+"6dca17ba8f1476d1c62d69453f5ff84c2fadb0b2d992fe4ee640bb17fdb45a02": {
+"en": "Start NIV when pH <7.35 and carbon dioxide >6.5 kPa persist or develop despite optimal medical therapy in a COPD exacerbation.",
+"t": "При обострении ХОБЛ начинайте неинвазивную вентиляцию, если pH <7,35 и PaCO₂ >6,5 кПа сохраняются или возникают несмотря на оптимальное медикаментозное лечение.",
+"by": "curated"
+},
 "6de97e84507f92454c6b7ede7d95f2a245fb7f9af85734a92dffc1555b0a5b10": {
 "en": "Double the dose because fever indicates relapse",
 "t": "Удвоить дозу, поскольку лихорадка означает рецидив",
@@ -8187,6 +8452,11 @@
 "6e6925b57def24038c0611b94ea55b78cbeb9423280948143c8cb5a803ba212d": {
 "en": "Give an oral antihistamine and wait",
 "t": "Дать антигистаминный препарат внутрь и ждать",
+"by": "curated"
+},
+"6e6bc00f54d7aea8d504ba286a23cf3484fd5a7309958b6b96c22ba4f18f6c61": {
+"en": "Routine follow-up alone",
+"t": "Только плановое наблюдение",
 "by": "curated"
 },
 "6e760a5634709846a21f325b1057e2dd86e24b5e11311a881833451fe2f9c7c7": {
@@ -8355,6 +8625,11 @@
 "70b6af7a319e619646e796f330880c89004e24e114f5058aab89ad86b9d1a154": {
 "en": "Tension pneumothorax is a clinical diagnosis and requires immediate decompression (needle or finger thoracostomy) followed by a chest drain, without waiting for imaging.",
 "t": "Напряженный пневмоторакс является клиническим диагнозом и требует немедленной декомпрессии (игольчатой или пальцевой торакостомии) с последующим дренированием плевральной полости, не дожидаясь визуализации."
+},
+"70c48843ddee332a88cf57784759be5a79dffba4bf4b29ce5a66fb413d29cb55": {
+"en": "Persistent pH below 7.35 with PaCO₂ above 6.5 kPa meets the cited COPD criterion.",
+"t": "Сохраняющийся pH ниже 7,35 при PaCO₂ выше 6,5 кПа соответствует указанному критерию.",
+"by": "curated"
 },
 "70e4697d410e565df722a6ecc05e571503e63254a12b07f7ef1a3ce1f174a516": {
 "en": "Asthma and COPD exacerbations",
@@ -8647,6 +8922,16 @@
 "t": "Ввести подходящий внутривенный противосудорожный препарат второй линии.",
 "by": "curated"
 },
+"757b1342e3ce9e4456e2d68a132540af5a5ca07ed7d626258bea240a7ea43888": {
+"en": "BTS/ICS targets 88–92% with controlled oxygen in acute hypercapnic respiratory failure due to a COPD exacerbation.",
+"t": "При острой гиперкапнической дыхательной недостаточности на фоне обострения ХОБЛ BTS/ICS рекомендует контролируемую подачу кислорода с целевой сатурацией 88–92%.",
+"by": "curated"
+},
+"758da66d854ad9ea8e22be3966754f389d5a7fbe638dbfc0e347f16b03adb3b7": {
+"en": "Do not apply SCORE2 or SCORE2-OP to existing ASCVD or use it in someone currently taking lipid-lowering therapy.",
+"t": "Не применяйте SCORE2 или SCORE2-OP при установленном атеросклеротическом сердечно-сосудистом заболевании либо на фоне гиполипидемической терапии.",
+"by": "curated"
+},
 "759b390a977b9556c9e02f1fc3e87e572ea4674c32c789933dd00594960c5399": {
 "en": "Serum calcium",
 "t": "Кальций в сыворотке",
@@ -8681,6 +8966,11 @@
 "760aecf50c12c48b8d52c6b4801b4adcb94c42c5b4a6ed670c18e48ebdec4b86": {
 "en": "Wait until a fever is documented",
 "t": "Дождаться подтверждённой лихорадки",
+"by": "curated"
+},
+"76185806e604662e7d2178972ddaa2527b3d62001905382dc489762586291722": {
+"en": "Encourage the patient to invite a relative or carer to give a corroborative history.",
+"t": "Предложите пациенту пригласить близкого или ухаживающего за ним человека, чтобы дополнить анамнез.",
 "by": "curated"
 },
 "761ea95a9e9ff6b77ad5eaa6d872680a43b9a5cc45d80f38cbceea6b269d8d57": {
@@ -8842,6 +9132,11 @@
 "t": "Соберите целевой анамнез и повторно оцените данные осмотра",
 "by": "curated"
 },
+"781670b11bddeb285923e28491de265122bb914060cac1bdf8f1021d19a50c52": {
+"en": "Apply Russian eligibility and lipid goals separately",
+"t": "Отдельно применяйте российские критерии и цели по липидам",
+"by": "curated"
+},
 "7825317bdb2458ecd05737ba049042291f84444d5ee6b9d0a2e5fbd7c3df1e58": {
 "en": "MRI brain with gadolinium",
 "t": "МРТ головного мозга с гадолинием",
@@ -8906,6 +9201,11 @@
 "78b0772d9f12fbac59af15026a5fdfcb7865f5b5a955e6cb42ede5f9ff99b0b4": {
 "en": "Oesophageal spasm or reflux",
 "t": "Спазм пищевода или рефлюкс"
+},
+"78bc75b4305ae435782d5d5fb34d2b5d4f2815e204db29cbef0d44b4862e3c9d": {
+"en": "Recognise a change from usual mood and sleep",
+"t": "Распознайте изменение настроения и сна",
+"by": "curated"
 },
 "78c788a7f4a4edfc50ea4ddbb40cb3fe360bb2ed7e6a32e90732d4aff1343f1f": {
 "en": "Which finding is seen in vitamin B12 deficiency but not in isolated folate deficiency?",
@@ -9354,6 +9654,11 @@
 "en": "ectopic",
 "t": "внематочная"
 },
+"7f97f37ed20a51b75a957f530413b10fcc37cc9c98f15eac0df48f68fbeb641d": {
+"en": "Refer urgently and assess safety",
+"t": "Направьте срочно и оцените безопасность",
+"by": "curated"
+},
 "7fb2ff9130a1d538cbe1ec32ec4525cc0cf44377743ade0838ef8c1695dda617": {
 "en": "Assess severity, previous history, duration and course, and functional impairment rather than relying on a symptom count alone.",
 "t": "Оцените тяжесть, анамнез, длительность и течение эпизода, а также ограничения повседневного функционирования. Не полагайтесь только на число симптомов.",
@@ -9366,6 +9671,11 @@
 "7fdc274ac018a5ec630da0f1bcc5de6b17a3d1d4894cb12ac050563e534ad534": {
 "en": "Risk of a further fracture is highest soon after the first fracture.",
 "t": "Риск повторного перелома наиболее высок вскоре после первого перелома.",
+"by": "curated"
+},
+"7fde8f040c2f2ac577c7c2db9bef20d7e7aef30c6227824199943cd43bad9cb7": {
+"en": "Do not start or intensify antidepressant monotherapy as though this were uncomplicated unipolar depression. If mania develops during antidepressant monotherapy, NICE specialist guidance considers stopping the antidepressant and offers an antipsychotic regardless of that decision.",
+"t": "Не начинайте и не усиливайте монотерапию антидепрессантом, как при неосложнённой униполярной депрессии. Если мания развилась на фоне монотерапии антидепрессантом, NICE рекомендует специалисту рассмотреть его отмену и предложить антипсихотик независимо от решения об отмене.",
 "by": "curated"
 },
 "7fe2ab3e393b60d84889c8491636d80272aa8a905f7ccbadf0d1b39d81c536f8": {
@@ -9601,6 +9911,11 @@
 "t": "СКФ менее 30 мл/мин/1,73 м² (противопоказание); дозу пересматривают, когда СКФ снижается ниже 45",
 "by": "curated"
 },
+"83b9c278c62d38d7f3d03542a750eb642cf0d842ed5a9455d2bcd152c1b492b0": {
+"en": "Continue the same plan without reassessment",
+"t": "Продолжать без повторной оценки",
+"by": "curated"
+},
 "83c39786d0889f389b1350b54b940c49f1c24a7a9df125a26fb4e67579944f2d": {
 "en": "Fluconazole",
 "t": "Флуконазол"
@@ -9735,6 +10050,11 @@
 "85cedcba7717f82958b52e3004efc34e609e27a1cf3fbb83376eaeacab84197e": {
 "en": "Time is myocardium: reperfusion should be immediate, not delayed by unnecessary imaging.",
 "t": "Время — миокард: реперфузия должна быть немедленной, ее нельзя откладывать из-за ненужных методов визуализации."
+},
+"85d22cb1efb2bea7e2f2fc638d12bc3b4c4cdf9c600b9ab78df5119ad905a736": {
+"en": "An unusual elevation, expansiveness or irritability can be a manic feature.",
+"t": "Непривычно повышенное, экспансивное или раздражительное настроение может быть признаком мании.",
+"by": "curated"
 },
 "85db15c1578f0734af4832ea39b255e3aaae59369ff793f88d85b2cf8f3cb2f5": {
 "en": "Digoxin",
@@ -9949,6 +10269,16 @@
 "en": "Heart rate 118/min, blood pressure 100/62 mmHg, respiratory rate 30/min, temperature 37.4 °C, oxygen saturation 98% on air, capillary refill 3 seconds.",
 "t": "ЧСС 118/мин, АД 100/62 мм рт. ст., ЧДД 30/мин, температура 37.4 °C, сатурация кислорода 98% на воздухе, время наполнения капилляров 3 секунды."
 },
+"8878ea624297a90a572fea4fdfd2cf0d0b1e8d3e5f738b43626645e4f1b4ef98": {
+"en": "Ask about episodes and corroborate the history",
+"t": "Уточните эпизоды и дополните анамнез",
+"by": "curated"
+},
+"887ecb5fd135e978c56be289e7f874d82b0def0ad230b84479fe728021a235d5": {
+"en": "SCORE2 was not intended to calculate risk in people with established ASCVD.",
+"t": "SCORE2 не предназначена для расчёта риска при установленном атеросклеротическом заболевании.",
+"by": "curated"
+},
 "888703eb4318f1688e3147173fb192a8ac831161fcbb4a4852e125df84f03d38": {
 "en": "What features distinguish surgical from gynaecological causes of lower abdominal pain?",
 "t": "Какие признаки позволяют отличить хирургические причины боли внизу живота от гинекологических?"
@@ -10053,6 +10383,11 @@
 "8a3fd121357ad0cddcc546b4660e6845821a1293c29f0557ef8a956fecae754f": {
 "en": "Methotrexate (reduced renal clearance)",
 "t": "Метотрексат (снижение почечного клиренса)"
+},
+"8a42549d69f1a2798d72281eb149e4c0a128f35d6a802690508937ea84e9e1b3": {
+"en": "Russian COPD guidance calls for arterial blood gas assessment 30–60 minutes after oxygen initiation or change, checking PaCO₂ and pH.",
+"t": "Российские рекомендации по ХОБЛ предусматривают анализ газов артериальной крови через 30–60 минут после начала или изменения кислородотерапии для оценки PaCO₂ и pH.",
+"by": "curated"
 },
 "8a49d269a948463568ace6200c643d6f3d9bd74a3e8bae55678e164dd49d5ce9": {
 "en": "Loin-to-groin pain and haematuria; urinalysis negative.",
@@ -10197,6 +10532,11 @@
 "t": "Отличайте воспаление от осложнённого течения",
 "by": "curated"
 },
+"8c9daada7efdb45aefbe9ba52bf7195006f8eee0a6fa6da78892c1cb7d4f711d": {
+"en": "Discuss estimated absolute CVD risk and the absolute benefits and harms of intervention over 10 years.",
+"t": "Обсудите абсолютный риск ССЗ, а также абсолютную пользу и риски вмешательства за 10 лет.",
+"by": "curated"
+},
 "8cb315cd2928646021e5198c1b49894e63c1c761fbe85afcb25cbe7975170cc2": {
 "en": "For asymptomatic severe high-gradient aortic stenosis with left ventricular ejection fraction of at least 50% and low procedural risk, ESC/EACTS considers early intervention an alternative to close surveillance. Confirm symptom status by exercise testing if feasible.",
 "t": "При тяжёлом высокоградиентном стенозе без симптомов, фракции выброса левого желудочка не менее 50% и низком риске вмешательства европейское руководство предлагает рассмотреть раннее вмешательство вместо тщательного наблюдения. Если возможно, подтвердите отсутствие симптомов нагрузочной пробой.",
@@ -10251,6 +10591,11 @@
 "t": "Если первая внутримышечная доза не подействовала, повторите внутримышечное введение не ранее чем через 5 минут.",
 "by": "curated"
 },
+"8d5f0f6eb86c7aa7466766149cde3c77ec95daebdcf7426819ac1d0d885b901d": {
+"en": "Estimate risk with the right regional tool and discuss statins without mixing primary and secondary prevention.",
+"t": "Оцените риск по применимой региональной шкале и обсудите статины, не смешивая первичную и вторичную профилактику.",
+"by": "curated"
+},
 "8d8540815cf003a7975855057a9634b183c95d6b09ad399845c89b85622b7d0d": {
 "en": "I see... so I really have it. Is it going to be like my mother?",
 "t": "Понятно... значит, он у меня действительно есть. Со мной будет то же, что с моей мамой?",
@@ -10297,6 +10642,11 @@
 "8e142d00c13992194a0bb39303ef05b4ae7c939ae6116b18cb720cbc47eaa099": {
 "en": "Hämodialyse",
 "t": "Гемодиализ"
+},
+"8e26f6ab5b210e9091a2728a051d47dbd355be53787fcd89fc1829cb21567921": {
+"en": "Use primary prevention risk tools in eligible people without established disease. Do not use SCORE2 to decide whether to offer secondary prevention in known ASCVD. NICE has a separate treatment pathway for established CVD.",
+"t": "Шкалы первичной профилактики применяют у подходящих пациентов без установленного заболевания. При известном атеросклеротическом заболевании не используйте SCORE2 для решения о вторичной профилактике. NICE предусматривает отдельный алгоритм лечения при установленных ССЗ.",
+"by": "curated"
 },
 "8e3244a96e94e65db84a3ea5ea620acf030813dad1ce75cc352fa4773df4284f": {
 "en": "A patient taking denosumab is considering stopping. What does NOGG recommend?",
@@ -10350,6 +10700,11 @@
 "8ea8cca6d939cc4e5a454647f080c53ac3b07a2145f61a954b2a27fa3719ab48": {
 "en": "Arrange emergency assessment for suspected high-risk PE.",
 "t": "Организовать экстренную оценку при подозрении на ТЭЛА высокого риска.",
+"by": "curated"
+},
+"8eade4bb49d3fc327010adf49f28e3002d8bb011e58709c26f005b9a23a8bba7": {
+"en": "The BTS/ICS initiation threshold taught here is from the COPD exacerbation section and follows initial medical treatment. Do not apply the same number automatically to hypercapnia from other causes or use it to defer invasive support when indicated.",
+"t": "Порог начала НИВЛ в этом уроке взят из раздела BTS/ICS об обострении ХОБЛ и применяется после начальной медикаментозной терапии. Не переносите его автоматически на гиперкапнию другой причины и не откладывайте показанную инвазивную поддержку.",
 "by": "curated"
 },
 "8eae71e1521d64de88bd3f4015ed792b564ddb33cba29acd51992ae5aa6433f1": {
@@ -10500,6 +10855,11 @@
 "90e373ee1de512a95be51c1eece156b5b7f3bc46b05f8cbf96d758e1eaf283a8": {
 "en": "The lower volume threshold depends on a concurrent haemodynamic abnormality.",
 "t": "Нижний порог объёма кровопотери применяется, если одновременно есть нарушение гемодинамики.",
+"by": "curated"
+},
+"90ee1141e34b98169a37a57a42a4f0c859da540bda2275116129cbe70d00b701": {
+"en": "ESC/EAS uses SCORE2 and SCORE2-OP to estimate 10-year risk of myocardial infarction, ischaemic stroke or fatal atherosclerotic events in people without known CVD aged 40–89, using the age-appropriate tool.",
+"t": "ESC/EAS использует SCORE2 и SCORE2-OP для оценки 10-летнего риска инфаркта миокарда, ишемического инсульта или фатального атеросклеротического события у людей 40–89 лет без известных ССЗ с учётом возрастной области применения шкалы.",
 "by": "curated"
 },
 "90f3824462930f83c19b5370f5bdca226b272fcb99a01d430cd00148fe6f72c9": {
@@ -10657,6 +11017,11 @@
 "t": "EAU рекомендует немедленную визуализацию при лихорадке, единственной почке или неясном диагнозе.",
 "by": "curated"
 },
+"92bd12ed5702c75f2c028bf11f76b346fea8f21c5c7c630166084f6b611b2d14": {
+"en": "NIV should not delay invasive ventilation if it is more appropriate.",
+"t": "Неинвазивная вентиляция не должна задерживать инвазивную вентиляцию, если та предпочтительна.",
+"by": "curated"
+},
 "92bda2c150359e43e148afbe9186fd71a60b936c9b9666a250094c746e40758e": {
 "en": "The GIRFT emergency MRI pathway applies with back and/or leg pain and a listed feature that started within 14 days or is deteriorating.",
 "t": "В алгоритме GIRFT экстренный маршрут применяют при боли в спине и/или ноге и одном из перечисленных симптомов, который возник за последние 14 дней или нарастает.",
@@ -10775,6 +11140,11 @@
 "94776a9152a981dd82468ceb4e3cf7c59b062ced3d299d0efa28662b96a5c9e4": {
 "en": "Toxic megacolon, severe haemorrhage or perforation requires surgical escalation rather than waiting for completion of rescue therapy.",
 "t": "При токсическом мегаколоне, тяжёлом кровотечении или перфорации необходима хирургическая тактика, не дожидаясь окончания терапии спасения.",
+"by": "curated"
+},
+"9495a5fd148d060fd6982f6336c5929a0c808f007f8b34b34c9468f8c35489d7": {
+"en": "The NICE primary prevention offer threshold is QRISK3 at least 10%.",
+"t": "Порог NICE для предложения статина при первичной профилактике составляет 10% и выше по QRISK3.",
 "by": "curated"
 },
 "94ba390b34e2ecd5e53ca05cce41256247a9b91f070cd9304ff322271c37ffd7": {
@@ -11112,6 +11482,11 @@
 "t": "Сопоставьте давление в кабинете и вне его",
 "by": "curated"
 },
+"987ebb12797a15370dcaef21b953030ae815b0aec9c1ec58ff11b859dec9d1fb": {
+"en": "An eligible adult without CVD has a 10-year QRISK3 of 12%. What does NICE recommend offering for primary prevention?",
+"t": "У взрослого без установленных ССЗ 10-летний риск QRISK3 равен 12%. Что NICE рекомендует предложить для первичной профилактики?",
+"by": "curated"
+},
 "98a00fb035cb58275028f9e6261ef687db6996c94089b6d0875e6cbe4dae0042": {
 "en": "Renal function, full blood count and coagulation screen",
 "t": "Функция почек, клинический анализ крови и коагулограмма"
@@ -11123,6 +11498,11 @@
 "98abb8b63dab78d426623d9bde1b31b5164e3de37b2233906a922873f106ad85": {
 "en": "Jargon: use plain words. Also avoid certainty about the type and spread before the tests are done.",
 "t": "Профессиональный жаргон: используйте простые слова. Не утверждайте тип опухоли и распространённость до завершения обследования.",
+"by": "curated"
+},
+"98c5cbf2b97f319f963f5565d08820d4a9049461c1f0ca763ec569417a6aeafa": {
+"en": "Treat the exacerbation and titrate oxygen",
+"t": "Лечите обострение и титруйте кислород",
 "by": "curated"
 },
 "98c66a84b11383f977bec65b36976da14156251c81a68e95ce581681be9622f8": {
@@ -11234,6 +11614,11 @@
 "99da869be8b66cfeb433979d509edf78c8b8607aa750a52af5e253fce4e6f449": {
 "en": "Mixed respiratory and metabolic alkalosis",
 "t": "Смешанный респираторный и метаболический алкалоз"
+},
+"99dc3adf4cca8abc198afd90c96493d5c38efa90f778f0113b1891029b5ba8b2": {
+"en": "Reduced need for sleep is a manic symptom.",
+"t": "Сниженная потребность во сне относится к симптомам мании.",
+"by": "curated"
 },
 "99e2431cbf1ece662ab4cf1b2cbe0dd65e7e0637caa5655104d1dffe97c969a2": {
 "en": "deep vein thrombosis",
@@ -11360,6 +11745,11 @@
 "t": "NICE рекомендует начать реанимационные и неотложные лечебные мероприятия, если судороги продолжаются 5 минут или дольше.",
 "by": "curated"
 },
+"9b5378b83b643d4af51fc43fb31df72cd973a622a54bcd7e413286f01eac946a": {
+"en": "Use QRISK3 in the NICE population",
+"t": "Используйте QRISK3 для соответствующей группы по NICE",
+"by": "curated"
+},
 "9b60fc0a1df841d3d189b5bbb153b5c95b55a445708e1efe52a155ba8635dcd4": {
 "en": "Negative.",
 "t": "Отрицательный."
@@ -11382,6 +11772,11 @@
 "9bb40c557882ca935e9e5a17c3e9b0197e7ddc4369743e586abd4c5852ba5dff": {
 "en": "Assess circulation, hydration and kidney function. Start IV crystalloid as indicated, with extra care if heart or kidney failure affects fluid tolerance. Check baseline potassium before IV insulin. If it is markedly low, get urgent senior advice, correct potassium first and start insulin when potassium meets the protocol threshold. Start and monitor IV insulin using the local DKA protocol.",
 "t": "Оцените кровообращение, степень обезвоживания и функцию почек. По показаниям начните инфузию кристаллоидов; при сердечной или почечной недостаточности особенно внимательно оценивайте переносимость жидкости. Определите исходный уровень калия до начала внутривенной инсулинотерапии. Если уровень калия значительно снижен, срочно привлеките старшего врача, сначала скорректируйте концентрацию калия и начните введение инсулина после достижения порога по протоколу. Проводите внутривенную инсулинотерапию и мониторинг по местному протоколу ДКА.",
+"by": "curated"
+},
+"9bb40edaf64b65c63d55d22b21a14afc9741e08eb5121e743ea036fce603d7a7": {
+"en": "Exclude any information from people who know the patient",
+"t": "Исключить любые сведения от людей, которые знают пациента",
 "by": "curated"
 },
 "9bcb0431062359b6bd358acd5ae362b618c8f5b7e9769ce9efa2bb03f677c6aa": {
@@ -11444,6 +11839,11 @@
 "9c953a4752b0fb5f78c72da3628d992d448d8e682e636e61d8ab59ca72b49b8e": {
 "en": "NICE recommends cardiotocography at diagnosis. If conservative management is planned, assess fetal growth and amniotic fluid by ultrasound and assess umbilical artery Doppler.",
 "t": "NICE рекомендует кардиотокографию при постановке диагноза. При выжидательной тактике по УЗИ оценивают рост плода и количество околоплодных вод, проводят допплерометрию артерии пуповины.",
+"by": "curated"
+},
+"9c9ffc6721572e74934ec01b7ff5535e9f497d3f981c9e41a19f9089333ec387": {
+"en": "What is the BTS/ICS controlled oxygen target for acute hypercapnic respiratory failure due to a COPD exacerbation?",
+"t": "Какова целевая сатурация по BTS/ICS при острой гиперкапнической дыхательной недостаточности на фоне обострения ХОБЛ?",
 "by": "curated"
 },
 "9ca2da60c0924655252712b1263278a145367632619f00c9dcc8778cd4609b57": {
@@ -11560,6 +11960,11 @@
 "9e4af604d8480908d4dfd6815bd91549dde9290a8a412907587e2a347bbc5b4c": {
 "en": "Croup: give separate return advice",
 "t": "Круп: дайте отдельные рекомендации на случай ухудшения",
+"by": "curated"
+},
+"9e538ee389f83172845ef158c949f570b2b2cb8326b8d351442a31cc6baca7a5": {
+"en": "Start non-invasive ventilation",
+"t": "Начать неинвазивную вентиляцию лёгких",
 "by": "curated"
 },
 "9e5e7007c8e76abfdb49ec54e94635d148fcfa0952a9506d78d8cb3fbe94f3af": {
@@ -12015,6 +12420,11 @@
 "t": "В рамках первичной оценки сразу проверяю уровень глюкозы капиллярной крови.",
 "by": "curated"
 },
+"a38febd3e91ea78a67ba4a360e6bbdc953b98d0cb643621fc46db838f17a55a6": {
+"en": "Automatically apply the secondary prevention regimen",
+"t": "Автоматически применить режим вторичной профилактики",
+"by": "curated"
+},
 "a3a36a0f5b2bf4cdb939d016428cd01d3777a3ba9707b72e1f947a7c58de3a66": {
 "en": "Increased sensitivity.",
 "t": "Повышенная чувствительность."
@@ -12434,6 +12844,11 @@
 "t": "Дождаться электроэнцефалографии, прежде чем вызвать помощь.",
 "by": "curated"
 },
+"a9743d92617309fc31d56a148bb38d40c1ebf0c3d510e1ebc45e003eb12cbc61": {
+"en": "Keep the ventilatory threshold tied to the cause",
+"t": "Учитывайте причину при выборе порога вентиляции",
+"by": "curated"
+},
 "a97b0886daf247c5fe45fccf13ddd64b6b0dc5ac3076bcfd4f9d31d2d2609a60": {
 "en": "Iodinated contrast media",
 "t": "Йодсодержащие контрастные вещества"
@@ -12460,6 +12875,11 @@
 "a9d20ea156e3bd71d59ce53a6a4a8be762bae3db1a5db16dcf86b7b1480b4eaa": {
 "en": "A positive proximal scan leads to treatment for confirmed disease, not continued use of the label suspected DVT.",
 "t": "При положительном УЗИ проксимальных вен переходят к лечению подтверждённого тромбоза, а не продолжают вести случай как подозрение.",
+"by": "curated"
+},
+"a9d8e233240da81e71fe8cf9c99d3d8798b4e3f596adb1af82a255ff7b18bd8a": {
+"en": "Yes, the primary prevention score is required first",
+"t": "Да, сначала обязательна шкала первичной профилактики",
 "by": "curated"
 },
 "a9e9dedfe3d99cc826e0c1ce15d32c07d239e92ceef91d35f642dd30553c5892": {
@@ -13147,6 +13567,11 @@
 "t": "Подождать и посмотреть, не станет ли ему лучше само",
 "by": "curated"
 },
+"b238787680fd219eb517ae7f3df2ea42fcffa7d3e8e1914c65293152dc591519": {
+"en": "Russia uses SCORE2 in asymptomatic adults over 40 without known CVD, diabetes, CKD or familial hypercholesterolaemia and with LDL-C below 4.9 mmol/L.",
+"t": "Российские рекомендации используют SCORE2 у бессимптомных взрослых старше 40 лет без известных ССЗ, сахарного диабета, хронической болезни почек, семейной гиперхолестеринемии и с ХС ЛНП ниже 4,9 ммоль/л.",
+"by": "curated"
+},
 "b23d2ec688f642acaecd68f0107129490a5260c91516e1ab5e31ee339e4e1672": {
 "en": "Recognise the surgical emergency, consider epididymitis without delaying exploration, and apply age-scoped guidance.",
 "t": "Распознайте неотложное хирургическое состояние, учитывайте эпидидимит без задержки ревизии и применяйте рекомендации с учётом возраста.",
@@ -13279,6 +13704,11 @@
 "b4585090ba98151a3ace7683ffdd4f92255328307858d9e7e9cfa133a69a98f3": {
 "en": "Use a risk score without mixing thresholds",
 "t": "Оценивайте риск, не смешивая пороги разных рекомендаций",
+"by": "curated"
+},
+"b464a9a7ad84e0c3b39d58a663db916c89dced2a3d528bb14bcb8d94f98eba73": {
+"en": "An adult with a first suspected manic episode presents to primary care. What does NICE advise?",
+"t": "В первичное звено обратился взрослый с первым подозрением на манию. Что рекомендует NICE?",
 "by": "curated"
 },
 "b468022ba20143a790dd44ae31cfcadd1ea42522b10cb50d6b5b55a266f346b2": {
@@ -13653,6 +14083,11 @@
 "t": "При подозрении на сепсис высокого риска действуйте немедленно",
 "by": "curated"
 },
+"b88ca87c241211dfdbf8b825cd9e25433b90dc573d365c25db5bf65848e37a89": {
+"en": "For acute hypercapnic respiratory failure from a COPD exacerbation, use controlled oxygen aiming for 88–92%. Start appropriate medical treatment of the exacerbation as well.",
+"t": "При острой гиперкапнической дыхательной недостаточности на фоне обострения ХОБЛ титруйте кислород до сатурации 88–92%. Одновременно начните соответствующее медикаментозное лечение обострения.",
+"by": "curated"
+},
 "b896996f3c29e2c431b792ff383f29763daae01a0a4c55e5ab3b3e317c121206": {
 "en": "What is your approach to this young woman with abdominal pain?",
 "t": "Какова ваша тактика ведения этой молодой женщины с болью в животе?"
@@ -13742,6 +14177,11 @@
 "b95a35fafd1c75108226a4f0ebba6a205c3bd7a48cc08c9a2e5b9f1f7dad8bf3": {
 "en": "inferior myocardial infarction",
 "t": "нижний инфаркт миокарда"
+},
+"b95dda4cc53addf5d30fd69e5e96108b3cf7a161a762f04d3601b6e2b57674ac": {
+"en": "What does NICE recommend to help verify the history during assessment for suspected bipolar disorder?",
+"t": "Что NICE рекомендует, чтобы уточнить анамнез при подозрении на биполярное расстройство?",
+"by": "curated"
 },
 "b96f837788814de0b25c1436594f1452acca3a7933d1f56168120e4e5f508949": {
 "en": "CHA2DS2-VA omits the sex category.",
@@ -13928,6 +14368,11 @@
 "t": "Назначить амбулаторный осмотр на следующей неделе.",
 "by": "curated"
 },
+"bc7031f6875528bece9de639d986a790bca214517504d42ade09f87facac8b3d": {
+"en": "Absolute figures help the person understand what treatment may change for them.",
+"t": "Абсолютные показатели помогают человеку понять, что лечение может изменить именно для него.",
+"by": "curated"
+},
 "bc78eb04afa83a8ce70d748611aaada339f8b08beefc3e12107d75371ac70162": {
 "en": "An adult with depression presents a considerable immediate risk to themselves. What action does NICE advise?",
 "t": "У взрослого с депрессией выявлен значительный непосредственный риск для себя. Что рекомендует NICE?",
@@ -13985,6 +14430,11 @@
 "bd80a495e75b880449d38a03014cf5e1e83582725d729c13bd7f1a0c2e1744d7": {
 "en": "Replace the need for follow-up potassium checks.",
 "t": "Заменить дальнейший контроль калия.",
+"by": "curated"
+},
+"bd966df510309128766c3a0807c8abdd266e694521a8fbedfdb48747f385b584": {
+"en": "The Russian guideline gives an LDL-C target below 2.6 mmol/L for moderate-risk primary prevention. This is an LDL-C target, not a risk score threshold.",
+"t": "Российские рекомендации указывают цель ХС ЛНП ниже 2,6 ммоль/л для первичной профилактики при умеренном риске. Это целевой уровень липидов, а не порог по шкале риска.",
 "by": "curated"
 },
 "bd9799b3cc157ad6b46bfae313c3bc677370a49301982157e93fbdb157027996": {
@@ -14149,6 +14599,11 @@
 "en": "Soft, non-tender, no pulsatile mass.",
 "t": "Мягкий, безболезненный, пульсирующие образования не пальпируются."
 },
+"bf9c3e65fce32f13849c5487c59883ec954794adfd87ec632b5add79aa2107a0": {
+"en": "What should be discussed to make a statin decision informed?",
+"t": "Что нужно обсудить для информированного решения о статине?",
+"by": "curated"
+},
 "bfa9d3f1209df48db8c149d7dc0caa72aade7018d69b74ca4d9ca73b8805c6b1": {
 "en": "Hypoactive delirium can be missed. New withdrawal, slow responses, reduced movement, poor concentration or reduced appetite should prompt attention.",
 "t": "Гипоактивный делирий легко пропустить. Обращайте внимание на появившиеся замкнутость, замедленные ответы, снижение подвижности, ухудшение концентрации или аппетита.",
@@ -14235,6 +14690,11 @@
 "t": "Гипонатриемия у взрослых: тоничность, причина и срочность",
 "by": "curated"
 },
+"c106fcb45cd8f689eb8bbaab19f66809dd5077da58b4daed4d664b104e023374": {
+"en": "Russian guidance lists pH <7.35 and PaCO₂ >45 mmHg among gas exchange signs assessed with respiratory distress when deciding on NIV in COPD-related acute respiratory failure.",
+"t": "При острой дыхательной недостаточности на фоне ХОБЛ российские рекомендации указывают pH <7,35 и PaCO₂ >45 мм рт. ст. среди признаков нарушения газообмена. Их оценивают вместе с клиническими признаками дыхательной недостаточности.",
+"by": "curated"
+},
 "c10a32a59214d6fd47da97de24cfb30ba98521c8e496c6c58f560990903588e8": {
 "en": "Reassess for chronic thromboembolic pulmonary hypertension if breathlessness persists",
 "t": "Провести повторную оценку на предмет хронической тромбоэмболической легочной гипертензии, если одышка сохраняется"
@@ -14282,6 +14742,11 @@
 "c1dc35d0fabcfcbab4255b36f70e2600a9abc7b69e4e45141f9c116f1532e785": {
 "en": "A fall in temperature after an antipyretic does not distinguish serious from non-serious illness.",
 "t": "Снижение температуры после жаропонижающего не позволяет отличить серьёзное заболевание от нетяжёлого.",
+"by": "curated"
+},
+"c1dfcd8affcf90c37d07962c36d0b6de83a8ce40c856041a4f555b542a663e1a": {
+"en": "Use oxygen saturation alone to decide",
+"t": "Решать только по сатурации",
 "by": "curated"
 },
 "c1ea1d14b285dd9c584a35ccd68ec1b961dd19059ed1e3610f9f61cc27ce4975": {
@@ -14488,9 +14953,19 @@
 "t": "Интерпретируйте Д-димер в рамках алгоритма",
 "by": "curated"
 },
+"c42d59ec62683dff04e1bfd012267440d1201ebeedc25f000b7788c9b8b1b351": {
+"en": "94–98% for every patient",
+"t": "94–98% для всех пациентов",
+"by": "curated"
+},
 "c444c62159e4b59baa5fd1134a7c52c029646ce7ada2117cade3d241fdc04819": {
 "en": "The Russian guideline defines the severe blood pressure range as systolic at least 160 mmHg or diastolic at least 110 mmHg; either value is enough to prompt escalation.",
 "t": "В российских рекомендациях критерием тяжёлой гипертензии служит систолическое АД не ниже 160 мм рт. ст. или диастолическое АД не ниже 110 мм рт. ст. Для срочной эскалации достаточно одного из этих показателей.",
+"by": "curated"
+},
+"c449a2aa8720ffd3203f80e4aafa6d98af3b0e5e9a1de4278790933c13745a30": {
+"en": "Primary cardiovascular prevention in adults",
+"t": "Первичная профилактика сердечно-сосудистых заболеваний у взрослых",
 "by": "curated"
 },
 "c46a64f1524cf7a000eaf68b8a9d9b86802eb0393d97c33ded3bce0ff590b910": {
@@ -14581,6 +15056,16 @@
 "c5e5d2aeba8e542a7a6f75369fc2b7007d9e6844f62f2fa6d337b8eeb2d56676": {
 "en": "Suspected complicated parapneumonic effusion has pH 7.18 and ultrasound demonstrates a safe, accessible volume. What does BTS advise?",
 "t": "При подозрении на осложнённый парапневмонический выпот pH равен 7,18, а УЗИ показывает достаточный безопасно доступный объём. Что рекомендует BTS?",
+"by": "curated"
+},
+"c5ed0c7e8561c1608c1cebb1ef74e9fc65bc30af7dc534c361a9699be15adbed": {
+"en": "Delay all referral until the patient supplies a detailed diary",
+"t": "Отложить направление, пока пациент не предоставит подробный дневник",
+"by": "curated"
+},
+"c60c7b2479472d517b75a46f61ec4217eb383556a2d2b98a8f547b7dd5f5206b": {
+"en": "BTS/ICS specifies 88–92% for this acute hypercapnic COPD context.",
+"t": "В этой ситуации BTS/ICS рекомендует целевую сатурацию 88–92%.",
 "by": "curated"
 },
 "c60ff359a7ad92d2db90b196748707b69762b195f3962932e5e615e6f8b5cda6": {
@@ -15017,6 +15502,11 @@
 "t": "У таких пациентов неотложная инвазивная стратегия должна быть реализована независимо от уровня биомаркеров некроза миокарда, изменений на ЭКГ и количества баллов по различным шкалам риска.",
 "by": "curated"
 },
+"cb97b88a22850ca863e570e5e1ab2387955a5ed66a61d8148707ecb762cd618c": {
+"en": "Wait for another episode before referral",
+"t": "Дождаться повторного эпизода, прежде чем направлять",
+"by": "curated"
+},
 "cb9e0fdd357143a7e74d9f6aa4f387669bc968c3bcfa827472ed63ed804f1813": {
 "en": "pericarditis",
 "t": "перикардит"
@@ -15218,6 +15708,11 @@
 "cddf116bc756bab95366dbb43fefe0e0b9fdf5734d314cad793355f8467a4064": {
 "en": "CURB-65 steht für Confusion (Verwirrtheit), Urea (Harnstoff > 7 mmol/l), Respiratory rate (Atemfrequenz ≥ 30/min), Blood pressure (Blutdruck systolisch < 90 oder diastolisch ≤ 60 mmHg) und Alter ≥ 65 Jahre.",
 "t": "CURB-65 обозначает Confusion (спутанность сознания), Urea (мочевина > 7 mmol/l), Respiratory rate (частота дыхания ≥ 30/min), Blood pressure (артериальное давление систолическое < 90 или диастолическое ≤ 60 мм рт. ст.) и возраст ≥ 65 лет.",
+"by": "curated"
+},
+"cdea8a827d0a939deb189e50f7ea58bfca82e9c6d492a8cd1cdf7abfd82bd4ef": {
+"en": "Follow PaCO₂ and pH, not just oxygen saturation. BTS calls for repeat gases after 30–60 minutes or earlier if the patient deteriorates. Russian COPD guidance also specifies arterial gases 30–60 minutes after starting or changing oxygen administration.",
+"t": "Оценивайте PaCO₂ и pH наряду с сатурацией. BTS рекомендует повторить анализ газов через 30–60 минут или раньше при ухудшении. По российским рекомендациям при ХОБЛ газы артериальной крови анализируют через 30–60 минут после начала или изменения кислородотерапии.",
 "by": "curated"
 },
 "ce0725393df3333f77bb223b08ea30b18a3b10745374bcf9674745ad7ca98a6c": {
@@ -15468,6 +15963,16 @@
 "t": "Шесть процентов превышают порог направления NICE: пятилетний риск выше 5%.",
 "by": "curated"
 },
+"d0abb0cd2554c0c887f5e319c55c08a9cb078ba1181cef2e9797887866e805c3": {
+"en": "Start NIV with reassessment and a backup plan",
+"t": "Начните НИВЛ с планом повторной оценки и усиления поддержки",
+"by": "curated"
+},
+"d0c0d9dbcbc28da793e59c85684e8811ca5023b0fa45c08c8b9c355aef101129": {
+"en": "Escalate when physiology worsens",
+"t": "Усиливайте поддержку при ухудшении показателей",
+"by": "curated"
+},
 "d0e3a533ecedc428cb2666db4158cae62594320d71568fc73c47bfd1d3c71ad6": {
 "en": "Examiner: He develops a very fast, irregular pulse and chest pain and the team stops you.",
 "t": "Экзаменатор: У него появляется очень частый нерегулярный пульс и боль в груди, и бригада вас останавливает.",
@@ -15509,6 +16014,11 @@
 "d116a5d2478342e094c8396a119c856d479d350c8d26466bc67a522a8b312ddd": {
 "en": "Disability: AVPU or GCS, and capillary glucose",
 "t": "Неврологический статус: AVPU или ШКГ и капиллярная глюкоза",
+"by": "curated"
+},
+"d11ccc3c0656e0b3f3477a3b55b3d3376bb6a6f1da79ee60c8e9cb5962ad72f2": {
+"en": "Look for substance-related, medical and psychiatric mimics",
+"t": "Проверьте соматические, психические причины и влияние веществ",
 "by": "curated"
 },
 "d120945680b9a3e41ff13995f99fc5725dd63640bdf127da8128b17ca653a049": {
@@ -15697,6 +16207,11 @@
 "d44e828bcb2824f12b1086e6a449672a5fe1744cfa150d27714e78d950739cb9": {
 "en": "Before attending to the unstable circulation.",
 "t": "До начала стабилизации кровообращения.",
+"by": "curated"
+},
+"d4648236dc289c045de19ee4208570c886d2cbb6383f1c3045e6aab56844d962": {
+"en": "For a NICE statin start, the baseline assessment includes a full lipid profile, diabetes status, renal function and transaminases. Do not use a post-treatment lipid measurement to recalculate SCORE2 as if untreated.",
+"t": "Перед началом статина по NICE оцените полный липидный профиль, наличие диабета, функцию почек и трансаминазы. Не пересчитывайте SCORE2 по липидам на фоне лечения, как если бы пациент его не получал.",
 "by": "curated"
 },
 "d4738ef3d1b4337f744f9ed9712bb9cff98b5dedd4971e51abf1d6f11037edee": {
@@ -16012,6 +16527,11 @@
 "t": "Дождаться повторного анализа на хорионический гонадотропин через 48 часов.",
 "by": "curated"
 },
+"d941d5b4c4d3f02aebba526a263dddec92094ea63eeb4bf457fefebf11c74df1": {
+"en": "NICE uses QRISK3 to estimate 10-year CVD risk in people aged 25–84 without CVD when the tool is appropriate.",
+"t": "NICE использует QRISK3 для оценки 10-летнего риска ССЗ у людей 25–84 лет без установленных ССЗ, когда применима эта шкала.",
+"by": "curated"
+},
 "d94590a5a13752b74c4b05113bf6e92003e48dd8715adec86ed82a21213303b6": {
 "en": "Watch for complications: arrhythmia, heart block, mechanical complications, heart failure",
 "t": "Наблюдение на предмет осложнений: аритмия, блокада сердца, механические осложнения, сердечная недостаточность"
@@ -16112,6 +16632,11 @@
 "da379d3dc2d5b7fc85cace3197186561c6e279061df60632ff512eccc202051d": {
 "en": "An adult with a missed period has pelvic pain and spotting. Consider a pregnancy test and assess stability before choosing an outpatient or emergency pathway. The key questions are whether there could be immediate harm and whether the pregnancy location is known.",
 "t": "У взрослой пациентки после задержки менструации появились тазовая боль и небольшие кровянистые выделения. Рассмотрите тест на беременность и оцените стабильность состояния до выбора амбулаторного или экстренного алгоритма. Важно понять, есть ли непосредственная угроза и известна ли локализация беременности.",
+"by": "curated"
+},
+"da4114ef2a989866523cb6c72d013eaf44fd6449b73d7fa62b493983812ad8a4": {
+"en": "Only the numerical risk score",
+"t": "Только числовой балл по шкале риска",
 "by": "curated"
 },
 "da43ddc9e94499a253b6c0eff859fb733475d392c58dbd70d2d1c7b1369a7df0": {
@@ -16330,6 +16855,11 @@
 "dd1b0e11b884ae70564904371b6d121508e4c0824f138f0cdbfc7a31ab49feb8": {
 "en": "400 neutrophils/mm³ is above the cited cutoff. The albumin gradient answers a different question.",
 "t": "400 нейтрофилов/мм³ превышают указанный порог. Градиент альбумина используют для другой диагностической задачи.",
+"by": "curated"
+},
+"dd314bba5d0070aa461fe567a9ce8cc19a1ede1c7a0cdf96dd8597d6ad64f15c": {
+"en": "NICE recommends urgent specialist assessment for suspected mania. Assess risk to the patient and others, including severe self-neglect, suicidal thoughts or dangerous behaviour. Do not wait for diagnostic certainty or a complete collateral history before referral.",
+"t": "При подозрении на манию NICE рекомендует срочную консультацию специалиста. Оцените риски для пациента и окружающих, включая выраженное пренебрежение уходом за собой, суицидальные мысли или опасное поведение. Не откладывайте направление до уточнения диагноза или получения полного анамнеза от близких.",
 "by": "curated"
 },
 "dd5d1b09df6b7b2b3f4bf7feda28495675bf07df6715209e53036f10b63d0a99": {
@@ -16735,6 +17265,11 @@
 "en": "Grapefruit juice in large amounts",
 "t": "Грейпфрутовый сок в больших количествах"
 },
+"e20f5d9da726ca69531862238b45c59d696d3e3b67957d610df8189455d31703": {
+"en": "ESC/EAS estimates 10-year risk of fatal atherosclerotic events, MI or ischaemic stroke in people without known CVD using age-appropriate SCORE2 or SCORE2-OP. Decisions about starting LDL-lowering drugs use estimated risk and untreated LDL-C. The NICE QRISK3 threshold is not a SCORE2 threshold.",
+"t": "ESC/EAS оценивает 10-летний риск фатального атеросклеротического события, инфаркта миокарда или ишемического инсульта у людей без известных ССЗ с помощью SCORE2 или SCORE2-OP с учётом возраста. Решение о начале лечения зависит от риска и исходного ХС ЛНП. Порог NICE по QRISK3 не является порогом SCORE2.",
+"by": "curated"
+},
 "e21753f7cbffde05421008d20fd6d4cb64d18aea4fcbb3b90242cf04902fd07c": {
 "en": "Asks about past medical history and cardiovascular risk factors",
 "t": "Расспрашивает об анамнезе жизни и факторах сердечно-сосудистого риска"
@@ -16876,6 +17411,11 @@
 "e41cb66ee14081d7734b33a95c3d9f365b0c4748b8df245fe5d43ae1fda8687a": {
 "en": "Assess organs now; classify severity over time",
 "t": "Оцените функцию органов сразу и уточняйте тяжесть в динамике",
+"by": "curated"
+},
+"e4207dbb86e38ae6616c7b90216ce6817d01c40b438e847b30a7139885e6d1f5": {
+"en": "A corroborative account can clarify the change from baseline and its timing.",
+"t": "Сведения от близкого помогают уточнить отклонение от обычного состояния и сроки его развития.",
 "by": "curated"
 },
 "e4251cb657ee70194981000c654dfb8d506d7a299943d422b65a0032e361d5fe": {
@@ -17099,6 +17639,11 @@
 "t": "Раннее послеродовое кровотечение",
 "by": "curated"
 },
+"e6fb3b3eea263ea55438131f08c978a70a03579c4b86dc8da3d7cd80dfab6613": {
+"en": "Consider alcohol and other substances, thyroid dysfunction and other psychiatric disorders in the differential. Review these alongside the clinical history, without delaying urgent referral for suspected mania.",
+"t": "Учитывайте алкоголь и другие психоактивные вещества, нарушения функции щитовидной железы и другие психические расстройства. Сопоставляйте эти данные с анамнезом, не задерживая срочное направление при подозрении на манию.",
+"by": "curated"
+},
 "e70c5269b7d7ec483bb08cd13905413e8a4506cfd9c1bc2f3001dbaf9d65609a": {
 "en": "Ambulatory ECG",
 "t": "Амбулаторное мониторирование ЭКГ",
@@ -17112,6 +17657,11 @@
 "e71c44aeca6a72686f15b40590cb0ca7d90ae6afbd32bebfc0089071d01f8b43": {
 "en": "Identify higher-risk presentations first",
 "t": "Сначала выявите признаки повышенного риска",
+"by": "curated"
+},
+"e730b042f35902196ceb099e5cf49b4a89b9798c28a6defd1614602dab7a79c2": {
+"en": "Do not treat suspected mania as unipolar depression",
+"t": "Не ведите подозрение на манию как униполярную депрессию",
 "by": "curated"
 },
 "e7685845975453bfba53ced1ec7c0c1019f1fef6302409c523b9cf98852c90aa": {
@@ -17391,6 +17941,11 @@
 "en": "Protamin",
 "t": "Протамин"
 },
+"eaf38199095f70f3441599644d017f6b6271a9661b4cca5f7e9c6d64014cc8e8": {
+"en": "No, use the secondary prevention pathway",
+"t": "Нет, применяйте алгоритм вторичной профилактики",
+"by": "curated"
+},
 "eaf894fd9954728a945b45ffebc5f30ac8a9890eaf0c658703d3b4911a439b98": {
 "en": "Recognise a time-sensitive presentation",
 "t": "Распознайте состояние, требующее срочной помощи",
@@ -17481,6 +18036,11 @@
 "ebda7fbaf3a0499157c3cfdd6ab6fc5bf0fbf852ba3fe17f42a8cac0ab9e5be6": {
 "en": "NICE recommends whole-body CT in adults with blunt major trauma and suspected multiple injuries.",
 "t": "NICE рекомендует КТ всего тела взрослым при тяжёлой тупой травме с подозрением на множественные повреждения.",
+"by": "curated"
+},
+"ebefa77d783e669ee3aa305b40361efd966662ab115b83bcdde03c7bf2058d29": {
+"en": "Acute hypercapnic respiratory failure in adults with COPD",
+"t": "Острая гиперкапническая дыхательная недостаточность у взрослых с ХОБЛ",
 "by": "curated"
 },
 "ebfc19de8fa6e5fa080cb46bb8695daa8fb11f456c27eb1d882f071089f47424": {
@@ -17641,6 +18201,11 @@
 "en": "Tachycardia",
 "t": "Тахикардия"
 },
+"ed99615001fae76aa37cc924ecdddc502d58b89ebb446a9043f8dabb548261c7": {
+"en": "Mania develops while an adult is taking an antidepressant alone. What does NICE advise in the specialist pathway?",
+"t": "У взрослого развилась мания на фоне монотерапии антидепрессантом. Что рекомендует NICE на специализированном этапе?",
+"by": "curated"
+},
 "edafad9066da9bfdd8709781f2dd896aa5f9ca47e143eb3647a3ce56f90845fd": {
 "en": "NICE offers intravenous corticosteroids to induce remission for hospitalized acute severe UC, on first presentation or flare, and assesses the likelihood of surgery.",
 "t": "NICE рекомендует при госпитализации с острой тяжёлой атакой язвенного колита назначать внутривенные глюкокортикоиды для индукции ремиссии и оценивать вероятность операции как при дебюте, так и при обострении.",
@@ -17746,6 +18311,11 @@
 "t": "К проблеме не относится. Каждый вопрос должен помогать понять, что случилось или насколько это опасно.",
 "by": "curated"
 },
+"ef30fe1512c9164bced51e00b1b37facf0cdd5cba838cb91af663bc26c78ffd0": {
+"en": "Titrate oxygen, reassess blood gases, and recognise when to begin non-invasive ventilation or escalate.",
+"t": "Титруйте кислород, повторно оценивайте газы крови и определите, когда начинать неинвазивную вентиляцию или усиливать респираторную поддержку.",
+"by": "curated"
+},
 "ef31bbc3a0bc64c47c83fc03ab7badea7b135e5698db7e16c9f38c031047a9f8": {
 "en": "Use ultrasound to locate the pregnancy",
 "t": "Определяйте локализацию беременности по ультразвуковому исследованию",
@@ -17763,6 +18333,11 @@
 "ef6bdb580106f843c16617a6cb50f8fdacdd6673b69dad632957e11f31ac8f8a": {
 "en": "Book a routine test before deciding",
 "t": "Назначить плановое обследование перед принятием решения",
+"by": "curated"
+},
+"ef802120c44111b9eba442643b7334d78f12577739e49b75d281a996549e468a": {
+"en": "A falling pH or worsening breathing rate is a reason to change management.",
+"t": "Падение pH или ухудшение частоты дыхания служат поводом изменить тактику.",
 "by": "curated"
 },
 "efa0e156d2d930d26c130f4c7b7d16c5ede2c81098b9217dd31b39ed96169407": {
@@ -17887,6 +18462,11 @@
 "en": "Bei einem Patienten mit diabetischer Ketoazidose beträgt das Serumkalium bei Aufnahme 3,0 mmol/l. Was ist vor Beginn der Insulintherapie erforderlich?",
 "t": "У пациента с диабетическим кетоацидозом уровень калия в сыворотке крови при поступлении составляет 3,0 ммоль/л. Что необходимо сделать перед началом инсулинотерапии?"
 },
+"f16ab9ef4ad837b368dce4b07bbc4ed834052c257ca8f27597cdcfd798646b36": {
+"en": "In secondary care, NICE recommends an antipsychotic for mania when the patient is not already on an antipsychotic or mood stabiliser, weighing preference and clinical context.",
+"t": "На специализированном этапе NICE рекомендует антипсихотик при мании, если пациент ещё не получает антипсихотик или нормотимик. При выборе учитывают предпочтения и клиническую ситуацию.",
+"by": "curated"
+},
 "f16ee0e8d76c620dd894f113f2cc2ed24216e4d1ea40807adb29601cfb90f9ac": {
 "en": "A positive D-dimer in the PE-unlikely pathway leads to imaging; it does not itself diagnose PE.",
 "t": "Положительный результат анализа на Д-димер при низкой вероятности ТЭЛА служит основанием для визуализации, но сам по себе не подтверждает диагноз.",
@@ -17933,6 +18513,11 @@
 "f1afe80713234fe658c8899d0a97d016d7e7469a7c1e0c31423e2ac18ddd41dc": {
 "en": "If diagnostic pleural aspiration is indicated, use thoracic ultrasound. For suspected secondary pleural malignancy, BTS uses cytology initially and considers further investigation if cytology is negative.",
 "t": "Если показана диагностическая плевральная пункция, используйте УЗИ. При подозрении на вторичное злокачественное поражение плевры BTS рекомендует сначала цитологическое исследование. При отрицательном результате рассмотрите дальнейшее обследование.",
+"by": "curated"
+},
+"f1d3b43b1472cfaf1314163053fbb14d96b5671f68bc928915f542eb5416935f": {
+"en": "ESC/EAS bases the decision about starting LDL-lowering drugs in primary prevention on both estimated cardiovascular risk and untreated LDL cholesterol.",
+"t": "По ESC/EAS решение о назначении средств для снижения ХС ЛНП при первичной профилактике зависит от сердечно-сосудистого риска и исходного ХС ЛНП до лечения.",
 "by": "curated"
 },
 "f1ecd467f82d3835b08e3bdb582dd19140f23d843cc2fc17eb393ff16faac2d0": {
@@ -18038,6 +18623,11 @@
 "t": "При подозрении на перекрут необходима срочная хирургическая оценка.",
 "by": "curated"
 },
+"f3745cdb1d7d1019cac07109d93f46895722635afb99ae79c318e54f81c608a0": {
+"en": "NICE recommends a separate secondary prevention treatment pathway for people with known CVD regardless of their cholesterol level.",
+"t": "При установленных ССЗ NICE рекомендует отдельный алгоритм вторичной профилактики независимо от исходного уровня холестерина.",
+"by": "curated"
+},
 "f37d6e763b0f876c3c9f0e674434fd2259dc1984399e1ed4f51c113b76de6aa6": {
 "en": "Any cough, fever, leg swelling or tearing pain in the back?",
 "t": "Есть ли кашель, лихорадка, отеки ног или раздирающая боль в спине?"
@@ -18053,6 +18643,11 @@
 "f3a17d9a6d899bc32fb98cf3bceec31c140f73491836ba114b6dcb81fa9af5c3": {
 "en": "Minzdrav advises evaluating unexplained weight loss, hypotension, hyponatraemia, hyperkalaemia or hyperpigmentation for possible primary adrenal insufficiency.",
 "t": "Минздрав России рекомендует исключать первичную надпочечниковую недостаточность при необъяснимом снижении массы тела, гипотензии, гипонатриемии, гиперкалиемии или гиперпигментации.",
+"by": "curated"
+},
+"f3af8d5df8031c62f037fe8134ae0aa940b485bc93623e161902864e2fd0c4f0": {
+"en": "For most COPD exacerbations, BTS/ICS starts with optimal medical therapy and controlled oxygen targeting 88–92%.",
+"t": "При большинстве обострений ХОБЛ BTS/ICS начинает с оптимального медикаментозного лечения и контролируемой подачи кислорода с целевой сатурацией 88–92%.",
 "by": "curated"
 },
 "f3bed8e92ee99b19d352759579a11e4d7ef42d5e3a2645315dce058260c3f166": {
@@ -18199,6 +18794,11 @@
 "f61888f6c9b97de480f1f875ca9651e36af3c54f0f8a96860b6f8229384594cb": {
 "en": "Pale, clammy and in distress, sitting forward. Alert and orientated.",
 "t": "Бледный, покрытый холодным потом, испытывает дискомфорт, сидит наклонившись вперед. В сознании, ориентирован."
+},
+"f63832ec6db5833aa979f8038482fc0c0a396a9b8a4338b5b53432244d21a37f": {
+"en": "Exactly 100%",
+"t": "Ровно 100%",
+"by": "curated"
 },
 "f65328f496ae27f46fc494ff85a7d3254024e410ef4e312633ff2a294b4f0485": {
 "en": "I do not know. Can we talk through my options first?",
@@ -18661,6 +19261,11 @@
 "en": "Diarrhoea",
 "t": "Диарея"
 },
+"fa560af8eaad99d27954fba4e32a2ac4cf57f1232c913e8543205ea71003c1bb": {
+"en": "Repeat gases after starting oxygen",
+"t": "Повторите исследование газов крови после начала кислородотерапии",
+"by": "curated"
+},
 "fa61b2d2ccb68d16c473a10095a9dfa14f3ffd2ead4a7d1d0e6d08958a7e95eb": {
 "en": "Parenteral anticoagulation (heparin)",
 "t": "Парентеральная антикоагуляция (гепарин)"
@@ -19056,6 +19661,11 @@
 "febfed76f438699cb4abdfffb3556dec75662b058117516443399309bbfb2e40": {
 "en": "Jargon: explain in plain language the patient can follow, and check she has understood.",
 "t": "Профессиональный жаргон: объясняйте простым языком, понятным пациентке, и проверяйте, что она поняла.",
+"by": "curated"
+},
+"fef3ebd7ca75d30f864754249279e75da113f0fd053a8111584d170d230b82ac": {
+"en": "At the start, document an individual plan for what to do if NIV fails, involving the patient wherever possible.",
+"t": "С начала лечения документируйте индивидуальный план действий при неэффективности НИВЛ и по возможности обсуждайте его с пациентом.",
 "by": "curated"
 },
 "ff33f8becba57e92d531671b8fe2ab9cd772920490c898490765b64eca3f8ea2": {

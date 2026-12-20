@@ -1,0 +1,291 @@
+{
+  "slug": "respiratory-failure",
+  "subject_slug": "respiratory-medicine",
+  "topic_slug": "respiratory-failure",
+  "title": "Acute hypercapnic respiratory failure in adults with COPD",
+  "summary": "Titrate oxygen, reassess blood gases, and recognise when to begin non-invasive ventilation or escalate.",
+  "minutes": 10,
+  "sources": {
+    "oxygen": {
+      "title": "BTS/ICS: Ventilatory management of acute hypercapnic respiratory failure in adults",
+      "url": "https://bmjopenrespres.bmj.com/content/3/1/e000133",
+      "language": "en",
+      "section": "Recommendation 23, controlled oxygen in AHRF due to AECOPD"
+    },
+    "treat": {
+      "title": "BTS/ICS: Ventilatory management of acute hypercapnic respiratory failure in adults",
+      "url": "https://bmjopenrespres.bmj.com/content/3/1/e000133",
+      "language": "en",
+      "section": "Recommendation 24, initial management of most COPD exacerbations"
+    },
+    "repeat": {
+      "title": "BTS: Oxygen use in adults in healthcare and emergency settings",
+      "url": "https://thorax.bmj.com/content/72/Suppl_1/ii1",
+      "language": "en",
+      "section": "Good practice points for COPD, recheck blood gases in COPD and other patients at risk of hypercapnia"
+    },
+    "ru-repeat": {
+      "title": "Минздрав России: Хроническая обструктивная болезнь лёгких, неинвазивная вентиляция",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_494046/609966c310fddec7af8ed495a751d909815aa013/",
+      "language": "ru",
+      "section": "Неинвазивная вентиляция лёгких, газы после начала или изменения кислородотерапии"
+    },
+    "niv": {
+      "title": "BTS/ICS: Ventilatory management of acute hypercapnic respiratory failure in adults",
+      "url": "https://bmjopenrespres.bmj.com/content/3/1/e000133",
+      "language": "en",
+      "section": "Recommendation 25, NIV after optimal medical therapy in COPD exacerbation"
+    },
+    "ru-niv": {
+      "title": "Минздрав России: Хроническая обструктивная болезнь лёгких, неинвазивная вентиляция",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_494046/609966c310fddec7af8ed495a751d909815aa013/",
+      "language": "ru",
+      "section": "Неинвазивная вентиляция лёгких, признаки для НИВЛ при ОДН на фоне ХОБЛ"
+    },
+    "prepost": {
+      "title": "BTS/ICS: Ventilatory management of acute hypercapnic respiratory failure in adults",
+      "url": "https://bmjopenrespres.bmj.com/content/3/1/e000133",
+      "language": "en",
+      "section": "Starting NIV in COPD, arterial blood gas before and after initiation"
+    },
+    "plan": {
+      "title": "BTS/ICS: Ventilatory management of acute hypercapnic respiratory failure in adults",
+      "url": "https://bmjopenrespres.bmj.com/content/3/1/e000133",
+      "language": "en",
+      "section": "Starting NIV in COPD, escalation plan"
+    },
+    "worse": {
+      "title": "BTS/ICS: Ventilatory management of acute hypercapnic respiratory failure in adults",
+      "url": "https://bmjopenrespres.bmj.com/content/3/1/e000133",
+      "language": "en",
+      "section": "Recommendation 30, deteriorating physiology during NIV"
+    },
+    "do-not-delay": {
+      "title": "BTS/ICS: Ventilatory management of acute hypercapnic respiratory failure in adults",
+      "url": "https://bmjopenrespres.bmj.com/content/3/1/e000133",
+      "language": "en",
+      "section": "Recommendation 27, NIV must not delay invasive ventilation"
+    },
+    "severe": {
+      "title": "BTS/ICS: Ventilatory management of acute hypercapnic respiratory failure in adults",
+      "url": "https://bmjopenrespres.bmj.com/content/3/1/e000133",
+      "language": "en",
+      "section": "Recommendation 26, severe acidosis and location for NIV"
+    }
+  },
+  "claims": {
+    "oxygen": {
+      "text": "BTS/ICS targets 88–92% with controlled oxygen in acute hypercapnic respiratory failure due to a COPD exacerbation.",
+      "quote": "23. In AHRF due to AECOPD, controlled oxygen therapy should be used to achieve target saturations of 88–92% (grade A).",
+      "source_id": "oxygen"
+    },
+    "treat": {
+      "text": "For most COPD exacerbations, BTS/ICS starts with optimal medical therapy and controlled oxygen targeting 88–92%.",
+      "quote": "24. For most patients with AECOPD, the initial management should be optimal medical therapy and targeting an oxygen saturation of 88–92% (grade A).",
+      "source_id": "treat"
+    },
+    "repeat": {
+      "text": "BTS repeats blood gases after 30–60 minutes, or earlier with deterioration, even if the initial carbon dioxide was normal in COPD or other at-risk patients.",
+      "quote": "Recheck blood gases after 30–60 min (or if there is evidence of clinical deterioration) for all patients with COPD or other risk factors for hypercapnic respiratory failure even if the initial PCO<sub>2</sub> measurement was normal.",
+      "source_id": "repeat"
+    },
+    "ru_repeat": {
+      "text": "Russian COPD guidance calls for arterial blood gas assessment 30–60 minutes after oxygen initiation or change, checking PaCO₂ and pH.",
+      "quote": "- После инициации или изменения режима кислородотерапии в течение ближайших 30 - 60 минут рекомендуется проведение газового анализа артериальной крови для контроля показателей PaCO<sub>2</sub> и pH [169].",
+      "source_id": "ru-repeat"
+    },
+    "niv": {
+      "text": "Start NIV when pH <7.35 and carbon dioxide >6.5 kPa persist or develop despite optimal medical therapy in a COPD exacerbation.",
+      "quote": "25. NIV should be started when pH <7.35 and pCO2 >6.5 kPa persist or develop despite optimal medical therapy (grade A).",
+      "source_id": "niv"
+    },
+    "ru_niv": {
+      "text": "Russian guidance lists pH <7.35 and PaCO₂ >45 mmHg among gas exchange signs assessed with respiratory distress when deciding on NIV in COPD-related acute respiratory failure.",
+      "quote": "Выраженная одышка в покое;\n\n- Частота дыхания >24 в 1 мин, участие в дыхании вспомогательной дыхательной мускулатуры, абдоминальный парадокс.\n\nПризнаки нарушения газообмена:\n\n- PaCO2 >45 мм.рт.ст., pH <7,35;",
+      "source_id": "ru-niv"
+    },
+    "prepost": {
+      "text": "Measure arterial blood gases before and after starting NIV.",
+      "quote": "- Arterial blood gas measurement is needed prior to and following starting NIV.",
+      "source_id": "prepost"
+    },
+    "plan": {
+      "text": "At the start, document an individual plan for what to do if NIV fails, involving the patient wherever possible.",
+      "quote": "- At the start of treatment, an individualised patient plan (involving the patient wherever possible) should document agreed measures to be taken in the event of NIV failure.",
+      "source_id": "plan"
+    },
+    "worse": {
+      "text": "Worsening pH or respiratory rate during NIV warrants clinical reassessment, adjustment as indicated, and consideration of intubation.",
+      "quote": "Worsening physiological parameters, particularly pH and respiratory rate, indicate the need to change the management strategy. This includes clinical review, change of interface, adjustment of ventilator settings and considering proceeding to endotracheal intubation",
+      "source_id": "worse"
+    },
+    "do_not_delay": {
+      "text": "NIV should not delay invasive ventilation if it is more appropriate.",
+      "quote": "27. The use of NIV should not delay escalation to IMV when this is more appropriate (grade C).",
+      "source_id": "do-not-delay"
+    },
+    "severe": {
+      "text": "Severe acidosis alone need not exclude an NIV trial in an appropriate area with immediate access to staff able to intubate.",
+      "quote": "26. Severe acidosis alone does not preclude a trial of NIV in an appropriate area with ready access to staff who can perform safe endotracheal intubation (grade B).",
+      "source_id": "severe"
+    }
+  },
+  "steps": [
+    {
+      "id": "oxygen",
+      "title": "Treat the exacerbation and titrate oxygen",
+      "body": [
+        "For acute hypercapnic respiratory failure from a COPD exacerbation, use controlled oxygen aiming for 88–92%. Start appropriate medical treatment of the exacerbation as well."
+      ],
+      "cite": [
+        "oxygen",
+        "treat"
+      ],
+      "checks": [
+        {
+          "id": "target",
+          "stem": "What is the BTS/ICS controlled oxygen target for acute hypercapnic respiratory failure due to a COPD exacerbation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "88–92%"
+            },
+            {
+              "key": "B",
+              "text": "94–98% for every patient"
+            },
+            {
+              "key": "C",
+              "text": "Exactly 100%"
+            }
+          ],
+          "correct": "A",
+          "explanation": "BTS/ICS specifies 88–92% for this acute hypercapnic COPD context.",
+          "claim": "oxygen"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "blood-gas",
+      "title": "Repeat gases after starting oxygen",
+      "body": [
+        "Follow PaCO₂ and pH, not just oxygen saturation. BTS calls for repeat gases after 30–60 minutes or earlier if the patient deteriorates. Russian COPD guidance also specifies arterial gases 30–60 minutes after starting or changing oxygen administration."
+      ],
+      "cite": [
+        "repeat",
+        "ru_repeat"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "criteria",
+      "title": "Apply the COPD-specific NIV criteria",
+      "body": [
+        "If pH below 7.35 and PaCO₂ above 6.5 kPa persist or develop despite optimal medical treatment, BTS/ICS recommends starting NIV for a COPD exacerbation. The Russian guideline lists PaCO₂ above 45 mmHg and pH below 7.35 among gas exchange signs alongside clinical criteria. Do not treat the two PaCO₂ cutoffs as equivalent."
+      ],
+      "cite": [
+        "niv",
+        "ru_niv"
+      ],
+      "checks": [
+        {
+          "id": "niv-threshold",
+          "stem": "After optimal medical treatment of a COPD exacerbation, arterial pH is 7.31 and PaCO₂ remains 7.0 kPa. What does BTS/ICS recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Use oxygen saturation alone to decide"
+            },
+            {
+              "key": "B",
+              "text": "Start non-invasive ventilation"
+            },
+            {
+              "key": "C",
+              "text": "Wait for the pH to normalise before considering NIV"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Persistent pH below 7.35 with PaCO₂ above 6.5 kPa meets the cited COPD criterion.",
+          "claim": "niv"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "start",
+      "title": "Start NIV with reassessment and a backup plan",
+      "body": [
+        "Measure arterial gases before and after starting NIV. Record what escalation would be appropriate if NIV fails and discuss this with the patient if possible. Severe acidosis may still allow an NIV trial where skilled intubation is immediately available."
+      ],
+      "cite": [
+        "prepost",
+        "plan",
+        "severe"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "failure",
+      "title": "Escalate when physiology worsens",
+      "body": [
+        "Worsening pH or breathing rate on NIV requires prompt review and correction of reversible problems, with consideration of intubation. NIV must not delay invasive ventilation when it is the better option."
+      ],
+      "cite": [
+        "worse",
+        "do_not_delay"
+      ],
+      "checks": [
+        {
+          "id": "worsen",
+          "stem": "An adult with a COPD exacerbation on NIV has a falling pH and increasing respiratory rate. What should happen?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Continue the same plan without reassessment"
+            },
+            {
+              "key": "B",
+              "text": "Reassess only when the planned treatment period ends"
+            },
+            {
+              "key": "C",
+              "text": "Review promptly and consider escalation, including intubation"
+            }
+          ],
+          "correct": "C",
+          "explanation": "A falling pH or worsening breathing rate is a reason to change management.",
+          "claim": "worse"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "scope",
+      "title": "Keep the ventilatory threshold tied to the cause",
+      "body": [
+        "The BTS/ICS initiation threshold taught here is from the COPD exacerbation section and follows initial medical treatment. Do not apply the same number automatically to hypercapnia from other causes or use it to defer invasive support when indicated."
+      ],
+      "cite": [
+        "niv",
+        "do_not_delay"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "respiratory medicine",
+  "source": {
+    "title": "Минздрав России: Хроническая обструктивная болезнь лёгких, неинвазивная вентиляция",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_494046/609966c310fddec7af8ed495a751d909815aa013/",
+    "language": "ru",
+    "section": "Неинвазивная вентиляция лёгких, газы после начала или изменения кислородотерапии"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

@@ -1,0 +1,294 @@
+{
+  "slug": "bipolar-disorder",
+  "subject_slug": "psychiatry",
+  "topic_slug": "bipolar-disorder",
+  "title": "First suspected mania in adults",
+  "summary": "Recognise manic features, seek urgent specialist assessment and gather a reliable history while maintaining safety.",
+  "minutes": 9,
+  "sources": {
+    "mood": {
+      "title": "Минздрав России: Биполярное аффективное расстройство, КР 675_2 (2025)",
+      "url": "https://medinternet.ru/clinical_recommendations/bipolyarnoe-affektivnoe-rasstrojstvo",
+      "language": "ru",
+      "section": "Критерии диагностики, F30.1, изменение настроения"
+    },
+    "sleep": {
+      "title": "Минздрав России: Биполярное аффективное расстройство, КР 675_2 (2025)",
+      "url": "https://medinternet.ru/clinical_recommendations/bipolyarnoe-affektivnoe-rasstrojstvo",
+      "language": "ru",
+      "section": "Критерии диагностики, F30.1, сниженная потребность во сне"
+    },
+    "urgent": {
+      "title": "NICE CG185: Bipolar disorder: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.2, urgent specialist assessment for suspected mania"
+    },
+    "history": {
+      "title": "NICE CG185: Bipolar disorder: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.2, detailed history of mood and episodic change"
+    },
+    "collateral": {
+      "title": "NICE CG185: Bipolar disorder: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.2, invitation for corroborative history"
+    },
+    "mimics": {
+      "title": "NICE CG185: Bipolar disorder: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.3, differential diagnosis"
+    },
+    "risks": {
+      "title": "NICE CG185: Bipolar disorder: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.5, clinical risk assessment"
+    },
+    "calm": {
+      "title": "NICE CG185: Bipolar disorder: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.1, supportive care during mania"
+    },
+    "antidepressant": {
+      "title": "NICE CG185: Bipolar disorder: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.2, emerging mania during antidepressant monotherapy"
+    },
+    "specialist": {
+      "title": "NICE CG185: Bipolar disorder: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.3, specialist antipsychotic treatment options"
+    },
+    "crisis": {
+      "title": "NICE CG185: Bipolar disorder: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+      "language": "en",
+      "section": "1.4: managing a crisis with specialist services"
+    }
+  },
+  "claims": {
+    "mood": {
+      "text": "An unusual elevation, expansiveness or irritability can be a manic feature.",
+      "quote": "Преимущественно повышенное, экспансивное, раздражительное или подозрительное настроение, которое является анормальным для данного индивидуума.",
+      "source_id": "mood"
+    },
+    "sleep": {
+      "text": "Reduced need for sleep is a manic symptom.",
+      "quote": "д. сниженная потребность во сне;",
+      "source_id": "sleep"
+    },
+    "urgent": {
+      "text": "Refer urgently for specialist mental health assessment if mania is suspected.",
+      "quote": "Refer people urgently for a specialist mental health assessment if mania or severe depression is suspected or they are a danger to themselves or others. [2014]",
+      "source_id": "urgent"
+    },
+    "history": {
+      "text": "Record mood history, overactivity, disinhibition and other episodic changes, including symptoms between episodes.",
+      "quote": "documenting a detailed history of mood, episodes of overactivity and disinhibition or other episodic and sustained changes in behaviour, symptoms between episodes, triggers to previous episodes and patterns of relapse, and family history",
+      "source_id": "history"
+    },
+    "collateral": {
+      "text": "Encourage the patient to invite a relative or carer to give a corroborative history.",
+      "quote": "- encourage people to invite a family member or carer to give a corroborative history",
+      "source_id": "collateral"
+    },
+    "mimics": {
+      "text": "Consider other psychiatric disorders, substance or alcohol use, and physical causes such as thyroid dysfunction.",
+      "quote": "Take into account the possibility of differential diagnoses including schizophrenia spectrum disorders, personality disorders, drug misuse, alcohol‑use disorders, attention deficit hyperactivity disorder and underlying physical disorders such as hypo‑ or hyperthyroidism.",
+      "source_id": "mimics"
+    },
+    "risks": {
+      "text": "Assess immediate safety and functional harms, including self-neglect, suicidal thoughts, risks to others and unsafe driving or spending.",
+      "quote": "such as self‑neglect, self‑harm, suicidal thoughts and intent, risks to others, including family members, driving, spending money excessively",
+      "source_id": "risks"
+    },
+    "calm": {
+      "text": "Offer a calm, low-stimulation environment and advise deferring important decisions while unwell.",
+      "quote": "Ensure that people with mania or hypomania have access to calming environments and reduced stimulation. Advise them not to make important decisions until they have recovered from mania or hypomania",
+      "source_id": "calm"
+    },
+    "antidepressant": {
+      "text": "With mania or hypomania developing on antidepressant monotherapy, NICE secondary care guidance considers stopping the antidepressant and offers an antipsychotic whether or not the antidepressant is stopped.",
+      "quote": "as monotherapy: \n\n- consider stopping the antidepressant and \n- offer an antipsychotic as set out in recommendation 1.5.3, regardless of whether the antidepressant is stopped.",
+      "source_id": "antidepressant"
+    },
+    "specialist": {
+      "text": "In secondary care, NICE recommends an antipsychotic for mania when the patient is not already on an antipsychotic or mood stabiliser, weighing preference and clinical context.",
+      "quote": "If a person develops mania or hypomania and is not taking an antipsychotic or mood stabiliser, offer haloperidol, olanzapine, quetiapine or risperidone, taking into account any advance statements, the person's preference and clinical context",
+      "source_id": "specialist"
+    },
+    "crisis": {
+      "source_id": "crisis",
+      "text": "NICE includes specialist crisis services for people with bipolar disorder in crisis. Immediate danger during an acute episode requires the local emergency safety pathway.",
+      "quote": "Offer crisis services to support people with bipolar disorder who are in crisis, in line with recommendations 1.4.1.1 to 1.4.1.4 in NICE's guideline on psychosis and schizophrenia in adults. [2014]\n\nIf people with bipolar disorder pose an immediate risk to themselves or others during an acute episode, see:"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise a change from usual mood and sleep",
+      "body": [
+        "Consider mania when mood becomes unusually elevated or irritable and the patient needs much less sleep. Establish how behaviour has changed from baseline. These clues help recognise possible mania; none alone establishes a bipolar diagnosis."
+      ],
+      "cite": [
+        "mood",
+        "sleep",
+        "history"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "urgent",
+      "title": "Refer urgently and assess safety",
+      "body": [
+        "NICE recommends urgent specialist assessment for suspected mania. Assess risk to the patient and others, including severe self-neglect, suicidal thoughts or dangerous behaviour. Do not wait for diagnostic certainty or a complete collateral history before referral."
+      ],
+      "cite": [
+        "urgent",
+        "risks",
+        "crisis"
+      ],
+      "checks": [
+        {
+          "id": "urgent",
+          "stem": "An adult with a first suspected manic episode presents to primary care. What does NICE advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Urgent specialist mental health assessment"
+            },
+            {
+              "key": "B",
+              "text": "Wait for another episode before referral"
+            },
+            {
+              "key": "C",
+              "text": "Routine follow-up alone"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Suspicion of mania is itself a reason for urgent specialist assessment.",
+          "claim": "urgent"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "history",
+      "title": "Ask about episodes and corroborate the history",
+      "body": [
+        "Document sustained behaviour change, overactivity, disinhibition and symptoms between episodes. With the patient, invite a relative or carer who can describe their usual behaviour, onset and changes."
+      ],
+      "cite": [
+        "history",
+        "collateral"
+      ],
+      "checks": [
+        {
+          "id": "collateral",
+          "stem": "What does NICE recommend to help verify the history during assessment for suspected bipolar disorder?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Exclude any information from people who know the patient"
+            },
+            {
+              "key": "B",
+              "text": "Encourage the patient to invite a relative or carer to provide a corroborative history"
+            },
+            {
+              "key": "C",
+              "text": "Delay all referral until the patient supplies a detailed diary"
+            }
+          ],
+          "correct": "B",
+          "explanation": "A corroborative account can clarify the change from baseline and its timing.",
+          "claim": "collateral"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "mimics",
+      "title": "Look for substance-related, medical and psychiatric mimics",
+      "body": [
+        "Consider alcohol and other substances, thyroid dysfunction and other psychiatric disorders in the differential. Review these alongside the clinical history, without delaying urgent referral for suspected mania."
+      ],
+      "cite": [
+        "mimics",
+        "history",
+        "urgent"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "initial",
+      "title": "Reduce stimulation and support safe specialist care",
+      "body": [
+        "Offer a calm setting with less stimulation and advise postponing important decisions. In secondary care, NICE recommends antipsychotic treatment when mania is present and no antipsychotic or mood stabiliser is being used, with clinical context and preferences guiding the choice."
+      ],
+      "cite": [
+        "calm",
+        "specialist"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "antidepressant",
+      "title": "Do not treat suspected mania as unipolar depression",
+      "body": [
+        "Do not start or intensify antidepressant monotherapy as though this were uncomplicated unipolar depression. If mania develops during antidepressant monotherapy, NICE specialist guidance considers stopping the antidepressant and offers an antipsychotic regardless of that decision."
+      ],
+      "cite": [
+        "antidepressant",
+        "specialist",
+        "urgent"
+      ],
+      "checks": [
+        {
+          "id": "review-antidepressant",
+          "stem": "Mania develops while an adult is taking an antidepressant alone. What does NICE advise in the specialist pathway?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Increase the antidepressant as the only intervention"
+            },
+            {
+              "key": "B",
+              "text": "Wait for a depressive episode before reassessing"
+            },
+            {
+              "key": "C",
+              "text": "Consider stopping the antidepressant and offer an antipsychotic"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The development of mania changes management and calls for specialist review of antidepressant monotherapy.",
+          "claim": "antidepressant"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "psychiatry",
+  "source": {
+    "title": "Минздрав России: Биполярное аффективное расстройство, КР 675_2 (2025)",
+    "url": "https://medinternet.ru/clinical_recommendations/bipolyarnoe-affektivnoe-rasstrojstvo",
+    "language": "ru",
+    "section": "Критерии диагностики, F30.1, изменение настроения"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
