@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "urate-retest-after-flare-not-treatment-target",
+    "subject": "rheumatology",
+    "topic": "gout-and-crystal-arthropathy",
+    "skill": "Interpret serum urate below the diagnostic-support threshold during a flare",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "NICE NG219: Gout: diagnosis and management",
+        "url": "https://www.nice.org.uk/guidance/ng219/chapter/recommendations",
+        "region": "UK",
+        "version": "NICE NG219",
+        "section": "1.1.7, repeat urate after a flare",
+        "evidence": "If serum urate level is below 360 micromol/litre (6 mg/dl) during a flare and gout is strongly suspected, repeat the serum urate level measurement at least 2 weeks after the flare has settled."
+      },
+      {
+        "title": "Минздрав России, КР 936_1 (2025): Идиопатическая подагра, взрослые",
+        "url": "https://medvestnik.ru/cr/936_1.html",
+        "region": "RU",
+        "version": "Minzdrav 936_1 (2025), established gout",
+        "section": "3.1.2. Уратснижающая терапия, общая цель",
+        "evidence": "- Для всех пациентов с подагрой настоятельно рекомендуется достижение и поддержание целевого уровня МК < 360 мкмоль/л (< 6 мг/дл) [71,147, 152]."
+      }
+    ],
+    "en": {
+      "stem": "An adult has typical recurrent first-toe flares, but serum urate is 320 micromol/L during the current flare. Joint infection is not suspected. Under NICE, when should serum urate be repeated if gout remains strongly suspected?",
+      "options": [
+        "At least 2 weeks after the flare has settled",
+        "Only after starting urate-lowering treatment",
+        "Immediately, because any result below 360 excludes gout if repeated twice",
+        "No repeat is needed because the treatment target confirms the diagnosis"
+      ],
+      "explanation": "A low reading during a flare does not rule out gout. NICE advises repeating serum urate at least 2 weeks after the flare settles when suspicion remains strong. The Russian target below 360 micromol/L is for managing established gout, not for ruling it out during a flare."
+    },
+    "ru": {
+      "stem": "У взрослого повторяются типичные приступы в суставе большого пальца стопы. Во время текущего приступа уровень мочевой кислоты составляет 320 мкмоль/л. Подозрения на инфекцию сустава нет. Когда по NICE повторяют анализ, если подагра остаётся вероятной?",
+      "options": [
+        "Не ранее чем через 2 недели после стихания приступа",
+        "Только после начала уратснижающей терапии",
+        "Немедленно: два результата ниже 360 исключают подагру",
+        "Повторять не нужно: достижение терапевтической цели подтверждает диагноз"
+      ],
+      "explanation": "Низкий показатель во время приступа не исключает подагру. При сохраняющемся подозрении NICE рекомендует повторить анализ не ранее чем через 2 недели после стихания приступа. Российская цель ниже 360 мкмоль/л относится к лечению установленной подагры, а не к её исключению."
+    }
+  },
+  {
+    "concept": "nice-major-fracture-risk-dxa-not-treat-cutoff",
+    "subject": "rheumatology",
+    "topic": "osteoporosis",
+    "skill": "Distinguish a risk threshold for DXA from the decision to start medication",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "NICE NG259 (2026): Fragility fracture risk assessment",
+        "url": "https://www.nice.org.uk/guidance/ng259/chapter/fragility-fracture-risk-assessment",
+        "region": "UK",
+        "version": "NICE NG259, July 2026",
+        "section": "1.4.2, consider DXA to guide treatment",
+        "evidence": "Consider BMD measurement with a DXA scan to help guide treatment decisions for people with a 10‑year risk of major osteoporotic fracture of 10% or more."
+      },
+      {
+        "title": "Минздрав России: Остеопороз у взрослых",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=87_5&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "Minzdrav 87_5 (2025)",
+        "section": "Раздел 2: диагностический критерий высокой вероятности переломов",
+        "evidence": "Наличие высокой индивидуальной 10-летней вероятности основных \nпатологических переломов (результат оценки FRAX соответствует Российскому \nпорогу вмешательства и/или превышает его) независимо от показателя \nрентгеноденситометрии (DXA)."
+      }
+    ],
+    "en": {
+      "stem": "A postmenopausal adult without previous fragility fracture has a 12% estimated 10-year risk of major osteoporotic fracture under the NICE pathway. What does this risk result support by itself?",
+      "options": [
+        "Automatic bisphosphonate treatment regardless of other findings",
+        "No action until the person has a first fracture",
+        "Consider DXA to help guide the treatment decision",
+        "Diagnose osteoporosis solely from the NICE risk estimate"
+      ],
+      "explanation": "NICE uses a 10-year major-fracture probability of at least 10% as a reason to consider DXA, not an automatic treatment rule. The Russian guidance instead names its own high FRAX intervention threshold as one diagnostic criterion, independent of DXA. Do not transfer the UK cut-off to that criterion."
+    },
+    "ru": {
+      "stem": "У пациентки после менопаузы без низкоэнергетических переломов в анамнезе по подходу NICE 10-летний риск основных остеопоротических переломов составляет 12%. Что следует из этого показателя самого по себе?",
+      "options": [
+        "Автоматически назначить бисфосфонат независимо от других данных",
+        "Не предпринимать ничего до первого перелома",
+        "Рассмотреть денситометрию, чтобы помочь принять решение о лечении",
+        "Установить диагноз остеопороза только по оценке риска NICE"
+      ],
+      "explanation": "В NICE 10-летняя вероятность основных переломов от 10% служит основанием рассмотреть денситометрию, а не автоматически назначить лечение. Российское руководство называет достижение собственного высокого порога вмешательства по FRAX одним из диагностических критериев, независимо от денситометрии. Переносить британский порог на этот критерий нельзя."
+    }
+  },
+  {
+    "concept": "rheumatoid-arthritis-early-first-line-after-diagnosis",
+    "subject": "rheumatology",
+    "topic": "inflammatory-arthritis",
+    "skill": "Identify a first-line conventional disease-modifying drug once active rheumatoid arthritis is diagnosed",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "NICE NG100: Rheumatoid arthritis in adults: management",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
+        "region": "UK",
+        "version": "NICE NG100",
+        "section": "1.4.1, first-line conventional DMARD monotherapy in newly diagnosed active RA",
+        "evidence": "- Offer first-line treatment with cDMARD monotherapy using oral methotrexate, leflunomide or sulfasalazine as soon as possible and ideally within 3 months of onset of persistent symptoms."
+      },
+      {
+        "title": "Минздрав России: Ревматоидный артрит, консервативное лечение",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_495885/e3a3b485bac0047194c9e6e3953a25ea5598ee49/",
+        "region": "RU",
+        "version": "Minzdrav 250_3 (2024)",
+        "section": "3.1. Консервативное лечение, метотрексат как первая линия",
+        "evidence": "- МТ** рекомендуется всем пациентам с диагнозом РА, как препарат \"первой линии\" терапии [64 - 74] (приложение Г6 и Г7)."
+      }
+    ],
+    "en": {
+      "stem": "A specialist confirms active rheumatoid arthritis in an adult who has no contraindication to methotrexate. Which plan fits a first-line disease-modifying option in NICE and the named first-line option in the Russian guideline?",
+      "options": [
+        "Rely on an NSAID alone until structural damage appears",
+        "Start a specialist-led methotrexate regimen promptly",
+        "Delay disease-modifying treatment until the rheumatoid factor becomes positive",
+        "Use long-term oral corticosteroid monotherapy in place of a conventional disease-modifying drug"
+      ],
+      "explanation": "NICE lists oral methotrexate among its initial conventional monotherapy options and advises early initiation for newly diagnosed active RA. The Russian guidance names methotrexate as first line. This is a treatment decision after diagnosis, not a reason to delay referral."
+    },
+    "ru": {
+      "stem": "У взрослого специалист подтвердил активный ревматоидный артрит. Противопоказаний к метотрексату нет. Какая тактика соответствует одному из вариантов первой линии NICE и препарату первой линии российского руководства?",
+      "options": [
+        "Ограничиться НПВП до появления структурного повреждения",
+        "Без промедления начать лечение метотрексатом под наблюдением специалиста",
+        "Отложить базисное лечение до положительного ревматоидного фактора",
+        "Вместо стандартного базисного препарата назначить длительную монотерапию пероральным глюкокортикоидом"
+      ],
+      "explanation": "NICE включает пероральный метотрексат в начальные варианты стандартной базисной монотерапии и рекомендует раннее начало лечения при впервые выявленном активном ревматоидном артрите. Российское руководство называет метотрексат препаратом первой линии. Это решение принимают после постановки диагноза, а не используют как повод задерживать направление."
+    }
+  }
+]
