@@ -1,0 +1,309 @@
+{
+  "slug": "neutropenia",
+  "subject_slug": "hematology",
+  "topic_slug": "neutropenia",
+  "title": "Suspected neutropenic sepsis during adult chemotherapy",
+  "summary": "Recognise an unwell patient on chemotherapy, act before the neutrophil count returns, and keep prophylaxis separate from emergency treatment.",
+  "minutes": 10,
+  "sources": {
+    "suspect": {
+      "title": "NICE CG151: Neutropenic sepsis in people with cancer",
+      "url": "https://www.nice.org.uk/guidance/cg151/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.1.1"
+    },
+    "refer": {
+      "title": "NICE CG151: Neutropenic sepsis in people with cancer",
+      "url": "https://www.nice.org.uk/guidance/cg151/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.1.2"
+    },
+    "empiric": {
+      "title": "NICE CG151: Neutropenic sepsis in people with cancer",
+      "url": "https://www.nice.org.uk/guidance/cg151/chapter/recommendations",
+      "language": "en",
+      "section": "1.4.1.1"
+    },
+    "workup": {
+      "title": "NICE CG151: Neutropenic sepsis in people with cancer",
+      "url": "https://www.nice.org.uk/guidance/cg151/chapter/recommendations",
+      "language": "en",
+      "section": "1.4.1.2"
+    },
+    "initial-agent": {
+      "title": "NICE CG151: Neutropenic sepsis in people with cancer",
+      "url": "https://www.nice.org.uk/guidance/cg151/chapter/recommendations",
+      "language": "en",
+      "section": "1.4.3.1, initial intravenous antibiotic"
+    },
+    "ru-empiric": {
+      "title": "Минздрав России: Лимфома маргинальной зоны",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_465053/0a7648c63235acd8a1b564118fc0771ce7e04588/",
+      "language": "ru",
+      "section": "Антимикробная терапия, эмпирический подход при фебрильной нейтропении"
+    },
+    "confirmation": {
+      "title": "NICE CG151: Neutropenic sepsis in people with cancer",
+      "url": "https://www.nice.org.uk/guidance/cg151/chapter/recommendations",
+      "language": "en",
+      "section": "1.4.4.1, confirming a diagnosis"
+    },
+    "assess-risk": {
+      "title": "NICE CG151: Neutropenic sepsis in people with cancer",
+      "url": "https://www.nice.org.uk/guidance/cg151/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.1.1"
+    },
+    "selected-outpatient": {
+      "title": "NICE CG151: Neutropenic sepsis in people with cancer",
+      "url": "https://www.nice.org.uk/guidance/cg151/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.2.1"
+    },
+    "prophylaxis": {
+      "title": "NICE CG151: Neutropenic sepsis in people with cancer",
+      "url": "https://www.nice.org.uk/guidance/cg151/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.1.1, selected adults during expected neutropenia"
+    },
+    "growth-factor": {
+      "title": "NICE CG151: Neutropenic sepsis in people with cancer",
+      "url": "https://www.nice.org.uk/guidance/cg151/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.1.3"
+    },
+    "safety-net": {
+      "title": "NICE CG151: Neutropenic sepsis in people with cancer",
+      "url": "https://www.nice.org.uk/guidance/cg151/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.1.1, information for patients and carers"
+    }
+  },
+  "claims": {
+    "suspect": {
+      "text": "Suspect neutropenic sepsis when a patient receiving anticancer treatment becomes unwell.",
+      "quote": "Suspect neutropenic sepsis in patients having anticancer treatment who become unwell.",
+      "source_id": "suspect"
+    },
+    "refer": {
+      "text": "Immediately refer suspected neutropenic sepsis for assessment in secondary or tertiary care.",
+      "quote": "Refer patients with suspected neutropenic sepsis immediately for assessment in secondary or tertiary care.",
+      "source_id": "refer"
+    },
+    "empiric": {
+      "text": "Treat suspected neutropenic sepsis as an acute medical emergency and give empiric antibiotics immediately.",
+      "quote": "Treat suspected neutropenic sepsis as an acute medical emergency and offer empiric antibiotic therapy immediately.",
+      "source_id": "empiric"
+    },
+    "workup": {
+      "text": "The initial assessment includes history, examination, full blood count, kidney and liver tests, albumin, C-reactive protein, lactate and blood culture.",
+      "quote": "Include in the initial clinical assessment of patients with suspected neutropenic sepsis:\n\n- history and examination\n- full blood count, kidney and liver function tests (including albumin), C-reactive protein, lactate and blood culture.",
+      "source_id": "workup"
+    },
+    "initial_agent": {
+      "text": "NICE uses piperacillin with tazobactam as initial intravenous monotherapy unless patient-specific or local microbiological contraindications apply.",
+      "quote": "Offer beta lactam monotherapy with piperacillin with tazobactam as initial empiric antibiotic therapy to patients with suspected neutropenic sepsis who need intravenous treatment unless there are patient-specific or local microbiological contraindications.",
+      "source_id": "initial-agent"
+    },
+    "ru_empiric": {
+      "text": "The Minzdrav marginal zone lymphoma guideline describes empirical treatment for febrile neutropenia before identifying the pathogen.",
+      "quote": "основным принципом терапии инфекционных осложнений у больных с фебрильной нейтропенией является эмпирический подход к назначению антибактериальных препаратов, когда их применяют при первых признаках инфекции, при лихорадке до идентификации возбудителей инфекции.",
+      "source_id": "ru-empiric"
+    },
+    "confirmation": {
+      "text": "NICE confirms the diagnosis during anticancer treatment with neutrophils at or below 0.5 × 10⁹/L and either temperature above 38°C or other signs or symptoms of clinically significant sepsis.",
+      "quote": "Diagnose neutropenic sepsis in patients having anticancer treatment whose neutrophil count is 0.5×10⁹ per litre or lower and who have either:\n\n- a temperature higher than 38°C or\n- other signs or symptoms consistent with clinically significant sepsis.",
+      "source_id": "confirmation"
+    },
+    "assess_risk": {
+      "text": "After presentation, a clinician with oncology complication expertise assesses septic complication risk within 24 hours using presentation features and a validated tool.",
+      "quote": "with competence in managing complications of anticancer treatment should assess the patient's risk of septic complications within 24 hours of presentation to secondary or tertiary care, basing the risk assessment on presentation features and using a validated risk scoring system.",
+      "source_id": "assess-risk"
+    },
+    "selected_outpatient": {
+      "text": "Outpatient antibiotic care is considered only for confirmed low-risk patients with appropriate social and clinical circumstances and prompt return advice.",
+      "quote": "Consider outpatient antibiotic therapy for patients with confirmed neutropenic sepsis and a low risk of developing septic complications, taking into account the patient's social and clinical circumstances and discussing with them the need to return to hospital promptly if a problem develops.",
+      "source_id": "selected-outpatient"
+    },
+    "prophylaxis": {
+      "text": "NICE antibiotic prophylaxis applies to selected adults with acute leukaemia, stem cell transplant or solid tumours and anticipated significant chemotherapy-related neutropenia, only during the expected neutropenic period.",
+      "quote": "For adult patients (aged 18 years and older) with acute leukaemias, stem cell transplants or solid tumours in whom significant neutropenia (neutrophil count 0.5×10⁹ per litre or lower) is an anticipated consequence of chemotherapy, offer prophylaxis with a fluoroquinolone during the expected period of neutropenia only.",
+      "source_id": "prophylaxis"
+    },
+    "growth_factor": {
+      "text": "NICE does not routinely offer granulocyte colony-stimulating factor for prevention unless it is part of the chemotherapy regimen or needed to maintain dose intensity.",
+      "quote": "Do not routinely offer G-CSF for the prevention of neutropenic sepsis in adults receiving chemotherapy unless they are receiving G-CSF as an integral part of the chemotherapy regimen or in order to maintain dose intensity.",
+      "source_id": "growth-factor"
+    },
+    "safety_net": {
+      "text": "Explain before and during treatment how to contact 24-hour specialist oncology advice and when to seek emergency care.",
+      "quote": "Provide patients having anticancer treatment and their carers with written and oral information, both before starting and throughout their anticancer treatment, on:\n\n- neutropenic sepsis\n- how and when to contact 24-hour specialist oncology advice \n- how and when to seek emergency care.",
+      "source_id": "safety-net"
+    },
+    "prophylaxis_safety": {
+      "source_id": "prophylaxis",
+      "text": "For fluoroquinolone prophylaxis, consult current MHRA restrictions and precautions and local oncology prescribing guidance.",
+      "quote": "See the MHRA January 2024 advice on restrictions and precautions for using fluoroquinolone antibiotics because of the risk of disabling and potentially long-lasting or irreversible side effects."
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Suspect sepsis when a patient on chemotherapy becomes unwell",
+      "body": [
+        "Suspect neutropenic sepsis when a patient receiving chemotherapy becomes unwell. Refer immediately for specialist hospital assessment. A measured fever or confirmed low neutrophil count is not a prerequisite for activating this pathway."
+      ],
+      "cite": [
+        "suspect",
+        "refer"
+      ],
+      "checks": [
+        {
+          "id": "unwell",
+          "stem": "An adult on cytotoxic chemotherapy feels acutely unwell. No temperature or neutrophil result is available. What is the initial action under NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait until a fever is documented"
+            },
+            {
+              "key": "B",
+              "text": "Arrange immediate hospital assessment for suspected neutropenic sepsis"
+            },
+            {
+              "key": "C",
+              "text": "Schedule a blood count at the next chemotherapy visit"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Becoming unwell during anticancer treatment is enough to suspect neutropenic sepsis and refer immediately.",
+          "claim": "refer"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "treat",
+      "title": "Start emergency treatment while assessing",
+      "body": [
+        "Give empiric antibiotics immediately when neutropenic sepsis is suspected. Take a history, examine, and obtain a full blood count, kidney and liver tests, albumin, C-reactive protein, lactate and blood cultures in parallel. Do not wait for the blood count or cultures to return."
+      ],
+      "cite": [
+        "empiric",
+        "workup"
+      ],
+      "checks": [
+        {
+          "id": "antibiotic-timing",
+          "stem": "Hospital assessment raises suspicion for neutropenic sepsis. When should empiric antibiotics be given?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Immediately, while investigations proceed"
+            },
+            {
+              "key": "B",
+              "text": "After the neutrophil count returns"
+            },
+            {
+              "key": "C",
+              "text": "Only after a pathogen is identified"
+            }
+          ],
+          "correct": "A",
+          "explanation": "NICE treats suspected neutropenic sepsis as an emergency and recommends immediate empiric antibiotics.",
+          "claim": "empiric"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "regimen",
+      "title": "Choose empiric therapy using the local protocol",
+      "body": [
+        "NICE names piperacillin with tazobactam as initial intravenous monotherapy unless patient factors or local microbiology contraindicate it. Minzdrav’s marginal zone lymphoma guideline also describes starting empiric therapy before organism identification in febrile neutropenia. It is a disease-specific source and does not establish a universal Russian regimen."
+      ],
+      "cite": [
+        "initial_agent",
+        "ru_empiric"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "confirm",
+      "title": "Use the count to confirm, not to decide whether to begin",
+      "body": [
+        "For confirmation, NICE uses neutrophils at or below 0.5 × 10⁹/L plus temperature above 38°C or other evidence of clinically significant sepsis in a patient on anticancer treatment. These criteria apply to confirmation and do not govern when to begin emergency treatment for suspected sepsis."
+      ],
+      "cite": [
+        "confirmation",
+        "empiric"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "risk",
+      "title": "Reserve outpatient decisions for assessed low risk",
+      "body": [
+        "After the emergency response, a clinician with oncology complication expertise uses a validated score and clinical findings to assess risk within 24 hours. Outpatient care is a later decision for selected confirmed low-risk patients with safe clinical and social circumstances and clear return instructions."
+      ],
+      "cite": [
+        "assess_risk",
+        "selected_outpatient"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "prevention",
+      "title": "Keep prevention separate from treatment",
+      "body": [
+        "Antibiotic prophylaxis in NICE is for selected adults during anticipated significant neutropenia, not treatment of a patient who is already unwell. Granulocyte colony-stimulating factor is not routine prevention under NICE unless indicated by the regimen or to maintain dose intensity. Teach patients how to reach round-the-clock oncology advice and emergency care."
+      ],
+      "cite": [
+        "prophylaxis",
+        "growth_factor",
+        "safety_net",
+        "suspect",
+        "prophylaxis_safety"
+      ],
+      "checks": [
+        {
+          "id": "not-prophylaxis",
+          "stem": "How does antibiotic prophylaxis differ from emergency treatment of suspected neutropenic sepsis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Prophylaxis replaces emergency treatment if sepsis is suspected"
+            },
+            {
+              "key": "B",
+              "text": "Prophylaxis starts only after the patient becomes acutely unwell"
+            },
+            {
+              "key": "C",
+              "text": "Prophylaxis is planned for selected patients during expected neutropenia, before an acute episode"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Prophylaxis reduces future risk; it is not a substitute for immediate assessment and treatment of suspected sepsis.",
+          "claim": "prophylaxis"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "hematology",
+  "source": {
+    "title": "Минздрав России: Лимфома маргинальной зоны",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_465053/0a7648c63235acd8a1b564118fc0771ce7e04588/",
+    "language": "ru",
+    "section": "Антимикробная терапия, эмпирический подход при фебрильной нейтропении"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

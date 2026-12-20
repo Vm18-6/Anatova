@@ -1,0 +1,303 @@
+{
+  "slug": "hyponatraemia",
+  "subject_slug": "nephrology-electrolytes",
+  "topic_slug": "hyponatraemia",
+  "title": "Hyponatraemia in adults: tonicity, cause and urgency",
+  "summary": "Recognise severe symptomatic disease, confirm hypotonicity, and use paired urine and blood results to narrow the cause.",
+  "minutes": 10,
+  "sources": {
+    "hypotonic": {
+      "title": "ESE/ESICM/ERA-EDTA: Hyponatraemia in adults (2014 guideline, short version)",
+      "url": "https://undt.ba/wp-content/uploads/2017/03/short-version-hyponatraemia1.pdf",
+      "language": "en",
+      "section": "2.2, confirming hypotonic hyponatraemia"
+    },
+    "glucose": {
+      "title": "ESE/ESICM/ERA-EDTA: Hyponatraemia in adults (2014 guideline, short version)",
+      "url": "https://undt.ba/wp-content/uploads/2017/03/short-version-hyponatraemia1.pdf",
+      "language": "en",
+      "section": "2.2, excluding hyperglycaemic hyponatraemia"
+    },
+    "red-flags": {
+      "title": "ESE/ESICM/ERA-EDTA: Hyponatraemia in adults (2014 guideline, short version)",
+      "url": "https://undt.ba/wp-content/uploads/2017/03/short-version-hyponatraemia1.pdf",
+      "language": "en",
+      "section": "Table 1, severe symptoms (full guideline table 5)"
+    },
+    "less-urgent": {
+      "title": "ESE/ESICM/ERA-EDTA: Hyponatraemia in adults (2014 guideline, short version)",
+      "url": "https://undt.ba/wp-content/uploads/2017/03/short-version-hyponatraemia1.pdf",
+      "language": "en",
+      "section": "3, treatment overview and triage"
+    },
+    "hypertonic": {
+      "title": "ESE/ESICM/ERA-EDTA: Hyponatraemia in adults (2014 guideline, short version)",
+      "url": "https://undt.ba/wp-content/uploads/2017/03/short-version-hyponatraemia1.pdf",
+      "language": "en",
+      "section": "3.1.1, first-hour severe symptoms"
+    },
+    "monitor": {
+      "title": "ESE/ESICM/ERA-EDTA: Hyponatraemia in adults (2014 guideline, short version)",
+      "url": "https://undt.ba/wp-content/uploads/2017/03/short-version-hyponatraemia1.pdf",
+      "language": "en",
+      "section": "3.1.1, biochemical and clinical monitoring"
+    },
+    "water": {
+      "title": "ESE/ESICM/ERA-EDTA: Hyponatraemia in adults (2014 guideline, short version)",
+      "url": "https://undt.ba/wp-content/uploads/2017/03/short-version-hyponatraemia1.pdf",
+      "language": "en",
+      "section": "2.3, urine osmolality of 100 mOsm/kg or less"
+    },
+    "paired": {
+      "title": "ESE/ESICM/ERA-EDTA: Hyponatraemia in adults (2014 guideline, short version)",
+      "url": "https://undt.ba/wp-content/uploads/2017/03/short-version-hyponatraemia1.pdf",
+      "language": "en",
+      "section": "2.3, urine osmolality above 100 mOsm/kg"
+    },
+    "low-un": {
+      "title": "ESE/ESICM/ERA-EDTA: Hyponatraemia in adults (2014 guideline, short version)",
+      "url": "https://undt.ba/wp-content/uploads/2017/03/short-version-hyponatraemia1.pdf",
+      "language": "en",
+      "section": "2.3, urine sodium of 30 mmol/L or less"
+    },
+    "high-un": {
+      "title": "ESE/ESICM/ERA-EDTA: Hyponatraemia in adults (2014 guideline, short version)",
+      "url": "https://undt.ba/wp-content/uploads/2017/03/short-version-hyponatraemia1.pdf",
+      "language": "en",
+      "section": "2.3, urine sodium above 30 mmol/L"
+    },
+    "adrenal": {
+      "title": "Минздрав России: Первичная надпочечниковая недостаточность",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_503998/0f39dc4f9729cb587e4c97ca85073d91738f8276/",
+      "language": "ru",
+      "section": "2.1. Жалобы и анамнез, показания к исключению первичной недостаточности"
+    },
+    "limit": {
+      "title": "ESE/ESICM/ERA-EDTA: Hyponatraemia in adults (2014 guideline, short version)",
+      "url": "https://undt.ba/wp-content/uploads/2017/03/short-version-hyponatraemia1.pdf",
+      "language": "en",
+      "section": "3, treatment overview: targets versus limits"
+    }
+  },
+  "claims": {
+    "hypotonic": {
+      "text": "Measured serum osmolality below 275 mOsm/kg in hyponatraemia indicates hypotonic hyponatraemia.",
+      "quote": "Hyponatraemia with a measured osmolality < 275 mOsm/kg always reflects \nhypotonic hyponatraemia.",
+      "source_id": "hypotonic"
+    },
+    "glucose": {
+      "text": "Measure glucose and account for hyperglycaemia when interpreting a low measured sodium.",
+      "quote": "serum glucose concentration and correcting the measured serum sodium \nconcentration for the serum glucose concentration if the latter is increased.",
+      "source_id": "glucose"
+    },
+    "red_flags": {
+      "text": "Seizures, deep somnolence and coma are severe features when attributable to hyponatraemia.",
+      "quote": "Abnormal and deep somnolence \nSeizures \nComa (Glasgow Coma Scale ≤ 8)",
+      "source_id": "red-flags"
+    },
+    "less_urgent": {
+      "text": "Without severe or moderately severe symptoms, there is usually time for diagnostic assessment and cause-specific treatment.",
+      "quote": "in the absence of severe or moderately severe symptoms, there is time for \ndiagnostic assessment, and cause-specific treatment is the most reasonable \napproach.",
+      "source_id": "less-urgent"
+    },
+    "hypertonic": {
+      "text": "The European guideline uses prompt intravenous 3% hypertonic saline for severe symptomatic hyponatraemia.",
+      "quote": "We recommend prompt intravenous infusion of 150 mL 3% hypertonic saline \nor equivalent over 20 minutes. (1D)",
+      "source_id": "hypertonic"
+    },
+    "monitor": {
+      "text": "Manage severely symptomatic patients where close biochemical and clinical monitoring is possible.",
+      "quote": "Manage patients with severely symptomatic hyponatraemia in an environment where close biochemical and clinical monitoring can be provided.",
+      "source_id": "monitor"
+    },
+    "water": {
+      "text": "Urine osmolality of 100 mOsm/kg or less supports excess water relative to solute.",
+      "quote": "If urine osmolality ≤ 100 mOsm/kg, we recommend accepting relative excess \nwater intake as a cause of the hypotonic hyponatraemia. (1D)",
+      "source_id": "water"
+    },
+    "paired": {
+      "text": "When urine osmolality exceeds 100 mOsm/kg, interpret spot urine sodium paired with a simultaneous blood sample.",
+      "quote": "If urine osmolality > 100 mOsm/kg, we recommend interpreting the urine \nsodium concentration on a spot urine sample taken simultaneously with a \nblood sample. (1D)",
+      "source_id": "paired"
+    },
+    "low_un": {
+      "text": "Urine sodium 30 mmol/L or less supports low effective arterial volume.",
+      "quote": "If urine sodium concentration ≤ 30 mmol/L, we suggest accepting low effective arterial volume as a cause of the hypotonic hyponatraemia.",
+      "source_id": "low-un"
+    },
+    "high_un": {
+      "text": "Urine sodium above 30 mmol/L prompts assessment of extracellular fluid status and diuretic use rather than an immediate diagnosis.",
+      "quote": "If urine sodium concentration > 30 mmol/L, we suggest assessing extracellular fluid status and use of diuretics to further differentiate likely causes of \nthe hyponatraemia.",
+      "source_id": "high-un"
+    },
+    "adrenal": {
+      "text": "Minzdrav recommends evaluating for primary adrenal insufficiency when unexplained features such as hyponatraemia, hypotension or hyperkalaemia raise suspicion.",
+      "quote": "Обследование с целью исключения 1-НН рекомендуется у пациентов с необъяснимыми другой патологией симптомами, подозрительными относительно наличия 1-НН: снижение веса, гипотензия, гипонатриемия, гиперкалиемия",
+      "source_id": "adrenal"
+    },
+    "limit": {
+      "text": "The intended early sodium rise is a target, not a correction limit. Exceeding a limit calls for prompt countermeasures.",
+      "quote": "serum sodium concentration that one wishes and expects to achieve \nwith a particular treatment. In contrast, a limit is a change in serum sodium \nconcentration one does not want to exceed and if surpassed, requires \nprompt counter-regulating intervention.",
+      "source_id": "limit"
+    }
+  },
+  "steps": [
+    {
+      "id": "urgency",
+      "title": "Identify severe symptoms before starting the work-up",
+      "body": [
+        "Seizures, deep somnolence or coma can be severe features of hyponatraemia; consider whether the low sodium is the cause. If severe symptoms are attributable to hyponatraemia, start the emergency pathway rather than waiting for aetiological testing. If severe and moderately severe symptoms are absent, prioritise diagnostic assessment and cause-specific treatment."
+      ],
+      "cite": [
+        "red_flags",
+        "hypertonic",
+        "less_urgent"
+      ],
+      "checks": [
+        {
+          "id": "severe-symptoms",
+          "stem": "An adult develops seizures attributable to hyponatraemia. Which initial route is appropriate under the European guideline?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for urine results before treating"
+            },
+            {
+              "key": "B",
+              "text": "Use the urgent monitored hypertonic saline pathway"
+            },
+            {
+              "key": "C",
+              "text": "Arrange routine outpatient follow-up"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Severe symptomatic hyponatraemia calls for prompt intravenous hypertonic saline and monitoring.",
+          "claim": "hypertonic"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "tonicity",
+      "title": "Confirm hypotonicity",
+      "body": [
+        "Check serum osmolality and glucose. Measured osmolality below 275 mOsm/kg confirms hypotonicity in a patient with low sodium. Hyperglycaemia changes how the measured sodium should be interpreted."
+      ],
+      "cite": [
+        "hypotonic",
+        "glucose"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "urine-osm",
+      "title": "Use urine osmolality to choose the next test",
+      "body": [
+        "Urine osmolality at or below 100 mOsm/kg supports relative water excess. Above 100 mOsm/kg, interpret spot urine sodium from a sample taken at the same time as blood."
+      ],
+      "cite": [
+        "water",
+        "paired"
+      ],
+      "checks": [
+        {
+          "id": "next-test",
+          "stem": "An adult with hypotonic hyponatraemia has urine osmolality of 350 mOsm/kg. What is the next branch in the European pathway?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Interpret spot urine sodium from a sample paired with blood"
+            },
+            {
+              "key": "B",
+              "text": "Conclude that excess water intake is the cause without further testing"
+            },
+            {
+              "key": "C",
+              "text": "Use serum sodium alone to identify the cause"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Above 100 mOsm/kg, the next branch uses spot urine sodium paired with blood.",
+          "claim": "paired"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "urine-na",
+      "title": "Interpret urine sodium in context",
+      "body": [
+        "Urine sodium at or below 30 mmol/L supports low effective arterial volume. Above 30 mmol/L, examine extracellular fluid status and diuretic use before assigning a cause."
+      ],
+      "cite": [
+        "low_un",
+        "high_un"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "adrenal",
+      "title": "Consider primary adrenal insufficiency",
+      "body": [
+        "Do not treat an isolated urine result as a diagnosis. Minzdrav specifically advises evaluation for primary adrenal insufficiency when unexplained hyponatraemia and features such as hypotension or hyperkalaemia raise suspicion."
+      ],
+      "cite": [
+        "high_un",
+        "adrenal"
+      ],
+      "checks": [
+        {
+          "id": "adrenal-cause",
+          "stem": "Unexplained hyponatraemia occurs with hypotension and hyperkalaemia. Which cause should be considered under the Minzdrav adrenal guideline?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Excess water intake is proven"
+            },
+            {
+              "key": "B",
+              "text": "Isolated pseudohyponatraemia is proven"
+            },
+            {
+              "key": "C",
+              "text": "Primary adrenal insufficiency"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The combination raises suspicion of primary adrenal insufficiency and warrants evaluation.",
+          "claim": "adrenal"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "correction",
+      "title": "Separate correction targets from safety limits",
+      "body": [
+        "The European severe pathway uses prompt intravenous 3% hypertonic saline with close clinical and biochemical monitoring. Use the local protocol for dosing and correction limits. An intended rise is not a safety ceiling; exceeding the ceiling calls for prompt action. Do not mix regimens or limits from different guidelines."
+      ],
+      "cite": [
+        "hypertonic",
+        "monitor",
+        "limit"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "nephrology",
+  "source": {
+    "title": "Минздрав России: Первичная надпочечниковая недостаточность",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_503998/0f39dc4f9729cb587e4c97ca85073d91738f8276/",
+    "language": "ru",
+    "section": "2.1. Жалобы и анамнез, показания к исключению первичной недостаточности"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
