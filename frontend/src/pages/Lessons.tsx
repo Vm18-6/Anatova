@@ -1,9 +1,9 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
 import { Alert, Badge, Bar, ContentNote, Icon, Loading, PageHeader, useAsync } from '../components/ui'
 import { safeHref } from '../lib/safeUrl'
-import { useAuth, useT, useTr } from '../state/app'
+import { useAuth, useT, useTr, useUi } from '../state/app'
 
 interface Claim { text: string; quote: string; source_id?: string; class?: string }
 interface Option { key: string; text: string }
@@ -103,9 +103,19 @@ function LessonView() {
   const t = useT()
   const nav = useNavigate()
   const { slug = '' } = useParams()
-  const { data, loading, error } = useAsync(() => api.get<Lesson>(`/lessons/${slug}`), [slug])
+  const { lang } = useUi()
+  const { data, loading, error } = useAsync(() => api.get<Lesson>(`/lessons/${slug}`), [slug, lang])
   const [i, setI] = useState(0)
   const [answers, setAnswers] = useState<Record<string, { choice: string; v: Verdict }>>({})
+  const stepHeading = useRef<HTMLHeadingElement>(null)
+  const moveFocus = useRef(false)
+  const go = (index: number) => { moveFocus.current = true; setI(index) }
+  useEffect(() => {
+    if (!moveFocus.current || !stepHeading.current) return
+    moveFocus.current = false
+    stepHeading.current.focus({ preventScroll: true })
+    stepHeading.current.scrollIntoView?.({ block: 'start' })
+  }, [i, data])
   if (loading) return <Loading />
   if (error || !data) return <Alert tone="error">{error ?? t('err.notFound')}</Alert>
   const lesson = data
@@ -124,25 +134,25 @@ function LessonView() {
       <Bar value={(done ? lesson.steps.length : i) / lesson.steps.length} />
       {!done && (
         <section className="col mt" key={step.id} aria-labelledby="step-h">
-          <h2 id="step-h">{step.title}</h2>
+          <h2 id="step-h" ref={stepHeading} tabIndex={-1} style={{ scrollMarginTop: 88 }}>{step.title}</h2>
           {step.body.map((p) => <p key={p} style={{ margin: 0 }}>{p}</p>)}
           {step.figure && <FigureView fig={step.figure} />}
           {step.kind === 'algorithm' && step.algorithm && <Algorithm alg={step.algorithm} claims={lesson.claims} source={lesson.source} sources={lesson.sources} />}
           <div className="col">{step.cite.map((c) => lesson.claims[c] && <ClaimCard key={c} claim={lesson.claims[c]} source={lesson.sources?.[lesson.claims[c].source_id ?? ""] ?? lesson.source} />)}</div>
           {step.checks.map((c) => <CheckBox key={c.id} slug={lesson.slug} check={c} claims={lesson.claims} source={lesson.source} sources={lesson.sources} verdict={answers[c.id]} onVerdict={record} />)}
           <div className="row between">
-            <button className="btn" disabled={i === 0} onClick={() => setI(i - 1)}>{t('common.back')}</button>
-            <button className="btn primary" onClick={() => setI(i + 1)}>{i === lesson.steps.length - 1 ? t('lesson.finish') : t('common.next')}</button>
+            <button className="btn" disabled={i === 0} onClick={() => go(i - 1)}>{t('common.back')}</button>
+            <button className="btn primary" onClick={() => go(i + 1)}>{i === lesson.steps.length - 1 ? t('lesson.finish') : t('common.next')}</button>
           </div>
         </section>
       )}
       {done && (
         <section className="card col mt">
-          <h2>{t('lesson.finish')}</h2>
+          <h2 ref={stepHeading} tabIndex={-1} style={{ scrollMarginTop: 88 }}>{t('lesson.finish')}</h2>
           <p style={{ margin: 0 }}>{t('lesson.score', { a: right, b: total })}</p>
           <Bar value={total ? right / total : 0} tone={total && right / total < 0.6 ? 'warn' : ''} />
           <p className="small muted" style={{ margin: 0 }}>{t('lesson.finishHint')}</p>
-          <div className="row"><button className="btn" onClick={() => { setAnswers({}); setI(0) }}>{t('lesson.restart')}</button><Link className="btn primary" to="/lessons">{t('lesson.all')}</Link></div>
+          <div className="row"><button className="btn" onClick={() => { setAnswers({}); go(0) }}>{t('lesson.restart')}</button><Link className="btn primary" to="/lessons">{t('lesson.all')}</Link></div>
         </section>
       )}
     </>
@@ -152,9 +162,10 @@ function LessonView() {
 function List() {
   const t = useT()
   const tr = useTr()
+  const { lang } = useUi()
   const { has } = useAuth()
   const canPractice = has('cases') || has('question_bank')
-  const { data, loading, error } = useAsync(() => api.get<{ items: Summary[] }>('/lessons'), [])
+  const { data, loading, error } = useAsync(() => api.get<{ items: Summary[] }>('/lessons'), [lang])
   if (loading) return <Loading />
   const comingSoon = data?.items.length === 0
   return (
@@ -191,5 +202,5 @@ function List() {
 
 export default function Lessons() {
   const { slug } = useParams()
-  return slug ? <LessonView /> : <List />
+  return slug ? <LessonView key={slug} /> : <List />
 }
