@@ -1,0 +1,287 @@
+{
+  "slug": "skin-cancer-and-suspicious-lesions",
+  "subject_slug": "dermatology",
+  "topic_slug": "skin-cancer-and-suspicious-lesions",
+  "title": "Suspected cutaneous melanoma in adults",
+  "summary": "Recognise an evolving or otherwise suspicious lesion, refer through the appropriate pathway, and distinguish dermoscopy from histological diagnosis.",
+  "minutes": 9,
+  "sources": {
+    "evolution": {
+      "title": "NICE NG12: Suspected cancer: recognition and referral",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.7.1, weighted 7-point checklist: major features"
+    },
+    "outlier": {
+      "title": "Минздрав России: Меланома кожи и слизистых оболочек, 921_1 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=921_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6 Клиническая картина, симптом «гадкого утенка»"
+    },
+    "weighted": {
+      "title": "NICE NG12: Suspected cancer: recognition and referral",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.7.1, referral threshold for suspicious pigmented lesions"
+    },
+    "derm-ref": {
+      "title": "NICE NG12: Suspected cancer: recognition and referral",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.7.2, referral when dermoscopy suggests melanoma"
+    },
+    "nodular": {
+      "title": "NICE NG12: Suspected cancer: recognition and referral",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.7.3, suspected nodular melanoma"
+    },
+    "dermoscopy": {
+      "title": "NICE NG14: Melanoma: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng14/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.1, dermoscopy in secondary or tertiary care"
+    },
+    "excision": {
+      "title": "Минздрав России: Меланома кожи и слизистых оболочек, 921_1 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=921_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "Термины и определения, эксцизионная биопсия"
+    },
+    "histology": {
+      "title": "Минздрав России: Меланома кожи и слизистых оболочек, КР 2025, текст МирВрача",
+      "url": "https://mirvracha.ru/clinicalrecommendations/full/melanoma_kozhi_i_slizistyh_obolochek_u_vzroslyh",
+      "language": "ru",
+      "section": "2. Диагностика, критерии установления диагноза"
+    },
+    "monitor": {
+      "title": "NICE NG14: Melanoma: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng14/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.3, selected atypical lesions that do not need initial excision"
+    },
+    "minor": {
+      "title": "NICE NG12: Suspected cancer: recognition and referral",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.7.1, weighted 7-point checklist: minor features"
+    }
+  },
+  "claims": {
+    "evolution": {
+      "text": "In the NICE checklist, change in size, irregular shape and irregular colour each score two points.",
+      "quote": "Major features of the lesions (scoring 2 points each): \n\n- change in size\n- irregular shape\n- irregular colour.",
+      "source_id": "evolution"
+    },
+    "outlier": {
+      "text": "A lesion unlike a patient’s other lesions, or a single lesion evolving over time in one area, warrants attention.",
+      "quote": "доброкачественных \nпигментных новообразований. Другим вариантом симптома «гадкого утенка» является \nобнаружение единственного изменяющегося с течением времени новообразования в \nопределенной топографической области",
+      "source_id": "outlier"
+    },
+    "weighted": {
+      "text": "NICE uses a weighted score of at least 3 in a suspicious pigmented lesion to trigger suspected-cancer referral, not to establish melanoma.",
+      "quote": "Refer people using a suspected cancer pathway referral for melanoma if they have a suspicious pigmented skin lesion with a weighted 7‑point checklist score of 3 or more.",
+      "source_id": "weighted"
+    },
+    "derm-ref": {
+      "text": "NICE recommends suspected-cancer referral when dermoscopy suggests melanoma.",
+      "quote": "Refer people using a suspected cancer pathway referral if dermoscopy suggests melanoma of the skin.",
+      "source_id": "derm-ref"
+    },
+    "nodular": {
+      "text": "NICE considers suspected-cancer referral for a lesion suggestive of nodular melanoma whether or not it is pigmented.",
+      "quote": "Consider a suspected cancer pathway referral for melanoma in people with a pigmented or non‑pigmented skin lesion that suggests nodular melanoma.",
+      "source_id": "nodular"
+    },
+    "dermoscopy": {
+      "text": "In NICE secondary or tertiary care, referred or follow-up pigmented lesions are assessed by trained dermoscopy practitioners.",
+      "quote": "Assess all pigmented skin lesions that are either referred for assessment or identified during follow-up in secondary or tertiary care, using dermoscopy carried out by healthcare professionals trained in this technique.",
+      "source_id": "dermoscopy"
+    },
+    "excision": {
+      "text": "The Russian guideline prefers complete diagnostic excision with a narrow rim of normal skin when feasible for suspected cutaneous melanoma.",
+      "quote": "новообразование удаляется тотально (целиком) с небольшим \n(1–3 мм) захватом прилежащих здоровых тканей. Такой способ получения \nморфологического материала является предпочтительным при подозрении на меланому \nкожи.",
+      "source_id": "excision"
+    },
+    "histology": {
+      "text": "Assessment integrates history and examination, with dermoscopy as applicable and histopathology of biopsy tissue to establish the diagnosis.",
+      "quote": "данные анамнеза;\n2. данные физикального обследования и, в ряде случаев, дерматоскопического исследования;\n3. данные прижизненного патолого-анатомического исследования биопсийного материала.",
+      "source_id": "histology"
+    },
+    "monitor": {
+      "text": "NICE permits photographic follow-up for selected clinically atypical melanocytic lesions that do not need excision at first specialist assessment.",
+      "quote": "For a clinically atypical melanocytic lesion that does not need excision at first presentation in secondary or tertiary care:\n\n- use baseline photography (preferably dermoscopic) and",
+      "source_id": "monitor"
+    },
+    "minor": {
+      "source_id": "minor",
+      "text": "The minor features score 1 point each: largest diameter at least 7 mm, inflammation, oozing, and change in sensation.",
+      "quote": "Minor features of the lesions (scoring 1 point each): \n\n- largest diameter 7 mm or more\n- inflammation\n- oozing\n- change in sensation."
+    }
+  },
+  "steps": [
+    {
+      "id": "evolution",
+      "title": "Ask what changed",
+      "body": [
+        "Ask about change in size and assess shape and colour. Compare with the person’s other lesions and pay attention to an isolated lesion that is evolving. These findings raise suspicion; they do not confirm melanoma."
+      ],
+      "cite": [
+        "evolution",
+        "outlier",
+        "histology"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "threshold",
+      "title": "Use the score for referral, not diagnosis",
+      "body": [
+        "For a suspicious pigmented lesion, NICE NG12 recommends urgent suspected-cancer referral at a weighted score of at least 3. Each of the three major features is worth 2 points. Do not treat a referral score as a diagnosis.",
+        "With a concerning pigmented lesion, add the points across major and minor features. The threshold is a NICE referral rule, not a histological threshold."
+      ],
+      "cite": [
+        "weighted",
+        "evolution",
+        "histology",
+        "minor"
+      ],
+      "checks": [
+        {
+          "id": "referral",
+          "stem": "An adult has a suspicious pigmented lesion that has grown and has an irregular shape. What does the NICE pathway recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Diagnose melanoma without a biopsy"
+            },
+            {
+              "key": "B",
+              "text": "Refer through the suspected-cancer pathway"
+            },
+            {
+              "key": "C",
+              "text": "Wait until the lesion meets all seven criteria"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Two major features give 4 points, enough for referral, not for diagnosis.",
+          "claim": "weighted"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "other-referral",
+      "title": "Recognise other reasons to refer",
+      "body": [
+        "NICE recommends suspected-cancer referral if dermoscopy suggests melanoma. Also consider this route for suspected nodular melanoma, including a non-pigmented lesion. A low pigmented-lesion score does not rule out these routes."
+      ],
+      "cite": [
+        "derm-ref",
+        "nodular",
+        "weighted"
+      ],
+      "checks": [
+        {
+          "id": "nodule",
+          "stem": "A raised non-pigmented lesion looks suspicious for nodular melanoma. Which action fits NICE NG12?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Exclude melanoma because the lesion is not pigmented"
+            },
+            {
+              "key": "B",
+              "text": "Wait for the lesion to become pigmented"
+            },
+            {
+              "key": "C",
+              "text": "Consider a suspected-cancer pathway referral"
+            }
+          ],
+          "correct": "C",
+          "explanation": "NICE includes both pigmented and non-pigmented lesions when nodular melanoma is suspected.",
+          "claim": "nodular"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "specialist",
+      "title": "Assess with trained dermoscopy",
+      "body": [
+        "Specialist dermoscopy helps assess the lesion, but does not replace histology when melanoma is suspected. NICE photographic monitoring is reserved for selected atypical lesions that do not need immediate excision at specialist assessment."
+      ],
+      "cite": [
+        "dermoscopy",
+        "histology",
+        "monitor"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "biopsy",
+      "title": "Obtain tissue for diagnosis",
+      "body": [
+        "In the Russian pathway, complete diagnostic excision with a narrow rim of adjacent normal tissue is preferred when feasible. Send the specimen for histopathology; diagnostic excision is distinct from later definitive treatment."
+      ],
+      "cite": [
+        "excision",
+        "histology"
+      ],
+      "checks": [
+        {
+          "id": "tissue",
+          "stem": "Which result establishes melanoma after a suspicious lesion is excised?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Histopathology of the excised lesion"
+            },
+            {
+              "key": "B",
+              "text": "The numerical referral score alone"
+            },
+            {
+              "key": "C",
+              "text": "The lesion’s colour alone"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Histopathology provides tissue diagnosis; history, examination and dermoscopy guide suspicion and referral.",
+          "claim": "histology"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "handover",
+      "title": "Keep referral and diagnosis separate",
+      "body": [
+        "Record what changed, relevant appearance and the reason for the referral. Use clinical or dermoscopic concern to route the patient; do not label a positive checklist as a confirmed cancer diagnosis."
+      ],
+      "cite": [
+        "evolution",
+        "weighted",
+        "derm-ref",
+        "histology"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "dermatology",
+  "source": {
+    "title": "Минздрав России: Меланома кожи и слизистых оболочек, 921_1 (2025)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=921_1&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "1.6 Клиническая картина, симптом «гадкого утенка»"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

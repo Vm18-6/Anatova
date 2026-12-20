@@ -1,0 +1,306 @@
+{
+  "slug": "kawasaki-disease",
+  "subject_slug": "pediatrics",
+  "topic_slug": "kawasaki-disease",
+  "title": "Suspected Kawasaki disease in children",
+  "summary": "Recognise classic and incomplete presentations, arrange urgent paediatric assessment, and distinguish the timing of initial and repeat echocardiography.",
+  "minutes": 9,
+  "sources": {
+    "fever": {
+      "title": "NICE NG143: Fever in under 5s",
+      "url": "https://www.nice.org.uk/guidance/ng143/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.25, five-day awareness threshold"
+    },
+    "features": {
+      "title": "NICE NG143: Fever in under 5s",
+      "url": "https://www.nice.org.uk/guidance/ng143/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.25, five feature groups"
+    },
+    "history": {
+      "title": "NICE NG143: Fever in under 5s",
+      "url": "https://www.nice.org.uk/guidance/ng143/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.26, ask about signs that resolved"
+    },
+    "classic": {
+      "title": "Союз педиатров России: болезнь Кавасаки у детей, историческое руководство 2016 года",
+      "url": "https://www.pediatr-russia.ru/information/klin-rek/deystvuyushchie-klinicheskie-rekomendatsii/%D0%A1%D0%9A%D0%9B%D0%9D%D0%A1%20(%D0%9A%D0%B0%D0%B2%D0%B0%D1%81%D0%B0%D0%BA%D0%B8)%20%D0%B4%D0%B5%D1%82%D0%B8%20%D0%A1%D0%9F%D0%A0.v2.pdf",
+      "language": "ru",
+      "section": "2, критерии постановки диагноза, классическая картина"
+    },
+    "infants": {
+      "title": "NICE NG143: Fever in under 5s",
+      "url": "https://www.nice.org.uk/guidance/ng143/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.27, infants with fewer features and coronary risk"
+    },
+    "incomplete": {
+      "title": "European SHARE consensus recommendations for Kawasaki disease",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10072207/1/SHARE%20KD%20Recommendations%20-%20Rheumatology%20Manuscript%20-%20270618%20-%20Final.pdf",
+      "language": "en",
+      "section": "Table 1, recommendation 7, incomplete disease and systemic inflammation"
+    },
+    "early": {
+      "title": "European SHARE consensus recommendations for Kawasaki disease",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10072207/1/SHARE%20KD%20Recommendations%20-%20Rheumatology%20Manuscript%20-%20270618%20-%20Final.pdf",
+      "language": "en",
+      "section": "Table 1, recommendation 3, do not wait for day 5 with five of six criteria"
+    },
+    "echo-ru": {
+      "title": "Болезнь Кавасаки у детей: исторический российский текст, без подтверждения актуальной редакции",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-slizisto-kozhnyi-limfonoduliarnyi-sindrom-kavasaki-u/klinicheskie-rekomendatsii/2/2.4/",
+      "language": "ru",
+      "section": "2.4, ЭхоКГ при неясной лихорадке от 5 дней"
+    },
+    "baseline": {
+      "title": "European SHARE consensus recommendations for Kawasaki disease",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10072207/1/SHARE%20KD%20Recommendations%20-%20Rheumatology%20Manuscript%20-%20270618%20-%20Final.pdf",
+      "language": "en",
+      "section": "Table 1, recommendation 12, baseline echocardiography and ECG on suspicion"
+    },
+    "normal": {
+      "title": "European SHARE consensus recommendations for Kawasaki disease",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10072207/1/SHARE%20KD%20Recommendations%20-%20Rheumatology%20Manuscript%20-%20270618%20-%20Final.pdf",
+      "language": "en",
+      "section": "Diagnosing incomplete Kawasaki disease, normal imaging is not exclusionary"
+    },
+    "follow": {
+      "title": "European SHARE consensus recommendations for Kawasaki disease",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10072207/1/SHARE%20KD%20Recommendations%20-%20Rheumatology%20Manuscript%20-%20270618%20-%20Final.pdf",
+      "language": "en",
+      "section": "Echocardiography and monitoring systemic inflammation, source timing anchors"
+    },
+    "no-delay": {
+      "title": "European SHARE consensus recommendations for Kawasaki disease",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10072207/1/SHARE%20KD%20Recommendations%20-%20Rheumatology%20Manuscript%20-%20270618%20-%20Final.pdf",
+      "language": "en",
+      "section": "Echocardiography and monitoring systemic inflammation, no treatment delay"
+    }
+  },
+  "claims": {
+    "fever": {
+      "text": "In NICE guidance for under-5s, consider Kawasaki disease when fever has lasted 5 days or longer.",
+      "quote": "Be aware of the possibility of Kawasaki disease in children with fever that has lasted 5 days or longer.",
+      "source_id": "fever"
+    },
+    "features": {
+      "text": "Look for bilateral non-exudative conjunctival injection, mouth changes, hand or foot redness and swelling, polymorphous rash, and cervical lymphadenopathy.",
+      "quote": "bilateral conjunctival injection without exudate\n- erythema and cracking of lips, strawberry tongue, or erythema of oral and pharyngeal mucosa\n- oedema and erythema in the hands and feet\n- polymorphous rash\n- cervical lymphadenopathy.",
+      "source_id": "features"
+    },
+    "history": {
+      "text": "Ask carers about features that were present earlier but may have resolved by the assessment.",
+      "quote": "Ask parents or carers about the presence of these features since the onset of fever, because they may have resolved by the time of assessment.",
+      "source_id": "history"
+    },
+    "classic": {
+      "text": "The historical Russian paediatric society guidance uses at least 5 days of fever and at least four of five principal features for the classic pattern.",
+      "quote": "Лихорадка, часто до 40 С˚ и выше, длительностью минимум 5 дней и наличие хотя бы четырех из приведенных ниже пяти признаков:",
+      "source_id": "classic"
+    },
+    "infants": {
+      "text": "Infants under one year may have fewer features yet greater risk of coronary abnormalities.",
+      "quote": "Be aware that children under 1 year may present with fewer clinical features of Kawasaki disease in addition to fever, but may be at higher risk of coronary artery abnormalities than older children.",
+      "source_id": "infants"
+    },
+    "incomplete": {
+      "text": "Fewer than 5 of 6 total criteria with unexplained systemic inflammation warrants considering echocardiography for incomplete disease.",
+      "quote": "In children presenting with less than 5 out of 6 criteria for KD ('incomplete KD'), with evidence of unexplained systemic inflammation (e.g. elevated CRP, ESR or WBC), an echocardiogram should be considered.",
+      "source_id": "incomplete"
+    },
+    "early": {
+      "text": "SHARE does not delay diagnosis and treatment when 5 of the 6 criteria are present before day 5 of fever.",
+      "quote": "KD diagnosis and treatment should not be delayed if: - - - | 5/6 diagnostic criteria of KD are present before day 5 of fever.",
+      "source_id": "early"
+    },
+    "echo-ru": {
+      "text": "An older Russian text recommends coronary echocardiography for unexplained febrile illness lasting at least 5 days.",
+      "quote": "Пациентам с неясной фебрильной лихорадкой >= 5 дней рекомендовано провести Эхо-КГ с оценкой состояния коронарных сосудов",
+      "source_id": "echo-ru"
+    },
+    "baseline": {
+      "text": "SHARE recommends baseline echocardiography and ECG as soon as Kawasaki disease is suspected.",
+      "quote": "All patients with suspected KD should undergo echocardiography and ECG at baseline, as soon as the diagnosis is suspected.",
+      "source_id": "baseline"
+    },
+    "normal": {
+      "text": "A negative early echocardiogram does not exclude Kawasaki disease.",
+      "quote": "a negative \nechocardiogram does not exclude the diagnosis of KD.",
+      "source_id": "normal"
+    },
+    "follow": {
+      "text": "SHARE repeats echocardiography about two weeks after the first IVIG, including patients with initial normal imaging whose disease activity has resolved, and at 6–8 weeks after illness onset.",
+      "quote": "should have an intermediate echocardiogram, two weeks after administration of the first IVIG, including those whose initial echo was normal and in whom disease activity has been arrested.[3, 5, 14, 22, 32 -35] All patients should undergo echocardiography at 6-8 weeks after disease onset.",
+      "source_id": "follow"
+    },
+    "no-delay": {
+      "text": "Specialist treatment should not be delayed while waiting for echocardiography.",
+      "quote": "Treatment should not be delayed whilst awaiting echocardiography.",
+      "source_id": "no-delay"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Look for the five feature groups",
+      "body": [
+        "NICE under-5 fever guidance asks clinicians to consider Kawasaki disease at 5 days of fever or longer. Look for bilateral non-exudative conjunctival injection, oral changes such as cracked lips or strawberry tongue, red or swollen hands and feet, polymorphous rash and cervical nodes. Ask about signs that have already resolved."
+      ],
+      "cite": [
+        "fever",
+        "features",
+        "history"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "classic",
+      "title": "Recognise the classic presentation without using day 5 as a gate",
+      "body": [
+        "The historical Russian paediatric society pattern is fever for at least 5 days plus at least 4 of the 5 principal features. SHARE explicitly advises against waiting for day 5 if 5 of 6 criteria are already present, counting fever among the six. Arrange urgent paediatric assessment when Kawasaki disease is suspected.",
+        "The older Russian material is included for comparison. It is not presented as the currently approved national edition."
+      ],
+      "cite": [
+        "classic",
+        "early",
+        "baseline"
+      ],
+      "checks": [
+        {
+          "id": "day-four",
+          "stem": "On day 4, a child with fever has four principal signs consistent with Kawasaki disease. Under SHARE, what is the next step?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for five completed days before starting assessment"
+            },
+            {
+              "key": "B",
+              "text": "Arrange urgent paediatric assessment now"
+            },
+            {
+              "key": "C",
+              "text": "Exclude Kawasaki disease because peeling is absent"
+            }
+          ],
+          "correct": "B",
+          "explanation": "SHARE advises against delaying if 5 of 6 criteria are already present before day 5.",
+          "claim": "early"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "incomplete",
+      "title": "Suspect incomplete disease, especially in infants",
+      "body": [
+        "Infants may have fewer features and still be at high coronary risk. Persistent unexplained fever with only some features and markers of systemic inflammation should prompt assessment for incomplete disease and consideration of echocardiography, rather than waiting for all features to emerge."
+      ],
+      "cite": [
+        "infants",
+        "incomplete",
+        "baseline"
+      ],
+      "checks": [
+        {
+          "id": "infant",
+          "stem": "A 7-month-old has persistent unexplained fever, a few compatible signs and elevated inflammatory markers. What is the best next step?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Arrange urgent paediatric assessment for incomplete Kawasaki disease and consider echocardiography"
+            },
+            {
+              "key": "B",
+              "text": "Exclude Kawasaki disease because there are too few signs"
+            },
+            {
+              "key": "C",
+              "text": "Wait for four signs before considering Kawasaki disease"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Incomplete disease remains possible, particularly in infants with unexplained inflammation.",
+          "claim": "incomplete"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "echo",
+      "title": "Arrange baseline cardiac assessment",
+      "body": [
+        "SHARE recommends echocardiography and ECG as soon as Kawasaki disease is suspected. An older Russian text also calls for assessment of the coronary arteries by echocardiography for unexplained fever of at least 5 days. Do not use its fever threshold to delay cardiac assessment when Kawasaki disease is already suspected."
+      ],
+      "cite": [
+        "baseline",
+        "echo-ru",
+        "early"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "limitations",
+      "title": "Do not exclude disease with one normal echocardiogram",
+      "body": [
+        "A normal early echocardiogram does not exclude Kawasaki disease. Continue paediatric assessment, and do not delay indicated specialist treatment while awaiting imaging."
+      ],
+      "cite": [
+        "normal",
+        "no-delay"
+      ],
+      "checks": [
+        {
+          "id": "normal-echo",
+          "stem": "Does one normal early echocardiogram exclude Kawasaki disease?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, if it was done before day 5"
+            },
+            {
+              "key": "B",
+              "text": "Yes, if the child has incomplete features"
+            },
+            {
+              "key": "C",
+              "text": "No, continue specialist assessment when suspicion remains"
+            }
+          ],
+          "correct": "C",
+          "explanation": "A negative early echocardiogram does not rule out Kawasaki disease.",
+          "claim": "normal"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "follow",
+      "title": "Distinguish the follow-up clocks",
+      "body": [
+        "In SHARE, the intermediate study is about 2 weeks after the first intravenous immunoglobulin, including children with a normal first study and resolved inflammation. The 6–8 week assessment is counted from disease onset, not from the first infusion. These are specialist follow-up intervals, not a reason to defer the first test."
+      ],
+      "cite": [
+        "follow",
+        "baseline"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "pediatrics",
+  "source": {
+    "title": "Союз педиатров России: болезнь Кавасаки у детей, историческое руководство 2016 года",
+    "url": "https://www.pediatr-russia.ru/information/klin-rek/deystvuyushchie-klinicheskie-rekomendatsii/%D0%A1%D0%9A%D0%9B%D0%9D%D0%A1%20(%D0%9A%D0%B0%D0%B2%D0%B0%D1%81%D0%B0%D0%BA%D0%B8)%20%D0%B4%D0%B5%D1%82%D0%B8%20%D0%A1%D0%9F%D0%A0.v2.pdf",
+    "language": "ru",
+    "section": "2, критерии постановки диагноза, классическая картина"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
