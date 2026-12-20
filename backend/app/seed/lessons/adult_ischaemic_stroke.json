@@ -1,0 +1,270 @@
+{
+  "slug": "adult-ischaemic-stroke",
+  "published": false,
+  "curated_languages": [
+    "ru"
+  ],
+  "specialty": "neurology",
+  "subject_slug": "neurology",
+  "topic_slug": "stroke",
+  "title": "Acute ischaemic stroke in adults: from recognition to recovery",
+  "summary": "Work through a stroke presentation: recognise the warning signs, organise assessment and reperfusion, prevent aspiration and plan rehabilitation.",
+  "minutes": 14,
+  "source": {
+    "title": "Минздрав России: Ишемический инсульт, нейровизуализация",
+    "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-ishemicheskii-insult-i-tranzitornaia-ishemicheskaia/klinicheskie-rekomendatsii/2/2.4-instrumentalnye-diagnosticheskie-issledovaniia/2.4.1-neirovizualizatsiia-golovnogo-mozga/",
+    "language": "ru"
+  },
+  "sources": {
+    "minzdrav-imaging": {
+      "title": "Минздрав России: Ишемический инсульт, нейровизуализация",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-ishemicheskii-insult-i-tranzitornaia-ishemicheskaia/klinicheskie-rekomendatsii/2/2.4-instrumentalnye-diagnosticheskie-issledovaniia/2.4.1-neirovizualizatsiia-golovnogo-mozga/",
+      "language": "ru"
+    },
+    "minzdrav-swallow": {
+      "title": "Минздрав России: Ишемический инсульт, базисная терапия",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-ishemicheskii-insult-i-tranzitornaia-ishemicheskaia/klinicheskie-rekomendatsii/3/3.1-konservativnaia-terapiia/3.1.1-bazisnaia-terapiia/",
+      "language": "ru"
+    },
+    "minzdrav-recanalisation": {
+      "title": "Минздрав России: Ишемический инсульт, механическая реканализация",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-ishemicheskii-insult-i-tranzitornaia-ishemicheskaia_1/klinicheskie-rekomendatsii/3/3.1/3.1.2/3.1.2.1/3.1.2.1.2/",
+      "language": "ru"
+    },
+    "minzdrav-rehab": {
+      "title": "Минздрав России: Медицинская реабилитация после инсульта",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-ishemicheskii-insult-i-tranzitornaia-ishemicheskaia/klinicheskie-rekomendatsii/4/4.1-meropriiatiia-rekomenduemye-na-vsekh/",
+      "language": "ru"
+    },
+    "nice-acute": {
+      "title": "NICE NG128: Stroke and transient ischaemic attack",
+      "url": "https://www.nice.org.uk/guidance/ng128/chapter/recommendations",
+      "language": "en"
+    },
+    "nice-rehab": {
+      "title": "NICE NG236: Stroke rehabilitation in adults",
+      "url": "https://www.nice.org.uk/guidance/ng236/chapter/recommendations",
+      "language": "en"
+    }
+  },
+  "claims": {
+    "fast": {
+      "text": "Outside hospital, use a validated tool such as FAST for sudden neurological symptoms.",
+      "quote": "Use a validated tool, such as FAST (Face Arm Speech Test), outside hospital to screen people with sudden onset of neurological symptoms",
+      "source_id": "nice-acute"
+    },
+    "glucose": {
+      "text": "Exclude hypoglycaemia as a cause of sudden neurological symptoms.",
+      "quote": "Exclude hypoglycaemia in people with sudden onset of neurological symptoms as the cause of these symptoms",
+      "source_id": "nice-acute"
+    },
+    "brain-imaging": {
+      "text": "In suspected acute stroke, get urgent non-contrast brain CT or brain MRI under the local stroke pathway.",
+      "quote": "пациентам с признаками ОНМК в экстренном порядке проведение бесконтрастной КТ головного мозга или МРТ головного мозга",
+      "source_id": "minzdrav-imaging"
+    },
+    "reperfusion-together": {
+      "text": "Give intravenous thrombolysis if indicated when planning thrombectomy.",
+      "quote": "проведение ТЛТ, в случае наличия показаний к таковой, при планировании ВСТЭ",
+      "source_id": "minzdrav-recanalisation"
+    },
+    "no-wait": {
+      "text": "Do not delay thrombectomy while waiting to see whether thrombolysis works.",
+      "quote": "не задерживать выполнение ВСТЭ (A16.23.034.013) в ожидании результатов ТЛТ",
+      "source_id": "minzdrav-recanalisation"
+    },
+    "swallow-ru": {
+      "text": "The Russian guideline calls for dysphagia screening before feeding after ischaemic stroke.",
+      "quote": "проведение скрининга дисфагии перед кормлением у пациентов с ишемическим инсультом",
+      "source_id": "minzdrav-swallow"
+    },
+    "swallow-uk": {
+      "text": "NICE calls for a trained professional to screen swallowing before giving oral food, fluids or medication in acute stroke.",
+      "quote": "have their swallowing screened by an appropriately trained healthcare professional before being given any oral food, fluid or medication",
+      "source_id": "nice-acute"
+    },
+    "rehab-team": {
+      "text": "After ischaemic stroke, rehabilitation should involve a multidisciplinary team.",
+      "quote": "проводить мероприятия по медицинской реабилитации пациентов специалистам мультидисциплинарной реабилитационной команды специалистов",
+      "source_id": "minzdrav-rehab"
+    },
+    "rehab-review": {
+      "text": "Review rehabilitation plans regularly with the multidisciplinary team, taking account of recovery stage and patient needs.",
+      "quote": "Review stroke rehabilitation plans regularly in multidisciplinary team meetings. Time these reviews according to the stage of rehabilitation and the person's needs",
+      "source_id": "nice-rehab"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise the sudden change",
+      "kind": "text",
+      "body": [
+        "Case: An adult suddenly develops a drooping face, right arm weakness and slurred speech while eating breakfast. A family member saw the change and can tell the stroke team when the patient was last known to be well.",
+        "Think of FAST as a prompt to recognise an emergency, not as a substitute for the full assessment. Check glucose promptly while the stroke pathway proceeds."
+      ],
+      "cite": [
+        "fast",
+        "glucose"
+      ],
+      "checks": [
+        {
+          "id": "screen",
+          "stem": "Which alternative cause of the sudden neurological symptoms should be checked promptly?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Low blood glucose"
+            },
+            {
+              "key": "B",
+              "text": "Chronic hearing loss"
+            },
+            {
+              "key": "C",
+              "text": "An old healed ankle sprain"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Hypoglycaemia can account for neurological symptoms and needs to be excluded without holding up the stroke pathway.",
+          "claim": "glucose"
+        }
+      ]
+    },
+    {
+      "id": "imaging",
+      "title": "Organise urgent brain imaging",
+      "kind": "text",
+      "body": [
+        "The patient is assessed by the acute stroke team. At this point, sudden focal deficits are not enough to choose a reperfusion treatment. Urgent brain imaging helps distinguish haemorrhage and guides the next step.",
+        "Capture the time information and report changes in symptoms to the team promptly. Do not present this exercise as a dosing or eligibility protocol."
+      ],
+      "cite": [
+        "brain-imaging"
+      ],
+      "checks": []
+    },
+    {
+      "id": "reperfusion",
+      "title": "Coordinate reperfusion decisions",
+      "kind": "text",
+      "body": [
+        "In the case, imaging rules out bleeding and vascular imaging shows a proximal arterial occlusion. The stroke team has confirmed that the patient is eligible for both intravenous thrombolysis and thrombectomy.",
+        "These treatments are not mutually exclusive when both are indicated. Organise the endovascular pathway without waiting to see if the first treatment succeeds."
+      ],
+      "cite": [
+        "reperfusion-together",
+        "no-wait"
+      ],
+      "checks": [
+        {
+          "id": "parallel",
+          "stem": "Thrombolysis has started. What happens next in this eligible patient?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for routine imaging tomorrow"
+            },
+            {
+              "key": "B",
+              "text": "Proceed with organising thrombectomy now"
+            },
+            {
+              "key": "C",
+              "text": "Cancel thrombectomy because thrombolysis was given"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Do not wait for the response to thrombolysis before proceeding with an indicated thrombectomy.",
+          "claim": "no-wait"
+        }
+      ]
+    },
+    {
+      "id": "swallow",
+      "title": "Prevent aspiration during acute care",
+      "kind": "text",
+      "body": [
+        "After transfer to the stroke unit, the patient is alert and asks for a drink. Alertness on its own does not tell you whether swallowing is safe. Use the formal screening pathway before oral intake."
+      ],
+      "cite": [
+        "swallow-ru",
+        "swallow-uk"
+      ],
+      "checks": [
+        {
+          "id": "swallow-safety",
+          "stem": "What needs to happen before an oral drink or medicine is given?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Check that the person can sit upright, then give a drink"
+            },
+            {
+              "key": "B",
+              "text": "Give oral medication before screening if the person can talk"
+            },
+            {
+              "key": "C",
+              "text": "Arrange a swallowing screen by a trained professional"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Swallowing must be screened before oral intake, even if the patient is alert.",
+          "claim": "swallow-uk"
+        }
+      ]
+    },
+    {
+      "id": "recovery",
+      "title": "Make a rehabilitation plan",
+      "kind": "text",
+      "body": [
+        "Once the patient is ready for rehabilitation, consider the practical effect of weakness and speech problems on daily life. Ask the patient what they want to regain and make the team plan reviewable: who will follow up, and how will progress be checked?"
+      ],
+      "cite": [
+        "rehab-team",
+        "rehab-review"
+      ],
+      "checks": [
+        {
+          "id": "review-plan",
+          "stem": "Which rehabilitation plan best follows the guidance?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A multidisciplinary plan reviewed as recovery progresses"
+            },
+            {
+              "key": "B",
+              "text": "One permanent plan without scheduled review"
+            },
+            {
+              "key": "C",
+              "text": "Wait until all movement returns before discussing recovery"
+            }
+          ],
+          "correct": "A",
+          "explanation": "A multidisciplinary team regularly reviews the plan in light of the patient’s stage of recovery and needs.",
+          "claim": "rehab-review"
+        }
+      ]
+    },
+    {
+      "id": "recap",
+      "title": "Connect the decisions",
+      "kind": "text",
+      "body": [
+        "Retell the case in order: recognise the sudden deficit, check for a mimic, organise urgent imaging, coordinate eligible reperfusion, check swallowing and plan rehabilitation. This lesson is for study; actual decisions follow the local stroke pathway."
+      ],
+      "cite": [
+        "fast",
+        "brain-imaging",
+        "no-wait",
+        "swallow-uk",
+        "rehab-review"
+      ],
+      "checks": []
+    }
+  ]
+}

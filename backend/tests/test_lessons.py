@@ -260,3 +260,13 @@ def test_multi_source_quotes_cannot_be_verified_against_the_wrong_source():
     assert len(lessons.check_against_source(l, ru, source_id='nice')) == 2
     l['claims']['refer']['source_id'] = 'missing'
     assert any('unknown source missing' in e for e in lessons.check_offline(l))
+
+
+def test_stroke_lesson_has_complete_curated_steps_and_acute_to_rehabilitation_scope():
+    l = lessons.load_all()['adult-ischaemic-stroke']
+    assert (l['subject_slug'], l['topic_slug'], l['published']) == ('neurology', 'stroke', False)
+    assert [s['id'] for s in l['steps']] == ['recognise', 'imaging', 'reperfusion', 'swallow', 'recovery', 'recap']
+    assert {s['language'] for s in l['sources'].values()} == {'en', 'ru'}
+    assert len(l['claims']) == 9
+    assert sum(len(s['checks']) for s in l['steps']) == 4
+    assert lessons.validate(l['slug'], l, publish=True) == []
