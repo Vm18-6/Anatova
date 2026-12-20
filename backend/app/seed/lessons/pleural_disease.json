@@ -1,0 +1,314 @@
+{
+  "slug": "pleural-disease",
+  "subject_slug": "respiratory-medicine",
+  "topic_slug": "pleural-disease",
+  "title": "Unilateral pleural effusion in adults",
+  "summary": "Use ultrasound to guide safe sampling, interpret pleural fluid, and recognise when suspected infection requires drainage.",
+  "minutes": 11,
+  "sources": {
+    "initial": {
+      "title": "British Thoracic Society 2023: Pleural Disease Guideline, Appendix 1",
+      "url": "https://www.brit-thoracic.org.uk/document-library/guidelines/pleural-disease/bts-guideline-for-pleural-disease-appendix-1-clinical-pathwaysdecision-trees/",
+      "language": "en",
+      "section": "Unilateral pleural effusion diagnostic pathway"
+    },
+    "us-tap": {
+      "title": "British Thoracic Society 2023: Clinical Statement on pleural procedures",
+      "url": "https://thorax.bmj.com/content/78/Suppl_3/s43",
+      "language": "en",
+      "section": "Pleural aspiration, clinical practice points"
+    },
+    "ru-ppe": {
+      "title": "Минздрав России: Внебольничная пневмония у взрослых",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_494526/0a25843893dd966befef3247b81e4e23a74873cf/",
+      "language": "ru",
+      "section": "2.4. Инструментальные диагностические исследования, подозрение на парапневмонический плеврит"
+    },
+    "light": {
+      "title": "British Thoracic Society 2023: Pleural Disease Guideline, Appendix 1",
+      "url": "https://www.brit-thoracic.org.uk/document-library/guidelines/pleural-disease/bts-guideline-for-pleural-disease-appendix-1-clinical-pathwaysdecision-trees/",
+      "language": "en",
+      "section": "Table 1, Light’s criteria, pleural fluid and serum"
+    },
+    "cytology": {
+      "title": "British Thoracic Society 2023: Guideline for pleural disease",
+      "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+      "language": "en",
+      "section": "Pleural fluid biomarkers, suspected secondary pleural malignancy"
+    },
+    "culture": {
+      "title": "British Thoracic Society 2023: Guideline for pleural disease",
+      "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+      "language": "en",
+      "section": "Undiagnosed effusion, sample containers for possible infection"
+    },
+    "ph": {
+      "title": "British Thoracic Society 2023: Guideline for pleural disease",
+      "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+      "language": "en",
+      "section": "Suspected infection, immediate pH if no frank pus"
+    },
+    "high": {
+      "title": "British Thoracic Society 2023: Guideline for pleural disease",
+      "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+      "language": "en",
+      "section": "Pleural infection drainage decision, pH 7.2 or below"
+    },
+    "intermediate": {
+      "title": "British Thoracic Society 2023: Guideline for pleural disease",
+      "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+      "language": "en",
+      "section": "Pleural infection drainage decision, pH above 7.2 and below 7.4"
+    },
+    "low": {
+      "title": "British Thoracic Society 2023: Guideline for pleural disease",
+      "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+      "language": "en",
+      "section": "Pleural infection drainage decision, pH at least 7.4"
+    },
+    "review": {
+      "title": "British Thoracic Society 2023: Guideline for pleural disease",
+      "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+      "language": "en",
+      "section": "Pleural infection: review if a drain is not inserted initially"
+    },
+    "bore": {
+      "title": "British Thoracic Society 2023: Guideline for pleural disease",
+      "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+      "language": "en",
+      "section": "Optimal initial drainage strategy for established pleural infection"
+    },
+    "ldh-table": {
+      "title": "British Thoracic Society 2023: Pleural Disease Guideline, Appendix 1",
+      "url": "https://www.brit-thoracic.org.uk/document-library/guidelines/pleural-disease/bts-guideline-for-pleural-disease-appendix-1-clinical-pathwaysdecision-trees/",
+      "language": "en",
+      "section": "Appendix 1, Table 1: intermediate risk"
+    }
+  },
+  "claims": {
+    "initial": {
+      "text": "The BTS pathway starts with history, physical examination, chest radiography and thoracic ultrasound.",
+      "quote": "starting with history, clinical examination, CXR and thoracic ultrasound assessment.",
+      "source_id": "initial"
+    },
+    "us_tap": {
+      "text": "BTS requires thoracic ultrasound for pleural effusion aspiration.",
+      "quote": "- Thoracic ultrasound (TUS) must be used for aspiration of pleural effusion.",
+      "source_id": "us-tap"
+    },
+    "ru_ppe": {
+      "text": "Russian adult community-acquired pneumonia guidance recommends pleural ultrasound when parapneumonic exudative pleuritis is suspected, to verify it and assess the need for thoracentesis.",
+      "quote": "- Всем пациентам с ВП и подозрением на наличие парапневмонического экссудативного плеврита рекомендуется ультразвуковое исследование плевральной полости для верификации данного осложнения и определения показаний к торакоцентезу [1, 82].",
+      "source_id": "ru-ppe"
+    },
+    "light": {
+      "text": "An exudate meets at least one Light criterion: pleural-to-serum protein ratio >0.5, pleural-to-serum LDH ratio >0.6, or pleural LDH >2/3 of the serum LDH upper limit of normal.",
+      "quote": "Pleural fluid is an exudate if one or more of the following criteria are met: • Pleural fluid protein divided by serum protein is >0.5 • Pleural fluid lactate dehydrogenase (LDH) divided by serum LDH is >0.6 • Pleural fluid LDH >2/3 the upper limits of laboratory normal value for serum LDH",
+      "source_id": "light"
+    },
+    "cytology": {
+      "text": "BTS uses cytology initially for suspected secondary pleural malignancy; a negative result should prompt consideration of further investigations.",
+      "quote": "Pleural fluid cytology should be used as an initial diagnostic test in patients with suspected secondary pleural malignancy, accepting that a negative cytology should lead to consideration of further investigation.",
+      "source_id": "cytology"
+    },
+    "culture": {
+      "text": "If pleural infection is possible and there is enough fluid, send microbiology in a sample container and in aerobic and anaerobic blood culture bottles.",
+      "quote": "In patients with an undiagnosed pleural effusion where pleural infection is possible and volume of fluid sample available allows, microbiological samples should be sent in both white top containers and volumes of 5–10 mL inoculated into (aerobic and anaerobic) blood culture bottles.",
+      "source_id": "culture"
+    },
+    "ph": {
+      "text": "In suspected pleural infection or parapneumonic effusion, BTS advises immediate pH analysis if the aspirate is not frankly purulent.",
+      "quote": "For patients with parapneumonic effusion (PPE) or suspected pleural infection, where diagnostic aspiration does not yield frank pus, immediate pH analysis should be performed.",
+      "source_id": "ph"
+    },
+    "high": {
+      "text": "In suspected complex parapneumonic effusion, pH ≤7.2 suggests high risk; insert a drain if ultrasound shows enough safely accessible fluid.",
+      "quote": "If pleural fluid pH is ≤7.2, this implies a high risk of CPPE or pleural infection and an intercostal drain (ICD) should be inserted if the volume of accessible pleural fluid on ultrasound makes it safe to do so.",
+      "source_id": "high"
+    },
+    "intermediate": {
+      "text": "In the intermediate pH band, check pleural LDH and consider drainage if it is >900 IU/L, especially when other findings support complicated effusion.",
+      "quote": "If pleural fluid pH is >7.2 and <7.4, this implies an intermediate risk of CPPE or pleural infection. Pleural fluid lactate dehydrogenase should be measured and if >900 IU/L ICD should be considered, especially if other clinical parameters support CPPE",
+      "source_id": "intermediate"
+    },
+    "low": {
+      "text": "In the BTS pH algorithm a pH ≥7.4 points to lower risk without an indication for immediate drainage on that basis.",
+      "quote": "If pleural fluid pH is ≥7.4, this implies a low risk of CPPE or pleural infection and there is no indication for immediate drainage.",
+      "source_id": "low"
+    },
+    "review": {
+      "text": "If not inserting a drain at initial aspiration, follow clinically and consider repeat sampling so a complicated effusion is not missed.",
+      "quote": "- In patients where a clinical decision is made not to insert an ICD at initial diagnostic aspiration, regular clinical reviews should be performed and repeat thoracocentesis considered to ensure that CPPE is not missed.",
+      "source_id": "review"
+    },
+    "bore": {
+      "text": "For initial drainage of established pleural infection, BTS suggests a small-bore chest tube, 14 F or smaller.",
+      "quote": "Initial drainage of pleural infection should be undertaken using a small bore chest tube (14 F or smaller).",
+      "source_id": "bore"
+    },
+    "ldh_table": {
+      "source_id": "ldh-table",
+      "text": "The BTS appendix table also advises considering drainage for LDH above 900 in the intermediate band, particularly when additional findings support pleural infection.",
+      "quote": "| > 7.2 to < 7.4 | Intermediate risk | Check LDH and review other parameters which may support CPPE / pleural infection. Consider ICD insertion if LDH > 900, especially if any of the following:"
+    }
+  },
+  "steps": [
+    {
+      "id": "initial",
+      "title": "Characterise the unilateral effusion",
+      "body": [
+        "Start with history, examination, chest radiography and thoracic ultrasound. In adults with community-acquired pneumonia and suspected parapneumonic pleuritis, the Russian guideline also uses ultrasound to confirm the problem and assess the indication for thoracentesis."
+      ],
+      "cite": [
+        "initial",
+        "ru_ppe"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "safe-sample",
+      "title": "Use ultrasound to guide aspiration",
+      "body": [
+        "If diagnostic pleural aspiration is indicated, use thoracic ultrasound. For suspected secondary pleural malignancy, BTS uses cytology initially and considers further investigation if cytology is negative."
+      ],
+      "cite": [
+        "us_tap",
+        "cytology"
+      ],
+      "checks": [
+        {
+          "id": "ultrasound",
+          "stem": "Diagnostic aspiration of a unilateral pleural effusion is planned. What does BTS require to guide it?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thoracic ultrasound"
+            },
+            {
+              "key": "B",
+              "text": "A landmark alone without imaging"
+            },
+            {
+              "key": "C",
+              "text": "A blood test instead of localisation"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Thoracic ultrasound is used for aspirating a pleural effusion.",
+          "claim": "us_tap"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "light",
+      "title": "Interpret protein and LDH with serum results",
+      "body": [
+        "With Light’s criteria, one positive criterion is enough to classify an exudate. The thresholds are pleural-to-serum protein >0.5, pleural-to-serum LDH >0.6, or pleural LDH >two-thirds of the laboratory upper limit of normal for serum LDH. This classification does not by itself determine whether drainage is required."
+      ],
+      "cite": [
+        "light",
+        "high"
+      ],
+      "checks": [
+        {
+          "id": "light-one",
+          "stem": "The pleural-to-serum protein ratio is 0.56 and the two LDH criteria are not met. How do Light’s criteria classify this fluid?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Transudate because all three criteria are needed"
+            },
+            {
+              "key": "B",
+              "text": "Exudate because one criterion is sufficient"
+            },
+            {
+              "key": "C",
+              "text": "Empyema on the protein result alone"
+            }
+          ],
+          "correct": "B",
+          "explanation": "A pleural-to-serum protein ratio above 0.5 is sufficient for the exudate classification.",
+          "claim": "light"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "suspect-infection",
+      "title": "Use a separate pathway when infection is possible",
+      "body": [
+        "If the aspirate is not frankly purulent and pleural infection is suspected, check pH immediately. If enough fluid is available, send microbiology in a specimen container and inoculate aerobic and anaerobic blood culture bottles."
+      ],
+      "cite": [
+        "ph",
+        "culture"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "drainage",
+      "title": "Link drainage decisions to the BTS infection criteria",
+      "body": [
+        "In suspected complicated parapneumonic effusion, pH ≤7.2 supports drainage if ultrasound shows enough safely accessible fluid. At pH above 7.2 but below 7.4, check LDH: above 900 IU/L supports considering drainage, particularly with other concerning findings. A pH at least 7.4 does not indicate immediate drainage on its own."
+      ],
+      "cite": [
+        "high",
+        "intermediate",
+        "low",
+        "ldh_table"
+      ],
+      "checks": [
+        {
+          "id": "low-ph",
+          "stem": "Suspected complicated parapneumonic effusion has pH 7.18 and ultrasound demonstrates a safe, accessible volume. What does BTS advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for cytology before assessing drainage"
+            },
+            {
+              "key": "B",
+              "text": "Routine observation only because pH is above 7.0"
+            },
+            {
+              "key": "C",
+              "text": "Insert a pleural drain"
+            }
+          ],
+          "correct": "C",
+          "explanation": "This pH is within the high-risk band and fluid is safely accessible.",
+          "claim": "high"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "reassess",
+      "title": "Choose initial drainage or review the patient closely",
+      "body": [
+        "BTS suggests a small-bore chest tube of 14 F or smaller for initial drainage of established pleural infection. If a drain is not inserted initially, review regularly and consider repeat aspiration if there is concern for a complicated effusion."
+      ],
+      "cite": [
+        "bore",
+        "review"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "respiratory medicine",
+  "source": {
+    "title": "Минздрав России: Внебольничная пневмония у взрослых",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_494526/0a25843893dd966befef3247b81e4e23a74873cf/",
+    "language": "ru",
+    "section": "2.4. Инструментальные диагностические исследования, подозрение на парапневмонический плеврит"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
