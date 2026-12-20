@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "psychiatry-suspected-mania-urgent-specialist-assessment",
+    "subject": "psychiatry",
+    "topic": "bipolar-disorder",
+    "skill": "Recognise a possible manic episode and arrange urgent mental health assessment",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Биполярное аффективное расстройство",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=675_2&op=GetClinrecPdf",
+        "section": "1.6 Клиническая картина и диагностические признаки маниакального эпизода",
+        "version": "675_2",
+        "region": "RU",
+        "evidence": "Reduced need for sleep, increased activity or speech, grandiosity and reckless behaviour form part of the manic symptom pattern."
+      },
+      {
+        "title": "NICE CG185: Bipolar disorder",
+        "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
+        "section": "1.2.2, Recognising bipolar disorder in primary care",
+        "version": "CG185",
+        "region": "UK",
+        "evidence": "Refer urgently for specialist mental health assessment if mania is suspected."
+      }
+    ],
+    "en": {
+      "stem": "An adult has a week of markedly reduced need for sleep, pressured speech, grandiose plans and uncharacteristic reckless spending. Their function has deteriorated substantially. What is the most appropriate next step?",
+      "options": [
+        "Start treatment for isolated insomnia and review in a month",
+        "Start an antidepressant for mood symptoms without further assessment",
+        "Arrange urgent specialist mental health assessment for suspected mania",
+        "Reassure because feeling energetic rules out a mental health condition"
+      ],
+      "explanation": "Marked changes in activity, mood, sleep need and judgement with severe functional impairment raise concern for mania. Arrange urgent specialist assessment, including safety, substance use and possible medical causes. If there is immediate danger, use the local emergency pathway."
+    },
+    "ru": {
+      "stem": "В течение недели у взрослого резко снизилась потребность во сне, речь стала ускоренной, появились идеи величия и нехарактерные необдуманные траты. Повседневное функционирование значительно нарушено. Какой следующий шаг наиболее уместен?",
+      "options": [
+        "Лечить только бессонницу и назначить осмотр через месяц",
+        "Начать антидепрессант без дальнейшей оценки психического состояния",
+        "Срочно организовать осмотр специалистом по психическому здоровью при подозрении на манию",
+        "Успокоить пациента, поскольку избыток энергии исключает психическое расстройство"
+      ],
+      "explanation": "Выраженные изменения активности, настроения, потребности во сне и критичности с нарушением повседневной жизни позволяют заподозрить манию. Нужен срочный осмотр специалиста с оценкой безопасности, употребления веществ и возможных медицинских причин. При непосредственной опасности действуют по местному экстренному порядку."
+    }
+  },
+  {
+    "concept": "ethics-capable-adult-refuses-sharing-results-with-relative",
+    "subject": "ethics-patient-safety",
+    "topic": "confidentiality-and-health-records",
+    "skill": "Respect a capable patient’s explicit confidentiality wishes when relatives request information",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Российская Федерация: Федеральный закон № 323-ФЗ",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/",
+        "section": "Статья 13, части 1–4, соблюдение врачебной тайны",
+        "version": "Действующая редакция проверена в декабре 2026",
+        "region": "RU",
+        "evidence": "Diagnosis and test results are confidential; disclosure generally requires patient consent unless a statutory exception applies."
+      },
+      {
+        "title": "General Medical Council: Confidentiality, using and disclosing information for direct care",
+        "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality/using-and-disclosing-patient-information-for-direct-care",
+        "section": "Paragraphs 35–37, Sharing information with those close to the patient",
+        "version": "Current GMC guidance, reviewed December 2026",
+        "region": "UK",
+        "evidence": "Establish and document the patient’s wishes. Respect an adult patient’s refusal unless an exception, such as a justified disclosure in the public interest, applies."
+      }
+    ],
+    "en": {
+      "stem": "A living adult with capacity explicitly asks the clinician not to share their routine test results with their adult brother. The brother asks for the results. There is no legal requirement or serious safety reason to disclose. What should the clinician do?",
+      "options": [
+        "Respect the refusal, avoid disclosing the results and document the patient’s wishes",
+        "Disclose the results because a close relative has an automatic right to see them",
+        "Confirm the abnormal results without sharing the actual numbers",
+        "Give the brother a copy of the record because he asked in person"
+      ],
+      "explanation": "A capable patient’s explicit confidentiality wishes should be respected when no exception applies. Do not confirm or disclose the results. Document what the patient asked for, and respond to the relative without revealing protected details."
+    },
+    "ru": {
+      "stem": "Совершеннолетний пациент, способный принимать решения, прямо просит врача не сообщать своему взрослому брату результаты плановых анализов. Брат обращается за результатами. Законной обязанности раскрывать сведения и серьёзной угрозы безопасности нет. Как должен поступить врач?",
+      "options": [
+        "Уважить просьбу, не сообщать результаты и зафиксировать пожелания пациента",
+        "Сообщить результаты, поскольку близкий родственник автоматически имеет право их знать",
+        "Подтвердить отклонения, не называя конкретных чисел",
+        "Выдать брату копию медицинской документации, так как он обратился лично"
+      ],
+      "explanation": "Если исключений нет, выраженный отказ взрослого пациента, способного принимать решения, необходимо уважать. Нельзя подтверждать или раскрывать результаты. Пожелания пациента фиксируют, а родственнику отвечают без раскрытия защищённых сведений."
+    }
+  },
+  {
+    "concept": "pharmacology-ace-inhibitor-ckd-potassium-renal-function-monitoring",
+    "subject": "pharmacology",
+    "topic": "dose-adjustment-and-monitoring",
+    "skill": "Monitor potassium and kidney function after starting an ACE inhibitor in CKD",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Российский экспертный консенсус: Артериальная гипертензия и хроническая болезнь почек",
+        "url": "https://www.syst-hypertension.ru/jour/article/view/774",
+        "section": "Лечение при поражении почечной паренхимы",
+        "version": "Russian clinical consensus",
+        "region": "RU",
+        "evidence": "Monitor serum creatinine and potassium after starting an ACE inhibitor or angiotensin receptor blocker."
+      },
+      {
+        "title": "NICE NG203: Chronic kidney disease",
+        "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+        "section": "1.6.14, Renin–angiotensin system antagonists",
+        "version": "NG203",
+        "region": "UK",
+        "evidence": "Check serum potassium and eGFR before starting and repeat after starting or increasing a dose."
+      }
+    ],
+    "en": {
+      "stem": "An adult with albuminuric chronic kidney disease starts an ACE inhibitor after baseline blood tests. Which blood tests should be scheduled soon after starting to check for important adverse effects?",
+      "options": [
+        "Haemoglobin and platelet count only",
+        "Serum calcium and phosphate only",
+        "Alanine aminotransferase and bilirubin only",
+        "Serum potassium and creatinine with estimated glomerular filtration rate"
+      ],
+      "explanation": "ACE inhibitors can raise serum potassium and change kidney function. Check potassium and creatinine-derived eGFR before treatment and repeat soon after starting or increasing the dose. Use the local monitoring schedule and assess abnormal results in context."
+    },
+    "ru": {
+      "stem": "Взрослому с хронической болезнью почек и альбуминурией после исходных анализов назначен ингибитор АПФ. Какие показатели крови нужно проверить вскоре после начала лечения для выявления важных нежелательных эффектов?",
+      "options": [
+        "Только гемоглобин и число тромбоцитов",
+        "Только кальций и фосфат",
+        "Только аланинаминотрансферазу и билирубин",
+        "Калий и креатинин с расчётом скорости клубочковой фильтрации"
+      ],
+      "explanation": "Ингибиторы АПФ могут повышать калий и изменять функцию почек. До лечения и вскоре после его начала или повышения дозы проверяют калий и расчётную СКФ по креатинину. Сроки контроля определяют по местным рекомендациям, а отклонения оценивают с учётом клинической ситуации."
+    }
+  }
+]
