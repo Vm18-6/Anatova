@@ -1,0 +1,148 @@
+[
+  {
+    "concept": "adult-first-presentation-adrenal-crisis-do-not-wait-for-cortisol",
+    "subject": "endocrinology",
+    "topic": "adrenal-disease",
+    "skill": "Act on suspected adult adrenal crisis without waiting for cortisol confirmation",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "NICE NG243: Adrenal insufficiency: identification and management",
+        "url": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+        "region": "UK",
+        "version": "NG243",
+        "section": "1.7.1, age 16 and over",
+        "evidence": "Give intravenous or intramuscular hydrocortisone for suspected adrenal crisis immediately"
+      },
+      {
+        "title": "Минздрав России: Первичная надпочечниковая недостаточность",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_503998/7cfe7d51adc01de20ddc1765fc119c8b919adfe3/",
+        "region": "RU",
+        "version": "Minzdrav primary adrenal insufficiency",
+        "section": "1.4. Лечение аддисонического криза, комментарий о диагностике",
+        "evidence": "Несвоевременное лечение значительно увеличивает летальность, поэтому не должно быть отсрочено до получения результатов анализов. У тяжелых пациентов с клиническими признаками НН предварительно необходимо провести забор крови в диагностических целях и, не дожидаясь результатов, начинать лечение ГК. Перед назначением ГК в первую очередь исследуют уровень АКТГ и кортизола. Подтверждающее тестирование может быть выполнено после лечения, на фоне временной отмены терапии, когда состояние пациента стабилизировано"
+      }
+    ],
+    "en": {
+      "stem": "An adult with no prior endocrine diagnosis is critically unwell with persistent hypotension, abdominal symptoms and hyponatraemia. The team suspects adrenal crisis. Which approach is appropriate while arranging emergency care?",
+      "options": [
+        "Wait for the next morning cortisol before initiating specific treatment",
+        "Give parenteral hydrocortisone immediately; collect diagnostic blood first only if it does not delay treatment",
+        "Wait for endocrine confirmation before giving hydrocortisone",
+        "Begin only routine oral replacement and review as an outpatient"
+      ],
+      "explanation": "NICE recommends immediate intravenous or intramuscular hydrocortisone when adrenal crisis is suspected. The Russian guideline describes drawing diagnostic blood before glucocorticoids and treating without waiting for the results, with confirmation deferred until stable if required."
+    },
+    "ru": {
+      "stem": "Взрослый без установленного эндокринного диагноза в тяжёлом состоянии: стойкая гипотензия, симптомы со стороны живота и гипонатриемия. Команда подозревает надпочечниковый криз. Как действовать при организации неотложной помощи?",
+      "options": [
+        "Дождаться утреннего анализа на кортизол, прежде чем начать специфическое лечение",
+        "Немедленно ввести гидрокортизон парентерально; взять кровь до введения только если это не задержит лечение",
+        "Дождаться подтверждения диагноза эндокринологом перед введением гидрокортизона",
+        "Назначить только обычную пероральную заместительную терапию и наблюдать амбулаторно"
+      ],
+      "explanation": "При подозрении на надпочечниковый криз NICE рекомендует немедленное внутривенное или внутримышечное введение гидрокортизона. Минздрав описывает забор диагностических проб до глюкокортикоидов без ожидания результатов и возможность подтверждения диагноза после стабилизации."
+    }
+  },
+  {
+    "concept": "intermediate-risk-appendicitis-negative-ultrasound-minzdrav-ct",
+    "subject": "general-surgery",
+    "topic": "appendicitis",
+    "skill": "Identify the Minzdrav next imaging step after non-confirmatory ultrasound at intermediate probability",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Острый аппендицит у взрослых",
+        "url": "https://cr.minzdrav.gov.ru/view-cr/325_2/",
+        "region": "RU",
+        "version": "Minzdrav adult appendicitis 325_2",
+        "section": "2.4. Инструментальные диагностические исследования: КТ после отрицательного УЗИ",
+        "evidence": "КТ ОБП рекомендуется пациентам со средней вероятностью ОА (по AAS/AIR) при отсутствии ультразвуковых признаков аппендицита с целью подтверждения диагноза"
+      },
+      {
+        "title": "WSES Jerusalem: Acute appendicitis, 2025 edition (JAMA Surgery abstract)",
+        "url": "https://jamanetwork.com/journals/jamasurgery/article-abstract/2844195",
+        "region": "International",
+        "version": "WSES Jerusalem 2025 edition",
+        "section": "Abstract, Findings: diagnostic approach",
+        "evidence": "clinical risk scores and imaging improve diagnostic accuracy and reduce negative appendectomy rates"
+      }
+    ],
+    "en": {
+      "stem": "A nonpregnant adult is already undergoing urgent surgical assessment for suspected appendicitis. Probability by AIR is intermediate, and ultrasound shows no signs of appendicitis. Suspicion remains. What next test does the Russian Ministry guideline recommend in this pathway?",
+      "options": [
+        "Abdominal CT to clarify the diagnosis",
+        "Plain abdominal radiography to exclude appendicitis",
+        "No further assessment because ultrasound was negative",
+        "Elective outpatient imaging after abandoning the urgent pathway"
+      ],
+      "explanation": "In the Russian intermediate-risk pathway, Minzdrav recommends CT when ultrasound has not shown appendicitis findings. The WSES summary supports using scores and imaging for diagnostic accuracy but does not establish the Russian sequence."
+    },
+    "ru": {
+      "stem": "Небеременный взрослый уже проходит срочный осмотр хирурга по поводу подозрения на аппендицит. Вероятность по AIR промежуточная, на УЗИ признаков аппендицита нет, но подозрение сохраняется. Какое исследование Минздрав рекомендует следующим?",
+      "options": [
+        "КТ органов брюшной полости для уточнения диагноза",
+        "Обзорную рентгенографию живота для исключения аппендицита",
+        "Прекратить обследование из-за отрицательного УЗИ",
+        "Отменить срочное обследование и запланировать амбулаторную визуализацию"
+      ],
+      "explanation": "При промежуточной вероятности и отсутствии УЗ-признаков аппендицита Минздрав рекомендует КТ. В резюме WSES отмечена роль шкал и визуализации для точности диагностики; российская последовательность обследования приведена отдельно."
+    }
+  },
+  {
+    "concept": "asymptomatic-high-gradient-aortic-stenosis-early-intervention-selection",
+    "subject": "cardiology",
+    "topic": "valvular-heart-disease",
+    "skill": "Identify the selected asymptomatic severe high-gradient group for discussion of early intervention rather than automatic procedure",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "2025 ESC/EACTS Guidelines for the management of valvular heart disease",
+        "url": "https://academic.oup.com/ejcts/article/67/8/ezaf276/8242828?login=false",
+        "region": "Europe",
+        "version": "ESC/EACTS 2025 Table 4, IIa/A",
+        "section": "New recommendations, indications for intervention in severe aortic stenosis (Recommendation Table 4; IIa A)",
+        "evidence": "Intervention should be considered in asymptomatic patients (confirmed by a normal exercise test, if feasible) with severe, high-gradient AS and LVEF ≥50%, as an alternative to close active surveillance, if the procedural risk is low."
+      },
+      {
+        "title": "NICE NG208: Heart valve disease presenting in adults",
+        "url": "https://www.nice.org.uk/guidance/ng208/chapter/recommendations",
+        "region": "UK",
+        "version": "NG208",
+        "section": "1.4.1, monitoring when intervention is not currently needed",
+        "evidence": "Offer clinical review every 6 to 12 months, with an echocardiogram, to adults with asymptomatic severe valve disease if an intervention is suitable but not currently needed."
+      },
+      {
+        "title": "Минздрав России: Аортальный стеноз",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_522479/794e6358963249b5368990d544066a9c85ad6505/",
+        "region": "RU",
+        "version": "Minzdrav aortic stenosis",
+        "section": "2.4.1. Неинвазивные методы исследования, эхокардиография",
+        "evidence": "ЭхоКГ рекомендуется всем пациентам с подозрением на АС или ранее диагностированным АС для диагностики и оценки тяжести АС"
+      }
+    ],
+    "en": {
+      "stem": "A valve team confirms severe high-gradient aortic stenosis. Left ventricular ejection fraction is 57%, exercise testing is normal without symptoms, and procedural risk is low. What does the 2025 ESC/EACTS recommendation allow the team to discuss?",
+      "options": [
+        "No specialist follow-up unless symptoms develop",
+        "Mandatory immediate surgery and no other reasonable option",
+        "An automatic choice of transcatheter valve replacement based on the gradient alone",
+        "Early intervention as an alternative to close active surveillance"
+      ],
+      "explanation": "ESC/EACTS considers early intervention in this selected asymptomatic, severe high-gradient group with preserved ejection fraction and low procedural risk. This is a discussion, not a mandatory procedure. NICE gives a surveillance pathway when intervention is suitable but not currently needed; Minzdrav recommends echocardiography to establish and grade aortic stenosis."
+    },
+    "ru": {
+      "stem": "Команда по клапанным заболеваниям подтвердила тяжёлый высокоградиентный аортальный стеноз. Фракция выброса левого желудочка 57%, проба с нагрузкой нормальная, симптомов нет, процедурный риск низкий. Что рекомендации ESC/EACTS 2025 года позволяют обсудить?",
+      "options": [
+        "Отсутствие наблюдения специалиста до появления симптомов",
+        "Обязательную немедленную операцию без альтернатив",
+        "Автоматический выбор транскатетерного протезирования только по градиенту",
+        "Раннее вмешательство как альтернативу тщательному активному наблюдению"
+      ],
+      "explanation": "ESC/EACTS предлагает рассмотреть раннее вмешательство у отдельных бессимптомных пациентов с тяжёлым высокоградиентным стенозом, сохранённой фракцией выброса и низким процедурным риском. Речь об обсуждении, а не об обязательной процедуре. NICE описывает наблюдение при отсутствии текущей необходимости во вмешательстве, а Минздрав рекомендует ЭхоКГ для диагностики и оценки тяжести стеноза."
+    }
+  }
+]
