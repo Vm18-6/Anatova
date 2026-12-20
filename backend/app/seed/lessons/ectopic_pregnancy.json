@@ -1,0 +1,285 @@
+{
+  "slug": "ectopic-pregnancy",
+  "subject_slug": "obstetrics-gynaecology",
+  "topic_slug": "ectopic-pregnancy",
+  "title": "Suspected ectopic pregnancy",
+  "summary": "Recognise urgent presentations, investigate pregnancy location, and plan safe follow-up when the first scan is inconclusive.",
+  "minutes": 15,
+  "sources": {
+    "presentation": {
+      "title": "NICE NG126: Ectopic pregnancy and miscarriage",
+      "url": "https://www.nice.org.uk/guidance/ng126/chapter/symptoms-and-signs-of-ectopic-pregnancy-and-initial-assessment",
+      "language": "en",
+      "section": "1.4.1 and 1.4.3: Initial assessment, symptoms and emergency referral"
+    },
+    "ru-test": {
+      "title": "Минздрав России: Внематочная (эктопическая) беременность (2024)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_492129/dd17be47b43c82f7f5712c6b201c0dda04c210b4/",
+      "language": "ru",
+      "section": "2.3: Лабораторные диагностические исследования"
+    },
+    "ultrasound": {
+      "title": "NICE NG126: Ectopic pregnancy and miscarriage",
+      "url": "https://www.nice.org.uk/guidance/ng126/chapter/Diagnosis-of-viable-intrauterine-pregnancy-and-of-tubal-ectopic-pregnancy",
+      "language": "en",
+      "section": "1.5.1 and 1.7.3: Ultrasound and rationale on signs of possible ectopic pregnancy"
+    },
+    "uncertain": {
+      "title": "NICE NG126: Ectopic pregnancy and miscarriage",
+      "url": "https://www.nice.org.uk/guidance/ng126/chapter/Diagnosis-of-viable-intrauterine-pregnancy-and-of-tubal-ectopic-pregnancy",
+      "language": "en",
+      "section": "1.8.1–1.8.6: Pregnancy of unknown location, follow-up and safety-netting"
+    },
+    "expectant": {
+      "title": "NICE NG126: Ectopic pregnancy and miscarriage",
+      "url": "https://www.nice.org.uk/guidance/ng126/chapter/management-of-tubal-ectopic-pregnancy",
+      "language": "en",
+      "section": "1.14.1–1.14.3: Eligibility and follow-up for expectant management"
+    },
+    "management": {
+      "title": "NICE NG126: Ectopic pregnancy and miscarriage",
+      "url": "https://www.nice.org.uk/guidance/ng126/chapter/management-of-tubal-ectopic-pregnancy",
+      "language": "en",
+      "section": "1.15.1–1.15.4: Medical and surgical management"
+    },
+    "ru-mtx": {
+      "title": "Минздрав России: Внематочная (эктопическая) беременность (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=642_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "3.3: Консервативное лечение трубной беременности, условия применения метотрексата"
+    }
+  },
+  "claims": {
+    "symptoms": {
+      "text": "Pelvic or abdominal pain, a missed period and vaginal bleeding are common symptoms of ectopic pregnancy.",
+      "quote": "abdominal or pelvic pain\n- amenorrhoea or missed period\n- vaginal bleeding with or without clots",
+      "source_id": "presentation"
+    },
+    "emergency": {
+      "text": "Haemodynamic instability or major concern about pain or bleeding requires immediate referral to emergency care.",
+      "quote": "Refer women who are haemodynamically unstable, or in whom there is significant concern about the degree of pain or bleeding, directly to A&E.",
+      "source_id": "presentation"
+    },
+    "preg_test": {
+      "text": "The Russian ectopic pregnancy guideline recommends testing urine for chorionic gonadotrophin as one way to detect pregnancy.",
+      "quote": "для диагностики беременности у всех пациенток:\n\n- проведение исследования мочи на хорионический гонадотропин",
+      "source_id": "ru-test"
+    },
+    "scan": {
+      "text": "Offer transvaginal ultrasound to identify where the pregnancy is located.",
+      "quote": "a transvaginal ultrasound scan to identify the location of the pregnancy",
+      "source_id": "ultrasound"
+    },
+    "empty_not_diagnostic": {
+      "text": "An empty uterus alone on ultrasound is not enough to diagnose ectopic pregnancy.",
+      "quote": "empty uterus, a collection of fluid in the uterine cavity or free peritoneal fluid might indicate a suspicion of an ectopic pregnancy, but the evidence showed they are not reliable enough features on their own to diagnose an ectopic pregnancy.",
+      "source_id": "ultrasound"
+    },
+    "no_hcg_location": {
+      "text": "Do not use serum chorionic gonadotrophin to determine pregnancy location.",
+      "quote": "Do not use serum hCG measurements to determine the location of the pregnancy.",
+      "source_id": "uncertain"
+    },
+    "repeat_hcg": {
+      "text": "For pregnancy of unknown location, NICE takes two serum chorionic gonadotrophin measurements as close as possible to 48 hours apart, but not earlier, to guide subsequent management.",
+      "quote": "Take 2 serum hCG measurements as near as possible to 48 hours apart (but no earlier) to determine subsequent management of a pregnancy of unknown location.",
+      "source_id": "uncertain"
+    },
+    "safety_net": {
+      "text": "Give written instructions on new or worsening symptoms and round-the-clock access to emergency care, regardless of the preceding hormone result.",
+      "quote": "Regardless of serum hCG levels, give women with a pregnancy of unknown location written information about what to do if they experience any new or worsening symptoms, including details about how to access emergency care 24 hours a day.",
+      "source_id": "uncertain"
+    },
+    "observe": {
+      "text": "NICE offers expectant management when the patient is stable and pain-free, the tubal ectopic measures less than 35 mm with no visible heartbeat, serum hCG is 1,000 IU/L or less, and follow-up is possible. With all other criteria met, NICE considers it at above 1,000 and below 1,500 IU/L.",
+      "quote": "Offer expectant management as an option to women who:\n\n- are clinically stable and pain free and\n- have a tubal ectopic pregnancy measuring less than 35 mm with no visible heartbeat on transvaginal ultrasound scan and\n- have serum hCG levels of 1,000 IU/L or less and\n- are able to return for follow-up. [2019]\n\n#### 1.14.2\n\nConsider expectant management as an option for women who:\n\n- are clinically stable and pain free and\n- have a tubal ectopic pregnancy measuring less than 35 mm with no visible heartbeat on transvaginal ultrasound scan and\n- have serum hCG levels above 1,000 IU/L and below 1,500 IU/L and\n- are able to return for follow-up.",
+      "source_id": "expectant"
+    },
+    "avoid_blind_mtx": {
+      "text": "At the first visit, NICE offers methotrexate only when the ectopic diagnosis is definitive and a viable intrauterine pregnancy has been excluded.",
+      "quote": "Methotrexate should only be offered on a first visit when there is a definitive diagnosis of an ectopic pregnancy, and a viable intrauterine pregnancy has been excluded.",
+      "source_id": "management"
+    },
+    "ru_mtx_scope": {
+      "text": "The Russian guideline limits the methotrexate option to specified hospitals after a medical committee decision and informed consent.",
+      "quote": "решения врачебной комиссии только в гинекологических стационарах медицинских \nорганизаций 3 группы, после получения информированного добровольного согласия пациентки.",
+      "source_id": "ru-mtx"
+    },
+    "surgery": {
+      "text": "NICE offers surgery first when follow-up after methotrexate is not possible, pain is significant, the adnexal mass is at least 35 mm, a heartbeat is visible, or serum hCG is at least 5,000 IU/L.",
+      "quote": "Offer surgery as a first-line treatment to women who are unable to return for follow-up after methotrexate treatment or who have any of the following:\n\n- an ectopic pregnancy and significant pain\n- an ectopic pregnancy with an adnexal mass of 35 mm or larger\n- an ectopic pregnancy with a fetal heartbeat visible on an ultrasound scan\n- an ectopic pregnancy and a serum hCG level of 5,000 IU/litre or more.",
+      "source_id": "management"
+    },
+    "mtx_selection": {
+      "source_id": "management",
+      "text": "For suitable patients, NICE offers methotrexate when the tubal ectopic is unruptured and less than 35 mm, no heartbeat is visible, pain is not significant, serum hCG is below 1,500 IU/L, ultrasound shows no intrauterine pregnancy, and follow-up is possible.",
+      "quote": "Offer systemic methotrexate to women who:\n\n- have no significant pain and\n- have an unruptured tubal ectopic pregnancy with an adnexal mass smaller than 35 mm with no visible heartbeat and\n- have a serum hCG level less than 1,500 IU/litre and\n- do not have an intrauterine pregnancy (as confirmed on an ultrasound scan) and\n- are able to return for follow-up."
+    }
+  },
+  "steps": [
+    {
+      "id": "case",
+      "title": "Think of ectopic pregnancy early",
+      "body": [
+        "An adult with a missed period has pelvic pain and spotting. Consider a pregnancy test and assess stability before choosing an outpatient or emergency pathway. The key questions are whether there could be immediate harm and whether the pregnancy location is known."
+      ],
+      "cite": [
+        "symptoms",
+        "preg_test",
+        "emergency"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "urgent",
+      "title": "Send unstable patients for emergency care",
+      "body": [
+        "If haemodynamics are unstable or the degree of pain or bleeding is concerning, escalate to emergency care immediately. Do not wait for a scheduled scan or a repeat hormone result. Stable patients still need a clear plan for establishing pregnancy location."
+      ],
+      "cite": [
+        "emergency",
+        "scan"
+      ],
+      "checks": [
+        {
+          "id": "unstable-ectopic",
+          "stem": "A patient with a positive pregnancy test and abdominal pain becomes hypotensive. What is the next step?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for a second hormone measurement in 48 hours."
+            },
+            {
+              "key": "B",
+              "text": "Arrange immediate emergency assessment."
+            },
+            {
+              "key": "C",
+              "text": "Send her home for a routine scan next week."
+            }
+          ],
+          "correct": "B",
+          "explanation": "Haemodynamic instability requires emergency referral, not serial outpatient tests.",
+          "claim": "emergency"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "localise",
+      "title": "Use ultrasound to locate the pregnancy",
+      "body": [
+        "In a stable patient with a positive test, use transvaginal ultrasound to look for the pregnancy. If the scan cannot establish its location, avoid diagnosing ectopic pregnancy from an empty uterus or a single hormone level. Continue the pregnancy-of-unknown-location pathway."
+      ],
+      "cite": [
+        "scan",
+        "empty_not_diagnostic",
+        "no_hcg_location",
+        "repeat_hcg"
+      ],
+      "checks": [
+        {
+          "id": "empty-uterus",
+          "stem": "A stable patient has a positive pregnancy test, and the scan shows an empty uterus with no definitive extrauterine pregnancy. What can be concluded?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The empty uterus alone does not confirm ectopic pregnancy."
+            },
+            {
+              "key": "B",
+              "text": "Ectopic pregnancy is confirmed by the empty uterus alone."
+            },
+            {
+              "key": "C",
+              "text": "The pregnancy has definitely ended."
+            }
+          ],
+          "correct": "A",
+          "explanation": "An inconclusive scan requires follow-up, not a diagnosis based on one finding.",
+          "claim": "empty_not_diagnostic"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "unknown_location",
+      "title": "Follow pregnancy of unknown location actively",
+      "body": [
+        "Arrange the repeat blood tests and make clear who will review them. For the NICE pathway, the first two serum samples are taken about 48 hours apart, not sooner. Give written instructions for emergency care if symptoms worsen or new symptoms appear; prior test results do not cancel that advice."
+      ],
+      "cite": [
+        "repeat_hcg",
+        "no_hcg_location",
+        "safety_net"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "confirmed",
+      "title": "Choose treatment only after checking eligibility",
+      "body": [
+        "For confirmed tubal ectopic pregnancy, a specialist selects observation, methotrexate or surgery based on stability, pain, diagnostic findings and ability to return. Under NICE, do not give methotrexate at the first visit without confirmed ectopic pregnancy and exclusion of a viable intrauterine pregnancy. The Russian guideline describes a separate committee and hospital process for methotrexate."
+      ],
+      "cite": [
+        "observe",
+        "avoid_blind_mtx",
+        "ru_mtx_scope",
+        "surgery",
+        "mtx_selection"
+      ],
+      "checks": [
+        {
+          "id": "no-empirical-mtx",
+          "stem": "Can methotrexate be given at the first visit when pregnancy location is still unknown?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, if the patient has only mild pain."
+            },
+            {
+              "key": "B",
+              "text": "Yes, if she can return for follow-up."
+            },
+            {
+              "key": "C",
+              "text": "No, NICE requires a definitive ectopic diagnosis and exclusion of a viable intrauterine pregnancy."
+            }
+          ],
+          "correct": "C",
+          "explanation": "Reliable follow-up does not replace diagnostic confirmation before methotrexate.",
+          "claim": "avoid_blind_mtx"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "recap",
+      "title": "Make sure follow-up has an owner",
+      "body": [
+        "Document the working diagnosis, next test or review, who will check it and how the patient can reach emergency care. Arrange the follow-up required by the chosen treatment pathway. Significant pain or inability to return can change the treatment plan; instability changes the urgency."
+      ],
+      "cite": [
+        "safety_net",
+        "observe",
+        "surgery",
+        "emergency"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "obstetrics and gynaecology",
+  "source": {
+    "title": "Минздрав России: Внематочная (эктопическая) беременность (2024)",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_492129/dd17be47b43c82f7f5712c6b201c0dda04c210b4/",
+    "language": "ru",
+    "section": "2.3: Лабораторные диагностические исследования"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
