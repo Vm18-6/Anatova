@@ -1,0 +1,156 @@
+[
+  {
+    "concept": "diabetes-glucose-based-diagnosis-despite-low-a1c",
+    "subject": "endocrinology",
+    "topic": "diabetes-mellitus",
+    "skill": "Interpret repeated glucose values above the diagnostic threshold despite low HbA1c",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "WHO: Use of HbA1c in the diagnosis of diabetes mellitus",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK304263/",
+        "region": "International",
+        "version": "WHO: Use of HbA1c in the diagnosis of diabetes mellitus",
+        "section": "Recommendation, diagnostic threshold and limits",
+        "evidence": "An HbA1c of 6.5% is recommended as the cut point for diagnosing diabetes. A value less than 6.5% does not exclude diabetes diagnosed using glucose tests."
+      },
+      {
+        "title": "NICE CKS: Type 2 diabetes, diagnosis in adults",
+        "url": "https://cks.nice.org.uk/topics/diabetes-type-2/diagnosis/diagnosis-in-adults/",
+        "region": "UK",
+        "version": "NICE CKS: Type 2 diabetes",
+        "section": "Diagnosis in adults, thresholds for persistent hyperglycaemia",
+        "evidence": "- HbA1c of 48 mmol/mol (6.5%) or more.\n- Fasting plasma glucose level of 7.0 mmol/L or more.\n- Random plasma glucose of 11.1 mmol/L or more in the presence of symptoms or signs of diabetes."
+      },
+      {
+        "title": "Минздрав России: Сахарный диабет 2 типа у взрослых, КР 290_2 (2022)",
+        "url": "https://medvestnik.ru/cr/290_2.html",
+        "region": "RU",
+        "version": "Minzdrav 290_2",
+        "section": "2.3. Лабораторные диагностические исследования, подтверждение результата",
+        "evidence": "В случае отсутствия симптомов острой метаболической декомпенсации диагноз должен быть поставлен на основании двух цифр, находящихся в диабетическом диапазоне, например, дважды определенный HbA1c или однократное определение HbA1c + однократное определение уровня глюкозы крови."
+      }
+    ],
+    "en": {
+      "stem": "A clinically stable adult without symptoms has fasting venous plasma glucose values of 7.3 and 7.4 mmol/L on two separate days. HbA1c is 6.1%. Which interpretation is supported by the cited pathways?",
+      "options": [
+        "HbA1c below 6.5% excludes diabetes",
+        "The higher fasting value establishes type 2 diabetes specifically, without clinical assessment",
+        "Ignore both fasting tests unless a random glucose above 15 mmol/L is found",
+        "Repeated fasting glucose values are in the diabetic range even though HbA1c is below 6.5%; assess the type separately"
+      ],
+      "explanation": "Both fasting plasma results exceed 7.0 mmol/L. A subthreshold HbA1c does not exclude a glucose-based diagnosis, and the Russian guidance calls for two diabetic-range results in the absence of acute decompensation. The values alone do not determine the type of diabetes."
+    },
+    "ru": {
+      "stem": "У взрослого в стабильном состоянии без симптомов глюкоза венозной плазмы натощак в разные дни составила 7,3 и 7,4 ммоль/л. HbA1c составляет 6,1%. Какая трактовка соответствует рекомендациям?",
+      "options": [
+        "HbA1c ниже 6,5% исключает сахарный диабет",
+        "Более высокий показатель глюкозы натощак доказывает именно сахарный диабет 2 типа без клинической оценки",
+        "Оба результата натощак не учитывают, пока случайная глюкоза не превысит 15 ммоль/л",
+        "Повторные показатели глюкозы натощак соответствуют диабетическому диапазону несмотря на HbA1c ниже 6,5%; тип диабета определяют отдельно"
+      ],
+      "explanation": "Оба значения глюкозы натощак превышают 7,0 ммоль/л. HbA1c ниже диагностического порога не исключает диабет, установленный по глюкозе. При отсутствии острой декомпенсации российское руководство требует двух результатов в диабетическом диапазоне. Сами значения не определяют тип диабета."
+    }
+  },
+  {
+    "concept": "ipf-typical-uip-no-confirmatory-biopsy-or-lavage",
+    "subject": "respiratory-medicine",
+    "topic": "interstitial-lung-disease",
+    "skill": "Avoid routine invasive confirmation when typical UIP and clinical context fit IPF",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Идиопатический лёгочный фиброз, КР 677_1",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=677_1&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "Minzdrav 677_1",
+        "section": "2.4.2, typical UIP pattern with compatible clinical findings",
+        "evidence": "При ВРКТ-паттерне типичной ОИП и клинических данных, соответствующих ИЛФ, не рекомендуется выполнение биопсии легкого (хирургической, трансбронхиальной или криобиопсии) и бронхоальвеолярного лаважа (БАЛ) для подтверждения диагноза"
+      },
+      {
+        "title": "NICE CG163: Idiopathic pulmonary fibrosis in adults",
+        "url": "https://www.nice.org.uk/guidance/CG163/chapter/recommendations",
+        "region": "UK",
+        "version": "NICE CG163",
+        "section": "1.2.2, diagnosis requires multidisciplinary consensus",
+        "evidence": "Diagnose idiopathic pulmonary fibrosis only with the consensus of the multidisciplinary team (listed in table 1), based on: \n\n- the clinical features, lung function and radiological findings (see recommendation 1.2.1)\n- pathology when indicated (see recommendation 1.2.4)."
+      }
+    ],
+    "en": {
+      "stem": "A specialist interstitial lung disease team has reviewed the history and considered alternative causes. High-resolution CT shows typical usual interstitial pneumonia, and the clinical context fits idiopathic pulmonary fibrosis. Under the cited Russian guidance, what invasive testing is recommended solely to confirm the diagnosis?",
+      "options": [
+        "Surgical lung biopsy for every patient before the team can diagnose the condition",
+        "Neither routine lung biopsy nor bronchoalveolar lavage just to confirm the diagnosis",
+        "Bronchoalveolar lavage is mandatory even when clinical and radiological findings agree",
+        "Do both biopsy and lavage because CT findings cannot inform the decision"
+      ],
+      "explanation": "The Russian guideline advises against biopsy and bronchoalveolar lavage solely for confirmation when both the typical HRCT pattern and clinical context fit. This does not make IPF a CT-only diagnosis: NICE calls for multidisciplinary consensus and uses pathology when indicated."
+    },
+    "ru": {
+      "stem": "Специализированная команда по интерстициальным заболеваниям лёгких изучила анамнез и рассмотрела альтернативные причины. КТ высокого разрешения показывает типичную обычную интерстициальную пневмонию, и клинические данные соответствуют идиопатическому лёгочному фиброзу. Какое инвазивное исследование по российскому руководству необходимо только для подтверждения диагноза?",
+      "options": [
+        "Хирургическая биопсия лёгкого у каждого пациента до постановки диагноза",
+        "Ни рутинная биопсия лёгкого, ни бронхоальвеолярный лаваж только для подтверждения диагноза не нужны",
+        "Бронхоальвеолярный лаваж обязателен даже при согласующихся клинических и лучевых данных",
+        "Нужны и биопсия, и лаваж, поскольку данные КТ не влияют на решение"
+      ],
+      "explanation": "При типичной картине на КТ высокого разрешения и соответствующих клинических данных российское руководство не рекомендует биопсию и бронхоальвеолярный лаваж только для подтверждения диагноза. Диагноз всё равно нельзя ставить по одной КТ: NICE требует согласия многопрофильной команды и учитывает морфологию по показаниям."
+    }
+  },
+  {
+    "concept": "antepartum-negative-ultrasound-concealed-abruption",
+    "subject": "obstetrics-gynaecology",
+    "topic": "antepartum-haemorrhage",
+    "skill": "Escalate suspected concealed abruption despite little visible bleeding and negative ultrasound",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Преждевременная отслойка плаценты, 800_1",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=800_1&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "Minzdrav 800_1",
+        "section": "2.2, скрытое кровотечение при центральной отслойке",
+        "evidence": "При центральной отслойке плаценты признаки наружного кровотечения могут отсутствовать"
+      },
+      {
+        "title": "Минздрав России: Преждевременная отслойка плаценты, 800_1",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=800_1&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "Minzdrav 800_1",
+        "section": "2, признаки нарушения состояния матери и плода",
+        "evidence": "5) признаки дистресс-синдрома плода; \n6) прогрессирующее снижение артериального давления, тахикардия."
+      },
+      {
+        "title": "RCOG Green-top Guideline No. 63: Antepartum Haemorrhage (2011)",
+        "url": "https://www.rcog.org.uk/media/pwdi1tef/gtg_63.pdf",
+        "region": "UK",
+        "version": "RCOG Green-top No. 63 (2011)",
+        "section": "8.1, ultrasound detects praevia but cannot exclude abruption",
+        "evidence": "Ultrasound can be used to diagnose placenta praevia but does not exclude abruption."
+      }
+    ],
+    "en": {
+      "stem": "At 34 weeks, a patient has sudden persistent abdominal pain, a tense uterus, increasing tachycardia and a concerning fetal heart-rate trace. Visible bleeding is scant and ultrasound shows no retroplacental haematoma. What is the safest interpretation?",
+      "options": [
+        "Continue urgent obstetric assessment and stabilisation for suspected concealed abruption",
+        "A scan without a haematoma rules out abruption; arrange routine follow-up",
+        "Scant visible blood rules out significant haemorrhage",
+        "Defer further assessment until external bleeding becomes heavy"
+      ],
+      "explanation": "Abruption can be concealed, so visible bleeding may underestimate severity. A negative ultrasound does not exclude abruption. Persistent compatible maternal or fetal findings warrant urgent obstetric assessment."
+    },
+    "ru": {
+      "stem": "На сроке 34 недели появились внезапная стойкая боль в животе, напряжение матки, нарастающая тахикардия и настораживающие изменения сердцебиения плода. Наружное кровотечение скудное, на УЗИ ретроплацентарной гематомы нет. Какая трактовка наиболее безопасна?",
+      "options": [
+        "Продолжить срочную акушерскую оценку и стабилизацию при подозрении на скрытую отслойку плаценты",
+        "Отсутствие гематомы на УЗИ исключает отслойку: достаточно планового наблюдения",
+        "Скудная наружная кровопотеря исключает значимое кровотечение",
+        "Отложить дальнейшее обследование до появления обильных выделений"
+      ],
+      "explanation": "При отслойке кровотечение может быть скрытым, поэтому объём наружных выделений не отражает тяжесть. Отрицательное УЗИ не исключает отслойку. При сохраняющихся признаках у матери или плода нужна срочная акушерская оценка."
+    }
+  }
+]
