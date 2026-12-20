@@ -1,0 +1,303 @@
+{
+  "slug": "cirrhosis-and-portal-hypertension",
+  "subject_slug": "gastroenterology",
+  "topic_slug": "cirrhosis-and-portal-hypertension",
+  "title": "New or worsening ascites in an adult with cirrhosis",
+  "summary": "Recognise decompensation, tap when indicated, and distinguish the work-up for infection from large-volume drainage.",
+  "minutes": 10,
+  "sources": {
+    "decompensation": {
+      "title": "Минздрав России: Цирроз и фиброз печени (2025)",
+      "url": "https://bazanpa.ru/minzdrav-rossii-klinicheskie-rekomendatsii-ot01012025-h6836083/",
+      "language": "ru",
+      "section": "1.1. Определение: проявления декомпенсации"
+    },
+    "definition": {
+      "title": "Минздрав России: Цирроз и фиброз печени (2025)",
+      "url": "https://bazanpa.ru/minzdrav-rossii-klinicheskie-rekomendatsii-ot01012025-h6836083/",
+      "language": "ru",
+      "section": "Термины и определения: спонтанный бактериальный перитонит"
+    },
+    "new": {
+      "title": "BSG/BASL: Guidelines on the management of ascites in cirrhosis",
+      "url": "https://gut.bmj.com/content/70/1/9",
+      "language": "en",
+      "section": "Recommendation 1.1, new-onset ascites"
+    },
+    "admission": {
+      "title": "BSG/BASL: Guidelines on the management of ascites in cirrhosis",
+      "url": "https://gut.bmj.com/content/70/1/9",
+      "language": "en",
+      "section": "Recommendation 2.1, cirrhosis and ascites on hospital admission"
+    },
+    "triggers": {
+      "title": "BSG/BASL: Guidelines on the management of ascites in cirrhosis",
+      "url": "https://gut.bmj.com/content/70/1/9",
+      "language": "en",
+      "section": "Recommendation 2.2, additional diagnostic paracentesis triggers"
+    },
+    "ru-tap": {
+      "title": "Минздрав России: Цирроз и фиброз печени (2025), критерии качества",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_512583/08ca164b4ede1d6d52f92492e5760879bbe5796b/",
+      "language": "ru",
+      "section": "Критерии оценки качества, диагностический парацентез"
+    },
+    "initial-fluid": {
+      "title": "BSG/BASL: Guidelines on the management of ascites in cirrhosis",
+      "url": "https://gut.bmj.com/content/70/1/9",
+      "language": "en",
+      "section": "Recommendation 1.2, initial analysis for new ascites"
+    },
+    "cells": {
+      "title": "BSG/BASL: Guidelines on the management of ascites in cirrhosis",
+      "url": "https://gut.bmj.com/content/70/1/9",
+      "language": "en",
+      "section": "Recommendation 2.3, ascitic neutrophil count"
+    },
+    "culture": {
+      "title": "BSG/BASL: Guidelines on the management of ascites in cirrhosis",
+      "url": "https://gut.bmj.com/content/70/1/9",
+      "language": "en",
+      "section": "Recommendation 2.4, suspected spontaneous bacterial peritonitis"
+    },
+    "antibiotics": {
+      "title": "BSG/BASL: Guidelines on the management of ascites in cirrhosis",
+      "url": "https://gut.bmj.com/content/70/1/9",
+      "language": "en",
+      "section": "Recommendation 2.5, immediate empirical treatment for SBP"
+    },
+    "albumin": {
+      "title": "BSG/BASL: Guidelines on the management of ascites in cirrhosis",
+      "url": "https://gut.bmj.com/content/70/1/9",
+      "language": "en",
+      "section": "Recommendation 6.1, albumin after drainage of more than five litres"
+    },
+    "bacterascites": {
+      "title": "BSG/BASL: Guidelines on the management of ascites in cirrhosis",
+      "url": "https://gut.bmj.com/content/70/1/9",
+      "language": "en",
+      "section": "Ascitic fluid culture, significance of symptomatic bacterascites"
+    }
+  },
+  "claims": {
+    "decompensation": {
+      "text": "Ascites, with or without infection, is a manifestation of decompensated cirrhosis. Other manifestations include variceal bleeding and hepatic encephalopathy.",
+      "quote": "Стадия декомпенсации проявляется развитием выраженных клинических симптомов. К наиболее важным относятся следующие:\n\n- асцит (с инфицированием асцитической жидкости или без него);\n\n- кровотечение из варикозных вен (ВВ) пищевода и желудка (ВВПиЖ);\n\n- печеночная энцефалопатия (ПЭ);",
+      "source_id": "decompensation"
+    },
+    "definition": {
+      "text": "Spontaneous bacterial peritonitis is infection of ascitic fluid without an evident intra-abdominal source.",
+      "quote": "Спонтанный бактериальный перитонит - инфицирование асцитической жидкости в отсутствие какого-либо очевидного, локализованного в брюшной полости источника инфекции.",
+      "source_id": "definition"
+    },
+    "new": {
+      "text": "BSG/BASL recommends diagnostic paracentesis for all patients with new-onset ascites.",
+      "quote": "A diagnostic paracentesis is recommended in all patients with new-onset ascites.",
+      "source_id": "new"
+    },
+    "admission": {
+      "text": "On hospital admission, perform diagnostic paracentesis without delay in patients with cirrhosis and ascites to assess for spontaneous bacterial peritonitis.",
+      "quote": "Diagnostic paracentesis should be carried out without a delay to rule out SBP in all cirrhotic patients with ascites on hospital admission.",
+      "source_id": "admission"
+    },
+    "triggers": {
+      "text": "GI bleeding, shock, fever or systemic inflammation, GI symptoms, hepatic encephalopathy, or worsening liver or renal function are indications for diagnostic paracentesis in this setting.",
+      "quote": "A diagnostic paracentesis should be performed in patients with GI bleeding, shock, fever or other signs of systemic inflammation, gastrointestinal symptoms, hepatic encephalopathy, and in patients with worsening liver or renal function.",
+      "source_id": "triggers"
+    },
+    "ru_tap": {
+      "text": "The Russian quality criteria call for fluid sampling with new ascites in cirrhosis or when ascitic infection is suspected.",
+      "quote": "Выполнен диагностический парацентез с последующим исследованием асцитической жидкости (пациентам с ЦП с впервые возникшим асцитом для уточнения природы выпота и пациентам с ЦП с подозрением на инфицирование асцитической жидкости)",
+      "source_id": "ru-tap"
+    },
+    "initial_fluid": {
+      "text": "Initial fluid analysis includes ascitic total protein and calculation of the serum–ascites albumin gradient.",
+      "quote": "The initial ascitic fluid analysis should include total protein concentration and calculation of the serum ascites albumin gradient (SAAG).",
+      "source_id": "initial-fluid"
+    },
+    "cells": {
+      "text": "The BSG/BASL recommendation states the diagnostic cutoff as an ascitic neutrophil count greater than 250 cells/mm³.",
+      "quote": "Ascitic neutrophil >250/mm<sup>3</sup> count remains the gold standard for the diagnosis of SBP",
+      "source_id": "cells"
+    },
+    "culture": {
+      "text": "If spontaneous bacterial peritonitis is suspected, obtain ascitic fluid culture with bedside inoculation of blood culture bottles to guide antibiotic choice.",
+      "quote": "Ascitic fluid culture with bedside inoculation of blood culture bottles should be performed to guide the choice of antibiotic treatment when SBP is suspected.",
+      "source_id": "culture"
+    },
+    "antibiotics": {
+      "text": "Immediate empirical antibiotic therapy for suspected SBP follows clinical severity, acquisition setting and local resistance patterns.",
+      "quote": "Immediate empirical antibiotic therapy should be determined with due consideration of context of SBP (community acquired or healthcare associated), severity of infection and local bacterial resistance profile.",
+      "source_id": "antibiotics"
+    },
+    "albumin": {
+      "text": "BSG/BASL recommends albumin after therapeutic paracentesis removing more than 5 litres, dosed at 8 g per litre of ascites removed.",
+      "quote": "Albumin (as 20% or 25% solution) should be infused after paracentesis of >5 L is completed at a dose of 8 g albumin/L of ascites removed.",
+      "source_id": "albumin"
+    },
+    "bacterascites": {
+      "source_id": "bacterascites",
+      "text": "BSG/BASL notes that a positive ascitic culture with a low neutrophil count can represent early spontaneous bacterial peritonitis, particularly in symptomatic patients.",
+      "quote": "Some patients have ‘bacterascites’ in which cultures are positive, but, ascitic neutrophil count is <250 cells/mm<sup>3</sup>. In some patients, bacterascites represents a transient and spontaneously reversible colonisation of ascites, in others, particularly those who are symptomatic, it may represent the first step in the development of SBP."
+    }
+  },
+  "steps": [
+    {
+      "id": "decompensation",
+      "title": "Recognise ascites as decompensation",
+      "body": [
+        "Ascites in cirrhosis is a manifestation of decompensation, whether or not infection is present. Spontaneous bacterial peritonitis is ascitic fluid infection without an evident intra-abdominal source. New or worsening ascites calls for reassessment."
+      ],
+      "cite": [
+        "decompensation",
+        "definition"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "initial-tap",
+      "title": "Sample new ascites and do not delay at admission",
+      "body": [
+        "BSG/BASL calls for diagnostic paracentesis in new-onset ascites and without delay on admission in patients with cirrhosis and ascites. Russian quality criteria also specify fluid testing for new ascites in cirrhosis or possible infection."
+      ],
+      "cite": [
+        "new",
+        "admission",
+        "ru_tap"
+      ],
+      "checks": [
+        {
+          "id": "admission-tap",
+          "stem": "An adult with cirrhosis and ascites is admitted to hospital. There is no reported fever. What does BSG/BASL recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for fever before sampling"
+            },
+            {
+              "key": "B",
+              "text": "Sample only if a culture from another site is positive"
+            },
+            {
+              "key": "C",
+              "text": "Perform diagnostic paracentesis without delay"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The admission recommendation applies to all hospitalized patients with cirrhosis and ascites to assess for spontaneous bacterial peritonitis.",
+          "claim": "admission"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "deterioration",
+      "title": "Treat deterioration as a reason to look for infection",
+      "body": [
+        "Fever or systemic inflammation is one trigger for diagnostic sampling. Do not overlook gastrointestinal bleeding or symptoms, shock, encephalopathy or worsening renal or liver function."
+      ],
+      "cite": [
+        "triggers"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "analysis",
+      "title": "Use fluid studies for different questions",
+      "body": [
+        "Total protein and the serum–ascites albumin gradient are part of the initial fluid work-up. For suspected infection, check the ascitic neutrophil count and send culture. BSG/BASL prints its SBP neutrophil threshold as greater than 250 cells/mm³. Do not confuse the neutrophil count with the albumin gradient.",
+        "Do not use a borderline neutrophil count by itself to rule out infection if clinical concern remains. BSG/BASL notes that even a low count with a positive culture can represent early infection in a symptomatic patient."
+      ],
+      "cite": [
+        "initial_fluid",
+        "cells",
+        "culture",
+        "bacterascites"
+      ],
+      "checks": [
+        {
+          "id": "sbp-fluid",
+          "stem": "Which ascitic fluid result is above the neutrophil cutoff printed in BSG/BASL for spontaneous bacterial peritonitis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "100 neutrophils/mm³"
+            },
+            {
+              "key": "B",
+              "text": "400 neutrophils/mm³"
+            },
+            {
+              "key": "C",
+              "text": "An albumin gradient alone"
+            }
+          ],
+          "correct": "B",
+          "explanation": "400 neutrophils/mm³ is above the cited cutoff. The albumin gradient answers a different question.",
+          "claim": "cells"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "escalate",
+      "title": "Escalate suspected spontaneous bacterial peritonitis promptly",
+      "body": [
+        "Send culture at diagnostic sampling, but do not wait for final culture results before indicated empirical antibiotics. Use the local protocol and consider severity and the setting where infection was acquired."
+      ],
+      "cite": [
+        "culture",
+        "antibiotics"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "volume",
+      "title": "Distinguish a diagnostic sample from large-volume drainage",
+      "body": [
+        "The albumin replacement rule below applies to large-volume drainage, not to a small diagnostic sample. After removing more than 5 litres, BSG/BASL recommends 8 g of albumin per litre removed."
+      ],
+      "cite": [
+        "albumin"
+      ],
+      "checks": [
+        {
+          "id": "large-volume",
+          "stem": "Which BSG/BASL rule applies after therapeutic removal of more than 5 litres of ascites?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Give 8 g albumin per litre removed"
+            },
+            {
+              "key": "B",
+              "text": "Give 8 g albumin in total regardless of volume"
+            },
+            {
+              "key": "C",
+              "text": "Use the diagnostic neutrophil count to set albumin dose"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The cited post-drainage dose is based on the total volume removed.",
+          "claim": "albumin"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "gastroenterology",
+  "source": {
+    "title": "Минздрав России: Цирроз и фиброз печени (2025)",
+    "url": "https://bazanpa.ru/minzdrav-rossii-klinicheskie-rekomendatsii-ot01012025-h6836083/",
+    "language": "ru",
+    "section": "1.1. Определение: проявления декомпенсации"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
