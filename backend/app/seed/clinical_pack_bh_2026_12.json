@@ -1,0 +1,148 @@
+[
+  {
+    "concept": "open-tibial-fracture-persisting-hard-vascular-signs",
+    "subject": "orthopaedics",
+    "topic": "fractures-and-dislocations",
+    "skill": "Prioritise surgical exploration when hard vascular signs persist after realignment",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "NICE NG37: Fractures (complex): assessment and management",
+        "url": "https://www.nice.org.uk/guidance/NG37/chapter/recommendations",
+        "region": "UK",
+        "version": "NICE NG37",
+        "section": "1.2.1, hard signs of vascular injury",
+        "evidence": "Use hard signs (lack of palpable pulse, continued blood loss, or expanding haematoma) to diagnose vascular injury. [2016]"
+      },
+      {
+        "title": "NICE NG37: Fractures (complex): assessment and management",
+        "url": "https://www.nice.org.uk/guidance/NG37/chapter/recommendations",
+        "region": "UK",
+        "version": "NICE NG37",
+        "section": "1.2.3, persistent hard signs after necessary restoration of alignment",
+        "evidence": "Perform immediate surgical exploration if hard signs of vascular injury persist after any necessary restoration of limb alignment and joint reduction. [2016]"
+      },
+      {
+        "title": "Минздрав России: Переломы диафиза большеберцовой кости",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=852_1&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "Minzdrav 852_1",
+        "section": "2.2. Физикальное обследование, оценка дистальной иннервации и кровообращения",
+        "evidence": "Всем пациентам с подозрением на перелом диафиза ББК рекомендуется оценка состояния иннервации и кровообращения в периферических отделах конечности с целью исключения повреждения сосудисто-нервного пучка на уровне перелома [86, 93, 94, 101]."
+      }
+    ],
+    "en": {
+      "stem": "An adult has an open tibial shaft fracture. After the team restores alignment, the pedal pulse remains absent and the wound continues to bleed. Under NICE, what is the next priority?",
+      "options": [
+        "Wait for serial observations to decide whether the findings persist",
+        "Arrange routine outpatient vascular assessment",
+        "Proceed to immediate surgical exploration",
+        "Obtain imaging before involving the surgical team, even if it delays exploration"
+      ],
+      "explanation": "An absent pulse and continued bleeding are hard signs of vascular injury. Under NICE, persistent hard signs after realignment require immediate surgical exploration. The Russian tibial-fracture guidance also calls for distal neurovascular assessment."
+    },
+    "ru": {
+      "stem": "У взрослого открытый перелом диафиза большеберцовой кости. После восстановления оси конечности пульс на стопе по-прежнему не пальпируется, кровотечение из раны продолжается. Какое действие по NICE приоритетно?",
+      "options": [
+        "Наблюдать в динамике, чтобы убедиться, что признаки сохраняются",
+        "Назначить плановую консультацию сосудистого хирурга",
+        "Немедленно провести хирургическую ревизию",
+        "Сначала провести визуализацию и только затем вызвать хирурга, даже если это отсрочит ревизию"
+      ],
+      "explanation": "Отсутствие пульса и продолжающееся кровотечение являются явными признаками повреждения сосуда. Если они сохраняются после восстановления оси, NICE рекомендует немедленную хирургическую ревизию. Российское руководство по переломам большеберцовой кости также требует оценки дистальной иннервации и кровообращения."
+    }
+  },
+  {
+    "concept": "gdm-nice-early-testing-after-previous-gdm",
+    "subject": "obstetrics-gynaecology",
+    "topic": "gestational-diabetes",
+    "skill": "Identify the early NICE screening options after gestational diabetes in a previous pregnancy",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "NICE NG3: Diabetes in pregnancy",
+        "url": "https://www.nice.org.uk/guidance/ng3/chapter/recommendations",
+        "region": "UK",
+        "version": "NICE NG3",
+        "section": "1.2.6, previous GDM, earlier testing or monitoring",
+        "evidence": "early self‑monitoring of blood glucose or\n- a 75-g 2‑hour OGTT as soon as possible after booking (whether in the first or second trimester), and a further 75-g 2‑hour OGTT at 24 to 28 weeks if the results of the first OGTT are normal."
+      },
+      {
+        "title": "Минздрав России: Гестационный сахарный диабет, КР 841_1 (2024)",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=841_1&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "Minzdrav 841_1",
+        "section": "2.3. Лабораторные диагностические исследования, ПГТТ в 24–28 недель",
+        "evidence": "Рекомендуется проведение ПГТТ между 24-й и 28-й неделями всем беременным женщинам без прегестационного СД, у которых не было выявлено нарушение углеводного обмена в первой половине беременности или не проводилось обследование на ранних сроках беременности для выявления ГСД"
+      }
+    ],
+    "en": {
+      "stem": "A patient attends her first antenatal visit at 11 weeks. She had gestational diabetes in a previous pregnancy. Under NICE, what should be offered now?",
+      "options": [
+        "Early self-monitoring of blood glucose or a 75 g two-hour OGTT as soon as possible after booking",
+        "Wait until 24–28 weeks before any assessment for gestational diabetes",
+        "Begin insulin without testing because previous gestational diabetes proves recurrence",
+        "Test only if the patient develops thirst and polyuria"
+      ],
+      "explanation": "Previous gestational diabetes triggers an early NICE assessment option. A normal early OGTT is followed by another at 24–28 weeks. The Russian recommendation for the 24–28-week OGTT in eligible patients does not replace the early NICE decision."
+    },
+    "ru": {
+      "stem": "Пациентка пришла на первый приём по беременности на сроке 11 недель. В предыдущую беременность у неё был гестационный сахарный диабет. Что следует предложить сейчас по NICE?",
+      "options": [
+        "Ранний самоконтроль глюкозы или двухчасовой ПГТТ с 75 г глюкозы как можно раньше после постановки на учёт",
+        "Отложить любые обследования на гестационный диабет до 24–28 недель",
+        "Начать инсулин без обследования: диабет в прошлую беременность доказывает рецидив",
+        "Обследовать только при появлении жажды и полиурии"
+      ],
+      "explanation": "Гестационный диабет в анамнезе является основанием для раннего обследования по NICE. При нормальном раннем ПГТТ тест повторяют в 24–28 недель. Российская рекомендация проводить ПГТТ в 24–28 недель при соблюдении критериев не отменяет ранний этап по NICE."
+    }
+  },
+  {
+    "concept": "suspected-renal-colic-pregnancy-nondiagnostic-ultrasound",
+    "subject": "urology",
+    "topic": "renal-colic-and-stones",
+    "skill": "Select second-line imaging in pregnancy after a nondiagnostic ultrasound in the Russian pathway",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "NICE NG118: Renal and ureteric stones",
+        "url": "https://www.nice.org.uk/guidance/ng118/chapter/Recommendations",
+        "region": "UK",
+        "version": "NICE NG118",
+        "section": "1.1.1, adult urgent imaging and pregnancy exception",
+        "evidence": "Offer urgent (within 24 hours of presentation) low-dose non-contrast CT to adults with suspected renal colic. If a woman is pregnant, offer ultrasound instead of CT."
+      },
+      {
+        "title": "Минздрав России: Почечная колика, инструментальная диагностика",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=587_2&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "Minzdrav 587_2",
+        "section": "2.4. Инструментальные диагностические исследования, МРТ при беременности после неинформативного УЗИ",
+        "evidence": "При подозрении на почечную колику у беременных пациенток и невозможности постановки диагноза после выполнения ультразвукового исследования, рекомендуется выполнять магнитно-резонансную томографию (МРТ) почек в качестве диагностического метода второй линии"
+      }
+    ],
+    "en": {
+      "stem": "A pregnant patient with persistent suspected renal colic is stable and afebrile. Ultrasound was performed but did not establish the diagnosis. Which second-line imaging does the Russian guideline recommend?",
+      "options": [
+        "No further imaging until after delivery",
+        "A plain abdominal radiograph as the routine next test",
+        "Apply the usual adult low-dose CT pathway without considering pregnancy",
+        "MRI of the kidneys"
+      ],
+      "explanation": "NICE uses ultrasound rather than CT as first-line imaging for suspected renal colic in pregnancy. The Russian guideline recommends renal MRI when ultrasound has not established the diagnosis. The pathway for nonpregnant adults should not be applied automatically."
+    },
+    "ru": {
+      "stem": "У беременной пациентки сохраняется подозрение на почечную колику. Состояние стабильное, лихорадки нет. УЗИ выполнено, но не позволило поставить диагноз. Какой метод второй линии рекомендует российское руководство?",
+      "options": [
+        "Не проводить визуализацию до родов",
+        "Выполнить обзорную рентгенографию живота как стандартное следующее исследование",
+        "Применить обычный алгоритм низкодозовой КТ для взрослых без учёта беременности",
+        "МРТ почек"
+      ],
+      "explanation": "При подозрении на почечную колику во время беременности NICE рекомендует сначала УЗИ вместо КТ. Если с помощью УЗИ диагноз поставить не удалось, российское руководство рекомендует МРТ почек. Алгоритм для небеременных взрослых нельзя применять автоматически."
+    }
+  }
+]
