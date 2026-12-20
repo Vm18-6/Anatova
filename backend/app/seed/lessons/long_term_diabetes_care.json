@@ -1,0 +1,285 @@
+{
+  "slug": "long-term-diabetes-care",
+  "subject_slug": "endocrinology",
+  "topic_slug": "long-term-diabetes-care",
+  "title": "Long-term care for type 2 diabetes in adults",
+  "summary": "Agree an individual glycaemic target, choose medicines according to comorbidity and treatment response, and plan cardiovascular prevention and complication checks.",
+  "minutes": 15,
+  "sources": {
+    "ru-targets": {
+      "title": "Минздрав России: Сахарный диабет 2 типа у взрослых",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_422657/c8a3bda6de23cf4da577cc7f20ca56d15f2295a7/",
+      "language": "ru",
+      "section": "3.1.1: Индивидуальные цели гликемического контроля, таблица 4"
+    },
+    "targets": {
+      "title": "NICE NG28: Type 2 diabetes in adults",
+      "url": "https://www.nice.org.uk/guidance/ng28/chapter/Blood-glucose-management",
+      "language": "en",
+      "section": "1.5.1, 1.5.5 and 1.5.7–1.5.9: HbA1c measurement and targets"
+    },
+    "initial": {
+      "title": "NICE NG28: Type 2 diabetes in adults",
+      "url": "https://www.nice.org.uk/guidance/NG28/chapter/initial-medicines",
+      "language": "en",
+      "section": "1.13.1–1.13.2 (no relevant comorbidity), 1.14 (HF), 1.15.1 (ASCVD), 1.18 (CKD), February 2026"
+    },
+    "review": {
+      "title": "NICE NG28: Type 2 diabetes in adults",
+      "url": "https://www.nice.org.uk/guidance/ng28/chapter/reviewing-medicines",
+      "language": "en",
+      "section": "1.22.1–1.22.2 and 1.24.2: Optimising and reviewing medicines, February 2026"
+    },
+    "further": {
+      "title": "NICE NG28: Type 2 diabetes in adults",
+      "url": "https://www.nice.org.uk/guidance/ng28/chapter/further-medication",
+      "language": "en",
+      "section": "1.25.1: Further medication in people with no relevant comorbidity, February 2026"
+    },
+    "risk": {
+      "title": "NICE NG28: Type 2 diabetes in adults",
+      "url": "https://www.nice.org.uk/guidance/ng28/chapter/person-centred-medicine",
+      "language": "en",
+      "section": "1.11.1–1.11.2: Assessing cardiovascular risk, kidney status and frailty before starting medicines"
+    },
+    "statins": {
+      "title": "NICE NG238: Cardiovascular disease: risk assessment and reduction",
+      "url": "https://www.nice.org.uk/guidance/ng238/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.7–1.1.8 and 1.6.7–1.6.8: QRISK3 and statin use for primary prevention"
+    },
+    "annual": {
+      "title": "NICE QS209: Type 2 diabetes in adults",
+      "url": "https://www.nice.org.uk/guidance/qs209/chapter/quality-statement-6-9-key-care-processes",
+      "language": "en",
+      "section": "Quality statement 6: Nine care processes and definitions, including retinal screening"
+    }
+  },
+  "claims": {
+    "individual_ru": {
+      "text": "The Russian guideline recommends revisiting glycaemic goals at least annually, taking functional status, life expectancy, vascular disease and severe hypoglycaemia risk into account.",
+      "quote": "выбор индивидуальных целей гликемического контроля не реже 1 раза в год в зависимости от возраста пациента, ожидаемой продолжительности жизни, функциональной зависимости, наличия атеросклеротических сердечно-сосудистых заболеваний (АССЗ) и риска тяжелой гипогликемии",
+      "source_id": "ru-targets"
+    },
+    "nice_hba1c": {
+      "text": "NICE supports a usual HbA1c goal of 48 mmol/mol (6.5%) when initial management does not increase hypoglycaemia risk, or 53 mmol/mol (7.0%) when using a medicine associated with hypoglycaemia. Agree the actual goal individually.",
+      "quote": "For adults whose type 2 diabetes is managed either by healthy living and diet, or healthy living and diet combined with an initial medication regimen that is not associated with hypoglycaemia (see the section on initial medicines), support them to aim for an HbA1c level of 48 mmol/mol (6.5%). For adults on a medicine associated with hypoglycaemia, support them to aim for an HbA1c level of 53 mmol/mol (7.0%).",
+      "source_id": "targets"
+    },
+    "hba1c_interval": {
+      "text": "NICE measures HbA1c every 3 to 6 months until stable on unchanging therapy, then every 6 months once both HbA1c and treatment are stable.",
+      "quote": "3 to 6 months (tailored to individual needs) until HbA1c is stable on unchanging therapy\n- 6 months once the HbA1c level and blood glucose lowering therapy are stable.",
+      "source_id": "targets"
+    },
+    "start_dual": {
+      "text": "For adults with no relevant comorbidity, NICE offers modified-release metformin plus an SGLT2 inhibitor, if suitable. If metformin is contraindicated or not tolerated, NICE offers an SGLT2 inhibitor alone if suitable.",
+      "quote": "For adults with type 2 diabetes and no relevant comorbidity, offer:\n\n- modified-release metformin, and\n- an SGLT-2 inhibitor. [2026]\n\n#### 1.13.2\n\nIf metformin is contraindicated or not tolerated, offer monotherapy with an SGLT-2 inhibitor.",
+      "source_id": "initial"
+    },
+    "ascvd": {
+      "text": "With established atherosclerotic cardiovascular disease, the NICE initial pathway includes modified-release metformin, an SGLT2 inhibitor and subcutaneous semaglutide if appropriate. Other comorbidities have their own pathways.",
+      "quote": "For adults with type 2 diabetes and atherosclerotic cardiovascular disease, offer:\n\n- modified-release metformin, and \n- an SGLT-2 inhibitor, and\n- subcutaneous semaglutide (Ozempic)",
+      "source_id": "initial"
+    },
+    "optimise": {
+      "text": "Before adding a drug, review adherence, adverse effects, dose, formulation, diet and activity with the patient.",
+      "quote": "adverse effects\n- prescribed doses and formulations\n- adherence to, and management of existing medicines\n- the need to revisit advice about diet and healthy living.",
+      "source_id": "review"
+    },
+    "add_on": {
+      "text": "For adults without relevant comorbidity who still need treatment to reach their individual target, NICE offers a DPP-4 inhibitor as the add-on. If it is not suitable or effective, NICE lists other options, selected with the patient.",
+      "quote": "who need further medicines to reach their individualised glycaemic targets:\n\n- offer to add a DPP-4 inhibitor to their current treatment",
+      "source_id": "further"
+    },
+    "risk_assessment": {
+      "text": "Assess cardiovascular and renal status and future cardiovascular risk before selecting glucose-lowering medicines; assess frailty when relevant.",
+      "quote": "Assess the person's current cardiovascular and renal status, and risk of developing cardiovascular disease in the future. [2022, amended 2026]\n\n#### 1.11.2\n\nIf frailty is a concern, assess for it before starting medicines.",
+      "source_id": "risk"
+    },
+    "cv_prevention": {
+      "text": "For UK primary prevention, NICE offers a statin at a calculated 10-year QRISK3 score of at least 10%. Use the applicable local prevention pathway.",
+      "quote": "for the primary prevention of CVD to people who have a 10‑year QRISK3 score of 10% or more.",
+      "source_id": "statins"
+    },
+    "protect": {
+      "text": "NICE considers continuing an SGLT2 inhibitor for cardiovascular or renal protection even when glycated haemoglobin remains above target, provided it remains appropriate.",
+      "quote": "Consider continuing SGLT-2 inhibitors for their cardiovascular or renal benefits, even if they do not help the person reach their individualised glycaemic targets.",
+      "source_id": "review"
+    },
+    "annual_checks": {
+      "text": "At the annual review, check the completion of urine albumin:creatinine ratio, serum creatinine, HbA1c, blood pressure, cholesterol, BMI, smoking status, foot surveillance and retinal screening. Follow the applicable retinal programme interval.",
+      "quote": "urine ACR measurement\n- HbA1c measurement\n- blood pressure measurement\n- foot surveillance\n- serum creatinine measurement\n- serum cholesterol measurement\n- BMI measurement\n- smoking status\n- retinal screening.",
+      "source_id": "annual"
+    },
+    "annual_separate": {
+      "text": "NICE’s quality standard tracks nine care processes every 12 months. It does not replace more frequent glycated haemoglobin or medicine monitoring when indicated.",
+      "quote": "Adults with type 2 diabetes have 9 key care processes completed every 12 months.",
+      "source_id": "annual"
+    }
+  },
+  "steps": [
+    {
+      "id": "case",
+      "title": "Start with goals and competing risks",
+      "body": [
+        "An adult with established type 2 diabetes is above the previously agreed HbA1c goal. Before changing treatment, ask which goal still fits, which conditions affect drug choice, and which checks are due."
+      ],
+      "cite": [
+        "individual_ru",
+        "risk_assessment",
+        "annual_checks"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "goals",
+      "title": "Agree a target rather than imposing one number",
+      "body": [
+        "Discuss the benefits of lowering HbA1c against hypoglycaemia, frailty and treatment burden. NICE gives different starting targets depending on hypoglycaemia risk from treatment. The Russian guideline calls for at least annual reconsideration of the individual goal; use the relevant local framework. Check HbA1c sooner when treatment is changing than at the routine annual complications review."
+      ],
+      "cite": [
+        "individual_ru",
+        "nice_hba1c",
+        "hba1c_interval"
+      ],
+      "checks": [
+        {
+          "id": "target-risk",
+          "stem": "An older patient has had severe hypoglycaemia. How should you choose the HbA1c goal?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Use the tightest target for every patient."
+            },
+            {
+              "key": "B",
+              "text": "Agree an individual goal accounting for hypoglycaemia risk and functional status."
+            },
+            {
+              "key": "C",
+              "text": "Use the same target forever once recorded."
+            }
+          ],
+          "correct": "B",
+          "explanation": "A safe goal depends on the person’s risks and clinical situation; revisit it over time.",
+          "claim": "individual_ru"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "initial_medicines",
+      "title": "Use comorbidity to choose the starting regimen",
+      "body": [
+        "Review heart failure, kidney disease, established atherosclerotic disease and frailty before prescribing. The February 2026 NICE default without relevant comorbidity is modified-release metformin plus a suitable SGLT2 inhibitor. The NICE pathway for established atherosclerotic disease also includes subcutaneous semaglutide when appropriate. These are NICE choices, not a universal sequence."
+      ],
+      "cite": [
+        "risk_assessment",
+        "start_dual",
+        "ascvd"
+      ],
+      "checks": [
+        {
+          "id": "first-line-uk",
+          "stem": "Which is the NICE February 2026 starting combination for a suitable adult with no relevant comorbidity?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Modified-release metformin plus an SGLT2 inhibitor."
+            },
+            {
+              "key": "B",
+              "text": "A DPP-4 inhibitor plus insulin for everyone."
+            },
+            {
+              "key": "C",
+              "text": "A sulfonylurea alone for every new diagnosis of type 2 diabetes."
+            }
+          ],
+          "correct": "A",
+          "explanation": "For this specific NICE branch, the default is the two-drug combination if suitable.",
+          "claim": "start_dual"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "intensify",
+      "title": "Review what is already in place before adding treatment",
+      "body": [
+        "If HbA1c remains above the individual goal, review adherence, tolerability and the current regimen before changing it. For people without relevant comorbidity, NICE offers a DPP-4 inhibitor as a further option when medication intensification is needed. Do not use this as a blanket second-line rule for people with cardiovascular or kidney indications."
+      ],
+      "cite": [
+        "optimise",
+        "add_on",
+        "risk_assessment"
+      ],
+      "checks": [
+        {
+          "id": "add-after-review",
+          "stem": "An adult without relevant comorbidity has optimised initial therapy but needs another medicine to reach their individual target. What add-on does NICE offer in this branch?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Stop all glucose-lowering treatment."
+            },
+            {
+              "key": "B",
+              "text": "Use the same add-on in every comorbidity pathway."
+            },
+            {
+              "key": "C",
+              "text": "Add a DPP-4 inhibitor if suitable."
+            }
+          ],
+          "correct": "C",
+          "explanation": "NICE offers DPP-4 inhibitors in this branch. Other comorbidities may change priorities.",
+          "claim": "add_on"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "cv",
+      "title": "Manage cardiovascular risk beyond HbA1c",
+      "body": [
+        "Review blood pressure, lipids, smoking and kidney status. Assess primary prevention and statin indications using an applicable local risk tool and guideline, distinguishing this from established cardiovascular disease. When a medicine is used for heart or kidney protection, do not judge its benefit from HbA1c alone."
+      ],
+      "cite": [
+        "risk_assessment",
+        "cv_prevention",
+        "protect",
+        "annual_checks"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "annual",
+      "title": "Leave the annual review with a plan",
+      "body": [
+        "Review the nine care processes and arrange any overdue tests, foot assessment or eye screening. Confirm the glucose goal, who will check the next HbA1c and when medicines will be reviewed. A yearly complications review does not replace earlier follow-up after treatment changes."
+      ],
+      "cite": [
+        "annual_checks",
+        "annual_separate",
+        "hba1c_interval",
+        "individual_ru"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "endocrinology",
+  "source": {
+    "title": "Минздрав России: Сахарный диабет 2 типа у взрослых",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_422657/c8a3bda6de23cf4da577cc7f20ca56d15f2295a7/",
+    "language": "ru",
+    "section": "3.1.1: Индивидуальные цели гликемического контроля, таблица 4"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

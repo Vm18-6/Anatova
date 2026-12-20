@@ -1,0 +1,279 @@
+{
+  "slug": "pneumonia",
+  "subject_slug": "respiratory-medicine",
+  "topic_slug": "pneumonia",
+  "title": "Community-acquired pneumonia in adults",
+  "summary": "Use clinical findings and a severity score to choose place of care, select investigations, and start and review empirical antibiotics.",
+  "minutes": 15,
+  "sources": {
+    "ru-score": {
+      "title": "Минздрав России: Внебольничная пневмония у взрослых (2024)",
+      "url": "https://base.garant.ru/411196373/8a969a416c525fa3bba9ccb1155be163/",
+      "language": "ru",
+      "section": "Приложение Г2: Шкала CURB/CRB-65, назначение и алгоритм выбора места лечения"
+    },
+    "primary-risk": {
+      "title": "NICE NG250: Pneumonia: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.1–1.2.5: CRB65, referral and clinical judgement in primary care"
+    },
+    "hospital-risk": {
+      "title": "NICE NG250: Pneumonia: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.7–1.2.9, Box 2: CURB65 and place of care in hospital"
+    },
+    "tests": {
+      "title": "NICE NG250: Pneumonia: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations",
+      "language": "en",
+      "section": "1.4.1–1.4.3 and 1.4.5–1.4.6: Imaging and microbiology"
+    },
+    "start-rx": {
+      "title": "NICE NG250: Pneumonia: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.1, 1.5.3–1.5.6: Early antibiotics, route and review"
+    },
+    "selection": {
+      "title": "NICE NG250: Pneumonia: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.1–1.6.3 and Table 1: Antibiotic choice and duration in adults"
+    },
+    "recovery": {
+      "title": "NICE NG250: Pneumonia: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations",
+      "language": "en",
+      "section": "1.10.1, 1.10.3 and 1.11.1–1.11.3: Expected recovery and reassessment"
+    }
+  },
+  "claims": {
+    "ru_risk": {
+      "text": "The Russian adult CAP guideline includes CURB-65 and CRB-65 to assess risk of adverse outcome and inform place of care.",
+      "quote": "Шкала CURB/CRB-65. Клинические рекомендации \"Внебольничная пневмония у взрослых\" (утв. Министерством здравоохранения Российской Федерации, 2024 г.) | ГАРАНТ\n\n# Приложение Г2. Шкала CURB/CRB-65 \n\nПриложение Г2\n\nШкала CURB/CRB-65\n\n· Название на русском языке: Шкала CURB/CRB-65\n\n· Оригинальное название: CURB-65 (confusion, urea, respiratory rate, blood pressure); СRB-65 (confusion, respiratory rate, blood pressure)\n\n· Источник (публикация с валидацией):\n\n- Lim W., van der Eerden M., Laing R. et al. Defining community acquired pneumonia severity on presentation to hospital: an international derivation and validation study. Thorax 2003; 58 (5): 377-382.\n\n- Bauer T., Ewig S., Marre R. et al. CRB-65 predicts death from community acquired pneumonia. J Intern Med 2006; 260 (1): 93-101.\n\nТип (подчеркнуть):\n\nшкала оценки\n\nиндекс\n\nвопросник\n\nдругое (уточнить)\n\n· Назначение: оценка риска неблагоприятного исхода при ВП",
+      "source_id": "ru-score"
+    },
+    "crb": {
+      "text": "In primary care, NICE uses CRB65, which does not require urea. Consider hospital referral for a score of 2 or more, alongside clinical judgement.",
+      "quote": "CRB65 score is calculated by giving 1 point for each of the following prognostic features:\n\n- confusion (abbreviated Mental Test score 8 or less, or new disorientation in person, place or time); for guidance on delirium, see NICE's guideline on delirium\n- raised respiratory rate (30 breaths per minute or more)\n- low blood pressure (diastolic 60 mmHg or less, or systolic less than 90 mmHg)\n- age 65 years or more.\n\nAdults are stratified for risk of death (within 30 days) as follows: \n\n- 0: low risk (less than 1% mortality risk)\n- 1 or 2: intermediate risk (1% to 10% mortality risk)\n- 3 or 4: high risk (more than 10% mortality risk).\n\n##### 1.2.3\n\nUse clinical judgement together with the CRB65 score (bearing in mind this can be affected by other factors, for example, comorbidities or pregnancy) to inform shared decisions about place of care (see recommendation 1.2.11 for further details). Consider:\n\n- referral to hospital for adults with a CRB65 score of 2 or more",
+      "source_id": "primary-risk"
+    },
+    "curb": {
+      "text": "Hospital CURB65 assigns one point each for confusion, elevated urea, rapid respiratory rate, low blood pressure and age 65 years or older, using the guideline cutoffs.",
+      "quote": "confusion (abbreviated Mental Test score 8 or less, or new disorientation in person, place or time); for guidance on delirium, see NICE's guideline on delirium\n- raised respiratory rate (30 breaths per minute or more)\n- low blood pressure (diastolic 60 mmHg or less, or systolic less than 90 mmHg)\n- age 65 years or more.",
+      "source_id": "hospital-risk"
+    },
+    "place": {
+      "text": "NICE considers inpatient care for CURB65 of 3 or more and critical care if indicated. A score of 2 needs an individual place-of-care decision, not automatic discharge.",
+      "quote": "inpatient care for adults with a CURB65 score of 3 or more, with referral to critical care services if appropriate \n- one of the following options for adults with a CURB65 score of 2:\n\n- virtual ward or\n- SDEC unit or\n- hospital at home service or\n- inpatient care",
+      "source_id": "hospital-risk"
+    },
+    "override": {
+      "text": "Suspected sepsis or cardiorespiratory failure warrants hospital referral even if a mortality score is low.",
+      "quote": "Refer adults to hospital if they have any symptoms or signs suggesting a more serious illness or condition (for example, cardiorespiratory failure or sepsis).",
+      "source_id": "primary-risk"
+    },
+    "imaging": {
+      "text": "In hospital, NICE sets a target of establishing the diagnosis, including chest X-ray, within 4 hours of presentation.",
+      "quote": "allow diagnosis (including chest X-ray) of community-acquired pneumonia in adults within 4 hours of presentation to hospital.",
+      "source_id": "tests"
+    },
+    "microbiology": {
+      "text": "Do not routinely order microbiology for low-severity adult CAP. For moderate or severe CAP, consider appropriate tests; blood cultures are justified when there is an additional indication such as suspected sepsis.",
+      "quote": "Do not routinely offer microbiological tests to adults with low-severity community-acquired pneumonia or children with non-severe community-acquired pneumonia. [2025]\n\n##### 1.4.6\n\nFor adults with moderate- or high-severity community-acquired pneumonia, consider:\n\n- blood cultures if there are additional clinical indications such as suspected sepsis",
+      "source_id": "tests"
+    },
+    "early": {
+      "text": "Start antibiotics promptly once CAP is diagnosed. In hospital NICE specifies within 4 hours of presentation; if sepsis is suspected, follow the applicable sepsis pathway.",
+      "quote": "Start antibiotic treatment as soon as possible after establishing a diagnosis of community-acquired pneumonia, and within 4 hours of presentation to hospital.",
+      "source_id": "start-rx"
+    },
+    "empirical": {
+      "text": "NICE lists oral amoxicillin as first-line for low-severity adult CAP when suitable. Higher severity requires a different regimen. Choose empirical therapy using severity, allergy, recent antibiotics, resistance risk and local guidance.",
+      "quote": "Low-severity disease: first-line oral antibiotic | Amoxicillin",
+      "source_id": "selection"
+    },
+    "iv_review": {
+      "text": "Use oral treatment first when the patient can take it and severity does not require IV therapy. If IV antibiotics are necessary, NICE advises review by 48 hours and oral switch when appropriate.",
+      "quote": "Give oral antibiotics first line if the person can take oral medicines, and the severity of their condition does not require intravenous antibiotics. [2019]\n\n#### 1.5.5\n\nIf intravenous antibiotics are given, review by 48 hours and, if possible, consider switching to oral antibiotics to complete the course.",
+      "source_id": "start-rx"
+    },
+    "duration": {
+      "text": "NICE usually stops adult CAP antibiotics after 5 days if the patient is clinically stable and microbiology does not indicate a longer course.",
+      "quote": "stop antibiotic treatment after 5 days unless:\n\n- microbiological results suggest a longer course is needed or\n- the person is not clinically stable",
+      "source_id": "selection"
+    },
+    "safety_net": {
+      "text": "Advise patients treated outside hospital to seek review if symptoms worsen rapidly, they become systemically unwell, or improvement has not started within 3 days.",
+      "quote": "symptoms worsen rapidly or significantly or\n- symptoms do not start to improve within 3 days or\n- the person becomes systemically unwell.",
+      "source_id": "recovery"
+    }
+  },
+  "steps": [
+    {
+      "id": "case",
+      "title": "Start with severity and place of care",
+      "body": [
+        "An older adult presents from home with cough, fever, rapid breathing and new confusion. Decide what needs urgent action, how to assess mortality risk, and what to investigate without delaying treatment."
+      ],
+      "cite": [
+        "ru_risk",
+        "curb",
+        "override"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "risk",
+      "title": "Choose CRB65 or CURB65 and check clinical severity",
+      "body": [
+        "Use CRB65 in primary care and CURB65 in hospital, where urea is available. In both, assess cognition, breathing rate, blood pressure and age. Use the score to support, not replace, a decision on place of care. Do not wait for a score to escalate suspected sepsis or cardiorespiratory failure."
+      ],
+      "cite": [
+        "ru_risk",
+        "crb",
+        "curb",
+        "place",
+        "override"
+      ],
+      "checks": [
+        {
+          "id": "score-override",
+          "stem": "A low score is recorded but there are signs of cardiorespiratory failure. What should you do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Treat at home on the basis of the low score."
+            },
+            {
+              "key": "B",
+              "text": "Arrange urgent hospital assessment."
+            },
+            {
+              "key": "C",
+              "text": "Wait for a urea result before escalating."
+            }
+          ],
+          "correct": "B",
+          "explanation": "Serious clinical findings override a low mortality-risk score.",
+          "claim": "override"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "investigate",
+      "title": "Investigate according to setting and severity",
+      "body": [
+        "In hospital, arrange chest imaging promptly as part of confirming the diagnosis. Avoid routine microbiology in low-severity disease; when severity or the clinical context justifies it, collect samples that can guide treatment, such as blood cultures for suspected sepsis."
+      ],
+      "cite": [
+        "imaging",
+        "microbiology",
+        "early"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "treat",
+      "title": "Start empirical antibiotics, then review",
+      "body": [
+        "After diagnosis, start antibiotics promptly without waiting for culture results. NICE lists oral amoxicillin for suitable low-severity cases. Choose the drug and route using severity, allergy, local resistance, recent antibiotics and the applicable local policy. If IV treatment is needed, review it by 48 hours under NICE and switch to oral when suitable."
+      ],
+      "cite": [
+        "early",
+        "empirical",
+        "iv_review"
+      ],
+      "checks": [
+        {
+          "id": "iv-review",
+          "stem": "An adult starts IV antibiotics for CAP. What does NICE recommend if the patient improves?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Complete the entire course intravenously in all cases."
+            },
+            {
+              "key": "B",
+              "text": "Stop all treatment as soon as fever falls."
+            },
+            {
+              "key": "C",
+              "text": "Review IV therapy by 48 hours and consider an oral switch."
+            }
+          ],
+          "correct": "C",
+          "explanation": "A review of clinical response and ability to take oral medicines can support safe step-down.",
+          "claim": "iv_review"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "site_of_care",
+      "title": "Decide who needs inpatient care",
+      "body": [
+        "A CURB65 score of 3 or more supports inpatient care; consider critical care when clinically indicated. At intermediate risk, assess comorbidity, trajectory and the feasibility of safe monitoring. A low risk category only supports discharge when the patient is clinically suitable and has clear return instructions."
+      ],
+      "cite": [
+        "place",
+        "crb",
+        "override",
+        "safety_net"
+      ],
+      "checks": [
+        {
+          "id": "high-curb",
+          "stem": "An adult with CAP has a hospital CURB65 score of 3. Which care plan is most consistent with NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Consider inpatient care and assess need for critical care."
+            },
+            {
+              "key": "B",
+              "text": "Discharge automatically if oral medicines are tolerated."
+            },
+            {
+              "key": "C",
+              "text": "Ignore the score and arrange only routine follow-up."
+            }
+          ],
+          "correct": "A",
+          "explanation": "A score of 3 or more supports inpatient care, with critical care input when indicated.",
+          "claim": "place"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "followup",
+      "title": "Check recovery and give clear return advice",
+      "body": [
+        "Review stability and any microbiology before ending treatment. The NICE usual 5-day course is not automatic if the patient remains unstable or a longer duration is indicated. Explain when to seek help if symptoms worsen or fail to begin improving."
+      ],
+      "cite": [
+        "duration",
+        "safety_net"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "respiratory medicine",
+  "source": {
+    "title": "Минздрав России: Внебольничная пневмония у взрослых (2024)",
+    "url": "https://base.garant.ru/411196373/8a969a416c525fa3bba9ccb1155be163/",
+    "language": "ru",
+    "section": "Приложение Г2: Шкала CURB/CRB-65, назначение и алгоритм выбора места лечения"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

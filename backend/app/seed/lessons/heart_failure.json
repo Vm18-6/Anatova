@@ -1,0 +1,298 @@
+{
+  "slug": "heart-failure",
+  "subject_slug": "cardiology",
+  "topic_slug": "heart-failure",
+  "title": "Chronic heart failure in adults",
+  "summary": "Use natriuretic peptides and echocardiography to investigate suspected chronic heart failure. Choose treatment by ejection fraction and know when to seek urgent help.",
+  "minutes": 15,
+  "sources": {
+    "ru-np": {
+      "title": "Минздрав России: Хроническая сердечная недостаточность (2024)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_487742/981cecc1a741006c819cb01e953bb8243e887b68/",
+      "language": "ru",
+      "section": "2.3: Лабораторные диагностические исследования"
+    },
+    "ng106-np": {
+      "title": "NICE NG106: Chronic heart failure in adults",
+      "url": "https://www.nice.org.uk/guidance/ng106/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.2–1.2.7: NT-proBNP and referral for specialist assessment and echocardiography"
+    },
+    "ng106-echo": {
+      "title": "NICE NG106: Chronic heart failure in adults",
+      "url": "https://www.nice.org.uk/guidance/ng106/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.5 and 1.2.8: Ejection fraction and transthoracic echocardiography"
+    },
+    "ng106-hfref": {
+      "title": "NICE NG106: Chronic heart failure in adults",
+      "url": "https://www.nice.org.uk/guidance/ng106/chapter/Recommendations",
+      "language": "en",
+      "section": "1.4.1–1.4.4 and rationale: Drugs for heart failure with reduced ejection fraction"
+    },
+    "ng106-hfpef": {
+      "title": "NICE NG106: Chronic heart failure in adults",
+      "url": "https://www.nice.org.uk/guidance/ng106/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.5–1.5.7: Heart failure with preserved ejection fraction"
+    },
+    "ng106-meds": {
+      "title": "NICE NG106: Chronic heart failure in adults",
+      "url": "https://www.nice.org.uk/guidance/ng106/chapter/Recommendations",
+      "language": "en",
+      "section": "1.7.3–1.7.5: Baseline and repeat monitoring for ACE inhibitor, ARNI, ARB or MRA"
+    },
+    "ng106-diuretics": {
+      "title": "NICE NG106: Chronic heart failure in adults",
+      "url": "https://www.nice.org.uk/guidance/ng106/chapter/Recommendations",
+      "language": "en",
+      "section": "1.9.1: Diuretics for congestive symptoms"
+    },
+    "ng106-follow": {
+      "title": "NICE NG106: Chronic heart failure in adults",
+      "url": "https://www.nice.org.uk/guidance/ng106/chapter/Recommendations",
+      "language": "en",
+      "section": "1.8.1–1.8.4: Monitoring heart failure"
+    },
+    "acute": {
+      "title": "NICE CG187: Acute heart failure (information for the public)",
+      "url": "https://www.nice.org.uk/guidance/cg187/ifp/chapter/acute-heart-failure",
+      "language": "en",
+      "section": "Acute heart failure"
+    },
+    "worsening": {
+      "title": "NICE CKS: Heart failure - chronic",
+      "url": "https://cks.nice.org.uk/topics/heart-failure-chronic/diagnosis/how-to-manage-suspected-heart-failure/",
+      "language": "en",
+      "section": "How should I manage a person with suspected heart failure?"
+    }
+  },
+  "claims": {
+    "peptide": {
+      "text": "In suspected chronic heart failure, the Russian guideline recommends measuring BNP or NT-proBNP.",
+      "quote": "рекомендуется исследование уровня мозгового натрийуретического пептида (BNP) или N-концевого пропептида натрийуретического гормона (B-типа) (NT-proBNP) в крови",
+      "source_id": "ru-np"
+    },
+    "referral": {
+      "text": "For stable suspected chronic heart failure, NICE refers people with NT-proBNP over 2,000 ng/L for specialist assessment and echocardiography within 2 weeks; at 400 to 2,000 ng/L, within 6 weeks. These are NICE referral thresholds.",
+      "quote": "more than 2,000 nanogram per litre (236 picomole per litre) urgently, to have specialist assessment and transthoracic echocardiography within 2 weeks. [2018]\n\n##### 1.2.4\n\nRefer people with suspected heart failure and an NT‑proBNP level between 400 and 2,000 nanogram per litre (47 to 236 pmol per litre) to have specialist assessment and transthoracic echocardiography within 6 weeks.",
+      "source_id": "ng106-np"
+    },
+    "low_result": {
+      "text": "NT-proBNP below the NICE referral threshold makes heart failure less likely in untreated people, but persistent concern warrants review of alternatives and discussion with a heart failure specialist.",
+      "quote": "less than 400 nanogram per litre (47 pmol per litre) in an untreated person makes a diagnosis of heart failure less likely\n- the level of serum natriuretic peptide does not differentiate between heart failure with preserved, mildly reduced and reduced ejection fraction. [2018, amended 2025]\n\n##### 1.2.6\n\nReview alternative causes for symptoms of heart failure in people with NT-proBNP levels of less than 400 nanogram per litre. If there is still concern that the symptoms might be related to heart failure, discuss with a physician with subspeciality training in heart failure.",
+      "source_id": "ng106-np"
+    },
+    "echo": {
+      "text": "Use transthoracic echocardiography to assess left ventricular function and important valve disease. Natriuretic peptide concentration alone does not identify the ejection fraction category.",
+      "quote": "the level of serum natriuretic peptide does not differentiate between heart failure with preserved, mildly reduced and reduced ejection fraction. [2018, amended 2025]\n\n##### 1.2.6\n\nReview alternative causes for symptoms of heart failure in people with NT-proBNP levels of less than 400 nanogram per litre. If there is still concern that the symptoms might be related to heart failure, discuss with a physician with subspeciality training in heart failure. [2018]\n\n##### 1.2.7\n\nBe aware that:\n\n- obesity, African or African–Caribbean ethnic background, or treatment with the following can reduce levels of serum natriuretic peptides:\n\n- a diuretic\n- an angiotensin-converting enzyme (ACE) inhibitor or angiotensin receptor-neprilysin inhibitor (ARNI) or angiotensin II receptor blocker (ARB) \n- a beta-blocker \n- a mineralocorticoid receptor antagonist (MRA) \n- high levels of serum natriuretic peptides can have causes other than heart failure (for example, pulmonary, renal, liver and systemic pathologies, sepsis, chronic obstructive pulmonary disease, diabetes, or cirrhosis of the liver). [2010, amended 2025]\n\n##### 1.2.8\n\nPerform transthoracic echocardiography to exclude important valve disease, assess the systolic (and diastolic) function of the left ventricle",
+      "source_id": "ng106-echo"
+    },
+    "pillars": {
+      "text": "For heart failure with reduced ejection fraction (HFrEF), NICE offers an ACE inhibitor, beta-blocker, mineralocorticoid receptor antagonist (MRA) and SGLT2 inhibitor, taking individual suitability into account.",
+      "quote": "Offer an angiotensin-converting enzyme (ACE) inhibitor, a beta-blocker, a mineralocorticoid receptor antagonist (MRA) and a sodium-glucose cotransporter-2 (SGLT2) inhibitor to people with heart failure with reduced ejection fraction.",
+      "source_id": "ng106-hfref"
+    },
+    "switch_arni": {
+      "text": "For HFrEF still symptomatic on maximally tolerated doses of all four initial medicines, NICE considers switching the ACE inhibitor to an ARNI. This replaces the ACE inhibitor; it is not an add-on.",
+      "quote": "For people on the maximum tolerated dose of each of the 4 medicines who continue to have symptoms of heart failure, consider switching the ACE inhibitor to an angiotensin receptor-neprilysin inhibitor (ARNI).",
+      "source_id": "ng106-hfref"
+    },
+    "phenotype": {
+      "text": "Do not copy the HFrEF four-drug regimen to heart failure with preserved ejection fraction. For preserved ejection fraction, NICE considers an MRA and an SGLT2 inhibitor.",
+      "quote": "Consider an MRA and a sodium-glucose cotransporter-2 (SGLT2) inhibitor for treating heart failure with preserved ejection fraction.",
+      "source_id": "ng106-hfpef"
+    },
+    "labs": {
+      "text": "Check kidney function and electrolytes before starting an ACE inhibitor, ARNI, ARB or MRA, and again after initiation or dose increases.",
+      "quote": "Before prescribing an angiotensin-converting enzyme (ACE) inhibitor, angiotensin receptor-neprilysin inhibitor (ARNI), angiotensin II receptor blocker (ARB) or mineralocorticoid receptor antagonist (MRA), measure the person's renal function and electrolyte levels. [2025]\n\n##### 1.7.4\n\nIf the person is taking an ACE inhibitor, ARNI, ARB or MRA, measure their renal function and electrolyte levels:\n\n- 1 to 2 weeks after starting treatment \n- 1 to 2 weeks after each dose increment",
+      "source_id": "ng106-meds"
+    },
+    "decongestion": {
+      "text": "Use diuretics to relieve congestion and fluid retention, titrating to the lowest effective dose. Symptom relief is a separate goal from the HFrEF disease-modifying regimen.",
+      "quote": "Use diuretics for the relief of congestive symptoms and fluid retention in people with heart failure and titrate (up and down) according to need using the lowest dose required.",
+      "source_id": "ng106-diuretics"
+    },
+    "acute_worsening": {
+      "text": "Sudden or severe worsening compatible with acute heart failure needs urgent hospital assessment rather than waiting for a routine outpatient study.",
+      "quote": "heart failure that happens suddenly, or the symptoms get so bad that hospital admission is necessary.",
+      "source_id": "acute"
+    },
+    "escalate": {
+      "text": "If congestion symptoms require increasing diuretic doses, check adherence and alternative causes, seek specialist advice and consider admission based on clinical severity.",
+      "quote": "check adherence to treatment, check for alternative causes, and seek specialist advice or consider admission (based on clinical judgement",
+      "source_id": "worsening"
+    },
+    "followup": {
+      "text": "Review the patient sooner after a clinical or medicine change; in stable confirmed heart failure, NICE calls for review at least every 6 months.",
+      "quote": "If the person's clinical condition or medication has changed, use a short timeframe for monitoring (days to every 2 weeks). For stable people with proven heart failure, monitor at least every 6 months.",
+      "source_id": "ng106-follow"
+    }
+  },
+  "steps": [
+    {
+      "id": "case",
+      "title": "Suspect heart failure, then confirm it",
+      "body": [
+        "An adult has gradually worsening exertional breathlessness and bilateral ankle swelling. Decide what a natriuretic peptide result can tell you, what requires an echo, and what would make the case urgent."
+      ],
+      "cite": [
+        "peptide",
+        "referral",
+        "echo",
+        "acute_worsening"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "diagnosis",
+      "title": "Use NT-proBNP to guide referral, not to label the phenotype",
+      "body": [
+        "Take a history and examine the patient. In the NICE stable outpatient pathway, use NT-proBNP to determine referral timing. The Russian guideline allows BNP or NT-proBNP testing; assay and pathway thresholds should not be interchanged. If symptoms still suggest heart failure despite a low result, reassess and seek advice. Echo assesses ventricular and valve function."
+      ],
+      "cite": [
+        "peptide",
+        "referral",
+        "low_result",
+        "echo"
+      ],
+      "checks": [
+        {
+          "id": "echo-not-peptide",
+          "stem": "Which investigation assesses ejection fraction and important valve disease?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A single NT-proBNP value."
+            },
+            {
+              "key": "B",
+              "text": "Transthoracic echocardiography."
+            },
+            {
+              "key": "C",
+              "text": "A weight measurement alone."
+            }
+          ],
+          "correct": "B",
+          "explanation": "The peptide helps triage the referral; echo assesses structure and function.",
+          "claim": "echo"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "phenotype_treatment",
+      "title": "Match treatment to ejection fraction",
+      "body": [
+        "For HFrEF, the NICE starting regimen includes four classes: ACE inhibitor, beta-blocker, MRA and SGLT2 inhibitor. Start and adjust according to tolerance, blood pressure, renal function and the applicable protocol. Preserved ejection fraction has a separate pathway."
+      ],
+      "cite": [
+        "pillars",
+        "phenotype",
+        "labs"
+      ],
+      "checks": [
+        {
+          "id": "hfrEF-regimen",
+          "stem": "For stable HFrEF, which combination matches the NICE four-class starting strategy, if tolerated?",
+          "options": [
+            {
+              "key": "A",
+              "text": "ACE inhibitor, beta-blocker, MRA and SGLT2 inhibitor."
+            },
+            {
+              "key": "B",
+              "text": "Loop diuretic and no other treatment."
+            },
+            {
+              "key": "C",
+              "text": "ACE inhibitor and ARNI together as the initial combination."
+            }
+          ],
+          "correct": "A",
+          "explanation": "The four-class regimen is the starting strategy for reduced ejection fraction, not for all heart failure phenotypes.",
+          "claim": "pillars"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "monitor_medicines",
+      "title": "Treat congestion and review safety after changes",
+      "body": [
+        "Use diuretics when needed for congestion. Check kidney function and electrolytes before and after relevant medicine changes. If symptoms continue despite maximally tolerated HFrEF therapy, NICE considers a supervised ACE inhibitor-to-ARNI switch; do not combine them."
+      ],
+      "cite": [
+        "decongestion",
+        "labs",
+        "switch_arni"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "when_to_escalate",
+      "title": "Separate worsening symptoms from acute decompensation",
+      "body": [
+        "Increasing congestion despite treatment calls for review of adherence, alternative causes and specialist input. Sudden severe symptoms suggesting acute heart failure need urgent assessment; do not wait for outpatient echo or the next routine review."
+      ],
+      "cite": [
+        "escalate",
+        "acute_worsening",
+        "followup"
+      ],
+      "checks": [
+        {
+          "id": "acute-not-routine",
+          "stem": "A patient with known heart failure develops sudden severe breathlessness at rest. What is the next step?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for the next scheduled review."
+            },
+            {
+              "key": "B",
+              "text": "Wait for an outpatient NT-proBNP result before escalating."
+            },
+            {
+              "key": "C",
+              "text": "Arrange urgent assessment for possible acute heart failure."
+            }
+          ],
+          "correct": "C",
+          "explanation": "Possible acute decompensation is outside the stable outpatient pathway.",
+          "claim": "acute_worsening"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "follow_up",
+      "title": "Set the review and escalation plan",
+      "body": [
+        "Document the ejection fraction category, medicine changes, who will check renal function and electrolytes, and when to return. Agree what symptoms warrant earlier review and what requires urgent assessment."
+      ],
+      "cite": [
+        "echo",
+        "labs",
+        "followup",
+        "acute_worsening"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "cardiology",
+  "source": {
+    "title": "Минздрав России: Хроническая сердечная недостаточность (2024)",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_487742/981cecc1a741006c819cb01e953bb8243e887b68/",
+    "language": "ru",
+    "section": "2.3: Лабораторные диагностические исследования"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
