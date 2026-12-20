@@ -1,0 +1,148 @@
+[
+  {
+    "concept": "hematology-acute-systemic-transfusion-reaction-stop",
+    "subject": "hematology",
+    "topic": "transfusion-medicine",
+    "skill": "Stop a transfusion promptly when an acute systemic reaction is suspected",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Приказ № 1134н",
+        "url": "https://base.garant.ru/74900960/",
+        "section": "Пункт 24, признаки реакции при биологической пробе",
+        "version": "2020 order, in force through 31 December 2026",
+        "region": "RU",
+        "evidence": "Immediately stop the transfusion if chills, lumbar pain or other specified systemic symptoms occur during the initial biological test."
+      },
+      {
+        "title": "Минздрав России: Приказ № 730н",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_544399/a1ce1db59966451876c4df96034c63501ea8066c/",
+        "section": "Пункт 25, признаки реакции при биологической пробе",
+        "version": "2026 order, takes effect 1 January 2027",
+        "region": "RU",
+        "evidence": "The successor order retains the immediate stop instruction for hypotension, chills, lumbar pain or other specified symptoms during the initial biological test."
+      },
+      {
+        "title": "UK Defence Medical Command: Transfusion Reactions",
+        "url": "https://cms.cgo.mod.uk/clinical-guidelines-for-operations/treatment-guidelines/blood-transfusion/transfusion-reactions/",
+        "section": "Immediate actions; Severe/life-threatening reactions",
+        "version": "Current guidance, reviewed December 2026",
+        "region": "UK",
+        "evidence": "For suspected severe acute transfusion reaction, stop the transfusion, call for help and assess airway, breathing and circulation."
+      }
+    ],
+    "en": {
+      "stem": "Five minutes after starting a red-cell transfusion for anaemia, an adult develops chills, new lower back pain and hypotension. There is no active haemorrhage. What should the team do first?",
+      "options": [
+        "Slow the transfusion and continue to see if symptoms resolve",
+        "Stop the transfusion immediately and call for help",
+        "Continue until a temperature or laboratory result confirms the reaction",
+        "Give an antipyretic and restart the unit without review"
+      ],
+      "explanation": "New systemic symptoms during transfusion can indicate a serious reaction. Stop the transfusion immediately, assess and support airway, breathing and circulation, and tell the transfusion service according to local protocol. Do not restart this unit on the basis of symptomatic improvement alone."
+    },
+    "ru": {
+      "stem": "Через пять минут после начала переливания эритроцитов по поводу анемии у взрослого появились озноб, новая боль в пояснице и артериальная гипотензия. Активного кровотечения нет. Что команда должна сделать в первую очередь?",
+      "options": [
+        "Замедлить переливание и продолжать наблюдать, не пройдёт ли реакция",
+        "Немедленно прекратить переливание и вызвать помощь",
+        "Продолжать переливание до подтверждения реакции измерением температуры или анализом",
+        "Дать жаропонижающее и возобновить переливание без осмотра"
+      ],
+      "explanation": "Новые системные симптомы во время переливания могут указывать на тяжёлую реакцию. Переливание немедленно прекращают, оценивают и поддерживают проходимость дыхательных путей, дыхание и кровообращение и информируют службу крови по местному протоколу. Только улучшение симптомов не является основанием возобновить переливание из этой единицы."
+    }
+  },
+  {
+    "concept": "neurology-parkinsonism-bradykinesia-prompt-specialist-assessment",
+    "subject": "neurology",
+    "topic": "movement-disorders",
+    "skill": "Recognise suspected Parkinson disease and arrange specialist assessment",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Болезнь Паркинсона и вторичный паркинсонизм",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=716_1&op=GetClinrecPdf",
+        "section": "1.6 Клиническая картина: гипокинезия, тремор, ригидность",
+        "version": "716_1",
+        "region": "RU",
+        "evidence": "Slowness and decrement of repetitive movement, rest tremor and rigidity may develop asymmetrically in Parkinson disease."
+      },
+      {
+        "title": "NICE NG71: Parkinson disease in adults",
+        "url": "https://www.nice.org.uk/guidance/ng71/chapter/recommendations",
+        "section": "1.2.1–1.2.2, Diagnosing Parkinson disease",
+        "version": "NG71",
+        "region": "UK",
+        "evidence": "Suspect Parkinson disease with tremor, stiffness or slowness; refer promptly and untreated to a specialist with diagnostic expertise."
+      }
+    ],
+    "en": {
+      "stem": "An older adult develops a gradually progressive unilateral resting hand tremor, stiffness and finger tapping that becomes smaller and slower with repetition. There is no acute neurological change. What is an appropriate next step?",
+      "options": [
+        "Arrange prompt specialist assessment for suspected parkinsonism",
+        "Diagnose essential tremor because any hand tremor is sufficient",
+        "Start an antipsychotic to suppress the tremor before assessment",
+        "Wait for bilateral symptoms before considering referral"
+      ],
+      "explanation": "Asymmetric resting tremor, rigidity and bradykinesia with decrement raise suspicion for parkinsonism. Arrange prompt assessment by a specialist who can distinguish Parkinson disease from other causes. These findings do not on their own confirm the final diagnosis."
+    },
+    "ru": {
+      "stem": "У пожилого взрослого постепенно появились односторонний тремор кисти в покое, скованность и уменьшение амплитуды и скорости при повторном постукивании пальцами. Острого неврологического ухудшения нет. Какова подходящая дальнейшая тактика?",
+      "options": [
+        "В ближайшее время направить к специалисту с подозрением на паркинсонизм",
+        "Установить диагноз эссенциального тремора только по наличию дрожания кисти",
+        "Назначить антипсихотик для подавления тремора до обследования",
+        "Дождаться двусторонних симптомов перед направлением"
+      ],
+      "explanation": "Асимметричный тремор покоя, ригидность и брадикинезия с уменьшением амплитуды при повторных движениях позволяют заподозрить паркинсонизм. Нужно своевременно направить пациента к специалисту для разграничения болезни Паркинсона и других причин. Эти признаки сами по себе не устанавливают окончательный диагноз."
+    }
+  },
+  {
+    "concept": "oncology-new-unexplained-breast-lump-diagnostic-referral",
+    "subject": "oncology",
+    "topic": "cancer-warning-signs-and-referral",
+    "skill": "Distinguish diagnostic referral for a new breast lump from routine screening",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Порядок оказания медицинской помощи взрослым при онкологических заболеваниях",
+        "url": "https://base.garant.ru/400533605/",
+        "section": "Пункт 7, направление при подозрении на онкологическое заболевание",
+        "version": "Приказ № 116н, действующая редакция проверена в декабре 2026",
+        "region": "RU",
+        "evidence": "If findings raise or do not allow exclusion of suspected cancer, refer through the designated oncology pathway for assessment."
+      },
+      {
+        "title": "NICE NG12: Suspected cancer recognition and referral",
+        "url": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer",
+        "section": "1.4.1, Breast cancer",
+        "version": "NG12, updated April 2026",
+        "region": "UK",
+        "evidence": "Use a suspected cancer referral pathway for adults aged 30 or over with an unexplained breast lump, with or without pain."
+      }
+    ],
+    "en": {
+      "stem": "A 46-year-old woman notices a new persistent, unexplained lump in one breast. It is painless, and her previous routine screening test was normal. What is the best next step?",
+      "options": [
+        "Wait until the next routine screening invitation",
+        "Reassure without examination because the lump is painless",
+        "Give antibiotics without signs of infection and arrange no follow-up",
+        "Refer promptly for diagnostic assessment through the local breast pathway"
+      ],
+      "explanation": "A new unexplained breast lump needs diagnostic assessment. Pain is not required, and a previous normal screening result does not rule out the cause of a new symptom. Prompt referral allows examination, imaging and tissue sampling if indicated."
+    },
+    "ru": {
+      "stem": "Женщина 46 лет заметила новое сохраняющееся уплотнение в одной молочной железе без ясной причины. Уплотнение безболезненное, предыдущее плановое скрининговое исследование было нормальным. Какова лучшая дальнейшая тактика?",
+      "options": [
+        "Дождаться следующего планового обследования",
+        "Успокоить пациентку без осмотра, поскольку уплотнение не болит",
+        "Назначить антибиотик без признаков инфекции и не планировать повторный осмотр",
+        "В ближайшее время направить на диагностическое обследование молочной железы по местному порядку"
+      ],
+      "explanation": "Новое уплотнение молочной железы без ясной причины требует диагностического обследования. Отсутствие боли и прежний нормальный скрининг не исключают значимую причину нового симптома. Своевременное направление позволяет выполнить осмотр, визуализацию и при показаниях биопсию."
+    }
+  }
+]
