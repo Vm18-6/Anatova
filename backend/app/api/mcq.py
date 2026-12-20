@@ -3,7 +3,7 @@ from __future__ import annotations
 import random
 from datetime import timedelta
 
-from fastapi import APIRouter, Depends, HTTPException, Query
+from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from pydantic import BaseModel, Field
 from sqlalchemy import and_, func, or_, select
 from sqlalchemy.orm import Session
@@ -11,7 +11,7 @@ from sqlalchemy.orm import Session
 from app.api.localize import LocalizedRoute
 from app.core.deps import feature_required, get_current_user
 from app.core.security import utcnow
-from app.core.languages import ACTIVE_LANGUAGES, ACTIVE_LANGUAGE_PATTERN, active_language, exam_languages, published_exam, question_languages
+from app.core.languages import ACUTE_CARE_EXAM, ACTIVE_LANGUAGES, ACTIVE_LANGUAGE_PATTERN, active_language, exam_languages, published_exam, question_languages
 from app.db.models import Exam, PracticeSession, Profile, Progress, Question, QuestionAttempt, QuestionExam, Subject, Topic, User
 from app.db.session import get_db
 from app.services import entitlements as ent
@@ -54,14 +54,14 @@ def _exam_by_code(db: Session, code: str) -> Exam:
 
 
 @router.get("/exams")
-def list_exams(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+def list_exams(request: Request, lang: str | None = Query(None, pattern=ACTIVE_LANGUAGE_PATTERN), user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     exams = db.scalars(select(Exam).where(Exam.active.is_(True)).order_by(Exam.name)).all()
     feats = ent.user_features(db, user)
     out = []
     for e in exams:
         if not published_exam(e.code):
             continue
-        n = db.scalar(select(func.count()).select_from(QuestionExam).join(Question, Question.id == QuestionExam.question_id).where(QuestionExam.exam_id == e.id, visible_filter(user), Question.language.in_(exam_languages(e.code, _profile_language(db, user)))))
+        n = db.scalar(select(func.count()).select_from(QuestionExam).join(Question, Question.id == QuestionExam.question_id).where(QuestionExam.exam_id == e.id, visible_filter(user), Question.language.in_(exam_languages(e.code, _exam_locale(e.code, request, db, user, lang)))))
         out.append({"id": e.id, "code": e.code, "name": e.name, "category": e.category, "region": e.region, "description": e.description, "config": e.config, "question_count": n, "accessible": "exams" in feats, "min_plan": e.min_plan})
     return {"items": out}
 
@@ -71,9 +71,15 @@ def _profile_language(db: Session, user: User) -> str | None:
     return profile.language if profile else None
 
 
+def _exam_locale(code: str, request: Request, db: Session, user: User, explicit: str | None = None) -> str | None:
+    fallback = _profile_language(db, user)
+    requested = explicit or request.headers.get("x-content-language", "").strip().lower()
+    return requested if code == ACUTE_CARE_EXAM and requested in ACTIVE_LANGUAGES else fallback
+
+
 @router.get("/questions")
 def list_questions(
-    subject_id: str | None = None, topic_id: str | None = None, exam: str | None = None, difficulty: int | None = Query(None, ge=1, le=5),
+    request: Request, subject_id: str | None = None, topic_id: str | None = None, exam: str | None = None, difficulty: int | None = Query(None, ge=1, le=5),
     q: str | None = None, language: str | None = Query(None, pattern=ACTIVE_LANGUAGE_PATTERN), limit: int = Query(20, le=100), offset: int = 0,
     user: User = Depends(feature_required("question_bank")), db: Session = Depends(get_db),
 ):
@@ -86,8 +92,8 @@ def list_questions(
     if difficulty:
         stmt = stmt.where(Question.difficulty == difficulty)
     lang = active_language(_profile_language(db, user))
-    pool = exam_languages(e.code, lang) if e else question_languages(lang)
-    stmt = stmt.where(Question.language == language if language else Question.language.in_(pool))
+    pool = exam_languages(e.code, _exam_locale(e.code, request, db, user, language)) if e else question_languages(lang)
+    stmt = stmt.where(Question.language.in_(pool) if not language or (e and e.code == ACUTE_CARE_EXAM) else Question.language == language)
     if q:
         stmt = stmt.where(Question.stem.ilike(f"%{q}%"))
     if e:
@@ -168,7 +174,7 @@ class SessionIn(BaseModel):
     preferred_language: str | None = Field(default=None, pattern=ACTIVE_LANGUAGE_PATTERN)
 
 
-def _select_questions(db: Session, user: User, body: SessionIn, exam: Exam | None) -> list[str]:
+def _select_questions(db: Session, user: User, body: SessionIn, exam: Exam | None, request: Request) -> list[str]:
     stmt = select(Question).where(visible_filter(user))
     if body.subject_id:
         stmt = stmt.where(Question.subject_id == body.subject_id)
@@ -176,8 +182,8 @@ def _select_questions(db: Session, user: User, body: SessionIn, exam: Exam | Non
         stmt = stmt.where(Question.topic_id == body.topic_id)
     ordinary_practice = body.mode in ("practice", "adaptive") and not exam
     lang = active_language((body.preferred_language if ordinary_practice else None) or _profile_language(db, user))
-    pool = exam_languages(exam.code, lang) if exam else question_languages(lang)
-    stmt = stmt.where(Question.language == body.language if body.language else Question.language.in_(pool))
+    pool = exam_languages(exam.code, _exam_locale(exam.code, request, db, user, body.language)) if exam else question_languages(lang)
+    stmt = stmt.where(Question.language.in_(pool) if not body.language or (exam and exam.code == ACUTE_CARE_EXAM) else Question.language == body.language)
     if ordinary_practice and not body.language and len(pool) > 1:
         stmt = select(Question).where(Question.id.in_(preferred_variant_ids(stmt, lang)))
     if exam:
@@ -213,7 +219,7 @@ def _select_questions(db: Session, user: User, body: SessionIn, exam: Exam | Non
 
 
 @router.post("/practice/sessions", status_code=201)
-def create_session(body: SessionIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+def create_session(body: SessionIn, request: Request, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     if body.mode in ("exam", "timed") or body.exam_code:
         ent.require_feature(db, user, "exams")
     elif body.mode in ("adaptive", "review"):
@@ -221,7 +227,7 @@ def create_session(body: SessionIn, user: User = Depends(get_current_user), db: 
     else:
         ent.require_feature(db, user, "question_bank")
     exam = _exam_by_code(db, body.exam_code) if body.exam_code else None
-    ids = _select_questions(db, user, body, exam)
+    ids = _select_questions(db, user, body, exam, request)
     if not ids:
         raise HTTPException(404, "No questions match these filters" + (" (nothing to review yet)" if body.mode == "review" else ""))
     limit = None
