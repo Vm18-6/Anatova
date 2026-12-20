@@ -130,10 +130,10 @@ def test_exam_architecture_is_extensible(client, admin, pro, db):
 
 
 def test_curriculum_admin_and_analytics(client, admin, premium, fake_llm):
-    sid = client.post("/api/admin/subjects", headers=admin["headers"], json={"slug": "dermatology", "name": "Dermatology", "translations": {"ar": {"name": "الأمراض الجلدية"}}}).json()["id"]
+    sid = client.post("/api/admin/subjects", headers=admin["headers"], json={"slug": "test-dermatology", "name": "Dermatology", "translations": {"ar": {"name": "الأمراض الجلدية"}}}).json()["id"]
     assert client.post(f"/api/admin/subjects/{sid}/topics", headers=admin["headers"], json={"slug": "psoriasis", "name": "Psoriasis"}).status_code == 201
     subs = client.get("/api/subjects", headers=premium["headers"], params={"lang": "ar"}).json()["items"]
-    derm = next(s for s in subs if s["slug"] == "dermatology")
+    derm = next(s for s in subs if s["slug"] == "test-dermatology")
     assert derm["name"] == "الأمراض الجلدية" and derm["name_en"] == "Dermatology" and derm["topics"][0]["name"] == "Psoriasis"
     client.post("/api/chat", headers=premium["headers"], json={"message": "What is psoriasis?"})
     a = client.get("/api/admin/analytics", headers=admin["headers"]).json()

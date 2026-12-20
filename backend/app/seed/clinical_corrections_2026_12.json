@@ -1,0 +1,223 @@
+{
+  "references": {
+    "dka": {
+      "title": "2024 Consensus Report: Hyperglycaemic Crises in Adults With Diabetes",
+      "section": "Treatment: Potassium",
+      "url": "https://doi.org/10.1007/s00125-024-06183-8"
+    },
+    "hiv": {
+      "title": "NIH HIV Opportunistic Infections Guidelines: Pneumocystis Pneumonia",
+      "section": "Preventing Disease: Indication for Primary Prophylaxis",
+      "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis"
+    },
+    "anaphylaxis": {
+      "title": "Resuscitation Council UK: Emergency Treatment of Anaphylaxis (2021)",
+      "section": "Adrenaline, antihistamines and corticosteroids",
+      "url": "https://www.resus.org.uk/media/337/download"
+    }
+  },
+  "mcq": [
+    {
+      "language": "en",
+      "stem": "A 19-year-old with type 1 diabetes is admitted with diabetic ketoacidosis. Glucose is 31 mmol/L, pH 7.08 and serum potassium is 3.0 mmol/L. What should be done before starting the insulin infusion?",
+      "group": "dka",
+      "correct_key": "B",
+      "changes": {
+        "explanation": [
+          "Insulin drives potassium into cells and can precipitate dangerous hypokalaemia and arrhythmia. If potassium is below about 3.3 mmol/L, potassium replacement is given first and insulin is delayed until it rises. Bicarbonate is not routinely given, and fluid resuscitation continues in parallel.",
+          "Insulin moves potassium into cells, which can worsen hypokalaemia and trigger arrhythmias. The 2024 adult hyperglycaemic crises consensus recommends starting potassium replacement first when serum potassium is below 3.5 mmol/L and delaying insulin until potassium is above 3.5 mmol/L. Use a separate paediatric protocol for children."
+        ],
+        "option_B": [
+          "Give intravenous potassium replacement and delay insulin until potassium is above 3.3 mmol/L",
+          "Give intravenous potassium replacement and delay insulin until potassium is above 3.5 mmol/L"
+        ]
+      }
+    },
+    {
+      "language": "en",
+      "stem": "A patient with HIV infection has a CD4 count of 150 cells/mm³. Which prophylaxis should be started?",
+      "group": "hiv",
+      "correct_key": "B",
+      "changes": {
+        "stem": [
+          "A patient with HIV infection has a CD4 count of 150 cells/mm³. Which prophylaxis should be started?",
+          "An adult recently diagnosed with HIV has a CD4 count of 150 cells/mm³ and detectable plasma HIV RNA. They have not started antiretroviral therapy (ART). Which drug should be started for primary Pneumocystis pneumonia prophylaxis?"
+        ],
+        "explanation": [
+          "Pneumocystis jirovecii pneumonia prophylaxis with co-trimoxazole is recommended when the CD4 count falls below 200 cells/mm³, and it also protects against toxoplasmosis. Azithromycin prophylaxis for Mycobacterium avium complex is generally no longer needed with prompt antiretroviral therapy.",
+          "NIH recommends primary Pneumocystis jirovecii pneumonia prophylaxis for people not taking or just starting ART when CD4 is below 200 cells/mm³. Co-trimoxazole (TMP–SMX) is preferred. For people already taking ART, NIH recommends starting prophylaxis when CD4 falls to 100–200 cells/mm³ with a sustained increase in HIV RNA, or below 100 cells/mm³ regardless of HIV RNA."
+        ]
+      }
+    },
+    {
+      "language": "en",
+      "stem": "What is the first-line treatment for anaphylaxis?",
+      "group": "anaphylaxis",
+      "correct_key": "B",
+      "changes": {
+        "explanation": [
+          "Intramuscular adrenaline into the anterolateral thigh is the immediate first-line treatment and can be repeated after 5 minutes. Antihistamines, steroids and bronchodilators are adjuncts and must not delay adrenaline.",
+          "Give intramuscular adrenaline (epinephrine) into the anterolateral thigh immediately; repeat after 5 minutes if airway, breathing or circulation problems persist. Resuscitation Council UK does not advise routine corticosteroids. Antihistamines can help persistent skin symptoms after stabilisation, and an inhaled bronchodilator can be added for persistent wheeze; neither replaces or delays adrenaline."
+        ]
+      }
+    },
+    {
+      "language": "de",
+      "stem": "Welche Maßnahme ist bei einer Anaphylaxie die Therapie der ersten Wahl?",
+      "group": "anaphylaxis",
+      "correct_key": "B",
+      "changes": {
+        "explanation": [
+          "Bei Anaphylaxie ist die sofortige intramuskuläre Gabe von Adrenalin (Oberschenkel, lateral) die Therapie der ersten Wahl. Glukokortikoide, Antihistaminika und Bronchodilatatoren sind Zusatzmaßnahmen und dürfen die Adrenalingabe nicht verzögern.",
+          "Adrenalin sofort intramuskulär in den anterolateralen Oberschenkel geben; bei anhaltenden Atemwegs-, Atmungs- oder Kreislaufproblemen nach 5 Minuten wiederholen. Der Resuscitation Council UK empfiehlt Kortikosteroide nicht routinemäßig. Antihistaminika kommen nach Stabilisierung bei anhaltenden Hautsymptomen infrage, inhalative Bronchodilatatoren bei anhaltendem Giemen. Beides ersetzt oder verzögert Adrenalin nicht."
+        ]
+      }
+    },
+    {
+      "language": "de",
+      "stem": "Bei einem Patienten mit diabetischer Ketoazidose beträgt das Serumkalium bei Aufnahme 3,0 mmol/l. Was ist vor Beginn der Insulintherapie erforderlich?",
+      "group": "dka",
+      "correct_key": "B",
+      "changes": {
+        "explanation": [
+          "Insulin verschiebt Kalium nach intrazellulär und kann eine bedrohliche Hypokaliämie auslösen. Bei Kalium unter etwa 3,3 mmol/l wird zunächst Kalium ersetzt und das Insulin verzögert.",
+          "Insulin verschiebt Kalium in die Zellen und kann dadurch eine Hypokaliämie mit Herzrhythmusstörungen verschlimmern. Nach dem Konsensusbericht für Erwachsene von 2024 bei einem Serumkalium unter 3,5 mmol/l zuerst Kalium ersetzen und Insulin erst bei einem Wert über 3,5 mmol/l beginnen."
+        ],
+        "option_B": [
+          "Kaliumsubstitution, Insulin erst bei Kalium über 3,3 mmol/l",
+          "Kaliumsubstitution, Insulin erst bei Kalium über 3,5 mmol/l"
+        ]
+      }
+    },
+    {
+      "language": "ru",
+      "stem": "Какой препарат является средством первой линии при анафилаксии?",
+      "group": "anaphylaxis",
+      "correct_key": "B",
+      "changes": {
+        "explanation": [
+          "При анафилаксии немедленно вводят адреналин внутримышечно в переднебоковую поверхность бедра. Антигистаминные препараты, глюкокортикоиды и бронходилататоры вспомогательные и не должны задерживать введение адреналина.",
+          "Немедленно введите адреналин (эпинефрин) внутримышечно в переднебоковую поверхность бедра; если нарушения проходимости дыхательных путей, дыхания или кровообращения сохраняются, повторите введение через 5 минут. Resuscitation Council UK не рекомендует рутинное применение глюкокортикоидов. Антигистаминный препарат допустим при сохраняющихся кожных симптомах после стабилизации, ингаляционный бронходилататор — при сохраняющемся свистящем дыхании. Ни то ни другое не заменяет и не задерживает введение адреналина."
+        ]
+      }
+    },
+    {
+      "language": "ru",
+      "stem": "У пациента с диабетическим кетоацидозом при поступлении калий 3,0 ммоль/л. Что необходимо сделать до начала инфузии инсулина?",
+      "group": "dka",
+      "correct_key": "B",
+      "changes": {
+        "explanation": [
+          "Инсулин перемещает калий внутрь клеток и может вызвать опасную гипокалиемию и аритмию. При калии ниже примерно 3,3 ммоль/л сначала восполняют калий.",
+          "Инсулин перемещает калий внутрь клеток и может усугубить гипокалиемию и вызвать аритмию. По консенсусу 2024 года для взрослых при калии ниже 3,5 ммоль/л сначала восполняют калий, а инсулин начинают только после повышения уровня калия выше 3,5 ммоль/л. Для детей действует отдельный протокол."
+        ],
+        "option_B": [
+          "Восполнить калий и начать инсулин при калии выше 3,3 ммоль/л",
+          "Восполнить калий и начать инсулин при калии выше 3,5 ммоль/л"
+        ]
+      }
+    },
+    {
+      "language": "ar",
+      "stem": "ما هو العلاج الأول لصدمة الحساسية المفرطة (الأنافيلاكسيس)؟",
+      "group": "anaphylaxis",
+      "correct_key": "B",
+      "changes": {
+        "explanation": [
+          "العلاج الفوري الأول هو حقن الأدرينالين في العضل في الجهة الأمامية الجانبية للفخذ. مضادات الهيستامين والكورتيزون وموسعات القصبات علاجات مساعدة ولا يجوز أن تؤخر إعطاء الأدرينالين.",
+          "يُعطى الأدرينالين (الإبينفرين) فورًا بالعضل في الجهة الأمامية الوحشية من الفخذ، وتُكرَّر الجرعة بعد 5 دقائق إذا استمرت مشاكل مجرى الهواء أو التنفس أو الدورة الدموية. لا يوصي مجلس الإنعاش البريطاني بالاستخدام الروتيني للكورتيكوستيرويدات. يمكن إعطاء مضاد الهيستامين للأعراض الجلدية المستمرة بعد الاستقرار وموسّع قصبي بالاستنشاق للأزيز المستمر؛ ولا يغني أي منهما عن الأدرينالين أو يؤخّر إعطاءه."
+        ]
+      }
+    },
+    {
+      "language": "ar",
+      "stem": "مريض بحماض كيتوني سكري ومستوى البوتاسيوم عند القبول 3.0 ملي مول/لتر. ماذا يجب فعله قبل بدء التسريب الوريدي للإنسولين؟",
+      "group": "dka",
+      "correct_key": "B",
+      "changes": {
+        "explanation": [
+          "يُدخل الإنسولين البوتاسيوم إلى داخل الخلايا وقد يسبب نقصاً خطيراً في البوتاسيوم واضطراباً في النظم. عندما يكون البوتاسيوم أقل من 3.3 ملي مول/لتر تقريباً يُعوَّض أولاً.",
+          "يدفع الإنسولين البوتاسيوم إلى داخل الخلايا، ما قد يزيد نقص البوتاسيوم ويسبب اضطراب النظم. وفق تقرير الإجماع لعام 2024 للبالغين، يبدأ تعويض البوتاسيوم أولًا إذا كان مستواه أقل من 3.5 ملي مول/لتر، ويؤجّل الإنسولين حتى يتجاوز المستوى 3.5 ملي مول/لتر."
+        ],
+        "option_B": [
+          "تعويض البوتاسيوم وتأجيل الإنسولين حتى يتجاوز البوتاسيوم 3.3 ملي مول/لتر",
+          "تعويض البوتاسيوم وتأجيل الإنسولين حتى يتجاوز البوتاسيوم 3.5 ملي مول/لتر"
+        ]
+      }
+    }
+  ],
+  "osce": {
+    "title": "Anaphylaxis — emergency management",
+    "before_check": {
+      "id": "c11",
+      "domain": "emergency",
+      "text": "Treats antihistamines/steroids/bronchodilators as second-line adjuncts (not first-line)",
+      "points": 1,
+      "keywords": [
+        [
+          "adjunct",
+          "second line",
+          "second-line",
+          "after adrenaline",
+          "adrenaline first",
+          "chlorphenamine",
+          "hydrocortisone",
+          "salbutamol"
+        ]
+      ]
+    },
+    "after_check": {
+      "id": "c11",
+      "domain": "emergency",
+      "text": "Avoids routine corticosteroids; adjuncts must not delay adrenaline",
+      "points": 1,
+      "keywords": [
+        [
+          "no routine steroids",
+          "no routine corticosteroids",
+          "avoid routine steroids",
+          "avoid routine corticosteroids",
+          "do not give routine steroids",
+          "не применяют рутинно",
+          "не назначают рутинно",
+          "не показаны рутинно",
+          "не рекомендованы рутинно"
+        ]
+      ]
+    },
+    "before_approach": "Call for help, use ABCDE, give intramuscular adrenaline into the anterolateral thigh as soon as anaphylaxis is recognised and repeat after five minutes if there is no improvement. Give high-flow oxygen, lay the patient flat with legs raised and give an intravenous fluid bolus. Take tryptase. Antihistamines, corticosteroids and bronchodilators are adjuncts only. Observe for a biphasic reaction, prescribe an adrenaline auto-injector with training, give an allergy action plan and refer to allergy services.",
+    "after_approach": "Call for help, use ABCDE, give intramuscular adrenaline into the anterolateral thigh as soon as anaphylaxis is recognised and repeat after five minutes if there is no improvement. Give high-flow oxygen, lay the patient flat with legs raised and give an intravenous fluid bolus. Take tryptase. Do not use corticosteroids routinely (Resuscitation Council UK, Emergency Treatment of Anaphylaxis, 2021). After stabilisation, antihistamines can help persistent skin symptoms; an inhaled bronchodilator may be added for persistent wheeze without delaying adrenaline. Observe for a biphasic reaction, prescribe an adrenaline auto-injector with training, give an allergy action plan and refer to allergy services.",
+    "menu": {
+      "t4": [
+        "text",
+        "Give chlorphenamine, hydrocortisone and a salbutamol nebuliser only as second-line adjuncts, after adrenaline",
+        "Avoid routine corticosteroids; consider an inhaled bronchodilator for persistent wheeze without delaying adrenaline"
+      ],
+      "t7": [
+        "why",
+        "Antihistamines and steroids are second-line. Delaying adrenaline is the commonest and most dangerous error.",
+        "Adrenaline must not be delayed for an antihistamine. Corticosteroids are not recommended routinely (Resuscitation Council UK, 2021)."
+      ]
+    }
+  },
+  "ru": {
+    "Insulin moves potassium into cells, which can worsen hypokalaemia and trigger arrhythmias. The 2024 adult hyperglycaemic crises consensus recommends starting potassium replacement first when serum potassium is below 3.5 mmol/L and delaying insulin until potassium is above 3.5 mmol/L. Use a separate paediatric protocol for children.": "Инсулин перемещает калий внутрь клеток и может усугубить гипокалиемию и вызвать аритмию. По консенсусу 2024 года для взрослых при калии ниже 3,5 ммоль/л сначала восполняют калий, а инсулин начинают только после повышения уровня калия выше 3,5 ммоль/л. Для детей действует отдельный протокол.",
+    "Give intravenous potassium replacement and delay insulin until potassium is above 3.5 mmol/L": "Начать внутривенное восполнение калия и отложить введение инсулина до повышения калия выше 3,5 ммоль/л.",
+    "An adult recently diagnosed with HIV has a CD4 count of 150 cells/mm³ and detectable plasma HIV RNA. They have not started antiretroviral therapy (ART). Which drug should be started for primary Pneumocystis pneumonia prophylaxis?": "У взрослого пациента недавно выявлена ВИЧ-инфекция. Уровень CD4 составляет 150 клеток/мм³, РНК ВИЧ в плазме определяется. Антиретровирусная терапия (АРТ) ещё не начата. Какой препарат следует назначить для первичной профилактики пневмоцистной пневмонии?",
+    "NIH recommends primary Pneumocystis jirovecii pneumonia prophylaxis for people not taking or just starting ART when CD4 is below 200 cells/mm³. Co-trimoxazole (TMP–SMX) is preferred. For people already taking ART, NIH recommends starting prophylaxis when CD4 falls to 100–200 cells/mm³ with a sustained increase in HIV RNA, or below 100 cells/mm³ regardless of HIV RNA.": "NIH рекомендует первичную профилактику пневмоцистной пневмонии (Pneumocystis jirovecii) при уровне CD4 менее 200 клеток/мм³, если пациент ещё не получает или только начинает АРТ. Препарат выбора — ко-тримоксазол (TMP–SMX). При уже начатой АРТ NIH рекомендует начать профилактику при снижении CD4 до 100–200 клеток/мм³ на фоне устойчивого роста РНК ВИЧ либо при уровне ниже 100 клеток/мм³ независимо от РНК ВИЧ.",
+    "Give intramuscular adrenaline (epinephrine) into the anterolateral thigh immediately; repeat after 5 minutes if airway, breathing or circulation problems persist. Resuscitation Council UK does not advise routine corticosteroids. Antihistamines can help persistent skin symptoms after stabilisation, and an inhaled bronchodilator can be added for persistent wheeze; neither replaces or delays adrenaline.": "Немедленно введите адреналин (эпинефрин) внутримышечно в переднебоковую поверхность бедра; если нарушения проходимости дыхательных путей, дыхания или кровообращения сохраняются, повторите введение через 5 минут. Совет по реанимации Великобритании не рекомендует рутинное применение глюкокортикоидов. Антигистаминный препарат допустим при сохраняющихся кожных симптомах после стабилизации, ингаляционный бронходилататор — при сохраняющемся свистящем дыхании. Ни то ни другое не заменяет и не задерживает введение адреналина.",
+    "Avoids routine corticosteroids; adjuncts must not delay adrenaline": "Не назначает глюкокортикоиды рутинно; дополнительные препараты не должны задерживать введение адреналина.",
+    "Call for help, use ABCDE, give intramuscular adrenaline into the anterolateral thigh as soon as anaphylaxis is recognised and repeat after five minutes if there is no improvement. Give high-flow oxygen, lay the patient flat with legs raised and give an intravenous fluid bolus. Take tryptase. Do not use corticosteroids routinely (Resuscitation Council UK, Emergency Treatment of Anaphylaxis, 2021). After stabilisation, antihistamines can help persistent skin symptoms; an inhaled bronchodilator may be added for persistent wheeze without delaying adrenaline. Observe for a biphasic reaction, prescribe an adrenaline auto-injector with training, give an allergy action plan and refer to allergy services.": "Позовите на помощь, примените подход ABCDE и сразу введите адреналин внутримышечно в переднебоковую поверхность бедра; если улучшения нет, повторите через пять минут. Подайте кислород с высоким потоком, уложите пациента и приподнимите ноги, введите внутривенный болюс жидкости. Возьмите кровь на триптазу. Глюкокортикоиды не применяют рутинно (Совет по реанимации Великобритании, 2021). После стабилизации антигистаминные препараты могут помочь при сохраняющихся кожных симптомах; при сохраняющемся свистящем дыхании можно добавить ингаляционный бронходилататор, не задерживая адреналин. Наблюдайте за возможной двухфазной реакцией, обучите применению автоинъектора адреналина, выдайте план действий и направьте к аллергологу.",
+    "Start intravenous fluids first and follow an age-specific paediatric DKA protocol, not the adult threshold. Recheck potassium and replace it before insulin when required by the paediatric protocol. Do not give an insulin bolus. Monitor glucose, electrolytes and neurological status closely, and add dextrose once the glucose reaches the protocol threshold. See Canadian Paediatric Society: Current recommendations for management of paediatric diabetic ketoacidosis.": "Сначала начните внутривенную инфузию и следуйте педиатрическому протоколу лечения ДКА с учётом возраста. Не применяйте порог для взрослых. Повторно измерьте калий и восполните его до введения инсулина, если этого требует педиатрический протокол. Не вводите инсулин болюсом. Внимательно следите за глюкозой, электролитами и неврологическим статусом; добавьте глюкозу при достижении порога, указанного в протоколе. Источник: Канадское педиатрическое общество, действующие рекомендации по лечению диабетического кетоацидоза у детей.",
+    "A 19-year-old with type 1 diabetes is admitted with diabetic ketoacidosis. Glucose is 31 mmol/L, pH 7.08 and serum potassium is 3.0 mmol/L. What should be done before starting the insulin infusion?": "У 19-летнего пациента с сахарным диабетом 1-го типа диагностирован диабетический кетоацидоз. Глюкоза — 31 ммоль/л, pH — 7,08, калий сыворотки — 3,0 ммоль/л. Что нужно сделать до начала инфузии инсулина?"
+  },
+  "paediatric_case": {
+    "title": "A teenager who is thirsty, vomiting and breathing fast",
+    "before": "Treat with fluids first, then a fixed-rate insulin infusion once potassium is safe (above about 3.3 mmol/L), replacing potassium as needed. Monitor hourly initially, add dextrose when glucose falls to the protocol threshold and continue until ketones clear. In young patients use age-appropriate cautious fluid protocols because of the risk of cerebral oedema.",
+    "after": "Start intravenous fluids first and follow an age-specific paediatric DKA protocol, not the adult threshold. Recheck potassium and replace it before insulin when required by the paediatric protocol. Do not give an insulin bolus. Monitor glucose, electrolytes and neurological status closely, and add dextrose once the glucose reaches the protocol threshold. See Canadian Paediatric Society: Current recommendations for management of paediatric diabetic ketoacidosis.",
+    "reference": {
+      "title": "Canadian Paediatric Society: Current recommendations for management of paediatric diabetic ketoacidosis",
+      "url": "https://cps.ca/en/documents/position/current-recommendations-for-management-of-paediatric-diabetic-ketoacidosis"
+    }
+  }
+}

@@ -528,8 +528,10 @@ def update_question(qid: str, body: QuestionIn, db: Session = Depends(get_db)):
     if issues:
         raise HTTPException(422, {"issues": issues, "warnings": warns})
     for k, v in data.items():
-        setattr(q, k, v)
-    _apply_exams(db, q, body.exam_codes)
+        if k in body.model_fields_set:
+            setattr(q, k, v)
+    if "exam_codes" in body.model_fields_set:
+        _apply_exams(db, q, body.exam_codes)
     db.commit()
     return {"id": q.id, "warnings": warns}
 
@@ -1124,7 +1126,10 @@ def delete_drug(did: str, db: Session = Depends(get_db)):
 def analytics(db: Session = Depends(get_db)):
     now = utcnow()
     week = now - timedelta(days=7)
-    plans = dict(db.execute(select(Subscription.plan, func.count()).group_by(Subscription.plan)).all())
+    plans = dict(db.execute(
+        select(Subscription.plan, func.count()).join(User, User.id == Subscription.user_id)
+        .where(User.role != "admin").group_by(Subscription.plan)
+    ).all())
     rated = dict(db.execute(select(Feedback.rating, func.count()).group_by(Feedback.rating)).all())
     top = db.execute(select(SearchHistory.query, func.count().label("n")).group_by(SearchHistory.query).order_by(func.count().desc()).limit(10)).all()
     q_status = dict(db.execute(select(Question.status, func.count()).group_by(Question.status)).all())

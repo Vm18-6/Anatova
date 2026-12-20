@@ -4,12 +4,15 @@ import type { AuthResponse, Lang, Plan, User } from '../api/types'
 import { ar, de, en, ru, type Key } from '../i18n/dictionary'
 import { setTextLang } from '../i18n/adminTexts'
 import { labelFor } from '../i18n/labels'
+import { activeLanguage, isActiveLanguage } from '../i18n/active'
 
 const dicts: Record<Lang, Partial<Record<Key, string>>> = { en, ar, ru, de }
-export const LANGS: { code: Lang; label: string; native: string }[] = [
+const LANGUAGE_OPTIONS: { code: Lang; label: string; native: string }[] = [
   { code: 'en', label: 'English', native: 'English' }, { code: 'ar', label: 'Arabic', native: 'العربية' },
   { code: 'ru', label: 'Russian', native: 'Русский' }, { code: 'de', label: 'German', native: 'Deutsch' },
 ]
+
+export const LANGS = LANGUAGE_OPTIONS.filter((l) => isActiveLanguage(l.code))
 
 const safeGet = (k: string) => { try { return localStorage.getItem(k) } catch { return null } }
 const safeSet = (k: string, v: string) => { try { localStorage.setItem(k, v) } catch { /* storage may be unavailable */ } }
@@ -25,14 +28,14 @@ interface UiCtx {
 const Ui = createContext<UiCtx | null>(null)
 
 export function UiProvider({ children }: { children: ReactNode }) {
-  const [lang, setLangState] = useState<Lang>(() => (safeGet('anatova-lang') as Lang) || 'en')
+  const [lang, setLangState] = useState<Lang>(() => activeLanguage(safeGet('anatova-lang')))
   const [theme, setThemeState] = useState<UiCtx['theme']>(() => (safeGet('anatova-theme') as UiCtx['theme']) || 'system')
   const dir: 'ltr' | 'rtl' = lang === 'ar' ? 'rtl' : 'ltr'
 
   useEffect(() => { document.documentElement.lang = lang; document.documentElement.dir = dir }, [lang, dir])
   useEffect(() => { document.documentElement.dataset.theme = theme }, [theme])
 
-  const setLang = useCallback((l: Lang) => { setLangState(l); safeSet('anatova-lang', l) }, [])
+  const setLang = useCallback((l: Lang) => { setLangState(activeLanguage(l)); if (isActiveLanguage(l)) safeSet('anatova-lang', l) }, [])
   const setTheme = useCallback((t: UiCtx['theme']) => { setThemeState(t); safeSet('anatova-theme', t) }, [])
   const t = useCallback((k: Key, vars?: Record<string, string | number>) => {
     let s = dicts[lang][k] ?? en[k] ?? k
@@ -77,7 +80,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   const adopt = useCallback((u: User) => {
     setUser(u)
-    if (u.profile) { setLang(u.profile.language); setTheme(u.profile.theme) }
+    if (u.profile) { if (isActiveLanguage(u.profile.language)) setLang(u.profile.language); setTheme(u.profile.theme) }
   }, [setLang, setTheme])
 
   const reload = useCallback(async () => { adopt(await api.get<User>('/auth/me')) }, [adopt])

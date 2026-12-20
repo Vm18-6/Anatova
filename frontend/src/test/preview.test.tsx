@@ -38,19 +38,19 @@ describe('public question preview', () => {
     expect(await screen.findByRole('button', { name: 'Create account' })).toBeInTheDocument()
   })
 
-  it('supports direct entry and a correct answer in Arabic RTL', async () => {
-    open('/preview', 'ar')
-    expect(await screen.findByRole('heading', { name: 'سؤال سريري تجريبي' })).toBeInTheDocument()
-    expect(document.documentElement).toHaveAttribute('dir', 'rtl')
-    await userEvent.click(screen.getByRole('radio', { name: 'التهاب الزائدة الدودية الحاد' }))
-    await userEvent.click(screen.getByRole('button', { name: 'تأكيد الإجابة' }))
-    expect(screen.getByRole('region')).toHaveTextContent('صحيح')
-    expect(screen.getByRole('link', { name: 'أنشئ حسابًا لمواصلة التدريب' })).toHaveAttribute('href', '/register')
+  it('supports direct entry and a correct answer in Russian', async () => {
+    open('/preview', 'ru')
+    expect(await screen.findByRole('heading', { name: /Пробный|Пример/ })).toBeInTheDocument()
+    expect(document.documentElement).toHaveAttribute('lang', 'ru')
+    await userEvent.click(screen.getByRole('radio', { name: 'Острый аппендицит' }))
+    await userEvent.click(screen.getByRole('button', { name: /Подтвердить/ }))
+    expect(screen.getByRole('region')).toHaveTextContent('Острый аппендицит')
+    expect(screen.getByRole('link', { name: /NIDDK/ })).toBeInTheDocument()
   })
 
-  it.each([[7, '7 أيام'], [30, '30 يومًا']])('uses a natural Arabic trial duration for %i days on signup', async (days, duration) => {
-    open('/register', 'ar', days)
-    expect(await screen.findByText(/خلال الفترة التجريبية المفتوحة/)).toHaveTextContent(`لمدة ${duration}`)
-    expect(screen.getByRole('combobox', { name: 'مرحلتك الدراسية أو المهنية' })).toBeInTheDocument()
+  it.each(['ar', 'de'])('does not offer the paused %s language on a public page', async (paused) => {
+    open('/preview', paused)
+    expect(await screen.findByRole('heading', { name: 'Sample clinical question' })).toBeInTheDocument()
+    expect(screen.getAllByRole('option').map((x) => x.textContent)).toEqual(['English', 'Русский'])
   })
 })

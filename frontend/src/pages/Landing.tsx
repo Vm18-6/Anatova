@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { BetaBanner } from '../components/BetaBanner'
 import { LegalLinks } from '../components/LegalLinks'
 import { Icon, LangSwitch, ThemeSwitch, type IconName } from '../components/ui'
-import { useAuth, useT } from '../state/app'
+import { useAuth, useT, useUi } from '../state/app'
 import type { Key } from '../i18n/dictionary'
 import { chatEnabled } from '../features'
 
@@ -13,6 +13,7 @@ const FEATURES: { icon: IconName; t: Key; d: Key }[] = [
 
 export default function Landing() {
   const t = useT()
+  const { lang } = useUi()
   const { user } = useAuth()
   return (
     <>
@@ -41,7 +42,7 @@ export default function Landing() {
           ))}
         </div>
         <p className="center muted small mt">{t('chat.disclaimer')}</p>
-        <p className="center small"><a href="/glossary">{t('landing.glossary')}</a> · <LegalLinks /></p>
+        <p className="center small"><a href={lang === 'ru' ? '/glossary?lang=ru' : '/glossary'}>{t('landing.glossary')}</a> · <LegalLinks /></p>
       </div>
     </>
   )

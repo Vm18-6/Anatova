@@ -183,7 +183,7 @@ STATIONS = [
             {"id": "c8", "domain": "emergency", "text": "Repeats adrenaline after about 5 minutes if no improvement", "points": 1, "topic": "repeat"},
             {"id": "c9", "domain": "emergency", "text": "Gives high-flow oxygen", "points": 1, "keywords": [["oxygen", "high flow", "non-rebreather", "non rebreather"]]},
             {"id": "c10", "domain": "emergency", "text": "Gives an intravenous fluid bolus and positions the patient (lying flat, legs raised)", "points": 1, "keywords": [["fluid", "bolus", "saline", "crystalloid"]]},
-            {"id": "c11", "domain": "emergency", "text": "Treats antihistamines/steroids/bronchodilators as second-line adjuncts (not first-line)", "points": 1, "keywords": [["adjunct", "second line", "second-line", "after adrenaline", "adrenaline first", "chlorphenamine", "hydrocortisone", "salbutamol"]]},
+            {"id": "c11", "domain": "emergency", "text": "Avoids routine corticosteroids; adjuncts must not delay adrenaline", "points": 1, "keywords": [["no routine steroids", "no routine corticosteroids", "avoid routine steroids", "avoid routine corticosteroids", "do not give routine steroids", "не применяют рутинно", "не назначают рутинно", "не показаны рутинно", "не рекомендованы рутинно"]]},
             {"id": "c12", "domain": "emergency", "text": "Takes mast cell tryptase", "points": 1, "topic": "tryptase"},
             {"id": "c13", "domain": "management", "text": "Plans observation for biphasic reaction, allergy referral, adrenaline auto-injector and action plan", "points": 2, "topic": "disposition", "keywords": [["observ", "biphasic", "auto-injector", "autoinjector", "allergy referral", "allergist", "action plan"]]},
         ],
@@ -193,7 +193,7 @@ STATIONS = [
             "Sitting a hypotensive patient upright.",
             "Discharging without an observation period, auto-injector, action plan or allergy referral.",
         ],
-        "model_approach": "Call for help, use ABCDE, give intramuscular adrenaline into the anterolateral thigh as soon as anaphylaxis is recognised and repeat after five minutes if there is no improvement. Give high-flow oxygen, lay the patient flat with legs raised and give an intravenous fluid bolus. Take tryptase. Antihistamines, corticosteroids and bronchodilators are adjuncts only. Observe for a biphasic reaction, prescribe an adrenaline auto-injector with training, give an allergy action plan and refer to allergy services.",
+        "model_approach": "Call for help, use ABCDE, give intramuscular adrenaline into the anterolateral thigh as soon as anaphylaxis is recognised and repeat after five minutes if there is no improvement. Give high-flow oxygen, lay the patient flat with legs raised and give an intravenous fluid bolus. Take tryptase. Do not use corticosteroids routinely (Resuscitation Council UK, Emergency Treatment of Anaphylaxis, 2021). After stabilisation, antihistamines can help persistent skin symptoms; an inhaled bronchodilator may be added for persistent wheeze without delaying adrenaline. Observe for a biphasic reaction, prescribe an adrenaline auto-injector with training, give an allergy action plan and refer to allergy services.",
     },
     {
         "title": "Breaking bad news: a mass on CT", "station_type": "communication", "specialty": "Oncology", "difficulty": 4, "duration_min": 8,

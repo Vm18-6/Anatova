@@ -151,7 +151,7 @@ def submit(body: SubmitIn, user: User = Depends(feature_required("challenge")), 
         if chosen and any(o["key"] == chosen for o in q.options):
             db.add(QuestionAttempt(user_id=user.id, question_id=qid, selected_key=chosen, is_correct=ok, mode="challenge"))
             prog.record_question(db, user.id, q, ok)
-        review.append({"id": qid, "stem": q.stem, "options": q.options, "your_key": chosen, "correct_key": q.correct_key, "explanation": q.explanation, "correct": ok})
+        review.append({"id": qid, "stem": q.stem, "options": q.options, "your_key": chosen, "correct_key": q.correct_key, "explanation": q.explanation, "references": q.references, "correct": ok})
     now = utcnow()
     e.finished_at, e.correct, e.total = now, correct, len(review)
     e.time_s = int(min(MAX_TIME_S, max(1, (now - e.started_at).total_seconds())))

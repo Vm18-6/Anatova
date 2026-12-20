@@ -4,7 +4,7 @@ import { safeHref } from '../lib/safeUrl'
 import { useT } from '../state/app'
 import { ReportQuestion } from './ReportQuestion'
 
-export interface Feedback { correct: boolean; correct_key: string; explanation: string; references?: Question['references'] }
+export interface Feedback { correct: boolean; skipped?: boolean; correct_key: string; explanation: string; references?: Question['references'] }
 
 export function QuestionCard({ q, selected, onSelect, feedback, locked, index, total }: {
   q: Question; selected: string | null; onSelect: (k: string) => void; feedback?: Feedback | null; locked?: boolean; index?: number; total?: number
@@ -29,17 +29,25 @@ export function QuestionCard({ q, selected, onSelect, feedback, locked, index, t
         })}
       </div>
       {feedback && (
-        <div className={`alert mt ${feedback.correct ? 'ok' : 'error'}`}>
-          <strong>{feedback.correct ? t('mcq.correct') : t('mcq.incorrect')}</strong>
+        <div className={`alert mt ${feedback.skipped ? '' : feedback.correct ? 'ok' : 'error'}`}>
+          <strong>{feedback.skipped ? t('mcq.skipped') : feedback.correct ? t('mcq.correct') : t('mcq.incorrect')}</strong>
           {feedback.explanation && <div className="mt-s" dir="auto" style={{ color: 'var(--text)' }}><strong>{t('mcq.explanation')}: </strong>{feedback.explanation}</div>}
           <div className="mt-s"><ReportQuestion id={q.id} /></div>
-          {feedback.references && feedback.references.length > 0 && (
-            <ul className="small" style={{ margin: '.5rem 0 0', paddingInlineStart: '1.1rem', color: 'var(--text)' }}>
-              {feedback.references.map((r, i) => <li key={i}>{safeHref(r.url) ? <a href={safeHref(r.url)} target="_blank" rel="noopener noreferrer">{r.title || r.url}</a> : r.title}{r.pmid && <span className="muted"> PMID {r.pmid}</span>}</li>)}
-            </ul>
-          )}
+          <QuestionSources references={feedback.references} />
         </div>
       )}
     </div>
   )
+}
+
+export function QuestionSources({ references }: { references?: Question['references'] }) {
+  const t = useT()
+  const sources = (references ?? []).filter((r) => r && (r.title || safeHref(r.url) || r.pmid))
+  if (!sources.length) return null
+  return <div className="mt-s small" style={{ color: 'var(--text)' }}>
+    <strong>{t(sources.length === 1 ? 'common.source' : 'common.sources')}</strong>
+    <ul style={{ margin: '.2rem 0 0', paddingInlineStart: '1.1rem' }}>
+      {sources.map((r, i) => <li key={i} dir="auto">{safeHref(r.url) ? <a href={safeHref(r.url)} target="_blank" rel="noopener noreferrer">{r.title || r.url}</a> : r.title}{r.section && <span className="muted"> ({r.section})</span>}{r.pmid && <span className="muted"> PMID {r.pmid}</span>}</li>)}
+    </ul>
+  </div>
 }

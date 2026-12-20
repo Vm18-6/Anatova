@@ -1,3 +1,5 @@
+import { QuestionSources } from '../components/Question'
+import type { CitationReference } from '../api/types'
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
@@ -10,7 +12,7 @@ interface Station { id: string; title: string; station_type: string; specialty: 
 interface Turn { role: 'student' | 'patient'; text: string; note?: string }  // `note`: why a poor choice was poor (practice mode)
 interface Results {
   score: number; rating: string; earned: number; total: number; critical_missed: string[]; narrative: string; judged_by_ai: boolean; domains: Record<string, number>
-  checklist: { id: string; domain: string; text: string; points: number; achieved: boolean; critical: boolean; evidence: string }[]; common_mistakes: string[]; model_approach: string
+  checklist: { id: string; domain: string; text: string; points: number; achieved: boolean; critical: boolean; evidence: string }[]; common_mistakes: string[]; model_approach: string; references?: CitationReference[]
   choice_penalty?: number
   choices_review?: { distractors: { text: string; why: string }[]; conclusion: { label: string; chosen: { text: string; good: boolean; why: string }[]; missed: string[] }[] }
 }
@@ -205,7 +207,7 @@ function Run({ id, onExit, onOpen }: { id: string; onExit: () => void; onOpen: (
           )}
           <div className="row end"><button className="btn primary" onClick={() => void again()} disabled={busy}>{t('osce.tryAgain')}</button></div>
           {r.common_mistakes.length > 0 && <div className="card"><h3>{t('osce.mistakes')}</h3><ul dir="auto">{r.common_mistakes.map((m) => <li key={m}>{m}</li>)}</ul></div>}
-          {r.model_approach && <div className="card"><h3>{t('osce.model')}</h3><p dir="auto" style={{ whiteSpace: 'pre-wrap', margin: 0 }}>{r.model_approach}</p></div>}
+          {r.model_approach && <div className="card"><h3>{t('osce.model')}</h3><p dir="auto" style={{ whiteSpace: 'pre-wrap', margin: 0 }}>{r.model_approach}</p><QuestionSources references={r.references} /></div>}
         </div>
       )}
     </>

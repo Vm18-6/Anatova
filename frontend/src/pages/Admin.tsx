@@ -8,6 +8,8 @@ import { FspTab } from './AdminFsp'
 import { GrowthTab } from './AdminGrowth'
 import { LibraryTab } from './AdminLibrary'
 import { SettingsTab } from './AdminSettings'
+import type { CitationReference } from '../api/types'
+import { QuestionSources } from '../components/Question'
 import { CurriculumTab, GenerateDialog, ImportDialog, OsceTab, QuestionDialog, type EditableQuestion } from './AdminContent'
 
 type Tab = 'users' | 'content' | 'curriculum' | 'osce' | 'fsp' | 'library' | 'growth' | 'settings' | 'knowledge' | 'billing' | 'feedback' | 'analytics' | 'audit' | 'ai'
@@ -92,18 +94,23 @@ function PlanDialog({ user, plan, onClose, onDone }: { user: AUser; plan: string
 }
 
 // ---------------------------------------------------------------- content review
-interface AQ { id: string; stem: string; options: { key: string; text: string }[]; correct_key: string; explanation: string; status: string; origin: string; difficulty: number; subject_id: string | null; topic_id: string | null; language: string; references: unknown[]; validation: { llm_checked?: boolean; warnings?: string[]; llm?: { verdict?: string; issues?: string[] } } | null }
+interface AQ { id: string; stem: string; options: { key: string; text: string }[]; correct_key: string; explanation: string; status: string; origin: string; difficulty: number; subject_id: string | null; topic_id: string | null; language: string; references: CitationReference[]; validation: { llm_checked?: boolean; warnings?: string[]; llm?: { verdict?: string; issues?: string[] } } | null }
 interface ACase { id: string; title: string; specialty: string; difficulty: number; status: string; origin: string; issues: string[] }
 function Content() {
   const toast = useToast()
   const [status, setStatus] = useState('pending_review')
+  const [offset, setOffset] = useState(0)
+  const [query, setQuery] = useState('')
+  const [appliedQuery, setAppliedQuery] = useState('')
+  const searchLabel = useT()('common.search')
+  const pageSize = 25
   const [genOpen, setGenOpen] = useState(false)
   const [topic, setTopic] = useState('')
   const [specialty, setSpecialty] = useState('')
   const [busy, setBusy] = useState(false)
   const [tool, setTool] = useState<'new' | 'import' | 'generate' | null>(null)
   const [editQ, setEditQ] = useState<EditableQuestion | null>(null)
-  const qs = useAsync(() => api.get<{ items: AQ[]; total: number }>('/admin/questions', { status, limit: 50 }), [status])
+  const qs = useAsync(() => api.get<{ items: AQ[]; total: number }>('/admin/questions', { status, limit: pageSize, offset, q: appliedQuery || undefined }), [status, offset, appliedQuery])
   const cases = useAsync(() => api.get<{ items: ACase[] }>('/admin/cases'), [])
   const act = async (fn: () => Promise<unknown>, after: () => void) => { try { await fn(); after() } catch (e) { toast(errorMessage(e)) } }
   const gen = async () => { setBusy(true); try { await api.post('/admin/cases/generate', { topic, specialty }); toast(ta('Draft saved for review')); setGenOpen(false); cases.reload() } catch (e) { toast(errorMessage(e)) } finally { setBusy(false) } }
@@ -112,12 +119,17 @@ function Content() {
       <div className="card">
         <div className="row between"><h3 style={{ margin: 0 }}>{ta('Questions (')}{qs.data?.total ?? 0})</h3>
           <div className="row"><button className="btn sm" onClick={() => setTool('new')}>{ta('+ New question')}</button><button className="btn sm" onClick={() => setTool('import')}>{ta('Import from Excel')}</button><button className="btn sm primary" onClick={() => setTool('generate')}>{ta('Generate with AI')}</button>
-            <select className="input" style={{ width: 'auto' }} value={status} onChange={(e) => setStatus(e.target.value)} aria-label={ta('question status')}>{STATUSES.map((s) => <option key={s} value={s}>{ta(s)}</option>)}</select></div></div>
+            <select className="input" style={{ width: 'auto' }} value={status} onChange={(e) => { setStatus(e.target.value); setOffset(0) }} aria-label={ta('question status')}>{STATUSES.map((s) => <option key={s} value={s}>{ta(s)}</option>)}</select></div></div>
+        <form className="row mt-s" onSubmit={(e) => { e.preventDefault(); setAppliedQuery(query.trim()); setOffset(0) }}>
+          <input type="search" className="input" style={{ flex: 1 }} maxLength={160} value={query} placeholder={searchLabel} aria-label={searchLabel} onChange={(e) => setQuery(e.target.value)} />
+          <button className="btn sm" type="submit">{searchLabel}</button>
+        </form>
         {qs.loading && !qs.data ? <Loading /> : !qs.data?.items.length ? <Empty /> : <div className="col mt">{qs.data.items.map((q) => (
           <div key={q.id} className="source">
             <div className="row between"><strong dir="auto">{q.stem}</strong><div className="row"><Badge tone={statusTone(q.status)}>{ta(q.status)}</Badge><Badge>{ta(q.origin)}</Badge></div></div>
             <ol type="A" className="small" style={{ margin: '.4rem 0' }}>{q.options.map((o) => <li key={o.key} dir="auto" style={{ fontWeight: o.key === q.correct_key ? 700 : 400 }}>{o.text}</li>)}</ol>
             <div className="tiny muted" dir="auto">{q.explanation}</div>
+            <QuestionSources references={q.references} />
             {q.validation && <div className="tiny mt-s">{q.validation.llm_checked ? ta('AI-checked') : ta('not AI-checked')}{q.validation.warnings?.length ? ` - warnings: ${q.validation.warnings.join('; ')}` : ''}</div>}
             <div className="row mt-s">
               <button className="btn sm primary" onClick={() => void act(() => api.post(`/admin/questions/${q.id}/status`, { status: 'approved' }), qs.reload)}>{ta('Approve')}</button>
@@ -127,6 +139,11 @@ function Content() {
               <button className="btn sm danger" onClick={() => { if (confirm(ta('Delete this question?'))) void act(() => api.del(`/admin/questions/${q.id}`), qs.reload) }}>{ta('Delete')}</button>
             </div>
           </div>))}</div>}
+        {(qs.data?.total ?? 0) > pageSize && <div className="row between mt">
+          <button className="btn sm" disabled={offset === 0 || qs.loading} onClick={() => setOffset((n) => Math.max(0, n - pageSize))} aria-label={ta('Previous page')}>←</button>
+          <span>{offset + 1}–{Math.min((qs.data?.total ?? 0), offset + pageSize)} / {qs.data?.total}</span>
+          <button className="btn sm" disabled={offset + pageSize >= (qs.data?.total ?? 0) || qs.loading} onClick={() => setOffset((n) => n + pageSize)} aria-label={ta('Next page')}>→</button>
+        </div>}
       </div>
       <div className="card">
         <div className="row between"><h3 style={{ margin: 0 }}>{ta('Clinical cases')}</h3><button className="btn sm primary" onClick={() => setGenOpen(true)}>{ta('AI draft')}</button></div>
@@ -345,7 +362,9 @@ function AnalyticsTab() {
   const stat = (v: unknown, l: string) => <div className="card stat" key={l}><span className="v">{v === null || v === undefined ? '-' : typeof v === 'number' && l.includes('accuracy') ? pct(v) : String(v)}</span><span className="l">{ta(l)}</span></div>
   return (
     <div className="col">
-      <div className="grid g4">{stat(data.users.total, 'users')}{stat(data.users.active_7d, 'active (7d)')}{stat(data.users.new_7d, 'new (7d)')}{Object.entries(data.users.by_plan).map(([p, n]) => stat(n, p))}</div>
+      <div className="grid g4">{stat(data.users.total, 'users')}{stat(data.users.active_7d, 'active (7d)')}{stat(data.users.new_7d, 'new (7d)')}</div>
+      <div className="small muted">{ta('Learners by stored plan (excludes administrators; includes trials)')}</div>
+      <div className="grid g4">{Object.entries(data.users.by_plan).map(([p, n]) => stat(n, p))}</div>
       <div className="grid g4">{Object.entries(data.engagement).map(([k, v]) => stat(v, k.replaceAll('_', ' ')))}{stat(data.feedback.positive, 'thumbs up')}{stat(data.feedback.negative, 'thumbs down')}</div>
       <div className="grid g2" style={{ alignItems: 'start' }}>
         <div className="card"><h3>{ta('Content')}</h3><table className="tbl"><tbody>{Object.entries(data.content).map(([k, v]) => <tr key={k}><td>{ta(k.replaceAll('_', ' '))}</td><td>{typeof v === 'object' ? JSON.stringify(v) : String(v)}</td></tr>)}</tbody></table></div>

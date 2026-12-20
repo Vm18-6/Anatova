@@ -151,7 +151,7 @@ def submit_management(case: ClinicalCase, att: CaseAttempt, text: str, english: 
     st = dict(att.state)
     st["management"] = {"text": text.strip()[:2000], "score": round(score, 3)}
     att.state = st
-    return {"score": round(score, 3), "covered": hit, "missed": miss, "harmful": harmful, "critical_missed": critical_missed, "explanation": spec.get("explanation", "")}
+    return {"score": round(score, 3), "covered": hit, "missed": miss, "harmful": harmful, "critical_missed": critical_missed, "explanation": spec.get("explanation", ""), "references": spec.get("references", [])}
 
 
 def advance(case: ClinicalCase, att: CaseAttempt, note: str | None = None) -> None:

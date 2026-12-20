@@ -11,6 +11,7 @@ from sqlalchemy.orm import Session
 
 from app.core.deps import get_current_user
 from app.core.security import utcnow
+from app.core.languages import ACTIVE_LANGUAGES
 from app.db.models import FspAttempt, User
 from app.db.session import get_db
 from app.services import entitlements as ent
@@ -19,9 +20,9 @@ from app.services import fsp as svc
 router = APIRouter(prefix="/fsp", tags=["fsp"])
 
 
-def _station_or_404(db: Session, user: User, station_id: str) -> dict:
+def _station_or_404(db: Session, user: User, station_id: str, *, historical: bool = False) -> dict:
     st = svc.get_station(db, station_id, include_unpublished=user.role == "admin")
-    if not st:
+    if not st or (not historical and st["lang"] not in ACTIVE_LANGUAGES):
         raise HTTPException(404, "Station not found")
     return st
 
@@ -30,13 +31,13 @@ def _attempt(db: Session, user: User, aid: str) -> tuple[FspAttempt, dict]:
     att = db.get(FspAttempt, aid)
     if not att or att.user_id != user.id:
         raise HTTPException(404, "Attempt not found")
-    return att, _station_or_404(db, user, att.station_id)
+    return att, _station_or_404(db, user, att.station_id, historical=True)
 
 
 @router.get("/stations")
 def stations(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     rows = db.execute(select(FspAttempt.station_id, func.max(FspAttempt.score)).where(FspAttempt.user_id == user.id, FspAttempt.status == "completed").group_by(FspAttempt.station_id))
-    return {"items": svc.listing(db, {sid: sc for sid, sc in rows if sc is not None}, ent.has_feature(db, user, "fsp"))}
+    return {"items": [s for s in svc.listing(db, {sid: sc for sid, sc in rows if sc is not None}, ent.has_feature(db, user, "fsp")) if s["lang"] in ACTIVE_LANGUAGES]}
 
 
 @router.post("/stations/{station_id}/start", status_code=201)

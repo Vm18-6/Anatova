@@ -569,6 +569,11 @@
 "en": "Blood pressure, glucose, weight, mood",
 "t": "Артериальное давление, глюкоза, масса тела, настроение"
 },
+"1610c576923513eb8972f7741a1a7edd62d59cca86e78bcd7aa2818d983f075e": {
+"en": "Avoids routine corticosteroids; adjuncts must not delay adrenaline",
+"t": "Не назначает глюкокортикоиды рутинно; дополнительные препараты не должны задерживать введение адреналина.",
+"by": "curated"
+},
 "1636e8434bbe9dc6c12a54c7266447f6361890ad05b58a67a13113ffa1c9ff9d": {
 "en": "Serum potassium may be normal or high in DKA despite a large total-body deficit; insulin will lower it quickly.",
 "t": "Калий сыворотки может быть нормальным или повышенным при DKA, несмотря на значительный дефицит в организме; инсулин быстро снизит его уровень."
@@ -1089,6 +1094,11 @@
 "2a7eeaf1f62df0137230648f87b203df3cdc9b192465b787b6fc3c09fd402a70": {
 "en": "Ectopic pregnancy must be excluded (pregnancy test), but the pain that began centrally and moved to the right iliac fossa with fever and guarding points to appendicitis.",
 "t": "Внематочную беременность нужно исключить тестом на беременность, но боль, начавшаяся в центре и переместившаяся в правую подвздошную область, с температурой и мышечной защитой указывает на аппендицит.",
+"by": "curated"
+},
+"2abce435ea07cce219783978c024eed56e9f96ddc7b490334311d3dbe02d78eb": {
+"en": "Give intravenous potassium replacement and delay insulin until potassium is above 3.5 mmol/L",
+"t": "Начать внутривенное восполнение калия и отложить введение инсулина до повышения калия выше 3,5 ммоль/л.",
 "by": "curated"
 },
 "2af55b6a7e9cd42eab34add16756cecf2d51f9c1102f12c4f76a2ce1fe8618bc": {
@@ -2009,6 +2019,11 @@
 "t": "Сначала сильно надавить на самое болезненное место",
 "by": "curated"
 },
+"4f5beaf4cfcf7e2c548499006455efcfe29c72d4abf80d600adea87d23fd7bb3": {
+"en": "Start intravenous fluids first and follow an age-specific paediatric DKA protocol, not the adult threshold. Recheck potassium and replace it before insulin when required by the paediatric protocol. Do not give an insulin bolus. Monitor glucose, electrolytes and neurological status closely, and add dextrose once the glucose reaches the protocol threshold. See Canadian Paediatric Society: Current recommendations for management of paediatric diabetic ketoacidosis.",
+"t": "Сначала начните внутривенную инфузию и следуйте педиатрическому протоколу лечения ДКА с учётом возраста. Не применяйте порог для взрослых. Повторно измерьте калий и восполните его до введения инсулина, если этого требует педиатрический протокол. Не вводите инсулин болюсом. Внимательно следите за глюкозой, электролитами и неврологическим статусом; добавьте глюкозу при достижении порога, указанного в протоколе. Источник: Канадское педиатрическое общество, действующие рекомендации по лечению диабетического кетоацидоза у детей.",
+"by": "curated"
+},
 "4f72635d81377d263dada506e45b770a4b17ecc66f963d238863ea4224668cbe": {
 "en": "New-onset diabetes (small increased risk)",
 "t": "Впервые выявленный сахарный диабет (небольшое увеличение риска)"
@@ -2040,6 +2055,11 @@
 "506007676806341e2d49c65ebfa9fc12038e421edf3698af34fb035134c05196": {
 "en": "Low yield here: there is no fever or infection feature, and the time is better spent on risk factors and the pain itself.",
 "t": "Здесь малоинформативно: нет температуры и признаков инфекции, время лучше потратить на факторы риска и саму боль.",
+"by": "curated"
+},
+"50738298cf6a14c9a47ffe6cb3356876f477900a8f748541109abf0539e9dc7b": {
+"en": "Call for help, use ABCDE, give intramuscular adrenaline into the anterolateral thigh as soon as anaphylaxis is recognised and repeat after five minutes if there is no improvement. Give high-flow oxygen, lay the patient flat with legs raised and give an intravenous fluid bolus. Take tryptase. Do not use corticosteroids routinely (Resuscitation Council UK, Emergency Treatment of Anaphylaxis, 2021). After stabilisation, antihistamines can help persistent skin symptoms; an inhaled bronchodilator may be added for persistent wheeze without delaying adrenaline. Observe for a biphasic reaction, prescribe an adrenaline auto-injector with training, give an allergy action plan and refer to allergy services.",
+"t": "Позовите на помощь, примените подход ABCDE и сразу введите адреналин внутримышечно в переднебоковую поверхность бедра; если улучшения нет, повторите через пять минут. Подайте кислород с высоким потоком, уложите пациента и приподнимите ноги, введите внутривенный болюс жидкости. Возьмите кровь на триптазу. Глюкокортикоиды не применяют рутинно (Совет по реанимации Великобритании, 2021). После стабилизации антигистаминные препараты могут помочь при сохраняющихся кожных симптомах; при сохраняющемся свистящем дыхании можно добавить ингаляционный бронходилататор, не задерживая адреналин. Наблюдайте за возможной двухфазной реакцией, обучите применению автоинъектора адреналина, выдайте план действий и направьте к аллергологу.",
 "by": "curated"
 },
 "50746c5894d5501b2be5691db0a9878a9df817cc65f5ec05c53b9c811ce6328f": {
@@ -2270,7 +2290,8 @@
 },
 "59c53169bca3608ba03366b71a393013eab1a5969899f9da75ce1d9d81c8d7d9": {
 "en": "A 19-year-old with type 1 diabetes is admitted with diabetic ketoacidosis. Glucose is 31 mmol/L, pH 7.08 and serum potassium is 3.0 mmol/L. What should be done before starting the insulin infusion?",
-"t": "19-летний пациент с сахарным диабетом 1-го типа госпитализирован с диабетическим кетоацидозом. Глюкоза составляет 31 mmol/L, pH 7.08, а калий сыворотки — 3.0 mmol/L. Что необходимо сделать перед началом инфузии инсулина?"
+"t": "У 19-летнего пациента с сахарным диабетом 1-го типа диагностирован диабетический кетоацидоз. Глюкоза — 31 ммоль/л, pH — 7,08, калий сыворотки — 3,0 ммоль/л. Что нужно сделать до начала инфузии инсулина?",
+"by": "curated"
 },
 "5a1c957326888aeb87692ff2dc509ea83a08ff288a57c8d35dbe1bc11a791552": {
 "en": "Analgesia and antiemetic",
@@ -2359,6 +2380,11 @@
 "5e52e2d5a4a5a1b8369be249e3638e2b5004602a7553a79826e652d8e7a63708": {
 "en": "Mixed-subject formative and summative practice for preclinical and clinical years.",
 "t": "Текущая и итоговая практика по различным дисциплинам для доклинических и клинических курсов."
+},
+"5ec1eb557685e856430354bbf2a8ed04b357c4784a2a20b31543338c7657bde3": {
+"en": "Insulin moves potassium into cells, which can worsen hypokalaemia and trigger arrhythmias. The 2024 adult hyperglycaemic crises consensus recommends starting potassium replacement first when serum potassium is below 3.5 mmol/L and delaying insulin until potassium is above 3.5 mmol/L. Use a separate paediatric protocol for children.",
+"t": "Инсулин перемещает калий внутрь клеток и может усугубить гипокалиемию и вызвать аритмию. По консенсусу 2024 года для взрослых при калии ниже 3,5 ммоль/л сначала восполняют калий, а инсулин начинают только после повышения уровня калия выше 3,5 ммоль/л. Для детей действует отдельный протокол.",
+"by": "curated"
 },
 "5f05be217192dd8f4ccf262940d7bbc1a0b32dca4e8eead6e54166dfe721d518": {
 "en": "Urine microscopy in a hospitalised patient with acute kidney injury shows muddy brown granular casts. What is the most likely diagnosis?",
@@ -3923,6 +3949,11 @@
 "en": "Aliskiren in diabetes or renal impairment",
 "t": "Алискирен при сахарном диабете или нарушении функции почек"
 },
+"a32bee630832346390f14d0bb7bd8c198d7ed4ae1cc21b73d4c13f2ef7e6473a": {
+"en": "An adult recently diagnosed with HIV has a CD4 count of 150 cells/mm³ and detectable plasma HIV RNA. They have not started antiretroviral therapy (ART). Which drug should be started for primary Pneumocystis pneumonia prophylaxis?",
+"t": "У взрослого пациента недавно выявлена ВИЧ-инфекция. Уровень CD4 составляет 150 клеток/мм³, РНК ВИЧ в плазме определяется. Антиретровирусная терапия (АРТ) ещё не начата. Какой препарат следует назначить для первичной профилактики пневмоцистной пневмонии?",
+"by": "curated"
+},
 "a3a36a0f5b2bf4cdb939d016428cd01d3777a3ba9707b72e1f947a7c58de3a66": {
 "en": "Increased sensitivity.",
 "t": "Повышенная чувствительность."
@@ -5312,6 +5343,11 @@
 "en": "Lithium (raised levels)",
 "t": "Литий (повышение уровня)"
 },
+"d7ebd36bf71994baa304dbc0d71bac084fabf0b5b445a4a6b7a8315b0815fc7c": {
+"en": "NIH recommends primary Pneumocystis jirovecii pneumonia prophylaxis for people not taking or just starting ART when CD4 is below 200 cells/mm³. Co-trimoxazole (TMP–SMX) is preferred. For people already taking ART, NIH recommends starting prophylaxis when CD4 falls to 100–200 cells/mm³ with a sustained increase in HIV RNA, or below 100 cells/mm³ regardless of HIV RNA.",
+"t": "NIH рекомендует первичную профилактику пневмоцистной пневмонии (Pneumocystis jirovecii) при уровне CD4 менее 200 клеток/мм³, если пациент ещё не получает или только начинает АРТ. Препарат выбора — ко-тримоксазол (TMP–SMX). При уже начатой АРТ NIH рекомендует начать профилактику при снижении CD4 до 100–200 клеток/мм³ на фоне устойчивого роста РНК ВИЧ либо при уровне ниже 100 клеток/мм³ независимо от РНК ВИЧ.",
+"by": "curated"
+},
 "d8516334701da03520b967197f6744ad7756ccfbb6cc066d55fa99782b3e495f": {
 "en": "Intravenöses Natriumbikarbonat",
 "t": "Внутривенное введение гидрокарбоната натрия"
@@ -5566,6 +5602,11 @@
 "e169334f6fa625a423c80a3d739e4be04aab9bdf4ccd62257c262b79cd7341a8": {
 "en": "A 30-year-old man collapses in the department shortly after eating at a restaurant. You are the first doctor to arrive. Manage the emergency using an ABCDE approach. Say aloud each assessment and treatment; the examiner will give findings when you assess. At the end summarise your management and disposition.",
 "t": "30-летний мужчина теряет сознание в отделении вскоре после еды в ресторане. Вы — первый прибывший врач. Окажите неотложную помощь, используя подход ABCDE. Проговаривайте вслух каждое действие по оценке и лечению; экзаменатор будет сообщать результаты по мере проведения оценки. В конце обобщите свои действия по ведению и дальнейшей тактике."
+},
+"e17cd357426cd9fc9548015960cbb72f778b494525452fe15c068bb04bb9260a": {
+"en": "Give intramuscular adrenaline (epinephrine) into the anterolateral thigh immediately; repeat after 5 minutes if airway, breathing or circulation problems persist. Resuscitation Council UK does not advise routine corticosteroids. Antihistamines can help persistent skin symptoms after stabilisation, and an inhaled bronchodilator can be added for persistent wheeze; neither replaces or delays adrenaline.",
+"t": "Немедленно введите адреналин (эпинефрин) внутримышечно в переднебоковую поверхность бедра; если нарушения проходимости дыхательных путей, дыхания или кровообращения сохраняются, повторите введение через 5 минут. Совет по реанимации Великобритании не рекомендует рутинное применение глюкокортикоидов. Антигистаминный препарат допустим при сохраняющихся кожных симптомах после стабилизации, ингаляционный бронходилататор — при сохраняющемся свистящем дыхании. Ни то ни другое не заменяет и не задерживает введение адреналина.",
+"by": "curated"
 },
 "e1a8fb5a8b098446cb6f9c21cc00ffe4b0cecad730439032a87765d1eff40eed": {
 "en": "Typical pain with diagnostic ST elevation.",

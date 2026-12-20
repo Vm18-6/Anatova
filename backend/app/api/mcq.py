@@ -11,6 +11,7 @@ from sqlalchemy.orm import Session
 from app.api.localize import LocalizedRoute
 from app.core.deps import feature_required, get_current_user
 from app.core.security import utcnow
+from app.core.languages import ACTIVE_LANGUAGES, ACTIVE_LANGUAGE_PATTERN, exam_languages, published_exam, question_languages
 from app.db.models import Exam, PracticeSession, Profile, Progress, Question, QuestionAttempt, QuestionExam, Subject, Topic, User
 from app.db.session import get_db
 from app.services import entitlements as ent
@@ -25,9 +26,10 @@ router = APIRouter(tags=["mcq"], route_class=LocalizedRoute)
 
 
 def visible_filter(user: User):
-    if user.role == "admin":
-        return Question.status != "rejected"
-    return or_(Question.status == "approved", and_(Question.created_by == user.id, Question.status.in_(["validated", "pending_review"])))
+    return and_(Question.language.in_(ACTIVE_LANGUAGES), or_(
+        Question.status == "approved",
+        and_(Question.created_by == user.id, Question.status.in_(["validated", "pending_review"])),
+    ))
 
 
 def question_out(q: Question, reveal: bool = False) -> dict:
@@ -42,7 +44,7 @@ def question_out(q: Question, reveal: bool = False) -> dict:
 
 def _exam_by_code(db: Session, code: str) -> Exam:
     exam = db.scalar(select(Exam).where(Exam.code == code, Exam.active.is_(True)))
-    if not exam:
+    if not exam or not published_exam(code):
         raise HTTPException(404, "Exam not found")
     return exam
 
@@ -56,26 +58,26 @@ def list_exams(user: User = Depends(get_current_user), db: Session = Depends(get
     feats = ent.user_features(db, user)
     out = []
     for e in exams:
-        n = db.scalar(select(func.count()).select_from(QuestionExam).join(Question, Question.id == QuestionExam.question_id).where(QuestionExam.exam_id == e.id, visible_filter(user)))
+        if not published_exam(e.code):
+            continue
+        n = db.scalar(select(func.count()).select_from(QuestionExam).join(Question, Question.id == QuestionExam.question_id).where(QuestionExam.exam_id == e.id, visible_filter(user), Question.language.in_(exam_languages(e.code, _profile_language(db, user)))))
         out.append({"id": e.id, "code": e.code, "name": e.name, "category": e.category, "region": e.region, "description": e.description, "config": e.config, "question_count": n, "accessible": "exams" in feats, "min_plan": e.min_plan})
     return {"items": out}
 
 
-def _content_languages(db: Session, user: User) -> list[str]:
-    """Questions a learner is shown when they did not pick a language: English (translated for them by the content layer) and the ones
-    written in their own language. A Russian learner is never handed German or Arabic questions."""
-    prof = db.get(Profile, user.id)
-    lang = prof.language if prof and prof.language in ("ar", "ru", "de") else "en"
-    return ["en"] if lang == "en" else ["en", lang]
+def _profile_language(db: Session, user: User) -> str | None:
+    profile = db.get(Profile, user.id)
+    return profile.language if profile else None
 
 
 @router.get("/questions")
 def list_questions(
     subject_id: str | None = None, topic_id: str | None = None, exam: str | None = None, difficulty: int | None = Query(None, ge=1, le=5),
-    q: str | None = None, language: str | None = None, limit: int = Query(20, le=100), offset: int = 0,
+    q: str | None = None, language: str | None = Query(None, pattern=ACTIVE_LANGUAGE_PATTERN), limit: int = Query(20, le=100), offset: int = 0,
     user: User = Depends(feature_required("question_bank")), db: Session = Depends(get_db),
 ):
     stmt = select(Question).where(visible_filter(user))
+    e = _exam_by_code(db, exam) if exam else None
     if subject_id:
         stmt = stmt.where(Question.subject_id == subject_id)
     if topic_id:
@@ -84,12 +86,12 @@ def list_questions(
         stmt = stmt.where(Question.difficulty == difficulty)
     if language:
         stmt = stmt.where(Question.language == language)
-    elif not exam:
-        stmt = stmt.where(Question.language.in_(_content_languages(db, user)))
+    else:
+        lang = _profile_language(db, user)
+        stmt = stmt.where(Question.language.in_(exam_languages(e.code, lang) if e else question_languages(lang)))
     if q:
         stmt = stmt.where(Question.stem.ilike(f"%{q}%"))
-    if exam:
-        e = _exam_by_code(db, exam)
+    if e:
         stmt = stmt.where(Question.id.in_(select(QuestionExam.question_id).where(QuestionExam.exam_id == e.id)))
     total = db.scalar(select(func.count()).select_from(stmt.subquery()))
     rows = db.scalars(stmt.order_by(Question.created_at.desc()).limit(limit).offset(offset)).all()
@@ -123,7 +125,7 @@ def _grade(db: Session, user: User, q: Question, body: AnswerIn, mode: str, sess
 
 @router.post("/questions/{qid}/answer")
 def answer_question(qid: str, body: AnswerIn, user: User = Depends(feature_required("question_bank")), db: Session = Depends(get_db)):
-    q = db.scalar(select(Question).where(Question.id == qid, visible_filter(user)))
+    q = db.get(Question, qid) if body.session_id else db.scalar(select(Question).where(Question.id == qid, visible_filter(user)))
     if not q:
         raise HTTPException(404, "Question not found")
     if not any(o["key"] == body.selected_key for o in q.options):
@@ -161,7 +163,7 @@ class SessionIn(BaseModel):
     difficulty: int | None = Field(default=None, ge=1, le=5)
     count: int = Field(default=10, ge=1, le=100)
     time_limit_minutes: int | None = Field(default=None, ge=1, le=360)
-    language: str | None = Field(default=None, pattern="^(en|ar|ru|de)$")
+    language: str | None = Field(default=None, pattern=ACTIVE_LANGUAGE_PATTERN)
 
 
 def _select_questions(db: Session, user: User, body: SessionIn, exam: Exam | None) -> list[str]:
@@ -172,8 +174,9 @@ def _select_questions(db: Session, user: User, body: SessionIn, exam: Exam | Non
         stmt = stmt.where(Question.topic_id == body.topic_id)
     if body.language:
         stmt = stmt.where(Question.language == body.language)
-    elif not exam:  # an exam brings its own questions: the German state examination is German for an English-speaking learner too
-        stmt = stmt.where(Question.language.in_(_content_languages(db, user)))
+    else:
+        lang = _profile_language(db, user)
+        stmt = stmt.where(Question.language.in_(exam_languages(exam.code, lang) if exam else question_languages(lang)))
     if exam:
         stmt = stmt.where(Question.id.in_(select(QuestionExam.question_id).where(QuestionExam.exam_id == exam.id)))
     if body.mode == "review":
@@ -293,7 +296,7 @@ class GenerateIn(BaseModel):
     topic_id: str | None = None
     difficulty: int = Field(default=3, ge=1, le=5)
     count: int = Field(default=3, ge=1, le=5)
-    language: str = Field(default="en", pattern="^(en|ar|ru|de)$")
+    language: str = Field(default="en", pattern=ACTIVE_LANGUAGE_PATTERN)
     exam_code: str | None = None
 
 

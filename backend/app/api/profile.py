@@ -7,6 +7,7 @@ from pydantic import BaseModel, Field
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
+from app.core.languages import ACTIVE_LANGUAGE_PATTERN, active_language, question_languages
 from app.ai.router import registry
 from app.api.auth import profile_out
 from app.core.config import settings
@@ -18,13 +19,14 @@ from app.services import entitlements as ent
 from app.services.learner_prefs import validate_preferences
 from app.services import manual_billing
 from app.services import progress as prog
+from app.seed.curriculum_2026_12 import TOPIC_RU, guidance_for
 
 router = APIRouter(tags=["profile"])
 
 PLAN_INFO = {
-    "FREE": {"tagline": "Start: play, compete, come back every day", "highlights": ["Weekly challenge and study groups", "Case of the day with a streak", "A free first station of each doctor-language conversation", "Language selection (EN / AR / RU / DE)"]},
+    "FREE": {"tagline": "Start: play, compete, come back every day", "highlights": ["Weekly challenge and study groups", "Case of the day with a streak", "A free first station of each doctor-language conversation", "Language selection (EN / RU)"]},
     "PRO": {"tagline": "Study: everything for the written exams", "highlights": ["Everything in Free", "Question banks, exams, adaptive and review practice", "Mistake notebook with flashcards made from your mistakes", "Study plan and progress analytics", "Medical search, research mode and cited sources"]},
-    "PREMIUM": {"tagline": "Clinical: turn knowledge into practice", "highlights": ["Everything in Pro", "Interactive clinical cases and OSCE", "All doctor-language conversations (German, Russian)", "AI-generated questions and the strongest AI model", "Voice and personalization", "Anatomy module (planned)"]},
+    "PREMIUM": {"tagline": "Clinical: turn knowledge into practice", "highlights": ["Everything in Pro", "Interactive clinical cases and OSCE", "All Russian clinical conversation stations", "AI-generated questions and the strongest AI model", "Voice and personalization", "Anatomy module (planned)"]},
 }
 
 
@@ -32,7 +34,7 @@ class ProfileIn(BaseModel):
     full_name: str | None = Field(default=None, max_length=120)
     level: str | None = Field(default=None, pattern="^(premed|student|intern|resident|doctor)$")
     specialty: str | None = Field(default=None, max_length=80)
-    language: str | None = Field(default=None, pattern="^(en|ar|ru|de)$")
+    language: str | None = Field(default=None, pattern=ACTIVE_LANGUAGE_PATTERN)
     learning_style: str | None = Field(default=None, pattern="^(visual|concise|detailed|clinical|balanced)$")
     country: str | None = Field(default=None, max_length=60)
     target_exam: str | None = Field(default=None, max_length=40)
@@ -78,15 +80,28 @@ def update_profile(body: ProfileIn, user: User = Depends(get_current_user), db: 
 
 @router.get("/subjects")
 def subjects(lang: str | None = None, db: Session = Depends(get_db), user: User = Depends(get_current_user)):
+    profile = db.get(Profile, user.id)
+    selected = active_language(lang or (profile.language if profile else None))
+    codes = question_languages(selected)
+    rows = db.execute(select(Question.subject_id, Question.topic_id, func.count()).where(
+        Question.status == "approved", Question.language.in_(codes),
+    ).group_by(Question.subject_id, Question.topic_id)).all()
+    counts, topic_counts, topics_by_subject = {}, {}, {}
+    for sid, tid, value in rows:
+        counts[sid] = counts.get(sid, 0) + value
+        if tid:
+            topic_counts[tid] = topic_counts.get(tid, 0) + value
+    for topic in db.scalars(select(Topic).order_by(Topic.name)):
+        topics_by_subject.setdefault(topic.subject_id, []).append(topic)
     out = []
-    counts = dict(db.execute(select(Question.subject_id, func.count()).where(Question.status == "approved").group_by(Question.subject_id)).all())
     for s in db.scalars(select(Subject).order_by(Subject.sort_order, Subject.name)):
-        tr = (s.translations or {}).get(lang or "", {})
+        tr = (s.translations or {}).get(selected, {})
         out.append(
             {
                 "id": s.id, "slug": s.slug, "name": tr.get("name", s.name), "name_en": s.name, "description": tr.get("description", s.description), "icon": s.icon,
-                "question_count": counts.get(s.id, 0),
-                "topics": [{"id": t.id, "name": t.name, "slug": t.slug, "specialty": t.specialty} for t in db.scalars(select(Topic).where(Topic.subject_id == s.id).order_by(Topic.name))],
+                "question_count": counts.get(s.id, 0), "guidance": guidance_for(s.slug),
+                "topics": [{"id": t.id, "name": t.name, "name_ru": TOPIC_RU.get(s.slug, {}).get(t.name), "slug": t.slug,
+                            "specialty": t.specialty, "question_count": topic_counts.get(t.id, 0)} for t in topics_by_subject.get(s.id, [])],
             }
         )
     return {"items": out}

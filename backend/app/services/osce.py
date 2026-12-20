@@ -8,6 +8,7 @@ import re
 
 from sqlalchemy.orm import Session
 
+from app.seed.clinical_corrections_2026_12 import CONTENT as CLINICAL_CORRECTIONS
 from app.ai import prompts
 from app.ai import router as llm
 from app.ai.providers import ChatMessage
@@ -347,6 +348,8 @@ def mark(db: Session, st: OSCEStation, att: OSCEAttempt, language: str = "en", c
         "domains": {k: round(v[0] / v[1], 3) for k, v in by_domain.items() if v[1]}, "common_mistakes": st.common_mistakes, "model_approach": st.model_approach,
         "judged_by_ai": judged is not None, "narrative": "",
     }
+    if st.origin == 'seed' and st.title == CLINICAL_CORRECTIONS['osce']['title'] and st.model_approach == CLINICAL_CORRECTIONS['osce']['after_approach']:
+        feedback['references'] = [CLINICAL_CORRECTIONS['references']['anaphylaxis']]
     if has_menu(st):
         feedback["choices_review"] = _choices_review(st, att, choices)
         feedback["choice_penalty"] = round(penalty, 3)

@@ -36,11 +36,12 @@ describe('i18n dictionaries', () => {
     render(<UiProvider><Probe /></UiProvider>)
     expect(screen.getByText(/12/).textContent).toContain('USMLE')
   })
-  it('switching to Arabic sets document direction to rtl', () => {
-    localStorage.setItem('anatova-lang', 'ar')
+  it.each(['ar', 'de'])('falls back to English without overwriting a paused %s preference', (lang) => {
+    localStorage.setItem('anatova-lang', lang)
     render(<UiProvider><span /></UiProvider>)
-    expect(document.documentElement.dir).toBe('rtl')
-    expect(document.documentElement.lang).toBe('ar')
+    expect(document.documentElement.dir).toBe('ltr')
+    expect(document.documentElement.lang).toBe('en')
+    expect(localStorage.getItem('anatova-lang')).toBe(lang)
   })
 })
 

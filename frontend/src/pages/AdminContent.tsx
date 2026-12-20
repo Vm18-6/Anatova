@@ -3,6 +3,8 @@
 import { useState } from 'react'
 import { api, errorMessage } from '../api/client'
 import { Alert, Badge, Empty, Loading, Modal, useAsync, useToast } from '../components/ui'
+import type { CitationReference } from '../api/types'
+import { useUi } from '../state/app'
 import { ta } from '../i18n/adminTexts'
 
 const LANGS = ['en', 'ar', 'ru', 'de'] as const
@@ -30,20 +32,26 @@ function SubjectTopicPicker({ subjects, subjectId, topicId, onChange }: { subjec
 
 // ================================================================== question editor
 
-export interface EditableQuestion { id?: string; stem: string; options: { key: string; text: string }[]; correct_key: string; explanation: string; difficulty: number; subject_id: string | null; topic_id: string | null; language: string; status: string; specialty?: string; references?: unknown[] }
+export interface EditableQuestion { id?: string; stem: string; options: { key: string; text: string }[]; correct_key: string; explanation: string; difficulty: number; subject_id: string | null; topic_id: string | null; language: string; status: string; references?: CitationReference[] }
 
 export function QuestionDialog({ initial, onClose, onSaved }: { initial?: EditableQuestion; onClose: () => void; onSaved: () => void }) {
   const toast = useToast()
   const subjects = useSubjects()
-  const [q, setQ] = useState<EditableQuestion>(initial ?? { stem: '', options: KEYS.slice(0, 5).map((key) => ({ key, text: '' })), correct_key: 'A', explanation: '', difficulty: 3, subject_id: null, topic_id: null, language: 'en', status: 'approved' })
+  const { lang } = useUi()
+  const labels = lang === 'ru' ? { sources: 'Источники', title: 'Название источника', url: 'Ссылка на руководство (https://…)', section: 'Раздел или пункт', add: 'Добавить источник', remove: 'Убрать источник', required: 'Укажите название и ссылку на источник.' } : { sources: 'Guideline sources', title: 'Source title', url: 'Guideline URL (https://…)', section: 'Section or recommendation', add: 'Add a source', remove: 'Remove source', required: 'Enter a title and URL for a new source.' }
+  const [q, setQ] = useState<EditableQuestion>(initial ?? { stem: '', options: KEYS.slice(0, 5).map((key) => ({ key, text: '' })), correct_key: 'A', explanation: '', difficulty: 3, subject_id: null, topic_id: null, language: 'en', status: 'draft' })
   const [issues, setIssues] = useState<string[]>([])
   const [busy, setBusy] = useState(false)
   const opts = [...q.options, ...KEYS.slice(q.options.length).map((key) => ({ key, text: '' }))].slice(0, 5)
   const setOpt = (i: number, text: string) => setQ({ ...q, options: opts.map((o, j) => (j === i ? { ...o, text } : o)) })
+  const references = q.references ?? []
+  const setRef = (i: number, key: 'title' | 'url' | 'section', value: string) => setQ({ ...q, references: references.map((r, idx) => idx === i ? { ...r, [key]: value } : r) })
   const save = async () => {
+    const refs = references.filter((r) => Object.values(r).some((v) => typeof v === 'string' ? v.trim() : v !== undefined && v !== null))
+    if (refs.some((r) => r.section?.trim() && !r.url?.trim() && !r.pmid && !r.source_id)) { setIssues([labels.required]); return }
     const filled = opts.filter((o) => o.text.trim())
     const body = { stem: q.stem.trim(), options: filled.map((o, i) => ({ key: KEYS[i], text: o.text.trim() })), correct_key: q.correct_key, explanation: q.explanation.trim(), difficulty: q.difficulty,
-      subject_id: q.subject_id || null, topic_id: q.topic_id || null, language: q.language, status: q.status, specialty: q.specialty ?? '', references: q.references ?? [] }
+      subject_id: q.subject_id || null, topic_id: q.topic_id || null, language: q.language, status: q.status, references: refs.map((r) => ({ ...r, ...(r.url !== undefined ? { url: r.url.trim() } : {}), ...(r.title !== undefined ? { title: r.title.trim() } : {}) })) }
     setBusy(true); setIssues([])
     try { await (q.id ? api.put(`/admin/questions/${q.id}`, body) : api.post('/admin/questions', body)); toast(q.id ? ta('Question saved') : ta('Question added')); onSaved() }
     catch (e) { setIssues(issuesOf(e)) } finally { setBusy(false) }
@@ -64,6 +72,16 @@ export function QuestionDialog({ initial, onClose, onSaved }: { initial?: Editab
           ))}
         </div>
         <label className="field">{ta('Explanation (at least 40 characters; say why the others are wrong)')}<textarea className="input" rows={3} dir="auto" value={q.explanation} onChange={(e) => setQ({ ...q, explanation: e.target.value })} /></label>
+        <fieldset className="col">
+          <legend>{labels.sources}</legend>
+          {references.map((r, i) => <div className="card tight col" key={i}>
+            <label className="field">{labels.title}<input className="input" value={r.title ?? ''} onChange={(e) => setRef(i, 'title', e.target.value)} /></label>
+            <label className="field">{labels.url}<input type="url" className="input" value={r.url ?? ''} onChange={(e) => setRef(i, 'url', e.target.value)} /></label>
+            <label className="field">{labels.section}<input className="input" value={r.section ?? ''} onChange={(e) => setRef(i, 'section', e.target.value)} /></label>
+            <button type="button" className="btn sm" onClick={() => setQ({ ...q, references: references.filter((_, j) => i !== j) })}>{labels.remove}</button>
+          </div>)}
+          <button className="btn sm" type="button" onClick={() => setQ({ ...q, references: [...references, { title: '', url: '', section: '' }] })}>{labels.add}</button>
+        </fieldset>
         <div className="grid g3">
           {subjects.data && <SubjectTopicPicker subjects={subjects.data.items} subjectId={q.subject_id ?? ''} topicId={q.topic_id ?? ''} onChange={(s, t) => setQ({ ...q, subject_id: s || null, topic_id: t || null })} />}
           <label className="field">{ta('Language')}<select className="input" value={q.language} onChange={(e) => setQ({ ...q, language: e.target.value })}>{LANGS.map((l) => <option key={l}>{l}</option>)}</select></label>

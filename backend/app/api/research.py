@@ -8,6 +8,7 @@ from pydantic import BaseModel, Field
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from app.core.languages import ACTIVE_LANGUAGE_PATTERN
 from app.ai.prompts import detect_language
 from app.core.deps import feature_required, get_current_user
 from app.db.models import Citation, MedicalSource, ResearchRun, SearchHistory, User
@@ -28,7 +29,7 @@ GROUPS = {
 
 class ResearchIn(BaseModel):
     query: str = Field(min_length=3, max_length=2000)
-    language: str | None = Field(default=None, pattern="^(en|ar|ru|de)$")
+    language: str | None = Field(default=None, pattern=ACTIVE_LANGUAGE_PATTERN)
     live: bool = True
 
 

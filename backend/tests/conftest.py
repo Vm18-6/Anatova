@@ -10,6 +10,10 @@ import os
 import tempfile
 from pathlib import Path
 
+# Preserve legacy four-language feature coverage. Run the launch-specific tests
+# with ANATOVA_LEARNER_LANGUAGES=en,ru as well.
+os.environ.setdefault("ANATOVA_LEARNER_LANGUAGES", "en,ru,ar,de")
+
 LIVE = os.environ.get("ANATOVA_LIVE") == "1"
 _TMP = tempfile.mkdtemp(prefix="anatova_test_")
 
