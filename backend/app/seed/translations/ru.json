@@ -44,6 +44,11 @@
 "en": "An adult is in cardiac arrest with ventricular fibrillation on the monitor; CPR is in progress and a defibrillator has just arrived. What is the next action?",
 "t": "У взрослого пациента зафиксирована остановка сердца, на мониторе фибрилляция желудочков; проводится CPR, и только что доставлен дефибриллятор. Каково следующее действие?"
 },
+"016bf07cc92b7c305466b4ddeccfcae2753028044fe224b4ca25e80e7d3755b0": {
+"en": "Recognition, brain imaging, and swallowing assessment",
+"t": "Распознавание, нейровизуализация и оценка глотания",
+"by": "curated"
+},
 "01746a34628f78c059f24847a04db2ec1177b811beecf28a18f776cfbaa54cf3": {
 "en": "Ectopic pregnancy",
 "t": "Внематочная беременность",
@@ -707,6 +712,11 @@
 "en": "unstable angina",
 "t": "нестабильная стенокардия"
 },
+"179563c05ed3ff38fe1ab9d5130e8021b1cce1139ac89787e52b90394679ee08": {
+"en": "Establishes onset or last known well from a witness",
+"t": "Уточняет у очевидца время начала или последнего наблюдения без симптомов",
+"by": "curated"
+},
 "17a98fc8a2177d5309a9d40a9c1b9cc452c0cf8db8f09dd82cc6e85540275d8c": {
 "en": "Used when needed; monitor for adverse effects.",
 "t": "Применяется по мере необходимости; контролировать нежелательные эффекты."
@@ -779,9 +789,19 @@
 "en": "surgical abdomen",
 "t": "хирургический живот"
 },
+"1a5353337dd8fe2ccce8903610780c063330e1d4965b9bd9c790718a309710db": {
+"en": "Check for hypoglycaemia even when the presentation is suspicious for stroke.",
+"t": "Исключите гипогликемию, даже если симптомы похожи на инсульт.",
+"by": "curated"
+},
 "1a5bda9bdbdafb2bf234909af1e6b05353c568ec1dbbbc37295b1596ffe41b92": {
 "en": "Macrolides",
 "t": "Макролиды"
+},
+"1a61d317f3296d0e09dfd207e051899ec5dd07c02445cc1815ca689cf49c4c4e": {
+"en": "Keeps the patient without oral intake pending a swallowing screen",
+"t": "Не даёт ничего через рот до скрининга глотания",
+"by": "curated"
 },
 "1a7f70e17f80108e8a09634d681d55593d3489b6b894c6c2900d149d344b394f": {
 "en": "What is the first-line treatment for anaphylaxis?",
@@ -790,6 +810,11 @@
 "1a978a5ab08be95fb06c74aad067a545ee8e21a928379118319916754a2a73f0": {
 "en": "Tranexamic acid alone",
 "t": "Только транексамовая кислота"
+},
+"1ac9a505cf20d6e91d417b5a702e1033e82de666b687b1f6e1bc3da69029a2f8": {
+"en": "Sudden focal symptoms warrant urgent assessment; observation alone may delay time-sensitive care.",
+"t": "Внезапные очаговые симптомы требуют срочной оценки: одно наблюдение может задержать помощь, зависящую от времени.",
+"by": "curated"
 },
 "1acab8236725996ef3c5d2527ff85133df29043b410ad9e504789cf3edeb0a3e": {
 "en": "Tell me what has brought you in today, in your own words.",
@@ -1254,6 +1279,11 @@
 "en": "heart attack",
 "t": "сердечный приступ"
 },
+"2c31cbdae9667e4e28ce1e59719684330b47a3aa58127a2796900074c590fff5": {
+"en": "Offer a glass of water now because the patient is awake.",
+"t": "Предлагаю стакан воды, потому что пациент в сознании.",
+"by": "curated"
+},
 "2c67a9876d73fc9da785315e8036c5775c4c5fe003cca57164de13cc8e652767": {
 "en": "Crohn's disease",
 "t": "Болезнь Крона",
@@ -1295,9 +1325,19 @@
 "en": "Compression ultrasound of the left leg",
 "t": "Компрессионное ультразвуковое исследование вен левой ноги"
 },
+"2ddd2599d97e72e4930756cecd0cd9adc1c2445941e2d438b719c0f0bbe3fd31": {
+"en": "Ask the witness when the symptoms started and when the patient was last known well.",
+"t": "Уточняю у очевидца, когда начались симптомы и когда пациента последний раз видели без них.",
+"by": "curated"
+},
 "2e0e557f940599c57238637e3ef730ea387fdb4ec5bcd1f8af4500f4ba487954": {
 "en": "Primary and secondary prevention of cardiovascular disease",
 "t": "Первичная и вторичная профилактика сердечно-сосудистых заболеваний"
+},
+"2e332e0feb7f7d7d61e2de53c183d3a2952aeef735097f67db49beb257a9c793": {
+"en": "Alertness does not show that swallowing is safe after stroke. Screen before oral intake.",
+"t": "Ясное сознание не подтверждает безопасность глотания после инсульта. Перед приёмом внутрь нужен скрининг.",
+"by": "curated"
 },
 "2e6d4cd9e99ae8dd0a2a66a67d65c30779b288149432603f4fd910d73ef66309": {
 "en": "Examiner: Four minutes pass; his stridor and blood pressure get worse.",
@@ -1639,6 +1679,11 @@
 "3b904950a2e4dfc4809a601b0cae29bd1b1525c87223db96ff89f87537ae5d20": {
 "en": "Rovsing, psoas and obturator signs",
 "t": "Симптомы Ровзинга, псоас-симптом и запирательный симптом"
+},
+"3b934c4feacec3fdc5a9e212888b808b12d8fe2d579b32e90ac7bf819ef0c2cd": {
+"en": "Keep the patient safe while waiting",
+"t": "Безопасность пациента в ожидании обследования",
+"by": "curated"
 },
 "3b937ae179bb984d72ad4334e6e3a1b7a818a4f34a1f22b2a0d6444d15053b01": {
 "en": "Clearance",
@@ -2052,6 +2097,11 @@
 "t": "Координация реперфузионного лечения",
 "by": "curated"
 },
+"4853823f415713bf04c4021a30fde534051569201f784f4094059e25629a8cef": {
+"en": "The triage nurse reports a normal capillary glucose result.",
+"t": "Медсестра сообщает, что уровень глюкозы капиллярной крови в норме.",
+"by": "curated"
+},
 "4859ba67cd4a56b096cdd74259c942015eac51e18b62be1a983f283d99447c50": {
 "en": "About three weeks. She gets up several times every night to drink and go to the toilet.",
 "t": "Около трех недель. Она встает несколько раз за ночь, чтобы попить и сходить в туалет."
@@ -2258,6 +2308,11 @@
 "en": "New-onset diabetes (small increased risk)",
 "t": "Впервые выявленный сахарный диабет (небольшое увеличение риска)"
 },
+"4f806befa995e000f9408638cb779b038a760980180d399c8e99d1f124b74418": {
+"en": "Delaying escalation or neglecting glucose and swallowing safety.",
+"t": "Откладывать срочную помощь или забывать о проверке глюкозы и безопасности глотания.",
+"by": "curated"
+},
 "4f8777cf983e66153aaf2de7aa208a3d03a87575110aa2cbafeea9be2dacf49b": {
 "en": "In the first 24 hours",
 "t": "В первые 24 часа",
@@ -2349,6 +2404,11 @@
 "51b23b0ed8a31096022c642c9cd3b0c0c5d5f0f4d8b31737ca2167849eb148bc": {
 "en": "Vague, delayed next steps leave the patient without a plan: explain the specific tests and the urgent specialist referral.",
 "t": "Расплывчатые и отложенные дальнейшие шаги оставляют пациентку без плана: объясните конкретные исследования и срочное направление к специалистам.",
+"by": "curated"
+},
+"51ce8550d2e735007d2951ccda8ee2a11f7550d85d433d9d564d6a310b861eef": {
+"en": "You are with a triage nurse and a family witness in the emergency department. An adult has new speech difficulty and arm weakness. Demonstrate the initial assessment and handover while urgent help is arranged. No brain imaging or treatment decision has yet been made. Do not prescribe drugs or give actual patient care in this simulation. Checked against guidance; not independently reviewed by a physician.",
+"t": "Вы находитесь в приёмном отделении вместе с медсестрой сортировки и близким пациента. У взрослого внезапно появились нарушение речи и слабость руки. Покажите, как начать оценку и передать информацию, пока организуют срочную помощь. Нейровизуализация ещё не проведена, решение о лечении не принято. Не назначайте препараты и не оказывайте реальную медицинскую помощь в этой симуляции. Материал сверен с рекомендациями; независимой врачебной проверки не было.",
 "by": "curated"
 },
 "51cf2f9aeff6cdc6c0cb12122a575dd016782cd625ba58ffe2d9b36acfb64a5e": {
@@ -2492,6 +2552,11 @@
 "en": "Higher doses may be required in renal impairment.",
 "t": "При нарушении функции почек могут потребоваться более высокие дозы."
 },
+"56fdfb34d73ab861dec5c7695ddb3f78e11d58b4df08e911cf5f477842736eb0": {
+"en": "Wait to see whether the arm improves before calling the stroke team.",
+"t": "Ждём, ослабнет ли слабость руки, прежде чем вызывать инсультную команду.",
+"by": "curated"
+},
 "571c24a8a82d99357f7947aab53be47a1d01f43496912ebf01e61562bdc91274": {
 "en": "Cimetidine",
 "t": "Циметидин"
@@ -2604,6 +2669,11 @@
 "en": "Heart rate 110/min",
 "t": "Частота сердечных сокращений 110/мин"
 },
+"5c5dba883e49a9474460950b6cf491c192c38e914c50635c88fca1241795a49f": {
+"en": "Recognise and call for help",
+"t": "Распознавание и вызов помощи",
+"by": "curated"
+},
 "5c6ea55ef3de6dceca8c7f3731ba34c139144facece831cd6b068e9b25162abf": {
 "en": "Strong CYP3A4 inhibitors (clarithromycin, azole antifungals, protease inhibitors) raise levels",
 "t": "Мощные ингибиторы CYP3A4 (кларитромицин, азольные противогрибковые препараты, ингибиторы протеазы) повышают концентрацию"
@@ -2645,6 +2715,11 @@
 "5de8d9c8ab33a4148d3f2e101021cb7de5e9099a2635e3c0835724ec8e6a0bf9": {
 "en": "CT head",
 "t": "КТ головы",
+"by": "curated"
+},
+"5e036ad04949e2b055ddc1a299182e690134f6974f10eb3861af5550926026e1": {
+"en": "The nurse confirms new right facial asymmetry, right arm drift and clear difficulty speaking.",
+"t": "Медсестра подтверждает новую асимметрию лица справа, опускание правой руки при пробе и заметное нарушение речи.",
 "by": "curated"
 },
 "5e45623d69fd31bf697e901e0762d47fc1738b6b5cbfa59ff7ecd0e70266280b": {
@@ -2725,6 +2800,11 @@
 "61552d54853a2bbc7a8fe785da5827c88cb23892bc78f73401f11812634970db": {
 "en": "Check understanding and close",
 "t": "Проверка понимания и завершение",
+"by": "curated"
+},
+"61b00b6ec626243057bd9a425c918430dfea84b56867e026f6b1eb99d9084889": {
+"en": "The nurse says: This person’s speech changed suddenly and the right arm has become weak. Their partner is with them. What should we do first?",
+"t": "Медсестра говорит: у пациента внезапно изменилась речь и ослабла правая рука. Рядом близкий человек. Что нам делать в первую очередь?",
 "by": "curated"
 },
 "61fa10205ed834ebbaeb47349dd5d4f8ae5ffd4633eed05429d9eb10fed85470": {
@@ -2943,6 +3023,11 @@
 "t": "Режимы высокой интенсивности — аторвастатин 40–80 мг и розувастатин 20–40 мг в сутки.",
 "by": "curated"
 },
+"687bf1ad68e55f92f118ff438669ca1e93d4a722ef70e1e2dcbc17973125a648": {
+"en": "Choose your handover and imaging plan",
+"t": "Выберите план передачи информации и нейровизуализации",
+"by": "curated"
+},
 "687eb04f10b169129c8caa5102d084c3256657b96a8acce11500b42159a10ae3": {
 "en": "Increased bleeding risk.",
 "t": "Повышенный риск кровотечения."
@@ -3017,6 +3102,11 @@
 "6cefe30be3ea7cd7e7efaabb5a524eb1d75eff18d612bdc77bcbd8fbf61008ce": {
 "en": "Tachycardia and palpitations",
 "t": "Тахикардия и ощущение сердцебиения"
+},
+"6d01a1b27822a2996f6570c4167708e59746bf1ea28d19c3a29746326097e3d8": {
+"en": "Checks face, arm and speech signs",
+"t": "Оценивает асимметрию лица, слабость руки и нарушение речи",
+"by": "curated"
 },
 "6d176662ee1c87da2f54586f0bd1231c0716724d012da2ac0f76769500348fa5": {
 "en": "Osteoporosis and avascular necrosis",
@@ -3108,6 +3198,11 @@
 "en": "Welche Parameter umfasst der CURB-65-Score?",
 "t": "Какие параметры включает шкала CURB-65?"
 },
+"7095664725b62d179d4d36fb8f43a276bfa8da868857a9eb9cd24ecbd2ebf6f3": {
+"en": "Skip checking glucose because the speech change is typical of stroke.",
+"t": "Не проверяю глюкозу, потому что нарушение речи типично для инсульта.",
+"by": "curated"
+},
 "70ae21c730db82a2de001b215959b8e4a65c57242e2fc11add728b22a3e69a91": {
 "en": "Hello doctor. My husband couldn't come today. Do you have the scan results? I'd like you to be straight with me.",
 "t": "Здравствуйте, доктор. Мой муж не смог прийти сегодня. Есть ли у вас результаты сканирования? Я хочу, чтобы вы были честны со мной"
@@ -3139,6 +3234,11 @@
 "t": "С кем вы живёте и кто мог бы поддержать вас в этом?",
 "by": "curated"
 },
+"71fe6220ba433c584c06877c242a2d48edb960612984381a56a56de4b89520b1": {
+"en": "Activate the stroke team and assess in parallel. Check focal signs, ask about onset or last known well, and obtain a glucose measurement. Keep the patient without oral intake until swallowing is screened. Handover the key facts and work with the stroke team to obtain urgent imaging. Do not choose subtype-specific treatment before the appropriate imaging and eligibility evaluation.",
+"t": "Активируйте инсультный маршрут и параллельно продолжайте оценку. Проверьте очаговые симптомы, уточните момент их появления или время последнего наблюдения без симптомов и измерьте глюкозу. Не давайте ничего через рот до скрининга глотания. Передайте основные сведения и организуйте срочную нейровизуализацию с инсультной командой. Не выбирайте лечение, специфичное для типа инсульта, до нейровизуализации и оценки показаний.",
+"by": "curated"
+},
 "7206a71dca036c3de81544b4bd250481074ccfa4975286932c675caf3abc4b0f": {
 "en": "Exposes and looks for rash/trigger; takes a focused allergy history",
 "t": "Осматривает кожные покровы и ищет сыпь/триггер; собирает направленный аллергологический анамнез"
@@ -3159,6 +3259,11 @@
 "72a8df6694d5ca048ceff27150a6513bf8b9077c214662b1736a2a6e92efcbd4": {
 "en": "pneumonia",
 "t": "пневмония"
+},
+"72b3a4ec111dde45d1956883a9d00edb4f0d1e6dcb61658e611963905619fd20": {
+"en": "Plans urgent brain imaging with the stroke team",
+"t": "Планирует срочную нейровизуализацию с инсультной командой",
+"by": "curated"
 },
 "72db2d4a979b9b0f5b50e5dec2697e8dc4207b8f86f9d3db5a8eeb36c7b269b4": {
 "en": "Intravenous naloxone",
@@ -3214,6 +3319,11 @@
 "74ae8b5c2b52c53af19c2fa86128da67286371ecf29fbf2b39c73747e61034d8": {
 "en": "Thunderclap headache raises concern for subarachnoid haemorrhage. Non-contrast CT head performed early is highly sensitive; if negative and clinical suspicion remains, lumbar puncture (looking for xanthochromia) or CT angiography follows.",
 "t": "Громоподобная головная боль вызывает подозрение на субарахноидальное кровоизлияние. Выполненная на ранних сроках бесконтрастная КТ головы обладает высокой чувствительностью; если результат отрицательный, а клиническое подозрение сохраняется, проводится люмбальная пункция (для выявления ксантохромии) или КТ-ангиография.",
+"by": "curated"
+},
+"74e00a2060b206cfd2c49d3bf060685e7084b92e6229ebec757b83c54116b0cf": {
+"en": "Activate the stroke pathway now and ask the triage team to continue initial assessment in parallel.",
+"t": "Немедленно активирую инсультный маршрут и прошу команду сортировки параллельно продолжать первичную оценку.",
 "by": "curated"
 },
 "74f7d33c217bdcf769db0565d20dfc4db7e6bebc4b76a04ceb131634fe5c2866": {
@@ -3338,6 +3448,11 @@
 "78d6b872054994f14dce4bdb534519d0a2533730bebe72ae846552c6e5bc938e": {
 "en": "Light palpation of all regions, starting away from the pain",
 "t": "Поверхностная пальпация всех областей, начиная вдали от зоны болезненности"
+},
+"78d888ab844ae17e057506b56d05e8aa9cd5a5abba35127a92f4283c5a7d7ecf": {
+"en": "The stroke team is being alerted.",
+"t": "Инсультную команду оповещают.",
+"by": "curated"
 },
 "79339146f533702688a818b98a3308e75a7793de2ff2c691d43fdea16cf8fa3f": {
 "en": "Angiography is not needed unless pain returns",
@@ -3500,6 +3615,11 @@
 "en": "4,200 ng/mL FEU (raised). (Not needed: pre-test probability is already high, so a raised result adds nothing.)",
 "t": "4,200 ng/mL FEU (повышен). (Не требуется: априорная вероятность уже высока, поэтому повышенный результат ничего не добавляет.)"
 },
+"80a09025e483c4d192cee4996e3df18c48a6b6472413b10881500f0647068026": {
+"en": "Handover the observed onset or last known well, focal findings and glucose. Arrange urgent brain imaging with the stroke team.",
+"t": "Передаю время начала симптомов или последнего наблюдения без них, очаговые симптомы и уровень глюкозы. Вместе с инсультной командой организую срочную нейровизуализацию.",
+"by": "curated"
+},
 "80cd81f346c9256f7caad9f436d8ddf73ce218dfad8cf247e900204f5caf4771": {
 "en": "Starting aspirin in NSTE-ACS before hospital has no proven efficacy or safety advantage compared with starting it in hospital.",
 "t": "Начало приёма АСК при ОКСбпST на догоспитальном этапе не имеет доказательств эффективности и безопасности по сравнению с началом приёма в стационаре.",
@@ -3536,6 +3656,16 @@
 "826a64affa8529b9dc0ba40c18b7dbb4f38df716b6e2fd54b11c5347f3361624": {
 "en": "Severe renal impairment (very low eGFR)",
 "t": "Тяжелое нарушение функции почек (очень низкая рСКФ)"
+},
+"82c3da8855980f055998d9b5c3d8078722ac0315bc573f3eb02dc64159f33ebc": {
+"en": "Arrival time is not onset time. Ask for the observed onset or document last known well if onset is unknown.",
+"t": "Время поступления не равно времени начала симптомов. Уточните момент появления симптомов или время, когда пациента последний раз видели без них.",
+"by": "curated"
+},
+"82ed6fd85c1949824fbfd1964f3fbe490901e4556a76fb608e1837985fb0b6ac": {
+"en": "The nurse will wait for a documented swallowing screen.",
+"t": "Медсестра дождётся результата скрининга глотания.",
+"by": "curated"
 },
 "831fd859a1a2a293cfe6ba9f360589d7e8995a5da482f539da7f4dd881abfb09": {
 "en": "Once the patient is ready for rehabilitation, consider the practical effect of weakness and speech problems on daily life. Ask the patient what they want to regain and make the team plan reviewable: who will follow up, and how will progress be checked?",
@@ -3632,6 +3762,11 @@
 "t": "У вас определённо рак, и он неизлечим.",
 "by": "curated"
 },
+"8632bffcc79f50c9b654be186ac28b5dfb8e7dbf30c265aba66c8aa1150be03f": {
+"en": "The witness saw the patient speaking and moving normally at breakfast, immediately before the symptoms began. The nurse records the exact time given by the witness.",
+"t": "Близкий видел, как пациент нормально говорил и двигался за завтраком, прямо перед появлением симптомов. Медсестра записывает точное время со слов очевидца.",
+"by": "curated"
+},
 "867324500c0c776e686c15c8ead797a315fc0c6e311aaff2bc63fadfbddf7b98": {
 "en": "With a high pre-test probability (clinical DVT signs, tachycardia, risk factor) D-dimer cannot exclude PE, so imaging is required. CT pulmonary angiography is the first-line test when renal function is normal; V/Q scanning is an alternative when contrast is contraindicated.",
 "t": "При высокой априорной вероятности (клинические признаки DVT, тахикардия, фактор риска) D-димер не может исключить PE, поэтому требуется визуализация. КТ-ангиопульмонография является методом первой линии при нормальной функции почек; V/Q-сканирование является альтернативой при противопоказаниях к контрастированию.",
@@ -3679,6 +3814,11 @@
 "881c7d948c0692d1e4014ab05c855c5272e8d50dc6c70e1e8285758b7bcea391": {
 "en": "My father died of a heart attack at 55.",
 "t": "Мой отец умер от инфаркта в 55 лет."
+},
+"883b4f3980181302c5899fcc6f43335195c124c992b7e8dfecf81df8979a11df": {
+"en": "The symptoms alone cannot establish the stroke type or eligibility for reperfusion.",
+"t": "По одним симптомам нельзя определить тип инсульта или показания к реперфузии.",
+"by": "curated"
 },
 "885419047d111e75109350a200538e336ca9ab2e4b6e38f4e11cf97605e08cef": {
 "en": "Heart rate 118/min, blood pressure 100/62 mmHg, respiratory rate 30/min, temperature 37.4 °C, oxygen saturation 98% on air, capillary refill 3 seconds.",
@@ -3729,6 +3869,11 @@
 "8a03ce0184d0b4ba922cbca4feef63bb9dcfd33656d02cf85308967438b89440": {
 "en": "A 24-year-old man has 12 hours of periumbilical pain that has migrated to the right iliac fossa, with anorexia and a temperature of 37.9 °C. Which is the most likely diagnosis?",
 "t": "У 24-летнего мужчины в течение 12 часов отмечается околопупочная боль, которая мигрировала в правую подвздошную область, а также анорексия и температура 37,9 °C. Какой диагноз наиболее вероятен?"
+},
+"8a12ab1655c071ffa1045dab982cccebed84fe99d9675fd2ff1a74fad26b6ac2": {
+"en": "The nurse remains concerned about the sudden new deficit.",
+"t": "Медсестра по-прежнему обеспокоена внезапным новым дефицитом.",
+"by": "curated"
 },
 "8a2cc6a363067c59fed73d607bcff5713cfd09095d1a0fb7c367711e2c1baf85": {
 "en": "Antihistamines and steroids are second-line. Delaying adrenaline is the commonest and most dangerous error.",
@@ -3942,6 +4087,11 @@
 "921103d3f546809a476ab4e5c8cdf42ffdd244e6502a8faeb1ae9f68fbaf1c31": {
 "en": "A multidisciplinary team regularly reviews the plan in light of the patient’s stage of recovery and needs.",
 "t": "Мультидисциплинарная команда регулярно пересматривает план с учётом этапа восстановления и потребностей пациента.",
+"by": "curated"
+},
+"9218ae66bcb855c3691a76b93c8cd732baf4fc46eb4cdaf3cfed6d278963e649": {
+"en": "Activates the urgent stroke pathway",
+"t": "Активирует срочный инсультный маршрут",
 "by": "curated"
 },
 "92556da10315b43823f7ca7fc49ab9473bf4e200f4ea183b3613c85d87a0171c": {
@@ -4210,6 +4360,11 @@
 "en": "What must you never miss in a woman of childbearing age?",
 "t": "Что ни в коем случае нельзя упустить у женщины детородного возраста?"
 },
+"9d037be33c2321f005f9235f85f10e271a083307557b86845b47316b08557f5f": {
+"en": "Check face symmetry, ask the patient to raise both arms and assess speech.",
+"t": "Проверяю симметрию лица, прошу поднять обе руки и оцениваю речь.",
+"by": "curated"
+},
 "9d08f513212986027ae626f932b1e9a9d30603b286fb9fab0a2dea2190a3919f": {
 "en": "Use the SPIKES structure: prepare a private setting; ask what she understands (Perception) and how much she wants to know (Invitation); give a warning shot and then the Knowledge in short, plain sentences (the CT shows a mass in the pancreas that is very likely to be a cancer; further tests are needed to confirm); acknowledge Emotions with silence and empathy; be honest about uncertainty when she asks about outlook; then Summarise and agree the Strategy: urgent referral to the specialist team, further investigations, and a specialist nurse contact. Offer to involve her family.",
 "t": "Используйте структуру SPIKES: подготовьте конфиденциальную обстановку; спросите, что она понимает (восприятие) и сколько хочет знать (приглашение); сделайте «предупредительный выстрел», а затем изложите информацию (знания) короткими простыми предложениями (на КТ образование в поджелудочной железе, которое с высокой вероятностью является раком; для подтверждения нужны дополнительные исследования); признайте эмоции пациентки молчанием и сочувствием; будьте честны в отношении неопределённости, когда она спрашивает о прогнозе; затем подведите итог и согласуйте стратегию: срочное направление к профильным специалистам, дальнейшие исследования и контакт со специализированной медсестрой. Предложите привлечь её семью.",
@@ -4263,6 +4418,11 @@
 "9ecf39b321c06069e6607bfade1f3c51e88852ba554fe6cfb7e9e94b799e2697": {
 "en": "terminal ileitis",
 "t": "терминальный илеит"
+},
+"9ee8337c2704dea2144991fd383b472aeed2344872d5a072135f17f5b6d7a8ca": {
+"en": "Skip brain imaging because the symptoms already prove an ischaemic stroke.",
+"t": "Не назначаю нейровизуализацию, так как симптомы уже доказывают ишемический инсульт.",
+"by": "curated"
 },
 "9efe8d5c20eed98774b886488188cd70f418ca9df042eaa8df85f378c5ee2336": {
 "en": "Intravenous chlorphenamine",
@@ -4404,6 +4564,11 @@
 "t": "Это небольшая процедура, поэтому рисков нет.",
 "by": "curated"
 },
+"a38add2840d769ac5f7eec05a4823d1b03101553a67c01e780654e5ded14480a": {
+"en": "Check capillary glucose now as part of the initial assessment.",
+"t": "В рамках первичной оценки сразу проверяю уровень глюкозы капиллярной крови.",
+"by": "curated"
+},
 "a3a36a0f5b2bf4cdb939d016428cd01d3777a3ba9707b72e1f947a7c58de3a66": {
 "en": "Increased sensitivity.",
 "t": "Повышенная чувствительность."
@@ -4471,6 +4636,11 @@
 "a5c6623ab6bd9c421564454c5701724a508f6221014e6768c118e5eb8271aea1": {
 "en": "Raised white cells with normal protein",
 "t": "Повышенное содержание лейкоцитов при нормальном уровне белка"
+},
+"a6154a035c6b1672b5e3b88b7ef07687470e3813fcb05fbcd55b3cad76987740": {
+"en": "Collect time-critical information",
+"t": "Уточнение сведений, важных для срочной помощи",
+"by": "curated"
 },
 "a66a5d23faf7387c943eba154c97e7503d69f10525eb6f600dffd45c9b54de1c": {
 "en": "Intravenous sodium bicarbonate",
@@ -4653,6 +4823,11 @@
 "ab61358e8c8b9a2c67a35de1208de3595a12b3691c9bd9df215e9cd978c54cb3": {
 "en": "You probably have about six months.",
 "t": "Скорее всего, у вас около шести месяцев.",
+"by": "curated"
+},
+"abc6d72078ab5a0a874321e9ffff32f5f4aa8063dfc603e8118e871a6a8a5536": {
+"en": "Use arrival time as the onset time without asking the witness.",
+"t": "Записываю время поступления как начало симптомов, не спрашивая очевидца.",
 "by": "curated"
 },
 "ac146ecbac1b050691b9a01abb3a668c5e50388cabbf775c9c7f7b4b3c511681": {
@@ -4878,6 +5053,11 @@
 "en": "dvt with pulmonary embolism",
 "t": "ТГВ с тромбоэмболией легочной артерии"
 },
+"b345a1fd833b0c825a76edccbe0041dfb5a2ff73a28d9fe8609bac94e5e501d4": {
+"en": "The witness says the change started before arrival.",
+"t": "Очевидец говорит, что симптомы начались до поступления.",
+"by": "curated"
+},
 "b35201d172b4bd19b8554061d6a26c7cbef8fcf762eb9e63e1ec9d792217ba68": {
 "en": "Colorectal cancer",
 "t": "Колоректальный рак"
@@ -4948,6 +5128,11 @@
 "t": "Аторвастатин 40–80 мг или розувастатин 20–40 мг в сутки",
 "by": "curated"
 },
+"b56ef3c9e5ae400f9b701ae54be4cf2216eb487894825125da11293d135dc353": {
+"en": "Checks glucose while assessing the suspected stroke",
+"t": "Проверяет уровень глюкозы при оценке подозрения на инсульт",
+"by": "curated"
+},
 "b57258e5b41bbac6534d2b0eb387db6654bd41b081a84bbfdf936159ce4bd7b3": {
 "en": "Correct sodium for glucose when interpreting hyponatraemia.",
 "t": "Корректируйте уровень натрия с учетом глюкозы при интерпретации гипонатриемии."
@@ -5011,6 +5196,11 @@
 "b739beb8bf2eb2f61be976637dda10c03b3a1457edcb191148d4859b59b2f528": {
 "en": "Examiner: Rebound tenderness and localised guarding in the right iliac fossa; no generalised rigidity.",
 "t": "Экзаменатор: Симптом Щёткина — Блюмберга и локальная мышечная защита в правой подвздошной области, генерализованного напряжения нет.",
+"by": "curated"
+},
+"b756ec1d4b59766d4d4a8886b150ce50c2f4e08a650286d98a401425bcb10637": {
+"en": "The examiner has no additional finding for that action.",
+"t": "У экзаменатора нет дополнительных данных об этом действии.",
 "by": "curated"
 },
 "b76be3c099c56e98cf489bb3ff69b4927bf078870d958a7a94d0f28e7b6852ac": {
@@ -5276,6 +5466,11 @@
 "c1ea1d14b285dd9c584a35ccd68ec1b961dd19059ed1e3610f9f61cc27ce4975": {
 "en": "Single-choice questions in the style of the Ärztliche Prüfung (Physikum / Hammerexamen). ANATOVA practice format: 40-question blocks.",
 "t": "Вопросы с одним вариантом ответа в стиле Ärztliche Prüfung (Physikum / Hammerexamen). Формат практики ANATOVA: блоки из 40 вопросов."
+},
+"c2019cc818ac5f01dfcbe71b7513950cdf4ec188310319f6ab413a2b7d5dda70": {
+"en": "A new disabling deficit needs the acute stroke pathway and timely imaging.",
+"t": "Новый инвалидизирующий дефицит требует ведения по маршруту острого инсульта и своевременной нейровизуализации.",
+"by": "curated"
 },
 "c23b685d99c543d4657e50d83e2bd8dba954272cb08c6db05d26386e61a76b70": {
 "en": "Sulfonamide hypersensitivity is a caution rather than absolute contraindication",
@@ -5551,6 +5746,11 @@
 "en": "Risk-stratify severity (haemodynamics, troponin, right ventricular strain)",
 "t": "Провести стратификацию риска степени тяжести (гемодинамика, тропонин, перегрузка правого желудочка)"
 },
+"cb84f920841e8f66eae89081e30d04ae704bfef50be5ba7d3f2212045e2722f6": {
+"en": "The nurse asks whether swallowing has been screened.",
+"t": "Медсестра уточняет, проверяли ли глотание.",
+"by": "curated"
+},
 "cb84fd7aff3c299b7b4537428ab2b0761c443714def5d37c87778de1231b0c93": {
 "en": "Ovarian pathology (torsion or cyst)",
 "t": "Патология яичника (перекрут или киста)",
@@ -5615,6 +5815,11 @@
 "cd1e238763196901faf9f2a3b94c84ab16def1568c45d2d35e994409a04d74ed": {
 "en": "Feel",
 "t": "Пальпация",
+"by": "curated"
+},
+"cd7b5813f227feea4ed095f83e0caee05f07a50e2af79a201eeea3c0701fd838": {
+"en": "Plan routine outpatient imaging and see whether the symptoms resolve.",
+"t": "Планирую амбулаторную нейровизуализацию и жду, пройдут ли симптомы.",
 "by": "curated"
 },
 "cd7d0c40cb7ad001ec55a7ac63f07298bad8facb39a33b076280ff65149c5f9e": {
@@ -5808,6 +6013,11 @@
 "d39f8a4d1c9f86094ebb1986c1adcd6c19101575e5eec05e00f38a2c78e90279": {
 "en": "Chronic stable angina",
 "t": "Хроническая стабильная стенокардия"
+},
+"d3d87145238841cfd97b63e9ba5f800ec75b55070f62dcca0dd4f212a5382397": {
+"en": "Hands over key time and examination findings",
+"t": "Передаёт основные сведения о времени и результатах осмотра",
+"by": "curated"
 },
 "d3de002595731ac2bcbfaa858d1ad4179073571ee920f3854cfa6bc1d970eb4a": {
 "en": "B12 deficiency damages the dorsal columns and peripheral nerves (subacute combined degeneration), causing loss of vibration and proprioception. Folate deficiency causes the same haematological changes without neurological damage, which is why folate must not be given alone before B12 deficiency is excluded.",
@@ -6450,6 +6660,11 @@
 "en": "Protamin",
 "t": "Протамин"
 },
+"eafe45f25c1219d900bfae984eb583d26c0c76ac9eec9b15043d752ce7419ddb": {
+"en": "NICE NG128: Stroke and transient ischaemic attack",
+"t": "NICE NG128: инсульт и транзиторная ишемическая атака",
+"by": "curated"
+},
 "eb073ccd0f6d9da99ef8c224990a5b43587fd511e960c55a03a03d8ffcc5e558": {
 "en": "Makes time for questions and deliberation",
 "t": "Выделяет время для вопросов и обдумывания",
@@ -6709,6 +6924,11 @@
 "en": "Photosensitivity",
 "t": "Фотосенсибилизация"
 },
+"f2d7b04aad73668c793f6fbb65ee0ad8394b406317790e5a7e2720654ea64fac": {
+"en": "Keep the patient without oral intake until trained staff have screened swallowing.",
+"t": "Не даю ничего через рот, пока обученный специалист не проверит глотание.",
+"by": "curated"
+},
 "f2f5e1874bac8c845d7f117b5b76720f1c8ca6f8f02c99d5458277f59b607510": {
 "en": "Do you take any medicines, such as the contraceptive pill?",
 "t": "Принимаете ли вы какие-либо лекарства, например, противозачаточные таблетки?"
@@ -6814,6 +7034,11 @@
 "f6fff9a52496ca44b130d5608140a93725f65b208d2739972b888df271a95c16": {
 "en": "Bone marrow biopsy",
 "t": "Биопсия костного мозга"
+},
+"f74a69594f031deba6d4f7d295adbef76cd88e1f99f7eb5a200a5b6bd53bd906": {
+"en": "Glucose remains unchecked.",
+"t": "Уровень глюкозы остаётся неизвестным.",
+"by": "curated"
 },
 "f77b8c7c5706ef6b67e38b194e4499a0e15c781e6dbe5569faea2e4bd807b1b6": {
 "en": "Glibenclamide",
@@ -7039,6 +7264,11 @@
 "t": "УЗИ является методом первой линии у молодых женщин, детей и при беременности; используйте КТ или МРТ, если результаты неубедительны.",
 "by": "curated"
 },
+"fc765a15fba97a4d9c3b543efa81ff2caf26f3536235b6f8917a690b3cd496db": {
+"en": "Suspected acute stroke: first assessment and escalation",
+"t": "Подозрение на острый инсульт: первичная оценка и срочные действия",
+"by": "curated"
+},
 "fc7f78018120b59747534c68cbcbdfb8b9a20dd1985dc4d2f891b25852d28a6c": {
 "en": "Irreversibly acetylates cyclooxygenase-1 (and COX-2) in platelets, reducing thromboxane A2 synthesis and platelet aggregation for the life of the platelet.",
 "t": "Необратимо ацетилирует циклооксигеназу-1 (и COX-2) в тромбоцитах, снижая синтез тромбоксана А2 и агрегацию тромбоцитов на протяжении всего срока жизни тромбоцитов."
@@ -7095,6 +7325,11 @@
 "febfed76f438699cb4abdfffb3556dec75662b058117516443399309bbfb2e40": {
 "en": "Jargon: explain in plain language the patient can follow, and check she has understood.",
 "t": "Профессиональный жаргон: объясняйте простым языком, понятным пациентке, и проверяйте, что она поняла.",
+"by": "curated"
+},
+"ff3b7c0a3b7f2c09ad5e373e959ac929946e9acb3975a1f150b8ea5e4618457f": {
+"en": "Mistaking the arrival time for the onset time.",
+"t": "Принимать время поступления за время начала симптомов.",
 "by": "curated"
 },
 "ff72d2f38ccd6a691b2f232a928f7f263098aeda18c0d7c33f20a760cedd4e7c": {

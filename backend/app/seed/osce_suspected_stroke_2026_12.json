@@ -1,0 +1,241 @@
+{
+  "title": "Suspected acute stroke: first assessment and escalation",
+  "station_type": "emergency",
+  "specialty": "Neurology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "You are with a triage nurse and a family witness in the emergency department. An adult has new speech difficulty and arm weakness. Demonstrate the initial assessment and handover while urgent help is arranged. No brain imaging or treatment decision has yet been made. Do not prescribe drugs or give actual patient care in this simulation. Checked against guidance; not independently reviewed by a physician.",
+  "patient_state": {
+    "mode": "examiner",
+    "written_response": false,
+    "opening": "The nurse says: This person’s speech changed suddenly and the right arm has become weak. Their partner is with them. What should we do first?",
+    "default_reply": "The examiner has no additional finding for that action.",
+    "facts": [
+      {
+        "id": "f1",
+        "topic": "focal-deficit",
+        "keywords": [
+          "check face",
+          "assess speech",
+          "raise both arms"
+        ],
+        "reveal": "The nurse confirms new right facial asymmetry, right arm drift and clear difficulty speaking."
+      },
+      {
+        "id": "f2",
+        "topic": "onset",
+        "keywords": [
+          "last known well",
+          "last seen",
+          "symptoms start"
+        ],
+        "reveal": "The witness saw the patient speaking and moving normally at breakfast, immediately before the symptoms began. The nurse records the exact time given by the witness."
+      },
+      {
+        "id": "f3",
+        "topic": "glucose",
+        "keywords": [
+          "capillary glucose",
+          "check glucose",
+          "fingerstick"
+        ],
+        "reveal": "The triage nurse reports a normal capillary glucose result."
+      }
+    ],
+    "references": [
+      {
+        "title": "Минздрав России: Ишемический инсульт и транзиторная ишемическая атака",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-ishemicheskii-insult-i-tranzitornaia-ishemicheskaia_1/klinicheskie-rekomendatsii/2/2.1/",
+        "section": "2.1 Жалобы и анамнез"
+      },
+      {
+        "title": "Минздрав России: Ишемический инсульт, нейровизуализация",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-ishemicheskii-insult-i-tranzitornaia-ishemicheskaia/klinicheskie-rekomendatsii/2/2.4-instrumentalnye-diagnosticheskie-issledovaniia/2.4.1-neirovizualizatsiia-golovnogo-mozga/",
+        "section": "2.4.1 Нейровизуализация головного мозга"
+      },
+      {
+        "title": "NICE NG128: Stroke and transient ischaemic attack",
+        "url": "https://www.nice.org.uk/guidance/ng128/chapter/recommendations",
+        "section": "Recognition, brain imaging, and swallowing assessment"
+      }
+    ],
+    "menu": {
+      "groups": [
+        {
+          "title": "Recognise and call for help",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Activate the stroke pathway now and ask the triage team to continue initial assessment in parallel.",
+              "reply": "The stroke team is being alerted."
+            },
+            {
+              "id": "a2",
+              "text": "Check face symmetry, ask the patient to raise both arms and assess speech.",
+              "fact": "f1"
+            },
+            {
+              "id": "a3",
+              "text": "Wait to see whether the arm improves before calling the stroke team.",
+              "reply": "The nurse remains concerned about the sudden new deficit.",
+              "bad": true,
+              "why": "Sudden focal symptoms warrant urgent assessment; observation alone may delay time-sensitive care."
+            }
+          ]
+        },
+        {
+          "title": "Collect time-critical information",
+          "options": [
+            {
+              "id": "b1",
+              "text": "Ask the witness when the symptoms started and when the patient was last known well.",
+              "fact": "f2"
+            },
+            {
+              "id": "b2",
+              "text": "Check capillary glucose now as part of the initial assessment.",
+              "fact": "f3"
+            },
+            {
+              "id": "b3",
+              "text": "Use arrival time as the onset time without asking the witness.",
+              "reply": "The witness says the change started before arrival.",
+              "bad": true,
+              "why": "Arrival time is not onset time. Ask for the observed onset or document last known well if onset is unknown."
+            },
+            {
+              "id": "b4",
+              "text": "Skip checking glucose because the speech change is typical of stroke.",
+              "reply": "Glucose remains unchecked.",
+              "bad": true,
+              "why": "Check for hypoglycaemia even when the presentation is suspicious for stroke."
+            }
+          ]
+        },
+        {
+          "title": "Keep the patient safe while waiting",
+          "options": [
+            {
+              "id": "s1",
+              "text": "Keep the patient without oral intake until trained staff have screened swallowing.",
+              "reply": "The nurse will wait for a documented swallowing screen."
+            },
+            {
+              "id": "s2",
+              "text": "Offer a glass of water now because the patient is awake.",
+              "reply": "The nurse asks whether swallowing has been screened.",
+              "bad": true,
+              "why": "Alertness does not show that swallowing is safe after stroke. Screen before oral intake."
+            }
+          ]
+        }
+      ],
+      "conclusion": [
+        {
+          "id": "handover",
+          "label": "Choose your handover and imaging plan",
+          "multi": false,
+          "options": [
+            {
+              "id": "p1",
+              "text": "Handover the observed onset or last known well, focal findings and glucose. Arrange urgent brain imaging with the stroke team.",
+              "good": true
+            },
+            {
+              "id": "p2",
+              "text": "Plan routine outpatient imaging and see whether the symptoms resolve.",
+              "good": false,
+              "why": "A new disabling deficit needs the acute stroke pathway and timely imaging."
+            },
+            {
+              "id": "p3",
+              "text": "Skip brain imaging because the symptoms already prove an ischaemic stroke.",
+              "good": false,
+              "why": "The symptoms alone cannot establish the stroke type or eligibility for reperfusion."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "checklist": [
+    {
+      "id": "c1",
+      "domain": "safety",
+      "text": "Activates the urgent stroke pathway",
+      "critical": true,
+      "points": 2,
+      "keywords": [
+        [
+          "activate the stroke pathway now"
+        ]
+      ]
+    },
+    {
+      "id": "c2",
+      "domain": "examination",
+      "text": "Checks face, arm and speech signs",
+      "critical": false,
+      "points": 1,
+      "topic": "focal-deficit"
+    },
+    {
+      "id": "c3",
+      "domain": "history",
+      "text": "Establishes onset or last known well from a witness",
+      "critical": true,
+      "points": 2,
+      "topic": "onset"
+    },
+    {
+      "id": "c4",
+      "domain": "management",
+      "text": "Checks glucose while assessing the suspected stroke",
+      "critical": true,
+      "points": 2,
+      "topic": "glucose"
+    },
+    {
+      "id": "c5",
+      "domain": "safety",
+      "text": "Keeps the patient without oral intake pending a swallowing screen",
+      "critical": true,
+      "points": 2,
+      "keywords": [
+        [
+          "without oral intake"
+        ]
+      ]
+    },
+    {
+      "id": "c6",
+      "domain": "management",
+      "text": "Plans urgent brain imaging with the stroke team",
+      "critical": true,
+      "points": 2,
+      "keywords": [
+        [
+          "arrange urgent brain imaging"
+        ]
+      ]
+    },
+    {
+      "id": "c7",
+      "domain": "communication",
+      "text": "Hands over key time and examination findings",
+      "critical": false,
+      "points": 1,
+      "keywords": [
+        [
+          "handover the observed onset"
+        ]
+      ]
+    }
+  ],
+  "common_mistakes": [
+    "Mistaking the arrival time for the onset time.",
+    "Delaying escalation or neglecting glucose and swallowing safety."
+  ],
+  "model_approach": "Activate the stroke team and assess in parallel. Check focal signs, ask about onset or last known well, and obtain a glucose measurement. Keep the patient without oral intake until swallowing is screened. Handover the key facts and work with the stroke team to obtain urgent imaging. Do not choose subtype-specific treatment before the appropriate imaging and eligibility evaluation."
+}
