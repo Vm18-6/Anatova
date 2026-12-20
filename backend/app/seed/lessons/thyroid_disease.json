@@ -1,0 +1,301 @@
+{
+  "slug": "thyroid-disease",
+  "subject_slug": "endocrinology",
+  "topic_slug": "thyroid-disease",
+  "title": "Thyrotoxicosis in adults: identify the cause and recognise thyroid storm",
+  "summary": "Separate a time-critical thyroid storm from stable thyrotoxicosis, then use cause-specific tests and treatment.",
+  "minutes": 10,
+  "sources": {
+    "storm-flags": {
+      "title": "Минздрав России: Тиреотоксикоз с диффузным зобом (болезнь Грейвса), узловым/многоузловым зобом",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_508416/dd616ec3ab76481ac5e7451cdb503a0fa487a12f/",
+      "language": "ru",
+      "section": "3.5. Лечение тиреотоксического криза, клинические проявления"
+    },
+    "storm-admission": {
+      "title": "Минздрав России: Тиреотоксикоз с диффузным зобом (болезнь Грейвса), узловым/многоузловым зобом",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_508416/da759616120a545aff80b886324bf229abbedb7d/",
+      "language": "ru",
+      "section": "6. Организация оказания медицинской помощи: показания для госпитализации, п. 3"
+    },
+    "storm-care": {
+      "title": "2018 European Thyroid Association Guideline for the Management of Graves’ Hyperthyroidism",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/",
+      "language": "en",
+      "section": "Thyroid Storm, Recommendation 16"
+    },
+    "stable-tsh": {
+      "title": "NICE NG145: Thyroid disease: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.8"
+    },
+    "low-tsh": {
+      "title": "NICE NG145: Thyroid disease: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.8"
+    },
+    "mechanism": {
+      "title": "NICE NG145: Thyroid disease: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations",
+      "language": "en",
+      "section": "Terms used: Thyrotoxicosis"
+    },
+    "cause-tests": {
+      "title": "NICE NG145: Thyroid disease: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.1, adult cause testing"
+    },
+    "thyroiditis": {
+      "title": "NICE NG145: Thyroid disease: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.5"
+    },
+    "thyreostatic": {
+      "title": "NICE NG145: Thyroid disease: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.6"
+    },
+    "options": {
+      "title": "NICE NG145: Thyroid disease: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.7"
+    },
+    "baseline": {
+      "title": "NICE NG145: Thyroid disease: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.21"
+    },
+    "drug-alarm": {
+      "title": "2018 European Thyroid Association Guideline for the Management of Graves’ Hyperthyroidism",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/",
+      "language": "en",
+      "section": "Adverse Events, advice on possible agranulocytosis"
+    }
+  },
+  "claims": {
+    "storm_flags": {
+      "text": "Thyroid storm can present with sharply worsening thyrotoxicosis plus hyperthermia, altered consciousness, heart failure, diarrhoea or jaundice.",
+      "quote": "Это состояние проявляется резким увеличением выраженности симптомов тиреотоксикоза, гипертермией, нарушением сознания, сердечной недостаточностью, диареей, желтухой.",
+      "source_id": "storm-flags"
+    },
+    "storm_admission": {
+      "text": "Minzdrav classifies thyroid storm as an indication for emergency admission.",
+      "quote": "3) Тиреотоксический криз (экстренная госпитализация);",
+      "source_id": "storm-admission"
+    },
+    "storm_care": {
+      "text": "In Graves-related thyroid storm the European Thyroid Association recommends multimodal treatment including antithyroid drugs, glucocorticoids, beta-blockade, supportive measures and intensive care monitoring.",
+      "quote": "A multimodality treatment approach to GD patients with thyroid storm should be used, including ATD therapy, glucocorticoid administration, beta-adrenergic blockade, cooling blankets, volume resuscitation, nutritional support, respiratory care, and monitoring in an intensive care unit.",
+      "source_id": "storm-care"
+    },
+    "stable_tsh": {
+      "text": "In stable adults without suspected pituitary disease, NICE considers thyroid-stimulating hormone as the first test.",
+      "quote": "Consider measuring thyroid-stimulating hormone (TSH) alone for adults when secondary thyroid dysfunction (pituitary disease) is not suspected.",
+      "source_id": "stable-tsh"
+    },
+    "low_tsh": {
+      "text": "If thyroid-stimulating hormone is below the reference range, measure free thyroxine and free triiodothyronine in the same sample.",
+      "quote": "- if the TSH is below the reference range, measure FT4 and free tri-iodothyronine (FT3) in the same sample.",
+      "source_id": "low-tsh"
+    },
+    "mechanism": {
+      "text": "Thyrotoxicosis describes excess circulating thyroid hormones, which may reflect increased production or release of stored hormones in thyroiditis.",
+      "quote": "Thyrotoxicosis is a disorder of excess circulating thyroid hormones caused by increased production and secretion (hyperthyroidism) or by the release of stored thyroid hormones (thyroiditis).",
+      "source_id": "mechanism"
+    },
+    "cause_tests": {
+      "text": "To confirm Graves’ disease, measure thyroid-stimulating hormone receptor antibodies. NICE advises considering technetium scanning if they are negative.",
+      "quote": "Graves' disease or toxic nodular disease) and thyrotoxicosis without hyperthyroidism (for example, transient thyroiditis) in adults by:\n\n- measuring TSH receptor antibodies (TRAbs) to confirm Graves' disease\n- considering technetium scanning of the thyroid gland if TRAbs are negative.",
+      "source_id": "cause-tests"
+    },
+    "thyroiditis": {
+      "text": "Transient thyrotoxicosis without hyperthyroidism usually needs only supportive treatment, for example a beta-blocker.",
+      "quote": "Be aware that transient thyrotoxicosis without hyperthyroidism usually only needs supportive treatment (for example, beta-blockers).",
+      "source_id": "thyroiditis"
+    },
+    "thyreostatic": {
+      "text": "NICE advises considering antithyroid drugs with supportive treatment for adults with hyperthyroidism awaiting specialist review.",
+      "quote": "Consider antithyroid drugs along with supportive treatment for adults with hyperthyroidism who are waiting for specialist assessment and further treatment.",
+      "source_id": "thyreostatic"
+    },
+    "options": {
+      "text": "Discuss benefits, risks and likely response to medical therapy, radioactive iodine and surgery with patients who have hyperthyroidism.",
+      "quote": "Discuss with adults, children and young people with thyrotoxicosis with hyperthyroidism (and their families and carers as appropriate):\n\n- the possible benefits and risks of all treatment options (antithyroid drugs, radioactive iodine, surgery)\n- the likelihood of a good response to each option.",
+      "source_id": "options"
+    },
+    "baseline": {
+      "text": "Check a full blood count and liver function before starting antithyroid drugs.",
+      "quote": "Before starting antithyroid drugs for adults, children and young people with hyperthyroidism, check full blood count and liver function tests.",
+      "source_id": "baseline"
+    },
+    "drug_alarm": {
+      "text": "Give written advice to stop the antithyroid drug and get a blood count if sore throat, fever or mouth ulcers suggest agranulocytosis.",
+      "quote": "Patients should be given written instructions regarding the symptoms of possible agranulocytosis (e.g., sore throat, fever, mouth ulcers) and the need to stop treatment pending a complete blood count.",
+      "source_id": "drug-alarm"
+    }
+  },
+  "steps": [
+    {
+      "id": "red-flags",
+      "title": "First decide whether this could be thyroid storm",
+      "body": [
+        "A sharp deterioration with high fever, altered consciousness, heart failure, diarrhoea or jaundice in a thyrotoxic patient should raise concern for thyroid storm. Minzdrav lists storm as an indication for emergency admission. Do not route this patient to routine outpatient testing."
+      ],
+      "cite": [
+        "storm_flags",
+        "storm_admission"
+      ],
+      "checks": [
+        {
+          "id": "admit-storm",
+          "stem": "A thyrotoxic adult becomes delirious and febrile with signs of heart failure. What is the appropriate routing for suspected thyroid storm?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Book a routine endocrine visit"
+            },
+            {
+              "key": "B",
+              "text": "Arrange emergency hospital assessment and admission"
+            },
+            {
+              "key": "C",
+              "text": "Complete outpatient cause testing before referral"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Suspected thyroid storm requires emergency assessment and admission, not a routine outpatient pathway.",
+          "claim": "storm_admission"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "storm",
+      "title": "Thyroid storm: treat in hospital",
+      "body": [
+        "For storm related to Graves’ disease, the European Thyroid Association recommends intensive monitoring and combined treatment. This includes antithyroid drugs, glucocorticoids, beta-blockade and supportive measures such as cooling, fluids and respiratory support. The emergency team selects the regimen."
+      ],
+      "cite": [
+        "storm_care"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "test",
+      "title": "Stable patient: confirm the hormone pattern",
+      "body": [
+        "For a stable adult with suspected thyroid dysfunction, NICE considers thyroid-stimulating hormone as the first test when pituitary disease is not suspected. If it is low, measure free thyroxine and free triiodothyronine in the same sample. This outpatient testing sequence must not delay emergency assessment of possible thyroid storm."
+      ],
+      "cite": [
+        "stable_tsh",
+        "low_tsh"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "cause",
+      "title": "Distinguish overproduction from release of stored hormone",
+      "body": [
+        "Graves’ disease and toxic nodular disease cause hyperthyroidism, whereas thyroiditis may release stored hormone without increased production. To confirm Graves’ disease, test thyroid-stimulating hormone receptor antibodies. If negative, NICE considers technetium scanning to help establish the cause."
+      ],
+      "cite": [
+        "mechanism",
+        "cause_tests"
+      ],
+      "checks": [
+        {
+          "id": "graves-test",
+          "stem": "Which blood test does NICE use to help confirm Graves’ disease in an adult with confirmed thyrotoxicosis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Antibodies to the thyroid-stimulating hormone receptor"
+            },
+            {
+              "key": "B",
+              "text": "A full blood count"
+            },
+            {
+              "key": "C",
+              "text": "Serum calcium"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Thyroid-stimulating hormone receptor antibodies support Graves’ disease; if negative, NICE considers technetium scanning.",
+          "claim": "cause_tests"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "routine",
+      "title": "Stable disease: choose treatment by cause",
+      "body": [
+        "Transient thyroiditis usually needs supportive care rather than antithyroid treatment. In true hyperthyroidism, NICE considers antithyroid drugs plus supportive care while awaiting specialist assessment. Discuss long-term options: antithyroid drugs, radioactive iodine and surgery."
+      ],
+      "cite": [
+        "thyroiditis",
+        "thyreostatic",
+        "options"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "drug-safety",
+      "title": "Teach antithyroid drug safety",
+      "body": [
+        "Check a full blood count and liver function before treatment. Give written instructions: if fever, sore throat or mouth ulcers develop while taking an antithyroid drug, stop it and seek prompt assessment and a blood count for possible agranulocytosis."
+      ],
+      "cite": [
+        "baseline",
+        "drug_alarm"
+      ],
+      "checks": [
+        {
+          "id": "thionamide-fever",
+          "stem": "An adult taking an antithyroid drug reports new fever and sore throat. Which action fits the European Thyroid Association advice?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Continue the drug and wait for the routine visit"
+            },
+            {
+              "key": "B",
+              "text": "Double the dose because fever indicates relapse"
+            },
+            {
+              "key": "C",
+              "text": "Stop the drug pending prompt assessment and a blood count"
+            }
+          ],
+          "correct": "C",
+          "explanation": "These symptoms can signal agranulocytosis. Stop treatment while urgently checking the blood count.",
+          "claim": "drug_alarm"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "endocrinology",
+  "source": {
+    "title": "Минздрав России: Тиреотоксикоз с диффузным зобом (болезнь Грейвса), узловым/многоузловым зобом",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_508416/dd616ec3ab76481ac5e7451cdb503a0fa487a12f/",
+    "language": "ru",
+    "section": "3.5. Лечение тиреотоксического криза, клинические проявления"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

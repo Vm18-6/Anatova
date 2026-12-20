@@ -1,0 +1,313 @@
+{
+  "slug": "arrhythmias",
+  "subject_slug": "cardiology",
+  "topic_slug": "arrhythmias",
+  "title": "Suspected atrial fibrillation: diagnosis and stroke prevention",
+  "summary": "Confirm the rhythm, then apply the stroke and bleeding assessment recommended in the relevant jurisdiction.",
+  "minutes": 10,
+  "sources": {
+    "pulse": {
+      "title": "NICE NG196: Atrial fibrillation: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng196/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.1"
+    },
+    "ecg": {
+      "title": "NICE NG196: Atrial fibrillation: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng196/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.2"
+    },
+    "monitor": {
+      "title": "NICE NG196: Atrial fibrillation: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng196/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.3"
+    },
+    "nice-offer": {
+      "title": "NICE NG196: Atrial fibrillation: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng196/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.3"
+    },
+    "nice-consider": {
+      "title": "NICE NG196: Atrial fibrillation: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng196/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.4"
+    },
+    "ru-score": {
+      "title": "Минздрав России: Фибрилляция и трепетание предсердий",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_515446/de268460537e830c2784757298a06e5cd4d85c55/",
+      "language": "ru",
+      "section": "3.1.1.1, first recommendation"
+    },
+    "ru-intermediate": {
+      "title": "Минздрав России: Фибрилляция и трепетание предсердий",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_515446/de268460537e830c2784757298a06e5cd4d85c55/",
+      "language": "ru",
+      "section": "3.1.1.1, intermediate-risk recommendation (IIa)"
+    },
+    "esc-score": {
+      "title": "2024 ESC Guidelines for the management of atrial fibrillation",
+      "url": "https://pure.eur.nl/ws/files/182889750/2024_ESC_Guidelines_for_the_management_of_atrial_fibrillation_developed_in_collaboration_with_the_European_Association_for_Cardio-Thoracic_Surgery_EACTS_.pdf",
+      "language": "en",
+      "section": "6.1, Initiating oral anticoagulation"
+    },
+    "esc-one": {
+      "title": "2024 ESC Guidelines for the management of atrial fibrillation",
+      "url": "https://pure.eur.nl/ws/files/182889750/2024_ESC_Guidelines_for_the_management_of_atrial_fibrillation_developed_in_collaboration_with_the_European_Association_for_Cardio-Thoracic_Surgery_EACTS_.pdf",
+      "language": "en",
+      "section": "6.1, Initiating oral anticoagulation"
+    },
+    "no-sex": {
+      "title": "Минздрав России: Фибрилляция и трепетание предсердий",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_515446/de268460537e830c2784757298a06e5cd4d85c55/",
+      "language": "ru",
+      "section": "3.1.1.1, comment on the scale used by ESC"
+    },
+    "bleed": {
+      "title": "NICE NG196: Atrial fibrillation: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng196/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.4, rationale"
+    },
+    "aspirin": {
+      "title": "NICE NG196: Atrial fibrillation: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng196/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.14"
+    },
+    "ru-higher": {
+      "title": "Минздрав России: Фибрилляция и трепетание предсердий",
+      "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr382_2_fp2025.pdf",
+      "language": "ru",
+      "section": "3.1.1.1, с. 27: постоянный приём пероральных антикоагулянтов и более высокий риск"
+    }
+  },
+  "claims": {
+    "pulse": {
+      "text": "Check the pulse manually when atrial fibrillation is suspected.",
+      "quote": "Perform manual pulse palpation to assess for the presence of an irregular pulse if there is a suspicion of atrial fibrillation.",
+      "source_id": "pulse"
+    },
+    "ecg": {
+      "text": "If the pulse is irregular in a person with suspected atrial fibrillation, obtain a 12-lead ECG even if they have no symptoms.",
+      "quote": "Perform a 12‑lead electrocardiogram (ECG) to make a diagnosis of atrial fibrillation if an irregular pulse is detected in people with suspected atrial fibrillation with or without symptoms.",
+      "source_id": "ecg"
+    },
+    "monitor": {
+      "text": "If suspected paroxysmal atrial fibrillation is missed on the 12-lead ECG, NICE uses 24-hour recording for suspected asymptomatic episodes or symptomatic episodes less than 24 hours apart.",
+      "quote": "In people with suspected paroxysmal atrial fibrillation undetected by 12‑lead ECG recording:\n\n- use a 24‑hour ambulatory ECG monitor if asymptomatic episodes are suspected or symptomatic episodes are less than 24 hours apart",
+      "source_id": "monitor"
+    },
+    "nice_offer": {
+      "text": "NICE offers a direct oral anticoagulant at CHA2DS2-VASc 2 or more, taking bleeding risk into account.",
+      "quote": "Offer anticoagulation with a direct‑acting oral anticoagulant to people with atrial fibrillation and a CHA<sub>2</sub>DS<sub>2</sub>‑VASc score of 2 or above, taking into account the risk of bleeding.",
+      "source_id": "nice-offer"
+    },
+    "nice_consider": {
+      "text": "For men with atrial fibrillation and CHA2DS2-VASc 1, NICE advises considering a direct oral anticoagulant with bleeding risk taken into account.",
+      "quote": "Consider anticoagulation with a direct‑acting oral anticoagulant for men with atrial fibrillation and a CHA<sub>2</sub>DS<sub>2</sub>‑VASc score of 1, taking into account the risk of bleeding.",
+      "source_id": "nice-consider"
+    },
+    "ru_score": {
+      "text": "Minzdrav uses CHA2DS2-VASc to assess thromboembolic risk in atrial fibrillation.",
+      "quote": "- Всем пациентам с ФП рекомендовано оценивать риск тромбоэмболических осложнений (ТЭО) (ИИ, ТИА и системных тромбоэмболий), используя шкалу CHA<sub>2</sub>DS<sub>2</sub>-VASc [58, 65, 76 - 79].",
+      "source_id": "ru-score"
+    },
+    "ru_intermediate": {
+      "text": "The Russian guideline calls for an individualised oral anticoagulation decision at CHA2DS2-VASc 1 in men or 2 in women.",
+      "quote": "Назначение пероральных антикоагулянтов с целью профилактики ТЭО рекомендовано мужчинам с CHA<sub>2</sub>DS<sub>2</sub>-VASc=1 и женщинам с CHA<sub>2</sub>DS<sub>2</sub>-VASc=2, принимая во внимание индивидуальные особенности и предпочтения пациента",
+      "source_id": "ru-intermediate"
+    },
+    "esc_score": {
+      "text": "The ESC treats CHA2DS2-VA 2 or more as elevated risk when deciding on anticoagulation.",
+      "quote": "A CHA2DS2-VA score of 2 or more is recommended as an indicator of elevated thromboembolic risk for decisions on initiating oral anticoagulation.",
+      "source_id": "esc-score"
+    },
+    "esc_one": {
+      "text": "The ESC guideline advises considering CHA2DS2-VA 1 an indicator of elevated risk in anticoagulation decisions.",
+      "quote": "A CHA2DS2-VA score of 1 should be considered an indicator of elevated thromboembolic risk for decisions on initiating oral anticoagulation.",
+      "source_id": "esc-one"
+    },
+    "no_sex": {
+      "text": "The ESC CHA2DS2-VA score omits female sex, unlike CHA2DS2-VASc.",
+      "quote": "шкалу CHA<sub>2</sub>DS<sub>2</sub>-VA (аналог CHA<sub>2</sub>DS<sub>2</sub>-VASc, из которой исключен женский пол как фактор риска).",
+      "source_id": "no-sex"
+    },
+    "bleed": {
+      "text": "NICE does not use a bleeding risk score as an automatic cut-off to withhold anticoagulation in people at risk of stroke.",
+      "quote": "anticoagulation should usually be considered in people at risk of stroke even if bleeding risk is high, and so a bleeding risk tool should not be used to provide a cut off for determining who should have anticoagulation.",
+      "source_id": "bleed"
+    },
+    "aspirin": {
+      "text": "Do not substitute aspirin alone solely for stroke prevention in atrial fibrillation.",
+      "quote": "Do not offer aspirin monotherapy solely for stroke prevention to people with atrial fibrillation. [2014]",
+      "source_id": "aspirin"
+    },
+    "ru_higher": {
+      "source_id": "ru-higher",
+      "text": "Minzdrav recommends long-term oral anticoagulation to prevent thromboembolism for men with CHA2DS2-VASc 2 or more and women with 3 or more.",
+      "quote": "Постоянный прием пероральных антикоагулянтов с целью профилактики\nТЭО рекомендован пациентам мужского пола с суммой баллов по шкале CHA2DS2-\nVASc ≥2 и пациентам женского пола с суммой баллов по шкале CHA2DS2-VASc ≥3 [61,\n62, 63–89].\n       ЕОК IA"
+    }
+  },
+  "steps": [
+    {
+      "id": "confirm",
+      "title": "An irregular pulse prompts ECG",
+      "body": [
+        "Palpate the pulse when atrial fibrillation is suspected. An irregular pulse prompts a 12-lead ECG even without symptoms."
+      ],
+      "cite": [
+        "pulse",
+        "ecg"
+      ],
+      "checks": [
+        {
+          "id": "confirm-ecg",
+          "stem": "An adult has a newly detected irregular pulse and suspected atrial fibrillation. What confirms the diagnosis in the NICE initial pathway?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Repeat pulse palpation alone"
+            },
+            {
+              "key": "B",
+              "text": "A 12-lead ECG"
+            },
+            {
+              "key": "C",
+              "text": "A stroke risk score"
+            }
+          ],
+          "correct": "B",
+          "explanation": "An irregular pulse is a clue. Record the rhythm on a 12-lead ECG.",
+          "claim": "ecg"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "capture",
+      "title": "Capture intermittent episodes",
+      "body": [
+        "If the initial tracing misses suspected paroxysmal atrial fibrillation, match ambulatory recording to the expected frequency. NICE uses 24-hour monitoring for suspected asymptomatic episodes or symptomatic events less than 24 hours apart."
+      ],
+      "cite": [
+        "monitor"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "nice",
+      "title": "NICE: use CHA2DS2-VASc",
+      "body": [
+        "NICE offers a direct oral anticoagulant for confirmed atrial fibrillation at CHA2DS2-VASc 2 or more and considers one for men scoring 1. In both cases, take bleeding risk into account."
+      ],
+      "cite": [
+        "nice_offer",
+        "nice_consider"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "rus",
+      "title": "Minzdrav: apply the Russian recommendation",
+      "body": [
+        "Minzdrav uses CHA2DS2-VASc. It recommends long-term oral anticoagulation for men scoring 2 or more and women scoring 3 or more. For men scoring 1 or women scoring 2, make an individual decision that considers benefits, harms and patient preferences. The criteria are not interchangeable with the NICE or ESC thresholds."
+      ],
+      "cite": [
+        "ru_score",
+        "ru_intermediate",
+        "ru_higher"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "esc",
+      "title": "ESC 2024: use CHA2DS2-VA",
+      "body": [
+        "ESC 2024 omits female sex from its CHA2DS2-VA tool. A score of 2 or more indicates elevated risk when deciding on oral anticoagulation; at 1, consider elevated risk. Do not transfer cut-offs between the two scores."
+      ],
+      "cite": [
+        "esc_score",
+        "esc_one",
+        "no_sex"
+      ],
+      "checks": [
+        {
+          "id": "esc-score",
+          "stem": "Which item does the ESC 2024 score omit compared with CHA2DS2-VASc?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Female sex"
+            },
+            {
+              "key": "B",
+              "text": "Prior stroke"
+            },
+            {
+              "key": "C",
+              "text": "Age"
+            }
+          ],
+          "correct": "A",
+          "explanation": "CHA2DS2-VA omits the sex category.",
+          "claim": "no_sex"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "bleeding",
+      "title": "Discuss bleeding without defaulting to aspirin",
+      "body": [
+        "NICE uses bleeding risk to inform the decision, not as an automatic veto. Do not use aspirin alone solely to prevent atrial fibrillation-related stroke."
+      ],
+      "cite": [
+        "bleed",
+        "aspirin"
+      ],
+      "checks": [
+        {
+          "id": "aspirin-alone",
+          "stem": "How does NICE view aspirin alone solely for stroke prevention in atrial fibrillation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is the preferred first option"
+            },
+            {
+              "key": "B",
+              "text": "It replaces anticoagulation in anyone with bleeding risk"
+            },
+            {
+              "key": "C",
+              "text": "Do not offer it for this purpose"
+            }
+          ],
+          "correct": "C",
+          "explanation": "NICE explicitly advises against aspirin monotherapy for this purpose.",
+          "claim": "aspirin"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "cardiology",
+  "source": {
+    "title": "Минздрав России: Фибрилляция и трепетание предсердий",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_515446/de268460537e830c2784757298a06e5cd4d85c55/",
+    "language": "ru",
+    "section": "3.1.1.1, first recommendation"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

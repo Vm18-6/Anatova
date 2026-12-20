@@ -1,0 +1,301 @@
+{
+  "slug": "pancreatitis",
+  "subject_slug": "gastroenterology",
+  "topic_slug": "pancreatitis",
+  "title": "Acute pancreatitis in adults",
+  "summary": "Confirm the diagnosis, look for early organ dysfunction, start support and recognise when a biliary cause needs intervention.",
+  "minutes": 10,
+  "sources": {
+    "diagnosis": {
+      "title": "IAP/APA/EPC/IPC/JPS: Revised Guidelines on Acute Pancreatitis 2025",
+      "url": "https://pure.eur.nl/ws/files/209066127/International_Association_of_Pancreatology_Revised_Guidelines_on_Acute_Pancreatitis_2025.pdf",
+      "language": "en",
+      "section": "I, Recommendation 1"
+    },
+    "minzdrav-pain": {
+      "title": "Минздрав России: Острый панкреатит",
+      "url": "https://pravo.ppt.ru/klinicheskie-rekomendatsii/308296",
+      "language": "ru",
+      "section": "2.1. Жалобы и анамнез"
+    },
+    "aetiology": {
+      "title": "IAP/APA/EPC/IPC/JPS: Revised Guidelines on Acute Pancreatitis 2025",
+      "url": "https://pure.eur.nl/ws/files/209066127/International_Association_of_Pancreatology_Revised_Guidelines_on_Acute_Pancreatitis_2025.pdf",
+      "language": "en",
+      "section": "I, Good Practice Statement 2"
+    },
+    "organ-failure": {
+      "title": "NICE NG104: Pancreatitis",
+      "url": "https://www.nice.org.uk/guidance/ng104/chapter/Recommendations",
+      "language": "en",
+      "section": "Terms used: severe acute pancreatitis"
+    },
+    "monitor-resp": {
+      "title": "WSES 2019: Management of severe acute pancreatitis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6567462/",
+      "language": "en",
+      "section": "Intensive care: statement (monitoring)"
+    },
+    "fluids": {
+      "title": "WSES 2019: Management of severe acute pancreatitis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6567462/",
+      "language": "en",
+      "section": "Intensive care: statement (fluid resuscitation)"
+    },
+    "oral-feeding": {
+      "title": "NICE NG104: Pancreatitis",
+      "url": "https://www.nice.org.uk/guidance/ng104/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.5"
+    },
+    "no-prophylaxis": {
+      "title": "NICE NG104: Pancreatitis",
+      "url": "https://www.nice.org.uk/guidance/ng104/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.3, Preventing infection"
+    },
+    "cholangitis": {
+      "title": "IAP/APA/EPC/IPC/JPS: Revised Guidelines on Acute Pancreatitis 2025",
+      "url": "https://pure.eur.nl/ws/files/209066127/International_Association_of_Pancreatology_Revised_Guidelines_on_Acute_Pancreatitis_2025.pdf",
+      "language": "en",
+      "section": "IX, Recommendation 28(iii)"
+    },
+    "no-routine-ercp": {
+      "title": "American College of Gastroenterology: Management of Acute Pancreatitis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/",
+      "language": "en",
+      "section": "Role of ERCP, recommendation 5"
+    },
+    "duct-stone": {
+      "title": "IAP/APA/EPC/IPC/JPS: Revised Guidelines on Acute Pancreatitis 2025",
+      "url": "https://pure.eur.nl/ws/files/209066127/International_Association_of_Pancreatology_Revised_Guidelines_on_Acute_Pancreatitis_2025.pdf",
+      "language": "en",
+      "section": "IX, Recommendation 29"
+    },
+    "same-admission": {
+      "title": "IAP/APA/EPC/IPC/JPS: Revised Guidelines on Acute Pancreatitis 2025",
+      "url": "https://pure.eur.nl/ws/files/209066127/International_Association_of_Pancreatology_Revised_Guidelines_on_Acute_Pancreatitis_2025.pdf",
+      "language": "en",
+      "section": "XVI, Recommendation 84"
+    }
+  },
+  "claims": {
+    "diagnosis": {
+      "text": "The international guideline requires two of three: acute upper abdominal pain, lipase or amylase above three times the upper limit of normal, or characteristic imaging.",
+      "quote": "two out of three criteria: (i) clinical- acute upper abdominal pain, (ii)\nbiochemical- elevated pancreatic enzymes (serum lipase or amylase concentration >3 times upper limit of normal) and (iii) imaging- features of acute pancreatic\ninflammation with or without necrosis",
+      "source_id": "diagnosis"
+    },
+    "minzdrav_pain": {
+      "text": "Minzdrav describes severe epigastric pain radiating to the back or girdle-like pain, repeated vomiting and upper abdominal guarding in the preliminary assessment.",
+      "quote": "выраженная боль в эпигастрии с иррадиацией в спину или опоясывающего характера многократная рвота и напряжение мышц в верхней половине живота",
+      "source_id": "minzdrav-pain"
+    },
+    "aetiology": {
+      "text": "Check liver tests, calcium and triglycerides, and use ultrasound to assess the gallbladder and biliary tract.",
+      "quote": "Laboratory tests for liver function tests, calcium and triglycerides, and abdominal USG of the\ngallbladder and biliary system should be performed.",
+      "source_id": "aetiology"
+    },
+    "organ_failure": {
+      "text": "Persistent organ failure for more than 48 hours defines severe acute pancreatitis in the revised Atlanta classification used by NICE.",
+      "quote": "Severe acute pancreatitis is characterised by single or multiple organ failure that persists for more than 48 hours (persistent organ failure; as defined by the revised Atlanta classification).",
+      "source_id": "organ-failure"
+    },
+    "monitor_resp": {
+      "text": "Organ dysfunction requires close monitoring. Persistent dysfunction or organ failure despite adequate fluid resuscitation is an indication for intensive care.",
+      "quote": "Continuous vital signs monitoring in high dependency care unit is needed if organ dysfunction occurs. Persistent organ dysfunction or organ failure occurrence despite adequate fluid resuscitation is an indication for ICU admission",
+      "source_id": "monitor-resp"
+    },
+    "fluids": {
+      "text": "Use early fluid resuscitation guided by frequent haemodynamic reassessment and avoid fluid overload.",
+      "quote": "Early fluid resuscitation is indicated to optimize tissue perfusion targets, without waiting for hemodynamic worsening. Fluid administration should be guided by frequent reassessment of the hemodynamic status, since fluid overload is known to have detrimental effects.",
+      "source_id": "fluids"
+    },
+    "oral_feeding": {
+      "text": "Do not routinely withhold food in acute pancreatitis unless there is a clear reason, such as vomiting.",
+      "quote": "Ensure that people with acute pancreatitis are not made 'nil‑by‑mouth' and do not have food withheld unless there is a clear reason for this (for example, vomiting).",
+      "source_id": "oral-feeding"
+    },
+    "no_prophylaxis": {
+      "text": "NICE advises against prophylactic antimicrobials for acute pancreatitis.",
+      "quote": "Do not offer prophylactic antimicrobials to people with acute pancreatitis.",
+      "source_id": "no-prophylaxis"
+    },
+    "cholangitis": {
+      "text": "Acute biliary pancreatitis with acute cholangitis warrants early endoscopic retrograde cholangiopancreatography with sphincterotomy in the international guideline.",
+      "quote": "iii. Early ERCP/ES is recommended in patients with acute biliary pancreatitis and acute cholangitis",
+      "source_id": "cholangitis"
+    },
+    "no_routine_ercp": {
+      "text": "The American College of Gastroenterology favours medical therapy over routine early endoscopic retrograde cholangiopancreatography in acute biliary pancreatitis without cholangitis.",
+      "quote": "5. We suggest medical therapy over early (within the first 72 hours) ERCP in acute biliary pancreatitis without cholangitis (conditional recommendation, low quality of evidence).",
+      "source_id": "no-routine-ercp"
+    },
+    "duct_stone": {
+      "text": "Without cholangitis, a common bile duct stone identified on imaging is an indication for planned duct clearance by endoscopic retrograde cholangiopancreatography with sphincterotomy in the international guideline.",
+      "quote": "In patients with acute biliary pancreatitis without cholangitis, elective ERCP/ES is indicated when a common bile duct stone is identified on imaging such as EUS or MRCP.",
+      "source_id": "duct-stone"
+    },
+    "same_admission": {
+      "text": "In mild biliary pancreatitis, early cholecystectomy during the same admission is recommended to prevent recurrence.",
+      "quote": "Early cholecystectomy during index admission for mild biliary pancreatitis is safe and is recommended to prevent recurrence of acute pancreatitis.",
+      "source_id": "same-admission"
+    }
+  },
+  "steps": [
+    {
+      "id": "confirm",
+      "title": "Confirm the diagnosis",
+      "body": [
+        "The 2025 international guideline uses two of three: acute upper abdominal pain, serum lipase or amylase above three times the upper limit of normal, or characteristic imaging. Minzdrav highlights epigastric pain radiating to the back or girdle-like pain, repeated vomiting and upper abdominal guarding in the preliminary assessment."
+      ],
+      "cite": [
+        "diagnosis",
+        "minzdrav_pain"
+      ],
+      "checks": [
+        {
+          "id": "diagnostic-pair",
+          "stem": "Which pair meets two diagnostic criteria in the international guideline?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vomiting and fever"
+            },
+            {
+              "key": "B",
+              "text": "Acute upper abdominal pain and lipase four times the upper limit of normal"
+            },
+            {
+              "key": "C",
+              "text": "Mild lipase elevation and a known alcohol history"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Typical pain plus substantial enzyme elevation supplies two of the three criteria.",
+          "claim": "diagnosis"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "cause",
+      "title": "Look for a cause early",
+      "body": [
+        "Check liver tests, calcium and triglycerides. Use ultrasound to assess the gallbladder and biliary tract."
+      ],
+      "cite": [
+        "aetiology"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "severity",
+      "title": "Assess organs now; classify severity over time",
+      "body": [
+        "Monitor closely and obtain urgent senior assessment when organ dysfunction appears. Persistent dysfunction or organ failure despite appropriate initial resuscitation calls for intensive care assessment. The more-than-48-hour cutoff is used later to classify severity; it is not a threshold for starting escalation or organ support."
+      ],
+      "cite": [
+        "organ_failure",
+        "monitor_resp"
+      ],
+      "checks": [
+        {
+          "id": "severe",
+          "stem": "Which finding defines severe acute pancreatitis in the revised Atlanta classification?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Organ failure lasting more than 48 hours"
+            },
+            {
+              "key": "B",
+              "text": "Epigastric pain alone"
+            },
+            {
+              "key": "C",
+              "text": "A threefold rise in lipase without organ dysfunction"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Persistent organ failure, not enzyme magnitude, defines severe disease in this framework.",
+          "claim": "organ_failure"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "support",
+      "title": "Start and reassess support",
+      "body": [
+        "Start fluids early and tailor them to repeated haemodynamic assessment, avoiding overload. NICE does not recommend routine fasting without a reason such as vomiting, or prophylactic antimicrobials for pancreatitis itself."
+      ],
+      "cite": [
+        "fluids",
+        "oral_feeding",
+        "no_prophylaxis"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "biliary",
+      "title": "Identify the indication for biliary intervention",
+      "body": [
+        "Acute cholangitis complicating biliary pancreatitis warrants urgent referral for early endoscopic retrograde cholangiopancreatography with sphincterotomy under the 2025 international guideline. Without cholangitis, early intervention is not routine. A common bile duct stone confirmed on imaging is a separate indication for planned endoscopic duct clearance."
+      ],
+      "cite": [
+        "cholangitis",
+        "no_routine_ercp",
+        "duct_stone"
+      ],
+      "checks": [
+        {
+          "id": "urgent-biliary",
+          "stem": "Which finding in acute biliary pancreatitis calls for early endoscopic biliary intervention?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Raised lipase alone"
+            },
+            {
+              "key": "B",
+              "text": "Gallbladder stones alone"
+            },
+            {
+              "key": "C",
+              "text": "Acute cholangitis"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The international guideline calls for early endoscopic intervention when acute cholangitis coexists.",
+          "claim": "cholangitis"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "recurrence",
+      "title": "Prevent recurrence in mild biliary disease",
+      "body": [
+        "For mild acute biliary pancreatitis, arrange surgical assessment for cholecystectomy during the same hospital admission to prevent recurrence. Do not apply this mild-disease recommendation to all severities."
+      ],
+      "cite": [
+        "same_admission"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "gastroenterology",
+  "source": {
+    "title": "Минздрав России: Острый панкреатит",
+    "url": "https://pravo.ppt.ru/klinicheskie-rekomendatsii/308296",
+    "language": "ru",
+    "section": "2.1. Жалобы и анамнез"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
