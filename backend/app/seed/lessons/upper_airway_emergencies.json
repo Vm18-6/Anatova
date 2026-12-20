@@ -1,0 +1,258 @@
+{
+  "slug": "upper-airway-emergencies",
+  "subject_slug": "ent",
+  "topic_slug": "upper-airway-emergencies",
+  "title": "Recognise a threatened airway after blunt laryngeal trauma",
+  "summary": "Recognise warning signs after neck trauma and prioritise specialist airway assessment over imaging in an unstable patient.",
+  "minutes": 8,
+  "sources": {
+    "voice": {
+      "title": "Минздрав России: Травма гортани, клинические рекомендации 2024",
+      "url": "https://base.garant.ru/410977198/",
+      "language": "ru",
+      "section": "1.6, клиническая картина, голос"
+    },
+    "delay": {
+      "title": "Минздрав России: Травма гортани, клинические рекомендации 2024",
+      "url": "https://base.garant.ru/410977198/",
+      "language": "ru",
+      "section": "1.6, отсроченное нарушение дыхания"
+    },
+    "history": {
+      "title": "Минздрав России: Травма гортани, клинические рекомендации 2024",
+      "url": "https://base.garant.ru/410977198/",
+      "language": "ru",
+      "section": "2.1, жалобы и анамнез"
+    },
+    "stridor": {
+      "title": "BJA Education: Initial management of blunt and penetrating neck trauma",
+      "url": "https://www.bjaed.org/article/S2058-5349(21)00052-4/fulltext",
+      "language": "en",
+      "section": "Table 2, blunt neck trauma red flags"
+    },
+    "haematoma": {
+      "title": "BJA Education: Initial management of blunt and penetrating neck trauma",
+      "url": "https://www.bjaed.org/article/S2058-5349(21)00052-4/fulltext",
+      "language": "en",
+      "section": "Table 2, expanding neck haematoma"
+    },
+    "priority": {
+      "title": "BJA Education: Initial management of blunt and penetrating neck trauma",
+      "url": "https://www.bjaed.org/article/S2058-5349(21)00052-4/fulltext",
+      "language": "en",
+      "section": "Airway management, impending obstruction"
+    },
+    "scope": {
+      "title": "BJA Education: Initial management of blunt and penetrating neck trauma",
+      "url": "https://www.bjaed.org/article/S2058-5349(21)00052-4/fulltext",
+      "language": "en",
+      "section": "Airway management, nasoendoscopy in stable patients"
+    },
+    "ct": {
+      "title": "Минздрав России: Травма гортани, клинические рекомендации 2024",
+      "url": "https://base.garant.ru/410977198/",
+      "language": "ru",
+      "section": "2.4, КТ при подозрении на сосудистое повреждение"
+    }
+  },
+  "claims": {
+    "voice": {
+      "text": "New dysphonia after blunt neck trauma is a warning sign of possible laryngeal injury.",
+      "quote": "Нарушения голоса (дисфония, афония) в той или иной степени возникают при всех травмах гортани и особенно выражены при повреждении голосового отдела.",
+      "source_id": "voice"
+    },
+    "delay": {
+      "text": "Breathing may worsen after an initially stable period as oedema or haematoma develops.",
+      "quote": "Главным симптомом является нарушение дыхательной функции, которое может иметь различную степень и может развиваться сразу после травмы или спустя некоторое время в результате нарастания воспалительной инфильтрации, отека или образования гематомы.",
+      "source_id": "delay"
+    },
+    "history": {
+      "text": "Ask how the injury happened and how long ago, and assess reported breathing changes, pain and swelling.",
+      "quote": "При травмах гортани пострадавшие могут предъявлять жалобы на боль, отек мягких тканей шеи, нарушение дыхания, наружное кровотечение, возможно развитие кровотечения из горла. При сборе анамнеза следует определять возможный механизм травмы и время, прошедшее с ее получения",
+      "source_id": "history"
+    },
+    "stridor": {
+      "text": "Stridor and respiratory distress after blunt neck trauma are airway warning signs.",
+      "quote": "| Clothesline injury | Stridor | Respiratory distress |\n| Road traffic collisions (particularly in unrestrained passengers) | Dysphonia | Ecchymosis of the neck |",
+      "source_id": "stridor"
+    },
+    "haematoma": {
+      "text": "A rapidly expanding neck haematoma is a red flag even before severe respiratory symptoms appear.",
+      "quote": "| | | Rapidly expanding neck haematoma |",
+      "source_id": "haematoma"
+    },
+    "priority": {
+      "text": "An adult with impending obstruction needs urgent specialist airway management; do not delay it for routine imaging.",
+      "quote": "Patients with or deemed at high risk of impending obstruction require definitive airway management, outlined below.",
+      "source_id": "priority"
+    },
+    "scope": {
+      "text": "A trained clinician can consider fibreoptic nasoendoscopy in a physiologically stable patient without airway red flags.",
+      "quote": "Patients who are physiologically stable and who do not have any ‘red flags’ (Table 2) can undergo fibreoptic nasoendoscopic examination by an appropriately trained clinician.",
+      "source_id": "scope"
+    },
+    "ct": {
+      "text": "The Russian guideline describes neck CT with intravenous contrast when vascular injury is suspected.",
+      "quote": "компьютерную томографию (КТ) шеи с внутривенным болюсным контрастированием при подозрении на повреждение сосудов с целью оценки степени повреждения",
+      "source_id": "ct"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Connect a new voice change to the injury",
+      "body": [
+        "New dysphonia after blunt neck trauma is a warning sign of possible laryngeal injury.",
+        "Ask how the injury happened and how long ago, and assess reported breathing changes, pain and swelling.",
+        "The Russian source is the Ministry of Health clinical guideline on laryngeal trauma; BJA Education is an educational review of neck trauma. This lesson focuses on adult blunt trauma."
+      ],
+      "cite": [
+        "voice",
+        "history"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "An adult develops hoarseness after a blow to the anterior neck. What should the voice change prompt you to consider?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Possible laryngeal injury"
+            },
+            {
+              "key": "B",
+              "text": "Normal voice recovery without need for assessment"
+            },
+            {
+              "key": "C",
+              "text": "An isolated ear injury"
+            }
+          ],
+          "correct": "A",
+          "explanation": "A new voice change after neck trauma can signal laryngeal injury.",
+          "claim": "voice"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Be alert to delayed deterioration",
+      "body": [
+        "Breathing may worsen after an initially stable period as oedema or haematoma develops."
+      ],
+      "cite": [
+        "delay"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "Why is normal breathing immediately after the impact insufficient reassurance?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Blunt trauma can never impair breathing"
+            },
+            {
+              "key": "B",
+              "text": "Oedema or haematoma can cause later obstruction"
+            },
+            {
+              "key": "C",
+              "text": "All airway problems are present from the first breath"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Airway compromise can evolve with swelling or a haematoma.",
+          "claim": "delay"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Recognise airway red flags",
+      "body": [
+        "Stridor and respiratory distress after blunt neck trauma are airway warning signs.",
+        "A rapidly expanding neck haematoma is a red flag even before severe respiratory symptoms appear."
+      ],
+      "cite": [
+        "stridor",
+        "haematoma"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Prioritise the threatened airway",
+      "body": [
+        "An adult with impending obstruction needs urgent specialist airway management; do not delay it for routine imaging."
+      ],
+      "cite": [
+        "priority"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "After blunt neck trauma an adult develops increasing stridor and respiratory distress. What takes priority?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Transfer for routine imaging before airway assessment"
+            },
+            {
+              "key": "B",
+              "text": "A routine outpatient referral for hoarseness"
+            },
+            {
+              "key": "C",
+              "text": "Urgent specialist airway management"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Impending obstruction makes airway management the immediate priority.",
+          "claim": "priority"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Use specialist endoscopy when the clinical findings permit",
+      "body": [
+        "A trained clinician can consider fibreoptic nasoendoscopy in a physiologically stable patient without airway red flags."
+      ],
+      "cite": [
+        "scope"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Select imaging for the suspected injury",
+      "body": [
+        "The Russian guideline describes neck CT with intravenous contrast when vascular injury is suspected.",
+        "An adult with impending obstruction needs urgent specialist airway management; do not delay it for routine imaging."
+      ],
+      "cite": [
+        "ct",
+        "priority"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "ent",
+  "source": {
+    "title": "Минздрав России: Травма гортани, клинические рекомендации 2024",
+    "url": "https://base.garant.ru/410977198/",
+    "language": "ru",
+    "section": "1.6, клиническая картина, голос"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

@@ -1,0 +1,256 @@
+{
+  "slug": "safeguarding-and-child-protection",
+  "subject_slug": "pediatrics",
+  "topic_slug": "safeguarding-and-child-protection",
+  "title": "Unexplained bruising in a child who is not independently mobile",
+  "summary": "Assess a safeguarding concern without treating a warning sign as proof of abuse.",
+  "minutes": 8,
+  "sources": {
+    "bruise": {
+      "title": "NICE CG89: Child maltreatment, recommendations",
+      "url": "https://www.nice.org.uk/guidance/CG89/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.2, unexplained bruising"
+    },
+    "mobility": {
+      "title": "NICE CG89: Child maltreatment, recommendations",
+      "url": "https://www.nice.org.uk/guidance/CG89/chapter/Recommendations",
+      "language": "en",
+      "section": "Terms used: independently mobile"
+    },
+    "pattern": {
+      "title": "NICE CG89: Child maltreatment, recommendations",
+      "url": "https://www.nice.org.uk/guidance/CG89/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.1, patterned bruising"
+    },
+    "ask": {
+      "title": "NICE CG89: Using this guidance",
+      "url": "https://www.nice.org.uk/guidance/cg89/chapter/using-this-guidance",
+      "language": "en",
+      "section": "2, seek an explanation"
+    },
+    "record": {
+      "title": "NICE CG89: Using this guidance",
+      "url": "https://www.nice.org.uk/guidance/cg89/chapter/using-this-guidance",
+      "language": "en",
+      "section": "3, document observations and who said what"
+    },
+    "refer": {
+      "title": "NICE CG89: Using this guidance",
+      "url": "https://www.nice.org.uk/guidance/cg89/chapter/using-this-guidance",
+      "language": "en",
+      "section": "4, suspect maltreatment and refer"
+    },
+    "report": {
+      "title": "Семейный кодекс РФ, статья 56",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_8982/09a72ea8e2b02e3e4a94996e7e6fc256ec0a4499/",
+      "language": "ru",
+      "section": "Ст. 56, ч. 3, обязанность сообщить"
+    },
+    "actions": {
+      "title": "NICE CG89: Using this guidance",
+      "url": "https://www.nice.org.uk/guidance/cg89/chapter/using-this-guidance",
+      "language": "en",
+      "section": "5, record actions and outcome"
+    }
+  },
+  "claims": {
+    "bruise": {
+      "text": "Bruising in a child who cannot move around independently warrants suspicion when there is no explanatory medical cause and the account does not fit.",
+      "quote": "if there is bruising or petechiae (tiny red or purple spots) that are not caused by a medical condition (for example, a causative coagulation disorder) and if the explanation for the bruising is unsuitable. Examples include:\n\n- bruising in a child who is not independently mobile",
+      "source_id": "bruise"
+    },
+    "mobility": {
+      "text": "Determine actual mobility from development and observed abilities, not age alone.",
+      "quote": "Children under 12 weeks typically lack the muscle strength, coordination and neurological maturity needed for independent mobility. However, age alone should not be used to determine whether a child is independently mobile.",
+      "source_id": "mobility"
+    },
+    "pattern": {
+      "text": "A hand-shaped or implement-shaped bruise is a warning sign for possible maltreatment.",
+      "quote": "Suspect child maltreatment if a child or young person has bruising in the shape of a hand, ligature, stick, teeth mark, grip or implement.",
+      "source_id": "pattern"
+    },
+    "ask": {
+      "text": "Seek an explanation openly and without judgement from the caregiver and, when appropriate, the child.",
+      "quote": "Seek an explanation for any injury or presentation from both the parent or carer and the child or young person in an open and non-judgemental manner.",
+      "source_id": "ask"
+    },
+    "record": {
+      "text": "Document what you saw, what was said, who said it and when, and why it raised concern.",
+      "quote": "- Record in the child or young person's clinical record exactly what is observed and heard from whom and when. \n- Record why this is of concern.",
+      "source_id": "record"
+    },
+    "refer": {
+      "text": "If maltreatment is suspected, follow the local multi-agency child protection referral process; a concern is not a final determination.",
+      "quote": "If an alerting feature or considering child maltreatment prompts a healthcare professional to suspect child maltreatment they should refer the child or young person to children's social care, following local multi-agency safeguarding arrangements.",
+      "source_id": "refer"
+    },
+    "report": {
+      "text": "In Russia, if an official or other citizen learns of a threat to a child's life or health or of a violation of their rights, Russian law requires notification to the guardianship authority where the child is actually located.",
+      "quote": "которым станет известно об угрозе жизни или здоровью ребенка, о нарушении его прав и законных интересов, обязаны сообщить об этом в орган опеки и попечительства по месту фактического нахождения ребенка.",
+      "source_id": "report"
+    },
+    "actions": {
+      "text": "Record what safeguarding action was taken and its outcome.",
+      "quote": "Record all actions taken in 4 and the outcome.",
+      "source_id": "actions"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise a warning sign",
+      "body": [
+        "Bruising in a child who cannot move around independently warrants suspicion when there is no explanatory medical cause and the account does not fit.",
+        "A hand-shaped or implement-shaped bruise is a warning sign for possible maltreatment."
+      ],
+      "cite": [
+        "bruise",
+        "pattern"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "An infant cannot move around independently, no medical cause for bruising is evident, and the account does not explain the bruise. What is the appropriate conclusion?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Suspect possible maltreatment and assess the concern"
+            },
+            {
+              "key": "B",
+              "text": "Treat the bruise as proof of abuse"
+            },
+            {
+              "key": "C",
+              "text": "Dismiss the finding because it is only one bruise"
+            }
+          ],
+          "correct": "A",
+          "explanation": "This combination raises suspicion, but the finding does not establish what happened.",
+          "claim": "bruise"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Find out how the child actually moves",
+      "body": [
+        "Determine actual mobility from development and observed abilities, not age alone."
+      ],
+      "cite": [
+        "mobility"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Ask open and neutral questions",
+      "body": [
+        "Seek an explanation openly and without judgement from the caregiver and, when appropriate, the child."
+      ],
+      "cite": [
+        "ask"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Make a factual record",
+      "body": [
+        "Document what you saw, what was said, who said it and when, and why it raised concern."
+      ],
+      "cite": [
+        "record"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "What should the clinician record after hearing an account of the injury?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Only a conclusion about intent"
+            },
+            {
+              "key": "B",
+              "text": "The actual observations, who said what and when, and why it is concerning"
+            },
+            {
+              "key": "C",
+              "text": "Only the injury name"
+            }
+          ],
+          "correct": "B",
+          "explanation": "A clear record separates observations, accounts and concern.",
+          "claim": "record"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Follow the applicable child protection pathway",
+      "body": [
+        "If maltreatment is suspected, follow the local multi-agency child protection referral process; a concern is not a final determination.",
+        "In Russia, if an official or other citizen learns of a threat to a child's life or health or of a violation of their rights, Russian law requires notification to the guardianship authority where the child is actually located.",
+        "NICE describes a UK child-protection referral. Article 56 separately sets a Russian reporting duty; the two pathways are not interchangeable."
+      ],
+      "cite": [
+        "refer",
+        "report"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Under NICE CG89, a clinician suspects maltreatment after assessment. What should follow?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait until the clinician can independently prove abuse"
+            },
+            {
+              "key": "B",
+              "text": "End the assessment without notifying the safeguarding service"
+            },
+            {
+              "key": "C",
+              "text": "Referral through local multi-agency safeguarding arrangements"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Referral for assessment follows suspicion and does not require the clinician to prove abuse.",
+          "claim": "refer"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Document the action and outcome",
+      "body": [
+        "Record what safeguarding action was taken and its outcome."
+      ],
+      "cite": [
+        "actions"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "paediatrics",
+  "source": {
+    "title": "Семейный кодекс РФ, статья 56",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_8982/09a72ea8e2b02e3e4a94996e7e6fc256ec0a4499/",
+    "language": "ru",
+    "section": "Ст. 56, ч. 3, обязанность сообщить"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

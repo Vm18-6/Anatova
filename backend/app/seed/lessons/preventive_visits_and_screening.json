@@ -1,0 +1,256 @@
+{
+  "slug": "preventive-visits-and-screening",
+  "subject_slug": "internal-medicine",
+  "topic_slug": "preventive-visits-and-screening",
+  "title": "Raised blood pressure at a preventive visit",
+  "summary": "Repeat a routine high reading correctly and arrange confirmation outside the clinic.",
+  "minutes": 8,
+  "sources": {
+    "annual": {
+      "title": "Приказ Минздрава России № 404н, профилактический осмотр взрослых, редакция 15.06.2026",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_388771/046332456315718823640e5eb8c8a7170566b64a/",
+      "language": "ru",
+      "section": "Пункт 16, подп. 3, измерение АД"
+    },
+    "technique": {
+      "title": "NICE NG136: Hypertension in adults, measuring and diagnosing",
+      "url": "https://www.nice.org.uk/guidance/NG136/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.4, conditions and cuff"
+    },
+    "arms": {
+      "title": "NICE NG136: Hypertension in adults, measuring and diagnosing",
+      "url": "https://www.nice.org.uk/guidance/NG136/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.1, initial bilateral assessment"
+    },
+    "repeat": {
+      "title": "NICE NG136: Hypertension in adults, measuring and diagnosing",
+      "url": "https://www.nice.org.uk/guidance/NG136/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.2, repeat raised clinic measurement"
+    },
+    "abpm": {
+      "title": "NICE NG136: Hypertension in adults, measuring and diagnosing",
+      "url": "https://www.nice.org.uk/guidance/NG136/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.3, confirm with ambulatory monitoring"
+    },
+    "hbpm": {
+      "title": "NICE NG136: Hypertension in adults, measuring and diagnosing",
+      "url": "https://www.nice.org.uk/guidance/NG136/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.4, home monitoring alternative"
+    },
+    "confirm": {
+      "title": "NICE NG136: Hypertension in adults, measuring and diagnosing",
+      "url": "https://www.nice.org.uk/guidance/NG136/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.8, confirm using office and out-of-office values"
+    },
+    "cv": {
+      "title": "NICE NG136: Hypertension in adults, measuring and diagnosing",
+      "url": "https://www.nice.org.uk/guidance/NG136/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.5, parallel assessment"
+    }
+  },
+  "claims": {
+    "annual": {
+      "text": "The Russian preventive examination includes annual blood pressure measurement for adults aged 18 and over.",
+      "quote": "3) измерение артериального давления на периферических артериях для граждан в возрасте 18 лет и старше 1 раз в год;",
+      "source_id": "annual"
+    },
+    "technique": {
+      "text": "Measure after seating the person in a relaxed setting, with the arm supported and the cuff appropriately sized.",
+      "quote": "When measuring blood pressure in the clinic or in the home, standardise the environment and provide a relaxed, temperate setting, with the person quiet and seated, and their arm outstretched and supported. Use an appropriate cuff size for the person's arm. [2011, amended 2019]",
+      "source_id": "technique"
+    },
+    "arms": {
+      "text": "When considering hypertension, check blood pressure in both arms.",
+      "quote": "When considering a diagnosis of hypertension, measure blood pressure in both arms:",
+      "source_id": "arms"
+    },
+    "repeat": {
+      "text": "In NICE guidance, take a second clinic reading at 140/90 mmHg or above; if substantially different, take a third and record the lower of the last two.",
+      "quote": "If blood pressure measured in the clinic is 140/90 mmHg or higher:\n\n- Take a second measurement during the consultation.\n- If the second measurement is substantially different from the first, take a third measurement. Record the lower of the last 2 measurements as the clinic blood pressure. [2019]",
+      "source_id": "repeat"
+    },
+    "abpm": {
+      "text": "For a raised clinic reading in the standard confirmation range, NICE recommends ambulatory monitoring rather than diagnosing from the screening reading alone.",
+      "quote": "If clinic blood pressure is between 140/90 mmHg and 180/120 mmHg, offer ambulatory blood pressure monitoring (ABPM) to confirm the diagnosis of hypertension.",
+      "source_id": "abpm"
+    },
+    "hbpm": {
+      "text": "If ambulatory monitoring is unsuitable or not tolerated, offer home monitoring for confirmation.",
+      "quote": "If ABPM is unsuitable or the person is unable to tolerate it, offer home blood pressure monitoring (HBPM) to confirm the diagnosis of hypertension. [2019]",
+      "source_id": "hbpm"
+    },
+    "confirm": {
+      "text": "NICE confirms hypertension with clinic BP at least 140/90 mmHg and daytime ambulatory or home average at least 135/85 mmHg.",
+      "quote": "Confirm diagnosis of hypertension in people with a:\n\n- clinic blood pressure of 140/90 mmHg or higher and\n- ABPM daytime average or HBPM average of 135/85 mmHg or higher. [2019]",
+      "source_id": "confirm"
+    },
+    "cv": {
+      "text": "While awaiting confirmation, NICE recommends assessing target organ damage and formal cardiovascular risk.",
+      "quote": "While waiting for confirmation of a diagnosis of hypertension, carry out:\n\n- investigations for target organ damage (see recommendation 1.3.3), followed by\n- formal assessment of cardiovascular risk using a cardiovascular risk assessment tool",
+      "source_id": "cv"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Use the preventive visit to measure blood pressure",
+      "body": [
+        "The Russian preventive examination includes annual blood pressure measurement for adults aged 18 and over.",
+        "Russian Order 404n governs the preventive measurement in this example. The later thresholds and confirmation steps are from NICE guidance for adults, not from Order 404n. This lesson covers routine confirmation rather than the separate NICE pathway for severe clinic blood pressure."
+      ],
+      "cite": [
+        "annual"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Measure with the arm supported",
+      "body": [
+        "Measure after seating the person in a relaxed setting, with the arm supported and the cuff appropriately sized.",
+        "When considering hypertension, check blood pressure in both arms."
+      ],
+      "cite": [
+        "technique",
+        "arms"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "Which setup makes a routine clinic reading more reliable?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The patient sits quietly with the arm supported and a suitable cuff"
+            },
+            {
+              "key": "B",
+              "text": "The patient talks with the arm hanging down"
+            },
+            {
+              "key": "C",
+              "text": "The same cuff size is used on all arms"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Correct positioning and cuff fit are part of standard measurement.",
+          "claim": "technique"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Repeat the raised clinic reading",
+      "body": [
+        "In NICE guidance, take a second clinic reading at 140/90 mmHg or above; if substantially different, take a third and record the lower of the last two."
+      ],
+      "cite": [
+        "repeat"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Arrange confirmation outside the clinic",
+      "body": [
+        "For a raised clinic reading in the standard confirmation range, NICE recommends ambulatory monitoring rather than diagnosing from the screening reading alone.",
+        "If ambulatory monitoring is unsuitable or not tolerated, offer home monitoring for confirmation."
+      ],
+      "cite": [
+        "abpm",
+        "hbpm"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "An asymptomatic adult has repeat clinic BP 152/94 mmHg. What does NICE recommend for confirmation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Diagnosing on a single preventive visit"
+            },
+            {
+              "key": "B",
+              "text": "Ambulatory blood pressure monitoring"
+            },
+            {
+              "key": "C",
+              "text": "Waiting for symptoms to develop"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The raised clinic reading should be confirmed outside the clinic.",
+          "claim": "abpm"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Interpret the office and home or ambulatory results together",
+      "body": [
+        "NICE confirms hypertension with clinic BP at least 140/90 mmHg and daytime ambulatory or home average at least 135/85 mmHg."
+      ],
+      "cite": [
+        "confirm"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Which pair meets the cited NICE criteria for hypertension?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Clinic 151/93 and home average 128/78 mmHg"
+            },
+            {
+              "key": "B",
+              "text": "Clinic 126/78 and home average 125/76 mmHg"
+            },
+            {
+              "key": "C",
+              "text": "Clinic 151/93 and home average 137/87 mmHg"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The first pair reaches both the clinic and home thresholds.",
+          "claim": "confirm"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Do not postpone the rest of the risk assessment",
+      "body": [
+        "While awaiting confirmation, NICE recommends assessing target organ damage and formal cardiovascular risk."
+      ],
+      "cite": [
+        "cv"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "internal medicine and primary care",
+  "source": {
+    "title": "Приказ Минздрава России № 404н, профилактический осмотр взрослых, редакция 15.06.2026",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_388771/046332456315718823640e5eb8c8a7170566b64a/",
+    "language": "ru",
+    "section": "Пункт 16, подп. 3, измерение АД"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
