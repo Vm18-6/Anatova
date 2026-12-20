@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "rheumatology-gout-uncertain-aspiration-crystal-testing",
+    "subject": "rheumatology",
+    "topic": "gout-and-crystal-arthropathy",
+    "skill": "Confirm suspected gout with synovial-fluid crystal testing when diagnosis is uncertain",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Идиопатическая подагра",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=936_1&op=GetClinrecPdf",
+        "section": "2.3 Лабораторные диагностические исследования",
+        "version": "936_1",
+        "region": "RU",
+        "evidence": "When confirming gout is necessary, joint fluid examined by polarised microscopy can demonstrate monosodium urate crystals."
+      },
+      {
+        "title": "NICE NG219: Gout",
+        "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations",
+        "section": "1.1.3–1.1.4 and 1.1.8, Diagnosis and assessment",
+        "version": "NG219",
+        "region": "UK",
+        "evidence": "Consider aspiration and microscopy if gout is uncertain or unconfirmed. If septic arthritis is suspected, refer immediately according to the local pathway."
+      }
+    ],
+    "en": {
+      "stem": "An adult has recurrent attacks of a painful swollen knee. Examination and serum urate do not establish the cause, and a joint effusion can be sampled. Which test can directly confirm gout?",
+      "options": [
+        "Serum urate measurement as the only test",
+        "Synovial-fluid microscopy for monosodium urate crystals after joint aspiration",
+        "C-reactive protein alone",
+        "A plain knee X-ray to look for an effusion"
+      ],
+      "explanation": "Identifying monosodium urate crystals in synovial fluid directly supports gout. Serum urate and inflammatory markers alone do not confirm it. Assess for infection when a hot swollen joint could be septic; finding crystals does not exclude a concurrent infection."
+    },
+    "ru": {
+      "stem": "У взрослого повторяются приступы боли и припухлости коленного сустава. Осмотр и уровень мочевой кислоты не позволяют установить причину, а суставной выпот доступен для пункции. Какое исследование может непосредственно подтвердить подагру?",
+      "options": [
+        "Только определение уровня мочевой кислоты в крови",
+        "Пункция сустава с микроскопией синовиальной жидкости для выявления кристаллов моноурата натрия",
+        "Только определение С-реактивного белка",
+        "Рентгенография коленного сустава для выявления выпота"
+      ],
+      "explanation": "Обнаружение кристаллов моноурата натрия в синовиальной жидкости подтверждает подагру. Сам по себе уровень мочевой кислоты или маркеров воспаления диагноз не подтверждает. При подозрении на септический артрит нужно исключать инфекцию: наличие кристаллов не исключает её сочетания с подагрой."
+    }
+  },
+  {
+    "concept": "general-surgery-biliary-disease-initial-ultrasound",
+    "subject": "general-surgery",
+    "topic": "gallbladder-and-biliary-surgery",
+    "skill": "Choose the first imaging study for suspected acute cholecystitis",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Холецистит",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=819_1&op=GetClinrecPdf",
+        "section": "3.4 Инструментальные диагностические исследования",
+        "version": "819_1",
+        "region": "RU",
+        "evidence": "Use ultrasound of the liver, gallbladder and ducts in suspected acute or chronic cholecystitis."
+      },
+      {
+        "title": "NICE CG188: Gallstone disease",
+        "url": "https://www.nice.org.uk/guidance/cg188/chapter/recommendations",
+        "section": "1.1.1–1.1.3, Diagnosing gallstone disease",
+        "version": "CG188",
+        "region": "UK",
+        "evidence": "Offer liver function tests and ultrasound for suspected gallstone disease; consider MRCP in selected patients after ultrasound."
+      }
+    ],
+    "en": {
+      "stem": "An adult presents with persistent right upper quadrant pain, fever and local tenderness. Acute calculous cholecystitis is suspected. Which imaging study should usually be requested first?",
+      "options": [
+        "Plain abdominal radiography",
+        "Endoscopic retrograde cholangiopancreatography (ERCP) as routine first imaging",
+        "Ultrasound of the gallbladder and biliary tract",
+        "Routine MR cholangiopancreatography before ultrasound"
+      ],
+      "explanation": "Ultrasound is the first imaging test in suspected acute calculous cholecystitis. It can identify gallstones, suggest gallbladder inflammation and show bile duct dilatation. Further biliary imaging depends on the ultrasound, laboratory results and clinical findings."
+    },
+    "ru": {
+      "stem": "У взрослого сохраняется боль в правом подреберье, отмечаются лихорадка и локальная болезненность. Подозревается острый калькулёзный холецистит. Какое визуализирующее исследование обычно назначают первым?",
+      "options": [
+        "Обзорную рентгенографию брюшной полости",
+        "Эндоскопическую ретроградную холангиопанкреатографию (ЭРХПГ) как стандартное первое исследование",
+        "УЗИ желчного пузыря и желчных путей",
+        "Плановую магнитно-резонансную холангиопанкреатографию до УЗИ"
+      ],
+      "explanation": "При подозрении на острый калькулёзный холецистит первым методом визуализации обычно служит УЗИ. Оно позволяет выявить камни, признаки воспаления желчного пузыря и расширение желчных протоков. Дополнительную визуализацию выбирают по данным УЗИ, лабораторных исследований и клинической картины."
+    }
+  },
+  {
+    "concept": "ophthalmology-type-two-diabetes-early-retinal-screening",
+    "subject": "ophthalmology",
+    "topic": "diabetic-eye-disease",
+    "skill": "Arrange eye screening when adult type 2 diabetes is diagnosed, even without visual symptoms",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Сахарный диабет 2 типа у взрослых",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=290_2&op=GetClinrecPdf",
+        "section": "Осмотр офтальмологом при постановке диагноза СД 2, скрининг диабетических изменений сетчатки",
+        "version": "290_2",
+        "region": "RU",
+        "evidence": "All patients with type 2 diabetes should have an ophthalmologist examination at diagnosis for diabetic retinal changes."
+      },
+      {
+        "title": "NHS Diabetic Eye Screening: cohort management",
+        "url": "https://www.gov.uk/government/publications/diabetic-eye-screening-cohort-management-overview/diabetic-eye-screening-cohort-management",
+        "section": "2. Identification of the cohort, referrals on diagnosis",
+        "version": "Current GOV.UK guidance, reviewed December 2026",
+        "region": "UK",
+        "evidence": "Refer on diagnosis; the screening programme aims to complete the first screen within three months of being informed of the diagnosis."
+      }
+    ],
+    "en": {
+      "stem": "An adult is newly diagnosed with type 2 diabetes. They report normal vision and have never had diabetic eye screening. What is the best plan?",
+      "options": [
+        "Arrange diabetic retinal assessment through the local pathway at diagnosis",
+        "Wait for blurred vision before referring",
+        "Defer the first assessment for five years regardless of findings",
+        "Check visual acuity alone and skip retinal assessment if it is normal"
+      ],
+      "explanation": "Retinopathy can already be present when type 2 diabetes is diagnosed and can be asymptomatic. Arrange retinal assessment through the local pathway when the diagnosis is made. Subsequent timing depends on findings and the local screening programme."
+    },
+    "ru": {
+      "stem": "У взрослого впервые диагностирован сахарный диабет 2 типа. Жалоб на зрение нет, скрининг диабетической ретинопатии ранее не проводился. Какой план наиболее подходящий?",
+      "options": [
+        "При постановке диагноза направить на обследование сетчатки по местному порядку",
+        "Направить только при появлении нечёткости зрения",
+        "Отложить первое обследование на пять лет независимо от других данных",
+        "Ограничиться проверкой остроты зрения и при нормальном результате не обследовать сетчатку"
+      ],
+      "explanation": "Диабетическая ретинопатия может уже присутствовать при выявлении диабета 2 типа и не вызывать жалоб. Обследование сетчатки организуют при постановке диагноза по местному порядку. Сроки дальнейших осмотров зависят от результатов и программы наблюдения."
+    }
+  }
+]
