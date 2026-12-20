@@ -1,0 +1,302 @@
+{
+  "slug": "bronchiolitis-and-croup",
+  "subject_slug": "pediatrics",
+  "topic_slug": "bronchiolitis-and-croup",
+  "title": "Bronchiolitis and croup in children",
+  "summary": "Distinguish lower-airway bronchiolitis from upper-airway croup. Recognise the escalation signs and give different safety advice for each.",
+  "minutes": 10,
+  "sources": {
+    "pattern": {
+      "title": "NICE NG9: Bronchiolitis in children",
+      "url": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.3"
+    },
+    "infant": {
+      "title": "NICE NG9: Bronchiolitis in children",
+      "url": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.5"
+    },
+    "emergency": {
+      "title": "NICE NG9: Bronchiolitis in children",
+      "url": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.1"
+    },
+    "avoid": {
+      "title": "NICE NG9: Bronchiolitis in children",
+      "url": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations",
+      "language": "en",
+      "section": "1.4.3"
+    },
+    "safety": {
+      "title": "NICE NG9: Bronchiolitis in children",
+      "url": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations",
+      "language": "en",
+      "section": "1.6.1, red flags"
+    },
+    "fluids": {
+      "title": "NICE NG9: Bronchiolitis in children",
+      "url": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations",
+      "language": "en",
+      "section": "1.4.11"
+    },
+    "moderate": {
+      "title": "NHS Highland: Croup (Paediatric Guidelines)",
+      "url": "https://www.rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/paediatric-therapeutic-guidelines/respiratory-paediatric-guidelines/croup-paediatric-guidelines/",
+      "language": "en",
+      "section": "Croup management algorithm: moderate"
+    },
+    "severe": {
+      "title": "NHS Highland: Croup (Paediatric Guidelines)",
+      "url": "https://www.rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/paediatric-therapeutic-guidelines/respiratory-paediatric-guidelines/croup-paediatric-guidelines/",
+      "language": "en",
+      "section": "Croup management algorithm: severe"
+    },
+    "urgency": {
+      "title": "NHS Highland: Croup (Paediatric Guidelines)",
+      "url": "https://www.rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/paediatric-therapeutic-guidelines/respiratory-paediatric-guidelines/croup-paediatric-guidelines/",
+      "language": "en",
+      "section": "Croup management algorithm: severe management"
+    },
+    "admit": {
+      "title": "NHS Highland: Croup (Paediatric Guidelines)",
+      "url": "https://www.rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/paediatric-therapeutic-guidelines/respiratory-paediatric-guidelines/croup-paediatric-guidelines/",
+      "language": "en",
+      "section": "When to consider admission to the Highland Children’s Unit"
+    },
+    "return": {
+      "title": "NHS Highland: Croup (Paediatric Guidelines)",
+      "url": "https://www.rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/paediatric-therapeutic-guidelines/respiratory-paediatric-guidelines/croup-paediatric-guidelines/",
+      "language": "en",
+      "section": "Croup management algorithm: mild, advice to family"
+    },
+    "ru": {
+      "title": "Минздрав России: Острый обструктивный ларингит [круп], эпиглоттит, постинтубационный отек гортани",
+      "url": "https://base.garant.ru/411288413/",
+      "language": "ru",
+      "section": "2. Диагностика, критерии диагностики острого обструктивного ларингита"
+    }
+  },
+  "claims": {
+    "lower_airway": {
+      "text": "A cold-like prodrome of 1 to 3 days, then persistent cough, fast breathing or recession, and wheeze or crackles supports bronchiolitis.",
+      "quote": "Diagnose bronchiolitis if the baby or child has a coryzal prodrome lasting 1 to 3 days, followed by:\n\n- persistent cough and\n- either tachypnoea or chest recession (or both) and\n- either wheeze or crackles on chest auscultation (or both). [2015]",
+      "source_id": "pattern"
+    },
+    "young_apnoea": {
+      "text": "Young infants, especially those under 6 weeks, can present with apnoea without other clinical signs.",
+      "quote": "young infants with this disease (in particular those under 6 weeks of age) may present with apnoea without other clinical signs.",
+      "source_id": "infant"
+    },
+    "emergency_signs": {
+      "text": "Reported or observed apnoea, a seriously unwell appearance, severe respiratory distress, or central cyanosis requires emergency hospital referral under NICE.",
+      "quote": "apnoea (observed or reported)\n- baby or child looks seriously unwell to a healthcare professional\n- severe respiratory distress, for example grunting, marked chest recession, or a respiratory rate of over 70 breaths/minute\n- central cyanosis.",
+      "source_id": "emergency"
+    },
+    "avoid_croup_drugs": {
+      "text": "NICE advises against nebulised adrenaline, salbutamol and systemic or inhaled corticosteroids for bronchiolitis.",
+      "quote": "Do not use any of the following to treat bronchiolitis in babies or children:\n\n- antibiotics\n- hypertonic saline\n- adrenaline (nebulised)\n- salbutamol\n- montelukast\n- ipratropium bromide\n- systemic or inhaled corticosteroids",
+      "source_id": "avoid"
+    },
+    "enteral_fluids": {
+      "text": "Use nasogastric or orogastric fluids if the child cannot drink enough by mouth.",
+      "quote": "Give fluids by nasogastric or orogastric tube in babies and children with bronchiolitis if they cannot take enough fluid by mouth.",
+      "source_id": "fluids"
+    },
+    "home_bronchiolitis": {
+      "text": "Bronchiolitis home safety signs include worsening work of breathing, drinking only 50% to 75% of usual or no wet nappy for 12 hours, apnoea, cyanosis, or exhaustion.",
+      "quote": "- worsening work of breathing (for example grunting, nasal flaring, marked chest recession)\n- fluid intake is 50% to 75% of normal or no wet nappy for 12 hours\n- apnoea or cyanosis\n- exhaustion (for example, not responding normally to social cues, wakes only with prolonged stimulation).",
+      "source_id": "safety"
+    },
+    "upper_airway": {
+      "text": "Minzdrav describes croup as a clinical diagnosis based on the history, hoarseness, barking cough and inspiratory stridor.",
+      "quote": "Диагноз Острого обструктивного ларингита (крупа) является клиническим и ставится, как правило, на основании анамнеза и симптомов осиплости голоса, лающего кашля, инспираторного стридора.",
+      "source_id": "ru"
+    },
+    "rest_stridor": {
+      "text": "In the NHS Highland pathway, barking cough with stridor or respiratory distress at rest, without agitation or lethargy, fits moderate croup.",
+      "quote": "Seal-like barking cough WITH stridor and/or respiratory distress at rest. NO agitation or lethargy.",
+      "source_id": "moderate"
+    },
+    "severe_signs": {
+      "text": "Stridor or respiratory distress at rest with agitation or lethargy suggests severe croup; pallor or cyanosis, reduced consciousness or tachycardia may signal impending respiratory failure.",
+      "quote": "Seal-like barking cough WITH stridor and/or respiratory distress at rest WITH agitation or lethargy. Children with pallor / cyanosis, decreased level of consciousness or tachycardia have impending respiratory failure",
+      "source_id": "severe"
+    },
+    "severe_action": {
+      "text": "For severe croup, NHS Highland uses nebulised adrenaline and corticosteroid and calls for urgent senior help.",
+      "quote": "Give: nebulised adrenaline 1:1000, 400 micrograms/kg (max 5 mg). Give: oral dexamethasone 0.15 mg/kg. If the child is too unwell for oral medication, give: nebulised budesonide 2 mg as a single dose. SEEK SENIOR HELP.",
+      "source_id": "urgency"
+    },
+    "persist_croup": {
+      "text": "Under NHS Highland guidance, admit a child with moderate croup whose increased work of breathing or stridor at rest persists after 1 to 2 hours of observation following dexamethasone.",
+      "quote": "- Admit children with moderate illness who, after a period of 1 to 2 hours observation after dexamethasone, still have increased work of breathing or stridor at rest.",
+      "source_id": "admit"
+    },
+    "home_croup": {
+      "text": "For croup at home, seek hospital assessment if stridor becomes continuous, the skin pulls in with every breath, or the child is unusually restless or agitated.",
+      "quote": "Advise the family to bring the child to hospital if the stridor can be heard continually, the skin is pulling in between every breath, or the child is unusually restless or agitated.",
+      "source_id": "return"
+    }
+  },
+  "steps": [
+    {
+      "id": "bronchiolitis-recognition",
+      "title": "Bronchiolitis: listen for wheeze or crackles",
+      "body": [
+        "Think bronchiolitis with a short cold-like prodrome, then persistent cough, fast breathing or recession, and wheeze or crackles. Young infants, particularly those under 6 weeks, may present with apnoea alone."
+      ],
+      "cite": [
+        "lower_airway",
+        "young_apnoea"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "bronchiolitis-escalation",
+      "title": "Bronchiolitis: escalate for apnoea or severe distress",
+      "body": [
+        "Arrange emergency hospital care for observed or reported apnoea, central cyanosis, severe respiratory distress or a child who looks seriously unwell."
+      ],
+      "cite": [
+        "emergency_signs"
+      ],
+      "checks": [
+        {
+          "id": "reported-apnoea",
+          "stem": "A parent reports a breathing pause in an infant with suspected bronchiolitis. What is the NICE action?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Observe at home unless it happens again"
+            },
+            {
+              "key": "B",
+              "text": "Arrange emergency hospital care"
+            },
+            {
+              "key": "C",
+              "text": "Wait until the pause is observed in clinic"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Reported as well as observed apnoea is an emergency referral sign.",
+          "claim": "emergency_signs"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "bronchiolitis-home",
+      "title": "Bronchiolitis: support hydration and explain when to get help",
+      "body": [
+        "NICE advises against using nebulised adrenaline, salbutamol or corticosteroids for bronchiolitis. In clinical care, use tube fluids if the child cannot drink enough.",
+        "For children who are safe to go home, explain how to get immediate help for worsening work of breathing, drinking only 50% to 75% of usual, no wet nappy for 12 hours, apnoea, cyanosis or exhaustion."
+      ],
+      "cite": [
+        "avoid_croup_drugs",
+        "enteral_fluids",
+        "home_bronchiolitis"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "croup-recognition",
+      "title": "Croup: listen for inspiratory stridor",
+      "body": [
+        "Croup is an upper-airway presentation: barking cough, hoarseness and inspiratory stridor are the core clues. Assess the child at rest. In the NHS Highland pathway, stridor or respiratory distress at rest with a barking cough and without agitation or lethargy fits moderate illness."
+      ],
+      "cite": [
+        "upper_airway",
+        "rest_stridor"
+      ],
+      "checks": [
+        {
+          "id": "croup-at-rest",
+          "stem": "A calm child has a barking cough and stridor at rest, but is neither agitated nor lethargic. How does NHS Highland classify this?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mild croup"
+            },
+            {
+              "key": "B",
+              "text": "Bronchiolitis"
+            },
+            {
+              "key": "C",
+              "text": "Moderate croup"
+            }
+          ],
+          "correct": "C",
+          "explanation": "With a barking cough, stridor at rest moves the child into the moderate category if agitation and lethargy are absent.",
+          "claim": "rest_stridor"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "croup-escalation",
+      "title": "Croup: recognise severe obstruction",
+      "body": [
+        "Agitation or lethargy with respiratory distress or stridor at rest suggests severe croup. Pallor, cyanosis or reduced consciousness can signal impending respiratory failure. The NHS Highland severe pathway calls for urgent senior help, nebulised adrenaline and corticosteroid. Its admission pathway also escalates moderate croup if increased work of breathing or stridor at rest persists after 1 to 2 hours of observation following dexamethasone."
+      ],
+      "cite": [
+        "severe_signs",
+        "severe_action",
+        "persist_croup"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "croup-home",
+      "title": "Croup: give separate return advice",
+      "body": [
+        "For croup managed at home, advise urgent hospital assessment if stridor becomes continuous, the skin pulls in with every breath, or the child becomes unusually restless or agitated."
+      ],
+      "cite": [
+        "home_croup"
+      ],
+      "checks": [
+        {
+          "id": "croup-return",
+          "stem": "After discharge for mild croup, which change should prompt urgent hospital reassessment?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Stridor is now continuous"
+            },
+            {
+              "key": "B",
+              "text": "The cough is quieter and breathing is easier"
+            },
+            {
+              "key": "C",
+              "text": "The child is comfortable and active"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Continuous stridor is a croup-specific hospital return sign in this pathway.",
+          "claim": "home_croup"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "paediatrics",
+  "source": {
+    "title": "Минздрав России: Острый обструктивный ларингит [круп], эпиглоттит, постинтубационный отек гортани",
+    "url": "https://base.garant.ru/411288413/",
+    "language": "ru",
+    "section": "2. Диагностика, критерии диагностики острого обструктивного ларингита"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
