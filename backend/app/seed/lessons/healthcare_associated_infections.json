@@ -1,0 +1,256 @@
+{
+  "slug": "healthcare-associated-infections",
+  "subject_slug": "infectious-diseases",
+  "topic_slug": "healthcare-associated-infections",
+  "title": "Review and remove an unneeded urinary catheter in ICU",
+  "summary": "Identify a current reason to keep an indwelling urinary catheter and remove it promptly when that reason ends.",
+  "minutes": 8,
+  "sources": {
+    "indication": {
+      "title": "СанПиН 3.3686-21, раздел XLIV, санитарные правила РФ, не клинические рекомендации Минздрава",
+      "url": "https://sudact.ru/law/postanovlenie-glavnogo-gosudarstvennogo-sanitarnogo-vracha-rf-ot_1377/sanpin-3.3686-21/xliv/trebovaniia-k-organizatsii-i-provedeniiu_5/",
+      "language": "ru",
+      "section": "3818, клинические показания в ОРИТ"
+    },
+    "remove-ru": {
+      "title": "СанПиН 3.3686-21, раздел XLIV, санитарные правила РФ, не клинические рекомендации Минздрава",
+      "url": "https://sudact.ru/law/postanovlenie-glavnogo-gosudarstvennogo-sanitarnogo-vracha-rf-ot_1377/sanpin-3.3686-21/xliv/trebovaniia-k-organizatsii-i-provedeniiu_5/",
+      "language": "ru",
+      "section": "3818, удаление в максимально короткие сроки"
+    },
+    "daily": {
+      "title": "NHS England: Stop CAUTI pocket card, inpatient daily need review",
+      "url": "https://www.england.nhs.uk/wp-content/uploads/2020/08/Stop_cauti_pocket_card.pdf",
+      "language": "en",
+      "section": "Inpatient catheter need, daily assessment"
+    },
+    "risk": {
+      "title": "NICE QS61: Urinary catheters, quality statement 4",
+      "url": "https://www.nice.org.uk/guidance/QS61/chapter/quality-statement-4-urinary-catheters",
+      "language": "en",
+      "section": "Rationale, duration and infection risk"
+    },
+    "alternatives": {
+      "title": "NICE QS61: Urinary catheters, quality statement 4",
+      "url": "https://www.nice.org.uk/guidance/QS61/chapter/quality-statement-4-urinary-catheters",
+      "language": "en",
+      "section": "Assessing the need for catheterisation"
+    },
+    "document": {
+      "title": "NICE QS61: Urinary catheters, quality statement 4",
+      "url": "https://www.nice.org.uk/guidance/QS61/chapter/quality-statement-4-urinary-catheters",
+      "language": "en",
+      "section": "Assessing the need, documentation"
+    },
+    "when": {
+      "title": "NICE QS61: Urinary catheters, quality statement 4",
+      "url": "https://www.nice.org.uk/guidance/QS61/chapter/quality-statement-4-urinary-catheters",
+      "language": "en",
+      "section": "Quality statement 4, removal once no longer needed"
+    },
+    "system": {
+      "title": "NICE QS61: Urinary catheters, quality statement 4",
+      "url": "https://www.nice.org.uk/guidance/QS61/chapter/quality-statement-4-urinary-catheters",
+      "language": "en",
+      "section": "What the quality statement means for service providers"
+    }
+  },
+  "claims": {
+    "indication": {
+      "text": "The Russian ICU sanitary regulation limits bladder catheterisation to clear clinical indications.",
+      "quote": "Назначение катетеризации мочевого пузыря проводят по строгим клиническим показаниям.",
+      "source_id": "indication"
+    },
+    "remove-ru": {
+      "text": "The same Russian sanitary regulation calls for catheter removal as soon as possible.",
+      "quote": "Удаление катетеров должно проводиться в максимально короткие сроки.",
+      "source_id": "remove-ru"
+    },
+    "daily": {
+      "text": "Review the clinical need for an indwelling urinary catheter daily for an inpatient, including in ICU.",
+      "quote": "Assess the need for the catheter daily if an inpatient (at planned intervals for others) and document.",
+      "source_id": "daily"
+    },
+    "risk": {
+      "text": "A longer period of urinary catheterisation is associated with higher infection risk.",
+      "quote": "There is a strong association between duration of urinary catheterisation and risk of infection",
+      "source_id": "risk"
+    },
+    "alternatives": {
+      "text": "Consider whether another management option can meet the clinical need instead of keeping a catheter.",
+      "quote": "Catheterisation should be used only after considering alternative methods of management.",
+      "source_id": "alternatives"
+    },
+    "document": {
+      "text": "Document the need for the catheter, so that the next team knows why it remains in place.",
+      "quote": "The need for catheterisation, as well as details about insertion, changes and care should be documented.",
+      "source_id": "document"
+    },
+    "when": {
+      "text": "Remove the catheter as soon as it is no longer needed, not just at the next transition of care.",
+      "quote": "its removal as soon as it is no longer needed.",
+      "source_id": "when"
+    },
+    "system": {
+      "text": "Services should have systems that support timely removal of catheters that are no longer needed.",
+      "quote": "Service providers ensure that systems and facilities are in place to enable staff to complete specified procedures necessary for the safe insertion and maintenance of the catheter and its removal as soon as it is no longer needed",
+      "source_id": "system"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Identify the current clinical indication",
+      "body": [
+        "The Russian ICU sanitary regulation limits bladder catheterisation to clear clinical indications.",
+        "Paragraph 3818 of SanPiN is a Russian sanitary regulation in the intensive-care section, not a Ministry clinical guideline. NICE QS61 supports regular review and prompt removal; the daily frequency is from the NHS England inpatient aid."
+      ],
+      "cite": [
+        "indication"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Reassess catheter need every day",
+      "body": [
+        "Review the clinical need for an indwelling urinary catheter daily for an inpatient, including in ICU."
+      ],
+      "cite": [
+        "daily"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "During an ICU stay, when should an inpatient’s ongoing urinary catheter need be reviewed?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Daily"
+            },
+            {
+              "key": "B",
+              "text": "Only at ICU discharge"
+            },
+            {
+              "key": "C",
+              "text": "Only after an infection develops"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Daily review helps identify promptly when the catheter is no longer needed.",
+          "claim": "daily"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Consider a suitable alternative where feasible",
+      "body": [
+        "Consider whether another management option can meet the clinical need instead of keeping a catheter.",
+        "A longer period of urinary catheterisation is associated with higher infection risk."
+      ],
+      "cite": [
+        "alternatives",
+        "risk"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Document why it is still needed",
+      "body": [
+        "Document the need for the catheter, so that the next team knows why it remains in place."
+      ],
+      "cite": [
+        "document"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "A catheter remains clinically necessary after the daily ICU review. What information should go in the record?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Only the label of the catheter"
+            },
+            {
+              "key": "B",
+              "text": "The current clinical reason for keeping it"
+            },
+            {
+              "key": "C",
+              "text": "Nothing if it was documented on admission"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Recording the current need supports reassessment by the next team.",
+          "claim": "document"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Remove it promptly once the indication ends",
+      "body": [
+        "The same Russian sanitary regulation calls for catheter removal as soon as possible.",
+        "Remove the catheter as soon as it is no longer needed, not just at the next transition of care."
+      ],
+      "cite": [
+        "remove-ru",
+        "when"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "The clinical reason for the indwelling catheter has ended. What should the ICU team do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Keep it in place until discharge for convenience"
+            },
+            {
+              "key": "B",
+              "text": "Wait for urinary symptoms before reviewing it"
+            },
+            {
+              "key": "C",
+              "text": "Arrange prompt removal"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Once there is no ongoing indication, remove the catheter as soon as possible.",
+          "claim": "when"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Use a local process that prevents delay",
+      "body": [
+        "Services should have systems that support timely removal of catheters that are no longer needed."
+      ],
+      "cite": [
+        "system"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "infectious diseases",
+  "source": {
+    "title": "СанПиН 3.3686-21, раздел XLIV, санитарные правила РФ, не клинические рекомендации Минздрава",
+    "url": "https://sudact.ru/law/postanovlenie-glavnogo-gosudarstvennogo-sanitarnogo-vracha-rf-ot_1377/sanpin-3.3686-21/xliv/trebovaniia-k-organizatsii-i-provedeniiu_5/",
+    "language": "ru",
+    "section": "3818, клинические показания в ОРИТ"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

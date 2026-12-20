@@ -1,0 +1,258 @@
+{
+  "slug": "viral-hepatitis",
+  "subject_slug": "infectious-diseases",
+  "topic_slug": "viral-hepatitis",
+  "title": "Interpret existing hepatitis C antibody and RNA results",
+  "summary": "Distinguish antibody evidence of exposure from evidence of current infection in results already available to the clinician.",
+  "minutes": 8,
+  "sources": {
+    "antibody": {
+      "title": "EASL 2020: Final recommendations on hepatitis C, diagnosis section only",
+      "url": "https://easl.eu/wp-content/uploads/2020/10/EASL-recommendations-on-treatment-of-hepatitis-C.pdf",
+      "language": "en",
+      "section": "Diagnosis, anti-HCV antibodies can persist after clearance"
+    },
+    "rna": {
+      "title": "EASL 2020: Final recommendations on hepatitis C, diagnosis section only",
+      "url": "https://easl.eu/wp-content/uploads/2020/10/EASL-recommendations-on-treatment-of-hepatitis-C.pdf",
+      "language": "en",
+      "section": "Diagnosis, RNA detection in recently acquired or chronic infection"
+    },
+    "paired": {
+      "title": "Минздрав России: Хронический вирусный гепатит C у взрослых, редакция 516_3",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=516_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2, комментарий к результатам anti-HCV и РНК"
+    },
+    "not-detected": {
+      "title": "EASL 2020: Final recommendations on hepatitis C, diagnosis section only",
+      "url": "https://easl.eu/wp-content/uploads/2020/10/EASL-recommendations-on-treatment-of-hepatitis-C.pdf",
+      "language": "en",
+      "section": "Diagnosis, antibody persistence without RNA"
+    },
+    "fluctuation": {
+      "title": "Минздрав России: Хронический вирусный гепатит C у взрослых, редакция 516_3",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=516_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2, комментарий, острый гепатит C"
+    },
+    "early": {
+      "title": "EASL 2020: Final recommendations on hepatitis C, diagnosis section only",
+      "url": "https://easl.eu/wp-content/uploads/2020/10/EASL-recommendations-on-treatment-of-hepatitis-C.pdf",
+      "language": "en",
+      "section": "Diagnosis, antibody absence early in acute HCV infection"
+    },
+    "antigen": {
+      "title": "EASL 2020: Final recommendations on hepatitis C, diagnosis section only",
+      "url": "https://easl.eu/wp-content/uploads/2020/10/EASL-recommendations-on-treatment-of-hepatitis-C.pdf",
+      "language": "en",
+      "section": "Screening and diagnosis, core antigen as evidence of viraemia"
+    },
+    "repeat-antibody": {
+      "title": "EASL 2020: Final recommendations on hepatitis C, diagnosis section only",
+      "url": "https://easl.eu/wp-content/uploads/2020/10/EASL-recommendations-on-treatment-of-hepatitis-C.pdf",
+      "language": "en",
+      "section": "Diagnosis, anti-HCV and possible reinfection"
+    }
+  },
+  "claims": {
+    "antibody": {
+      "text": "A reactive anti-HCV result can reflect prior exposure; antibodies can persist after the virus has cleared.",
+      "quote": "Following spontaneous or treatment-induced viral clearance, anti-HCV antibodies persist in the absence of HCV RNA",
+      "source_id": "antibody"
+    },
+    "rna": {
+      "text": "Detectable HCV RNA is evidence of current viraemia, whereas anti-HCV alone does not demonstrate current infection.",
+      "quote": "The diagnosis of recently acquired and chronic HCV infection is based on the detection of HCV RNA in serum or plasma",
+      "source_id": "rna"
+    },
+    "paired": {
+      "text": "Reactive antibody and detectable RNA can occur in both acute and chronic hepatitis C. This pair does not date the infection on its own.",
+      "quote": "наличие anti-HCV в сочетании с РНК ВГС (или HCVcAg) характерно как для пациентов с ХВГС, так и пациентов с острым гепатитом С.",
+      "source_id": "paired"
+    },
+    "not-detected": {
+      "text": "Reactive antibody with no detectable RNA means there is no evidence of viraemia in that sample; the pattern is compatible with a cleared past infection.",
+      "quote": "Following spontaneous or treatment-induced viral clearance, anti-HCV antibodies persist in the absence of HCV RNA",
+      "source_id": "not-detected"
+    },
+    "fluctuation": {
+      "text": "In a clinical context suggesting recent infection, one RNA result reported as not detected does not by itself establish definitive clearance.",
+      "quote": "Концентрация РНК ВГС (или HCVcAg) у больных с острым гепатитом С может значительно колебаться, вплоть до неопределяемого уровня.",
+      "source_id": "fluctuation"
+    },
+    "early": {
+      "text": "Anti-HCV can be undetectable early in acute infection, so a negative antibody result does not negate an already detected RNA result.",
+      "quote": "but may be undetectable in the early phase of acute infection",
+      "source_id": "early"
+    },
+    "antigen": {
+      "text": "An existing result detecting HCV core antigen is also evidence of viraemia in EASL guidance.",
+      "quote": "is a marker of HCV replication that can be used as an alternative to HCV RNA to diagnose HCV viraemia",
+      "source_id": "antigen"
+    },
+    "repeat-antibody": {
+      "text": "Persistent antibody reactivity alone does not establish reinfection in someone who previously cleared HCV.",
+      "quote": "Anti-HCV antibody testing is not helpful to determine reinfection after treatment, as the an tibodies are already present before reinfection",
+      "source_id": "repeat-antibody"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Interpret antibody reactivity as a marker of exposure",
+      "body": [
+        "A reactive anti-HCV result can reflect prior exposure; antibodies can persist after the virus has cleared.",
+        "The Russian Ministry clinical guideline and EASL diagnosis section support interpretation of results already available in a clinical record. This lesson does not cover running a test or choosing treatment."
+      ],
+      "cite": [
+        "antibody"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "You are reviewing an existing reactive anti-HCV result, with no RNA result available in the record. What can you say from the antibody alone?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is consistent with exposure and does not establish current viraemia"
+            },
+            {
+              "key": "B",
+              "text": "It proves active viraemia"
+            },
+            {
+              "key": "C",
+              "text": "It dates the infection to the past week"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Antibodies may remain detectable after infection has cleared.",
+          "claim": "antibody"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Recognise what detectable RNA establishes",
+      "body": [
+        "Detectable HCV RNA is evidence of current viraemia, whereas anti-HCV alone does not demonstrate current infection.",
+        "Reactive antibody and detectable RNA can occur in both acute and chronic hepatitis C. This pair does not date the infection on its own."
+      ],
+      "cite": [
+        "rna",
+        "paired"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "An existing report shows reactive anti-HCV and detectable RNA. Which conclusion is justified?",
+          "options": [
+            {
+              "key": "A",
+              "text": "There is only evidence of past exposure"
+            },
+            {
+              "key": "B",
+              "text": "There is evidence of current viraemia, but these results alone do not distinguish acute from chronic infection"
+            },
+            {
+              "key": "C",
+              "text": "The results prove chronic infection regardless of timing"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Detectable RNA supports current infection. Acute and chronic infection can show the same pair of results.",
+          "claim": "paired"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Interpret an RNA result reported as not detected",
+      "body": [
+        "Reactive antibody with no detectable RNA means there is no evidence of viraemia in that sample; the pattern is compatible with a cleared past infection.",
+        "In a clinical context suggesting recent infection, one RNA result reported as not detected does not by itself establish definitive clearance."
+      ],
+      "cite": [
+        "not-detected",
+        "fluctuation"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "An existing report shows reactive anti-HCV and no detectable RNA. What is a careful interpretation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The antibody result proves current viraemia despite the RNA finding"
+            },
+            {
+              "key": "B",
+              "text": "A reactive antibody result proves reinfection"
+            },
+            {
+              "key": "C",
+              "text": "No viraemia is demonstrated in this sample; the results can fit a cleared past infection"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The statement applies to the sample and must be read in clinical context.",
+          "claim": "not-detected"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Do not disregard a positive RNA result because antibody is negative",
+      "body": [
+        "Anti-HCV can be undetectable early in acute infection, so a negative antibody result does not negate an already detected RNA result.",
+        "Detectable HCV RNA is evidence of current viraemia, whereas anti-HCV alone does not demonstrate current infection."
+      ],
+      "cite": [
+        "early",
+        "rna"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Recognise existing core-antigen evidence",
+      "body": [
+        "An existing result detecting HCV core antigen is also evidence of viraemia in EASL guidance."
+      ],
+      "cite": [
+        "antigen"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Do not infer reinfection from persistent antibody alone",
+      "body": [
+        "Persistent antibody reactivity alone does not establish reinfection in someone who previously cleared HCV."
+      ],
+      "cite": [
+        "repeat-antibody"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "infectious diseases",
+  "source": {
+    "title": "Минздрав России: Хронический вирусный гепатит C у взрослых, редакция 516_3",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=516_3&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "2, комментарий к результатам anti-HCV и РНК"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

@@ -1,0 +1,256 @@
+{
+  "slug": "sore-throat-and-deep-neck-infection",
+  "subject_slug": "ent",
+  "topic_slug": "sore-throat-and-deep-neck-infection",
+  "title": "Suspected quinsy: recognise and refer",
+  "summary": "Recognise unilateral throat pain with trismus and arrange urgent hospital or ENT assessment.",
+  "minutes": 8,
+  "sources": {
+    "side": {
+      "title": "Минздрав России: Паратонзиллярный абсцесс, 664_2",
+      "url": "https://base.garant.ru/410977178/",
+      "language": "ru",
+      "section": "2.1, односторонняя боль"
+    },
+    "trismus": {
+      "title": "Минздрав России: Паратонзиллярный абсцесс, 664_2",
+      "url": "https://base.garant.ru/410977178/",
+      "language": "ru",
+      "section": "2.1, тризм и слюнотечение"
+    },
+    "voice": {
+      "title": "NHS Greater Glasgow and Clyde: Quinsy, local ENT referral guidance",
+      "url": "https://www.rightdecisions.scot.nhs.uk/ggc-primary-care/ear-nose-and-throat-ent/ear-nose-and-throat-ent-referral-guidance/throat-conditions/throat-painodnyophagia/quinsy/",
+      "language": "en",
+      "section": "Background, one-sided pain and muffled voice"
+    },
+    "view": {
+      "title": "NHS Greater Glasgow and Clyde: Quinsy, local ENT referral guidance",
+      "url": "https://www.rightdecisions.scot.nhs.uk/ggc-primary-care/ear-nose-and-throat-ent/ear-nose-and-throat-ent-referral-guidance/throat-conditions/throat-painodnyophagia/quinsy/",
+      "language": "en",
+      "section": "Background, visibility limited by trismus"
+    },
+    "uvula": {
+      "title": "NHS Greater Glasgow and Clyde: Quinsy, local ENT referral guidance",
+      "url": "https://www.rightdecisions.scot.nhs.uk/ggc-primary-care/ear-nose-and-throat-ent/ear-nose-and-throat-ent-referral-guidance/throat-conditions/throat-painodnyophagia/quinsy/",
+      "language": "en",
+      "section": "Background, signs in combination"
+    },
+    "refer": {
+      "title": "NICE NG84: Sore throat (acute), hospital referral",
+      "url": "https://www.nice.org.uk/guidance/ng84/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.13, referral for suspected suppurative complication"
+    },
+    "systemic": {
+      "title": "NICE NG84: Sore throat (acute), hospital referral",
+      "url": "https://www.nice.org.uk/guidance/ng84/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.13, severe systemic infection"
+    },
+    "local": {
+      "title": "NHS Greater Glasgow and Clyde: Quinsy, local ENT referral guidance",
+      "url": "https://www.rightdecisions.scot.nhs.uk/ggc-primary-care/ear-nose-and-throat-ent/ear-nose-and-throat-ent-referral-guidance/throat-conditions/throat-painodnyophagia/quinsy/",
+      "language": "en",
+      "section": "Local referral guidance, emergency ENT"
+    }
+  },
+  "claims": {
+    "side": {
+      "text": "Quinsy can cause severe unilateral throat pain, worse on swallowing, sometimes radiating toward the ipsilateral ear.",
+      "quote": "боль в горле различной интенсивности, чаще резкой, односторонней, усиливающейся при глотании с возможной иррадиацией в ухо, зубы на соответствующей стороне,",
+      "source_id": "side"
+    },
+    "trismus": {
+      "text": "Trismus and drooling can accompany a peritonsillar abscess.",
+      "quote": "тризм жевательной мускулатуры, слюнотечение.",
+      "source_id": "trismus"
+    },
+    "voice": {
+      "text": "A muffled voice may accompany unilateral throat pain and trismus in suspected quinsy.",
+      "quote": "Patients will present with unilateral throat pain, trismus and often have a muffled quality to their voice",
+      "source_id": "voice"
+    },
+    "view": {
+      "text": "Trismus can make the back of the throat difficult to see; a limited view is not reassuring.",
+      "quote": "trismus may be evident and it may make visualising the back of the throat difficult.",
+      "source_id": "view"
+    },
+    "uvula": {
+      "text": "Unilateral pain with trismus is more predictive of quinsy than uvular deviation by itself.",
+      "quote": "the presence of unilateral throat pain and trismus are more predictive for the diagnosis of quinsy compared to uvular deviation.",
+      "source_id": "uvula"
+    },
+    "refer": {
+      "text": "Acute sore throat with suspected quinsy warrants urgent hospital assessment under NICE guidance.",
+      "quote": "severe suppurative complications (such as quinsy [peri-tonsillar abscess]",
+      "source_id": "refer"
+    },
+    "systemic": {
+      "text": "NICE guidance also recommends hospital referral when acute sore throat is associated with severe systemic infection.",
+      "quote": "Refer people to hospital if they have acute sore throat associated with any of the following:\n\n- a severe systemic infection",
+      "source_id": "systemic"
+    },
+    "local": {
+      "text": "NHS Greater Glasgow and Clyde directs emergency ENT referral for consideration of same-day review; this timing is specific to that pathway.",
+      "quote": "Refer patients with suspected quinsy to ENT as an emergency for consideration of same-day review",
+      "source_id": "local"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ask about one-sided pain and swallowing",
+      "body": [
+        "Quinsy can cause severe unilateral throat pain, worse on swallowing, sometimes radiating toward the ipsilateral ear.",
+        "The Russian Ministry guideline describes peritonsillar abscess findings. NICE hospital referral and the NHS Greater Glasgow and Clyde pathway are UK guidance and a local Scottish pathway, respectively. This is a recognition and referral lesson, not a drainage lesson."
+      ],
+      "cite": [
+        "side"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Look for trismus and a muffled voice",
+      "body": [
+        "Trismus and drooling can accompany a peritonsillar abscess.",
+        "A muffled voice may accompany unilateral throat pain and trismus in suspected quinsy."
+      ],
+      "cite": [
+        "trismus",
+        "voice"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "Which accompanying finding makes a peritonsillar abscess more concerning in a patient with severe one-sided throat pain?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Difficulty opening the mouth because of trismus"
+            },
+            {
+              "key": "B",
+              "text": "Normal mouth opening without pain"
+            },
+            {
+              "key": "C",
+              "text": "Itchy eyes without throat symptoms"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Trismus is a recognised feature, particularly with unilateral pain.",
+          "claim": "trismus"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Do not rely on one visual sign",
+      "body": [
+        "Trismus can make the back of the throat difficult to see; a limited view is not reassuring.",
+        "Unilateral pain with trismus is more predictive of quinsy than uvular deviation by itself."
+      ],
+      "cite": [
+        "view",
+        "uvula"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "A patient has severe unilateral throat pain and trismus, but the throat is hard to see. Is the limited view reassuring?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes. A finding must be visible to matter"
+            },
+            {
+              "key": "B",
+              "text": "No. Trismus can limit examination and suspicion may remain"
+            },
+            {
+              "key": "C",
+              "text": "Yes. Quinsy always allows a complete view"
+            }
+          ],
+          "correct": "B",
+          "explanation": "A restricted view should not override the concerning clinical pattern.",
+          "claim": "view"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Refer urgently if you suspect quinsy",
+      "body": [
+        "Acute sore throat with suspected quinsy warrants urgent hospital assessment under NICE NG84."
+      ],
+      "cite": [
+        "refer"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "You suspect quinsy after initial assessment. What should happen next?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Schedule a routine check in a week"
+            },
+            {
+              "key": "B",
+              "text": "Wait until the patient can open their mouth normally"
+            },
+            {
+              "key": "C",
+              "text": "Arrange urgent hospital assessment"
+            }
+          ],
+          "correct": "C",
+          "explanation": "NICE recommends hospital referral for this suspected suppurative complication.",
+          "claim": "refer"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Recognise severe systemic illness as a separate reason to refer",
+      "body": [
+        "NICE NG84 also recommends hospital referral when acute sore throat is associated with severe systemic infection."
+      ],
+      "cite": [
+        "systemic"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Use the emergency ENT route that applies locally",
+      "body": [
+        "NHS Greater Glasgow and Clyde directs emergency ENT referral for consideration of same-day review; this timing is specific to that pathway."
+      ],
+      "cite": [
+        "local"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "ent",
+  "source": {
+    "title": "Минздрав России: Паратонзиллярный абсцесс, 664_2",
+    "url": "https://base.garant.ru/410977178/",
+    "language": "ru",
+    "section": "2.1, односторонняя боль"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
