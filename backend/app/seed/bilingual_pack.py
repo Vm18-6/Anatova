@@ -26,7 +26,7 @@ def validate_pack(pack: list[dict]) -> None:
         for reference in item['references']:
             parsed = urlparse(reference['url'])
             assert parsed.scheme == 'https' and parsed.hostname in {'apicr.minzdrav.gov.ru', 'cr.minzdrav.gov.ru', 'www.nice.org.uk', 'cks.nice.org.uk',
-                                                            'jamanetwork.com', 'link.springer.com', 'academic.oup.com', 'adc.bmj.com', 'uroweb.org'}
+                                                            'jamanetwork.com', 'link.springer.com', 'academic.oup.com', 'adc.bmj.com', 'uroweb.org', 'www.rosoncoweb.ru', 'survivingsepsis.org'}
             assert all(reference.get(k) for k in ('title', 'section', 'version', 'evidence'))
         for lang in LANGS:
             q = item[lang]
