@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "endocrinology-postthyroidectomy-severe-symptomatic-hypocalcaemia",
+    "subject": "endocrinology",
+    "topic": "calcium-and-parathyroid-disorders",
+    "skill": "Recognise severe symptomatic hypocalcaemia and give monitored IV calcium",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Гипопаратиреоз у взрослых",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-gipoparatireoz-u-vzroslykh-utv-minzdravom/klinicheskie-rekomendatsii/7/7.1/",
+        "section": "7.1 Лечение острой гипокальциемии",
+        "version": "2025",
+        "region": "RU",
+        "evidence": "Acute hypocalcaemia requires parenteral calcium when indicated; calcium gluconate is preferred because extravasated calcium chloride can injure soft tissue."
+      },
+      {
+        "title": "Society for Endocrinology: Emergency management of acute hypocalcaemia in adult patients",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8117371/",
+        "section": "Severe hypocalcaemia",
+        "version": "2019 addendum to adult emergency guidance",
+        "region": "UK",
+        "evidence": "Severe or symptomatic hypocalcaemia is a medical emergency; administer intravenous calcium gluconate with ECG monitoring."
+      }
+    ],
+    "en": {
+      "stem": "A day after thyroidectomy, an adult develops perioral tingling and painful carpopedal spasm. Ionised calcium is markedly low and the ECG shows QT prolongation. Which treatment is most appropriate now in hospital?",
+      "options": [
+        "Oral calcium alone with outpatient follow-up",
+        "Intravenous phosphate",
+        "Calcitriol alone while waiting for the spasm to settle",
+        "Intravenous calcium gluconate with ECG monitoring"
+      ],
+      "explanation": "Tetany and QT prolongation with marked hypocalcaemia require emergency treatment. Give intravenous calcium gluconate with ECG monitoring according to the local protocol. Assess the cause and check magnesium; oral or longer-term replacement does not replace emergency treatment."
+    },
+    "ru": {
+      "stem": "Через сутки после тиреоидэктомии у взрослого появились покалывание вокруг рта и болезненные карпопедальные спазмы. Ионизированный кальций резко снижен, интервал QT удлинён. Какое лечение следует начать сейчас в стационаре?",
+      "options": [
+        "Только кальций внутрь с последующим амбулаторным наблюдением",
+        "Фосфат внутривенно",
+        "Только кальцитриол, дожидаясь прекращения спазмов",
+        "Глюконат кальция внутривенно под мониторингом ЭКГ"
+      ],
+      "explanation": "Тетания и удлинение QT при выраженной гипокальциемии требуют неотложного лечения. Глюконат кальция вводят внутривенно под мониторингом ЭКГ по местному протоколу. Следует выяснить причину и проверить магний. Приём препаратов внутрь или длительное заместительное лечение не заменяет неотложную помощь."
+    }
+  },
+  {
+    "concept": "dermatology-localised-plaque-psoriasis-steroid-vitamin-d",
+    "subject": "dermatology",
+    "topic": "psoriasis",
+    "skill": "Select appropriate initial topical treatment for localised plaque psoriasis on adult trunk or limbs",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Псориаз",
+        "url": "https://dpoaps.ru/docs/clinical-recommendations/234_3/234_3.pdf",
+        "section": "3.1 Консервативное лечение, наружная терапия",
+        "version": "234_3, 2026",
+        "region": "RU",
+        "evidence": "Topical treatment options for plaque psoriasis include betamethasone plus calcipotriol."
+      },
+      {
+        "title": "NICE CG153: Psoriasis assessment and management",
+        "url": "https://www.nice.org.uk/guidance/cg153/chapter/recommendations",
+        "section": "1.3.2.1, Topical treatment of psoriasis affecting the trunk and limbs",
+        "version": "CG153",
+        "region": "UK",
+        "evidence": "Offer a potent topical corticosteroid plus vitamin D or a vitamin D analogue as initial treatment for adults with trunk or limb psoriasis."
+      }
+    ],
+    "en": {
+      "stem": "An adult has a small area of confirmed plaque psoriasis on the trunk and elbows. There is no joint pain, nail involvement or disease of the face or flexures. Which is an appropriate initial treatment plan?",
+      "options": [
+        "Long-term oral prednisolone as first treatment",
+        "A topical corticosteroid plus a topical vitamin D analogue",
+        "Oral antibiotics alone",
+        "Immediate systemic biologic therapy without a topical trial"
+      ],
+      "explanation": "Localised plaque psoriasis on the trunk or limbs is usually treated initially with topical medication. A topical corticosteroid with a vitamin D analogue is an appropriate option. Choose the potency, formulation and duration with the local guideline; this approach should not be copied to sensitive sites such as the face or flexures."
+    },
+    "ru": {
+      "stem": "У взрослого подтверждён бляшечный псориаз с небольшим участком поражения на туловище и локтях. Боли в суставах, поражения ногтей, лица и кожных складок нет. Какое начальное лечение подходит?",
+      "options": [
+        "Длительный курс преднизолона внутрь как первое лечение",
+        "Топический глюкокортикостероид и наружный аналог витамина D",
+        "Только антибиотик внутрь",
+        "Сразу назначить системный биологический препарат без попытки наружного лечения"
+      ],
+      "explanation": "Ограниченный бляшечный псориаз на туловище или конечностях обычно начинают лечить наружными средствами. Подходит сочетание топического глюкокортикостероида с аналогом витамина D. Активность препарата, форму и длительность выбирают по местным рекомендациям. Эту схему нельзя автоматически переносить на лицо или кожные складки."
+    }
+  },
+  {
+    "concept": "ent-epistaxis-first-aid-forward-soft-nose-pressure",
+    "subject": "ent",
+    "topic": "rhinosinusitis-and-epistaxis",
+    "skill": "Use the correct position and pressure for uncomplicated active epistaxis",
+    "difficulty": 1,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Носовое кровотечение",
+        "url": "https://base.garant.ru/413218621/c9c989f1e999992b41b30686f0032f7d/",
+        "section": "Приложение В. Информация для пациента",
+        "version": "2025",
+        "region": "RU",
+        "evidence": "For initial self-care lean forwards and compress the soft sides of the nose without interruption."
+      },
+      {
+        "title": "NHS: Nosebleed",
+        "url": "https://www.nhs.uk/conditions/nosebleed/",
+        "section": "How to stop a nosebleed",
+        "version": "Current NHS guidance, reviewed December 2026",
+        "region": "UK",
+        "evidence": "Sit and lean forwards, breathe through the mouth and pinch the nose just above the nostrils continuously."
+      }
+    ],
+    "en": {
+      "stem": "An adult has a spontaneous nosebleed. They are alert, haemodynamically stable and have no facial trauma. What should they do first while arranging further help if needed?",
+      "options": [
+        "Lie flat and tilt the head back",
+        "Squeeze only the bony bridge of the nose",
+        "Sit up, lean forwards and continuously pinch the soft part of the nose",
+        "Blow the nose repeatedly until the bleeding stops"
+      ],
+      "explanation": "Leaning forwards reduces swallowing of blood. Firm, uninterrupted pressure on the soft lower part of the nose can stop a common anterior nosebleed. If bleeding is heavy, prolonged despite pressure, or accompanied by signs of instability, seek urgent help."
+    },
+    "ru": {
+      "stem": "У взрослого самопроизвольно началось носовое кровотечение. Он в сознании, гемодинамика стабильна, травмы лица не было. Что нужно сделать в первую очередь, при необходимости организуя дальнейшую помощь?",
+      "options": [
+        "Лечь на спину и запрокинуть голову",
+        "Сжать только костную часть переносицы",
+        "Сесть, наклониться вперёд и непрерывно сжимать мягкую часть носа",
+        "Многократно сморкаться, пока кровотечение не прекратится"
+      ],
+      "explanation": "Наклон вперёд уменьшает заглатывание крови. Плотное непрерывное сжатие мягкой нижней части носа может остановить обычное переднее носовое кровотечение. При обильном или продолжающемся несмотря на сжатие кровотечении, а также при признаках нестабильности нужна срочная помощь."
+    }
+  }
+]
