@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "pediatrics-young-infant-fever-urgent-assessment",
+    "subject": "pediatrics",
+    "topic": "paediatric-fever-and-sepsis",
+    "skill": "Recognise fever in a young infant as a reason for urgent in-person assessment",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Союз педиатров России: Лихорадка без очага инфекции у детей",
+        "url": "https://www.pediatr-russia.ru/information/klin-rek/deystvuyushchie-klinicheskie-rekomendatsii/%D0%9B%D0%91%D0%9E%D0%98%20%D0%A1%D0%9F%D0%A0.v1.pdf",
+        "section": "Критерии высокого риска тяжёлой бактериальной инфекции",
+        "version": "Russian paediatric guidance",
+        "region": "RU",
+        "evidence": "Children younger than three months with a temperature above 38 °C are at high risk of serious bacterial infection."
+      },
+      {
+        "title": "NICE NG143: Fever in under 5s",
+        "url": "https://www.nice.org.uk/guidance/ng143/chapter/recommendations",
+        "section": "1.2.12, Risk of serious illness; 1.5.2–1.5.3, Young infants",
+        "version": "NG143",
+        "region": "UK",
+        "evidence": "Temperature of 38 °C or more in infants younger than three months identifies a high-risk group that requires assessment."
+      }
+    ],
+    "en": {
+      "stem": "A 6-week-old infant has a measured temperature of 38.3 °C and no obvious focus of infection. The baby appears alert at the time of the call. What is the most appropriate next step?",
+      "options": [
+        "Advise home observation until the temperature reaches 39 °C",
+        "Advise an antipyretic and reassess only if the baby becomes drowsy",
+        "Arrange urgent in-person paediatric assessment now",
+        "Book a routine appointment the following week"
+      ],
+      "explanation": "Fever in an infant younger than three months carries a higher risk of serious illness, even if the baby initially appears well. Prompt in-person assessment is needed. Do not wait for a higher temperature or use an antipyretic response to rule out serious illness."
+    },
+    "ru": {
+      "stem": "У ребёнка 6 недель измерена температура 38,3 °C, явного очага инфекции нет. По словам родителей, в момент звонка младенец активен. Что следует предпринять?",
+      "options": [
+        "Наблюдать дома, пока температура не достигнет 39 °C",
+        "Дать жаропонижающее и обращаться только при появлении сонливости",
+        "Немедленно организовать срочный очный осмотр педиатром",
+        "Записать на плановый осмотр на следующей неделе"
+      ],
+      "explanation": "Лихорадка у ребёнка младше трёх месяцев повышает риск серьёзного заболевания, даже если сначала он выглядит активным. Нужен срочный очный осмотр. Не следует ждать более высокой температуры или считать её снижение после жаропонижающего признаком отсутствия серьёзного заболевания."
+    }
+  },
+  {
+    "concept": "obstetrics-significantly-reduced-fetal-movements-contact-now",
+    "subject": "obstetrics-gynaecology",
+    "topic": "antenatal-care-and-labour",
+    "skill": "Advise immediate maternity contact for reduced fetal movements in late pregnancy",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Нормальная беременность",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=288_2&op=GetClinrecPdf",
+        "section": "Раздел 2, оценка характера шевелений плода",
+        "version": "288_2",
+        "region": "RU",
+        "evidence": "If fetal movements subjectively become less active or less frequent, seek immediate assessment through the appropriate maternity service."
+      },
+      {
+        "title": "NICE NG201: Antenatal care",
+        "url": "https://www.nice.org.uk/guidance/ng201/chapter/Recommendations",
+        "section": "1.2.34, Babies’ movements",
+        "version": "NG201",
+        "region": "UK",
+        "evidence": "After 24 weeks, contact maternity services at any time of day or night with concerns about reduced fetal movements."
+      }
+    ],
+    "en": {
+      "stem": "At 31 weeks of an uncomplicated singleton pregnancy, a woman notices that her baby is moving substantially less than usual this evening. There is no bleeding or pain. What advice is most appropriate?",
+      "options": [
+        "Wait until tomorrow morning before calling",
+        "Wait until the next routine antenatal visit",
+        "Use a home Doppler to decide whether assessment is needed",
+        "Contact maternity services now for assessment"
+      ],
+      "explanation": "A clear change from the baby’s usual movement pattern warrants prompt maternity assessment. Do not wait until morning or the next visit. A home Doppler reading cannot exclude problems causing reduced movements."
+    },
+    "ru": {
+      "stem": "На 31-й неделе ранее неосложнённой одноплодной беременности женщина заметила вечером, что ребёнок шевелится значительно реже обычного. Кровотечения и боли нет. Какой совет наиболее уместен?",
+      "options": [
+        "Дождаться утра и позвонить тогда",
+        "Дождаться следующего планового визита",
+        "Решить, нужен ли осмотр, по показаниям домашнего допплера",
+        "Связаться с акушерской службой сейчас для обследования"
+      ],
+      "explanation": "Заметное уменьшение шевелений по сравнению с обычными требует своевременного акушерского обследования. Не следует ждать утра или планового визита. Домашний допплер не исключает причин снижения шевелений, требующих помощи."
+    }
+  },
+  {
+    "concept": "public-health-diagnostic-test-sensitivity-correct-denominator",
+    "subject": "public-health-biostats",
+    "topic": "diagnostic-test-performance",
+    "skill": "Calculate diagnostic sensitivity from patients with the condition, not all positive results",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "ГОСТ Р 53022.3-2008: Правила оценки клинической информативности лабораторных тестов",
+        "url": "https://base.garant.ru/70218414/",
+        "section": "3.3, Клиническая чувствительность",
+        "version": "ГОСТ Р 53022.3-2008",
+        "region": "RU",
+        "evidence": "Clinical sensitivity is the number of true positives divided by true positives plus false negatives."
+      },
+      {
+        "title": "NICE glossary: Sensitivity",
+        "url": "https://www.nice.org.uk/glossary?letter=s",
+        "section": "Sensitivity",
+        "version": "Current NICE glossary, reviewed December 2026",
+        "region": "UK",
+        "evidence": "Sensitivity is the proportion of people who truly have the condition that the test correctly identifies."
+      }
+    ],
+    "en": {
+      "stem": "A diagnostic study confirms the condition in 100 people. The new test is positive in 82 of those people and negative in 18. Of the 200 people without the condition, 10 test positive. What is the sensitivity of the new test?",
+      "options": [
+        "82%",
+        "95%",
+        "About 89%",
+        "About 91%"
+      ],
+      "explanation": "Sensitivity is true positives divided by true positives plus false negatives: 82 / (82 + 18) = 82%. The 10 false positives do not enter this denominator. They affect specificity and positive predictive value."
+    },
+    "ru": {
+      "stem": "В исследовании наличие заболевания подтверждено у 100 человек. Новый тест положителен у 82 из них и отрицателен у 18. Из 200 человек без заболевания у 10 тест положителен. Какова чувствительность нового теста?",
+      "options": [
+        "82%",
+        "95%",
+        "Около 89%",
+        "Около 91%"
+      ],
+      "explanation": "Чувствительность — доля истинно положительных результатов среди всех людей с заболеванием: 82 / (82 + 18) = 82%. Десять ложноположительных результатов не входят в этот знаменатель. Они влияют на специфичность и положительную прогностическую ценность."
+    }
+  }
+]
