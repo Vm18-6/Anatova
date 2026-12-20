@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "emergency-medicine-high-risk-sepsis-timely-antibiotics",
+    "subject": "emergency-medicine",
+    "topic": "sepsis",
+    "skill": "Do not delay empiric intravenous antibiotics in suspected septic shock while awaiting culture results",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Сепсис у взрослых",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-sepsis-u-vzroslykh-odobreny-minzdravom/klinicheskie-rekomendatsii_1/3/3.2_1/",
+        "section": "3.2, Антимикробная терапия",
+        "version": "Russian clinical recommendations",
+        "region": "RU",
+        "evidence": "Give antimicrobials urgently in established or suspected septic shock, preferably within an hour of recognition."
+      },
+      {
+        "title": "NICE NG253: Managing suspected sepsis",
+        "url": "https://www.nice.org.uk/guidance/NG253/chapter/managing-suspected-sepsis",
+        "section": "High risk, antibiotic treatment",
+        "version": "NG253",
+        "region": "UK",
+        "evidence": "Give broad-spectrum intravenous antibiotics within the specified early time window in high-risk suspected sepsis if not already given."
+      }
+    ],
+    "en": {
+      "stem": "An adult in the emergency department has suspected infection, persistent hypotension and signs of poor perfusion. The team judges them at high risk, starts resuscitation and draws blood cultures. No antibiotics have yet been given. What is the best next step for antimicrobial treatment?",
+      "options": [
+        "Wait until the blood culture result identifies the organism",
+        "Wait for fever to rise before deciding",
+        "Postpone antibiotics until after transfer to a ward",
+        "Start empiric intravenous antibiotics urgently according to the local sepsis protocol"
+      ],
+      "explanation": "Suspected septic shock is time-critical. Cultures are useful for tailoring treatment, but results should not delay the first empiric antibiotics. Antimicrobial treatment proceeds alongside resuscitation and investigation for the source."
+    },
+    "ru": {
+      "stem": "У взрослого в приёмном отделении подозревается инфекция, сохраняется артериальная гипотензия и есть признаки недостаточной перфузии. Команда оценила риск как высокий, начала неотложную помощь и взяла кровь на посев. Антибиотики ещё не вводились. Каков следующий шаг в антимикробной терапии?",
+      "options": [
+        "Дождаться, пока по результату посева будет установлен возбудитель",
+        "Дождаться повышения температуры перед принятием решения",
+        "Отложить антибиотики до перевода в профильное отделение",
+        "Срочно начать эмпирическую внутривенную антибиотикотерапию по местному протоколу сепсиса"
+      ],
+      "explanation": "При подозрении на септический шок нельзя терять время. Посевы помогают уточнить лечение, но их результаты не должны задерживать первое введение антибиотиков. Антимикробное лечение проводят одновременно со стабилизацией состояния и поиском очага инфекции."
+    }
+  },
+  {
+    "concept": "ethics-informed-consent-options-before-elective-procedure",
+    "subject": "ethics-patient-safety",
+    "topic": "consent-and-capacity",
+    "skill": "Discuss benefits, risks and alternatives in understandable language before seeking consent for elective care",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Российская Федерация: Федеральный закон 323-ФЗ, статья 20",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_121895/0b1cadf39ebeb0f1fed2ef0b8ebab5973197d7f1/",
+        "section": "Часть 1, Информированное добровольное согласие",
+        "version": "Current consolidated article",
+        "region": "RU",
+        "evidence": "Before informed voluntary consent, provide accessible information on aims, methods, risks, alternatives, consequences and expected results."
+      },
+      {
+        "title": "NICE NG197: Shared decision making",
+        "url": "https://www.nice.org.uk/guidance/ng197/chapter/recommendations",
+        "section": "1.2 and 1.4, Discussing options and communicating benefits and risks",
+        "version": "NG197",
+        "region": "UK",
+        "evidence": "Discuss risks, benefits and consequences of options, including no treatment or no change, and check understanding."
+      }
+    ],
+    "en": {
+      "stem": "An adult considering an elective procedure says they do not understand its main risks or what alternatives are available. There is time to discuss the choice. What should the clinician do before asking for consent?",
+      "options": [
+        "Explain the benefits, important risks and reasonable alternatives in plain language, then check understanding and invite questions",
+        "Ask for a signature now because the form can be read later",
+        "Describe only the option the clinician recommends",
+        "Treat attendance at the appointment as enough to show understanding of all alternatives"
+      ],
+      "explanation": "Informed consent is a conversation, not only a signature. Explain why the procedure is offered, what matters for the decision, and what other options may mean, including no treatment when relevant. Give room for questions and check understanding before the person decides."
+    },
+    "ru": {
+      "stem": "Взрослый пациент рассматривает плановое вмешательство и говорит, что не понимает его основных рисков и возможных альтернатив. Время для обсуждения есть. Что следует сделать врачу перед получением согласия?",
+      "options": [
+        "Понятно объяснить ожидаемую пользу, существенные риски и разумные альтернативы, проверить понимание и предложить задать вопросы",
+        "Сразу попросить подписать форму, поскольку её можно прочитать позже",
+        "Описать только тот вариант, который рекомендует врач",
+        "Считать сам факт явки на приём достаточным подтверждением понимания всех вариантов"
+      ],
+      "explanation": "Информированное согласие требует обсуждения, а не только подписи. Объясняют цель вмешательства, важные для решения обстоятельства и последствия альтернатив, включая отказ от лечения, если это уместно. До принятия решения пациенту дают возможность задать вопросы и проверяют, как он понял информацию."
+    }
+  },
+  {
+    "concept": "pharmacology-propranolol-blunts-hypoglycaemia-tachycardia",
+    "subject": "pharmacology",
+    "topic": "autonomic-pharmacology",
+    "skill": "Recognise that propranolol can blunt tachycardia in hypoglycaemia",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Анаприлин Реневал: Инструкция по медицинскому применению",
+        "url": "https://base.garant.ru/51548886/",
+        "section": "Взаимодействие, гипогликемические препараты",
+        "version": "Russian product information",
+        "region": "RU",
+        "evidence": "Propranolol can mask developing hypoglycaemia signs, including tachycardia."
+      },
+      {
+        "title": "Electronic Medicines Compendium: Propranolol 40 mg SmPC",
+        "url": "https://www.medicines.org.uk/emc/product/101996/smpc",
+        "section": "4.4 and 4.5, Warnings and interactions",
+        "version": "UK product information",
+        "region": "UK",
+        "evidence": "Propranolol may block or modify the signs of hypoglycaemia, particularly tachycardia."
+      }
+    ],
+    "en": {
+      "stem": "An insulin-treated adult who takes propranolol becomes sweaty and confused. Their pulse is not raised. What is the best interpretation of the pulse finding while assessing for hypoglycaemia?",
+      "options": [
+        "A normal pulse rules out hypoglycaemia",
+        "Propranolol can blunt tachycardia, so the lack of a fast pulse does not exclude hypoglycaemia; check glucose promptly",
+        "Propranolol makes glucose measurement unnecessary",
+        "A normal pulse proves the symptoms are unrelated to medicines"
+      ],
+      "explanation": "Beta blockade can dampen the adrenergic increase in heart rate. Symptoms and a prompt glucose measurement are more useful than the pulse alone when hypoglycaemia is possible."
+    },
+    "ru": {
+      "stem": "У взрослого пациента, получающего инсулин и пропранолол, появились потливость и спутанность сознания. Пульс не учащён. Как интерпретировать частоту пульса при оценке возможной гипогликемии?",
+      "options": [
+        "Нормальный пульс исключает гипогликемию",
+        "Пропранолол может ослабить тахикардию, поэтому её отсутствие не исключает гипогликемию; нужно сразу проверить глюкозу",
+        "На фоне пропранолола измерять глюкозу не требуется",
+        "Нормальный пульс доказывает, что симптомы не связаны с лекарствами"
+      ],
+      "explanation": "Блокада бета-адренорецепторов может уменьшить адренергическое учащение пульса. При подозрении на гипогликемию симптомы и своевременное измерение глюкозы информативнее, чем один показатель пульса."
+    }
+  }
+]
