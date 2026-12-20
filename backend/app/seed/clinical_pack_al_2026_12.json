@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "pediatrics-newborn-abnormal-pulse-ox-immediate-assessment",
+    "subject": "pediatrics",
+    "topic": "congenital-heart-disease",
+    "skill": "Escalate persistent abnormal newborn pulse oximetry for urgent assessment rather than discharge",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Здоровый новорожденный, рожденный в условиях стационара",
+        "url": "https://base.garant.ru/412298082/",
+        "section": "Скрининг на врождённые пороки сердца, интерпретация результатов",
+        "version": "924_1, 2025",
+        "region": "RU",
+        "evidence": "An abnormal congenital heart screening assessment requires further investigation, including echocardiography to exclude critical congenital heart disease."
+      },
+      {
+        "title": "BAPM: Routine Pulse Oximetry Testing for Newborn Babies",
+        "url": "https://hubble-live-assets.s3.eu-west-1.amazonaws.com/bapm/file_asset/file/3015/Routine_PulseOx_Testing_BAPM_Framework_Oct_24.pdf",
+        "section": "Red pathway, positive result",
+        "version": "October 2024",
+        "region": "UK",
+        "evidence": "A persistent positive result on the red pathway requires urgent clinical review; investigate cardiac and non-cardiac causes of hypoxaemia."
+      }
+    ],
+    "en": {
+      "stem": "A term newborn in a hospital that uses pulse oximetry screening has a clearly abnormal result. An immediate recheck with reliable signals still shows low oxygen saturation. What is the safest next step?",
+      "options": [
+        "Discharge because the baby is feeding and has no audible murmur",
+        "Escalate for urgent neonatal assessment and investigate the cause before discharge",
+        "Assume a specific heart defect is confirmed by the screen alone",
+        "Arrange a routine check in several weeks without further inpatient review"
+      ],
+      "explanation": "Persistent abnormal oxygen saturation requires urgent clinical assessment. Consider critical congenital heart disease as well as respiratory and infectious causes. A screening result is not a diagnosis; use the local neonatal pathway for investigation."
+    },
+    "ru": {
+      "stem": "У доношенного новорождённого в стационаре при скрининговой пульсоксиметрии получен явно отклоняющийся от нормы результат. Немедленное повторное измерение при надёжном сигнале вновь показало низкую сатурацию. Каков наиболее безопасный следующий шаг?",
+      "options": [
+        "Выписать ребёнка, поскольку он ест и шума в сердце не слышно",
+        "Организовать срочный осмотр неонатологом и выяснить причину до выписки",
+        "Считать, что скрининг сам по себе подтвердил конкретный порок сердца",
+        "Назначить плановый осмотр через несколько недель без дополнительного обследования в стационаре"
+      ],
+      "explanation": "Стойкое снижение сатурации требует срочной клинической оценки. Наряду с критическим врождённым пороком сердца рассматривают респираторные и инфекционные причины. Скрининг не устанавливает диагноз; обследование проводят по местному неонатальному маршруту."
+    }
+  },
+  {
+    "concept": "pediatrics-unexplained-bruising-nonmobile-infant-safeguarding",
+    "subject": "pediatrics",
+    "topic": "safeguarding-and-child-protection",
+    "skill": "Escalate unexplained bruising in a non-mobile infant for medical and safeguarding assessment",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Методические рекомендации по выявлению насилия над детьми",
+        "url": "https://xn--d1amk6a.xn--p1ai/wp-content/uploads/2018/11/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE-%D0%B2%D1%8B%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8E-%D0%BD%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D1%8F-%D0%BD%D0%B0%D0%B4-%D0%B4%D0%B5%D1%82%D1%8C%D0%BC%D0%B8.pdf",
+        "section": "Физическое насилие, несоответствие объяснения развитию ребёнка",
+        "version": "Russian clinical education",
+        "region": "RU",
+        "evidence": "An injury without a plausible explanation or with an explanation inconsistent with the child’s developmental abilities is a warning sign."
+      },
+      {
+        "title": "NICE CG89: Child maltreatment, when to suspect",
+        "url": "https://www.nice.org.uk/guidance/CG89/chapter/Recommendations",
+        "section": "1.1.2, Bruising",
+        "version": "CG89",
+        "region": "UK",
+        "evidence": "Unexplained bruising in a child who is not independently mobile raises concern for maltreatment while medical causes are considered."
+      }
+    ],
+    "en": {
+      "stem": "An infant who cannot yet move independently is brought to clinic with unexplained bruising. There is no established medical cause. What should the clinician do?",
+      "options": [
+        "Assume the bruise is a normal result of independent play",
+        "Conclude that maltreatment is proven and skip medical assessment",
+        "Wait to see whether additional bruises develop before seeking advice",
+        "Arrange prompt medical assessment and follow the local safeguarding pathway"
+      ],
+      "explanation": "Unexplained bruising in a non-mobile infant raises a safeguarding concern but is not proof of maltreatment. Assess for injury and medical explanations, document objectively, and involve the local child protection team or pathway promptly."
+    },
+    "ru": {
+      "stem": "У младенца, который ещё не передвигается самостоятельно, обнаружен кровоподтёк без понятного объяснения. Установленной медицинской причины нет. Как следует поступить врачу?",
+      "options": [
+        "Считать, что кровоподтёк обычно возникает при самостоятельной игре",
+        "Считать жестокое обращение доказанным и не проводить медицинское обследование",
+        "Дождаться появления новых кровоподтёков, прежде чем обращаться за советом",
+        "Организовать своевременное медицинское обследование и действовать по местному порядку защиты ребёнка"
+      ],
+      "explanation": "Необъяснимый кровоподтёк у младенца, который ещё не передвигается самостоятельно, вызывает опасение за безопасность ребёнка, но сам по себе не доказывает жестокое обращение. Оценивают травму и возможные медицинские причины, объективно фиксируют данные и своевременно обращаются к ответственным за защиту ребёнка."
+    }
+  },
+  {
+    "concept": "ethics-sbar-handover-specific-request-and-time",
+    "subject": "ethics-patient-safety",
+    "topic": "handover-and-clinical-communication",
+    "skill": "State the requested action, timing and contingency explicitly in a structured clinical handover",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Менеджер здравоохранения: Передача клинической ответственности",
+        "url": "https://www.interin.ru/datas/documents/MZ_2023_S_04.pdf",
+        "section": "Пример использования модели ISBAR, рекомендации",
+        "version": "2023 clinical safety article",
+        "region": "RU",
+        "evidence": "Use structured handover to transfer critical information, assessment and recommendations about subsequent care."
+      },
+      {
+        "title": "WHO: SBAR Handover Tool",
+        "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/bec-slides/bec/sbar.pdf",
+        "section": "Recommendation and confirmation",
+        "version": "WHO clinical training tool",
+        "region": "International",
+        "evidence": "State the requested action, timeline and contingency plan; confirm key information by repeat-back."
+      }
+    ],
+    "en": {
+      "stem": "At shift change, a clinician hands over an inpatient whose condition needs reassessment. They have given the situation, background and current assessment. What should they add to make the recommendation actionable?",
+      "options": [
+        "What needs doing, who will do it, by when, and what to do if the patient worsens",
+        "A repeat of the full admission history without an action request",
+        "Only a general statement that someone will check later",
+        "A note that the receiving clinician can find the plan if needed"
+      ],
+      "explanation": "A useful handover transfers responsibility for a specific action. State what is needed, the timing and the escalation plan, and confirm that the receiving clinician understands the key points."
+    },
+    "ru": {
+      "stem": "При передаче смены врач сообщает о стационарном пациенте, которому нужна повторная оценка состояния. Врач уже описал ситуацию, анамнез и текущую оценку. Что следует добавить в раздел рекомендаций?",
+      "options": [
+        "Что нужно сделать, кто и к какому сроку это сделает и как действовать при ухудшении состояния",
+        "Ещё раз пересказать весь анамнез госпитализации без конкретной просьбы",
+        "Только сказать, что кто-нибудь осмотрит пациента позже",
+        "Сообщить, что при необходимости принимающий врач сам найдёт план"
+      ],
+      "explanation": "При передаче смены важно передать ответственность за конкретное действие. Указывают, что и когда нужно сделать и как действовать при ухудшении. Затем убеждаются, что принимающий специалист понял ключевые пункты."
+    }
+  }
+]
