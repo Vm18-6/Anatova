@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "orthopaedics-crystals-in-hot-joint-do-not-exclude-infection",
+    "subject": "orthopaedics",
+    "topic": "acute-painful-joint",
+    "skill": "Continue urgent evaluation for septic arthritis even when synovial fluid contains urate crystals",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Идиопатическая подагра",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_512813/dd17be47b43c82f7f5712c6b201c0dda04c210b4/",
+        "section": "2.3, Лабораторные диагностические исследования",
+        "version": "936_1, 2025",
+        "region": "RU",
+        "evidence": "Perform synovial fluid culture if septic arthritis is suspected even when monosodium urate crystals are found."
+      },
+      {
+        "title": "European Bone and Joint Infection Society: SANJO",
+        "url": "https://jbji.copernicus.org/articles/8/29/2023/index.html",
+        "section": "Synovial fluid analyses",
+        "version": "2023",
+        "region": "Europe",
+        "evidence": "Crystals do not rule out septic arthritis of a native joint. Prioritise bacterial identification from aspirated fluid."
+      }
+    ],
+    "en": {
+      "stem": "An adult presents with fever and a rapidly swollen, very painful native knee. Synovial fluid contains monosodium urate crystals. Microbiology has not yet been sent. What is the best next step?",
+      "options": [
+        "Treat gout alone because crystals rule out infection",
+        "Repeat serum urate before deciding whether infection is possible",
+        "Send fluid for culture and continue urgent evaluation for septic arthritis",
+        "Wait for symptoms to settle before considering microbiology"
+      ],
+      "explanation": "Gout and joint infection can coexist. Urate crystals support gout but do not rule out septic arthritis. Send synovial fluid for microbiology and continue urgent assessment under the local septic arthritis pathway."
+    },
+    "ru": {
+      "stem": "У взрослого с лихорадкой быстро отёк и резко заболел коленный сустав без протеза. В синовиальной жидкости обнаружены кристаллы моноурата натрия. Посев ещё не отправили. Каков следующий шаг?",
+      "options": [
+        "Лечить только подагру, поскольку кристаллы исключают инфекцию",
+        "Повторно определить мочевую кислоту в крови, прежде чем оценивать вероятность инфекции",
+        "Отправить синовиальную жидкость на посев и продолжить срочное обследование на септический артрит",
+        "Дождаться уменьшения симптомов, прежде чем решать вопрос о посеве"
+      ],
+      "explanation": "Подагра и инфекция сустава могут быть одновременно. Кристаллы уратов указывают на подагру, но не исключают септический артрит. Жидкость отправляют на микробиологическое исследование и продолжают срочное обследование по местному протоколу."
+    }
+  },
+  {
+    "concept": "pediatrics-kawasaki-baseline-echocardiography-coronary-assessment",
+    "subject": "pediatrics",
+    "topic": "kawasaki-disease",
+    "skill": "Choose echocardiography to assess the coronary arteries in suspected Kawasaki disease",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России и Союз педиатров России: Синдром Кавасаки у детей",
+        "url": "https://www.pediatr-russia.ru/information/klin-rek/deystvuyushchie-klinicheskie-rekomendatsii/%D0%A1%D0%9A%D0%9B%D0%9D%D0%A1%20(%D0%9A%D0%B0%D0%B2%D0%B0%D1%81%D0%B0%D0%BA%D0%B8)%20%D0%B4%D0%B5%D1%82%D0%B8%20%D0%A1%D0%9F%D0%A0.v2.pdf",
+        "section": "2.4, Инструментальная диагностика",
+        "version": "Russian federal paediatric guidance",
+        "region": "RU",
+        "evidence": "Perform echocardiography with coronary assessment in children with unexplained febrile illness of at least five days."
+      },
+      {
+        "title": "Scottish Paediatric & Adolescent Rheumatology Network: Kawasaki disease",
+        "url": "https://www.nn.nhs.scot/sparn/wp-content/uploads/sites/18/2025/02/NSD610-013.17-SPARN-Kawasaki-guideline.pdf",
+        "section": "4, Diagnosis; 8, Monitoring",
+        "version": "NSD610-013.17 V1, review July 2027",
+        "region": "UK",
+        "evidence": "Initial echocardiography assesses coronary and cardiac complications. A normal early study does not exclude Kawasaki disease."
+      }
+    ],
+    "en": {
+      "stem": "A four-year-old has six days of fever, bilateral non-purulent conjunctivitis, cracked lips, a widespread rash and red swollen hands. Kawasaki disease is suspected and the paediatric team is assessing the child. Which cardiac test assesses for early coronary artery involvement?",
+      "options": [
+        "Echocardiography with assessment of the coronary arteries",
+        "A resting ECG alone",
+        "A chest radiograph alone",
+        "Ambulatory rhythm monitoring alone"
+      ],
+      "explanation": "Echocardiography assesses the coronary arteries and other cardiac complications. A normal early study does not exclude Kawasaki disease. Arrange the study promptly without holding up specialist-led treatment."
+    },
+    "ru": {
+      "stem": "У ребёнка четырёх лет шесть дней сохраняется лихорадка. Есть двусторонний конъюнктивит без гноя, трещины губ, распространённая сыпь, покраснение и отёк кистей. Педиатры обследуют ребёнка по поводу возможной болезни Кавасаки. Какое исследование позволяет оценить раннее поражение коронарных артерий?",
+      "options": [
+        "Эхокардиография с оценкой коронарных артерий",
+        "Только ЭКГ в покое",
+        "Только рентгенография грудной клетки",
+        "Только суточное мониторирование ЭКГ"
+      ],
+      "explanation": "Эхокардиография позволяет оценить коронарные артерии и другие осложнения со стороны сердца. Нормальная ранняя эхокардиограмма не исключает болезнь Кавасаки. Исследование проводят как можно раньше, не откладывая лечение, назначенное специалистами."
+    }
+  },
+  {
+    "concept": "psychiatry-alcohol-withdrawal-seizure-inpatient-care",
+    "subject": "psychiatry",
+    "topic": "substance-use-and-withdrawal",
+    "skill": "Recognise that a withdrawal seizure warrants inpatient medically assisted withdrawal",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Синдром отмены алкоголя",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-psikhicheskie-i-povedencheskie-rasstroistva-vyzvannye_7/klinicheskie-rekomendatsii/6/6.1/",
+        "section": "6.1, Показания для госпитализации",
+        "version": "784_1, 2024",
+        "region": "RU",
+        "evidence": "Alcohol withdrawal accompanied by seizures is an indication for hospital admission."
+      },
+      {
+        "title": "NICE CG100: Alcohol-use disorders, physical complications",
+        "url": "https://www.nice.org.uk/guidance/cg100/chapter/Recommendations",
+        "section": "1.1.1.1, Admission to hospital",
+        "version": "CG100",
+        "region": "UK",
+        "evidence": "Offer hospital admission for medically assisted withdrawal when withdrawal seizures have occurred or risk of seizures or delirium tremens is high."
+      }
+    ],
+    "en": {
+      "stem": "An adult with alcohol dependence abruptly stops drinking. The next day, tremor and sweating are followed by a generalised seizure attributed to alcohol withdrawal after emergency assessment. The seizure has stopped. What is the safest ongoing plan?",
+      "options": [
+        "Discharge with advice to finish withdrawal without supervision",
+        "Admit for monitored, medically assisted withdrawal",
+        "Discharge as soon as the tremor improves and arrange a routine appointment next month",
+        "Observe at home and seek help only if another seizure occurs"
+      ],
+      "explanation": "An alcohol withdrawal seizure is a complication that warrants hospital admission even when the person has recovered from the initial seizure. Inpatient care allows monitoring and treatment for recurrent seizures and worsening withdrawal."
+    },
+    "ru": {
+      "stem": "Взрослый с алкогольной зависимостью резко прекратил употреблять алкоголь. На следующий день появились тремор и потливость, затем генерализованный судорожный приступ. При неотложном обследовании установлено, что приступ связан с отменой алкоголя. Судороги прекратились. Какая дальнейшая тактика наиболее безопасна?",
+      "options": [
+        "Выписать с рекомендацией переждать отмену алкоголя без наблюдения",
+        "Госпитализировать для лечения синдрома отмены под медицинским наблюдением",
+        "Выписать, как только уменьшится тремор, с плановым приёмом через месяц",
+        "Рекомендовать наблюдение дома и обращение за помощью только при повторном приступе"
+      ],
+      "explanation": "Судорожный приступ при отмене алкоголя является показанием к госпитализации, даже если после приступа состояние улучшилось. В стационаре можно следить за состоянием и лечить повторные судороги и нарастание симптомов отмены."
+    }
+  }
+]
