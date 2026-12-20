@@ -1,0 +1,308 @@
+{
+  "slug": "urinary-retention-and-luts",
+  "subject_slug": "urology",
+  "topic_slug": "urinary-retention-and-luts",
+  "title": "Male LUTS and urinary retention: first decisions",
+  "summary": "Recognise acute retention, act before routine LUTS workup, and distinguish catheter removal from chronic-retention decisions.",
+  "minutes": 9,
+  "sources": {
+    "acute-signs": {
+      "title": "Минздрав России: Доброкачественная гиперплазия предстательной железы, 6_1 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=6_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "Термины и определения, острая задержка мочи"
+    },
+    "emergency": {
+      "title": "Минздрав России: Доброкачественная гиперплазия предстательной железы, 6_1 (2024)",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-dobrokachestvennaia-giperplaziia-predstatelnoi-zhelezy-utv/klinicheskie-rekomendatsii/5/organizatsiia-okazaniia-meditsinskoi-pomoshchi/pokazaniia-dlia-ekstrennoi-gospitalizatsii/",
+      "language": "ru",
+      "section": "5, показания для экстренной госпитализации"
+    },
+    "history": {
+      "title": "NICE CG97: Lower urinary tract symptoms in men",
+      "url": "https://www.nice.org.uk/guidance/cg97/chapter/1-Recommendations",
+      "language": "en",
+      "section": "1.1.1, stable LUTS initial history and review of medicines"
+    },
+    "examination": {
+      "title": "NICE CG97: Lower urinary tract symptoms in men",
+      "url": "https://www.nice.org.uk/guidance/cg97/chapter/1-Recommendations",
+      "language": "en",
+      "section": "1.1.2, physical examination at initial assessment"
+    },
+    "dip": {
+      "title": "NICE CG97: Lower urinary tract symptoms in men",
+      "url": "https://www.nice.org.uk/guidance/cg97/chapter/1-Recommendations",
+      "language": "en",
+      "section": "1.1.4, urine dipstick"
+    },
+    "refer": {
+      "title": "NICE CG97: Lower urinary tract symptoms in men",
+      "url": "https://www.nice.org.uk/guidance/cg97/chapter/1-Recommendations",
+      "language": "en",
+      "section": "1.1.14, specialist assessment for complicated LUTS"
+    },
+    "immediate": {
+      "title": "NICE CG97: Lower urinary tract symptoms in men",
+      "url": "https://www.nice.org.uk/guidance/cg97/chapter/1-Recommendations",
+      "language": "en",
+      "section": "1.7.1, catheterise acute retention immediately"
+    },
+    "alpha": {
+      "title": "NICE CG97: Lower urinary tract symptoms in men",
+      "url": "https://www.nice.org.uk/guidance/cg97/chapter/1-Recommendations",
+      "language": "en",
+      "section": "1.7.2, alpha blocker before catheter removal"
+    },
+    "chronic-ru": {
+      "title": "Минздрав России: Доброкачественная гиперплазия предстательной железы, 6_1 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=6_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "Термины и определения, хроническая задержка мочи"
+    },
+    "renal-tests": {
+      "title": "NICE CG97: Lower urinary tract symptoms in men",
+      "url": "https://www.nice.org.uk/guidance/cg97/chapter/1-Recommendations",
+      "language": "en",
+      "section": "1.7.4, creatinine and upper tract imaging in chronic retention"
+    },
+    "chronic-drain": {
+      "title": "NICE CG97: Lower urinary tract symptoms in men",
+      "url": "https://www.nice.org.uk/guidance/cg97/chapter/1-Recommendations",
+      "language": "en",
+      "section": "1.7.5, catheterisation for renal impairment or hydronephrosis due to chronic retention"
+    },
+    "intermittent": {
+      "title": "NICE CG97: Lower urinary tract symptoms in men",
+      "url": "https://www.nice.org.uk/guidance/cg97/chapter/1-Recommendations",
+      "language": "en",
+      "section": "1.7.3, intermittent before indwelling in chronic retention"
+    }
+  },
+  "claims": {
+    "acute-signs": {
+      "text": "Acute retention is inability to void with a painful palpable or percussible bladder.",
+      "quote": "Острая задержка мочи (ОЗМ) – это состояние, при котором пациент не может совершить акт \nмочеиспускания и при котором определяется болезненный, пальпируемый или перкутируемый \nмочевой пузырь.",
+      "source_id": "acute-signs"
+    },
+    "emergency": {
+      "text": "Russian BPH guidance lists acute urinary retention as an emergency hospitalisation indication.",
+      "quote": "1. Острая задержка мочи",
+      "source_id": "emergency"
+    },
+    "history": {
+      "text": "Initial LUTS assessment includes medical history and a medication review for possible contributors.",
+      "quote": "At initial assessment, offer men with LUTS an assessment of their general medical history to identify possible causes of LUTS, and associated comorbidities. Review current medication, including herbal and over-the-counter medicines, to identify drugs that may be contributing to the problem.",
+      "source_id": "history"
+    },
+    "examination": {
+      "text": "Offer symptom-guided examination including abdomen, external genitalia and digital rectal examination.",
+      "quote": "At initial assessment, offer men with LUTS a physical examination guided by urological symptoms and other medical conditions, an examination of the abdomen and external genitalia, and a digital rectal examination.",
+      "source_id": "examination"
+    },
+    "dip": {
+      "text": "Initial assessment includes offering a urine dipstick test.",
+      "quote": "At initial assessment, offer men with LUTS a urine dipstick test to detect blood, glucose, protein, leucocytes and nitrites.",
+      "source_id": "dip"
+    },
+    "refer": {
+      "text": "Refer LUTS complicated by recurrent or persistent infection, retention, suspected related renal impairment or suspected urological cancer.",
+      "quote": "Refer men for specialist assessment if they have LUTS complicated by recurrent or persistent urinary tract infection, retention, renal impairment that is suspected to be caused by lower urinary tract dysfunction, or suspected urological cancer.",
+      "source_id": "refer"
+    },
+    "immediate": {
+      "text": "Immediately catheterise adult men with acute urinary retention in the NICE pathway.",
+      "quote": "Immediately catheterise men with acute retention.",
+      "source_id": "immediate"
+    },
+    "alpha": {
+      "text": "After catheter drainage for acute retention, NICE offers an alpha blocker before catheter removal.",
+      "quote": "Offer an alpha blocker to men for managing acute urinary retention before removal of the catheter.",
+      "source_id": "alpha"
+    },
+    "chronic-ru": {
+      "text": "Chronic retention is incomplete emptying, so urine can still be passed.",
+      "quote": "Хроническая задержка мочи (ХЗМ) – состояние, при котором количество мочи, остающейся \nпосле мочеиспускания в мочевом пузыре, превышает объем выделенной мочи.",
+      "source_id": "chronic-ru"
+    },
+    "renal-tests": {
+      "text": "In the NICE chronic-retention pathway, obtain creatinine and upper urinary tract imaging with residual volume greater than 1 L or a palpable or percussible bladder.",
+      "quote": "Carry out a serum creatinine test and imaging of the upper urinary tract in men with chronic urinary retention (residual volume greater than 1 litre or presence of a palpable or percussable bladder).",
+      "source_id": "renal-tests"
+    },
+    "chronic-drain": {
+      "text": "Catheterise chronic retention causing renal impairment or hydronephrosis.",
+      "quote": "Catheterise men who have impaired renal function or hydronephrosis secondary to chronic urinary retention.",
+      "source_id": "chronic-drain"
+    },
+    "intermittent": {
+      "text": "In chronic retention, consider intermittent self- or carer-administered catheterisation before an indwelling catheter.",
+      "quote": "Consider offering self- or carer-administered intermittent urethral catheterisation before offering indwelling catheterisation for men with chronic urinary retention.",
+      "source_id": "intermittent"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Distinguish acute retention from stable symptoms",
+      "body": [
+        "Sudden inability to pass urine with a painful distended bladder suggests acute retention and needs emergency care. Stable symptoms in a man who can still void call for assessment, not an automatic diagnosis of benign prostatic hyperplasia (BPH)."
+      ],
+      "cite": [
+        "acute-signs",
+        "emergency",
+        "history"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "stable",
+      "title": "Assess stable LUTS and look for complications",
+      "body": [
+        "Review medical history and medicines, examine the abdomen, genitalia and prostate as appropriate, and offer a urine dipstick. Refer if complicated by recurrent or persistent urinary infection, retention, suspected related renal impairment or suspected urological cancer."
+      ],
+      "cite": [
+        "history",
+        "examination",
+        "dip",
+        "refer"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "emergency",
+      "title": "Drain acute retention immediately",
+      "body": [
+        "NICE recommends immediate catheterisation for men with acute retention. Do not put routine LUTS workup or the later alpha-blocker decision ahead of drainage. The Russian BPH guideline treats acute retention as an indication for emergency admission."
+      ],
+      "cite": [
+        "acute-signs",
+        "immediate",
+        "emergency",
+        "alpha"
+      ],
+      "checks": [
+        {
+          "id": "acute",
+          "stem": "A man has several hours of inability to void with a painful distended bladder. What is the immediate NICE action?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Catheterise immediately"
+            },
+            {
+              "key": "B",
+              "text": "Arrange a routine symptom assessment first"
+            },
+            {
+              "key": "C",
+              "text": "Wait for an alpha blocker to work"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Acute retention requires immediate drainage.",
+          "claim": "immediate"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "post-drainage",
+      "title": "Plan catheter removal separately",
+      "body": [
+        "After drainage, NICE offers an alpha blocker before removal of the catheter. This step supports management after immediate decompression; it does not replace catheterisation."
+      ],
+      "cite": [
+        "alpha",
+        "immediate"
+      ],
+      "checks": [
+        {
+          "id": "removal",
+          "stem": "When does NICE offer an alpha blocker after catheterisation for acute retention?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Before initial drainage as a substitute for catheterisation"
+            },
+            {
+              "key": "B",
+              "text": "Before catheter removal"
+            },
+            {
+              "key": "C",
+              "text": "Only after the catheter has been removed"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The alpha blocker belongs to the post-drainage plan, before removal.",
+          "claim": "alpha"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "chronic",
+      "title": "Check for renal or upper tract effects",
+      "body": [
+        "Men with chronic retention may still be able to void. NICE recommends creatinine and upper tract imaging for residual volume greater than 1 L or a palpable or percussible bladder in chronic retention. Catheterise if chronic retention has caused renal impairment or hydronephrosis."
+      ],
+      "cite": [
+        "chronic-ru",
+        "renal-tests",
+        "chronic-drain"
+      ],
+      "checks": [
+        {
+          "id": "renal",
+          "stem": "A man still passes urine but has hydronephrosis attributed to chronic retention. What does NICE recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Reassure because he can still pass urine"
+            },
+            {
+              "key": "B",
+              "text": "Assess with a symptom questionnaire alone"
+            },
+            {
+              "key": "C",
+              "text": "Catheterise"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Hydronephrosis due to chronic retention is an indication for catheterisation.",
+          "claim": "chronic-drain"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "ongoing",
+      "title": "Choose an ongoing plan based on chronic-retention risk",
+      "body": [
+        "Chronic-retention management is not the same as the immediate acute-retention pathway. NICE considers self- or carer-administered intermittent catheterisation before a indwelling catheter in men with chronic retention. Plan specialist assessment when LUTS are complicated."
+      ],
+      "cite": [
+        "intermittent",
+        "chronic-drain",
+        "refer"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "urology",
+  "source": {
+    "title": "Минздрав России: Доброкачественная гиперплазия предстательной железы, 6_1 (2024)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=6_1&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "Термины и определения, острая задержка мочи"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

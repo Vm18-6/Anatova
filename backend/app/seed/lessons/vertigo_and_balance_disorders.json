@@ -1,0 +1,308 @@
+{
+  "slug": "vertigo-and-balance-disorders",
+  "subject_slug": "ent",
+  "topic_slug": "vertigo-and-balance-disorders",
+  "title": "Acute vertigo in adults: stroke, HINTS and BPPV",
+  "summary": "Use timing, triggers and red flags to choose the right bedside assessment and avoid delaying the stroke pathway.",
+  "minutes": 9,
+  "sources": {
+    "pattern": {
+      "title": "Consensus paper on the management of acute isolated vertigo in the emergency department (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11364714/",
+      "language": "en",
+      "section": "Benign paroxysmal positional vertigo, posterior canal episode pattern"
+    },
+    "red": {
+      "title": "NICE NG127: Suspected neurological conditions",
+      "url": "https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16",
+      "language": "en",
+      "section": "1.2.1, red flags in sudden-onset dizziness"
+    },
+    "stroke-ru": {
+      "title": "Минздрав России: Ишемический инсульт и транзиторная ишемическая атака, 814_1 (2024)",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-ishemicheskii-insult-i-tranzitornaia-ishemicheskaia_1/klinicheskie-rekomendatsii/1/1.6/",
+      "language": "ru",
+      "section": "1.6, клиническая картина, латеральный медуллярный синдром"
+    },
+    "immediate": {
+      "title": "NICE NG127: Suspected neurological conditions",
+      "url": "https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16",
+      "language": "en",
+      "section": "1.2.1, immediate posterior circulation stroke referral"
+    },
+    "av": {
+      "title": "NICE NG127: Suspected neurological conditions",
+      "url": "https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16",
+      "language": "en",
+      "section": "1.2.2, HINTS only in sudden acute vestibular syndrome with trained examiner"
+    },
+    "nystagmus": {
+      "title": "SAEM GRACE-3: Acute Dizziness and Vertigo in the Emergency Department",
+      "url": "https://www.saem.org/publications/grace/grace-3",
+      "language": "en",
+      "section": "Acute vestibular syndrome, recommendation 2, HINTS in patients with nystagmus"
+    },
+    "no-nystagmus": {
+      "title": "SAEM GRACE-3: Acute Dizziness and Vertigo in the Emergency Department",
+      "url": "https://www.saem.org/publications/grace/grace-3",
+      "language": "en",
+      "section": "Acute vestibular syndrome, recommendation 4, no nystagmus"
+    },
+    "central-hints": {
+      "title": "NICE NG127: Suspected neurological conditions",
+      "url": "https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16",
+      "language": "en",
+      "section": "1.2.3, immediate imaging with central-pattern HINTS"
+    },
+    "unavailable": {
+      "title": "NICE NG127: Suspected neurological conditions",
+      "url": "https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16",
+      "language": "en",
+      "section": "1.2.4, immediate stroke pathway when expert HINTS is unavailable"
+    },
+    "hallpike": {
+      "title": "NICE NG127: Suspected neurological conditions",
+      "url": "https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16",
+      "language": "en",
+      "section": "1.2.6, Hallpike testing for transient rotational vertigo on head movement"
+    },
+    "posterior": {
+      "title": "SAEM GRACE-3: Acute Dizziness and Vertigo in the Emergency Department",
+      "url": "https://www.saem.org/publications/grace/grace-3",
+      "language": "en",
+      "section": "Triggered episodic vestibular syndrome, recommendation 11"
+    },
+    "equivocal": {
+      "title": "SAEM GRACE-3: Acute Dizziness and Vertigo in the Emergency Department",
+      "url": "https://www.saem.org/publications/grace/grace-3",
+      "language": "en",
+      "section": "Acute vestibular syndrome, recommendation 7, central or equivocal result"
+    }
+  },
+  "claims": {
+    "pattern": {
+      "text": "Posterior-canal BPPV typically causes brief episodes with positional transitions such as lying down or arising.",
+      "quote": "Symptoms of BPPV-PSC manifest as brief, varying intensity episodes of dizziness provoked by movements in the vertical plane, such as arising or lying down in bed.",
+      "source_id": "pattern"
+    },
+    "red": {
+      "text": "Vertical or rotatory nystagmus, new unsteadiness or new deafness with sudden dizziness are red flags.",
+      "quote": "For adults with sudden-onset dizziness and a focal neurological deficit such as vertical or rotatory nystagmus, new-onset unsteadiness or new‑onset deafness:",
+      "source_id": "red"
+    },
+    "stroke-ru": {
+      "text": "The Russian stroke guidance lists vertigo with ataxia, dysarthria or dysphagia among lateral medullary signs.",
+      "quote": "Латеральный медуллярный синдром (Валленберга - Захарченко): головокружение, атаксия, синдром Горнера, дизартрия, дисфагия",
+      "source_id": "stroke-ru"
+    },
+    "immediate": {
+      "text": "NICE directs immediate stroke referral when concerning sudden dizziness remains unexplained by a benign diagnosis or corrected hypoglycaemia.",
+      "quote": "and benign paroxysmal positional vertigo or postural hypotension do not account for the presentation, refer immediately to exclude posterior circulation stroke, in line with the NICE guideline on stroke and transient ischaemic attack in over 16s.",
+      "source_id": "immediate"
+    },
+    "av": {
+      "text": "NICE scopes HINTS to sudden-onset acute vestibular syndrome and a trained, experienced clinician.",
+      "quote": "For adults with sudden-onset acute vestibular syndrome (vertigo, nausea or vomiting and gait unsteadiness), a HINTS (head-impulse–nystagmus–test-of-skew) test should be performed if a healthcare professional with training and experience in the use of this test is available.",
+      "source_id": "av"
+    },
+    "nystagmus": {
+      "text": "For eligible acute vestibular syndrome with nystagmus, GRACE recommends HINTS by trained clinicians.",
+      "quote": "In patients with nystagmus, trained clinicians should use HINTS testing to distinguish central (stroke) from peripheral (inner ear, usually vestibular neuritis) diagnoses.",
+      "source_id": "nystagmus"
+    },
+    "no-nystagmus": {
+      "text": "Without nystagmus, GRACE recommends assessing gait unsteadiness rather than applying HINTS to rule out stroke.",
+      "quote": "In patients without nystagmus, assess severity of gait unsteadiness to distinguish central from peripheral diagnoses.",
+      "source_id": "no-nystagmus"
+    },
+    "central-hints": {
+      "text": "Normal head impulse, direction-changing nystagmus or skew deviation on trained HINTS testing requires immediate referral for neuroimaging.",
+      "quote": "- refer immediately for neuroimaging if the HINTS test shows indications of stroke (a normal head impulse test, direction-changing nystagmus or skew deviation).",
+      "source_id": "central-hints"
+    },
+    "unavailable": {
+      "text": "Use the local stroke pathway immediately if sudden acute vestibular syndrome is not explained by BPPV or postural hypotension and an experienced examiner is unavailable.",
+      "quote": "sudden-onset acute vestibular syndrome in whom benign paroxysmal positional vertigo or postural hypotension do not account for the presentation, in line with local stroke pathways, if a healthcare professional with training and experience in the use of the HINTS test is not available.",
+      "source_id": "unavailable"
+    },
+    "hallpike": {
+      "text": "In brief rotational vertigo triggered by head movement, a trained clinician uses the Dix–Hallpike manoeuvre to assess for BPPV, or refers if trained testing is unavailable.",
+      "quote": "Offer the Hallpike manoeuvre to check for benign paroxysmal positional vertigo (BPPV) if a healthcare professional trained in its use is available. If there is no healthcare professional trained in the Hallpike manoeuvre available, refer in accordance with local pathways.",
+      "source_id": "hallpike"
+    },
+    "posterior": {
+      "text": "Dix–Hallpike is used to diagnose posterior-canal BPPV.",
+      "quote": "Use the Dix-Hallpike test to diagnose posterior canal BPPV.",
+      "source_id": "posterior"
+    },
+    "equivocal": {
+      "text": "GRACE recommends MRI/MRA for central or equivocal HINTS results in eligible patients.",
+      "quote": "In patients whose HINTS result is central or equivocal, use MRI/MRA to distinguish between central and peripheral diagnoses.",
+      "source_id": "equivocal"
+    }
+  },
+  "steps": [
+    {
+      "id": "pattern",
+      "title": "Separate triggered attacks from ongoing vertigo",
+      "body": [
+        "Ask whether the patient is dizzy continuously or has brief attacks brought on by specific head movements. Brief rotational episodes when lying down or rising fit positional vertigo; an ongoing acute syndrome with nausea and gait unsteadiness is a different pathway."
+      ],
+      "cite": [
+        "pattern",
+        "av"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "stroke",
+      "title": "Escalate central warning signs immediately",
+      "body": [
+        "New marked unsteadiness, vertical nystagmus or new hearing loss are warning signs with acute dizziness. Vertigo with ataxia, dysarthria or dysphagia may indicate posterior circulation stroke. Escalate immediately through the stroke pathway if the concerning symptoms remain unexplained."
+      ],
+      "cite": [
+        "red",
+        "stroke-ru",
+        "immediate"
+      ],
+      "checks": [
+        {
+          "id": "ataxia",
+          "stem": "An adult has abrupt vertigo, new dysarthria and marked ataxia. What is the priority?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Schedule a routine vestibular appointment"
+            },
+            {
+              "key": "B",
+              "text": "Assume a benign cause because vertigo is prominent"
+            },
+            {
+              "key": "C",
+              "text": "Escalate immediately through the stroke pathway"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Vertigo with focal brainstem or cerebellar signs is a stroke warning, not routine BPPV.",
+          "claim": "stroke-ru"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "eligible",
+      "title": "Use HINTS only in eligible acute vestibular syndrome",
+      "body": [
+        "Use HINTS only in the ongoing acute vestibular syndrome with nystagmus and when performed by a trained, experienced clinician. Do not apply it to brief position-triggered spells. In acute vestibular syndrome without nystagmus, GRACE-3 assesses gait unsteadiness instead.",
+        "An apparent peripheral result is not reassurance if the bedside test was used in the wrong patient or performed by an untrained examiner."
+      ],
+      "cite": [
+        "av",
+        "nystagmus",
+        "no-nystagmus"
+      ],
+      "checks": [
+        {
+          "id": "hints",
+          "stem": "When is HINTS appropriate as part of the assessment?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ongoing acute vestibular syndrome with nystagmus, assessed by a trained clinician"
+            },
+            {
+              "key": "B",
+              "text": "Every patient who reports dizziness, even between attacks"
+            },
+            {
+              "key": "C",
+              "text": "A brief spell on rolling over, with no symptoms between spells"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Both patient selection and examiner training matter.",
+          "claim": "nystagmus"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "results",
+      "title": "Act on a central or uncertain result",
+      "body": [
+        "A central HINTS pattern requires immediate stroke assessment and neuroimaging. In eligible patients, GRACE-3 also uses MRI/MRA for an equivocal result. If no trained clinician is available, NICE advises immediate stroke-pathway referral for unexplained sudden acute vestibular syndrome."
+      ],
+      "cite": [
+        "central-hints",
+        "equivocal",
+        "unavailable"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "positional",
+      "title": "Test a compatible positional presentation",
+      "body": [
+        "A trained clinician uses Dix–Hallpike for suspected posterior-canal BPPV when head movement provokes brief rotational attacks. If trained testing is unavailable, refer via the local pathway."
+      ],
+      "cite": [
+        "pattern",
+        "hallpike",
+        "posterior"
+      ],
+      "checks": [
+        {
+          "id": "position",
+          "stem": "Brief rotational vertigo occurs only when lying back, with no central warning signs. Which bedside test fits suspected posterior-canal BPPV?",
+          "options": [
+            {
+              "key": "A",
+              "text": "HINTS"
+            },
+            {
+              "key": "B",
+              "text": "Dix–Hallpike"
+            },
+            {
+              "key": "C",
+              "text": "A symptom score alone"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Dix–Hallpike assesses the posterior canal in the relevant positional pattern.",
+          "claim": "posterior"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "safety",
+      "title": "Do not let a bedside test delay stroke care",
+      "body": [
+        "If focal findings or a central examination suggest stroke, escalate immediately. Brief typical positional attacks and ongoing acute vestibular syndrome are different presentations; a test used outside its intended group cannot safely rule out stroke."
+      ],
+      "cite": [
+        "immediate",
+        "av",
+        "hallpike",
+        "unavailable"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "ENT",
+  "source": {
+    "title": "Минздрав России: Ишемический инсульт и транзиторная ишемическая атака, 814_1 (2024)",
+    "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-ishemicheskii-insult-i-tranzitornaia-ishemicheskaia_1/klinicheskie-rekomendatsii/1/1.6/",
+    "language": "ru",
+    "section": "1.6, клиническая картина, латеральный медуллярный синдром"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
