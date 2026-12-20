@@ -1,0 +1,261 @@
+{
+  "slug": "diabetes-in-children",
+  "subject_slug": "pediatrics",
+  "topic_slug": "diabetes-in-children",
+  "title": "Suspected type 1 diabetes in children and young people",
+  "summary": "Recognise symptoms, arrange immediate assessment and identify possible ketoacidosis.",
+  "minutes": 8,
+  "sources": {
+    "symptoms": {
+      "title": "NICE NG18: Diabetes (type 1 and type 2) in children and young people",
+      "url": "https://www.nice.org.uk/guidance/ng18/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.1, polyuria, polydipsia, weight loss and tiredness"
+    },
+    "enuresis": {
+      "title": "Минздрав России: Сахарный диабет 1 типа у детей, 287_3 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=287_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6, таблица 2: неургентные проявления"
+    },
+    "glucose": {
+      "title": "NICE NG18: Diabetes (type 1 and type 2) in children and young people",
+      "url": "https://www.nice.org.uk/guidance/ng18/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.1, hyperglycaemia as a sign"
+    },
+    "route": {
+      "title": "NICE NG18: Diabetes (type 1 and type 2) in children and young people",
+      "url": "https://www.nice.org.uk/guidance/ng18/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.2, immediate same-day paediatric diabetes referral"
+    },
+    "confirm": {
+      "title": "NICE NG18: Diabetes (type 1 and type 2) in children and young people",
+      "url": "https://www.nice.org.uk/guidance/ng18/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.3, plasma glucose criteria to confirm"
+    },
+    "first-dka": {
+      "title": "NICE NG18: Diabetes (type 1 and type 2) in children and young people",
+      "url": "https://www.nice.org.uk/guidance/ng18/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.1, DKA at first presentation"
+    },
+    "urgent-signs": {
+      "title": "Минздрав России: Сахарный диабет 1 типа у детей, 287_3 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=287_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6, таблица 2: ургентные проявления"
+    },
+    "type": {
+      "title": "NICE NG18: Diabetes (type 1 and type 2) in children and young people",
+      "url": "https://www.nice.org.uk/guidance/ng18/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.4, initial assumption about diabetes type"
+    }
+  },
+  "claims": {
+    "symptoms": {
+      "text": "Polyuria, thirst, weight loss and excessive tiredness are signs of type 1 diabetes in children and young people.",
+      "quote": "signs of type 1 diabetes in children and young people include: \n\n- hyperglycaemia (random plasma glucose more than 11 mmol/litre)\n- polyuria\n- polydipsia\n- weight loss\n- excessive tiredness",
+      "source_id": "symptoms"
+    },
+    "enuresis": {
+      "text": "Enuresis and progressive weight loss, or failure to gain weight in infancy, are among the listed presentations.",
+      "quote": "Энурез  Прогрессирующая потеря массы тела, у детей 1-го года жизни – отсутствие прибавки массы тела",
+      "source_id": "enuresis"
+    },
+    "glucose": {
+      "text": "NICE lists random plasma glucose above 11 mmol/L as a sign; confirm the diagnosis using appropriate plasma glucose criteria.",
+      "quote": "- hyperglycaemia (random plasma glucose more than 11 mmol/litre)",
+      "source_id": "glucose"
+    },
+    "route": {
+      "text": "NICE calls for immediate, same-day referral of suspected type 1 diabetes to a paediatric diabetes team that can confirm the diagnosis and initiate care.",
+      "quote": "Refer children and young people with suspected type 1 diabetes immediately (on the same day) to a multidisciplinary paediatric diabetes team with the competencies needed to confirm diagnosis and provide immediate care. [2004, amended 2015]",
+      "source_id": "route"
+    },
+    "confirm": {
+      "text": "NICE advises using WHO plasma glucose criteria to confirm type 1 diabetes in children and young people.",
+      "quote": "Confirm type 1 diabetes in children and young people using the plasma glucose criteria in the World Health Organization's 2006 report on the diagnosis and classification of diabetes mellitus. [2004, amended 2015]",
+      "source_id": "confirm"
+    },
+    "first-dka": {
+      "text": "Diabetic ketoacidosis can be the first presentation of diabetes and requires urgent diagnosis and management.",
+      "quote": "children and young people without a known diagnosis of diabetes can also present with diabetic ketoacidosis (DKA), and this complication requires urgent diagnosis and management",
+      "source_id": "first-dka"
+    },
+    "urgent-signs": {
+      "text": "In a child with possible diabetes, severe dehydration, repeated unexplained vomiting or deep noisy breathing are red flags for urgent assessment.",
+      "quote": "Тяжелая дегидратация (сухость кожных покровов и слизистых, сниженный тургор кожи, «запавшие глаза»)  Многократная рвота необъяснимое  Дыхание Куссмауля — равномерное редкое дыхание с глубоким шумным вдохом и усиленным выдохом",
+      "source_id": "urgent-signs"
+    },
+    "type": {
+      "text": "When diagnosing diabetes in a child, NICE initially assumes type 1 unless there are strong indications for another type.",
+      "quote": "When diagnosing diabetes in a child or young person, assume type 1 diabetes unless there are strong indications of type 2 diabetes, monogenic or mitochondrial diabetes. [2015]",
+      "source_id": "type"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise the symptom cluster",
+      "body": [
+        "Polyuria, thirst, weight loss and excessive tiredness are signs of type 1 diabetes in children and young people.",
+        "Enuresis and progressive weight loss, or failure to gain weight in infancy, are among the listed presentations."
+      ],
+      "cite": [
+        "symptoms",
+        "enuresis"
+      ],
+      "checks": [
+        {
+          "id": "bedwetting",
+          "stem": "New bedwetting, thirst and weight loss occur together. What diagnosis should be considered?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Type 1 diabetes"
+            },
+            {
+              "key": "B",
+              "text": "Expected variation with no need for assessment"
+            },
+            {
+              "key": "C",
+              "text": "A diagnosis unrelated to glucose is already established"
+            }
+          ],
+          "correct": "A",
+          "explanation": "This combination fits possible type 1 diabetes.",
+          "claim": "enuresis"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "glucose",
+      "title": "Use glucose as part of immediate assessment",
+      "body": [
+        "NICE lists random plasma glucose above 11 mmol/L as a sign; confirm the diagnosis using appropriate plasma glucose criteria.",
+        "NICE advises using WHO plasma glucose criteria to confirm type 1 diabetes in children and young people."
+      ],
+      "cite": [
+        "glucose",
+        "confirm"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "referral",
+      "title": "Refer suspected type 1 diabetes the same day",
+      "body": [
+        "NICE calls for immediate, same-day referral of suspected type 1 diabetes to a paediatric diabetes team that can confirm the diagnosis and initiate care."
+      ],
+      "cite": [
+        "route"
+      ],
+      "checks": [
+        {
+          "id": "timing",
+          "stem": "A clinically stable child has suspected type 1 diabetes. What does NICE advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Routine follow-up in a month"
+            },
+            {
+              "key": "B",
+              "text": "Immediate, same-day paediatric diabetes referral"
+            },
+            {
+              "key": "C",
+              "text": "Reassurance until symptoms resolve"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Same-day referral is for suspected type 1 diabetes, not only confirmed cases.",
+          "claim": "route"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "recognise-dka",
+      "title": "Recognise possible ketoacidosis at first presentation",
+      "body": [
+        "Diabetic ketoacidosis can be the first presentation of diabetes and requires urgent diagnosis and management.",
+        "In a child with possible diabetes, severe dehydration, repeated unexplained vomiting or deep noisy breathing are red flags for urgent assessment.",
+        "Urgent assessment for suspected ketoacidosis is distinct from routine confirmation of diabetes type. Do not delay the urgent route to settle the type."
+      ],
+      "cite": [
+        "first-dka",
+        "urgent-signs"
+      ],
+      "checks": [
+        {
+          "id": "emergency",
+          "stem": "A child without known diabetes has thirst, weight loss, repeated vomiting and deep breathing. What is the priority?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A routine visit after symptoms settle"
+            },
+            {
+              "key": "B",
+              "text": "Wait until diabetes is confirmed on another day"
+            },
+            {
+              "key": "C",
+              "text": "Emergency assessment for possible ketoacidosis"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Ketoacidosis may accompany the first presentation and needs urgent care.",
+          "claim": "first-dka"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "type",
+      "title": "Do not classify from one feature",
+      "body": [
+        "When diagnosing diabetes in a child, NICE initially assumes type 1 unless there are strong indications for another type."
+      ],
+      "cite": [
+        "type"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "handoff",
+      "title": "Communicate the high-risk features",
+      "body": [
+        "NICE calls for immediate, same-day referral of suspected type 1 diabetes to a paediatric diabetes team that can confirm the diagnosis and initiate care.",
+        "In a child with possible diabetes, severe dehydration, repeated unexplained vomiting or deep noisy breathing are red flags for urgent assessment.",
+        "At handoff, include the symptom timeline, any glucose result, and whether vomiting, dehydration or altered breathing is present."
+      ],
+      "cite": [
+        "route",
+        "urgent-signs"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "pediatrics",
+  "source": {
+    "title": "Минздрав России: Сахарный диабет 1 типа у детей, 287_3 (2025)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=287_3&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "1.6, таблица 2: неургентные проявления"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
