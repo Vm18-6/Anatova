@@ -1,0 +1,256 @@
+{
+  "slug": "pituitary-disease",
+  "subject_slug": "endocrinology",
+  "topic_slug": "pituitary-disease",
+  "title": "Raised prolactin: evaluating for prolactinoma",
+  "summary": "Confirm hyperprolactinaemia and investigate other causes before attributing it to a pituitary adenoma.",
+  "minutes": 8,
+  "sources": {
+    "signs": {
+      "title": "Pituitary Society: International consensus on prolactin-secreting pituitary adenomas (2023)",
+      "url": "https://www.nature.com/articles/s41574-023-00886-5",
+      "language": "en",
+      "section": "Presentation, hyperprolactinaemia and hypogonadism"
+    },
+    "galactorrhoea": {
+      "title": "Pituitary Society: International consensus on prolactin-secreting pituitary adenomas (2023)",
+      "url": "https://www.nature.com/articles/s41574-023-00886-5",
+      "language": "en",
+      "section": "Presentation, galactorrhoea"
+    },
+    "ru-pregnancy": {
+      "title": "Минздрав России: Аменорея и олигоменорея, 644_2 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=644_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.3, исключение беременности"
+    },
+    "ru-panel": {
+      "title": "Минздрав России: Аменорея и олигоменорея, 644_2 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=644_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.3, гормональное обследование при аменорее"
+    },
+    "repeat": {
+      "title": "Pituitary Society: International consensus on prolactin-secreting pituitary adenomas (2023)",
+      "url": "https://www.nature.com/articles/s41574-023-00886-5",
+      "language": "en",
+      "section": "Initial assessment, repeat testing below five times ULN"
+    },
+    "medications": {
+      "title": "Pituitary Society: International consensus on prolactin-secreting pituitary adenomas (2023)",
+      "url": "https://www.nature.com/articles/s41574-023-00886-5",
+      "language": "en",
+      "section": "Initial assessment, medication review"
+    },
+    "other": {
+      "title": "Pituitary Society: International consensus on prolactin-secreting pituitary adenomas (2023)",
+      "url": "https://www.nature.com/articles/s41574-023-00886-5",
+      "language": "en",
+      "section": "Initial assessment, other causes of mild elevation"
+    },
+    "mri": {
+      "title": "Pituitary Society: International consensus on prolactin-secreting pituitary adenomas (2023)",
+      "url": "https://www.nature.com/articles/s41574-023-00886-5",
+      "language": "en",
+      "section": "Imaging, MRI at diagnosis if no non-adenomatous cause"
+    }
+  },
+  "claims": {
+    "signs": {
+      "text": "New menstrual irregularities or amenorrhoea, loss of libido, infertility or erectile dysfunction can prompt prolactin testing.",
+      "quote": "- Loss of libido and/or infertility, new-onset menstrual irregularities or amenorrhoea in women, as well as erectile dysfunction and/or hypogonadotrophic hypogonadism in men, should trigger investigation for hyperprolactinaemia (strong).",
+      "source_id": "signs"
+    },
+    "galactorrhoea": {
+      "text": "Unexplained galactorrhoea warrants investigation, but its absence does not exclude hyperprolactinaemia.",
+      "quote": "- Galactorrhoea should trigger investigation for hyperprolactinaemia, except for known physiological reasons (for example, pregnant or lactating women) (strong). Importantly, absence of galactorrhoea does not exclude hyperprolactinaemia (strong).",
+      "source_id": "galactorrhoea"
+    },
+    "ru-pregnancy": {
+      "text": "The Russian amenorrhoea guideline calls for ruling out pregnancy at the first stage.",
+      "quote": "Рекомендуется всем пациентам на первом этапе исключать беременность, как возможную \nфизиологическую причину аменореи, путем оценки уровня бета-субъединицы \nхорионического гонадотропина в моче (исследование мочи на хорионический гонадотропин)",
+      "source_id": "ru-pregnancy"
+    },
+    "ru-panel": {
+      "text": "Prolactin and TSH are part of the Russian guideline laboratory workup for endocrine causes of amenorrhoea.",
+      "quote": "лютеинизирующего гормона (ЛГ) в сыворотке крови, исследование уровня пролактина в \nкрови и исследование уровня тиреотропного гормона (ТТГ) в крови с целью выявления \nбольшинства эндокринных причин аменореи [2], [5].",
+      "source_id": "ru-panel"
+    },
+    "repeat": {
+      "text": "The Pituitary Society recommends repeat prolactin testing when an elevated result is below five times the upper limit of normal.",
+      "quote": "- Patients with hyperprolactinaemia but serum levels of prolactin less than five times the upper limit of normal (ULN) should undergo repeat prolactin testing (strong). Cannulated prolactin sampling is recommended if an influence of stress is suspected (strong).",
+      "source_id": "repeat"
+    },
+    "medications": {
+      "text": "Review medicines for a possible drug-induced prolactin elevation.",
+      "quote": "- Medication use should be rigorously reviewed to exclude drug-induced hyperprolactinaemia (strong).",
+      "source_id": "medications"
+    },
+    "other": {
+      "text": "Primary hypothyroidism, renal insufficiency and liver failure may cause mild hyperprolactinaemia.",
+      "quote": "- Primary hypothyroidism, renal insufficiency and liver failure should be recognized as causes of mild hyperprolactinaemia (strong).",
+      "source_id": "other"
+    },
+    "mri": {
+      "text": "Arrange pituitary MRI for confirmed hyperprolactinaemia when no non-adenomatous cause is evident.",
+      "quote": "MRI should be performed in patients with confirmed hyperprolactinaemia at diagnosis (if no other non-adenomatous causes for hyperprolactinaemia are evident)",
+      "source_id": "mri"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise when to test",
+      "body": [
+        "New menstrual irregularities or amenorrhoea, loss of libido, infertility or erectile dysfunction can prompt prolactin testing.",
+        "Unexplained galactorrhoea warrants investigation, but its absence does not exclude hyperprolactinaemia."
+      ],
+      "cite": [
+        "signs",
+        "galactorrhoea"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "Does the absence of galactorrhoea exclude hyperprolactinaemia?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No"
+            },
+            {
+              "key": "B",
+              "text": "Yes, in everyone"
+            },
+            {
+              "key": "C",
+              "text": "Yes, if there is amenorrhoea"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Galactorrhoea is not required.",
+          "claim": "galactorrhoea"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Apply the amenorrhoea workup",
+      "body": [
+        "The Russian amenorrhoea guideline calls for ruling out pregnancy at the first stage.",
+        "Prolactin and TSH are part of the Russian guideline laboratory workup for endocrine causes of amenorrhoea.",
+        "The Russian amenorrhoea guideline covers this part of the amenorrhoea workup. Repeat testing for modest prolactin elevation and the MRI decision below come from the Pituitary Society, not that Russian guideline."
+      ],
+      "cite": [
+        "ru-pregnancy",
+        "ru-panel"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Confirm a modest elevation",
+      "body": [
+        "The Pituitary Society recommends repeat prolactin testing when an elevated result is below five times the upper limit of normal."
+      ],
+      "cite": [
+        "repeat"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "Prolactin is twice the upper limit of normal on an initial test. What does the consensus recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Diagnose prolactinoma from this result alone"
+            },
+            {
+              "key": "B",
+              "text": "Repeat prolactin testing"
+            },
+            {
+              "key": "C",
+              "text": "Ignore the result"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Below five times the upper limit, confirm with repeat testing.",
+          "claim": "repeat"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Review medicines",
+      "body": [
+        "Review medicines for a possible drug-induced prolactin elevation."
+      ],
+      "cite": [
+        "medications"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Check alternative medical causes",
+      "body": [
+        "Primary hypothyroidism, renal insufficiency and liver failure may cause mild hyperprolactinaemia."
+      ],
+      "cite": [
+        "other"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Arrange MRI when appropriate",
+      "body": [
+        "Arrange pituitary MRI for confirmed hyperprolactinaemia when no non-adenomatous cause is evident."
+      ],
+      "cite": [
+        "mri"
+      ],
+      "checks": [
+        {
+          "id": "check-6",
+          "stem": "Prolactin elevation is confirmed and no alternative cause is evident. What investigation is recommended?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Routine chest radiograph"
+            },
+            {
+              "key": "B",
+              "text": "No investigation"
+            },
+            {
+              "key": "C",
+              "text": "Pituitary MRI"
+            }
+          ],
+          "correct": "C",
+          "explanation": "MRI evaluates for a pituitary adenoma in this setting.",
+          "claim": "mri"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "endocrinology",
+  "source": {
+    "title": "Минздрав России: Аменорея и олигоменорея, 644_2 (2024)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=644_2&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "2.3, исключение беременности"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
