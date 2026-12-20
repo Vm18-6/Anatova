@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "rheumatology-lupus-baseline-renal-screening",
+    "subject": "rheumatology",
+    "topic": "connective-tissue-disease",
+    "skill": "Assess for kidney involvement in systemic lupus erythematosus even without renal symptoms",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Системная красная волчанка",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_520361/60b70c6b94e4cd2346f45ba90ff6b783e8f58279/",
+        "section": "2.3.1, Лабораторные исследования",
+        "version": "484_2",
+        "region": "RU",
+        "evidence": "Use urinalysis, protein quantification and assessment of glomerular filtration to evaluate lupus nephritis."
+      },
+      {
+        "title": "KDIGO: Clinical Practice Guideline for the Management of Lupus Nephritis",
+        "url": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO%5F2024%5FLupus%5FNephritis%5FGuideline.pdf",
+        "section": "Figure 1, Diagnosis of kidney involvement in SLE",
+        "version": "2024",
+        "region": "International",
+        "evidence": "At presentation and during surveillance, assess serum creatinine/eGFR, urinalysis and urine protein quantification along with serology."
+      }
+    ],
+    "en": {
+      "stem": "An adult has newly diagnosed systemic lupus erythematosus. They have no urinary symptoms or visible swelling. Which tests help check for kidney involvement at baseline?",
+      "options": [
+        "Serum complement alone without any urine testing",
+        "Urinalysis, urine protein quantification and serum creatinine-based estimated GFR",
+        "Urine culture alone",
+        "No kidney tests unless visible blood in the urine develops"
+      ],
+      "explanation": "Kidney involvement in lupus can be silent. Urinalysis may identify blood or protein, protein quantification measures urinary loss, and creatinine-based estimated GFR assesses filtration. Abnormal results warrant evaluation through the local lupus nephritis pathway."
+    },
+    "ru": {
+      "stem": "У взрослого впервые диагностирована системная красная волчанка. Жалоб со стороны мочевыводящих путей и видимых отёков нет. Какие исследования помогут оценить возможное поражение почек при первичном обследовании?",
+      "options": [
+        "Только уровень комплемента в крови без анализа мочи",
+        "Общий анализ мочи, количественная оценка белка в моче и расчёт СКФ по креатинину крови",
+        "Только посев мочи",
+        "Не обследовать почки до появления видимой крови в моче"
+      ],
+      "explanation": "Поражение почек при волчанке может не давать симптомов. Общий анализ мочи помогает выявить кровь или белок, количественная оценка определяет потерю белка, а расчётная СКФ характеризует фильтрацию. При отклонениях требуется обследование по местному маршруту диагностики волчаночного нефрита."
+    }
+  },
+  {
+    "concept": "neurology-distal-sensory-neuropathy-consider-b12",
+    "subject": "neurology",
+    "topic": "peripheral-neuropathy",
+    "skill": "Check vitamin B12 as a treatable cause in a compatible distal neuropathy",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Витамин-B12-дефицитная анемия",
+        "url": "https://base.garant.ru/411004774/",
+        "section": "1.6, Клиническая картина; 2.3, Лабораторные исследования",
+        "version": "536_3, 2024",
+        "region": "RU",
+        "evidence": "Vitamin B12 deficiency may cause limb paraesthesia and sensory loss; measure B12 when deficiency is suspected."
+      },
+      {
+        "title": "NICE NG127: Suspected neurological conditions",
+        "url": "https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16",
+        "section": "1.10.6, Persistent distal sensory alteration and depressed reflexes",
+        "version": "NG127",
+        "region": "UK",
+        "evidence": "Consider checking for B12 deficiency and other causes in a distal stocking or glove-and-stocking sensory pattern with depressed reflexes."
+      }
+    ],
+    "en": {
+      "stem": "An adult has slowly progressive numbness and tingling in both feet in a stocking pattern, with reduced ankle reflexes. Alongside tests for other causes of peripheral neuropathy, which deficiency should be checked?",
+      "options": [
+        "Vitamin C deficiency as the usual explanation for this pattern",
+        "Vitamin D deficiency as the only nutritional cause to investigate",
+        "Vitamin K deficiency as the main cause of distal sensory loss",
+        "Vitamin B12 deficiency as a treatable cause"
+      ],
+      "explanation": "Persistent symmetric distal sensory symptoms with reduced reflexes suggest peripheral neuropathy. Include vitamin B12 in the work-up for treatable causes. Other tests and referral depend on the history, examination and local pathway."
+    },
+    "ru": {
+      "stem": "У взрослого постепенно нарастают онемение и покалывание в обеих стопах по типу носков, ахилловы рефлексы снижены. Какой дефицит следует проверить наряду с другими возможными причинами периферической нейропатии?",
+      "options": [
+        "Дефицит витамина C как типичное объяснение такой картины",
+        "Дефицит витамина D как единственную причину, связанную с питанием",
+        "Дефицит витамина K как основную причину дистального нарушения чувствительности",
+        "Дефицит витамина B12 как причину, которую можно устранить"
+      ],
+      "explanation": "Стойкие симметричные дистальные нарушения чувствительности и снижение рефлексов характерны для периферической нейропатии. Определение витамина B12 помогает выявить одну из причин, поддающихся лечению. Другие исследования и направление к специалисту зависят от анамнеза, осмотра и местного маршрута."
+    }
+  },
+  {
+    "concept": "infectious-diseases-reactive-hepatitis-c-antibody-confirm-rna",
+    "subject": "infectious-diseases",
+    "topic": "viral-hepatitis",
+    "skill": "Separate HCV antibody exposure from current infection using an HCV RNA test",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Хронический вирусный гепатит С",
+        "url": "https://base.garant.ru/413462546/",
+        "section": "2.3, Лабораторные диагностические исследования",
+        "version": "516_3, 2025",
+        "region": "RU",
+        "evidence": "Following a positive anti-HCV screening result, test for circulating HCV RNA to identify ongoing infection."
+      },
+      {
+        "title": "EASL: Recommendations on Treatment of Hepatitis C",
+        "url": "https://easl.eu/wp-content/uploads/2020/10/EASL-recommendations-on-treatment-of-hepatitis-C.pdf",
+        "section": "Screening and diagnosis of recent and chronic hepatitis C",
+        "version": "2020 final update",
+        "region": "Europe",
+        "evidence": "An anti-HCV result should be followed by testing for HCV RNA or, where appropriate, core antigen to identify ongoing infection."
+      }
+    ],
+    "en": {
+      "stem": "An adult has a reactive hepatitis C antibody screening result. No RNA result is available and molecular testing is accessible. Which test determines whether HCV infection is currently present?",
+      "options": [
+        "Test for HCV RNA in serum or plasma",
+        "Repeat the antibody test alone",
+        "Measure alanine aminotransferase alone",
+        "Test for hepatitis B surface antibody"
+      ],
+      "explanation": "Anti-HCV antibodies show exposure and can persist after spontaneous clearance or cure. Detection of HCV RNA demonstrates current infection. Antibody positivity alone cannot distinguish resolved from current infection."
+    },
+    "ru": {
+      "stem": "У взрослого при скрининге выявлены антитела к вирусу гепатита С. Результата анализа на РНК нет, молекулярная диагностика доступна. Какое исследование определит, есть ли инфекция в настоящее время?",
+      "options": [
+        "Определение РНК ВГС в сыворотке или плазме крови",
+        "Только повторное определение антител к ВГС",
+        "Только определение активности аланинаминотрансферазы",
+        "Определение антител к поверхностному антигену вируса гепатита B"
+      ],
+      "explanation": "Антитела к ВГС свидетельствуют о контакте с вирусом и могут сохраняться после самопроизвольного выздоровления или успешного лечения. Обнаружение РНК ВГС указывает на текущую инфекцию. По одним антителам нельзя отличить перенесённую инфекцию от продолжающейся."
+    }
+  }
+]
