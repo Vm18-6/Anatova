@@ -1,0 +1,292 @@
+{
+  "slug": "interstitial-lung-disease",
+  "subject_slug": "respiratory-medicine",
+  "topic_slug": "interstitial-lung-disease",
+  "title": "Suspected idiopathic pulmonary fibrosis in adults",
+  "summary": "Recognise typical clues, arrange specialist work-up with high-resolution CT, and understand multidisciplinary diagnosis.",
+  "minutes": 10,
+  "sources": {
+    "clues": {
+      "title": "NICE CG163: Idiopathic pulmonary fibrosis in adults",
+      "url": "https://www.nice.org.uk/guidance/CG163/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.1, symptoms and signs prompting suspicion"
+    },
+    "spirometry": {
+      "title": "NICE CG163: Idiopathic pulmonary fibrosis in adults",
+      "url": "https://www.nice.org.uk/guidance/CG163/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.1, normal or abnormal spirometry"
+    },
+    "ru-clues": {
+      "title": "Минздрав России: Идиопатический лёгочный фиброз, диагностика",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_395861/03a77a1e9b6fca7139a65507e5d9dd9824a5706b/",
+      "language": "ru",
+      "section": "2. Диагностика, характерные признаки и возраст"
+    },
+    "refer": {
+      "title": "NICE QS79: Diagnosis of idiopathic pulmonary fibrosis",
+      "url": "https://www.nice.org.uk/guidance/qs79/chapter/Quality-statement-1-Diagnosis-of-idiopathic-pulmonary-fibrosis",
+      "language": "en",
+      "section": "Quality statement 1, referral to interstitial lung disease multidisciplinary team"
+    },
+    "alternatives": {
+      "title": "NICE CG163: Idiopathic pulmonary fibrosis in adults",
+      "url": "https://www.nice.org.uk/guidance/CG163/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.1, history, examination and blood tests for alternate causes"
+    },
+    "initial-tests": {
+      "title": "NICE CG163: Idiopathic pulmonary fibrosis in adults",
+      "url": "https://www.nice.org.uk/guidance/CG163/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.1, baseline lung function, radiographs and CT"
+    },
+    "ru-ct": {
+      "title": "Минздрав России: Идиопатический лёгочный фиброз, КР 677_1",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=677_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.4.1. Рентгенологическая диагностика, КТ высокого разрешения"
+    },
+    "mdt": {
+      "title": "NICE CG163: Idiopathic pulmonary fibrosis in adults",
+      "url": "https://www.nice.org.uk/guidance/CG163/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.2, diagnosis requires multidisciplinary consensus"
+    },
+    "ru-mdt": {
+      "title": "Минздрав России: Идиопатический лёгочный фиброз, многопрофильное обсуждение",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_395861/bfbec176e3a650d83cb164db5894217c5cc0fb5d/",
+      "language": "ru",
+      "section": "2.5. Иные диагностические исследования, многопрофильное обсуждение"
+    },
+    "uncertain": {
+      "title": "NICE CG163: Idiopathic pulmonary fibrosis in adults",
+      "url": "https://www.nice.org.uk/guidance/CG163/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.4, additional tests if the team cannot make a confident diagnosis"
+    },
+    "no-biopsy": {
+      "title": "Минздрав России: Идиопатический лёгочный фиброз, КР 677_1",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=677_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.4.2, typical UIP pattern with compatible clinical findings"
+    }
+  },
+  "claims": {
+    "clues": {
+      "text": "NICE highlights age over 45, persistent exertional breathlessness or cough, bilateral inspiratory crackles, and possible finger clubbing.",
+      "quote": "- age over 45 years\n- persistent breathlessness on exertion \n- persistent cough\n- bilateral inspiratory crackles when listening to the chest\n- clubbing of the fingers",
+      "source_id": "clues"
+    },
+    "spirometry": {
+      "text": "Normal spirometry does not exclude suspected IPF; when impaired, the pattern is often restrictive but may be obstructive.",
+      "quote": "- normal spirometry or impaired spirometry usually with a restrictive pattern but sometimes with an obstructive pattern.",
+      "source_id": "spirometry"
+    },
+    "ru_clues": {
+      "text": "Russian guidance highlights age over 60 alongside unexplained exertional dyspnoea, cough and bilateral basal inspiratory crackles as a setting for suspicion.",
+      "quote": "с хронической одышкой при физической нагрузке, кашлем, двухсторонней инспираторной крепитацией в базальных отделах легких и/или утолщением дистальных фаланг пальцев рук по типу \"барабанных палочек\", не имеющих очевидной причины, должно возникать в следующей ситуации: возраст старше 60 лет;",
+      "source_id": "ru-clues"
+    },
+    "refer": {
+      "text": "Refer suspected IPF to a specialist team with interstitial lung disease expertise for diagnostic confirmation.",
+      "quote": "Healthcare professionals who suspect idiopathic pulmonary fibrosis refer people to a multidisciplinary team with expertise in interstitial lung disease for confirmation of the diagnosis.",
+      "source_id": "refer"
+    },
+    "alternatives": {
+      "text": "Use history, examination and blood tests to evaluate environmental or occupational exposure, connective tissue disease and medication-related lung disease.",
+      "quote": "and performing blood tests to help exclude alternative diagnoses, including lung diseases associated with environmental and occupational exposure, with connective tissue diseases and with drugs and",
+      "source_id": "alternatives"
+    },
+    "initial_tests": {
+      "text": "NICE includes spirometry and gas transfer, review of chest radiographs and chest CT with high-resolution images.",
+      "quote": "- performing lung function testing (spirometry and gas transfer) and\n- reviewing results of chest X‑ray and\n- performing CT of the thorax (including high-resolution images).",
+      "source_id": "initial-tests"
+    },
+    "ru_ct": {
+      "text": "Russian guidance recommends high-resolution chest CT for all patients with clinical suspicion of IPF.",
+      "quote": "Всем больным с клиническим подозрением на ИЛФ рекомендуется проведение ВРКТ органов грудной клетки для подтверждения диагноза ИЛФ",
+      "source_id": "ru-ct"
+    },
+    "mdt": {
+      "text": "NICE requires diagnosis by multidisciplinary consensus based on clinical features, lung function, radiology and pathology when indicated.",
+      "quote": "Diagnose idiopathic pulmonary fibrosis only with the consensus of the multidisciplinary team (listed in table 1), based on: \n\n- the clinical features, lung function and radiological findings (see recommendation 1.2.1)\n- pathology when indicated (see recommendation 1.2.4).",
+      "source_id": "mdt"
+    },
+    "ru_mdt": {
+      "text": "The Russian guideline recommends multidisciplinary discussion for all suspected IPF to confirm the diagnosis and discuss management.",
+      "quote": "- Многопрофильное обсуждение (МПО) рекомендуется проводить для всех пациентов с подозрением на ИЛФ с целью подтверждения диагноза ИЛФ и обсуждения тактики лечения [17, 24].",
+      "source_id": "ru-mdt"
+    },
+    "uncertain": {
+      "text": "If the team cannot confidently diagnose from clinical, functional and radiological findings, it may consider lavage or biopsy.",
+      "quote": "If the multidisciplinary team cannot make a confident diagnosis from clinical features, lung function and radiological findings, consider: \n\n- bronchoalveolar lavage or transbronchial biopsy and/or\n- surgical lung biopsy, with the agreement of the thoracic surgeon.",
+      "source_id": "uncertain"
+    },
+    "no_biopsy": {
+      "text": "The Russian guideline does not recommend biopsy or bronchoalveolar lavage for confirmation when HRCT shows typical UIP and clinical findings fit IPF.",
+      "quote": "При ВРКТ-паттерне типичной ОИП и клинических данных, соответствующих ИЛФ, не рекомендуется выполнение биопсии легкого (хирургической, трансбронхиальной или криобиопсии) и бронхоальвеолярного лаважа (БАЛ) для подтверждения диагноза",
+      "source_id": "no-biopsy"
+    }
+  },
+  "steps": [
+    {
+      "id": "clues",
+      "title": "Recognise persistent symptoms and basal crackles",
+      "body": [
+        "Persistent exertional breathlessness, cough and bilateral inspiratory crackles raise suspicion. Finger clubbing may be present. NICE lists age over 45 as a clue; the Russian diagnostic text highlights age over 60 in its usual presentation. Do not use an age clue as a stand-alone diagnosis.",
+        "Age is a clue, not an exclusion criterion. If the respiratory pattern is concerning, a younger patient may still need assessment for interstitial lung disease."
+      ],
+      "cite": [
+        "clues",
+        "ru_clues"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "refer",
+      "title": "Refer for specialist assessment even if spirometry is normal",
+      "body": [
+        "Suspected IPF should be referred to a team with interstitial lung disease expertise. Normal spirometry does not exclude it when the clinical clues remain concerning."
+      ],
+      "cite": [
+        "refer",
+        "spirometry"
+      ],
+      "checks": [
+        {
+          "id": "normal-spirometry",
+          "stem": "A patient has persistent exertional breathlessness and bilateral inspiratory crackles, but normal spirometry. What does NICE indicate about suspicion of IPF?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Normal spirometry always excludes IPF"
+            },
+            {
+              "key": "B",
+              "text": "IPF remains possible despite normal spirometry"
+            },
+            {
+              "key": "C",
+              "text": "Spirometry alone positively confirms IPF"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Normal spirometry is compatible with suspected IPF.",
+          "claim": "spirometry"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "alternatives",
+      "title": "Look for a cause before calling fibrosis idiopathic",
+      "body": [
+        "Take a detailed history and assess for relevant environmental or occupational exposures, medications and connective tissue disease. Use examination and blood tests as part of excluding alternative causes."
+      ],
+      "cite": [
+        "alternatives"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "ct",
+      "title": "Use high-resolution CT alongside other findings",
+      "body": [
+        "NICE integrates lung function including gas transfer, review of available chest radiographs and CT of the thorax with high-resolution images. The Russian guideline also recommends high-resolution chest CT for clinical suspicion. No one of these tests establishes IPF in isolation."
+      ],
+      "cite": [
+        "initial_tests",
+        "ru_ct",
+        "mdt"
+      ],
+      "checks": [
+        {
+          "id": "hrct",
+          "stem": "Which imaging investigation does the Russian guideline recommend for clinical suspicion of IPF?",
+          "options": [
+            {
+              "key": "A",
+              "text": "High-resolution chest CT"
+            },
+            {
+              "key": "B",
+              "text": "Ultrasound alone"
+            },
+            {
+              "key": "C",
+              "text": "Routine chest radiography as definitive proof"
+            }
+          ],
+          "correct": "A",
+          "explanation": "High-resolution chest CT helps identify the pattern for multidisciplinary assessment.",
+          "claim": "ru_ct"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "consensus",
+      "title": "Confirm the diagnosis with the multidisciplinary team",
+      "body": [
+        "NICE requires consensus from an interstitial lung disease multidisciplinary team, integrating clinical features, lung function, radiology and pathology when indicated. The Russian guidance likewise recommends multidisciplinary discussion for all suspected cases."
+      ],
+      "cite": [
+        "mdt",
+        "ru_mdt",
+        "refer"
+      ],
+      "checks": [
+        {
+          "id": "consensus",
+          "stem": "What is needed to confirm IPF under NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "An isolated report of fibrosis"
+            },
+            {
+              "key": "B",
+              "text": "A single restrictive spirometry result"
+            },
+            {
+              "key": "C",
+              "text": "Multidisciplinary consensus integrating the available findings"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The diagnosis draws on the combined clinical, functional and radiological evidence, with pathology when indicated.",
+          "claim": "mdt"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "uncertainty",
+      "title": "Individualise further testing if uncertainty remains",
+      "body": [
+        "If the team cannot diagnose with confidence, NICE considers lavage or biopsy. In the Russian guideline, when HRCT shows a typical usual interstitial pneumonia pattern and clinical findings fit IPF, biopsy or lavage is not recommended just to confirm the diagnosis."
+      ],
+      "cite": [
+        "uncertain",
+        "no_biopsy"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "respiratory medicine",
+  "source": {
+    "title": "Минздрав России: Идиопатический лёгочный фиброз, диагностика",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_395861/03a77a1e9b6fca7139a65507e5d9dd9824a5706b/",
+    "language": "ru",
+    "section": "2. Диагностика, характерные признаки и возраст"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

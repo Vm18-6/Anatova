@@ -1,0 +1,304 @@
+{
+  "slug": "movement-disorders",
+  "subject_slug": "neurology",
+  "topic_slug": "movement-disorders",
+  "title": "Suspected Parkinson disease in adults",
+  "summary": "Identify motor signs, arrange prompt untreated referral, and separate clinical diagnosis from treatment decisions.",
+  "minutes": 9,
+  "sources": {
+    "suspect": {
+      "title": "NICE NG71: Parkinson’s disease in adults",
+      "url": "https://www.nice.org.uk/guidance/ng71/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.1, signs prompting suspicion"
+    },
+    "brady": {
+      "title": "Минздрав России: Болезнь Паркинсона и другие заболевания с паркинсонизмом, КР 716_1",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-bolezn-parkinsona-vtorichnyi-parkinsonizm-i/klinicheskie-rekomendatsii/1/1.6-klinicheskaia-kartina-zabolevaniia-ili/1.6.1/",
+      "language": "ru",
+      "section": "1.6.1. Клиническая картина, гипокинезия"
+    },
+    "examine": {
+      "title": "Минздрав России: Болезнь Паркинсона и другие заболевания с паркинсонизмом, КР 716_1",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-bolezn-parkinsona-vtorichnyi-parkinsonizm-i/klinicheskie-rekomendatsii/1/1.6-klinicheskaia-kartina-zabolevaniia-ili/1.6.1/",
+      "language": "ru",
+      "section": "1.6.1. Клиническая картина, пробы на повторяющиеся движения"
+    },
+    "tremor": {
+      "title": "Минздрав России: Болезнь Паркинсона и другие заболевания с паркинсонизмом, КР 716_1",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-bolezn-parkinsona-vtorichnyi-parkinsonizm-i/klinicheskie-rekomendatsii/1/1.6-klinicheskaia-kartina-zabolevaniia-ili/1.6.1/",
+      "language": "ru",
+      "section": "1.6.1. Клиническая картина, тремор покоя"
+    },
+    "rigidity": {
+      "title": "Минздрав России: Болезнь Паркинсона и другие заболевания с паркинсонизмом, КР 716_1",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-bolezn-parkinsona-vtorichnyi-parkinsonizm-i/klinicheskie-rekomendatsii/1/1.6-klinicheskaia-kartina-zabolevaniia-ili/1.6.1/",
+      "language": "ru",
+      "section": "1.6.1. Клиническая картина, мышечная ригидность"
+    },
+    "refer": {
+      "title": "NICE NG71: Parkinson’s disease in adults",
+      "url": "https://www.nice.org.uk/guidance/ng71/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.2, prompt untreated specialist referral"
+    },
+    "clinical": {
+      "title": "NICE NG71: Parkinson’s disease in adults",
+      "url": "https://www.nice.org.uk/guidance/ng71/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.3, clinical diagnosis"
+    },
+    "mri": {
+      "title": "NICE NG71: Parkinson’s disease in adults",
+      "url": "https://www.nice.org.uk/guidance/ng71/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.9, no structural MRI to diagnose Parkinson disease"
+    },
+    "spect": {
+      "title": "NICE NG71: Parkinson’s disease in adults",
+      "url": "https://www.nice.org.uk/guidance/ng71/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.6, specialist SPECT when essential tremor is hard to distinguish"
+    },
+    "levodopa": {
+      "title": "NICE NG71: Parkinson’s disease in adults",
+      "url": "https://www.nice.org.uk/guidance/ng71/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.5, after diagnosis, early disease and quality of life"
+    },
+    "review": {
+      "title": "NICE NG71: Parkinson’s disease in adults",
+      "url": "https://www.nice.org.uk/guidance/ng71/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.5, reassess diagnosis if atypical signs develop"
+    },
+    "challenge": {
+      "title": "NICE NG71: Parkinson’s disease in adults",
+      "url": "https://www.nice.org.uk/guidance/ng71/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.13, no acute challenge tests"
+    }
+  },
+  "claims": {
+    "suspect": {
+      "text": "Tremor, stiffness, slowness, balance problems or gait disturbance can prompt suspicion of Parkinson disease.",
+      "quote": "Suspect Parkinson's disease in people presenting with tremor, stiffness, slowness, balance problems and/or gait disorders. [2006]",
+      "source_id": "suspect"
+    },
+    "brady": {
+      "text": "Bradykinesia includes slowing, difficulty initiating movement, and declining speed or amplitude on repetition.",
+      "quote": "Гипокинезия проявляется замедленностью движений (брадикинезия), затруднением начала движения, быстрым снижением амплитуды и скорости при повторяющихся движений.",
+      "source_id": "brady"
+    },
+    "examine": {
+      "text": "Use repeated movements such as finger tapping or opening and closing the hand when assessing hypokinesia.",
+      "quote": "Для выявления гипокинезии используют тесты с повторяющимися быстрыми движениями (сжимание и разжимание кисти, постукивания большого и указательного пальца с максимальной амплитудой и скоростью",
+      "source_id": "examine"
+    },
+    "tremor": {
+      "text": "Resting hand tremor is characteristic, but the presentation is judged together with other examination signs.",
+      "quote": "Для БП характерен ротаторный тремор кисти по типу \"скатывания пилюль\" или \"счета монет\" с частотой 4 - 6 Гц, появляющийся в состоянии покоя.",
+      "source_id": "tremor"
+    },
+    "rigidity": {
+      "text": "Rigidity is increased muscle tone that can be detected during passive limb movement.",
+      "quote": "Мышечная ригидность - представлена равномерным повышением тонуса в сгибателях и разгибателях конечностей и нарастает при повторных пассивных движениях",
+      "source_id": "rigidity"
+    },
+    "refer": {
+      "text": "When Parkinson disease is suspected, NICE refers promptly and without starting treatment to a specialist experienced in differential diagnosis.",
+      "quote": "If Parkinson's disease is suspected, refer people quickly and untreated to a specialist with expertise in the differential diagnosis of this condition. [2006, amended 2017]",
+      "source_id": "refer"
+    },
+    "clinical": {
+      "text": "NICE diagnoses Parkinson disease clinically.",
+      "quote": "Diagnose Parkinson's disease clinically, based on the UK Parkinson's Disease Society Brain Bank Clinical Diagnostic Criteria. [2006]",
+      "source_id": "clinical"
+    },
+    "mri": {
+      "text": "Do not use structural MRI to establish Parkinson disease.",
+      "quote": "Do not use structural MRI to diagnose Parkinson's disease. [2006, amended 2017]",
+      "source_id": "mri"
+    },
+    "spect": {
+      "text": "Consider specialist dopamine transporter SPECT when essential tremor cannot be clinically distinguished from parkinsonism.",
+      "quote": "Consider <sup>123</sup>I‑FP‑CIT single photon emission computed tomography (SPECT) for people with tremor if essential tremor cannot be clinically differentiated from parkinsonism. [2006, amended 2017]",
+      "source_id": "spect"
+    },
+    "levodopa": {
+      "text": "NICE offers levodopa in early diagnosed Parkinson disease when motor symptoms affect quality of life.",
+      "quote": "Offer levodopa to people in the early stages of Parkinson's disease whose motor symptoms impact on their quality of life. [2017]",
+      "source_id": "levodopa"
+    },
+    "review": {
+      "text": "Review the diagnosis regularly and reconsider if atypical features develop.",
+      "quote": "Review the diagnosis of Parkinson's disease regularly, and reconsider it if atypical clinical features develop.",
+      "source_id": "review"
+    },
+    "challenge": {
+      "source_id": "challenge",
+      "text": "NICE does not use an acute levodopa or apomorphine challenge for differential diagnosis of parkinsonian syndromes.",
+      "quote": "Do not use acute levodopa and apomorphine challenge tests in the differential diagnosis of parkinsonian syndromes."
+    }
+  },
+  "steps": [
+    {
+      "id": "suspect",
+      "title": "Recognise the motor pattern",
+      "body": [
+        "Suspect Parkinson disease with slowness, tremor, stiffness or changes in gait and balance. Resting tremor may support suspicion; assess the full motor pattern, not just the tremor."
+      ],
+      "cite": [
+        "suspect",
+        "tremor"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "exam",
+      "title": "Look for decrement and rigidity on examination",
+      "body": [
+        "Ask for repeated finger taps or repeated hand opening and closing. Watch for declining amplitude and speed rather than slow movement alone. Assess tone during passive movement and note the presence or absence of resting tremor."
+      ],
+      "cite": [
+        "brady",
+        "examine",
+        "rigidity",
+        "tremor"
+      ],
+      "checks": [
+        {
+          "id": "decrement",
+          "stem": "What finding on repeated finger tapping supports bradykinesia in the Russian guidance?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Increasing speed and amplitude"
+            },
+            {
+              "key": "B",
+              "text": "Declining speed or amplitude on repetition"
+            },
+            {
+              "key": "C",
+              "text": "Normal sustained speed and amplitude"
+            }
+          ],
+          "correct": "B",
+          "explanation": "A decrement over repeated movement is a characteristic feature.",
+          "claim": "brady"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "referral",
+      "title": "Refer promptly without an empirical treatment trial",
+      "body": [
+        "NICE advises prompt untreated referral to a specialist experienced in the differential diagnosis. A primary-care drug trial is not required to trigger referral."
+      ],
+      "cite": [
+        "refer"
+      ],
+      "checks": [
+        {
+          "id": "refer",
+          "stem": "What should happen when Parkinson disease is first suspected?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Refer promptly and untreated to an experienced specialist"
+            },
+            {
+              "key": "B",
+              "text": "Start medication first and refer only if ineffective"
+            },
+            {
+              "key": "C",
+              "text": "Wait until all possible motor signs are present"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Suspicion is sufficient for prompt untreated referral.",
+          "claim": "refer"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "diagnostic-tests",
+      "title": "Keep supportive tests separate from the diagnosis",
+      "body": [
+        "The diagnosis is clinical. NICE does not use structural MRI to diagnose Parkinson disease. Specialist dopamine transporter SPECT can help when essential tremor and parkinsonism cannot be separated clinically."
+      ],
+      "cite": [
+        "clinical",
+        "mri",
+        "spect"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "treatment",
+      "title": "Discuss medicines after diagnosis",
+      "body": [
+        "After diagnosis, NICE offers levodopa in early Parkinson disease when motor symptoms affect quality of life. This is a treatment decision, not a diagnostic test or a reason to start treatment before referral.",
+        "This decision follows clinical diagnosis. Do not use response to a trial dose as a substitute for specialist assessment."
+      ],
+      "cite": [
+        "levodopa",
+        "refer",
+        "challenge"
+      ],
+      "checks": [
+        {
+          "id": "levodopa",
+          "stem": "Under NICE, when is levodopa offered in early diagnosed Parkinson disease?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Before assessment of all suspected cases"
+            },
+            {
+              "key": "B",
+              "text": "Only when imaging proves the diagnosis"
+            },
+            {
+              "key": "C",
+              "text": "When motor symptoms affect quality of life"
+            }
+          ],
+          "correct": "C",
+          "explanation": "NICE ties this early treatment choice to motor impact on quality of life after diagnosis.",
+          "claim": "levodopa"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "revisit",
+      "title": "Revisit the diagnosis if the pattern changes",
+      "body": [
+        "Reassess the diagnosis over time. Atypical features that develop later should prompt reconsideration rather than automatic continuation of the initial label."
+      ],
+      "cite": [
+        "review"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "neurology",
+  "source": {
+    "title": "Минздрав России: Болезнь Паркинсона и другие заболевания с паркинсонизмом, КР 716_1",
+    "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-bolezn-parkinsona-vtorichnyi-parkinsonizm-i/klinicheskie-rekomendatsii/1/1.6-klinicheskaia-kartina-zabolevaniia-ili/1.6.1/",
+    "language": "ru",
+    "section": "1.6.1. Клиническая картина, гипокинезия"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

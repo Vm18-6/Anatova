@@ -1,0 +1,317 @@
+{
+  "slug": "diabetes-mellitus",
+  "subject_slug": "endocrinology",
+  "topic_slug": "diabetes-mellitus",
+  "title": "Diagnosing type 2 diabetes in adults",
+  "summary": "Interpret diagnostic glucose and HbA1c results, confirm findings when needed, and recognise possible diabetic ketoacidosis.",
+  "minutes": 10,
+  "sources": {
+    "symptoms": {
+      "title": "NICE CKS: Type 2 diabetes, diagnosis in adults",
+      "url": "https://cks.nice.org.uk/topics/diabetes-type-2/diagnosis/diagnosis-in-adults/",
+      "language": "en",
+      "section": "Diagnosis in adults, possible clinical features"
+    },
+    "thresholds": {
+      "title": "NICE CKS: Type 2 diabetes, diagnosis in adults",
+      "url": "https://cks.nice.org.uk/topics/diabetes-type-2/diagnosis/diagnosis-in-adults/",
+      "language": "en",
+      "section": "Diagnosis in adults, thresholds for persistent hyperglycaemia"
+    },
+    "ogtt": {
+      "title": "Diabetes UK: WHO-based diagnostic criteria for diabetes",
+      "url": "https://www.diabetes.org.uk/for-professionals/improving-care/clinical-recommendations-for-professionals/diagnosis-ongoing-management-monitoring/new_diagnostic_criteria_for_diabetes",
+      "language": "en",
+      "section": "WHO-based glucose criteria, 75 g oral glucose tolerance test"
+    },
+    "repeat": {
+      "title": "NICE CKS: Type 2 diabetes, diagnosis in adults",
+      "url": "https://cks.nice.org.uk/topics/diabetes-type-2/diagnosis/diagnosis-in-adults/",
+      "language": "en",
+      "section": "Diagnosis in adults, confirm abnormal test in asymptomatic people"
+    },
+    "ru-confirm": {
+      "title": "Минздрав России: Сахарный диабет 2 типа у взрослых, КР 290_2 (2022)",
+      "url": "https://medvestnik.ru/cr/290_2.html",
+      "language": "ru",
+      "section": "2.3. Лабораторные диагностические исследования, подтверждение результата"
+    },
+    "rapid": {
+      "title": "NICE CKS: Type 2 diabetes, diagnosis in adults",
+      "url": "https://cks.nice.org.uk/topics/diabetes-type-2/diagnosis/diagnosis-in-adults/",
+      "language": "en",
+      "section": "Interpreting HbA1c, situations in which not to use it"
+    },
+    "turnover": {
+      "title": "NICE CKS: Type 2 diabetes, diagnosis in adults",
+      "url": "https://cks.nice.org.uk/topics/diabetes-type-2/diagnosis/diagnosis-in-adults/",
+      "language": "en",
+      "section": "Interpreting HbA1c, abnormal red cell turnover or haemoglobin"
+    },
+    "use-glucose": {
+      "title": "NICE CKS: Type 2 diabetes, diagnosis in adults",
+      "url": "https://cks.nice.org.uk/topics/diabetes-type-2/diagnosis/diagnosis-in-adults/",
+      "language": "en",
+      "section": "Diagnosis in adults, glucose testing when HbA1c is difficult to interpret"
+    },
+    "dka": {
+      "title": "EASD/ADA/JBDS/AACE/DTS 2024 consensus: Hyperglycaemic crises in adults with diabetes",
+      "url": "https://link.springer.com/article/10.1007/s00125-024-06183-8",
+      "language": "en",
+      "section": "Diagnostic criteria for DKA, glucose or known diabetes plus ketones and acidosis"
+    },
+    "dka-urgent": {
+      "title": "EASD/ADA/JBDS/AACE/DTS 2024 consensus: Hyperglycaemic crises in adults with diabetes",
+      "url": "https://link.springer.com/article/10.1007/s00125-024-06183-8",
+      "language": "en",
+      "section": "Introduction, DKA is an acute life-threatening emergency in type 1 or 2 diabetes"
+    },
+    "samples": {
+      "title": "EASD/ADA/JBDS/AACE/DTS 2024 consensus: Hyperglycaemic crises in adults with diabetes",
+      "url": "https://link.springer.com/article/10.1007/s00125-024-06183-8",
+      "language": "en",
+      "section": "Clinical presentation, initial samples when DKA or HHS is suspected"
+    },
+    "crisis-clues": {
+      "title": "EASD/ADA/JBDS/AACE/DTS 2024 consensus: Hyperglycaemic crises in adults with diabetes",
+      "url": "https://link.springer.com/article/10.1007/s00125-024-06183-8",
+      "language": "en",
+      "section": "Clinical presentation, warning features of hyperglycaemic crises"
+    },
+    "who-lower": {
+      "language": "en",
+      "title": "WHO: Use of HbA1c in the diagnosis of diabetes mellitus",
+      "url": "https://iris.who.int/server/api/core/bitstreams/db9b9d3d-f95e-4797-9d2b-c78dcef0133f/content",
+      "section": "Recommendation, diagnostic threshold and limits"
+    }
+  },
+  "claims": {
+    "symptoms": {
+      "text": "Thirst, polyuria, unexplained weight loss and blurred vision may occur, but symptoms can be mild or absent.",
+      "quote": "- Symptoms such as polydipsia, polyuria, blurred vision, unexplained weight loss, recurrent infections, and tiredness. Note: these may be mild or absent.",
+      "source_id": "symptoms"
+    },
+    "thresholds": {
+      "text": "NICE CKS uses HbA1c ≥48 mmol/mol (6.5%), fasting plasma glucose ≥7.0 mmol/L, or random plasma glucose ≥11.1 mmol/L with symptoms or signs.",
+      "quote": "- HbA1c of 48 mmol/mol (6.5%) or more.\n- Fasting plasma glucose level of 7.0 mmol/L or more.\n- Random plasma glucose of 11.1 mmol/L or more in the presence of symptoms or signs of diabetes.",
+      "source_id": "thresholds"
+    },
+    "ogtt": {
+      "text": "A two-hour plasma glucose of at least 11.1 mmol/L after a 75 g glucose load is in the diagnostic range.",
+      "quote": "- two hour plasma glucose concentration ≥ 11.1 mmol/l two hours after 75g anhydrous glucose in an oral glucose tolerance test (OGTT).",
+      "source_id": "ogtt"
+    },
+    "repeat": {
+      "text": "Do not diagnose asymptomatic adults on one abnormal result. Repeat testing, preferably with the same test.",
+      "quote": "If the person is asymptomatic, do not diagnose diabetes on the basis of a single abnormal HbA1c or plasma glucose result. Arrange repeat testing, preferably with the same test, to confirm the diagnosis.",
+      "source_id": "repeat"
+    },
+    "ru_confirm": {
+      "text": "Without acute metabolic decompensation, the Russian guideline requires two results in the diabetic range, such as repeated HbA1c or HbA1c plus blood glucose.",
+      "quote": "В случае отсутствия симптомов острой метаболической декомпенсации диагноз должен быть поставлен на основании двух цифр, находящихся в диабетическом диапазоне, например, дважды определенный HbA1c или однократное определение HbA1c + однократное определение уровня глюкозы крови.",
+      "source_id": "ru-confirm"
+    },
+    "rapid": {
+      "text": "NICE CKS advises against diagnosing with HbA1c when symptoms began less than two months ago or in high-risk people who are acutely ill.",
+      "quote": "HbA1c should not be used to diagnose diabetes mellitus in the following groups:\n\n- Children and young people under 18 years of age. \n- People with symptoms of diabetes for less than 2 months. \n- People at high diabetes risk who are acutely ill.",
+      "source_id": "rapid"
+    },
+    "turnover": {
+      "text": "Abnormal red cell turnover or haemoglobin type can make HbA1c difficult to interpret.",
+      "quote": "- HbA1c should be interpreted with caution in people with abnormal red blood cell turnover or abnormal haemoglobin type:",
+      "source_id": "turnover"
+    },
+    "use_glucose": {
+      "text": "If HbA1c is difficult to interpret, use plasma glucose rather than relying on HbA1c alone.",
+      "quote": "If the HbA1c result is difficult to interpret:\n\n- Diagnose type 2 diabetes on the basis of a fasting plasma glucose level of 7.0 mmol/L or more.",
+      "source_id": "use-glucose"
+    },
+    "dka": {
+      "text": "The consensus requires hyperglycaemia or known diabetes plus elevated ketones and metabolic acidosis. Glucose on its own neither diagnoses nor excludes DKA.",
+      "quote": "Hyperglycaemia and/or diabetes must be accompanied by two additional criteria—elevated ketones and metabolic acidosis—for the diagnosis of DKA to be established.",
+      "source_id": "dka"
+    },
+    "dka_urgent": {
+      "text": "DKA is a life-threatening emergency that can occur in type 1 or type 2 diabetes.",
+      "quote": "Diabetic ketoacidosis (DKA) and the hyperglycaemic hyperosmolar state (HHS) are the two most serious, acute and life-threatening hyperglycaemic emergencies in individuals with type 1 diabetes and type 2 diabetes",
+      "source_id": "dka-urgent"
+    },
+    "samples": {
+      "text": "Suspected DKA warrants urgent clinical assessment with glucose, electrolytes, venous blood gases and ketone testing.",
+      "quote": "If DKA or HHS is suspected, initial samples should be taken for glucose, serum electrolytes, venous blood gases, complete blood count, and blood or urine ketone levels.",
+      "source_id": "samples"
+    },
+    "crisis_clues": {
+      "text": "Vomiting, dehydration or a change in mental state can accompany DKA or HHS. Deep breathing can be a clue to DKA.",
+      "quote": "Both conditions may present with polyuria, polydipsia, weight loss, vomiting, dehydration and change in cognitive state. The respiratory compensation for metabolic acidosis found in DKA is manifest by Kussmaul breathing, which consists of deep breaths",
+      "source_id": "crisis-clues"
+    },
+    "who_lower": {
+      "source_id": "who-lower",
+      "text": "WHO notes that HbA1c below 6.5% does not exclude diabetes diagnosed by glucose testing.",
+      "quote": "An HbA1c of 6.5% is recommended as the cut point for diagnosing diabetes. A value less than 6.5% does not exclude diabetes diagnosed using glucose tests."
+    }
+  },
+  "steps": [
+    {
+      "id": "presentation",
+      "title": "Recognise possible diabetes and assess acuity",
+      "body": [
+        "Ask about thirst, polyuria, weight loss and blurred vision. Type 2 diabetes can be asymptomatic. If acute metabolic decompensation is possible, use an urgent assessment pathway rather than routine follow-up."
+      ],
+      "cite": [
+        "symptoms",
+        "dka_urgent"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "thresholds",
+      "title": "Identify results in the diagnostic range",
+      "body": [
+        "In NICE CKS, HbA1c of at least 6.5% (48 mmol/mol), fasting plasma glucose of at least 7.0 mmol/L, or random plasma glucose of at least 11.1 mmol/L with symptoms or signs supports the diagnosis. A WHO-based alternative is plasma glucose of at least 11.1 mmol/L 2 hours after 75 g oral glucose. These thresholds identify diabetes, not its type by themselves.",
+        "HbA1c is reported in mmol/mol or as a percentage. Plasma glucose here is measured in mmol/L."
+      ],
+      "cite": [
+        "thresholds",
+        "ogtt"
+      ],
+      "checks": [
+        {
+          "id": "symptomatic-random",
+          "stem": "An adult has classical diabetes symptoms and a random plasma glucose of 12.0 mmol/L. Is it in the diagnostic range on this NICE CKS pathway?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, it exceeds the symptomatic random glucose threshold"
+            },
+            {
+              "key": "B",
+              "text": "No, a random result can never contribute"
+            },
+            {
+              "key": "C",
+              "text": "Only if HbA1c is below 6.5%"
+            }
+          ],
+          "correct": "A",
+          "explanation": "With symptoms, the cited random plasma glucose threshold is 11.1 mmol/L.",
+          "claim": "thresholds"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "confirm",
+      "title": "Confirm an abnormal finding when asymptomatic",
+      "body": [
+        "NICE CKS recommends repeating an abnormal test in an adult without symptoms, preferably the same test. The Russian guideline requires two results in the diabetic range without acute metabolic decompensation, using repeated HbA1c or a combination of HbA1c and glucose as examples."
+      ],
+      "cite": [
+        "repeat",
+        "ru_confirm"
+      ],
+      "checks": [
+        {
+          "id": "repeat-asymptomatic",
+          "stem": "One HbA1c result is 6.7% in a well adult without symptoms. What does NICE CKS advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Diagnose on this result alone"
+            },
+            {
+              "key": "B",
+              "text": "Repeat testing to confirm, preferably with the same test"
+            },
+            {
+              "key": "C",
+              "text": "Ignore the result because HbA1c cannot help"
+            }
+          ],
+          "correct": "B",
+          "explanation": "An asymptomatic adult needs confirmation rather than a diagnosis from one abnormal test.",
+          "claim": "repeat"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "a1c",
+      "title": "Use glucose when HbA1c may mislead",
+      "body": [
+        "Do not rely on HbA1c when symptoms are recent or a high-risk patient is acutely ill. Altered red cell turnover or haemoglobin type also affects interpretation. Use plasma glucose and the clinical picture in these situations.",
+        "An HbA1c below the diagnostic threshold still does not rule out diabetes when plasma glucose meets diagnostic criteria."
+      ],
+      "cite": [
+        "rapid",
+        "turnover",
+        "use_glucose",
+        "who_lower"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "crisis",
+      "title": "Do not mistake hyperglycaemia alone for DKA",
+      "body": [
+        "The 2024 consensus requires hyperglycaemia or known diabetes together with elevated ketones and metabolic acidosis. DKA can occur in either major diabetes type and, in someone with known diabetes, without marked hyperglycaemia."
+      ],
+      "cite": [
+        "dka",
+        "dka_urgent"
+      ],
+      "checks": [
+        {
+          "id": "dka-triad",
+          "stem": "Which additional findings distinguish DKA from uncomplicated hyperglycaemia?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Elevated HbA1c alone"
+            },
+            {
+              "key": "B",
+              "text": "A second high glucose value alone"
+            },
+            {
+              "key": "C",
+              "text": "Elevated ketones and metabolic acidosis"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Both ketosis and metabolic acidosis are required alongside hyperglycaemia or known diabetes.",
+          "claim": "dka"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "evaluate",
+      "title": "Escalate suspected DKA without awaiting routine confirmation",
+      "body": [
+        "Vomiting, dehydration or altered mental state can accompany a hyperglycaemic crisis; deep breathing can suggest DKA. Suspected DKA needs emergency assessment. Obtain glucose, electrolytes, venous blood gases and ketones as part of that work-up. Do not postpone the acute assessment for a repeat outpatient HbA1c."
+      ],
+      "cite": [
+        "crisis_clues",
+        "samples",
+        "dka_urgent"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "endocrinology",
+  "source": {
+    "title": "Минздрав России: Сахарный диабет 2 типа у взрослых, КР 290_2 (2022)",
+    "url": "https://medvestnik.ru/cr/290_2.html",
+    "language": "ru",
+    "section": "2.3. Лабораторные диагностические исследования, подтверждение результата"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
