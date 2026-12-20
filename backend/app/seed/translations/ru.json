@@ -115,6 +115,11 @@
 "en": "Naloxone",
 "t": "Налоксон"
 },
+"04270808ab19fe23e6e12279f86da96226bda7a471ff61845fce810f901c902b": {
+"en": "Maternal assessment includes full blood count, liver and renal function testing, as well as blood pressure and symptoms.",
+"t": "При оценке состояния матери учитывайте АД и симптомы, общий анализ крови, показатели функции печени и почек.",
+"by": "curated"
+},
 "0439de37e4686e6962655d92d01df0e72dd769050985b5ab8cd4a6bb141ae595": {
 "en": "Acute coronary syndrome or pericarditis",
 "t": "Острый коронарный синдром или перикардит"
@@ -562,6 +567,11 @@
 "en": "Orale Antihistaminika",
 "t": "Пероральные антигистаминные препараты"
 },
+"1116b15854ce2ecd9b499cdef0ad8e7781d3a88418c8f46f7e06f7fe0d928889": {
+"en": "A patient at 32 weeks of pregnancy presents with high blood pressure, severe headache and flashing lights. Decide what needs urgent assessment, which maternal and fetal investigations to arrange, and what changes if a seizure occurs.",
+"t": "У пациентки на 32-й неделе беременности повышено АД, появилась сильная головная боль и вспышки перед глазами. Определите, что требует срочной оценки, какие исследования нужны матери и плоду и как изменится тактика при судорогах.",
+"by": "curated"
+},
 "11179b354e1dce7db1a12e737f5e4ca61c791909765b473d7aebaf2031904441": {
 "en": "My father had a heart attack when he was 60.",
 "t": "У моего отца был инфаркт в 60 лет.",
@@ -908,6 +918,11 @@
 "en": "Pioglitazone",
 "t": "Пиоглитазон"
 },
+"1d591788fe9d38db55eadc43c1d641d68baf8dce8671b70dde376e980210b048": {
+"en": "Both values must be in the severe range before acting.",
+"t": "Действовать нужно только при повышении обоих показателей до порога тяжёлой гипертензии.",
+"by": "curated"
+},
 "1d5e4fa480f103412712dd915394a5d8f6f72cf4002f27433e099304d00fe24b": {
 "en": "Theophylline (raised levels)",
 "t": "Теофиллин (повышение уровня)"
@@ -919,6 +934,11 @@
 "1da1d748122d31752de7f6eb89889cb267c76cad35e791cc130802bf16655e72": {
 "en": "Establishes what the patient already knows or suspects (Perception)",
 "t": "Выясняет, что пациент уже знает или подозревает (восприятие)",
+"by": "curated"
+},
+"1dab3bddd98c1cbb9c235b29324f330386d422283da27782d715341146b4b7b6": {
+"en": "IV magnesium sulfate is first-line treatment for eclamptic seizures, not a substitute for indicated antihypertensive treatment.",
+"t": "Внутривенный магния сульфат служит препаратом первой линии при экламптических судорогах и не заменяет антигипертензивную терапию по показаниям.",
 "by": "curated"
 },
 "1db9095651c7d946203b5a0eb56bf10f13735d5421ef0a6ba5cbe1e4d28778a9": {
@@ -1145,6 +1165,11 @@
 "en": "Monitor and replace potassium according to serum levels",
 "t": "Мониторинг и восполнение уровня калия в соответствии с его концентрацией в сыворотке крови"
 },
+"25f132c6ef128f014802225858c6d1b57b409ad837ffbb4e1658750351d9d1a8": {
+"en": "New hypertension after 20 weeks is accompanied by signs of maternal organ dysfunction. Can absent proteinuria rule out pre-eclampsia?",
+"t": "Впервые выявленная гипертензия после 20 недель сочетается с признаками нарушения функции органов матери. Исключает ли отсутствие протеинурии преэклампсию?",
+"by": "curated"
+},
 "25f41638d3201e96481b31fea365e5c641e1c294805f1f636fc08b4a6369d314": {
 "en": "No discharge or abnormal bleeding.",
 "t": "Выделений или необычных кровотечений нет."
@@ -1152,6 +1177,16 @@
 "2600a7c1ab0eceece7f69746ed4c20b8725a9742792c6736c19a7c0de8b34337": {
 "en": "Answers questions about prognosis honestly without guessing figures; acknowledges uncertainty",
 "t": "Честно отвечает на вопросы о прогнозе, не пытаясь угадать цифры; признает неопределенность"
+},
+"26017c08792f170ca014c6c2a093f0afd9c573d24b562c9bacba77aa99491f33": {
+"en": "Severe headache, vision changes or severe pain below the ribs in pregnancy warrant immediate assessment for pre-eclampsia.",
+"t": "Сильная головная боль, нарушения зрения или сильная боль под рёбрами во время беременности требуют срочной оценки на преэклампсию.",
+"by": "curated"
+},
+"264d4d035e1d54770c10e5a8a17015f0d1f98b7ed5819d6467a0e79abf6e34bc": {
+"en": "No, maternal organ dysfunction can support the diagnosis without proteinuria.",
+"t": "Нет, нарушение функции органов матери может указывать на преэклампсию и без протеинурии.",
+"by": "curated"
 },
 "265ce861eb52652e61296b0f4fb8f91e1c79303c8a878e6d697ac5f8b69493b9": {
 "en": "Examiner: The patient cries out and tightens her abdominal wall; she can no longer relax enough to be examined.",
@@ -1234,6 +1269,11 @@
 "28fc67af2b5bf42a3c7cc4bcc0f1007d2895777e1c9eff16fab248073608e1d6": {
 "en": "Bronchospasm in sensitive asthmatic patients",
 "t": "Бронхоспазм у чувствительных пациентов с астмой"
+},
+"29056b3fbe0a577e9f5b8f8d82e3109e98696482fa70a3acea81d3f51402fa4f": {
+"en": "Escalate severe hypertension",
+"t": "Примите срочные меры при тяжёлой гипертензии",
+"by": "curated"
 },
 "29287916de49cae58615c64d917582c9de44e2951dba0c3eacc0790e40098478": {
 "en": "Call for help early: put out a crash call and ask for the resuscitation team and a senior doctor",
@@ -1524,6 +1564,11 @@
 "en": "What medicines do you take and do you have allergies?",
 "t": "Какие препараты вы принимаете и есть ли у вас аллергия?"
 },
+"31c40fdaec3ac286a3209427a1d45ecf1a88eec4f2da6850c78ea6294e8905fa": {
+"en": "Pre-eclampsia and eclampsia",
+"t": "Преэклампсия и эклампсия",
+"by": "curated"
+},
 "31e7ea98ab53893d948fe2ae6330783efb3d6ef78929840116bfef67f5ecb835": {
 "en": "Blood glucose in diabetes (dysglycaemia)",
 "t": "Глюкоза крови при сахарном диабете (дисгликемия)"
@@ -1535,6 +1580,11 @@
 "32154a4d864fddf9fb1dbb6571fe24d45a5a67647cb43095c68862941ac4235d": {
 "en": "Ankle oedema",
 "t": "Отеки лодыжек"
+},
+"326533d272d75be878b7875576c1766cd24832ad3f833dd738ecc1550a4d047e": {
+"en": "Which medication is first-line for an eclamptic seizure?",
+"t": "Какой препарат применяют в первую очередь при экламптических судорогах?",
+"by": "curated"
 },
 "329c90d753b0159066a8fc5aff1a294078b855ec26c8de2ce3964dc9aef52a45": {
 "en": "Does the pain spread anywhere?",
@@ -1629,6 +1679,11 @@
 "35ed2e6c8a2ceaacf8054cb5c9b4d29e0fbff778c76f7f6050d5089616b4d1b0": {
 "en": "Any fever or chills?",
 "t": "Была ли лихорадка или озноб?"
+},
+"361a4acdb3fc6478e5d7e553498dcb24f2422a421dd9b6a2ae76136a907754e1": {
+"en": "NICE advises immediate antihypertensive treatment for severe hypertension in critical care during pregnancy or after birth, with monitoring of response.",
+"t": "При тяжёлой гипертензии во время беременности или после родов NICE рекомендует немедленно начать антигипертензивную терапию в условиях интенсивного наблюдения и контролировать ответ.",
+"by": "curated"
 },
 "361d21a7d8d1aa85afb23d6e7358ec6ddc73964df7f1a7173be5483f552e5071": {
 "en": "The ECG is normal, but ischaemic chest pain persists. What is the best next step?",
@@ -1956,6 +2011,11 @@
 "t": "Не обсуждать возможность отсрочки или делать неподтверждённые заявления о рисках.",
 "by": "curated"
 },
+"40d4b5c7ce135abe4ca11fe21b9bf9f72141e8b476ae46b8635521917734e6ea": {
+"en": "NICE recommends cardiotocography at diagnosis. When conservative management is planned, add ultrasound assessment of growth and amniotic fluid and umbilical artery Doppler. A reassuring fetal assessment does not remove the need to respond to severe maternal findings.",
+"t": "NICE рекомендует кардиотокографию при постановке диагноза. При выжидательной тактике дополнительно оцените по УЗИ рост плода и количество околоплодных вод и проведите допплерометрию артерии пуповины. Нормальные показатели у плода не отменяют срочной помощи при тяжёлом состоянии матери.",
+"by": "curated"
+},
 "40d62d79633c399553308143944dbf75ad31cfa1df43cc26158101ad599b1451": {
 "en": "Persistent hypoperfusion despite initial treatment calls for senior and critical care review. Discuss whether vasopressors are indicated rather than simply repeating fluid boluses.",
 "t": "Если гипоперфузия сохраняется после первичного лечения, привлеките старшего врача и команду интенсивной терапии. Обсудите показания к вазопрессорам вместо автоматического повторения болюсов.",
@@ -2121,6 +2181,11 @@
 "en": "Venous blood gas",
 "t": "Газы венозной крови"
 },
+"44df1413304626ce4da8e7aec2a2f02c1c27bbd06915d20c5e8a06c527447faf": {
+"en": "One severe-range value is enough to escalate urgently.",
+"t": "Одного показателя в диапазоне тяжёлой гипертензии достаточно для срочной эскалации.",
+"by": "curated"
+},
 "4503285fd2eeeb1dc7b2c137c9d26c273e2a75f37b33a687d1081e0fef2ef0d2": {
 "en": "Think of FAST as a prompt to recognise an emergency, not as a substitute for the full assessment. Check glucose promptly while the stroke pathway proceeds.",
 "t": "Используйте FAST для распознавания неотложного состояния, но не вместо полного обследования. Быстро проверьте глюкозу, не прерывая ведение по инсультному маршруту.",
@@ -2163,6 +2228,11 @@
 "45c389bf48a4d3a2839862b491f254f86f19c8a418788430d581639e13991a8b": {
 "en": "Screen for coeliac disease and autoimmune thyroid disease in type 1 diabetes",
 "t": "Скрининг на целиакию и аутоиммунные заболевания щитовидной железы при сахарном диабете 1 типа"
+},
+"45d2129daa737538d5b21789b95d26f872e72b355f6765c7674fcc3757ab1cb6": {
+"en": "An oral antiepileptic for routine follow-up.",
+"t": "Пероральный противоэпилептический препарат для планового лечения.",
+"by": "curated"
 },
 "45d29b126607994d166b726ade21c2fc937ff5217c04e7bed7435a79750a18af": {
 "en": "dvt and pe",
@@ -2313,6 +2383,11 @@
 "4a97a2620aef34538370fec30a5666e27b171f7310a669a7188c79ca680f7ac0": {
 "en": "myocardial infarction",
 "t": "инфаркт миокарда"
+},
+"4a9b49eb137ab692ada0b69a958b2e6b022060530f680358611b73f1e3037da6": {
+"en": "Hypertension with maternal organ dysfunction can be pre-eclampsia even without proteinuria.",
+"t": "Гипертензия с нарушением функции органов матери может быть проявлением преэклампсии и без протеинурии.",
+"by": "curated"
 },
 "4aaf61948d4322ef2836db45b22bc6aedb3891032c6d5a86c87be7e342f160f5": {
 "en": "Troponin and BNP",
@@ -2546,6 +2621,11 @@
 "t": "(Она смотрит на вас, не в силах говорить.)",
 "by": "curated"
 },
+"519d2a5175f7d84f261432069c90f8da1caf44611d0e7a975ad84e46c1ffecca": {
+"en": "Assess breathing and circulation as the obstetric emergency team begins maternal stabilisation.",
+"t": "Когда акушерская бригада начинает стабилизацию состояния матери, оцените дыхание и кровообращение.",
+"by": "curated"
+},
 "51b23b0ed8a31096022c642c9cd3b0c0c5d5f0f4d8b31737ca2167849eb148bc": {
 "en": "Vague, delayed next steps leave the patient without a plan: explain the specific tests and the urgent specialist referral.",
 "t": "Расплывчатые и отложенные дальнейшие шаги оставляют пациентку без плана: объясните конкретные исследования и срочное направление к специалистам.",
@@ -2773,6 +2853,11 @@
 "en": "Consistent with appendicitis, no perforation. (In a young woman ultrasound is preferred first-line to limit radiation.)",
 "t": "Соответствует картине аппендицита, перфорации нет. (У молодых женщин УЗИ является предпочтительным методом первой линии для ограничения лучевой нагрузки.)"
 },
+"59ae46e967605355d50b691821088484c81539504700f29ac16b6a332e990094": {
+"en": "Assess fetal wellbeing alongside maternal care",
+"t": "Оценивайте состояние плода параллельно с помощью матери",
+"by": "curated"
+},
 "59c53169bca3608ba03366b71a393013eab1a5969899f9da75ce1d9d81c8d7d9": {
 "en": "A 19-year-old with type 1 diabetes is admitted with diabetic ketoacidosis. Glucose is 31 mmol/L, pH 7.08 and serum potassium is 3.0 mmol/L. What should be done before starting the insulin infusion?",
 "t": "У 19-летнего пациента с сахарным диабетом 1-го типа диагностирован диабетический кетоацидоз. Глюкоза — 31 ммоль/л, pH — 7,08, калий сыворотки — 3,0 ммоль/л. Что нужно сделать до начала инфузии инсулина?",
@@ -2946,6 +3031,11 @@
 "5faf6a6009a1a1a5621c8e748a3c4cfc22b92e85d80c126c09446b8dcea7a59f": {
 "en": "Give adrenaline 0.5 mg (1 mg/mL, 1:1000) intramuscularly into the anterolateral thigh now",
 "t": "Немедленно ввести адреналин 0,5 мг (1 мг/мл, 1:1000) внутримышечно в переднелатеральную поверхность бедра",
+"by": "curated"
+},
+"5fbf7829ee2c8b4723fb4dfa8874170dabf5324756d281fd510aa115106b737a": {
+"en": "Yes, any negative urine test rules it out.",
+"t": "Да, любой отрицательный анализ мочи исключает преэклампсию.",
 "by": "curated"
 },
 "5ff09c8c397595f2c79780b94a659f0326b34d8cfa178c672b859d4f72f37a88": {
@@ -3241,6 +3331,11 @@
 "t": "При хорошем контроле и регулярном обследовании глаз, ног и почек осложнений можно избежать.",
 "by": "curated"
 },
+"69fa158773b259e24c2fd54d2b9bd40087da2c03f807e3f0798823d96bc4c428": {
+"en": "For seizures or loss of consciousness in suspected pre-eclampsia, activate the obstetric emergency response and urgently involve anaesthesia and critical care.",
+"t": "При судорогах или потере сознания на фоне подозрения на преэклампсию активируйте протокол акушерской неотложной помощи и срочно вызовите анестезиолога-реаниматолога.",
+"by": "curated"
+},
 "6a561d0e4a4287555dc50ff7e0baa554f4f0a6bc0c74838ed3dbaf8d5074c8ef": {
 "en": "Introduce yourself and confirm identity, then start with an open question. Characterise the pain with SOCRATES (site, onset, character, radiation, associated symptoms, time course, exacerbating/relieving factors, severity). Ask specifically about rest pain, then screen for pleuritic/positional features and DVT symptoms. Take cardiovascular risk factors, medications, allergies, family and social history. Explore ideas, concerns and expectations, summarise, and state a working diagnosis (acute coronary syndrome/unstable angina) with a differential and the immediate plan (ECG, troponin, senior review).",
 "t": "Представьтесь и подтвердите личность пациента, затем начните с открытого вопроса. Охарактеризуйте боль по шкале SOCRATES (локализация, начало, характер, иррадиация, сопутствующие симптомы, динамика во времени, провоцирующие/облегчающие факторы, интенсивность). Спросите конкретно о боли в покое, затем исключите плевральный/позиционный характер боли и симптомы ТГВ. Соберите анамнез сердечно-сосудистых факторов риска, принимаемых препаратов, аллергологический, семейный и социальный анамнез. Выясните представления, опасения и ожидания пациента, подведите итог и сформулируйте рабочий диагноз (острый коронарный синдром / нестабильная стенокардия) с дифференциальным диагнозом и ближайшим планом действий (ЭКГ, тропонин, консультация старшего коллеги).",
@@ -3444,6 +3539,11 @@
 "t": "Экзаменатор: Распространённая крапивница и отёк лица. Друг говорит, что у него известная аллергия на арахис и автоинжектора с собой не было.",
 "by": "curated"
 },
+"710bb07a50ea8172153ab53b342c7923ceaca4e851f5e889f552cf080a321e35": {
+"en": "Plan early and later postpartum review",
+"t": "Запланируйте ранний и последующий контроль после родов",
+"by": "curated"
+},
 "71293c7dac45ebe6503e5b243d7959384604d273e510b95f71950ae589389001": {
 "en": "Who do you live with, and who could support you with this?",
 "t": "С кем вы живёте и кто мог бы поддержать вас в этом?",
@@ -3469,6 +3569,11 @@
 "7295c1f354eaa1ff4e3cc99d11f596d701f63f24bc2c24cb8b07da7f71f931ee": {
 "en": "That's a relief about the needles. I'd rather try the diet and tablets first.",
 "t": "Какое облегчение насчёт уколов. Я лучше сначала попробую диету и таблетки.",
+"by": "curated"
+},
+"72a82b37132444ce1f85c758332f916c08b33b802a4e9b570c889f5d3c8f41d3": {
+"en": "Recognise pre-eclampsia, assess maternal and fetal wellbeing, and respond to severe hypertension or eclampsia. Plan blood pressure monitoring and review after birth.",
+"t": "Научитесь распознавать преэклампсию, оценивать состояние матери и плода и действовать при тяжёлой гипертензии или эклампсии. Разберите контроль АД и наблюдение после родов.",
 "by": "curated"
 },
 "72a8df6694d5ca048ceff27150a6513bf8b9077c214662b1736a2a6e92efcbd4": {
@@ -4244,6 +4349,11 @@
 "en": "Heart failure with reduced ejection fraction",
 "t": "Сердечная недостаточность со сниженной фракцией выброса"
 },
+"8df8c5175537a80f57a018c7731f1b925bd0e24c029a866abd66deb2ec0e373b": {
+"en": "Yes, unless a seizure has already occurred.",
+"t": "Да, если ещё не было судорог.",
+"by": "curated"
+},
 "8e142d00c13992194a0bb39303ef05b4ae7c939ae6116b18cb720cbc47eaa099": {
 "en": "Hämodialyse",
 "t": "Гемодиализ"
@@ -4255,6 +4365,11 @@
 "8e56a14ef8b3fca04401e072d2774b8c3ab03c4515aecfebe0b80f1146bfecb6": {
 "en": "Mrs Ivanova, 62, has been jaundiced for two weeks. A CT scan today shows a mass in the head of the pancreas, suspicious for cancer, with the diagnosis not yet confirmed. She has come alone to hear the result. Share the news using an appropriate structure, respond to her emotions and explain the next steps.",
 "t": "У г-жи Ивановой, 62 года, в течение двух недель наблюдается желтуха. Сегодняшнее КТ-сканирование выявило объемное образование в головке поджелудочной железы, подозрительное на рак, диагноз пока не подтвержден. Она пришла одна, чтобы узнать результат. Сообщите новость, используя соответствующую структуру, отреагируйте на ее эмоции и объясните следующие шаги.",
+"by": "curated"
+},
+"8e5ec775dd96fde6d887ef32e02a0b2f244fc3f1608135c85c2ce1a82b9736dd": {
+"en": "Interpret proteinuria in the context of the full maternal assessment; a urine protein result alone does not determine the diagnosis.",
+"t": "Оценивайте протеинурию вместе с симптомами, данными осмотра и другими исследованиями. Один результат анализа мочи не определяет диагноз.",
 "by": "curated"
 },
 "8e9003ca2e9f1d05f217269fb038f7583b5216451cb56bc1168a848e31a0e29d": {
@@ -4480,6 +4595,11 @@
 "en": "Acute pericarditis",
 "t": "Острый перикардит"
 },
+"97ee00817007c4bdd7433e84bff9a13088eee91ed4e948dcc0e11dd80c75df64": {
+"en": "Call the obstetric emergency and anaesthesia teams immediately. Assess airway, breathing and circulation in parallel. Use IV magnesium sulfate for eclamptic seizures under the emergency protocol. Manage severe hypertension separately; magnesium is not the blood pressure treatment.",
+"t": "Немедленно вызовите акушерскую и анестезиолого-реанимационную бригады. Одновременно оцените проходимость дыхательных путей, дыхание и кровообращение матери. При экламптических судорогах вводите магния сульфат внутривенно по протоколу неотложной помощи. Тяжёлую гипертензию лечат отдельно: магния сульфат не заменяет препараты для снижения АД.",
+"by": "curated"
+},
 "9808e0ec3cb37be8f4bee522ef13e7c3d07b5edfc7affc2feccf24d9fab226bd": {
 "en": "2 hours",
 "t": "2 часа",
@@ -4547,6 +4667,11 @@
 "996cf063e320e2210b9039035a57d4e1a0eb1adae15253ee6533dd4bb913417f": {
 "en": "Inferior STEMI: check right-sided leads for RV involvement and be cautious with nitrates and diuretics.",
 "t": "Нижний STEMI: проверьте правые отведения на предмет вовлечения RV и соблюдайте осторожность с нитратами и диуретиками."
+},
+"996f30cfe143a10b07370897f6dc8546352f44f80a0f64617dbf0269af6a45e0": {
+"en": "Assess the mother without relying on a dipstick",
+"t": "Оцените состояние матери, не полагаясь на один анализ мочи",
+"by": "curated"
 },
 "997e695483310d052475afa33a3c099cb65e1ee469cafe5d7acddc560edeb4bf": {
 "en": "Acute coronary syndrome",
@@ -4635,6 +4760,11 @@
 "9c699e720d9432b04f917e3611a37739669bfc1e6fe66bf0fcc19b6dd2ef70d3": {
 "en": "What must you never miss in a woman of childbearing age?",
 "t": "Что ни в коем случае нельзя упустить у женщины детородного возраста?"
+},
+"9c953a4752b0fb5f78c72da3628d992d448d8e682e636e61d8ab59ca72b49b8e": {
+"en": "NICE recommends cardiotocography at diagnosis. If conservative management is planned, assess fetal growth and amniotic fluid by ultrasound and assess umbilical artery Doppler.",
+"t": "NICE рекомендует кардиотокографию при постановке диагноза. При выжидательной тактике по УЗИ оценивают рост плода и количество околоплодных вод, проводят допплерометрию артерии пуповины.",
+"by": "curated"
 },
 "9d037be33c2321f005f9235f85f10e271a083307557b86845b47316b08557f5f": {
 "en": "Check face symmetry, ask the patient to raise both arms and assess speech.",
@@ -4827,6 +4957,11 @@
 "a2c38e7fe546de044469a958e00eb552d2ae96fdb1ced39cd2fc5feda35d996e": {
 "en": "Intravenous aminophylline only",
 "t": "Только внутривенное введение аминофиллина"
+},
+"a2cc4a014d2660d29b015c59b051b5b6b9b923ede0c41f94d3b5e9929e18c2da": {
+"en": "Magnesium sulfate treats eclamptic seizures. Severe hypertension still needs separate assessment and treatment.",
+"t": "Магния сульфат применяют при экламптических судорогах. Тяжёлая гипертензия требует отдельной оценки и лечения.",
+"by": "curated"
 },
 "a2e539f18a18f8cb1bed95622b7601cb2279765d2870717d36a3fb576ccba4f1": {
 "en": "Acute kidney injury",
@@ -5198,6 +5333,11 @@
 "en": "Hello doctor. The receptionist said you had my blood results. Is something wrong?",
 "t": "Здравствуйте, доктор. Ресепшн сказал, что у вас есть мои результаты крови. Что-то не так?"
 },
+"ad951fcb2690ff699afc22d3972922018f9e77a9f75a213973752907d6410f57": {
+"en": "A severe-range value may be systolic or diastolic. Involve the obstetric team immediately and follow the local emergency antihypertensive protocol with repeat monitoring. The Russian guideline and NICE list different drug options; do not copy a regimen across pathways.",
+"t": "Достаточно выраженного повышения одного из показателей АД: систолического или диастолического. Сразу привлеките акушерскую команду, действуйте по местному протоколу неотложной антигипертензивной терапии и контролируйте АД в динамике. Перечни препаратов в российских рекомендациях и NICE различаются. Не переносите схему из одного протокола в другой.",
+"by": "curated"
+},
 "adaa52ce39cdc65dcfea61eec9fa4cb6d2c9b9b83fcf127d0b7532b1cadfddbb": {
 "en": "Diabetic ketoacidosis (new-onset type 1 diabetes)",
 "t": "Диабетический кетоацидоз (впервые выявленный сахарный диабет 1 типа)"
@@ -5277,6 +5417,11 @@
 "affb5ceae6cbc37f7ee1afeb6e6d7fd4ccd8671b67bcd1decf8d48bcbf50608f": {
 "en": "Tendinopathy and tendon rupture",
 "t": "Тендинопатия и разрыв сухожилий"
+},
+"b006348ae27f7dae4dbf10149c80e11e8a1da1a6ce40cb4a150839b0b30e4b3c": {
+"en": "NICE offers a medical review to everyone who had pre-eclampsia at 6 to 8 weeks after birth. This does not replace earlier monitoring.",
+"t": "NICE рекомендует всем пациенткам, перенёсшим преэклампсию, врачебный осмотр через 6–8 недель после родов. Он не заменяет более ранний контроль.",
+"by": "curated"
 },
 "b00f731c80354b3a4e70c79d959ea471a8848e0e25169b747259db33be9ac7ef": {
 "en": "Additive hypokalaemia with corticosteroids, theophylline and loop diuretics",
@@ -5420,6 +5565,11 @@
 "en": "Arthroscopy portals healing well, no signs of infection.",
 "t": "Порты после артроскопии заживают хорошо, признаков инфекции нет."
 },
+"b4e50df0fc2011ead804617738c386fb0c146786fe550194558b9d872adaa28e": {
+"en": "Before transfer to community care, agree who will check blood pressure, when to check it and which symptoms require urgent review, such as severe headache or epigastric pain. NICE schedules medical review at 6 to 8 weeks for all patients who had pre-eclampsia, with earlier follow-up as indicated.",
+"t": "Перед переводом под амбулаторное наблюдение определите, кто и когда будет контролировать АД и при каких симптомах нужно срочно обратиться за помощью, например при сильной головной боли или боли в эпигастрии. NICE рекомендует врачебный осмотр через 6–8 недель всем пациенткам после преэклампсии, а по показаниям и более ранний осмотр.",
+"by": "curated"
+},
 "b4ecbc56da46c7d2d6189f05274ed0600c347956b9f5da8b66c4ad11df61b690": {
 "en": "Which serious causes of chest pain must be excluded before you give anticoagulants?",
 "t": "Какие серьезные причины боли в груди необходимо исключить перед назначением антикоагулянтов?"
@@ -5548,6 +5698,11 @@
 "t": "Помощь",
 "by": "curated"
 },
+"b81316c7cdd4f4c30822b78c3a42b57cd1449f585e8aac1ecfb80f8cfbd8cdcf": {
+"en": "Recheck blood pressure and symptoms promptly. Assess for proteinuria and arrange blood tests including platelet count, renal function and liver enzymes. A urine sample does not take priority over escalation when symptoms or findings are severe.",
+"t": "Сразу повторно измерьте АД и уточните симптомы. Оцените протеинурию и назначьте анализы крови: в том числе определите число тромбоцитов, показатели функции почек и активность печёночных ферментов. При тяжёлых симптомах или изменениях не откладывайте срочную помощь ради анализа мочи.",
+"by": "curated"
+},
 "b827e28783edddb811924d51167af5c63ba4009ce2063992e299f6879df4be53": {
 "en": "Ongoing ischaemic pain with normal blood pressure",
 "t": "Продолжающаяся ишемическая боль при нормальном артериальном давлении",
@@ -5575,6 +5730,11 @@
 "b89c4eb8915e9c13742b87166ae8d0c17f0ab298b52a09ab534c8f035bbc9af2": {
 "en": "Adjust for renal function.",
 "t": "Корректировать с учетом функции почек."
+},
+"b8b79eb546250958594b183cfdb8373a20deff7327ea31166ada1d7363e331ea": {
+"en": "The Russian guideline uses either the severe systolic or the severe diastolic threshold.",
+"t": "В российских рекомендациях порог тяжёлой гипертензии может быть достигнут по систолическому или диастолическому АД.",
+"by": "curated"
 },
 "b8f57999f43e6147958debe72261d0812d7747ddb8164aefe033e58419de29d9": {
 "en": "He undergoes primary PCI with a stent to a proximally occluded right coronary artery within 70 minutes of arrival. He recovers uneventfully, is discharged on day 3 and completes cardiac rehabilitation.",
@@ -5858,6 +6018,11 @@
 "t": "Критерии очень высокого риска: нестабильность гемодинамики или кардиогенный шок; продолжающаяся или повторяющаяся боль в грудной клетке, рефрактерная к медикаментозному лечению; угрожающие жизни аритмии или остановка кровообращения; острая сердечная недостаточность, предположительно связанная с сохраняющейся ишемией миокарда; механические осложнения острого ИМ; повторные динамические смещения сегмента ST (особенно подъём) или изменения зубца T, предполагающие ишемию миокарда.",
 "by": "curated"
 },
+"c36cc6113f67b66871ab7625302988b27fb95633c2eb58975e5ddb70d58d79c1": {
+"en": "After birth, document who is responsible for follow-up, when to check blood pressure and which symptoms require attention.",
+"t": "После родов запишите, кто отвечает за наблюдение, как часто измерять АД и при каких симптомах нужно обратиться за помощью.",
+"by": "curated"
+},
 "c3a2941a284c92eeefdbefd52630379eb10bc92c4351503a5634e68fe8e4bd30": {
 "en": "Musculoskeletal pain",
 "t": "Скелетно-мышечная боль",
@@ -5876,6 +6041,11 @@
 "c4265ee12058552fadcce2a7cecbf69c528d81e697cee168e6bfa0929f103016": {
 "en": "NICE NG197: Shared decision making",
 "t": "NICE NG197: совместное принятие решений",
+"by": "curated"
+},
+"c444c62159e4b59baa5fd1134a7c52c029646ce7ada2117cade3d241fdc04819": {
+"en": "The Russian guideline defines the severe blood pressure range as systolic at least 160 mmHg or diastolic at least 110 mmHg; either value is enough to prompt escalation.",
+"t": "В российских рекомендациях критерием тяжёлой гипертензии служит систолическое АД не ниже 160 мм рт. ст. или диастолическое АД не ниже 110 мм рт. ст. Для срочной эскалации достаточно одного из этих показателей.",
 "by": "curated"
 },
 "c46a64f1524cf7a000eaf68b8a9d9b86802eb0393d97c33ded3bce0ff590b910": {
@@ -6241,6 +6411,11 @@
 "en": "Explains complications can be prevented with good control and regular screening (eyes, feet, kidneys)",
 "t": "Объясняет, что осложнения можно предотвратить с помощью хорошего контроля и регулярного скрининга (глаза, стопы, почки)"
 },
+"cf18dd47ff6d9613fd235079d28dda6cd2cf3921382e0af223bcbf37ce10b0ba": {
+"en": "Respond to an eclamptic seizure",
+"t": "Окажите помощь при экламптических судорогах",
+"by": "curated"
+},
 "cf2befb0f1a62829287ee4fda7df90334ccdc12a1ba046fff131fb81381e3bbd": {
 "en": "Preparation",
 "t": "Подготовка",
@@ -6570,6 +6745,11 @@
 "t": "Провести поверхностную пальпацию всех областей, начиная вдали от боли, наблюдая за выражением лица",
 "by": "curated"
 },
+"dae57ce7164a6bf7bfb237a90ddca5e5b682ce92f3efd8f6d85ff6b1e0305d31": {
+"en": "IV magnesium sulfate under the emergency protocol.",
+"t": "Внутривенный магния сульфат по протоколу неотложной помощи.",
+"by": "curated"
+},
 "db056ad926f937be9b98491cf62bf11a4b6412f19d06d4dba1e03c4507e8e53d": {
 "en": "Intravenöses Hydrocortison",
 "t": "Внутривенное введение гидрокортизона"
@@ -6797,6 +6977,11 @@
 "t": "Спасибо. Это быстро. Я это ценю.",
 "by": "curated"
 },
+"e3004100ac5056623ee91a1d4f1061b78d4dcb27a44b63c8ec103f1bcfccf1af": {
+"en": "An antihypertensive alone.",
+"t": "Только антигипертензивный препарат.",
+"by": "curated"
+},
 "e300afcaaa7c268377731fd28316791be7c1d07416c0b219e94a14f394c8550d": {
 "en": "st elevation myocardial infarction",
 "t": "инфаркт миокарда с подъемом сегмента ST"
@@ -6833,6 +7018,11 @@
 "e495710d677b43b7fc166de82f038000bd016a45b61553be383d69ddec43c2d6": {
 "en": "Daily weight and fluid balance",
 "t": "Ежедневный контроль массы тела и водного баланса"
+},
+"e4a2b314f58b155442b7d0db3a277430d4db9dd80302d316337c33aebc6445a2": {
+"en": "Only the diastolic value determines urgency.",
+"t": "Срочность определяет только диастолическое АД.",
+"by": "curated"
 },
 "e4af8598375a0622a528a60a5d3a7ad071a729504ef868267fac313f3b13c606": {
 "en": "Can you tell me in your own words what we have discussed, and what questions do you have for me?",
@@ -6959,6 +7149,11 @@
 "t": "Отложить лечение до подтверждения очага на снимках.",
 "by": "curated"
 },
+"e84833fd6990415245db9ee87e74d2f72dd733588385f1f59cc44534bd927694": {
+"en": "Systolic BP is in the severe range but diastolic BP is below the severe threshold. What is the safest interpretation?",
+"t": "Систолическое АД соответствует тяжёлой гипертензии, а диастолическое ниже порога. Как оценить ситуацию?",
+"by": "curated"
+},
 "e878a745483c40253afa9f8bc01b6410b04f32c51fa3c3f1427efb32ef6eff15": {
 "en": "Potassium-sparing diuretics, potassium supplements, MRAs (hyperkalaemia)",
 "t": "Калийсберегающие диуретики, препараты калия, антагонисты минералокортикоидных рецепторов (гиперкалиемия)",
@@ -7050,6 +7245,11 @@
 "eaf0736338ea707e89af684110ca14f36556a8f8f5aec95238eddd651f9e42bb": {
 "en": "Protamin",
 "t": "Протамин"
+},
+"eaf894fd9954728a945b45ffebc5f30ac8a9890eaf0c658703d3b4911a439b98": {
+"en": "Recognise a time-sensitive presentation",
+"t": "Распознайте состояние, требующее срочной помощи",
+"by": "curated"
 },
 "eafe45f25c1219d900bfae984eb583d26c0c76ac9eec9b15043d752ce7419ddb": {
 "en": "NICE NG128: Stroke and transient ischaemic attack",
@@ -7499,6 +7699,11 @@
 "f890fb125f57554b6830c2515098da3d82524a8229feff6b71a8be5845bc041f": {
 "en": "Does the pain get worse when you press on your chest wall?",
 "t": "Усиливается ли боль при надавливании на грудную стенку?",
+"by": "curated"
+},
+"f89e2cc00e20fc4185f75a355fc65db6502a83fa93cf06c71caf45a03c5f6698": {
+"en": "Consider pre-eclampsia with hypertension after 20 weeks plus proteinuria or evidence of maternal organ dysfunction. It can also present postpartum.",
+"t": "При гипертензии после 20 недель беременности в сочетании с протеинурией или признаками нарушения функции органов матери заподозрите преэклампсию. Она может впервые проявиться и после родов.",
 "by": "curated"
 },
 "f8ace8e9c053d01ad187cf4067c8bc2a2d1d4fbdedae375388bb753092c1efc0": {
