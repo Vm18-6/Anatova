@@ -41,3 +41,11 @@ Edit `osce_menus.py`, keep the words the checklist keywords look for in the soun
 
 * A station with a menu has no typing box: the patient speaks (the opening line, then the authored answer to each pick) and the candidate replies by choosing. Typing remains only for a station without a menu.
 * **Practice mode** (a checkbox above the menu, on by default, remembered in the browser): a poor choice is explained under the patient's answer at once ("Not a good choice: ..."). `POST /attempts/{id}/choose` takes `coach: true` for it and answers `{mistake}` only then, so with it off the examination stays silent and the reasons appear only in "Your choices" at the end.
+
+## Elective consent and shared decision making (2026-12-20)
+
+This authored simulation is staged as a draft by migration 0066. Use the ordinary admin approval flow only after checking the exact draft, including its answer key and both learner languages. Russian delivery uses curated translations of the same station, so both learners see equivalent choices and receive the same deterministic marks. Direction for this release is source-based editorial review under the site owner's explicit instruction, not a physician's sign-off or a replacement for independent examiner review. The candidate instructions retain that distinction. No other station's review status changes.
+
+- Opening and patient priorities: [NICE NG197](https://www.nice.org.uk/guidance/ng197/chapter/Recommendations), 1.2.7 to 1.2.9.
+- Accessible explanation of purpose, options, risks and consequences: [Russian Federal Law 323-FZ, Article 20](https://www.consultant.ru/document/cons_doc_LAW_121895/0b1cadf39ebeb0f1fed2ef0b8ebab5973197d7f1/); [Minzdrav order 1051n](https://www.consultant.ru/document/cons_doc_LAW_401231/69a96aae9ca30c9e8ce3c3db1706cefca9238c0e/), point 4 within the order's scope; NICE NG197, 1.2.10.
+- Teach-back, time to decide and agreement on the next discussion: NICE NG197, 1.2.11 to 1.2.13. The case is elective, with deferral reasonable by design. No exception to the need for consent in a real emergency is tested.
