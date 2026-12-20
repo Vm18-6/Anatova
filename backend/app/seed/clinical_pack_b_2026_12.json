@@ -1,0 +1,90 @@
+[
+  {
+    "concept": "cardiology-hypertension-out-of-office-confirmation",
+    "subject": "cardiology",
+    "topic": "hypertension",
+    "skill": "Select a method to confirm elevated office blood pressure outside the clinic",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {"title": "Минздрав России: Артериальная гипертензия у взрослых", "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=62_3&op=GetClinrecPdf", "section": "2.1. Критерии установления диагноза; приложение А3, таблица П12", "version": "2024, 62_3", "region": "RU", "evidence": "Use the specified out-of-office thresholds for ABPM. Home blood pressure monitoring is an alternative when ABPM is unavailable or the patient prefers it."},
+      {"title": "NICE NG136: Hypertension in adults", "url": "https://www.nice.org.uk/guidance/NG136/chapter/Recommendations", "section": "1.2.3–1.2.4, Confirming the diagnosis", "version": "NG136, last updated 2026", "region": "UK", "evidence": "Offer ABPM for clinic blood pressure between 140/90 and 180/120 mmHg to confirm hypertension; offer home monitoring if ABPM is unsuitable or not tolerated."}
+    ],
+    "en": {
+      "stem": "An untreated 48-year-old has a clinic blood pressure of 152/94 mmHg after rest, with a similar result on repeat measurement at the same visit. There are no symptoms or findings suggesting acute target-organ injury. What is the most appropriate way to check whether blood pressure is also elevated outside the clinic?",
+      "options": ["Check only one home blood pressure reading the next morning", "Arrange 24-hour ambulatory blood pressure monitoring", "Use ECG findings to decide whether out-of-office blood pressure is raised", "Arrange a treadmill stress test instead of measuring resting blood pressure"],
+      "explanation": "Ambulatory monitoring samples blood pressure over a usual day and night, allowing clinic readings to be compared with out-of-office values. The average is interpreted using thresholds for that setting, not the office cutoff. Structured home monitoring is an alternative when ambulatory monitoring is unsuitable or unavailable. One home reading, an ECG or an exercise test does not provide equivalent confirmation."
+    },
+    "ru": {
+      "stem": "У пациента 48 лет, который не принимает антигипертензивные препараты, артериальное давление после отдыха на приёме составляет 152/94 мм рт. ст. При повторном измерении на том же приёме получено близкое значение. Симптомов и признаков острого поражения органов-мишеней нет. Как лучше проверить, повышено ли давление за пределами кабинета врача?",
+      "options": ["Измерить давление дома однократно на следующее утро", "Провести суточное мониторирование артериального давления", "Определить, повышено ли давление вне кабинета, по ЭКГ", "Заменить измерение давления в покое пробой на беговой дорожке"],
+      "explanation": "Суточное мониторирование регистрирует давление в течение обычного дня и ночи и позволяет сравнить офисные и внеофисные показатели. Среднее давление оценивают по порогам для данного метода, а не по офисным порогам. Если суточное мониторирование невозможно или недоступно, используют домашний мониторинг по протоколу. Однократное домашнее измерение, ЭКГ или нагрузочная проба не дают равноценного подтверждения."
+    }
+  },
+  {
+    "concept": "nephrology-ckd-persistent-low-egfr",
+    "subject": "nephrology-electrolytes",
+    "topic": "chronic-kidney-disease",
+    "skill": "Identify chronic kidney disease from persistently reduced eGFR even without albuminuria",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {"title": "Минздрав России: Хроническая болезнь почек (ХБП)", "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=469_3&op=GetClinrecPdf", "section": "2. Критерии установления диагноза", "version": "2024, 469_3", "region": "RU", "evidence": "A GFR below 60 mL/min/1.73 m² persisting for three months or longer meets the criterion even without other markers of kidney damage."},
+      {"title": "NICE CKS: Chronic kidney disease", "url": "https://cks.nice.org.uk/chronic-kidney-disease", "section": "Summary: diagnostic criteria", "version": "Last revised May 2026", "region": "UK", "evidence": "A GFR below 60 mL/min/1.73 m² on at least two occasions at least 90 days apart can establish CKD with or without other markers of kidney damage."}
+    ],
+    "en": {
+      "stem": "A 61-year-old adult who is clinically well has an estimated glomerular filtration rate (eGFR) of 53 mL/min/1.73 m² on a routine blood test. It is 54 two weeks later and 52 four months after the initial test. Urine albumin-to-creatinine ratio is within the reference range. Which interpretation is most accurate?",
+      "options": ["Normal urine albumin rules out chronic kidney disease", "The findings establish acute kidney injury rather than chronic kidney disease", "Chronic kidney disease cannot be diagnosed until eGFR falls below 30 mL/min/1.73 m²", "The persistently reduced eGFR meets the criterion for chronic kidney disease even without albuminuria"],
+      "explanation": "An eGFR below 60 mL/min/1.73 m² that persists for at least three months meets the criterion for chronic kidney disease even without other markers of kidney damage. The early repeat helps assess for an acute change, and the value four months later establishes chronicity in this case. Albuminuria helps classify risk but is not required when the reduced eGFR is persistent."
+    },
+    "ru": {
+      "stem": "У пациента 61 года без острых жалоб расчётная скорость клубочковой фильтрации (рСКФ) при плановом обследовании составила 53 мл/мин/1,73 м². Через две недели она составила 54, а через четыре месяца после первого анализа — 52 мл/мин/1,73 м². Отношение альбумина к креатинину в моче в пределах нормы. Как правильно интерпретировать результаты?",
+      "options": ["Нормальное содержание альбумина в моче исключает хроническую болезнь почек", "Результаты подтверждают острое повреждение почек, а не хроническую болезнь почек", "Хроническую болезнь почек нельзя диагностировать, пока рСКФ не снизится ниже 30 мл/мин/1,73 м²", "Стойкое снижение рСКФ соответствует критерию хронической болезни почек даже без альбуминурии"],
+      "explanation": "Снижение рСКФ ниже 60 мл/мин/1,73 м², сохраняющееся не менее трёх месяцев, соответствует критерию хронической болезни почек даже без других маркеров повреждения почек. Ранний контроль помогает оценить, нет ли острого изменения, а результат через четыре месяца подтверждает хроническое течение. Альбуминурия помогает оценить риск, но при стойком снижении рСКФ её наличие не обязательно для диагноза."
+    }
+  },
+  {
+    "concept": "gastroenterology-pancreatitis-serum-lipase",
+    "subject": "gastroenterology",
+    "topic": "pancreatitis",
+    "skill": "Choose a laboratory test that helps confirm suspected acute pancreatitis",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {"title": "Минздрав России: Острый панкреатит", "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=903_1&op=GetClinrecPdf", "section": "2. Критерии диагностики; 2.3. Лабораторные диагностические исследования", "version": "2024, 903_1", "region": "RU", "evidence": "The diagnostic criteria include serum amylase or lipase at least three times the upper limit of normal as a laboratory feature, in combination with clinical and/or imaging findings."},
+      {"title": "NICE NG104: Pancreatitis", "url": "https://www.nice.org.uk/guidance/ng104/chapter/recommendations", "section": "1.2 Acute pancreatitis, diagnosing acute pancreatitis", "version": "NG104, last updated 2020", "region": "UK", "evidence": "Blood lipase or amylase supports confirmation of suspected acute pancreatitis; enzyme elevations may also occur in other conditions, and imaging may help when enzyme levels are not raised."}
+    ],
+    "en": {
+      "stem": "A 45-year-old presents with several hours of severe persistent epigastric pain radiating to the back and vomiting. On initial assessment acute pancreatitis is suspected. Which of the following blood tests most directly helps confirm that working diagnosis?",
+      "options": ["Serum lipase", "Serum bilirubin", "C-reactive protein", "Serum triglycerides"],
+      "explanation": "Serum lipase is an appropriate diagnostic enzyme test. A marked elevation interpreted alongside characteristic pain supports acute pancreatitis; an isolated elevation is not specific. Amylase is another diagnostic enzyme test. Bilirubin and triglycerides can help investigate the cause, and C-reactive protein can help assess inflammation, but none substitutes for pancreatic enzyme testing in this question."
+    },
+    "ru": {
+      "stem": "У пациента 45 лет в течение нескольких часов сохраняется сильная боль в эпигастрии с иррадиацией в спину, сопровождающаяся рвотой. При первичном осмотре заподозрен острый панкреатит. Какой из перечисленных анализов крови наиболее непосредственно помогает подтвердить этот диагноз?",
+      "options": ["Активность липазы в сыворотке крови", "Концентрация билирубина в сыворотке крови", "Концентрация С-реактивного белка", "Концентрация триглицеридов в сыворотке крови"],
+      "explanation": "Определение активности сывороточной липазы подходит для диагностики. Выраженное повышение в сочетании с характерной болью говорит в пользу острого панкреатита; изолированное повышение липазы неспецифично. Для диагностики также используют амилазу. Билирубин и триглицериды помогают искать причину, а С-реактивный белок помогает оценить воспаление, но ни один из этих показателей не заменяет определение панкреатических ферментов в данном случае."
+    }
+  },
+  {
+    "concept": "ob-ectopic-pregnancy-instability-emergency-transfer",
+    "subject": "obstetrics-gynaecology",
+    "topic": "ectopic-pregnancy",
+    "skill": "Recognise instability in suspected ectopic pregnancy and choose the emergency pathway",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {"title": "Минздрав России: Внематочная (эктопическая) беременность", "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=642_2&op=GetClinrecPdf", "section": "2. Диагностика; 2.1. Жалобы и анамнез; 3. Лечение", "version": "2024, 642_2", "region": "RU", "evidence": "Suspected ectopic pregnancy requires emergency hospital admission to determine treatment; haemodynamic instability is a contraindication to methotrexate."},
+      {"title": "NICE NG126: Ectopic pregnancy and miscarriage", "url": "https://www.nice.org.uk/guidance/ng126/chapter/symptoms-and-signs-of-ectopic-pregnancy-and-initial-assessment", "section": "1.4.1–1.4.3, symptoms and signs", "version": "NG126, last updated 2026", "region": "UK", "evidence": "Refer haemodynamically unstable women or women with significant concern about pain or bleeding directly to emergency care; signs include tachycardia, hypotension and collapse."}
+    ],
+    "en": {
+      "stem": "At a community clinic, a 29-year-old with a positive pregnancy test and approximately 7 weeks since the last menstrual period develops sudden one-sided pelvic pain and brief loss of consciousness. There is light vaginal bleeding. Pulse is 126/min and blood pressure is 82/50 mmHg. What is the most appropriate immediate action?",
+      "options": ["Arrange outpatient transvaginal ultrasound for the next day", "Repeat serum beta-hCG in 48 hours before making a referral", "Activate emergency transfer to hospital and start resuscitation without delaying transfer", "Treat empirically with methotrexate in the clinic"],
+      "explanation": "Severe pain, syncope, tachycardia and hypotension in early pregnancy raise concern for a ruptured ectopic pregnancy with internal bleeding. Light vaginal bleeding does not exclude major intra-abdominal blood loss. This patient needs immediate hospital assessment and resuscitation, not outpatient imaging or serial beta-hCG. Haemodynamic instability makes methotrexate inappropriate."
+    },
+    "ru": {
+      "stem": "В поликлинике у пациентки 29 лет с положительным тестом на беременность и сроком около 7 недель от начала последней менструации внезапно возникли односторонняя боль внизу живота и кратковременная потеря сознания. Кровянистые выделения из половых путей скудные. Пульс 126/мин, артериальное давление 82/50 мм рт. ст. Какое действие необходимо предпринять немедленно?",
+      "options": ["Назначить амбулаторное трансвагинальное УЗИ на следующий день", "Повторить анализ крови на β-ХГЧ через 48 часов и затем решать вопрос о направлении", "Организовать экстренную госпитализацию и начать стабилизацию состояния, не задерживая транспортировку", "Начать эмпирическое лечение метотрексатом в поликлинике"],
+      "explanation": "Сильная боль, обморок, тахикардия и гипотензия на раннем сроке беременности позволяют заподозрить осложнённую внематочную беременность с внутрибрюшным кровотечением. Скудные наружные выделения не исключают значительной внутрибрюшной кровопотери. Нужны немедленная оценка в стационаре и стабилизация состояния, а не амбулаторное УЗИ или измерение β-ХГЧ в динамике. При нестабильной гемодинамике метотрексат противопоказан."
+    }
+  }
+]
