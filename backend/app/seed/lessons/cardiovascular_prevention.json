@@ -1,0 +1,317 @@
+{
+  "slug": "cardiovascular-prevention",
+  "subject_slug": "cardiology",
+  "topic_slug": "cardiovascular-prevention",
+  "title": "Primary cardiovascular prevention in adults",
+  "summary": "Estimate risk with the right regional tool and discuss statins without mixing primary and secondary prevention.",
+  "minutes": 10,
+  "sources": {
+    "qrisk": {
+      "title": "NICE NG238: Cardiovascular disease risk assessment and lipid modification",
+      "url": "https://www.nice.org.uk/guidance/NG238/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.7, QRISK3 for adults 25–84 without CVD"
+    },
+    "offer": {
+      "title": "NICE NG238: Cardiovascular disease risk assessment and lipid modification",
+      "url": "https://www.nice.org.uk/guidance/NG238/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.7, primary prevention at QRISK3 ≥10%"
+    },
+    "lower": {
+      "title": "NICE NG238: Cardiovascular disease risk assessment and lipid modification",
+      "url": "https://www.nice.org.uk/guidance/NG238/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.8, primary prevention at QRISK3 below 10%"
+    },
+    "absolute": {
+      "title": "NICE NG238: Cardiovascular disease risk assessment and lipid modification",
+      "url": "https://www.nice.org.uk/guidance/NG238/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.14, absolute risk, benefits and harms"
+    },
+    "decision": {
+      "title": "NICE NG238: Cardiovascular disease risk assessment and lipid modification",
+      "url": "https://www.nice.org.uk/guidance/NG238/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.2, factors in the statin discussion"
+    },
+    "score": {
+      "title": "2025 ESC/EAS Focused Update: Management of dyslipidaemias",
+      "url": "https://academic.oup.com/eurheartj/article/46/42/4359/8234482",
+      "language": "en",
+      "section": "Section 3, SCORE2 and SCORE2-OP for apparently healthy adults"
+    },
+    "esc-ldl": {
+      "title": "2025 ESC/EAS Focused Update: Management of dyslipidaemias",
+      "url": "https://academic.oup.com/eurheartj/article/46/42/4359/8234482",
+      "language": "en",
+      "section": "Section 3, primary prevention, role of risk and untreated LDL-C"
+    },
+    "esc-prior": {
+      "title": "2025 ESC/EAS Focused Update: Management of dyslipidaemias",
+      "url": "https://academic.oup.com/eurheartj/article/46/42/4359/8234482",
+      "language": "en",
+      "section": "Section 3, do not recalculate SCORE2 with established ASCVD or on lipid therapy"
+    },
+    "ru-scope": {
+      "title": "Минздрав России: Нарушения липидного обмена, КР 752_1 (2023)",
+      "url": "https://sciente.ru/clinrec/752_1/view",
+      "language": "ru",
+      "section": "2.7. Оценка сердечно-сосудистого риска"
+    },
+    "ru-target": {
+      "title": "Минздрав России: Нарушения липидного обмена, КР 752_1 (2023)",
+      "url": "https://sciente.ru/clinrec/752_1/view",
+      "language": "ru",
+      "section": "3.1. Целевые уровни ХС ЛНП, умеренный риск"
+    },
+    "secondary": {
+      "title": "NICE NG238: Cardiovascular disease risk assessment and lipid modification",
+      "url": "https://www.nice.org.uk/guidance/NG238/chapter/recommendations",
+      "language": "en",
+      "section": "1.7.2, secondary prevention in established CVD"
+    },
+    "baseline": {
+      "title": "NICE NG238: Cardiovascular disease risk assessment and lipid modification",
+      "url": "https://www.nice.org.uk/guidance/NG238/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.5, baseline statin assessment of selected blood tests"
+    },
+    "qrisk-exclusions": {
+      "title": "NICE NG238: Cardiovascular disease risk assessment and lipid modification",
+      "url": "https://www.nice.org.uk/guidance/NG238/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.9: high-risk exceptions to risk assessment tools"
+    }
+  },
+  "claims": {
+    "qrisk": {
+      "text": "NICE uses QRISK3 to estimate 10-year CVD risk in people aged 25–84 without CVD when the tool is appropriate.",
+      "quote": "Use the QRISK3 tool to calculate the estimated CVD risk within the next 10 years for people aged between 25 and 84 without CVD. [May 2023]",
+      "source_id": "qrisk"
+    },
+    "offer": {
+      "text": "NICE offers atorvastatin 20 mg for primary prevention at 10-year QRISK3 risk of 10% or more.",
+      "quote": "Offer atorvastatin 20 mg for the primary prevention of CVD to people who have a 10‑year QRISK3 score of 10% or more. [May 2023]",
+      "source_id": "offer"
+    },
+    "lower": {
+      "text": "A QRISK3 score below 10% does not rule out atorvastatin if the patient prefers it after discussion or risk may be underestimated.",
+      "quote": "Do not rule out treatment with atorvastatin 20 mg for the primary prevention of CVD just because the person's 10‑year QRISK3 score is less than 10% if they have an informed preference for taking a statin or there is concern that risk may be underestimated. [May 2023]",
+      "source_id": "lower"
+    },
+    "absolute": {
+      "text": "Discuss estimated absolute CVD risk and the absolute benefits and harms of intervention over 10 years.",
+      "quote": "Offer people information about their absolute risk of CVD and the absolute benefits and harms of any intervention over a 10‑year period. [2008]",
+      "source_id": "absolute"
+    },
+    "decision": {
+      "text": "Consider lifestyle changes, patient preferences, comorbidities, other medicines, frailty and life expectancy when deciding about statins.",
+      "quote": "Take into account potential benefits from lifestyle changes, the person's preferences, the presence of any comorbidities, whether they are on multiple medications, whether they are frail and their life expectancy.",
+      "source_id": "decision"
+    },
+    "score": {
+      "text": "ESC/EAS uses SCORE2 and SCORE2-OP to estimate 10-year risk of myocardial infarction, ischaemic stroke or fatal atherosclerotic events in people without known CVD aged 40–89, using the age-appropriate tool.",
+      "quote": "such as SCORE2 and SCORE2-OP (instead of the SCORE algorithm) for estimation of the risk of experiencing an MI, ischaemic stroke, or fatal atherosclerotic CV event over the next 10 years in persons without known CVD aged between 40 and 89 years",
+      "source_id": "score"
+    },
+    "esc_ldl": {
+      "text": "ESC/EAS bases the decision about starting LDL-lowering drugs in primary prevention on both estimated cardiovascular risk and untreated LDL cholesterol.",
+      "quote": "the recommendation to initiate pharmacological LDL-C-lowering therapy in primary prevention is not restricted to persons at very high risk, but depends on both the estimated CV risk and the baseline (untreated) LDL-C levels",
+      "source_id": "esc-ldl"
+    },
+    "esc_prior": {
+      "text": "Do not apply SCORE2 or SCORE2-OP to existing ASCVD or use it in someone currently taking lipid-lowering therapy.",
+      "quote": "We further emphasize that the SCORE2 and SCORE2-OP risk-estimating algorithms were derived from cohorts of participants without clinical ASCVD who were not receiving lipid-lowering therapy. As a result, these algorithms should not be used to estimate risk among persons with existing ASCVD or among persons currently on lipid-lowering therapy",
+      "source_id": "esc-prior"
+    },
+    "ru_scope": {
+      "text": "Russia uses SCORE2 in asymptomatic adults over 40 without known CVD, diabetes, CKD or familial hypercholesterolaemia and with LDL-C below 4.9 mmol/L.",
+      "quote": "- У всех бессимптомных взрослых старше 40 лет, без ССЗ, СД, ХБП, СГХС, с ХС ЛНП < 4,9 ммоль/л рекомендуется проведение скрининга для оценки общего риска с использованием шкалы SCORE2 [50, 241, 254].",
+      "source_id": "ru-scope"
+    },
+    "ru_target": {
+      "text": "The Russian guideline gives an LDL-C target below 2.6 mmol/L for moderate-risk primary prevention. This is an LDL-C target, not a risk score threshold.",
+      "quote": "- У пациентов умеренного риска рекомендован целевой уровень ХС ЛНП <2,6 ммоль/л для первичной профилактики ССЗ [39, 50].",
+      "source_id": "ru-target"
+    },
+    "secondary": {
+      "text": "NICE recommends a separate secondary prevention treatment pathway for people with known CVD regardless of their cholesterol level.",
+      "quote": "Offer atorvastatin 80 mg to people with CVD, whatever their cholesterol level, unless the person meets the criteria in recommendation 1.7.3.",
+      "source_id": "secondary"
+    },
+    "baseline": {
+      "text": "NICE baseline evaluation includes full lipids, diabetes status, renal function and liver transaminases.",
+      "quote": "- full lipid profile \n- diabetes status\n- renal function\n- transaminase level (alanine aminotransferase or aspartate aminotransferase)",
+      "source_id": "baseline"
+    },
+    "qrisk_exclusions": {
+      "source_id": "qrisk-exclusions",
+      "text": "NICE does not use a risk tool for designated high-risk groups including type 1 diabetes, kidney impairment with eGFR below 60 and/or albuminuria, and familial hypercholesterolaemia.",
+      "quote": "Do not use a risk assessment tool for people who are at high risk of CVD, including people with: \n\n- type 1 diabetes (see the section on primary prevention of CVD for people with type 1 diabetes)\n- an estimated glomerular filtration rate less than 60 ml per minute per 1.73 m<sup>2</sup> and/or albuminuria (see the section on primary and secondary prevention of CVD for people with chronic kidney disease [CKD])\n- familial hypercholesterolaemia (see NICE's guideline on familial hypercholesterolaemia) or other inherited disorders of lipid metabolism."
+    }
+  },
+  "steps": [
+    {
+      "id": "prevention",
+      "title": "First distinguish primary from secondary prevention",
+      "body": [
+        "Use primary prevention risk tools in eligible people without established disease. Do not use SCORE2 to decide whether to offer secondary prevention in known ASCVD. NICE has a separate treatment pathway for established CVD."
+      ],
+      "cite": [
+        "qrisk",
+        "esc_prior",
+        "secondary"
+      ],
+      "checks": [
+        {
+          "id": "secondary",
+          "stem": "An adult has established atherosclerotic cardiovascular disease. Should SCORE2 determine whether they enter a prevention pathway?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No, use the secondary prevention pathway"
+            },
+            {
+              "key": "B",
+              "text": "Yes, the primary prevention score is required first"
+            },
+            {
+              "key": "C",
+              "text": "Only if cholesterol is above normal"
+            }
+          ],
+          "correct": "A",
+          "explanation": "SCORE2 was not intended to calculate risk in people with established ASCVD.",
+          "claim": "esc_prior"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "nice",
+      "title": "Use QRISK3 in the NICE population",
+      "body": [
+        "NICE uses QRISK3 in its eligible population aged 25–84 without CVD. At a 10-year risk of at least 10%, offer atorvastatin 20 mg. A lower score does not rule out treatment if the person makes an informed choice or risk may be underestimated.",
+        "Check the separate pathways for high-risk groups before using the general risk score."
+      ],
+      "cite": [
+        "qrisk",
+        "offer",
+        "lower",
+        "qrisk_exclusions"
+      ],
+      "checks": [
+        {
+          "id": "nice-threshold",
+          "stem": "An eligible adult without CVD has a 10-year QRISK3 of 12%. What does NICE recommend offering for primary prevention?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Withhold statins until risk reaches 20%"
+            },
+            {
+              "key": "B",
+              "text": "Atorvastatin 20 mg after discussion"
+            },
+            {
+              "key": "C",
+              "text": "Automatically apply the secondary prevention regimen"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The NICE primary prevention offer threshold is QRISK3 at least 10%.",
+          "claim": "offer"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "esc",
+      "title": "Use SCORE2 or SCORE2-OP in the ESC framework",
+      "body": [
+        "ESC/EAS estimates 10-year risk of fatal atherosclerotic events, MI or ischaemic stroke in people without known CVD using age-appropriate SCORE2 or SCORE2-OP. Decisions about starting LDL-lowering drugs use estimated risk and untreated LDL-C. The NICE QRISK3 threshold is not a SCORE2 threshold."
+      ],
+      "cite": [
+        "score",
+        "esc_ldl",
+        "offer"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "russia",
+      "title": "Apply Russian eligibility and lipid goals separately",
+      "body": [
+        "Russian recommendations use SCORE2 in asymptomatic adults over 40 without known CVD, diabetes, CKD or familial hypercholesterolaemia when LDL-C is below 4.9 mmol/L. A Russian moderate-risk primary prevention LDL-C goal of below 2.6 mmol/L is a treatment target, not a score."
+      ],
+      "cite": [
+        "ru_scope",
+        "ru_target"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "discuss",
+      "title": "Share the decision and explain the absolute effect",
+      "body": [
+        "Discuss absolute risk and likely absolute benefits and harms over ten years, and ask what matters to the person. Consider lifestyle measures, other conditions, medicines and frailty."
+      ],
+      "cite": [
+        "absolute",
+        "decision"
+      ],
+      "checks": [
+        {
+          "id": "shared-decision",
+          "stem": "What should be discussed to make a statin decision informed?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Only the numerical risk score"
+            },
+            {
+              "key": "B",
+              "text": "Only benefits and no possible harms"
+            },
+            {
+              "key": "C",
+              "text": "Absolute baseline risk and absolute benefits and harms"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Absolute figures help the person understand what treatment may change for them.",
+          "claim": "absolute"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "baseline",
+      "title": "Check baseline measures before starting",
+      "body": [
+        "For a NICE statin start, the baseline assessment includes a full lipid profile, diabetes status, renal function and transaminases. Do not use a post-treatment lipid measurement to recalculate SCORE2 as if untreated."
+      ],
+      "cite": [
+        "baseline",
+        "esc_prior"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "cardiology",
+  "source": {
+    "title": "Минздрав России: Нарушения липидного обмена, КР 752_1 (2023)",
+    "url": "https://sciente.ru/clinrec/752_1/view",
+    "language": "ru",
+    "section": "2.7. Оценка сердечно-сосудистого риска"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
