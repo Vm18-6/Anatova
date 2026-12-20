@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "psychiatry-acute-fluctuating-inattention-delirium",
+    "subject": "psychiatry",
+    "topic": "delirium-and-dementia",
+    "skill": "Distinguish an acute fluctuating change from baseline dementia",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Делирий у лиц пожилого и старческого возраста",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=742_2&op=GetClinrecPdf",
+        "section": "1.6 Клиническая картина",
+        "version": "742_2",
+        "region": "RU",
+        "evidence": "Delirium involves impaired attention and awareness, with fluctuating cognitive and psychomotor changes."
+      },
+      {
+        "title": "NICE CG103: Delirium prevention, diagnosis and management",
+        "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+        "section": "1.3.1, Indicators of delirium; 1.6.3, Diagnosis",
+        "version": "CG103",
+        "region": "UK",
+        "evidence": "Look for recent changes or fluctuations within hours or days. If delirium and dementia are difficult to distinguish, manage delirium first."
+      }
+    ],
+    "en": {
+      "stem": "An older inpatient with mild established dementia was usually able to hold a conversation. Over the past day they have become intermittently drowsy and cannot keep their attention on a short question. Their attention improves for brief periods. What is the most likely explanation for this change?",
+      "options": [
+        "Expected gradual progression of dementia alone",
+        "Delirium superimposed on dementia",
+        "A stable lifelong cognitive impairment",
+        "Depression alone without further assessment"
+      ],
+      "explanation": "A rapid fluctuating change in attention and alertness is typical of delirium, including its quieter form. Dementia does not rule out delirium. Assess urgently for reversible causes and compare with baseline using information from someone who knows the patient."
+    },
+    "ru": {
+      "stem": "Пожилой пациент в стационаре с ранее диагностированной лёгкой деменцией обычно мог поддерживать разговор. За последние сутки он стал временами сонливым и не может удерживать внимание даже на коротком вопросе. Периодически внимание ненадолго улучшается. Чем наиболее вероятно объясняется это изменение?",
+      "options": [
+        "Обычным постепенным прогрессированием деменции",
+        "Делирием на фоне деменции",
+        "Стабильным когнитивным нарушением, существовавшим всю жизнь",
+        "Только депрессией, не требующей дальнейшего обследования"
+      ],
+      "explanation": "Быстро возникшие колебания внимания и уровня бодрствования характерны для делирия, в том числе его гипоактивной формы. Деменция не исключает делирий. Нужно срочно искать обратимые причины и уточнить обычное состояние у человека, который хорошо знает пациента."
+    }
+  },
+  {
+    "concept": "respiratory-suspected-fibrotic-ild-high-resolution-ct",
+    "subject": "respiratory-medicine",
+    "topic": "interstitial-lung-disease",
+    "skill": "Select high-resolution thoracic CT for suspected pulmonary fibrosis",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Идиопатический лёгочный фиброз",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=677_1&op=GetClinrecPdf",
+        "section": "Раздел 2, Диагностика: выявление паттерна на ВРКТ",
+        "version": "677_1",
+        "region": "RU",
+        "evidence": "High-resolution thoracic CT is used to identify imaging patterns, including the usual interstitial pneumonia pattern."
+      },
+      {
+        "title": "NICE CG163: Idiopathic pulmonary fibrosis in adults",
+        "url": "https://www.nice.org.uk/guidance/cg163/chapter/recommendations",
+        "section": "1.2.1–1.2.2, Diagnosis",
+        "version": "CG163",
+        "region": "UK",
+        "evidence": "Work-up for suspected IPF includes thoracic CT with high-resolution images; diagnosis requires multidisciplinary consensus."
+      }
+    ],
+    "en": {
+      "stem": "A 68-year-old has progressive exertional breathlessness, a persistent dry cough and bilateral fine basal inspiratory crackles. Fibrotic interstitial lung disease is suspected after history, examination and chest X-ray. Which imaging study should help define the lung pattern?",
+      "options": [
+        "Serial plain chest X-rays alone",
+        "CT of the sinuses",
+        "High-resolution CT of the chest",
+        "Ultrasound of the leg veins"
+      ],
+      "explanation": "High-resolution chest CT can characterise interstitial changes and identify a pattern that guides further assessment. A CT pattern alone does not establish idiopathic pulmonary fibrosis without considering exposures and other causes. Confirm that diagnosis through specialist multidisciplinary assessment."
+    },
+    "ru": {
+      "stem": "У пациента 68 лет нарастают одышка при нагрузке и сухой кашель. При аускультации выслушивается мелкая двусторонняя крепитация на вдохе в базальных отделах лёгких. После сбора анамнеза, осмотра и рентгенографии заподозрено фиброзирующее интерстициальное заболевание лёгких. Какое исследование поможет уточнить характер изменений?",
+      "options": [
+        "Только повторные обзорные рентгенограммы грудной клетки",
+        "КТ околоносовых пазух",
+        "КТ органов грудной клетки высокого разрешения",
+        "УЗИ вен нижних конечностей"
+      ],
+      "explanation": "КТ органов грудной клетки высокого разрешения позволяет оценить характер интерстициальных изменений и выбрать дальнейшую тактику. Один лишь КТ-паттерн не устанавливает диагноз идиопатического лёгочного фиброза без оценки воздействий и других причин. Диагноз подтверждают при профильном междисциплинарном обсуждении."
+    }
+  },
+  {
+    "concept": "gastroenterology-crohn-stool-marker-inflammation-monitoring",
+    "subject": "gastroenterology",
+    "topic": "inflammatory-bowel-disease",
+    "skill": "Identify faecal calprotectin as a noninvasive marker to help monitor intestinal inflammation",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Болезнь Крона",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=176_2&op=GetClinrecPdf",
+        "section": "2.3 Лабораторные диагностические исследования",
+        "version": "176_2",
+        "region": "RU",
+        "evidence": "Use faecal calprotectin in established Crohn disease when evaluating or monitoring intestinal inflammatory activity."
+      },
+      {
+        "title": "ECCO-ESGAR-ESP-IBUS: Diagnostics and Monitoring of Patients with Inflammatory Bowel Disease, Part 1",
+        "url": "https://academic.oup.com/ecco-jcc/article/19/7/jjaf106/8219802",
+        "section": "Biomarkers and monitoring disease activity in Crohn disease",
+        "version": "2025",
+        "region": "Europe",
+        "evidence": "Faecal calprotectin is a marker of intestinal inflammation and is interpreted with clinical assessment and other objective tests where indicated."
+      }
+    ],
+    "en": {
+      "stem": "An adult with established Crohn colitis is being reviewed after a treatment change. Which noninvasive stool marker is useful to help assess intestinal inflammatory activity?",
+      "options": [
+        "Faecal elastase",
+        "A faecal immunochemical test for human haemoglobin as the only activity measure",
+        "A stool ova and parasite test",
+        "Faecal calprotectin"
+      ],
+      "explanation": "Faecal calprotectin reflects intestinal inflammation and can help monitor established Crohn disease. It is not specific for Crohn disease or a replacement for endoscopy or imaging when those are indicated. Interpret the result with symptoms, other tests and the clinical context."
+    },
+    "ru": {
+      "stem": "У взрослого с установленной болезнью Крона с поражением толстой кишки оценивают состояние после изменения лечения. Какой неинвазивный маркер в кале помогает оценить активность кишечного воспаления?",
+      "options": [
+        "Панкреатическая эластаза в кале",
+        "Иммунохимический анализ кала на гемоглобин как единственный показатель активности",
+        "Анализ кала на яйца гельминтов и простейших",
+        "Фекальный кальпротектин"
+      ],
+      "explanation": "Фекальный кальпротектин отражает воспаление в кишечнике и помогает наблюдать за активностью установленной болезни Крона. Он не специфичен для болезни Крона и не заменяет эндоскопию или визуализацию при наличии показаний. Результат оценивают вместе с симптомами, другими исследованиями и клинической картиной."
+    }
+  }
+]
