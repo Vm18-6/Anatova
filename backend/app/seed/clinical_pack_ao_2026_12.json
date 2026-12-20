@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "emergency-medicine-opioid-toxicity-immediate-ventilation-support",
+    "subject": "emergency-medicine",
+    "topic": "toxicology",
+    "skill": "Prioritise the airway and assisted ventilation in suspected opioid toxicity with inadequate breathing",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Острые отравления опиоидными наркотическими веществами",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_525476/9432521d62f5e3748f1e86f89a28030937ebbaa8/",
+        "section": "3.3.1, Лечение нарушений дыхания",
+        "version": "743_2, 2025",
+        "region": "RU",
+        "evidence": "Restore airway patency and support ventilation in acute respiratory failure due to opioid poisoning."
+      },
+      {
+        "title": "WHO: Opioid overdose",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/opioid-overdose",
+        "section": "Emergency responses to opioid overdose",
+        "version": "WHO fact sheet",
+        "region": "International",
+        "evidence": "Trained responders should focus on airway management and assisted ventilation, alongside naloxone according to protocol."
+      }
+    ],
+    "en": {
+      "stem": "In the emergency department, an unresponsive adult with suspected opioid toxicity has a palpable pulse but extremely slow, ineffective breathing. What is the immediate resuscitation priority?",
+      "options": [
+        "Wait for a toxicology result before intervening",
+        "Observe for spontaneous recovery without supporting breathing",
+        "Open the airway and provide assisted ventilation immediately while the team activates the local overdose pathway",
+        "Give oral fluids to improve alertness"
+      ],
+      "explanation": "Ineffective breathing can rapidly lead to severe hypoxaemia. Support the airway and ventilation immediately rather than waiting for testing or an antidote response. Give further treatment and monitor according to the applicable local overdose pathway."
+    },
+    "ru": {
+      "stem": "В приёмном отделении взрослый без сознания с подозрением на отравление опиоидами. Пульс определяется, но дыхание крайне редкое и неэффективное. Каков первоочередной шаг неотложной помощи?",
+      "options": [
+        "Дождаться результата токсикологического исследования",
+        "Наблюдать за пациентом без поддержки дыхания до самостоятельного восстановления",
+        "Немедленно обеспечить проходимость дыхательных путей и начать вспомогательную вентиляцию, одновременно действуя по местному протоколу отравлений",
+        "Дать жидкость через рот для восстановления сознания"
+      ],
+      "explanation": "Неэффективное дыхание может быстро привести к тяжёлой гипоксемии. Проходимость дыхательных путей и вентиляцию обеспечивают сразу, не дожидаясь результатов исследований или эффекта антидота. Дальнейшее лечение и наблюдение проводят по местному протоколу."
+    }
+  },
+  {
+    "concept": "nephrology-red-cell-casts-glomerular-haematuria",
+    "subject": "nephrology-electrolytes",
+    "topic": "glomerular-disease",
+    "skill": "Recognise erythrocyte casts as evidence supporting a glomerular source of haematuria",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Иммуноглобулин A-нефропатия",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=894_1&op=GetClinrecPdf",
+        "section": "Лабораторная диагностика, микроскопия мочевого осадка",
+        "version": "894_1",
+        "region": "RU",
+        "evidence": "Evaluate dysmorphic erythrocytes and erythrocyte casts in the urine sediment when investigating haematuria in suspected IgA nephropathy."
+      },
+      {
+        "title": "KDIGO: Glomerular diseases executive summary",
+        "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2021-GD-Guideline-Executive-Summary.pdf",
+        "section": "Chapter 1, General principles",
+        "version": "2021",
+        "region": "International",
+        "evidence": "Evaluate urinary erythrocyte morphology and the presence of red cell casts or acanthocytes in glomerulonephritis."
+      }
+    ],
+    "en": {
+      "stem": "An adult has new haematuria, proteinuria and worsening kidney function. Which urine microscopy finding most strongly supports a glomerular rather than lower urinary tract source of bleeding?",
+      "options": [
+        "Red blood cell casts",
+        "Many squamous epithelial cells",
+        "Calcium oxalate crystals alone",
+        "A positive nitrite test alone"
+      ],
+      "explanation": "Red blood cell casts form within renal tubules and support glomerular bleeding in this clinical setting. They do not identify the exact disease. Haematuria with proteinuria and worsening kidney function warrants prompt assessment."
+    },
+    "ru": {
+      "stem": "У взрослого впервые появились гематурия и протеинурия, функция почек ухудшается. Какая находка при микроскопии мочевого осадка наиболее убедительно указывает на клубочковый источник кровотечения, а не на нижние мочевыводящие пути?",
+      "options": [
+        "Эритроцитарные цилиндры",
+        "Много клеток плоского эпителия",
+        "Только кристаллы оксалата кальция",
+        "Только положительный тест на нитриты"
+      ],
+      "explanation": "Эритроцитарные цилиндры формируются в почечных канальцах и в данной ситуации указывают на вероятный клубочковый источник крови. Они не определяют конкретное заболевание. Сочетание гематурии, протеинурии и ухудшения функции почек требует своевременного обследования."
+    }
+  },
+  {
+    "concept": "oncology-year-one-colonoscopy-after-rectal-cancer-resection",
+    "subject": "oncology",
+    "topic": "cancer-screening-and-survivorship",
+    "skill": "Recognise the role of one-year surveillance colonoscopy after rectal cancer resection in standard follow-up",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Рак прямой кишки",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_508920/74ae616dbe79373dec174d636d794b528dd4a52d/",
+        "section": "5, Профилактика и диспансерное наблюдение",
+        "version": "Russian federal clinical recommendation",
+        "region": "RU",
+        "evidence": "Include colonoscopy at one year after resection, with earlier examination if no complete pretreatment colonoscopy was possible."
+      },
+      {
+        "title": "ESGE and ESDO: Endoscopic surveillance after colorectal cancer resection",
+        "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2019_a_0831_2522.pdf",
+        "section": "Recommendation 3, First surveillance colonoscopy",
+        "version": "2019",
+        "region": "Europe",
+        "evidence": "Perform surveillance colonoscopy one year after colorectal cancer surgery."
+      }
+    ],
+    "en": {
+      "stem": "An adult had curative-intent resection for rectal cancer one year ago. A complete high-quality colonoscopy was done before surgery and there is no special indication for a shorter interval. They are well and ask whether a colon examination is still due. Which plan is appropriate?",
+      "options": [
+        "No colon examination unless bleeding occurs",
+        "Replace the planned surveillance colonoscopy with a single stool blood test",
+        "Wait five years before the first surveillance colonoscopy",
+        "Arrange the approximately one-year surveillance colonoscopy through the oncology follow-up plan"
+      ],
+      "explanation": "When the colon was adequately assessed around surgery, the cited Russian and European guidance includes surveillance colonoscopy at about one year. This can detect new colorectal lesions even without symptoms. Subsequent intervals depend on findings and the local survivorship plan."
+    },
+    "ru": {
+      "stem": "Взрослому год назад выполнили резекцию по поводу рака прямой кишки с целью излечения. До операции проведена полная качественная колоноскопия, специальных показаний к более раннему контролю нет. Пациент чувствует себя хорошо и спрашивает, нужно ли обследовать толстую кишку. Какова подходящая тактика?",
+      "options": [
+        "Не обследовать толстую кишку, если нет кровотечения",
+        "Заменить запланированную контрольную колоноскопию однократным анализом кала на скрытую кровь",
+        "Провести первую контрольную колоноскопию только через пять лет",
+        "Организовать контрольную колоноскопию примерно через год после операции по плану онкологического наблюдения"
+      ],
+      "explanation": "Если толстая кишка была полноценно обследована до операции или в периоперационном периоде, российская и европейская рекомендации предусматривают контрольную колоноскопию примерно через год. Она помогает обнаружить новые образования даже при отсутствии симптомов. Последующие интервалы зависят от результатов и местного плана наблюдения."
+    }
+  }
+]
