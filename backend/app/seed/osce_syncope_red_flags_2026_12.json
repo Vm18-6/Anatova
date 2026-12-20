@@ -1,0 +1,189 @@
+{
+  "title": "Adult blackout: focused history and cardiac red flags",
+  "station_type": "history",
+  "specialty": "Cardiology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "An adult is being assessed after a brief blackout. Take a focused history from the patient and witness, request the initial assessment and explain the urgency of next steps. This is a study simulation checked against guidelines, without independent physician review.",
+  "patient_state": {
+    "mode": "examiner",
+    "written_response": false,
+    "references": [
+      {
+        "title": "NICE CG109: Transient loss of consciousness in over 16s",
+        "url": "https://www.nice.org.uk/guidance/CG109/chapter/recommendations",
+        "section": "1.1.1.2 and 1.1.2.1–1.1.2.2: event history, assessment and ECG"
+      },
+      {
+        "title": "NICE CG109: Transient loss of consciousness in over 16s",
+        "url": "https://www.nice.org.uk/guidance/CG109/chapter/recommendations",
+        "section": "1.1.4.1–1.1.4.3: immediate treatment, urgent referral and uncomplicated faint"
+      },
+      {
+        "title": "Минздрав России: Синкопальные состояния",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_549453/8766cbc07d957348f2c583fdcc9ab5e113d2ebb1/",
+        "section": "2.4.5.1. Активная ортостатическая проба"
+      }
+    ],
+    "opening": "The patient says: I blacked out this morning. I feel back to normal now. A friend saw it happen.",
+    "default_reply": "The examiner has no further findings for that action.",
+    "facts": [
+      {
+        "id": "f1",
+        "topic": "episode",
+        "keywords": [
+          "before during after",
+          "witness account"
+        ],
+        "reveal": "The patient was running uphill when they collapsed without warning. Their friend describes brief unresponsiveness and quick complete recovery."
+      },
+      {
+        "id": "f2",
+        "topic": "family",
+        "keywords": [
+          "family history",
+          "sudden death"
+        ],
+        "reveal": "A close relative died suddenly at age 36. The patient does not know the cause."
+      },
+      {
+        "id": "f3",
+        "topic": "vitals",
+        "keywords": [
+          "initial assessment",
+          "vital signs"
+        ],
+        "reveal": "The patient is alert, breathing comfortably and haemodynamically stable. There is no ongoing chest pain or new breathlessness."
+      },
+      {
+        "id": "f4",
+        "topic": "ecg",
+        "keywords": [
+          "12-lead ecg",
+          "electrocardiogram"
+        ],
+        "reveal": "The initial 12-lead ECG machine flags possible QT prolongation; clinician review is needed."
+      }
+    ],
+    "menu": {
+      "groups": [
+        {
+          "title": "Reconstruct the event",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Ask the patient and witness what happened before, during and after the blackout, including whether it occurred during exertion.",
+              "fact": "f1"
+            },
+            {
+              "id": "a2",
+              "text": "Ask about a family history of sudden death at a young age or inherited heart disease.",
+              "fact": "f2"
+            },
+            {
+              "id": "a3",
+              "text": "Assume a simple faint because the patient feels well again.",
+              "reply": "The friend can tell you what the patient was doing before the collapse.",
+              "bad": true,
+              "why": "Recovery alone does not establish a simple faint. Ask about exertion, warning symptoms and the witness account."
+            }
+          ]
+        },
+        {
+          "title": "Check current stability and request the first test",
+          "options": [
+            {
+              "id": "b1",
+              "text": "Check vital signs, current symptoms and whether any finding needs immediate emergency treatment.",
+              "fact": "f3"
+            },
+            {
+              "id": "b2",
+              "text": "Obtain and review an initial 12-lead ECG.",
+              "fact": "f4"
+            },
+            {
+              "id": "b3",
+              "text": "Use standing blood pressure alone and do not request an ECG.",
+              "reply": "The patient asks whether a heart problem could explain the blackout.",
+              "bad": true,
+              "why": "Orthostatic testing can help when the history suggests an orthostatic disorder, but here it must not replace the ECG or urgent cardiovascular assessment."
+            }
+          ]
+        }
+      ],
+      "conclusion": [
+        {
+          "id": "handover",
+          "label": "Choose a safe next step",
+          "multi": false,
+          "options": [
+            {
+              "id": "p1",
+              "text": "Arrange urgent cardiovascular assessment and hand over the exertional collapse, family history and ECG finding. If instability or another immediate threat develops, escalate for emergency care now.",
+              "good": true
+            },
+            {
+              "id": "p2",
+              "text": "Discharge with routine follow-up because the patient has fully recovered.",
+              "good": false,
+              "why": "Exertional blackout and the other cardiac red flags require urgent assessment even after recovery."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "checklist": [
+    {
+      "id": "c1",
+      "domain": "history",
+      "text": "Takes a witness history and identifies exertional onset",
+      "critical": true,
+      "points": 2,
+      "topic": "episode"
+    },
+    {
+      "id": "c2",
+      "domain": "history",
+      "text": "Identifies the family history of early sudden death",
+      "critical": false,
+      "points": 1,
+      "topic": "family"
+    },
+    {
+      "id": "c3",
+      "domain": "safety",
+      "text": "Checks current stability and screens for immediate threats",
+      "critical": true,
+      "points": 2,
+      "topic": "vitals"
+    },
+    {
+      "id": "c4",
+      "domain": "examination",
+      "text": "Requests and reviews an initial 12-lead ECG",
+      "critical": true,
+      "points": 2,
+      "topic": "ecg"
+    },
+    {
+      "id": "c5",
+      "domain": "management",
+      "text": "Arranges urgent cardiovascular assessment and identifies the emergency fallback",
+      "critical": true,
+      "points": 2,
+      "keywords": [
+        [
+          "arrange urgent cardiovascular assessment"
+        ]
+      ]
+    }
+  ],
+  "common_mistakes": [
+    "Assuming a simple faint solely because the patient recovered.",
+    "Using a standing blood pressure reading to replace ECG and urgent cardiovascular assessment."
+  ],
+  "model_approach": "Check immediate stability. Obtain the patient and witness histories and a 12-lead ECG. The exertional onset and cardiac red flags warrant urgent cardiovascular assessment. Review and prioritisation within 24 hours applies to the referral, not to a patient who needs emergency care now."
+}
