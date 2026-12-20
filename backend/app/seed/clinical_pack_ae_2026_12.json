@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "ophthalmology-suspected-acute-angle-closure-emergency",
+    "subject": "ophthalmology",
+    "topic": "glaucoma-and-cataract",
+    "skill": "Recognise suspected acute angle closure and arrange emergency ophthalmic assessment",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Глаукома первичная закрытоугольная",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-glaukoma-pervichnaia-zakrytougolnaia-utv-minzdravom/klinicheskie-rekomendatsii/6/osnovnye-printsipy-organizatsii-meditsinskoi-pomoshchi/",
+        "section": "6, Организация помощи при остром приступе",
+        "version": "631_2",
+        "region": "RU",
+        "evidence": "An acute attack requires emergency measures and early hospital admission if it does not resolve."
+      },
+      {
+        "title": "College of Optometrists: Primary angle closure",
+        "url": "https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines/primaryangleclosure_primaryangleclosureglaucoma_pa",
+        "section": "Acute angle closure and management",
+        "version": "Clinical Management Guideline",
+        "region": "UK",
+        "evidence": "Acute angle closure is an emergency requiring same-day referral to ophthalmology."
+      }
+    ],
+    "en": {
+      "stem": "An adult develops sudden severe pain in one eye, blurred vision with coloured haloes, a red eye and nausea. Acute angle closure is suspected. What is the safest next step?",
+      "options": [
+        "Book a routine eye examination next month",
+        "Treat as uncomplicated conjunctivitis and reassess in a week",
+        "Arrange emergency ophthalmic assessment now through the local pathway",
+        "Wait for nausea to resolve and repeat the visual assessment tomorrow"
+      ],
+      "explanation": "Acute angle closure can cause rapidly raised intraocular pressure and threaten vision. The combination of a painful red eye and acute visual symptoms needs emergency ophthalmic assessment, without a routine appointment delay."
+    },
+    "ru": {
+      "stem": "У взрослого внезапно появились сильная боль в одном глазу, его покраснение, затуманивание зрения, радужные круги вокруг источников света и тошнота. Подозревается острое закрытие угла передней камеры. Какова наиболее безопасная тактика?",
+      "options": [
+        "Записать пациента на плановый осмотр через месяц",
+        "Лечить как неосложнённый конъюнктивит и повторить осмотр через неделю",
+        "Немедленно организовать неотложный осмотр офтальмологом по местному маршруту",
+        "Дождаться исчезновения тошноты и проверить зрение завтра"
+      ],
+      "explanation": "При остром закрытии угла внутриглазное давление может быстро вырасти и угрожать зрению. Сочетание боли, покраснения и острого нарушения зрения требует неотложного осмотра офтальмологом."
+    }
+  },
+  {
+    "concept": "cardiology-score2-primary-prevention-eligible-adult",
+    "subject": "cardiology",
+    "topic": "cardiovascular-prevention",
+    "skill": "Select a region-calibrated SCORE2 tool for an eligible adult in primary prevention",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Шкалы SCORE2 и SCORE2-OP",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_487667/20be4c59673dccb47cdb1518b6c7ce42b666a041/",
+        "section": "Приложение, шкала SCORE-2",
+        "version": "Russian clinical guideline appendix",
+        "region": "RU",
+        "evidence": "Use SCORE2 in eligible asymptomatic adults without cardiovascular disease, diabetes, chronic kidney disease or familial hypercholesterolaemia; use regional calibration."
+      },
+      {
+        "title": "ESC Cardiovascular Risk Collaboration: SCORE2",
+        "url": "https://academic.oup.com/eurheartj/article/42/25/2439/6297709",
+        "section": "Abstract, aims and methods",
+        "version": "2021",
+        "region": "Europe",
+        "evidence": "SCORE2 estimates 10-year fatal and non-fatal CVD risk for European adults aged 40 to 69 without previous CVD or diabetes, with regional calibration."
+      }
+    ],
+    "en": {
+      "stem": "A 54-year-old in a healthcare system that uses SCORE2 attends a primary prevention review. There is no established cardiovascular disease, diabetes, chronic kidney disease or familial hypercholesterolaemia. Which tool matches the aim of estimating ten-year risk of fatal and non-fatal cardiovascular events?",
+      "options": [
+        "SCORE2 calibrated to the local risk region",
+        "SCORE2-OP, intended for older adults",
+        "CHA₂DS₂-VASc for atrial fibrillation",
+        "Wells score for venous thromboembolism"
+      ],
+      "explanation": "SCORE2 estimates ten-year risk of fatal and non-fatal cardiovascular events in eligible adults aged 40 to 69. Use the calibration for the local risk region. It supports prevention decisions alongside clinical assessment."
+    },
+    "ru": {
+      "stem": "Человек 54 лет пришёл на приём по первичной профилактике в системе здравоохранения, где применяется SCORE2. У него нет установленных сердечно-сосудистых заболеваний, сахарного диабета, хронической болезни почек или семейной гиперхолестеринемии. Какая шкала подходит для оценки десятилетнего риска фатальных и нефатальных сердечно-сосудистых событий?",
+      "options": [
+        "SCORE2 с калибровкой для соответствующего региона риска",
+        "SCORE2-OP, предназначенная для пожилых пациентов",
+        "CHA₂DS₂-VASc, применяемая при фибрилляции предсердий",
+        "Шкала Уэллса для венозной тромбоэмболии"
+      ],
+      "explanation": "SCORE2 оценивает десятилетний риск фатальных и нефатальных сердечно-сосудистых событий у взрослых 40–69 лет, которым подходит эта шкала. Выбирают калибровку для соответствующего региона риска. Результат используют вместе с клинической оценкой для принятия решений о профилактике."
+    }
+  },
+  {
+    "concept": "psychiatry-first-psychosis-assess-differential-and-safety",
+    "subject": "psychiatry",
+    "topic": "schizophrenia",
+    "skill": "Evaluate first psychotic symptoms for medical and substance-related causes without assuming schizophrenia",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Шизофрения",
+        "url": "https://base.garant.ru/410585282/",
+        "section": "2.1–2.2, Жалобы, анамнез и физикальное обследование",
+        "version": "451_3, 2024",
+        "region": "RU",
+        "evidence": "Elicit medical and substance or medicine history and use physical and neurological examination to evaluate possible organic causes of psychotic symptoms."
+      },
+      {
+        "title": "NICE CG178: Psychosis and schizophrenia in adults",
+        "url": "https://www.nice.org.uk/Guidance/CG178/chapter/recommendations",
+        "section": "1.3.1 and 1.3.3, Early intervention and assessment",
+        "version": "CG178",
+        "region": "UK",
+        "evidence": "Arrange early assessment and assess psychiatric risk, prescribed and non-prescribed drugs, and possible medical causes of psychotic symptoms."
+      }
+    ],
+    "en": {
+      "stem": "A 22-year-old reports new voices and persecutory beliefs, with a decline in functioning over several weeks. This is their first presentation, and medical and substance histories are incomplete. Which approach is most appropriate?",
+      "options": [
+        "Diagnose schizophrenia on the basis of the voices alone",
+        "Assume recent substance use explains the symptoms without assessment",
+        "Delay assessment until symptoms have lasted several months",
+        "Arrange prompt specialist assessment including immediate safety, mood, substance and medication history, and possible medical causes"
+      ],
+      "explanation": "First-episode psychosis describes a presentation, not one confirmed diagnosis. Assess risk to the person and others and consider mood, substance-related, medication-related and medical causes. Prompt specialist assessment helps establish the diagnosis and plan care."
+    },
+    "ru": {
+      "stem": "Пациент 22 лет впервые обратился из-за недавно появившихся голосов и убеждённости, что его преследуют. За несколько недель ухудшилось повседневное функционирование. Сведения о заболеваниях, лекарствах и употреблении психоактивных веществ пока неполные. Каков наиболее подходящий подход?",
+      "options": [
+        "Поставить диагноз шизофрении только на основании голосов",
+        "Считать причиной недавнее употребление психоактивных веществ без дополнительной оценки",
+        "Отложить обследование, пока симптомы не продлятся несколько месяцев",
+        "Организовать своевременный осмотр специалистом, проверив безопасность, симптомы расстройств настроения, употребление веществ и лекарств, а также возможные соматические причины"
+      ],
+      "explanation": "Первый психотический эпизод описывает клиническую картину, а не подтверждённый диагноз. Оценивают риск для пациента и окружающих, симптомы расстройств настроения и возможную связь с психоактивными веществами, лекарствами или заболеваниями. Своевременный осмотр специалистом помогает уточнить диагноз и определить дальнейшую помощь."
+    }
+  }
+]
