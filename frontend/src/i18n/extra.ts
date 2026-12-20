@@ -53,6 +53,7 @@ const T = {
 
   // ---- practice / exams
   'mcq.genNote': ['Generated questions are grounded in retrieved sources, checked by a second AI pass and visible only to you until an editor approves them.', 'الأسئلة المولَّدة مبنية على مصادر مسترجعة ومراجَعة بمرحلة ذكاء اصطناعي ثانية، ولا يراها غيرك حتى يعتمدها محرر.', 'Сгенерированные вопросы опираются на найденные источники, проверяются вторым проходом ИИ и видны только вам, пока их не одобрит редактор.', 'Generierte Fragen stützen sich auf abgerufene Quellen, werden in einem zweiten KI-Durchgang geprüft und sind nur für Sie sichtbar, bis ein Redakteur sie freigibt.'],
+  'mcq.oneQuestion': ['1 question', 'سؤال واحد', 'Вопросов: 1', 'Fragen: 1'],
   'mcq.nQuestions': ['{n} questions', '{n} سؤال', 'Вопросов: {n}', 'Fragen: {n}'],
   'mcq.questionN': ['Question {n}', 'السؤال {n}', 'Вопрос {n}', 'Frage {n}'],
   'exams.inBank': ['{n} questions in the bank', '{n} سؤال في البنك', 'Вопросов в банке: {n}', 'Fragen in der Bank: {n}'],

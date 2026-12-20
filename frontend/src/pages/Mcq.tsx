@@ -4,7 +4,7 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
 import type { Question, Subject } from '../api/types'
 import { Alert, Badge, Empty, Loading, PageHeader, Tabs, pct, useAsync, useToast } from '../components/ui'
-import { useAuth, useFmtDate, useT, useUi } from '../state/app'
+import { useAuth, useFmtDate, useT, useTr, useUi } from '../state/app'
 
 interface SessionRow { id: string; mode: string; total: number; score: number | null; started_at: string; finished_at: string | null }
 interface Generated { created: (Question & { validation?: { llm_checked?: boolean; warnings?: string[] } })[]; rejected: { reason?: string; stem?: string }[]; error?: string | null }
@@ -15,6 +15,7 @@ export default function Mcq() {
   const nav = useNavigate()
   const toast = useToast()
   const { lang } = useUi()
+  const tr = useTr()
   const fmt = useFmtDate()
   const modeName = (m: string) => (['practice', 'exam', 'timed', 'review', 'adaptive'].includes(m) ? t(`mcq.${m}` as Key) : m)
   const { has } = useAuth()
@@ -35,7 +36,7 @@ export default function Mcq() {
   const start = async () => {
     setBusy(true); setErr('')
     try {
-      const s = await api.post<{ id: string }>('/practice/sessions', { mode, subject_id: subject || undefined, topic_id: topic || undefined, count, difficulty: difficulty ? Number(difficulty) : undefined })
+      const s = await api.post<{ id: string }>('/practice/sessions', { mode, subject_id: subject || undefined, topic_id: topic || undefined, count, preferred_language: lang, difficulty: difficulty ? Number(difficulty) : undefined })
       nav(`/mcq/session/${s.id}`)
     } catch (e) { setErr(errorMessage(e)) } finally { setBusy(false) }
   }
@@ -72,7 +73,7 @@ export default function Mcq() {
           </label>
           <label className="field">{t('mcq.topic')}
             <select className="input" value={topic} onChange={(e) => setTopic(e.target.value)} disabled={!subject}>
-              <option value="">{t('common.all')}</option>{topics.map((x) => <option key={x.id} value={x.id}>{x.name}</option>)}
+              <option value="">{t('common.all')}</option>{topics.map((x) => <option key={x.id} value={x.id}>{lang === 'ru' && x.name_ru ? x.name_ru : tr(x.name)}</option>)}
             </select>
           </label>
           {tab === 'practice' ? (

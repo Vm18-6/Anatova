@@ -17,6 +17,7 @@ from app.db.models import Conversation, Flashcard, Profile, Progress, Question, 
 from app.db.session import get_db
 from app.services import entitlements as ent
 from app.services.learner_prefs import validate_preferences
+from app.services.question_variants import preferred_variant_ids
 from app.services import manual_billing
 from app.services import progress as prog
 from app.seed.curriculum_2026_12 import TOPIC_RU, guidance_for
@@ -83,8 +84,10 @@ def subjects(lang: str | None = None, db: Session = Depends(get_db), user: User 
     profile = db.get(Profile, user.id)
     selected = active_language(lang or (profile.language if profile else None))
     codes = question_languages(selected)
+    eligible = select(Question).where(Question.status == "approved", Question.language.in_(codes))
+    ids = preferred_variant_ids(eligible, selected) if len(codes) > 1 else eligible.with_only_columns(Question.id)
     rows = db.execute(select(Question.subject_id, Question.topic_id, func.count()).where(
-        Question.status == "approved", Question.language.in_(codes),
+        Question.id.in_(ids),
     ).group_by(Question.subject_id, Question.topic_id)).all()
     counts, topic_counts, topics_by_subject = {}, {}, {}
     for sid, tid, value in rows:
