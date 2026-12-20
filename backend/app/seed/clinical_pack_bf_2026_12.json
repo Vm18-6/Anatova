@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "infected-obstructed-upper-tract-urgent-drainage",
+    "subject": "urology",
+    "topic": "urinary-tract-infection",
+    "skill": "Escalate suspected infected upper urinary tract obstruction for hospital assessment and drainage planning",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "NICE NG111: Acute pyelonephritis, antimicrobial prescribing",
+        "url": "https://www.nice.org.uk/guidance/ng111/chapter/recommendations",
+        "region": "UK",
+        "version": "NICE NG111",
+        "section": "1.1.9, hospital referral",
+        "evidence": "Refer people aged 16 years and over with acute pyelonephritis to hospital if they have any symptoms or signs suggesting a more serious illness or condition (for example, sepsis)."
+      },
+      {
+        "title": "Минздрав России: Острый пиелонефрит",
+        "url": "https://base.garant.ru/411241815/",
+        "region": "RU",
+        "version": "Minzdrav adult acute pyelonephritis",
+        "section": "3.3. Оперативное лечение, экстренное дренирование при остром вторичном пиелонефрите",
+        "evidence": "Всем пациентам с острым вторичным пиелонефритом рекомендуется провести экстренное дренирование почки: установку внутреннего стента для восстановления пассажа мочи"
+      }
+    ],
+    "en": {
+      "stem": "A febrile adult has flank pain, rigors, tachycardia and low blood pressure. Imaging shows an obstructing ureteric stone with hydronephrosis. What is the safest next step?",
+      "options": [
+        "Prescribe oral treatment for uncomplicated cystitis and discharge",
+        "Arrange emergency hospital care, start sepsis treatment and involve urology promptly for drainage",
+        "Wait for the final urine culture before contacting urology",
+        "Send home with analgesia to see if the stone passes"
+      ],
+      "explanation": "An infected obstructed urinary tract with possible sepsis needs emergency hospital care. NICE refers patients with pyelonephritis and signs of sepsis to hospital; Russian adult guidance recommends emergency renal drainage for acute secondary pyelonephritis."
+    },
+    "ru": {
+      "stem": "У взрослого лихорадка, боль в боку, озноб, тахикардия и низкое артериальное давление. При визуализации выявлены камень, перекрывающий мочеточник, и гидронефроз. Какова наиболее безопасная тактика?",
+      "options": [
+        "Назначить лечение неосложнённого цистита внутрь и выписать пациента",
+        "Срочно организовать стационарную помощь, начать лечение сепсиса и привлечь уролога для дренирования",
+        "Дождаться окончательного результата посева мочи, затем вызвать уролога",
+        "Выписать с обезболиванием и ждать самостоятельного отхождения камня"
+      ],
+      "explanation": "Инфицированная обструкция мочевых путей с возможным сепсисом требует экстренной помощи в стационаре. NICE рекомендует госпитализацию при пиелонефрите с признаками сепсиса; российское руководство для взрослых рекомендует экстренное дренирование почки при остром вторичном пиелонефрите."
+    }
+  },
+  {
+    "concept": "cholangitis-shock-drainage-not-routine-cholecystectomy",
+    "subject": "general-surgery",
+    "topic": "gallbladder-and-biliary-surgery",
+    "skill": "Apply ESGE drainage urgency for cholangitis with septic shock, not a cholecystitis operation schedule",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "ESGE: Endoscopic management of common bile duct stones",
+        "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2019_a_0862_0346.pdf",
+        "region": "Europe",
+        "version": "ESGE 2019, biliary drainage in acute cholangitis",
+        "section": "Main recommendations, biliary drainage for severe acute cholangitis with septic shock",
+        "evidence": "ESGE recommends the following timing for biliary drainage, preferably endoscopic, in patients with acute cholangitis, classified according to the 2018 revision of the Tokyo Guidelines: – severe, as soon as possible and within 12 hours for patients with septic shock"
+      },
+      {
+        "title": "Минздрав России: Желчнокаменная болезнь",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_495550/689271bf5a3e5b04f55f967512e858dae509d0f8/",
+        "region": "RU",
+        "version": "Minzdrav gallstone disease, acute calculous cholecystitis",
+        "section": "Острый калькулезный холецистит, ранняя холецистэктомия",
+        "evidence": "Пациентам с острым калькулезным холециститом с целью предотвращения возможных осложнений рекомендуется выполнять раннюю холецистэктомию (в первые 72 часа от начала заболевания), предпочтительно - лапароскопическим доступом (A16.14.009.002 Холецистэктомия лапароскопическая), как только подготовлены соответствующие условия для оперативного вмешательства"
+      }
+    ],
+    "en": {
+      "stem": "An adult has confirmed acute cholangitis with septic shock. Initial resuscitation and antibiotics have started. Under ESGE guidance, what should the team arrange for source control?",
+      "options": [
+        "Routine outpatient gallbladder surgery after recovery",
+        "Wait for the blood culture to identify the organism before calling the biliary team",
+        "Biliary drainage, preferably endoscopic, as soon as possible and within 12 hours",
+        "Apply a 72-hour cholecystectomy pathway for uncomplicated acute calculous cholecystitis"
+      ],
+      "explanation": "ESGE specifies prompt biliary drainage, preferably endoscopic, within 12 hours for acute cholangitis with septic shock. Russian recommendations on early cholecystectomy address acute calculous cholecystitis, not drainage timing for this emergency."
+    },
+    "ru": {
+      "stem": "У взрослого подтверждён острый холангит с септическим шоком. Начаты начальная стабилизация и антибиотикотерапия. Какой контроль источника инфекции рекомендует ESGE?",
+      "options": [
+        "Плановую операцию на жёлчном пузыре после выздоровления",
+        "Обращение к билиарной команде только после идентификации возбудителя в посеве крови",
+        "Дренирование желчных путей, предпочтительно эндоскопическое, как можно скорее и в течение 12 часов",
+        "Применение 72-часового маршрута холецистэктомии при неосложнённом остром калькулёзном холецистите"
+      ],
+      "explanation": "ESGE рекомендует срочное дренирование желчных путей, предпочтительно эндоскопическое, в пределах 12 часов при остром холангите с септическим шоком. Российские рекомендации о ранней холецистэктомии относятся к острому калькулёзному холециститу, а не к срокам дренирования при этом неотложном состоянии."
+    }
+  },
+  {
+    "concept": "delirium-recovery-room-setting-specific-screen",
+    "subject": "psychiatry",
+    "topic": "delirium-and-dementia",
+    "skill": "Use the NICE setting-specific delirium tool in the postoperative recovery room",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "NICE CG103: Delirium: prevention, diagnosis and management",
+        "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+        "region": "UK",
+        "version": "NICE CG103 updated 2023",
+        "section": "1.6.1, exceptions to 4AT in critical care and recovery room",
+        "evidence": "In critical care or in the recovery room after surgery use the Confusion Assessment Method for the Intensive Care Unit (CAM-ICU) or Intensive Care Delirium Screening Checklist (ICDSC) instead of the 4AT."
+      },
+      {
+        "title": "Минздрав России, КР 742_2 (2026): Делирий, не обусловленный алкоголем и другими психоактивными веществами, у лиц пожилого и старческого возраста",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=742_2&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "Minzdrav 742_2 (2026), older adults",
+        "section": "Раздел 2: Скрининговая диагностика делирия",
+        "evidence": "Для скрининга Д у всех пациентов рекомендуется использование Шкалы оценки спутанности сознания (Confusion Assessment Method, CAM) (Приложение Г1) [34, 80, 81]."
+      }
+    ],
+    "en": {
+      "stem": "An older adult in the recovery room after surgery develops fluctuating attention and alertness. Under NICE guidance, which tool is appropriate for delirium assessment in this setting?",
+      "options": [
+        "CAM-ICU or ICDSC",
+        "4AT alone in all hospital settings",
+        "A depression questionnaire as the only assessment",
+        "No screening until discharge from the recovery room"
+      ],
+      "explanation": "NICE uses CAM-ICU or ICDSC in critical care and the postoperative recovery room instead of the 4AT. Russian guidance for delirium in older adults includes CAM-based screening, which should not be presented as an identical statement about NICE setting-specific tool choices."
+    },
+    "ru": {
+      "stem": "У пожилого пациента в палате пробуждения после операции появились колебания внимания и уровня бодрствования. Какой инструмент следует использовать здесь для оценки делирия по NICE?",
+      "options": [
+        "CAM-ICU или ICDSC",
+        "Только 4AT во всех подразделениях стационара",
+        "Опросник депрессии как единственный метод оценки",
+        "Отложить скрининг до выхода из палаты пробуждения"
+      ],
+      "explanation": "NICE использует CAM-ICU или ICDSC в интенсивной терапии и палате пробуждения вместо 4AT. Российские рекомендации по делирию у пожилых включают скрининг с помощью CAM; это не означает, что они повторяют выбор инструментов NICE для каждого подразделения."
+    }
+  }
+]
