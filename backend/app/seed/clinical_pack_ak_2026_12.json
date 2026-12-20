@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "internal-medicine-waist-measurement-complements-bmi",
+    "subject": "internal-medicine",
+    "topic": "nutrition-and-obesity",
+    "skill": "Measure waist circumference alongside BMI when assessing central adiposity",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Ожирение",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_496759/03a77a1e9b6fca7139a65507e5d9dd9824a5706b/",
+        "section": "2, Диагностика абдоминального ожирения",
+        "version": "Russian clinical recommendation",
+        "region": "RU",
+        "evidence": "Measure waist circumference to assess abdominal adiposity in addition to general weight classification."
+      },
+      {
+        "title": "NICE NG246: Assessing overweight, obesity and central adiposity",
+        "url": "https://www.nice.org.uk/guidance/ng246/chapter/identifying-and-assessing-overweight-obesity-and-central-adiposity/",
+        "section": "1.9, Classifying overweight, obesity and central adiposity in adults",
+        "version": "NG246",
+        "region": "UK",
+        "evidence": "In adults with BMI below 35, use waist-to-height ratio alongside BMI as a practical estimate of central adiposity."
+      }
+    ],
+    "en": {
+      "stem": "At an adult prevention visit, BMI is 29 kg/m². The patient agrees to assessment of central adiposity to help discuss cardiometabolic risk. Which additional measurement is most useful for that purpose?",
+      "options": [
+        "Upper arm length",
+        "Resting heart rate alone",
+        "Waist circumference, used with height if following the waist-to-height approach",
+        "Standing height alone without measuring the waist"
+      ],
+      "explanation": "BMI describes weight relative to height, not where fat is distributed. Measuring the waist helps assess central adiposity. The Russian guideline uses waist circumference; NICE uses the waist-to-height ratio alongside BMI in this setting."
+    },
+    "ru": {
+      "stem": "На профилактическом приёме ИМТ взрослого составляет 29 кг/м². Пациент согласен на оценку абдоминального отложения жира для обсуждения кардиометаболического риска. Какое дополнительное измерение наиболее полезно?",
+      "options": [
+        "Длина плеча",
+        "Только частота пульса в покое",
+        "Окружность талии, с учётом роста при расчёте отношения талии к росту",
+        "Только рост стоя без измерения талии"
+      ],
+      "explanation": "ИМТ отражает соотношение массы тела и роста, но не распределение жира. Измерение талии помогает оценить абдоминальное отложение жира. Российская рекомендация использует окружность талии, а NICE в такой ситуации использует отношение талии к росту наряду с ИМТ."
+    }
+  },
+  {
+    "concept": "ethics-safety-nsaid-otc-ckd-medication-review",
+    "subject": "ethics-patient-safety",
+    "topic": "adverse-events-and-medication-safety",
+    "skill": "Identify prolonged over-the-counter NSAID use as a review priority in chronic kidney disease",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Российская клиническая рекомендация: Хроническая боль у пациентов пожилого возраста",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_367817/6a12b837122f5a39379ba31291777508779165fd/",
+        "section": "3.5, Медикаментозное лечение",
+        "version": "Federal clinical guidance",
+        "region": "RU",
+        "evidence": "Review nephrotoxicity and other harms of NSAIDs in older adults; avoid them in selected high-risk patients and consider alternatives."
+      },
+      {
+        "title": "NICE NG203: Chronic kidney disease",
+        "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+        "section": "1.3, Monitoring, NSAIDs",
+        "version": "NG203",
+        "region": "UK",
+        "evidence": "Chronic NSAID use may contribute to CKD progression and acute use may decrease GFR; use caution and monitor kidney function."
+      }
+    ],
+    "en": {
+      "stem": "An older adult with chronic kidney disease reports taking non-prescription ibuprofen most days for joint pain. It is missing from the medicine list. What is the best response at the medication review?",
+      "options": [
+        "Ignore it because non-prescription medicines do not belong on the list",
+        "Record the ibuprofen, review renal risk and current kidney function, and discuss a safer pain plan",
+        "Advise taking another oral NSAID at the same time",
+        "Continue unreviewed as long as the patient has no urinary symptoms"
+      ],
+      "explanation": "Over-the-counter medicines can cause adverse effects. Prolonged NSAID use in CKD merits review even without symptoms. Confirm the actual use, check kidney function and other medicines, and agree an alternative or monitoring plan with the responsible clinician."
+    },
+    "ru": {
+      "stem": "Пожилой пациент с хронической болезнью почек сообщает, что почти ежедневно принимает безрецептурный ибупрофен от боли в суставах. В списке лекарств его нет. Как следует поступить при пересмотре терапии?",
+      "options": [
+        "Не учитывать препарат, поскольку он отпускается без рецепта",
+        "Внести ибупрофен в список, оценить риск для почек и их текущую функцию и обсудить более безопасное обезболивание",
+        "Посоветовать одновременно принимать ещё один пероральный НПВП",
+        "Оставить всё без изменений, пока нет жалоб со стороны мочевыводящих путей"
+      ],
+      "explanation": "Безрецептурные препараты тоже могут вызывать нежелательные эффекты. Длительный приём НПВП при хронической болезни почек требует оценки даже без жалоб. Уточняют фактический приём, проверяют функцию почек и другие лекарства и согласуют альтернативу или план наблюдения с лечащим специалистом."
+    }
+  },
+  {
+    "concept": "internal-medicine-end-of-life-frequent-mouth-and-lip-care",
+    "subject": "internal-medicine",
+    "topic": "palliative-and-end-of-life-care",
+    "skill": "Relieve dry mouth near the end of life with regular mouth and lip care and safe fluids when appropriate",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Про Паллиатив: Уход за полостью рта пациента, получающего паллиативную помощь",
+        "url": "https://pro-palliativ.ru/library/items/ukhod-za-polostyu-rta-patsienta-poluchayushchego-palliativnuyu-pomoshch",
+        "section": "Ксеростомия и уход за полостью рта",
+        "version": "Russian hospice clinical education",
+        "region": "RU",
+        "evidence": "Regular oral hygiene and suitable moisturising measures can ease dry mouth in palliative care."
+      },
+      {
+        "title": "NICE NG31: Care of dying adults in the last days of life",
+        "url": "https://www.nice.org.uk/guidance/NG31/chapter/Recommendations",
+        "section": "1.4.1–1.4.3, Maintaining hydration",
+        "version": "NG31",
+        "region": "UK",
+        "evidence": "Offer frequent mouth and lip care, and offer frequent sips if appropriate after considering swallowing safety."
+      }
+    ],
+    "en": {
+      "stem": "An adult in the last days of life reports a dry mouth and cracked lips. They want comfort measures and can safely swallow small sips. Which plan is most appropriate?",
+      "options": [
+        "Provide frequent mouth and lip care and offer small sips as wanted and tolerated",
+        "Avoid all oral care to prevent disturbing the patient",
+        "Require the person to drink a full glass on a fixed schedule",
+        "Wait for intravenous fluids before providing mouth care"
+      ],
+      "explanation": "Regular mouth and lip care addresses dryness directly. Offer sips if the person wants them and can swallow safely. Adapt care to comfort, preference and any changes in swallowing."
+    },
+    "ru": {
+      "stem": "Взрослый пациент в последние дни жизни жалуется на сухость во рту и трещины на губах. Он хочет облегчить дискомфорт и может безопасно пить маленькими глотками. Какая тактика наиболее подходящая?",
+      "options": [
+        "Часто ухаживать за полостью рта и губами и предлагать пить маленькими глотками по желанию и переносимости",
+        "Отказаться от ухода за полостью рта, чтобы не беспокоить пациента",
+        "Требовать выпивать полный стакан по расписанию",
+        "Начать уход за полостью рта только после внутривенного введения жидкости"
+      ],
+      "explanation": "Регулярный уход за полостью рта и губами помогает уменьшить сухость. Питьё маленькими глотками предлагают, если пациент хочет пить и может безопасно глотать. Уход подбирают с учётом комфорта, пожеланий и возможных изменений глотания."
+    }
+  }
+]
