@@ -1,0 +1,94 @@
+[
+  {
+    "concept": "cardiology-suspected-persistent-af-confirm-with-ecg",
+    "subject": "cardiology",
+    "topic": "arrhythmias",
+    "skill": "Obtain 12-lead ECG for suspected atrial fibrillation when an irregular pulse is found",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Фибрилляция и трепетание предсердий",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=382_2&op=GetClinrecPdf",
+        "section": "Критерии установления диагноза и инструментальная диагностика",
+        "version": "ID 382_2",
+        "region": "RU",
+        "evidence": "A diagnosis of atrial fibrillation must be documented on an ECG, including a standard 12-lead tracing."
+      },
+      {
+        "title": "NICE NG196: Atrial fibrillation",
+        "url": "https://www.nice.org.uk/guidance/ng196/chapter/Recommendations",
+        "section": "1.1.1 and 1.1.2, Detection and diagnosis",
+        "version": "NG196",
+        "region": "UK",
+        "evidence": "Perform a 12-lead ECG to diagnose suspected atrial fibrillation after an irregular pulse is found."
+      }
+    ],
+    "en": {
+      "stem": "An adult with new palpitations is clinically stable. The pulse remains irregular on examination, raising suspicion of atrial fibrillation. Symptoms and the irregular pulse are present now. What test should be done next to establish the rhythm?",
+      "options": [
+        "Diagnose atrial fibrillation on pulse palpation alone",
+        "Order an echocardiogram instead of obtaining a rhythm recording",
+        "Record a 12-lead electrocardiogram now",
+        "Repeat pulse palpation in a month without obtaining an ECG"
+      ],
+      "explanation": "An irregular pulse suggests atrial fibrillation but does not establish the rhythm. Obtain a 12-lead ECG while the irregular rhythm is present. If brief episodes are suspected but the routine ECG is unrevealing, consider ambulatory monitoring under the local pathway."
+    },
+    "ru": {
+      "stem": "Взрослый пациент с впервые возникшим сердцебиением клинически стабилен. При осмотре пульс остаётся нерегулярным, что позволяет заподозрить фибрилляцию предсердий. Жалобы и нерегулярный пульс сохраняются. Какое исследование следует провести сейчас, чтобы определить ритм?",
+      "options": [
+        "Диагностировать фибрилляцию предсердий только по пальпации пульса",
+        "Назначить эхокардиографию вместо регистрации ритма",
+        "Сейчас зарегистрировать ЭКГ в 12 отведениях",
+        "Повторно проверить пульс через месяц, не выполняя ЭКГ"
+      ],
+      "explanation": "Нерегулярный пульс позволяет заподозрить фибрилляцию предсердий, но не подтверждает ритм. Пока ритм нерегулярен, зарегистрируйте ЭКГ в 12 отведениях. Если подозреваются кратковременные эпизоды, а обычная ЭКГ их не выявила, рассмотрите амбулаторное мониторирование по местному протоколу."
+    }
+  },
+  {
+    "concept": "obstetrics-gynaecology-eclamptic-seizure-magnesium-sulfate",
+    "subject": "obstetrics-gynaecology",
+    "topic": "pre-eclampsia",
+    "skill": "Use intravenous magnesium sulfate as first-line anticonvulsant treatment for diagnosed eclampsia",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Преэклампсия и эклампсия",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-preeklampsiia-eklampsiia-oteki-proteinuriia-i/klinicheskie-rekomendatsii/3/3.3/",
+        "section": "3.3, Противосудорожная терапия",
+        "version": "2024",
+        "region": "RU",
+        "evidence": "For eclampsia, intravenous magnesium sulfate is the first-line anticonvulsant."
+      },
+      {
+        "title": "NICE NG133: Hypertension in pregnancy",
+        "url": "https://www.nice.org.uk/guidance/ng133/chapter/Recommendations",
+        "section": "1.8.1, Anticonvulsants for eclampsia in critical care",
+        "version": "NG133",
+        "region": "UK",
+        "evidence": "Give intravenous magnesium sulfate when there is a current or previous eclamptic seizure in the critical-care scenario described."
+      }
+    ],
+    "en": {
+      "stem": "A pregnant adult with severe pre-eclampsia has a generalised seizure in obstetric critical care. The team diagnoses eclampsia and is managing airway, breathing and circulation. There is no known contraindication to magnesium sulfate. What is the first-line anticonvulsant for this diagnosis?",
+      "options": [
+        "Intravenous magnesium sulfate under the local eclampsia protocol",
+        "Intravenous phenytoin as the routine first-line treatment",
+        "An oral antihypertensive as the only seizure treatment",
+        "No anticonvulsant unless a second seizure occurs"
+      ],
+      "explanation": "Magnesium sulfate is the first-line anticonvulsant in eclampsia. Continue maternal stabilisation, monitoring and obstetric management in parallel. Magnesium sulfate does not replace treatment of severe hypertension."
+    },
+    "ru": {
+      "stem": "У беременной с тяжёлой преэклампсией в отделении акушерской реанимации произошёл генерализованный судорожный приступ. Команда диагностировала эклампсию и обеспечивает проходимость дыхательных путей, дыхание и кровообращение. Известных противопоказаний к сульфату магния нет. Какой противосудорожный препарат является первой линией при этом диагнозе?",
+      "options": [
+        "Сульфат магния внутривенно по местному протоколу лечения эклампсии",
+        "Фенитоин внутривенно как стандартный препарат первой линии",
+        "Только антигипертензивное средство внутрь для лечения судорог",
+        "Не назначать противосудорожный препарат до повторного приступа"
+      ],
+      "explanation": "Сульфат магния — противосудорожный препарат первой линии при эклампсии. Параллельно продолжают стабилизировать состояние матери, проводить мониторинг и оказывать акушерскую помощь. Сульфат магния не заменяет лечение тяжёлой гипертензии."
+    }
+  }
+]

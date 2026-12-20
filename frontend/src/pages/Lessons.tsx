@@ -12,8 +12,8 @@ interface AlgNode { q?: string; options?: { label: string; next: string }[]; res
 interface Figure { image_url: string; alt: string; caption: string; credit: string; license: string; license_url: string; page_url: string }
 interface Step { figure?: Figure; id: string; title: string; kind: 'text' | 'algorithm'; body: string[]; cite: string[]; checks: Check[]; algorithm?: { start: string; nodes: Record<string, AlgNode> } }
 interface Source { title: string; url: string; registry?: string; year?: number; language?: string }
-interface Lesson { slug: string; title: string; summary: string; minutes: number; source: Source; sources?: Record<string, Source>; claims: Record<string, Claim>; steps: Step[] }
-interface Summary { slug: string; title: string; summary: string; specialty: string; minutes: number; steps: number; checks: number; source: Source }
+interface Lesson { slug: string; title: string; summary: string; minutes: number; curated_languages?: string[]; source: Source; sources?: Record<string, Source>; claims: Record<string, Claim>; steps: Step[] }
+interface Summary { slug: string; title: string; summary: string; specialty: string; minutes: number; steps: number; checks: number; source: Source; curated_languages?: string[] }
 interface Verdict { check_id: string; correct: boolean; correct_key: string; explanation: string; claim: string }
 
 /** "ЕОК IIaB (УУР A , УДД 2)" -> "ESC IIa-B": the European class and level the Russian recommendation carries, with the national grades in the tooltip. */
@@ -99,6 +99,12 @@ function CheckBox({ slug, check, claims, source, sources, verdict, onVerdict }: 
   )
 }
 
+function LessonTranslationNote({ curated }: { curated: boolean }) {
+  const { lang, t } = useUi()
+  if (lang === 'en') return null
+  return curated ? <p className="tiny muted" role="note">{t('lesson.curatedTranslation')}</p> : <ContentNote />
+}
+
 function LessonView() {
   const t = useT()
   const nav = useNavigate()
@@ -128,7 +134,7 @@ function LessonView() {
     <>
       <PageHeader title={lesson.title} sub={lesson.summary} actions={<button className="btn" onClick={() => nav('/lessons')}>{t('common.back')}</button>} />
       <Alert tone="warn">{t('lesson.notice')}</Alert>
-      <ContentNote />
+      <LessonTranslationNote curated={lesson.curated_languages?.includes(lang) ?? false} />
       <p className="small muted" dir="auto">{t('lesson.basedOn')} <a href={safeHref(lesson.source.url)} target="_blank" rel="noreferrer noopener" lang={lesson.source.language ?? "ru"}>{lesson.source.title}</a></p>
       <div className="row between"><span className="small muted">{done ? t('lesson.finish') : t('lesson.stepOf', { n: i + 1, total: lesson.steps.length })}</span><span className="small muted">{t('lesson.score', { a: right, b: total })}</span></div>
       <Bar value={(done ? lesson.steps.length : i) / lesson.steps.length} />
@@ -171,7 +177,7 @@ function List() {
   return (
     <>
       <PageHeader actions={comingSoon && <Badge tone="brand">{t('lesson.comingSoon')}</Badge>} title={t('lesson.title')} sub={t('lesson.sub')} />
-      {!!data?.items.length && <><Alert tone="warn">{t('lesson.notice')}</Alert><ContentNote /></>}
+      {!!data?.items.length && <><Alert tone="warn">{t('lesson.notice')}</Alert><LessonTranslationNote curated={data.items.every((l) => l.curated_languages?.includes(lang))} /></>}
       {error && <Alert tone="error">{error}</Alert>}
       {comingSoon && (
         <section className="card col mt">
