@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "pediatrics-toddler-language-regression-assess-development-and-hearing",
+    "subject": "pediatrics",
+    "topic": "developmental-milestones",
+    "skill": "Recognise loss of acquired language and social skills as a red flag needing developmental assessment",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Расстройства аутистического спектра",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=594_3&op=GetClinrecPdf",
+        "section": "Диагностика, регресс развития и исследование слуха",
+        "version": "594_3, 2024",
+        "region": "RU",
+        "evidence": "Developmental regression matters in the evaluation of suspected autism; assess hearing as part of the diagnostic work-up."
+      },
+      {
+        "title": "NICE CG128: Autism in under 19s, recognition and referral",
+        "url": "https://www.nice.org.uk/guidance/cg128/chapter/recommendations",
+        "section": "1.3.1, 1.4.2 and 1.4.7, Regression and assessment",
+        "version": "CG128",
+        "region": "UK",
+        "evidence": "Children under three with regression in language or social skills need autism-team assessment; gather hearing results as part of assessment."
+      }
+    ],
+    "en": {
+      "stem": "A 26-month-old who previously used several words and pointed to share interest has stopped doing both over several weeks. What is the best next step?",
+      "options": [
+        "Reassure that loss of acquired abilities is always a normal variation",
+        "Wait for the next routine annual visit with no assessment",
+        "Diagnose autism from this change alone and omit other assessments",
+        "Arrange prompt developmental assessment and include assessment of hearing"
+      ],
+      "explanation": "Loss of previously acquired words or social skills is different from slower acquisition of a new skill. It warrants prompt assessment. Autism is one possibility; hearing and other developmental or medical causes also need consideration."
+    },
+    "ru": {
+      "stem": "Ребёнок 26 месяцев раньше произносил несколько слов и показывал пальцем на предметы, чтобы поделиться интересом. За несколько недель он перестал делать и то и другое. Каков следующий шаг?",
+      "options": [
+        "Успокоить родителей, поскольку утрата приобретённых навыков всегда является вариантом нормы",
+        "Ничего не обследовать до следующего ежегодного осмотра",
+        "Поставить диагноз аутизма только по этому изменению и не проводить другие обследования",
+        "Организовать своевременную оценку развития, в том числе проверку слуха"
+      ],
+      "explanation": "Утрата ранее приобретённых слов или социальных навыков отличается от более медленного освоения новых навыков. Она требует своевременной оценки. Расстройство аутистического спектра является одной из возможных причин, но учитывают также нарушения слуха и другие причины."
+    }
+  },
+  {
+    "concept": "internal-medicine-multimorbidity-prioritised-medication-review",
+    "subject": "internal-medicine",
+    "topic": "multimorbidity-and-polypharmacy",
+    "skill": "Review medicines individually with the patient’s goals and treatment burden in mind",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Общие принципы фармакотерапии у лиц пожилого и старческого возраста",
+        "url": "https://static-0.minzdrav.gov.ru/system/attachments/attaches/000/047/772/original/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D0%B8_-_%D0%9E%D0%B1%D1%89%D0%B8%D0%B5_%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF%D1%8B_%D1%84%D0%B0%D1%80%D0%BC%D0%B0%D0%BA%D0%BE%D1%82%D0%B5%D1%80%D0%B0%D0%BF%D0%B8%D0%B8_%D1%83_%D0%BB%D0%B8%D1%86_%D0%BF%D0%BE%D0%B6%D0%B8%D0%BB%D0%BE%D0%B3%D0%BE_%D0%B8_%D1%81%D1%82%D0%B0%D1%80%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B2%D0%BE%D0%B7%D1%80%D0%B0%D1%81%D1%82%D0%B0.pdf?1570458861=",
+        "section": "Полипрагмазия и стратегия семи шагов",
+        "version": "Federal methodological recommendations",
+        "region": "RU",
+        "evidence": "Identify treatment goals and essential medicines and assess excess treatment, safety and effectiveness."
+      },
+      {
+        "title": "NICE NG56: Multimorbidity",
+        "url": "https://www.nice.org.uk/guidance/ng56/chapter/Recommendations",
+        "section": "1.6, Approach to care that takes account of multimorbidity",
+        "version": "NG56",
+        "region": "UK",
+        "evidence": "Establish patient priorities and treatment burden, then agree an individual management plan and follow-up."
+      }
+    ],
+    "en": {
+      "stem": "An older adult with multiple long-term conditions takes medicines prescribed by several teams and finds the schedule burdensome. They ask if anything can be simplified. What is the best first step?",
+      "options": [
+        "Reconcile what is actually taken and review each medicine’s purpose, benefits and harms against the patient’s priorities before agreeing changes",
+        "Stop all preventive medicines at once without checking indications",
+        "Keep every prescription unchanged because it came from a specialist",
+        "Remove medicines solely to reach an arbitrary pill count"
+      ],
+      "explanation": "A structured review weighs possible benefit against harm and treatment burden in this specific patient. Check indications and actual use, agree what matters to the patient, and coordinate and monitor any changes rather than making automatic cuts."
+    },
+    "ru": {
+      "stem": "Пожилой пациент с несколькими хроническими заболеваниями принимает лекарства, назначенные разными специалистами, и с трудом соблюдает схему. Он спрашивает, можно ли её упростить. С чего следует начать?",
+      "options": [
+        "Сверить фактически принимаемые препараты и оценить показания, пользу и риски каждого с учётом приоритетов пациента, прежде чем согласовать изменения",
+        "Сразу отменить все препараты для профилактики, не проверяя показания",
+        "Оставить все назначения без изменений только потому, что их сделали специалисты",
+        "Отменять препараты исключительно ради заранее выбранного числа таблеток"
+      ],
+      "explanation": "При структурированном пересмотре лекарств оценивают возможную пользу, вред и нагрузку лечения для конкретного пациента. Уточняют показания и фактический приём, учитывают предпочтения пациента, а изменения согласуют и контролируют."
+    }
+  },
+  {
+    "concept": "anaesthesia-ards-low-tidal-volume-predicted-body-weight",
+    "subject": "anaesthesia-critical-care",
+    "topic": "airway-and-ventilation",
+    "skill": "Use a low tidal volume based on predicted body weight for lung-protective ventilation in ARDS",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Сепсис у взрослых",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-sepsis-u-vzroslykh-odobreny-minzdravom/klinicheskie-rekomendatsii_1/3/3.5_1/protektivnaia-ventiliatsiia-legkikh-pri-ostrom_1/",
+        "section": "3.5, Протективная вентиляция при ОРДС",
+        "version": "Russian federal clinical guidance",
+        "region": "RU",
+        "evidence": "Prefer low tidal volume ventilation in sepsis-related ARDS and use a height-based weight estimate when applying the protective strategy."
+      },
+      {
+        "title": "ESICM: Guidelines on acute respiratory distress syndrome",
+        "url": "https://link.springer.com/article/10.1007/s00134-023-07050-7",
+        "section": "Domain 4, Tidal volume setting",
+        "version": "2023",
+        "region": "Europe",
+        "evidence": "Use low tidal volume ventilation in ARDS, with volumes indexed to predicted body weight."
+      }
+    ],
+    "en": {
+      "stem": "An adult in intensive care has sepsis-related ARDS and requires invasive ventilation. Their actual weight is substantially above their predicted body weight. Which tidal volume strategy best follows lung-protective principles?",
+      "options": [
+        "Choose a large tidal volume indexed to actual body weight",
+        "Increase tidal volume until gas exchange is normal regardless of pressure",
+        "Use a low tidal volume indexed to predicted body weight and adjust with the ICU team based on pressures and clinical status",
+        "Choose the same fixed tidal volume for all adults"
+      ],
+      "explanation": "In ARDS, the ventilated lung is susceptible to additional injury. Low tidal volumes based on predicted body weight, not actual body weight, are a core protective measure. The ICU team adjusts settings to pressures, gas exchange and the clinical situation."
+    },
+    "ru": {
+      "stem": "У взрослого пациента в ОРИТ развился ОРДС на фоне сепсиса, требуется инвазивная ИВЛ. Фактическая масса тела существенно превышает расчётную массу, определяемую по росту. Какой подход к дыхательному объёму соответствует защитной вентиляции?",
+      "options": [
+        "Выбрать большой дыхательный объём из расчёта на фактическую массу тела",
+        "Увеличивать дыхательный объём до нормализации газообмена независимо от давления",
+        "Использовать малый дыхательный объём из расчёта на предсказанную массу тела и корректировать его с командой ОРИТ с учётом давления и состояния пациента",
+        "Использовать один и тот же фиксированный дыхательный объём у всех взрослых"
+      ],
+      "explanation": "При ОРДС вентиляция может дополнительно повредить лёгкие. Защитная стратегия предусматривает малый дыхательный объём из расчёта на предсказанную, а не фактическую массу тела. Команда ОРИТ корректирует параметры с учётом давления, газообмена и клинической ситуации."
+    }
+  }
+]
