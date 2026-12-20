@@ -1,0 +1,259 @@
+{
+  "slug": "hernia",
+  "subject_slug": "general-surgery",
+  "topic_slug": "hernia",
+  "title": "Adult groin hernia: assessment and urgent warning signs",
+  "summary": "Distinguish a reducible groin lump from possible strangulation or bowel obstruction.",
+  "minutes": 8,
+  "sources": {
+    "bulge": {
+      "title": "NHS: Hernia",
+      "url": "https://www.nhs.uk/conditions/hernia/",
+      "language": "en",
+      "section": "Symptoms of a hernia, change in size"
+    },
+    "palpate": {
+      "title": "Минздрав России: Паховая и бедренная грыжа, 684_2 (2024), взрослые",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=684_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2, критерии диагноза: осмотр и пальпация"
+    },
+    "acute": {
+      "title": "Минздрав России: Паховая и бедренная грыжа, 684_2 (2024), взрослые",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=684_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.1, боль и невправимость при ущемлении"
+    },
+    "emergency": {
+      "title": "NHS Borders: Hernia referral guidance",
+      "url": "https://www.rightdecisions.scot.nhs.uk/borders-ref-help-toolkit/colorectal/hernia/",
+      "language": "en",
+      "section": "Who not to refer, emergency assessment"
+    },
+    "danger": {
+      "title": "NHS Borders: Hernia referral guidance",
+      "url": "https://www.rightdecisions.scot.nhs.uk/borders-ref-help-toolkit/colorectal/hernia/",
+      "language": "en",
+      "section": "Who not to refer, strangulation and obstruction"
+    },
+    "ultrasound": {
+      "title": "Минздрав России: Паховая и бедренная грыжа, 684_2 (2024), взрослые",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=684_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.4, УЗИ при трудностях клинической диагностики"
+    },
+    "watch": {
+      "title": "Минздрав России: Паховая и бедренная грыжа, 684_2 (2024), взрослые",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=684_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "3.1, выжидательная тактика у отдельных мужчин"
+    },
+    "not-watch": {
+      "title": "Минздрав России: Паховая и бедренная грыжа, 684_2 (2024), взрослые",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=684_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "3.1, ущемление исключает консервативную тактику"
+    }
+  },
+  "claims": {
+    "bulge": {
+      "text": "A groin or upper thigh bulge can enlarge with coughing and become smaller when lying down.",
+      "quote": "- a bulge or lump where the hernia is, such as where your legs join your abdomen (groin), upper thigh or tummy – the lump may get bigger when you cough, sneeze or cry, and get smaller when you lie down",
+      "source_id": "bulge"
+    },
+    "palpate": {
+      "text": "Examine and palpate the groin for a mass, and assess whether it is reducible.",
+      "quote": "Определения при осмотре и пальпации эластичного образования в паховой области, вправляемого в брюшную полость через дефект брюшной стенки",
+      "source_id": "palpate"
+    },
+    "acute": {
+      "text": "Intense persistent pain at the bulge and irreducibility raise concern for a complicated inguinal or femoral hernia.",
+      "quote": "постоянную интенсивную боль в области грыжевого выпячивания и его невправимость",
+      "source_id": "acute"
+    },
+    "emergency": {
+      "text": "NHS Borders directs patients to emergency care for sudden severe pain, vomiting, difficulty passing stool or gas, or a newly firm, tender or irreducible hernia.",
+      "quote": "Patient who have a hernia and develop any of the following symptoms should be advised to attend A&E:\n\n- sudden, severe pain\n- being sick\n- difficulty pooing or passing wind\n- the hernia becomes firm or tender, or cannot be pushed back in",
+      "source_id": "emergency"
+    },
+    "danger": {
+      "text": "Suspected strangulation or bowel obstruction requires emergency medical assessment and treatment.",
+      "quote": "- A strangulated hernia and obstructed bowel are medical emergencies and need to be treated as soon as possible.",
+      "source_id": "danger"
+    },
+    "ultrasound": {
+      "text": "Russian adult guidance identifies ultrasound as particularly useful when clinical assessment of a groin hernia is inconclusive.",
+      "quote": "диагностическую ценность УЗИ имеет у пациентов с трудностями в \nклинической диагностике паховых и бедренных грыж. Его проведение позволяет \nуточнить размеры грыжевых ворот, характеристики грыжевого содержимого,",
+      "source_id": "ultrasound"
+    },
+    "watch": {
+      "text": "The Russian guideline allows consideration of watchful waiting for men with an asymptomatic or minimally symptomatic inguinal hernia, particularly in older age or with severe comorbidity.",
+      "quote": "У мужчин с \nасимптоматическими паховыми грыжами или паховыми грыжами с \nминимальными симптомами рекомендуется рассматривать возможность \nприменения выжидательной тактики, особенно в пожилом возрасте или при \nналичии тяжелого сопутствующего заболевания [38].",
+      "source_id": "watch"
+    },
+    "not-watch": {
+      "text": "The same recommendation does not support conservative management for strangulated inguinal or femoral hernia.",
+      "quote": " В случае ущемленной ПГ/БГ консервативное лечение не рекомендуется \n[14].",
+      "source_id": "not-watch"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise a possible groin hernia",
+      "body": [
+        "A groin or upper thigh bulge can enlarge with coughing and become smaller when lying down.",
+        "Examine and palpate the groin for a mass, and assess whether it is reducible."
+      ],
+      "cite": [
+        "bulge",
+        "palpate"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Identify a painful irreducible bulge",
+      "body": [
+        "Intense persistent pain at the bulge and irreducibility raise concern for a complicated inguinal or femoral hernia.",
+        "NHS Borders directs patients to emergency care for sudden severe pain, vomiting, difficulty passing stool or gas, or a newly firm, tender or irreducible hernia."
+      ],
+      "cite": [
+        "acute",
+        "emergency"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "A previously reducible groin bulge is now tender and cannot be reduced. The person is vomiting. Where should they be assessed?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Emergency department"
+            },
+            {
+              "key": "B",
+              "text": "Routine appointment next month"
+            },
+            {
+              "key": "C",
+              "text": "After a trial of home observation"
+            }
+          ],
+          "correct": "A",
+          "explanation": "These findings raise concern for strangulation or obstruction.",
+          "claim": "emergency"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Treat suspected complications as emergencies",
+      "body": [
+        "Suspected strangulation or bowel obstruction requires emergency medical assessment and treatment.",
+        "The same recommendation does not support conservative management for strangulated inguinal or femoral hernia."
+      ],
+      "cite": [
+        "danger",
+        "not-watch"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Use ultrasound for an unclear stable presentation",
+      "body": [
+        "Russian adult guidance identifies ultrasound as particularly useful when clinical assessment of a groin hernia is inconclusive."
+      ],
+      "cite": [
+        "ultrasound"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "The patient is stable and clinical assessment has not clarified whether a groin lump is a hernia. What can help?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A hearing test"
+            },
+            {
+              "key": "B",
+              "text": "Ultrasound"
+            },
+            {
+              "key": "C",
+              "text": "Assume it is a hernia without assessment"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The Russian guidance finds ultrasound useful when clinical diagnosis is difficult.",
+          "claim": "ultrasound"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Consider watchful waiting only in the right group",
+      "body": [
+        "The Russian guideline allows consideration of watchful waiting for men with an asymptomatic or minimally symptomatic inguinal hernia, particularly in older age or with severe comorbidity."
+      ],
+      "cite": [
+        "watch"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "In which group can watchful waiting be considered under the Russian guidance?",
+          "options": [
+            {
+              "key": "A",
+              "text": "All patients with suspected strangulation"
+            },
+            {
+              "key": "B",
+              "text": "Everyone with vomiting and an irreducible groin lump"
+            },
+            {
+              "key": "C",
+              "text": "Selected men with minimally symptomatic inguinal hernia"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Watchful waiting is not an option for a suspected acute complication.",
+          "claim": "watch"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Explain which changes need emergency help",
+      "body": [
+        "NHS Borders directs patients to emergency care for sudden severe pain, vomiting, difficulty passing stool or gas, or a newly firm, tender or irreducible hernia.",
+        "Suspected strangulation or bowel obstruction requires emergency medical assessment and treatment."
+      ],
+      "cite": [
+        "emergency",
+        "danger"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "general surgery",
+  "source": {
+    "title": "Минздрав России: Паховая и бедренная грыжа, 684_2 (2024), взрослые",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=684_2&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "2, критерии диагноза: осмотр и пальпация"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
