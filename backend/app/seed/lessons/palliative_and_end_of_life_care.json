@@ -1,0 +1,256 @@
+{
+  "slug": "palliative-and-end-of-life-care",
+  "subject_slug": "internal-medicine",
+  "topic_slug": "palliative-and-end-of-life-care",
+  "title": "Comfort-focused care in the last days of life",
+  "summary": "Plan care around the person’s wishes, reassess frequently and treat distress and reversible causes.",
+  "minutes": 8,
+  "sources": {
+    "status": {
+      "title": "NICE NG31: Care of dying adults in the last days of life",
+      "url": "https://www.nice.org.uk/guidance/ng31/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.5, assess whether deteriorating, stable or improving"
+    },
+    "review": {
+      "title": "NICE NG31: Care of dying adults in the last days of life",
+      "url": "https://www.nice.org.uk/guidance/ng31/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.6, review at least every 24 hours"
+    },
+    "plan": {
+      "title": "NICE NG31: Care of dying adults in the last days of life",
+      "url": "https://www.nice.org.uk/guidance/ng31/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.5, individualised care plan"
+    },
+    "drink": {
+      "title": "NICE NG31: Care of dying adults in the last days of life",
+      "url": "https://www.nice.org.uk/guidance/ng31/chapter/Recommendations",
+      "language": "en",
+      "section": "1.4.1, support safe drinking if wanted"
+    },
+    "mouth": {
+      "title": "NICE NG31: Care of dying adults in the last days of life",
+      "url": "https://www.nice.org.uk/guidance/ng31/chapter/Recommendations",
+      "language": "en",
+      "section": "1.4.2, frequent mouth and lip care"
+    },
+    "pain": {
+      "title": "NICE NG31: Care of dying adults in the last days of life",
+      "url": "https://www.nice.org.uk/guidance/ng31/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.11, treat pain promptly and assess reversible causes"
+    },
+    "burden": {
+      "title": "Минздрав России: Хронический болевой синдром у взрослых, нуждающихся в паллиативной помощи (применяется с 2024 года)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_440320/e90c21d3e52d4dad819e33e8aac0fb7fb75bd42f/",
+      "language": "ru",
+      "section": "3.1.10, оценка других тягостных симптомов в последние часы"
+    },
+    "specialist": {
+      "title": "NICE NG31: Care of dying adults in the last days of life",
+      "url": "https://www.nice.org.uk/guidance/ng31/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.9, specialist advice for refractory symptoms or unacceptable effects"
+    }
+  },
+  "claims": {
+    "status": {
+      "text": "Combine assessment findings and input from the person, those close to them and the team to judge whether the person is deteriorating, stable or improving.",
+      "quote": "Use the knowledge gained from the assessments and other information gathered from the multiprofessional team, the person and those important to them, to help determine whether the person is nearing death, deteriorating, stable or improving.",
+      "source_id": "status"
+    },
+    "review": {
+      "text": "Check for changes at least every 24 hours and update the care plan.",
+      "quote": "Monitor for further changes in the person at least every 24 hours and update the person's care plan.",
+      "source_id": "review"
+    },
+    "plan": {
+      "text": "Create an individual care plan with the person and team, including goals, wishes, preferred care setting and anticipated needs.",
+      "quote": "In discussion with the dying person, those important to them and the multiprofessional team, create an individualised care plan. The plan should include the dying person's:\n\n- personal goals and wishes\n- preferred care setting\n- current and anticipated care needs including:",
+      "source_id": "plan"
+    },
+    "drink": {
+      "text": "Support drinking if the person wants and is able to drink, checking swallowing difficulty and aspiration risk.",
+      "quote": "Support the dying person to drink if they wish to and are able to. Check for any difficulties, such as swallowing problems or risk of aspiration.",
+      "source_id": "drink"
+    },
+    "mouth": {
+      "text": "Offer frequent mouth and lip care and include dry-mouth management in the plan when needed.",
+      "quote": "Offer frequent care of the mouth and lips to the dying person, and include the management of dry mouth in their care plan, if needed. Offer the person the following, as needed:",
+      "source_id": "mouth"
+    },
+    "pain": {
+      "text": "Treat identified pain promptly and assess reversible contributors such as urinary retention.",
+      "quote": "If pain is identified, manage it promptly and effectively, and treat any reversible causes of pain, such as urinary retention.",
+      "source_id": "pain"
+    },
+    "burden": {
+      "text": "Russian palliative pain guidance also calls for assessing the severity and course of other distressing symptoms.",
+      "quote": "Рекомендуется оценивать уровень и динамику других тягостных симптомов, которые могут усиливать страдания пациента",
+      "source_id": "burden"
+    },
+    "specialist": {
+      "text": "Seek specialist palliative advice if symptoms do not improve promptly or treatment causes unwanted effects such as sedation.",
+      "quote": "Seek specialist palliative care advice if the dying person's symptoms do not improve promptly with treatment or if there are undesirable side effects, such as unwanted sedation.",
+      "source_id": "specialist"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise uncertainty and reassess",
+      "body": [
+        "Combine assessment findings and input from the person, those close to them and the team to judge whether the person is deteriorating, stable or improving.",
+        "Check for changes at least every 24 hours and update the care plan."
+      ],
+      "cite": [
+        "status",
+        "review"
+      ],
+      "checks": [
+        {
+          "id": "review",
+          "stem": "What should happen to an existing last-days care plan when the person’s condition changes?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Reassess and update the plan"
+            },
+            {
+              "key": "B",
+              "text": "Keep it fixed regardless of changes"
+            },
+            {
+              "key": "C",
+              "text": "Review only after a week"
+            }
+          ],
+          "correct": "A",
+          "explanation": "NICE asks for at least daily review and plan updates.",
+          "claim": "review"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "plan",
+      "title": "Agree an individual plan",
+      "body": [
+        "Create an individual care plan with the person and team, including goals, wishes, preferred care setting and anticipated needs."
+      ],
+      "cite": [
+        "plan"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "mouth",
+      "title": "Support mouth care and safe drinking",
+      "body": [
+        "Support drinking if the person wants and is able to drink, checking swallowing difficulty and aspiration risk.",
+        "Offer frequent mouth and lip care and include dry-mouth management in the plan when needed."
+      ],
+      "cite": [
+        "drink",
+        "mouth"
+      ],
+      "checks": [
+        {
+          "id": "drink",
+          "stem": "A dying adult asks for a drink, but swallowing may be difficult. What fits NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Assume drinking is always unsafe"
+            },
+            {
+              "key": "B",
+              "text": "Assess swallowing and aspiration risk and support safe drinking if possible"
+            },
+            {
+              "key": "C",
+              "text": "Insist on drinking without assessment"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Respect the person’s wishes and assess whether drinking is safe.",
+          "claim": "drink"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "pain",
+      "title": "Treat pain and look for reversible causes",
+      "body": [
+        "Treat identified pain promptly and assess reversible contributors such as urinary retention."
+      ],
+      "cite": [
+        "pain"
+      ],
+      "checks": [
+        {
+          "id": "retention",
+          "stem": "New pain might be caused by urinary retention. What should the team do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ignore pain in the last days of life"
+            },
+            {
+              "key": "B",
+              "text": "Treat all symptoms without assessing any cause"
+            },
+            {
+              "key": "C",
+              "text": "Assess and treat the reversible cause while relieving pain"
+            }
+          ],
+          "correct": "C",
+          "explanation": "A reversible cause may be treatable even in the last days of life.",
+          "claim": "pain"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "burden",
+      "title": "Assess distress beyond pain",
+      "body": [
+        "Russian palliative pain guidance also calls for assessing the severity and course of other distressing symptoms.",
+        "The Russian reference here is the edition in use from 2024 and only supports assessing other distressing symptoms. It is not a source for the NICE timing or treatment pathway."
+      ],
+      "cite": [
+        "burden"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "specialist",
+      "title": "Ask for specialist support if symptoms persist",
+      "body": [
+        "Seek specialist palliative advice if symptoms do not improve promptly or treatment causes unwanted effects such as sedation."
+      ],
+      "cite": [
+        "specialist"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "palliative care",
+  "source": {
+    "title": "Минздрав России: Хронический болевой синдром у взрослых, нуждающихся в паллиативной помощи (применяется с 2024 года)",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_440320/e90c21d3e52d4dad819e33e8aac0fb7fb75bd42f/",
+    "language": "ru",
+    "section": "3.1.10, оценка других тягостных симптомов в последние часы"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

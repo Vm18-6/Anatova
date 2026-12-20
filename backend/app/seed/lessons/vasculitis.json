@@ -1,0 +1,258 @@
+{
+  "slug": "vasculitis",
+  "subject_slug": "rheumatology",
+  "topic_slug": "vasculitis",
+  "title": "Suspected giant cell arteritis",
+  "summary": "Recognise a time-critical cause of visual loss and distinguish initial action from confirmatory testing.",
+  "minutes": 8,
+  "sources": {
+    "head": {
+      "title": "British Society for Rheumatology: Diagnosis and treatment of giant cell arteritis (2020)",
+      "url": "https://academic.oup.com/rheumatology/article/59/3/e1/5714024",
+      "language": "en",
+      "section": "General principles 4, cranial warning features"
+    },
+    "ru-eye": {
+      "title": "Минздрав России: Ретинальные артериальные окклюзии, 1012_1 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=1012_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6, артериитная окклюзия и височный артериит"
+    },
+    "fast": {
+      "title": "British Society for Rheumatology: Diagnosis and treatment of giant cell arteritis (2020)",
+      "url": "https://academic.oup.com/rheumatology/article/59/3/e1/5714024",
+      "language": "en",
+      "section": "General principles 2, urgent specialist pathway"
+    },
+    "same": {
+      "title": "British Society for Rheumatology: Diagnosis and treatment of giant cell arteritis (2020)",
+      "url": "https://academic.oup.com/rheumatology/article/59/3/e1/5714024",
+      "language": "en",
+      "section": "General principles 3, new loss or diplopia on the same calendar day"
+    },
+    "steroids": {
+      "title": "British Society for Rheumatology: Diagnosis and treatment of giant cell arteritis (2020)",
+      "url": "https://academic.oup.com/rheumatology/article/59/3/e1/5714024",
+      "language": "en",
+      "section": "General principles 1, treat immediately when strongly suspected"
+    },
+    "blood": {
+      "title": "British Society for Rheumatology: Diagnosis and treatment of giant cell arteritis (2020)",
+      "url": "https://academic.oup.com/rheumatology/article/59/3/e1/5714024",
+      "language": "en",
+      "section": "General principles 4, bloods before or immediately after treatment"
+    },
+    "no-wait": {
+      "title": "British Society for Rheumatology: Diagnosis and treatment of giant cell arteritis (2020)",
+      "url": "https://academic.oup.com/rheumatology/article/59/3/e1/5714024",
+      "language": "en",
+      "section": "General principles 4, no delay for lab results"
+    },
+    "confirm": {
+      "title": "BSR guideline practice points for ophthalmologists",
+      "url": "https://www.nature.com/articles/s41433-020-1090-y",
+      "language": "en",
+      "section": "Recommendation for a confirmatory investigation"
+    }
+  },
+  "claims": {
+    "head": {
+      "text": "Consider GCA with new headache, scalp tenderness or jaw or tongue claudication in a compatible presentation.",
+      "quote": "headache; scalp tenderness/hyperaesthesia; jaw or tongue claudication",
+      "source_id": "head"
+    },
+    "ru-eye": {
+      "text": "Russian retinal artery occlusion guidance identifies temporal arteritis as an important cause of arteritic central retinal artery occlusion.",
+      "quote": "Артериитная ОЦАС (5%): чаще всего развивается на фоне височного артериита",
+      "source_id": "ru-eye"
+    },
+    "fast": {
+      "text": "Suspected GCA is a medical emergency; use the local fast specialist pathway.",
+      "quote": "GCA is a medical emergency. Each local healthcare organization should have information available to front-line clinicians, such as general practitioners and clinicians working in acute care, on how to refer patients with suspected GCA urgently for local specialist evaluation.",
+      "source_id": "fast"
+    },
+    "same": {
+      "text": "New transient or permanent visual loss or diplopia requires ophthalmology assessment as soon as possible on the same calendar day.",
+      "quote": "Patients presenting with a history of new visual loss (transient or permanent) or double vision should be evaluated as soon as possible on the same calendar day by an ophthalmologist.",
+      "source_id": "same"
+    },
+    "steroids": {
+      "text": "When GCA is strongly suspected, BSR recommends immediate high-dose glucocorticoids under clinical care.",
+      "quote": "Patients in whom GCA is strongly suspected should be immediately treated with high-dose glucocorticoids.",
+      "source_id": "steroids"
+    },
+    "blood": {
+      "text": "Obtain full blood count, CRP and ESR before or immediately after steroids.",
+      "quote": "Blood should be taken for full blood count, CRP and ESR before or immediately after commencing high-dose glucocorticoids.",
+      "source_id": "blood"
+    },
+    "no-wait": {
+      "text": "With strong suspicion, do not wait for laboratory results to give the first dose.",
+      "quote": "If GCA is strongly suspected, the first dose of glucocorticoid can be given without waiting for laboratory results.",
+      "source_id": "no-wait"
+    },
+    "confirm": {
+      "text": "Arrange specialist confirmation with temporal artery ultrasound, temporal artery biopsy or both as appropriate.",
+      "quote": "strong recommendation for a confirmatory test: TAB, temporal artery ultrasound, or both",
+      "source_id": "confirm"
+    }
+  },
+  "steps": [
+    {
+      "id": "signs",
+      "title": "Recognise cranial symptoms",
+      "body": [
+        "Consider GCA with new headache, scalp tenderness or jaw or tongue claudication in a compatible presentation."
+      ],
+      "cite": [
+        "head"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "emergency",
+      "title": "Use an urgent specialist route",
+      "body": [
+        "Suspected GCA is a medical emergency; use the local fast specialist pathway."
+      ],
+      "cite": [
+        "fast"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "vision",
+      "title": "Escalate visual symptoms the same day",
+      "body": [
+        "New transient or permanent visual loss or diplopia requires ophthalmology assessment as soon as possible on the same calendar day.",
+        "Russian retinal artery occlusion guidance identifies temporal arteritis as an important cause of arteritic central retinal artery occlusion.",
+        "The same-calendar-day ophthalmology recommendation is from BSR. The Russian retinal occlusion guideline supports the association with arteritis, not this referral timing."
+      ],
+      "cite": [
+        "same",
+        "ru-eye"
+      ],
+      "checks": [
+        {
+          "id": "vision",
+          "stem": "A patient with suspected GCA develops new double vision. When does BSR advise ophthalmology assessment?",
+          "options": [
+            {
+              "key": "A",
+              "text": "After routine follow-up"
+            },
+            {
+              "key": "B",
+              "text": "As soon as possible on the same calendar day"
+            },
+            {
+              "key": "C",
+              "text": "Only if it persists for a month"
+            }
+          ],
+          "correct": "B",
+          "explanation": "New diplopia or visual loss uses the same-day route.",
+          "claim": "same"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "start",
+      "title": "Do not wait to treat strongly suspected GCA",
+      "body": [
+        "When GCA is strongly suspected, BSR recommends immediate high-dose glucocorticoids under clinical care.",
+        "With strong suspicion, do not wait for laboratory results to give the first dose."
+      ],
+      "cite": [
+        "steroids",
+        "no-wait"
+      ],
+      "checks": [
+        {
+          "id": "delay",
+          "stem": "Should strongly suspected GCA wait for inflammatory marker results before treatment?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, always"
+            },
+            {
+              "key": "B",
+              "text": "Only if there is visual loss"
+            },
+            {
+              "key": "C",
+              "text": "No, act immediately in the clinical pathway"
+            }
+          ],
+          "correct": "C",
+          "explanation": "BSR recommends immediate treatment for strong suspicion without waiting for lab results.",
+          "claim": "no-wait"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "markers",
+      "title": "Take blood without delaying urgent care",
+      "body": [
+        "Obtain full blood count, CRP and ESR before or immediately after steroids.",
+        "With strong suspicion, do not wait for laboratory results to give the first dose."
+      ],
+      "cite": [
+        "blood",
+        "no-wait"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "confirm",
+      "title": "Arrange confirmatory testing in parallel",
+      "body": [
+        "Arrange specialist confirmation with temporal artery ultrasound, temporal artery biopsy or both as appropriate."
+      ],
+      "cite": [
+        "confirm"
+      ],
+      "checks": [
+        {
+          "id": "confirm",
+          "stem": "Which investigation can help confirm GCA in the BSR pathway?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Temporal artery ultrasound or biopsy"
+            },
+            {
+              "key": "B",
+              "text": "Plain skull radiography"
+            },
+            {
+              "key": "C",
+              "text": "A symptom score alone"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Specialist ultrasound or biopsy supports confirmation; suspicion guides urgent initial care.",
+          "claim": "confirm"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "rheumatology",
+  "source": {
+    "title": "Минздрав России: Ретинальные артериальные окклюзии, 1012_1 (2025)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=1012_1&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "1.6, артериитная окклюзия и височный артериит"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

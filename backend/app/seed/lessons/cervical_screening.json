@@ -1,0 +1,274 @@
+{
+  "slug": "cervical-screening",
+  "subject_slug": "obstetrics-gynaecology",
+  "topic_slug": "cervical-screening",
+  "title": "Cervical cancer screening: invitations and follow-up",
+  "summary": "Distinguish screening from symptom assessment and keep English and Russian screening pathways separate.",
+  "minutes": 8,
+  "sources": {
+    "england": {
+      "title": "NHS England: Your guide to NHS cervical screening",
+      "url": "https://www.england.nhs.uk/long-read/your-guide-to-nhs-cervical-screening/",
+      "language": "en",
+      "section": "Who we invite for cervical screening, routine interval"
+    },
+    "ru-young": {
+      "title": "Минздрав России: Цервикальная интраэпителиальная неоплазия, 597_3 (2024), приложение А3.4",
+      "url": "https://base.garant.ru/410436907/92e021d8c5c5052b1ed8c404e503a497/",
+      "language": "ru",
+      "section": "Приложение А3.4, возраст 21–29 лет"
+    },
+    "ru-adult": {
+      "title": "Минздрав России: Цервикальная интраэпителиальная неоплазия, 597_3 (2024), приложение А3.4",
+      "url": "https://base.garant.ru/410436907/92e021d8c5c5052b1ed8c404e503a497/",
+      "language": "ru",
+      "section": "Приложение А3.4, возраст 30–65 лет"
+    },
+    "primary-hpv": {
+      "title": "NHS England: Your guide to NHS cervical screening",
+      "url": "https://www.england.nhs.uk/long-read/your-guide-to-nhs-cervical-screening/",
+      "language": "en",
+      "section": "How screening works, cytology triage after positive HPV"
+    },
+    "repeat": {
+      "title": "NHS England: Your guide to NHS cervical screening",
+      "url": "https://www.england.nhs.uk/long-read/your-guide-to-nhs-cervical-screening/",
+      "language": "en",
+      "section": "HPV positive, no abnormal cells, first repeat"
+    },
+    "colp": {
+      "title": "NHS England: Your guide to NHS cervical screening",
+      "url": "https://www.england.nhs.uk/long-read/your-guide-to-nhs-cervical-screening/",
+      "language": "en",
+      "section": "HPV positive and abnormal cells, colposcopy"
+    },
+    "persistent": {
+      "title": "NHS England: Your guide to NHS cervical screening",
+      "url": "https://www.england.nhs.uk/long-read/your-guide-to-nhs-cervical-screening/",
+      "language": "en",
+      "section": "HPV positive, no abnormal cells, persistent HPV at two years"
+    },
+    "symptoms": {
+      "title": "NHS England: Your guide to NHS cervical screening",
+      "url": "https://www.england.nhs.uk/long-read/your-guide-to-nhs-cervical-screening/",
+      "language": "en",
+      "section": "Cervical cancer symptoms, abnormal bleeding and discharge"
+    },
+    "check": {
+      "title": "NHS England: Your guide to NHS cervical screening",
+      "url": "https://www.england.nhs.uk/long-read/your-guide-to-nhs-cervical-screening/",
+      "language": "en",
+      "section": "Cervical cancer symptoms, seek assessment"
+    }
+  },
+  "claims": {
+    "england": {
+      "text": "England routinely invites people eligible for cervical screening at ages 25–64 every five years; previous results may change the interval.",
+      "quote": "We routinely invite women aged 25 to 64 every 5 years.",
+      "source_id": "england"
+    },
+    "ru-young": {
+      "text": "The Russian guideline appendix specifies cervical cytology at least once every three years at ages 21–29.",
+      "quote": "21-29 лет - цитологическое исследование микропрепарата шейки матки не реже 1 раза в 3 года.",
+      "source_id": "ru-young"
+    },
+    "ru-adult": {
+      "text": "At ages 30–65, the Russian appendix specifies cervical cytology plus HPV testing at least every five years.",
+      "quote": "30-65 лет - цитологическое исследование микропрепарата шейки матки + ВПЧ-тест не реже 1 раза в 5 лет.",
+      "source_id": "ru-adult"
+    },
+    "primary-hpv": {
+      "text": "In England, the sample is checked for cell changes if high-risk HPV is found.",
+      "quote": "If we find high-risk HPV in your sample, we also check for any abnormal changes in the cells. This helps to make cervical screening results more accurate.",
+      "source_id": "primary-hpv"
+    },
+    "repeat": {
+      "text": "In England, high-risk HPV without abnormal cells usually leads to repeat screening at one year.",
+      "quote": "It means we found high-risk HPV in your sample, but there were no abnormal cell changes.\n\nWe’ll invite you for screening again in 1 year.",
+      "source_id": "repeat"
+    },
+    "colp": {
+      "text": "In the England pathway, high-risk HPV plus abnormal cells leads to colposcopy.",
+      "quote": "It means we found high-risk HPV in your sample and abnormal changes to the cells of your cervix. Your results letter will explain this in more detail.\n\nWe’ll refer you for a colposcopy.",
+      "source_id": "colp"
+    },
+    "persistent": {
+      "text": "If high-risk HPV is still present after two years, the England programme invites the person for colposcopy.",
+      "quote": "If you still have high-risk HPV after 2 years, we’ll invite you for a colposcopy to look at your cervix more closely.",
+      "source_id": "persistent"
+    },
+    "symptoms": {
+      "text": "Unusual bleeding, including after sex or after the menopause, or a change in discharge requires clinical assessment, not waiting for routine screening.",
+      "quote": "- vaginal bleeding that’s unusual for you\n- bleeding during or after sex, between your periods or after the menopause (when your periods have stopped for 12 months or more)\n- having heavier periods than usual\n- changes to your vaginal discharge\n- pain during sex",
+      "source_id": "symptoms"
+    },
+    "check": {
+      "text": "Symptoms can have several causes; the NHS advises getting them checked in primary care.",
+      "quote": "These symptoms are very common and can have many causes, but it’s important to get them checked by a GP.",
+      "source_id": "check"
+    }
+  },
+  "steps": [
+    {
+      "id": "invite",
+      "title": "Apply the correct routine programme",
+      "body": [
+        "England routinely invites people eligible for cervical screening at ages 25–64 every five years; previous results may change the interval.",
+        "The Russian guideline appendix specifies cervical cytology at least once every three years at ages 21–29.",
+        "At ages 30–65, the Russian appendix specifies cervical cytology plus HPV testing at least every five years.",
+        "These are separate national pathways. The stated age bands and routine intervals are not interchangeable, and follow-up after a positive result follows its own schedule."
+      ],
+      "cite": [
+        "england",
+        "ru-young",
+        "ru-adult"
+      ],
+      "checks": [
+        {
+          "id": "ages",
+          "stem": "What is the usual England routine invitation schedule?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ages 25–64, every five years"
+            },
+            {
+              "key": "B",
+              "text": "Ages 21–29, every year"
+            },
+            {
+              "key": "C",
+              "text": "Only when bleeding starts"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The England rule is not the Russian schedule.",
+          "claim": "england"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "symptoms",
+      "title": "Do not use screening to investigate symptoms",
+      "body": [
+        "Unusual bleeding, including after sex or after the menopause, or a change in discharge requires clinical assessment, not waiting for routine screening.",
+        "Symptoms can have several causes; the NHS advises getting them checked in primary care."
+      ],
+      "cite": [
+        "symptoms",
+        "check"
+      ],
+      "checks": [
+        {
+          "id": "bleeding",
+          "stem": "Someone develops bleeding after sex before their next invitation. What should they do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for the next screening appointment"
+            },
+            {
+              "key": "B",
+              "text": "Assume the cause from the last screening result"
+            },
+            {
+              "key": "C",
+              "text": "Seek clinical assessment rather than waiting"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Symptoms are assessed outside the routine invitation schedule.",
+          "claim": "symptoms"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "test",
+      "title": "Understand the primary HPV and triage sequence",
+      "body": [
+        "In England, the sample is checked for cell changes if high-risk HPV is found."
+      ],
+      "cite": [
+        "primary-hpv"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "repeat",
+      "title": "Act on positive HPV without cell changes",
+      "body": [
+        "In England, high-risk HPV without abnormal cells usually leads to repeat screening at one year."
+      ],
+      "cite": [
+        "repeat"
+      ],
+      "checks": [
+        {
+          "id": "follow",
+          "stem": "What is the initial England follow-up for high-risk HPV with no abnormal cells?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No future screening"
+            },
+            {
+              "key": "B",
+              "text": "Repeat screening after one year"
+            },
+            {
+              "key": "C",
+              "text": "Treat cancer immediately"
+            }
+          ],
+          "correct": "B",
+          "explanation": "A one-year repeat checks whether high-risk HPV is still present.",
+          "claim": "repeat"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "specialist",
+      "title": "Recognise the colposcopy route",
+      "body": [
+        "In the England pathway, high-risk HPV plus abnormal cells leads to colposcopy.",
+        "If high-risk HPV is still present after two years, the England programme invites the person for colposcopy."
+      ],
+      "cite": [
+        "colp",
+        "persistent"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "scope",
+      "title": "Keep routine invitations separate from results follow-up",
+      "body": [
+        "England routinely invites people eligible for cervical screening at ages 25–64 every five years; previous results may change the interval.",
+        "In England, high-risk HPV without abnormal cells usually leads to repeat screening at one year.",
+        "Do not apply the routine interval to someone on an active follow-up pathway."
+      ],
+      "cite": [
+        "england",
+        "repeat"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "obstetrics and gynaecology",
+  "source": {
+    "title": "Минздрав России: Цервикальная интраэпителиальная неоплазия, 597_3 (2024), приложение А3.4",
+    "url": "https://base.garant.ru/410436907/92e021d8c5c5052b1ed8c404e503a497/",
+    "language": "ru",
+    "section": "Приложение А3.4, возраст 21–29 лет"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
