@@ -1,0 +1,148 @@
+[
+  {
+    "concept": "ms-return-of-old-deficit-with-possible-infection",
+    "subject": "neurology",
+    "topic": "demyelinating-disease",
+    "skill": "Assess infection before labelling worsening as MS relapse",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "NICE NG220: Multiple sclerosis in adults, management",
+        "url": "https://www.nice.org.uk/guidance/ng220/chapter/Recommendations",
+        "region": "UK",
+        "version": "NICE NG220",
+        "section": "1.7.2, exclude infection and separate fluctuation/progression",
+        "evidence": "Before diagnosing a relapse of MS:\n\n- rule out infection – particularly urinary tract and respiratory infections and\n- discriminate between the relapse and fluctuations in disease or progression. [2014]"
+      },
+      {
+        "title": "Минздрав России: Рассеянный склероз, 739_2 (2025)",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=739_2&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "Minzdrav 739_2 (2025)",
+        "section": "Термины и определения, длительность обострения",
+        "evidence": "длительностью свыше 24 часов, с полным или неполным регрессом симптомов, при условии отсутствия лихорадки, других признаков инфекционного заболевания, предшествующих метаболических нарушений, явлений стресса"
+      }
+    ],
+    "en": {
+      "stem": "An adult with established multiple sclerosis develops fever and dysuria. Weakness from a previous episode returns over the next day. What is the most appropriate next step before labelling this a relapse?",
+      "options": [
+        "Diagnose a relapse as soon as the weakness lasts more than 24 hours, regardless of fever",
+        "Classify the change as permanent progression from its duration alone",
+        "Assess for a urinary infection and distinguish infection-related worsening from a true relapse",
+        "Treat the return of a previous symptom as proof of new inflammatory activity"
+      ],
+      "explanation": "A urinary infection can temporarily worsen pre-existing MS symptoms. NICE advises ruling out infection, especially urinary or respiratory infection, before diagnosing a relapse. The Russian definition also requires absence of fever and signs of infection."
+    },
+    "ru": {
+      "stem": "У взрослого с установленным рассеянным склерозом появились лихорадка и дизурия. В течение суток вернулась слабость, которая была при предыдущем обострении. Что следует сделать, прежде чем считать это новым обострением?",
+      "options": [
+        "Диагностировать обострение, как только слабость сохраняется больше 24 часов, независимо от лихорадки",
+        "По одной длительности считать это необратимым прогрессированием",
+        "Обследовать на инфекцию мочевых путей и отличить связанное с инфекцией ухудшение от истинного обострения",
+        "Считать возвращение прежнего симптома доказательством новой воспалительной активности"
+      ],
+      "explanation": "Инфекция мочевых путей может временно усиливать прежние симптомы. NICE рекомендует исключить инфекцию, особенно мочевых или дыхательных путей, до диагностики обострения. В российском определении также требуется отсутствие лихорадки и признаков инфекции."
+    }
+  },
+  {
+    "concept": "diabetic-retinopathy-untreated-severe-hospital-interval",
+    "subject": "ophthalmology",
+    "topic": "diabetic-eye-disease",
+    "skill": "Distinguish specialist monitoring of untreated severe disease from population screening",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "NICE NG242: Diabetic retinopathy, management and monitoring",
+        "url": "https://www.nice.org.uk/guidance/ng242/chapter/Recommendations",
+        "region": "UK",
+        "version": "NICE NG242",
+        "section": "1.4.2, hospital monitoring, previously untreated and not receiving treatment",
+        "evidence": "Hospital eye services should monitor disease progression in people with moderate, severe or very severe non-proliferative retinopathy who are not currently having treatment and have not previously had treatment."
+      },
+      {
+        "title": "NICE NG242: Diabetic retinopathy, management and monitoring",
+        "url": "https://www.nice.org.uk/guidance/ng242/chapter/Recommendations",
+        "region": "UK",
+        "version": "NICE NG242",
+        "section": "1.4.2, moderate vs severe monitoring intervals",
+        "evidence": "- every 6 to 12 months if they have moderate non-proliferative diabetic retinopathy\n- every 3 to 6 months if they have severe or very severe non-proliferative retinopathy."
+      },
+      {
+        "title": "Минздрав России: Ретинопатия диабетическая, макулярный отек диабетический, 115_3 (2026), официальный PDF",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=115_3&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "Minzdrav 115_3 (2026)",
+        "section": "2.5, офтальмологическая оценка ДР и ДМО",
+        "evidence": "Рекомендуется прием (осмотр, консультация) врача-офтальмолога всем пациентам с ДР и ДМО при диагностике заболевания, динамическом наблюдении и контроле за лечением"
+      }
+    ],
+    "en": {
+      "stem": "A hospital eye service is following an adult with severe non-proliferative diabetic retinopathy. They have never had treatment for retinopathy and are not receiving any now. What monitoring interval does NICE suggest considering for this stage?",
+      "options": [
+        "Every 3 to 6 months",
+        "Every 6 to 12 months, using the interval for moderate disease",
+        "Every 2 years, regardless of the findings",
+        "Only if the person notices a change in vision"
+      ],
+      "explanation": "NICE suggests considering 3 to 6 months for severe or very severe untreated non-proliferative disease and 6 to 12 months for moderate untreated disease. This is hospital monitoring of diagnosed retinopathy, not routine screening for everyone with diabetes. The Russian guideline also calls for ophthalmology review during follow-up."
+    },
+    "ru": {
+      "stem": "В специализированной офтальмологической службе наблюдают взрослого с тяжёлой непролиферативной диабетической ретинопатией. Пациент никогда не получал лечения по поводу ретинопатии и сейчас не лечится. Какой интервал наблюдения NICE предлагает рассмотреть на этой стадии?",
+      "options": [
+        "Каждые 3–6 месяцев",
+        "Каждые 6–12 месяцев, как при умеренной ретинопатии",
+        "Раз в два года независимо от результатов осмотра",
+        "Только при появлении жалоб на изменение зрения"
+      ],
+      "explanation": "NICE предлагает рассмотреть интервалы 3–6 месяцев при тяжёлой или очень тяжёлой нелеченной непролиферативной ретинопатии и 6–12 месяцев при умеренной нелеченной форме. Речь о специализированном наблюдении уже диагностированной ретинопатии, а не о плановом скрининге всех пациентов с диабетом. Российское руководство также предусматривает осмотр офтальмолога при наблюдении."
+    }
+  },
+  {
+    "concept": "advanced-ckd-eligible-living-donor-preemptive-transplant",
+    "subject": "nephrology-electrolytes",
+    "topic": "renal-replacement-therapy",
+    "skill": "Recognise the pre-emptive living donor pathway after eligibility assessment",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "NICE NG107: Renal replacement therapy and conservative management",
+        "url": "https://www.nice.org.uk/guidance/ng107/chapter/Recommendations",
+        "region": "UK",
+        "version": "NICE NG107",
+        "section": "1.3.6, pre-emptive transplant route for eligible people",
+        "evidence": "Offer a pre-emptive living donor transplant (when there is a suitable living donor) or pre-emptive listing for deceased donor transplantation to people considered eligible after a full assessment."
+      },
+      {
+        "title": "Минздрав России: Хроническая болезнь почек, 469_3 (2024)",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=469_3&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "Minzdrav 469_3 (2024)",
+        "section": "Термины и определения, виды заместительной почечной терапии",
+        "evidence": "К ним относят диализ (гемо- и перитонеальный) и трансплантацию почки."
+      }
+    ],
+    "en": {
+      "stem": "A transplant team has fully assessed an adult with advanced chronic kidney disease and found them eligible. A suitable living donor is available. The patient has not begun dialysis. What option should the team offer under NICE guidance?",
+      "options": [
+        "Start haemodialysis first because everyone must receive dialysis before a transplant",
+        "Wait to discuss transplantation until the patient has received both forms of dialysis",
+        "Offer only a deceased donor pathway because a living donor cannot donate before dialysis",
+        "Offer pre-emptive living donor kidney transplantation without making prior dialysis a prerequisite"
+      ],
+      "explanation": "NICE recommends offering pre-emptive living donor transplantation when a suitable donor is available and eligibility has been established after full assessment. Here the Russian guideline is cited for recognising transplantation and dialysis as kidney replacement modalities, not for the UK offer rule."
+    },
+    "ru": {
+      "stem": "Взрослый с поздней хронической болезнью почек прошёл полное обследование в центре трансплантации и признан подходящим кандидатом. Найден подходящий живой донор. Диализ ещё не начат. Какой вариант следует предложить по NICE?",
+      "options": [
+        "Сначала начать гемодиализ, потому что перед трансплантацией всем нужен диализ",
+        "Отложить обсуждение трансплантации, пока пациент не попробует оба метода диализа",
+        "Рассматривать только посмертного донора, потому что пересадка от живого донора до диализа невозможна",
+        "Предложить пересадку почки от живого донора до начала диализа, не считая диализ обязательным этапом"
+      ],
+      "explanation": "NICE рекомендует предложить трансплантацию от подходящего живого донора до начала диализа, если полная оценка подтвердила пригодность кандидата. Российское руководство здесь приведено как источник о диализе и трансплантации как методах заместительной терапии, а не о критериях предложения по NICE."
+    }
+  }
+]
