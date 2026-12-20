@@ -1,0 +1,260 @@
+{
+  "slug": "toxicology",
+  "subject_slug": "emergency-medicine",
+  "topic_slug": "toxicology",
+  "title": "Suspected opioid toxicity: restore breathing",
+  "summary": "Treat inadequate ventilation promptly and monitor for recurrent toxicity.",
+  "minutes": 8,
+  "sources": {
+    "pattern": {
+      "title": "RCEM and NPIS: Acute opioid toxicity in adults in the emergency department (2024)",
+      "url": "https://rcem.ac.uk/wp-content/uploads/2024/05/Acute_Opioid_Toxicity_Best_Practice_Guideline_v1.pdf",
+      "language": "en",
+      "section": "Clinical features, opioid toxidrome"
+    },
+    "airway": {
+      "title": "Минздрав России: Острые отравления опиоидными наркотическими веществами (2025), лечение нарушений дыхания",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_525476/9432521d62f5e3748f1e86f89a28030937ebbaa8/",
+      "language": "ru",
+      "section": "3.3.1, восстановление проходимости дыхательных путей"
+    },
+    "ventilation": {
+      "title": "Минздрав России: Острые отравления опиоидными наркотическими веществами (2025), лечение нарушений дыхания",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_525476/9432521d62f5e3748f1e86f89a28030937ebbaa8/",
+      "language": "ru",
+      "section": "3.3.1, ИВЛ при апноэ или патологическом дыхании"
+    },
+    "screen": {
+      "title": "RCEM and NPIS: Acute opioid toxicity in adults in the emergency department (2024)",
+      "url": "https://rcem.ac.uk/wp-content/uploads/2024/05/Acute_Opioid_Toxicity_Best_Practice_Guideline_v1.pdf",
+      "language": "en",
+      "section": "Investigations, do not wait for urine screening"
+    },
+    "naloxone": {
+      "title": "RCEM and NPIS: Acute opioid toxicity in adults in the emergency department (2024)",
+      "url": "https://rcem.ac.uk/wp-content/uploads/2024/05/Acute_Opioid_Toxicity_Best_Practice_Guideline_v1.pdf",
+      "language": "en",
+      "section": "Summary 1, purpose of naloxone"
+    },
+    "watch": {
+      "title": "RCEM and NPIS: Acute opioid toxicity in adults in the emergency department (2024)",
+      "url": "https://rcem.ac.uk/wp-content/uploads/2024/05/Acute_Opioid_Toxicity_Best_Practice_Guideline_v1.pdf",
+      "language": "en",
+      "section": "Summary 3, observation after reversal"
+    },
+    "duration": {
+      "title": "RCEM and NPIS: Acute opioid toxicity in adults in the emergency department (2024)",
+      "url": "https://rcem.ac.uk/wp-content/uploads/2024/05/Acute_Opioid_Toxicity_Best_Practice_Guideline_v1.pdf",
+      "language": "en",
+      "section": "Summary 3, adjust observation to duration"
+    },
+    "adverse": {
+      "title": "RCEM and NPIS: Acute opioid toxicity in adults in the emergency department (2024)",
+      "url": "https://rcem.ac.uk/wp-content/uploads/2024/05/Acute_Opioid_Toxicity_Best_Practice_Guideline_v1.pdf",
+      "language": "en",
+      "section": "Summary 2, avoid excessive naloxone"
+    }
+  },
+  "claims": {
+    "pattern": {
+      "text": "Drowsiness, reduced ventilation and small pupils are typical clues to acute opioid toxicity.",
+      "quote": "Acute opioid toxicity typically causes the triad of i) drowsiness (CNS depression); ii) respiratory depression (hypoventilation and reduced respiratory rate); and iii) pupillary miosis.",
+      "source_id": "pattern"
+    },
+    "airway": {
+      "text": "Russian guidance calls for restoring and maintaining airway patency when acute opioid poisoning causes respiratory failure.",
+      "quote": "восстановление и поддержание проходимости дыхательных путей (санация верхних дыхательных путей (ВДП), трахеобронхиального дерева (ТБД), введение воздуховодов, интубация трахеи и т.п.); обеспечение адекватного газообмена",
+      "source_id": "airway"
+    },
+    "ventilation": {
+      "text": "Provide ventilatory support when breathing is absent or ineffective in acute opioid poisoning.",
+      "quote": "Рекомендовано проведение искусственной вентиляции легких при вентиляционной ОДН, в том числе при наличии апноэ или патологических ритмов дыхания",
+      "source_id": "ventilation"
+    },
+    "screen": {
+      "text": "Do not wait for urine drug screening to act; immediate decisions are clinical.",
+      "quote": "Urine drug screening has no role in the immediate clinical management of patients presenting to the emergency department where acute opioid toxicity is clinically considered. The diagnosis of an opioid toxidrome is clinical and should be based on history, symptoms, and signs.",
+      "source_id": "screen"
+    },
+    "naloxone": {
+      "text": "The immediate naloxone goal is restoring adequate breathing and airway protection, not complete wakefulness.",
+      "quote": "1) In acute opioid toxicity, the aim of naloxone administration should be reversal of respiratory depression and maintenance of airway protective reflexes, not full reversal of unconsciousness.",
+      "source_id": "naloxone"
+    },
+    "watch": {
+      "text": "Continue observation after the last naloxone dose; RCEM/NPIS uses a usual minimum of four hours from the last dose and six hours from suspected use.",
+      "quote": "Generally, patients should be observed for at least four hours after the last dose of naloxone and for at least six hours after the suspected time of opioid use.",
+      "source_id": "watch"
+    },
+    "duration": {
+      "text": "Adjust the observation period to how long the opioid effect is expected to last.",
+      "quote": "The length of the observation period may need to be adjusted from this standard depending on the duration of the effect of the opioid(s) taken.",
+      "source_id": "duration"
+    },
+    "adverse": {
+      "text": "Excess naloxone can make adverse effects more likely; follow the clinical protocol.",
+      "quote": "2) Adverse effects from naloxone are more likely to occur when excessive doses of naloxone are used.",
+      "source_id": "adverse"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise the pattern quickly",
+      "body": [
+        "Drowsiness, reduced ventilation and small pupils are typical clues to acute opioid toxicity.",
+        "Do not wait for urine drug screening to act; immediate decisions are clinical.",
+        "This lesson is about acute opioid toxicity in adults in emergency care. Its observation intervals are from the UK RCEM/NPIS emergency department guideline; the Russian source cited here addresses respiratory support."
+      ],
+      "cite": [
+        "pattern",
+        "screen"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Support breathing without waiting",
+      "body": [
+        "Russian guidance calls for restoring and maintaining airway patency when acute opioid poisoning causes respiratory failure.",
+        "Provide ventilatory support when breathing is absent or ineffective in acute opioid poisoning."
+      ],
+      "cite": [
+        "airway",
+        "ventilation"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "An adult with suspected opioid toxicity is not breathing effectively. What is the immediate priority?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ensure airway patency and assist ventilation"
+            },
+            {
+              "key": "B",
+              "text": "Wait for a urine screen"
+            },
+            {
+              "key": "C",
+              "text": "Observe without supporting breathing"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Ventilatory failure is immediately life threatening.",
+          "claim": "ventilation"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Use naloxone for a respiratory goal",
+      "body": [
+        "The immediate naloxone goal is restoring adequate breathing and airway protection, not complete wakefulness."
+      ],
+      "cite": [
+        "naloxone"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "What is the immediate goal of naloxone in opioid toxicity?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Full wakefulness regardless of breathing"
+            },
+            {
+              "key": "B",
+              "text": "Adequate breathing and airway protection"
+            },
+            {
+              "key": "C",
+              "text": "A positive urine screen"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The target is respiratory recovery and airway protection.",
+          "claim": "naloxone"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Follow the clinical reversal protocol",
+      "body": [
+        "Excess naloxone can make adverse effects more likely; follow the clinical protocol."
+      ],
+      "cite": [
+        "adverse"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Observe after improvement",
+      "body": [
+        "Continue observation after the last naloxone dose; RCEM/NPIS uses a usual minimum of four hours from the last dose and six hours from suspected use.",
+        "Adjust the observation period to how long the opioid effect is expected to last."
+      ],
+      "cite": [
+        "watch",
+        "duration"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Breathing improves after naloxone. Can observation stop immediately?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, any improvement is sufficient"
+            },
+            {
+              "key": "B",
+              "text": "Yes, if pupils are no longer small"
+            },
+            {
+              "key": "C",
+              "text": "No, continue observation and account for the opioid’s duration"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Improvement does not remove the need for observation.",
+          "claim": "duration"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Reassess breathing during observation",
+      "body": [
+        "Provide ventilatory support when breathing is absent or ineffective in acute opioid poisoning.",
+        "Continue observation after the last naloxone dose; RCEM/NPIS uses a usual minimum of four hours from the last dose and six hours from suspected use."
+      ],
+      "cite": [
+        "ventilation",
+        "watch"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "emergency medicine",
+  "source": {
+    "title": "Минздрав России: Острые отравления опиоидными наркотическими веществами (2025), лечение нарушений дыхания",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_525476/9432521d62f5e3748f1e86f89a28030937ebbaa8/",
+    "language": "ru",
+    "section": "3.3.1, восстановление проходимости дыхательных путей"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

@@ -1,0 +1,256 @@
+{
+  "slug": "drug-interactions",
+  "subject_slug": "pharmacology",
+  "topic_slug": "drug-interactions",
+  "title": "Warfarin and non-prescription NSAIDs",
+  "summary": "Check before adding pain medicines and act on unexpected bleeding.",
+  "minutes": 8,
+  "sources": {
+    "check": {
+      "title": "NHS: Anticoagulant medicines, considerations",
+      "url": "https://www.nhs.uk/medicines/anticoagulants/considerations/",
+      "language": "en",
+      "section": "Other medicines and remedies, advice before adding medicines"
+    },
+    "otc": {
+      "title": "NHS: Anticoagulant medicines, considerations",
+      "url": "https://www.nhs.uk/medicines/anticoagulants/considerations/",
+      "language": "en",
+      "section": "Other medicines and remedies, includes OTC products"
+    },
+    "nsaid": {
+      "title": "NHS: Anticoagulant medicines, considerations",
+      "url": "https://www.nhs.uk/medicines/anticoagulants/considerations/",
+      "language": "en",
+      "section": "Other medicines and remedies, NSAIDs such as ibuprofen"
+    },
+    "harm": {
+      "title": "UK Warfarin 5 mg tablets Summary of Product Characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/14333/smpc",
+      "language": "en",
+      "section": "4.4, haemorrhage risk with concomitant NSAID use"
+    },
+    "ru": {
+      "title": "Минздрав России: Хронический болевой синдром у взрослых, риск осложнений НПВП",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_440320/1cf442eedbb0be3f999d326804962380237865d7/",
+      "language": "ru",
+      "section": "Таблица факторов риска, ЖКТ и антикоагулянты"
+    },
+    "inr": {
+      "title": "UK Warfarin 5 mg tablets Summary of Product Characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/14333/smpc",
+      "language": "en",
+      "section": "4.4, medication change and INR monitoring"
+    },
+    "bleed": {
+      "title": "UK Warfarin 5 mg tablets Summary of Product Characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/14333/smpc",
+      "language": "en",
+      "section": "4.4, investigate bleeding even at therapeutic levels"
+    },
+    "alternative": {
+      "title": "NHS: Anticoagulant medicines, considerations",
+      "url": "https://www.nhs.uk/medicines/anticoagulants/considerations/",
+      "language": "en",
+      "section": "Other medicines and remedies, ask about pain relief"
+    }
+  },
+  "claims": {
+    "check": {
+      "text": "Ask the anticoagulant clinic, prescriber or pharmacist before taking another medicine or supplement.",
+      "quote": "If you're taking anticoagulants, you should speak to your GP, anticoagulant clinic or pharmacist before taking any other medicine, remedy or supplement.",
+      "source_id": "check"
+    },
+    "otc": {
+      "text": "This review includes over-the-counter products, not just prescription medicines.",
+      "quote": "This includes prescription medicines, medicines bought over the counter without a prescription (such as aspirin), and any herbal remedies (such as St John's Wort).",
+      "source_id": "otc"
+    },
+    "nsaid": {
+      "text": "Ibuprofen is an NSAID listed as interacting with anticoagulants. Do not start it on your own while taking warfarin.",
+      "quote": "- non-steroidal anti-inflammatory drugs (NSAIDs), such as ibuprofen (take paracetamol instead if you need pain relief)",
+      "source_id": "nsaid"
+    },
+    "harm": {
+      "text": "Concurrent NSAID use is a serious bleeding risk in patients taking warfarin.",
+      "quote": "Warfarin should be given with caution to patients where there is a risk of serious haemorrhage (e.g. concomitant NSAID use",
+      "source_id": "harm"
+    },
+    "ru": {
+      "text": "The Russian pain guideline lists anticoagulant use among high-risk factors for NSAID-related gastrointestinal complications.",
+      "quote": "Высокий риск: - язвенный анамнез - кровотечение и/или перфорация ЖКТ в анамнезе - прием антикоагулянтов и/или антиагрегантов",
+      "source_id": "ru"
+    },
+    "inr": {
+      "text": "The UK product information calls for increased INR monitoring when medicines change, including self-medication with non-prescription products.",
+      "quote": "Any change to medication, including self-medication with OTC products, warrants increased monitoring of the INR.",
+      "source_id": "inr"
+    },
+    "bleed": {
+      "text": "Unexpected bleeding still needs assessment and INR monitoring even if previous INR values were in the therapeutic range.",
+      "quote": "Unexpected bleeding at therapeutic levels should always be investigated and INR monitored.",
+      "source_id": "bleed"
+    },
+    "alternative": {
+      "text": "NHS guidance points to paracetamol rather than ibuprofen for pain relief; check the intended use with the anticoagulation team or pharmacist.",
+      "quote": "- non-steroidal anti-inflammatory drugs (NSAIDs), such as ibuprofen (take paracetamol instead if you need pain relief)",
+      "source_id": "alternative"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ask about non-prescription medicines",
+      "body": [
+        "Ask the anticoagulant clinic, prescriber or pharmacist before taking another medicine or supplement.",
+        "This review includes over-the-counter products, not just prescription medicines."
+      ],
+      "cite": [
+        "check",
+        "otc"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Identify the NSAID interaction before use",
+      "body": [
+        "Ibuprofen is an NSAID listed as interacting with anticoagulants. Do not start it on your own while taking warfarin.",
+        "Concurrent NSAID use is a serious bleeding risk in patients taking warfarin."
+      ],
+      "cite": [
+        "nsaid",
+        "harm"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "A patient on warfarin plans to start oral ibuprofen for pain. What should they do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Check with a clinician or pharmacist first and avoid self-starting"
+            },
+            {
+              "key": "B",
+              "text": "Start it because it is sold without prescription"
+            },
+            {
+              "key": "C",
+              "text": "Skip warfarin doses on their own to make room"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Over-the-counter ibuprofen still interacts with anticoagulation.",
+          "claim": "nsaid"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Explain gastrointestinal risk",
+      "body": [
+        "The Russian pain guideline lists anticoagulant use among high-risk factors for NSAID-related gastrointestinal complications.",
+        "The Russian source supports gastrointestinal risk with anticoagulants. The advice on checking over-the-counter products and closer INR monitoring comes from the NHS and the cited UK product information."
+      ],
+      "cite": [
+        "ru"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Discuss a suitable pain relief plan",
+      "body": [
+        "NHS guidance points to paracetamol rather than ibuprofen for pain relief; check the intended use with the anticoagulation team or pharmacist."
+      ],
+      "cite": [
+        "alternative"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Tell the monitoring team about medicine changes",
+      "body": [
+        "The UK product information calls for increased INR monitoring when medicines change, including self-medication with non-prescription products."
+      ],
+      "cite": [
+        "inr"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Why should the warfarin monitoring team know about an OTC medicine change?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Only prescription medicines affect follow-up"
+            },
+            {
+              "key": "B",
+              "text": "It may change the need for INR monitoring"
+            },
+            {
+              "key": "C",
+              "text": "It always means warfarin can be stopped"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The product information includes OTC changes when considering closer INR monitoring.",
+          "claim": "inr"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Investigate unexpected bleeding",
+      "body": [
+        "Unexpected bleeding still needs assessment and INR monitoring even if previous INR values were in the therapeutic range."
+      ],
+      "cite": [
+        "bleed"
+      ],
+      "checks": [
+        {
+          "id": "check-6",
+          "stem": "New unexpected bleeding occurs despite an earlier therapeutic INR. What should happen?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ignore it because the prior INR was in range"
+            },
+            {
+              "key": "B",
+              "text": "Add an NSAID and wait"
+            },
+            {
+              "key": "C",
+              "text": "Arrange assessment and INR monitoring"
+            }
+          ],
+          "correct": "C",
+          "explanation": "A therapeutic INR does not make unexpected bleeding safe to ignore.",
+          "claim": "bleed"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "pharmacology",
+  "source": {
+    "title": "Минздрав России: Хронический болевой синдром у взрослых, риск осложнений НПВП",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_440320/1cf442eedbb0be3f999d326804962380237865d7/",
+    "language": "ru",
+    "section": "Таблица факторов риска, ЖКТ и антикоагулянты"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

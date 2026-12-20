@@ -1,0 +1,256 @@
+{
+  "slug": "psychotropic-drug-adverse-effects",
+  "subject_slug": "psychiatry",
+  "topic_slug": "psychotropic-drug-adverse-effects",
+  "title": "Recognising neuroleptic malignant syndrome",
+  "summary": "Recognise a potentially life-threatening reaction, stop the suspected drug and escalate.",
+  "minutes": 8,
+  "sources": {
+    "pattern": {
+      "title": "NHS Greater Glasgow and Clyde: Neuroleptic malignant syndrome",
+      "url": "https://www.rightdecisions.scot.nhs.uk/mypsych-app/working-in-greater-glasgow-clyde/medicines-companion/emergencies-2222/neuroleptic-malignant-syndrome-nms/",
+      "language": "en",
+      "section": "Key points, characteristic symptoms"
+    },
+    "ru": {
+      "title": "Минздрав России: Шизофрения, 451_3 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=451_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "Термины и определения, ЗНС"
+    },
+    "context": {
+      "title": "NHS Greater Glasgow and Clyde: Neuroleptic malignant syndrome",
+      "url": "https://www.rightdecisions.scot.nhs.uk/mypsych-app/working-in-greater-glasgow-clyde/medicines-companion/emergencies-2222/neuroleptic-malignant-syndrome-nms/",
+      "language": "en",
+      "section": "Aetiology, risk with rapid dose escalation"
+    },
+    "atypical": {
+      "title": "NHS Greater Glasgow and Clyde: Neuroleptic malignant syndrome",
+      "url": "https://www.rightdecisions.scot.nhs.uk/mypsych-app/working-in-greater-glasgow-clyde/medicines-companion/emergencies-2222/neuroleptic-malignant-syndrome-nms/",
+      "language": "en",
+      "section": "Diagnosis, atypical presentation"
+    },
+    "emergency": {
+      "title": "MHRA: Antipsychotics learning module, neuroleptic malignant syndrome",
+      "url": "https://cpd.mhra.gov.uk/antipsychotics/CON155606_16/",
+      "language": "en",
+      "section": "Treatment, immediate emergency input"
+    },
+    "stop": {
+      "title": "NHS Greater Glasgow and Clyde: Neuroleptic malignant syndrome",
+      "url": "https://www.rightdecisions.scot.nhs.uk/mypsych-app/working-in-greater-glasgow-clyde/medicines-companion/emergencies-2222/neuroleptic-malignant-syndrome-nms/",
+      "language": "en",
+      "section": "Treatment, immediate withdrawal"
+    },
+    "support": {
+      "title": "NHS Greater Glasgow and Clyde: Neuroleptic malignant syndrome",
+      "url": "https://www.rightdecisions.scot.nhs.uk/mypsych-app/working-in-greater-glasgow-clyde/medicines-companion/emergencies-2222/neuroleptic-malignant-syndrome-nms/",
+      "language": "en",
+      "section": "Treatment, correct dehydration and hyperthermia and monitor"
+    },
+    "labs": {
+      "title": "NHS Greater Glasgow and Clyde: Neuroleptic malignant syndrome",
+      "url": "https://www.rightdecisions.scot.nhs.uk/mypsych-app/working-in-greater-glasgow-clyde/medicines-companion/emergencies-2222/neuroleptic-malignant-syndrome-nms/",
+      "language": "en",
+      "section": "Treatment, laboratory monitoring"
+    }
+  },
+  "claims": {
+    "pattern": {
+      "text": "Consider NMS with hyperthermia, muscle rigidity, altered consciousness and autonomic instability after relevant medication exposure.",
+      "quote": "- Symptoms include hyperthermia, autonomic instability, altered consciousness and muscle rigidity",
+      "source_id": "pattern"
+    },
+    "ru": {
+      "text": "Russian schizophrenia guidance describes NMS as a rare but dangerous complication of antipsychotic treatment.",
+      "quote": "Злокачественный нейролептический синдром (ЗНС) - редкое, но крайне опасное осложнение нейролептической терапии",
+      "source_id": "ru"
+    },
+    "context": {
+      "text": "NMS can occur with first- or second-generation antipsychotics. Rapid dose escalation increases concern.",
+      "quote": "All antipsychotics, both first generation (FGAs) and second generation (SGAs) can cause NMS at any dose, although it is more likely with high dose, rapid dose escalation and first generation antipsychotics (FGAs).<sup>1,5</sup>",
+      "source_id": "context"
+    },
+    "atypical": {
+      "text": "Absence of fever or rigidity does not by itself exclude an atypical presentation.",
+      "quote": "SGA-induced NMS may present without some (if not all) of these symptoms and there have been ‘atypical’ NMS cases where hyperthermia and muscle rigidity has developed either much slower or been completely absent.<sup>9,10</sup>",
+      "source_id": "atypical"
+    },
+    "emergency": {
+      "text": "Suspected NMS requires immediate emergency medical input.",
+      "quote": "Neuroleptic malignant syndrome is a medical emergency—emergency medical services should be consulted immediately in suspected cases.",
+      "source_id": "emergency"
+    },
+    "stop": {
+      "text": "Immediately discontinue the suspected causative medication under emergency clinical care.",
+      "quote": "The first step of treatment is to immediately withdraw all potential causative medicines.",
+      "source_id": "stop"
+    },
+    "support": {
+      "text": "Supportive care includes managing dehydration and hyperthermia and monitoring temperature, pulse and blood pressure.",
+      "quote": "- Correct dehydration and hyperthermia\n- Monitor temperature, pulse and blood pressure",
+      "source_id": "support"
+    },
+    "labs": {
+      "text": "Obtain laboratory investigations including creatine kinase, blood count, electrolytes and liver tests as part of assessment.",
+      "quote": "- Measure WCC, U&Es, LFTs and CK",
+      "source_id": "labs"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise the characteristic cluster",
+      "body": [
+        "Consider NMS with hyperthermia, muscle rigidity, altered consciousness and autonomic instability after relevant medication exposure.",
+        "Russian schizophrenia guidance describes NMS as a rare but dangerous complication of antipsychotic treatment."
+      ],
+      "cite": [
+        "pattern",
+        "ru"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "After an antipsychotic dose change a patient develops fever, rigidity and altered consciousness. What should be considered urgently?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Neuroleptic malignant syndrome"
+            },
+            {
+              "key": "B",
+              "text": "A routine adverse effect requiring no assessment"
+            },
+            {
+              "key": "C",
+              "text": "An adjustment problem that can wait until next month"
+            }
+          ],
+          "correct": "A",
+          "explanation": "This combination is compatible with a medical emergency.",
+          "claim": "pattern"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Review exposure and dose change",
+      "body": [
+        "NMS can occur with first- or second-generation antipsychotics. Rapid dose escalation increases concern.",
+        "The Scottish NHS board source specifically describes atypical presentations with second-generation antipsychotics; the general recognition and escalation still apply under the local emergency protocol."
+      ],
+      "cite": [
+        "context"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Recognise atypical presentations",
+      "body": [
+        "Absence of fever or rigidity does not by itself exclude an atypical presentation."
+      ],
+      "cite": [
+        "atypical"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Stop the suspected drug and escalate",
+      "body": [
+        "Suspected NMS requires immediate emergency medical input.",
+        "Immediately discontinue the suspected causative medication under emergency clinical care."
+      ],
+      "cite": [
+        "emergency",
+        "stop"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "NMS is suspected in a patient receiving an antipsychotic. What belongs in the immediate response?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Give the usual next dose while awaiting routine review"
+            },
+            {
+              "key": "B",
+              "text": "Stop the suspected medicine and obtain emergency assessment"
+            },
+            {
+              "key": "C",
+              "text": "Continue treatment until every lab result returns"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Do not wait for full confirmation before emergency escalation and stopping the suspected drug.",
+          "claim": "stop"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Give supportive care and monitor",
+      "body": [
+        "Supportive care includes managing dehydration and hyperthermia and monitoring temperature, pulse and blood pressure."
+      ],
+      "cite": [
+        "support"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Arrange relevant blood tests",
+      "body": [
+        "Obtain laboratory investigations including creatine kinase, blood count, electrolytes and liver tests as part of assessment."
+      ],
+      "cite": [
+        "labs"
+      ],
+      "checks": [
+        {
+          "id": "check-6",
+          "stem": "Which laboratory measure is specifically included in the NMS assessment?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thyroid antibodies alone"
+            },
+            {
+              "key": "B",
+              "text": "No blood tests"
+            },
+            {
+              "key": "C",
+              "text": "Creatine kinase"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Creatine kinase is checked alongside other laboratory measures.",
+          "claim": "labs"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "psychiatry",
+  "source": {
+    "title": "Минздрав России: Шизофрения, 451_3 (2024)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=451_3&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "Термины и определения, ЗНС"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

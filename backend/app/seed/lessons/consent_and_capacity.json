@@ -1,0 +1,256 @@
+{
+  "slug": "consent-and-capacity",
+  "subject_slug": "ethics-patient-safety",
+  "topic_slug": "consent-and-capacity",
+  "title": "Informed consent before elective care",
+  "summary": "Discuss material information in plain language, check understanding and record the decision.",
+  "minutes": 8,
+  "sources": {
+    "consent": {
+      "title": "Россия: Федеральный закон № 323-ФЗ, статья 20",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_121895/0b1cadf39ebeb0f1fed2ef0b8ebab5973197d7f1/",
+      "language": "ru",
+      "section": "Статья 20, часть 1, предварительное добровольное согласие"
+    },
+    "plain": {
+      "title": "Россия: Федеральный закон № 323-ФЗ, статья 20",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_121895/0b1cadf39ebeb0f1fed2ef0b8ebab5973197d7f1/",
+      "language": "ru",
+      "section": "Статья 20, часть 1, доступная информация"
+    },
+    "options": {
+      "title": "NICE NG197: Shared decision making",
+      "url": "https://www.nice.org.uk/guidance/ng197/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.10, compare options including no treatment"
+    },
+    "time": {
+      "title": "NICE NG197: Shared decision making",
+      "url": "https://www.nice.org.uk/guidance/ng197/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.10, time for questions"
+    },
+    "teachback": {
+      "title": "NICE NG197: Shared decision making",
+      "url": "https://www.nice.org.uk/guidance/ng197/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.11, check understanding"
+    },
+    "capacity": {
+      "title": "UK General Medical Council: Seven principles of decision making and consent",
+      "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/decision-making-and-consent/the-seven-principles-of-decision-making-and-consent",
+      "language": "en",
+      "section": "Principle five, start from presumption of adult capacity"
+    },
+    "decline": {
+      "title": "Россия: Федеральный закон № 323-ФЗ, статья 20",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_121895/0b1cadf39ebeb0f1fed2ef0b8ebab5973197d7f1/",
+      "language": "ru",
+      "section": "Статья 20, часть 4, последствия отказа"
+    },
+    "record": {
+      "title": "NICE NG197: Shared decision making",
+      "url": "https://www.nice.org.uk/guidance/ng197/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.17, record the decision and what matters"
+    }
+  },
+  "claims": {
+    "consent": {
+      "text": "For planned care, Russian law requires informed voluntary consent before medical intervention.",
+      "quote": "Необходимым предварительным условием медицинского вмешательства является дача информированного добровольного согласия гражданина или его законного представителя на медицинское вмешательство",
+      "source_id": "consent"
+    },
+    "plain": {
+      "text": "The Russian law requires accessible information about aims, methods, risks, possible options, consequences and expected results.",
+      "quote": "в доступной форме полной информации о целях, методах оказания медицинской помощи, связанном с ними риске, возможных вариантах медицинского вмешательства, о его последствиях, а также о предполагаемых результатах оказания медицинской помощи.",
+      "source_id": "plain"
+    },
+    "options": {
+      "text": "Discuss benefits, risks and consequences for each option, including no treatment or no change when relevant.",
+      "quote": "- openly discuss the risks, benefits and consequences of each option, making sure the person knows this includes choosing no treatment, or no change to what they are currently doing",
+      "source_id": "options"
+    },
+    "time": {
+      "text": "Allow enough time for questions and offer another discussion if the person wants it.",
+      "quote": "- set aside enough time to answer questions, and ask the person if they would like a further opportunity to discuss options.",
+      "source_id": "time"
+    },
+    "teachback": {
+      "text": "Check understanding, for example by asking the person to explain the information back in their own words.",
+      "quote": "- checking they understand the information (for example, using the teach back technique)",
+      "source_id": "teachback"
+    },
+    "capacity": {
+      "text": "Under UK GMC professional guidance, start by presuming adult capacity; an assessment addresses the particular decision at the particular time.",
+      "quote": "Medical professionals must start from the presumption that all adult patients have capacity to make decisions about their treatment and care. A patient can only be judged to lack capacity to make a specific decision at a specific time, and only after assessment in line with legal requirements.",
+      "source_id": "capacity"
+    },
+    "decline": {
+      "text": "If an intervention is declined, Russian law requires explaining possible consequences in an accessible way.",
+      "quote": "4. При отказе от медицинского вмешательства гражданину, одному из родителей или иному законному представителю лица, указанного в части 2 настоящей статьи, в доступной для него форме должны быть разъяснены возможные последствия такого отказа.",
+      "source_id": "decline"
+    },
+    "record": {
+      "text": "Record the decision and what the person said mattered to them; offer to share the record.",
+      "quote": "When making a record of the discussion (for example, in a person's clinical notes or care plan), record any decisions made along with details of what the person said was important to them in making those decisions. Offer to share this with the person, for example, in a post-clinic letter.",
+      "source_id": "record"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Treat consent as a process before intervention",
+      "body": [
+        "For planned care, Russian law requires informed voluntary consent before medical intervention.",
+        "The Russian law requires accessible information about aims, methods, risks, possible options, consequences and expected results.",
+        "This lesson covers planned, non-emergency care. Russian legal duties are attributed to Article 20 of Federal Law 323-FZ. The NICE steps are shared-decision guidance for England, and the GMC principles are UK professional guidance. Neither sets Russian law or replaces the applicable local capacity framework."
+      ],
+      "cite": [
+        "consent",
+        "plain"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Compare benefits, risks and reasonable options",
+      "body": [
+        "Discuss benefits, risks and consequences for each option, including no treatment or no change when relevant."
+      ],
+      "cite": [
+        "options"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "In an elective discussion, what should be covered in addition to the proposed option?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Reasonable alternatives and the option of no treatment where relevant"
+            },
+            {
+              "key": "B",
+              "text": "Only the name of the proposed procedure"
+            },
+            {
+              "key": "C",
+              "text": "Only administrative arrangements"
+            }
+          ],
+          "correct": "A",
+          "explanation": "People need the information required to compare options.",
+          "claim": "options"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Make room for questions and check understanding",
+      "body": [
+        "Allow enough time for questions and offer another discussion if the person wants it.",
+        "Check understanding, for example by asking the person to explain the information back in their own words."
+      ],
+      "cite": [
+        "time",
+        "teachback"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "How can you check whether the information was understood?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Treat a nod as proof of understanding"
+            },
+            {
+              "key": "B",
+              "text": "Ask the person to explain it back in their own words"
+            },
+            {
+              "key": "C",
+              "text": "Ask them to sign without discussion"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Teach-back helps check understanding.",
+          "claim": "teachback"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Keep capacity assessment decision-specific",
+      "body": [
+        "Under UK GMC professional guidance, start by presuming adult capacity; an assessment addresses the particular decision at the particular time."
+      ],
+      "cite": [
+        "capacity"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Explain consequences if the person declines",
+      "body": [
+        "If an intervention is declined, Russian law requires explaining possible consequences in an accessible way."
+      ],
+      "cite": [
+        "decline"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "A capable adult declines elective care. What must be explained under the cited Russian law?",
+          "options": [
+            {
+              "key": "A",
+              "text": "That discussion is prohibited"
+            },
+            {
+              "key": "B",
+              "text": "That the person cannot decline elective care"
+            },
+            {
+              "key": "C",
+              "text": "The possible consequences of declining, in accessible language"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The law explicitly requires an accessible explanation.",
+          "claim": "decline"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Document the decision and patient priorities",
+      "body": [
+        "Record the decision and what the person said mattered to them; offer to share the record."
+      ],
+      "cite": [
+        "record"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "ethics and patient safety",
+  "source": {
+    "title": "Россия: Федеральный закон № 323-ФЗ, статья 20",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_121895/0b1cadf39ebeb0f1fed2ef0b8ebab5973197d7f1/",
+    "language": "ru",
+    "section": "Статья 20, часть 1, предварительное добровольное согласие"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

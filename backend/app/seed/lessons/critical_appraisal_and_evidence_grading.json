@@ -1,0 +1,277 @@
+{
+  "slug": "critical-appraisal-and-evidence-grading",
+  "subject_slug": "public-health-biostats",
+  "topic_slug": "critical-appraisal-and-evidence-grading",
+  "title": "Evidence certainty and recommendation strength",
+  "summary": "Read evidence certainty and recommendation strength separately, using the guideline’s own methods.",
+  "minutes": 8,
+  "sources": {
+    "outcome": {
+      "title": "NICE guideline manual: Reviewing evidence",
+      "url": "https://www.nice.org.uk/process/pmg20/chapter/reviewing-evidence",
+      "language": "en",
+      "section": "6.2, GRADE certainty for each outcome"
+    },
+    "bias": {
+      "title": "NICE guideline manual: Reviewing evidence",
+      "url": "https://www.nice.org.uk/process/pmg20/chapter/reviewing-evidence",
+      "language": "en",
+      "section": "Box 6.1, study limitations and inconsistency"
+    },
+    "precision": {
+      "title": "NICE guideline manual: Reviewing evidence",
+      "url": "https://www.nice.org.uk/process/pmg20/chapter/reviewing-evidence",
+      "language": "en",
+      "section": "Box 6.1, imprecision"
+    },
+    "grades": {
+      "title": "NICE guideline manual: Reviewing evidence",
+      "url": "https://www.nice.org.uk/process/pmg20/chapter/reviewing-evidence",
+      "language": "en",
+      "section": "Box 6.1, four GRADE levels"
+    },
+    "different": {
+      "title": "NICE guideline manual: Interpreting the evidence and writing the guideline",
+      "url": "https://www.nice.org.uk/process/pmg20/chapter/Interpreting-the-evidence-and-writing-the-guideline",
+      "language": "en",
+      "section": "9, strength is conceptually different from quality"
+    },
+    "balancing": {
+      "title": "NICE guideline manual: Interpreting the evidence and writing the guideline",
+      "url": "https://www.nice.org.uk/process/pmg20/chapter/Interpreting-the-evidence-and-writing-the-guideline",
+      "language": "en",
+      "section": "9, trade-off behind weak recommendations"
+    },
+    "consider": {
+      "title": "NICE guideline manual: Interpreting the evidence and writing the guideline",
+      "url": "https://www.nice.org.uk/process/pmg20/chapter/Interpreting-the-evidence-and-writing-the-guideline",
+      "language": "en",
+      "section": "9, wording a weaker recommendation"
+    },
+    "ru-udd": {
+      "title": "Минздрав России: Хроническая обструктивная болезнь лёгких (2024), приложение А2, методология",
+      "url": "https://base.garant.ru/411196411/f7ee959fd36b5699076b35abf4f52c5c/",
+      "language": "ru",
+      "section": "Приложение А2, таблица 2, УДД"
+    },
+    "ru-uur": {
+      "title": "Минздрав России: Хроническая обструктивная болезнь лёгких (2024), приложение А2, методология",
+      "url": "https://base.garant.ru/411196411/f7ee959fd36b5699076b35abf4f52c5c/",
+      "language": "ru",
+      "section": "Приложение А2, таблица 3, УУР"
+    }
+  },
+  "claims": {
+    "outcome": {
+      "text": "GRADE assesses the evidence for each outcome; do not assume all outcomes have equal certainty.",
+      "quote": "GRADE assesses the following features for the evidence found for each outcome:",
+      "source_id": "outcome"
+    },
+    "bias": {
+      "text": "Risk of bias and inconsistency across studies can reduce confidence in an effect.",
+      "quote": "- study limitations (risk of bias) – the internal validity of the evidence\n- inconsistency – the heterogeneity or variability in the estimates of treatment effect across studies",
+      "source_id": "bias"
+    },
+    "precision": {
+      "text": "Imprecision is uncertainty in the estimate of effect, not a measure of how important the outcome is.",
+      "quote": "- imprecision – the level of certainty in the effect estimate",
+      "source_id": "precision"
+    },
+    "grades": {
+      "text": "Standard GRADE certainty is classified as high, moderate, low or very low.",
+      "quote": "In a standard GRADE approach, the certainty or confidence of evidence is classified as high, moderate, low or very low. In the context of NICE guidelines, it can be interpreted as follows:",
+      "source_id": "grades"
+    },
+    "different": {
+      "text": "Recommendation strength takes account of evidence quality but is conceptually different from it.",
+      "quote": "The concept of the 'strength' of a recommendation (Guyatt et al. 2008) is key to translating evidence into recommendations. This takes into account the quality of the evidence but is conceptually different.",
+      "source_id": "different"
+    },
+    "balancing": {
+      "text": "A closer balance of benefits and harms, with different people likely to choose differently, can justify a weaker recommendation.",
+      "quote": "If the committee concludes, based on the evidence, that there is a closer balance between benefits and harms, and some people would not choose an intervention whereas others would, they should make a weak recommendation for the intervention.",
+      "source_id": "balancing"
+    },
+    "consider": {
+      "text": "In the NICE manual, “consider” reflects a weaker recommendation when benefits and harms are more closely balanced.",
+      "quote": "If there is a closer balance between benefits and harms (activities or interventions that could be used), use 'consider' to reflect that the recommendation is 'weak'.",
+      "source_id": "consider"
+    },
+    "ru-udd": {
+      "text": "The Russian Minzdrav example labels an evidence-level scale for prevention, treatment and rehabilitation interventions as UDD.",
+      "quote": "Таблица 2. Шкала оценки уровней достоверности доказательств (УДД) для методов профилактики, лечения и реабилитации (профилактических, лечебных, реабилитационных вмешательств)",
+      "source_id": "ru-udd"
+    },
+    "ru-uur": {
+      "text": "The same appendix separately labels a recommendation-strength scale as UUR.",
+      "quote": "Таблица 3. Шкала оценки уровней убедительности рекомендаций (УУР) для методов профилактики, диагностики, лечения и реабилитации (профилактических, диагностических, лечебных, реабилитационных вмешательств)",
+      "source_id": "ru-uur"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Start with the outcome",
+      "body": [
+        "GRADE assesses the evidence for each outcome; do not assume all outcomes have equal certainty.",
+        "Standard GRADE certainty is classified as high, moderate, low or very low."
+      ],
+      "cite": [
+        "outcome",
+        "grades"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Identify reasons why confidence may change",
+      "body": [
+        "Risk of bias and inconsistency across studies can reduce confidence in an effect.",
+        "Imprecision is uncertainty in the estimate of effect, not a measure of how important the outcome is."
+      ],
+      "cite": [
+        "bias",
+        "precision"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "What does imprecision describe in a GRADE evidence profile?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Uncertainty in the estimated effect"
+            },
+            {
+              "key": "B",
+              "text": "The importance a patient assigns to the outcome"
+            },
+            {
+              "key": "C",
+              "text": "The strength of the recommendation itself"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Imprecision concerns how certain the effect estimate is.",
+          "claim": "precision"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Distinguish evidence certainty from what to recommend",
+      "body": [
+        "Recommendation strength takes account of evidence quality but is conceptually different from it."
+      ],
+      "cite": [
+        "different"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "Does an evidence certainty label alone tell you the strength of the resulting recommendation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, they are interchangeable"
+            },
+            {
+              "key": "B",
+              "text": "No, they are different judgments"
+            },
+            {
+              "key": "C",
+              "text": "Yes, they both always reflect sample size only"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Evidence certainty is considered when choosing strength, but it is not the same concept.",
+          "claim": "different"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Read the benefits and harms behind the wording",
+      "body": [
+        "A closer balance of benefits and harms, with different people likely to choose differently, can justify a weaker recommendation.",
+        "In the NICE manual, “consider” reflects a weaker recommendation when benefits and harms are more closely balanced."
+      ],
+      "cite": [
+        "balancing",
+        "consider"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Read Russian labels separately",
+      "body": [
+        "The Russian Minzdrav example labels an evidence-level scale for prevention, treatment and rehabilitation interventions as UDD.",
+        "The same appendix separately labels a recommendation-strength scale as UUR.",
+        "UDD and UUR are distinct labels in the cited Russian appendix. Its categories do not map one to one to the GRADE certainty categories or NICE recommendation wording."
+      ],
+      "cite": [
+        "ru-udd",
+        "ru-uur"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "In the cited Russian appendix, which label refers to recommendation strength?",
+          "options": [
+            {
+              "key": "A",
+              "text": "УДД"
+            },
+            {
+              "key": "B",
+              "text": "An outcome number alone"
+            },
+            {
+              "key": "C",
+              "text": "УУР"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The appendix separates UDD from UUR.",
+          "claim": "ru-uur"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Use the definitions of the guideline you are reading",
+      "body": [
+        "Standard GRADE certainty is classified as high, moderate, low or very low.",
+        "In the NICE manual, “consider” reflects a weaker recommendation when benefits and harms are more closely balanced.",
+        "The Russian Minzdrav example labels an evidence-level scale for prevention, treatment and rehabilitation interventions as UDD.",
+        "The same appendix separately labels a recommendation-strength scale as UUR."
+      ],
+      "cite": [
+        "grades",
+        "consider",
+        "ru-udd",
+        "ru-uur"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "public health and biostatistics",
+  "source": {
+    "title": "Минздрав России: Хроническая обструктивная болезнь лёгких (2024), приложение А2, методология",
+    "url": "https://base.garant.ru/411196411/f7ee959fd36b5699076b35abf4f52c5c/",
+    "language": "ru",
+    "section": "Приложение А2, таблица 2, УДД"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
