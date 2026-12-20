@@ -1,0 +1,164 @@
+[
+  {
+    "concept": "chemical-eye-injury-repeat-irrigation-if-ph-not-neutral",
+    "subject": "ophthalmology",
+    "topic": "eye-trauma",
+    "skill": "Use the clinical pH reassessment rather than an elapsed irrigation time alone",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "NHS Greater Glasgow and Clyde: Ocular Chemical Injury Acute Management, v6 (2025)",
+        "url": "https://www.rightdecisions.scot.nhs.uk/media/x3aa4kfp/v6-ocular-chemical-injury-acute-071.pdf",
+        "region": "UK",
+        "version": "NHS Greater Glasgow and Clyde v6 (2025)",
+        "section": "Chemical injury, pH recheck after irrigation",
+        "evidence": "Check pH 5mins after end of irrigation, continue till pH neutral"
+      },
+      {
+        "title": "Минздрав России: Ожоги глаз, 3.1. Неотложная помощь (2024)",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_488275/3ec809d96ed785510caf0389428d727668a79392/",
+        "region": "RU",
+        "version": "Minzdrav Eye burns (2024)",
+        "section": "3.1, предшествующее промывание",
+        "evidence": "Помощь офтальмолога должна основываться на предположении, что любое предшествовавшее промывание глаз, выполненное сразу же после ожога, было недостаточным."
+      }
+    ],
+    "en": {
+      "stem": "An adult is in the emergency department after an accidental chemical splash to one eye. Initial irrigation has already been performed. In the NHS Greater Glasgow and Clyde pathway, the ocular surface pH remains abnormal when checked five minutes after irrigation stops. What should happen next?",
+      "options": [
+        "Stop irrigation because the initial flush was already completed",
+        "Observe without further irrigation and repeat pH only if symptoms worsen",
+        "Resume irrigation and recheck pH, continuing until it is neutral",
+        "Wait until the next day before reassessing pH"
+      ],
+      "explanation": "The NHS pathway uses a pH recheck five minutes after irrigation and advises continued irrigation until neutral pH. The Russian eye-burn guideline separately warns not to assume that the irrigation performed immediately after the burn was adequate."
+    },
+    "ru": {
+      "stem": "Взрослый находится в отделении неотложной помощи после случайного попадания химического вещества в один глаз. Первичное промывание уже проведено. Через 5 минут после его окончания pH поверхности глаза по-прежнему не нейтральный. Что следует делать по клиническому маршруту службы здравоохранения Большого Глазго и Клайда?",
+      "options": [
+        "Прекратить промывание, так как первичное промывание уже проведено",
+        "Наблюдать без дальнейшего промывания и повторить измерение pH только при усилении симптомов",
+        "Возобновить промывание и повторно измерить pH, продолжая промывание до нейтрального pH",
+        "Отложить повторное измерение pH до следующего дня"
+      ],
+      "explanation": "Маршрут NHS предусматривает проверку pH через 5 минут после промывания и дальнейшее промывание до нейтрального pH. Российское руководство отдельно предупреждает, что промывание, проведённое сразу после ожога, нельзя считать заведомо достаточным."
+    }
+  },
+  {
+    "concept": "b12-suspected-megaloblastic-neurological-replacement-not-delayed",
+    "subject": "neurology",
+    "topic": "peripheral-neuropathy",
+    "skill": "Sequence diagnostic sampling and replacement in the neurological NICE pathway",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "NICE NG239: Vitamin B12 deficiency in over 16s",
+        "url": "https://www.nice.org.uk/guidance/ng239/chapter/recommendations",
+        "region": "UK",
+        "version": "NICE NG239",
+        "section": "1.3.4, sample before replacement",
+        "evidence": "Take blood samples for diagnostic tests before starting vitamin B12 replacement."
+      },
+      {
+        "title": "NICE NG239: Vitamin B12 deficiency in over 16s",
+        "url": "https://www.nice.org.uk/guidance/ng239/chapter/recommendations",
+        "region": "UK",
+        "version": "NICE NG239",
+        "section": "1.3.6, do not wait for results",
+        "evidence": "Do not delay vitamin B12 replacement while waiting for the test results of people with suspected megaloblastic anaemia and neurological symptoms"
+      },
+      {
+        "title": "Минздрав России: Витамин-B12-дефицитная анемия (2024)",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_491660/5f081ec6bca20f299f3632a668ec044066ff8045/",
+        "region": "RU",
+        "version": "Minzdrav B12-deficiency anaemia (2024)",
+        "section": "1.6, неврологические проявления В12-дефицитной анемии",
+        "evidence": "Основные клинические проявления B12-дефицитной анемии включают постепенно нарастающую слабость, апатию, непереносимость физических нагрузок, сердцебиение, боли в сердце, диспепсические расстройства, а также - слабость в ногах и парестезии"
+      }
+    ],
+    "en": {
+      "stem": "An adult has suspected megaloblastic anaemia, progressive paraesthesia and a newly unsteady gait. The team suspects vitamin B12 deficiency and can draw diagnostic blood samples immediately. What is the next step under NICE?",
+      "options": [
+        "Wait for the laboratory results before starting vitamin B12 replacement",
+        "Arrange repeat testing in several months without starting replacement",
+        "Start replacement now but defer an available baseline blood draw until after the first dose",
+        "Draw the diagnostic samples now, then start vitamin B12 replacement without waiting for the results"
+      ],
+      "explanation": "NICE recommends drawing diagnostic blood samples before replacement when possible and not waiting for results if megaloblastic anaemia and neurological symptoms are present. The Russian guideline describes leg weakness and paraesthesia in B12-deficiency anaemia; the test and treatment sequence here is NICE."
+    },
+    "ru": {
+      "stem": "У взрослого подозревают мегалобластную анемию. Парестезии нарастают, появилась неустойчивость при ходьбе. Врачи подозревают дефицит витамина B12 и могут сразу взять кровь для анализов. Как следует поступить по NICE?",
+      "options": [
+        "Начать восполнение витамина B12 только после получения результатов",
+        "Назначить повторное обследование через несколько месяцев без начала лечения",
+        "Начать лечение сейчас, а кровь для исходного анализа взять после первой дозы",
+        "Сразу взять кровь, затем начать восполнение витамина B12, не дожидаясь результатов"
+      ],
+      "explanation": "NICE рекомендует по возможности взять кровь до начала лечения и не ждать результатов при подозрении на мегалобластную анемию с неврологическими симптомами. Российское руководство описывает слабость в ногах и парестезии при В12-дефицитной анемии, а порядок обследования и лечения в вопросе взят из NICE."
+    }
+  },
+  {
+    "concept": "falls-single-low-risk-community-gait-balance-assessment",
+    "subject": "internal-medicine",
+    "topic": "geriatric-syndromes-and-falls",
+    "skill": "Choose gait and balance assessment after a lower-risk fall in the community",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "NICE NG249: Falls assessment and prevention (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng249/chapter/recommendations",
+        "region": "UK",
+        "version": "NICE NG249",
+        "section": "1.1.4, gait and balance after a lower-risk fall",
+        "evidence": "For people who have fallen in the last year and who do not have any of the criteria for comprehensive falls assessment and comprehensive falls management in recommendation 1.1.3, assess their gait and balance (this can be carried out in the same service or involve an appropriate referral)."
+      },
+      {
+        "title": "NICE NG249: Falls assessment and prevention (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng249/chapter/recommendations",
+        "region": "UK",
+        "version": "NICE NG249",
+        "section": "1.1.3, frailty, injury or loss of consciousness",
+        "evidence": "Are living with frailty (also see the section on how to assess frailty in the NICE guideline on multimorbidity).\n- Were injured in a fall and needed medical (including surgical) treatment.\n- Have experienced a loss of consciousness related to a fall"
+      },
+      {
+        "title": "NICE NG249: Falls assessment and prevention (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng249/chapter/recommendations",
+        "region": "UK",
+        "version": "NICE NG249",
+        "section": "1.1.3, comprehensive assessment criteria",
+        "evidence": "- Have been unable to get up independently after a fall. \n- Have had 2 or more falls in the last year. See the sections on:"
+      },
+      {
+        "title": "Минздрав России: Старческая астения (2024)",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_478292/e42b00ef7a7440ca6b58549a2551a221ae849efa/",
+        "region": "RU",
+        "version": "Minzdrav Frailty (2024)",
+        "section": "7.1.3, профилактика при госпитализации",
+        "evidence": "- Рекомендуется определять риск падений в момент госпитализации и осуществлять мероприятия, направленные на профилактику падений у всех пациентов пожилого и старческого возраста, особенно, со старческой астенией [34, 215, 216]."
+      }
+    ],
+    "en": {
+      "stem": "A 72-year-old is seen in primary care after their only fall in the past year. They got up unassisted, have no frailty or loss of consciousness and did not need medical treatment for an injury. Under NICE, what should be assessed next?",
+      "options": [
+        "Gait and balance",
+        "Full multidisciplinary assessment is mandatory after every fall",
+        "No further assessment unless they fall again",
+        "Hospital admission to complete an inpatient falls checklist"
+      ],
+      "explanation": "NICE advises gait and balance assessment after a fall in the past year if none of the criteria for a comprehensive assessment applies. The Russian source cited here covers fall prevention at hospital admission, a different setting."
+    },
+    "ru": {
+      "stem": "Пациент 72 лет обратился в поликлинику после единственного падения за последний год. Он поднялся самостоятельно, старческой астении и потери сознания нет, медицинская помощь из-за травмы не потребовалась. Что следует оценить по NICE?",
+      "options": [
+        "Походку и равновесие",
+        "После каждого падения обязательно проводить полную междисциплинарную оценку",
+        "До повторного падения обследование не требуется",
+        "Госпитализировать пациента для оценки риска падений в стационаре"
+      ],
+      "explanation": "NICE рекомендует оценить походку и равновесие после падения за последний год, если нет показаний к комплексной оценке. Российский источник касается профилактики падений при госпитализации, то есть других условий."
+    }
+  }
+]

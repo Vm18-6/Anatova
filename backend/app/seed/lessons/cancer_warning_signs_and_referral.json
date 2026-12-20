@@ -1,0 +1,255 @@
+{
+  "slug": "cancer-warning-signs-and-referral",
+  "subject_slug": "oncology",
+  "topic_slug": "cancer-warning-signs-and-referral",
+  "title": "Suspected lung cancer: symptom-based assessment and referral",
+  "summary": "Distinguish direct cancer referral from urgent chest radiography and further diagnostic workup.",
+  "minutes": 8,
+  "sources": {
+    "pattern": {
+      "title": "Минздрав России: Злокачественное новообразование бронхов и лёгкого, 30_5 (2025)",
+      "url": "https://pravo.ppt.ru/klinicheskie-rekomendatsii/324547",
+      "language": "ru",
+      "section": "1.6, первичные и общие симптомы"
+    },
+    "blood": {
+      "title": "NICE NG12: Suspected cancer, lung cancer recommendations",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.1.1, unexplained haemoptysis at age 40 or older"
+    },
+    "xray-referral": {
+      "title": "NICE NG12: Suspected cancer, lung cancer recommendations",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.1.1, suspicious chest X-ray"
+    },
+    "urgent-xray": {
+      "title": "NICE NG12: Suspected cancer, lung cancer recommendations",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.1.2, chest X-ray and smoking history"
+    },
+    "examples": {
+      "title": "NICE NG12: Suspected cancer, lung cancer recommendations",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.1.2, list of unexplained symptoms"
+    },
+    "clubbing": {
+      "title": "NICE NG12: Suspected cancer, lung cancer recommendations",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.1.3, consider urgent X-ray for other signs"
+    },
+    "ct": {
+      "title": "Минздрав России: Злокачественное новообразование бронхов и лёгкого, 30_5 (2025)",
+      "url": "https://pravo.ppt.ru/klinicheskie-rekomendatsii/324547",
+      "language": "ru",
+      "section": "2.4, КТ при подозрении по рентгенограмме или сохраняющемся подозрении"
+    },
+    "tissue": {
+      "title": "Минздрав России: Злокачественное новообразование бронхов и лёгкого, 30_5 (2025)",
+      "url": "https://pravo.ppt.ru/klinicheskie-rekomendatsii/324547",
+      "language": "ru",
+      "section": "2, оценка распространённости и морфологическая верификация"
+    }
+  },
+  "claims": {
+    "pattern": {
+      "text": "Cough, breathlessness, chest pain and haemoptysis can occur in lung cancer, with systemic symptoms such as fatigue or reduced appetite.",
+      "quote": "Первичные симптомы - кашель, одышка, боль в груди, кровохарканье, общие симптомы - слабость, утомляемость, снижение аппетита.",
+      "source_id": "pattern"
+    },
+    "blood": {
+      "text": "NICE recommends a suspected cancer pathway referral for unexplained haemoptysis in people aged 40 or older.",
+      "quote": "Refer people using a suspected cancer pathway referral for lung cancer if they:\n\n- have chest X‑ray findings that suggest lung cancer, or\n- are aged 40 and over with unexplained haemoptysis. [2015]",
+      "source_id": "blood"
+    },
+    "xray-referral": {
+      "text": "NICE recommends the suspected cancer pathway for a chest X-ray suggesting lung cancer.",
+      "quote": "Refer people using a suspected cancer pathway referral for lung cancer if they:\n\n- have chest X‑ray findings that suggest lung cancer, or",
+      "source_id": "xray-referral"
+    },
+    "urgent-xray": {
+      "text": "At age 40 or older, offer an urgent direct-access chest X-ray for two listed unexplained symptoms, or one if the person has ever smoked.",
+      "quote": "Offer an urgent, direct access chest X‑ray to assess for lung cancer in people aged 40 and over if they have 2 or more of the following unexplained symptoms, or if they have ever smoked and have 1 or more of the following unexplained symptoms:",
+      "source_id": "urgent-xray"
+    },
+    "examples": {
+      "text": "The symptom list includes unexplained cough, fatigue, shortness of breath, chest pain, weight loss and appetite loss.",
+      "quote": "- cough\n- fatigue\n- shortness of breath\n- chest pain\n- weight loss\n- appetite loss. [2015]",
+      "source_id": "examples"
+    },
+    "clubbing": {
+      "text": "At age 40 or older, NICE also suggests considering urgent chest X-ray with finger clubbing, supraclavicular nodes or persistent cervical nodes.",
+      "quote": "Consider an urgent, direct access chest X‑ray to assess for lung cancer in people aged 40 and over with any of the following:\n\n- persistent or recurrent chest infection \n- finger clubbing \n- supraclavicular lymphadenopathy or persistent cervical lymphadenopathy",
+      "source_id": "clubbing"
+    },
+    "ct": {
+      "text": "Russian guidance recommends chest CT when the X-ray raises suspicion or clinical assessment cannot exclude cancer despite no radiographic changes.",
+      "quote": "всем пациентам с подозрением на РЛ, по данным рентгенографии легких, или при невозможности исключить РЛ на основе клинического обследования при отсутствии изменений на рентгенограммах",
+      "source_id": "ct"
+    },
+    "tissue": {
+      "text": "The Russian diagnostic criteria link confirmation to assessing disease extent and obtaining morphological verification.",
+      "quote": "при наличии результатов комплексного обследования по оценке распространенности опухолевого процесса и морфологической верификации диагноз \"рак легкого\" считается доказанным.",
+      "source_id": "tissue"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise symptoms that need a diagnostic pathway",
+      "body": [
+        "Cough, breathlessness, chest pain and haemoptysis can occur in lung cancer, with systemic symptoms such as fatigue or reduced appetite."
+      ],
+      "cite": [
+        "pattern"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Refer unexplained haemoptysis at the specified age",
+      "body": [
+        "NICE recommends a suspected cancer pathway referral for unexplained haemoptysis in people aged 40 or older."
+      ],
+      "cite": [
+        "blood"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "A 51-year-old presents with unexplained haemoptysis. What does NICE recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Suspected lung cancer pathway referral"
+            },
+            {
+              "key": "B",
+              "text": "Wait for a routine screening invitation"
+            },
+            {
+              "key": "C",
+              "text": "Defer assessment until there is a second symptom"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Unexplained haemoptysis is a standalone referral criterion from age 40.",
+          "claim": "blood"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Act on suspicious radiography",
+      "body": [
+        "NICE recommends the suspected cancer pathway for a chest X-ray suggesting lung cancer."
+      ],
+      "cite": [
+        "xray-referral"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Select urgent radiography for unexplained symptoms",
+      "body": [
+        "At age 40 or older, offer an urgent direct-access chest X-ray for two listed unexplained symptoms, or one if the person has ever smoked.",
+        "The symptom list includes unexplained cough, fatigue, shortness of breath, chest pain, weight loss and appetite loss."
+      ],
+      "cite": [
+        "urgent-xray",
+        "examples"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "A 55-year-old former smoker has unexplained cough and no haemoptysis. Which initial investigation does NICE offer under this criterion?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No assessment until a second symptom appears"
+            },
+            {
+              "key": "B",
+              "text": "Urgent direct-access chest X-ray"
+            },
+            {
+              "key": "C",
+              "text": "A routine screening mammogram"
+            }
+          ],
+          "correct": "B",
+          "explanation": "A single listed unexplained symptom meets the X-ray criterion in someone aged 40 or over who has ever smoked.",
+          "claim": "urgent-xray"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Check additional warning signs",
+      "body": [
+        "At age 40 or older, NICE also suggests considering urgent chest X-ray with finger clubbing, supraclavicular nodes or persistent cervical nodes."
+      ],
+      "cite": [
+        "clubbing"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Continue workup if suspicion remains",
+      "body": [
+        "Russian guidance recommends chest CT when the X-ray raises suspicion or clinical assessment cannot exclude cancer despite no radiographic changes.",
+        "The Russian diagnostic criteria link confirmation to assessing disease extent and obtaining morphological verification."
+      ],
+      "cite": [
+        "ct",
+        "tissue"
+      ],
+      "checks": [
+        {
+          "id": "check-6",
+          "stem": "The X-ray shows no changes, but clinical suspicion remains. What does the Russian lung cancer guidance support?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Exclude cancer from the X-ray alone"
+            },
+            {
+              "key": "B",
+              "text": "Return to routine screening only"
+            },
+            {
+              "key": "C",
+              "text": "Chest CT"
+            }
+          ],
+          "correct": "C",
+          "explanation": "A normal radiograph does not end assessment when cancer cannot be clinically excluded.",
+          "claim": "ct"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "oncology",
+  "source": {
+    "title": "Минздрав России: Злокачественное новообразование бронхов и лёгкого, 30_5 (2025)",
+    "url": "https://pravo.ppt.ru/klinicheskie-rekomendatsii/324547",
+    "language": "ru",
+    "section": "1.6, первичные и общие симптомы"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
