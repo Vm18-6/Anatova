@@ -1,0 +1,297 @@
+{
+  "slug": "epilepsy",
+  "subject_slug": "neurology",
+  "topic_slug": "epilepsy",
+  "title": "Convulsive status epilepticus in adults",
+  "summary": "Recognise convulsive status epilepticus, start resuscitation and treatment in parallel, and escalate if seizures or impaired consciousness persist.",
+  "minutes": 15,
+  "sources": {
+    "definition": {
+      "title": "UK Intensive Care Society: Guidance for the acute management of status epilepticus in adult patients (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12062632/",
+      "language": "en",
+      "section": "Definitions: Status epilepticus and Convulsive status epilepticus"
+    },
+    "ru-general": {
+      "title": "Минздрав России: Эпилепсия и эпилептический статус у взрослых и детей",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_424695/ed44f4ba49fa329a2d40d5f5833c1a8a2de68819/",
+      "language": "ru",
+      "section": "Оказание медицинской помощи пациенту с эпилептическим статусом (общие мероприятия)"
+    },
+    "ru-first": {
+      "title": "Минздрав России: Эпилепсия и эпилептический статус у взрослых и детей",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_424695/1c6c5e9a067ab8694ccb5da4a1f9ffd6a6431da9/",
+      "language": "ru",
+      "section": "Способ применения и дозы лекарственных средств, имеющихся в наличии в РФ: диазепам у взрослых"
+    },
+    "nice-initial": {
+      "title": "NICE NG217: Epilepsies",
+      "url": "https://www.nice.org.uk/guidance/ng217/chapter/7-Treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures",
+      "language": "en",
+      "section": "7.1.1–7.1.5: Resuscitation, initial treatment and causes"
+    },
+    "nice-escalation": {
+      "title": "NICE NG217: Epilepsies",
+      "url": "https://www.nice.org.uk/guidance/ng217/chapter/7-Treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures",
+      "language": "en",
+      "section": "7.1.7–7.1.11: Second benzodiazepine dose, second-line treatment and urgent expert escalation"
+    },
+    "refractory": {
+      "title": "UK Intensive Care Society: Guidance for the acute management of status epilepticus in adult patients (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12062632/",
+      "language": "en",
+      "section": "General recommendations, 1: Early critical care review for seizures persisting after initial treatment"
+    },
+    "eeg": {
+      "title": "UK Intensive Care Society: Guidance for the acute management of status epilepticus in adult patients (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12062632/",
+      "language": "en",
+      "section": "Continuous electroencephalography monitoring"
+    },
+    "planning": {
+      "title": "NICE NG217: Epilepsies",
+      "url": "https://www.nice.org.uk/guidance/ng217/chapter/7-Treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures",
+      "language": "en",
+      "section": "7.1.12: Individualised emergency management plan after an episode"
+    }
+  },
+  "claims": {
+    "five_min": {
+      "text": "Status epilepticus can be identified at five minutes of continuous seizure activity, or with repeated seizures over that period without recovery of consciousness between them.",
+      "quote": "five or more minutes of either continuous seizure activity or repetitive seizures with no intervening recovery of consciousness.",
+      "source_id": "definition"
+    },
+    "airway": {
+      "text": "Assess and maintain airway patency during the seizure.",
+      "quote": "Во время приступа необходимо следить за проходимостью дыхательных путей.",
+      "source_id": "ru-general"
+    },
+    "vitals": {
+      "text": "Check blood pressure, heart rhythm, respiratory rate and glucose during the emergency assessment.",
+      "quote": "оценивают АД, состояние сердечного ритма, частоты дыхания, уровень глюкозы.",
+      "source_id": "ru-general"
+    },
+    "causes": {
+      "text": "Look for treatable causes such as hypoglycaemia or alcohol withdrawal that may need additional immediate treatment.",
+      "quote": "possible underlying causes of status epilepticus, including hypoglycaemia, eclampsia and alcohol withdrawal, which may need to be treated with additional medication.",
+      "source_id": "nice-initial"
+    },
+    "rescue_plan": {
+      "text": "Give medication as specified in the individual emergency plan when it is immediately available.",
+      "quote": "If the person with convulsive status epilepticus has an individualised emergency management plan that is immediately available, administer medication as detailed in the plan.",
+      "source_id": "nice-initial"
+    },
+    "nice_first": {
+      "text": "Without an immediately available individual plan, NICE uses a benzodiazepine first; in hospital it uses IV lorazepam when IV access and resuscitation facilities are immediately available.",
+      "quote": "If the person with convulsive status epilepticus does not have an individualised emergency management plan immediately available:\n\n- give a benzodiazepine (buccal midazolam or rectal diazepam) immediately as first-line treatment in the community or\n- use intravenous lorazepam if intravenous access and resuscitation facilities are immediately available.",
+      "source_id": "nice-initial"
+    },
+    "ru_diazepam": {
+      "text": "The Russian adult guideline recommends diazepam as an option to terminate status with continuous seizures; do not assume availability or the same first-choice agent across settings.",
+      "quote": "Рекомендуется применение диазепама** для купирования ЭССП у взрослых",
+      "source_id": "ru-first"
+    },
+    "repeat": {
+      "text": "If no immediately available individual plan directs treatment, NICE advises a second benzodiazepine dose if the seizure has not stopped within 5 to 10 minutes of the first dose.",
+      "quote": "Continue to follow the person's individualised emergency management plan, if this is immediately available, or give a second dose of benzodiazepine if the seizure does not stop within 5 to 10 minutes of the first dose.",
+      "source_id": "nice-escalation"
+    },
+    "second_line": {
+      "text": "If seizures persist after two benzodiazepine doses, NICE recommends a second-line IV antiseizure medicine: levetiracetam, phenytoin or sodium valproate, with applicable safety restrictions for valproate.",
+      "quote": "If convulsive status epilepticus does not respond to 2 doses of a benzodiazepine, give any of the following medicines intravenously as a second-line treatment:\n\n- levetiracetam \n- phenytoin \n- sodium valproate (follow the Medicines and Healthcare products Regulatory Agency safety measures and precautionary advice for sodium valproate in box 2)",
+      "source_id": "nice-escalation"
+    },
+    "critical": {
+      "text": "Seek early critical care review if seizures continue after adequate benzodiazepine and second-line antiseizure treatment.",
+      "quote": "Critical care review should be sought early if the patient fails to stop seizing following maximal dosage of benzodiazepines and an adequate dose of a non-sedating anti-seizure medication.",
+      "source_id": "refractory"
+    },
+    "monitor_eeg": {
+      "text": "For persistent depressed consciousness or refractory status, use continuous electroencephalography when available.",
+      "quote": "Where available, cEEG is advised for patients with an ongoing depressed conscious level or for patients in refractory or super refractory SE.",
+      "source_id": "eeg"
+    },
+    "aftercare": {
+      "text": "When recurrence is a concern, agree an individual emergency plan after the episode if the patient does not already have one.",
+      "quote": "After an episode of convulsive status epilepticus, agree an emergency management plan with the person if they do not already have one and there is concern that status epilepticus may recur.",
+      "source_id": "planning"
+    },
+    "urgent_now": {
+      "source_id": "nice-initial",
+      "text": "NICE calls for resuscitation and immediate emergency treatment when convulsive seizures last 5 minutes or longer.",
+      "quote": "Provide resuscitation and immediate emergency treatment for children, young people and adults who have convulsive status epilepticus (seizures lasting 5 minutes or more)."
+    },
+    "expert_after_first": {
+      "source_id": "nice-escalation",
+      "text": "If the first benzodiazepine dose does not stop convulsive status, NICE advises calling emergency services in the community or seeking expert guidance in hospital.",
+      "quote": "If convulsive status epilepticus does not respond to the first dose of benzodiazepine:\n\n- call emergency services in the community or\n- seek expert guidance in hospital."
+    }
+  },
+  "steps": [
+    {
+      "id": "recognition",
+      "title": "Treat prolonged convulsions as an emergency",
+      "body": [
+        "An adult has continuous convulsions for at least 5 minutes, or repeated seizures without regaining consciousness. Do not wait for spontaneous recovery before activating emergency care. Note the time of onset and what treatment has already been given."
+      ],
+      "cite": [
+        "five_min",
+        "airway",
+        "urgent_now"
+      ],
+      "checks": [
+        {
+          "id": "five-minute-recognition",
+          "stem": "An adult is still convulsing 5 minutes after onset. How should this be managed?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait until 30 minutes have passed."
+            },
+            {
+              "key": "B",
+              "text": "Act immediately for convulsive status epilepticus."
+            },
+            {
+              "key": "C",
+              "text": "Wait for electroencephalography before calling for help."
+            }
+          ],
+          "correct": "B",
+          "explanation": "A convulsive seizure that is still ongoing at 5 minutes has reached the emergency treatment threshold.",
+          "claim": "five_min"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "stabilise",
+      "title": "Support vital functions while checking reversible causes",
+      "body": [
+        "Assess airway patency, breathing and circulation while seizure treatment is being arranged. Monitor breathing and circulation through treatment. Check glucose early and address hypoglycaemia if present; consider other treatable causes without delaying seizure treatment."
+      ],
+      "cite": [
+        "airway",
+        "vitals",
+        "causes",
+        "five_min"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "first_line",
+      "title": "Use the emergency plan or local benzodiazepine pathway",
+      "body": [
+        "Follow an immediately available rescue plan or start the local benzodiazepine pathway. NICE names IV lorazepam when access and resuscitation facilities are immediately available; the Russian guideline names diazepam among adult options. Verify the drug and route for the setting. Track doses already given before repeating treatment."
+      ],
+      "cite": [
+        "rescue_plan",
+        "nice_first",
+        "ru_diazepam",
+        "repeat",
+        "expert_after_first"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "second_line",
+      "title": "Move to second-line treatment after two doses",
+      "body": [
+        "If seizures continue, prepare IV second-line treatment and get expert help. In the NICE pathway, ongoing convulsions after two benzodiazepine doses trigger second-line treatment, rather than repeated benzodiazepine dosing without escalation. Choose the second-line agent according to clinical circumstances and medicine safety restrictions."
+      ],
+      "cite": [
+        "repeat",
+        "second_line",
+        "critical"
+      ],
+      "checks": [
+        {
+          "id": "after-two-doses",
+          "stem": "The patient is still convulsing after two benzodiazepine doses. What is the next treatment step in NICE NG217?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Give a suitable IV second-line antiseizure medicine."
+            },
+            {
+              "key": "B",
+              "text": "Keep repeating the same benzodiazepine indefinitely."
+            },
+            {
+              "key": "C",
+              "text": "Observe without additional treatment because two doses were given."
+            }
+          ],
+          "correct": "A",
+          "explanation": "Persisting seizures require escalation to a second-line medicine.",
+          "claim": "second_line"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "refractory",
+      "title": "Escalate ongoing seizures or impaired consciousness",
+      "body": [
+        "Seek early critical care input if seizures continue despite initial and second-line treatment. If visible convulsions stop but consciousness remains depressed, reassess the patient and arrange continuous electroencephalography when available to look for ongoing seizure activity."
+      ],
+      "cite": [
+        "critical",
+        "monitor_eeg",
+        "airway"
+      ],
+      "checks": [
+        {
+          "id": "not-awake",
+          "stem": "Convulsions stop, but the patient’s level of consciousness remains markedly depressed. What should the team consider?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Declare the episode over based only on movement stopping."
+            },
+            {
+              "key": "B",
+              "text": "Discharge after a single normal glucose value."
+            },
+            {
+              "key": "C",
+              "text": "Reassess and arrange continuous electroencephalography when available."
+            }
+          ],
+          "correct": "C",
+          "explanation": "Visible convulsions may stop while electrographic seizures continue.",
+          "claim": "monitor_eeg"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "aftercare",
+      "title": "Pass on what happened and plan for recurrence",
+      "body": [
+        "Document the seizure duration, medicines already given, clinical response and any suspected trigger. If recurrence is a concern, agree a rescue plan with the patient and care team and make it easy to find."
+      ],
+      "cite": [
+        "five_min",
+        "causes",
+        "rescue_plan",
+        "aftercare"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "neurology",
+  "source": {
+    "title": "Минздрав России: Эпилепсия и эпилептический статус у взрослых и детей",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_424695/ed44f4ba49fa329a2d40d5f5833c1a8a2de68819/",
+    "language": "ru",
+    "section": "Оказание медицинской помощи пациенту с эпилептическим статусом (общие мероприятия)"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

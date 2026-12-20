@@ -1,0 +1,310 @@
+{
+  "slug": "meningitis",
+  "subject_slug": "infectious-diseases",
+  "topic_slug": "meningitis",
+  "title": "Suspected bacterial meningitis in adults",
+  "summary": "Recognise suspected bacterial meningitis, start emergency treatment without avoidable delay, and decide when lumbar puncture is safe.",
+  "minutes": 15,
+  "sources": {
+    "recognition": {
+      "title": "NICE NG240: Meningitis (bacterial) and meningococcal disease",
+      "url": "https://www.nice.org.uk/guidance/ng240/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.4–1.1.5: When to suspect bacterial meningitis"
+    },
+    "transfer": {
+      "title": "NICE NG240: Meningitis (bacterial) and meningococcal disease",
+      "url": "https://www.nice.org.uk/guidance/ng240/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.1: Emergency transfer to hospital"
+    },
+    "timing": {
+      "title": "NICE NG240: Meningitis (bacterial) and meningococcal disease",
+      "url": "https://www.nice.org.uk/guidance/ng240/chapter/recommendations",
+      "language": "en",
+      "section": "1.4.1: Timing of investigations and antibiotics"
+    },
+    "lp": {
+      "title": "NICE NG240: Meningitis (bacterial) and meningococcal disease",
+      "url": "https://www.nice.org.uk/guidance/ng240/chapter/recommendations",
+      "language": "en",
+      "section": "1.4.9–1.4.12: Timing, stabilisation and contraindications to lumbar puncture"
+    },
+    "image": {
+      "title": "NICE NG240: Meningitis (bacterial) and meningococcal disease",
+      "url": "https://www.nice.org.uk/guidance/ng240/chapter/recommendations",
+      "language": "en",
+      "section": "1.4.6–1.4.8: Neuroimaging before lumbar puncture"
+    },
+    "empirical": {
+      "title": "NICE NG240: Meningitis (bacterial) and meningococcal disease",
+      "url": "https://www.nice.org.uk/guidance/ng240/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.5–1.6.6: Antibiotics before the causative organism is known"
+    },
+    "steroid": {
+      "title": "NICE NG240: Meningitis (bacterial) and meningococcal disease",
+      "url": "https://www.nice.org.uk/guidance/ng240/chapter/recommendations",
+      "language": "en",
+      "section": "1.8.1 and 1.8.5: Corticosteroids and timing"
+    },
+    "ru-lp": {
+      "title": "Минздрав России: Менингококковая инфекция (2025)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_524772/5990f6032aca9fd67c75634ae79eff724d0870db/",
+      "language": "ru",
+      "section": "Приложение А3.3: Противопоказания для проведения спинномозговой пункции"
+    },
+    "hearing": {
+      "title": "NICE QS19: Meningitis (bacterial) and meningococcal disease",
+      "url": "https://www.nice.org.uk/guidance/qs19/chapter/quality-statement-4-audiological-assessment",
+      "language": "en",
+      "section": "Quality statement 4: Audiological assessment"
+    }
+  },
+  "claims": {
+    "red_flag_combo": {
+      "text": "Strongly suspect bacterial meningitis when fever, headache, neck stiffness and altered consciousness or cognition occur together.",
+      "quote": "Strongly suspect bacterial meningitis in people with all the symptoms in the red flag combination:\n\n- fever\n- headache\n- neck stiffness\n- altered level of consciousness or cognition (including confusion or delirium).",
+      "source_id": "recognition"
+    },
+    "incomplete": {
+      "text": "An incomplete red-flag combination does not rule out bacterial meningitis; use clinical assessment.",
+      "quote": "Bacterial meningitis can still be strongly suspected based on clinical assessment, even in people who do not have all the symptoms in the red flag combination.",
+      "source_id": "recognition"
+    },
+    "urgent_transfer": {
+      "text": "Arrange emergency transfer to hospital for suspected bacterial meningitis or meningococcal disease.",
+      "quote": "Transfer people with suspected bacterial meningitis or meningococcal disease to hospital as an emergency.",
+      "source_id": "transfer"
+    },
+    "time_to_antibiotics": {
+      "text": "NICE aims to start antibiotics within 1 hour of hospital arrival for suspected bacterial meningitis.",
+      "quote": "antibiotics start within 1 hour of the person with suspected bacterial meningitis arriving at hospital",
+      "source_id": "timing"
+    },
+    "sample_before_if_safe": {
+      "text": "Perform lumbar puncture before the first antibiotic if it is safe and will not significantly delay antibiotics.",
+      "quote": "Perform the lumbar puncture before starting antibiotics, unless it is not safe to do so or it will cause a clinically significant delay to starting antibiotics.",
+      "source_id": "lp"
+    },
+    "image_indication": {
+      "text": "NICE recommends imaging before lumbar puncture when there are risk factors for an evolving space-occupying lesion or signs such as new focal neurological features or abnormal pupillary reactions.",
+      "quote": "risk factors for an evolving space-occupying lesion or\n- any of these symptoms or signs, which might indicate raised intracranial pressure:\n\n- new focal neurological features (including seizures or posturing)\n- abnormal pupillary reactions",
+      "source_id": "image"
+    },
+    "before_imaging": {
+      "text": "If imaging is indicated, take blood samples, give antibiotics and stabilise the patient before imaging.",
+      "quote": "Take bloods, give antibiotics and stabilise the person before imaging.",
+      "source_id": "image"
+    },
+    "unstable": {
+      "text": "The Russian meningococcal disease guideline lists haemodynamic instability and septic shock as contraindications to lumbar puncture.",
+      "quote": "нестабильная гемодинамика,\n\n- неадекватная реакция зрачков на свет, синдром \"кукольных глаз\",\n\n- септический шок",
+      "source_id": "ru-lp"
+    },
+    "ceftriaxone": {
+      "text": "For suspected bacterial meningitis before identifying the pathogen, NICE recommends empirical ceftriaxone, using local prescribing guidance where applicable.",
+      "quote": "For suspected bacterial meningitis when the causative organism has not been identified: \n\n- give ceftriaxone (use the highest doses recommended by the BNF or BNFC or refer to local antimicrobial guidance)",
+      "source_id": "empirical"
+    },
+    "listeria": {
+      "text": "NICE adds IV amoxicillin to ceftriaxone or cefotaxime when there are risk factors for Listeria monocytogenes.",
+      "quote": "Give intravenous amoxicillin in addition to ceftriaxone or cefotaxime for people with risk factors for Listeria monocytogenes.",
+      "source_id": "empirical"
+    },
+    "dexamethasone": {
+      "text": "When dexamethasone is indicated, give its first dose with or before the first antibiotic if possible, without delaying antibiotic treatment.",
+      "quote": "give the first dose with or before the first dose of antibiotics if possible\n- however, do not delay antibiotics to wait for dexamethasone to be started",
+      "source_id": "steroid"
+    },
+    "hear": {
+      "text": "After bacterial meningitis or meningococcal disease, NICE calls for audiological assessment within 4 weeks of the patient being well enough for testing.",
+      "quote": "People who have had bacterial meningitis or meningococcal disease have an audiological assessment within 4 weeks of being well enough for testing.",
+      "source_id": "hearing"
+    },
+    "no_routine_imaging": {
+      "source_id": "image",
+      "text": "Do not routinely perform neuroimaging before lumbar puncture. When the specific red flags are present, defer lumbar puncture until they resolve.",
+      "quote": "Do not routinely perform neuroimaging before lumbar puncture.\n\n##### 1.4.7\n\nPerform imaging if the person has:\n\n- risk factors for an evolving space-occupying lesion or\n- any of these symptoms or signs, which might indicate raised intracranial pressure:\n\n- new focal neurological features (including seizures or posturing)\n- abnormal pupillary reactions \n- a Glasgow Coma Scale (GCS) score of 9 or less, or a progressive and sustained or rapid fall in level of consciousness. Do not perform a lumbar puncture until these factors have been resolved."
+    },
+    "stabilise": {
+      "source_id": "lp",
+      "text": "Treat and stabilise airway or respiratory compromise, shock, uncontrolled seizures or bleeding risk before performing lumbar puncture.",
+      "quote": "Treat and stabilise any of the following before performing a lumbar puncture:\n\n- unprotected airway \n- respiratory compromise\n- shock\n- uncontrolled seizures\n- bleeding risk."
+    },
+    "steroid_indication": {
+      "source_id": "steroid",
+      "text": "For adults in whom bacterial meningitis is strongly suspected or confirmed, NICE recommends intravenous dexamethasone.",
+      "quote": "For people over 3 months with strongly suspected or confirmed bacterial meningitis, give intravenous dexamethasone."
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise the emergency without waiting for every sign",
+      "body": [
+        "An adult has a rapidly worsening headache, fever and new confusion. There is no clear neck stiffness. The absence of one feature does not exclude bacterial meningitis. Arrange emergency assessment in hospital if suspected."
+      ],
+      "cite": [
+        "red_flag_combo",
+        "incomplete",
+        "urgent_transfer"
+      ],
+      "checks": [
+        {
+          "id": "incomplete-signs",
+          "stem": "Does the absence of neck stiffness rule out bacterial meningitis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, regardless of all other findings."
+            },
+            {
+              "key": "B",
+              "text": "No, use the whole clinical picture and escalate if suspicion remains."
+            },
+            {
+              "key": "C",
+              "text": "Yes, unless meningitis has already been confirmed on imaging."
+            }
+          ],
+          "correct": "B",
+          "explanation": "The full red-flag combination may be absent.",
+          "claim": "incomplete"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "first_hour",
+      "title": "Protect time to antibiotics",
+      "body": [
+        "Arrange blood sampling and assess whether lumbar puncture can be done safely without significantly delaying treatment. Start antibiotics promptly. In the NICE hospital pathway the timing target is within 1 hour of arrival. Do not turn a lumbar puncture into a prerequisite when the patient is unstable or the procedure would delay treatment."
+      ],
+      "cite": [
+        "time_to_antibiotics",
+        "sample_before_if_safe",
+        "unstable",
+        "before_imaging",
+        "stabilise"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "imaging_and_lp",
+      "title": "Decide when imaging or stabilisation must come first",
+      "body": [
+        "New focal neurological findings or abnormal pupillary responses can warrant imaging before lumbar puncture. If imaging is needed, take blood, give antibiotics and stabilise the patient before the scan. The Russian guidance for meningococcal disease also lists haemodynamic instability and septic shock among reasons not to perform the puncture."
+      ],
+      "cite": [
+        "image_indication",
+        "before_imaging",
+        "sample_before_if_safe",
+        "unstable",
+        "no_routine_imaging"
+      ],
+      "checks": [
+        {
+          "id": "scan-order",
+          "stem": "Imaging is indicated before lumbar puncture. What happens first?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Take blood, give antibiotics and stabilise the patient."
+            },
+            {
+              "key": "B",
+              "text": "Wait for imaging and lumbar puncture before starting all treatment."
+            },
+            {
+              "key": "C",
+              "text": "Skip assessment of the patient’s circulation to speed up imaging."
+            }
+          ],
+          "correct": "A",
+          "explanation": "Imaging should not delay antibiotics or stabilisation.",
+          "claim": "before_imaging"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "empirical_therapy",
+      "title": "Choose empirical therapy from the applicable pathway",
+      "body": [
+        "NICE uses ceftriaxone for suspected bacterial meningitis before the organism is known and adds IV amoxicillin to the cephalosporin when Listeria risk warrants it. Use your local adult regimen. If giving dexamethasone, coordinate it with the first antibiotic without delaying that antibiotic."
+      ],
+      "cite": [
+        "ceftriaxone",
+        "listeria",
+        "dexamethasone",
+        "steroid_indication"
+      ],
+      "checks": [
+        {
+          "id": "dexamethasone-timing",
+          "stem": "Dexamethasone is indicated but will not be available for the first antibiotic dose. What should be done?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Delay the antibiotic until the dexamethasone arrives."
+            },
+            {
+              "key": "B",
+              "text": "Give neither medicine until after a scan."
+            },
+            {
+              "key": "C",
+              "text": "Give the antibiotic on time; do not wait for dexamethasone."
+            }
+          ],
+          "correct": "C",
+          "explanation": "Giving them together is preferred when feasible, but the antibiotic must not wait.",
+          "claim": "dexamethasone"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "recovery",
+      "title": "Plan recovery and check hearing",
+      "body": [
+        "When the patient is recovering, arrange hearing assessment and specify who will check that it has taken place. NICE times it from when the patient is well enough to be tested."
+      ],
+      "cite": [
+        "hear"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "recap",
+      "title": "Keep the sequence clear",
+      "body": [
+        "Act on suspicion, not the full symptom set. Start antibiotics promptly, and decide on lumbar puncture and imaging without letting an unsafe or delayed procedure postpone treatment. Keep the recovery plan in the handover."
+      ],
+      "cite": [
+        "incomplete",
+        "urgent_transfer",
+        "time_to_antibiotics",
+        "sample_before_if_safe",
+        "before_imaging",
+        "hear"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "infectious diseases",
+  "source": {
+    "title": "Минздрав России: Менингококковая инфекция (2025)",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_524772/5990f6032aca9fd67c75634ae79eff724d0870db/",
+    "language": "ru",
+    "section": "Приложение А3.3: Противопоказания для проведения спинномозговой пункции"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
