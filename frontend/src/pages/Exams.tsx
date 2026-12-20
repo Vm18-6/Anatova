@@ -14,7 +14,7 @@ export default function Exams() {
   const tr = useTr()
   const { lang } = useUi()
   const nav = useNavigate()
-  const { data, loading, error } = useAsync(() => api.get<{ items: Exam[] }>('/exams'), [lang])
+  const { data, loading, error } = useAsync(() => api.get<{ items: Exam[] }>('/exams', { lang }), [lang])
   const [sel, setSel] = useState<Exam | null>(null)
   const [count, setCount] = useState(20)
   const [mode, setMode] = useState<'exam' | 'practice'>('exam')
@@ -23,12 +23,13 @@ export default function Exams() {
   if (loading) return <Loading />
   if (error || !data) return <Alert tone="error">{error}</Alert>
 
+  const title = (e: Exam) => e.code === 'acute-care-practice' ? t('exams.acuteCareTitle') : tr(e.name)
   const open = (e: Exam) => { setSel(e); setCount(countMax(e)); setMode(limited(e) ? 'practice' : 'exam'); setErr('') }
   const start = async () => {
     if (!sel) return
     setBusy(true); setErr('')
     try {
-      const s = await api.post<{ id: string }>('/practice/sessions', { mode: limited(sel) ? 'practice' : mode, exam_code: sel.code, count })
+      const s = await api.post<{ id: string }>('/practice/sessions', { mode: limited(sel) ? 'practice' : mode, exam_code: sel.code, count, ...(sel.code === 'acute-care-practice' ? { language: lang } : {}) })
       nav(`/mcq/session/${s.id}`)
     } catch (e) { setErr(errorMessage(e)) } finally { setBusy(false) }
   }
@@ -42,8 +43,8 @@ export default function Exams() {
           <h3>{tr(cat)}</h3>
           <div className="grid g2">{exams.map((e) => (
             <div className="card" key={e.id}>
-              <div className="row between"><h3 style={{ margin: 0 }} dir="auto">{tr(e.name)}</h3>{e.region && <Badge>{tr(e.region)}</Badge>}</div>
-              <p className="small muted mt-s" dir="auto">{e.code === 'usmle-step1' ? t('exams.usmleStep1') : e.code === 'usmle-step2ck' ? t('exams.usmleStep2') : tr(e.description)}</p>
+              <div className="row between"><h3 style={{ margin: 0 }} dir="auto">{title(e)}</h3>{e.region && <Badge>{tr(e.region)}</Badge>}</div>
+              <p className="small muted mt-s" dir="auto">{e.code === 'usmle-step1' ? t('exams.usmleStep1') : e.code === 'usmle-step2ck' ? t('exams.usmleStep2') : e.code === 'acute-care-practice' ? t('exams.acuteCareNote') : tr(e.description)}</p>
               <div className="row tiny muted">{limited(e) ? <Badge tone="brand">{t('exams.practiceSet')}</Badge> : <>{e.config.question_count && <span>{t('exams.questions', { n: e.config.question_count })}</span>}{e.config.minutes && <span><Icon name="clock" size={12} /> {t('exams.minutes', { n: e.config.minutes })}</span>}</>}<span>{t('exams.inBank', { n: e.question_count })}</span></div>
               {limited(e) && e.question_count > 0 && <p className="small muted mt-s" style={{ marginBottom: 0 }}>{t('exams.limited', { n: e.question_count, target: target(e) })}</p>}
               <button className="btn primary mt" disabled={!e.accessible || e.question_count === 0} onClick={() => open(e)}>{t(limited(e) ? 'exams.practiceSet' : 'exams.startBlock')}</button>
@@ -53,7 +54,7 @@ export default function Exams() {
         </section>
       ))}
       {sel && (
-        <Modal title={tr(sel.name)} onClose={() => setSel(null)}>
+        <Modal title={title(sel)} onClose={() => setSel(null)}>
           <div className="col">
             {err && <Alert tone="error">{err}</Alert>}
             {!limited(sel) && <div className="row"><button className={`btn sm ${mode === 'exam' ? 'primary' : ''}`} onClick={() => setMode('exam')}>{t('mcq.timed')}</button><button className={`btn sm ${mode === 'practice' ? 'primary' : ''}`} onClick={() => setMode('practice')}>{t('mcq.practice')}</button></div>}
