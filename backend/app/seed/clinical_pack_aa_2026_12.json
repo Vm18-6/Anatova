@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "gastroenterology-suspected-gallstones-initial-ultrasound",
+    "subject": "gastroenterology",
+    "topic": "biliary-disease",
+    "skill": "Choose ultrasound as initial imaging for suspected gallstones",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Желчнокаменная болезнь (взрослые)",
+        "url": "https://base.garant.ru/411204763/",
+        "section": "2.4, Инструментальные диагностические исследования",
+        "version": "877_1, 2024",
+        "region": "RU",
+        "evidence": "Abdominal ultrasound is the imaging method of choice for gallbladder stones and is advised for a characteristic history."
+      },
+      {
+        "title": "NICE CG188: Gallstone disease",
+        "url": "https://www.nice.org.uk/guidance/cg188/chapter/recommendations",
+        "section": "1.1.1, Diagnosing gallstone disease",
+        "version": "CG188",
+        "region": "UK",
+        "evidence": "Offer liver function tests and ultrasound when gallstone disease is suspected."
+      }
+    ],
+    "en": {
+      "stem": "An adult has repeated episodes of steady right upper abdominal pain that resolve within a few hours. Between attacks the person feels well, without fever or jaundice. Gallstones are suspected. Which is the best initial imaging test?",
+      "options": [
+        "CT of the abdomen with contrast",
+        "Transabdominal ultrasound of the hepatobiliary system",
+        "MR cholangiopancreatography as the first test",
+        "Diagnostic ERCP as the first test"
+      ],
+      "explanation": "Ultrasound is the first imaging test for suspected gallbladder stones. NICE also recommends liver function tests in the initial assessment. MRCP may be useful later if a bile duct stone is still suspected after the initial tests; diagnostic ERCP is not a routine first test."
+    },
+    "ru": {
+      "stem": "У взрослого повторяются приступы постоянной боли в правом подреберье, которые проходят в течение нескольких часов. Между приступами самочувствие хорошее, лихорадки и желтухи нет. Подозревается желчнокаменная болезнь. Какое инструментальное исследование следует выполнить первым?",
+      "options": [
+        "КТ брюшной полости с контрастированием",
+        "Трансабдоминальное УЗИ печени, желчного пузыря и желчных протоков",
+        "Магнитно-резонансная холангиопанкреатография в качестве первого исследования",
+        "Диагностическая ЭРХПГ в качестве первого исследования"
+      ],
+      "explanation": "При подозрении на камни желчного пузыря первым выполняют УЗИ. NICE также рекомендует на первом этапе биохимические пробы печени. Если после первичного обследования сохраняется подозрение на камень в желчном протоке, может потребоваться МРХПГ. Диагностическая ЭРХПГ не является исследованием первого выбора."
+    }
+  },
+  {
+    "concept": "hematology-post-chemotherapy-fever-empiric-antibiotics",
+    "subject": "hematology",
+    "topic": "neutropenia",
+    "skill": "Recognise febrile neutropenia and start empiric antibiotics without waiting for microbiology",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "RUSSCO: Фебрильная нейтропения",
+        "url": "https://www.rosoncoweb.ru/standarts/RUSSCO/2025/2025-2-04.pdf",
+        "section": "Introduction and 2, Эмпирическая антибиотикотерапия",
+        "version": "2025",
+        "region": "RU",
+        "evidence": "Febrile neutropenia is an emergency; empiric antibiotics should start as early as possible, usually immediately after blood is taken for culture."
+      },
+      {
+        "title": "NICE CG151: Neutropenic sepsis",
+        "url": "https://www.nice.org.uk/guidance/CG151/chapter/recommendations",
+        "section": "1.4.1.1, Emergency treatment",
+        "version": "CG151",
+        "region": "UK",
+        "evidence": "Treat suspected neutropenic sepsis as an acute medical emergency and offer immediate empiric antibiotics."
+      }
+    ],
+    "en": {
+      "stem": "Seven days after cytotoxic chemotherapy, an adult presents to the emergency department with a temperature of 39.1°C, rigors and an absolute neutrophil count of 0.3 × 10⁹/L. Blood cultures have been taken. What is the best next step?",
+      "options": [
+        "Wait for the blood culture result before choosing an antibiotic",
+        "Give an antipyretic and discharge if the temperature falls",
+        "Wait for a second neutrophil count before starting treatment",
+        "Start empiric intravenous antibiotics immediately according to the local neutropenic sepsis protocol"
+      ],
+      "explanation": "Fever with severe neutropenia after chemotherapy is a medical emergency. Start empiric treatment immediately. Cultures help guide later treatment, but their results must not delay initial antibiotics."
+    },
+    "ru": {
+      "stem": "Через семь дней после цитотоксической химиотерапии взрослый поступает в приёмное отделение с температурой 39,1 °C, ознобом и абсолютным числом нейтрофилов 0,3 × 10⁹/л. Кровь для посева уже взяли. Каков следующий шаг?",
+      "options": [
+        "Дождаться результата посева крови перед выбором антибиотика",
+        "Дать жаропонижающее и выписать пациента, если температура снизится",
+        "Отложить лечение до повторного определения числа нейтрофилов",
+        "Немедленно начать эмпирическую внутривенную антибиотикотерапию по местному протоколу ведения фебрильной нейтропении"
+      ],
+      "explanation": "Лихорадка на фоне выраженной нейтропении после химиотерапии требует неотложного лечения. Эмпирическую терапию начинают сразу. Результаты посева помогают уточнить лечение, но ждать их перед введением антибиотиков нельзя."
+    }
+  },
+  {
+    "concept": "obgyn-suspected-endometriosis-despite-normal-ultrasound",
+    "subject": "obstetrics-gynaecology",
+    "topic": "pelvic-pain-endometriosis-and-infertility",
+    "skill": "Keep endometriosis in the differential when symptoms persist and ultrasound is normal",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Эндометриоз",
+        "url": "https://base.garant.ru/410440439/",
+        "section": "2.4, Инструментальные диагностические исследования",
+        "version": "259_2, 2024",
+        "region": "RU",
+        "evidence": "Persistent symptoms despite normal examination or imaging can warrant further diagnostic assessment, including consideration of laparoscopy."
+      },
+      {
+        "title": "NICE NG73: Endometriosis diagnosis and management",
+        "url": "https://www.nice.org.uk/guidance/ng73/chapter/recommendations",
+        "section": "1.5.4–1.5.5, Diagnosis and referral",
+        "version": "NG73, amended 2024",
+        "region": "UK",
+        "evidence": "A normal ultrasound does not exclude endometriosis. Persistent symptoms or impact on daily living are reasons for gynaecology referral."
+      }
+    ],
+    "en": {
+      "stem": "A 29-year-old has months of severe period pain and deep pain during intercourse, with missed work despite initial treatment. Pelvic examination and transvaginal ultrasound are normal. What is the best next step?",
+      "options": [
+        "Exclude endometriosis and stop investigating",
+        "Repeat ultrasound each month until a lesion is visible before taking any further action",
+        "Keep endometriosis in the differential and arrange gynaecology assessment",
+        "Diagnose pelvic inflammatory disease from these findings alone"
+      ],
+      "explanation": "A normal examination and ultrasound do not rule out endometriosis. Persistent symptoms that disrupt daily life warrant further gynaecology assessment; the next tests depend on the clinical findings and local pathway."
+    },
+    "ru": {
+      "stem": "У пациентки 29 лет несколько месяцев сохраняются выраженная боль при менструации и глубокая боль при половом акте. Несмотря на начальное лечение, из-за симптомов она пропускает работу. Гинекологический осмотр и трансвагинальное УЗИ без патологии. Каков следующий шаг?",
+      "options": [
+        "Исключить эндометриоз и прекратить обследование",
+        "Повторять УЗИ ежемесячно и ничего больше не делать до обнаружения очага",
+        "Не исключать эндометриоз и направить пациентку к гинекологу для дальнейшей оценки",
+        "Поставить диагноз воспалительного заболевания органов малого таза только по этим данным"
+      ],
+      "explanation": "Нормальные результаты осмотра и УЗИ не исключают эндометриоз. При стойких симптомах, нарушающих повседневную жизнь, нужна дальнейшая оценка у гинеколога. Выбор следующих исследований зависит от клинической картины и местного порядка обследования."
+    }
+  }
+]
