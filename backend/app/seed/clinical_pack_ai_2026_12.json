@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "pediatrics-interrupted-vaccination-series-continue-valid-doses",
+    "subject": "pediatrics",
+    "topic": "childhood-immunisation",
+    "skill": "Continue a documented interrupted childhood vaccine series using the local catch-up schedule",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "ФМБА России: О догоняющей иммунизации",
+        "url": "https://base.garant.ru/411309831/",
+        "section": "Общие принципы догоняющей иммунизации",
+        "version": "07.08.2024, letter 01-21/1103",
+        "region": "RU",
+        "evidence": "An interrupted vaccination course does not require repeating previous doses; continue the doses needed for the child’s age."
+      },
+      {
+        "title": "UK Health Security Agency: Vaccination of people with uncertain or incomplete immunisation status",
+        "url": "https://www.gov.uk/government/publications/vaccination-of-individuals-with-uncertain-or-incomplete-immunisation/vaccination-of-individuals-with-uncertain-or-incomplete-immunisation-status-from-1-july-2025",
+        "section": "General principles",
+        "version": "From 1 July 2025",
+        "region": "UK",
+        "evidence": "Resume an incomplete primary series rather than repeating previous doses or restarting."
+      }
+    ],
+    "en": {
+      "stem": "A child missed a routine vaccine appointment. Their records show a valid first dose of an age-appropriate multidose primary series. The vaccine is still indicated and the child has no contraindication. How should the series be managed?",
+      "options": [
+        "Restart the whole series solely because the next dose was late",
+        "Do not give any further doses because the interval was exceeded",
+        "Count the documented valid dose and give the remaining indicated doses using the local catch-up schedule",
+        "Give every remaining dose at the same visit regardless of minimum intervals"
+      ],
+      "explanation": "For this interrupted course, the valid documented dose still counts. Use the applicable local catch-up schedule to determine the remaining doses and minimum intervals for the child’s age and vaccine."
+    },
+    "ru": {
+      "stem": "Ребёнок пропустил плановый визит для вакцинации. В документах есть запись о первой дозе многодозового первичного курса, введённой по правилам. Вакцина всё ещё показана, противопоказаний нет. Как продолжить вакцинацию?",
+      "options": [
+        "Начать весь курс заново только потому, что следующую дозу не ввели вовремя",
+        "Не вводить следующие дозы, поскольку интервал увеличился",
+        "Учесть документированную действительную дозу и ввести оставшиеся показанные дозы по местной схеме догоняющей вакцинации",
+        "Ввести все оставшиеся дозы за один визит независимо от минимальных интервалов"
+      ],
+      "explanation": "При перерыве в таком курсе правильно введённая и документированная доза засчитывается. Оставшиеся дозы и минимальные интервалы определяют по местной схеме догоняющей вакцинации, учитывая возраст ребёнка и вид вакцины."
+    }
+  },
+  {
+    "concept": "gastroenterology-cholestasis-antimitochondrial-antibodies",
+    "subject": "gastroenterology",
+    "topic": "liver-disease",
+    "skill": "Select antimitochondrial antibody testing in persistent unexplained cholestasis",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Первичный билиарный холангит",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_534274/76ba409b789fb1e4def1ccf34c6776d652f2cfe8/",
+        "section": "2.3.2, Иммунологическая диагностика",
+        "version": "1033_1",
+        "region": "RU",
+        "evidence": "Test for AMA or AMA-M2 in patients with raised alkaline phosphatase or other features of chronic cholestasis."
+      },
+      {
+        "title": "EASL: Primary biliary cholangitis guideline",
+        "url": "https://easl.eu/wp-content/uploads/2018/10/PBC-English-report.pdf",
+        "section": "Figure 2, Work-up of chronic cholestasis",
+        "version": "2017",
+        "region": "Europe",
+        "evidence": "Include AMA and disease-specific autoantibodies after initial assessment and ultrasound do not reveal an explanation for cholestasis."
+      }
+    ],
+    "en": {
+      "stem": "An adult has persistent itching with raised alkaline phosphatase and GGT on repeat tests. Ultrasound does not show biliary dilatation or a focal lesion. Which blood test is most relevant when considering primary biliary cholangitis?",
+      "options": [
+        "Anti-cyclic citrullinated peptide antibodies",
+        "Antimitochondrial antibodies, including AMA-M2 where available",
+        "Creatine kinase",
+        "Thyroid peroxidase antibodies"
+      ],
+      "explanation": "In persistent unexplained cholestasis, test for antimitochondrial antibodies. A positive result is interpreted with liver biochemistry and the clinical work-up for alternative causes of cholestasis."
+    },
+    "ru": {
+      "stem": "У взрослого сохраняется кожный зуд, при повторных анализах повышены щелочная фосфатаза и ГГТ. По данным УЗИ нет расширения желчных протоков или очагового образования. Какой анализ крови наиболее информативен при подозрении на первичный билиарный холангит?",
+      "options": [
+        "Антитела к циклическому цитруллинированному пептиду",
+        "Антимитохондриальные антитела, включая АМА-М2 при доступности",
+        "Креатинкиназа",
+        "Антитела к тиреопероксидазе"
+      ],
+      "explanation": "При стойком необъяснимом холестазе определяют антимитохондриальные антитела. Положительный результат оценивают вместе с биохимическими показателями печени и результатами обследования на другие причины холестаза."
+    }
+  },
+  {
+    "concept": "hematology-mucocutaneous-bleeding-von-willebrand-testing",
+    "subject": "hematology",
+    "topic": "haemostasis",
+    "skill": "Request specific von Willebrand factor tests when mucocutaneous bleeding suggests von Willebrand disease",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Болезнь Виллебранда",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_538872/981cecc1a741006c819cb01e953bb8243e887b68/",
+        "section": "2.3, Лабораторные диагностические исследования",
+        "version": "123_6",
+        "region": "RU",
+        "evidence": "Specific laboratory testing includes VWF antigen, VWF activity and factor VIII activity."
+      },
+      {
+        "title": "ASH, ISTH, NHF and WFH: Diagnosis of von Willebrand disease",
+        "url": "https://ashpublications.org/bloodadvances/article/5/1/280/474888/ASH-ISTH-NHF-WFH-2021-guidelines-on-the-diagnosis",
+        "section": "Diagnostic algorithm and recommendations 1–3",
+        "version": "2021",
+        "region": "International",
+        "evidence": "Specific initial blood testing includes VWF antigen, platelet-dependent VWF activity and factor VIII coagulant activity."
+      }
+    ],
+    "en": {
+      "stem": "An adult reports recurrent nosebleeds since childhood and prolonged bleeding after dental work. Platelet count and routine clotting times are normal. Which next tests are most appropriate if von Willebrand disease is suspected?",
+      "options": [
+        "D-dimer alone",
+        "Repeat prothrombin time alone and stop if normal",
+        "Serum ferritin alone to establish the bleeding disorder",
+        "Von Willebrand factor antigen and platelet-dependent activity, plus factor VIII activity"
+      ],
+      "explanation": "Routine clotting screens do not exclude von Willebrand disease. The mucocutaneous bleeding history warrants the specific von Willebrand factor panel and factor VIII activity, interpreted through the local haematology pathway."
+    },
+    "ru": {
+      "stem": "У взрослого с детства повторяются носовые кровотечения, а после стоматологических процедур кровотечение долго не останавливается. Число тромбоцитов и основные показатели времени свёртывания в норме. Какие исследования показаны при подозрении на болезнь Виллебранда?",
+      "options": [
+        "Только D-димер",
+        "Только повторное протромбиновое время с прекращением обследования при нормальном результате",
+        "Только ферритин сыворотки для установления причины кровоточивости",
+        "Антиген и тромбоцит-зависимая активность фактора Виллебранда, а также активность фактора VIII"
+      ],
+      "explanation": "Нормальные результаты обычных тестов свёртывания не исключают болезнь Виллебранда. При кровотечениях со слизистых показаны специальные исследования фактора Виллебранда и активности фактора VIII с интерпретацией по местному гематологическому маршруту."
+    }
+  }
+]
