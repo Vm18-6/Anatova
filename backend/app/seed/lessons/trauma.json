@@ -1,0 +1,301 @@
+{
+  "slug": "trauma",
+  "subject_slug": "emergency-medicine",
+  "topic_slug": "trauma",
+  "title": "Adult major trauma: primary survey and haemorrhage",
+  "summary": "Prioritise immediate threats, start haemorrhage care, and choose imaging based on haemodynamic status and response to resuscitation.",
+  "minutes": 10,
+  "sources": {
+    "press": {
+      "title": "NICE NG39: Major trauma: assessment and initial management",
+      "url": "https://www.nice.org.uk/guidance/ng39/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.1"
+    },
+    "tourniquet": {
+      "title": "NICE NG39: Major trauma: assessment and initial management",
+      "url": "https://www.nice.org.uk/guidance/ng39/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.2"
+    },
+    "airway": {
+      "title": "NICE NG39: Major trauma: assessment and initial management",
+      "url": "https://www.nice.org.uk/guidance/ng39/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.1"
+    },
+    "txa": {
+      "title": "NICE NG39: Major trauma: assessment and initial management",
+      "url": "https://www.nice.org.uk/guidance/ng39/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.4"
+    },
+    "txa-time": {
+      "title": "NICE NG39: Major trauma: assessment and initial management",
+      "url": "https://www.nice.org.uk/guidance/ng39/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.5"
+    },
+    "protocol": {
+      "title": "NICE NG39: Major trauma: assessment and initial management",
+      "url": "https://www.nice.org.uk/guidance/ng39/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.13"
+    },
+    "blood": {
+      "title": "NICE NG39: Major trauma: assessment and initial management",
+      "url": "https://www.nice.org.uk/guidance/ng39/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.27"
+    },
+    "minimal": {
+      "title": "NICE NG39: Major trauma: assessment and initial management",
+      "url": "https://www.nice.org.uk/guidance/ng39/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.29"
+    },
+    "ct": {
+      "title": "NICE NG39: Major trauma: assessment and initial management",
+      "url": "https://www.nice.org.uk/guidance/ng39/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.31"
+    },
+    "whole": {
+      "title": "NICE NG39: Major trauma: assessment and initial management",
+      "url": "https://www.nice.org.uk/guidance/ng39/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.34"
+    },
+    "survey": {
+      "title": "NICE NG39: Major trauma: assessment and initial management",
+      "url": "https://www.nice.org.uk/guidance/ng39/chapter/Context",
+      "language": "en",
+      "section": "Context: primary survey"
+    },
+    "ru": {
+      "title": "Минздрав России: Закрытая травма груди",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_522005/bfbec176e3a650d83cb164db5894217c5cc0fb5d/",
+      "language": "ru",
+      "section": "2.5. Иные диагностические исследования, комментарий о нестабильной гемодинамике"
+    }
+  },
+  "claims": {
+    "sequence": {
+      "text": "Start the primary survey with catastrophic haemorrhage, then assess airway with spinal protection, breathing, circulation, neurological status, and exposure and environment.",
+      "quote": "Clinicians conduct a rapid primary survey using a prioritising sequence, such as ABCDE (catastrophic haemorrhage, airway with spinal protection, breathing, circulation, disability [neurological] and exposure and environment).",
+      "source_id": "survey"
+    },
+    "pressure": {
+      "text": "Use simple dressings with direct pressure to control external bleeding.",
+      "quote": "Use simple dressings with direct pressure to control external haemorrhage.",
+      "source_id": "press"
+    },
+    "limb": {
+      "text": "For major limb trauma, use a tourniquet when direct pressure fails to control life-threatening bleeding.",
+      "quote": "In patients with major limb trauma use a tourniquet if direct pressure has failed to control life‑threatening haemorrhage.",
+      "source_id": "tourniquet"
+    },
+    "secure": {
+      "text": "If a patient with major trauma cannot maintain the airway or ventilation, NICE recommends drug-assisted rapid sequence induction and intubation as the definitive method.",
+      "quote": "Use drug-assisted rapid sequence induction (RSI) of anaesthesia and intubation as the definitive method of securing the airway in patients with major trauma who cannot maintain their airway and/or ventilation.",
+      "source_id": "airway"
+    },
+    "early_txa": {
+      "text": "NICE recommends intravenous tranexamic acid as soon as possible in major trauma with active or suspected active bleeding.",
+      "quote": "Use intravenous tranexamic acid as soon as possible in patients with major trauma and active or suspected active bleeding.",
+      "source_id": "txa"
+    },
+    "time_limit": {
+      "text": "Under NICE, do not give intravenous tranexamic acid more than 3 hours after injury unless there is evidence of hyperfibrinolysis.",
+      "quote": "Do not use intravenous tranexamic acid more than 3 hours after injury in patients with major trauma unless there is evidence of hyperfibrinolysis.",
+      "source_id": "txa-time"
+    },
+    "activate": {
+      "text": "Activate the major haemorrhage protocol based on physiology, including haemodynamic status and response to immediate volume resuscitation.",
+      "quote": "Use physiological criteria that include the patient's haemodynamic status and their response to immediate volume resuscitation to activate the major haemorrhage protocol.",
+      "source_id": "protocol"
+    },
+    "components": {
+      "text": "NICE starts active bleeding resuscitation with a fixed-ratio blood component protocol, then switches to coagulation-test-guided treatment at the earliest opportunity.",
+      "quote": "For patients with active bleeding, start with a fixed‑ratio protocol for blood components and change to a protocol guided by laboratory coagulation results at the earliest opportunity.",
+      "source_id": "blood"
+    },
+    "nonresponse": {
+      "text": "When suspected haemorrhage causes haemodynamic instability and the patient does not respond to volume resuscitation, limit imaging to the minimum that directs intervention.",
+      "quote": "Limit diagnostic imaging (such as chest and pelvis X‑rays or FAST [focused assessment with sonography for trauma]) to the minimum needed to direct intervention in patients with suspected haemorrhage and haemodynamic instability who are not responding to volume resuscitation.",
+      "source_id": "minimal"
+    },
+    "ru_priority": {
+      "text": "In its closed chest trauma guideline, Minzdrav prioritises identifying and managing impaired breathing and ongoing bleeding when haemodynamics are unstable.",
+      "quote": "при нестабильной гемодинамике в первую очередь следует выявить и устранить нарушения функции внешнего дыхания и продолжающееся кровотечение.",
+      "source_id": "ru"
+    },
+    "immediate_ct": {
+      "text": "Consider immediate CT for suspected haemorrhage when haemodynamics are normal or the patient is responding to resuscitation.",
+      "quote": "Consider immediate CT for patients with suspected haemorrhage if they are responding to resuscitation or if their haemodynamic status is normal.",
+      "source_id": "ct"
+    },
+    "whole_body": {
+      "text": "NICE recommends whole-body CT in adults with blunt major trauma and suspected multiple injuries.",
+      "quote": "Use whole‑body CT (consisting of a vertex‑to‑toes scanogram followed by a CT from vertex to mid‑thigh) in adults (16 or over) with blunt major trauma and suspected multiple injuries.",
+      "source_id": "whole"
+    }
+  },
+  "steps": [
+    {
+      "id": "survey",
+      "title": "Start the C-ABCDE primary survey",
+      "body": [
+        "In C-ABCDE, the first C is catastrophic haemorrhage. Then assess airway with spinal protection, breathing, circulation, neurological status, and exposure and environment. Use the sequence to put the most immediate threats first."
+      ],
+      "cite": [
+        "sequence"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "external",
+      "title": "Control life-threatening external bleeding",
+      "body": [
+        "Use direct pressure with a simple dressing. For major limb trauma, use a tourniquet if direct pressure fails to control life-threatening bleeding."
+      ],
+      "cite": [
+        "pressure",
+        "limb"
+      ],
+      "checks": [
+        {
+          "id": "limb_control",
+          "stem": "Direct pressure does not control life-threatening bleeding after major limb trauma. What does NICE recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Defer haemorrhage care until imaging"
+            },
+            {
+              "key": "B",
+              "text": "Use a tourniquet"
+            },
+            {
+              "key": "C",
+              "text": "Stop applying pressure and observe"
+            }
+          ],
+          "correct": "B",
+          "explanation": "A tourniquet is indicated in this NICE pathway when direct pressure fails to control life-threatening limb haemorrhage.",
+          "claim": "limb"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "airway",
+      "title": "Do not miss an unsafe airway",
+      "body": [
+        "If the patient cannot maintain their airway or ventilation, the definitive NICE approach is drug-assisted rapid sequence induction and intubation. In Minzdrav guidance for closed chest trauma, unstable haemodynamics make breathing impairment and ongoing bleeding immediate priorities."
+      ],
+      "cite": [
+        "secure",
+        "ru_priority"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "haemorrhage-care",
+      "title": "Start the major haemorrhage pathway",
+      "body": [
+        "Use haemodynamics and response to volume resuscitation to guide protocol activation. Under NICE, start active bleeding resuscitation with fixed-ratio blood components, then move to coagulation-test guidance as soon as possible. Give intravenous tranexamic acid early for active or suspected active bleeding; NICE advises against starting it more than 3 hours after injury unless hyperfibrinolysis is evident."
+      ],
+      "cite": [
+        "activate",
+        "components",
+        "early_txa",
+        "time_limit"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "unstable",
+      "title": "Unstable and not responding: limit imaging",
+      "body": [
+        "If haemorrhage is suspected and haemodynamics remain unstable despite volume resuscitation, NICE limits imaging to what is needed to direct intervention. Do not make a full imaging work-up a prerequisite for haemorrhage control."
+      ],
+      "cite": [
+        "nonresponse"
+      ],
+      "checks": [
+        {
+          "id": "imaging_nonresponse",
+          "stem": "A patient with suspected haemorrhage remains unstable despite volume resuscitation. Which imaging strategy fits NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The minimum needed to direct intervention"
+            },
+            {
+              "key": "B",
+              "text": "Mandatory whole-body CT before action"
+            },
+            {
+              "key": "C",
+              "text": "Wait for a complete imaging work-up"
+            }
+          ],
+          "correct": "A",
+          "explanation": "In a non-responder, imaging should be limited to what directs intervention.",
+          "claim": "nonresponse"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "ct",
+      "title": "Normal haemodynamics or a response: consider CT",
+      "body": [
+        "Consider immediate CT for suspected haemorrhage if haemodynamics are normal or the patient is responding to resuscitation. In the CT pathway, NICE recommends whole-body CT for adults with blunt major trauma and suspected multiple injuries. This does not override the minimum-imaging approach for a haemodynamically unstable non-responder."
+      ],
+      "cite": [
+        "immediate_ct",
+        "whole_body"
+      ],
+      "checks": [
+        {
+          "id": "imaging_responder",
+          "stem": "A patient with suspected internal bleeding is responding to resuscitation. What should the team consider under NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No imaging is indicated if the patient responds"
+            },
+            {
+              "key": "B",
+              "text": "Defer imaging until the next day"
+            },
+            {
+              "key": "C",
+              "text": "Immediate CT"
+            }
+          ],
+          "correct": "C",
+          "explanation": "A response to resuscitation, or normal haemodynamics, supports considering immediate CT.",
+          "claim": "immediate_ct"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "emergency medicine",
+  "source": {
+    "title": "Минздрав России: Закрытая травма груди",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_522005/bfbec176e3a650d83cb164db5894217c5cc0fb5d/",
+    "language": "ru",
+    "section": "2.5. Иные диагностические исследования, комментарий о нестабильной гемодинамике"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

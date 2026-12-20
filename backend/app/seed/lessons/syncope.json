@@ -1,0 +1,284 @@
+{
+  "slug": "syncope",
+  "subject_slug": "cardiology",
+  "topic_slug": "syncope",
+  "title": "Transient loss of consciousness in adults",
+  "summary": "Reconstruct the episode, obtain an initial ECG, and distinguish orthostatic clues from indications for urgent cardiac assessment.",
+  "minutes": 9,
+  "sources": {
+    "history": {
+      "title": "NICE CG109: Transient loss of consciousness in over 16s",
+      "url": "https://www.nice.org.uk/guidance/CG109/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.1.2"
+    },
+    "exam": {
+      "title": "NICE CG109: Transient loss of consciousness in over 16s",
+      "url": "https://www.nice.org.uk/guidance/CG109/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.2.1"
+    },
+    "ecg": {
+      "title": "NICE CG109: Transient loss of consciousness in over 16s",
+      "url": "https://www.nice.org.uk/guidance/CG109/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.2.2"
+    },
+    "urgent": {
+      "title": "NICE CG109: Transient loss of consciousness in over 16s",
+      "url": "https://www.nice.org.uk/guidance/CG109/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.4.2"
+    },
+    "now": {
+      "title": "NICE CG109: Transient loss of consciousness in over 16s",
+      "url": "https://www.nice.org.uk/guidance/CG109/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.4.1"
+    },
+    "faint": {
+      "title": "NICE CG109: Transient loss of consciousness in over 16s",
+      "url": "https://www.nice.org.uk/guidance/CG109/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.4.3"
+    },
+    "postural": {
+      "title": "NICE CG109: Transient loss of consciousness in over 16s",
+      "url": "https://www.nice.org.uk/guidance/CG109/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.1.2"
+    },
+    "rhythm": {
+      "title": "NICE CG109: Transient loss of consciousness in over 16s",
+      "url": "https://www.nice.org.uk/guidance/CG109/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.2.4"
+    },
+    "ru": {
+      "title": "Минздрав России: Синкопальные состояния",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_549453/8766cbc07d957348f2c583fdcc9ab5e113d2ebb1/",
+      "language": "ru",
+      "section": "2.4.5.1. Активная ортостатическая проба"
+    }
+  },
+  "claims": {
+    "witness": {
+      "text": "Ask the patient and witnesses what happened before, during and after the event.",
+      "quote": "Ask the person who has had the suspected TLoC, and any witnesses, to describe what happened before, during and after the event.",
+      "source_id": "history"
+    },
+    "urgent_cause": {
+      "text": "If an underlying condition needs immediate action, act on that urgency rather than using the routine referral pathway.",
+      "quote": "If TLoC is secondary to a condition that requires immediate action, use clinical judgement to determine appropriate management and the urgency of treatment.",
+      "source_id": "now"
+    },
+    "pressure": {
+      "text": "Measure lying and standing blood pressure when clinically appropriate.",
+      "quote": "- lying and standing blood pressure if clinically appropriate",
+      "source_id": "exam"
+    },
+    "initial_ecg": {
+      "text": "Record an initial 12-lead ECG.",
+      "quote": "Record a 12-lead electrocardiogram (ECG)",
+      "source_id": "ecg"
+    },
+    "ecg_warning": {
+      "text": "NICE treats conduction abnormalities, long or short QT, and ST-segment or T-wave abnormalities as red flags.",
+      "quote": "conduction abnormality (for example, complete right or left bundle branch block or any degree of heart block)\n- evidence of a long or short QT interval or\n- any ST segment or T wave abnormalities.",
+      "source_id": "ecg"
+    },
+    "exercise": {
+      "text": "NICE lists relevant ECG abnormalities, heart failure and loss of consciousness during exertion as red flags.",
+      "quote": "- an ECG abnormality (see recommendations 1.1.2.2 and 1.1.2.3)\n- heart failure (history or physical signs)\n- TLoC during exertion",
+      "source_id": "urgent"
+    },
+    "referral_timing": {
+      "text": "NICE calls for urgent cardiovascular referral for patients with red flags, with specialist review and prioritisation within 24 hours.",
+      "quote": "Refer urgently for cardiovascular assessment, with the referral reviewed and prioritised by an appropriate specialist within 24 hours, anyone with TLoC who also has any of the following:",
+      "source_id": "urgent"
+    },
+    "other_flags": {
+      "text": "Other NICE red flags include sudden cardiac death in a relative younger than 40 or an inherited cardiac condition in the family, new or unexplained breathlessness, and a heart murmur.",
+      "quote": "family history of sudden cardiac death in people aged younger than 40 years and/or an inherited cardiac condition\n- new or unexplained breathlessness\n- a heart murmur.",
+      "source_id": "urgent"
+    },
+    "postural_negative": {
+      "text": "Suggestive postural symptoms with unconfirming blood pressure measurements warrant further specialist cardiovascular assessment.",
+      "quote": "If blood pressure measurements do not confirm postural hypotension despite suggestive symptoms refer the person for further specialist cardiovascular assessment.",
+      "source_id": "postural"
+    },
+    "active_stand": {
+      "text": "Minzdrav recommends an active standing test in initial assessment for recurrent orthostatic symptoms, fainting, presyncope or unexplained falls.",
+      "quote": "Рекомендуется проведение активной ортостатической пробы на первоначальном этапе обследования пациентов с повторяющимися симптомами, связанными с ортостазом, обмороками, предобморочными состояниями и необъяснимыми падениями для выявления ОГ, а также других видов ортостатических нарушений",
+      "source_id": "ru"
+    },
+    "vasovagal": {
+      "text": "Prolonged standing, a trigger such as pain, and a warm or sweaty prodrome support uncomplicated faint when no alternative features are present.",
+      "quote": "P osture – prolonged standing, or similar episodes that have been prevented by lying down\n- P rovoking factors (such as pain or a medical procedure)\n- P rodromal symptoms (such as sweating or feeling warm/hot before TLoC).",
+      "source_id": "faint"
+    },
+    "rhythm_monitor": {
+      "text": "If an arrhythmic cause is suspected, use ambulatory ECG rather than tilt testing as the first-line investigation.",
+      "quote": "For people with a suspected cardiac arrhythmic cause of syncope, offer an ambulatory ECG and do not offer a tilt test as a first-line investigation.",
+      "source_id": "rhythm"
+    }
+  },
+  "steps": [
+    {
+      "id": "reconstruct",
+      "title": "Start with the event",
+      "body": [
+        "Ask the patient and witnesses to reconstruct the sequence before, during and after the blackout. If the likely cause needs immediate treatment, address it without waiting for specialist referral."
+      ],
+      "cite": [
+        "witness",
+        "urgent_cause"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "ecg",
+      "title": "Record a 12-lead ECG",
+      "body": [
+        "Obtain the ECG at initial assessment. Conduction abnormalities, abnormal QT duration or ST/T changes are warning signs in the NICE pathway."
+      ],
+      "cite": [
+        "initial_ecg",
+        "ecg_warning"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "red-flags",
+      "title": "Recognise cardiac red flags",
+      "body": [
+        "Blackout during exertion, a relevant ECG abnormality, heart failure, a qualifying family history, new or unexplained breathlessness, or a murmur require urgent cardiovascular referral under NICE. The 24-hour target is for specialist review and prioritisation of the referral, not permission to wait when immediate care is needed."
+      ],
+      "cite": [
+        "exercise",
+        "other_flags",
+        "urgent_cause",
+        "referral_timing"
+      ],
+      "checks": [
+        {
+          "id": "exertional",
+          "stem": "An adult loses consciousness while running. The adult has recovered fully, and initial assessment does not reveal a condition needing immediate treatment. What does NICE advise next?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Assume a simple faint"
+            },
+            {
+              "key": "B",
+              "text": "Urgent cardiovascular referral"
+            },
+            {
+              "key": "C",
+              "text": "Only check standing pressure"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Loss of consciousness during exertion is a red flag even without a known ECG abnormality. Refer urgently. The 24-hour target covers specialist review and prioritisation of that referral; it is not a waiting period for emergency care.",
+          "claim": "exercise"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "orthostatic",
+      "title": "Assess the orthostatic hypothesis",
+      "body": [
+        "Compare lying and standing blood pressure when appropriate. Minzdrav’s syncope guideline uses the active standing test in initial assessment of recurrent posture-related symptoms, fainting, presyncope or unexplained falls, to investigate orthostatic intolerance. It does not replace assessment of cardiac red flags. When postural symptoms fit but measurements do not confirm postural hypotension, NICE advises specialist cardiovascular assessment."
+      ],
+      "cite": [
+        "pressure",
+        "active_stand",
+        "postural_negative"
+      ],
+      "checks": [
+        {
+          "id": "unconfirmed",
+          "stem": "Symptoms suggest postural hypotension but blood pressure measurements do not confirm it. What next?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Refer for further specialist cardiovascular assessment"
+            },
+            {
+              "key": "B",
+              "text": "Confirm the diagnosis based on posture alone"
+            },
+            {
+              "key": "C",
+              "text": "Rule out any cardiovascular cause"
+            }
+          ],
+          "correct": "A",
+          "explanation": "NICE advises referral when suggestive symptoms and measurements disagree.",
+          "claim": "postural_negative"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "simple-faint",
+      "title": "Recognise the pattern of a simple faint",
+      "body": [
+        "Think of posture, provoking factors and prodrome: prolonged standing, pain, and preceding warmth or sweating support a simple faint only if the initial assessment does not suggest a different diagnosis."
+      ],
+      "cite": [
+        "vasovagal"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "cardiac-testing",
+      "title": "Match further tests to the concern",
+      "body": [
+        "Suspected arrhythmia calls for ambulatory ECG, not tilt testing as the first investigation."
+      ],
+      "cite": [
+        "rhythm_monitor"
+      ],
+      "checks": [
+        {
+          "id": "first-test",
+          "stem": "Which test comes first when an arrhythmic cause is suspected?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tilt testing"
+            },
+            {
+              "key": "B",
+              "text": "No further testing"
+            },
+            {
+              "key": "C",
+              "text": "Ambulatory ECG"
+            }
+          ],
+          "correct": "C",
+          "explanation": "NICE recommends ambulatory recording before considering tilt testing in this pathway.",
+          "claim": "rhythm_monitor"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "cardiology",
+  "source": {
+    "title": "Минздрав России: Синкопальные состояния",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_549453/8766cbc07d957348f2c583fdcc9ab5e113d2ebb1/",
+    "language": "ru",
+    "section": "2.4.5.1. Активная ортостатическая проба"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
