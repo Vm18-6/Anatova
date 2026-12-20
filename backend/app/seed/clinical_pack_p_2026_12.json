@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "urology-painful-acute-urinary-retention-urgent-drainage",
+    "subject": "urology",
+    "topic": "urinary-retention-and-luts",
+    "skill": "Recognise acute urinary retention and arrange immediate bladder drainage",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Доброкачественная гиперплазия предстательной железы",
+        "url": "https://base.garant.ru/409357126/",
+        "section": "Термины и определения, острая задержка мочи",
+        "version": "2024",
+        "region": "RU",
+        "evidence": "Acute urinary retention is inability to pass urine with a painful palpable or percussible bladder."
+      },
+      {
+        "title": "NICE CG97: Lower urinary tract symptoms in men",
+        "url": "https://www.nice.org.uk/guidance/cg97/chapter/recommendations",
+        "section": "1.7.1, Treating urinary retention",
+        "version": "CG97",
+        "region": "UK",
+        "evidence": "Immediately catheterise men with acute urinary retention."
+      }
+    ],
+    "en": {
+      "stem": "An older man with longstanding lower urinary tract symptoms develops a painful inability to pass urine and a palpable distended bladder. There is no trauma or sign of urethral injury. Which immediate management is most appropriate?",
+      "options": [
+        "Advise him to drink more fluid and return tomorrow",
+        "Start an oral alpha blocker as the only immediate measure and wait",
+        "Arrange immediate bladder drainage by catheterisation",
+        "Defer treatment until outpatient prostate imaging"
+      ],
+      "explanation": "Painful inability to pass urine with a distended bladder is acute urinary retention. Drain the bladder promptly by catheterisation, following the local pathway. If catheterisation is unsafe or fails, get urgent urological help rather than persisting with traumatic attempts."
+    },
+    "ru": {
+      "stem": "У пожилого мужчины с длительными симптомами нижних мочевых путей возникли болезненная невозможность помочиться и пальпируемое переполнение мочевого пузыря. Травмы и признаков повреждения уретры нет. Какова наиболее подходящая неотложная тактика?",
+      "options": [
+        "Посоветовать пить больше жидкости и прийти завтра",
+        "Назначить только альфа-адреноблокатор внутрь и ждать эффекта",
+        "Немедленно обеспечить отведение мочи с помощью катетеризации",
+        "Отложить лечение до амбулаторной визуализации предстательной железы"
+      ],
+      "explanation": "Болезненная невозможность помочиться при переполненном мочевом пузыре указывает на острую задержку мочи. Необходимо быстро опорожнить мочевой пузырь катетером по местному порядку. Если катетеризация небезопасна или не удалась, нужна срочная урологическая помощь, а не повторные травматичные попытки."
+    }
+  },
+  {
+    "concept": "cardiology-exertional-syncope-systolic-murmur-urgent-echo",
+    "subject": "cardiology",
+    "topic": "valvular-heart-disease",
+    "skill": "Prioritise urgent echocardiographic assessment of suspected symptomatic aortic stenosis",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Аортальный стеноз",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=37_2&op=GetClinrecPdf",
+        "section": "Раздел 2, Диагностика: ЭхоКГ при симптомах и грубом систолическом шуме",
+        "version": "37_2",
+        "region": "RU",
+        "evidence": "Echocardiography is recommended in suspected aortic stenosis with a harsh systolic murmur or characteristic symptoms."
+      },
+      {
+        "title": "NICE NG208: Heart valve disease presenting in adults",
+        "url": "https://www.nice.org.uk/guidance/ng208/chapter/recommendations",
+        "section": "1.1.3, Referral for urgent specialist assessment or urgent echocardiography",
+        "version": "NG208",
+        "region": "UK",
+        "evidence": "Arrange urgent specialist assessment including an echocardiogram, or urgent echocardiography alone if unavailable, for systolic murmur with exertional syncope."
+      }
+    ],
+    "en": {
+      "stem": "An older adult has a recent episode of syncope while walking uphill. They are stable at assessment and have a harsh ejection systolic murmur that radiates to the carotids. Which test is most useful to evaluate suspected structural valve disease urgently?",
+      "options": [
+        "Transthoracic echocardiography",
+        "Routine carotid ultrasound as the only test",
+        "A tilt-table test before any cardiac imaging",
+        "Routine chest radiography as the definitive valve test"
+      ],
+      "explanation": "Exertional syncope and a harsh systolic murmur raise concern for significant aortic stenosis. Arrange urgent specialist assessment with transthoracic echocardiography to evaluate valve structure and severity. Do not delay valve assessment for routine noncardiac tests."
+    },
+    "ru": {
+      "stem": "Пожилой пациент недавно потерял сознание при ходьбе в гору. На осмотре состояние стабильное. Выслушивается грубый систолический шум изгнания с проведением на сонные артерии. Какое исследование наиболее полезно для срочной оценки предполагаемого клапанного порока?",
+      "options": [
+        "Трансторакальная эхокардиография",
+        "Только плановое УЗИ сонных артерий",
+        "Тилт-тест до любых методов визуализации сердца",
+        "Обзорная рентгенография грудной клетки как окончательное исследование клапана"
+      ],
+      "explanation": "Обморок при нагрузке и грубый систолический шум заставляют заподозрить значимый аортальный стеноз. Необходимо срочно организовать осмотр специалиста и трансторакальную ЭхоКГ для оценки строения клапана и тяжести порока. Плановые некардиологические исследования не должны задерживать оценку клапана."
+    }
+  },
+  {
+    "concept": "dermatology-severe-soft-tissue-infection-urgent-surgical-review",
+    "subject": "dermatology",
+    "topic": "skin-and-soft-tissue-infection",
+    "skill": "Recognise a possible necrotising soft-tissue infection and escalate immediately",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Сепсис у взрослых",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-sepsis-u-vzroslykh-odobreny-minzdravom/klinicheskie-rekomendatsii_1/2/2.4-instrumentalnye-diagnosticheskie-issledovaniia/5_2/",
+        "section": "2.4 Инструментальные диагностические исследования; 5. Некротические инфекции мягких тканей",
+        "version": "898_1",
+        "region": "RU",
+        "evidence": "Imaging can assist when the clinical picture is unclear but cannot definitively confirm necrotising fasciitis; definitive diagnosis may require operative assessment."
+      },
+      {
+        "title": "NHS Lothian: Severe soft tissue infection including suspected necrotising fasciitis",
+        "url": "https://www.rightdecisions.scot.nhs.uk/antimicrobial-prescribing-nhs-lothian/body-systems/skin-and-soft-tissue-infections/severe-soft-tissue-infection-including-suspected-necrotising-fasciitis-and-fourniers-gangrene/",
+        "section": "Required investigations and escalation",
+        "version": "Current NHS Lothian guidance, reviewed December 2026",
+        "region": "UK",
+        "evidence": "Get early senior surgical review and do not delay that review or surgery to obtain CT."
+      }
+    ],
+    "en": {
+      "stem": "An adult has rapidly spreading leg swelling and erythema, severe pain much greater than the visible skin findings, and new systemic toxicity. Necrotising soft-tissue infection is suspected. What is the priority alongside resuscitation and empiric antibiotics?",
+      "options": [
+        "Wait for the next day to see whether the skin declares itself",
+        "Use a negative plain X-ray to exclude necrotising infection",
+        "Wait for CT results before contacting surgery",
+        "Obtain immediate surgical assessment without delaying for imaging"
+      ],
+      "explanation": "Rapid progression with pain out of proportion and systemic illness is a warning for necrotising infection. Involve surgery immediately while starting resuscitation and empiric treatment as appropriate. Imaging can help in selected uncertain cases but must not delay surgical assessment."
+    },
+    "ru": {
+      "stem": "У взрослого быстро нарастают отёк и покраснение ноги. Сильная боль несоразмерна видимым изменениям кожи, появились признаки тяжёлого общего состояния. Подозревается некротизирующая инфекция мягких тканей. Что приоритетно наряду со стабилизацией состояния и эмпирической антибиотикотерапией?",
+      "options": [
+        "Дождаться следующего дня, чтобы кожные изменения стали выраженнее",
+        "Исключить некротизирующую инфекцию при отрицательной обзорной рентгенограмме",
+        "Обратиться к хирургу только после получения результата КТ",
+        "Немедленно привлечь хирурга, не откладывая осмотр ради визуализации"
+      ],
+      "explanation": "Быстрое прогрессирование, несоразмерно сильная боль и тяжёлое общее состояние заставляют заподозрить некротизирующую инфекцию. Хирурга привлекают немедленно, одновременно начиная стабилизацию состояния и эмпирическое лечение по показаниям. Визуализация помогает в отдельных неясных случаях, но не должна задерживать осмотр хирурга."
+    }
+  }
+]
