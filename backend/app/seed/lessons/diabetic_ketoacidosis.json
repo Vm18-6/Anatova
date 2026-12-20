@@ -1,0 +1,287 @@
+{
+  "slug": "diabetic-ketoacidosis",
+  "subject_slug": "endocrinology",
+  "topic_slug": "diabetic-ketoacidosis",
+  "title": "Diabetic ketoacidosis in adults",
+  "summary": "Confirm diabetic ketoacidosis (DKA), monitor fluids, electrolytes and insulin in hospital, and plan a safe transition after the acidosis resolves. Pregnancy and paediatric DKA need their own pathways.",
+  "minutes": 15,
+  "sources": {
+    "ru-ketones": {
+      "title": "Минздрав России: Сахарный диабет 1 типа у взрослых (2025, ID 286_3)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=286_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.3: Лабораторные диагностические исследования, определение кетоновых тел"
+    },
+    "jbds-diagnosis": {
+      "title": "Joint British Diabetes Societies (JBDS 02): The Management of Diabetic Ketoacidosis in Adults (March 2023)",
+      "url": "https://abcd.care/sites/default/files/site_uploads/JBDS_Guidelines_Current/JBDS_02_DKA_Guideline_with_QR_code_March_2023.pdf",
+      "language": "en",
+      "section": "Diagnosis of DKA and Euglycaemic DKA"
+    },
+    "jbds-initial": {
+      "title": "Joint British Diabetes Societies (JBDS 02): The Management of Diabetic Ketoacidosis in Adults (March 2023)",
+      "url": "https://abcd.care/sites/default/files/site_uploads/JBDS_Guidelines_Current/JBDS_02_DKA_Guideline_with_QR_code_March_2023.pdf",
+      "language": "en",
+      "section": "Box 1, actions 1–5; Fluid administration and deficits"
+    },
+    "jbds-monitor": {
+      "title": "Joint British Diabetes Societies (JBDS 02): The Management of Diabetic Ketoacidosis in Adults (March 2023)",
+      "url": "https://abcd.care/sites/default/files/site_uploads/JBDS_Guidelines_Current/JBDS_02_DKA_Guideline_with_QR_code_March_2023.pdf",
+      "language": "en",
+      "section": "Box 2: Potassium replacement; Box 3, action 1; Point of care testing"
+    },
+    "jbds-glucose": {
+      "title": "Joint British Diabetes Societies (JBDS 02): The Management of Diabetic Ketoacidosis in Adults (March 2023)",
+      "url": "https://abcd.care/sites/default/files/site_uploads/JBDS_Guidelines_Current/JBDS_02_DKA_Guideline_with_QR_code_March_2023.pdf",
+      "language": "en",
+      "section": "Intravenous glucose concentration; Box 3, actions 2–3"
+    },
+    "jbds-transition": {
+      "title": "Joint British Diabetes Societies (JBDS 02): The Management of Diabetic Ketoacidosis in Adults (March 2023)",
+      "url": "https://abcd.care/sites/default/files/site_uploads/JBDS_Guidelines_Current/JBDS_02_DKA_Guideline_with_QR_code_March_2023.pdf",
+      "language": "en",
+      "section": "Boxes 4 and 6: Resolution of DKA and transfer to subcutaneous insulin"
+    },
+    "jbds-prevention": {
+      "title": "Joint British Diabetes Societies (JBDS 02): The Management of Diabetic Ketoacidosis in Adults (March 2023)",
+      "url": "https://abcd.care/sites/default/files/site_uploads/JBDS_Guidelines_Current/JBDS_02_DKA_Guideline_with_QR_code_March_2023.pdf",
+      "language": "en",
+      "section": "Other considerations: Precipitating factors, education and preventing recurrence"
+    },
+    "consensus-review": {
+      "title": "Hyperglycaemic crises in adults with diabetes: consensus report",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900/",
+      "language": "en",
+      "section": "Treatment: Potassium"
+    }
+  },
+  "claims": {
+    "low_potassium": {
+      "text": "In the international consensus, initial low potassium requires potassium replacement and delaying insulin until potassium rises above 3.5 mmol/L.",
+      "quote": "potassium replacement should begin at a rate of 10 mmol/h, and insulin therapy should be delayed until the potassium level increases to >3.5 mmol/l",
+      "source_id": "consensus-review"
+    },
+    "test_ketones": {
+      "text": "The Russian adult diabetes guideline recommends testing blood or urine ketones in people with established type 1 diabetes to assess metabolic disturbance. This recommendation is not, by itself, a DKA definition.",
+      "quote": "Рекомендуется определение (обнаружение) кетоновых тел в крови или в моче пациентам с диагностированным СД 1 для определения степени метаболических нарушений",
+      "source_id": "ru-ketones"
+    },
+    "diagnostic_triad": {
+      "text": "JBDS confirms DKA using three components: known diabetes or hyperglycaemia, raised ketones, and metabolic acidosis. Assess ketones and venous pH or bicarbonate rather than relying on glucose alone.",
+      "quote": "capillary or blood ketone concentration of >3.0 mmol/L or\nsignificant ketonuria (2+ **or** more on standard urine sticks)\n\n**The ‘A’** – a bicarbonate concentration of <15.0 mmol/L **and/or** venous pH <7.3",
+      "source_id": "jbds-diagnosis"
+    },
+    "euglycaemic_dka": {
+      "text": "In someone with known diabetes, normal or only modestly raised glucose does not exclude DKA.",
+      "quote": "people known to have diabetes but where the glucose is\nnormal, or not particularly raised.",
+      "source_id": "jbds-diagnosis"
+    },
+    "fluids": {
+      "text": "Start appropriate IV crystalloid to restore circulating volume and tailor fluid rate and volume to the patient, especially in heart or kidney failure.",
+      "quote": "In people with kidney failure or heart failure, as well as the elderly\nand adolescents, the rate and volume of fluid replacement may need to be modified.",
+      "source_id": "jbds-initial"
+    },
+    "potassium": {
+      "text": "Measure potassium early and repeat it during treatment. Abnormal potassium requires review of replacement and senior input when indicated.",
+      "quote": "If potassium is outside normal range, re-assess potassium replacement\nand check hourly. If abnormal after further hour seek immediate senior\nmedical advice",
+      "source_id": "jbds-monitor"
+    },
+    "insulin": {
+      "text": "Use a supervised, protocol-based fixed-rate IV insulin infusion in the JBDS pathway, with monitoring of glucose, ketones and electrolytes.",
+      "quote": "Commence a fixed rate intravenous insulin infusion",
+      "source_id": "jbds-initial"
+    },
+    "glucose_fall": {
+      "text": "Falling glucose does not show that ketones have cleared. Add IV glucose at the protocol threshold and continue insulin as directed while treating persistent ketoacidosis.",
+      "quote": "FRIII should be continued as well as an infusion of\n0.9% sodium chloride solution to maintain fluid replacement. But once the blood glucose\nfalls below 14.0 mmol/L, a 10% dextrose infusion should be added",
+      "source_id": "jbds-glucose"
+    },
+    "resolution": {
+      "text": "JBDS uses capillary ketones below 0.6 mmol/L and venous pH above 7.3 for biochemical resolution before the usual transition. The patient must also be ready and able to eat.",
+      "quote": "Convert to subcutaneous regime when biochemically stable\n(capillary ketones less than 0.6 mmol/L **AND** pH over 7.3) and the\npatient is ready and able to eat.",
+      "source_id": "jbds-transition"
+    },
+    "overlap": {
+      "text": "The JBDS meal-time transition calls for at least 30 minutes of overlap between the subcutaneous short-acting insulin dose and stopping the IV insulin infusion. Follow the local transition protocol with the diabetes team.",
+      "quote": "Do not discontinue intravenous**\n**insulin infusion until 30 minutes after subcutaneous short**\n**acting insulin has been given.",
+      "source_id": "jbds-transition"
+    },
+    "precipitating_cause": {
+      "text": "Identify and address likely triggers, such as intercurrent illness or missed insulin, before discharge.",
+      "quote": "Identification of precipitating factor(s) e.g. intercurrent illness or omission of insulin\ninjections",
+      "source_id": "jbds-prevention"
+    },
+    "sick_days": {
+      "text": "To reduce recurrence, provide written sick-day guidance and agree how to check ketones at home and how to contact the diabetes team for help.",
+      "quote": "Prevention of recurrence e.g. provision of written sick day rules\n\n• Insulin effectiveness e.g. their own insulin may be expired or denatured. This should\nbe checked prior to reuse\n\n• Assess the need for, and where necessary, provision of handheld ketone meters for\nuse at home – this should be the default position\n\n• Provision of a contact number on how to contact the diabetes specialist team out of\nhours",
+      "source_id": "jbds-prevention"
+    }
+  },
+  "steps": [
+    {
+      "id": "case",
+      "title": "Recognise the problem beyond the glucose value",
+      "body": [
+        "An adult with type 1 diabetes has vomiting and missed insulin during an illness. The first glucose value is not strikingly high. Decide which tests to obtain, what to monitor during treatment and how to know when IV insulin can stop."
+      ],
+      "cite": [
+        "test_ketones",
+        "diagnostic_triad",
+        "euglycaemic_dka"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "confirm",
+      "title": "Confirm ketosis and metabolic acidosis",
+      "body": [
+        "Check blood glucose, blood ketones and venous acid-base status promptly. The Russian adult type 1 diabetes guideline supports ketone testing as part of metabolic assessment. The UK JBDS DKA pathway additionally requires evidence of metabolic acidosis for the diagnosis, including when glucose is only modestly raised in someone with known diabetes."
+      ],
+      "cite": [
+        "test_ketones",
+        "diagnostic_triad",
+        "euglycaemic_dka"
+      ],
+      "checks": [
+        {
+          "id": "modest-glucose",
+          "stem": "How should you interpret a modest glucose level in this case?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It rules out DKA."
+            },
+            {
+              "key": "B",
+              "text": "It does not rule out DKA; check ketones and venous acid-base status."
+            },
+            {
+              "key": "C",
+              "text": "It confirms DKA without further tests."
+            }
+          ],
+          "correct": "B",
+          "explanation": "Someone with known diabetes can have DKA without marked hyperglycaemia.",
+          "claim": "euglycaemic_dka"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "treat",
+      "title": "Assess circulation and electrolytes during treatment",
+      "body": [
+        "Assess circulation, hydration and kidney function. Start IV crystalloid as indicated, with extra care if heart or kidney failure affects fluid tolerance. Check baseline potassium before IV insulin. If it is markedly low, get urgent senior advice, correct potassium first and start insulin when potassium meets the protocol threshold. Start and monitor IV insulin using the local DKA protocol."
+      ],
+      "cite": [
+        "fluids",
+        "potassium",
+        "low_potassium",
+        "insulin"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "monitor",
+      "title": "Do not stop because glucose falls",
+      "body": [
+        "Follow glucose, blood ketones, venous acid-base status and potassium during treatment. If glucose reaches the threshold for IV glucose but ketosis or acidosis persists, add IV glucose and continue supervised insulin according to protocol. Review progress and escalate if the expected response is not seen."
+      ],
+      "cite": [
+        "potassium",
+        "insulin",
+        "glucose_fall",
+        "resolution"
+      ],
+      "checks": [
+        {
+          "id": "still-acidotic",
+          "stem": "Glucose has fallen, but ketones remain high and acidosis persists. What is the best interpretation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "DKA has not resolved; continue protocol-led insulin and add IV glucose when indicated."
+            },
+            {
+              "key": "B",
+              "text": "Normalising glucose proves the DKA is over."
+            },
+            {
+              "key": "C",
+              "text": "Give IV glucose alone and stop insulin regardless of ketones."
+            }
+          ],
+          "correct": "A",
+          "explanation": "The insulin is needed to clear ketones. IV glucose can help prevent hypoglycaemia while treatment continues.",
+          "claim": "glucose_fall"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "transition",
+      "title": "Use documented resolution and an insulin overlap",
+      "body": [
+        "Use the applicable biochemical resolution criteria and confirm the patient can eat before the usual meal-time transition. Coordinate the subcutaneous regimen and the overlap with IV insulin; do not leave a gap in insulin coverage. Box 6 in JBDS gives specific thresholds and an overlap interval, not a universal rule across all protocols."
+      ],
+      "cite": [
+        "resolution",
+        "overlap"
+      ],
+      "checks": [
+        {
+          "id": "before-stopping-iv",
+          "stem": "The patient meets biochemical resolution criteria and can eat. How do you prevent an insulin gap?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Stop the infusion before ordering subcutaneous insulin."
+            },
+            {
+              "key": "B",
+              "text": "Wait until the next day to plan a subcutaneous dose."
+            },
+            {
+              "key": "C",
+              "text": "Give the planned subcutaneous dose and maintain IV insulin for the overlap specified in the protocol."
+            }
+          ],
+          "correct": "C",
+          "explanation": "Overlap keeps insulin active as the patient changes routes.",
+          "claim": "overlap"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "prevent",
+      "title": "Address the trigger before discharge",
+      "body": [
+        "Review the trigger with the diabetes team. Check for difficulty taking insulin or using a pump, make sure the patient knows how to check ketones and obtain help, and give a written sick-day plan. The key decisions are to diagnose beyond glucose, reassess electrolytes, document resolution and avoid interruption of insulin."
+      ],
+      "cite": [
+        "precipitating_cause",
+        "sick_days",
+        "diagnostic_triad",
+        "potassium",
+        "resolution",
+        "overlap"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "endocrinology",
+  "source": {
+    "title": "Минздрав России: Сахарный диабет 1 типа у взрослых (2025, ID 286_3)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=286_3&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "2.3: Лабораторные диагностические исследования, определение кетоновых тел"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

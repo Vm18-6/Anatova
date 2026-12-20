@@ -1,0 +1,298 @@
+{
+  "slug": "acute-kidney-injury",
+  "subject_slug": "nephrology-electrolytes",
+  "topic_slug": "acute-kidney-injury",
+  "title": "Acute kidney injury in adults",
+  "summary": "Detect acute kidney injury (AKI) from creatinine and urine-output trends, identify treatable causes, and recognise when urgent specialist care is needed.",
+  "minutes": 14,
+  "sources": {
+    "risk-source": {
+      "title": "NICE NG148: Acute kidney injury: prevention, detection and management",
+      "url": "https://www.nice.org.uk/guidance/NG148/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.1: Identifying acute kidney injury in adults with acute illness"
+    },
+    "detection": {
+      "title": "NICE NG148: Acute kidney injury: prevention, detection and management",
+      "url": "https://www.nice.org.uk/guidance/NG148/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.1–1.3.2: Detecting and monitoring acute kidney injury"
+    },
+    "ru-stages": {
+      "title": "Минздрав России: Сепсис (у взрослых)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_495762/38612c92d2d4d70a4720459e5add732d254e118a/",
+      "language": "ru",
+      "section": "Приложение А.3.7: Стадии острого почечного повреждения (по KDIGO)"
+    },
+    "cause-source": {
+      "title": "NICE NG148: Acute kidney injury: prevention, detection and management",
+      "url": "https://www.nice.org.uk/guidance/NG148/chapter/recommendations",
+      "language": "en",
+      "section": "1.4.1–1.4.3: Identifying cause and urinalysis; 1.4.4–1.4.6: Ultrasound"
+    },
+    "meds-source": {
+      "title": "NICE NG148: Acute kidney injury: prevention, detection and management",
+      "url": "https://www.nice.org.uk/guidance/NG148/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.1 and 1.2.13–1.2.14: Medication risk, dose review and selected temporary holds"
+    },
+    "fluids-source": {
+      "title": "UK Kidney Association: Fluid Therapy",
+      "url": "https://www.ukkidney.org/clinical-resources/aki-guide-resources/secondary-care/fluid-therapy/",
+      "language": "en",
+      "section": "Assessing the need for IV fluid therapy; Resuscitation; Reassessment"
+    },
+    "rrt-source": {
+      "title": "NICE NG148: Acute kidney injury: prevention, detection and management",
+      "url": "https://www.nice.org.uk/guidance/NG148/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.6, 1.5.8–1.5.9 and 1.5.11: Renal replacement therapy decisions and referral"
+    },
+    "follow-source": {
+      "title": "NICE NG148: Acute kidney injury: prevention, detection and management",
+      "url": "https://www.nice.org.uk/guidance/NG148/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.15–1.5.16 and 1.6.2: Specialist input, post-AKI creatinine checks and patient information"
+    }
+  },
+  "claims": {
+    "risk": {
+      "text": "In an acutely ill adult with risk factors such as volume depletion, sepsis, chronic kidney disease or oliguria, measure creatinine and compare it with a previous baseline.",
+      "quote": "Investigate for acute kidney injury, by measuring serum creatinine and comparing with baseline",
+      "source_id": "risk-source"
+    },
+    "either_criterion": {
+      "text": "A qualifying rise in creatinine or sustained low urine output can identify AKI. Do not wait for both to be present.",
+      "quote": "by using any of the following criteria:",
+      "source_id": "detection"
+    },
+    "sepsis_staging": {
+      "text": "The Russian adult sepsis guideline also uses either creatinine change or urine output to stage sepsis-associated AKI in its KDIGO table.",
+      "quote": "либо по изменению уровня креатинина, либо - темпа мочеотделения (диуреза).",
+      "source_id": "ru-stages"
+    },
+    "trend": {
+      "text": "Repeat creatinine during admission at a frequency based on clinical need, and follow urine output to assess the trajectory.",
+      "quote": "Monitor serum creatinine regularly in all adults, children and young people with or at risk of acute kidney injury. Frequency of monitoring should vary according to clinical need",
+      "source_id": "detection"
+    },
+    "urine": {
+      "text": "Do urine dipstick testing promptly when acute kidney injury is suspected or detected.",
+      "quote": "Perform urine dipstick testing for blood, protein, leucocytes, nitrites and glucose in all people as soon as acute kidney injury is suspected or detected.",
+      "source_id": "cause-source"
+    },
+    "obstruction": {
+      "text": "Arrange urgent urinary tract ultrasound when the cause of AKI is unclear or obstruction is possible.",
+      "quote": "have no identified cause of their acute kidney injury or are at risk of urinary tract obstruction, offer urgent ultrasound of the urinary tract",
+      "source_id": "cause-source"
+    },
+    "medications": {
+      "text": "Review medications that may worsen AKI and adjust doses when indicated, with pharmacist support. Any temporary hold should have a review plan.",
+      "quote": "Seek advice from a pharmacist about optimising medicines and drug dosing",
+      "source_id": "meds-source"
+    },
+    "fluid_status": {
+      "text": "Assess whether the patient is hypovolaemic or overloaded before giving IV fluid. Resuscitate when indicated and reassess rather than giving fluid routinely for AKI.",
+      "quote": "Intravenous fluid should not be a default treatment for all identified AKI given that many AKI syndromes present with fluid overload",
+      "source_id": "fluids-source"
+    },
+    "emergency": {
+      "text": "Refractory hyperkalaemia, metabolic acidosis, uraemic complications, fluid overload or pulmonary oedema may require urgent renal replacement therapy; obtain immediate specialist input when these do not respond to medical treatment.",
+      "quote": "immediately for renal replacement therapy if any of the following are not responding to medical management: \n\n- hyperkalaemia\n- metabolic acidosis",
+      "source_id": "rrt-source"
+    },
+    "whole_patient": {
+      "text": "Use the patient’s overall condition to decide on renal replacement therapy rather than an isolated creatinine, urea or potassium value.",
+      "quote": "as a whole and not on an isolated urea, creatinine or potassium value.",
+      "source_id": "rrt-source"
+    },
+    "specialist": {
+      "text": "Discuss severe, unexplained or inadequately responding AKI with nephrology promptly, even if emergency renal replacement therapy is not currently indicated.",
+      "quote": "acute kidney injury with no clear cause\n- inadequate response to treatment\n- complications associated with acute kidney injury\n- stage 3 acute kidney injury",
+      "source_id": "follow-source"
+    },
+    "followup": {
+      "text": "Check serum creatinine after AKI; set follow-up frequency according to stability and kidney function at discharge.",
+      "quote": "Monitor serum creatinine after an episode of acute kidney injury. Base the frequency of monitoring on the stability and degree of renal function at the time of discharge.",
+      "source_id": "follow-source"
+    },
+    "consider_nephritis": {
+      "source_id": "cause-source",
+      "text": "Consider acute nephritis and nephrology referral if AKI has no obvious cause and dipstick shows blood and protein without urinary infection or catheter trauma.",
+      "quote": "Think about a diagnosis of acute nephritis and referral to the nephrology team when an adult, child or young person with no obvious cause of acute kidney injury has urine dipstick results showing haematuria and proteinuria, without urinary tract infection or trauma due to catheterisation."
+    },
+    "infected_obstruction": {
+      "source_id": "cause-source",
+      "text": "If an infected, obstructed kidney is suspected in AKI, NICE recommends immediate urinary tract ultrasound.",
+      "quote": "When pyonephrosis (infected and obstructed kidney[s]) is suspected in adults, children and young people with acute kidney injury, offer immediate ultrasound of the urinary tract"
+    }
+  },
+  "steps": [
+    {
+      "id": "case",
+      "title": "A changing result matters",
+      "body": [
+        "An adult admitted with infection has falling urine output and a creatinine result higher than a previous baseline. Decide how to confirm AKI, which causes are reversible and which complications cannot wait."
+      ],
+      "cite": [
+        "risk",
+        "either_criterion",
+        "emergency"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "detect",
+      "title": "Use the baseline and the trend",
+      "body": [
+        "Retrieve the previous creatinine and check how much and how quickly it has changed. Document urine output over time. A qualifying creatinine rise or sustained low output can detect AKI even when the other criterion is absent. In the Russian adult sepsis guideline, the KDIGO staging table likewise uses either marker; this reference is specific to adult sepsis."
+      ],
+      "cite": [
+        "risk",
+        "either_criterion",
+        "sepsis_staging",
+        "trend"
+      ],
+      "checks": [
+        {
+          "id": "one-marker",
+          "stem": "The acute rise in creatinine meets AKI criteria, but urine output is preserved. What should you conclude?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Preserved urine output excludes AKI."
+            },
+            {
+              "key": "B",
+              "text": "The creatinine criterion alone can identify AKI."
+            },
+            {
+              "key": "C",
+              "text": "Wait for both criteria before acting."
+            }
+          ],
+          "correct": "B",
+          "explanation": "The criteria are alternatives, not a requirement that both markers change together.",
+          "claim": "either_criterion"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "cause",
+      "title": "Look for reversible causes",
+      "body": [
+        "Assess perfusion and volume status, review recent illness and medicines, and test urine promptly. Look for intrinsic kidney disease if blood and protein are present without an obvious explanation. If the cause is unclear or there is a risk of obstruction, arrange urgent ultrasound."
+      ],
+      "cite": [
+        "risk",
+        "urine",
+        "obstruction",
+        "medications",
+        "fluid_status",
+        "consider_nephritis",
+        "infected_obstruction"
+      ],
+      "checks": [
+        {
+          "id": "obstruction-next",
+          "stem": "An adult with AKI has possible urinary tract obstruction. What investigation should be arranged?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Urgent ultrasound of the urinary tract."
+            },
+            {
+              "key": "B",
+              "text": "No imaging until after discharge."
+            },
+            {
+              "key": "C",
+              "text": "Repeat the dipstick alone to exclude obstruction."
+            }
+          ],
+          "correct": "A",
+          "explanation": "Possible obstruction is a reason for urgent imaging; suspected infected obstruction is more urgent.",
+          "claim": "obstruction"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "initial_management",
+      "title": "Treat volume and medicine problems individually",
+      "body": [
+        "Treat suspected hypovolaemia when indicated and reassess after fluids. Do not reflexively give fluid to an overloaded patient. Review potentially harmful medicines and renally cleared doses, with a plan to reassess any temporary hold. Repeat creatinine and track urine output."
+      ],
+      "cite": [
+        "fluid_status",
+        "medications",
+        "trend"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "escalation",
+      "title": "Escalate the complication, not just the number",
+      "body": [
+        "Get immediate nephrology or critical care input for refractory hyperkalaemia, acidosis, uraemic complications or fluid overload, including pulmonary oedema. Do not base renal replacement therapy on a single laboratory result. Seek prompt specialist advice for severe AKI, an unclear cause or inadequate improvement."
+      ],
+      "cite": [
+        "emergency",
+        "whole_patient",
+        "specialist"
+      ],
+      "checks": [
+        {
+          "id": "refractory-potassium",
+          "stem": "Hyperkalaemia persists despite initial medical treatment in a patient with AKI. What should you do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for the next routine creatinine test."
+            },
+            {
+              "key": "B",
+              "text": "Decide solely from the previous creatinine value."
+            },
+            {
+              "key": "C",
+              "text": "Get immediate specialist input for possible renal replacement therapy."
+            }
+          ],
+          "correct": "C",
+          "explanation": "Refractory hyperkalaemia is a time-sensitive complication, regardless of whether creatinine has risen further.",
+          "claim": "emergency"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "follow_up",
+      "title": "Build the monitoring plan before discharge",
+      "body": [
+        "Record the cause or what remains uncertain, the renal function trend, who will arrange the next creatinine check and when medicines will be reviewed. Choose the timing of follow-up based on renal function and its stability at discharge."
+      ],
+      "cite": [
+        "followup",
+        "medications",
+        "trend"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "nephrology",
+  "source": {
+    "title": "Минздрав России: Сепсис (у взрослых)",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_495762/38612c92d2d4d70a4720459e5add732d254e118a/",
+    "language": "ru",
+    "section": "Приложение А.3.7: Стадии острого почечного повреждения (по KDIGO)"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
