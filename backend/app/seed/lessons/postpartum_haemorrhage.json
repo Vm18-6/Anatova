@@ -1,0 +1,290 @@
+{
+  "slug": "postpartum-haemorrhage",
+  "subject_slug": "obstetrics-gynaecology",
+  "topic_slug": "postpartum-haemorrhage",
+  "title": "Primary postpartum haemorrhage",
+  "summary": "Recognise primary postpartum haemorrhage (PPH), organise simultaneous resuscitation and source control, and plan care after bleeding is controlled.",
+  "minutes": 15,
+  "sources": {
+    "ru-basics": {
+      "title": "Минздрав России: Послеродовое кровотечение (2025)",
+      "url": "https://base.garant.ru/412610237/",
+      "language": "ru",
+      "section": "1.5: Классификация; 2.5.1: Оценка дефицита объема циркулирующей крови"
+    },
+    "ru-early": {
+      "title": "Минздрав России: Послеродовое кровотечение (2025)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_513696/e3a3b485bac0047194c9e6e3953a25ea5598ee49/",
+      "language": "ru",
+      "section": "3.1: Консервативное лечение, мультидисциплинарная бригада, массаж матки и утеротоники"
+    },
+    "who-first": {
+      "title": "WHO/FIGO/ICM: Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage (2025)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK619236/table/fm-ch2.tab1/",
+      "language": "en",
+      "section": "Executive summary, recommendation 22: Criteria for first-response treatment"
+    },
+    "who-txa": {
+      "title": "WHO/FIGO/ICM: Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage (2025)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK619236/table/fm-ch2.tab1/",
+      "language": "en",
+      "section": "Executive summary, recommendation 27: Early intravenous tranexamic acid"
+    },
+    "ng235-visual": {
+      "title": "NICE NG235: Intrapartum care (PPH visual summary, September 2023)",
+      "url": "https://www.nice.org.uk/guidance/ng235/resources/management-of-postpartum-haemorrhage-visual-summary-pdf-13187003437",
+      "language": "en",
+      "section": "Designated roles; Arm 1 and Arm 2; Uterus (4Ts); If haemorrhage continues"
+    },
+    "ng235-meds": {
+      "title": "NICE NG235: Intrapartum care (rationale and impact)",
+      "url": "https://www.nice.org.uk/guidance/ng235/chapter/rationale-and-impact",
+      "language": "en",
+      "section": "Management of postpartum haemorrhage: 1.10.34–1.10.35; Uterotonics for postpartum haemorrhage, Table 12"
+    },
+    "ru-surgery": {
+      "title": "Минздрав России: Послеродовое кровотечение (2025)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_513696/d85fe2f1c1d75460aa7eea5341990c0a8c88ddac/",
+      "language": "ru",
+      "section": "3.2: Хирургическое лечение, неконтролируемое кровотечение"
+    },
+    "ng194-bleeding": {
+      "title": "NICE NG194: Postnatal care",
+      "url": "https://www.nice.org.uk/guidance/ng194/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.13–1.2.14: Postpartum bleeding and when to seek medical advice"
+    }
+  },
+  "claims": {
+    "primary": {
+      "text": "The Russian guideline classifies bleeding arising within 24 hours after birth as early (primary) postpartum haemorrhage.",
+      "quote": "раннее послеродовое кровотечение - кровотечение, возникшее в течение 24 часов после родов;",
+      "source_id": "ru-basics"
+    },
+    "measure": {
+      "text": "Use objective collection or weighing to assess blood loss, alongside clinical monitoring.",
+      "quote": "рекомендовано проведение гравиметрического метода путем прямого сбора крови в градуированные емкости",
+      "source_id": "ru-basics"
+    },
+    "early_action": {
+      "text": "Within 24 hours after birth, WHO/FIGO/ICM recommends first-response treatment when objectively measured blood loss is at least 300 mL with an abnormal haemodynamic sign, or at least 500 mL, whichever occurs first. Do not wait for a higher volume when the patient is unstable.",
+      "quote": "objectively measured blood loss threshold of ≥300 mL with any abnormal haemodynamic sign (pulse >100 bpm, shock index >1, systolic blood pressure <100 mmHg, or diastolic blood pressure <60 mmHg), or objectively measured blood loss of ≥500 mL, whichever occurs first within 24 hours after birth",
+      "source_id": "who-first"
+    },
+    "team": {
+      "text": "Mobilise the multidisciplinary team from the first minutes and assign roles.",
+      "quote": "работы мультидисциплинарной бригады с четким распределением обязанностей",
+      "source_id": "ru-early"
+    },
+    "resuscitation": {
+      "text": "Assess circulation and obtain IV access and send blood for a full blood count, coagulation testing and crossmatch. Prepare blood products under the major haemorrhage pathway when indicated.",
+      "quote": "Take 20 ml venous blood for full blood\ncount, clotting screen including fibrinogen\ngroup and cross-match 4 units",
+      "source_id": "ng235-visual"
+    },
+    "four_ts": {
+      "text": "Assess the four Ts: tone (uterine atony), tissue (retained placenta or fragments), trauma (genital tract or operative injury), and thrombin (a clotting problem).",
+      "quote": "Check 4Ts: tone, tissue, trauma and thrombin",
+      "source_id": "ng235-visual"
+    },
+    "atony": {
+      "text": "The Russian guideline starts uterotonic treatment of postpartum haemorrhage with an oxytocin infusion.",
+      "quote": "Утеротоническую терапию послеродового кровотечения рекомендовано начинать с инфузии окситоцина",
+      "source_id": "ru-early"
+    },
+    "drug_choice": {
+      "text": "NICE bases the choice of uterotonic in part on which drugs were given during active management of the third stage. Do not assume that Russian and NICE first-line choices or repeat schedules are interchangeable.",
+      "quote": "the choice of medication for the management of postpartum haemorrhage depended on uterotonics that had been received by the woman as part of active management",
+      "source_id": "ng235-meds"
+    },
+    "txa": {
+      "text": "WHO/FIGO/ICM recommend early IV tranexamic acid within 3 hours of birth as an addition to standard PPH treatment after vaginal birth or caesarean section.",
+      "quote": "Early use of intravenous tranexamic acid (within 3 hours of birth) in addition to standard care is recommended for women with postpartum haemorrhage following vaginal birth or caesarean section.",
+      "source_id": "who-txa"
+    },
+    "balloon": {
+      "text": "When bleeding continues, move to theatre and reassess the source. Consider uterine balloon tamponade when appropriate before surgical options.",
+      "quote": "If haemorrhage continues:\n\n• Move to theatre\n\n• Examine under anaesthetic\n\n• Ensure uterus is empty and repair trauma\n\n• Consider balloon tamponade before surgical options",
+      "source_id": "ng235-visual"
+    },
+    "definitive": {
+      "text": "The Russian guideline recommends hysterectomy when uncontrolled uterine bleeding persists despite preceding measures. This is a senior surgical decision and should not be delayed by ineffective repetition.",
+      "quote": "При неконтролируемом кровотечении, когда мероприятия предыдущих этапов по остановке маточного кровотечения неэффективны, рекомендовано провести тотальную гистерэктомию",
+      "source_id": "ru-surgery"
+    },
+    "safety_net": {
+      "text": "Before discharge, explain expected lochia and advise medical review for sudden heavy bleeding, bleeding that increases, or passage of clots or tissue.",
+      "quote": "what vaginal bleeding to expect after the birth (lochia), and advise women to seek medical advice if: \n\n- the vaginal bleeding is sudden or very heavy\n- the bleeding increases\n- they pass clots, placental tissue or membranes",
+      "source_id": "ng194-bleeding"
+    },
+    "uterine_massage": {
+      "source_id": "ru-early",
+      "text": "The Russian guideline includes external uterine massage among first-line measures for established postpartum haemorrhage. This is treatment, not routine prophylactic massage.",
+      "quote": "В качестве мероприятий первой линии при послеродовом кровотечении рекомендовано провести катетеризацию мочевого пузыря и наружный массаж матки"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise bleeding and act early",
+      "body": [
+        "Soon after birth, blood loss is increasing, the patient becomes tachycardic and the uterus is soft. Measure loss objectively and check vital signs. Under WHO/FIGO/ICM criteria, an abnormal haemodynamic sign lowers the measured-loss trigger for treatment. Do not wait for a higher volume in an unstable patient."
+      ],
+      "cite": [
+        "primary",
+        "measure",
+        "early_action"
+      ],
+      "checks": [
+        {
+          "id": "early-trigger",
+          "stem": "Which finding meets the lower WHO/FIGO/ICM first-response trigger in the first 24 hours?",
+          "options": [
+            {
+              "key": "A",
+              "text": "An estimate of blood loss without checking vital signs."
+            },
+            {
+              "key": "B",
+              "text": "Objectively measured loss of at least 300 mL plus an abnormal haemodynamic sign."
+            },
+            {
+              "key": "C",
+              "text": "Only a laboratory-confirmed fall in haemoglobin."
+            }
+          ],
+          "correct": "B",
+          "explanation": "The lower volume threshold depends on a concurrent haemodynamic abnormality.",
+          "claim": "early_action"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "initial_response",
+      "title": "Call, resuscitate and investigate in parallel",
+      "body": [
+        "Activate the obstetric haemorrhage response and assign roles. Assess circulation, secure IV access, send blood for full blood count, clotting tests and crossmatch, and prepare blood products if indicated. Continue measuring blood loss and monitoring vital signs while the team investigates the source."
+      ],
+      "cite": [
+        "team",
+        "measure",
+        "resuscitation",
+        "four_ts"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "cause",
+      "title": "Check all four causes, even if atony is likely",
+      "body": [
+        "Check uterine tone and whether the placenta is complete, assess for trauma and consider coagulopathy. A soft uterus points toward atony, but an additional cause can coexist. Persistent bleeding despite a firm uterus should prompt renewed assessment rather than repeated treatment for atony alone."
+      ],
+      "cite": [
+        "four_ts",
+        "atony"
+      ],
+      "checks": [
+        {
+          "id": "bleeding-firm-uterus",
+          "stem": "Bleeding continues despite a well-contracted uterus. What should the team do next?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Reassess tissue, trauma and clotting-related causes while continuing emergency care."
+            },
+            {
+              "key": "B",
+              "text": "Assume atony is the only cause."
+            },
+            {
+              "key": "C",
+              "text": "Stop monitoring because the uterus is firm."
+            }
+          ],
+          "correct": "A",
+          "explanation": "The four causes can overlap. A contracted uterus does not rule out other sources.",
+          "claim": "four_ts"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "treatment",
+      "title": "Give early treatment without stopping the source search",
+      "body": [
+        "For suspected atony, massage the uterus and give the indicated uterotonic under local guidance. The Russian guideline starts with oxytocin infusion; NICE also accounts for drugs already given during the third stage. Give early IV tranexamic acid under the applicable pathway, in addition to resuscitation and source control."
+      ],
+      "cite": [
+        "atony",
+        "drug_choice",
+        "txa",
+        "uterine_massage"
+      ],
+      "checks": [
+        {
+          "id": "txa-adjunct",
+          "stem": "How does early tranexamic acid fit into primary PPH treatment?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It replaces investigation for trauma or retained tissue."
+            },
+            {
+              "key": "B",
+              "text": "It takes the place of indicated uterotonics."
+            },
+            {
+              "key": "C",
+              "text": "It is an adjunct to standard treatment; do not delay source control."
+            }
+          ],
+          "correct": "C",
+          "explanation": "Tranexamic acid is given alongside, not in place of, standard treatment.",
+          "claim": "txa"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "escalate",
+      "title": "Move to definitive control if bleeding persists",
+      "body": [
+        "Arrange early theatre escalation when bleeding is ongoing. The team may need examination under anaesthesia, removal of retained tissue, repair of trauma or balloon tamponade, depending on the source. Uncontrolled uterine bleeding may require definitive surgery, including hysterectomy."
+      ],
+      "cite": [
+        "balloon",
+        "definitive",
+        "four_ts"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "followup",
+      "title": "Document the episode and review warning signs",
+      "body": [
+        "Record the cause if known, measured blood loss and treatments. Explain the difference between expected lochia and sudden, heavy or rising bleeding that needs medical review. For the initial response, remember: call early, reassess the patient and treat the source in parallel."
+      ],
+      "cite": [
+        "safety_net",
+        "team",
+        "measure",
+        "four_ts"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "obstetrics and gynaecology",
+  "source": {
+    "title": "Минздрав России: Послеродовое кровотечение (2025)",
+    "url": "https://base.garant.ru/412610237/",
+    "language": "ru",
+    "section": "1.5: Классификация; 2.5.1: Оценка дефицита объема циркулирующей крови"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
