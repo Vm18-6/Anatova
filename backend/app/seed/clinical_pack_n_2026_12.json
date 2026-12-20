@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "rheumatology-osteoporosis-after-low-trauma-wrist-fracture",
+    "subject": "rheumatology",
+    "topic": "osteoporosis",
+    "skill": "Recognise a low-trauma wrist fracture as a reason for fracture-risk assessment",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Остеопороз",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=87_5&op=GetClinrecPdf",
+        "section": "1.3 Эпидемиология; 2.1 Жалобы и анамнез, оценка FRAX",
+        "version": "87_5",
+        "region": "RU",
+        "evidence": "A distal forearm fracture from a standing-height fall is a common low-trauma fracture. Assess fracture risk in postmenopausal women using FRAX."
+      },
+      {
+        "title": "NICE NG259: Osteoporosis, risk assessment",
+        "url": "https://www.nice.org.uk/guidance/ng259/chapter/fragility-fracture-risk-assessment",
+        "section": "1.1.1, Risk factors for fragility fractures",
+        "version": "NG259, July 2026",
+        "region": "UK",
+        "evidence": "Previous fragility fracture is an indication to assess fragility fracture risk in people aged 50 or older and in postmenopausal women."
+      }
+    ],
+    "en": {
+      "stem": "A 67-year-old postmenopausal woman fractures her distal radius after a fall from standing height. The fracture is treated. What is an appropriate next step to reduce the chance of future fractures?",
+      "options": [
+        "Arrange osteoporosis and fragility fracture risk assessment",
+        "Wait for a second low-trauma fracture before considering osteoporosis",
+        "Reassure that a wrist fracture cannot be a fragility fracture",
+        "Assess bone health only if she develops persistent back pain"
+      ],
+      "explanation": "A wrist fracture after minimal trauma in a postmenopausal adult may be a fragility fracture. Arrange timely osteoporosis and fracture-risk assessment rather than waiting for another fracture. The need for bone-density measurement or treatment depends on the full assessment and local guidance."
+    },
+    "ru": {
+      "stem": "У женщины 67 лет в постменопаузе произошёл перелом дистального отдела лучевой кости при падении с высоты собственного роста. Лечение перелома проведено. Какой следующий шаг поможет снизить риск новых переломов?",
+      "options": [
+        "Организовать обследование на остеопороз и оценку риска низкотравматических переломов",
+        "Дождаться второго низкотравматического перелома, прежде чем оценивать риск остеопороза",
+        "Объяснить, что перелом в области запястья не может быть низкотравматическим",
+        "Оценивать состояние костей только при появлении постоянной боли в спине"
+      ],
+      "explanation": "Перелом в области запястья после минимальной травмы у женщины в постменопаузе может быть низкотравматическим. Нужно своевременно обследовать пациентку на остеопороз и оценить риск новых переломов, не дожидаясь ещё одной травмы. Необходимость денситометрии и лечения определяют по результатам оценки и местным рекомендациям."
+    }
+  },
+  {
+    "concept": "ent-brief-positional-vertigo-dix-hallpike",
+    "subject": "ent",
+    "topic": "vertigo-and-balance-disorders",
+    "skill": "Identify the bedside manoeuvre to assess suspected posterior canal BPPV",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Болезнь Меньера",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=18_2&op=GetClinrecPdf",
+        "section": "2.2 Физикальное обследование, позиционные вестибулярные пробы",
+        "version": "18_2",
+        "region": "RU",
+        "evidence": "Dix–Hallpike and roll testing are positional vestibular examination manoeuvres in adult vertigo assessment."
+      },
+      {
+        "title": "NICE NG127: Suspected neurological conditions",
+        "url": "https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16",
+        "section": "1.2.6, Vertigo in adults",
+        "version": "NG127",
+        "region": "UK",
+        "evidence": "Use the Hallpike manoeuvre to assess transient rotational vertigo triggered by head movement if a trained clinician is available."
+      }
+    ],
+    "en": {
+      "stem": "An adult has repeated episodes of spinning that last under a minute when rolling over in bed or looking upwards. They are well between episodes with no new hearing loss or focal neurological signs. Which bedside manoeuvre should a trained clinician use to assess suspected posterior canal benign paroxysmal positional vertigo?",
+      "options": [
+        "The head impulse test alone",
+        "A Valsalva manoeuvre",
+        "The Dix–Hallpike manoeuvre",
+        "A Romberg test alone"
+      ],
+      "explanation": "Brief rotational vertigo triggered by changes in head position suggests benign paroxysmal positional vertigo. Dix–Hallpike testing assesses the posterior canal form. Continuous severe vertigo or new neurological signs require a different assessment."
+    },
+    "ru": {
+      "stem": "У взрослого повторяются приступы вращательного головокружения длительностью менее минуты при повороте в постели или взгляде вверх. Между приступами жалоб нет, новых нарушений слуха и очаговых неврологических симптомов нет. Какую пробу должен выполнить обученный специалист при подозрении на доброкачественное пароксизмальное позиционное головокружение заднего канала?",
+      "options": [
+        "Только пробу с импульсным поворотом головы",
+        "Пробу Вальсальвы",
+        "Пробу Дикса–Холлпайка",
+        "Только пробу Ромберга"
+      ],
+      "explanation": "Кратковременное вращательное головокружение при изменении положения головы характерно для доброкачественного пароксизмального позиционного головокружения. Пробу Дикса–Холлпайка применяют при подозрении на поражение заднего полукружного канала. При непрерывном выраженном головокружении или появлении неврологических симптомов требуется другая оценка."
+    }
+  },
+  {
+    "concept": "pharmacology-warfarin-ibuprofen-bleeding-interaction",
+    "subject": "pharmacology",
+    "topic": "drug-interactions",
+    "skill": "Avoid self-initiating an oral NSAID with warfarin because of bleeding risk",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Российский экспертный консенсус: Снижение риска желудочно-кишечных кровотечений у пациентов, получающих пероральные антикоагулянты",
+        "url": "https://rnmot.org/images/public/uploads/RNMOT/Docs/TER10%20%D0%9A%D0%BE%D0%BD%D1%81%D0%B5%D0%BD%D1%81%D1%83%D1%81.pdf",
+        "section": "Факторы риска ЖКК; сочетанное применение оральных антикоагулянтов с НПВП",
+        "version": "2021",
+        "region": "RU",
+        "evidence": "Combining oral anticoagulants such as warfarin with NSAIDs raises gastrointestinal and other bleeding risk."
+      },
+      {
+        "title": "NHS: Anticoagulant medicines, considerations",
+        "url": "https://www.nhs.uk/medicines/anticoagulants/considerations/",
+        "section": "Taking other medicines",
+        "version": "Current NHS guidance, reviewed December 2026",
+        "region": "UK",
+        "evidence": "NSAIDs such as ibuprofen can interact with anticoagulants; check with a healthcare professional before taking them."
+      }
+    ],
+    "en": {
+      "stem": "A patient taking long-term warfarin asks whether they can start over-the-counter oral ibuprofen for knee pain. Their recent INR was within their target range and there is no active bleeding. What advice is most appropriate?",
+      "options": [
+        "Start ibuprofen without review because the INR was in range",
+        "Take ibuprofen four hours apart from warfarin to avoid the interaction",
+        "Stop warfarin without discussing it so they can take ibuprofen",
+        "Avoid starting ibuprofen on their own and ask about a safer pain-relief plan"
+      ],
+      "explanation": "An oral NSAID such as ibuprofen can increase bleeding risk with warfarin, including gastrointestinal bleeding, even when an INR is in range. Separating doses is not a safeguard. Ask a pharmacist or prescriber to review pain-relief options without stopping the anticoagulant independently."
+    },
+    "ru": {
+      "stem": "Пациент длительно принимает варфарин и хочет самостоятельно начать принимать ибупрофен внутрь из-за боли в колене. Недавнее МНО было в целевом диапазоне, кровотечения нет. Какой совет наиболее уместен?",
+      "options": [
+        "Начать ибупрофен без консультации, поскольку МНО в норме",
+        "Принимать ибупрофен через четыре часа после варфарина, чтобы избежать взаимодействия",
+        "Самостоятельно отменить варфарин, чтобы принимать ибупрофен",
+        "Не начинать ибупрофен самостоятельно и обсудить более безопасный способ обезболивания"
+      ],
+      "explanation": "Пероральные НПВП, в том числе ибупрофен, повышают риск кровотечения на фоне варфарина, включая желудочно-кишечное, даже при целевом МНО. Разнесение приёма по времени не устраняет риск. Обезболивание следует обсудить с врачом или фармацевтом, не отменяя антикоагулянт самостоятельно."
+    }
+  }
+]
