@@ -19,6 +19,7 @@ export default function Subjects() {
   if (loading) return <Loading />
   if (error || !data) return <Alert tone="error">{error}</Alert>
   const normal = (value: string) => value.toLocaleLowerCase(lang).replaceAll('ё', 'е')
+  const questionLabel = (n: number) => t(n === 1 ? 'mcq.oneQuestion' : 'mcq.nQuestions', { n })
   const topicName = (tp: Subject['topics'][number]) => lang === 'ru' && tp.name_ru ? tp.name_ru : tr(tp.name)
   const needle = normal(query.trim())
   const matches = data.items.filter((s) => !needle || normal([s.name, s.name_en, ...s.topics.flatMap((tp) => [tp.name, topicName(tp)])].join(' ')).includes(needle))
@@ -40,12 +41,12 @@ export default function Subjects() {
           <div className="grid g2">
             {items.map((s) => (
               <article className="card" key={s.id}>
-                <div className="row between"><h3 style={{ margin: 0 }} dir="auto">{s.name}</h3>{s.question_count > 0 ? <Badge tone="brand">{t('mcq.nQuestions', { n: s.question_count })}</Badge> : <Badge>{t('subjects.planned')}</Badge>}</div>
+                <div className="row between"><h3 style={{ margin: 0 }} dir="auto">{s.name}</h3>{s.question_count > 0 ? <Badge tone="brand">{questionLabel(s.question_count)}</Badge> : <Badge>{t('subjects.planned')}</Badge>}</div>
                 <ul className="col small mt" style={{ paddingInlineStart: '1.1rem', gap: '.35rem' }}>
                   {s.topics.map((tp) => <li key={tp.id}>
                     <div className="row between" style={{ gap: '.3rem' }}>
                       {has('question_bank') && (tp.question_count ?? 0) > 0 ? <Link to={`/mcq?subject=${s.id}&topic=${tp.id}`} dir="auto">{topicName(tp)}</Link> : <span dir="auto">{topicName(tp)}</span>}
-                      <span className="tiny muted">{(tp.question_count ?? 0) > 0 ? t('mcq.nQuestions', { n: tp.question_count ?? 0 }) : t('subjects.planned')}</span>
+                      <span className="tiny muted">{(tp.question_count ?? 0) > 0 ? questionLabel(tp.question_count ?? 0) : t('subjects.planned')}</span>
                     </div>
                   </li>)}
                 </ul>

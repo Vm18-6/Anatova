@@ -11,13 +11,14 @@ from sqlalchemy.orm import Session
 from app.api.localize import LocalizedRoute
 from app.core.deps import feature_required, get_current_user
 from app.core.security import utcnow
-from app.core.languages import ACTIVE_LANGUAGES, ACTIVE_LANGUAGE_PATTERN, exam_languages, published_exam, question_languages
+from app.core.languages import ACTIVE_LANGUAGES, ACTIVE_LANGUAGE_PATTERN, active_language, exam_languages, published_exam, question_languages
 from app.db.models import Exam, PracticeSession, Profile, Progress, Question, QuestionAttempt, QuestionExam, Subject, Topic, User
 from app.db.session import get_db
 from app.services import entitlements as ent
 from app.services import progress as prog
 from app.services.personalization import learner_context, recommended_difficulty
 from app.services.questions import generate_questions, topic_label
+from app.services.question_variants import preferred_variant_ids
 
 router = APIRouter(tags=["mcq"], route_class=LocalizedRoute)
 
@@ -84,17 +85,17 @@ def list_questions(
         stmt = stmt.where(Question.topic_id == topic_id)
     if difficulty:
         stmt = stmt.where(Question.difficulty == difficulty)
-    if language:
-        stmt = stmt.where(Question.language == language)
-    else:
-        lang = _profile_language(db, user)
-        stmt = stmt.where(Question.language.in_(exam_languages(e.code, lang) if e else question_languages(lang)))
+    lang = active_language(_profile_language(db, user))
+    pool = exam_languages(e.code, lang) if e else question_languages(lang)
+    stmt = stmt.where(Question.language == language if language else Question.language.in_(pool))
     if q:
         stmt = stmt.where(Question.stem.ilike(f"%{q}%"))
     if e:
         stmt = stmt.where(Question.id.in_(select(QuestionExam.question_id).where(QuestionExam.exam_id == e.id)))
+    if not e and not language and len(pool) > 1:
+        stmt = select(Question).where(Question.id.in_(preferred_variant_ids(stmt, lang)))
     total = db.scalar(select(func.count()).select_from(stmt.subquery()))
-    rows = db.scalars(stmt.order_by(Question.created_at.desc()).limit(limit).offset(offset)).all()
+    rows = db.scalars(stmt.order_by(Question.created_at.desc(), Question.id).limit(limit).offset(offset)).all()
     return {"total": total, "items": [question_out(r) for r in rows]}
 
 
@@ -164,6 +165,7 @@ class SessionIn(BaseModel):
     count: int = Field(default=10, ge=1, le=100)
     time_limit_minutes: int | None = Field(default=None, ge=1, le=360)
     language: str | None = Field(default=None, pattern=ACTIVE_LANGUAGE_PATTERN)
+    preferred_language: str | None = Field(default=None, pattern=ACTIVE_LANGUAGE_PATTERN)
 
 
 def _select_questions(db: Session, user: User, body: SessionIn, exam: Exam | None) -> list[str]:
@@ -172,11 +174,12 @@ def _select_questions(db: Session, user: User, body: SessionIn, exam: Exam | Non
         stmt = stmt.where(Question.subject_id == body.subject_id)
     if body.topic_id:
         stmt = stmt.where(Question.topic_id == body.topic_id)
-    if body.language:
-        stmt = stmt.where(Question.language == body.language)
-    else:
-        lang = _profile_language(db, user)
-        stmt = stmt.where(Question.language.in_(exam_languages(exam.code, lang) if exam else question_languages(lang)))
+    ordinary_practice = body.mode in ("practice", "adaptive") and not exam
+    lang = active_language((body.preferred_language if ordinary_practice else None) or _profile_language(db, user))
+    pool = exam_languages(exam.code, lang) if exam else question_languages(lang)
+    stmt = stmt.where(Question.language == body.language if body.language else Question.language.in_(pool))
+    if ordinary_practice and not body.language and len(pool) > 1:
+        stmt = select(Question).where(Question.id.in_(preferred_variant_ids(stmt, lang)))
     if exam:
         stmt = stmt.where(Question.id.in_(select(QuestionExam.question_id).where(QuestionExam.exam_id == exam.id)))
     if body.mode == "review":
