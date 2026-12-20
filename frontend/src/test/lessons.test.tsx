@@ -23,7 +23,7 @@ const LESSON = {
   ],
 }
 
-function setup(route: string, { empty = false, fail = false, features = [] as string[] } = {}) {
+function setup(route: string, { empty = false, fail = false, features = [] as string[], sourcesFixture = LESSON } = {}) {
   const calls: { method: string; path: string; body: Record<string, unknown> }[] = []
   vi.spyOn(globalThis, 'fetch').mockImplementation(async (input, init) => {
     const path = new URL(String(input), 'http://x').pathname.replace(/^\/api/, '')
@@ -32,7 +32,7 @@ function setup(route: string, { empty = false, fail = false, features = [] as st
     if (path === '/auth/refresh') return json({ access_token: 't' })
     if (path === '/auth/me') return json({ id: 'u1', email: 'a@b.co', role: 'student', profile: { language: 'en', theme: 'light', preferences: {} }, auth: { has_password: true, google_linked: false, email_verified: true }, entitlements: { plan: features.length ? 'PREMIUM' : 'FREE', features, planned: [], quotas: {} } })
     if (path === '/lessons') return fail ? json({ detail: 'Unavailable' }, 500) : json({ items: empty ? [] : [{ slug: 'nste-acs', title: LESSON.title, summary: LESSON.summary, specialty: 'cardiology', minutes: 15, steps: 2, checks: 1, source: SOURCE }] })
-    if (path === '/lessons/nste-acs') return json(LESSON)
+    if (path === '/lessons/nste-acs') return json(sourcesFixture)
     if (path === '/lessons/nste-acs/check') return json({ check_id: 'q1', correct: body.choice === 'A', correct_key: 'A', explanation: 'The recommendation says 10 minutes.', claim: 'ecg' })
     return json({ detail: 'not mocked' }, 404)
   })
@@ -83,6 +83,24 @@ describe('interactive lessons', () => {
     expect(quote.closest('blockquote')).toHaveAttribute('lang', 'ru')
     expect(screen.getByText('ESC I-B')).toHaveAttribute('title', 'ЕОК IB (УУР C , УДД 4)')
     expect(screen.getAllByRole('link', { name: /Open the document/ })[0]).toHaveAttribute('href', 'https://example.org/kr')
+  })
+
+  it('lists each used guideline once and shows the exact section on the corresponding claim', async () => {
+    const uk = { title: 'NICE test guideline', url: 'https://www.nice.org.uk/guidance/ng123', language: 'en' }
+    const mixed = { ...LESSON,
+      sources: { ecg: { ...uk, section: '1.1: initial ECG' }, risk: { ...uk, section: '1.2: risks' } },
+      claims: { ...LESSON.claims,
+        ecg: { ...LESSON.claims.ecg, source_id: 'ecg' },
+        secondUk: { ...LESSON.claims.risk, source_id: 'risk' },
+      },
+    }
+    setup('/lessons/nste-acs', { sourcesFixture: mixed })
+    const summary = (await screen.findByText('Guideline sources:', { exact: false })).closest('p')!
+    expect(within(summary).getAllByRole('link')).toHaveLength(2)
+    expect(within(summary).getByRole('link', { name: 'NICE test guideline' })).toHaveAttribute('href', uk.url)
+    expect(within(summary).getByRole('link', { name: SOURCE.title })).toHaveAttribute('href', SOURCE.url)
+    expect(screen.getByText('1.1: initial ECG')).toBeInTheDocument()
+    expect(screen.getByText('В течение 10 мин от начала первичного медицинского контакта').closest('blockquote')).toHaveAttribute('lang', 'en')
   })
 
   it('an illustration always carries its author, licence and source page', async () => {

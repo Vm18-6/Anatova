@@ -556,6 +556,7 @@ const T = {
     'Написано с помощью ИИ и проверено программой по официальному тексту (каждая цитата и каждое число). Врач его пока не проверял: только для учёбы, не для лечения пациентов.',
     'Mit KI-Hilfe geschrieben und von einem Programm am offiziellen Text geprüft (jedes Zitat und jede Zahl). Eine Ärztin oder ein Arzt hat es noch nicht geprüft: nur zum Lernen, nicht zur Behandlung von Patienten.',
   ],
+  'lesson.sources': ['Guideline sources:', 'مصادر الإرشادات:', 'Источники рекомендаций:', 'Leitlinienquellen:'],
   'lesson.basedOn': ['Based on:', 'مبني على:', 'На основе:', 'Grundlage:'],
   'lesson.minutes': ['{n} min', '{n} دقيقة', '{n} мин', '{n} Min.'],
   'lesson.checks': ['{n} questions', '{n} أسئلة', '{n} вопросов', '{n} Fragen'],

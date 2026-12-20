@@ -11,7 +11,7 @@ interface Check { id: string; stem: string; options: Option[]; claim: string }
 interface AlgNode { q?: string; options?: { label: string; next: string }[]; result?: string; claim?: string }
 interface Figure { image_url: string; alt: string; caption: string; credit: string; license: string; license_url: string; page_url: string }
 interface Step { figure?: Figure; id: string; title: string; kind: 'text' | 'algorithm'; body: string[]; cite: string[]; checks: Check[]; algorithm?: { start: string; nodes: Record<string, AlgNode> } }
-interface Source { title: string; url: string; registry?: string; year?: number; language?: string }
+interface Source { title: string; url: string; registry?: string; year?: number; language?: string; section?: string }
 interface Lesson { slug: string; title: string; summary: string; minutes: number; curated_languages?: string[]; source: Source; sources?: Record<string, Source>; claims: Record<string, Claim>; steps: Step[] }
 interface Summary { slug: string; title: string; summary: string; specialty: string; minutes: number; steps: number; checks: number; source: Source; curated_languages?: string[] }
 interface Verdict { check_id: string; correct: boolean; correct_key: string; explanation: string; claim: string }
@@ -35,6 +35,19 @@ function FigureView({ fig }: { fig: Figure }) {
   )
 }
 
+function LessonSourceList({ lesson }: { lesson: Lesson }) {
+  const t = useT()
+  const cited = Object.values(lesson.claims).map(claim => lesson.sources?.[claim.source_id ?? ''] ?? lesson.source)
+  const documents = [...new Map((cited.length ? cited : [lesson.source]).map(source => [source.url, source])).values()]
+  return (
+    <p className="small muted" dir="auto">
+      {t(documents.length === 1 ? 'lesson.basedOn' : 'lesson.sources')} {documents.map((source, index) => (
+        <span key={source.url}>{index > 0 && ' · '}<a href={safeHref(source.url)} target="_blank" rel="noreferrer noopener">{source.title}</a></span>
+      ))}
+    </p>
+  )
+}
+
 function ClaimCard({ claim, source }: { claim: Claim; source: Source }) {
   const t = useT()
   const cls = classBadge(claim.class)
@@ -44,6 +57,7 @@ function ClaimCard({ claim, source }: { claim: Claim; source: Source }) {
       <details className="claim-source">
         <summary>{t('lesson.official')}{cls && <> <Badge tone="blue"><span title={cls.title}>{cls.text}</span></Badge></>}</summary>
         <blockquote lang={source.language ?? "ru"} dir="ltr">{claim.quote}</blockquote>
+        {source.section && <p className="tiny muted" dir="auto" style={{ margin: 0 }}>{source.section}</p>}
         <p className="tiny muted" style={{ margin: 0 }}>{t('lesson.officialHint')} <a href={safeHref(source.url)} target="_blank" rel="noreferrer noopener">{t("lesson.openSource")}: {source.title} <Icon name="link" size={12} /></a></p>
       </details>
     </div>
@@ -135,7 +149,7 @@ function LessonView() {
       <PageHeader title={lesson.title} sub={lesson.summary} actions={<button className="btn" onClick={() => nav('/lessons')}>{t('common.back')}</button>} />
       <Alert tone="warn">{t('lesson.notice')}</Alert>
       <LessonTranslationNote curated={lesson.curated_languages?.includes(lang) ?? false} />
-      <p className="small muted" dir="auto">{t('lesson.basedOn')} <a href={safeHref(lesson.source.url)} target="_blank" rel="noreferrer noopener" lang={lesson.source.language ?? "ru"}>{lesson.source.title}</a></p>
+      <LessonSourceList lesson={lesson} />
       <div className="row between"><span className="small muted">{done ? t('lesson.finish') : t('lesson.stepOf', { n: i + 1, total: lesson.steps.length })}</span><span className="small muted">{t('lesson.score', { a: right, b: total })}</span></div>
       <Bar value={(done ? lesson.steps.length : i) / lesson.steps.length} />
       {!done && (
