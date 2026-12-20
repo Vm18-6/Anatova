@@ -1,0 +1,295 @@
+{
+  "slug": "pre-eclampsia",
+  "subject_slug": "obstetrics-gynaecology",
+  "topic_slug": "pre-eclampsia",
+  "title": "Pre-eclampsia and eclampsia",
+  "summary": "Recognise pre-eclampsia, assess maternal and fetal wellbeing, and respond to severe hypertension or eclampsia. Plan blood pressure monitoring and review after birth.",
+  "minutes": 14,
+  "sources": {
+    "ru-definition": {
+      "title": "Минздрав России: Преэклампсия. Эклампсия. Отеки, протеинурия и гипертензивные расстройства во время беременности, в родах и послеродовом периоде (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=637_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "Термины и определения: преэклампсия; раздел 1.1"
+    },
+    "ng133-symptoms": {
+      "title": "NICE NG133: Hypertension in pregnancy",
+      "url": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.1: Symptoms of pre-eclampsia"
+    },
+    "ng133-maternal": {
+      "title": "NICE NG133: Hypertension in pregnancy",
+      "url": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.1 and 1.5.2, 1.5.5 (Table 2): Proteinuria and maternal assessment"
+    },
+    "ng133-fetal": {
+      "title": "NICE NG133: Hypertension in pregnancy",
+      "url": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.5–1.6.7: Fetal monitoring in pre-eclampsia or severe gestational hypertension"
+    },
+    "ru-severe-bp": {
+      "title": "Минздрав России: Преэклампсия. Эклампсия. Отеки, протеинурия и гипертензивные расстройства во время беременности, в родах и послеродовом периоде (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=637_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "3.2: Антигипертензивная терапия"
+    },
+    "ng133-critical": {
+      "title": "NICE NG133: Hypertension in pregnancy (critical care visual summary)",
+      "url": "https://www.nice.org.uk/guidance/ng133/resources/severe-hypertension-severe-preeclampsia-and-eclampsia-in-critical-care-pdf-8720711396",
+      "language": "en",
+      "section": "Blood pressure monitoring and antihypertensive treatment; main guideline 1.8.6–1.8.7"
+    },
+    "ru-emergency": {
+      "title": "Минздрав России: Преэклампсия. Эклампсия. Отеки, протеинурия и гипертензивные расстройства во время беременности, в родах и послеродовом периоде (2024)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_485411/2b9685e675be819e1606ac0891607b1fe112ab52/",
+      "language": "ru",
+      "section": "Приложение А3.2: Помощь пациентке с ПЭ в приемном покое"
+    },
+    "ru-magnesium": {
+      "title": "Минздрав России: Преэклампсия. Эклампсия. Отеки, протеинурия и гипертензивные расстройства во время беременности, в родах и послеродовом периоде (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=637_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "3.3: Противосудорожная терапия"
+    },
+    "ng133-postpartum": {
+      "title": "NICE NG133: Hypertension in pregnancy",
+      "url": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.15, 1.5.20–1.5.22: Postnatal monitoring, care plan and medical review"
+    },
+    "nhs-eclampsia": {
+      "title": "NHS Greater Glasgow and Clyde: Hypertension Eclampsia Management (402)",
+      "url": "https://www.rightdecisions.scot.nhs.uk/maternity-gynaecology-guidelines/maternity/allergy-anaphylaxis-and-critical-care/hypertension-eclampsia-management-402/",
+      "language": "en",
+      "section": "Acute management of eclampsia: airway, breathing, circulation"
+    }
+  },
+  "claims": {
+    "stabilise": {
+      "text": "Assess breathing and circulation as the obstetric emergency team begins maternal stabilisation.",
+      "quote": "BREATHING\n\nAssess, ventilate as required.\n\nCIRCULATION",
+      "source_id": "nhs-eclampsia"
+    },
+    "recognition": {
+      "text": "Consider pre-eclampsia with hypertension after 20 weeks plus proteinuria or evidence of maternal organ dysfunction. It can also present postpartum.",
+      "quote": "осложнение беременности, родов и послеродового периода, характеризующееся повышением после 20-й недели беременности САД ≥140 мм рт. ст. и/или ДАД ≥90 мм рт. ст. независимо от уровня АД в анамнезе в сочетании с протеинурией или хотя бы одним другим параметром, свидетельствующим о присоединении полиорганной недостаточности.",
+      "source_id": "ru-definition"
+    },
+    "red_flags": {
+      "text": "Severe headache, vision changes or severe pain below the ribs in pregnancy warrant immediate assessment for pre-eclampsia.",
+      "quote": "severe headache\n- problems with vision, such as blurring or flashing before the eyes\n- severe pain just below the ribs",
+      "source_id": "ng133-symptoms"
+    },
+    "protein_context": {
+      "text": "Interpret proteinuria in the context of the full maternal assessment; a urine protein result alone does not determine the diagnosis.",
+      "quote": "in the context of a full clinical review of symptoms, signs and other investigations",
+      "source_id": "ng133-maternal"
+    },
+    "maternal_labs": {
+      "text": "Maternal assessment includes full blood count, liver and renal function testing, as well as blood pressure and symptoms.",
+      "quote": "Measure full blood count, liver function and renal function",
+      "source_id": "ng133-maternal"
+    },
+    "fetal_monitoring": {
+      "text": "NICE recommends cardiotocography at diagnosis. If conservative management is planned, assess fetal growth and amniotic fluid by ultrasound and assess umbilical artery Doppler.",
+      "quote": "Carry out cardiotocography at diagnosis of pre-eclampsia or severe gestational hypertension. [2010]\n\n##### 1.6.6\n\nIf conservative management of pre-eclampsia or severe gestational hypertension is planned, carry out all the following tests at diagnosis:\n\n- ultrasound for fetal growth and amniotic fluid volume assessment\n- umbilical artery doppler velocimetry.",
+      "source_id": "ng133-fetal"
+    },
+    "severe_bp": {
+      "text": "The Russian guideline defines the severe blood pressure range as systolic at least 160 mmHg or diastolic at least 110 mmHg; either value is enough to prompt escalation.",
+      "quote": "САД ≥160 и/или ДАД ≥110 мм рт. ст.",
+      "source_id": "ru-severe-bp"
+    },
+    "treat_bp": {
+      "text": "NICE advises immediate antihypertensive treatment for severe hypertension in critical care during pregnancy or after birth, with monitoring of response.",
+      "quote": "Treat women admitted to critical care during\npregnancy or after birth immediately with\none of:\n\n– labetalol (oral or intravenous)\n\n– oral nifedipine\n\n– intravenous hydralazine\n\n• Continue appropriate ongoing\nantihypertensive treatment after initial\nmanagement\n\n• Monitor response to treatment to:",
+      "source_id": "ng133-critical"
+    },
+    "seizure_escalation": {
+      "text": "For seizures or loss of consciousness in suspected pre-eclampsia, activate the obstetric emergency response and urgently involve anaesthesia and critical care.",
+      "quote": "Врач-анестезиолог-реаниматолог в обязательном порядке вызывается врачом-акушером-гинекологом в приемный покой и начинает оказывать медицинскую помощь при следующих состояниях [1, 4, 24]:\n\n- судороги (судороги в анамнезе);\n\n- отсутствие сознания;",
+      "source_id": "ru-emergency"
+    },
+    "magnesium": {
+      "text": "IV magnesium sulfate is first-line treatment for eclamptic seizures, not a substitute for indicated antihypertensive treatment.",
+      "quote": "внутривенное введение магния \nсульфата** как препарата 1-й линии для профилактики и лечения судорог",
+      "source_id": "ru-magnesium"
+    },
+    "postpartum_plan": {
+      "text": "After birth, document who is responsible for follow-up, when to check blood pressure and which symptoms require attention.",
+      "quote": "who will provide follow‑up care, including medical review if needed\n- frequency of blood pressure monitoring\n- thresholds for reducing or stopping treatment\n- indications for referral to primary care for blood pressure review\n- self-monitoring for symptoms.",
+      "source_id": "ng133-postpartum"
+    },
+    "postpartum_review": {
+      "text": "NICE offers a medical review to everyone who had pre-eclampsia at 6 to 8 weeks after birth. This does not replace earlier monitoring.",
+      "quote": "Offer all women who have had pre-eclampsia a medical review with their GP or specialist 6 to 8 weeks after the birth.",
+      "source_id": "ng133-postpartum"
+    }
+  },
+  "steps": [
+    {
+      "id": "case",
+      "title": "Recognise a time-sensitive presentation",
+      "body": [
+        "A patient at 32 weeks of pregnancy presents with high blood pressure, severe headache and flashing lights. Decide what needs urgent assessment, which maternal and fetal investigations to arrange, and what changes if a seizure occurs."
+      ],
+      "cite": [
+        "recognition",
+        "red_flags",
+        "seizure_escalation"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "maternal",
+      "title": "Assess the mother without relying on a dipstick",
+      "body": [
+        "Recheck blood pressure and symptoms promptly. Assess for proteinuria and arrange blood tests including platelet count, renal function and liver enzymes. A urine sample does not take priority over escalation when symptoms or findings are severe."
+      ],
+      "cite": [
+        "recognition",
+        "red_flags",
+        "protein_context",
+        "maternal_labs"
+      ],
+      "checks": [
+        {
+          "id": "negative-urine",
+          "stem": "New hypertension after 20 weeks is accompanied by signs of maternal organ dysfunction. Can absent proteinuria rule out pre-eclampsia?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, any negative urine test rules it out."
+            },
+            {
+              "key": "B",
+              "text": "No, maternal organ dysfunction can support the diagnosis without proteinuria."
+            },
+            {
+              "key": "C",
+              "text": "Yes, unless a seizure has already occurred."
+            }
+          ],
+          "correct": "B",
+          "explanation": "Hypertension with maternal organ dysfunction can be pre-eclampsia even without proteinuria.",
+          "claim": "recognition"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "fetal",
+      "title": "Assess fetal wellbeing alongside maternal care",
+      "body": [
+        "NICE recommends cardiotocography at diagnosis. When conservative management is planned, add ultrasound assessment of growth and amniotic fluid and umbilical artery Doppler. A reassuring fetal assessment does not remove the need to respond to severe maternal findings."
+      ],
+      "cite": [
+        "fetal_monitoring",
+        "severe_bp"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "hypertension",
+      "title": "Escalate severe hypertension",
+      "body": [
+        "A severe-range value may be systolic or diastolic. Involve the obstetric team immediately and follow the local emergency antihypertensive protocol with repeat monitoring. The Russian guideline and NICE list different drug options; do not copy a regimen across pathways."
+      ],
+      "cite": [
+        "severe_bp",
+        "treat_bp"
+      ],
+      "checks": [
+        {
+          "id": "severe-systolic",
+          "stem": "Systolic BP is in the severe range but diastolic BP is below the severe threshold. What is the safest interpretation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "One severe-range value is enough to escalate urgently."
+            },
+            {
+              "key": "B",
+              "text": "Both values must be in the severe range before acting."
+            },
+            {
+              "key": "C",
+              "text": "Only the diastolic value determines urgency."
+            }
+          ],
+          "correct": "A",
+          "explanation": "The Russian guideline uses either the severe systolic or the severe diastolic threshold.",
+          "claim": "severe_bp"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "eclampsia",
+      "title": "Respond to an eclamptic seizure",
+      "body": [
+        "Call the obstetric emergency and anaesthesia teams immediately. Assess airway, breathing and circulation in parallel. Use IV magnesium sulfate for eclamptic seizures under the emergency protocol. Manage severe hypertension separately; magnesium is not the blood pressure treatment."
+      ],
+      "cite": [
+        "seizure_escalation",
+        "stabilise",
+        "magnesium",
+        "treat_bp"
+      ],
+      "checks": [
+        {
+          "id": "first-line-eclampsia",
+          "stem": "Which medication is first-line for an eclamptic seizure?",
+          "options": [
+            {
+              "key": "A",
+              "text": "An antihypertensive alone."
+            },
+            {
+              "key": "B",
+              "text": "An oral antiepileptic for routine follow-up."
+            },
+            {
+              "key": "C",
+              "text": "IV magnesium sulfate under the emergency protocol."
+            }
+          ],
+          "correct": "C",
+          "explanation": "Magnesium sulfate treats eclamptic seizures. Severe hypertension still needs separate assessment and treatment.",
+          "claim": "magnesium"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "postpartum",
+      "title": "Plan early and later postpartum review",
+      "body": [
+        "Before transfer to community care, agree who will check blood pressure, when to check it and which symptoms require urgent review, such as severe headache or epigastric pain. NICE schedules medical review at 6 to 8 weeks for all patients who had pre-eclampsia, with earlier follow-up as indicated."
+      ],
+      "cite": [
+        "postpartum_plan",
+        "postpartum_review",
+        "red_flags"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "obstetrics and gynaecology",
+  "source": {
+    "title": "Минздрав России: Преэклампсия. Эклампсия. Отеки, протеинурия и гипертензивные расстройства во время беременности, в родах и послеродовом периоде (2024)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=637_2&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "Термины и определения: преэклампсия; раздел 1.1"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
