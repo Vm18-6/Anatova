@@ -37,7 +37,7 @@ def ask(client, email):
 
 def resets(mail) -> list[dict]:
     """The reset messages only (sign-up also sends the confirmation link)."""
-    return [m for m in mail if "/reset-password?token=" in m["text"]]
+    return [m for m in mail if "/reset-password#token=" in m["text"]]
 
 
 def token_of(message) -> str:

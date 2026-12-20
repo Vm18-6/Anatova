@@ -43,7 +43,7 @@ afterEach(() => { vi.restoreAllMocks(); localStorage.clear() })
 
 describe('confirmation link page', () => {
   it('confirms the address from the token in the link', async () => {
-    const calls = setup({ route: '/verify-email?token=abc.def.ghi-token-1234567', ui: null, handler: (c) => (c.path === '/auth/verify-email' ? json({ ok: true, email: 'a@b.co' }) : undefined) })
+    const calls = setup({ route: '/verify-email#token=abc.def.ghi-token-1234567', ui: null, handler: (c) => (c.path === '/auth/verify-email' ? json({ ok: true, email: 'a@b.co' }) : undefined) })
     expect(await screen.findByText('Your email is confirmed. Thank you!')).toBeInTheDocument()
     expect(calls.find((c) => c.path === '/auth/verify-email')!.body).toEqual({ token: 'abc.def.ghi-token-1234567' })
     expect(screen.getByRole('link', { name: 'Sign in' })).toBeInTheDocument()
@@ -80,6 +80,16 @@ describe('inbox screen and reminder banner', () => {
     await userEvent.click(screen.getByRole('button', { name: 'Send the link again' }))
     expect(await screen.findByRole('alert')).toHaveTextContent(/sent recently/)
     expect(calls.filter((c) => c.path === '/auth/resend-verification')).toHaveLength(2)
+  })
+
+  it('does not show a failure message after the account has been confirmed elsewhere', async () => {
+    let confirmed = false
+    const calls = setup({ route: '/pending', me: ME(false), ui: <VerifyPending />, handler: (c) => c.path === '/auth/me' && confirmed ? json(ME(true)) : undefined })
+    const check = await screen.findByRole('button', { name: 'I have confirmed' })
+    confirmed = true
+    await userEvent.click(check)
+    await waitFor(() => expect(calls.filter((c) => c.path === '/auth/me')).toHaveLength(2))
+    expect(screen.queryByText(/not confirmed yet/i)).not.toBeInTheDocument()
   })
 
   it('the inbox screen is in Russian for a Russian account', async () => {

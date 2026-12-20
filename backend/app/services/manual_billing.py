@@ -52,12 +52,24 @@ def config_for_user() -> dict:
     }
 
 
-def my_active_request(db: Session, user: User) -> ManualSubscriptionRequest | None:
-    return db.scalar(
-        select(ManualSubscriptionRequest)
-        .where(ManualSubscriptionRequest.user_id == user.id, ManualSubscriptionRequest.status.in_(ACTIVE_STATUSES))
-        .order_by(ManualSubscriptionRequest.created_at.desc())
-    )
+def my_active_requests(db: Session, user: User) -> list[ManualSubscriptionRequest]:
+    return list(db.scalars(_active_requests_for(user).order_by(ManualSubscriptionRequest.created_at.desc(), ManualSubscriptionRequest.id.desc())))
+
+
+def _active_requests_for(user: User):
+    return select(ManualSubscriptionRequest).where(ManualSubscriptionRequest.user_id == user.id, ManualSubscriptionRequest.status.in_(ACTIVE_STATUSES))
+
+
+def cancel_request(db: Session, user: User, *, plan: str | None) -> ManualSubscriptionRequest:
+    stmt = _active_requests_for(user)
+    if plan:
+        stmt = stmt.where(ManualSubscriptionRequest.requested_plan == plan)
+    req = db.scalar(stmt.order_by(ManualSubscriptionRequest.created_at.desc(), ManualSubscriptionRequest.id.desc()).limit(1).with_for_update())
+    if not req:
+        raise ManualBillingError("You have no open subscription request for this plan.", 404, "no_open_request")
+    req.status = "cancelled"
+    db.commit()
+    return req
 
 
 def user_summary(req: ManualSubscriptionRequest) -> dict:
@@ -70,6 +82,10 @@ def create_request(db: Session, user: User, *, plan: str, contact_channel: str, 
         raise ManualBillingError("Choose PRO or PREMIUM.", 422, "invalid_plan")
     if contact_channel not in CONTACT_CHANNELS:
         raise ManualBillingError("Choose telegram, whatsapp or email.", 422, "invalid_contact_channel")
+    if contact_channel not in contact_options():
+        raise ManualBillingError("This contact channel is not available. Choose another way to contact us.", 422, "contact_unavailable")
+    # Serialize submissions for one learner so two deliveries cannot create the same open request.
+    db.execute(select(User.id).where(User.id == user.id).with_for_update()).scalar_one()
     dup = db.scalar(
         select(ManualSubscriptionRequest).where(
             ManualSubscriptionRequest.user_id == user.id, ManualSubscriptionRequest.requested_plan == plan, ManualSubscriptionRequest.status.in_(ACTIVE_STATUSES)
@@ -102,29 +118,36 @@ def set_status(db: Session, req: ManualSubscriptionRequest, *, admin: User, stat
         raise ManualBillingError("status must be one of: contacted, payment_pending, cancelled (use activate/reject for approval or rejection).", 422, "invalid_status")
     if req.status not in ACTIVE_STATUSES:
         raise ManualBillingError(f"Request is already {req.status}.", 409, "not_pending")
+    # The admin endpoint commits this transition together with its audit row.
     req.status, req.reviewed_at, req.reviewed_by = status, utcnow(), admin.id
     if admin_note is not None:
         req.admin_note = admin_note[:500]
-    db.commit()
     return req
 
 
 def activate(db: Session, req: ManualSubscriptionRequest, *, admin: User, plan: str, days: int, payment_reference: str | None, admin_note: str | None) -> Subscription:
     if plan not in PAID_PLANS:
         raise ManualBillingError("Choose PRO or PREMIUM.", 422, "invalid_plan")
-    if req.status in ("rejected", "cancelled"):
-        raise ManualBillingError(f"Request is {req.status} and cannot be activated; change its status first.", 409, "not_activatable")
-    sub = db.scalar(select(Subscription).where(Subscription.user_id == req.user_id)) or Subscription(user_id=req.user_id)
-    sub.plan, sub.status, sub.source, sub.started_at = plan, "active", "admin_manual", utcnow()
-    sub.expires_at = utcnow() + timedelta(days=days) if days else None
+    if req.status not in ACTIVE_STATUSES:
+        raise ManualBillingError(f"Request is already {req.status} and cannot be activated again.", 409, "not_activatable")
+    db.execute(select(User.id).where(User.id == req.user_id).with_for_update()).scalar_one()
+    sub = db.scalar(select(Subscription).where(Subscription.user_id == req.user_id).with_for_update()) or Subscription(user_id=req.user_id)
+    now = utcnow()
+    expires = sub.expires_at
+    if expires and expires.tzinfo is None:  # SQLite fixtures store naive UTC; PostgreSQL stores aware values.
+        expires = expires.replace(tzinfo=now.tzinfo)
+    renewal = sub.plan == plan and sub.status == "active" and expires is not None and expires > now
+    if not renewal:
+        sub.started_at = now
+    sub.plan, sub.status, sub.source = plan, "active", "admin_manual"
+    sub.expires_at = (expires if renewal else now) + timedelta(days=days)
     db.add(sub)
-    req.status, req.reviewed_at, req.reviewed_by = "approved", utcnow(), admin.id
-    req.activated_at, req.activated_plan, req.expires_at = utcnow(), plan, sub.expires_at
+    req.status, req.reviewed_at, req.reviewed_by = "approved", now, admin.id
+    req.activated_at, req.activated_plan, req.expires_at = now, plan, sub.expires_at
     if payment_reference is not None:
         req.payment_reference = payment_reference[:120]
     if admin_note is not None:
         req.admin_note = admin_note[:500]
-    db.commit()
     return sub
 
 
@@ -134,11 +157,10 @@ def reject(db: Session, req: ManualSubscriptionRequest, *, admin: User, admin_no
     req.status, req.reviewed_at, req.reviewed_by = "rejected", utcnow(), admin.id
     if admin_note is not None:
         req.admin_note = admin_note[:500]
-    db.commit()
     return req
 
 
 __all__ = [
     "ManualBillingError", "ACTIVE_STATUSES", "ALL_STATUSES", "CONTACT_CHANNELS", "contact_options", "config_for_user",
-    "my_active_request", "user_summary", "create_request", "admin_detail", "set_status", "activate", "reject",
+    "my_active_requests", "cancel_request", "user_summary", "create_request", "admin_detail", "set_status", "activate", "reject",
 ]

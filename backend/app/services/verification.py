@@ -40,7 +40,7 @@ def read_token(token: str) -> tuple[str, str]:
 
 
 def link_for(user_id: str, email: str) -> str:
-    return f"{settings.frontend_url}/verify-email?token={make_token(user_id, email)}"
+    return f"{settings.frontend_url}/verify-email#token={make_token(user_id, email)}"
 
 
 def send_verification(user_id: str, email: str, name: str, language: str) -> bool:

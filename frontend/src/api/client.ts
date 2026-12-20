@@ -56,14 +56,19 @@ async function parse(res: Response): Promise<unknown> {
 export async function refreshSession(): Promise<boolean> {
   if (!refreshing) {
     if (knownSignedOut()) return false
+    const rotate = async () => {
+      if (knownSignedOut()) return false
+      const res = await timed(() => fetch(`${API_BASE}/auth/refresh`, { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: '{}' }))
+      if (!res.ok) { rememberSession(false); return false }
+      const data = (await res.json()) as { access_token: string }
+      accessToken = data.access_token
+      rememberSession(true)
+      return true
+    }
     refreshing = (async () => {
       try {
-        const res = await timed(() => fetch(`${API_BASE}/auth/refresh`, { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: '{}' }))
-        if (!res.ok) { rememberSession(false); return false }
-        const data = (await res.json()) as { access_token: string }
-        accessToken = data.access_token
-        rememberSession(true)
-        return true
+        // Tabs share the refresh cookie. Let the first response rotate it before another tab sends its request.
+        return await (typeof navigator !== 'undefined' && navigator.locks ? navigator.locks.request('anatova-refresh', rotate) : rotate())
       } catch { return false } finally { setTimeout(() => { refreshing = null }, 0) }
     })()
   }

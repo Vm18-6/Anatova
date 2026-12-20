@@ -53,7 +53,7 @@ describe('forgotten password', () => {
   })
 
   it('sets the new password with the token from the link and offers the sign-in', async () => {
-    const calls = mount('/reset-password?token=abc.def.ghi', (path) => (path === '/auth/password-reset/confirm' ? json({ ok: true }) : undefined))
+    const calls = mount('/reset-password#token=abc.def.ghi', (path) => (path === '/auth/password-reset/confirm' ? json({ ok: true }) : undefined))
     await userEvent.type(await screen.findByLabelText(/New password/), 'Brand-New-Passw0rd!')
     await userEvent.click(screen.getByRole('button', { name: 'Choose a new password' }))
     expect(await screen.findByText('Your password was changed. You can sign in now.')).toBeInTheDocument()

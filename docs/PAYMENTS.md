@@ -8,7 +8,7 @@ ANATOVA sells two paid plans, **PRO** and **PREMIUM**, on top of **FREE**. Billi
 
 ```
 User -> /subscription -> "Subscribe" on PRO or PREMIUM
-   -> a dialog shows the admin's contact channels (MANUAL_BILLING_*) and an optional message field
+   -> choose a contact channel (MANUAL_BILLING_*) and optionally enter a message
    -> POST /api/billing/manual/request {plan, preferred_contact, message}   -> ManualSubscriptionRequest, status "pending"
    -> the user is told "Request sent. Contact us to complete payment." - never that payment succeeded
    -> payment happens entirely outside ANATOVA; the admin verifies it themselves
@@ -17,7 +17,7 @@ User -> /subscription -> "Subscribe" on PRO or PREMIUM
    -> the user's entitlements change immediately; on expires_at the plan lapses back to FREE
 ```
 
-While a request is open the user sees "pending review" and can withdraw it (`POST /api/billing/manual/request/cancel`). An active paid plan shows "Active until <date>"; to renew, the user sends a new request and the admin approves it again.
+While each request is open, the user sees its plan and contact link and can withdraw that plan’s request (`POST /api/billing/manual/request/cancel?plan=PRO`, or `PREMIUM`). An active paid plan shows "Active until <date>" and a renewal button. After an approved same-plan renewal, the added days start at the existing expiry if it is still in the future. A change to a different plan starts at approval, so confirm the change with the learner first.
 
 ## Data model
 
@@ -28,9 +28,9 @@ While a request is open the user sees "pending review" and can withdraw it (`POS
 ## Security
 
 * Every admin endpoint requires `require_admin`. The target user of an activation is always the request's own `user_id`, never anything client-supplied.
-* There is **no user-facing endpoint that takes a request id**: a user sees only their own open request (folded into `GET /api/subscription` -> `manual_request`) and withdraws it without naming it, so there is no IDOR surface.
+* There is **no user-facing endpoint that takes a request id**: a user sees only their own open request (folded into `GET /api/subscription` -> `manual_requests`) and withdraws it by plan, never by another learner’s ID, so there is no IDOR surface.
 * `admin_note`, `payment_reference` and `reviewed_by` are never returned to a normal user.
-* Approval happens only through `/activate`, rejection only through `/reject`; the generic `/status` endpoint refuses `approved`. Activation is idempotent (one `Subscription` row per user).
+* Approval happens only through `/activate`, rejection only through `/reject`; the generic `/status` endpoint refuses `approved`. An already resolved request cannot activate again (HTTP 409); the subscription and audit event commit together.
 * Every admin status change, activation and rejection is audited (`admin.manual_billing_status` / `_activated` / `_rejected`) with the admin, request, old/new status, and for activation the plan, duration and payment reference.
 * `PAYMENTS_MODE=simulated` (development demos: switch plans without paying) is forced to `disabled` in production, where `POST /api/subscription/change` answers 501.
 

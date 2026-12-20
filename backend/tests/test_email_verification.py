@@ -48,7 +48,7 @@ def test_registration_sends_one_confirmation_mail_with_a_working_link(client, ma
     r = register(client, "verify.me@example.com")
     assert r.status_code == 201 and r.json()["user"]["auth"]["email_verified"] is False
     assert len(mail) == 1 and mail[0]["to"] == "verify.me@example.com"
-    assert mail[0]["text"].count("https://app.example.org/verify-email?token=") == 1
+    assert mail[0]["text"].count("https://app.example.org/verify-email#token=") == 1
     assert client.post("/api/auth/verify-email", json={"token": token_from(mail[0])}).json() == {"ok": True, "email": "verify.me@example.com"}
     assert is_verified("verify.me@example.com")
     me = client.get("/api/auth/me", headers={"Authorization": f"Bearer {r.json()['access_token']}"}).json()

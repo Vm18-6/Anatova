@@ -51,7 +51,7 @@ def still_valid(fingerprint: str, password_hash: str | None) -> bool:
 
 def send_reset(user_id: str, email: str, password_hash: str | None, name: str, language: str) -> bool:
     subject, hello, line, button, ignore, fallback = TEXTS.get(language, TEXTS["en"])
-    link = f"{settings.frontend_url}/reset-password?token={make_token(user_id, password_hash)}"
+    link = f"{settings.frontend_url}/reset-password#token={make_token(user_id, password_hash)}"
     who = (name or email.split("@")[0]).strip()
     text = f"{hello.format(name=who)}\n\n{line}\n\n{link}\n\n{ignore}\n"
     body = (

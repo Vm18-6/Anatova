@@ -35,7 +35,7 @@ Security headers: while `GOOGLE_CLIENT_ID` is set the page CSP additionally allo
 
 ## E-mail confirmation
 
-A password sign-up gets an e-mail with a link (`/verify-email?token=...`) in the account's language (en/ar/ru/de). The token is signed with `SECRET_KEY`, expires after `EMAIL_VERIFY_HOURS` (48), is bound to the user **and** the address, and cannot be used as an access token. Google sign-ups are verified by Google and never get a mail. Sending happens after the response, so a slow or failing provider never breaks registration.
+A password sign-up gets an e-mail with a link (`/verify-email#token=...`) in the account's language (en/ar/ru/de). New confirmation and reset links keep tokens in the URL fragment so the browser sends them only in the intended POST body. Older links still work until expiry. The token is signed with `SECRET_KEY`, expires after `EMAIL_VERIFY_HOURS` (48), is bound to the user **and** the address, and cannot be used as an access token. Google sign-ups are verified by Google and never get a mail. Sending happens after the response, so a slow or failing provider never breaks registration.
 
 * `POST /api/auth/verify-email {token}` (public), `POST /api/auth/resend-verification` (signed in; one per minute, five per hour).
 * The web app shows a reminder banner while the address is unconfirmed (when e-mail works) and a "check your inbox" screen when confirmation is **required**.

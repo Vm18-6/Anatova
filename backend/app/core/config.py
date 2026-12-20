@@ -75,7 +75,7 @@ class Settings(BaseSettings):
     NEW_USER_TRIAL_DAYS: int = 30
     # "Continue with Google": the OAuth client ID of a *Web application* client from Google Cloud Console (APIs & Services > Credentials).
     # Empty = Google sign-in is off and the button is hidden. It is public by design (it ships to the browser); there is no client secret here.
-    TURNSTILE_SITE_KEY: str = ""  # Cloudflare Turnstile (free CAPTCHA); both keys set = sign-up and password-reset requests need a solved challenge
+    TURNSTILE_SITE_KEY: str = ""  # Cloudflare Turnstile (free CAPTCHA); both keys set = sign-up, password sign-in and password-reset requests need a solved challenge
     TURNSTILE_SECRET_KEY: str = ""
     GOOGLE_CLIENT_ID: str = ""
     JWT_ISSUER: str = "anatova"

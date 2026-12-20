@@ -79,12 +79,13 @@ describe('manual subscription - user side', () => {
     await userEvent.click(buttons[0])
     expect(await screen.findByText('Contact to subscribe')).toBeInTheDocument()
     expect(screen.getByText(/activated manually/)).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: 'Telegram' })).toHaveAttribute('href', 'https://t.me/anatova')
-    expect(screen.getByRole('link', { name: 'Email' })).toHaveAttribute('href', 'mailto:billing@anatova.example')
+    await userEvent.click(screen.getByRole('radio', { name: 'Email' }))
+    expect(screen.queryByRole('link', { name: 'Continue via Email' })).toBeNull()
     await userEvent.click(screen.getByRole('button', { name: 'Send request' }))
     await waitFor(() => expect(calls.some((c) => c.url.endsWith('/billing/manual/request'))).toBe(true))
     const post = calls.find((c) => c.url.endsWith('/billing/manual/request'))!
-    expect(JSON.parse(post.body!)).toMatchObject({ plan: 'PRO', preferred_contact: 'telegram' })
+    expect(JSON.parse(post.body!)).toMatchObject({ plan: 'PRO', preferred_contact: 'email' })
+    expect(await screen.findByRole('link', { name: 'Continue via Email' })).toHaveAttribute('href', 'mailto:billing@anatova.example')
     expect(await screen.findByText(/Request sent\. Contact us/)).toBeInTheDocument()
     expect(screen.queryByText(/plan is now active/i)).toBeNull()  // never claims payment succeeded
   })
@@ -107,7 +108,7 @@ describe('manual subscription - user side', () => {
       '/subscription': () => json(billingWithManual({ contacts: { telegram: 'https://t.me/anatova' } }, withdrawn ? null : pendingReq)),
     })
     await userEvent.click(await screen.findByRole('button', { name: 'Withdraw request' }))
-    await waitFor(() => expect(calls.some((c) => c.url.endsWith('/billing/manual/request/cancel') && c.method === 'POST')).toBe(true))
+    await waitFor(() => expect(calls.some((c) => c.url.endsWith('/billing/manual/request/cancel?plan=PRO') && c.method === 'POST')).toBe(true))
     await waitFor(() => expect(screen.queryByRole('button', { name: 'Withdraw request' })).toBeNull())
     expect(screen.getAllByRole('button', { name: 'Subscribe' }).length).toBeGreaterThan(0)
   })
@@ -117,6 +118,7 @@ describe('manual subscription - user side', () => {
     setupSub({ '/subscription': () => json(billingWithManual({ contacts: { telegram: 'https://t.me/anatova' } }, null, { status: 'active', plan: 'PRO', source: 'manual', expires_at: until })) })
     expect(await screen.findByText(/Active until/)).toBeInTheDocument()
     expect(screen.getByText(/send a new request before this date/)).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Renew plan' })).toBeEnabled()
     for (const name of ['Manage billing', 'Cancel subscription', 'Keep my subscription', 'Switch to this plan']) expect(screen.queryByRole('button', { name })).toBeNull()
   })
 
@@ -192,8 +194,8 @@ describe('manual subscription - admin side', () => {
   it('activating a request confirms the plan/duration and shows a clear success result, never a broken silent action', async () => {
     const { calls } = setupAdmin({
       '/admin/billing/overview': () => json({ contacts: { telegram: 'https://t.me/anatova_admin' }, subscriptions: [], manual_requests_pending: 1, expiring_within_7_days: 0 }),
+      '/activate': () => json({ request: { ...ROW, status: 'approved', activated_plan: 'PRO', expires_at: '2030-10-15T14:00:00Z' }, entitlements: { plan: 'PRO' } }),
       '/admin/billing/manual-requests': () => json({ items: [ROW], total: 1 }),
-      '/activate': () => json({ request: { ...ROW, status: 'approved', activated_plan: 'PRO' }, entitlements: { plan: 'PRO' } }),
     })
     await userEvent.click(await screen.findByRole('tab', { name: 'Subscriptions' }))
     await userEvent.click(await screen.findByRole('button', { name: 'Approve' }))

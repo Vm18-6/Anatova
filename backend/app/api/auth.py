@@ -53,6 +53,7 @@ class RegisterIn(BaseModel):
 class LoginIn(BaseModel):
     email: str = Field(min_length=3, max_length=254)  # not EmailStr: seeded/admin accounts may use reserved domains such as .local
     password: str = Field(min_length=1, max_length=256)
+    captcha_token: str | None = Field(default=None, max_length=4096)
 
 
 class RefreshIn(BaseModel):
@@ -174,6 +175,7 @@ def login(body: LoginIn, request: Request, response: Response, db: Session = Dep
         (f"login-email:{email}", settings.LOGIN_ATTEMPTS_PER_EMAIL, 3600),
     )
     taken: list[str] = []
+    captcha.require(body.captcha_token, ip)
     for key, limit, window in checks:
         allowed, retry = limiter.allow(key, limit, window)
         if not allowed:
@@ -187,12 +189,17 @@ def login(body: LoginIn, request: Request, response: Response, db: Session = Dep
     if not user or not ok or not user.is_active:
         audit(db, request, user.id if user else None, "auth.login_failed", "user", user.id if user else "")
         raise HTTPException(401, "Invalid email or password")
+    checked_hash, checked_version = user.password_hash, user.token_version
+    user = db.get(User, user.id, populate_existing=True, with_for_update=True)
+    if not user or not user.is_active or user.password_hash != checked_hash or user.token_version != checked_version:
+        raise HTTPException(401, "Invalid email or password")
     for k in taken:
         limiter.refund(k)
     user.last_login_at = utcnow()
-    db.commit()
+    # Persist the login and its refresh token together under the same account lock.
+    tokens = _issue_tokens(db, user, request, response)
     audit(db, request, user.id, "auth.login", "user", user.id)
-    return _issue_tokens(db, user, request, response)
+    return tokens
 
 
 @router.get("/config")
@@ -252,7 +259,7 @@ def password_reset_request(body: PasswordResetRequestIn, request: Request, backg
     if not limiter.allow(f"reset-min:{email}", 1, 60)[0] or not limiter.allow(f"reset-hour:{email}", 5, 3600)[0]:
         return reply  # silent: the limit itself must not reveal anything either
     user = db.scalar(select(User).where(User.email == email))
-    if user:
+    if user and user.is_active:
         p = db.get(Profile, user.id)
         background.add_task(password_reset.send_reset, user.id, user.email, user.password_hash, p.full_name if p else "", active_language(p.language if p else None))
     return reply
@@ -264,8 +271,8 @@ def password_reset_confirm(body: PasswordResetConfirmIn, request: Request, db: S
         user_id, fp = password_reset.read_token(body.token)
     except jwt.PyJWTError as e:
         raise HTTPException(400, "This link is invalid or has expired. Ask for a new one.") from e
-    user = db.get(User, user_id)
-    if not user or not password_reset.still_valid(fp, user.password_hash):  # already used, or the password changed since
+    user = db.get(User, user_id, with_for_update=True)
+    if not user or not user.is_active or not password_reset.still_valid(fp, user.password_hash):  # already used, or the password changed since
         raise HTTPException(400, "This link is invalid or has expired. Ask for a new one.")
     err = validate_password_strength(body.password)
     if err:
@@ -377,7 +384,13 @@ def refresh(request: Request, response: Response, body: RefreshIn | None = None,
     raw = (body.refresh_token if body and body.refresh_token else None) or cookie
     if not raw:
         raise HTTPException(401, "No refresh token")
-    tok = db.scalar(select(RefreshToken).where(RefreshToken.token_hash == hash_token(raw)))
+    token_hash = hash_token(raw)
+    user_id = db.scalar(select(RefreshToken.user_id).where(RefreshToken.token_hash == token_hash))
+    if not user_id:
+        raise HTTPException(401, "Invalid or expired refresh token")
+    # Lock the owner first (same order as password changes) and rotate in one transaction.
+    user = db.get(User, user_id, with_for_update=True)
+    tok = db.scalar(select(RefreshToken).where(RefreshToken.token_hash == token_hash).with_for_update())
     if not tok or tok.expires_at < utcnow():
         raise HTTPException(401, "Invalid or expired refresh token")
     if tok.revoked_at:
@@ -386,11 +399,9 @@ def refresh(request: Request, response: Response, body: RefreshIn | None = None,
         db.commit()
         audit(db, request, tok.user_id, "auth.refresh_reuse_detected", "user", tok.user_id)
         raise HTTPException(401, "Refresh token reuse detected; please sign in again")
-    user = db.get(User, tok.user_id)
     if not user or not user.is_active:
         raise HTTPException(401, "Account not found or disabled")
     tok.revoked_at = utcnow()
-    db.commit()
     return _issue_tokens(db, user, request, response)
 
 
@@ -416,6 +427,10 @@ def me(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
 
 @router.post("/change-password")
 def change_password(body: ChangePasswordIn, request: Request, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    version = user.token_version
+    user = db.get(User, user.id, populate_existing=True, with_for_update=True)
+    if not user or not user.is_active or user.token_version != version:
+        raise HTTPException(401, "Session revoked")
     if user.password_set and not verify_password(body.current_password, user.password_hash):
         raise HTTPException(400, "Current password is incorrect")
     err = validate_password_strength(body.new_password)
@@ -459,6 +474,10 @@ def delete_my_account(body: DeleteAccountIn, request: Request, response: Respons
 @router.post("/logout-all")
 def logout_all(request: Request, response: Response, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     """Sign out everywhere: every refresh token is revoked and every access token issued so far stops working."""
+    version = user.token_version
+    user = db.get(User, user.id, populate_existing=True, with_for_update=True)
+    if not user or not user.is_active or user.token_version != version:
+        raise HTTPException(401, "Session revoked")
     db.execute(update(RefreshToken).where(RefreshToken.user_id == user.id, RefreshToken.revoked_at.is_(None)).values(revoked_at=utcnow()))
     user.token_version = (user.token_version or 0) + 1
     db.commit()

@@ -96,14 +96,17 @@ class Metrics:
 
 
 metrics = Metrics()
-_ID_SEG = re.compile(r"/[0-9a-fA-F\-]{8,}(?=/|$)|/\d+(?=/|$)")
+_METHODS = frozenset(("GET", "HEAD", "OPTIONS", "POST", "PUT", "PATCH", "DELETE"))
 
 
-def route_label(path: str) -> str:
-    """Bounded-cardinality route name: ids collapse to {id}; unknown non-API paths to /static."""
-    if not path.startswith("/api"):
+def route_label(path: str, template: str | None = None) -> str:
+    """Use router-owned labels only; unmatched request text never becomes a metric label."""
+    if not path.startswith(f"{settings.API_PREFIX}/"):
         return "/static"
-    return _ID_SEG.sub("/{id}", path)[:80]
+    if not template or template == "/{full_path}":
+        return f"{settings.API_PREFIX}/unmatched"
+    # FastAPI exposes the included route's template without the app's common API prefix.
+    return template if template.startswith(f"{settings.API_PREFIX}/") else f"{settings.API_PREFIX}{template}"
 
 
 class RequestContextMiddleware:
@@ -136,7 +139,9 @@ class RequestContextMiddleware:
         finally:
             dur = time.perf_counter() - start
             path = scope.get("path", "")
-            metrics.observe(scope.get("method", ""), route_label(path), status["code"], dur)
+            method = scope.get("method", "")
+            template = getattr(scope.get("route"), "path_format", None)
+            metrics.observe(method if method in _METHODS else "OTHER", route_label(path, template), status["code"], dur)
             if path.startswith("/api") and path != "/api/health/live":
                 from starlette.requests import Request
 

@@ -5,10 +5,20 @@ from __future__ import annotations
 
 from datetime import datetime, timedelta, timezone
 
+import pytest
 from sqlalchemy import select
+
+from app.core.config import settings
 
 from app.db import session as dbsession
 from app.db.models import AuditLog, ManualSubscriptionRequest, Subscription
+
+
+@pytest.fixture(autouse=True)
+def billing_contacts(monkeypatch):
+    monkeypatch.setattr(settings, "MANUAL_BILLING_TELEGRAM_URL", "https://t.me/anatova_test")
+    monkeypatch.setattr(settings, "MANUAL_BILLING_WHATSAPP_URL", "https://wa.me/15550100000")
+    monkeypatch.setattr(settings, "MANUAL_BILLING_EMAIL", "billing@example.test")
 
 
 def sub_of(uid: str) -> Subscription:
@@ -73,6 +83,8 @@ def test_a_user_only_ever_sees_their_own_request_state(client, student, pro):
 
 def test_manual_billing_config_lists_only_configured_channels(client, student, monkeypatch):
     from app.core.config import settings
+    monkeypatch.setattr(settings, "MANUAL_BILLING_WHATSAPP_URL", "")
+    monkeypatch.setattr(settings, "MANUAL_BILLING_EMAIL", "")
     monkeypatch.setattr(settings, "MANUAL_BILLING_TELEGRAM_URL", "https://t.me/anatova_billing")
     monkeypatch.setattr(settings, "MANUAL_BILLING_WHATSAPP_URL", "")
     monkeypatch.setattr(settings, "MANUAL_BILLING_EMAIL", "billing@example.test")
@@ -158,7 +170,8 @@ def test_activation_is_idempotent_against_duplicate_calls(client, student, admin
     body = {"plan": "PRO", "days": 30}
     r1 = client.post(f"/api/admin/billing/manual-requests/{rid}/activate", json=body, headers=admin["headers"])
     r2 = client.post(f"/api/admin/billing/manual-requests/{rid}/activate", json=body, headers=admin["headers"])
-    assert r1.status_code == 200 and r2.status_code == 200
+    assert r1.status_code == 200 and r2.status_code == 409
+    assert sub_of(student["id"]).expires_at.isoformat() == r1.json()["request"]["expires_at"].replace("Z", "+00:00")
     with dbsession.SessionLocal() as s:
         assert s.query(Subscription).filter_by(user_id=student["id"]).count() == 1  # never duplicated
     assert plan_of(client, student) == "PRO"
@@ -303,6 +316,8 @@ def test_there_is_no_payment_processor_endpoint_left(client, student):
 def test_billing_config_returns_contacts_and_display_prices(client, student, monkeypatch):
     from app.core.config import settings
 
+    monkeypatch.setattr(settings, "MANUAL_BILLING_WHATSAPP_URL", "")
+    monkeypatch.setattr(settings, "MANUAL_BILLING_EMAIL", "")
     monkeypatch.setattr(settings, "MANUAL_BILLING_TELEGRAM_URL", "https://t.me/anatova_billing")
     monkeypatch.setattr(settings, "MANUAL_PRICE_PRO", "990 RUB / month")
     monkeypatch.setattr(settings, "MANUAL_PRICE_PREMIUM", "")
@@ -327,7 +342,7 @@ def test_subscription_and_admin_overview_keep_the_shape_the_frontend_reads(clien
     """frontend/src/pages/Subscription.tsx and Admin.tsx (BillingTab) read exactly these keys. The 2026-09 removal of the
     payment processors renamed several of them and broke both pages without any backend test noticing."""
     sub = client.get("/api/subscription", headers=student["headers"]).json()
-    assert {"current", "billing", "plans", "payments_mode", "planned_features", "manual_billing", "manual_request"} <= set(sub)
+    assert {"current", "billing", "plans", "payments_mode", "planned_features", "manual_billing", "manual_request", "manual_requests"} <= set(sub)
     assert set(sub["billing"]) == {"status", "plan", "source", "expires_at", "started_at"}
     assert set(sub["manual_billing"]) == {"contacts", "prices"} and set(sub["manual_billing"]["prices"]) == {"PRO", "PREMIUM"}
     assert all({"plan", "price", "tagline", "highlights", "features"} <= set(p) for p in sub["plans"])
@@ -344,3 +359,33 @@ def test_open_filter_keeps_a_contacted_request_in_the_list_until_it_is_decided(c
     client.post(f"/api/admin/billing/manual-requests/{rid}/reject", json={"admin_note": "x"}, headers=admin["headers"])
     assert rid not in ids("open") and rid in ids("rejected")
     assert client.get("/api/admin/billing/manual-requests", params={"status": "nonsense"}, headers=admin["headers"]).status_code == 422
+
+
+def test_request_rejects_an_unconfigured_channel(client, student, monkeypatch):
+    monkeypatch.setattr(settings, "MANUAL_BILLING_EMAIL", "")
+    reply = client.post("/api/billing/manual/request", json={"plan": "PRO", "preferred_contact": "email"}, headers=student["headers"])
+    assert reply.status_code == 422 and reply.json()["detail"]["code"] == "contact_unavailable"
+
+
+def test_both_open_plans_are_visible_and_withdrawal_targets_only_the_selected_plan(client, student, pro):
+    headers = student["headers"]
+    for plan in ("PRO", "PREMIUM"):
+        assert client.post("/api/billing/manual/request", json={"plan": plan, "preferred_contact": "email"}, headers=headers).status_code == 201
+    sub = client.get("/api/subscription", headers=headers).json()
+    assert {req["plan"] for req in sub["manual_requests"]} == {"PRO", "PREMIUM"}
+    assert client.post("/api/billing/manual/request/cancel", params={"plan": "PRO"}, headers=pro["headers"]).status_code == 404
+    assert client.post("/api/billing/manual/request/cancel", params={"plan": "PRO"}, headers=headers).json()["plan"] == "PRO"
+    sub = client.get("/api/subscription", headers=headers).json()
+    assert [req["plan"] for req in sub["manual_requests"]] == ["PREMIUM"]
+
+
+def test_renewing_same_plan_preserves_paid_time(client, student, admin):
+    def request_and_activate(days):
+        rid = client.post("/api/billing/manual/request", json={"plan": "PRO", "preferred_contact": "email"}, headers=student["headers"]).json()["id"]
+        result = client.post(f"/api/admin/billing/manual-requests/{rid}/activate", json={"plan": "PRO", "days": days}, headers=admin["headers"])
+        assert result.status_code == 200
+        return sub_of(student["id"])
+
+    first, renewal = request_and_activate(30), request_and_activate(30)
+    assert renewal.expires_at == first.expires_at + timedelta(days=30)
+    assert renewal.started_at == first.started_at

@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react'
-import { Link, Navigate, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
+import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
+import { useEmailLinkToken } from '../api/emailLink'
 import type { Lang } from '../api/types'
 import { BetaBanner } from '../components/BetaBanner'
 import { Captcha, useCaptchaKey } from '../components/Captcha'
@@ -35,13 +36,16 @@ export function Login() {
   const loc = useLocation()
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
+  const captchaKey = useCaptchaKey()
+  const [captchaToken, setCaptchaToken] = useState('')
+  const [captchaReset, setCaptchaReset] = useState(0)
   const [err, setErr] = useState('')
   const [busy, setBusy] = useState(false)
   const onGoogle = useGoogleSignIn(googleLogin, setErr, setBusy)
   if (user) return <Navigate to={(loc.state as { from?: string } | null)?.from ?? '/dashboard'} replace />
   const submit = async (e: FormEvent) => {
     e.preventDefault(); setBusy(true); setErr('')
-    try { await login(email.trim(), password); nav((loc.state as { from?: string } | null)?.from ?? '/dashboard', { replace: true }) } catch (x) { setErr(errorMessage(x)) } finally { setBusy(false) }
+    try { await login(email.trim(), password, captchaToken); nav((loc.state as { from?: string } | null)?.from ?? '/dashboard', { replace: true }) } catch (x) { setErr(errorMessage(x)); if (captchaKey) setCaptchaReset((n) => n + 1) } finally { setBusy(false) }
   }
   return (
     <Shell title={t('auth.welcome')}>
@@ -50,7 +54,8 @@ export function Login() {
         <GoogleButton divider onCredential={(c) => void onGoogle(c)} text="signin_with" disabled={busy} />
         <label className="field">{t('auth.email')}<input className="input" type="email" autoComplete="username" required value={email} onChange={(e) => setEmail(e.target.value)} dir="ltr" /></label>
         <label className="field">{t('auth.password')}<input className="input" type="password" autoComplete="current-password" required value={password} onChange={(e) => setPassword(e.target.value)} dir="ltr" /></label>
-        <button className="btn primary" disabled={busy}>{busy ? <Spinner /> : t('auth.login')}</button>
+        {captchaKey && <Captcha siteKey={captchaKey} onToken={setCaptchaToken} resetKey={captchaReset} />}
+        <button className="btn primary" disabled={busy || (!!captchaKey && !captchaToken)}>{busy ? <Spinner /> : t('auth.login')}</button>
         <p className="small center" style={{ margin: 0 }}><Link to="/forgot-password">{t('auth.forgot')}</Link></p>
         <p className="small muted center" style={{ margin: 0 }}>{t('auth.noAccount')} <Link to="/register">{t('auth.register')}</Link></p>
         <LegalNotice />
@@ -132,8 +137,7 @@ export function ForgotPassword() {
 
 export function ResetPassword() {
   const t = useT()
-  const [params] = useSearchParams()
-  const token = params.get('token') ?? ''
+  const token = useEmailLinkToken()
   const [password, setPassword] = useState('')
   const [err, setErr] = useState('')
   const [done, setDone] = useState(false)

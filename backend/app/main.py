@@ -6,6 +6,7 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import Depends, FastAPI, Request
+from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, PlainTextResponse, Response
 from fastapi.staticfiles import StaticFiles
@@ -186,8 +187,10 @@ class SecurityHeaders(BaseHTTPMiddleware):
             resp.headers.setdefault("Content-Security-Policy", CSP)
         if settings.is_production:
             resp.headers.setdefault("Strict-Transport-Security", "max-age=31536000; includeSubDomains")
-        if path.startswith("/api"):
+        if path.startswith("/api") or path.rstrip("/") in {"/verify-email", "/reset-password"}:
             resp.headers.setdefault("Cache-Control", "no-store")
+        if path.rstrip("/") in {"/verify-email", "/reset-password"}:
+            resp.headers["Referrer-Policy"] = "no-referrer"
         return resp
 
 
@@ -212,6 +215,11 @@ def create_app() -> FastAPI:
         app.include_router(r, prefix=settings.API_PREFIX)
 
     app.include_router(public_glossary.router)  # /glossary: public pages that search engines can read (before the single-page-app fallback)
+
+    @app.exception_handler(RequestValidationError)
+    async def invalid_request(request: Request, exc: RequestValidationError):  # noqa: ARG001
+        # Keep field hints without echoing submitted passwords, tokens or raw request bodies.
+        return JSONResponse({"detail": [{key: error[key] for key in ("type", "loc", "msg")} for error in exc.errors()]}, status_code=422)
 
     @app.exception_handler(Exception)
     async def unhandled(request: Request, exc: Exception):  # noqa: ANN001

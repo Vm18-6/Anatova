@@ -507,8 +507,8 @@ def test_metrics_endpoint_is_disabled_without_a_token_and_authenticated_with_one
 def test_metrics_labels_have_bounded_cardinality():
     from app.core.observability import route_label
 
-    assert route_label("/api/conversations/5f1c2d3e-aaaa-bbbb-cccc-1234567890ab/messages") == "/api/conversations/{id}/messages"
-    assert route_label("/api/flashcards/123/review") == "/api/flashcards/{id}/review"
+    assert route_label("/api/flashcards/123/review", "/flashcards/{id}/review") == "/api/flashcards/{id}/review"
+    assert route_label("/api/path-with-no-route") == "/api/unmatched"
     assert route_label("/some/spa/path") == "/static"
 
 
@@ -914,3 +914,32 @@ def test_the_system_prompt_marks_sources_as_untrusted():
     from app.ai.safety import SYSTEM_GUARD
 
     assert "UNTRUSTED DATA" in SYSTEM_GUARD and "Never invent" in SYSTEM_GUARD
+
+
+def test_auth_validation_omits_submitted_values(client):
+    password = "private-value-for-qa" * 20
+    reply = client.post("/api/auth/login", json={"email": "valid@example.com", "password": password})
+    assert reply.status_code == 422 and password not in reply.text
+    assert any(set(error) == {"type", "loc", "msg"} and error["loc"] == ["body", "password"] for error in reply.json()["detail"])
+
+
+def test_email_link_pages_are_not_cached_and_hide_referrers(client):
+    for path in ("/verify-email", "/reset-password"):
+        reply = client.get(path)
+        assert reply.headers["cache-control"] == "no-store"
+        assert reply.headers["referrer-policy"] == "no-referrer"
+
+
+def test_rate_limiter_prunes_idle_keys_and_never_grows_past_capacity(monkeypatch):
+    from app.core import ratelimit
+
+    clock = [0.0]
+    monkeypatch.setattr(ratelimit.time, "monotonic", lambda: clock[0])
+    limiter = ratelimit.RateLimiter(max_keys=2, cleanup_interval=1)
+    assert limiter.allow("first", 1, window=5)[0]
+    assert limiter.allow("second", 1, window=30)[0]
+    assert not limiter.allow("third", 1, window=5)[0]
+    assert not limiter.allow("second", 1, window=30)[0]
+    clock[0] = 6
+    assert limiter.allow("third", 1, window=5)[0]
+    assert not limiter.allow("second", 1, window=30)[0]

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
-import { Link, useNavigate, useSearchParams } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
+import { useEmailLinkToken } from '../api/emailLink'
 import { Alert, Icon, LangSwitch, Spinner, ThemeSwitch, useToast } from '../components/ui'
 import { useAuth, useT } from '../state/app'
 
@@ -16,12 +17,11 @@ function Shell({ children }: { children: React.ReactNode }) {
   )
 }
 
-/** The page the confirmation e-mail links to: /verify-email?token=... (works signed in or out, on any device). */
+/** The page the confirmation e-mail links to: /verify-email#token=... (works signed in or out, on any device). */
 export default function VerifyEmail() {
   const t = useT()
-  const [params] = useSearchParams()
   const { user, reload } = useAuth()
-  const token = params.get('token') ?? ''
+  const token = useEmailLinkToken()
   const [state, setState] = useState<'checking' | 'ok' | 'failed'>(token ? 'checking' : 'failed')
   const [msg, setMsg] = useState('')
 
@@ -57,9 +57,17 @@ export function VerifyPending() {
   if (!user) return null
   const resend = async () => {
     setBusy(true); setErr('')
-    try { await api.post('/auth/resend-verification'); setSent(true) } catch (e) { setErr(errorMessage(e)) } finally { setBusy(false) }
+    try {
+      const response = await api.post<{ sent: boolean; already_verified?: boolean }>('/auth/resend-verification')
+      if (response.already_verified) await reload()
+      else setSent(response.sent)
+    } catch (e) { setErr(errorMessage(e)) } finally { setBusy(false) }
   }
-  const check = async () => { await reload(); toast(t('verify.stillNot')) }
+  const check = async () => {
+    setBusy(true); setErr('')
+    try { if (!(await reload()).auth.email_verified) toast(t('verify.stillNot')) }
+    catch (e) { setErr(errorMessage(e)) } finally { setBusy(false) }
+  }
   return (
     <Shell>
       <h1 style={{ fontSize: '1.4rem', margin: 0 }}>{t('verify.pendingTitle')}</h1>
@@ -68,7 +76,7 @@ export function VerifyPending() {
       {err && <Alert tone="error">{err}</Alert>}
       <div className="row">
         <button className="btn primary" type="button" disabled={busy} onClick={() => void resend()}>{busy ? <Spinner /> : t('verify.resend')}</button>
-        <button className="btn" type="button" onClick={() => void check()}>{t('verify.iDid')}</button>
+        <button className="btn" type="button" disabled={busy} onClick={() => void check()}>{t('verify.iDid')}</button>
         <button className="btn ghost" type="button" onClick={async () => { await logout(); nav('/') }}>{t('auth.logout')}</button>
       </div>
     </Shell>

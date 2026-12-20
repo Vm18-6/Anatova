@@ -26,22 +26,13 @@ def configured() -> bool:
     return settings.email_enabled
 
 
-def _why(r: httpx.Response) -> str:
-    """The provider's own explanation of a refusal (e.g. "sender not valid", "key not found"): it names no secret and no address."""
-    try:
-        body = r.json()
-        return str(body.get("message") or body.get("error") or body)[:200] if isinstance(body, dict) else str(body)[:200]
-    except Exception:  # noqa: BLE001 - a fake or empty response: nothing more to say
-        return ""
-
-
 def _brevo(to: str, subject: str, text: str, html: str) -> bool:
     r = httpx.post(
         BREVO_URL, timeout=TIMEOUT, headers={"api-key": settings.EMAIL_API_KEY, "accept": "application/json"},
         json={"sender": {"email": settings.EMAIL_FROM, "name": settings.EMAIL_FROM_NAME}, "to": [{"email": to}], "subject": subject, "htmlContent": html, "textContent": text},
     )
     if r.status_code >= 300:
-        logger.warning("brevo rejected the message: HTTP %s %s", r.status_code, _why(r))
+        logger.warning("brevo rejected the message: HTTP %s", r.status_code)
     return r.status_code < 300
 
 
@@ -49,7 +40,7 @@ def _resend(to: str, subject: str, text: str, html: str) -> bool:
     sender = f"{settings.EMAIL_FROM_NAME} <{settings.EMAIL_FROM}>" if settings.EMAIL_FROM_NAME else settings.EMAIL_FROM
     r = httpx.post(RESEND_URL, timeout=TIMEOUT, headers={"Authorization": f"Bearer {settings.EMAIL_API_KEY}"}, json={"from": sender, "to": [to], "subject": subject, "html": html, "text": text})
     if r.status_code >= 300:
-        logger.warning("resend rejected the message: HTTP %s %s", r.status_code, _why(r))
+        logger.warning("resend rejected the message: HTTP %s", r.status_code)
     return r.status_code < 300
 
 
@@ -81,5 +72,5 @@ def send(to: str, subject: str, text: str, html: str) -> bool:
     try:
         return send_via(to, subject, text, html)
     except Exception as e:  # noqa: BLE001 - network, TLS, auth: all mean "not sent"
-        logger.warning("e-mail not sent via %s: %s %s", settings.EMAIL_PROVIDER, type(e).__name__, str(e)[:120])
+        logger.warning("e-mail not sent via %s: %s", settings.EMAIL_PROVIDER, type(e).__name__)
         return False

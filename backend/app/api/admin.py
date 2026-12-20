@@ -1191,8 +1191,8 @@ class ManualRejectIn(BaseModel):
     admin_note: str | None = Field(default=None, max_length=500)
 
 
-def _manual_or_404(db: Session, req_id: str) -> ManualSubscriptionRequest:
-    req = db.get(ManualSubscriptionRequest, req_id)
+def _manual_or_404(db: Session, req_id: str, *, lock: bool = False) -> ManualSubscriptionRequest:
+    req = db.get(ManualSubscriptionRequest, req_id, with_for_update=lock)
     if not req:
         raise HTTPException(404, "Request not found")
     return req
@@ -1228,7 +1228,7 @@ def get_manual_request(req_id: str, db: Session = Depends(get_db)):
 
 @router.post("/billing/manual-requests/{req_id}/status")
 def manual_request_status(req_id: str, body: ManualStatusIn, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
-    req = _manual_or_404(db, req_id)
+    req = _manual_or_404(db, req_id, lock=True)
     old = req.status
     try:
         manual_billing.set_status(db, req, admin=admin, status=body.status, admin_note=body.admin_note)
@@ -1240,7 +1240,7 @@ def manual_request_status(req_id: str, body: ManualStatusIn, request: Request, a
 
 @router.post("/billing/manual-requests/{req_id}/activate")
 def manual_request_activate(req_id: str, body: ManualActivateIn, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
-    req = _manual_or_404(db, req_id)
+    req = _manual_or_404(db, req_id, lock=True)
     old = req.status
     try:
         manual_billing.activate(db, req, admin=admin, plan=body.plan, days=body.days, payment_reference=body.payment_reference, admin_note=body.admin_note)
@@ -1253,7 +1253,7 @@ def manual_request_activate(req_id: str, body: ManualActivateIn, request: Reques
 
 @router.post("/billing/manual-requests/{req_id}/reject")
 def manual_request_reject(req_id: str, body: ManualRejectIn, request: Request, admin: User = Depends(require_admin), db: Session = Depends(get_db)):
-    req = _manual_or_404(db, req_id)
+    req = _manual_or_404(db, req_id, lock=True)
     old = req.status
     try:
         manual_billing.reject(db, req, admin=admin, admin_note=body.admin_note)

@@ -121,12 +121,12 @@ def subscription(user: User = Depends(get_current_user), db: Session = Depends(g
         feats = [f for f, mp in ent.FEATURE_MIN_PLAN.items() if ent.PLAN_RANK[name] >= ent.PLAN_RANK[mp]]
         price = {"PRO": settings.MANUAL_PRICE_PRO, "PREMIUM": settings.MANUAL_PRICE_PREMIUM}.get(name, "")
         plans.append({"plan": name, **PLAN_INFO[name], "price": price, "features": [{"key": f, "label": ent.FEATURE_LABELS[f]} for f in feats], "quotas": ent.QUOTAS[name]})
-    my_manual = manual_billing.my_active_request(db, user)
+    my_manual = [manual_billing.user_summary(req) for req in manual_billing.my_active_requests(db, user)]
     return {
         "current": {**ent.entitlement_summary(db, user), "status": sub.status if sub else "active", "source": sub.source if sub else "default", "started_at": sub.started_at if sub else None},
         "billing": ent.billing_summary(db, user),
         "plans": plans, "payments_mode": settings.PAYMENTS_MODE, "planned_features": ent.PLANNED_FEATURES,
-        "manual_billing": manual_billing.config_for_user(), "manual_request": manual_billing.user_summary(my_manual) if my_manual else None,
+        "manual_billing": manual_billing.config_for_user(), "manual_requests": my_manual, "manual_request": my_manual[0] if my_manual else None,
     }
 
 

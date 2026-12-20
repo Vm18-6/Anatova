@@ -306,25 +306,28 @@ function ActivateDialog({ req, onClose, onDone }: { req: ManualReq; onClose: () 
   const [ref, setRef] = useState('')
   const [note, setNote] = useState('')
   const [busy, setBusy] = useState(false)
-  const [done, setDone] = useState(false)
-  const expiresOn = new Date(Date.now() + days * 86400000).toLocaleDateString()
+  const [done, setDone] = useState<{ activated_plan: string; expires_at: string } | null>(null)
+  const expiresOn = done ? new Date(done.expires_at).toLocaleDateString() : ''
+  const validDays = Number.isInteger(days) && days >= 1 && days <= 3650
   const confirmActivate = async () => {
     setBusy(true)
-    try { await api.post(`/admin/billing/manual-requests/${req.id}/activate`, { plan, days, payment_reference: ref || null, admin_note: note || null }); setDone(true) }
-    catch (e) { toast(errorMessage(e)) } finally { setBusy(false) }
+    try {
+      const response = await api.post<{ request: { activated_plan: string; expires_at: string } }>(`/admin/billing/manual-requests/${req.id}/activate`, { plan, days, payment_reference: ref || null, admin_note: note || null })
+      setDone(response.request)
+    } catch (e) { toast(errorMessage(e)) } finally { setBusy(false) }
   }
   return (
     <Modal title={ta('Activate subscription - {who}', { who: req.email ?? req.user_id })} onClose={done ? onDone : onClose}>
       {done ? (
-        <div className="col"><Alert tone="ok">{ta('Activated:')} {plan} {ta('until')} {expiresOn}.</Alert><div className="row end"><button className="btn primary" onClick={onDone}>{ta('Close')}</button></div></div>
+        <div className="col"><Alert tone="ok">{ta('Activated:')} {done.activated_plan} {ta('until')} {expiresOn}.</Alert><div className="row end"><button className="btn primary" onClick={onDone}>{ta('Close')}</button></div></div>
       ) : (
         <div className="col">
           <label className="field">{ta('Plan')}<select className="input" value={plan} onChange={(e) => setPlan(e.target.value)}><option value="PRO">{ta('PRO')}</option><option value="PREMIUM">{ta('PREMIUM')}</option></select></label>
           <label className="field">{ta('Duration (days)')}<input className="input" type="number" min={1} max={3650} value={days} onChange={(e) => setDays(Number(e.target.value))} /></label>
-          <p className="tiny muted">{ta('Expires on')} {expiresOn}.</p>
+          <p className="small muted">{ta('Confirm only after you have independently verified the payment. Renewals on the same plan add time to the current expiry.')}</p>
           <label className="field">{ta('Payment reference (optional)')}<input className="input" value={ref} onChange={(e) => setRef(e.target.value)} maxLength={120} /></label>
           <label className="field">{ta('Admin note (optional)')}<textarea className="input" rows={2} maxLength={500} value={note} onChange={(e) => setNote(e.target.value)} /></label>
-          <div className="row end"><button className="btn" onClick={onClose}>{ta('Cancel')}</button><button className="btn primary" disabled={busy} onClick={() => void confirmActivate()}>{busy ? ta('Activating...') : ta('Confirm activation')}</button></div>
+          <div className="row end"><button className="btn" onClick={onClose}>{ta('Cancel')}</button><button className="btn primary" disabled={busy || !validDays} onClick={() => void confirmActivate()}>{busy ? ta('Activating...') : ta('Confirm activation')}</button></div>
         </div>
       )}
     </Modal>

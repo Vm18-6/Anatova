@@ -14,7 +14,7 @@ interface ManualBillingConfig { contacts: Partial<Record<ContactChannel, string>
 interface ManualRequest { id: string; plan: Plan; status: string; contact_channel: ContactChannel; created_at: string }
 interface Data {
   current: Entitlements & { status: string; source: string }; billing: BillingState; plans: PlanInfo[]; payments_mode: string; planned_features: string[]
-  manual_billing: ManualBillingConfig; manual_request: ManualRequest | null
+  manual_billing: ManualBillingConfig; manual_requests?: ManualRequest[]; manual_request: ManualRequest | null
 }
 const RANK: Record<Plan, number> = { FREE: 0, PRO: 1, PREMIUM: 2 }
 // What each plan includes, shown in the interface language (the server's English texts are only used by API clients).
@@ -50,10 +50,10 @@ export default function Subscription() {
   const cur = data.current.plan
   const admin = user?.role === 'admin'
   const simulated = data.payments_mode === 'simulated'
-  const pending = data.manual_request
+  const pending = data.manual_requests ?? (data.manual_request ? [data.manual_request] : [])
 
   const simulate = (plan: Plan) => act(`sim-${plan}`, () => api.post('/subscription/change', { plan }), async () => { await reload(); refetch() })
-  const withdraw = () => { if (confirm(t('sub.manualWithdrawConfirm'))) void act('withdraw', () => api.post('/billing/manual/request/cancel'), () => refetch()) }
+  const withdraw = (plan: Plan) => { if (confirm(t('sub.manualWithdrawConfirm'))) void act(`withdraw-${plan}`, () => api.post('/billing/manual/request/cancel', {}, { plan }), () => refetch()) }
 
   const contacts = Object.entries(data.manual_billing.contacts) as [ContactChannel, string][]
   const priceOf = (plan: Plan) => (plan === 'PRO' ? data.manual_billing.prices.PRO : plan === 'PREMIUM' ? data.manual_billing.prices.PREMIUM : null)
@@ -67,6 +67,10 @@ export default function Subscription() {
   }
   const contactHref = (ch: ContactChannel, value: string) => (ch === 'email' ? `mailto:${value}` : value)
   const contactLabel: Record<ContactChannel, string> = { telegram: 'Telegram', whatsapp: 'WhatsApp', email: 'Email' }
+  const contactLink = (channel: ContactChannel) => {
+    const value = data.manual_billing.contacts[channel]
+    return value ? <a href={contactHref(channel, value)} target="_blank" rel="noopener noreferrer" className="btn sm">{t('sub.manualFollowUp', { channel: contactLabel[channel] })}</a> : null
+  }
 
   const paid = b.plan !== 'FREE' && b.status !== 'none'
   const statusTone = b.status === 'active' ? 'ok' : 'bad'
@@ -77,14 +81,17 @@ export default function Subscription() {
       <PageHeader title={t('sub.title')} sub={`${t('sub.current')}: ${admin ? t('sub.adminAll') : cur}`} />
       {simulated && <Alert tone="warn">{t('sub.simulated')}</Alert>}
       {!simulated && contacts.length === 0 && !admin && <Alert tone="warn">{t('sub.manualNoContact')}</Alert>}
-      {pending && (
-        <Alert tone="ok">
+      {pending.map((req) => (
+        <Alert tone="ok" key={req.id}>
           <span className="row between" style={{ gap: '.5rem', flexWrap: 'wrap' }}>
-            <span>{t('sub.manualPending')} ({pending.plan})</span>
-            <button className="btn sm" onClick={withdraw} disabled={busy !== null}>{busy === 'withdraw' ? t('common.loading') : t('sub.manualWithdraw')}</button>
+            <span>{t('sub.manualPending')} ({req.plan})</span>
+            <span className="row" style={{ flexWrap: 'wrap' }}>
+              {contactLink(req.contact_channel)}
+              <button className="btn sm" onClick={() => withdraw(req.plan)} disabled={busy !== null}>{busy === `withdraw-${req.plan}` ? t('common.loading') : t('sub.manualWithdraw')}</button>
+            </span>
           </span>
         </Alert>
-      )}
+      ))}
       {err && <Alert tone="error">{err}</Alert>}
 
       {paid && (
@@ -100,6 +107,7 @@ export default function Subscription() {
         {data.plans.map((p) => {
           const isCurrent = p.plan === cur
           const higher = RANK[p.plan] > RANK[cur]
+          const renew = isCurrent && !admin && !simulated && p.plan !== 'FREE' && b.status === 'active' && !!b.expires_at && contacts.length > 0
           return (
             <div key={p.plan} className={`card plan-card ${isCurrent ? 'current' : ''}`}>
               <div className="row between"><h2 style={{ margin: 0 }}>{p.plan}</h2>{isCurrent && <Badge tone="brand">{t('sub.current')}</Badge>}</div>
@@ -108,11 +116,12 @@ export default function Subscription() {
               <p className="muted small">{t(`plan.${p.plan}.tagline` as Key)}</p>
               <ul className="small">{HIGHLIGHTS[p.plan].filter((h) => chatEnabled() || (h !== 'feature.chat' && h !== 'feature.chat_history')).map((h) => <li key={h}>{t(h)}</li>)}</ul>
               <div style={{ marginTop: 'auto' }}>
-                {isCurrent ? <button className="btn" disabled>{t('sub.current')}</button>
+                {pending.some((req) => req.plan === p.plan) ? <button className="btn" disabled>{t('sub.manualPending')}</button>
+                  : renew ? <button className="btn primary" disabled={busy !== null} onClick={() => openManual(p.plan)}>{t('sub.manualRenewCta')}</button>
+                  : isCurrent ? <button className="btn" disabled>{t('sub.current')}</button>
                   : p.plan === 'FREE' ? null
                     : simulated ? <button className={`btn ${higher ? 'primary' : ''}`} disabled={busy !== null} onClick={() => void simulate(p.plan)}>{higher ? t('common.upgrade') : t('sub.choose')}</button>
-                      : pending && pending.plan === p.plan ? <button className="btn" disabled>{t('sub.manualPending')}</button>
-                        : contacts.length > 0 ? <button className="btn primary" disabled={busy !== null} onClick={() => openManual(p.plan)}>{t('sub.manualCta')}</button>
+                      : contacts.length > 0 ? <button className="btn primary" disabled={busy !== null} onClick={() => openManual(p.plan)}>{t('sub.manualCta')}</button>
                           : <button className="btn" disabled>{t('common.upgrade')}</button>}
               </div>
             </div>
@@ -133,21 +142,20 @@ export default function Subscription() {
       {manualPlan && (
         <Modal title={t('sub.manualTitle')} onClose={closeManual}>
           {manualSent ? (
-            <div className="col"><Alert tone="ok">{t('sub.manualSubmitted')}</Alert><div className="row end"><button className="btn primary" onClick={closeManual}>{t('common.close')}</button></div></div>
+            <div className="col"><Alert tone="ok">{t('sub.manualSubmitted')}</Alert><p className="small muted" style={{ margin: 0 }}>{t('sub.manualMatchEmail')}</p><div className="row end" style={{ flexWrap: 'wrap' }}>{manualChannel && contactLink(manualChannel)}<button className="btn primary" onClick={closeManual}>{t('common.close')}</button></div></div>
           ) : (
             <div className="col">
               <p><strong>{manualPlan}</strong>{priceOf(manualPlan) && <span className="muted small"> - {t('sub.manualPriceNote', { price: priceOf(manualPlan) ?? '' })}</span>}</p>
               {manualErr && <Alert tone="error">{manualErr}</Alert>}
               {contacts.length === 0 ? <Alert tone="warn">{t('sub.manualNoContact')}</Alert> : (
-                <div className="field">
-                  <label>{t('sub.manualContact')}</label>
+                <fieldset className="field" style={{ margin: 0, minWidth: 0 }}>
+                  <legend>{t('sub.manualContact')}</legend>
                   <div className="row" style={{ flexWrap: 'wrap' }}>
-                    {contacts.map(([ch, value]) => (
-                      <a key={ch} href={contactHref(ch, value)} target="_blank" rel="noreferrer" className={`btn sm ${manualChannel === ch ? 'primary' : ''}`}
-                        onClick={() => setManualChannel(ch)}>{contactLabel[ch]}</a>
+                    {contacts.map(([ch]) => (
+                      <label key={ch} className="row"><input type="radio" name="manual-contact" checked={manualChannel === ch} onChange={() => setManualChannel(ch)} />{contactLabel[ch]}</label>
                     ))}
                   </div>
-                </div>
+                </fieldset>
               )}
               <label className="field">{t('sub.manualMessage')}<textarea className="input" rows={3} maxLength={500} value={manualMsg} onChange={(e) => setManualMsg(e.target.value)} /></label>
               <p className="tiny muted">{t('sub.manualNote')}</p>

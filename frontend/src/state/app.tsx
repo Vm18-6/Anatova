@@ -65,10 +65,10 @@ export const useLoadingLabel = () => { const c = useContext(Ui); return c ? c.t(
 
 interface AuthCtx {
   user: User | null; loading: boolean
-  login: (email: string, password: string) => Promise<void>
+  login: (email: string, password: string, captchaToken?: string) => Promise<void>
   googleLogin: (credential: string) => Promise<void>
   register: (data: { email: string; password: string; full_name: string; language: Lang; level: string; captcha_token?: string }) => Promise<void>
-  logout: () => Promise<void>; reload: () => Promise<void>
+  logout: () => Promise<void>; reload: () => Promise<User>
   has: (feature: string) => boolean; plan: Plan
 }
 const Auth = createContext<AuthCtx | null>(null)
@@ -83,7 +83,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     if (u.profile) { if (isActiveLanguage(u.profile.language)) setLang(u.profile.language); setTheme(u.profile.theme) }
   }, [setLang, setTheme])
 
-  const reload = useCallback(async () => { adopt(await api.get<User>('/auth/me')) }, [adopt])
+  const reload = useCallback(async () => { const updated = await api.get<User>('/auth/me'); adopt(updated); return updated }, [adopt])
 
   useEffect(() => {
     setAuthLostHandler(() => { setAccessToken(null); setUser(null) })
@@ -92,8 +92,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     })()
   }, [reload])
 
-  const login = useCallback(async (email: string, password: string) => {
-    const r = await api.post<AuthResponse>('/auth/login', { email, password })
+  const login = useCallback(async (email: string, password: string, captchaToken?: string) => {
+    const r = await api.post<AuthResponse>('/auth/login', { email, password, ...(captchaToken ? { captcha_token: captchaToken } : {}) })
     setAccessToken(r.access_token); adopt(r.user)
   }, [adopt])
   const googleLogin = useCallback(async (credential: string) => {

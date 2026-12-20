@@ -3,7 +3,7 @@ activates the plan (see app/services/manual_billing.py and the /admin/billing/ma
 
 from __future__ import annotations
 
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 from sqlalchemy.orm import Session
 
@@ -42,14 +42,14 @@ def manual_request(body: ManualRequestIn, user: User = Depends(get_current_user)
 
 
 @router.post("/manual/request/cancel")
-def manual_request_cancel(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
-    """Lets a user withdraw their own open request (e.g. they picked the wrong plan)."""
-    req = manual_billing.my_active_request(db, user)
-    if not req:
-        raise HTTPException(404, detail={"code": "no_open_request", "message": "You have no open subscription request."})
-    req.status = "cancelled"
-    db.commit()
-    return manual_billing.user_summary(req)
+def manual_request_cancel(
+    plan: str | None = Query(default=None, pattern="^(PRO|PREMIUM)$"), user: User = Depends(get_current_user), db: Session = Depends(get_db)
+):
+    """Withdraw the caller's open request for that plan. Legacy callers omit it to withdraw the latest."""
+    try:
+        return manual_billing.user_summary(manual_billing.cancel_request(db, user, plan=plan))
+    except manual_billing.ManualBillingError as e:
+        raise _manual_http(e) from e
 
 
 __all__ = ["router"]

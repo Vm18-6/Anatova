@@ -1,4 +1,4 @@
-"""Cloudflare Turnstile on sign-up and password-reset requests: off by default, strict when on."""
+"""Cloudflare Turnstile on sign-up, password sign-in and password-reset requests: off by default, strict when on."""
 
 from __future__ import annotations
 
@@ -68,3 +68,10 @@ def test_the_content_security_policy_lets_the_widget_load_only_when_it_is_on():
     assert "challenges.cloudflare.com" not in app_main.build_csp(False)
     csp = app_main.build_csp(False, True)
     assert "script-src 'self' https://challenges.cloudflare.com" in csp and "frame-src https://challenges.cloudflare.com" in csp
+
+
+def test_when_on_password_sign_in_requires_a_solved_challenge(client, on):
+    assert register(client, "captcha-login@example.com", "good-token").status_code == 201
+    body = {"email": "captcha-login@example.com", "password": PW}
+    assert client.post("/api/auth/login", json=body).status_code == 400
+    assert client.post("/api/auth/login", json={**body, "captcha_token": "good-token"}).status_code == 200
