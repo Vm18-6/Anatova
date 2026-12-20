@@ -1,0 +1,261 @@
+{
+  "slug": "connective-tissue-disease",
+  "subject_slug": "rheumatology",
+  "topic_slug": "connective-tissue-disease",
+  "title": "Systemic lupus erythematosus: recognition and renal surveillance",
+  "summary": "Recognise multisystem clues and include kidney assessment throughout follow-up.",
+  "minutes": 8,
+  "sources": {
+    "pattern": {
+      "title": "Минздрав России: Системная красная волчанка, 484_2 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=484_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6, полиорганное поражение и начало болезни"
+    },
+    "clues": {
+      "title": "Минздрав России: Системная красная волчанка, 484_2 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=484_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6, возможные проявления в дебюте"
+    },
+    "serology": {
+      "title": "Минздрав России: Системная красная волчанка, 484_2 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=484_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.3.2, иммунологические исследования при диагностике"
+    },
+    "kidneys": {
+      "title": "Минздрав России: Системная красная волчанка, 484_2 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=484_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.3.1, исследования при оценке волчаночного нефрита"
+    },
+    "activity": {
+      "title": "Минздрав России: Системная красная волчанка, 484_2 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=484_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.3.2, антитела к нативной ДНК и комплемент"
+    },
+    "surveillance": {
+      "title": "EULAR recommendations for the management of systemic lupus erythematosus: 2023 update",
+      "url": "https://ard.eular.org/article/S0003-4967(24)00386-8/fulltext",
+      "language": "en",
+      "section": "Overarching principle E, screen for organ involvement"
+    },
+    "target": {
+      "title": "EULAR recommendations for the management of systemic lupus erythematosus: 2023 update",
+      "url": "https://ard.eular.org/article/S0003-4967(24)00386-8/fulltext",
+      "language": "en",
+      "section": "Overarching principle E, target and adherence"
+    },
+    "individual": {
+      "title": "EULAR recommendations for the management of systemic lupus erythematosus: 2023 update",
+      "url": "https://ard.eular.org/article/S0003-4967(24)00386-8/fulltext",
+      "language": "en",
+      "section": "Overarching principle D, individualise treatment"
+    }
+  },
+  "claims": {
+    "pattern": {
+      "text": "SLE may initially affect one or two organs; established disease can have multisystem manifestations.",
+      "quote": "Начало болезни может быть представлено поражением одного или двух органов, \nоднако для развернутой клинической картины СКВ характерна полиорганная \nсимптоматика.",
+      "source_id": "pattern"
+    },
+    "clues": {
+      "text": "Recurrent polyarthritis and a rash can be part of SLE, especially when they occur with other systemic findings.",
+      "quote": "рецидивирующего полиартрита, \nповышения температуры тела, различных кожных высыпаний",
+      "source_id": "clues"
+    },
+    "serology": {
+      "text": "Russian guidance includes antinuclear and DNA-directed antibodies in the diagnostic workup, including antinuclear factor testing.",
+      "quote": "определение содержания антител к антигенам ядра клетки и ДНК, включая определение титра антинуклеарного фактора",
+      "source_id": "serology"
+    },
+    "kidneys": {
+      "text": "Russian guidance includes urinalysis, protein in urine collected over a full day and glomerular filtration rate in the workup for lupus nephritis and disease activity.",
+      "quote": "общего (клинического) анализа мочи, определение количества белка в суточной моче (протеинурия), определение скорости клубочковой фильтрации (СКФ)",
+      "source_id": "kidneys"
+    },
+    "activity": {
+      "text": "Russian guidance uses antibodies to native DNA and complement C3 and C4 as part of assessing disease activity.",
+      "quote": "Для определения активности СКВ всем пациентам рекомендуется определение содержания антител к ДНК нативной (а-ДНК), исследование уровней С3 и С4 фракций комплемента",
+      "source_id": "activity"
+    },
+    "surveillance": {
+      "text": "EULAR advises regular screening for organ involvement, especially lupus nephritis.",
+      "quote": "regular screening for organ involvement (especially nephritis)",
+      "source_id": "surveillance"
+    },
+    "target": {
+      "text": "Treatment aims for remission, or low disease activity if remission is not possible, with adherence to the agreed treatment plan.",
+      "quote": "prompt initiation of treatment aiming at remission (or low disease activity if this is not possible), and strict adherence to treatment",
+      "source_id": "target"
+    },
+    "individual": {
+      "text": "Therapy choices depend on organ involvement and its severity, patient preferences, risks, comorbidities and expected treatment harms.",
+      "quote": "D. Pharmacological interventions are directed by patient characteristics, type and severity of organ involvement, treatment-related harms, comorbidities, risk for progressive organ damage and patient preferences.",
+      "source_id": "individual"
+    }
+  },
+  "steps": [
+    {
+      "id": "pattern",
+      "title": "Look for an evolving clinical pattern",
+      "body": [
+        "SLE may initially affect one or two organs; established disease can have multisystem manifestations.",
+        "Recurrent polyarthritis and a rash can be part of SLE, especially when they occur with other systemic findings."
+      ],
+      "cite": [
+        "pattern",
+        "clues"
+      ],
+      "checks": [
+        {
+          "id": "pattern",
+          "stem": "Can SLE start with only one or two affected organs?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, the pattern may broaden over time"
+            },
+            {
+              "key": "B",
+              "text": "No, all systems must be involved at onset"
+            },
+            {
+              "key": "C",
+              "text": "No, SLE affects the skin only"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Early disease can involve fewer organs than established disease.",
+          "claim": "pattern"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "serology",
+      "title": "Assess serology in clinical context",
+      "body": [
+        "Russian guidance includes antinuclear and DNA-directed antibodies in the diagnostic workup, including antinuclear factor testing.",
+        "SLE may initially affect one or two organs; established disease can have multisystem manifestations.",
+        "Interpret antibodies in the context of the symptom pattern and examination; do not present an isolated result as the diagnosis."
+      ],
+      "cite": [
+        "serology",
+        "pattern"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "initial-kidneys",
+      "title": "Check for renal involvement",
+      "body": [
+        "Russian guidance includes urinalysis, protein in urine collected over a full day and glomerular filtration rate in the workup for lupus nephritis and disease activity."
+      ],
+      "cite": [
+        "kidneys"
+      ],
+      "checks": [
+        {
+          "id": "renal-check",
+          "stem": "What belongs in the Russian guideline workup for lupus nephritis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Skin examination alone"
+            },
+            {
+              "key": "B",
+              "text": "Urinalysis, urine protein quantification and glomerular filtration rate"
+            },
+            {
+              "key": "C",
+              "text": "An isolated inflammatory marker"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Urine findings and filtration assess different aspects of kidney involvement.",
+          "claim": "kidneys"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "recheck",
+      "title": "Continue regular organ surveillance",
+      "body": [
+        "EULAR advises regular screening for organ involvement, especially lupus nephritis."
+      ],
+      "cite": [
+        "surveillance"
+      ],
+      "checks": [
+        {
+          "id": "follow",
+          "stem": "During follow-up, which organ complication does EULAR especially highlight for regular screening?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Only skin scarring"
+            },
+            {
+              "key": "B",
+              "text": "Only joint deformity"
+            },
+            {
+              "key": "C",
+              "text": "Lupus nephritis"
+            }
+          ],
+          "correct": "C",
+          "explanation": "EULAR recommends regular screening for organ involvement, especially nephritis.",
+          "claim": "surveillance"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "activity",
+      "title": "Combine activity markers with organ assessment",
+      "body": [
+        "Russian guidance uses antibodies to native DNA and complement C3 and C4 as part of assessing disease activity.",
+        "Russian guidance includes urinalysis, protein in urine collected over a full day and glomerular filtration rate in the workup for lupus nephritis and disease activity.",
+        "Activity markers add context but do not replace assessment for kidney involvement. The European source supports regular surveillance, not a fixed interval for every person from this excerpt."
+      ],
+      "cite": [
+        "activity",
+        "kidneys"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "target",
+      "title": "Agree a treatment goal and plan",
+      "body": [
+        "Treatment aims for remission, or low disease activity if remission is not possible, with adherence to the agreed treatment plan.",
+        "Therapy choices depend on organ involvement and its severity, patient preferences, risks, comorbidities and expected treatment harms."
+      ],
+      "cite": [
+        "target",
+        "individual"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "rheumatology",
+  "source": {
+    "title": "Минздрав России: Системная красная волчанка, 484_2 (2025)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=484_2&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "1.6, полиорганное поражение и начало болезни"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
