@@ -1,0 +1,46 @@
+[
+  {
+    "concept": "endocrinology-childhood-adrenal-crisis-hydrocortisone",
+    "subject": "endocrinology",
+    "topic": "adrenal-disease",
+    "skill": "Recognise adrenal crisis in a child with known primary adrenal insufficiency and treat without diagnostic delay",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {"title": "Минздрав России: Первичная хроническая надпочечниковая недостаточность (дети)", "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=1056_1&op=GetClinrecPdf", "section": "3.2. Терапия криза надпочечниковой недостаточности", "version": "2026, 1056_1", "region": "RU", "evidence": "When adrenal crisis is suspected in a child, give parenteral hydrocortisone immediately without waiting for laboratory results."},
+      {"title": "BSPED: Emergency management of adrenal insufficiency in children and young people", "url": "https://adc.bmj.com/content/108/11/871", "section": "BSPED consensus recommendations for treatment of adrenal crisis", "version": "2023, Arch Dis Child 108:871–878", "region": "UK", "evidence": "Urgent hydrocortisone is part of paediatric adrenal-crisis management, together with treatment of hypoglycaemia, hypotension and dehydration."}
+    ],
+    "en": {
+      "stem": "A 12-year-old with known primary adrenal insufficiency has repeated vomiting and cannot keep down the usual hydrocortisone. The child is drowsy and hypotensive. Emergency assessment and fluid resuscitation are underway. What is the most appropriate immediate glucocorticoid action?",
+      "options": ["Give parenteral hydrocortisone now", "Wait for a serum cortisol result before giving hydrocortisone", "Give only the usual oral hydrocortisone despite ongoing vomiting", "Use oral fludrocortisone alone in place of emergency hydrocortisone"],
+      "explanation": "Treat suspected adrenal crisis immediately with parenteral hydrocortisone. Vomiting makes oral dosing unreliable. Check for and treat hypoglycaemia and circulatory compromise in parallel. A cortisol sample may be obtained if indicated and if it does not delay treatment; do not wait for the result. Fludrocortisone is not a substitute for emergency glucocorticoid therapy."
+    },
+    "ru": {
+      "stem": "У ребёнка 12 лет с первичной надпочечниковой недостаточностью возникла повторная рвота. Ребёнок не может удержать обычную дозу гидрокортизона, принятую внутрь. Отмечаются сонливость и артериальная гипотензия. Неотложная оценка и инфузионная терапия уже начаты. Как поступить с глюкокортикоидной терапией немедленно?",
+      "options": ["Немедленно ввести гидрокортизон парентерально", "Дождаться результата анализа крови на кортизол, прежде чем вводить гидрокортизон", "Ограничиться обычной дозой гидрокортизона внутрь, несмотря на продолжающуюся рвоту", "Дать только флудрокортизон внутрь вместо неотложного введения гидрокортизона"],
+      "explanation": "При подозрении на адреналовый криз гидрокортизон немедленно вводят парентерально. При рвоте приём препарата внутрь ненадёжен. Параллельно оценивают и корректируют гипогликемию и нарушения кровообращения. При наличии показаний кровь на кортизол можно взять, если это не задерживает лечение, но результата не ждут. Флудрокортизон не заменяет неотложную глюкокортикоидную терапию."
+    }
+  },
+  {
+    "concept": "ob-postpartum-haemorrhage-tranexamic-acid-adjunct",
+    "subject": "obstetrics-gynaecology",
+    "topic": "postpartum-haemorrhage",
+    "skill": "Recognise the role of intravenous tranexamic acid as an adjunct in established postpartum haemorrhage",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {"title": "Минздрав России: Послеродовое кровотечение", "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=119_3&op=GetClinrecPdf", "section": "3. Лечение: транексамовая кислота в составе комплексной терапии", "version": "2025, 119_3", "region": "RU", "evidence": "Give intravenous tranexamic acid as part of comprehensive treatment for established postpartum haemorrhage."},
+      {"title": "NICE NG235: Intrapartum care", "url": "https://www.nice.org.uk/guidance/ng235/chapter/Rationale-and-impact", "section": "Management of postpartum haemorrhage, recommendations 1.10.34–1.10.35", "version": "NG235, last updated 2026", "region": "UK", "evidence": "Tranexamic acid is added to uterotonic treatment rather than used as a substitute; the rationale describes benefit from combined treatment."}
+    ],
+    "en": {
+      "stem": "Thirty minutes after a vaginal birth, a woman has ongoing heavy bleeding and a poorly contracted uterus. The team has activated the postpartum haemorrhage protocol and is providing resuscitation, uterine massage and uterotonic treatment. There is no known contraindication to tranexamic acid. Which medication should be given promptly as an adjunct?",
+      "options": ["Oral iron to stop the acute bleeding", "Intravenous heparin as a routine response to haemorrhage", "Tranexamic acid only after all uterotonics have been stopped", "Intravenous tranexamic acid in addition to uterotonics and ongoing haemorrhage care"],
+      "explanation": "Intravenous tranexamic acid is an early adjunct for established postpartum haemorrhage. It limits fibrinolysis but does not contract the uterus or replace uterotonics, resuscitation or treatment of the cause. Give it as part of the current haemorrhage protocol rather than awaiting failure of all other treatments. Use the local obstetric protocol for dosing and repeats."
+    },
+    "ru": {
+      "stem": "Через 30 минут после вагинальных родов у женщины продолжается обильное кровотечение, матка плохо сокращена. Команда начала действовать по протоколу послеродового кровотечения: проводится стабилизация состояния, массаж матки и утеротоническая терапия. Известных противопоказаний к транексамовой кислоте нет. Какой препарат следует своевременно добавить к лечению?",
+      "options": ["Препарат железа внутрь для остановки острого кровотечения", "Гепарин внутривенно в качестве стандартного лечения кровотечения", "Транексамовую кислоту только после отмены всех утеротоников", "Транексамовую кислоту внутривенно в дополнение к утеротоникам и другим мерам лечения кровотечения"],
+      "explanation": "Внутривенная транексамовая кислота входит в раннюю комплексную терапию установленного послеродового кровотечения. Она подавляет фибринолиз, но не усиливает сокращение матки и не заменяет утеротоники, стабилизацию состояния или устранение причины кровотечения. Её вводят в рамках действующего протокола, не дожидаясь неэффективности всех остальных мер. Дозу и повторное введение определяют по местному акушерскому протоколу."
+    }
+  }
+]
