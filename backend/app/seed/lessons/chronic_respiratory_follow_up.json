@@ -1,0 +1,256 @@
+{
+  "slug": "chronic-respiratory-follow-up",
+  "subject_slug": "respiratory-medicine",
+  "topic_slug": "chronic-respiratory-follow-up",
+  "title": "Checking inhaler technique at COPD follow-up",
+  "summary": "Watch the patient use their device and correct or adapt technique before deciding it has failed.",
+  "minutes": 8,
+  "sources": {
+    "timing": {
+      "title": "NICE QS10: COPD quality statement 2, inhaler technique",
+      "url": "https://www.nice.org.uk/guidance/qs10/chapter/Quality-statement-2-Inhaler-technique",
+      "language": "en",
+      "section": "Quality statement 2, timing of technique assessment"
+    },
+    "show": {
+      "title": "NICE NG115: COPD diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng115/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.22, demonstrate after training"
+    },
+    "correct": {
+      "title": "NICE NG115: COPD diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng115/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.23, regular assessment and correction"
+    },
+    "russian": {
+      "title": "Минздрав России: Хроническая обструктивная болезнь лёгких, выбор ингалятора",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-khronicheskaia-obstruktivnaia-bolezn-legkikh-odobreny/klinicheskie-rekomendatsii_1/3/3.3-konservativnoe-lechenie_1/vybor-ingaliatora_1/",
+      "language": "ru",
+      "section": "Выбор ингалятора, первоначальное обучение и контроль"
+    },
+    "switch": {
+      "title": "NICE NG115: COPD diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng115/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.21, device alternative"
+    },
+    "space": {
+      "title": "NICE NG115: COPD diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng115/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.24, compatible spacer"
+    },
+    "individual": {
+      "title": "NICE QS10: COPD quality statement 2, inhaler technique",
+      "url": "https://www.nice.org.uk/guidance/qs10/chapter/Quality-statement-2-Inhaler-technique",
+      "language": "en",
+      "section": "Equality and diversity, assess device fit"
+    },
+    "written": {
+      "title": "Минздрав России: Хроническая обструктивная болезнь лёгких, обучение пациентов",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_494046/0be0b6e7c56a67e484a1e2d08987455c63cf7649/",
+      "language": "ru",
+      "section": "Обучение пациентов, письменный план самопомощи"
+    }
+  },
+  "claims": {
+    "timing": {
+      "text": "NICE recommends assessing technique at inhaler initiation, after a treatment change and at least annually during treatment.",
+      "quote": "People with chronic obstructive pulmonary disease (COPD) who are prescribed an inhaler have their inhaler technique assessed when starting or changing treatment and then at least annually during treatment. [2011, updated 2023]",
+      "source_id": "timing"
+    },
+    "show": {
+      "text": "Train the patient and ask them to demonstrate satisfactory technique before prescribing.",
+      "quote": "Only prescribe inhalers after people have been trained to use them and can demonstrate satisfactory technique. [2004]",
+      "source_id": "show"
+    },
+    "correct": {
+      "text": "A trained clinician should reassess technique regularly and correct errors as needed.",
+      "quote": "People with COPD should have their ability to use an inhaler regularly assessed and corrected if necessary by a healthcare professional competent to do so. [2004]",
+      "source_id": "correct"
+    },
+    "russian": {
+      "text": "Russian guidance likewise recommends technique teaching when starting treatment and checking use at follow-up visits.",
+      "quote": "- Рекомендуется обучать пациентов с ХОБЛ правильному применению ингаляторов в начале лечения и затем контролировать их применение во время последующих визитов [119].",
+      "source_id": "russian"
+    },
+    "switch": {
+      "text": "Offer another inhaler if the patient cannot use the current device correctly or it is unsuitable.",
+      "quote": "Provide an alternative inhaler if a person cannot use a particular one correctly or it is not suitable for them. [2004]",
+      "source_id": "switch"
+    },
+    "space": {
+      "text": "If supplying a spacer, provide one compatible with the patient’s metered-dose inhaler.",
+      "quote": "Provide a spacer that is compatible with the person's metered-dose inhaler. [2004]",
+      "source_id": "space"
+    },
+    "individual": {
+      "text": "Older people or those with physical, learning or cognitive difficulties may need an individual assessment before choosing a device.",
+      "quote": "Older people, or people with learning disabilities, physical disabilities or cognitive impairment may experience difficulties learning and retaining the adequate inhaler technique",
+      "source_id": "individual"
+    },
+    "written": {
+      "text": "Russian COPD guidance recommends an individual written self-management action plan during patient education.",
+      "quote": "- При обучении пациентов с ХОБЛ рекомендуется составлять индивидуальный письменный план действий для оказания самопомощи [189].",
+      "source_id": "written"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Check when technique was last assessed",
+      "body": [
+        "NICE recommends assessing technique at inhaler initiation, after a treatment change and at least annually during treatment.",
+        "Russian guidance likewise recommends technique teaching when starting treatment and checking use at follow-up visits.",
+        "NICE gives the explicit at-least-annual interval. The Russian excerpts support initial teaching and checking technique at follow-up, without establishing the same schedule in this lesson."
+      ],
+      "cite": [
+        "timing",
+        "russian"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "When does NICE recommend checking technique during ongoing treatment?",
+          "options": [
+            {
+              "key": "A",
+              "text": "At changes and at least annually"
+            },
+            {
+              "key": "B",
+              "text": "Only when first prescribed"
+            },
+            {
+              "key": "C",
+              "text": "Only after an emergency admission"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Technique is checked again when treatment changes and at least yearly.",
+          "claim": "timing"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Ask the person to show their technique",
+      "body": [
+        "Train the patient and ask them to demonstrate satisfactory technique before prescribing."
+      ],
+      "cite": [
+        "show"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Identify and correct an error",
+      "body": [
+        "A trained clinician should reassess technique regularly and correct errors as needed."
+      ],
+      "cite": [
+        "correct"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "The patient cannot show correct technique at follow-up. What should happen?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Assume the medicine has failed without checking further"
+            },
+            {
+              "key": "B",
+              "text": "Have a trained clinician assess and correct technique"
+            },
+            {
+              "key": "C",
+              "text": "Tell the patient to double all inhaled medicines"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Observed technique can be corrected.",
+          "claim": "correct"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Adapt the device to the person",
+      "body": [
+        "Offer another inhaler if the patient cannot use the current device correctly or it is unsuitable.",
+        "Older people or those with physical, learning or cognitive difficulties may need an individual assessment before choosing a device."
+      ],
+      "cite": [
+        "switch",
+        "individual"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "The patient remains unable to use the device correctly after teaching. What does NICE recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Keep the same device regardless"
+            },
+            {
+              "key": "B",
+              "text": "Stop follow-up checks"
+            },
+            {
+              "key": "C",
+              "text": "Offer a suitable alternative device"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The device must be usable by the individual.",
+          "claim": "switch"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Check spacer compatibility",
+      "body": [
+        "If supplying a spacer, provide one compatible with the patient’s metered-dose inhaler."
+      ],
+      "cite": [
+        "space"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Leave a written plan for self-management",
+      "body": [
+        "Russian COPD guidance recommends an individual written self-management action plan during patient education."
+      ],
+      "cite": [
+        "written"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "respiratory medicine",
+  "source": {
+    "title": "Минздрав России: Хроническая обструктивная болезнь лёгких, выбор ингалятора",
+    "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-khronicheskaia-obstruktivnaia-bolezn-legkikh-odobreny/klinicheskie-rekomendatsii_1/3/3.3-konservativnoe-lechenie_1/vybor-ingaliatora_1/",
+    "language": "ru",
+    "section": "Выбор ингалятора, первоначальное обучение и контроль"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

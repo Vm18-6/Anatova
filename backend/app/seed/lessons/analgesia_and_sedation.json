@@ -1,0 +1,256 @@
+{
+  "slug": "analgesia-and-sedation",
+  "subject_slug": "anaesthesia-critical-care",
+  "topic_slug": "analgesia-and-sedation",
+  "title": "Assessing pain in adults in intensive care",
+  "summary": "Use patient report when possible and behavioural tools when it is not.",
+  "minutes": 8,
+  "sources": {
+    "self": {
+      "title": "SCCM PADIS guideline: Pain assessment in critically ill adults (2018)",
+      "url": "https://journals.lww.com/ccmjournal/fulltext/10.1097/ccm.0000000000003299~clinical-practice-guidelines-for-the-prevention-and",
+      "language": "en",
+      "section": "Self-report scales, reference standard"
+    },
+    "numeric": {
+      "title": "SCCM PADIS guideline: Pain assessment in critically ill adults (2018)",
+      "url": "https://journals.lww.com/ccmjournal/fulltext/10.1097/ccm.0000000000003299~clinical-practice-guidelines-for-the-prevention-and",
+      "language": "en",
+      "section": "Self-report scales, numerical rating scale"
+    },
+    "behaviour": {
+      "title": "SCCM PADIS guideline: Pain assessment in critically ill adults (2018)",
+      "url": "https://journals.lww.com/ccmjournal/fulltext/10.1097/ccm.0000000000003299~clinical-practice-guidelines-for-the-prevention-and",
+      "language": "en",
+      "section": "Behavioral assessment tools, observable behaviours"
+    },
+    "cpot": {
+      "title": "Минздрав России: Острая ишемия конечностей, приложение со шкалой CPOT",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_524041/4655a189ca3c42ecce4227ced8711dcdf3884469/",
+      "language": "ru",
+      "section": "Приложение, назначение и компоненты CPOT"
+    },
+    "rest": {
+      "title": "University Hospitals of North Midlands NHS Trust: Pain, Sedation/Agitation, Delirium and Sleep Guidelines",
+      "url": "https://www.uhnm.nhs.uk/media/3vvnkdrt/20241016-uhnm-padguideline-foi-ref-414-2425-2-of-2.pdf",
+      "language": "en",
+      "section": "Pain assessment, rest and movement"
+    },
+    "procedure": {
+      "title": "University Hospitals of North Midlands NHS Trust: Pain, Sedation/Agitation, Delirium and Sleep Guidelines",
+      "url": "https://www.uhnm.nhs.uk/media/3vvnkdrt/20241016-uhnm-padguideline-foi-ref-414-2425-2-of-2.pdf",
+      "language": "en",
+      "section": "Pain management, planned painful procedures"
+    },
+    "vitals": {
+      "title": "SCCM PADIS guideline: Pain assessment in critically ill adults (2018)",
+      "url": "https://journals.lww.com/ccmjournal/fulltext/10.1097/ccm.0000000000003299~clinical-practice-guidelines-for-the-prevention-and",
+      "language": "en",
+      "section": "Physiologic measures, vital signs not a standalone tool"
+    },
+    "proxy": {
+      "title": "SCCM PADIS guideline: Pain assessment in critically ill adults (2018)",
+      "url": "https://journals.lww.com/ccmjournal/fulltext/10.1097/ccm.0000000000003299~clinical-practice-guidelines-for-the-prevention-and",
+      "language": "en",
+      "section": "Proxy reporters, appropriate family involvement"
+    }
+  },
+  "claims": {
+    "self": {
+      "text": "Use the patient’s report as the reference when they can communicate reliably.",
+      "quote": "Ungraded Statements: A patient’s self-report of pain is the reference standard for pain assessment in patients who can communicate reliably.",
+      "source_id": "self"
+    },
+    "numeric": {
+      "text": "A verbal or visual 0–10 numerical rating scale is an option for adults able to report pain.",
+      "quote": "Among critically ill adults who are able to self-report pain, the 0–10 Numeric Rating Scale (NRS) administered either verbally or visually is a valid and feasible pain scale.",
+      "source_id": "numeric"
+    },
+    "behaviour": {
+      "text": "When self-report is not possible and behaviours are observable, use a validated behavioural tool such as BPS or CPOT.",
+      "quote": "Among critically ill adults unable to self-report pain and in whom behaviors are observable, the Behavioral Pain Scale in intubated (BPS) and nonintubated (BPS-NI) patients and the Critical-Care Pain Observation Tool (CPOT) demonstrate the greatest validity and reliability for monitoring pain.",
+      "source_id": "behaviour"
+    },
+    "cpot": {
+      "text": "The Russian acute limb ischaemia appendix illustrates CPOT using observed behaviours such as facial expression and movement in patients unable to speak.",
+      "quote": "Шкала CPOT применяется для объективной оценки боли у пациентов, которые не могут говорить (например, при интубации или глубокой седации). Она основана на наблюдении за мимикой, двигательными",
+      "source_id": "cpot"
+    },
+    "rest": {
+      "text": "Assess pain both at rest and with movement.",
+      "quote": "Pain assessments should be \ncompleted at rest and on movement to ensure pain is recognised and adequately managed.",
+      "source_id": "rest"
+    },
+    "procedure": {
+      "text": "Anticipate pain and consider pre-emptive analgesia for planned potentially painful procedures.",
+      "quote": "Analgesia should be used pre-emptively when potential painful procedures are planned.",
+      "source_id": "procedure"
+    },
+    "vitals": {
+      "text": "Changes in vital signs can prompt further assessment but do not establish pain on their own.",
+      "quote": "are not valid indicators for pain in critically ill adults and should only be used as cues to initiate further assessment using appropriate and validated methods",
+      "source_id": "vitals"
+    },
+    "proxy": {
+      "text": "When self-report is impossible, family may contribute to pain assessment when appropriate.",
+      "quote": "Ungraded Statement: When appropriate, and when the patient is unable to self-report, family can be involved in their loved one’s pain assessment process.",
+      "source_id": "proxy"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ask the patient when possible",
+      "body": [
+        "Use the patient’s report as the reference when they can communicate reliably.",
+        "A verbal or visual 0–10 numerical rating scale is an option for adults able to report pain.",
+        "The pain assessment recommendations here concern critically ill adults. The Russian limb-ischaemia appendix illustrates CPOT; the UK hospital guideline is a local critical-care protocol, not a general procedural-sedation standard."
+      ],
+      "cite": [
+        "self",
+        "numeric"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "An awake ICU patient can communicate reliably. What is the reference for pain assessment?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The patient’s self-report"
+            },
+            {
+              "key": "B",
+              "text": "Heart rate alone"
+            },
+            {
+              "key": "C",
+              "text": "The ventilator settings alone"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Reliable self-report takes priority.",
+          "claim": "self"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Use observation when self-report is not possible",
+      "body": [
+        "When self-report is not possible and behaviours are observable, use a validated behavioural tool such as BPS or CPOT.",
+        "The Russian acute limb ischaemia appendix illustrates CPOT using observed behaviours such as facial expression and movement in patients unable to speak."
+      ],
+      "cite": [
+        "behaviour",
+        "cpot"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "An intubated adult cannot self-report, but pain behaviours can be observed. What is appropriate?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Blood pressure alone"
+            },
+            {
+              "key": "B",
+              "text": "A validated tool such as CPOT or BPS"
+            },
+            {
+              "key": "C",
+              "text": "Assume there is no pain"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Behavioural tools are designed for this situation.",
+          "claim": "behaviour"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Compare rest and movement",
+      "body": [
+        "Assess pain both at rest and with movement."
+      ],
+      "cite": [
+        "rest"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Anticipate procedural pain",
+      "body": [
+        "Anticipate pain and consider pre-emptive analgesia for planned potentially painful procedures."
+      ],
+      "cite": [
+        "procedure"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Use vital signs only as a prompt",
+      "body": [
+        "Changes in vital signs can prompt further assessment but do not establish pain on their own."
+      ],
+      "cite": [
+        "vitals"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "An ICU patient’s pulse rises. Can the change alone establish that they are in pain?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, tachycardia proves pain"
+            },
+            {
+              "key": "B",
+              "text": "No, but pain assessment is unnecessary"
+            },
+            {
+              "key": "C",
+              "text": "No, assess with an appropriate pain method"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Vital signs are cues, not a validated pain measure by themselves.",
+          "claim": "vitals"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Use family observations as supporting information",
+      "body": [
+        "When self-report is impossible, family may contribute to pain assessment when appropriate."
+      ],
+      "cite": [
+        "proxy"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "anaesthesia and critical care",
+  "source": {
+    "title": "Минздрав России: Острая ишемия конечностей, приложение со шкалой CPOT",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_524041/4655a189ca3c42ecce4227ced8711dcdf3884469/",
+    "language": "ru",
+    "section": "Приложение, назначение и компоненты CPOT"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

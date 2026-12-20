@@ -1,0 +1,269 @@
+{
+  "slug": "acute-abdomen",
+  "subject_slug": "gastroenterology",
+  "topic_slug": "acute-abdomen",
+  "title": "Suspected perforated peptic ulcer",
+  "summary": "Recognise a possible perforation and escalate without relying on one examination finding.",
+  "minutes": 8,
+  "sources": {
+    "pain": {
+      "title": "Минздрав России: Язвенная болезнь, 277_2 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=277_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6, острое начало при прободении"
+    },
+    "exam": {
+      "title": "Минздрав России: Язвенная болезнь, 277_2 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=277_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6, напряжение мышц и болезненность"
+    },
+    "subtle": {
+      "title": "Минздрав России: Язвенная болезнь, 277_2 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=277_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6, прикрытая перфорация или атипичная локализация"
+    },
+    "ct": {
+      "title": "World Society of Emergency Surgery: Perforated and bleeding peptic ulcer guideline (2020)",
+      "url": "https://link.springer.com/article/10.1186/s13017-019-0283-9",
+      "language": "en",
+      "section": "Diagnosis, CT for suspected perforation"
+    },
+    "xray": {
+      "title": "World Society of Emergency Surgery: Perforated and bleeding peptic ulcer guideline (2020)",
+      "url": "https://link.springer.com/article/10.1186/s13017-019-0283-9",
+      "language": "en",
+      "section": "Diagnosis, imaging if CT not promptly available"
+    },
+    "no-air": {
+      "title": "World Society of Emergency Surgery: Perforated and bleeding peptic ulcer guideline (2020)",
+      "url": "https://link.springer.com/article/10.1186/s13017-019-0283-9",
+      "language": "en",
+      "section": "Diagnosis, ongoing suspicion without free air"
+    },
+    "operation": {
+      "title": "World Society of Emergency Surgery: Perforated and bleeding peptic ulcer guideline (2020)",
+      "url": "https://link.springer.com/article/10.1186/s13017-019-0283-9",
+      "language": "en",
+      "section": "Surgery, indications for operative treatment"
+    },
+    "ru-admit": {
+      "title": "Минздрав России: Язвенная болезнь, 277_2 (2024), раздел 3.2",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_487205/1e04d77120480cb1f98897dfbe4053e70f43bc09/",
+      "language": "ru",
+      "section": "3.2, экстренная госпитализация при осложнении"
+    },
+    "timing": {
+      "title": "World Society of Emergency Surgery: Perforated and bleeding peptic ulcer guideline (2020)",
+      "url": "https://link.springer.com/article/10.1186/s13017-019-0283-9",
+      "language": "en",
+      "section": "Surgery, avoid delay"
+    }
+  },
+  "claims": {
+    "pain": {
+      "text": "Abrupt severe abdominal pain is a classic presentation of perforation.",
+      "quote": "1. Острое начало заболевания с «кинжальной» болью в животе (симптом Дьелафуа).",
+      "source_id": "pain"
+    },
+    "exam": {
+      "text": "Abdominal muscle rigidity and tenderness can accompany perforation.",
+      "quote": "2. Напряжение мышц живота («доскообразный живот»).\n\n3. Боль при пальпации живота.",
+      "source_id": "exam"
+    },
+    "subtle": {
+      "text": "Signs of peritonitis may be absent or unclear, especially with a sealed perforation or atypical location.",
+      "quote": "Результаты физического обследования могут быть противоречивыми, так как симптомы\nперитонита наблюдаются у 35-50% пациентов с ПЯ. Чаще это происходит при прикрытой\nперфорации язвы или у пациентов с атипичной локализацией процесса. Боль в животе менее",
+      "source_id": "subtle"
+    },
+    "ct": {
+      "text": "WSES recommends CT for an acute abdomen with suspected perforated peptic ulcer.",
+      "quote": "> In patients with acute abdomen from suspected perforated peptic ulcer, we recommend a CT scan imaging (Strong recommendation based on low-quality evidences, 1C).",
+      "source_id": "ct"
+    },
+    "xray": {
+      "text": "If CT is not promptly available, WSES recommends initial chest or abdominal radiography.",
+      "quote": "> In patients with acute abdomen from suspected perforated peptic ulcer, we recommend to perform chest/abdominal X-ray as the initial routine diagnostic assessment in case a CT scan is not promptly available (Strong recommendation based on low-quality evidences, 1C).",
+      "source_id": "xray"
+    },
+    "no-air": {
+      "text": "No visible free air does not end the workup if suspicion persists. WSES suggests additional imaging with water-soluble contrast.",
+      "quote": "when free air is not seen on imaging and there is ongoing suspicion of perforated peptic ulcer, we suggest performing imaging with the addition of water-soluble contrast",
+      "source_id": "no-air"
+    },
+    "operation": {
+      "text": "Perforation with significant free gas, extraluminal contrast or signs of peritonitis is an indication for operative treatment.",
+      "quote": "> In patients with perforated peptic ulcer with significant pneumoperitoneum or extraluminal contrast extravasation or signs of peritonitis, we recommend operative treatment (Strong recommendation based on low-quality evidences, 1C)",
+      "source_id": "operation"
+    },
+    "ru-admit": {
+      "text": "Russian peptic ulcer guidance calls for emergency admission to a surgical unit when the ulcer is complicated.",
+      "quote": "Пациентам с осложненным течение ЯБ необходима госпитализация в хирургический стационар в экстренном порядке.",
+      "source_id": "ru-admit"
+    },
+    "timing": {
+      "text": "WSES recommends surgery as soon as possible when indicated, especially in older or late-presenting patients.",
+      "quote": "> We recommend performing surgery as soon as possible, especially in patients with delayed presentation and patients older than 70 years old (strong recommendation based on moderate-quality evidences, 1B)",
+      "source_id": "timing"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise the acute presentation",
+      "body": [
+        "Abrupt severe abdominal pain is a classic presentation of perforation.",
+        "Abdominal muscle rigidity and tenderness can accompany perforation.",
+        "This gastroenterology lesson focuses on suspected perforated peptic ulcer. The general surgery lesson on initial assessment of the acute abdomen covers the broader presentation."
+      ],
+      "cite": [
+        "pain",
+        "exam"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Keep suspicion if the examination is equivocal",
+      "body": [
+        "Signs of peritonitis may be absent or unclear, especially with a sealed perforation or atypical location."
+      ],
+      "cite": [
+        "subtle"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "Does lack of clear peritonism exclude a covered perforation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No"
+            },
+            {
+              "key": "B",
+              "text": "Yes, in every case"
+            },
+            {
+              "key": "C",
+              "text": "Yes, if pain is not generalised"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The examination can be equivocal in covered perforation.",
+          "claim": "subtle"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Choose urgent imaging",
+      "body": [
+        "WSES recommends CT for an acute abdomen with suspected perforated peptic ulcer.",
+        "If CT is not promptly available, WSES recommends initial chest or abdominal radiography."
+      ],
+      "cite": [
+        "ct",
+        "xray"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "Which test does WSES recommend if promptly available in suspected perforation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Elective outpatient ultrasound weeks later"
+            },
+            {
+              "key": "B",
+              "text": "CT"
+            },
+            {
+              "key": "C",
+              "text": "Routine follow-up without imaging"
+            }
+          ],
+          "correct": "B",
+          "explanation": "CT is the preferred first imaging test in that setting.",
+          "claim": "ct"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Do not rule it out from absence of free air",
+      "body": [
+        "No visible free air does not end the workup if suspicion persists. WSES suggests additional imaging with water-soluble contrast."
+      ],
+      "cite": [
+        "no-air"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Escalate when there are signs of peritonitis",
+      "body": [
+        "Perforation with significant free gas, extraluminal contrast or signs of peritonitis is an indication for operative treatment."
+      ],
+      "cite": [
+        "operation"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "A suspected perforation is accompanied by peritonitis and extraluminal contrast. What does WSES recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Routine outpatient observation"
+            },
+            {
+              "key": "B",
+              "text": "Discharge after pain relief"
+            },
+            {
+              "key": "C",
+              "text": "Operative treatment"
+            }
+          ],
+          "correct": "C",
+          "explanation": "These findings support urgent operative care.",
+          "claim": "operation"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Avoid an unnecessary delay to surgery",
+      "body": [
+        "Russian peptic ulcer guidance calls for emergency admission to a surgical unit when the ulcer is complicated.",
+        "WSES recommends surgery as soon as possible when indicated, especially in older or late-presenting patients."
+      ],
+      "cite": [
+        "ru-admit",
+        "timing"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "gastroenterology",
+  "source": {
+    "title": "Минздрав России: Язвенная болезнь, 277_2 (2024)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=277_2&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "1.6, острое начало при прободении"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

@@ -1,0 +1,256 @@
+{
+  "slug": "multimorbidity-and-polypharmacy",
+  "subject_slug": "internal-medicine",
+  "topic_slug": "multimorbidity-and-polypharmacy",
+  "title": "Medication review in multimorbidity",
+  "summary": "Review benefit, harm and daily treatment burden with the person.",
+  "minutes": 8,
+  "sources": {
+    "burden": {
+      "title": "NICE NG56: Multimorbidity",
+      "url": "https://www.nice.org.uk/guidance/ng56/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.4, treatment burden"
+    },
+    "inventory": {
+      "title": "NICE NG56: Multimorbidity",
+      "url": "https://www.nice.org.uk/guidance/ng56/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.4, medicines and harms"
+    },
+    "person": {
+      "title": "NICE NG56: Multimorbidity",
+      "url": "https://www.nice.org.uk/guidance/ng56/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.1, patient goals and review of benefit and harm"
+    },
+    "russian": {
+      "title": "Минздрав России: Старческая астения (2024), раздел 3.3",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-starcheskaia-asteniia-odobreny-minzdravom-rossii/klinicheskie-rekomendatsii/3/3.3/",
+      "language": "ru",
+      "section": "3.3, регулярный пересмотр по STOPP/START"
+    },
+    "anticholinergic": {
+      "title": "Минздрав России: Старческая астения (2024), раздел 3.3",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-starcheskaia-asteniia-odobreny-minzdravom-rossii/klinicheskie-rekomendatsii/3/3.3/",
+      "language": "ru",
+      "section": "3.3, антихолинергическая нагрузка"
+    },
+    "both": {
+      "title": "NICE NG56: Multimorbidity",
+      "url": "https://www.nice.org.uk/guidance/ng56/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.11, start as well as stop"
+    },
+    "change": {
+      "title": "NICE NG56: Multimorbidity",
+      "url": "https://www.nice.org.uk/guidance/ng56/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.12, discuss reducing and plan review"
+    },
+    "plan": {
+      "title": "NICE NG56: Multimorbidity",
+      "url": "https://www.nice.org.uk/guidance/ng56/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.1, coordination and follow-up"
+    }
+  },
+  "claims": {
+    "burden": {
+      "text": "Ask how treatment affects everyday life before proposing changes.",
+      "quote": "Establish treatment burden by talking to people about how treatments for their health problems affect their day-to-day life. Include in the discussion:",
+      "source_id": "burden"
+    },
+    "inventory": {
+      "text": "Review appointments, the number and frequency of medicines, and medication harms.",
+      "quote": "- the number and type of healthcare appointments a person has and where these take place\n- the number and type of medicines a person is taking and how often\n- any harms from medicines",
+      "source_id": "inventory"
+    },
+    "person": {
+      "text": "Discuss goals and priorities and judge likely benefits and harms for this particular person.",
+      "quote": "- Establish patient goals, values and priorities (see recommendations 1.6.6 to 1.6.8).\n- Review medicines and other treatments taking into account evidence of likely benefits and harms for the individual patient and outcomes important to the person (see recommendations 1.6.9 to 1.6.16).",
+      "source_id": "person"
+    },
+    "russian": {
+      "text": "Russian frailty guidance calls for regular medication review using STOPP/START criteria in its older patient population.",
+      "quote": "Рекомендуется регулярный пересмотр лекарственной терапии с использованием STOPP/START критериев",
+      "source_id": "russian"
+    },
+    "anticholinergic": {
+      "text": "In older adults with frailty, specifically consider anticholinergic burden.",
+      "quote": "Отдельное внимание следует уделять оценке антихолинергической нагрузки.",
+      "source_id": "anticholinergic"
+    },
+    "both": {
+      "text": "Medication optimisation can include starting a useful treatment as well as reducing or stopping one.",
+      "quote": "When optimising treatment, think about any medicines or non-pharmacological treatments that might be started as well as those that might be stopped.",
+      "source_id": "both"
+    },
+    "change": {
+      "text": "If symptom relief is uncertain or treatment causes harm, discuss reduction or stopping and arrange a review of the effects.",
+      "quote": "If the person is unsure of benefit or is experiencing harms from a treatment:\n\n- discuss reducing or stopping the treatment\n- plan a review to monitor effects of any changes made and decide whether any further changes to treatments are needed (including restarting a treatment).",
+      "source_id": "change"
+    },
+    "plan": {
+      "text": "Record who coordinates care, how the plan is communicated and when follow-up occurs.",
+      "quote": "- who is responsible for coordination of care\n- how the individualised management plan and the responsibility for coordination of care is communicated to all professionals and services involved\n- timing of follow-up and how to access urgent care.",
+      "source_id": "plan"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ask what treatment costs the person day to day",
+      "body": [
+        "Ask how treatment affects everyday life before proposing changes.",
+        "Review appointments, the number and frequency of medicines, and medication harms."
+      ],
+      "cite": [
+        "burden",
+        "inventory"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Use the person’s priorities in the review",
+      "body": [
+        "Discuss goals and priorities and judge likely benefits and harms for this particular person."
+      ],
+      "cite": [
+        "person"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "A patient is struggling with treatment workload. What should frame the medication review?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Individual benefit and harm, and the patient’s priorities"
+            },
+            {
+              "key": "B",
+              "text": "Medication count alone"
+            },
+            {
+              "key": "C",
+              "text": "Automatically follow every single-condition recommendation"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The plan should reflect outcomes important to the individual.",
+          "claim": "person"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Check medication safety in frailty",
+      "body": [
+        "Russian frailty guidance calls for regular medication review using STOPP/START criteria in its older patient population.",
+        "In older adults with frailty, specifically consider anticholinergic burden.",
+        "The Russian STOPP/START and anticholinergic statements come from the frailty guideline for older adults. The broader multimorbidity review steps follow NICE."
+      ],
+      "cite": [
+        "russian",
+        "anticholinergic"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Consider gaps as well as excess treatment",
+      "body": [
+        "Medication optimisation can include starting a useful treatment as well as reducing or stopping one."
+      ],
+      "cite": [
+        "both"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "Is the goal of medication review always to prescribe fewer medicines?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, stop medicines until the count falls"
+            },
+            {
+              "key": "B",
+              "text": "No, consider useful missing treatment too"
+            },
+            {
+              "key": "C",
+              "text": "Yes, do not start any treatment"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Optimisation considers both starting and stopping appropriate treatment.",
+          "claim": "both"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Agree and review a change",
+      "body": [
+        "If symptom relief is uncertain or treatment causes harm, discuss reduction or stopping and arrange a review of the effects."
+      ],
+      "cite": [
+        "change"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "A symptom medicine appears to cause harm and the patient is unsure it helps. What next?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Keep it indefinitely without review"
+            },
+            {
+              "key": "B",
+              "text": "Stop all other medicines as well"
+            },
+            {
+              "key": "C",
+              "text": "Discuss changing it and arrange to review the effects"
+            }
+          ],
+          "correct": "C",
+          "explanation": "NICE advises discussing reduction or stopping and planning a review.",
+          "claim": "change"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Record who will follow up and when",
+      "body": [
+        "Record who coordinates care, how the plan is communicated and when follow-up occurs."
+      ],
+      "cite": [
+        "plan"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "internal medicine",
+  "source": {
+    "title": "Минздрав России: Старческая астения (2024), раздел 3.3",
+    "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-starcheskaia-asteniia-odobreny-minzdravom-rossii/klinicheskie-rekomendatsii/3/3.3/",
+    "language": "ru",
+    "section": "3.3, регулярный пересмотр по STOPP/START"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

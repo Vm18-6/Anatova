@@ -1,0 +1,256 @@
+{
+  "slug": "postoperative-complications",
+  "subject_slug": "anaesthesia-critical-care",
+  "topic_slug": "postoperative-complications",
+  "title": "Recognising hypoactive postoperative delirium",
+  "summary": "Look for quiet changes after surgery, choose the assessment tool for the setting and address causes.",
+  "minutes": 8,
+  "sources": {
+    "quiet": {
+      "title": "NICE CG103: Delirium prevention, diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.2, hypoactive indicators"
+    },
+    "russian": {
+      "title": "Минздрав России: Делирий у лиц пожилого и старческого возраста, 742_2",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=742_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6, гипоактивная форма"
+    },
+    "fluctuation": {
+      "title": "NICE CG103: Delirium prevention, diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.1, daily observation for acute changes"
+    },
+    "tool": {
+      "title": "NICE CG103: Delirium prevention, diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.1, tool in critical care or postoperative recovery"
+    },
+    "diagnosis": {
+      "title": "NICE CG103: Delirium prevention, diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.2, final diagnosis by an appropriately trained professional"
+    },
+    "cause": {
+      "title": "NICE CG103: Delirium prevention, diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+      "language": "en",
+      "section": "1.7.1, identify and manage underlying causes"
+    },
+    "orientation": {
+      "title": "NICE CG103: Delirium prevention, diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+      "language": "en",
+      "section": "1.7.2, communication and reorientation"
+    },
+    "prevention": {
+      "title": "ESAIC guideline on postoperative delirium in adults (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10763721/",
+      "language": "en",
+      "section": "PICO 13, multicomponent nonpharmacological interventions"
+    }
+  },
+  "claims": {
+    "quiet": {
+      "text": "New withdrawal, slower responses, reduced movement, impaired concentration or reduced appetite may indicate hypoactive delirium.",
+      "quote": "Be particularly vigilant for changes that may indicate hypoactive delirium, which are often missed, such as withdrawal, slow responses, reduced mobility and movement, worsened concentration and reduced appetite. [2010]",
+      "source_id": "quiet"
+    },
+    "russian": {
+      "text": "Russian guidance for older adults describes reduced psychomotor activity, somnolence and slow responses in the hypoactive form.",
+      "quote": "Гипоактивная форма характеризуется снижением психомоторной активности с \nналичием летаргии и сонливости, апатии и спутанности сознания. Пациенты становятся \nзамкнутыми, аспонтанными, медленно отвечают на вопросы, могут производить",
+      "source_id": "russian"
+    },
+    "fluctuation": {
+      "text": "Watch at least daily for recent or fluctuating changes; relatives and carers may notice a change from the person’s usual state.",
+      "quote": "Observe, at least daily, all people in hospital or long-term care for recent (within hours or days) changes or fluctuations indicating delirium (for example, see recommendation 1.3.1). These may be reported by the person at risk, or a carer or relative.",
+      "source_id": "fluctuation"
+    },
+    "tool": {
+      "text": "In critical care or the postoperative recovery room, use CAM-ICU or ICDSC rather than 4AT.",
+      "quote": "In critical care or in the recovery room after surgery use the Confusion Assessment Method for the Intensive Care Unit (CAM-ICU) or Intensive Care Delirium Screening Checklist (ICDSC) instead of the 4AT.",
+      "source_id": "tool"
+    },
+    "diagnosis": {
+      "text": "A positive assessment should lead to a final clinical diagnosis by a professional with the relevant expertise.",
+      "quote": "If the assessment described in recommendation 1.6.1 indicates delirium, a healthcare professional with the relevant expertise should make the final diagnosis. This could be the same person who made the assessment. [2023]",
+      "source_id": "diagnosis"
+    },
+    "cause": {
+      "text": "Look for and manage possible underlying causes, which may coexist.",
+      "quote": "In people diagnosed with delirium, identify and manage the possible underlying cause or combination of causes. [2010]",
+      "source_id": "cause"
+    },
+    "orientation": {
+      "text": "Explain the setting, reassure and reorient the patient; consider involving family or carers.",
+      "quote": "Ensure effective communication and reorientation (for example explaining where the person is, who they are and what your role is) and provide reassurance for people diagnosed with delirium. Consider involving family, friends and carers to help with this.",
+      "source_id": "orientation"
+    },
+    "prevention": {
+      "text": "ESAIC recommends multicomponent non-drug prevention for adults at risk of postoperative delirium.",
+      "quote": "We recommend multicomponent nonpharmacological interventions in all patients at risk of POD.",
+      "source_id": "prevention"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Look for quiet as well as agitated changes",
+      "body": [
+        "New withdrawal, slower responses, reduced movement, impaired concentration or reduced appetite may indicate hypoactive delirium.",
+        "Russian guidance for older adults describes reduced psychomotor activity, somnolence and slow responses in the hypoactive form."
+      ],
+      "cite": [
+        "quiet",
+        "russian"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "After surgery an older patient is newly withdrawn and unusually slow to respond. What should be considered?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Possible hypoactive delirium"
+            },
+            {
+              "key": "B",
+              "text": "Delirium is impossible without agitation"
+            },
+            {
+              "key": "C",
+              "text": "The change requires no assessment"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Hypoactive delirium can present without agitation.",
+          "claim": "quiet"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Track change over time",
+      "body": [
+        "Watch at least daily for recent or fluctuating changes; relatives and carers may notice a change from the person’s usual state."
+      ],
+      "cite": [
+        "fluctuation"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Use the recovery-room tool",
+      "body": [
+        "In critical care or the postoperative recovery room, use CAM-ICU or ICDSC rather than 4AT.",
+        "A positive assessment should lead to a final clinical diagnosis by a professional with the relevant expertise.",
+        "The NICE exception is specific to critical care and postoperative recovery. The usual bedside assessment outside those settings follows the applicable pathway."
+      ],
+      "cite": [
+        "tool",
+        "diagnosis"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "Which assessment tool does NICE specify in the recovery room after surgery?",
+          "options": [
+            {
+              "key": "A",
+              "text": "4AT regardless of setting"
+            },
+            {
+              "key": "B",
+              "text": "CAM-ICU or ICDSC"
+            },
+            {
+              "key": "C",
+              "text": "No tool can be used"
+            }
+          ],
+          "correct": "B",
+          "explanation": "NICE specifies CAM-ICU or ICDSC instead of 4AT in this setting.",
+          "claim": "tool"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Treat contributors",
+      "body": [
+        "Look for and manage possible underlying causes, which may coexist."
+      ],
+      "cite": [
+        "cause"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "After delirium is identified, what should the team do about its cause?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for agitation before investigating"
+            },
+            {
+              "key": "B",
+              "text": "Assume there can only be one cause"
+            },
+            {
+              "key": "C",
+              "text": "Identify and treat possible underlying causes"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Several contributors can coexist.",
+          "claim": "cause"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Reorient and reassure",
+      "body": [
+        "Explain the setting, reassure and reorient the patient; consider involving family or carers."
+      ],
+      "cite": [
+        "orientation"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Plan prevention for patients at risk",
+      "body": [
+        "ESAIC recommends multicomponent non-drug prevention for adults at risk of postoperative delirium."
+      ],
+      "cite": [
+        "prevention"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "anaesthesia and critical care",
+  "source": {
+    "title": "Минздрав России: Делирий у лиц пожилого и старческого возраста, 742_2",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=742_2&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "1.6, гипоактивная форма"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

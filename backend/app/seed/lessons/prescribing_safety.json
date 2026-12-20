@@ -1,0 +1,256 @@
+{
+  "slug": "prescribing-safety",
+  "subject_slug": "pharmacology",
+  "topic_slug": "prescribing-safety",
+  "title": "Once-weekly methotrexate: prevent daily dosing errors",
+  "summary": "Check the indication, make the dosing day explicit and act on suspected overdose.",
+  "minutes": 8,
+  "sources": {
+    "role": {
+      "title": "Минздрав России: Ревматоидный артрит (2024), медикаментозное лечение",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_495885/25a55432d2f727f0de5e6ef15bc6ce5d6613545c/",
+      "language": "ru",
+      "section": "Ревматоидный артрит, роль метотрексата"
+    },
+    "weekly": {
+      "title": "MHRA: Methotrexate once-weekly for autoimmune diseases, dosing safety",
+      "url": "https://www.gov.uk/drug-safety-update/methotrexate-once-weekly-for-autoimmune-diseases-new-measures-to-reduce-risk-of-fatal-overdose-due-to-inadvertent-daily-instead-of-weekly-dosing",
+      "language": "en",
+      "section": "Advice for prescribers, avoid daily administration"
+    },
+    "understanding": {
+      "title": "MHRA: Methotrexate once-weekly for autoimmune diseases, dosing safety",
+      "url": "https://www.gov.uk/drug-safety-update/methotrexate-once-weekly-for-autoimmune-diseases-new-measures-to-reduce-risk-of-fatal-overdose-due-to-inadvertent-daily-instead-of-weekly-dosing",
+      "language": "en",
+      "section": "Advice for prescribers, verify understanding"
+    },
+    "day": {
+      "title": "MHRA: Methotrexate once-weekly for autoimmune diseases, dosing safety",
+      "url": "https://www.gov.uk/drug-safety-update/methotrexate-once-weekly-for-autoimmune-diseases-new-measures-to-reduce-risk-of-fatal-overdose-due-to-inadvertent-daily-instead-of-weekly-dosing",
+      "language": "en",
+      "section": "Advice for prescribers, spell out the day"
+    },
+    "dispense": {
+      "title": "MHRA: Methotrexate once-weekly for autoimmune diseases, dosing safety",
+      "url": "https://www.gov.uk/drug-safety-update/methotrexate-once-weekly-for-autoimmune-diseases-new-measures-to-reduce-risk-of-fatal-overdose-due-to-inadvertent-daily-instead-of-weekly-dosing",
+      "language": "en",
+      "section": "Advice for dispensers, check weekly dosing"
+    },
+    "card": {
+      "title": "MHRA: Methotrexate once-weekly for autoimmune diseases, dosing safety",
+      "url": "https://www.gov.uk/drug-safety-update/methotrexate-once-weekly-for-autoimmune-diseases-new-measures-to-reduce-risk-of-fatal-overdose-due-to-inadvertent-daily-instead-of-weekly-dosing",
+      "language": "en",
+      "section": "Advice for dispensers, carry patient card"
+    },
+    "overdose": {
+      "title": "MHRA: Methotrexate once-weekly for autoimmune diseases, dosing safety",
+      "url": "https://www.gov.uk/drug-safety-update/methotrexate-once-weekly-for-autoimmune-diseases-new-measures-to-reduce-risk-of-fatal-overdose-due-to-inadvertent-daily-instead-of-weekly-dosing",
+      "language": "en",
+      "section": "Advice for prescribers, suspected overdose"
+    },
+    "monitor": {
+      "title": "Минздрав России: Ревматоидный артрит (2024), медикаментозное лечение",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_495885/25a55432d2f727f0de5e6ef15bc6ce5d6613545c/",
+      "language": "ru",
+      "section": "Ревматоидный артрит, лабораторный контроль"
+    }
+  },
+  "claims": {
+    "role": {
+      "text": "Russian rheumatoid arthritis guidance describes methotrexate as a usual starting disease-modifying therapy.",
+      "quote": "Наиболее активный базисный противовоспалительный препарат - метотрексат**, с него обычно начинается терапия ревматоидного артрита.",
+      "source_id": "role"
+    },
+    "weekly": {
+      "text": "For the once-weekly autoimmune regimen, daily administration can cause potentially fatal overdose.",
+      "quote": "- inform the patient and their caregivers of the potentially fatal risk of accidental overdose if methotrexate is taken more frequently than once a week; specifically, that it should not be taken daily",
+      "source_id": "weekly"
+    },
+    "understanding": {
+      "text": "Before prescribing, ensure the person understands the weekly schedule and can follow it.",
+      "quote": "- before prescribing methotrexate, make sure that the patient is able to understand and comply with once-weekly dosing",
+      "source_id": "understanding"
+    },
+    "day": {
+      "text": "Agree the weekday with the patient and write its full name on the prescription.",
+      "quote": "- decide with the patient which day of the week they will take their methotrexate and note this day down in full on the prescription",
+      "source_id": "day"
+    },
+    "dispense": {
+      "text": "At dispensing, remind the patient of the weekly schedule and the danger of taking more than directed.",
+      "quote": "- remind the patient of the once-weekly dosing and risks of potentially fatal overdose if they take more than has been directed",
+      "source_id": "dispense"
+    },
+    "card": {
+      "text": "Use the patient card to record the dosing day and communicate it to unfamiliar care teams, including at admission.",
+      "quote": "write the day of the week for intake on the patient card\n- carry it with them to alert any healthcare professionals they consult who are not familiar with their methotrexate treatment about their dosing schedule (for example, on hospital admission, change of care)",
+      "source_id": "card"
+    },
+    "overdose": {
+      "text": "If too much may have been taken, seek medical advice promptly instead of waiting for symptoms.",
+      "quote": "- advise patients of the need to promptly seek medical advice if they think they have taken too much",
+      "source_id": "overdose"
+    },
+    "monitor": {
+      "text": "Russian guidance notes monitoring liver function and blood cell counts during methotrexate therapy.",
+      "quote": "Так, при приеме метотрексата** или лефлуномида** контролируют функцию печени, число кровяных клеток.",
+      "source_id": "monitor"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Check the indication before applying a schedule",
+      "body": [
+        "Russian rheumatoid arthritis guidance describes methotrexate as a usual starting disease-modifying therapy.",
+        "For the once-weekly autoimmune regimen, daily administration can cause potentially fatal overdose.",
+        "The once-weekly safety warning is about the prescribed autoimmune regimen, not oncology protocols. The Russian rheumatoid arthritis guideline supports the disease-specific role and laboratory monitoring; the practical prescribing and dispensing steps below are MHRA guidance."
+      ],
+      "cite": [
+        "role",
+        "weekly"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "An order says daily methotrexate for rheumatoid arthritis. What should a prescriber or dispenser do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hold and clarify the schedule before use"
+            },
+            {
+              "key": "B",
+              "text": "Use the daily schedule as written without checking"
+            },
+            {
+              "key": "C",
+              "text": "Let the patient choose between daily and weekly"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The autoimmune regimen is weekly and daily use may cause fatal overdose.",
+          "claim": "weekly"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Confirm that the patient understands",
+      "body": [
+        "Before prescribing, ensure the person understands the weekly schedule and can follow it."
+      ],
+      "cite": [
+        "understanding"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Write the actual day of the week",
+      "body": [
+        "Agree the weekday with the patient and write its full name on the prescription."
+      ],
+      "cite": [
+        "day"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "What wording helps prevent a daily-versus-weekly error?",
+          "options": [
+            {
+              "key": "A",
+              "text": "As directed, with no day named"
+            },
+            {
+              "key": "B",
+              "text": "Once weekly on the agreed named weekday"
+            },
+            {
+              "key": "C",
+              "text": "Every day until further notice"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Write the weekday in full.",
+          "claim": "day"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Reinforce the schedule at dispensing and transfer",
+      "body": [
+        "At dispensing, remind the patient of the weekly schedule and the danger of taking more than directed.",
+        "Use the patient card to record the dosing day and communicate it to unfamiliar care teams, including at admission."
+      ],
+      "cite": [
+        "dispense",
+        "card"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Act promptly on suspected overdose",
+      "body": [
+        "If too much may have been taken, seek medical advice promptly instead of waiting for symptoms."
+      ],
+      "cite": [
+        "overdose"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "The patient may have taken extra doses and currently feels well. What should they do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for symptoms before contacting anyone"
+            },
+            {
+              "key": "B",
+              "text": "Continue the same schedule until the next regular visit"
+            },
+            {
+              "key": "C",
+              "text": "Seek medical advice promptly"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Suspected excess dosing requires prompt medical advice even before symptoms.",
+          "claim": "overdose"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Continue separate laboratory monitoring",
+      "body": [
+        "Russian guidance notes monitoring liver function and blood cell counts during methotrexate therapy."
+      ],
+      "cite": [
+        "monitor"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "pharmacology",
+  "source": {
+    "title": "Минздрав России: Ревматоидный артрит (2024), медикаментозное лечение",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_495885/25a55432d2f727f0de5e6ef15bc6ce5d6613545c/",
+    "language": "ru",
+    "section": "Ревматоидный артрит, роль метотрексата"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
