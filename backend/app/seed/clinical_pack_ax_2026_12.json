@@ -1,0 +1,186 @@
+[
+  {
+    "concept": "meningitis-antibiotic-before-indicated-neuroimaging",
+    "subject": "infectious-diseases",
+    "topic": "meningitis",
+    "skill": "Give early antibiotics and stabilise before indicated neuroimaging, deferring unsafe lumbar puncture",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Менингококковая инфекция (2025)",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_524772/5990f6032aca9fd67c75634ae79eff724d0870db/",
+        "region": "RU",
+        "version": "Minzdrav 2025",
+        "section": "Приложение А3.3: противопоказания к люмбальной пункции в рекомендациях по менингококковой инфекции",
+        "evidence": "неадекватная реакция зрачков на свет"
+      },
+      {
+        "title": "NICE NG240: Meningitis (bacterial) and meningococcal disease",
+        "url": "https://www.nice.org.uk/guidance/ng240/chapter/recommendations",
+        "region": "UK",
+        "version": "NG240",
+        "section": "1.4.7–1.4.8: neuroimaging indications and what to do first",
+        "evidence": "Take bloods, give antibiotics and stabilise the person before imaging."
+      }
+    ],
+    "en": {
+      "stem": "An adult with strongly suspected bacterial meningitis has developed a new focal neurological deficit and abnormal pupillary reactions. Brain imaging is needed before lumbar puncture. What should the emergency team do while arranging imaging?",
+      "options": [
+        "Perform a lumbar puncture before any treatment",
+        "Wait to give antibiotics until all imaging and lumbar puncture results are available",
+        "Wait for the focal findings to resolve without treatment",
+        "Obtain blood samples, give antibiotics and stabilise the patient before imaging"
+      ],
+      "explanation": "NICE recommends blood sampling, antibiotics and stabilisation before indicated imaging. A new focal deficit or abnormal pupillary reactions can make lumbar puncture unsafe; do not let the deferred procedure or scan delay emergency treatment."
+    },
+    "ru": {
+      "stem": "У взрослого с обоснованным подозрением на бактериальный менингит появились новый очаговый неврологический дефицит и патологическая реакция зрачков. Перед люмбальной пункцией нужна нейровизуализация. Что следует сделать, пока организуют исследование?",
+      "options": [
+        "Выполнить люмбальную пункцию до начала лечения",
+        "Не вводить антибиотики до получения всех результатов нейровизуализации и люмбальной пункции",
+        "Подождать, пока очаговые признаки пройдут без лечения",
+        "Взять кровь на анализы, ввести антибиотики и стабилизировать состояние до нейровизуализации"
+      ],
+      "explanation": "NICE рекомендует взять кровь, ввести антибиотики и стабилизировать пациента перед нейровизуализацией по показаниям. При новом очаговом дефиците или изменённой реакции зрачков пункция может быть небезопасна; не откладывайте неотложное лечение из-за пункции или снимка."
+    }
+  },
+  {
+    "concept": "ectopic-unknown-location-do-not-start-methotrexate",
+    "subject": "obstetrics-gynaecology",
+    "topic": "ectopic-pregnancy",
+    "skill": "Do not start methotrexate for an unconfirmed ectopic pregnancy on the first visit",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Внематочная (эктопическая) беременность (2024)",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=642_2&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "Minzdrav 2024 ID 642_2",
+        "section": "3.3: первое посещение и условия применения метотрексата",
+        "evidence": "Не рекомендуется назначение #метотрексата** при первом посещении до окончательного подтверждения диагноза ВБ"
+      },
+      {
+        "title": "NICE NG126: Ectopic pregnancy and miscarriage",
+        "url": "https://www.nice.org.uk/guidance/ng126/chapter/management-of-tubal-ectopic-pregnancy",
+        "region": "UK",
+        "version": "NG126",
+        "section": "1.15.1: definitive diagnosis and exclusion of viable intrauterine pregnancy",
+        "evidence": "Methotrexate should only be offered on a first visit when there is a definitive diagnosis of an ectopic pregnancy, and a viable intrauterine pregnancy has been excluded."
+      }
+    ],
+    "en": {
+      "stem": "A haemodynamically stable patient has a positive pregnancy test and mild pelvic pain. Transvaginal ultrasound shows neither a definite intrauterine pregnancy nor a definite ectopic pregnancy. The pregnancy remains of unknown location. Which plan is most appropriate at this visit?",
+      "options": [
+        "Start methotrexate because an empty uterus proves an ectopic pregnancy",
+        "Do not start methotrexate; continue planned assessment and give emergency return advice",
+        "Discharge without follow-up because the scan was inconclusive",
+        "Use one serum hCG result to diagnose the location and start methotrexate"
+      ],
+      "explanation": "An inconclusive scan does not prove ectopic pregnancy. Use the pregnancy-of-unknown-location pathway with safety-netting. At the first visit, NICE requires a definitive ectopic pregnancy and exclusion of a viable intrauterine pregnancy before offering methotrexate."
+    },
+    "ru": {
+      "stem": "У гемодинамически стабильной пациентки положительный тест на беременность и лёгкая тазовая боль. При трансвагинальном УЗИ не удалось подтвердить ни маточную, ни внематочную беременность. Локализация беременности не установлена. Как поступить на этом визите?",
+      "options": [
+        "Начать метотрексат, так как отсутствие плодного яйца в матке доказывает внематочную беременность",
+        "Не начинать метотрексат; продолжить обследование и объяснить, когда обращаться за неотложной помощью",
+        "Выписать без наблюдения, потому что УЗИ не дало однозначного результата",
+        "Определить локализацию по одному уровню ХГЧ и начать метотрексат"
+      ],
+      "explanation": "Неоднозначное УЗИ не доказывает внематочную беременность. Ведите пациентку по алгоритму беременности неустановленной локализации и дайте инструкции на случай ухудшения. При первом посещении NICE предлагает метотрексат только при установленной внематочной беременности и исключённой жизнеспособной маточной беременности."
+    }
+  },
+  {
+    "concept": "epilepsy-status-after-two-benzodiazepines-escalate",
+    "subject": "neurology",
+    "topic": "epilepsy",
+    "skill": "Escalate convulsive status after two benzodiazepine doses to appropriate second-line IV therapy",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Эпилепсия и эпилептический статус у взрослых и детей",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_424695/1c6c5e9a067ab8694ccb5da4a1f9ffd6a6431da9/",
+        "region": "RU",
+        "version": "Minzdrav guideline on epilepsy and status epilepticus",
+        "section": "Способ применения: однократный повтор диазепама при неэффективности и внутривенный леветирацетам у взрослых",
+        "evidence": "При неэффективности первого введения возможно однократное повторное введение через 10 мин."
+      },
+      {
+        "title": "NICE NG217: Epilepsies",
+        "url": "https://www.nice.org.uk/guidance/ng217/chapter/7-Treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures",
+        "region": "UK",
+        "version": "NG217",
+        "section": "7.1.9: second-line treatment after two benzodiazepine doses",
+        "evidence": "If convulsive status epilepticus does not respond to 2 doses of a benzodiazepine, give any of the following medicines intravenously as a second-line treatment:"
+      }
+    ],
+    "en": {
+      "stem": "An adult is still convulsing after two appropriately administered benzodiazepine doses for convulsive status epilepticus. The emergency team is supporting ventilation and expert help is present. According to NICE, what is the next escalation in antiseizure treatment?",
+      "options": [
+        "Give repeated benzodiazepine doses without moving to the next stage",
+        "Wait for routine outpatient electroencephalography before treating",
+        "Give an appropriate intravenous second-line antiseizure medicine according to the local pathway",
+        "Give only an oral maintenance medicine once the patient can swallow"
+      ],
+      "explanation": "NICE moves to suitable IV second-line antiseizure treatment after two benzodiazepine doses fail. Continue resuscitation and use the applicable emergency protocol and medicine safety restrictions. Do not keep repeating first-line treatment without reassessment or escalation."
+    },
+    "ru": {
+      "stem": "У взрослого продолжаются судороги после двух правильно введённых доз бензодиазепина по поводу судорожного эпилептического статуса. Бригада поддерживает вентиляцию, специалист уже у пациента. Каков следующий этап противосудорожной терапии по NICE?",
+      "options": [
+        "Продолжать повторять бензодиазепин, не переходя к следующей линии",
+        "До начала лечения дождаться плановой амбулаторной электроэнцефалографии",
+        "Ввести подходящий внутривенный противосудорожный препарат второй линии по местному протоколу",
+        "После восстановления глотания дать только поддерживающий препарат внутрь"
+      ],
+      "explanation": "После двух неэффективных доз бензодиазепина NICE рекомендует подходящий внутривенный препарат второй линии. Продолжайте поддержку жизненно важных функций и учитывайте местный неотложный протокол и ограничения препаратов. Не повторяйте первую линию без переоценки и изменения тактики."
+    }
+  },
+  {
+    "concept": "pe-unstable-known-dvt-no-immediate-ctpa-echo",
+    "subject": "respiratory-medicine",
+    "topic": "pulmonary-embolism",
+    "skill": "Recognise the emergency echocardiography branch for unstable suspected PE with known DVT and no immediate CTPA",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Тромбоз глубоких вен конечностей",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_518637/ae1ee131f61c3211c82ce15fc9d8321744308962/",
+        "region": "RU",
+        "version": "Minzdrav guideline on limb DVT",
+        "section": "Инструментальная диагностика: экстренная ЭхоКГ, когда невозможно выполнить экстренную КТ-ангиопульмонографию",
+        "evidence": "у пациентов с ТГВ и высокой вероятностью ТЭЛА и нестабильной гемодинамикой рекомендуется экстренное выполнение эхокардиографии (A04.10.002) (ЭХО-КГ) при невозможности экстренного выполнения КТ-ангиопульмонографии"
+      },
+      {
+        "title": "2019 ESC/ERS Guidelines for the diagnosis and management of acute pulmonary embolism",
+        "url": "https://erj.ersjournals.com/content/54/3/1901647?ctkey=shareline",
+        "region": "Europe",
+        "version": "ESC/ERS 2019",
+        "section": "3.3: emergency assessment of high-risk suspected pulmonary embolism",
+        "evidence": "high-risk PE requires an emergency diagnostic (upon suspicion) and therapeutic (upon confirmation or if the level of suspicion is sufficiently high) strategy, as outlined in section 7."
+      }
+    ],
+    "en": {
+      "stem": "An adult with confirmed proximal deep vein thrombosis develops sudden dyspnoea and persistent hypotension. Pulmonary embolism is highly likely and emergency CT pulmonary angiography cannot be obtained immediately. Under the Russian deep vein thrombosis guideline, what investigation is recommended urgently as the emergency team continues assessment?",
+      "options": [
+        "Emergency echocardiography",
+        "Outpatient ventilation/perfusion imaging next week",
+        "A D-dimer result before allowing any emergency imaging",
+        "Routine repeat leg ultrasonography in a month"
+      ],
+      "explanation": "The Russian DVT guideline supports emergency echocardiography in this specific scenario when immediate CT pulmonary angiography is not possible. It is part of the emergency strategy for unstable high-risk suspected PE, not a screening substitute for imaging in stable patients."
+    },
+    "ru": {
+      "stem": "У взрослого с подтверждённым проксимальным тромбозом глубоких вен внезапно возникли одышка и стойкая артериальная гипотензия. Вероятность ТЭЛА высокая, экстренная КТ-ангиопульмонография сейчас недоступна. Какое исследование российские рекомендации по тромбозу глубоких вен предусматривают в этой ситуации на фоне продолжающейся неотложной оценки?",
+      "options": [
+        "Экстренная эхокардиография",
+        "Плановая вентиляционно-перфузионная сцинтиграфия на следующей неделе",
+        "Ожидание результата D-димера до любой экстренной визуализации",
+        "Плановое повторное УЗИ вен ног через месяц"
+      ],
+      "explanation": "Российские рекомендации по тромбозу глубоких вен предусматривают экстренную эхокардиографию именно в такой ситуации, когда срочная КТ-ангиопульмонография недоступна. Это часть неотложной оценки нестабильного пациента с высокой вероятностью ТЭЛА, а не замена стандартной визуализации у стабильных пациентов."
+    }
+  }
+]
