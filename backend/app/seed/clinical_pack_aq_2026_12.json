@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "emergency-medicine-undifferentiated-shock-assess-skin-perfusion",
+    "subject": "emergency-medicine",
+    "topic": "undifferentiated-shock",
+    "skill": "Use peripheral perfusion signs alongside haemodynamics to assess undifferentiated shock",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Федерация анестезиологов и реаниматологов: Септический шок у взрослых",
+        "url": "https://intensive-care.ru/index.php/acc/article/view/468",
+        "section": "Клиническая диагностика и оценка перфузии, рекомендация 4",
+        "version": "Russian national society guideline",
+        "region": "RU",
+        "evidence": "In suspected septic shock, prolonged capillary refill and skin changes indicate impaired perfusion and supplement other perfusion measures."
+      },
+      {
+        "title": "ESICM: Circulatory shock and haemodynamic monitoring",
+        "url": "https://link.springer.com/article/10.1007/s00134-025-08137-z",
+        "section": "Assessment and monitoring of skin perfusion",
+        "version": "2025",
+        "region": "Europe",
+        "evidence": "Monitor capillary refill time, which may be complemented by skin temperature and mottling, as part of perfusion assessment in shock."
+      }
+    ],
+    "en": {
+      "stem": "An acutely unwell adult is being assessed for shock of uncertain cause. They are clammy and confused. Which bedside finding adds direct information about peripheral perfusion alongside blood pressure and other signs?",
+      "options": [
+        "Pupil size alone",
+        "Capillary refill time together with skin temperature and mottling",
+        "A single body temperature reading alone",
+        "Bowel sounds alone"
+      ],
+      "explanation": "Delayed capillary refill, cool skin and mottling may signal poor peripheral perfusion. Interpret them with blood pressure, mental state, urine output and other findings. These signs do not identify the cause of shock on their own."
+    },
+    "ru": {
+      "stem": "Взрослого в тяжёлом состоянии обследуют по поводу шока неясной причины. Кожа влажная, сознание спутанное. Какие данные осмотра дополняют артериальное давление и другие показатели при оценке периферической перфузии?",
+      "options": [
+        "Только размер зрачков",
+        "Время капиллярного наполнения вместе с температурой и мраморностью кожи",
+        "Только одно измерение температуры тела",
+        "Только кишечные шумы"
+      ],
+      "explanation": "Замедленное капиллярное наполнение, холодная и мраморная кожа могут указывать на недостаточную периферическую перфузию. Их оценивают вместе с артериальным давлением, состоянием сознания, диурезом и другими показателями. Эти признаки не устанавливают причину шока."
+    }
+  },
+  {
+    "concept": "gastroenterology-perforated-peptic-ulcer-peritonitis-urgent-surgery",
+    "subject": "gastroenterology",
+    "topic": "acute-abdomen",
+    "skill": "Escalate suspected perforated peptic ulcer with peritonitis for emergency surgery assessment",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Прободная язва",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_388410/ba962390a3398ba76f63e6c7e6e643c417f281b5/",
+        "section": "3.1, Лечебная тактика",
+        "version": "Russian federal clinical recommendation",
+        "region": "RU",
+        "evidence": "Confirmed perforated peptic ulcer warrants emergency surgical treatment."
+      },
+      {
+        "title": "WSES: Perforated and bleeding peptic ulcer",
+        "url": "https://link.springer.com/article/10.1186/s13017-019-0283-9",
+        "section": "Perforated peptic ulcer, indications for surgery",
+        "version": "2020",
+        "region": "International",
+        "evidence": "Recommend operative treatment for perforated peptic ulcer with peritonitis, significant free air or contrast extravasation."
+      }
+    ],
+    "en": {
+      "stem": "An adult develops sudden severe upper abdominal pain and has a rigid abdomen. CT shows significant free intraperitoneal air and findings consistent with a perforated peptic ulcer. What is the best next step?",
+      "options": [
+        "Arrange routine outpatient endoscopy",
+        "Observe without surgical input and retest the next day",
+        "Treat only with oral acid suppression and discharge",
+        "Start resuscitation and obtain emergency surgical assessment for operative treatment"
+      ],
+      "explanation": "Free air with peritonitis in suspected peptic ulcer perforation needs emergency surgical management. Resuscitation and other immediate care must proceed while the surgical team assesses and treats the perforation."
+    },
+    "ru": {
+      "stem": "У взрослого внезапно появилась сильная боль в верхней части живота и ригидность мышц брюшной стенки. КТ выявила значительный объём свободного газа в брюшной полости и признаки прободной язвы. Каков следующий шаг?",
+      "options": [
+        "Назначить плановую амбулаторную эндоскопию",
+        "Наблюдать без участия хирурга и повторить обследование на следующий день",
+        "Назначить только антисекреторный препарат внутрь и выписать пациента",
+        "Начать стабилизацию и срочно привлечь хирурга для оперативного лечения"
+      ],
+      "explanation": "Свободный газ и признаки перитонита при подозрении на прободную язву требуют экстренной хирургической помощи. Стабилизацию и другие неотложные меры проводят одновременно с хирургической оценкой и лечением перфорации."
+    }
+  },
+  {
+    "concept": "psychiatry-antipsychotic-nms-recognition-stop-and-escalate",
+    "subject": "psychiatry",
+    "topic": "psychotropic-drug-adverse-effects",
+    "skill": "Recognise possible neuroleptic malignant syndrome and stop the suspected antipsychotic while escalating urgently",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Российское общество психиатров: Тяжёлые осложнения психофармакотерапии у взрослых",
+        "url": "https://medi.ru/klinicheskie-rekomendatsii/tyazhelye-oslozhneniya-psikhofarmakoterapii-u-vzroslykh_14314/",
+        "section": "Диагностика и лечение злокачественного нейролептического синдрома",
+        "version": "Russian clinical practice recommendations",
+        "region": "RU",
+        "evidence": "Generalised rigidity with new fever on antipsychotic treatment raises suspicion for NMS; stop the implicated antipsychotic."
+      },
+      {
+        "title": "MHRA: Neuroleptic malignant syndrome",
+        "url": "https://cpd.mhra.gov.uk/antipsychotics/CON155606_16/",
+        "section": "3.2.3, Recognition and management",
+        "version": "UK regulator learning module",
+        "region": "UK",
+        "evidence": "Suspected NMS is a medical emergency. Discontinue the antipsychotic immediately and obtain urgent medical assessment."
+      }
+    ],
+    "en": {
+      "stem": "Several days after an antipsychotic dose increase, an adult develops high fever, severe generalised rigidity, confusion and unstable blood pressure. Neuroleptic malignant syndrome is suspected. What is the best immediate response?",
+      "options": [
+        "Stop the suspected antipsychotic and arrange emergency medical assessment and supportive treatment",
+        "Give another dose to settle the confusion before assessment",
+        "Wait for a creatine kinase result before taking any action",
+        "Arrange routine follow-up in several days if the symptoms persist"
+      ],
+      "explanation": "Neuroleptic malignant syndrome is a medical emergency. Stop the suspected antipsychotic and arrange urgent assessment and supportive care. Testing can support the assessment, but waiting for laboratory confirmation should not delay action."
+    },
+    "ru": {
+      "stem": "Через несколько дней после увеличения дозы антипсихотика у взрослого появились высокая температура, выраженная генерализованная мышечная ригидность, спутанность сознания и нестабильное давление. Подозревается злокачественный нейролептический синдром. Какова немедленная тактика?",
+      "options": [
+        "Отменить подозреваемый антипсихотик и организовать неотложную медицинскую оценку и поддерживающее лечение",
+        "Дать ещё одну дозу для уменьшения спутанности сознания до осмотра",
+        "Дождаться результата анализа на креатинкиназу и только затем действовать",
+        "Назначить плановый осмотр через несколько дней, если симптомы сохранятся"
+      ],
+      "explanation": "Злокачественный нейролептический синдром требует неотложной помощи. Подозреваемый антипсихотик отменяют и организуют срочную оценку и поддерживающее лечение. Анализы помогают в обследовании, но ожидание лабораторного подтверждения не должно задерживать помощь."
+    }
+  }
+]
