@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "orthopaedics-back-pain-suspected-cauda-equina-emergency-assessment",
+    "subject": "orthopaedics",
+    "topic": "back-pain-and-red-flags",
+    "skill": "Recognise cauda equina red flags and arrange immediate assessment",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Дискогенная пояснично-крестцовая радикулопатия",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=777_1&op=GetClinrecPdf",
+        "section": "2.4 Инструментальные диагностические исследования; 6. Показания для экстренной госпитализации",
+        "version": "777_1",
+        "region": "RU",
+        "evidence": "New pelvic organ dysfunction and perineal sensory loss are signs of cauda equina syndrome; suspected compression requires emergency admission."
+      },
+      {
+        "title": "NICE NG127: Suspected neurological conditions",
+        "url": "https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16",
+        "section": "1.7.3, Severe low back pain together with other symptoms",
+        "version": "NG127",
+        "region": "UK",
+        "evidence": "Immediately refer adults with severe low back pain radiating into the leg and new bladder, bowel or sexual disturbance or perineal numbness for assessment."
+      }
+    ],
+    "en": {
+      "stem": "An adult with severe low back pain radiating into one leg develops new difficulty passing urine and numbness around the perineum. What is the most appropriate next step?",
+      "options": [
+        "Arrange routine physiotherapy and review in four weeks",
+        "Refer immediately for emergency assessment for cauda equina syndrome",
+        "Request a routine plain lumbar X-ray and wait for its report",
+        "Treat presumed uncomplicated sciatica at home unless both legs become weak"
+      ],
+      "explanation": "New bladder symptoms and perineal numbness with radicular low back pain raise concern for cauda equina compression. Arrange emergency assessment immediately. Do not wait for bilateral weakness or for routine outpatient tests."
+    },
+    "ru": {
+      "stem": "У взрослого с выраженной болью в пояснице, отдающей в одну ногу, появились затруднение мочеиспускания и онемение в промежности. Какова наиболее подходящая дальнейшая тактика?",
+      "options": [
+        "Назначить плановую физиотерапию и осмотр через четыре недели",
+        "Немедленно направить на экстренное обследование при подозрении на синдром конского хвоста",
+        "Назначить плановую рентгенографию поясницы и дождаться заключения",
+        "Лечить дома как неосложнённую радикулопатию, пока не появится слабость в обеих ногах"
+      ],
+      "explanation": "Новые нарушения мочеиспускания и онемение в промежности на фоне корешковой боли требуют исключить сдавление корешков конского хвоста. Пациента направляют на экстренное обследование немедленно, не дожидаясь двусторонней слабости или плановых исследований."
+    }
+  },
+  {
+    "concept": "pediatrics-jaundice-first-24-hours-urgent-serum-bilirubin",
+    "subject": "pediatrics",
+    "topic": "neonatal-jaundice",
+    "skill": "Identify jaundice in the first 24 hours as a reason for urgent serum bilirubin measurement",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Неонатальная желтуха",
+        "url": "https://nokpc53.gosuslugi.ru/netcat_files/8/9/Neonatal_naya_zheltuha.pdf",
+        "section": "2.3 Лабораторные диагностические исследования",
+        "version": "916_1, 2025",
+        "region": "RU",
+        "evidence": "Measure bilirubin in blood in all newborns with jaundice in the first 24 hours."
+      },
+      {
+        "title": "NICE CG98: Jaundice in newborn babies under 28 days",
+        "url": "https://www.nice.org.uk/guidance/CG98/chapter/recommendations",
+        "section": "1.2.10–1.2.12, Urgent additional care for babies with visible jaundice in the first 24 hours",
+        "version": "CG98",
+        "region": "UK",
+        "evidence": "Measure serum bilirubin urgently within two hours and arrange urgent medical review to exclude pathological causes."
+      }
+    ],
+    "en": {
+      "stem": "A term newborn develops visible jaundice 14 hours after birth. The baby is feeding and otherwise appears well. What is the most appropriate next step?",
+      "options": [
+        "Wait until the next day because the baby is feeding well",
+        "Estimate bilirubin from the extent of yellow skin alone",
+        "Use a transcutaneous reading alone and take no blood sample",
+        "Measure serum bilirubin urgently and arrange neonatal assessment"
+      ],
+      "explanation": "Visible jaundice in the first 24 hours requires urgent serum bilirubin measurement and assessment for a pathological cause, even when the baby looks well. Visual assessment alone cannot establish the bilirubin level."
+    },
+    "ru": {
+      "stem": "У доношенного новорождённого через 14 часов после рождения стала заметна желтуха. Ребёнок хорошо ест, других признаков неблагополучия нет. Что следует сделать в первую очередь?",
+      "options": [
+        "Подождать до следующего дня, поскольку ребёнок хорошо ест",
+        "Оценить уровень билирубина только по распространённости желтушной окраски кожи",
+        "Ограничиться транскутанным измерением, не беря кровь",
+        "Срочно измерить билирубин в сыворотке крови и организовать осмотр неонатолога"
+      ],
+      "explanation": "Желтуха в первые 24 часа жизни требует срочного измерения билирубина в сыворотке и обследования для исключения патологической причины, даже если ребёнок выглядит здоровым. По цвету кожи надёжно определить уровень билирубина нельзя."
+    }
+  },
+  {
+    "concept": "gastroenterology-unstable-upper-gi-bleed-resuscitation-priority",
+    "subject": "gastroenterology",
+    "topic": "gastrointestinal-bleeding",
+    "skill": "Prioritise resuscitation in unstable severe upper gastrointestinal bleeding",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Язвенная болезнь",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=277_2&op=GetClinrecPdf",
+        "section": "Ведение больных с массивной кровопотерей; 3.3 Эндоскопическое лечение",
+        "version": "277_2",
+        "region": "RU",
+        "evidence": "Start volume replacement and activate the local massive blood loss protocol when indicated; active ulcer bleeding requires endoscopic haemostasis."
+      },
+      {
+        "title": "NICE CG141: Acute upper gastrointestinal bleeding in over 16s",
+        "url": "https://www.nice.org.uk/guidance/cg141/chapter/Recommendations",
+        "section": "1.2, Resuscitation and initial management; 1.3.1, Timing of endoscopy",
+        "version": "CG141",
+        "region": "UK",
+        "evidence": "Offer endoscopy to unstable patients with severe acute upper gastrointestinal bleeding immediately after resuscitation."
+      }
+    ],
+    "en": {
+      "stem": "An adult presents with large-volume haematemesis, a blood pressure of 78/42 mmHg and a heart rate of 132/min. What should the team prioritise while arranging emergency upper endoscopy?",
+      "options": [
+        "Start resuscitation immediately and coordinate urgent endoscopy once initially resuscitated",
+        "Transfer directly to endoscopy without beginning resuscitation",
+        "Wait for a repeat haemoglobin result before starting circulatory support",
+        "Book outpatient endoscopy if there is no further haematemesis"
+      ],
+      "explanation": "Hypotension and tachycardia after major haematemesis suggest circulatory shock. Start resuscitation immediately, mobilise the endoscopy team and follow the local major haemorrhage protocol when indicated. Severe bleeding in an unstable patient calls for emergency endoscopy immediately after resuscitation."
+    },
+    "ru": {
+      "stem": "У взрослого пациента обильная рвота кровью, артериальное давление 78/42 мм рт. ст., пульс 132 в минуту. Что следует сделать в первую очередь при организации экстренной гастроскопии?",
+      "options": [
+        "Немедленно начать стабилизацию кровообращения и провести экстренную гастроскопию после первичной стабилизации",
+        "Сразу направить пациента на гастроскопию, не начав стабилизацию кровообращения",
+        "Дождаться повторного результата анализа на гемоглобин, прежде чем начать поддерживать кровообращение",
+        "Назначить амбулаторную гастроскопию, если рвота кровью не повторится"
+      ],
+      "explanation": "Артериальная гипотензия и тахикардия после обильной рвоты кровью позволяют заподозрить шок. Нужно сразу начать стабилизацию кровообращения, вызвать эндоскопическую бригаду и при показаниях действовать по местному протоколу массивной кровопотери. Экстренную гастроскопию проводят сразу после первичной стабилизации."
+    }
+  }
+]
