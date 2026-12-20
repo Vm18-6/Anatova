@@ -1,0 +1,321 @@
+{
+  "slug": "antepartum-haemorrhage",
+  "subject_slug": "obstetrics-gynaecology",
+  "topic_slug": "antepartum-haemorrhage",
+  "title": "Late-pregnancy bleeding: first assessment",
+  "summary": "Stabilise the mother, assess fetal wellbeing, and distinguish possible placenta praevia from abruption without an unsafe examination.",
+  "minutes": 9,
+  "sources": {
+    "scope": {
+      "title": "RCOG Green-top Guideline No. 63: Antepartum Haemorrhage (2011)",
+      "url": "https://www.rcog.org.uk/media/pwdi1tef/gtg_63.pdf",
+      "language": "en",
+      "section": "1, APH definition: RCOG gestational scope"
+    },
+    "abc": {
+      "title": "RCOG Green-top Guideline No. 63: Antepartum Haemorrhage (2011)",
+      "url": "https://www.rcog.org.uk/media/pwdi1tef/gtg_63.pdf",
+      "language": "en",
+      "section": "7, immediate maternal primary survey and resuscitation"
+    },
+    "transfer": {
+      "title": "RCOG Green-top Guideline No. 63: Antepartum Haemorrhage (2011)",
+      "url": "https://www.rcog.org.uk/media/pwdi1tef/gtg_63.pdf",
+      "language": "en",
+      "section": "6, escalation from non-obstetric or midwifery-led facilities"
+    },
+    "fetus": {
+      "title": "RCOG Green-top Guideline No. 63: Antepartum Haemorrhage (2011)",
+      "url": "https://www.rcog.org.uk/media/pwdi1tef/gtg_63.pdf",
+      "language": "en",
+      "section": "8.2, fetal heart-rate assessment after maternal stabilisation begins"
+    },
+    "abruption": {
+      "title": "Минздрав России: Преждевременная отслойка плаценты, 800_1",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=800_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2, критерии подозрения на отслойку"
+    },
+    "compromise": {
+      "title": "Минздрав России: Преждевременная отслойка плаценты, 800_1",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=800_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2, признаки нарушения состояния матери и плода"
+    },
+    "concealed": {
+      "title": "Минздрав России: Преждевременная отслойка плаценты, 800_1",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=800_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.2, скрытое кровотечение при центральной отслойке"
+    },
+    "digital": {
+      "title": "RCOG Green-top Guideline No. 63: Antepartum Haemorrhage (2011)",
+      "url": "https://www.rcog.org.uk/media/pwdi1tef/gtg_63.pdf",
+      "language": "en",
+      "section": "7.3, defer digital examination if praevia is possible"
+    },
+    "russian-exam": {
+      "title": "Минздрав России: Патологическое прикрепление плаценты (предлежание и врастание), КР 767",
+      "url": "https://meganorm.ru/mega_doc/dop1/8/spravochnaya_informatsiya_standarty_i_poryadki_okazaniya/2/klinicheskie_rekomendatsii_patologicheskoe_prikreplenie.html",
+      "language": "ru",
+      "section": "2.2, ограничение бимануального исследования"
+    },
+    "ultrasound": {
+      "title": "RCOG Green-top Guideline No. 63: Antepartum Haemorrhage (2011)",
+      "url": "https://www.rcog.org.uk/media/pwdi1tef/gtg_63.pdf",
+      "language": "en",
+      "section": "8.1, ultrasound detects praevia but cannot exclude abruption"
+    },
+    "rhd": {
+      "title": "RCOG Green-top Guideline No. 63: Antepartum Haemorrhage (2011)",
+      "url": "https://www.rcog.org.uk/media/pwdi1tef/gtg_63.pdf",
+      "language": "en",
+      "section": "14, anti-D after APH in non-sensitised RhD-negative patients"
+    },
+    "rhd-test": {
+      "title": "RCOG Green-top Guideline No. 63: Antepartum Haemorrhage (2011)",
+      "url": "https://www.rcog.org.uk/media/pwdi1tef/gtg_63.pdf",
+      "language": "en",
+      "section": "8.1, fetomaternal haemorrhage assessment to guide anti-D dose"
+    },
+    "nice-rhd": {
+      "title": "NICE NG201: Antenatal care, baseline assessment",
+      "url": "https://www.nice.org.uk/guidance/ng201/resources/baseline-assessment-tool-excel-9204585949",
+      "language": "en",
+      "section": "1.4.16, other gestational scope for event-related anti-D"
+    }
+  },
+  "claims": {
+    "scope": {
+      "text": "RCOG defines antepartum haemorrhage as genital-tract bleeding from 24+0 weeks until birth.",
+      "quote": "Antepartum haemorrhage (APH) is defined as bleeding from or in to the genital tract, occurring from 24+0 weeks of pregnancy and prior to the birth of the baby.",
+      "source_id": "scope"
+    },
+    "abc": {
+      "text": "Start the maternal airway, breathing and circulation survey and resuscitation before looking for a definitive cause in an emergency.",
+      "quote": "The primary survey should follow the structured approach of airway (A), breathing (B) and circulation (C). Following initial assessment and commencement of resuscitation, causes for haemorrhage or collapse should be sought.",
+      "source_id": "abc"
+    },
+    "transfer": {
+      "text": "Assess and stabilise as needed, then transfer from a non-obstetric or midwifery-led setting to a hospital maternity unit capable of resuscitation and emergency operative delivery.",
+      "quote": "should be assessed, stabilised if necessary and transferred to a hospital**\n**maternity unit with facilities for resuscitation (such as anaesthetic support and blood transfusion**\n**resources) and performing emergency operative delivery.",
+      "source_id": "transfer"
+    },
+    "fetus": {
+      "text": "Assess fetal heart rate, usually by CTG under RCOG guidance, once the mother is stable or resuscitation has started.",
+      "quote": "An assessment of the fetal heart rate should be performed, usually with a cardiotocograph (CTG) in women presenting with APH once the mother is stable or resuscitation has commenced, to aid decision making on the mode of delivery.",
+      "source_id": "fetus"
+    },
+    "abruption": {
+      "text": "Clues to abruption include bleeding, pain and uterine hypertonus.",
+      "quote": "1) кровяные выделения из половых путей во время беременности или в родах; \n2) болевой синдром; \n3) гипертонус матки;",
+      "source_id": "abruption"
+    },
+    "compromise": {
+      "text": "Fetal distress, falling blood pressure and maternal tachycardia are additional clues to abruption.",
+      "quote": "5) признаки дистресс-синдрома плода; \n6) прогрессирующее снижение артериального давления, тахикардия.",
+      "source_id": "compromise"
+    },
+    "concealed": {
+      "text": "External bleeding may be absent in central abruption.",
+      "quote": "При центральной отслойке плаценты признаки наружного кровотечения могут отсутствовать",
+      "source_id": "concealed"
+    },
+    "digital": {
+      "text": "If praevia is possible, including with a prior low placenta or painless bleeding, do not perform a digital vaginal examination until ultrasound excludes praevia.",
+      "quote": "If placenta praevia is a possible diagnosis (for example, a previous scan shows a low placenta, there is a high\npresenting part on abdominal examination or the bleed has been painless), digital vaginal examination should\nnot be performed until an ultrasound has excluded placenta praevia.",
+      "source_id": "digital"
+    },
+    "russian-exam": {
+      "text": "The Russian placenta-praevia/accreta guideline advises against bimanual vaginal examination to avoid bleeding.",
+      "quote": "С целью предотвращения кровотечения не рекомендовано применять бимануальное влагалищное исследование",
+      "source_id": "russian-exam"
+    },
+    "ultrasound": {
+      "text": "Ultrasound helps diagnose praevia but a negative scan does not exclude abruption.",
+      "quote": "Ultrasound can be used to diagnose placenta praevia but does not exclude abruption.",
+      "source_id": "ultrasound"
+    },
+    "rhd": {
+      "text": "In RCOG APH guidance, non-sensitised RhD-negative patients should receive event-related anti-D even if routine antenatal anti-D was given.",
+      "quote": "Anti-D Ig should be given to all non-sensitised RhD-negative women after any presentation with APH, independent of whether routine antenatal prophylactic anti-D has been administered.",
+      "source_id": "rhd"
+    },
+    "rhd-test": {
+      "text": "RCOG uses assessment of fetomaternal haemorrhage to help set the anti-D dose in RhD-negative patients.",
+      "quote": "The Kleihauer test should be performed in rhesus D (RhD)-negative women to quantify fetomaternal**\n**haemorrhage (FMH) in order to gauge the dose of anti-D immunoglobulin (anti-D Ig) required.",
+      "source_id": "rhd-test"
+    },
+    "nice-rhd": {
+      "source_id": "nice-rhd",
+      "text": "Separately, NICE recommends anti-D after vaginal bleeding after 13 weeks for RhD-negative patients at risk of isoimmunisation.",
+      "quote": "Offer anti-D immunoglobulin to women who present with vaginal bleeding after 13 weeks of pregnancy if they are: • rhesus D-negative and • at risk of isoimmunisation."
+    }
+  },
+  "steps": [
+    {
+      "id": "first",
+      "title": "Treat significant bleeding as an emergency",
+      "body": [
+        "This lesson covers late pregnancy: RCOG GTG 63 defines antepartum haemorrhage from 24+0 weeks before birth. With significant ongoing bleeding or maternal compromise, assess airway, breathing and circulation and begin resuscitation immediately. Assess fetal heart rate once the mother is stable or resuscitation has started.",
+        "The 24+0 threshold is the scope of the RCOG definition, not a reason to dismiss bleeding before that point."
+      ],
+      "cite": [
+        "scope",
+        "abc",
+        "fetus"
+      ],
+      "checks": [
+        {
+          "id": "unstable",
+          "stem": "At 32 weeks, a patient has heavy ongoing bleeding and signs of shock. What comes first?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Assess maternal airway, breathing and circulation and start resuscitation"
+            },
+            {
+              "key": "B",
+              "text": "Complete fetal monitoring before treating the mother"
+            },
+            {
+              "key": "C",
+              "text": "Wait for a scan to determine the cause"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Suspected shock requires immediate maternal resuscitation, not a confirmed cause.",
+          "claim": "abc"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "route",
+      "title": "Escalate to an equipped maternity unit",
+      "body": [
+        "When assessment starts outside an equipped maternity unit, arrange urgent specialist obstetric care. RCOG specifies assessment, stabilisation if needed, and transfer to a hospital maternity unit with resuscitation, blood transfusion and emergency operative delivery capability."
+      ],
+      "cite": [
+        "transfer",
+        "abc"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "clues",
+      "title": "Compare presentations without ruling either out",
+      "body": [
+        "Painless bleeding or a known low placenta raises suspicion of praevia. Pain, uterine hypertonus and fetal compromise suggest abruption. Little or no visible blood does not exclude abruption because bleeding can be concealed. The patterns are clues, not rules."
+      ],
+      "cite": [
+        "digital",
+        "abruption",
+        "concealed",
+        "compromise"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "exam",
+      "title": "Defer digital vaginal examination",
+      "body": [
+        "If placenta praevia remains possible, do not perform digital vaginal examination before ultrasound has excluded it. The Russian guideline for pathological placental attachment also advises against bimanual vaginal examination because of bleeding risk."
+      ],
+      "cite": [
+        "digital",
+        "russian-exam"
+      ],
+      "checks": [
+        {
+          "id": "digital",
+          "stem": "At 31 weeks, bleeding is painless and a previous scan reported a low placenta. How should digital vaginal examination be handled?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Perform it immediately to estimate cervical dilatation"
+            },
+            {
+              "key": "B",
+              "text": "Defer it until ultrasound excludes praevia"
+            },
+            {
+              "key": "C",
+              "text": "Perform it as soon as visible bleeding temporarily stops"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Possible praevia must be excluded by ultrasound before digital examination.",
+          "claim": "digital"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "imaging",
+      "title": "Know what a negative scan cannot exclude",
+      "body": [
+        "Ultrasound can localise the placenta, but a scan without visible abruption cannot exclude a clinical abruption. Continue urgent assessment if pain, uterine hypertonus, maternal instability or fetal compromise persists."
+      ],
+      "cite": [
+        "ultrasound",
+        "abruption",
+        "concealed",
+        "compromise"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "rhesus",
+      "title": "Check RhD and sensitisation status",
+      "body": [
+        "In the RCOG APH pathway, offer event-related anti-D to non-sensitised RhD-negative patients even if routine prophylaxis was already given. Use the local obstetric and transfusion protocol for fetomaternal haemorrhage testing and dosing. Do not delay stabilisation.",
+        "Keep the NICE and RCOG scopes separate. This lesson does not specify a universal anti-D dose."
+      ],
+      "cite": [
+        "rhd",
+        "rhd-test",
+        "abc",
+        "nice-rhd"
+      ],
+      "checks": [
+        {
+          "id": "event",
+          "stem": "A non-sensitised RhD-negative patient with APH already had routine antenatal anti-D. What does RCOG advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Omit event prophylaxis because the routine dose replaces it"
+            },
+            {
+              "key": "B",
+              "text": "Wait for sensitisation before offering prophylaxis"
+            },
+            {
+              "key": "C",
+              "text": "Assess and provide event-related anti-D under the local protocol"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Routine antenatal anti-D does not replace event-related prophylaxis in this group.",
+          "claim": "rhd"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "obstetrics and gynaecology",
+  "source": {
+    "title": "Минздрав России: Преждевременная отслойка плаценты, 800_1",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=800_1&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "2, критерии подозрения на отслойку"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
