@@ -1,0 +1,256 @@
+{
+  "slug": "health-inequalities",
+  "subject_slug": "public-health-biostats",
+  "topic_slug": "health-inequalities",
+  "title": "Find an access gap that the overall rate hides",
+  "summary": "Compare service performance across groups, check barriers with patients and measure the gap again.",
+  "minutes": 8,
+  "sources": {
+    "definition": {
+      "title": "NHS England: What are healthcare inequalities?",
+      "url": "https://www.england.nhs.uk/about/equality/equality-hub/national-healthcare-inequalities-improvement-programme/what-are-healthcare-inequalities/",
+      "language": "en",
+      "section": "What are healthcare inequalities?"
+    },
+    "transport": {
+      "title": "Федеральный закон 323-ФЗ, статья 10: доступность и качество помощи",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_121895/e63d3344841b2f5636a73710e906a23ebaf9ab82/",
+      "language": "ru",
+      "section": "Ст. 10, п. 7, транспортная доступность"
+    },
+    "local": {
+      "title": "Федеральный закон 323-ФЗ, статья 10: доступность и качество помощи",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_121895/e63d3344841b2f5636a73710e906a23ebaf9ab82/",
+      "language": "ru",
+      "section": "Ст. 10, п. 1, территориальная приближённость"
+    },
+    "groups": {
+      "title": "NHS England: Statement on information on health inequalities",
+      "url": "https://www.england.nhs.uk/long-read/nhs-englands-statement-on-information-on-health-inequalities/",
+      "language": "en",
+      "section": "3.3, disaggregate data"
+    },
+    "mask": {
+      "title": "GOV.UK: Health equity audit guide for screening providers and commissioners",
+      "url": "https://www.gov.uk/government/publications/nhs-screening-a-health-equity-audit-guide/health-equity-audit-guide-for-screening-providers-and-commissioners",
+      "language": "en",
+      "section": "4, preparing for health equity audits"
+    },
+    "barriers": {
+      "title": "NHS England: Statement on information on health inequalities",
+      "url": "https://www.england.nhs.uk/long-read/nhs-englands-statement-on-information-on-health-inequalities/",
+      "language": "en",
+      "section": "3.2, investigate barriers to access"
+    },
+    "triangulate": {
+      "title": "NHS England: Statement on information on health inequalities",
+      "url": "https://www.england.nhs.uk/long-read/nhs-englands-statement-on-information-on-health-inequalities/",
+      "language": "en",
+      "section": "3.3, triangulate with patient feedback"
+    },
+    "measure": {
+      "title": "NHS England: Statement on information on health inequalities",
+      "url": "https://www.england.nhs.uk/long-read/nhs-englands-statement-on-information-on-health-inequalities/",
+      "language": "en",
+      "section": "3.2, set baseline and monitor improvement"
+    }
+  },
+  "claims": {
+    "definition": {
+      "text": "Health inequalities are unfair and avoidable differences in health between population groups, including differences in access to care.",
+      "quote": "Health inequalities are unfair and avoidable differences in health across the population, and between different groups within society. These include how long people are likely to live, the health conditions they may experience and the care that is available to them.",
+      "source_id": "definition"
+    },
+    "transport": {
+      "text": "Russian federal law identifies transport accessibility of healthcare organisations for all groups, including people with limited mobility, as part of access to care.",
+      "quote": "7) транспортной доступностью медицинских организаций для всех групп населения, в том числе инвалидов и других групп населения с ограниченными возможностями передвижения;",
+      "source_id": "transport"
+    },
+    "local": {
+      "text": "Russian law also includes organising care close to where people live, work or study as a way of supporting access.",
+      "quote": "1) организацией оказания медицинской помощи по принципу приближенности к месту жительства, месту работы или обучения;",
+      "source_id": "local"
+    },
+    "groups": {
+      "text": "NHS England recommends breaking down performance, quality and outcome data by age, sex, ethnicity and deprivation at a minimum.",
+      "quote": "at a minimum, data analysis of performance, quality and patient outcomes should be disaggregated by age, sex, ethnicity and deprivation – as identified by the national Index of Multiple Deprivation (IMD).",
+      "source_id": "groups"
+    },
+    "mask": {
+      "text": "An increase in overall uptake can hide an existing gap between groups.",
+      "quote": "Note that increases in uptake alone may not indicate a reduction in health inequalities. It is possible for existing inequalities to be masked by an improving picture for overall uptake.",
+      "source_id": "mask"
+    },
+    "barriers": {
+      "text": "Check for barriers such as transport problems, lack of digital access, or language and translation needs.",
+      "quote": "NHS bodies should interrogate quantitative and qualitative insights to identify barriers for patients and service users accessing care or not attending appointments, such as digital exclusion, lack of transport, or language and translation barriers.",
+      "source_id": "barriers"
+    },
+    "triangulate": {
+      "text": "Combine service data with patient feedback and community input to understand why a disparity may exist.",
+      "quote": "this uses multiple indicators and types of information (for example, patient feedback and community engagement) to gain insight into complex areas that cannot necessarily be measured using single metrics in isolation",
+      "source_id": "triangulate"
+    },
+    "measure": {
+      "text": "Record a baseline, plan an improvement that addresses possible causes, and track progress with suitable measures.",
+      "quote": "Where possible, data should be used to create a baseline and establish improvement plans to focus on improving performance and outcomes, or addressing root causes of unwarranted variation, using a range of metrics to monitor progress towards a broader outcome goal.",
+      "source_id": "measure"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Name the access issue rather than blaming a group",
+      "body": [
+        "Health inequalities are unfair and avoidable differences in health between population groups, including differences in access to care.",
+        "Russian Federal Law describes access requirements. The NHS England statement and UK audit guide describe England-specific practice, not Russian reporting rules."
+      ],
+      "cite": [
+        "definition"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Check how people can reach the service",
+      "body": [
+        "Russian federal law identifies transport accessibility of healthcare organisations for all groups, including people with limited mobility, as part of access to care.",
+        "Russian law also includes organising care close to where people live, work or study as a way of supporting access."
+      ],
+      "cite": [
+        "transport",
+        "local"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Break down the overall result by group",
+      "body": [
+        "NHS England recommends breaking down performance, quality and outcome data by age, sex, ethnicity and deprivation at a minimum.",
+        "An increase in overall uptake can hide an existing gap between groups."
+      ],
+      "cite": [
+        "groups",
+        "mask"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "Attendance improved overall after a service change. How can the team tell whether the access gap narrowed?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Compare the same attendance measure across relevant groups before and after"
+            },
+            {
+              "key": "B",
+              "text": "Use the overall rate alone"
+            },
+            {
+              "key": "C",
+              "text": "Assume that success in one group proves success in all"
+            }
+          ],
+          "correct": "A",
+          "explanation": "An improving overall rate can hide a persistent or growing gap.",
+          "claim": "mask"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Investigate practical barriers",
+      "body": [
+        "Check for barriers such as transport problems, lack of digital access, or language and translation needs."
+      ],
+      "cite": [
+        "barriers"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Check your explanation with patients and communities",
+      "body": [
+        "Combine service data with patient feedback and community input to understand why a disparity may exist."
+      ],
+      "cite": [
+        "triangulate"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "A service finds lower attendance among some patients. What is the best way to learn why before redesigning the service?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Infer motivation from the attendance rate alone"
+            },
+            {
+              "key": "B",
+              "text": "Combine attendance data with feedback from the affected patients and communities"
+            },
+            {
+              "key": "C",
+              "text": "Ignore the gap unless it appears in every clinic"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Different sources can reveal barriers a single rate cannot explain.",
+          "claim": "triangulate"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Set a baseline and measure again after changes",
+      "body": [
+        "Record a baseline, plan an improvement that addresses possible causes, and track progress with suitable measures."
+      ],
+      "cite": [
+        "measure"
+      ],
+      "checks": [
+        {
+          "id": "check-6",
+          "stem": "What should the team document before testing a change intended to improve access?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Only the predicted final result"
+            },
+            {
+              "key": "B",
+              "text": "Only the number of clinic staff"
+            },
+            {
+              "key": "C",
+              "text": "A baseline and measures to track the change"
+            }
+          ],
+          "correct": "C",
+          "explanation": "A baseline makes it possible to judge whether the change helped.",
+          "claim": "measure"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "public health and biostatistics",
+  "source": {
+    "title": "Федеральный закон 323-ФЗ, статья 10: доступность и качество помощи",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_121895/e63d3344841b2f5636a73710e906a23ebaf9ab82/",
+    "language": "ru",
+    "section": "Ст. 10, п. 7, транспортная доступность"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

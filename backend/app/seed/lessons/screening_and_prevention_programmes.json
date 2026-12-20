@@ -1,0 +1,256 @@
+{
+  "slug": "screening-and-prevention-programmes",
+  "subject_slug": "public-health-biostats",
+  "topic_slug": "screening-and-prevention-programmes",
+  "title": "A screening programme is more than a test",
+  "summary": "Judge a screening programme by the full pathway, meaningful outcomes and harms.",
+  "minutes": 8,
+  "sources": {
+    "target": {
+      "title": "Европейское региональное бюро ВОЗ: Программы скрининга, русское издание",
+      "url": "https://iris.who.int/server/api/core/bitstreams/824363de-5376-49e2-b094-349d9bbc760b/content",
+      "language": "ru",
+      "section": "Что такое скрининг?"
+    },
+    "route": {
+      "title": "Европейское региональное бюро ВОЗ: Программы скрининга, русское издание",
+      "url": "https://iris.who.int/server/api/core/bitstreams/824363de-5376-49e2-b094-349d9bbc760b/content",
+      "language": "ru",
+      "section": "Маршрут программы скрининга"
+    },
+    "fit": {
+      "title": "Приказ Минздрава России № 404н, приложение № 2, редакция 15.06.2026",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_388771/14a82c37eb4a5da4ab2e19c1bc151e1a2f452f74/",
+      "language": "ru",
+      "section": "Приложение № 2, п. 1, подп. г, скрининг рака толстой и прямой кишки"
+    },
+    "positive": {
+      "title": "UK National Screening Committee: Criteria for a population screening programme",
+      "url": "https://www.gov.uk/government/publications/evidence-review-criteria-national-screening-programmes/criteria-for-appraising-the-viability-effectiveness-and-appropriateness-of-a-screening-programme",
+      "language": "en",
+      "section": "Criterion 7, diagnostic follow-up after a positive screen"
+    },
+    "false-positive": {
+      "title": "WHO Regional Office for Europe: Screening programmes, a short guide",
+      "url": "https://iris.who.int/server/api/core/bitstreams/b3922afd-3ff9-4bf3-9254-fa6b3f2b6023/content",
+      "language": "en",
+      "section": "Consequences of false-positive results"
+    },
+    "overdiagnosis": {
+      "title": "WHO Regional Office for Europe: Screening programmes, a short guide",
+      "url": "https://iris.who.int/server/api/core/bitstreams/b3922afd-3ff9-4bf3-9254-fa6b3f2b6023/content",
+      "language": "en",
+      "section": "Benefits and harm of screening, overdiagnosis"
+    },
+    "outcomes": {
+      "title": "UK National Screening Committee: Criteria for a population screening programme",
+      "url": "https://www.gov.uk/government/publications/evidence-review-criteria-national-screening-programmes/criteria-for-appraising-the-viability-effectiveness-and-appropriateness-of-a-screening-programme",
+      "language": "en",
+      "section": "Criterion 11, outcomes for effectiveness"
+    },
+    "balance": {
+      "title": "UK National Screening Committee: Criteria for a population screening programme",
+      "url": "https://www.gov.uk/government/publications/evidence-review-criteria-national-screening-programmes/criteria-for-appraising-the-viability-effectiveness-and-appropriateness-of-a-screening-programme",
+      "language": "en",
+      "section": "Criterion 13, net benefit"
+    }
+  },
+  "claims": {
+    "target": {
+      "text": "Screening identifies people at higher risk in an apparently healthy population so that earlier assessment or intervention can be offered.",
+      "quote": "Целью скрининга является выявление во внешне здоровой популяции лиц с более высоким риском заболевания или патологического состояния с целью предложения более раннего лечения или вмешательства",
+      "source_id": "target"
+    },
+    "route": {
+      "text": "A programme runs from identifying eligible people through to reporting its results; the test is only one step.",
+      "quote": "Программа скрининга – это не единичный тест, а скорее маршрут, который начинается с определения лиц, соответствующих критериям, установленным для скрининга, и заканчивается составлением отчетности по результатам проведения программы.",
+      "source_id": "route"
+    },
+    "fit": {
+      "text": "The Russian screening order includes annual immunochemical faecal occult blood testing for the 65–75 age group in its colorectal screening pathway.",
+      "quote": "в возрасте от 65 до 75 лет включительно - исследование кала на скрытую кровь иммунохимическим качественным или количественным методом 1 раз в год;",
+      "source_id": "fit"
+    },
+    "positive": {
+      "text": "Agree in advance how positive screening results will be investigated and what choices participants will be offered.",
+      "quote": "- 7. There should be an agreed policy on the further diagnostic investigation of individuals with a positive test result and on the choices available to those individuals.",
+      "source_id": "positive"
+    },
+    "false-positive": {
+      "text": "A positive screen requires investigation; a false positive can expose someone without the target condition to unnecessary procedures and complications.",
+      "quote": "All screen-positive (abnormal) results require further investigation to distinguish false-positive from true-positive results. People who have false-positive results are therefore subjected to unnecessary investigations and their potential compli cations.",
+      "source_id": "false-positive"
+    },
+    "overdiagnosis": {
+      "text": "Overdiagnosis means detecting a real condition that would never have harmed that person in their lifetime.",
+      "quote": "• Earlier detection of conditions can lead to overdiagnosis: detecting conditions that would never cause that individual harm in their lifetime (5).",
+      "source_id": "overdiagnosis"
+    },
+    "outcomes": {
+      "text": "For a population screening programme aiming to improve health outcomes, the UK NSC looks for high-quality trial evidence that the programme reduces mortality or morbidity.",
+      "quote": "There should be evidence from high quality randomised controlled trials that the screening programme is effective in reducing mortality or morbidity.",
+      "source_id": "outcomes"
+    },
+    "balance": {
+      "text": "Benefits of the programme must outweigh harms such as overdiagnosis, false positives, unnecessary treatment and complications.",
+      "quote": "- 13. The benefit gained by individuals from the screening programme should outweigh any harms, for example from overdiagnosis, overtreatment, false positives, false reassurance, uncertain findings and complications.",
+      "source_id": "balance"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Define who the programme is for",
+      "body": [
+        "Screening identifies people at higher risk in an apparently healthy population so that earlier assessment or intervention can be offered."
+      ],
+      "cite": [
+        "target"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Map the pathway, not just the test",
+      "body": [
+        "A programme runs from identifying eligible people through to reporting its results; the test is only one step.",
+        "Russian Order 404n includes annual immunochemical faecal occult blood testing for the 65–75 age group in its colorectal screening pathway.",
+        "The colorectal screening example is from Russian Order 404n. The WHO European regional guide and UK National Screening Committee criteria explain programme design and evaluation; they do not set the Russian screening schedule."
+      ],
+      "cite": [
+        "route",
+        "fit"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Plan diagnostic follow-up for positive results",
+      "body": [
+        "Agree in advance how positive screening results will be investigated and what choices participants will be offered.",
+        "A positive screen requires investigation; a false positive can expose someone without the target condition to unnecessary procedures and complications."
+      ],
+      "cite": [
+        "positive",
+        "false-positive"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "A health system proposes a new population screening test but has no defined route after a positive result. What is missing?",
+          "options": [
+            {
+              "key": "A",
+              "text": "An agreed diagnostic follow-up pathway"
+            },
+            {
+              "key": "B",
+              "text": "A policy that treats every positive screen as a diagnosis"
+            },
+            {
+              "key": "C",
+              "text": "Only a larger advertising budget"
+            }
+          ],
+          "correct": "A",
+          "explanation": "A positive screen needs a clear route to assessment, not automatic diagnosis.",
+          "claim": "positive"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Distinguish overdiagnosis from a false positive",
+      "body": [
+        "Overdiagnosis means detecting a real condition that would never have harmed that person in their lifetime."
+      ],
+      "cite": [
+        "overdiagnosis"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "Which outcome is overdiagnosis rather than a false positive?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A positive screen with no condition on diagnostic work-up"
+            },
+            {
+              "key": "B",
+              "text": "A real screen-detected condition that would never have harmed the person"
+            },
+            {
+              "key": "C",
+              "text": "Failure to detect a condition that later causes symptoms"
+            }
+          ],
+          "correct": "B",
+          "explanation": "In overdiagnosis, the condition is real but would not have caused harm.",
+          "claim": "overdiagnosis"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Look for an improvement in health outcomes",
+      "body": [
+        "For a population screening programme aiming to improve health outcomes, the UK NSC looks for high-quality trial evidence that the programme reduces mortality or morbidity."
+      ],
+      "cite": [
+        "outcomes"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "A new screening programme detects more cases. What additional evidence is most relevant to whether it improves health?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A higher number of test kits ordered"
+            },
+            {
+              "key": "B",
+              "text": "A higher percentage of tests labelled positive"
+            },
+            {
+              "key": "C",
+              "text": "High-quality comparative evidence of reduced morbidity or mortality"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Detection counts alone do not show that the programme improves outcomes.",
+          "claim": "outcomes"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Weigh harms alongside benefits",
+      "body": [
+        "Benefits of the programme must outweigh harms such as overdiagnosis, false positives, unnecessary treatment and complications."
+      ],
+      "cite": [
+        "balance"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "public health and biostatistics",
+  "source": {
+    "title": "Европейское региональное бюро ВОЗ: Программы скрининга, русское издание",
+    "url": "https://iris.who.int/server/api/core/bitstreams/824363de-5376-49e2-b094-349d9bbc760b/content",
+    "language": "ru",
+    "section": "Что такое скрининг?"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

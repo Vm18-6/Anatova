@@ -1,0 +1,262 @@
+{
+  "slug": "eating-disorders",
+  "subject_slug": "psychiatry",
+  "topic_slug": "eating-disorders",
+  "title": "Recognise possible eating disorders in adolescents",
+  "summary": "Use growth trajectory, eating behaviour and physical risk rather than BMI alone to decide how urgently to refer.",
+  "minutes": 8,
+  "sources": {
+    "trend": {
+      "title": "Минздрав России, письмо от 18.11.2026 № 15-2/И/2-21653: методические рекомендации по профилактическим осмотрам несовершеннолетних",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_549959/464fb560c0f1534dcbc29d4597f933c820645a1e/",
+      "language": "ru",
+      "section": "9.1, необъяснимая потеря массы и задержка роста"
+    },
+    "behaviour": {
+      "title": "Минздрав России, письмо от 18.11.2026 № 15-2/И/2-21653: методические рекомендации по профилактическим осмотрам несовершеннолетних",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_549959/464fb560c0f1534dcbc29d4597f933c820645a1e/",
+      "language": "ru",
+      "section": "9.1, изменение пищевых привычек"
+    },
+    "vitals": {
+      "title": "Минздрав России, письмо от 18.11.2026 № 15-2/И/2-21653: методические рекомендации по профилактическим осмотрам несовершеннолетних",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_549959/464fb560c0f1534dcbc29d4597f933c820645a1e/",
+      "language": "ru",
+      "section": "9.1, соматические признаки"
+    },
+    "not-bmi": {
+      "title": "NICE NG69: Eating disorders, recognition and treatment",
+      "url": "https://www.nice.org.uk/guidance/NG69/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.8, do not use BMI alone"
+    },
+    "not-score": {
+      "title": "NICE NG69: Eating disorders, recognition and treatment",
+      "url": "https://www.nice.org.uk/guidance/NG69/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.5, screening tools are not diagnostic on their own"
+    },
+    "assess": {
+      "title": "NICE NG69: Eating disorders, recognition and treatment",
+      "url": "https://www.nice.org.uk/guidance/NG69/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.9, assess physical health"
+    },
+    "urgent": {
+      "title": "NICE NG69: Eating disorders, recognition and treatment",
+      "url": "https://www.nice.org.uk/guidance/NG69/chapter/Recommendations",
+      "language": "en",
+      "section": "1.10.3, severe physical risk requires acute care"
+    },
+    "refer": {
+      "title": "NICE NG69: Eating disorders, recognition and treatment",
+      "url": "https://www.nice.org.uk/guidance/NG69/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.10, age-appropriate specialty referral"
+    }
+  },
+  "claims": {
+    "trend": {
+      "text": "Unexplained weight loss, failure to gain expected weight or stalled growth are reasons to ask more about eating.",
+      "quote": "- необъяснимая потеря массы тела, отсутствие возрастной прибавки массы тела или остановка роста, выраженные колебания массы тела;",
+      "source_id": "trend"
+    },
+    "behaviour": {
+      "text": "Ask about new restrictive habits, avoidance of shared meals or excessive exercise.",
+      "quote": "изменение пищевых привычек (отказ от целых групп продуктов, увлечение подсчетом калорий), избегание совместных приемов пищи, уход в ванную сразу после еды, изнуряющие физические нагрузки",
+      "source_id": "behaviour"
+    },
+    "vitals": {
+      "text": "Bradycardia, low blood pressure, dizziness on standing or fainting can be warning signs.",
+      "quote": "- синусовая брадикардия, артериальная гипотензия, ортостатические головокружения и синкопальные состояния;",
+      "source_id": "vitals"
+    },
+    "not-bmi": {
+      "text": "Do not use BMI or illness duration alone to decide whether treatment should be offered.",
+      "quote": "Do not use single measures such as BMI or duration of illness to determine whether to offer treatment for an eating disorder.",
+      "source_id": "not-bmi"
+    },
+    "not-score": {
+      "text": "A screening questionnaire alone cannot establish or rule out an eating disorder.",
+      "quote": "Do not use screening tools (for example, SCOFF) as the sole method to determine whether or not people have an eating disorder.",
+      "source_id": "not-score"
+    },
+    "assess": {
+      "text": "Assess physical effects of malnutrition or compensatory behaviours; do not limit the visit to eating history.",
+      "quote": "- their physical health, including checking for any physical effects of malnutrition or compensatory behaviours such as vomiting",
+      "source_id": "assess"
+    },
+    "urgent": {
+      "text": "Severe electrolyte imbalance, severe dehydration, severe malnutrition or signs of incipient organ failure require acute medical care.",
+      "quote": "Provide acute medical care (including emergency admission) for people with an eating disorder who have severe electrolyte imbalance, severe malnutrition, severe dehydration or signs of incipient organ failure.",
+      "source_id": "urgent"
+    },
+    "refer": {
+      "text": "When an eating disorder remains suspected after initial assessment, NICE advises immediate referral to an age-appropriate eating disorder service.",
+      "quote": "If an eating disorder is suspected after an initial assessment, refer immediately to a community-based, age-appropriate eating disorder service for further assessment or treatment.",
+      "source_id": "refer"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Look beyond a single weight",
+      "body": [
+        "Unexplained weight loss, failure to gain expected weight or stalled growth are reasons to ask more about eating.",
+        "Do not use BMI or illness duration alone to decide whether treatment should be offered.",
+        "The Russian source is a November 2026 Ministry methodology letter for preventive examinations in minors, not a federal clinical guideline. NICE sets out the UK assessment and referral recommendations in this lesson."
+      ],
+      "cite": [
+        "trend",
+        "not-bmi"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "An adolescent has marked weight loss and increasingly restrictive eating, but BMI is not low. What is the right interpretation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "BMI alone should not rule out assessment or treatment"
+            },
+            {
+              "key": "B",
+              "text": "Only people with a low BMI need assessment"
+            },
+            {
+              "key": "C",
+              "text": "Wait until the symptoms have lasted a fixed duration"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Weight trajectory and behaviour matter even when a single BMI is not low.",
+          "claim": "not-bmi"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Ask about changes in eating and exercise",
+      "body": [
+        "Ask about new restrictive habits, avoidance of shared meals or excessive exercise.",
+        "A screening questionnaire alone cannot establish or rule out an eating disorder."
+      ],
+      "cite": [
+        "behaviour",
+        "not-score"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Check physical status and vital signs",
+      "body": [
+        "Bradycardia, low blood pressure, dizziness on standing or fainting can be warning signs.",
+        "Assess physical effects of malnutrition or compensatory behaviours; do not limit the visit to eating history."
+      ],
+      "cite": [
+        "vitals",
+        "assess"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Recognise when physical risk needs emergency care",
+      "body": [
+        "Severe electrolyte imbalance, severe dehydration, severe malnutrition or signs of incipient organ failure require acute medical care."
+      ],
+      "cite": [
+        "urgent"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "An adolescent with a suspected eating disorder has severe dehydration. What level of care is needed?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Routine follow-up alone next month"
+            },
+            {
+              "key": "B",
+              "text": "Acute medical assessment and care"
+            },
+            {
+              "key": "C",
+              "text": "A questionnaire before any care"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Severe dehydration requires acute care regardless of screening score.",
+          "claim": "urgent"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Refer suspected cases to age-appropriate care",
+      "body": [
+        "When an eating disorder remains suspected after initial assessment, NICE advises immediate referral to an age-appropriate eating disorder service."
+      ],
+      "cite": [
+        "refer"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Initial assessment suggests an eating disorder in a medically stable adolescent. What referral does NICE recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for definitive confirmation in primary care"
+            },
+            {
+              "key": "B",
+              "text": "Wait for a lower BMI"
+            },
+            {
+              "key": "C",
+              "text": "Immediate referral to an age-appropriate eating disorder service"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The specialist service can provide further assessment once the disorder is suspected.",
+          "claim": "refer"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Use the full picture to decide next steps",
+      "body": [
+        "Unexplained weight loss, failure to gain expected weight or stalled growth are reasons to ask more about eating.",
+        "Do not use BMI or illness duration alone to decide whether treatment should be offered.",
+        "When an eating disorder remains suspected after initial assessment, NICE advises immediate referral to an age-appropriate eating disorder service."
+      ],
+      "cite": [
+        "trend",
+        "not-bmi",
+        "refer"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "psychiatry",
+  "source": {
+    "title": "Минздрав России, письмо от 18.11.2026 № 15-2/И/2-21653: методические рекомендации по профилактическим осмотрам несовершеннолетних",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_549959/464fb560c0f1534dcbc29d4597f933c820645a1e/",
+    "language": "ru",
+    "section": "9.1, необъяснимая потеря массы и задержка роста"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

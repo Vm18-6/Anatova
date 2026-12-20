@@ -1,0 +1,256 @@
+{
+  "slug": "organ-support-in-intensive-care",
+  "subject_slug": "anaesthesia-critical-care",
+  "topic_slug": "organ-support-in-intensive-care",
+  "title": "Urgent renal support assessment in burn-associated AKI",
+  "summary": "Recognise refractory complications and seek renal replacement assessment without waiting for a creatinine target.",
+  "minutes": 8,
+  "sources": {
+    "burn": {
+      "title": "Минздрав России: Ожоги термические и химические, 687_3, 2024",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=687_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "Классификация ожоговой болезни, ожоговый шок"
+    },
+    "renal": {
+      "title": "NICE NG148: Acute kidney injury, referring for renal replacement therapy",
+      "url": "https://www.nice.org.uk/guidance/NG148/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.8, uraemic complications"
+    },
+    "loop": {
+      "title": "NICE NG148: Acute kidney injury, referring for renal replacement therapy",
+      "url": "https://www.nice.org.uk/guidance/NG148/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.3, loop diuretics and AKI"
+    },
+    "call": {
+      "title": "NICE NG148: Acute kidney injury, referring for renal replacement therapy",
+      "url": "https://www.nice.org.uk/guidance/NG148/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.6, immediate specialist discussion"
+    },
+    "refractory": {
+      "title": "NICE NG148: Acute kidney injury, referring for renal replacement therapy",
+      "url": "https://www.nice.org.uk/guidance/NG148/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.8, refractory hyperkalaemia and acidosis"
+    },
+    "fluid": {
+      "title": "NICE NG148: Acute kidney injury, referring for renal replacement therapy",
+      "url": "https://www.nice.org.uk/guidance/NG148/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.8, refractory overload and pulmonary oedema"
+    },
+    "whole": {
+      "title": "NICE NG148: Acute kidney injury, referring for renal replacement therapy",
+      "url": "https://www.nice.org.uk/guidance/NG148/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.9, the whole clinical picture"
+    },
+    "benefit": {
+      "title": "NICE NG148: Acute kidney injury, referring for renal replacement therapy",
+      "url": "https://www.nice.org.uk/guidance/NG148/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.7, consider likely benefit with comorbidity"
+    }
+  },
+  "claims": {
+    "burn": {
+      "text": "Burn shock after extensive burns can impair organ function, including kidney function, and be associated with metabolic acidosis.",
+      "quote": "развивается \nсразу после травмы при обширных ожогах кожи и глубжележащих тканей вследствие \nнарушения кровообращения на фоне гиповолемии, проявляется гемоконцентрацией, \nгиперлактатемией, метаболическим ацидозом и нарушением органных функций (почек, \nжелудочно-кишечного тракта и ЦНС).",
+      "source_id": "burn"
+    },
+    "renal": {
+      "text": "Uraemic complications such as pericarditis or encephalopathy that do not respond to medical management also warrant immediate referral for renal replacement therapy.",
+      "quote": "Refer adults, children and young people immediately for renal replacement therapy if any of the following are not responding to medical management: \n\n- hyperkalaemia\n- metabolic acidosis\n- symptoms or complications of uraemia (for example, pericarditis or encephalopathy)",
+      "source_id": "renal"
+    },
+    "loop": {
+      "text": "NICE advises against routine loop diuretics to treat AKI itself.",
+      "quote": "Do not routinely offer loop diuretics to treat acute kidney injury. [2013]",
+      "source_id": "loop"
+    },
+    "call": {
+      "text": "Discuss any potential indications for renal replacement immediately with nephrology and/or critical care.",
+      "quote": "Discuss any potential indications for renal replacement therapy with a nephrologist, paediatric nephrologist and/or critical care specialist immediately to ensure that the therapy is started as soon as needed. [2013]",
+      "source_id": "call"
+    },
+    "refractory": {
+      "text": "Refer immediately for renal replacement when hyperkalaemia or metabolic acidosis does not respond to medical management.",
+      "quote": "Refer adults, children and young people immediately for renal replacement therapy if any of the following are not responding to medical management: \n\n- hyperkalaemia\n- metabolic acidosis",
+      "source_id": "refractory"
+    },
+    "fluid": {
+      "text": "Fluid overload or pulmonary oedema persisting despite medical management is also a reason for immediate renal replacement referral.",
+      "quote": "immediately for renal replacement therapy if any of the following are not responding to medical management: \n\n- hyperkalaemia\n- metabolic acidosis\n- symptoms or complications of uraemia (for example, pericarditis or encephalopathy)\n- fluid overload\n- pulmonary oedema.",
+      "source_id": "fluid"
+    },
+    "whole": {
+      "text": "Base the decision to start renal replacement on the patient's overall condition, not on an isolated urea, creatinine or potassium measurement.",
+      "quote": "Base the decision to start renal replacement therapy on the condition of the adult, child or young person as a whole and not on an isolated urea, creatinine or potassium value. [2013]",
+      "source_id": "whole"
+    },
+    "benefit": {
+      "text": "When substantial comorbidity is present, discuss the likely benefit with the patient or their carer and the multidisciplinary team.",
+      "quote": "When an adult, child or young person has significant comorbidities, discuss with them and/or their parent or carer and within the multidisciplinary team whether renal replacement therapy would offer benefit.",
+      "source_id": "benefit"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise AKI in severe burns",
+      "body": [
+        "Burn shock after extensive burns can impair organ function, including kidney function, and be associated with metabolic acidosis.",
+        "The Russian Ministry guideline describes kidney dysfunction in burn shock. Steps on referral and renal replacement are from NICE, not from the Russian burns guideline."
+      ],
+      "cite": [
+        "burn"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Escalate refractory electrolyte and acid-base abnormalities",
+      "body": [
+        "Refer immediately for renal replacement when hyperkalaemia or metabolic acidosis does not respond to medical management.",
+        "Discuss any potential indications for renal replacement immediately with nephrology and/or critical care."
+      ],
+      "cite": [
+        "refractory",
+        "call"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "An adult with severe burns and AKI has hyperkalaemia that persists despite appropriate emergency treatment. What renal support step is indicated?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Immediate renal replacement referral with critical care and nephrology input"
+            },
+            {
+              "key": "B",
+              "text": "Wait for the next scheduled ward review"
+            },
+            {
+              "key": "C",
+              "text": "Use a fixed creatinine threshold as the only trigger"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Refractory hyperkalaemia is an urgent referral indication.",
+          "claim": "refractory"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Recognise complications of fluid overload or uraemia",
+      "body": [
+        "Fluid overload or pulmonary oedema persisting despite medical management is also a reason for immediate renal replacement referral.",
+        "Uraemic complications such as pericarditis or encephalopathy that do not respond to medical management also warrant immediate referral for renal replacement therapy."
+      ],
+      "cite": [
+        "fluid",
+        "renal"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Distinguish volume treatment from treatment of AKI itself",
+      "body": [
+        "NICE advises against routine loop diuretics to treat AKI itself."
+      ],
+      "cite": [
+        "loop"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "Should an adult with burn-associated AKI and no fluid overload routinely receive a diuretic just to treat AKI?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes; all cases of AKI should receive diuretics"
+            },
+            {
+              "key": "B",
+              "text": "No; review volume status and the complications instead"
+            },
+            {
+              "key": "C",
+              "text": "Yes; a diuretic always replaces specialist assessment"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Loop diuretics are not a routine treatment for AKI itself.",
+          "claim": "loop"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Use the entire clinical picture",
+      "body": [
+        "Base the decision to start renal replacement on the patient's overall condition, not on an isolated urea, creatinine or potassium measurement."
+      ],
+      "cite": [
+        "whole"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "The creatinine is below a number a colleague usually uses to call nephrology, but the adult's overall condition is deteriorating with severe AKI complications. What determines the support decision?",
+          "options": [
+            {
+              "key": "A",
+              "text": "An isolated creatinine value"
+            },
+            {
+              "key": "B",
+              "text": "Whether the patient had a renal diagnosis before the burn"
+            },
+            {
+              "key": "C",
+              "text": "The overall condition and complications, without waiting for an isolated creatinine target"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The decision uses the whole condition, including potentially reversible or refractory complications.",
+          "claim": "whole"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Discuss likely benefit in complex cases",
+      "body": [
+        "When substantial comorbidity is present, discuss the likely benefit with the patient or their carer and the multidisciplinary team."
+      ],
+      "cite": [
+        "benefit"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "anaesthesia and critical care",
+  "source": {
+    "title": "Минздрав России: Ожоги термические и химические, 687_3, 2024",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=687_3&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "Классификация ожоговой болезни, ожоговый шок"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

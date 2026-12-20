@@ -1,0 +1,269 @@
+{
+  "slug": "airway-and-ventilation",
+  "subject_slug": "anaesthesia-critical-care",
+  "topic_slug": "airway-and-ventilation",
+  "title": "Confirm ventilation after tracheal intubation",
+  "summary": "Use sustained exhaled carbon dioxide, call out the result and act if it is absent.",
+  "minutes": 8,
+  "sources": {
+    "capno": {
+      "title": "Федерация анестезиологов и реаниматологов: Трудные дыхательные пути у взрослых в стационаре, методические рекомендации 2025",
+      "url": "https://intensive-care.ru/index.php/acc/article/download/754/2864",
+      "language": "ru",
+      "section": "Рекомендация 21, капнография после интубации"
+    },
+    "ausc": {
+      "title": "Федерация анестезиологов и реаниматологов: Трудные дыхательные пути у взрослых в стационаре, методические рекомендации 2025",
+      "url": "https://intensive-care.ru/index.php/acc/article/download/754/2864",
+      "language": "ru",
+      "section": "Подтверждение положения ЭТТ, ограничения аускультации"
+    },
+    "voice": {
+      "title": "PUMA with international airway societies: Preventing unrecognised oesophageal intubation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9804892/",
+      "language": "en",
+      "section": "Verbalising checks, Recommendations"
+    },
+    "exclude": {
+      "title": "PUMA with international airway societies: Preventing unrecognised oesophageal intubation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9804892/",
+      "language": "en",
+      "section": "Recommendations, absence of sustained exhaled carbon dioxide"
+    },
+    "default": {
+      "title": "PUMA with international airway societies: Preventing unrecognised oesophageal intubation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9804892/",
+      "language": "en",
+      "section": "Recommendations, default response to an absent sustained signal"
+    },
+    "unsafe": {
+      "title": "PUMA with international airway societies: Preventing unrecognised oesophageal intubation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9804892/",
+      "language": "en",
+      "section": "Management when immediate tube removal is not undertaken"
+    },
+    "oximetry": {
+      "title": "PUMA with international airway societies: Preventing unrecognised oesophageal intubation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9804892/",
+      "language": "en",
+      "section": "Sustained exhaled carbon dioxide, parallel oxygen saturation"
+    },
+    "position": {
+      "title": "PUMA with international airway societies: Preventing unrecognised oesophageal intubation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9804892/",
+      "language": "en",
+      "section": "Sustained exhaled carbon dioxide, limitations for tube depth"
+    },
+    "ongoing": {
+      "title": "PUMA with international airway societies: Preventing unrecognised oesophageal intubation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9804892/",
+      "language": "en",
+      "section": "Sustained exhaled carbon dioxide, continuous monitoring"
+    }
+  },
+  "claims": {
+    "capno": {
+      "text": "The Russian federation recommends capnography when technically available to confirm successful intubation and lung ventilation.",
+      "quote": "Рекомендация 21. Рекомендуется применение капнографии (всегда при наличии технической возможности) с целью подтверждения успешности ИТ и наличия вентиляции легких [297, 300–303] (УДД — 2,\nУУР — B).",
+      "source_id": "capno"
+    },
+    "ausc": {
+      "text": "Auscultation and visual observation alone can give false reassurance and should be supplemented by instrumental checks.",
+      "quote": "Следует помнить, что методы, основанные на наблюдении и аускультации, являются субъективными, могут давать ложноположительные результаты [298, 299]\nи должны дополняться инструментальными, позволяющими быстро и надежно подтвердить правильное положение ЭТТ в трахее и эффективную вентиляцию.",
+      "source_id": "ausc"
+    },
+    "voice": {
+      "text": "Both the airway operator and the assistant should say whether sustained exhaled carbon dioxide and adequate oxygen saturation are present.",
+      "quote": "The airway operator and assistant should each verbalise whether ‘sustained exhaled carbon dioxide’ and adequate oxygen saturation are present.",
+      "source_id": "voice"
+    },
+    "exclude": {
+      "text": "If sustained exhaled carbon dioxide is not detected, actively exclude oesophageal intubation.",
+      "quote": "Inability to detect sustained exhaled carbon dioxide requires oesophageal intubation to be actively excluded.",
+      "source_id": "exclude"
+    },
+    "default": {
+      "text": "The guideline’s default when the signal fails to meet criteria is removal by the airway team and an attempt at ventilation with a face mask or supraglottic airway.",
+      "quote": "The default response to the failure to satisfy the criteria for sustained exhaled carbon dioxide should be to remove the tube and attempt ventilation using a facemask or supraglottic airway.",
+      "source_id": "default"
+    },
+    "unsafe": {
+      "text": "If the airway team judges that immediate removal risks serious harm, state the reason, call for help and actively exclude oesophageal placement using an alternative method.",
+      "quote": "the serious harm likely to occur if it were removed) should be declared to the team, help summoned, administration of 100% oxygen confirmed and oesophageal placement actively excluded using valid alternative techniques",
+      "source_id": "unsafe"
+    },
+    "oximetry": {
+      "text": "Pulse oximetry can detect falling saturation but cannot rule out oesophageal placement.",
+      "quote": "Pulse oximetry cannot be used to exclude oesophageal intubation, but early recognition of desaturation may aid in its diagnosis",
+      "source_id": "oximetry"
+    },
+    "position": {
+      "text": "A sustained signal rules out oesophageal intubation but does not establish correct tube depth; the tube could still be in a bronchus.",
+      "quote": "Sustained exhaled carbon dioxide following passage of a tracheal tube excludes oesophageal intubation but does not confirm correct tracheal placement, as the tube may still be positioned in a bronchus or above the vocal cords",
+      "source_id": "position"
+    },
+    "ongoing": {
+      "text": "Continue carbon dioxide monitoring while the trachea remains intubated; the initial confirmation is only a snapshot.",
+      "quote": "Sustained exhaled carbon dioxide only confirms that alveolar ventilation is occurring at that point in time, so vigilance, including continuous carbon dioxide monitoring, is required throughout the period the patient's trachea remains intubated",
+      "source_id": "ongoing"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Use waveform capnography after the tube is placed",
+      "body": [
+        "The Russian federation recommends capnography when technically available to confirm successful intubation and lung ventilation.",
+        "Auscultation and visual observation alone can give false reassurance and should be supplemented by instrumental checks.",
+        "The Russian source is the Federation of Anesthesiologists and Reanimatologists’ 2025 professional methodology, not a Russian Ministry of Health clinical guideline. The international source is the PUMA consensus. The lesson concerns airway teams caring for adults in hospital."
+      ],
+      "cite": [
+        "capno",
+        "ausc"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Say what the team actually sees",
+      "body": [
+        "Both the airway operator and the assistant should say whether sustained exhaled carbon dioxide and adequate oxygen saturation are present.",
+        "Pulse oximetry can detect falling saturation but cannot rule out oesophageal placement."
+      ],
+      "cite": [
+        "voice",
+        "oximetry"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "What should the intubator and the assistant both verbalise after tube passage?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Whether sustained exhaled carbon dioxide and adequate oxygen saturation are present"
+            },
+            {
+              "key": "B",
+              "text": "Only the name of the induction drug"
+            },
+            {
+              "key": "C",
+              "text": "Only whether the chest moves"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Both checks should be stated explicitly by both practitioners.",
+          "claim": "voice"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Actively exclude oesophageal placement if the signal is absent",
+      "body": [
+        "If sustained exhaled carbon dioxide is not detected, actively exclude oesophageal intubation."
+      ],
+      "cite": [
+        "exclude"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "No sustained exhaled carbon dioxide is detected after tube passage. Saturation has not yet fallen. What must the airway team do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for saturation to fall"
+            },
+            {
+              "key": "B",
+              "text": "Actively exclude oesophageal intubation"
+            },
+            {
+              "key": "C",
+              "text": "Accept position based on chest movement alone"
+            }
+          ],
+          "correct": "B",
+          "explanation": "An absent sustained signal requires active exclusion even before desaturation.",
+          "claim": "exclude"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Know the default action if the signal does not meet criteria",
+      "body": [
+        "The guideline’s default when the signal fails to meet criteria is removal by the airway team and an attempt at ventilation with a face mask or supraglottic airway.",
+        "If the airway team judges that immediate removal risks serious harm, state the reason, call for help and actively exclude oesophageal placement using an alternative method."
+      ],
+      "cite": [
+        "default",
+        "unsafe"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Remember that a sustained signal does not establish depth",
+      "body": [
+        "A sustained signal rules out oesophageal intubation but does not establish correct tube depth; the tube could still be in a bronchus."
+      ],
+      "cite": [
+        "position"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Which problem can still be present despite a sustained capnography signal?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The signal guarantees correct tube depth"
+            },
+            {
+              "key": "B",
+              "text": "The signal proves that oxygen saturation is normal"
+            },
+            {
+              "key": "C",
+              "text": "The tube has advanced into a main bronchus"
+            }
+          ],
+          "correct": "C",
+          "explanation": "A sustained signal indicates alveolar ventilation at that moment, not correct tube depth.",
+          "claim": "position"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Continue monitoring after initial confirmation",
+      "body": [
+        "Continue carbon dioxide monitoring while the trachea remains intubated; the initial confirmation is only a snapshot."
+      ],
+      "cite": [
+        "ongoing"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "anaesthesia and critical care",
+  "source": {
+    "title": "Федерация анестезиологов и реаниматологов: Трудные дыхательные пути у взрослых в стационаре, методические рекомендации 2025",
+    "url": "https://intensive-care.ru/index.php/acc/article/download/754/2864",
+    "language": "ru",
+    "section": "Рекомендация 21, капнография после интубации"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

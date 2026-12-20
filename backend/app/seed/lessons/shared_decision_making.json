@@ -1,0 +1,256 @@
+{
+  "slug": "shared-decision-making",
+  "subject_slug": "ethics-patient-safety",
+  "topic_slug": "shared-decision-making",
+  "title": "Make a decision together in an elective consultation",
+  "summary": "Compare options with a capable adult, check understanding and agree what happens next.",
+  "minutes": 8,
+  "sources": {
+    "consent": {
+      "title": "Федеральный закон 323-ФЗ, статья 20",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_121895/0b1cadf39ebeb0f1fed2ef0b8ebab5973197d7f1/",
+      "language": "ru",
+      "section": "Ст. 20, ч. 1, доступная информация"
+    },
+    "values": {
+      "title": "NICE NG197: Shared decision making",
+      "url": "https://www.nice.org.uk/guidance/ng197/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.9, goals and preferences"
+    },
+    "options": {
+      "title": "NICE NG197: Shared decision making",
+      "url": "https://www.nice.org.uk/guidance/ng197/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.10, compare options"
+    },
+    "check": {
+      "title": "NICE NG197: Shared decision making",
+      "url": "https://www.nice.org.uk/guidance/ng197/chapter/recommendations",
+      "language": "en",
+      "section": "Teach back, terms used"
+    },
+    "time": {
+      "title": "NICE NG197: Shared decision making",
+      "url": "https://www.nice.org.uk/guidance/ng197/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.12, time for decisions"
+    },
+    "refusal": {
+      "title": "Федеральный закон 323-ФЗ, статья 20",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_121895/0b1cadf39ebeb0f1fed2ef0b8ebab5973197d7f1/",
+      "language": "ru",
+      "section": "Ст. 20, ч. 4, последствия отказа"
+    },
+    "review": {
+      "title": "NICE NG197: Shared decision making",
+      "url": "https://www.nice.org.uk/guidance/ng197/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.15, agree next steps"
+    },
+    "record": {
+      "title": "NICE NG197: Shared decision making",
+      "url": "https://www.nice.org.uk/guidance/ng197/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.17, document the discussion"
+    }
+  },
+  "claims": {
+    "consent": {
+      "text": "Under Russian law, voluntary informed consent rests on accessible information about the proposed intervention, alternatives, risks and expected outcomes.",
+      "quote": "в доступной форме полной информации о целях, методах оказания медицинской помощи, связанном с ними риске, возможных вариантах медицинского вмешательства, о его последствиях, а также о предполагаемых результатах оказания медицинской помощи.",
+      "source_id": "consent"
+    },
+    "values": {
+      "text": "Ask what matters to the person and encourage them to say what they need and prefer.",
+      "quote": "When discussing decisions about tests, treatments and interventions, do so in a way that encourages people to think about what matters to them, and to express their needs and preferences.",
+      "source_id": "values"
+    },
+    "options": {
+      "text": "Discuss the benefits, harms and practical consequences of the available options, including no treatment or no change when applicable.",
+      "quote": "- openly discuss the risks, benefits and consequences of each option, making sure the person knows this includes choosing no treatment, or no change to what they are currently doing",
+      "source_id": "options"
+    },
+    "check": {
+      "text": "Ask the person to describe the options or plan in their own words to check how well you explained them.",
+      "quote": "getting people to 'teach back' what has been discussed and what instruction has been given.",
+      "source_id": "check"
+    },
+    "time": {
+      "text": "Give the person the time they need to decide when the decision can safely wait.",
+      "quote": "Give people (and their family members, friends or carers, as appropriate) the time they need to make decisions about tests, treatments and interventions.",
+      "source_id": "time"
+    },
+    "refusal": {
+      "text": "Under Russian law, explain possible consequences of refusal in an accessible form.",
+      "quote": "в доступной для него форме должны быть разъяснены возможные последствия такого отказа.",
+      "source_id": "refusal"
+    },
+    "review": {
+      "text": "Summarise the decision, the next action, timing and review plan at the end of the conversation.",
+      "quote": "At the end of a discussion, state clearly what decisions have been made to make sure there is a shared understanding between the person and their healthcare professional about what has been agreed, what happens next, what the timescales are, and when it will be reviewed.",
+      "source_id": "review"
+    },
+    "record": {
+      "text": "Record the decision and what the patient said was important to them.",
+      "quote": "record any decisions made along with details of what the person said was important to them in making those decisions.",
+      "source_id": "record"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Explain the proposed intervention in plain language",
+      "body": [
+        "Under Russian law, voluntary informed consent rests on accessible information about the proposed intervention, alternatives, risks and expected outcomes.",
+        "Article 20 is a Russian legal requirement. NICE describes a UK shared decision-making approach; it does not define the legal requirements for consent in Russia."
+      ],
+      "cite": [
+        "consent"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Find out what matters to the patient",
+      "body": [
+        "Ask what matters to the person and encourage them to say what they need and prefer."
+      ],
+      "cite": [
+        "values"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Compare realistic alternatives",
+      "body": [
+        "Discuss the benefits, harms and practical consequences of the available options, including no treatment or no change when applicable.",
+        "Under Russian law, explain possible consequences of refusal in an accessible form."
+      ],
+      "cite": [
+        "options",
+        "refusal"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "In an elective consultation, both treatment and no immediate change are reasonable. What belongs in the discussion?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The benefits and consequences of both options"
+            },
+            {
+              "key": "B",
+              "text": "Only the clinician’s preferred option"
+            },
+            {
+              "key": "C",
+              "text": "Only the details on the signature form"
+            }
+          ],
+          "correct": "A",
+          "explanation": "An informed comparison includes no change where applicable.",
+          "claim": "options"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Check that your explanation was understood",
+      "body": [
+        "Ask the person to describe the options or plan in their own words to check how well you explained them."
+      ],
+      "cite": [
+        "check"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "Which question uses teach-back?",
+          "options": [
+            {
+              "key": "A",
+              "text": "You understood everything, right?"
+            },
+            {
+              "key": "B",
+              "text": "How would you explain our plan in your own words?"
+            },
+            {
+              "key": "C",
+              "text": "Can you sign here?"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The reply tests the clarity of the explanation, rather than collecting a yes or no.",
+          "claim": "check"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Leave time to decide when it is safe",
+      "body": [
+        "Give the person the time they need to decide when the decision can safely wait."
+      ],
+      "cite": [
+        "time"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Agree and record what happens next",
+      "body": [
+        "Summarise the decision, the next action, timing and review plan at the end of the conversation.",
+        "Record the decision and what the patient said was important to them."
+      ],
+      "cite": [
+        "review",
+        "record"
+      ],
+      "checks": [
+        {
+          "id": "check-6",
+          "stem": "Besides the final choice, what should the clinical note include?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Only the clinician’s reasons"
+            },
+            {
+              "key": "B",
+              "text": "Nothing if the patient agreed"
+            },
+            {
+              "key": "C",
+              "text": "What the person said mattered to them"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Document the priorities the patient identified.",
+          "claim": "record"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "ethics and patient safety",
+  "source": {
+    "title": "Федеральный закон 323-ФЗ, статья 20",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_121895/0b1cadf39ebeb0f1fed2ef0b8ebab5973197d7f1/",
+    "language": "ru",
+    "section": "Ст. 20, ч. 1, доступная информация"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
