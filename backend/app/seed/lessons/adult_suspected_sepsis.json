@@ -1,0 +1,290 @@
+{
+  "slug": "adult-suspected-sepsis",
+  "subject_slug": "emergency-medicine",
+  "topic_slug": "sepsis",
+  "title": "Suspected sepsis in adults",
+  "summary": "Recognise possible sepsis, act on high-risk findings and reassess treatment in acute care. This lesson focuses on nonpregnant adults outside the recently pregnant and neutropenic pathways.",
+  "minutes": 15,
+  "sources": {
+    "recognition": {
+      "title": "NICE NG253: Suspected sepsis in people aged 16 or over",
+      "url": "https://www.nice.org.uk/guidance/ng253/chapter/Could-this-be-sepsis",
+      "language": "en",
+      "section": "1.1.1–1.1.5: When to suspect sepsis"
+    },
+    "risk": {
+      "title": "NICE NG253: Suspected sepsis in people aged 16 or over",
+      "url": "https://www.nice.org.uk/guidance/ng253/chapter/Evaluating-risk",
+      "language": "en",
+      "section": "1.6.1–1.6.4: Risk in acute settings using NEWS2"
+    },
+    "initial": {
+      "title": "NICE NG253: Suspected sepsis in people aged 16 or over",
+      "url": "https://www.nice.org.uk/guidance/ng253/chapter/managing-suspected-sepsis",
+      "language": "en",
+      "section": "1.8.1–1.8.3: Initial investigations, urgent assessment and antibiotics in high-risk patients"
+    },
+    "resuscitation": {
+      "title": "NICE NG253: Suspected sepsis in people aged 16 or over",
+      "url": "https://www.nice.org.uk/guidance/ng253/chapter/managing-suspected-sepsis",
+      "language": "en",
+      "section": "1.8.4–1.8.9, 1.8.11 and 1.8.15: Fluids, vasopressors and escalation"
+    },
+    "source-control": {
+      "title": "NICE NG253: Suspected sepsis in people aged 16 or over",
+      "url": "https://www.nice.org.uk/guidance/ng253/chapter/finding-and-controlling-the-source-of-infection",
+      "language": "en",
+      "section": "1.11.1, 1.11.4: Finding and controlling the source"
+    },
+    "discharge": {
+      "title": "NICE NG253: Suspected sepsis in people aged 16 or over",
+      "url": "https://www.nice.org.uk/guidance/NG253/chapter/information-and-support-for-all-people-with-suspected-sepsis",
+      "language": "en",
+      "section": "1.16.2–1.16.3: Discharge information after sepsis"
+    },
+    "ru-intensive": {
+      "title": "Минздрав России: Сепсис (у взрослых)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_495762/4f5c6dabfe72a9518802ad67e8cb42dfd1ba33e8/",
+      "language": "ru",
+      "section": "Алгоритм интенсивной терапии при сепсисе, раздел «Антимикробная терапия (гл. 3.2)»"
+    },
+    "ru-rehab": {
+      "title": "Минздрав России: Сепсис (у взрослых)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_495762/7e042338348f5ba82b32ae08948ae1289097e79f/",
+      "language": "ru",
+      "section": "Раздел 4: Медицинская реабилитация и санаторно-курортное лечение"
+    },
+    "ru-fluid": {
+      "title": "Минздрав России: Сепсис (у взрослых)",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-sepsis-u-vzroslykh-odobreny-minzdravom/klinicheskie-rekomendatsii_1/3/3.3_1/",
+      "section": "3.3 Инфузионно-трансфузионная терапия",
+      "language": "ru"
+    }
+  },
+  "claims": {
+    "no_fever_required": {
+      "text": "Possible infection with new clinical deterioration warrants assessment for sepsis even without fever.",
+      "quote": "may have non-specific, non-localised presentations, for example feeling very unwell, and may not have a high temperature.",
+      "source_id": "recognition"
+    },
+    "score_in_context": {
+      "text": "In the NICE acute-hospital pathway, a person who deteriorates or does not improve may be at higher risk than their NEWS2 score alone suggests.",
+      "quote": "higher than suggested by their NEWS2 score alone if there is cause for concern because of deterioration or lack of improvement",
+      "source_id": "risk"
+    },
+    "urgent_senior": {
+      "text": "In high-risk suspected sepsis, refer to the senior clinical decision maker as soon as possible.",
+      "quote": "give antibiotics in line with recommendation 1.8.3 and the recommendations on choice of antibiotic therapy\n- refer to the senior clinical decision maker as soon as possible",
+      "source_id": "initial"
+    },
+    "cultures": {
+      "text": "Collect blood cultures and other indicated microbiology samples before starting antimicrobials where this can be achieved without avoidable delay.",
+      "quote": "take microbiological and blood samples before giving an antimicrobial.",
+      "source_id": "initial"
+    },
+    "prompt_antibiotics": {
+      "text": "NICE calls for broad-spectrum IV antibiotics within 1 hour of the initial NEWS2 assessment in the emergency department or at ward deterioration for high-risk patients not already treated for the episode.",
+      "quote": "Give people aged 16 or over who are at high risk of severe illness or death from sepsis broad-spectrum intravenous antibiotic treatment, within 1 hour of calculating the person's NEWS2 score on initial assessment in the emergency department or on ward deterioration. Only give antibiotics if they have not been given before for this episode of sepsis",
+      "source_id": "initial"
+    },
+    "reassess_bolus": {
+      "text": "In the NICE suspected sepsis pathway, reassess after every fluid bolus.",
+      "quote": "Reassess after each fluid bolus.",
+      "source_id": "resuscitation"
+    },
+    "persistent_hypoperfusion": {
+      "text": "Persistent hypoperfusion despite initial treatment calls for senior and critical care review. Discuss whether vasopressors are indicated rather than simply repeating fluid boluses.",
+      "quote": "Discuss with the critical care team or, if not available, with the senior clinical decision maker:\n\n- whether vasopressors should be given",
+      "source_id": "resuscitation"
+    },
+    "control_source": {
+      "text": "Investigate the likely source and involve surgery or interventional radiology early when a procedure may be needed.",
+      "quote": "Involve the relevant surgical team early on if surgical or radiological intervention is suitable for the source of infection.",
+      "source_id": "source-control"
+    },
+    "daily_review": {
+      "text": "The Russian adult sepsis guideline calls for daily review of whether antimicrobial therapy can be de-escalated.",
+      "quote": "Проведение ежедневной оценки возможности де-эскалации антимикробной терапии",
+      "source_id": "ru-intensive"
+    },
+    "recovery_plan": {
+      "text": "Explain what recovery may involve and arrange follow-up, including after critical illness when relevant.",
+      "quote": "what they should expect during recovery\n- arrangements for follow-up, including specific critical care follow-up if relevant",
+      "source_id": "discharge"
+    },
+    "rehab_needs": {
+      "text": "The Russian adult sepsis guideline includes emotional recovery and adaptation to daily physical activity among the goals of rehabilitation.",
+      "quote": "устранение и коррекция эмоционально-психологических расстройств, 4) снижение тяжести инвалидизирующих последствий заболевания, адаптация к повседневным бытовым физическим нагрузкам.",
+      "source_id": "ru-rehab"
+    },
+    "individualise_fluids": {
+      "source_id": "ru-fluid",
+      "text": "The Russian adult sepsis guideline stresses that early fluids must be individualised because fluid requirements vary.",
+      "quote": "Инфузионная терапия при сепсисе, особенно на начальном этапе лечения, должна быть индивидуализирована. Невозможно применить единую формулу ко всем пациентам, поскольку потребности в жидкости существенно различаются"
+    }
+  },
+  "steps": [
+    {
+      "id": "case",
+      "title": "Recognise deterioration",
+      "body": [
+        "An adult with suspected infection has new confusion and worsening circulation but is not febrile. Work through how you would recognise risk, start treatment and tell whether the first interventions are working."
+      ],
+      "cite": [
+        "no_fever_required",
+        "score_in_context"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "risk_and_escalation",
+      "title": "Judge the patient, not the score alone",
+      "body": [
+        "Check vital signs and changes from baseline, and use NEWS2 where the NICE pathway applies. A low score does not settle a case if the patient is deteriorating. When risk is high, arrange urgent assessment and involve a senior clinician."
+      ],
+      "cite": [
+        "no_fever_required",
+        "score_in_context",
+        "urgent_senior"
+      ],
+      "checks": [
+        {
+          "id": "deteriorating-despite-score",
+          "stem": "A patient with suspected infection deteriorates despite a previously reassuring NEWS2. What should you do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for fever."
+            },
+            {
+              "key": "B",
+              "text": "Keep the previous risk classification."
+            },
+            {
+              "key": "C",
+              "text": "Reassess now and consider a higher risk category."
+            }
+          ],
+          "correct": "C",
+          "explanation": "Deterioration can indicate more risk than the previous score suggested.",
+          "claim": "score_in_context"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "antimicrobials",
+      "title": "Collect cultures and start treatment in parallel",
+      "body": [
+        "Prepare blood cultures and other samples while arranging antimicrobials. Take the samples before the first dose when feasible without avoidable delay; do not wait for culture results before treating a high-risk patient. Use the relevant local antibiotic pathway. The NICE 1-hour target in this lesson is for high risk with the specified NEWS2 assessment, not a rule for every suspected infection."
+      ],
+      "cite": [
+        "cultures",
+        "prompt_antibiotics"
+      ],
+      "checks": [
+        {
+          "id": "culture-no-wait",
+          "stem": "A high-risk patient has not received antibiotics and blood cultures have just been drawn. What comes next?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for the culture result before starting antibiotics."
+            },
+            {
+              "key": "B",
+              "text": "Start prompt empiric IV antibiotics according to the local pathway."
+            },
+            {
+              "key": "C",
+              "text": "Defer treatment until the source is confirmed on imaging."
+            }
+          ],
+          "correct": "B",
+          "explanation": "Cultures inform later decisions; they are not a reason to delay initial antibiotics in a high-risk patient.",
+          "claim": "prompt_antibiotics"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "perfusion",
+      "title": "Reassess perfusion after each bolus",
+      "body": [
+        "When giving IV crystalloid, reassess blood pressure, consciousness and the overall perfusion response after each bolus. Ongoing hypotension or other signs of hypoperfusion despite initial treatment need escalation and discussion of vasopressors, not automatic repeat boluses. Bolus protocols and escalation arrangements depend on the setting; use the locally applicable guideline."
+      ],
+      "cite": [
+        "reassess_bolus",
+        "persistent_hypoperfusion",
+        "individualise_fluids"
+      ],
+      "checks": [
+        {
+          "id": "next-bolus",
+          "stem": "What should happen immediately after a fluid bolus?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Reassess haemodynamic and clinical response."
+            },
+            {
+              "key": "B",
+              "text": "Repeat the same bolus automatically."
+            },
+            {
+              "key": "C",
+              "text": "Stop monitoring once the bolus ends."
+            }
+          ],
+          "correct": "A",
+          "explanation": "The response determines whether more fluid is appropriate or escalation is needed.",
+          "claim": "reassess_bolus"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "source",
+      "title": "Control the source and review antimicrobials",
+      "body": [
+        "An infected collection may need drainage as well as antimicrobials. Involve the appropriate procedural team early if source control may require intervention. As new findings are available, review treatment; the Russian adult recommendation explicitly calls for reassessing the possibility of de-escalation daily."
+      ],
+      "cite": [
+        "control_source",
+        "daily_review"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "recovery",
+      "title": "Plan for recovery as well as survival",
+      "body": [
+        "Tell the patient and primary care team about the sepsis diagnosis. Explain what to expect during recovery, identify physical or emotional rehabilitation needs, and arrange appropriate follow-up. In a new suspected case, remember the sequence: recognise risk, treat promptly, reassess response and address the source."
+      ],
+      "cite": [
+        "recovery_plan",
+        "rehab_needs",
+        "score_in_context",
+        "prompt_antibiotics",
+        "reassess_bolus",
+        "control_source",
+        "individualise_fluids"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "emergency medicine",
+  "source": {
+    "title": "Минздрав России: Сепсис (у взрослых)",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_495762/4f5c6dabfe72a9518802ad67e8cb42dfd1ba33e8/",
+    "language": "ru",
+    "section": "Алгоритм интенсивной терапии при сепсисе, раздел «Антимикробная терапия (гл. 3.2)»"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

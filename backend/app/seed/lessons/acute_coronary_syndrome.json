@@ -1,0 +1,298 @@
+{
+  "slug": "acute-coronary-syndrome",
+  "subject_slug": "cardiology",
+  "topic_slug": "acute-coronary-syndrome",
+  "title": "Acute coronary syndrome",
+  "summary": "Assess suspected acute coronary syndrome (ACS), choose the STEMI or NSTE-ACS pathway and plan follow-up after myocardial infarction. For clinical training, not a patient-specific protocol.",
+  "minutes": 14,
+  "sources": {
+    "cg95-initial": {
+      "title": "NICE CG95: Recent-onset chest pain of suspected cardiac origin",
+      "url": "https://www.nice.org.uk/guidance/cg95/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.1.12: Initial assessment"
+    },
+    "cg95-ecg": {
+      "title": "NICE CG95: Recent-onset chest pain of suspected cardiac origin",
+      "url": "https://www.nice.org.uk/guidance/cg95/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.2.2 and 1.2.2.5–1.2.2.6: Resting 12-lead ECG"
+    },
+    "cg95-trop": {
+      "title": "NICE CG95: Recent-onset chest pain of suspected cardiac origin",
+      "url": "https://www.nice.org.uk/guidance/cg95/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.4.1; 1.2.5.2–1.2.5.3: Hospital assessment and high-sensitivity troponin"
+    },
+    "ru-prehospital": {
+      "title": "Минздрав России: Острый коронарный синдром без подъема сегмента ST электрокардиограммы",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_489058/70e6def3b8afe3ea31268734fccd7f43277c8816/",
+      "language": "ru",
+      "section": "Догоспитальный алгоритм действий врача скорой медицинской помощи или фельдшера при ОКСбпST, пп. 3–5"
+    },
+    "ng185-stemi": {
+      "title": "NICE NG185: Acute coronary syndromes",
+      "url": "https://www.nice.org.uk/guidance/ng185/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.3, 1.1.6 and 1.1.19: Reperfusion in acute STEMI"
+    },
+    "ng185-nste": {
+      "title": "NICE NG185: Acute coronary syndromes",
+      "url": "https://www.nice.org.uk/guidance/ng185/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.12–1.2.13: Coronary angiography with follow-on PCI"
+    },
+    "ng185-prevention": {
+      "title": "NICE NG185: Acute coronary syndromes",
+      "url": "https://www.nice.org.uk/guidance/ng185/chapter/recommendations",
+      "language": "en",
+      "section": "1.4.1–1.4.2: Drug therapy for secondary prevention and management plan"
+    },
+    "ng185-rehab": {
+      "title": "NICE NG185: Cardiac rehabilitation and secondary prevention (visual summary)",
+      "url": "https://www.nice.org.uk/guidance/ng185/resources/visual-summary-secondary-prevention-pdf-8900620813",
+      "language": "en",
+      "section": "Cardiac rehabilitation: Start before hospital discharge"
+    }
+  },
+  "claims": {
+    "urgent_ecg": {
+      "text": "Start urgent assessment and get a resting 12-lead ECG promptly without delaying hospital transfer.",
+      "quote": "and take a resting 12‑lead ECG (see the section on resting 12-lead ECG). Take the ECG as soon as possible, but do not delay transfer to hospital.",
+      "source_id": "cg95-initial"
+    },
+    "serial_ecg": {
+      "text": "When ACS remains uncertain after the initial assessment, consider serial resting 12-lead ECGs.",
+      "quote": "taking serial resting 12‑lead ECGs",
+      "source_id": "cg95-ecg"
+    },
+    "troponin": {
+      "text": "In suspected ACS, take blood for high-sensitivity cardiac troponin I or T at hospital arrival.",
+      "quote": "Take a resting 12‑lead ECG and a blood sample for high-sensitivity troponin I or T measurement (see the section on use of biochemical markers for diagnosis of an acute coronary syndrome) on arrival in hospital.",
+      "source_id": "cg95-trop"
+    },
+    "stemi_ecg": {
+      "text": "Regional ST elevation in a compatible clinical presentation should trigger the local STEMI pathway.",
+      "quote": "regional ST‑segment elevation or presumed new left bundle branch block (LBBB) consistent with an acute STEMI",
+      "source_id": "cg95-ecg"
+    },
+    "reperfusion": {
+      "text": "Deliver reperfusion as quickly as possible in eligible patients with acute STEMI.",
+      "quote": "Deliver coronary reperfusion therapy (either primary PCI or fibrinolysis) as quickly as possible for eligible people with acute STEMI.",
+      "source_id": "ng185-stemi"
+    },
+    "no_nste_lysis": {
+      "text": "The Russian Ministry-approved prehospital pathway does not recommend thrombolysis for NSTE-ACS.",
+      "quote": "Пациентам с ОКСбпST проведение тромболитической терапии не рекомендуется.",
+      "source_id": "ru-prehospital"
+    },
+    "unstable_nste": {
+      "text": "NICE recommends immediate angiography for clinically unstable patients with unstable angina or NSTEMI.",
+      "quote": "Offer immediate coronary angiography to people with unstable angina or NSTEMI if their clinical condition is unstable.",
+      "source_id": "ng185-nste"
+    },
+    "stable_nste": {
+      "text": "For stable patients with unstable angina or NSTEMI, NICE advises considering angiography within 72 hours of first admission if risk is intermediate or higher and there are no contraindications.",
+      "quote": "Consider coronary angiography (with follow‑on PCI if indicated) within 72 hours of first admission for people with unstable angina or NSTEMI who have an intermediate or higher risk of adverse cardiovascular events (predicted 6‑month mortality above 3.0%) and no contraindications to angiography",
+      "source_id": "ng185-nste"
+    },
+    "post_mi_drugs": {
+      "text": "Review the post-MI prevention regimen, including antiplatelet treatment, a statin, an ACE inhibitor and a beta-blocker as appropriate. Account for any separate indication for anticoagulation.",
+      "quote": "angiotensin-converting enzyme (ACE) inhibitor\n- dual antiplatelet therapy (aspirin plus a second antiplatelet) unless they have a separate indication for anticoagulation (see the section on antiplatelet therapy for people with an ongoing separate indication for anticoagulation)\n- beta-blocker\n- statin.",
+      "source_id": "ng185-prevention"
+    },
+    "followup_plan": {
+      "text": "Give the patient a clear plan for medication adjustment and blood pressure and renal monitoring, and send it to primary care.",
+      "quote": "Ensure that a clear management plan is available to the person who has had an MI and is also sent to the GP, including:\n\n- details and timing of any further drug titration\n- monitoring of blood pressure\n- monitoring of renal function.",
+      "source_id": "ng185-prevention"
+    },
+    "rehabilitation": {
+      "text": "NICE advises starting cardiac rehabilitation before hospital discharge after MI.",
+      "quote": "Start cardiac rehabilitation before hospital discharge",
+      "source_id": "ng185-rehab"
+    },
+    "normal_ecg": {
+      "source_id": "cg95-ecg",
+      "text": "Do not exclude ACS because the first resting 12-lead ECG is normal.",
+      "quote": "Do not exclude an ACS when people have a normal resting 12‑lead ECG."
+    },
+    "select_pci": {
+      "source_id": "ng185-stemi",
+      "text": "For eligible acute STEMI, NICE prefers coronary angiography with primary PCI if indicated when it can be delivered within the recommended timeframe.",
+      "quote": "Offer coronary angiography, with follow‑on primary PCI if indicated, as the preferred coronary reperfusion strategy for people with acute STEMI, if:\n\n- presentation is within 12 hours of onset of symptoms and\n- primary PCI can be delivered within 120 minutes of the time when fibrinolysis could have been given."
+    },
+    "fibrinolysis_path": {
+      "source_id": "ng185-stemi",
+      "text": "When timely primary PCI is not available, consider eligibility for fibrinolysis under the applicable time window and protocol.",
+      "quote": "Offer fibrinolysis to people with acute STEMI presenting within 12 hours of onset of symptoms if primary PCI cannot be delivered within 120 minutes of the time when fibrinolysis could have been given."
+    }
+  },
+  "steps": [
+    {
+      "id": "case",
+      "title": "The first decision",
+      "body": [
+        "An adult presents with ongoing central chest pressure and sweating. Decide how to start assessment without delaying transfer, what to do if the first ECG is nondiagnostic, and which findings change the urgency of angiography."
+      ],
+      "cite": [
+        "urgent_ecg",
+        "serial_ecg"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "assess",
+      "title": "Assess now and repeat when needed",
+      "body": [
+        "Obtain a 12-lead ECG promptly without delaying transfer. In hospital, obtain a high-sensitivity troponin sample. If the first ECG is normal but suspicion remains, reassess symptoms and repeat the ECG; follow the local high-sensitivity troponin pathway for serial sampling."
+      ],
+      "cite": [
+        "urgent_ecg",
+        "serial_ecg",
+        "troponin",
+        "normal_ecg"
+      ],
+      "checks": [
+        {
+          "id": "normal-first-ecg",
+          "stem": "The ECG is normal, but ischaemic chest pain persists. What is the best next step?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Rule out ACS and discharge."
+            },
+            {
+              "key": "B",
+              "text": "Continue assessment and repeat the ECG."
+            },
+            {
+              "key": "C",
+              "text": "Wait for a single troponin result without reassessing."
+            }
+          ],
+          "correct": "B",
+          "explanation": "A normal first ECG does not exclude ACS. Serial ECGs can help when uncertainty persists.",
+          "claim": "serial_ecg"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "stemi",
+      "title": "Recognise the reperfusion pathway",
+      "body": [
+        "With compatible symptoms and regional ST elevation, activate the local STEMI pathway. Do not turn serial troponin into a prerequisite for activation. The treating team selects primary PCI or, if PCI cannot be delivered in time, assesses eligibility for fibrinolysis."
+      ],
+      "cite": [
+        "stemi_ecg",
+        "reperfusion",
+        "select_pci",
+        "fibrinolysis_path"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "nste",
+      "title": "Let instability and risk guide angiography",
+      "body": [
+        "Without persistent ST elevation, continue the NSTE-ACS assessment rather than using the STEMI fibrinolysis pathway. For unstable angina or NSTEMI, NICE separates immediate angiography for clinical instability from a risk-based strategy in stable patients. The 72-hour window is a NICE recommendation for selected patients; it is not a substitute for the applicable local pathway."
+      ],
+      "cite": [
+        "no_nste_lysis",
+        "unstable_nste",
+        "stable_nste"
+      ],
+      "checks": [
+        {
+          "id": "unstable-angiography",
+          "stem": "A patient with NSTEMI becomes clinically unstable. What angiography strategy does NICE recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Use the 72-hour window for stable patients."
+            },
+            {
+              "key": "B",
+              "text": "Book outpatient angiography after discharge."
+            },
+            {
+              "key": "C",
+              "text": "Arrange immediate coronary angiography."
+            }
+          ],
+          "correct": "C",
+          "explanation": "Clinical instability calls for immediate angiography rather than a stable-patient timetable.",
+          "claim": "unstable_nste"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "discharge",
+      "title": "Make secondary prevention part of discharge",
+      "body": [
+        "After MI, review the prevention medicines and antithrombotic plan, including any separate indication for anticoagulation. Start rehabilitation before discharge, and document who will adjust medicines and monitor blood pressure and renal function. Send the plan to primary care."
+      ],
+      "cite": [
+        "post_mi_drugs",
+        "followup_plan",
+        "rehabilitation"
+      ],
+      "checks": [
+        {
+          "id": "clear-discharge-plan",
+          "stem": "What belongs in the written plan after MI?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Medication adjustment and plans for blood pressure and renal monitoring."
+            },
+            {
+              "key": "B",
+              "text": "Only the date of admission."
+            },
+            {
+              "key": "C",
+              "text": "A drug list with no follow-up responsibilities."
+            }
+          ],
+          "correct": "A",
+          "explanation": "The patient and primary care team need the same clear monitoring and treatment plan.",
+          "claim": "followup_plan"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "recap",
+      "title": "Recap the branch points",
+      "body": [
+        "A normal first ECG does not close the case. When signs support STEMI, activate the reperfusion pathway promptly. In NSTE-ACS, do not use thrombolysis; distinguish an unstable patient from a stable patient who needs risk-based planning."
+      ],
+      "cite": [
+        "serial_ecg",
+        "stemi_ecg",
+        "reperfusion",
+        "no_nste_lysis",
+        "unstable_nste",
+        "stable_nste",
+        "normal_ecg"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "cardiology",
+  "source": {
+    "title": "Минздрав России: Острый коронарный синдром без подъема сегмента ST электрокардиограммы",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_489058/70e6def3b8afe3ea31268734fccd7f43277c8816/",
+    "language": "ru",
+    "section": "Догоспитальный алгоритм действий врача скорой медицинской помощи или фельдшера при ОКСбпST, пп. 3–5"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
