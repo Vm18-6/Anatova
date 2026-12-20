@@ -6,6 +6,8 @@ papers: they are stored as source_type='educational' so the UI never presents th
 
 PUBLISHER = "ANATOVA Educational Content"
 
+from app.seed.hyperkalaemia_summary_2026_12 import AFTER as HYPERKALAEMIA_EMERGENCY_SUMMARY
+
 DOCS = [
     {
         "subject": "cardiology", "title": "Acute coronary syndrome — ANATOVA educational summary",
@@ -208,7 +210,7 @@ Smoking cessation is the only intervention shown to slow decline in lung functio
     },
     {
         "subject": "nephrology-electrolytes", "title": "Hyperkalaemia and acute kidney injury — ANATOVA educational summary",
-        "text": """## Acute kidney injury
+        "text": f"""## Acute kidney injury
 Acute kidney injury (AKI) is a rapid decline in kidney function defined by a rise in serum creatinine or fall in urine output (KDIGO criteria). Classify the cause as pre-renal (hypovolaemia, hypotension, heart failure), intrinsic renal (acute tubular necrosis, glomerulonephritis, acute interstitial nephritis, nephrotoxic drugs, contrast) or post-renal (obstruction). Assess volume status, review medications (NSAIDs, ACE inhibitors, diuretics, nephrotoxins), examine for a palpable bladder, check urinalysis and imaging (renal ultrasound for obstruction).
 
 ## Management of AKI
@@ -218,7 +220,7 @@ Treat the cause, restore euvolaemia, relieve obstruction, stop nephrotoxic drugs
 Causes: AKI or chronic kidney disease, potassium-sparing drugs, ACE inhibitors, ARBs, adrenal insufficiency, tissue breakdown (rhabdomyolysis, tumour lysis) and acidosis. ECG changes progress from peaked T waves to loss of P waves, widened QRS and sine-wave pattern with risk of ventricular fibrillation or asystole.
 
 ## Emergency treatment of hyperkalaemia
-With ECG changes or severe hyperkalaemia: give intravenous calcium (gluconate or chloride) to stabilise the myocardial membrane, then shift potassium into cells with insulin plus glucose and nebulised salbutamol, and remove potassium with loop diuretics, potassium binders or dialysis. Treat the underlying cause and re-check potassium and glucose frequently.
+{HYPERKALAEMIA_EMERGENCY_SUMMARY}
 
 ## Exam points
 Calcium does not lower potassium; it protects the heart. Insulin-glucose can cause hypoglycaemia, so monitor glucose.""",
