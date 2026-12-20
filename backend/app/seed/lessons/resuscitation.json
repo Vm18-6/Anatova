@@ -1,0 +1,256 @@
+{
+  "slug": "resuscitation",
+  "subject_slug": "emergency-medicine",
+  "topic_slug": "resuscitation",
+  "title": "Shockable cardiac arrest: defibrillate and resume CPR",
+  "summary": "Use the standard adult single-shock sequence while keeping interruptions in compressions short.",
+  "minutes": 8,
+  "sources": {
+    "shockable": {
+      "title": "Остановка сердца (взрослые пациенты), российские клинические рекомендации 2025",
+      "url": "https://www.mos-medsestra.ru/biblioteka/metodicheskie_recomedtacii/kr-ostanovka-serdca.pdf",
+      "language": "ru",
+      "section": "1.2.1, виды остановки кровообращения"
+    },
+    "non": {
+      "title": "Остановка сердца (взрослые пациенты), российские клинические рекомендации 2025",
+      "url": "https://www.mos-medsestra.ru/biblioteka/metodicheskie_recomedtacii/kr-ostanovka-serdca.pdf",
+      "language": "ru",
+      "section": "1.2.1, ритмы, не подлежащие дефибрилляции"
+    },
+    "prepare": {
+      "title": "Resuscitation Council UK: Adult advanced life support guidelines 2025",
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+      "language": "en",
+      "section": "Defibrillation strategy, CPR during preparation"
+    },
+    "early": {
+      "title": "Resuscitation Council UK: Adult advanced life support guidelines 2025",
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+      "language": "en",
+      "section": "Defibrillation strategy, early shock"
+    },
+    "pause": {
+      "title": "Resuscitation Council UK: Adult advanced life support guidelines 2025",
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+      "language": "en",
+      "section": "Defibrillation strategy, short interruptions"
+    },
+    "resume": {
+      "title": "Остановка сердца (взрослые пациенты), российские клинические рекомендации 2025",
+      "url": "https://www.mos-medsestra.ru/biblioteka/metodicheskie_recomedtacii/kr-ostanovka-serdca.pdf",
+      "language": "ru",
+      "section": "Цепь выживания, компрессии после разряда"
+    },
+    "single": {
+      "title": "Resuscitation Council UK: Adult advanced life support guidelines 2025",
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+      "language": "en",
+      "section": "Energy levels and number of shocks, standard algorithm"
+    },
+    "rosc": {
+      "title": "Resuscitation Council UK: Adult advanced life support guidelines 2025",
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+      "language": "en",
+      "section": "Defibrillation strategy, possible signs of ROSC"
+    }
+  },
+  "claims": {
+    "shockable": {
+      "text": "Ventricular fibrillation and pulseless ventricular tachycardia are shockable rhythms.",
+      "quote": "• Ритмы, подлежащие дефибрилляции (shockable): фибрилляция желудочков (ФЖ) и желудочковая тахикардия без пульса с широкими комплексами (ЖТБП).",
+      "source_id": "shockable"
+    },
+    "non": {
+      "text": "Asystole and pulseless electrical activity are not shockable rhythms.",
+      "quote": "• Ритмы, не подлежащие дефибрилляции (non-shockable): асистолия и беспульсовая электрическая активность (БПЭА).",
+      "source_id": "non"
+    },
+    "prepare": {
+      "text": "Continue CPR while getting the defibrillator and applying the pads.",
+      "quote": "- Continue CPR while a defibrillator is retrieved and pads applied. High-quality CPR improves the chances of successful defibrillation.",
+      "source_id": "prepare"
+    },
+    "early": {
+      "text": "Attempt immediate defibrillation for ventricular fibrillation, including fine ventricular fibrillation.",
+      "quote": "- Immediate defibrillation of ventricular fibrillation (VF) of any amplitude (even fine VF) should be attempted.",
+      "source_id": "early"
+    },
+    "pause": {
+      "text": "Keep compressions going during charging and aim to keep the interruption for shock under five seconds.",
+      "quote": "continuing chest compressions during defibrillator charging, delivering defibrillation, aiming for an interruption in chest compressions of less than 5 s and then immediately resuming chest compressions.",
+      "source_id": "pause"
+    },
+    "resume": {
+      "text": "Restart compressions immediately after the shock and continue the two-minute cycle in a standard arrest without signs of return of circulation.",
+      "quote": "Следует помнить о необходимости обязательного немедленного возобновления и \nпроведения в течение 2 минут КГК после проведенной дефибрилляции",
+      "source_id": "resume"
+    },
+    "single": {
+      "text": "Use a single shock followed by a two-minute compression cycle in the standard adult advanced life-support algorithm.",
+      "quote": "- Use single shocks followed by a 2-minute cycle of chest compressions.",
+      "source_id": "single"
+    },
+    "rosc": {
+      "text": "If several clinical and physiological signs of return of spontaneous circulation appear together, consider rhythm assessment and an appropriate pulse check.",
+      "quote": "clinical and physiological signs of return of spontaneous circulation (ROSC) such as return of consciousness, purposeful movement, a pulsatile arterial blood pressure waveform or a sharp rise in ETCO2, consider stopping chest compressions for rhythm analysis, and if appropriate, a pulse check.",
+      "source_id": "rosc"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Distinguish shockable from non-shockable rhythms",
+      "body": [
+        "Ventricular fibrillation and pulseless ventricular tachycardia are shockable rhythms.",
+        "Asystole and pulseless electrical activity are not shockable rhythms.",
+        "This is the standard adult advanced life-support sequence for a trained team. RCUK discusses a separate exception for selected witnessed, monitored arrests when a defibrillator is immediately available. The Russian source is the published 2025 multi-society guideline, distinct from the UK guidance."
+      ],
+      "cite": [
+        "shockable",
+        "non"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "Which adult cardiac arrest rhythm is shockable?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ventricular fibrillation"
+            },
+            {
+              "key": "B",
+              "text": "Asystole"
+            },
+            {
+              "key": "C",
+              "text": "Pulseless electrical activity"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Ventricular fibrillation and pulseless ventricular tachycardia are shockable.",
+          "claim": "shockable"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Continue CPR while preparing",
+      "body": [
+        "Continue CPR while getting the defibrillator and applying the pads."
+      ],
+      "cite": [
+        "prepare"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Deliver the shock without avoidable delay",
+      "body": [
+        "Attempt immediate defibrillation for ventricular fibrillation, including fine ventricular fibrillation.",
+        "Keep compressions going during charging and aim to keep the interruption for shock under five seconds."
+      ],
+      "cite": [
+        "early",
+        "pause"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Resume compressions immediately",
+      "body": [
+        "Restart compressions immediately after the shock and continue the two-minute cycle in a standard arrest without signs of return of circulation."
+      ],
+      "cite": [
+        "resume"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "An adult has just received a shock during standard CPR and shows no signs of return of circulation. What comes next?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Stop for a prolonged pulse check"
+            },
+            {
+              "key": "B",
+              "text": "Restart compressions immediately"
+            },
+            {
+              "key": "C",
+              "text": "Wait for a second defibrillator"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Resume compressions with no routine post-shock pause for a pulse check.",
+          "claim": "resume"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Use a single shock in the standard sequence",
+      "body": [
+        "Use a single shock followed by a two-minute compression cycle in the standard adult advanced life-support algorithm."
+      ],
+      "cite": [
+        "single"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "A defibrillator arrives during CPR for ventricular fibrillation. In the standard adult sequence, what should the team do once ready?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Give three successive shocks as the default"
+            },
+            {
+              "key": "B",
+              "text": "Wait to give medication before the first shock"
+            },
+            {
+              "key": "C",
+              "text": "Deliver one shock and immediately start a two-minute compression cycle"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The standard sequence prioritises one early shock followed by compressions.",
+          "claim": "single"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Assess only when clinically appropriate",
+      "body": [
+        "If several clinical and physiological signs of return of spontaneous circulation appear together, consider rhythm assessment and an appropriate pulse check."
+      ],
+      "cite": [
+        "rosc"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "emergency medicine",
+  "source": {
+    "title": "Остановка сердца (взрослые пациенты), российские клинические рекомендации 2025",
+    "url": "https://www.mos-medsestra.ru/biblioteka/metodicheskie_recomedtacii/kr-ostanovka-serdca.pdf",
+    "language": "ru",
+    "section": "1.2.1, виды остановки кровообращения"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

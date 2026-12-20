@@ -1,0 +1,269 @@
+{
+  "slug": "adverse-drug-reactions",
+  "subject_slug": "pharmacology",
+  "topic_slug": "adverse-drug-reactions",
+  "title": "Recognise ACE inhibitor cough and distinguish airway swelling",
+  "summary": "Recognise a likely drug-related cough, review alternatives, and escalate signs of angioedema separately.",
+  "minutes": 8,
+  "sources": {
+    "dry": {
+      "title": "Эналаприл Гексал: инструкция по медицинскому применению",
+      "url": "https://my-sandoz-com-ru-ru.cms.sandoz.com/sites/default/files/pim_assets/patleaflet_2740191_doc_ru-ru.pdf",
+      "language": "ru",
+      "section": "Особые указания, кашель"
+    },
+    "diff": {
+      "title": "Эналаприл Гексал: инструкция по медицинскому применению",
+      "url": "https://my-sandoz-com-ru-ru.cms.sandoz.com/sites/default/files/pim_assets/patleaflet_2740191_doc_ru-ru.pdf",
+      "language": "ru",
+      "section": "Особые указания, дифференциальная диагностика кашля"
+    },
+    "kinin": {
+      "title": "UK SmPC: Innovace (enalapril), special warnings and pharmacodynamics",
+      "url": "https://www.medicines.org.uk/emc/product/1006/smpc",
+      "language": "en",
+      "section": "5.1, ACE and bradykinin degradation"
+    },
+    "cough-mechanism": {
+      "title": "European Journal of Internal Medicine: Pathophysiology of cough with ACE inhibitors, 2023 review",
+      "url": "https://www.ejinme.com/article/S0953-6205(23)00010-9/fulltext",
+      "language": "en",
+      "section": "Abstract, mechanism of ACE inhibitor cough"
+    },
+    "arb": {
+      "title": "NICE NG136: Hypertension in adults, managing ACE inhibitor intolerance",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/Recommendations",
+      "language": "en",
+      "section": "1.4.33, ACE inhibitor intolerance"
+    },
+    "not-both": {
+      "title": "NICE NG136: Hypertension in adults, managing ACE inhibitor intolerance",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/Recommendations",
+      "language": "en",
+      "section": "1.4.34, do not combine"
+    },
+    "swelling": {
+      "title": "Эналаприл Гексал: инструкция по медицинскому применению",
+      "url": "https://my-sandoz-com-ru-ru.cms.sandoz.com/sites/default/files/pim_assets/patleaflet_2740191_doc_ru-ru.pdf",
+      "language": "ru",
+      "section": "Особые указания, ангионевротический отёк"
+    },
+    "urgent": {
+      "title": "Эналаприл Гексал: инструкция по медицинскому применению",
+      "url": "https://my-sandoz-com-ru-ru.cms.sandoz.com/sites/default/files/pim_assets/patleaflet_2740191_doc_ru-ru.pdf",
+      "language": "ru",
+      "section": "Особые указания, угроза обструкции"
+    },
+    "stop": {
+      "title": "UK SmPC: Innovace (enalapril), special warnings and pharmacodynamics",
+      "url": "https://www.medicines.org.uk/emc/product/1006/smpc",
+      "language": "en",
+      "section": "4.4, angioedema and prompt discontinuation"
+    }
+  },
+  "claims": {
+    "dry": {
+      "text": "ACE inhibitor cough is usually persistent and non-productive, and it typically resolves after the medicine is withdrawn.",
+      "quote": "На фоне приема ингибиторов АПФ возникали случаи появления кашля. Как правило, \nкашель носит не продуктивный, постоянный характер и прекращается после отмены \nлечения.",
+      "source_id": "dry"
+    },
+    "diff": {
+      "text": "Include the ACE inhibitor in the differential diagnosis of cough rather than assuming that all cough in a treated patient is medicine related.",
+      "quote": "лечения. Кашель, спровоцированный приемом ингибитора АПФ, следует учитывать при \nпроведении дифференциальной диагностики кашля.",
+      "source_id": "diff"
+    },
+    "kinin": {
+      "text": "ACE is also kininase II, an enzyme involved in degrading bradykinin; enalapril can inhibit that degradation.",
+      "quote": "ACE is identical to kininase II. Thus, Innovace may also block the degradation of bradykinin, a potent vasodepressor peptide.",
+      "source_id": "kinin"
+    },
+    "cough-mechanism": {
+      "text": "Reduced bradykinin breakdown is a mechanism implicated in ACE inhibitor cough; this does not prove the cause of cough in an individual.",
+      "quote": "They are usually well tolerated but can be responsible for a dry cough due to a bradykinin related mechanism of action.",
+      "source_id": "cough-mechanism"
+    },
+    "arb": {
+      "text": "For hypertension, NICE recommends an ARB when an ACE inhibitor is not tolerated because of cough, when the alternative is otherwise appropriate.",
+      "quote": "If an ACE inhibitor is not tolerated, for example because of cough, offer an ARB to treat hypertension.",
+      "source_id": "arb"
+    },
+    "not-both": {
+      "text": "Do not combine an ACE inhibitor and an ARB to treat hypertension.",
+      "quote": "Do not combine an ACE inhibitor with an ARB to treat hypertension. [2019]",
+      "source_id": "not-both"
+    },
+    "swelling": {
+      "text": "On an ACE inhibitor, swelling of the lips, tongue, glottis or larynx can represent angioedema rather than routine drug cough.",
+      "quote": "т.ч. эналаприлом, возникали случаи ангионевротического отека лица, конечностей, губ, \nязыка, голосовой щели и/или гортани.",
+      "source_id": "swelling"
+    },
+    "urgent": {
+      "text": "Tongue, glottic or laryngeal swelling that can obstruct the airway requires immediate emergency care.",
+      "quote": "случае возникновения отека языка, голосовой щели или гортани, способного привести к \nобструкции дыхательных путей, следует незамедлительно провести экстренное лечение,",
+      "source_id": "urgent"
+    },
+    "stop": {
+      "text": "If ACE inhibitor-associated angioedema is suspected, discontinue the culprit ACE inhibitor promptly and arrange monitoring until symptoms resolve.",
+      "quote": "Innovace should be discontinued promptly and appropriate monitoring should be instituted to ensure complete resolution of symptoms",
+      "source_id": "stop"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise the typical cough pattern",
+      "body": [
+        "ACE inhibitor cough is usually persistent and non-productive, and it typically resolves after the medicine is withdrawn.",
+        "The Russian and UK enalapril documents are product information. The NICE alternative applies to hypertension when otherwise suitable; suspected airway swelling belongs to a separate emergency pathway."
+      ],
+      "cite": [
+        "dry"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "Which pattern is typical of ACE inhibitor cough?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Persistent and non-productive"
+            },
+            {
+              "key": "B",
+              "text": "Productive with purulent sputum as a defining feature"
+            },
+            {
+              "key": "C",
+              "text": "Always accompanied by tongue swelling"
+            }
+          ],
+          "correct": "A",
+          "explanation": "ACE inhibitor cough is characteristically dry and persistent.",
+          "claim": "dry"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Review other causes and the drug mechanism",
+      "body": [
+        "Include the ACE inhibitor in the differential diagnosis of cough rather than assuming that all cough in a treated patient is medicine related.",
+        "ACE is also kininase II, an enzyme involved in degrading bradykinin; enalapril can inhibit that degradation.",
+        "Reduced bradykinin breakdown is a mechanism implicated in ACE inhibitor cough; this does not prove the cause of cough in an individual."
+      ],
+      "cite": [
+        "diff",
+        "kinin",
+        "cough-mechanism"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Consider an appropriate alternative for hypertension",
+      "body": [
+        "For hypertension, NICE recommends an ARB when an ACE inhibitor is not tolerated because of cough, when the alternative is otherwise appropriate."
+      ],
+      "cite": [
+        "arb"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "An adult taking an ACE inhibitor for hypertension has troublesome drug-related cough. If otherwise suitable, which class does NICE advise offering instead?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A second ACE inhibitor added to the first"
+            },
+            {
+              "key": "B",
+              "text": "An angiotensin II receptor blocker"
+            },
+            {
+              "key": "C",
+              "text": "An antibiotic solely to reverse the drug reaction"
+            }
+          ],
+          "correct": "B",
+          "explanation": "An ARB is an alternative for ACE inhibitor intolerance because of cough.",
+          "claim": "arb"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Avoid combining the two classes",
+      "body": [
+        "Do not combine an ACE inhibitor and an ARB to treat hypertension."
+      ],
+      "cite": [
+        "not-both"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Differentiate angioedema from isolated cough",
+      "body": [
+        "On an ACE inhibitor, swelling of the lips, tongue, glottis or larynx can represent angioedema rather than routine drug cough.",
+        "Tongue, glottic or laryngeal swelling that can obstruct the airway requires immediate emergency care."
+      ],
+      "cite": [
+        "swelling",
+        "urgent"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "A patient taking enalapril develops tongue swelling and a change in voice. What is the priority?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Treat it as routine drug cough and review at the next visit"
+            },
+            {
+              "key": "B",
+              "text": "Continue the ACE inhibitor while waiting for the swelling to settle"
+            },
+            {
+              "key": "C",
+              "text": "Emergency airway assessment for possible angioedema"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Tongue or laryngeal swelling can obstruct the airway and needs immediate care.",
+          "claim": "urgent"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Stop the culprit promptly when angioedema is suspected",
+      "body": [
+        "If ACE inhibitor-associated angioedema is suspected, discontinue the culprit ACE inhibitor promptly and arrange monitoring until symptoms resolve."
+      ],
+      "cite": [
+        "stop"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "pharmacology",
+  "source": {
+    "title": "Эналаприл Гексал: инструкция по медицинскому применению",
+    "url": "https://my-sandoz-com-ru-ru.cms.sandoz.com/sites/default/files/pim_assets/patleaflet_2740191_doc_ru-ru.pdf",
+    "language": "ru",
+    "section": "Особые указания, кашель"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

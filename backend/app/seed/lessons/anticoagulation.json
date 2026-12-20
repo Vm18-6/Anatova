@@ -1,0 +1,256 @@
+{
+  "slug": "anticoagulation",
+  "subject_slug": "hematology",
+  "topic_slug": "anticoagulation",
+  "title": "Suspect and act on heparin-induced thrombocytopenia",
+  "summary": "Use the 4Ts assessment and act on credible suspicion of immune HIT while testing proceeds.",
+  "minutes": 8,
+  "sources": {
+    "clots": {
+      "title": "Минздрав России: Тромбоз глубоких вен конечностей, ГИТ",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_518637/4a83365847db0c066b285ec4a63b4935fa44e44d/",
+      "language": "ru",
+      "section": "3.7.3, тромбозы при ГИТ"
+    },
+    "timing": {
+      "title": "Минздрав России: Тромбоз глубоких вен конечностей, критерии диагностики ГИТ",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_518637/9bc0a4a9ae2c993b843d74c5a22dc0ddad1ddf1e/",
+      "language": "ru",
+      "section": "3.7.3.2, шкала 4Т, сроки"
+    },
+    "score": {
+      "title": "Минздрав России: Тромбоз глубоких вен конечностей, критерии диагностики ГИТ",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_518637/9bc0a4a9ae2c993b843d74c5a22dc0ddad1ddf1e/",
+      "language": "ru",
+      "section": "3.7.3.2, оценка вероятности по 4T"
+    },
+    "low": {
+      "title": "British Society for Haematology: Diagnosis and management of HIT, third edition",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/bjh.19180",
+      "language": "en",
+      "section": "Clinical assessment and the 4Ts score, low probability"
+    },
+    "test": {
+      "title": "Минздрав России: Тромбоз глубоких вен конечностей, критерии диагностики ГИТ",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_518637/9bc0a4a9ae2c993b843d74c5a22dc0ddad1ddf1e/",
+      "language": "ru",
+      "section": "3.7.3.2, иммунологический и функциональный тесты"
+    },
+    "avoid": {
+      "title": "British Society for Haematology: Diagnosis and management of HIT, third edition",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/bjh.19180",
+      "language": "en",
+      "section": "Management of HIT, avoiding heparin exposure"
+    },
+    "alternate": {
+      "title": "Минздрав России: Тромбоз глубоких вен конечностей, антикоагуляция при ГИТ",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_518637/3ff17c729d0db1cd7e47645a9aa5e7abf2d92ef8/",
+      "language": "ru",
+      "section": "3.7.3.3, негепариновая антикоагуляция до подтверждения"
+    },
+    "vka": {
+      "title": "Минздрав России: Тромбоз глубоких вен конечностей, антикоагуляция при ГИТ",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_518637/3ff17c729d0db1cd7e47645a9aa5e7abf2d92ef8/",
+      "language": "ru",
+      "section": "3.7.3.3, антагонисты витамина К в острой фазе"
+    }
+  },
+  "claims": {
+    "clots": {
+      "text": "Immune HIT can cause venous or arterial thrombosis despite a falling platelet count.",
+      "quote": "потенциально опасная развитием венозных и артериальных тромбозов, реже кровотечений.",
+      "source_id": "clots"
+    },
+    "timing": {
+      "text": "A platelet count fall 5 to 10 days after starting heparin fits a classic HIT timing pattern; prior exposure can change the timing.",
+      "quote": "5 - 10 сут, или в 1-е сут. (с применением гепарина в течение 30 дней в анамнезе)",
+      "source_id": "timing"
+    },
+    "score": {
+      "text": "Use the 4Ts to judge pretest probability and guide testing and treatment in a patient with DVT and suspected HIT.",
+      "quote": "- Пациентам с ТГВ и подозрением на ГИТ рекомендуется использовать балльную шкалу 4T для оценки вероятности ГИТ с принятием дальнейших решений по лабораторной диагностике и изменению режима антикоагулянтной терапии [107].",
+      "source_id": "score"
+    },
+    "low": {
+      "text": "A reliably low 4Ts score makes HIT unlikely; do not treat a platelet fall as diagnostic by itself.",
+      "quote": "A low 4Ts score (≤3) carries a high negative predictive value (0.998; 95% confidence interval, 0.970–1.000) and so heparin use (platelet count permitting) can continue without further testing.",
+      "source_id": "low"
+    },
+    "test": {
+      "text": "With intermediate or high probability in DVT, arrange an immunoassay and a functional test if the initial test is positive and a functional assay is available.",
+      "quote": "и провести иммуноферментный анализ с последующим (в случае положительного результата) выполнением функциональных тестов (если доступны) с целью верификации диагноза",
+      "source_id": "test"
+    },
+    "avoid": {
+      "text": "In clinically suspected or confirmed HIT, avoid all forms of heparin, including heparin flushes.",
+      "quote": "In all cases of suspected or proven HIT, any form of heparin should be avoided, including heparin flushes.",
+      "source_id": "avoid"
+    },
+    "alternate": {
+      "text": "For DVT with intermediate or high HIT probability, stop heparin and begin an alternative anticoagulant without waiting for final confirmation.",
+      "quote": "прекратить введение гепарина натрия** и начать введение альтернативного антикоагулянта (B01A: Антитромботические средства) до момента окончательной верификации или исключения диагноза",
+      "source_id": "alternate"
+    },
+    "vka": {
+      "text": "Do not start a vitamin K antagonist for confirmed HIT with DVT before platelet recovery.",
+      "quote": "не рекомендуется использование АВК до восстановления уровня тромбоцитов",
+      "source_id": "vka"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise that thrombocytopenia can accompany thrombosis",
+      "body": [
+        "Immune HIT can cause venous or arterial thrombosis despite a falling platelet count.",
+        "The Russian recommendations cited here concern DVT with suspected or confirmed immune HIT. BSH gives UK specialist guidance. A clinician should reassess any uncertain 4Ts score and choose alternative anticoagulation with the treating team, taking bleeding risk and organ function into account."
+      ],
+      "cite": [
+        "clots"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Use platelet timing and the clinical score",
+      "body": [
+        "A platelet count fall 5 to 10 days after starting heparin fits a classic HIT timing pattern; prior exposure can change the timing.",
+        "Use the 4Ts to judge pretest probability and guide testing and treatment in a patient with DVT and suspected HIT.",
+        "A reliably low 4Ts score makes HIT unlikely; do not treat a platelet fall as diagnostic by itself."
+      ],
+      "cite": [
+        "timing",
+        "score",
+        "low"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "A patient with DVT develops a large platelet fall and a new thrombosis seven days after starting heparin. What tool structures the initial probability assessment?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The 4Ts score"
+            },
+            {
+              "key": "B",
+              "text": "The Glasgow Coma Scale"
+            },
+            {
+              "key": "C",
+              "text": "The CURB-65 score"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The 4Ts help estimate pretest probability in suspected HIT.",
+          "claim": "score"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Arrange the appropriate tests",
+      "body": [
+        "With intermediate or high probability in DVT, arrange an immunoassay and a functional test if the initial test is positive and a functional assay is available."
+      ],
+      "cite": [
+        "test"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Stop all heparin exposure",
+      "body": [
+        "In clinically suspected or confirmed HIT, avoid all forms of heparin, including heparin flushes."
+      ],
+      "cite": [
+        "avoid"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "The team stops treatment-dose heparin for suspected HIT. Which other exposure should it review and avoid?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Plain saline flushes"
+            },
+            {
+              "key": "B",
+              "text": "Heparin-containing line flushes"
+            },
+            {
+              "key": "C",
+              "text": "Any non-heparin anticoagulant regardless of indication"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Avoid all sources of heparin, including flushes.",
+          "claim": "avoid"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Use an alternative anticoagulant when indicated",
+      "body": [
+        "For DVT with intermediate or high HIT probability, stop heparin and begin an alternative anticoagulant without waiting for final confirmation."
+      ],
+      "cite": [
+        "alternate"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "HIT probability is high in a patient treated for DVT, and tests are pending. What is the treatment principle?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Continue heparin until tests confirm HIT"
+            },
+            {
+              "key": "B",
+              "text": "Switch automatically to low-molecular-weight heparin"
+            },
+            {
+              "key": "C",
+              "text": "Stop heparin and start an appropriate alternative anticoagulant with specialist input"
+            }
+          ],
+          "correct": "C",
+          "explanation": "A high pretest probability calls for action before final verification.",
+          "claim": "alternate"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Avoid early vitamin K antagonist treatment",
+      "body": [
+        "Do not start a vitamin K antagonist for confirmed HIT with DVT before platelet recovery."
+      ],
+      "cite": [
+        "vka"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "haematology",
+  "source": {
+    "title": "Минздрав России: Тромбоз глубоких вен конечностей, ГИТ",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_518637/4a83365847db0c066b285ec4a63b4935fa44e44d/",
+    "language": "ru",
+    "section": "3.7.3, тромбозы при ГИТ"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
