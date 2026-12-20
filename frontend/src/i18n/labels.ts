@@ -16,6 +16,7 @@ const L: Record<string, readonly [string, string, string]> = {
   Pharmacology: ['علم الأدوية', 'Фармакология', 'Pharmakologie'],
   'Emergency Medicine': ['طب الطوارئ', 'Неотложная медицина', 'Notfallmedizin'],
   'General Surgery': ['الجراحة العامة', 'Общая хирургия', 'Allgemeinchirurgie'],
+  'Obstetrics and gynaecology': ['التوليد وأمراض النساء', 'Акушерство и гинекология', 'Geburtshilfe und Gynäkologie'],
   Oncology: ['الأورام', 'Онкология', 'Onkologie'],
   // topics
   'Acute coronary syndrome': ['المتلازمة الإكليلية الحادة', 'Острый коронарный синдром', 'Akutes Koronarsyndrom'],

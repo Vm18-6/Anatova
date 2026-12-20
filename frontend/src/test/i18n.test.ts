@@ -108,3 +108,8 @@ describe('admin console texts', () => {
     setTextLang('en')
   })
 })
+
+it('localizes the postpartum OSCE specialty badge without changing the English label', () => {
+  expect(labelFor('Obstetrics and gynaecology', 'ru')).toBe('Акушерство и гинекология')
+  expect(labelFor('Obstetrics and gynaecology', 'en')).toBe('Obstetrics and gynaecology')
+})
