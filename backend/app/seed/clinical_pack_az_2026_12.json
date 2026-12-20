@@ -1,0 +1,194 @@
+[
+  {
+    "concept": "syncope-postural-symptoms-not-confirmed-refer",
+    "subject": "cardiology",
+    "topic": "syncope",
+    "skill": "Refer for specialist assessment when symptoms suggest postural hypotension but measurements do not confirm it",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "NICE CG109: Transient loss of consciousness in over 16s",
+        "url": "https://www.nice.org.uk/guidance/CG109/chapter/recommendations",
+        "region": "UK",
+        "version": "CG109",
+        "section": "1.2.1.2",
+        "evidence": "If blood pressure measurements do not confirm postural hypotension despite suggestive symptoms refer the person for further specialist cardiovascular assessment."
+      },
+      {
+        "title": "Минздрав России: Синкопальные состояния",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_549453/8766cbc07d957348f2c583fdcc9ab5e113d2ebb1/",
+        "region": "RU",
+        "version": "Minzdrav syncope",
+        "section": "2.4.5.1. Активная ортостатическая проба",
+        "evidence": "Рекомендуется проведение активной ортостатической пробы на первоначальном этапе обследования пациентов с повторяющимися симптомами, связанными с ортостазом, обмороками, предобморочными состояниями и необъяснимыми падениями для выявления ОГ, а также других видов ортостатических нарушений"
+      }
+    ],
+    "en": {
+      "stem": "A clinically stable adult reports several episodes of light-headedness on standing and one brief faint. Standard lying and standing blood pressure readings do not confirm postural hypotension. What does NICE advise when the history is still suggestive?",
+      "options": [
+        "Confirm postural hypotension from the history alone",
+        "Rule out cardiovascular causes using the normal measurements",
+        "Close the assessment and review only if the next episode causes an injury",
+        "Refer for further specialist cardiovascular assessment"
+      ],
+      "explanation": "NICE recommends further specialist cardiovascular assessment when blood pressure measurements do not confirm postural hypotension despite suggestive symptoms. Minzdrav includes active standing in initial assessment of recurrent orthostatic symptoms, not as a substitute for follow-up when uncertainty remains."
+    },
+    "ru": {
+      "stem": "Взрослый в стабильном состоянии сообщает о нескольких эпизодах головокружения при вставании и одном кратком обмороке. При измерении давления лёжа и стоя ортостатическая гипотония не подтвердилась. Что рекомендует NICE, если жалобы всё же на неё указывают?",
+      "options": [
+        "Подтвердить ортостатическую гипотонию только по жалобам",
+        "Исключить сердечно-сосудистые причины на основании этих измерений",
+        "Прекратить обследование и вернуться к нему только при травме во время следующего эпизода",
+        "Направить пациента для дальнейшей оценки к специалисту по сердечно-сосудистым заболеваниям"
+      ],
+      "explanation": "Если симптомы типичны, но измерения давления не подтверждают ортостатическую гипотонию, NICE рекомендует дальнейшую оценку у специалиста. Минздрав включает активную ортостатическую пробу в первичную оценку повторных симптомов при вставании, но она не заменяет дальнейшее обследование, когда причина не ясна."
+    }
+  },
+  {
+    "concept": "trauma-persistent-shock-minimum-imaging-for-intervention",
+    "subject": "emergency-medicine",
+    "topic": "trauma",
+    "skill": "Limit diagnostic imaging to what directs intervention in major trauma with persistent haemodynamic instability",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "NICE NG39: Major trauma: assessment and initial management",
+        "url": "https://www.nice.org.uk/guidance/ng39/chapter/recommendations",
+        "region": "UK",
+        "version": "NG39",
+        "section": "1.5.29",
+        "evidence": "Limit diagnostic imaging (such as chest and pelvis X‑rays or FAST [focused assessment with sonography for trauma]) to the minimum needed to direct intervention in patients with suspected haemorrhage and haemodynamic instability who are not responding to volume resuscitation."
+      },
+      {
+        "title": "Минздрав России: Закрытая травма груди",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_522005/bfbec176e3a650d83cb164db5894217c5cc0fb5d/",
+        "region": "RU",
+        "version": "Minzdrav closed chest trauma",
+        "section": "2.5. Иные диагностические исследования, комментарий о нестабильной гемодинамике",
+        "evidence": "при нестабильной гемодинамике в первую очередь следует выявить и устранить нарушения функции внешнего дыхания и продолжающееся кровотечение."
+      }
+    ],
+    "en": {
+      "stem": "An adult with blunt trauma to the chest and abdomen remains haemodynamically unstable despite initial volume resuscitation. Active internal haemorrhage is suspected and the trauma team is ready to intervene. What imaging strategy does NICE recommend?",
+      "options": [
+        "Complete whole-body CT before notifying the team responsible for bleeding control",
+        "Limit imaging to the minimum needed to direct immediate intervention",
+        "Wait for serial plain films before making any treatment decision",
+        "Repeat imaging until a fully documented anatomical diagnosis is available"
+      ],
+      "explanation": "For suspected haemorrhage with unstable haemodynamics that do not respond to volume resuscitation, NICE limits imaging to what directs intervention. The Russian closed chest trauma guideline separately prioritises identifying breathing impairment and ongoing haemorrhage in its own setting."
+    },
+    "ru": {
+      "stem": "У взрослого после тупой травмы грудной клетки и живота сохраняется нестабильная гемодинамика несмотря на первичное восполнение объёма. Подозревается продолжающееся внутреннее кровотечение, бригада готова к вмешательству. Какой объём визуализации рекомендует NICE?",
+      "options": [
+        "Завершить КТ всего тела до вызова бригады, которая будет останавливать кровотечение",
+        "Ограничить визуализацию минимумом, необходимым для выбора немедленного вмешательства",
+        "Дождаться серии рентгенограмм, прежде чем принять любое решение о лечении",
+        "Повторять визуализацию до полной анатомической документации повреждений"
+      ],
+      "explanation": "При подозрении на кровотечение и нестабильной гемодинамике без ответа на восполнение объёма NICE ограничивает визуализацию исследованиями, которые направляют вмешательство. Российские рекомендации по закрытой травме груди в своей области применения отдельно ставят в приоритет нарушения дыхания и продолжающееся кровотечение."
+    }
+  },
+  {
+    "concept": "croup-persistent-rest-stridor-after-observation-admit",
+    "subject": "pediatrics",
+    "topic": "bronchiolitis-and-croup",
+    "skill": "Recognise persistent moderate croup at rest after observation as an admission indication in the NHS Highland pathway",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "NHS Highland: Croup (Paediatric Guidelines)",
+        "url": "https://www.rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/paediatric-therapeutic-guidelines/respiratory-paediatric-guidelines/croup-paediatric-guidelines/",
+        "region": "UK",
+        "version": "NHS Highland paediatric croup pathway",
+        "section": "When to consider admission to the Highland Children’s Unit",
+        "evidence": "- Admit children with moderate illness who, after a period of 1 to 2 hours observation after dexamethasone, still have increased work of breathing or stridor at rest."
+      },
+      {
+        "title": "Минздрав России: Острый обструктивный ларингит [круп], эпиглоттит, постинтубационный отек гортани",
+        "url": "https://base.garant.ru/411288413/",
+        "region": "RU",
+        "version": "Minzdrav croup diagnostic criteria",
+        "section": "2. Диагностика, критерии диагностики острого обструктивного ларингита",
+        "evidence": "Диагноз Острого обструктивного ларингита (крупа) является клиническим и ставится, как правило, на основании анамнеза и симптомов осиплости голоса, лающего кашля, инспираторного стридора."
+      }
+    ],
+    "en": {
+      "stem": "A child with a barking cough and hoarse voice has moderate croup. Stridor at rest and increased work of breathing persist after two hours of observation following dexamethasone. What disposition does the NHS Highland pathway specify?",
+      "options": [
+        "Discharge because a corticosteroid has already been given",
+        "Discharge if the bark briefly quietens, even if stridor at rest persists",
+        "Admit for paediatric care",
+        "Arrange routine review in several days without further assessment"
+      ],
+      "explanation": "Persistent stridor at rest or increased work of breathing after observation and dexamethasone meets the NHS Highland admission criterion. The Russian guideline cited here supports recognising croup from the history, hoarseness, barking cough and inspiratory stridor, not the regional admission interval."
+    },
+    "ru": {
+      "stem": "У ребёнка лающий кашель, осиплость и круп средней тяжести. Через два часа наблюдения после дексаметазона сохраняются стридор в покое и повышенная работа дыхания. Какое решение предусмотрено алгоритмом NHS Хайленда?",
+      "options": [
+        "Выписать, так как глюкокортикостероид уже введён",
+        "Выписать, если кашель на время стих, несмотря на стридор в покое",
+        "Госпитализировать в детское отделение",
+        "Назначить плановый осмотр через несколько дней без дальнейшей оценки"
+      ],
+      "explanation": "Сохранение стридора в покое или повышенной работы дыхания после дексаметазона и наблюдения соответствует критерию госпитализации NHS Хайленда. Российские рекомендации подтверждают признаки крупа: анамнез, осиплость, лающий кашель и инспираторный стридор. Указанный срок наблюдения относится к региональному алгоритму."
+    }
+  },
+  {
+    "concept": "af-woman-vasc-two-minzdrav-individual-decision",
+    "subject": "cardiology",
+    "topic": "arrhythmias",
+    "skill": "Use the Minzdrav intermediate-risk decision for a woman with CHA2DS2-VASc 2 without substituting NICE thresholds",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Фибрилляция и трепетание предсердий",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_515446/de268460537e830c2784757298a06e5cd4d85c55/",
+        "region": "RU",
+        "version": "Minzdrav 2025, 382_2",
+        "section": "3.1.1.1, intermediate-risk recommendation (IIa)",
+        "evidence": "Назначение пероральных антикоагулянтов с целью профилактики ТЭО рекомендовано мужчинам с CHA<sub>2</sub>DS<sub>2</sub>-VASc=1 и женщинам с CHA<sub>2</sub>DS<sub>2</sub>-VASc=2, принимая во внимание индивидуальные особенности и предпочтения пациента"
+      },
+      {
+        "title": "Минздрав России: Фибрилляция и трепетание предсердий",
+        "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr382_2_fp2025.pdf",
+        "region": "RU",
+        "version": "Minzdrav 2025, 382_2",
+        "section": "3.1.1.1, с. 27: постоянный приём пероральных антикоагулянтов и более высокий риск",
+        "evidence": "Постоянный прием пероральных антикоагулянтов с целью профилактики\nТЭО рекомендован пациентам мужского пола с суммой баллов по шкале CHA2DS2-\nVASc ≥2 и пациентам женского пола с суммой баллов по шкале CHA2DS2-VASc ≥3 [61,\n62, 63–89].\n       ЕОК IA"
+      },
+      {
+        "title": "NICE NG196: Atrial fibrillation: diagnosis and management",
+        "url": "https://www.nice.org.uk/guidance/ng196/chapter/recommendations",
+        "region": "UK",
+        "version": "NG196",
+        "section": "1.6.3",
+        "evidence": "Offer anticoagulation with a direct‑acting oral anticoagulant to people with atrial fibrillation and a CHA<sub>2</sub>DS<sub>2</sub>‑VASc score of 2 or above, taking into account the risk of bleeding."
+      }
+    ],
+    "en": {
+      "stem": "A woman has ECG-confirmed atrial fibrillation and a CHA2DS2-VASc score of 2. Under the 2025 Russian guideline, which statement best describes the decision about oral anticoagulation for stroke prevention?",
+      "options": [
+        "Make an individual decision, considering benefits, harms and patient preferences",
+        "Treat 2 as the higher-risk threshold for every woman under the Russian guideline",
+        "Replace oral anticoagulation with aspirin solely because the score is 2",
+        "Exclude oral anticoagulation by rule at a score of 2"
+      ],
+      "explanation": "The Russian guideline makes the decision individual at 1 point in men or 2 in women. Its higher-risk thresholds are at least 2 in men or at least 3 in women. NICE NG196 uses a different offer threshold; do not import it into the Russian pathway."
+    },
+    "ru": {
+      "stem": "У женщины подтверждена фибрилляция предсердий, результат по шкале CHA2DS2-VASC составляет 2 балла. Как российские рекомендации 2025 года предлагают решать вопрос о пероральной антикоагуляции для профилактики инсульта?",
+      "options": [
+        "Принять индивидуальное решение с учётом пользы, рисков и предпочтений пациентки",
+        "Считать 2 балла порогом высокого риска у каждой женщины по российским рекомендациям",
+        "Назначить только ацетилсалициловую кислоту именно потому, что результат равен 2 баллам",
+        "Исключить пероральную антикоагуляцию по формальному правилу при 2 баллах"
+      ],
+      "explanation": "Российские рекомендации предусматривают индивидуальное решение при 1 балле у мужчин или 2 баллах у женщин. Пороги более высокого риска составляют от 2 баллов у мужчин и от 3 у женщин. В NICE NG196 используется другой порог назначения, его не следует переносить в российский алгоритм."
+    }
+  }
+]
