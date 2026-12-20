@@ -1,0 +1,186 @@
+[
+  {
+    "concept": "psychiatry-eating-disorder-severe-electrolyte-disturbance-urgent-care",
+    "subject": "psychiatry",
+    "topic": "eating-disorders",
+    "skill": "Recognise severe electrolyte disturbance as an indication for emergency medical care in an eating disorder",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Департамент здравоохранения Москвы: Протокол ведения пациентов с нервной анорексией в условиях стационара",
+        "url": "https://xn--90adclrioar.xn--p1ai/wp-content/uploads/2017/03/%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB-%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D0%B0%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D1%81-%D0%BD%D0%B5%D1%80%D0%B2%D0%BD%D0%BE%D0%B9-%D0%B0%D0%BD%D0%BE%D1%80%D0%B5%D0%BA%D1%81%D0%B8%D0%B5%D0%B9-%D0%B2-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%D1%85-%D1%81%D1%82%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D1%80%D0%B0.pdf",
+        "section": "Стационарное лечение и коррекция электролитных нарушений",
+        "version": "Moscow paediatric inpatient protocol, 2015",
+        "region": "RU",
+        "evidence": "The inpatient protocol identifies severe electrolyte disturbances as requiring medical correction and cardiac and laboratory monitoring."
+      },
+      {
+        "title": "NICE NG69: Eating disorders, recognition and treatment",
+        "url": "https://www.nice.org.uk/guidance/ng69/chapter/recommendations",
+        "section": "1.10.3, Physical health assessment and monitoring",
+        "version": "NG69",
+        "region": "UK",
+        "evidence": "Provide acute medical care, including emergency admission when needed, for severe electrolyte imbalance in a person with an eating disorder."
+      }
+    ],
+    "en": {
+      "stem": "An adolescent with a suspected eating disorder presents with near-fainting. Tests show severe hypokalaemia and a new ECG abnormality. What is the safest next step?",
+      "options": [
+        "Continue routine outpatient follow-up without addressing the test results",
+        "Book psychological therapy alone and defer physical care",
+        "Arrange emergency medical assessment and monitored treatment, coordinating with the eating-disorder team",
+        "Use the person’s appearance to decide whether the electrolyte result can be ignored"
+      ],
+      "explanation": "Severe electrolyte disturbance and new ECG changes indicate medical instability. Arrange emergency medical care and monitoring. Specialist eating-disorder treatment should be coordinated with, not substituted for, immediate physical stabilisation."
+    },
+    "ru": {
+      "stem": "У подростка с подозрением на расстройство пищевого поведения возникло предобморочное состояние. Выявлены тяжёлая гипокалиемия и новые изменения на ЭКГ. Каков наиболее безопасный следующий шаг?",
+      "options": [
+        "Продолжить плановое амбулаторное наблюдение без учёта результатов обследования",
+        "Записать только на психотерапию и отложить медицинскую помощь",
+        "Организовать неотложную медицинскую оценку и лечение под наблюдением, подключив специалистов по расстройствам пищевого поведения",
+        "Решить по внешнему виду подростка, можно ли не учитывать результат анализа"
+      ],
+      "explanation": "Тяжёлое электролитное нарушение и новые изменения на ЭКГ указывают на медицинскую нестабильность. Нужны неотложная медицинская помощь и наблюдение. Лечение расстройства пищевого поведения координируют со специалистами, но оно не заменяет немедленной стабилизации состояния."
+    }
+  },
+  {
+    "concept": "psychiatry-direct-suicide-risk-assessment-and-urgent-safety",
+    "subject": "psychiatry",
+    "topic": "suicide-risk-assessment",
+    "skill": "Ask directly about suicidal thoughts, intent and immediate safety, and escalate when risk is immediate",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Депрессивный эпизод, рекуррентное депрессивное расстройство",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-depressivnyi-epizod-rekurrentnoe-depressivnoe-rasstroistvo/klinicheskie-rekomendatsii/2_3/2.5-inye-diagnosticheskie-issledovaniia/",
+        "section": "2.5, Выявление факторов суицидального риска",
+        "version": "Russian clinical recommendations, 2024",
+        "region": "RU",
+        "evidence": "Assessment of suicide risk in depression includes current suicidal thoughts, intent, previous behaviour and other risk factors."
+      },
+      {
+        "title": "NICE NG222: Depression in adults",
+        "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations/",
+        "section": "1.2, Risk assessment and management",
+        "version": "NG222",
+        "region": "UK",
+        "evidence": "Ask directly about suicidal ideation and intent, and refer urgently to specialist mental health services when there is considerable immediate risk."
+      }
+    ],
+    "en": {
+      "stem": "During a consultation, an adult with depression says they want to die and are unsure they can stay safe today. What is the most appropriate response?",
+      "options": [
+        "Ask directly and calmly about suicidal thoughts, intent and immediate safety, and arrange urgent specialist help",
+        "Avoid asking directly and schedule only a routine follow-up",
+        "Use a screening score alone to decide whether it is safe to leave",
+        "Rely on reassurance without checking immediate safety"
+      ],
+      "explanation": "Take the disclosure seriously and ask directly in a supportive manner. Assess immediate safety and available support. If immediate risk is present, arrange urgent specialist or emergency help rather than deferring care or relying on a score alone."
+    },
+    "ru": {
+      "stem": "На приёме взрослый пациент с депрессией говорит, что хочет умереть и не уверен, что сегодня сможет оставаться в безопасности. Как следует ответить?",
+      "options": [
+        "Спокойно и прямо спросить о суицидальных мыслях, намерениях и непосредственной безопасности и организовать срочную помощь специалистов",
+        "Не задавать прямых вопросов и назначить только плановый повторный приём",
+        "Решить вопрос о безопасности ухода с приёма только по баллу скрининговой шкалы",
+        "Ограничиться успокоением, не проверяя непосредственную безопасность"
+      ],
+      "explanation": "К таким словам относятся серьёзно и задают прямые вопросы спокойно и с поддержкой. Оценивают непосредственную безопасность и доступную помощь. При непосредственном риске организуют срочную специализированную или неотложную помощь, не откладывая её и не полагаясь только на балл шкалы."
+    }
+  },
+  {
+    "concept": "public-health-evidence-certainty-distinct-from-recommendation-strength",
+    "subject": "public-health-biostats",
+    "topic": "critical-appraisal-and-evidence-grading",
+    "skill": "Distinguish certainty of the evidence from strength of a clinical recommendation",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Приказ 103н, шкалы УДД и УУР",
+        "url": "https://base.garant.ru/72240714/7661232856ba68dc46f62e66276a4ba6/",
+        "section": "Приложение 2, Раздельные шкалы оценки",
+        "version": "Russian guideline development methodology",
+        "region": "RU",
+        "evidence": "The Russian guideline template has separate scales for levels of evidence and strength of recommendations."
+      },
+      {
+        "title": "GRADE Working Group: GRADE handbook",
+        "url": "https://gdt.gradepro.org/app/handbook/handbook.html",
+        "section": "1.2 and 6.2, Certainty and recommendation strength",
+        "version": "GRADE Working Group handbook",
+        "region": "International",
+        "evidence": "Separate confidence in the evidence from recommendation strength, which also considers the balance of consequences and other decision factors."
+      }
+    ],
+    "en": {
+      "stem": "A guideline reports high certainty that an intervention makes a small difference, but makes only a conditional recommendation because preferences vary and the treatment burden matters. Is that a contradiction?",
+      "options": [
+        "Yes, high certainty always requires a strong recommendation to use the intervention",
+        "Yes, conditional recommendations can only be made without evidence",
+        "Yes, certainty should be determined by how often the intervention is already used",
+        "No, certainty describes confidence in the estimated effects, while strength also considers the balance of consequences and decision context"
+      ],
+      "explanation": "Evidence certainty and recommendation strength answer different questions. Good evidence can show an effect is small. Whether to recommend an intervention strongly also depends on benefits, harms and other factors such as patient preferences."
+    },
+    "ru": {
+      "stem": "В клинической рекомендации указано, что достоверность данных о небольшом эффекте вмешательства высокая, но рекомендация условная: предпочтения пациентов различаются, а лечение создаёт дополнительную нагрузку. Есть ли противоречие?",
+      "options": [
+        "Да, высокая достоверность всегда требует сильной рекомендации в пользу вмешательства",
+        "Да, условные рекомендации возможны только без доказательств",
+        "Да, достоверность зависит от того, как часто вмешательство уже используют",
+        "Нет, достоверность отражает уверенность в оценке эффекта, а сила рекомендации учитывает также баланс последствий и условия принятия решения"
+      ],
+      "explanation": "Достоверность доказательств и сила рекомендации отвечают на разные вопросы. Надёжные исследования могут показать небольшой эффект. Сила рекомендации зависит также от пользы, вреда и других факторов, например от предпочтений пациентов."
+    }
+  },
+  {
+    "concept": "public-health-inequities-map-rural-access-barriers-and-monitor",
+    "subject": "public-health-biostats",
+    "topic": "health-inequalities",
+    "skill": "Respond to lower rural coverage by identifying access barriers and monitoring gaps after targeted outreach",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Профилактическая медицина: Выездные формы первичной помощи в Российской Федерации",
+        "url": "https://www.mediasphera.ru/issues/profilakticheskaya-meditsina/2025/9/1230549482025091119",
+        "section": "Доступность и организация выездных форм работы",
+        "version": "Russian analytical review, 2025",
+        "region": "RU",
+        "evidence": "Remote and sparsely populated areas can face access problems, and mobile primary-care teams are a possible organisational response."
+      },
+      {
+        "title": "WHO: Addressing health inequities in rural and remote areas",
+        "url": "https://www.who.int/activities/addressing-health-inequities-among-people-living-in-rural-and-remote-areas",
+        "section": "Mapping barriers and monitoring inequalities",
+        "version": "WHO programme guidance",
+        "region": "International",
+        "evidence": "Monitor inequalities and map access barriers to guide improvements for rural residents."
+      }
+    ],
+    "en": {
+      "stem": "A region offers the same preventive service to eligible urban and rural residents. Coverage is much lower in remote villages, where residents report limited transport to clinics. Which response best addresses the coverage gap?",
+      "options": [
+        "Report the overall regional average only and make no service changes",
+        "Confirm local access barriers with residents, test outreach or mobile appointments, and track coverage separately by area",
+        "Send more standard reminders without addressing travel barriers",
+        "Conclude that rural residents do not want the service without asking them"
+      ],
+      "explanation": "Offering the same service does not guarantee the same access. Identify the barrier, adapt delivery with the communities affected and monitor who is reached. Area-specific results show whether the gap is narrowing rather than being hidden in the average."
+    },
+    "ru": {
+      "stem": "Регион предлагает одинаковую профилактическую услугу всем подходящим по показаниям городским и сельским жителям. Охват в отдалённых сёлах намного ниже, а жители сообщают о нехватке транспорта до поликлиник. Как лучше сократить этот разрыв?",
+      "options": [
+        "Публиковать только средний показатель по региону и не менять организацию помощи",
+        "Проверить местные барьеры вместе с жителями, опробовать выездные приёмы и отслеживать охват отдельно по территориям",
+        "Увеличить число обычных напоминаний, не решая транспортную проблему",
+        "Сделать вывод, что сельские жители не хотят получать услугу, не спрашивая их"
+      ],
+      "explanation": "Одинаковое предложение услуги не обеспечивает равного доступа. Выясняют, что мешает обращению, меняют организацию помощи вместе с жителями и отслеживают, кого удалось охватить. Данные по территориям показывают, действительно ли сокращается разрыв, который средний показатель может скрывать."
+    }
+  }
+]
