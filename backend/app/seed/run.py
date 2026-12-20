@@ -23,6 +23,7 @@ from app.seed import cases as case_data
 from app.seed import curriculum, drugs, knowledge, osce, questions
 from app.seed.clinical_corrections_2026_12 import reference_for, seed_alias
 from app.seed.curriculum_2026_12 import ensure_outline
+from app.seed.emergency_clarifications_2026_12 import added_references, previous_stem
 
 logger = logging.getLogger("anatova.seed")
 
@@ -142,9 +143,10 @@ def seed_questions(db: Session, subj_ids: dict[str, str]) -> int:
         for subj, topic, diff, stem, opts, correct, expl, exams in items:
             options = [{"key": "ABCDE"[i], "text": t} for i, t in enumerate(opts)]
             existing = db.scalar(select(Question).where(Question.stem == stem, Question.language == lang))
-            if existing is None and seed_alias(stem) != stem:
+            alias = previous_stem(seed_alias(stem))
+            if existing is None and alias != stem:
                 # Preserve deployments predating the stem correction; the data migration updates this row.
-                existing = db.scalar(select(Question).where(Question.stem == seed_alias(stem), Question.language == lang, Question.origin == "seed"))
+                existing = db.scalar(select(Question).where(Question.stem == alias, Question.language == lang, Question.origin == "seed"))
                 if existing is not None:
                     continue
             if existing:
@@ -153,7 +155,7 @@ def seed_questions(db: Session, subj_ids: dict[str, str]) -> int:
             sid = subj_ids[subj]
             q = Question(
                 stem=stem, options=options, correct_key="ABCDE"[correct], explanation=expl, difficulty=diff, subject_id=sid,
-                topic_id=_topic_id(db, sid, topic), specialty=curriculum_name(subj), source="ANATOVA authored question", references=reference_for(stem), language=lang, status="approved", origin="seed",
+                topic_id=_topic_id(db, sid, topic), specialty=curriculum_name(subj), source="ANATOVA authored question", references=[*reference_for(stem), *added_references(stem)], language=lang, status="approved", origin="seed",
                 validation={"by": "seed", "structure_issues": [], "llm_checked": False, "seed_hash": _content_hash(options, "ABCDE"[correct], expl, diff)},
             )
             db.add(q)
