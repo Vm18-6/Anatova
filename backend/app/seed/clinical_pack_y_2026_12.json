@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "general-surgery-suspected-strangulated-irreducible-groin-hernia",
+    "subject": "general-surgery",
+    "topic": "hernia",
+    "skill": "Arrange immediate surgical assessment for a suspected strangulated groin hernia",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Паховая и бедренная грыжа",
+        "url": "https://medvestnik.ru/cr/684_2.html",
+        "section": "Хирургическое лечение ущемлённой паховой и бедренной грыжи",
+        "version": "684_2, 2024",
+        "region": "RU",
+        "evidence": "Established strangulation warrants emergency surgery as soon as possible to address ischaemia."
+      },
+      {
+        "title": "NHS BNSSG ICB: Hernias in adults",
+        "url": "https://remedy.bnssg.icb.nhs.uk/adults/surgery/hernias-adults/",
+        "section": "Red Flags",
+        "version": "Current referral guidance",
+        "region": "UK",
+        "evidence": "An acutely painful, firm, tender, irreducible lump suggests strangulation; arrange immediate surgical admission."
+      }
+    ],
+    "en": {
+      "stem": "An adult with a previously reducible groin hernia develops sudden severe groin pain and vomiting. The lump is now firm, tender and irreducible. What is the priority?",
+      "options": [
+        "Arrange immediate emergency surgical assessment for possible strangulation",
+        "Provide a routine elective referral and advise observation at home",
+        "Advise repeated forceful attempts at reduction at home",
+        "Arrange routine outpatient ultrasound before any surgical assessment"
+      ],
+      "explanation": "Acute pain, tenderness and irreducibility, especially with vomiting, suggest strangulation or obstruction. Arrange emergency surgical assessment now. Do not delay for elective imaging or send the patient home to attempt reduction."
+    },
+    "ru": {
+      "stem": "У взрослого с ранее вправимой паховой грыжей внезапно появились сильная боль в паху и рвота. Выпячивание стало плотным, болезненным и невправимым. Что приоритетно?",
+      "options": [
+        "Немедленно организовать экстренный осмотр хирурга при подозрении на ущемление",
+        "Направить на плановую операцию и рекомендовать наблюдение дома",
+        "Посоветовать многократные попытки силового вправления дома",
+        "Сначала назначить плановое амбулаторное УЗИ, а затем направить к хирургу"
+      ],
+      "explanation": "Острая болезненность и невправимость, особенно в сочетании с рвотой, позволяют заподозрить ущемление или кишечную непроходимость. Требуется немедленный осмотр хирурга. Нельзя задерживать его ради планового исследования или отправлять пациента домой для попыток вправления."
+    }
+  },
+  {
+    "concept": "orthopaedics-ankle-injury-ottawa-inability-to-bear-weight",
+    "subject": "orthopaedics",
+    "topic": "common-sports-injuries",
+    "skill": "Use Ottawa ankle criteria to recognise when ankle radiography is indicated",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Закрытые повреждения мягких тканей конечностей",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_491979/2c469693bd67c9e70ae7d474360dc1e3524b00b5/",
+        "section": "2.4 Инструментальные диагностические исследования, Оттавские правила для голеностопа",
+        "version": "832_2",
+        "region": "RU",
+        "evidence": "Inability to bear weight immediately after injury and to walk four steps on assessment is an ankle radiography criterion."
+      },
+      {
+        "title": "NICE NG38: Fractures, non-complex",
+        "url": "https://www.nice.org.uk/guidance/NG38/chapter/recommendations",
+        "section": "1.2.2, Use of clinical prediction rules for suspected ankle fractures",
+        "version": "NG38",
+        "region": "UK",
+        "evidence": "Use Ottawa ankle and foot rules to decide whether X-ray is needed after suspected ankle fracture in an appropriate patient."
+      }
+    ],
+    "en": {
+      "stem": "An adult twists an ankle during sport. There is pain in the malleolar zone and they were unable to take four steps both immediately after injury and during examination. Under the Ottawa ankle rules, what is appropriate?",
+      "options": [
+        "No X-ray is needed because the injury occurred during sport",
+        "Immediate MRI rather than an ankle X-ray",
+        "Skip imaging unless bruising is present",
+        "Obtain ankle radiographs to evaluate for fracture"
+      ],
+      "explanation": "With malleolar-zone pain, inability to bear weight for four steps immediately and at assessment meets a criterion for ankle radiography. The rule helps decide when to image; a positive rule does not itself diagnose a fracture."
+    },
+    "ru": {
+      "stem": "Взрослый подвернул голеностопный сустав во время занятий спортом. Боль локализуется в области лодыжек, пациент не смог пройти четыре шага ни сразу после травмы, ни при осмотре. Что следует сделать по Оттавским правилам?",
+      "options": [
+        "Отказаться от рентгенографии, поскольку травма произошла во время спорта",
+        "Сразу назначить МРТ вместо рентгенографии голеностопа",
+        "Не проводить визуализацию, если нет кровоподтёка",
+        "Выполнить рентгенографию голеностопного сустава для исключения перелома"
+      ],
+      "explanation": "При боли в области лодыжек невозможность пройти четыре шага сразу после травмы и при осмотре является показанием к рентгенографии. Правило определяет необходимость визуализации, но положительный результат сам по себе не подтверждает перелом."
+    }
+  },
+  {
+    "concept": "oncology-suspected-lung-cancer-contrast-ct-before-biopsy",
+    "subject": "oncology",
+    "topic": "common-solid-tumours",
+    "skill": "Use cross-sectional imaging to plan the diagnostic work-up of suspected lung cancer",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Злокачественное новообразование бронхов и лёгкого",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=30_5&op=GetClinrecPdf",
+        "section": "2.4.1 Визуализация",
+        "version": "30_5",
+        "region": "RU",
+        "evidence": "Contrast-enhanced CT is used after chest radiographic changes to assess suspected lung cancer and its extent."
+      },
+      {
+        "title": "NICE NG122: Lung cancer diagnosis and management",
+        "url": "https://www.nice.org.uk/guidance/ng122/chapter/diagnosis-and-staging",
+        "section": "1.2.14, Diagnosis and staging",
+        "version": "NG122",
+        "region": "UK",
+        "evidence": "Obtain contrast-enhanced CT covering chest, liver, adrenals and lower neck before biopsy to guide diagnostic and staging strategy."
+      }
+    ],
+    "en": {
+      "stem": "A chest X-ray shows a suspicious lung mass in a stable adult with no contraindication to intravenous contrast. The respiratory team is planning tissue sampling. Which study is appropriate first to assess disease extent and guide the biopsy strategy?",
+      "options": [
+        "Repeat a plain chest X-ray in a year",
+        "Start cancer treatment based on the chest X-ray alone",
+        "Contrast-enhanced CT according to the local lung cancer protocol",
+        "Proceed to biopsy without available cross-sectional staging imaging when imaging could guide the procedure"
+      ],
+      "explanation": "Contrast-enhanced CT characterises the mass and shows which sites may be most useful to sample for both diagnosis and staging. Order the locally specified coverage before selecting the biopsy approach. Imaging does not replace tissue diagnosis when it is indicated."
+    },
+    "ru": {
+      "stem": "На рентгенограмме у стабильного взрослого выявлено образование лёгкого, подозрительное на опухоль. Противопоказаний к внутривенному контрастированию нет. Команда планирует забор ткани. Какое исследование нужно выполнить сначала для оценки распространённости процесса и выбора места биопсии?",
+      "options": [
+        "Повторить обзорную рентгенографию через год",
+        "Начать противоопухолевое лечение только по рентгенограмме",
+        "Выполнить КТ с контрастированием по местному протоколу диагностики рака лёгкого",
+        "Выполнить биопсию до доступной послойной визуализации, хотя она может помочь спланировать процедуру"
+      ],
+      "explanation": "КТ с контрастированием помогает оценить образование и выбрать участок для забора ткани, который даст информацию и для диагностики, и для стадирования. Объём исследования определяют по местному протоколу до выбора способа биопсии. При наличии показаний визуализация не заменяет морфологическую диагностику."
+    }
+  }
+]
