@@ -1,0 +1,302 @@
+{
+  "slug": "fractures-and-dislocations",
+  "subject_slug": "orthopaedics",
+  "topic_slug": "fractures-and-dislocations",
+  "title": "Initial management of adult open limb fractures",
+  "summary": "Protect the wound, document neurovascular status, and initiate urgent antibiotics and specialist care.",
+  "minutes": 9,
+  "sources": {
+    "route": {
+      "title": "BOAST: Open Fractures",
+      "url": "https://www.boa.ac.uk/resource/boast-4-pdf.html",
+      "language": "en",
+      "section": "BOAST standard 1, trauma destination"
+    },
+    "document": {
+      "title": "NICE NG37: Fractures (complex): assessment and management",
+      "url": "https://www.nice.org.uk/guidance/NG37/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.7, bilateral neurovascular assessment and repeat documentation"
+    },
+    "recheck": {
+      "title": "BOAST: Open Fractures",
+      "url": "https://www.boa.ac.uk/resource/boast-4-pdf.html",
+      "language": "en",
+      "section": "BOAST standard 4, repeat exam after reduction or splinting"
+    },
+    "ru-nv": {
+      "title": "Минздрав России: Переломы диафиза большеберцовой кости",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_493920/5c3822d5d61c78fd6cd6228b25b75694aee494fe/",
+      "language": "ru",
+      "section": "2.2. Физикальное обследование, оценка дистальной иннервации и кровообращения"
+    },
+    "hard": {
+      "title": "NICE NG37: Fractures (complex): assessment and management",
+      "url": "https://www.nice.org.uk/guidance/NG37/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.1, hard signs of vascular injury"
+    },
+    "explore": {
+      "title": "NICE NG37: Fractures (complex): assessment and management",
+      "url": "https://www.nice.org.uk/guidance/NG37/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.3, persistent hard signs after necessary restoration of alignment"
+    },
+    "wash": {
+      "title": "NICE NG37: Fractures (complex): assessment and management",
+      "url": "https://www.nice.org.uk/guidance/NG37/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.20, no ED irrigation before wound excision"
+    },
+    "dress": {
+      "title": "NICE NG37: Fractures (complex): assessment and management",
+      "url": "https://www.nice.org.uk/guidance/NG37/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.21, dressing in the ED before wound excision"
+    },
+    "ed-abx": {
+      "title": "NICE NG37: Fractures (complex): assessment and management",
+      "url": "https://www.nice.org.uk/guidance/NG37/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.22, immediately in ED if not already given"
+    },
+    "prehosp-abx": {
+      "title": "NICE NG37: Fractures (complex): assessment and management",
+      "url": "https://www.nice.org.uk/guidance/NG37/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.10, prehospital timing, do not delay transfer"
+    },
+    "excision": {
+      "title": "NICE NG37: Fractures (complex): assessment and management",
+      "url": "https://www.nice.org.uk/guidance/NG37/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.28, wound excision timing by contamination and injury energy"
+    },
+    "scope": {
+      "title": "BOAST: Open Fractures",
+      "url": "https://www.boa.ac.uk/resource/boast-4-pdf.html",
+      "language": "en",
+      "section": "Inclusions, exclusions and standard 1"
+    }
+  },
+  "claims": {
+    "route": {
+      "text": "Open fractures of long bones, hindfoot or midfoot should go to a specialist centre providing orthoplastic care.",
+      "quote": "Patients with open fractures of long bones, hind foot or midfoot should be taken directly or transferred to a specialist centre that can provide Orthoplastic* care.",
+      "source_id": "route"
+    },
+    "document": {
+      "text": "NICE records sensation, motor function, pulses or how circulation was assessed, and the time of each repeat examination.",
+      "quote": "sensibility \n- motor function using the Medical Research Council (MRC) grading system\n- which pulses have been assessed and when \n- how circulation has been assessed when pulses are not accessible. Document and time each repeated assessment.",
+      "source_id": "document"
+    },
+    "recheck": {
+      "text": "BOAST repeats the vascular and neurological exam particularly after reduction or splint application.",
+      "quote": "This should be repeated systematically, particularly after reduction manoeuvres or the application of splints.",
+      "source_id": "recheck"
+    },
+    "ru_nv": {
+      "text": "Russian guidance for suspected tibial shaft fracture calls for distal assessment of innervation and circulation.",
+      "quote": "- Всем пациентам с подозрением на перелом диафиза ББК рекомендуется оценка состояния иннервации и кровообращения в периферических отделах конечности с целью исключения повреждения сосудисто-нервного пучка на уровне перелома [86, 93, 94, 101].",
+      "source_id": "ru-nv"
+    },
+    "hard": {
+      "text": "Absent palpable pulse, ongoing blood loss or an expanding haematoma are hard signs of vascular injury.",
+      "quote": "Use hard signs (lack of palpable pulse, continued blood loss, or expanding haematoma) to diagnose vascular injury. [2016]",
+      "source_id": "hard"
+    },
+    "explore": {
+      "text": "Persistent hard signs after any necessary realignment or joint reduction warrant immediate surgical exploration.",
+      "quote": "Perform immediate surgical exploration if hard signs of vascular injury persist after any necessary restoration of limb alignment and joint reduction. [2016]",
+      "source_id": "explore"
+    },
+    "wash": {
+      "text": "Do not irrigate open long bone, hindfoot or midfoot fractures in the ED before surgical wound excision.",
+      "quote": "Do not irrigate open fractures of the long bones, hindfoot or midfoot in the emergency department before wound excision. [2016]",
+      "source_id": "wash"
+    },
+    "dress": {
+      "text": "Consider a saline-soaked dressing under an occlusive layer before wound excision if it has not already been applied.",
+      "quote": "Consider a saline‑soaked dressing covered with an occlusive layer (if not already applied) for open fractures in the emergency department before wound excision. [2016]",
+      "source_id": "dress"
+    },
+    "ed_abx": {
+      "text": "Give prophylactic intravenous antibiotics immediately in the ED if not already given.",
+      "quote": "In the emergency department, administer prophylactic intravenous antibiotics immediately to people with open fractures if not already given. [2016]",
+      "source_id": "ed-abx"
+    },
+    "prehosp_abx": {
+      "text": "NICE considers prehospital IV prophylactic antibiotics as soon as possible, preferably within one hour of injury, without delaying transport.",
+      "quote": "In the pre‑hospital setting, consider administering prophylactic intravenous antibiotics as soon as possible and preferably within 1 hour of injury to people with open fractures without delaying transport to hospital. [2016, amended 2017]",
+      "source_id": "prehosp-abx"
+    },
+    "excision": {
+      "text": "NICE specifies immediate wound excision for highly contaminated injuries, within 12 hours of injury for other high-energy open fractures, and within 24 hours of injury for all others in scope.",
+      "quote": "immediately for highly contaminated open fractures \n- within 12 hours of injury for high‑energy open fractures (likely Gustilo–Anderson classification type IIIA or type IIIB) that are not highly contaminated\n- within 24 hours of injury for all other open fractures.",
+      "source_id": "excision"
+    },
+    "scope": {
+      "source_id": "scope",
+      "text": "The BOAST specialist-centre route covers long bones, hindfoot and midfoot. It allows local management using similar principles for hand, wrist, forefoot or digit injuries.",
+      "quote": "Patients with open fractures of long bones, hind foot or midfoot should be taken directly or transferred to a specialist centre that can provide Orthoplastic* care. Patients with hand, wrist, forefoot or digit injuries may be managed locally following similar principles."
+    }
+  },
+  "steps": [
+    {
+      "id": "route",
+      "title": "Route to urgent specialist care",
+      "body": [
+        "An open fracture of a long bone, hindfoot or midfoot needs early specialist transfer or involvement. BOAST specifies a centre that can provide combined orthopaedic and plastic surgical care for these injuries."
+      ],
+      "cite": [
+        "route",
+        "scope"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "exam",
+      "title": "Check sensation, movement and circulation",
+      "body": [
+        "Assess and record sensation, motor function and circulation on both sides. Record timing and repeat after reduction or splinting. The Russian tibial shaft fracture guidance also calls for examination of distal circulation and innervation."
+      ],
+      "cite": [
+        "document",
+        "recheck",
+        "ru_nv"
+      ],
+      "checks": [
+        {
+          "id": "recheck-after-splint",
+          "stem": "When should vascular and neurological status be checked again under BOAST?",
+          "options": [
+            {
+              "key": "A",
+              "text": "After reduction or splint application"
+            },
+            {
+              "key": "B",
+              "text": "Only at the first follow-up visit"
+            },
+            {
+              "key": "C",
+              "text": "Never if the first check was normal"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Reduction and splinting can change the examination, so record a repeat assessment.",
+          "claim": "recheck"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "vascular",
+      "title": "Escalate hard signs of vascular injury",
+      "body": [
+        "An absent palpable pulse, continued blood loss or an expanding haematoma suggests vascular injury. If hard signs persist after any necessary realignment or reduction, NICE calls for immediate surgical exploration."
+      ],
+      "cite": [
+        "hard",
+        "explore"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "wound",
+      "title": "Cover the wound, do not wash it out in the ED",
+      "body": [
+        "For open fractures of long bones, hindfoot or midfoot, NICE advises against ED irrigation before formal wound excision. Consider saline-soaked dressing under an occlusive layer if not already applied."
+      ],
+      "cite": [
+        "wash",
+        "dress"
+      ],
+      "checks": [
+        {
+          "id": "no-washout",
+          "stem": "A patient with an open tibial shaft fracture arrives in the ED awaiting formal wound excision. What does NICE say about irrigation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Do a routine bedside washout now"
+            },
+            {
+              "key": "B",
+              "text": "Irrigate only if awaiting surgery for more than an hour"
+            },
+            {
+              "key": "C",
+              "text": "Do not irrigate in the ED before wound excision"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The restriction concerns bedside irrigation before formal excision, not definitive surgical treatment.",
+          "claim": "wash"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "antibiotics",
+      "title": "Start IV prophylaxis promptly",
+      "body": [
+        "If prophylactic IV antibiotics have not been given, NICE says to give them immediately in the ED. Its prehospital recommendation is as soon as possible, preferably within an hour from injury, if this does not delay transport."
+      ],
+      "cite": [
+        "ed_abx",
+        "prehosp_abx"
+      ],
+      "checks": [
+        {
+          "id": "abx",
+          "stem": "An adult with an open fracture arrives without prior IV antibiotic prophylaxis. What does NICE recommend in the ED?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait until definitive fixation"
+            },
+            {
+              "key": "B",
+              "text": "Give prophylactic IV antibiotics immediately"
+            },
+            {
+              "key": "C",
+              "text": "Wait for a swab result before starting prophylaxis"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The emergency department recommendation is immediate prophylaxis if it has not already been given.",
+          "claim": "ed_abx"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "time",
+      "title": "Separate antibiotic timing from surgery timing",
+      "body": [
+        "For the NICE open fracture group in scope, formal wound excision is immediate for high contamination, within 12 hours of injury for high-energy fractures without high contamination, and within 24 hours for other injuries. Persistent hard vascular signs already require immediate surgical escalation."
+      ],
+      "cite": [
+        "excision",
+        "explore"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "orthopaedics",
+  "source": {
+    "title": "Минздрав России: Переломы диафиза большеберцовой кости",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_493920/5c3822d5d61c78fd6cd6228b25b75694aee494fe/",
+    "language": "ru",
+    "section": "2.2. Физикальное обследование, оценка дистальной иннервации и кровообращения"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
