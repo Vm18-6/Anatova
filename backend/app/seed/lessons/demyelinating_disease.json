@@ -1,0 +1,271 @@
+{
+  "slug": "demyelinating-disease",
+  "subject_slug": "neurology",
+  "topic_slug": "demyelinating-disease",
+  "title": "Suspected relapse in established multiple sclerosis",
+  "summary": "Distinguish relapse from temporary worsening, assess its functional impact, and seek timely specialist input.",
+  "minutes": 8,
+  "sources": {
+    "relapse": {
+      "title": "NICE NG220: Multiple sclerosis in adults, management",
+      "url": "https://www.nice.org.uk/guidance/ng220/chapter/Recommendations",
+      "language": "en",
+      "section": "1.7.1, new or worsening symptoms and time criteria"
+    },
+    "ru-duration": {
+      "title": "Минздрав России: Рассеянный склероз, 739_2 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=739_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "Термины и определения, длительность обострения"
+    },
+    "exclude": {
+      "title": "NICE NG220: Multiple sclerosis in adults, management",
+      "url": "https://www.nice.org.uk/guidance/ng220/chapter/Recommendations",
+      "language": "en",
+      "section": "1.7.2, exclude infection and separate fluctuation/progression"
+    },
+    "months": {
+      "title": "NICE NG220: Multiple sclerosis in adults, management",
+      "url": "https://www.nice.org.uk/guidance/ng220/chapter/Recommendations",
+      "language": "en",
+      "section": "1.7.3, symptoms for more than three months"
+    },
+    "function": {
+      "title": "NICE NG220: Multiple sclerosis in adults, management",
+      "url": "https://www.nice.org.uk/guidance/ng220/chapter/Recommendations",
+      "language": "en",
+      "section": "1.7.5, usual activities and treatment assessment within 14 days"
+    },
+    "specialist": {
+      "title": "NICE NG220: Multiple sclerosis in adults, management",
+      "url": "https://www.nice.org.uk/guidance/ng220/chapter/Recommendations",
+      "language": "en",
+      "section": "1.7.6, MS expertise and steroid decision"
+    },
+    "ru-clinical": {
+      "title": "Минздрав России: Рассеянный склероз, 739_2 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=739_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "3.1, клиническое подтверждение неврологом"
+    },
+    "no-supply": {
+      "title": "NICE NG220: Multiple sclerosis in adults, management",
+      "url": "https://www.nice.org.uk/guidance/ng220/chapter/Recommendations",
+      "language": "en",
+      "section": "1.7.10, no advance self-treatment supply"
+    },
+    "follow": {
+      "title": "NICE NG220: Multiple sclerosis in adults, management",
+      "url": "https://www.nice.org.uk/guidance/ng220/chapter/Recommendations",
+      "language": "en",
+      "section": "1.7.4, local clinical pathway and follow-up"
+    }
+  },
+  "claims": {
+    "relapse": {
+      "text": "In established MS, NICE describes a relapse as new or worsening symptoms lasting over 24 hours after at least one month of stability, without infection or another cause.",
+      "quote": "Diagnose a relapse of MS if the person: \n\n- develops new symptoms or\n- has worsening of existing symptoms and these last for more than 24 hours in the absence of infection or any other cause after a stable period of at least 1 month. [2014]",
+      "source_id": "relapse"
+    },
+    "ru-duration": {
+      "text": "Russian guidance describes new or worsening focal neurological symptoms lasting over 24 hours and requires absence of fever, infection or contributing metabolic disturbance.",
+      "quote": "длительностью свыше 24 часов, с полным или неполным регрессом симптомов, при условии отсутствия лихорадки, других признаков инфекционного заболевания, предшествующих метаболических нарушений, явлений стресса",
+      "source_id": "ru-duration"
+    },
+    "exclude": {
+      "text": "Before diagnosing a relapse, rule out infection, especially urinary or respiratory infection, and distinguish it from fluctuation or progression.",
+      "quote": "Before diagnosing a relapse of MS:\n\n- rule out infection – particularly urinary tract and respiratory infections and\n- discriminate between the relapse and fluctuations in disease or progression. [2014]",
+      "source_id": "exclude"
+    },
+    "months": {
+      "text": "Do not routinely label symptoms present for more than three months as a relapse.",
+      "quote": "Do not routinely diagnose a relapse of MS if symptoms are present for more than 3 months. [2014]",
+      "source_id": "months"
+    },
+    "function": {
+      "text": "Assess and offer treatment for relapses that affect usual activities as early as possible and within 14 days of symptom onset.",
+      "quote": "Assess and offer treatment for relapses of MS that affect the person's ability to perform their usual tasks, as early as possible and within 14 days of onset of symptoms.",
+      "source_id": "function"
+    },
+    "specialist": {
+      "text": "Non-specialists should discuss the diagnosis and need for steroids with an MS specialist. Not all relapses need steroids.",
+      "quote": "Non‑specialists should discuss a person's diagnosis of relapse and whether to offer steroids with a healthcare professional with expertise in MS because not all relapses need treating with steroids.",
+      "source_id": "specialist"
+    },
+    "ru-clinical": {
+      "text": "The Russian recommendation scopes treatment decisions to clinically documented relapse confirmed by a neurologist, regardless of enhancing lesions when MRI is performed.",
+      "quote": "клинических признаков обострения РС, подтвержденных объективно врачом-неврологом (вне зависимости от факта наличия/отсутствия контрастируемых очагов по данным МРТ, в случае ее проведения)",
+      "source_id": "ru-clinical"
+    },
+    "no-supply": {
+      "text": "Do not supply steroids for the patient to self-administer for future relapses.",
+      "quote": "Do not give people with MS a supply of steroids to self‑administer at home for future relapses.",
+      "source_id": "no-supply"
+    },
+    "follow": {
+      "text": "Use a timely local relapse pathway that includes follow-up.",
+      "quote": "Develop local guidance and pathways for timely treatment of relapses of MS. Ensure follow up is included in the guidance and pathway. [2014]",
+      "source_id": "follow"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Check the symptom duration and stable interval",
+      "body": [
+        "In established MS, NICE describes a relapse as new or worsening symptoms lasting over 24 hours after at least one month of stability, without infection or another cause.",
+        "Russian guidance describes new or worsening focal neurological symptoms lasting over 24 hours and requires absence of fever, infection or contributing metabolic disturbance."
+      ],
+      "cite": [
+        "relapse",
+        "ru-duration"
+      ],
+      "checks": [
+        {
+          "id": "duration",
+          "stem": "In established MS, which outpatient pattern meets the NICE time criteria for possible relapse?",
+          "options": [
+            {
+              "key": "A",
+              "text": "One hour of unchanged old symptoms"
+            },
+            {
+              "key": "B",
+              "text": "New symptoms for two days after two stable months, with no alternative cause apparent"
+            },
+            {
+              "key": "C",
+              "text": "Unchanged symptoms for four months"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The relevant interval is over 24 hours after one month of stability, without another cause.",
+          "claim": "relapse"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "mimics",
+      "title": "Check for temporary worsening and progression",
+      "body": [
+        "Before diagnosing a relapse, rule out infection, especially urinary or respiratory infection, and distinguish it from fluctuation or progression.",
+        "Do not routinely label symptoms present for more than three months as a relapse."
+      ],
+      "cite": [
+        "exclude",
+        "months"
+      ],
+      "checks": [
+        {
+          "id": "fever",
+          "stem": "Old symptoms worsen during a febrile illness. What should happen before labelling this a relapse?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Assess for infection and other causes"
+            },
+            {
+              "key": "B",
+              "text": "Start steroids automatically"
+            },
+            {
+              "key": "C",
+              "text": "Diagnose relapse based on fever alone"
+            }
+          ],
+          "correct": "A",
+          "explanation": "A worsening of old symptoms can have another cause.",
+          "claim": "exclude"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "impact",
+      "title": "Assess the effect on usual activities promptly",
+      "body": [
+        "Assess and offer treatment for relapses that affect usual activities as early as possible and within 14 days of symptom onset.",
+        "In the NICE pathway, the 14 days are counted from symptom onset, not from specialist referral. The timing concerns relapses that affect usual activities; not every relapse requires steroids."
+      ],
+      "cite": [
+        "function"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "confirm",
+      "title": "Discuss clinical confirmation with the specialist",
+      "body": [
+        "The Russian recommendation scopes treatment decisions to clinically documented relapse confirmed by a neurologist, regardless of enhancing lesions when MRI is performed.",
+        "Non-specialists should discuss the diagnosis and need for steroids with an MS specialist. Not all relapses need steroids."
+      ],
+      "cite": [
+        "ru-clinical",
+        "specialist"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "medicines",
+      "title": "Avoid automatic or self-started steroids",
+      "body": [
+        "Non-specialists should discuss the diagnosis and need for steroids with an MS specialist. Not all relapses need steroids.",
+        "Do not supply steroids for the patient to self-administer for future relapses."
+      ],
+      "cite": [
+        "specialist",
+        "no-supply"
+      ],
+      "checks": [
+        {
+          "id": "steroids",
+          "stem": "Should every suspected relapse be treated automatically with steroids?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, including before evaluation for other causes"
+            },
+            {
+              "key": "B",
+              "text": "Yes, because symptoms alone determine the drug"
+            },
+            {
+              "key": "C",
+              "text": "No, confirm the relapse and discuss the need for treatment with an MS specialist"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Not every relapse needs steroids; specialist input guides the decision.",
+          "claim": "specialist"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "review",
+      "title": "Plan follow-up after the initial assessment",
+      "body": [
+        "Use a timely local relapse pathway that includes follow-up."
+      ],
+      "cite": [
+        "follow"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "neurology",
+  "source": {
+    "title": "Минздрав России: Рассеянный склероз, 739_2 (2025)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=739_2&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "Термины и определения, длительность обострения"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
