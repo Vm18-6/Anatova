@@ -1,0 +1,284 @@
+{
+  "slug": "undifferentiated-shock",
+  "subject_slug": "emergency-medicine",
+  "topic_slug": "undifferentiated-shock",
+  "title": "Initial assessment of undifferentiated shock",
+  "summary": "Recognise hypoperfusion in adults, support vital functions while identifying the likely mechanism, and reassess the response to targeted treatment. This is an assessment lesson, not a universal drug or fluid protocol.",
+  "minutes": 15,
+  "sources": {
+    "definition": {
+      "title": "ESICM: Guidelines on circulatory shock and hemodynamic monitoring (2025)",
+      "url": "https://pure.eur.nl/ws/portalfiles/portal/215348682/ESICM_guidelines_on_circulatory_shock_and_hemodynamic_monitoring_2025.pdf",
+      "language": "en",
+      "section": "Introduction and Domain 1, recommendations 1.1, statements 2–3"
+    },
+    "perfusion": {
+      "title": "ESICM: Guidelines on circulatory shock and hemodynamic monitoring (2025)",
+      "url": "https://pure.eur.nl/ws/portalfiles/portal/215348682/ESICM_guidelines_on_circulatory_shock_and_hemodynamic_monitoring_2025.pdf",
+      "language": "en",
+      "section": "Domain 1, recommendations on regional circulation and tissue oxygenation, statements 4–5"
+    },
+    "resus": {
+      "title": "Resuscitation Council UK: The ABCDE Approach",
+      "url": "https://www.resus.org.uk/library/abcde-approach",
+      "language": "en",
+      "section": "Underlying principles, points 1–6"
+    },
+    "monitoring": {
+      "title": "ESICM: Guidelines on circulatory shock and hemodynamic monitoring (2025)",
+      "url": "https://link.springer.com/article/10.1007/s00134-025-08137-z",
+      "language": "en",
+      "section": "Abstract, Results: First-line echocardiography and monitoring non-responders"
+    },
+    "fluid": {
+      "title": "ESICM: Guidelines on circulatory shock and hemodynamic monitoring (2025)",
+      "url": "https://pure.eur.nl/ws/portalfiles/portal/215348682/ESICM_guidelines_on_circulatory_shock_and_hemodynamic_monitoring_2025.pdf",
+      "language": "en",
+      "section": "Domain 2, recommendation 2.1, statements 10–11; Introduction, scope"
+    },
+    "target": {
+      "title": "ESICM: Guidelines on circulatory shock and hemodynamic monitoring (2025)",
+      "url": "https://pure.eur.nl/ws/portalfiles/portal/215348682/ESICM_guidelines_on_circulatory_shock_and_hemodynamic_monitoring_2025.pdf",
+      "language": "en",
+      "section": "Introduction: Mechanism-specific indications and targets of supportive treatment"
+    },
+    "ru-sepsis": {
+      "title": "Минздрав России: Сепсис (у взрослых)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_495762/4f5c6dabfe72a9518802ad67e8cb42dfd1ba33e8/",
+      "language": "ru",
+      "section": "Алгоритм интенсивной терапии при сепсисе: устранение источника сепсиса (гл. 3.1)"
+    },
+    "bleed": {
+      "title": "European guideline on management of major bleeding and coagulopathy following trauma, sixth edition (2023)",
+      "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1186%2Fs13054-023-04327-7/MediaObjects/13054_2023_4327_MOESM3_ESM.pdf",
+      "language": "en",
+      "section": "Additional file 3, Recommendation R6: Immediate intervention"
+    }
+  },
+  "claims": {
+    "normal_bp": {
+      "text": "Adult circulatory shock can be present without hypotension. Look for abnormal skin perfusion, low urine output or altered mental status.",
+      "quote": "abnormal skin perfusion, decreased urine output, and altered mental status. Although hypotension is commonly present, it is not required to define shock.",
+      "source_id": "definition"
+    },
+    "mechanisms": {
+      "text": "Shock may be hypovolaemic, cardiogenic, obstructive, distributive or a combination.",
+      "quote": "four basic mechanisms: hypo-volemic, cardiogenic, obstructive, or distributive, or a combination of these",
+      "source_id": "definition"
+    },
+    "lactate": {
+      "text": "Lactate is often elevated in shock and is one part of the overall perfusion assessment.",
+      "quote": "Lactate levels are typically increased (>2 mmol/L) in shock states",
+      "source_id": "definition"
+    },
+    "peripheral": {
+      "text": "Assess capillary refill, with skin temperature and mottling as additional signs of peripheral perfusion.",
+      "quote": "Monitoring skin perfusion should be performed using the assessment of CRT and this could be complemented this with the assessment of skin temperature and mottling.",
+      "source_id": "perfusion"
+    },
+    "abc": {
+      "text": "Assess airway, breathing, circulation, neurological status and exposure systematically, treating life threats as they are identified.",
+      "quote": "Use the Airway, Breathing, Circulation, Disability, Exposure (ABCDE) approach to assess and treat the patient. \n2. Do a complete initial assessment and re-assess regularly. \n3. Treat life-threatening problems before moving to the next part of assessment.",
+      "source_id": "resus"
+    },
+    "call_early": {
+      "text": "Call for appropriate help early and distribute tasks so monitoring, IV access and assessment can happen in parallel.",
+      "quote": "Call for appropriate help early. \n6. Use all members of the team. This enables interventions (e.g. assessment, attaching monitors, intravenous access) to be undertaken simultaneously.",
+      "source_id": "resus"
+    },
+    "echo": {
+      "text": "ESICM suggests echocardiography as first-line imaging to help distinguish shock type.",
+      "quote": "Panelists suggest using echocardiography as the first-line imaging modality to assess the type of shock (graded statement).",
+      "source_id": "monitoring"
+    },
+    "no_automatic_fluid": {
+      "text": "If shock persists after initial fluid resuscitation, assess fluid responsiveness before giving more fluid.",
+      "quote": "In patients with persistent shock after initial fluid resuscitation, fluid responsiveness should be assessed before continuing fluid resuscita- tion.",
+      "source_id": "fluid"
+    },
+    "targeted_support": {
+      "text": "The indications and targets for haemodynamic support depend on the shock mechanism and the patient’s condition.",
+      "quote": "Their indications and targets vary, depending on the mechanism(s) of shock and the patient’s condition.",
+      "source_id": "target"
+    },
+    "septic_source": {
+      "text": "For suspected septic shock, the Russian adult sepsis guideline calls for identifying an anatomical focus that requires urgent source control.",
+      "quote": "Выявление или исключение конкретного анатомического диагноза инфекции, требующего экстренного контроля источника",
+      "source_id": "ru-sepsis"
+    },
+    "control_bleeding": {
+      "text": "In trauma, an obvious bleeding source or suspected bleeding with haemorrhagic shock in extremis requires immediate bleeding control under the European trauma guideline.",
+      "quote": "patients with an obvious bleeding source and those presenting with haemorrhagic shock in extremis and a suspected source of bleeding undergo an immediate bleeding control procedure.",
+      "source_id": "bleed"
+    },
+    "serial": {
+      "text": "Repeated tissue perfusion assessment helps track the course of shock and response to treatment.",
+      "quote": "Serial assessment of tissue perfusion should be performed to follow shock evolution and to help assess the underlying pattern and the adequacy of CO and vascular function.",
+      "source_id": "perfusion"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise hypoperfusion without waiting for hypotension",
+      "body": [
+        "An adult becomes confused and mottled with delayed capillary refill, but the first blood pressure reading is not low. Treat the pattern as concerning for shock and assess trends, including urine output where measurable. Lactate can support the assessment, alongside bedside findings."
+      ],
+      "cite": [
+        "normal_bp",
+        "peripheral",
+        "lactate"
+      ],
+      "checks": [
+        {
+          "id": "shock-normal-bp",
+          "stem": "The blood pressure is not low, but the patient has signs of tissue hypoperfusion. Which conclusion is safest?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Shock is excluded by the blood pressure."
+            },
+            {
+              "key": "B",
+              "text": "Shock is possible without hypotension; assess urgently."
+            },
+            {
+              "key": "C",
+              "text": "Wait for a lower pressure before starting assessment."
+            }
+          ],
+          "correct": "B",
+          "explanation": "Tissue hypoperfusion can be present before a decrease in blood pressure.",
+          "claim": "normal_bp"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "first_actions",
+      "title": "Call early and treat threats during assessment",
+      "body": [
+        "Assess airway, breathing, circulation, neurological status and exposure, treating life threats as you find them. Ask for appropriate help early. Let the team assess, attach monitors and obtain IV access in parallel."
+      ],
+      "cite": [
+        "abc",
+        "call_early"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "mechanism",
+      "title": "Keep the four mechanisms in mind",
+      "body": [
+        "Look for clues to volume loss, pump failure, obstruction or distributive shock, and allow for more than one mechanism. Use focused bedside echocardiography when available to help clarify the pattern while care continues. Select support by the likely mechanism and the patient’s response."
+      ],
+      "cite": [
+        "mechanisms",
+        "echo",
+        "targeted_support"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "cause",
+      "title": "Treat the likely cause alongside support",
+      "body": [
+        "Start the specific emergency pathway as the leading mechanism emerges. In major trauma with obvious bleeding or extreme haemorrhagic shock and suspected bleeding, prioritise haemorrhage control. In suspected septic shock, identify whether there is an infectious focus that needs urgent source control. These are cause-specific pathways, not interchangeable regimens."
+      ],
+      "cite": [
+        "control_bleeding",
+        "septic_source",
+        "targeted_support"
+      ],
+      "checks": [
+        {
+          "id": "bleed-first",
+          "stem": "A severely injured adult has an obvious bleeding source and signs of shock. Which intervention must be prioritised?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Organise immediate control of the bleeding."
+            },
+            {
+              "key": "B",
+              "text": "Wait for the next lactate result before addressing bleeding."
+            },
+            {
+              "key": "C",
+              "text": "Give the same treatment used for every cause of shock."
+            }
+          ],
+          "correct": "A",
+          "explanation": "An obvious bleeding source requires urgent control in the trauma pathway.",
+          "claim": "control_bleeding"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "reassess",
+      "title": "Reassess before repeating treatment",
+      "body": [
+        "Repeat bedside perfusion assessment and review response to each intervention. If shock persists after initial fluid resuscitation, assess fluid responsiveness before giving additional fluid. Do not apply a fixed fluid volume or vasopressor strategy across all mechanisms."
+      ],
+      "cite": [
+        "serial",
+        "peripheral",
+        "no_automatic_fluid",
+        "targeted_support"
+      ],
+      "checks": [
+        {
+          "id": "repeat-bolus",
+          "stem": "Shock persists after initial fluid resuscitation. What should guide whether to continue giving fluid?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Give another bolus automatically in all cases."
+            },
+            {
+              "key": "B",
+              "text": "Base the decision only on one blood pressure reading."
+            },
+            {
+              "key": "C",
+              "text": "Assess fluid responsiveness and the clinical situation before giving more."
+            }
+          ],
+          "correct": "C",
+          "explanation": "Persistent shock does not prove that the patient will benefit from more fluid.",
+          "claim": "no_automatic_fluid"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "handover",
+      "title": "Communicate the unresolved threat",
+      "body": [
+        "Tell the receiving team which signs of hypoperfusion are present, the leading mechanism and alternatives, what was done and how the patient responded. Highlight ongoing deterioration and what urgent help or further reassessment is needed."
+      ],
+      "cite": [
+        "normal_bp",
+        "mechanisms",
+        "serial",
+        "call_early"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "emergency medicine",
+  "source": {
+    "title": "Минздрав России: Сепсис (у взрослых)",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_495762/4f5c6dabfe72a9518802ad67e8cb42dfd1ba33e8/",
+    "language": "ru",
+    "section": "Алгоритм интенсивной терапии при сепсисе: устранение источника сепсиса (гл. 3.1)"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
