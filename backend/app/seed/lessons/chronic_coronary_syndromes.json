@@ -1,0 +1,316 @@
+{
+  "slug": "chronic-coronary-syndromes",
+  "subject_slug": "cardiology",
+  "topic_slug": "chronic-coronary-syndromes",
+  "title": "Suspected stable angina in adults",
+  "summary": "Distinguish stable exertional symptoms from acute escalation and select testing under the relevant guideline.",
+  "minutes": 10,
+  "sources": {
+    "typical": {
+      "title": "NICE CG95: Recent-onset chest pain of suspected cardiac origin",
+      "url": "https://www.nice.org.uk/guidance/cg95/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.3.1, anginal pain features"
+    },
+    "change": {
+      "title": "NICE CG95: Recent-onset chest pain of suspected cardiac origin",
+      "url": "https://www.nice.org.uk/guidance/cg95/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.1.3, possible ACS with new or abruptly worsening pain"
+    },
+    "emergency": {
+      "title": "NICE CG95: Recent-onset chest pain of suspected cardiac origin",
+      "url": "https://www.nice.org.uk/guidance/cg95/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.1.7, suspected ACS with current chest pain"
+    },
+    "rfcl": {
+      "title": "ESC 2024: Chronic Coronary Syndromes guideline overview",
+      "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/chronic-coronary-syndromes/",
+      "language": "en",
+      "section": "2024 ESC overview, clinical likelihood model"
+    },
+    "esc-low": {
+      "title": "European Heart Journal: 10 key messages from the 2024 ESC chronic coronary syndromes guideline",
+      "url": "https://academic.oup.com/eurheartj/article/46/5/407/7921195",
+      "language": "en",
+      "section": "Initial diagnostic test by clinical likelihood, very-low likelihood"
+    },
+    "esc-ct": {
+      "title": "European Heart Journal: 10 key messages from the 2024 ESC chronic coronary syndromes guideline",
+      "url": "https://academic.oup.com/eurheartj/article/46/5/407/7921195",
+      "language": "en",
+      "section": "Initial diagnostic test by clinical likelihood, low to moderate"
+    },
+    "esc-stress": {
+      "title": "European Heart Journal: 10 key messages from the 2024 ESC chronic coronary syndromes guideline",
+      "url": "https://academic.oup.com/eurheartj/article/46/5/407/7921195",
+      "language": "en",
+      "section": "Initial diagnostic test by clinical likelihood, moderate to high"
+    },
+    "russia-probability": {
+      "title": "Минздрав России: Стабильная ишемическая болезнь сердца, КР 155_2 (2024)",
+      "url": "https://medvestnik.ru/cr/155_2.html",
+      "language": "ru",
+      "section": "Специфические методы диагностики, ПТВ 5–15% с модификаторами"
+    },
+    "russia-choice": {
+      "title": "Минздрав России: Стабильная ИБС, выбор неинвазивной визуализации",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-stabilnaia-ishemicheskaia-bolezn-serdtsa-utv_1/klinicheskie-rekomendatsii/2/2.4-instrumentalnye-diagnosticheskie-issledovaniia/2.4.1-neinvazivnye-metody-issledovaniia-pri/vybor-neinvazivnogo-vizualiziruiushchego-metoda-diagnostiki/",
+      "language": "ru",
+      "section": "Выбор неинвазивного визуализирующего метода диагностики, первый метод"
+    },
+    "russia-stress": {
+      "title": "Минздрав России: Стабильная ИБС, выбор неинвазивной визуализации",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-stabilnaia-ishemicheskaia-bolezn-serdtsa-utv_1/klinicheskie-rekomendatsii/2/2.4-instrumentalnye-diagnosticheskie-issledovaniia/2.4.1-neinvazivnye-metody-issledovaniia-pri/vybor-neinvazivnogo-vizualiziruiushchego-metoda-diagnostiki/",
+      "language": "ru",
+      "section": "Выбор неинвазивного визуализирующего метода, выбранные показания к стресс-визуализации"
+    },
+    "russia-ct-first": {
+      "title": "Минздрав России: Стабильная ишемическая болезнь сердца, КР 155_2 (2024)",
+      "url": "https://medvestnik.ru/cr/155_2.html",
+      "language": "ru",
+      "section": "Неинвазивные визуализирующие методы, КТ как альтернатива стресс-визуализации"
+    },
+    "russia-ct": {
+      "title": "Минздрав России: Стабильная ИБС, выбор неинвазивной визуализации",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-stabilnaia-ishemicheskaia-bolezn-serdtsa-utv_1/klinicheskie-rekomendatsii/2/2.4-instrumentalnye-diagnosticheskie-issledovaniia/2.4.1-neinvazivnye-metody-issledovaniia-pri/vybor-neinvazivnogo-vizualiziruiushchego-metoda-diagnostiki/",
+      "language": "ru",
+      "section": "Выбор неинвазивного визуализирующего метода, КТ после сомнительного стресс-теста"
+    },
+    "gtn": {
+      "title": "NICE CG95: Recent-onset chest pain of suspected cardiac origin",
+      "url": "https://www.nice.org.uk/guidance/cg95/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.1.4, response to GTN is not diagnostic in acute chest pain"
+    }
+  },
+  "claims": {
+    "typical": {
+      "text": "Constricting chest or referred discomfort, exertional provocation and relief with rest or GTN within about five minutes make up the NICE feature set.",
+      "quote": "- constricting discomfort in the front of the chest, or in the neck, shoulders, jaw or arms\n- precipitated by physical exertion \n- relieved by rest or GTN within about 5 minutes. [2010, amended 2016]",
+      "source_id": "typical"
+    },
+    "change": {
+      "text": "New chest pain or abrupt worsening of previously stable angina with recurrent symptoms at little or no exertion raises concern for ACS.",
+      "quote": "new onset chest pain, or abrupt deterioration in previously stable angina, with recurrent chest pain occurring frequently and with little or no exertion, and with episodes often lasting longer than 15 minutes.",
+      "source_id": "change"
+    },
+    "emergency": {
+      "text": "NICE calls for emergency hospital referral when ACS is suspected and chest pain is ongoing.",
+      "quote": "Refer people to hospital as an emergency if an ACS is suspected (see recommendation 1.2.1.3) and:\n\n- they currently have chest pain or",
+      "source_id": "emergency"
+    },
+    "rfcl": {
+      "text": "ESC uses a risk factor-weighted clinical likelihood model for obstructive CAD.",
+      "quote": "These guidelines recommend using a risk factor-weighted clinical likelihood model to estimate the most up-to-date clinical likelihood of obstructive coronary artery disease (CAD).",
+      "source_id": "rfcl"
+    },
+    "esc_low": {
+      "text": "ESC considers deferring further testing at very-low likelihood, at or below 5%.",
+      "quote": "- Very-low likelihood (≤5%): consider deferring further testing. Treat risk factors and symptoms.",
+      "source_id": "esc-low"
+    },
+    "esc_ct": {
+      "text": "ESC uses coronary CT angiography as an option at low-to-moderate clinical likelihood, above 5% through 50%.",
+      "quote": "- Low-to-moderate likelihood (>5% to 50%): coronary computed tomography angiography (CCTA).",
+      "source_id": "esc-ct"
+    },
+    "esc_stress": {
+      "text": "ESC uses functional imaging to assess inducible ischaemia at moderate-to-high likelihood, above 15% through 85%.",
+      "quote": "- Moderate-to-high likelihood (>15% to 85%): functional cardiac imaging to assess inducible ischaemia and its severity.",
+      "source_id": "esc-stress"
+    },
+    "russia_probability": {
+      "text": "Russian guidance recommends further non-invasive imaging with a 5–15% pretest probability if symptoms are typical and/or factors increase probability.",
+      "quote": "Пациентам с низкой ПТВ ИБС (5–15%) и типичными симптомами и/или факторами, повышающими ПТВ (см. выше) рекомендуется проведение дополнительных специфических неинвазивных визуализирующих тестов для подтверждения или исключения диагноза ИБС",
+      "source_id": "russia-probability"
+    },
+    "russia_choice": {
+      "text": "Russian guidance bases the first imaging choice on probability, patient and test features, and technical resources and expertise.",
+      "quote": "на основании ПТВ ИБС, особенностей пациента и собственно метода диагностики (переносимость нагрузки, вероятность получения изображения хорошего качества, наличие лучевой нагрузки, риски и противопоказания), технических возможностей медицинской организации и уровня квалификации специалистов",
+      "source_id": "russia-choice"
+    },
+    "russia_stress": {
+      "text": "In the Russian recommendation, higher pretest probability, likely revascularization and a need to assess viability are reasons to choose stress imaging first when feasible.",
+      "quote": "более высокой ПТВ ИБС (> 15%), высокой вероятностью выполнения реваскуляризации, необходимостью оценки жизнеспособности миокарда при наличии технической возможности и специалистов рекомендуется выбирать один из визуализирующих нагрузочных стресс-методов",
+      "source_id": "russia-stress"
+    },
+    "russia_ct_first": {
+      "text": "Russian guidance also allows coronary CT angiography as first non-invasive imaging, as an alternative to stress imaging.",
+      "quote": "компьютерно-томографическая коронарография) рекомендуется в качестве первого неинвазивного визуализирующего метода диагностики ИБС как альтернатива визуализирующим стресс-методам",
+      "source_id": "russia-ct-first"
+    },
+    "russia_ct": {
+      "text": "Russian guidance recommends coronary CT angiography, when available, as a second test after non-informative or equivocal stress imaging.",
+      "quote": "Компьютерно-томографическая коронарография рекомендуется (при наличии возможности) в качестве второго неинвазивного метода диагностики пациентам, у которых визуализирующий стресс-тест оказался неинформативным или сомнительным",
+      "source_id": "russia-ct"
+    },
+    "gtn": {
+      "source_id": "gtn",
+      "text": "In the acute chest pain pathway NICE advises against using the response to glyceryl trinitrate to make a diagnosis.",
+      "quote": "Do not use people's response to glyceryl trinitrate (GTN) to make a diagnosis."
+    }
+  },
+  "steps": [
+    {
+      "id": "stable",
+      "title": "Recognise a stable exertional pattern",
+      "body": [
+        "The classic NICE features are constricting chest or referred discomfort, provoked by exertion and relieved by rest or GTN in about five minutes. Ask whether the pattern has changed."
+      ],
+      "cite": [
+        "typical",
+        "change"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "acute",
+      "title": "Switch to acute assessment when the pattern changes",
+      "body": [
+        "New or abruptly worsening symptoms with little or no effort can indicate ACS. If ACS is suspected and the patient has ongoing chest pain, NICE calls for emergency hospital referral. Do not route this patient to scheduled stable angina testing.",
+        "Relief after glyceryl trinitrate does not establish the diagnosis in acute chest pain."
+      ],
+      "cite": [
+        "change",
+        "emergency",
+        "gtn"
+      ],
+      "checks": [
+        {
+          "id": "acute-escalation",
+          "stem": "An adult with prior exertional chest discomfort now has ongoing chest pain at rest and suspected acute coronary syndrome. What does NICE advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Schedule outpatient stress imaging"
+            },
+            {
+              "key": "B",
+              "text": "Refer to hospital as an emergency"
+            },
+            {
+              "key": "C",
+              "text": "Wait to see whether pain returns with effort"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Ongoing pain when ACS is suspected requires emergency assessment.",
+          "claim": "emergency"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "model",
+      "title": "Estimate ESC clinical likelihood after acute concerns are addressed",
+      "body": [
+        "For suspected chronic coronary syndrome, ESC estimates obstructive disease using a risk factor-weighted clinical likelihood model. At very-low likelihood (5% or less), further diagnostic testing can be deferred in selected cases."
+      ],
+      "cite": [
+        "rfcl",
+        "esc_low"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "esc-imaging",
+      "title": "Choose between anatomic and functional testing under ESC",
+      "body": [
+        "ESC lists coronary CT angiography above 5% through 50% clinical likelihood and functional imaging above 15% through 85% to identify inducible ischaemia. The ranges overlap, so these are not two mutually exclusive thresholds or one universal test.",
+        "In the overlap, choose according to the question anatomy versus ischaemia and the suitability of the test. Do not transfer these likelihood bands to the Russian pretest probability pathway."
+      ],
+      "cite": [
+        "esc_ct",
+        "esc_stress"
+      ],
+      "checks": [
+        {
+          "id": "esc-option",
+          "stem": "What anatomic non-invasive test does ESC list in its low-to-moderate clinical likelihood range?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Coronary CT angiography"
+            },
+            {
+              "key": "B",
+              "text": "Immediate invasive angiography for every patient"
+            },
+            {
+              "key": "C",
+              "text": "Chest radiography to establish a coronary stenosis"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Coronary CT angiography assesses coronary anatomy in the cited ESC range.",
+          "claim": "esc_ct"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "russian",
+      "title": "Apply the Russian pretest and test-selection rules in their own context",
+      "body": [
+        "Under Russian guidance, a 5–15% pretest probability with typical symptoms and/or probability-increasing factors supports additional non-invasive imaging. Coronary CT angiography can be a first-test alternative to stress imaging. The first modality depends on patient features, test suitability, local resources and expertise rather than the number alone."
+      ],
+      "cite": [
+        "russia_probability",
+        "russia_choice",
+        "russia_ct_first"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "russian-alternatives",
+      "title": "Use the next test to answer the remaining question",
+      "body": [
+        "The Russian guideline lists circumstances favouring stress imaging first, including higher pretest probability and possible revascularization. It also recommends coronary CT angiography if available as a second test after equivocal or non-informative stress imaging. Keep this sequence separate from ESC likelihood bands."
+      ],
+      "cite": [
+        "russia_stress",
+        "russia_ct"
+      ],
+      "checks": [
+        {
+          "id": "russian-second",
+          "stem": "In the Russian guideline, what second non-invasive test is recommended if stress imaging is non-informative and the second test is available?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chest radiograph to establish ischaemia"
+            },
+            {
+              "key": "B",
+              "text": "No assessment is needed in all such cases"
+            },
+            {
+              "key": "C",
+              "text": "Coronary CT angiography"
+            }
+          ],
+          "correct": "C",
+          "explanation": "A nondiagnostic stress study can be followed by anatomical imaging with coronary CT angiography.",
+          "claim": "russia_ct"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "cardiology",
+  "source": {
+    "title": "Минздрав России: Стабильная ишемическая болезнь сердца, КР 155_2 (2024)",
+    "url": "https://medvestnik.ru/cr/155_2.html",
+    "language": "ru",
+    "section": "Специфические методы диагностики, ПТВ 5–15% с модификаторами"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

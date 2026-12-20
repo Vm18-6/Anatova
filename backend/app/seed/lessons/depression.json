@@ -1,0 +1,303 @@
+{
+  "slug": "depression",
+  "subject_slug": "psychiatry",
+  "topic_slug": "depression",
+  "title": "Initial assessment and management of depression in adults",
+  "summary": "Assess symptoms and function, consider bipolar disorder and immediate safety, and choose initial care and follow-up using the applicable guideline.",
+  "minutes": 11,
+  "sources": {
+    "assess": {
+      "title": "NICE NG222: Depression in adults: treatment and management",
+      "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations/",
+      "language": "en",
+      "section": "1.2.6, comprehensive initial assessment"
+    },
+    "bipolar": {
+      "title": "NICE CG185: Bipolar disorder: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.1, bipolar features in primary care"
+    },
+    "direct": {
+      "title": "NICE NG222: Depression in adults: treatment and management",
+      "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations/",
+      "language": "en",
+      "section": "1.2.8, suicide risk and help appropriate to need"
+    },
+    "urgent": {
+      "title": "NICE NG222: Depression in adults: treatment and management",
+      "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations/",
+      "language": "en",
+      "section": "1.2.9, considerable immediate risk"
+    },
+    "ru-urgent": {
+      "title": "Минздрав России: Депрессивный эпизод, рекуррентное депрессивное расстройство, организация помощи",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_484489/ec278c834be95a8feded8b04cdcd7446364847e9/",
+      "language": "ru",
+      "section": "6. Организация оказания медицинской помощи, госпитализация"
+    },
+    "guided": {
+      "title": "NICE NG222: Depression in adults: treatment and management",
+      "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations/",
+      "language": "en",
+      "section": "1.5.2, first-line options for less severe depression"
+    },
+    "no-routine": {
+      "title": "NICE NG222: Depression in adults: treatment and management",
+      "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations/",
+      "language": "en",
+      "section": "1.5.3, antidepressants not routinely first-line for less severe depression"
+    },
+    "ru-med": {
+      "title": "Минздрав России: Депрессивный эпизод, рекуррентное депрессивное расстройство, КР 301_3 (2024)",
+      "url": "https://medvestnik.ru/cr/301_3.html",
+      "language": "ru",
+      "section": "3.1.1. Купирующая терапия ДЭ легкой степени, лекарственная терапия"
+    },
+    "ru-psy": {
+      "title": "Минздрав России: Депрессивный эпизод, рекуррентное депрессивное расстройство, КР 301_3 (2024)",
+      "url": "https://medvestnik.ru/cr/301_3.html",
+      "language": "ru",
+      "section": "3.1.1. Купирующая терапия ДЭ легкой степени, комментарий"
+    },
+    "untreated": {
+      "title": "NICE NG222: Depression in adults: treatment and management",
+      "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations/",
+      "language": "en",
+      "section": "1.5.1, active monitoring when treatment is declined or symptoms are improving"
+    },
+    "treated": {
+      "title": "NICE NG222: Depression in adults: treatment and management",
+      "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations/",
+      "language": "en",
+      "section": "1.4.3, treatment response monitoring"
+    },
+    "one-week": {
+      "title": "NICE NG222: Depression in adults: treatment and management",
+      "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations/",
+      "language": "en",
+      "section": "1.4.22, review after starting or increasing antidepressants at age 18–25 or increased suicide risk"
+    }
+  },
+  "claims": {
+    "assess": {
+      "text": "Assess severity, previous history, duration and course, and functional impairment rather than relying on a symptom count alone.",
+      "quote": "that does not rely simply on a symptom count when assessing a person who may have depression, but also takes into account severity of symptoms, previous history, duration and course of illness. Also, take into account both the degree of functional impairment",
+      "source_id": "assess"
+    },
+    "bipolar": {
+      "text": "Ask about prior overactivity or disinhibition. In NICE primary care guidance, episodes of at least four days prompt consideration of specialist assessment, not an automatic bipolar diagnosis.",
+      "quote": "When adults present in primary care with depression, ask about previous periods of overactivity or disinhibited behaviour. If the overactivity or disinhibited behaviour lasted for 4 days or more, consider referral for a specialist mental health assessment.",
+      "source_id": "bipolar"
+    },
+    "direct": {
+      "text": "Ask directly about suicidal thoughts and intent. If there is risk, assess support and access to help and arrange help appropriate to the level of need.",
+      "quote": "Always ask people with depression directly about suicidal ideation and intent. If there is a risk of self-harm or suicide:\n\n- assess whether the person has adequate social support and is aware of sources of help\n- arrange help appropriate to the level of need",
+      "source_id": "direct"
+    },
+    "urgent": {
+      "text": "Considerable immediate risk to self or others warrants urgent referral to specialist mental health services.",
+      "quote": "If a person with depression presents considerable immediate risk to themselves or others, refer them urgently to specialist mental health services. [2009]",
+      "source_id": "urgent"
+    },
+    "ru_urgent": {
+      "text": "High suicide risk is a Russian indication for inpatient care regardless of depression severity.",
+      "quote": "- наличии высокого суицидального риска независимо от степени тяжести депрессии;",
+      "source_id": "ru-urgent"
+    },
+    "guided": {
+      "text": "For a new episode of less severe depression, NICE considers starting with the least intrusive appropriate option, such as guided self-help.",
+      "quote": "take into account that all treatments in table 1 can be used as first-line treatments, but consider the least intrusive and least resource intensive treatment first (guided self-help)",
+      "source_id": "guided"
+    },
+    "no_routine": {
+      "text": "NICE does not routinely offer antidepressants first-line for less severe depression, unless that is the person’s informed preference.",
+      "quote": "Do not routinely offer antidepressant medication as first-line treatment for less severe depression. Only offer it if that is the person's informed preference. [2022]",
+      "source_id": "no-routine"
+    },
+    "ru_med": {
+      "text": "For a diagnosed mild depressive episode, the Russian guideline recommends oral antidepressants, including SSRIs.",
+      "quote": "Пациентам с легким ДЭ с целью купирования депрессивной симптоматики и достижения ремиссии рекомендовано назначение АД в пероральной форме: СИОЗС",
+      "source_id": "ru-med"
+    },
+    "ru_psy": {
+      "text": "The Russian mild depressive episode recommendation notes that psychotherapy, psychoeducation or social rehabilitation alone can be appropriate in some cases.",
+      "quote": "при лечении пациентов с легким ДЭ в некоторых случаях можно ограничиться применением психотерапевтических, психообразовательных или социально-реабилитационных методов",
+      "source_id": "ru-psy"
+    },
+    "untreated": {
+      "text": "For less severe depression where treatment is declined or symptoms are improving, NICE arranges a further assessment normally within two to four weeks.",
+      "quote": "- arrange a further assessment, normally within 2 to 4 weeks",
+      "source_id": "untreated"
+    },
+    "treated": {
+      "text": "NICE generally reviews response to depression treatment between two and four weeks after starting.",
+      "quote": "- review how well the treatment is working with the person between 2 and 4 weeks after starting treatment",
+      "source_id": "treated"
+    },
+    "one_week": {
+      "text": "For adults aged 18–25 or those at increased suicide risk, NICE reviews suicidality one week after starting or increasing the antidepressant.",
+      "quote": "When prescribing antidepressant medication for people with depression who are aged 18 to 25 years or are thought to be at increased risk of suicide:\n\n- assess their mental state and mood before starting the prescription, ideally in person (or by video call or by telephone call if in-person assessment is not possible, or not preferred)\n- be aware of the possible increased prevalence of suicidal thoughts, self-harm and suicide in the early stages of antidepressant treatment, and ensure that a risk management strategy is in place (see the section on risk assessment and management)\n- review them 1 week after starting the antidepressant medication or increasing the dose for suicidality",
+      "source_id": "one-week"
+    }
+  },
+  "steps": [
+    {
+      "id": "assessment",
+      "title": "Assess symptoms, duration and impact",
+      "body": [
+        "NICE calls for a full assessment rather than diagnosis from a symptom tally alone. Review severity, previous episodes, duration and course, and the person’s ability to function in daily life."
+      ],
+      "cite": [
+        "assess"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "bipolar",
+      "title": "Ask about previous activation before deciding on a unipolar pathway",
+      "body": [
+        "Ask about distinct past periods of overactivity or disinhibited behaviour. In NICE primary care guidance, if such a period lasted four days or more, consider specialist mental health assessment. A positive history does not diagnose bipolar disorder by itself."
+      ],
+      "cite": [
+        "bipolar"
+      ],
+      "checks": [
+        {
+          "id": "bipolar-referral",
+          "stem": "An adult presenting with depression describes five previous days of unusually high activity and disinhibition. What does NICE bipolar guidance advise in primary care?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Treat this history as proof of unipolar depression"
+            },
+            {
+              "key": "B",
+              "text": "Consider specialist mental health assessment"
+            },
+            {
+              "key": "C",
+              "text": "Diagnose bipolar disorder from duration alone"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Four days or more is a prompt to consider specialist assessment, not a diagnostic threshold by itself.",
+          "claim": "bipolar"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "safety",
+      "title": "Ask directly and act on immediate risk",
+      "body": [
+        "Ask directly about suicidal thoughts and intent. Assess available support and arrange help at the right urgency. NICE calls for urgent specialist referral when there is considerable immediate risk to the patient or others. The Russian guideline identifies high suicide risk as an indication for inpatient care regardless of episode severity."
+      ],
+      "cite": [
+        "direct",
+        "urgent",
+        "ru_urgent"
+      ],
+      "checks": [
+        {
+          "id": "urgent-risk",
+          "stem": "An adult with depression presents a considerable immediate risk to themselves. What action does NICE advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Schedule a routine review in several weeks"
+            },
+            {
+              "key": "B",
+              "text": "Use the low-severity self-help pathway alone"
+            },
+            {
+              "key": "C",
+              "text": "Refer urgently to specialist mental health services"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Immediate risk changes the urgency independently of routine follow-up or symptom severity.",
+          "claim": "urgent"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "nice-options",
+      "title": "Discuss NICE choices for less severe depression",
+      "body": [
+        "NICE considers an appropriate, low-burden option such as guided self-help first. Antidepressants are not routinely first-line unless they are the person’s informed preference. Choose together according to clinical needs and preferences."
+      ],
+      "cite": [
+        "guided",
+        "no_routine"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "russian-options",
+      "title": "Keep the Russian mild-episode recommendation separate",
+      "body": [
+        "For a diagnosed mild depressive episode, the Russian guideline recommends oral antidepressant options, including SSRIs. It notes that some patients can be managed with psychotherapy, psychoeducation or social rehabilitation alone. This is a separate recommendation for a diagnosed mild episode, not the NICE less severe pathway."
+      ],
+      "cite": [
+        "ru_med",
+        "ru_psy",
+        "no_routine"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "followup",
+      "title": "Match the follow-up clock to the situation",
+      "body": [
+        "For less severe depression that is improving or when treatment is declined, NICE usually reassesses within two to four weeks. NICE also generally reviews treatment response two to four weeks after starting. After starting or increasing an antidepressant in adults aged 18–25 or with increased suicide risk, reassess suicidality at one week. These are planned checks, not reasons to wait if risk increases."
+      ],
+      "cite": [
+        "untreated",
+        "treated",
+        "one_week",
+        "urgent"
+      ],
+      "checks": [
+        {
+          "id": "one-week",
+          "stem": "A 22-year-old starts an antidepressant. When does NICE advise checking suicidality after starting it?",
+          "options": [
+            {
+              "key": "A",
+              "text": "After one week"
+            },
+            {
+              "key": "B",
+              "text": "Only once remission occurs"
+            },
+            {
+              "key": "C",
+              "text": "At the first annual review"
+            }
+          ],
+          "correct": "A",
+          "explanation": "NICE specifies a one-week check after starting or increasing an antidepressant for people aged 18–25 or with increased suicide risk.",
+          "claim": "one_week"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "psychiatry",
+  "source": {
+    "title": "Минздрав России: Депрессивный эпизод, рекуррентное депрессивное расстройство, организация помощи",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_484489/ec278c834be95a8feded8b04cdcd7446364847e9/",
+    "language": "ru",
+    "section": "6. Организация оказания медицинской помощи, госпитализация"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
