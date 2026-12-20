@@ -1,0 +1,302 @@
+{
+  "slug": "gallbladder-and-biliary-surgery",
+  "subject_slug": "general-surgery",
+  "topic_slug": "gallbladder-and-biliary-surgery",
+  "title": "Suspected acute cholecystitis in adults",
+  "summary": "Assess for gallbladder inflammation, choose ultrasound first, and separate biliary colic, cholecystitis and suspected cholangitis.",
+  "minutes": 10,
+  "sources": {
+    "combine": {
+      "title": "WSES 2020: Acute calculous cholecystitis guideline",
+      "url": "https://link.springer.com/article/10.1186/s13017-020-00336-x",
+      "language": "en",
+      "section": "Diagnosis, recommendation 1.2"
+    },
+    "features": {
+      "title": "WSES 2020: Acute calculous cholecystitis guideline",
+      "url": "https://link.springer.com/article/10.1186/s13017-020-00336-x",
+      "language": "en",
+      "section": "Diagnosis, useful clinical features of acute calculous cholecystitis"
+    },
+    "ultrasound": {
+      "title": "NICE CG188: Gallstone disease",
+      "url": "https://www.nice.org.uk/guidance/cg188/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.1, first investigations for suspected gallstone disease"
+    },
+    "acc-us": {
+      "title": "WSES 2020: Acute calculous cholecystitis guideline",
+      "url": "https://link.springer.com/article/10.1186/s13017-020-00336-x",
+      "language": "en",
+      "section": "Diagnosis, recommendation 1.3"
+    },
+    "colic": {
+      "title": "Минздрав России: Желчнокаменная болезнь, взрослые",
+      "url": "https://base.garant.ru/411204763/",
+      "language": "ru",
+      "section": "1.6. Клиническая картина, желчная колика и осложнения"
+    },
+    "cholangitis": {
+      "title": "Tokyo Guidelines 2018: Diagnosis and severity grading of acute cholangitis",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jhbp.512",
+      "language": "en",
+      "section": "Table 2, suspected acute cholangitis: systemic inflammation plus cholestasis or biliary imaging findings"
+    },
+    "no-jaundice": {
+      "title": "Tokyo Guidelines 2018: Diagnosis and severity grading of acute cholangitis",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jhbp.512",
+      "language": "en",
+      "section": "Diagnostic criteria, cholestasis"
+    },
+    "urgent-biliary": {
+      "title": "Tokyo Guidelines 2018: Initial management of acute biliary infection",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jhbp.509",
+      "language": "en",
+      "section": "Initial management of suspected acute biliary infection"
+    },
+    "shock-drainage": {
+      "title": "ESGE: Endoscopic management of common bile duct stones",
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2019_a_0862_0346.pdf",
+      "language": "en",
+      "section": "Main recommendations, biliary drainage for severe acute cholangitis with septic shock"
+    },
+    "duct-imaging": {
+      "title": "NICE CG188: Gallstone disease",
+      "url": "https://www.nice.org.uk/guidance/cg188/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.2, possible common bile duct stone not seen on ultrasound"
+    },
+    "nice-surgery": {
+      "title": "NICE CG188: Gallstone disease",
+      "url": "https://www.nice.org.uk/guidance/cg188/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.4, timing for acute cholecystitis"
+    },
+    "ru-surgery": {
+      "title": "Минздрав России: Желчнокаменная болезнь",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_495550/689271bf5a3e5b04f55f967512e858dae509d0f8/",
+      "language": "ru",
+      "section": "Острый калькулезный холецистит, ранняя холецистэктомия"
+    }
+  },
+  "claims": {
+    "combine": {
+      "text": "Assess suspected calculous cholecystitis with history, examination, laboratory tests and imaging in combination.",
+      "quote": "For the diagnosis of ACC, we suggest using a combination of detailed history, complete clinical examination, laboratory tests and imaging investigations. However, the best combination is not known.",
+      "source_id": "combine"
+    },
+    "features": {
+      "text": "Right upper quadrant pain or tenderness, fever, vomiting and Murphy’s sign support possible acute cholecystitis.",
+      "quote": "- History and clinical examination: fever, right upper quadrant pain or tenderness, vomiting or food intolerance; Murphy’s sign",
+      "source_id": "features"
+    },
+    "ultrasound": {
+      "text": "NICE offers liver function tests and ultrasound for suspected gallstone disease.",
+      "quote": "Offer liver function tests and ultrasound to people with suspected gallstone disease",
+      "source_id": "ultrasound"
+    },
+    "acc_us": {
+      "text": "WSES recommends abdominal ultrasound as initial imaging for suspected acute calculous cholecystitis.",
+      "quote": "We recommend the use of abdominal ultrasound (US) as the preferred initial imaging technique, in view of its cost-effectiveness, wide availability, reduced invasiveness and good accuracy for gallstones disease.",
+      "source_id": "acc-us"
+    },
+    "colic": {
+      "text": "Minzdrav flags biliary pain continuing more than 6 hours as a clue to acute cholecystitis.",
+      "quote": "приступ желчной колики продолжается > 6 ч, следует заподозрить развитие ОХ.",
+      "source_id": "colic"
+    },
+    "cholangitis": {
+      "text": "Tokyo criteria suspect cholangitis when a sign of systemic inflammation coexists with a sign of cholestasis or relevant biliary imaging.",
+      "quote": "A. Systemic inflammation\n\nA-1. Fever and/or shaking chills\n\nA-2. Laboratory data: evidence of inflammatory response\n\nB. Cholestasis\n\nB-1. Jaundice\n\nB-2. Laboratory data: abnormal liver function tests\n\nC. Imaging\n\nC-1. Biliary dilatation\n\nC-2. Evidence of the etiology on imaging (stricture, stone, stent etc.)\n\nSuspected diagnosis: one item in A + one item in either B or C",
+      "source_id": "cholangitis"
+    },
+    "no_jaundice": {
+      "text": "Absence of visible jaundice does not exclude cholangitis; abnormal liver blood tests can show cholestasis.",
+      "quote": "a diagnosis of AC can still be made in the absence of jaundice, based on elevated alkaline phosphatase (ALP), gamma-glutamyltransferase (GTP), leucinaminopeptidase and transaminases (aspartate aminotransferase (AST) and alanine aminotransferase (ALT)) in the blood test results.",
+      "source_id": "no-jaundice"
+    },
+    "urgent_biliary": {
+      "text": "Check vital signs in suspected acute biliary infection. If the patient needs urgent treatment, begin immediately without waiting for diagnostic confirmation.",
+      "quote": "If the case is judged to be urgent, initial medical treatment should be started immediately including respiratory/circulatory management if required, without waiting for the definitive diagnosis.",
+      "source_id": "urgent-biliary"
+    },
+    "shock_drainage": {
+      "text": "ESGE recommends biliary drainage, preferably endoscopic, as soon as possible and within 12 hours for acute cholangitis with septic shock.",
+      "quote": "ESGE recommends the following timing for biliary drainage, preferably endoscopic, in patients with acute cholangitis, classified according to the 2018 revision of the Tokyo Guidelines: – severe, as soon as possible and within 12 hours for patients with septic shock",
+      "source_id": "shock-drainage"
+    },
+    "duct_imaging": {
+      "text": "NICE considers magnetic resonance cholangiopancreatography when ultrasound does not show a common bile duct stone but the duct is dilated or liver function tests are abnormal.",
+      "quote": "Consider magnetic resonance cholangiopancreatography (MRCP) if ultrasound has not detected common bile duct stones but the:\n\n- bile duct is dilated and/or\n- liver function test results are abnormal.",
+      "source_id": "duct-imaging"
+    },
+    "nice_surgery": {
+      "text": "NICE offers early laparoscopic cholecystectomy within 1 week of the diagnosis of acute cholecystitis.",
+      "quote": "Offer early laparoscopic cholecystectomy (to be carried out within 1 week of diagnosis) to people with acute cholecystitis.",
+      "source_id": "nice-surgery"
+    },
+    "ru_surgery": {
+      "text": "In acute calculous cholecystitis Minzdrav recommends early cholecystectomy, preferably laparoscopic, within the first 72 hours from illness onset when operative arrangements are ready.",
+      "quote": "Пациентам с острым калькулезным холециститом с целью предотвращения возможных осложнений рекомендуется выполнять раннюю холецистэктомию (в первые 72 часа от начала заболевания), предпочтительно - лапароскопическим доступом (A16.14.009.002 Холецистэктомия лапароскопическая), как только подготовлены соответствующие условия для оперативного вмешательства",
+      "source_id": "ru-surgery"
+    }
+  },
+  "steps": [
+    {
+      "id": "clinical",
+      "title": "Assess for gallbladder inflammation",
+      "body": [
+        "Right upper quadrant pain or tenderness, fever, vomiting or a Murphy’s sign can support acute cholecystitis. Interpret history, examination, labs and imaging together rather than diagnosing from a single feature."
+      ],
+      "cite": [
+        "combine",
+        "features"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "ultrasound",
+      "title": "Start with ultrasound and liver tests",
+      "body": [
+        "NICE uses liver function tests and ultrasound for suspected gallstone disease. WSES also recommends abdominal ultrasound as first imaging for suspected acute calculous cholecystitis."
+      ],
+      "cite": [
+        "ultrasound",
+        "acc_us"
+      ],
+      "checks": [
+        {
+          "id": "first-imaging",
+          "stem": "Suspected gallstone disease is being evaluated in a stable adult. Which initial tests does NICE recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No testing if gallstones are suspected"
+            },
+            {
+              "key": "B",
+              "text": "Liver function tests and ultrasound"
+            },
+            {
+              "key": "C",
+              "text": "Routine invasive cholangiography first"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Ultrasound and liver blood tests are the NICE initial tests.",
+          "claim": "ultrasound"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "colic",
+      "title": "Reassess prolonged pain or new systemic symptoms",
+      "body": [
+        "Do not assume that persistent biliary pain is simple colic. The Minzdrav gallstone guideline flags pain lasting more than 6 hours as a clue to acute cholecystitis. This is a warning clue, not a reason to wait 6 hours before assessment."
+      ],
+      "cite": [
+        "colic"
+      ],
+      "checks": [
+        {
+          "id": "not-simple-colic",
+          "stem": "An adult reports biliary-type pain that has persisted for 7 hours. What does the Minzdrav gallstone guideline suggest?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Suspect acute cholecystitis"
+            },
+            {
+              "key": "B",
+              "text": "Duration automatically proves uncomplicated colic"
+            },
+            {
+              "key": "C",
+              "text": "The duration alone excludes gallbladder inflammation"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Persistent pain beyond 6 hours raises suspicion, but findings must be assessed together.",
+          "claim": "colic"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "duct",
+      "title": "Recognise suspected cholangitis as a separate pathway",
+      "body": [
+        "Systemic inflammation together with evidence of cholestasis or a duct abnormality should raise concern for cholangitis. Visible jaundice need not be present if liver tests suggest cholestasis. Measure vital signs and escalate urgent infection without waiting for certainty. ESGE recommends biliary drainage as soon as possible and within 12 hours in cholangitis with septic shock."
+      ],
+      "cite": [
+        "cholangitis",
+        "no_jaundice",
+        "urgent_biliary",
+        "shock_drainage"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "further-imaging",
+      "title": "Investigate possible duct stones when indicated",
+      "body": [
+        "If initial ultrasound does not show a common bile duct stone but the duct is dilated or liver tests are abnormal, consider magnetic resonance cholangiopancreatography under NICE. This diagnostic option is not a reason to postpone urgent treatment for an unstable patient."
+      ],
+      "cite": [
+        "duct_imaging",
+        "urgent_biliary"
+      ],
+      "checks": [
+        {
+          "id": "further-imaging",
+          "stem": "A stable adult has a dilated bile duct and abnormal liver tests, but ultrasound shows no duct stone. Which test does NICE advise considering?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No further assessment is ever needed"
+            },
+            {
+              "key": "B",
+              "text": "Plain chest radiography as the biliary test"
+            },
+            {
+              "key": "C",
+              "text": "Magnetic resonance cholangiopancreatography"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Ultrasound can miss a common bile duct stone; dilatation or abnormal liver tests support further targeted imaging.",
+          "claim": "duct_imaging"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "timing",
+      "title": "Attribute the surgical timing to its own guideline",
+      "body": [
+        "NICE offers early laparoscopic cholecystectomy within 1 week of diagnosis of acute cholecystitis. The Minzdrav gallstone recommendation for acute calculous cholecystitis calls for early surgery, preferably laparoscopic, in the first 72 hours from onset when arrangements are ready. Do not equate time from diagnosis with time from symptom onset."
+      ],
+      "cite": [
+        "nice_surgery",
+        "ru_surgery"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "surgery",
+  "source": {
+    "title": "Минздрав России: Желчнокаменная болезнь, взрослые",
+    "url": "https://base.garant.ru/411204763/",
+    "language": "ru",
+    "section": "1.6. Клиническая картина, желчная колика и осложнения"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

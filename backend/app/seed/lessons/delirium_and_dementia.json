@@ -1,0 +1,322 @@
+{
+  "slug": "delirium-and-dementia",
+  "subject_slug": "psychiatry",
+  "topic_slug": "delirium-and-dementia",
+  "title": "Delirium in hospitalized adults",
+  "summary": "Recognise a recent fluctuating change, assess with the right tool, and treat causes while supporting the patient.",
+  "minutes": 10,
+  "sources": {
+    "recent": {
+      "title": "NICE CG103: Delirium: prevention, diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.1, indicators of delirium at presentation"
+    },
+    "hypoactive": {
+      "title": "NICE CG103: Delirium: prevention, diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.2, hypoactive delirium"
+    },
+    "fourat": {
+      "title": "NICE CG103: Delirium: prevention, diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.1, assessment with the 4AT"
+    },
+    "icu": {
+      "title": "NICE CG103: Delirium: prevention, diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.1, exceptions to 4AT in critical care and recovery room"
+    },
+    "diagnosis": {
+      "title": "NICE CG103: Delirium: prevention, diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.2, final diagnosis after assessment"
+    },
+    "dementia": {
+      "title": "NICE CG103: Delirium: prevention, diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.3, distinguishing delirium from dementia or delirium superimposed on dementia"
+    },
+    "causes": {
+      "title": "NICE CG103: Delirium: prevention, diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+      "language": "en",
+      "section": "1.7.1, identify and manage underlying causes"
+    },
+    "ru-examples": {
+      "title": "Минздрав России, КР 742_2 (2026): Делирий, не обусловленный алкоголем и другими психоактивными веществами, у лиц пожилого и старческого возраста",
+      "url": "https://pravo.ppt.ru/klinicheskie-rekomendatsii/357555",
+      "language": "ru",
+      "section": "3. Тактика ведения пациента с делирием, первая линия: этап I, пп. 1–2"
+    },
+    "orientation": {
+      "title": "NICE CG103: Delirium: prevention, diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+      "language": "en",
+      "section": "1.7.2, communication, reorientation, reassurance and involving carers"
+    },
+    "deescalation": {
+      "title": "NICE CG103: Delirium: prevention, diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+      "language": "en",
+      "section": "1.7.3, verbal and non-verbal de-escalation first"
+    },
+    "medication": {
+      "title": "NICE CG103: Delirium: prevention, diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+      "language": "en",
+      "section": "1.7.4, when to consider short-term haloperidol"
+    },
+    "risks": {
+      "title": "MHRA: Haloperidol risks in elderly patients treated for acute delirium",
+      "url": "https://www.gov.uk/drug-safety-update/haloperidol-haldol-reminder-of-risks-when-used-in-elderly-patients-for-the-acute-treatment-of-delirium",
+      "language": "en",
+      "section": "Advice for healthcare professionals, contraindications"
+    },
+    "ru-scope": {
+      "language": "ru",
+      "title": "Минздрав России, КР 742_2 (2026): Делирий, не обусловленный алкоголем и другими психоактивными веществами, у лиц пожилого и старческого возраста",
+      "section": "Название и область применения: пожилой и старческий возраст, исключение алкоголя и других психоактивных веществ",
+      "url": "https://pravo.ppt.ru/klinicheskie-rekomendatsii/357555"
+    }
+  },
+  "claims": {
+    "recent": {
+      "text": "In patients at risk, look for changes or fluctuations over hours to days. Reports from the patient, a carer or a relative can help identify the change.",
+      "quote": "At presentation, assess people at risk for recent (within hours or days) changes or fluctuations that may indicate delirium. These may be reported by the person at risk, or a carer or relative.",
+      "source_id": "recent"
+    },
+    "hypoactive": {
+      "text": "Hypoactive delirium can be missed. New withdrawal, slow responses, reduced movement, poor concentration or reduced appetite should prompt attention.",
+      "quote": "Be particularly vigilant for changes that may indicate hypoactive delirium, which are often missed, such as withdrawal, slow responses, reduced mobility and movement, worsened concentration and reduced appetite.",
+      "source_id": "hypoactive"
+    },
+    "fourat": {
+      "text": "When delirium indicators are present, NICE calls for 4AT assessment by a competent practitioner in the general ward setting.",
+      "quote": "If indicators of delirium are identified, a health or social care practitioner who is competent to do so should carry out an assessment using the 4AT tool.",
+      "source_id": "fourat"
+    },
+    "icu": {
+      "text": "Use CAM-ICU or ICDSC instead of 4AT in critical care or in the recovery room after surgery.",
+      "quote": "In critical care or in the recovery room after surgery use the Confusion Assessment Method for the Intensive Care Unit (CAM-ICU) or Intensive Care Delirium Screening Checklist (ICDSC) instead of the 4AT.",
+      "source_id": "icu"
+    },
+    "diagnosis": {
+      "text": "If assessment indicates delirium, a healthcare professional with relevant expertise makes the final diagnosis.",
+      "quote": "If the assessment described in recommendation 1.6.1 indicates delirium, a healthcare professional with the relevant expertise should make the final diagnosis. This could be the same person who made the assessment. [2023]",
+      "source_id": "diagnosis"
+    },
+    "dementia": {
+      "text": "When it is hard to distinguish delirium, dementia or delirium superimposed on dementia, manage delirium first.",
+      "quote": "If there is difficulty distinguishing between the diagnoses of delirium, dementia or delirium superimposed on dementia, manage the delirium first. [2010]",
+      "source_id": "dementia"
+    },
+    "causes": {
+      "text": "Identify and treat the possible underlying cause or combination of causes.",
+      "quote": "In people diagnosed with delirium, identify and manage the possible underlying cause or combination of causes. [2010]",
+      "source_id": "causes"
+    },
+    "ru_examples": {
+      "text": "The Russian guideline for older adults includes looking for causes such as infection and metabolic disturbance and reviewing medication history.",
+      "quote": "инфекции, метаболические расстройства, тяжелые соматические заболевания);\n\n2. Индивидуальный подход к регуляции фармакотерапии пациента. Следует тщательно собрать медикаментозный анамнез для выявления лекарств с антихолинергическим (проделириозным) эффектом",
+      "source_id": "ru-examples"
+    },
+    "orientation": {
+      "text": "Use clear communication, reorientation and reassurance. Consider involving family, friends or carers.",
+      "quote": "Ensure effective communication and reorientation (for example explaining where the person is, who they are and what your role is) and provide reassurance for people diagnosed with delirium. Consider involving family, friends and carers to help with this.",
+      "source_id": "orientation"
+    },
+    "deescalation": {
+      "text": "If a patient is distressed or poses a risk to themselves or others, start with verbal and non-verbal de-escalation.",
+      "quote": "If a person with delirium is distressed or considered a risk to themselves or others, first use verbal and non-verbal techniques to de-escalate the situation.",
+      "source_id": "deescalation"
+    },
+    "medication": {
+      "text": "NICE considers short-term haloperidol for distress or risk only when de-escalation is ineffective or inappropriate.",
+      "quote": "If a person with delirium is distressed or considered a risk to themselves or others, and verbal and non-verbal de-escalation techniques are ineffective or inappropriate, consider giving short-term haloperidol (usually for 1 week or less).",
+      "source_id": "medication"
+    },
+    "risks": {
+      "text": "The UK MHRA says to avoid haloperidol when contraindicated, including in Parkinson’s disease and dementia with Lewy bodies.",
+      "quote": "- only consider haloperidol for delirium when non-pharmacological interventions are ineffective and no contraindications are present (including Parkinson’s disease and dementia with Lewy bodies)",
+      "source_id": "risks"
+    },
+    "ru_scope": {
+      "source_id": "ru-scope",
+      "text": "The Russian guideline is for older adults with delirium not caused by alcohol or other psychoactive substances; do not apply its management to substance-related delirium.",
+      "quote": "Делирий, не обусловленный алкоголем и другими психоактивными веществами, у лиц пожилого и старческого возраста"
+    },
+    "uk_monitoring": {
+      "source_id": "risks",
+      "text": "For older patients in whom haloperidol is being considered, MHRA advises a baseline ECG and correcting electrolyte disturbances before treatment, with repeat monitoring during treatment.",
+      "quote": "before initiating treatment, a baseline electrocardiogram (ECG) and correction of any electrolyte disturbances is recommended; cardiac and electrolyte monitoring should be repeated during treatment"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise an acute, fluctuating change",
+      "body": [
+        "Ask what changed over hours or days. Check with a relative or carer who knows the person’s usual state. Watch for new inattention, slow responses and withdrawal as well as agitation. A quiet patient can have hypoactive delirium."
+      ],
+      "cite": [
+        "recent",
+        "hypoactive"
+      ],
+      "checks": [
+        {
+          "id": "hypoactive-clue",
+          "stem": "Over one day a patient becomes withdrawn, responds slowly and pays less attention. There is no agitation. What is the best interpretation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Consider hypoactive delirium"
+            },
+            {
+              "key": "B",
+              "text": "No agitation means delirium is excluded"
+            },
+            {
+              "key": "C",
+              "text": "The change must reflect chronic dementia"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Hypoactive delirium may be quiet. A change from baseline in attention or responses warrants assessment.",
+          "claim": "hypoactive"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "assessment",
+      "title": "Use the right assessment tool",
+      "body": [
+        "NICE uses 4AT when delirium indicators are present on a general ward. In critical care or the recovery room after surgery, use CAM-ICU or ICDSC instead of 4AT. If the tool indicates delirium, a clinician with relevant expertise makes the final diagnosis."
+      ],
+      "cite": [
+        "fourat",
+        "icu",
+        "diagnosis"
+      ],
+      "checks": [
+        {
+          "id": "icu-tool",
+          "stem": "Under NICE, what tool can replace 4AT for a patient with delirium indicators in critical care?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A dementia questionnaire only"
+            },
+            {
+              "key": "B",
+              "text": "CAM-ICU or ICDSC"
+            },
+            {
+              "key": "C",
+              "text": "An agitation score alone"
+            }
+          ],
+          "correct": "B",
+          "explanation": "NICE uses CAM-ICU or ICDSC in critical care and in the recovery room after surgery.",
+          "claim": "icu"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "dementia",
+      "title": "Separate the new change from baseline dementia",
+      "body": [
+        "A dementia diagnosis does not explain away a recent, fluctuating change. Compare with baseline and consider delirium superimposed on dementia. If it is unclear which is present, NICE advises managing delirium first."
+      ],
+      "cite": [
+        "recent",
+        "dementia"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "causes",
+      "title": "Look for and treat precipitants",
+      "body": [
+        "Look actively for more than one possible cause and address what you find. The Russian recommendation for older adults whose delirium is not due to alcohol or other psychoactive substances includes checking for infection and metabolic disturbances and reviewing medication history."
+      ],
+      "cite": [
+        "causes",
+        "ru_examples",
+        "ru_scope"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "support",
+      "title": "Reorient, reassure and de-escalate",
+      "body": [
+        "Use clear, calm communication. Explain where the patient is and what your role is. Consider involving a familiar person. If the patient is distressed or there is a risk of harm, use verbal and non-verbal de-escalation first."
+      ],
+      "cite": [
+        "orientation",
+        "deescalation"
+      ],
+      "checks": [
+        {
+          "id": "first-response",
+          "stem": "A patient with delirium is distressed. Verbal and non-verbal de-escalation is possible. What should the team try first under NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Give scheduled sedation to all patients with delirium"
+            },
+            {
+              "key": "B",
+              "text": "Wait for a dementia assessment before helping"
+            },
+            {
+              "key": "C",
+              "text": "Use verbal and non-verbal de-escalation"
+            }
+          ],
+          "correct": "C",
+          "explanation": "De-escalation is the first response when a patient with delirium is distressed or poses a risk and these techniques are appropriate.",
+          "claim": "deescalation"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "medication",
+      "title": "Reserve medication for a clear indication",
+      "body": [
+        "Medication does not replace treatment of causes or supportive care. NICE considers short-term haloperidol if the patient is distressed or poses a risk and de-escalation has failed or is inappropriate. Check contraindications before use. UK MHRA advice specifies Parkinson’s disease and dementia with Lewy bodies as contraindications."
+      ],
+      "cite": [
+        "causes",
+        "orientation",
+        "medication",
+        "risks",
+        "uk_monitoring"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "psychiatry",
+  "source": {
+    "title": "Минздрав России, КР 742_2 (2026): Делирий, не обусловленный алкоголем и другими психоактивными веществами, у лиц пожилого и старческого возраста",
+    "url": "https://pravo.ppt.ru/klinicheskie-rekomendatsii/357555",
+    "language": "ru",
+    "section": "3. Тактика ведения пациента с делирием, первая линия: этап I, пп. 1–2"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

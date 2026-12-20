@@ -183,6 +183,16 @@
 "t": "Экзаменатор: Реанимационная бригада уже в пути.",
 "by": "curated"
 },
+"034ffbe28c77e09dd2361e310410dcb82ddd54ff179e7cd6e61c7aa9cde92972": {
+"en": "Identify and treat the possible underlying cause or combination of causes.",
+"t": "Выявите и лечите возможную причину или сочетание причин делирия.",
+"by": "curated"
+},
+"0357191e184c1ebda55ca8114af2182aa6603fabbd3e1432265ae767b5420d35": {
+"en": "NICE offers early laparoscopic cholecystectomy within 1 week of diagnosis of acute cholecystitis. The Minzdrav gallstone recommendation for acute calculous cholecystitis calls for early surgery, preferably laparoscopic, in the first 72 hours from onset when arrangements are ready. Do not equate time from diagnosis with time from symptom onset.",
+"t": "NICE рекомендует раннюю лапароскопическую холецистэктомию в течение 1 недели после постановки диагноза острого холецистита. При остром калькулёзном холецистите Минздрав России рекомендует раннюю операцию, предпочтительно лапароскопическую, в первые 72 часа от начала болезни при готовности к вмешательству. Не смешивайте отсчёт от диагноза и от начала симптомов.",
+"by": "curated"
+},
 "03593f24daecf90be22e3531e9cd6c214949be8736371a61ec2cf257ea9ae80c": {
 "en": "Take blood, give antibiotics and stabilise the patient.",
 "t": "Взять кровь, ввести антибиотики и стабилизировать пациента.",
@@ -246,6 +256,11 @@
 "045e987ba75bd687dfd8f314e637d646964c63b862f3876261d491f01e1a9ca2": {
 "en": "Connect the decisions",
 "t": "Повторение ключевых решений",
+"by": "curated"
+},
+"046257071ff2ccaa004b0fdb9449ff96d7ef997d25b73961eb71580e47df6a1f": {
+"en": "Look for and treat precipitants",
+"t": "Найдите и устраните провоцирующие факторы",
 "by": "curated"
 },
 "0473cc8013586bc426fe415d5b157231da1a1fe11c682a369be6f6225a740397": {
@@ -596,6 +611,11 @@
 "en": "Pleuritic, positional pain with diffuse concave ST elevation and PR depression.",
 "t": "Плевральная, позиционная боль с диффузным вогнутым подъемом сегмента ST и депрессией сегмента PR."
 },
+"094ae8e14e818f4011c76072c6e39c94dd5c62170c596321a7f02cb3176b06f8": {
+"en": "Refer adults with acute pyelonephritis to hospital when sepsis or another serious illness is suspected.",
+"t": "При подозрении на сепсис или другое тяжёлое состояние на фоне острого пиелонефрита направьте взрослого пациента в стационар.",
+"by": "curated"
+},
 "095040930c58d2952a2c9d243d4bd45b645d4bfc62c5431cde2429ae5a898d76": {
 "en": "Yes, regardless of all other findings.",
 "t": "Да, независимо от других признаков.",
@@ -717,6 +737,11 @@
 "t": "Повторить в следующей утренней пробе мочи",
 "by": "curated"
 },
+"0b4dcfa499f1827ba29575858861775260c1245983dbb7e46f91d2b79540f15a": {
+"en": "Reassess prolonged pain or new systemic symptoms",
+"t": "Переоцените затянувшуюся боль или новые системные признаки",
+"by": "curated"
+},
 "0b61c8f01de5d1611c0bdc6fac7fec2da0ef47a509be29698fd288dad16f0d53": {
 "en": "If CT pulmonary angiography confirms PE, move from investigation to the appropriate treatment pathway.",
 "t": "Если компьютерно-томографическая ангиография подтверждает ТЭЛА, переходите от диагностики к соответствующему алгоритму лечения.",
@@ -758,6 +783,11 @@
 "0c1d035f08bba475880a71da97e039cee0f466dc540a11e317d176f209a5591e": {
 "en": "Use haemodynamics and response to volume resuscitation to guide protocol activation. Under NICE, start active bleeding resuscitation with fixed-ratio blood components, then move to coagulation-test guidance as soon as possible. Give intravenous tranexamic acid early for active or suspected active bleeding; NICE advises against starting it more than 3 hours after injury unless hyperfibrinolysis is evident.",
 "t": "При активации протокола учитывайте гемодинамику и ответ на восполнение объёма циркулирующей крови. По NICE при активном кровотечении начинают с компонентов крови в фиксированном соотношении, затем при первой возможности ориентируются на показатели свёртывания. Транексамовую кислоту при активном или предполагаемом активном кровотечении вводят внутривенно как можно раньше. NICE не рекомендует начинать введение спустя более 3 часов, если нет признаков гиперфибринолиза.",
+"by": "curated"
+},
+"0c209206c77aafa3ffd018a5fb2ca14cd64f49ffbd31c2cc404ccf2740c41c9d": {
+"en": "Use CAM-ICU or ICDSC instead of 4AT in critical care or in the recovery room after surgery.",
+"t": "В отделении реанимации и интенсивной терапии или в послеоперационной палате пробуждения вместо 4AT используют CAM-ICU или ICDSC.",
 "by": "curated"
 },
 "0c24b0a7b30efc25b86d38380fdc2838dc1acab43f491a62335e026597545550": {
@@ -925,9 +955,19 @@
 "t": "Действуйте по местному стационарному алгоритму сепсиса у детей. По NICE ребёнку высокого риска, который ещё не получал антибиотики по поводу этого эпизода, вводят антимикробный препарат широкого спектра в течение 1 часа после выявления критерия высокого риска. После эскалации внимательно наблюдайте за ребёнком и повторно оценивайте состояние при изменениях.",
 "by": "curated"
 },
+"0ead62dea129aeabc9a0a93d38b4e6446f0f2ad8214b44b517f3a92d24a80e90": {
+"en": "NICE considers referral or specialist advice for significant dehydration, inability to take oral fluids and medicines, pregnancy or higher risk of complications.",
+"t": "NICE рекомендует рассмотреть направление или консультацию специалиста при значительном обезвоживании, невозможности принимать жидкость и лекарства внутрь, беременности или высоком риске осложнений.",
+"by": "curated"
+},
 "0eae7272275ba8a33ec87a78120253a6ee2b1f0624f7042c1ad86a0b30f91d9d": {
 "en": "False reassurance before the risk has been assessed. Exertional chest tightness can be a heart problem and reassurance may delay care.",
 "t": "Ложное успокоение до оценки риска. Сдавление в груди при нагрузке может быть болезнью сердца, и успокоение способно задержать лечение.",
+"by": "curated"
+},
+"0edeadead4cffe5dd1608b47becc940787a51ae7f812fc00b509289b559e3082": {
+"en": "Recognise upper urinary infection, obtain culture, escalate severe or obstructed infection and choose antibiotics in the local context.",
+"t": "Распознайте инфекцию верхних мочевых путей, возьмите мочу на посев, своевременно направьте пациента при тяжёлом течении или обструкции и выбирайте антибиотик по местным рекомендациям.",
 "by": "curated"
 },
 "0ee5d5684bac7a619e0b0c8328be930022a9c8855c546c5ffbc1ebe4ba4bd0b8": {
@@ -951,6 +991,11 @@
 "0f2e1fa1fc58852ac2ef2afdc0502c65304b5cbfc9e2f4d3fe17dc397eb42557": {
 "en": "costochondritis",
 "t": "костохондрит"
+},
+"0f4e5b7f44c7480bbf090bc53bac6b8448c37558f6410c58a5a8298aeab3312a": {
+"en": "Consider hypoactive delirium",
+"t": "Заподозрить гипоактивный делирий",
+"by": "curated"
 },
 "0f51f29c25edf9bad68742529b3603c0e1eff045be11c295c5177affa67aa778": {
 "en": "Not watching the patient's face during palpation.",
@@ -1038,6 +1083,11 @@
 "1013f2db71ef478d08bd706f78cc7f03fda502bbd5da25e1f44239a63cbd6023": {
 "en": "Do not rule out deficiency on ferritin alone in inflammation",
 "t": "Не исключайте дефицит по одному ферритину при воспалении",
+"by": "curated"
+},
+"1026e6b996ddeca8233cfa5c003d8388684c57a0da9c096993d09f1cbf75938f": {
+"en": "Use the right assessment tool",
+"t": "Выберите инструмент оценки с учётом отделения",
 "by": "curated"
 },
 "10384a6debdbd0f0e9f39a9f87538cd02815061c1839edfc0d7c5fa293b12377": {
@@ -1140,6 +1190,11 @@
 "11bf972b2a53f104586d17b9a57e92cd78161db93e0450c95947f1ec328e3585": {
 "en": "WHO/FIGO/ICM recommend early IV tranexamic acid within 3 hours of birth as an addition to standard PPH treatment after vaginal birth or caesarean section.",
 "t": "ВОЗ, FIGO и ICM рекомендуют раннее внутривенное введение транексамовой кислоты в течение 3 часов после родов в дополнение к стандартному лечению ПРК как после вагинальных родов, так и после кесарева сечения.",
+"by": "curated"
+},
+"11c4a1db6dec70df6e8b279b70456f9f5de2f07cad87dfa2e1c1ead712a9e989": {
+"en": "A dementia diagnosis does not explain away a recent, fluctuating change. Compare with baseline and consider delirium superimposed on dementia. If it is unclear which is present, NICE advises managing delirium first.",
+"t": "Установленная деменция сама по себе не объясняет недавние изменения с колебаниями состояния. Сравните их с обычным состоянием и подумайте о делирии на фоне деменции. Если различить состояния трудно, NICE рекомендует в первую очередь вести пациента как при делирии.",
 "by": "curated"
 },
 "11d7ff1e596cd678a1077f4c36a1b57ca0673f63683847d8194fc62816dbad04": {
@@ -1324,6 +1379,11 @@
 "t": "У взрослого пациента сохраняется давящая боль за грудиной, сопровождающаяся потливостью. Определите, как начать обследование без задержки транспортировки, что делать при неинформативной первой ЭКГ и какие данные меняют срочность коронарографии.",
 "by": "curated"
 },
+"1552799980c5d197fcb2c0568dbc77fbf55f1006c7c634ae7857cb7ee6d965cd": {
+"en": "Assess for gallbladder inflammation, choose ultrasound first, and separate biliary colic, cholecystitis and suspected cholangitis.",
+"t": "Оцените признаки воспаления жёлчного пузыря, начните с УЗИ и отличите желчную колику, холецистит и подозрение на холангит.",
+"by": "curated"
+},
 "15556bd3a0eea97a3b2723c3074843ba0dbd144dea2d1d88bfddb9ecd7b996ce": {
 "en": "The empty uterus alone does not confirm ectopic pregnancy.",
 "t": "Отсутствие плодного яйца в матке само по себе не подтверждает внематочную беременность.",
@@ -1476,6 +1536,16 @@
 "en": "Used when needed; monitor for adverse effects.",
 "t": "Применяется по мере необходимости; контролировать нежелательные эффекты."
 },
+"17d4329410b0e062fe92d0b42c88aa6b8f45899339c63e3ce70a974539180ab8": {
+"en": "Use verbal and non-verbal de-escalation",
+"t": "Использовать словесные и невербальные методы снижения напряжения",
+"by": "curated"
+},
+"18274069dd88e2626182398c66199cc4bcd37e80e6831e816be90af55a3f41f1": {
+"en": "Reorient, reassure and de-escalate",
+"t": "Помогите ориентироваться, успокойте пациента и снизьте напряжение",
+"by": "curated"
+},
 "1837adf2018058b199b1e301d8b26a0c2410105e91e84f5f177c622b9bf05779": {
 "en": "Reflux is a differential, but it must not be the working diagnosis while a cardiac cause is likely.",
 "t": "Рефлюкс входит в дифференциальный диагноз, но не может быть рабочим диагнозом, пока вероятна сердечная причина.",
@@ -1583,6 +1653,11 @@
 "t": "Ограничиться чрескожным измерением билирубина",
 "by": "curated"
 },
+"1a0a98cdf4da97e057d12680bbb9e71905fab330f2a4fb9774144db65c3938a2": {
+"en": "NICE uses CAM-ICU or ICDSC in critical care and in the recovery room after surgery.",
+"t": "NICE рекомендует CAM-ICU или ICDSC в отделении интенсивной терапии и в послеоперационной палате пробуждения.",
+"by": "curated"
+},
 "1a27a56a05a780e10f32f4193d0d3623330cd24126376154ae028a7d5e923dbb": {
 "en": "I feel sick, vomited once, and I have no appetite at all.",
 "t": "Меня тошнит, один раз вырвало, и аппетита совсем нет."
@@ -1685,6 +1760,11 @@
 "t": "Выбирайте лечение только после проверки показаний",
 "by": "curated"
 },
+"1b0a5b4bb90a1e8b42641dc3d9585039f153270700b8090362b4889b45855fbf": {
+"en": "Emergency assessment for urinary drainage",
+"t": "Экстренная оценка для дренирования мочевых путей",
+"by": "curated"
+},
 "1b0ab2b2d77d3422a131021ee0ae0ae10dcd876042a9d3c7550af70fca895dbf": {
 "en": "Urinalysis",
 "t": "Анализ мочи"
@@ -1716,6 +1796,11 @@
 "t": "Не прекращайте лечение только из-за снижения глюкозы",
 "by": "curated"
 },
+"1b92379f8faad8548909420710ff9a460916ab9e8958c9bc5b7beb71af0bb3e3": {
+"en": "Systemic inflammation together with evidence of cholestasis or a duct abnormality should raise concern for cholangitis. Visible jaundice need not be present if liver tests suggest cholestasis. Measure vital signs and escalate urgent infection without waiting for certainty. ESGE recommends biliary drainage as soon as possible and within 12 hours in cholangitis with septic shock.",
+"t": "Системное воспаление в сочетании с признаками холестаза или изменениями желчных протоков заставляет подозревать холангит. Видимой желтухи может не быть, если холестаз выявляется по анализам. Оцените жизненные показатели и при необходимости начинайте неотложную помощь, не дожидаясь подтверждения. При холангите с септическим шоком Европейское общество гастроинтестинальной эндоскопии рекомендует дренирование как можно скорее, в течение 12 часов.",
+"by": "curated"
+},
 "1ba8d4d0723dbc746adb29812140aaad6060077a95d9f99dd6ee1053cfd88b8d": {
 "en": "Confirm the rhythm, then apply the stroke and bleeding assessment recommended in the relevant jurisdiction.",
 "t": "Подтвердите нарушение ритма, затем оцените риски инсульта и кровотечения по рекомендациям вашей страны или региона.",
@@ -1739,6 +1824,11 @@
 "1c00cc3e591f768ed9147f64408142b9373228f9aa6fdb7db74386be47ff843d": {
 "en": "It indicates a need for imaging, not a confirmed diagnosis.",
 "t": "Он указывает на необходимость визуализации, но не подтверждает диагноз.",
+"by": "curated"
+},
+"1c3e032568dfd6080cca0baf5b2e5caea50dc1d11cd67b5f16af2362179d9bb7": {
+"en": "Wait until the entire course has finished",
+"t": "Дождаться окончания всего курса",
 "by": "curated"
 },
 "1c6cbc1d2038aeb4dc923a7cf6a3f16b16b81aabb0c2f3ee09c03a0393a6d859": {
@@ -1915,6 +2005,11 @@
 "1f85d16cd536eac05149ed4edbccae631bcd3c8c624f2128930379f7486452cd": {
 "en": "An adult has gradually worsening exertional breathlessness and bilateral ankle swelling. Decide what a natriuretic peptide result can tell you, what requires an echo, and what would make the case urgent.",
 "t": "У взрослого пациента постепенно нарастает одышка при нагрузке и появились отёки обеих лодыжек. Определите, что покажет анализ на натрийуретические пептиды, для чего нужна эхокардиография и какие изменения требуют срочной оценки.",
+"by": "curated"
+},
+"1f9712176ea2e73a4e98ef3fbd213eb5c2304c085aa522fdd0b7a84db65ec3ee": {
+"en": "Treat possible obstruction as urgent",
+"t": "При возможной обструкции действуйте срочно",
 "by": "curated"
 },
 "1f9ddf54dfd9002cf99a0dd3e34517190a09d8fe0c058c5c8791e96652a807a4": {
@@ -2183,6 +2278,11 @@
 "t": "Дождаться амбулаторного результата NT-proBNP перед направлением.",
 "by": "curated"
 },
+"24f88741d9201b701af0f9b9dcfb6a3e7f9e61d4d0ab882f07c81ce7f358850f": {
+"en": "Recognise suspected cholangitis as a separate pathway",
+"t": "Выделите отдельный алгоритм при подозрении на холангит",
+"by": "curated"
+},
 "2501b8163484bdf8c0e7ba7a361b13be85c4fa8dce778e5078eded8259cbef7c": {
 "en": "Use oral treatment first when the patient can take it and severity does not require IV therapy. If IV antibiotics are necessary, NICE advises review by 48 hours and oral switch when appropriate.",
 "t": "Начинайте с перорального препарата, если пациент может его принимать и тяжесть состояния не требует внутривенного введения. Если нужна внутривенная терапия, NICE рекомендует пересмотреть её в течение 48 часов и по возможности перейти на пероральную.",
@@ -2225,6 +2325,11 @@
 "2597e360934817f547adace0af2e558cd189638861302c5f997d36d13f6f9949": {
 "en": "Pregnancy and children (generally avoided, with exceptions)",
 "t": "Беременность и детский возраст (обычно избегают, за исключением особых случаев)"
+},
+"25b14c278aa7ebf45e2d6319394153fe293efd588929efb9497e2d77162e6edd": {
+"en": "Assess for gallbladder inflammation",
+"t": "Оцените признаки воспаления жёлчного пузыря",
+"by": "curated"
 },
 "25bbcb4ee718f27dd8c254acbfc50558c47c7876a1133864afb35c67375e7e74": {
 "en": "Monitor and replace potassium according to serum levels",
@@ -2356,6 +2461,11 @@
 "en": "Explores the patient's ideas, concerns and expectations",
 "t": "Выясняет представления, опасения и ожидания пациента"
 },
+"279a75e951b0a960b8cf4bf6f34ed966ab16e508f51bf0dba2bda7057af9f6b0": {
+"en": "The duration alone excludes gallbladder inflammation",
+"t": "Длительность сама по себе исключает воспаление жёлчного пузыря",
+"by": "curated"
+},
 "27a1103f1281fb5089d55cf27fcb270213852c0d488bcc50520cda502b660c6a": {
 "en": "The Russian meningococcal disease guideline lists haemodynamic instability and septic shock as contraindications to lumbar puncture.",
 "t": "Российские рекомендации по менингококковой инфекции относят нестабильную гемодинамику и септический шок к противопоказаниям к люмбальной пункции.",
@@ -2448,6 +2558,11 @@
 "29287916de49cae58615c64d917582c9de44e2951dba0c3eacc0790e40098478": {
 "en": "Call for help early: put out a crash call and ask for the resuscitation team and a senior doctor",
 "t": "Рано позвать на помощь: объявить экстренный вызов и вызвать реанимационную бригаду и старшего врача",
+"by": "curated"
+},
+"2939dd702b95c6237c6088bfcfb6a3590546afbc6ca19d7abe5d9891c9b5d4b5": {
+"en": "Check response and tailor treatment",
+"t": "Проверьте ответ и уточните лечение по посеву",
 "by": "curated"
 },
 "29640aef990ec35a5a5908fa3757af58b02c9eb9b4c4bf751b719105c414c858": {
@@ -2907,6 +3022,11 @@
 "t": "Если первая ЭКГ не зарегистрировала предполагаемую пароксизмальную фибрилляцию предсердий, подберите продолжительность амбулаторной записи по частоте эпизодов. По NICE 24-часовую запись применяют при предполагаемых бессимптомных эпизодах или интервале между симптомными эпизодами менее 24 часов.",
 "by": "curated"
 },
+"307df9159280f4a2d3271f51f9cec1e392941be4cd5d85daee5fc01d9bdd2470": {
+"en": "Under NICE, what tool can replace 4AT for a patient with delirium indicators in critical care?",
+"t": "Какой инструмент по NICE используют вместо 4AT при признаках делирия в отделении интенсивной терапии?",
+"by": "curated"
+},
 "308f01846a31b5befe6ceaca4c29cc672a331391716fc5e3e2a5e03771ff11db": {
 "en": "Forgetting to screen for alternative causes such as aortic dissection or pulmonary embolism.",
 "t": "Забывание о необходимости исключения альтернативных причин, таких как расслоение аорты или тромбоэмболия легочной артерии."
@@ -3015,6 +3135,11 @@
 "en": "kidney stone",
 "t": "камень в почке"
 },
+"318192be6b3d0cf97cebfc34283b6e549025ac50685588ca1bc106276dfbeb67": {
+"en": "Start with ultrasound and liver tests",
+"t": "Начните с УЗИ и печёночных показателей",
+"by": "curated"
+},
 "319465c26f125d34457bd6db34c152396bd76f227af5550ca05ecaacaaa46061": {
 "en": "What medicines do you take and do you have allergies?",
 "t": "Какие препараты вы принимаете и есть ли у вас аллергия?"
@@ -3085,9 +3210,19 @@
 "t": "Для выявления ОПП достаточно диагностически значимого повышения креатинина или стойкого снижения диуреза. Не ждите появления обоих признаков.",
 "by": "curated"
 },
+"32c2e77f6259ca1775a94ffe9bc288cd188dd03be7d2a3699d4c13eafdd036b3": {
+"en": "Minzdrav names oral fluoroquinolones for non-severe uncomplicated disease if regional E. coli resistance is below 10%.",
+"t": "Минздрав России указывает фторхинолоны внутрь при нетяжёлом неосложнённом пиелонефрите, если устойчивость кишечной палочки к ним в регионе ниже 10%.",
+"by": "curated"
+},
 "331514e2ab3754f98631a0a648b35b609333edfb40b17e33a7b667d1d576d875": {
 "en": "lower respiratory tract infection",
 "t": "инфекция нижних дыхательных путей"
+},
+"33160ea948e04514802521ed99564a1ec80179b8ce165a5ee67763f1d3f40ff9": {
+"en": "Send a midstream urine sample for culture and susceptibility testing before antibiotics if feasible. Use previous cultures and antibiotic exposure to choose initial therapy. Do not make urgent referral for suspected sepsis wait for culture results.",
+"t": "По возможности до начала антибиотиков направьте среднюю порцию мочи на посев с определением чувствительности. При выборе начального лечения учтите предыдущие посевы и приём антибиотиков. При подозрении на сепсис не откладывайте срочное направление в ожидании посева.",
+"by": "curated"
 },
 "3339a78231010566e589c408ab2505602d6184224781c6c074278faef311b137": {
 "en": "Drugs that impair renal function",
@@ -3106,6 +3241,11 @@
 "334f25ab77cde45fb6bb670a4329512844690481019b48a4dff3be0eb66a826d": {
 "en": "CURB-65 awards one point each for Confusion, Urea above 7 mmol/L, Respiratory rate of 30 or more, low Blood pressure (systolic below 90 or diastolic 60 or less) and age 65 or over. This patient meets all five criteria, so the score is 5, indicating severe pneumonia with high mortality risk.",
 "t": "Шкала CURB-65 начисляет по одному баллу за нарушение сознания, мочевину выше 7 ммоль/л, частоту дыхания 30 и более, низкое артериальное давление (систолическое ниже 90 или диастолическое 60 и менее) и возраст 65 лет и старше. Этот пациент соответствует всем пяти критериям, поэтому оценка составляет 5 баллов, что указывает на тяжелую пневмонию с высоким риском летальности."
+},
+"33a4c546390d5c29f38aa6bdfd011cadd9d2cf0681af87d2b23767fc22cc2511": {
+"en": "Choose empirical therapy with previous culture results and antibiotic exposure in mind.",
+"t": "При выборе эмпирического лечения учитывайте результаты предыдущих посевов и приём антибиотиков.",
+"by": "curated"
 },
 "33a51ffeba38af8a6e61914b4f6fec82089fc3d9f8773c8992604b6c3f3a2c52": {
 "en": "Reassuring the patient falsely ('it's nothing to worry about') rather than acknowledging fear.",
@@ -3299,6 +3439,11 @@
 "t": "Ведущий диагноз: гастроэнтерит",
 "by": "curated"
 },
+"36c10030fe35db6ccb7536fa8e42c2f904a8ef820a7164ad807440c894e55598": {
+"en": "Flank pain with fever, rigors, malaise, nausea or vomiting suggests acute pyelonephritis. Assess the general condition and look for sepsis or an impaired urine outflow rather than treating this as a simple lower urinary infection.",
+"t": "Боль в пояснице с лихорадкой, ознобом, недомоганием, тошнотой или рвотой указывает на возможный острый пиелонефрит. Оцените общее состояние, признаки сепсиса и нарушения оттока мочи. Не ведите такой случай как простую инфекцию нижних мочевых путей.",
+"by": "curated"
+},
 "36c98ae3235e9927d0b9610cf27d2a5349b65d36442948ff551e503c0991cbc8": {
 "en": "No intervention should be discussed until the patient develops syncope",
 "t": "Не обсуждать вмешательство, пока не возникнет обморок",
@@ -3307,6 +3452,11 @@
 "36d20fe1c6595cc92b03b8cfccfd232a4285998b2f170ba4d0a534e6c563c472": {
 "en": "For mild acute biliary pancreatitis, arrange surgical assessment for cholecystectomy during the same hospital admission to prevent recurrence. Do not apply this mild-disease recommendation to all severities.",
 "t": "При лёгком остром билиарном панкреатите организуйте хирургическую оценку для холецистэктомии в ту же госпитализацию, чтобы снизить риск рецидива. Не переносите эту рекомендацию для лёгкого течения на все степени тяжести.",
+"by": "curated"
+},
+"36dedb2f619bba981dcbb7223e26d4af6c7531ad5ac33fdeb9b5a1282717a48b": {
+"en": "Absence of visible jaundice does not exclude cholangitis; abnormal liver blood tests can show cholestasis.",
+"t": "Отсутствие видимой желтухи не исключает холангит. О холестазе могут свидетельствовать изменения печёночных показателей крови.",
 "by": "curated"
 },
 "36ecbb7ad12c14631b205006d75a5201b4a872fb501b56a2d80df2dd5f053160": {
@@ -3442,6 +3592,11 @@
 "t": "При осложнённом течении действуйте срочно с учётом формы",
 "by": "curated"
 },
+"38ebc8b2e4d48b7735886a1d847fdd02477687cf95e7987903f96ce7ccf57b97": {
+"en": "If initial ultrasound does not show a common bile duct stone but the duct is dilated or liver tests are abnormal, consider magnetic resonance cholangiopancreatography under NICE. This diagnostic option is not a reason to postpone urgent treatment for an unstable patient.",
+"t": "Если УЗИ не выявило камень общего жёлчного протока, но проток расширен или печёночные показатели изменены, NICE предлагает рассмотреть магнитно-резонансную холангиопанкреатографию. Это исследование не должно задерживать неотложную помощь при нестабильном состоянии.",
+"by": "curated"
+},
 "38f6544ad01a22a6fe35302f40a26c45c98e005df70f6cb69de5eec37bd12dee": {
 "en": "Warehouse supervisor",
 "t": "Заведующий складом"
@@ -3516,6 +3671,11 @@
 "3a15c73d68b9ae910e95caaea7277baa55737b2985c2a18ba9aae2c42544f735": {
 "en": "An appropriate mechanical clip.",
 "t": "Подходящую механическую клипсу.",
+"by": "curated"
+},
+"3a2eb261eac13fc077405f46715fac89097ee4868ed29a5dac312c5de798c6c7": {
+"en": "Recognise an upper urinary tract infection",
+"t": "Распознайте инфекцию верхних мочевых путей",
 "by": "curated"
 },
 "3a96920f67a13bb7b9a58972a5f53367848b4ef1a9576f61acacf98ac8412cd0": {
@@ -3651,6 +3811,11 @@
 "en": "Not asking whether the pain occurred at rest — rest pain lasting over 20 minutes changes stable angina into an acute coronary syndrome.",
 "t": "Отсутствие вопроса о том, возникала ли боль в покое — боль в покое продолжительностью более 20 минут переводит стабильную стенокардию в острый коронарный синдром."
 },
+"3be81e70d6586feec7e035adf9818e432b5ff793ec8763ed84479d5e3c1b8a81": {
+"en": "When it is hard to distinguish delirium, dementia or delirium superimposed on dementia, manage delirium first.",
+"t": "Если трудно различить делирий, деменцию и делирий на фоне деменции, в первую очередь ведите пациента как при делирии.",
+"by": "curated"
+},
 "3c09ff3049ec8ab17d51867bd9c5d9a0b6603c9a399717c093deff2b14d7d60a": {
 "en": "Adrenal suppression with prolonged use (do not stop abruptly)",
 "t": "Угнетение функции надпочечников при длительном применении (не прекращать прием резко)"
@@ -3785,6 +3950,21 @@
 "3dd758b92c28d694516f3ff27c9fdf30769d25ad522610ccdb6f5cf6c29246ea": {
 "en": "Arrange emergency assessment for hospital admission.",
 "t": "Организовать экстренную оценку для госпитализации.",
+"by": "curated"
+},
+"3dfbc1e200afd69def75c20dbeb23f28d205195367f20a351dcbd45c9538bb4c": {
+"en": "Treat only as uncomplicated cystitis",
+"t": "Лечить только как неосложнённый цистит",
+"by": "curated"
+},
+"3e01dd0eb1a069c5a2d7bece92edf83e124b49970aa5ee95040fb15853d082ad": {
+"en": "Ultrasound can miss a common bile duct stone; dilatation or abnormal liver tests support further targeted imaging.",
+"t": "УЗИ может не выявить камень общего жёлчного протока. Расширение протока или изменения анализов служат поводом для уточняющей визуализации.",
+"by": "curated"
+},
+"3e18ed130882cc6d51f2813594732cad445cc3233544aed49613816d88ff0935": {
+"en": "An agitation score alone",
+"t": "Только шкалу возбуждения",
 "by": "curated"
 },
 "3e19e47a2f12c3d844578937cce2b80b862da4a8e30e057edea23f859bd095de": {
@@ -4059,6 +4239,11 @@
 "4252d2115e4aa3f9bf50f27b89fc50c3dca66a262cb5396e556eac4d4157672b": {
 "en": "Enzyme inducers such as rifampicin reduce effect",
 "t": "Индукторы ферментов, такие как рифампицин, снижают эффект"
+},
+"42ad1486a15a6b106071124219db0562d4f273f409cb882ae9943993d19bfa17": {
+"en": "A febrile patient has acute pyelonephritis with obstructed urine outflow. Which approach reflects the Minzdrav guidance?",
+"t": "У пациента с лихорадкой острый пиелонефрит и нарушен отток мочи. Что соответствует рекомендациям Минздрава России?",
+"by": "curated"
 },
 "42b8d8d6d9ceb20683417e05bbbfb15686fae40de1a019619850bbb8264c8880": {
 "en": "If HbA1c remains above the individual goal, review adherence, tolerability and the current regimen before changing it. For people without relevant comorbidity, NICE offers a DPP-4 inhibitor as a further option when medication intensification is needed. Do not use this as a blanket second-line rule for people with cardiovascular or kidney indications.",
@@ -4873,6 +5058,11 @@
 "t": "По NICE у мужчин с фибрилляцией предсердий и 1 баллом по шкале CHA2DS2-VASC рассматривают прямой пероральный антикоагулянт с учётом риска кровотечения.",
 "by": "curated"
 },
+"500ebb7b0346f3966bf545674b503247c375d1cd22ea24e9d99005272eea8830": {
+"en": "A dementia questionnaire only",
+"t": "Только опросник для оценки деменции",
+"by": "curated"
+},
 "50195f39f76bbef1598b318e56623fc093cd0e3ef4020738d3ff9c9e58222ffa": {
 "en": "NICE offers intervention for confirmed severe symptomatic valve disease. The ESC/EACTS guideline weighs life expectancy, prosthesis durability, patient preferences and procedural trade-offs when choosing a procedure. A severity label alone is not a procedure decision.",
 "t": "При подтверждённом тяжёлом симптомном клапанном пороке NICE рекомендует предложить вмешательство. Европейские рекомендации при выборе метода учитывают ожидаемую продолжительность жизни, долговечность протеза, предпочтения пациента и особенности методов. Оценка тяжести сама по себе не определяет способ вмешательства.",
@@ -4926,9 +5116,19 @@
 "en": "Bleeding disorders",
 "t": "Нарушения свертываемости крови"
 },
+"5082d0d8513ae287325d1ec00167eae2fc30cd863ed5cc9b90d86981204852ed": {
+"en": "Assess suspected calculous cholecystitis with history, examination, laboratory tests and imaging in combination.",
+"t": "При подозрении на калькулёзный холецистит сопоставьте анамнез, осмотр, лабораторные данные и результаты визуализации.",
+"by": "curated"
+},
 "50841ba88fd22ee74e30ee38422606a71e0258654352ee1dc8558daa07448563": {
 "en": "In the low-risk under-5 fever branch, explain what to watch for and how to seek help. Give specific examples: a seizure, a rash that does not blanch on pressure, worsening condition or increasing caregiver concern. This advice does not replace emergency referral for a high-risk child.",
 "t": "При лихорадке низкого риска у ребёнка младше 5 лет объясните, за чем наблюдать и как получить помощь. Назовите конкретные примеры: судороги, сыпь, не бледнеющая при надавливании, ухудшение состояния или усиление беспокойства родителей. Такие указания не заменяют экстренного направления ребёнка высокого риска.",
+"by": "curated"
+},
+"5087229543601c28f74c13905514d857bd1285c062617acbbd0ca988f572dba6": {
+"en": "Minzdrav lists complicating factors such as stones, diabetes, impaired urinary drainage or catheters and a severe presentation as emergency admission indications.",
+"t": "Минздрав России относит к показаниям для экстренной госпитализации осложняющие факторы, например камни, диабет, нарушение оттока мочи или катетеры, а также тяжёлое состояние пациента.",
 "by": "curated"
 },
 "50a19ccc747b56de5f8d249b52573d69e2cdf2dfd903f4472fed6a0aff1a1782": {
@@ -5231,6 +5431,11 @@
 "t": "У взрослого внезапно появились одышка и боль в груди. Оцените жизненные показатели и стабильность гемодинамики. Соберите целевой анамнез, осмотрите пациента и оцените возможные альтернативные причины, не задерживая экстренную помощь при нестабильности.",
 "by": "curated"
 },
+"55f6a975f973a0aa76de352da8712c78e3f9ea3ed711064e36386de59d5be218": {
+"en": "NICE uses liver function tests and ultrasound for suspected gallstone disease. WSES also recommends abdominal ultrasound as first imaging for suspected acute calculous cholecystitis.",
+"t": "При подозрении на желчнокаменную болезнь NICE рекомендует УЗИ и лабораторную оценку функции печени. При подозрении на острый калькулёзный холецистит WSES также рекомендует начинать визуализацию с УЗИ брюшной полости.",
+"by": "curated"
+},
 "561bc8a0556bba996368dbeed6f5193abd1959eb4a7494756527782902e440b6": {
 "en": "Identify severe symptoms before starting the work-up",
 "t": "Сначала оцените тяжесть симптомов",
@@ -5321,6 +5526,11 @@
 "t": "Подозрение на тромбоз глубоких вен нижней конечности у взрослых",
 "by": "curated"
 },
+"5737c67fc6c1619c6dad3a0edf9d54faed10a645e22b7075fe32c2739708e372": {
+"en": "Ask what changed over hours or days. Check with a relative or carer who knows the person’s usual state. Watch for new inattention, slow responses and withdrawal as well as agitation. A quiet patient can have hypoactive delirium.",
+"t": "Уточните, что изменилось за последние часы или дни. Спросите близкого или ухаживающего человека, который знает обычное состояние пациента. Помимо возбуждения обращайте внимание на снижение внимания, замедленные ответы и замкнутость. У тихого пациента тоже может быть делирий, в том числе гипоактивный.",
+"by": "curated"
+},
 "574c9799c9a0d049f071d6557c761507aaff16bcabc1d3bcfc364c2f08493a9a": {
 "en": "Minzdrav recommends long-term oral anticoagulation to prevent thromboembolism for men with CHA2DS2-VASc 2 or more and women with 3 or more.",
 "t": "Минздрав рекомендует длительный приём пероральных антикоагулянтов для профилактики тромбоэмболий мужчинам с CHA2DS2-VASC от 2 баллов и женщинам от 3 баллов.",
@@ -5337,6 +5547,11 @@
 "57c897b4f2a52eaf319b0bf386fb7728328a97a4dc5616b4eef6ea01163f9596": {
 "en": "No ST elevation in V4R.",
 "t": "Нет элевации ST в V4R."
+},
+"57cf02279686e2928fb0ce66fa448befb26134c7ae0a1509724e590090f2cc6f": {
+"en": "Wait for a dementia assessment before helping",
+"t": "Дождаться обследования на деменцию, прежде чем помогать",
+"by": "curated"
 },
 "57efe9c410a957137b60424ac6ddb7256782b709c76de06616bbad771f8f6143": {
 "en": "Choose CRB65 or CURB65 and check clinical severity",
@@ -5644,6 +5859,11 @@
 "t": "По NICE при высоком риске и отсутствии ранее начатой терапии по поводу этого эпизода внутривенные антибиотики широкого спектра вводят в течение 1 часа после расчёта NEWS2 при первичной оценке в приёмном отделении или при ухудшении в стационаре.",
 "by": "curated"
 },
+"5d46ecda0138c7b07842379d6ed60e98e3bdad6c40e4c9c40240d3fc418311d9": {
+"en": "Right upper quadrant pain or tenderness, fever, vomiting or a Murphy’s sign can support acute cholecystitis. Interpret history, examination, labs and imaging together rather than diagnosing from a single feature.",
+"t": "Боль или болезненность в правом подреберье, лихорадка, рвота или симптом Мерфи указывают на возможный острый холецистит. Сопоставьте анамнез, осмотр, анализы и визуализацию. Не ставьте диагноз по одному признаку.",
+"by": "curated"
+},
 "5d4af95061fa9afd72df1957ed524a4058bd30ba901593843fabc64f6bcbf9c8": {
 "en": "It started around my belly button and after about 8 hours moved to the lower right side. It's sharp and worse when I move or cough.",
 "t": "Она началась в области пупка и примерно через 8 часов переместилась в правую нижнюю часть. Она острая и усиливается при движении или кашле."
@@ -5656,6 +5876,11 @@
 "5d7d1c8f8a54f2908f10c7b1afa80e0c4eebde095c4bc8504bbffcb45a8d509c": {
 "en": "Recognise the reperfusion pathway",
 "t": "Распознайте показания к срочной реперфузии",
+"by": "curated"
+},
+"5da5d2f606f8d3ef72fed823fb2d59143c2858cc5ab849f3906408dbecfb1d2e": {
+"en": "NICE refers to hospital for suspected sepsis. Consider referral or specialist advice for significant dehydration, inability to drink or take medicines, pregnancy or higher risk of complications. Minzdrav lists complicating factors such as stones, diabetes, impaired drainage and catheters, or severe illness, as emergency admission indications.",
+"t": "При подозрении на сепсис NICE рекомендует направление в стационар. При значительном обезвоживании, невозможности пить или принимать лекарства, беременности либо повышенном риске осложнений рассмотрите направление или консультацию специалиста. Минздрав относит камни, диабет, нарушение оттока мочи, наличие катетеров и тяжёлое состояние к показаниям для экстренной госпитализации.",
 "by": "curated"
 },
 "5db8075faf66dd2218043b62b3e10ca4099f5a9c57016a6e49f513c8b85fe844": {
@@ -5705,6 +5930,11 @@
 "5e45623d69fd31bf697e901e0762d47fc1738b6b5cbfa59ff7ecd0e70266280b": {
 "en": "What matters most to you when weighing those options?",
 "t": "Что для вас важнее всего при выборе между этими вариантами?",
+"by": "curated"
+},
+"5e4b7af8fd371e40c1200efbda7764aeee50b906c2f98dd647f4eb310a071676": {
+"en": "NICE offers liver function tests and ultrasound for suspected gallstone disease.",
+"t": "При подозрении на желчнокаменную болезнь NICE рекомендует УЗИ и лабораторную оценку функции печени.",
 "by": "curated"
 },
 "5e52e2d5a4a5a1b8369be249e3638e2b5004602a7553a79826e652d8e7a63708": {
@@ -5779,6 +6009,11 @@
 "t": "Расслоение аорты",
 "by": "curated"
 },
+"5f50ffcd82ebb6f959e8b5acc778b3771cd9e243b74fbd6cc9834588ec9a106e": {
+"en": "The Russian guideline for older adults includes looking for causes such as infection and metabolic disturbance and reviewing medication history.",
+"t": "Рекомендации Минздрава России для пациентов пожилого и старческого возраста предусматривают поиск причин, в том числе инфекции или метаболических нарушений, и оценку принимаемых лекарств.",
+"by": "curated"
+},
 "5f7ee7c2da9d49c764f8aea2469d18919337fa4aa419528b930208c877a69041": {
 "en": "Radioactive iodine",
 "t": "Радиоактивный йод"
@@ -5812,9 +6047,19 @@
 "en": "Weight loss",
 "t": "Снижение массы тела"
 },
+"60040ead79524aa8af8b947b7668c727ae5d9ae600b902d2930511fcae06a250": {
+"en": "No agitation means delirium is excluded",
+"t": "Отсутствие возбуждения исключает делирий",
+"by": "curated"
+},
 "6009fd28e0398e3ac3835a50f886518e2e9a5d04750858bf161e236f1ab53cdd": {
 "en": "Any past medical history or family history?",
 "t": "Есть ли какой-либо анамнез заболеваний или семейный анамнез?"
+},
+"600c7445b4e741c2db43246397e9ba2449af6d62e5dc971d794cccc09fd31dbc": {
+"en": "In patients at risk, look for changes or fluctuations over hours to days. Reports from the patient, a carer or a relative can help identify the change.",
+"t": "У пациентов из группы риска ищите изменения или колебания состояния за последние часы или дни. Об изменениях могут сообщить сам пациент, близкий или ухаживающий за ним человек.",
+"by": "curated"
 },
 "600fceaf897428398d1d12ae07b1d732f57ec8f9858e5113d5dc94673bb5bc22": {
 "en": "Use CRB65 in primary care and CURB65 in hospital, where urea is available. In both, assess cognition, breathing rate, blood pressure and age. Use the score to support, not replace, a decision on place of care. Do not wait for a score to escalate suspected sepsis or cardiorespiratory failure.",
@@ -6016,6 +6261,11 @@
 "t": "При подозрении на острую мезентериальную ишемию нужна срочная визуализация сосудов.",
 "by": "curated"
 },
+"633874ee7f10bef139f7a6506338dcc657da8e68cdf6f67a373c333eb9e1ae69": {
+"en": "NICE obtains a midstream urine sample before antibiotics and sends it for culture and susceptibility testing.",
+"t": "По NICE до антибиотиков собирают среднюю порцию мочи и направляют её на посев с определением чувствительности.",
+"by": "curated"
+},
 "6341592133f56f62d8d8b483dc1d551ecf549d3c774318b149eaf9837fbf39db": {
 "en": "Clinical communication",
 "t": "Клиническое общение",
@@ -6089,6 +6339,11 @@
 "644d8a38c1491fbe1c4c7f05b61cf7cd65bf7d60a05e2fc17635a52d996da91c": {
 "en": "Immediately, while investigations proceed",
 "t": "Немедленно, параллельно с обследованием",
+"by": "curated"
+},
+"646550cfaadba909df2873951cac1326d4b843f84ebb80ab705a4de8f0ed931f": {
+"en": "ESGE recommends biliary drainage, preferably endoscopic, as soon as possible and within 12 hours for acute cholangitis with septic shock.",
+"t": "При остром холангите с септическим шоком Европейское общество гастроинтестинальной эндоскопии рекомендует дренировать желчные пути как можно скорее, в течение 12 часов, предпочтительно эндоскопически.",
 "by": "curated"
 },
 "64697eb61bcd21ad668bcb23351697b4a284da0943ff6254e0d7c6bcf0bf0163": {
@@ -6411,6 +6666,11 @@
 "t": "Представьтесь и подтвердите личность пациента, затем начните с открытого вопроса. Охарактеризуйте боль по шкале SOCRATES (локализация, начало, характер, иррадиация, сопутствующие симптомы, динамика во времени, провоцирующие/облегчающие факторы, интенсивность). Спросите конкретно о боли в покое, затем исключите плевральный/позиционный характер боли и симптомы ТГВ. Соберите анамнез сердечно-сосудистых факторов риска, принимаемых препаратов, аллергологический, семейный и социальный анамнез. Выясните представления, опасения и ожидания пациента, подведите итог и сформулируйте рабочий диагноз (острый коронарный синдром / нестабильная стенокардия) с дифференциальным диагнозом и ближайшим планом действий (ЭКГ, тропонин, консультация старшего коллеги).",
 "by": "curated"
 },
+"6a6e18d0dbbc6864f394aa76d2537f9cc8c61bf46a49f2f6139c0e9a5267bb3c": {
+"en": "Seek medical help and reassessment",
+"t": "Обратиться за медицинской помощью для повторной оценки",
+"by": "curated"
+},
 "6a71a936cd5ba4a29c35cb06be0e8d28a090a9dc26d9aeeefdd7aa0a27579584": {
 "en": "Discharge if the patient is waiting comfortably.",
 "t": "Выписать пациента, если ожидание не вызывает дискомфорта.",
@@ -6708,6 +6968,11 @@
 "6f946f1fff68429495a6c76274a79a001846e0f46a98fed2ae1f8bc590c4b015": {
 "en": "Consider acute nephritis and nephrology referral if AKI has no obvious cause and dipstick shows blood and protein without urinary infection or catheter trauma.",
 "t": "При ОПП без очевидной причины рассмотрите острый нефрит и направление к нефрологу, если тест-полоска выявила кровь и белок в моче без мочевой инфекции или травмы при катетеризации.",
+"by": "curated"
+},
+"6fa258d902be1064e77fa996aba67e59dbd1c0364ad36e574cf9d1fda18f96e3": {
+"en": "Liver function tests and ultrasound",
+"t": "Печёночные показатели и УЗИ",
 "by": "curated"
 },
 "6fc68a803428e49c4ce91b8164d28e67a710c72c60b4a00de8cb0b60f93dba09": {
@@ -7313,6 +7578,11 @@
 "t": "Давление несовместимо с добровольным решением. Вместо этого согласуйте дальнейший шаг.",
 "by": "curated"
 },
+"79cd8e30d427f5dba3794208a00940671e65b4a1a49018eeac3f9f19126f834f": {
+"en": "CAM-ICU or ICDSC",
+"t": "CAM-ICU или ICDSC",
+"by": "curated"
+},
 "79f112a89454f71eafa0bf2efc784e645f2951537a103a3380ee45a816c0e2c4": {
 "en": "A 30-year-old man is in generalised tonic-clonic status epilepticus for 6 minutes. What is the first-line drug?",
 "t": "30-летний мужчина находится в состоянии генерализованного тонико-клонического эпилептического статуса в течение 6 минут. Какой препарат является средством первой линии?"
@@ -7373,6 +7643,11 @@
 "t": "Для подтверждения ДКА JBDS оценивает три компонента: известный сахарный диабет или гипергликемию, повышенный уровень кетонов и метаболический ацидоз. Определите кетоны и венозный pH или бикарбонат, а не только глюкозу.",
 "by": "curated"
 },
+"7b652927f50d0e77d14a8ecac763b079f67864c689cc99f2a30d1592f84e3ae8": {
+"en": "Routine invasive cholangiography first",
+"t": "Рутинную инвазивную холангиографию первым исследованием",
+"by": "curated"
+},
 "7b66fc413aed9ed3f23f62d06a51d949236c54f4b9de9f8201d837ef5e51853a": {
 "en": "Interpret urine sodium in context",
 "t": "Интерпретируйте натрий мочи в клиническом контексте",
@@ -7410,6 +7685,11 @@
 "7bbb09238b58567b48d411b8ef3716e2a1d94fdbdcf4bd174f567756fd02605a": {
 "en": "Suspected shock requires emergency secondary care. The routine oral plan is a separate pathway.",
 "t": "При подозрении на шок нужна экстренная помощь в стационаре. Обычная пероральная регидратация относится к другому алгоритму.",
+"by": "curated"
+},
+"7bc738045f84da9a38747aa1e87825c26f5e7d1e561c7f10d4954bf2f8c6ae85": {
+"en": "Review antibiotics when cultures return; change if resistant and use a narrow-spectrum antibiotic wherever possible.",
+"t": "После получения посева пересмотрите антибиотик. При устойчивости возбудителя замените препарат и по возможности выберите средство узкого спектра.",
 "by": "curated"
 },
 "7bd742a6591d45f7ad997078250d0651f828004869b3b560fc7a444bcaf6b259": {
@@ -7517,9 +7797,19 @@
 "en": "Intravenous lorazepam",
 "t": "Внутривенное введение лоразепама"
 },
+"7de954ebb360771b021c14a4fcb568ec9bfca957f76adeb2caa0a32b50000984": {
+"en": "NICE uses 4AT when delirium indicators are present on a general ward. In critical care or the recovery room after surgery, use CAM-ICU or ICDSC instead of 4AT. If the tool indicates delirium, a clinician with relevant expertise makes the final diagnosis.",
+"t": "При признаках делирия в обычном отделении NICE рекомендует 4AT. В реанимации и интенсивной терапии или в послеоперационной палате пробуждения вместо 4AT используют CAM-ICU или ICDSC. Если результат указывает на делирий, окончательный диагноз ставит специалист с соответствующей квалификацией.",
+"by": "curated"
+},
 "7e066eb7a15809da8894e99f156eae4c72107c4609d88a5e5ad019dafd864da2": {
 "en": "Take a reliable clinic measurement, confirm it outside the clinic when appropriate, and distinguish severe readings from signs that need same-day review.",
 "t": "Правильно измерьте давление в кабинете, при необходимости подтвердите его вне кабинета и отличите резко повышенное давление от признаков, требующих оценки в тот же день.",
+"by": "curated"
+},
+"7e0b90763711dddb6decafa598303a43e624bb944d2719461bd450d11c590cf9": {
+"en": "Suspected acute cholecystitis in adults",
+"t": "Подозрение на острый холецистит у взрослых",
 "by": "curated"
 },
 "7e1226f21c43f8e8cd156c3fa4fc6abb1a7dcb563aec65eb734f94e075b7ee19": {
@@ -7529,6 +7819,11 @@
 "7e2d69c55155d35943a0396903717f8e3775e2d46b9af2a080a15f3cd375bcf8": {
 "en": "ACE inhibitor, beta-blocker, MRA and SGLT2 inhibitor.",
 "t": "Ингибитор АПФ, бета-блокатор, АМКР и ингибитор НГЛТ-2.",
+"by": "curated"
+},
+"7e3572e45b266c01816f531e7252da51ef3def873c1fa9a0a6185b9a30fe8c3a": {
+"en": "Seek medical help if symptoms worsen at any time, do not begin to improve within 48 hours, or the patient becomes systemically very unwell.",
+"t": "Обращайтесь за медицинской помощью, если симптомы в любой момент усиливаются, улучшение не начинается в течение 48 часов или общее состояние заметно ухудшается.",
 "by": "curated"
 },
 "7e98b6aa257d549f437a2de5207e17a0eb134b9e118059c79b7c9005261eb6da": {
@@ -7679,6 +7974,11 @@
 "t": "Чем профилактика антибиотиками отличается от неотложного лечения при подозрении на нейтропенический сепсис?",
 "by": "curated"
 },
+"810186e114b8cba8dedf70cadc5c914908236b9c36b971cd87c81c51b0a59faf": {
+"en": "Review treatment when culture and susceptibilities return. Change therapy for resistance and use a narrower agent where possible. Reassess if symptoms worsen at any time, improvement has not started within 48 hours of treatment, or the patient becomes very unwell.",
+"t": "После получения посева и чувствительности пересмотрите лечение. При устойчивости замените препарат и по возможности выберите антибиотик узкого спектра. Повторно оцените пациента, если симптомы в любой момент усиливаются, улучшение не начинается в течение 48 часов лечения или общее состояние заметно ухудшается.",
+"by": "curated"
+},
 "8104a29703dfb979be764b266a34fb34bf3f1bf0710f53ca021feb4caa22ff95": {
 "en": "Give amiodarone before shocking",
 "t": "Ввести амиодарон перед нанесением разряда"
@@ -7782,6 +8082,11 @@
 "t": "Когда пациент готов к реабилитации, оцените, как слабость и нарушения речи влияют на повседневную жизнь. Спросите, какие возможности он хочет восстановить, и согласуйте, кто продолжит наблюдение и как команда проверит прогресс.",
 "by": "curated"
 },
+"833c96edaa9bd1af39edf84383ab7af76a7a0e093be507ad9b00d45ca4c6848f": {
+"en": "NICE points to MHRA restrictions and precautions because of disabling and potentially long-lasting or irreversible adverse effects.",
+"t": "NICE ссылается на ограничения и меры предосторожности MHRA из-за риска инвалидизирующих, потенциально длительных или необратимых нежелательных реакций.",
+"by": "curated"
+},
 "835506ba89481b397e8973fe953b9f8ef2113cb362adf9492b3f1f51eea70739": {
 "en": "Symptoms suggest postural hypotension but blood pressure measurements do not confirm it. What next?",
 "t": "Симптомы характерны для ортостатической гипотензии, но измерения её не подтверждают. Что дальше?",
@@ -7835,6 +8140,16 @@
 "8421d2fba7c5a1a70d197e57bd4c25ac50d5ceed7ef3bfdca02fa123a3070fcf": {
 "en": "4. Antithrombotic treatment",
 "t": "4. Антитромботическая терапия",
+"by": "curated"
+},
+"84490c4ae1418b5a286aa4a67e7f847b10f8eb6d91c468ced38acf17b29cbb6d": {
+"en": "Give scheduled sedation to all patients with delirium",
+"t": "Назначить плановую седацию всем пациентам с делирием",
+"by": "curated"
+},
+"848991396a253ea2da2540b2c97628a072f7415fc7150576ff7a6290c059119d": {
+"en": "NICE uses oral antibiotics first when the patient can take them and disease severity does not require intravenous therapy.",
+"t": "По NICE лечение начинают антибиотиком внутрь, если пациент может его принимать и тяжесть состояния не требует внутривенной терапии.",
 "by": "curated"
 },
 "848b0c0e595d1e34c1d342a7922818861264d6838c320309e7f4ce93ac2876a4": {
@@ -8021,9 +8336,19 @@
 "t": "Дальнейшее обследование не нужно",
 "by": "curated"
 },
+"872a3af17021177338b122bb6c7e9070af0ded2e67a7fd408a4fe0777d723871": {
+"en": "Acute pyelonephritis in adults",
+"t": "Острый пиелонефрит у взрослых",
+"by": "curated"
+},
 "87395035af214bad4e112fe77b63470c7024ab17cf80aeef30cc5907884c8afc": {
 "en": "Welche Maßnahme ist bei einer Anaphylaxie die Therapie der ersten Wahl?",
 "t": "Какое вмешательство является терапией первой линии при анафилаксии?"
+},
+"874f118d5b37f497cf87d6e388362635f33de742e6a393f788cc3f2a882afbe6": {
+"en": "No testing if gallstones are suspected",
+"t": "Не обследовать при подозрении на камни",
+"by": "curated"
 },
 "876a377448084745c2f7095c79502f4f8f88c095958cbaea6f9389d99d3cc6dd": {
 "en": "In the Russian adult sepsis guideline’s AKI appendix, potassium above 6 mmol/L with ECG changes is an absolute indication for renal replacement therapy. This table is for sepsis-associated AKI, not a universal threshold for all patients.",
@@ -8349,6 +8674,11 @@
 "8d8a050b68c2197e943b085be08501298216f64cb8556bd37565d304ca188060": {
 "en": "Severe hypokalaemia or hyponatraemia",
 "t": "Тяжелая гипокалиемия или гипонатриемия"
+},
+"8d8e9c49b3916ce0cc4ace783f20f1e40b31b9ed8f67408e7c9e822b068ee486": {
+"en": "A stable adult with suspected acute pyelonephritis can provide urine now. What sample does NICE recommend before antibiotics?",
+"t": "Стабильный взрослый с подозрением на острый пиелонефрит может сдать мочу сейчас. Какую пробу рекомендует NICE до начала антибиотиков?",
+"by": "curated"
 },
 "8dcf7ac5f033c56a971c439f45c8aa53fd1c751f449d9174c0ab326a469f152c": {
 "en": "Assess fluid responsiveness and the clinical situation before giving more.",
@@ -8753,6 +9083,11 @@
 "en": "Vitamin B12 deficiency with long-term use",
 "t": "Дефицит витамина B12 при длительном применении"
 },
+"9595dcb02dbbbb0796febfb0051614170ec8f4ccd257b6dd19d7c4303372db03": {
+"en": "Recognise a recent fluctuating change, assess with the right tool, and treat causes while supporting the patient.",
+"t": "Распознайте острые колеблющиеся изменения, выберите подходящий инструмент оценки, лечите причины и поддерживайте пациента.",
+"by": "curated"
+},
 "95973f15b7244145d221b34cd5eb40328bfdb8dc16627bad2b546f9706af7acd": {
 "en": "Antibiotics alone and observe",
 "t": "Только антибиотикотерапия и наблюдение"
@@ -9016,6 +9351,11 @@
 "996f30cfe143a10b07370897f6dc8546352f44f80a0f64617dbf0269af6a45e0": {
 "en": "Assess the mother without relying on a dipstick",
 "t": "Оцените состояние матери, не полагаясь на один анализ мочи",
+"by": "curated"
+},
+"997846c6a33db0c0f012a5bb5dbf017ffa3b752a42be3369459a87ee86a3eec2": {
+"en": "Wait at home for culture results",
+"t": "Дождаться результатов посева дома",
 "by": "curated"
 },
 "997e695483310d052475afa33a3c099cb65e1ee469cafe5d7acddc560edeb4bf": {
@@ -9316,6 +9656,11 @@
 "t": "Уточните время и быстро сообщайте команде об изменениях симптомов. Этот урок не заменяет протокол с критериями отбора и дозировками.",
 "by": "curated"
 },
+"9e93a86e0df3dfc5597f6ced05c3543224349a0dc7b4c14f62aa813c618b2173": {
+"en": "Escalate serious or high-risk presentations",
+"t": "Направляйте при тяжёлом состоянии или повышенном риске",
+"by": "curated"
+},
 "9e968d8cd38a17b191b52ad601f01c517c264191f0fadfe90aa73748365540b4": {
 "en": "Increasing congestion despite treatment calls for review of adherence, alternative causes and specialist input. Sudden severe symptoms suggesting acute heart failure need urgent assessment; do not wait for outpatient echo or the next routine review.",
 "t": "При усилении застоя на фоне лечения проверьте, как пациент принимает препараты, оцените другие причины и привлеките специалиста. При внезапных тяжёлых симптомах с подозрением на острую сердечную недостаточность нужна срочная оценка. Не ждите амбулаторной эхокардиографии или очередного приёма.",
@@ -9361,6 +9706,11 @@
 "9f4de5f40869f5e7d3ae33a060df6fea2b43700c805032bc1ceb51f215620004": {
 "en": "Recognise it, sort the patient by risk, time the angiography, choose the antithrombotic drugs and plan the lipid treatment - following the Russian Ministry of Health clinical recommendation.",
 "t": "Распознать его, распределить пациента по группам риска, определить сроки коронарографии, выбрать антитромботические препараты и спланировать липидснижающее лечение — по клинической рекомендации Минздрава России.",
+"by": "curated"
+},
+"9f554565e39584f7959d9ef9d67c3feab941ea95fc9f337181f68fe30965e9a5": {
+"en": "Investigate possible duct stones when indicated",
+"t": "Обследуйте желчные протоки при сохраняющемся подозрении на камень",
 "by": "curated"
 },
 "9f690ad98e5db0522fe77f8f1bbfcfe8c216f321f0d9c33c77618191601e556f": {
@@ -9460,9 +9810,19 @@
 "t": "NICE предлагает операцию как первый вариант, если наблюдение после метотрексата невозможно, боль выражена, размер образования в области придатков от 35 мм, видно сердцебиение или уровень ХГЧ от 5 000 МЕ/л.",
 "by": "curated"
 },
+"a09dda6459cf1d23dc72bff6992d8250f9b3414e1c534d59a2d625aa736fc92c": {
+"en": "Ultrasound and liver blood tests are the NICE initial tests.",
+"t": "УЗИ и печёночные показатели служат первыми исследованиями по NICE.",
+"by": "curated"
+},
 "a0b8d830f2524d49407053491533b434a05c5c052035159a80043a3c5173e221": {
 "en": "Give intravenous 50% dextrose",
 "t": "Ввести внутривенно 50% декстрозу"
+},
+"a0cd22dadfd219c5b11a118c2d5b1bd2e54ebac6383ef24639ae5b063c31c979": {
+"en": "Minzdrav flags biliary pain continuing more than 6 hours as a clue to acute cholecystitis.",
+"t": "По рекомендациям Минздрава России при желчной колике дольше 6 часов следует подозревать острый холецистит.",
+"by": "curated"
 },
 "a0de5719f595fbf5ffe3b6d594962c0a9c25083f1b13363efa57264ae21f93a0": {
 "en": "Look",
@@ -9560,6 +9920,11 @@
 "en": "Diffuse mild tenderness, no guarding or rebound, bowel sounds present.",
 "t": "Диффузная легкая болезненность, мышечное напряжение и симптомы раздражения брюшины отсутствуют, перистальтические шумы выслушиваются."
 },
+"a26d66903ee7afc04150b51faf3a34c96e423155fea7107ee22af6167746acc4": {
+"en": "Check vital signs in suspected acute biliary infection. If the patient needs urgent treatment, begin immediately without waiting for diagnostic confirmation.",
+"t": "При подозрении на острую инфекцию желчных путей оцените жизненные показатели. Если нужна неотложная помощь, начинайте её сразу, не дожидаясь подтверждения диагноза.",
+"by": "curated"
+},
 "a2995ed96fb3f02e6d41bcd4bd8e00c824fb514c60d82b9426d09b271faf2f70": {
 "en": "Intravenous labetalol to lower BP below 120/80 mmHg",
 "t": "Внутривенное введение лабеталола для снижения АД ниже 120/80 мм рт. ст."
@@ -9639,6 +10004,11 @@
 "en": "Increased sensitivity.",
 "t": "Повышенная чувствительность."
 },
+"a3b3f6437ffcf28af8de94c2d93959cc2b2529304534810778eb70f3ed42c7c4": {
+"en": "Stop seeking help if oral intake is still possible",
+"t": "Не обращаться за помощью, если пациент ещё может пить",
+"by": "curated"
+},
 "a3bc049b516c7590146f74353e37c8b853c17eb163f832a8ebcb2b0ec75c9cc8": {
 "en": "A patient with suspected internal bleeding is responding to resuscitation. What should the team consider under NICE?",
 "t": "Пациент с подозрением на внутреннее кровотечение отвечает на реанимационные мероприятия. Что следует рассмотреть по NICE?",
@@ -9682,6 +10052,11 @@
 "t": "В алгоритме NICE систолический шум и обморок при нагрузке требуют срочной оценки специалистом с эхокардиографией в течение 2 недель. Если такая консультация недоступна, нужна срочная эхокардиография. Рассмотрите такую же срочность при шуме со стенокардией или одышкой при минимальной нагрузке либо в покое, если вероятна клапанная причина.",
 "by": "curated"
 },
+"a4231c10e0f73264b726f6270fc62bcef23d017138ca932cfbc2ad894a6e0b50": {
+"en": "Do not assume that persistent biliary pain is simple colic. The Minzdrav gallstone guideline flags pain lasting more than 6 hours as a clue to acute cholecystitis. This is a warning clue, not a reason to wait 6 hours before assessment.",
+"t": "Не считайте сохраняющуюся боль простой желчной коликой. В руководстве Минздрава России по желчнокаменной болезни при боли дольше 6 часов следует подозревать острый холецистит. Это признак для оценки, а не причина откладывать обследование на 6 часов.",
+"by": "curated"
+},
 "a435fd06d50ead3b14879a751774f671991e77cb06160065848b790dbb9057a2": {
 "en": "If senior assessment confirms unexplained thunderclap headache or other signs suggesting subarachnoid haemorrhage, arrange urgent non-contrast head CT.",
 "t": "Если старший специалист при оценке в стационаре подтверждает необъяснимую громоподобную боль или другие признаки субарахноидального кровоизлияния, организуйте срочную КТ головы без контраста.",
@@ -9703,6 +10078,11 @@
 "a47f15bb09b833fdd2b930aa7a57b1299b7acb73d1c92da9f0e069392c6001f5": {
 "en": "Discharge with advice and GP follow-up",
 "t": "Выписать с рекомендациями и наблюдением у терапевта",
+"by": "curated"
+},
+"a47ffb3f3c32c6b2a8d3e0b12a4f89d8e5a5164e02805d2bae5c840f04c7518c": {
+"en": "Midstream urine for culture and susceptibility",
+"t": "Среднюю порцию мочи на посев и чувствительность",
 "by": "curated"
 },
 "a49591c49b3832af65f79d2edd54493c376bb3beecfabc5dc7d2a24d527c381e": {
@@ -9728,6 +10108,11 @@
 "a4fb98bb4928159fc8564a567144d5976d7eb4e236d58412335dc85bcfab0749": {
 "en": "Severe reading without same-day features",
 "t": "Высокое давление без признаков для оценки в тот же день",
+"by": "curated"
+},
+"a51a27760c4102428a4470b3627cd51d2893a077cad699927c4720eeddfabe8e": {
+"en": "Minzdrav recommends emergency drainage to restore urine flow in acute secondary pyelonephritis.",
+"t": "При остром вторичном пиелонефрите Минздрав России рекомендует экстренное дренирование для восстановления оттока мочи.",
 "by": "curated"
 },
 "a52c0653d9e2666f90d4cf936de172148747f0e21f4531d301961fbc6a88b83d": {
@@ -9818,6 +10203,11 @@
 "t": "Женский пол",
 "by": "curated"
 },
+"a6621a63612d34f9a441db99ada0bc655db72f8628f787b86244495fedfca911": {
+"en": "Flank pain with fever, rigors, malaise, nausea or vomiting can indicate acute pyelonephritis.",
+"t": "Боль в пояснице в сочетании с лихорадкой, ознобом, недомоганием, тошнотой или рвотой может указывать на острый пиелонефрит.",
+"by": "curated"
+},
 "a66a5d23faf7387c943eba154c97e7503d69f10525eb6f600dffd45c9b54de1c": {
 "en": "Intravenous sodium bicarbonate",
 "t": "Внутривенное введение гидрокарбоната натрия"
@@ -9855,6 +10245,11 @@
 "en": "Diarrhoea and nausea",
 "t": "Диарея и тошнота"
 },
+"a75023042ecb43569e45a0f9dfac3cf03c553d183c9f3c384fc495dbee76fc81": {
+"en": "Suspect acute cholecystitis",
+"t": "Заподозрить острый холецистит",
+"by": "curated"
+},
 "a77002410c2c2fc002f04c09c52807052b2695e17b02f97a0977e5dd2c717c3e": {
 "en": "Chest and heart",
 "t": "Грудная клетка и сердце"
@@ -9862,6 +10257,11 @@
 "a77536232c0c9e0f03a7a17084796e25a102a18f8a70e0e7acb6628197d57d8f": {
 "en": "The Russian adult sepsis guideline includes emotional recovery and adaptation to daily physical activity among the goals of rehabilitation.",
 "t": "Российские рекомендации по сепсису у взрослых относят к целям реабилитации коррекцию эмоциональных нарушений и адаптацию к повседневным физическим нагрузкам.",
+"by": "curated"
+},
+"a79b2df1d76a7e8dcb0f92546651977970240c22231521e2204c89be16b80ddc": {
+"en": "Attribute the surgical timing to its own guideline",
+"t": "Указывайте сроки операции по соответствующему руководству",
 "by": "curated"
 },
 "a7a2f94c6b30b24d53cd172cb434d4313e87dcfe8f71ee0dfba90ebbe5b8d929": {
@@ -9930,6 +10330,11 @@
 "a8bb35361b9d11d8ea2420636b6413774a686fab4ee20b30313628d6e6917100": {
 "en": "Elective procedure: informed consent and shared decision making",
 "t": "Плановое вмешательство: информированное согласие и совместное принятие решения",
+"by": "curated"
+},
+"a8bd20780ad9c47800e33da7779acc319abad75d1731711cc8e8fee9b03dc237": {
+"en": "NICE offers early laparoscopic cholecystectomy within 1 week of the diagnosis of acute cholecystitis.",
+"t": "При остром холецистите NICE рекомендует раннюю лапароскопическую холецистэктомию в течение 1 недели после постановки диагноза.",
 "by": "curated"
 },
 "a8cd8f89a65e93fb3c847d5c5cdfe742d49018f0a4e48de571e0eb4dba135e79": {
@@ -10188,6 +10593,11 @@
 "ace773c6f61ad16f64b0c29adc9209d49045492e3404aadbddbdf5fd00db4f3b": {
 "en": "NICE NG235: Intrapartum care (PPH visual summary, September 2023)",
 "t": "NICE NG235: схема помощи при послеродовом кровотечении (сентябрь 2023)",
+"by": "curated"
+},
+"ace7a37b82ad51d07d15ffb8a56e6c4fbc07830bf9855ee7fe474d69e34b68ee": {
+"en": "A stable adult has a dilated bile duct and abnormal liver tests, but ultrasound shows no duct stone. Which test does NICE advise considering?",
+"t": "У стабильного взрослого расширен жёлчный проток и изменены печёночные показатели, но УЗИ не показало камень протока. Какое исследование NICE предлагает рассмотреть?",
 "by": "curated"
 },
 "ad016d633690a6bc29f5e93590e40c7e1d3629e46694bff8e1450cd32b7a4fa0": {
@@ -10623,6 +11033,11 @@
 "en": "Colorectal cancer",
 "t": "Колоректальный рак"
 },
+"b354e1f2bffd97e213e311fc55513e752fc5d4ff84c5eea949423821d94227d8": {
+"en": "Persistent pain beyond 6 hours raises suspicion, but findings must be assessed together.",
+"t": "Боль дольше 6 часов усиливает подозрение, но данные нужно оценивать в совокупности.",
+"by": "curated"
+},
 "b36827791f9bcaab8ad8f16382daa6a76ba8d5c739adba31908bd797491c6719": {
 "en": "Support vital functions while checking reversible causes",
 "t": "Поддерживайте жизненно важные функции и ищите устранимые причины",
@@ -10870,9 +11285,19 @@
 "t": "Функция почек (для коррекции дозы)",
 "by": "curated"
 },
+"b7056049e4a849a10191b54568d6eda0ee8ce313eb73f94f207ae854eb863aff": {
+"en": "The Russian guideline is for older adults with delirium not caused by alcohol or other psychoactive substances; do not apply its management to substance-related delirium.",
+"t": "Российские рекомендации относятся к лицам пожилого и старческого возраста с делирием, не обусловленным алкоголем или другими психоактивными веществами. При связи с этими веществами требуется отдельный алгоритм.",
+"by": "curated"
+},
 "b70e3510831fed3ec4349a1980dde12acfc8aededdcd082c471a7fa47bd57c97": {
 "en": "NICE gives prophylactic antibiotics at presentation for suspected or confirmed variceal bleeding.",
 "t": "При подозреваемом или подтверждённом варикозном кровотечении NICE рекомендует начать профилактическую антибактериальную терапию при поступлении.",
+"by": "curated"
+},
+"b715490f2e59c03ad315b4a8badc603a8ed1fa20980b71ab7703624e84fe7086": {
+"en": "Right upper quadrant pain or tenderness, fever, vomiting and Murphy’s sign support possible acute cholecystitis.",
+"t": "Боль или болезненность в правом подреберье, лихорадка, рвота и симптом Мерфи указывают на возможный острый холецистит.",
 "by": "curated"
 },
 "b72e2e5b8a78ffd65bfc43b85fa9e428289b9e9ca0ca7cb6c33d3562a5ff8872": {
@@ -11042,6 +11467,11 @@
 "en": "Normal. (Not indicated: no neurological symptoms.)",
 "t": "Норма. (Не показано: нет неврологической симптоматики.)"
 },
+"b9c4011d9134e4c1746e43cd17c5373054f0dc3ba505ea040873079ea25d4919": {
+"en": "Reserve medication for a clear indication",
+"t": "Рассматривайте лекарства только по показаниям",
+"by": "curated"
+},
 "b9dd748c18956d2b76411f232400b50137417ca447eb5a7ad58a18326e058fc7": {
 "en": "Overlap keeps insulin active as the patient changes routes.",
 "t": "Перекрытие позволяет сохранить действие инсулина при смене способа введения.",
@@ -11210,6 +11640,11 @@
 "en": "A 24-week pregnant woman has right-sided abdominal pain and suspected appendicitis. Which is the most appropriate first imaging investigation?",
 "t": "У беременной женщины на сроке 24 недели отмечаются боли в правой половине живота и подозревается аппендицит. Какое инструментальное исследование наиболее целесообразно провести в первую очередь?"
 },
+"bcfc2b5aa0a6d21fc5e04f717fe5391105ef0aeab5e5674453534f4e660c823a": {
+"en": "NICE uses oral therapy if the patient can take it and does not need intravenous treatment. For non-pregnant adults, its oral table restricts ciprofloxacin to situations where other first-choice drugs are unsuitable. Minzdrav names oral fluoroquinolones for non-severe uncomplicated disease only under its specified regional resistance condition: E. coli resistance below 10%. Do not transfer that Russian criterion to NICE or to severe, obstructed or pregnant patients.",
+"t": "По NICE антибиотик назначают внутрь, если пациент может его принять и внутривенная терапия не нужна. В таблице для небеременных взрослых ципрофлоксацин внутрь применяют, только если другие препараты первого выбора не подходят. Минздрав России указывает фторхинолоны внутрь для нетяжёлого неосложнённого течения при региональной устойчивости кишечной палочки ниже 10%. Не переносите этот российский критерий в алгоритм NICE или на тяжёлое течение, обструкцию и беременность.",
+"by": "curated"
+},
 "bd0d6c65eb2424e93053efd4ec0b5e2dffdeebef3c24014113844e6e9f4ea4ef": {
 "en": "Start treatment when variceal bleeding is suspected",
 "t": "Начните лечение при подозрении на варикозное кровотечение",
@@ -11278,6 +11713,11 @@
 "en": "No regular medicines, no drugs or alcohol, no allergies.",
 "t": "Регулярно лекарств не принимает, наркотики или алкоголь не употребляет, аллергии нет."
 },
+"be4537fed634628f3fc06884a153f931b56cfe8b72091fef43880ef6d79e3879": {
+"en": "When delirium indicators are present, NICE calls for 4AT assessment by a competent practitioner in the general ward setting.",
+"t": "При признаках делирия в обычном отделении NICE рекомендует оценку с помощью 4AT, которую проводит обученный специалист.",
+"by": "curated"
+},
 "be4ce0f4dbb1d570ba4cfd72ce249d4ca5bd0604fa3c976452e421e44afa9a6f": {
 "en": "oesophagitis",
 "t": "эзофагит"
@@ -11315,6 +11755,11 @@
 "t": "При подозрении на нейтропенический сепсис действуйте как при неотложном состоянии и немедленно начните эмпирическую антибиотикотерапию.",
 "by": "curated"
 },
+"bee98ce68bdfbb7412f945ade93898cc23f8ee55c10c77690a8a57054fb2c372": {
+"en": "The NICE oral table for non-pregnant adults reserves ciprofloxacin for when other first-choice options are unsuitable.",
+"t": "В таблице NICE для небеременных взрослых ципрофлоксацин внутрь предусмотрен только тогда, когда другие препараты первого выбора не подходят.",
+"by": "curated"
+},
 "beef2bddcdf7ea1ca2f5d639ec4b06adceb15ee28a44fc9a7615887d4d812eb8": {
 "en": "Thrombolysis is reserved for haemodynamically unstable (high-risk) PE.",
 "t": "Тромболизис показан только при гемодинамически нестабильной PE (высокого риска)."
@@ -11348,6 +11793,11 @@
 "bf8cb4480784b7cdaea7e31d409fb4e02800db2910d29d886758d783ae629f11": {
 "en": "Soft, non-tender, no pulsatile mass.",
 "t": "Мягкий, безболезненный, пульсирующие образования не пальпируются."
+},
+"bfa9d3f1209df48db8c149d7dc0caa72aade7018d69b74ca4d9ca73b8805c6b1": {
+"en": "Hypoactive delirium can be missed. New withdrawal, slow responses, reduced movement, poor concentration or reduced appetite should prompt attention.",
+"t": "Гипоактивный делирий легко пропустить. Обращайте внимание на появившиеся замкнутость, замедленные ответы, снижение подвижности, ухудшение концентрации или аппетита.",
+"by": "curated"
 },
 "bfd54c244e49ffbed61292da0256e4f0911ecdad36486336684e49c0c918c0f7": {
 "en": "A positive proximal ultrasound leads to treatment of confirmed DVT. Offer or continue anticoagulation for confirmed proximal disease when appropriate. Select the regimen under the confirmed-disease pathway rather than simply extending temporary treatment given while imaging was pending. If anticoagulation is contraindicated, take the separate specialist pathway instead.",
@@ -11510,6 +11960,11 @@
 "t": "При ухудшении состояния на фоне химиотерапии подозревайте нейтропенический сепсис. Немедленно направьте пациента на оценку в стационар. Чтобы начать действовать, не нужно дожидаться подтверждённой лихорадки или низкого числа нейтрофилов.",
 "by": "curated"
 },
+"c2acf3c3fe5ce58b645126204f983cb2960d300dbd63a411998d66c7fe264864": {
+"en": "De-escalation is the first response when a patient with delirium is distressed or poses a risk and these techniques are appropriate.",
+"t": "Если пациент с делирием испытывает выраженный дискомфорт или представляет опасность, сначала применяют подходящие методы снижения напряжения.",
+"by": "curated"
+},
 "c2b428c37e29a6ae4a65dbec43a7df19602a306b268ed22591e712bd6ca1dfd5": {
 "en": "Urea and electrolytes 1-2 weeks after starting or dose change",
 "t": "Мочевина и электролиты через 1-2 недели после начала приема или изменения дозы"
@@ -11611,6 +12066,11 @@
 "c40a63884708ca66c6bfe6af28157cf309c26ba880c4d37a7f3f45d54622c750": {
 "en": "JBDS uses capillary ketones below 0.6 mmol/L and venous pH above 7.3 for biochemical resolution before the usual transition. The patient must also be ready and able to eat.",
 "t": "В руководстве JBDS биохимические критерии разрешения ДКА перед стандартным переходом на подкожный инсулин: кетоны капиллярной крови ниже 0,6 ммоль/л и венозный pH выше 7,3. Пациент также должен быть готов и способен есть.",
+"by": "curated"
+},
+"c40ce80709248b568ba43a67ac870301fc4b60d7b1cf698d842da772cb24df5e": {
+"en": "Duration automatically proves uncomplicated colic",
+"t": "Длительность однозначно подтверждает простую колику",
 "by": "curated"
 },
 "c40d7a1e6c2d30f778b3a4330905f708bfe20771b798738875fa0bbc3b959d90": {
@@ -11878,6 +12338,11 @@
 "c8895fe2438b593429cb8e87f59003ea8388b7bfc911c15368950ebc32a8322f": {
 "en": "For adults with an inadequate response to 2 or more muscle injections, intravenous adrenaline is reserved for a monitored setting.",
 "t": "У взрослых при недостаточном эффекте 2 и более внутримышечных доз адреналин внутривенно вводят только при кардиореспираторном мониторинге.",
+"by": "curated"
+},
+"c88feb16c876fcd5b08e2f67f15d67b2caec0638998d9d4d5709055e9bcef352": {
+"en": "Use clear, calm communication. Explain where the patient is and what your role is. Consider involving a familiar person. If the patient is distressed or there is a risk of harm, use verbal and non-verbal de-escalation first.",
+"t": "Общайтесь спокойно и понятно. Объясняйте, где находится пациент и какова ваша роль. При необходимости привлеките знакомого ему человека. Если пациент испытывает выраженный дискомфорт или есть риск причинения вреда, начните со словесных и невербальных методов снижения напряжения.",
 "by": "curated"
 },
 "c89094a5f6106cec9fe9ce76b5b9d66a34e1b2c278a6cec022bac7e7d455de98": {
@@ -12237,6 +12702,11 @@
 "t": "Распределение ролей, одновременная стабилизация и поиск причины (4T)",
 "by": "curated"
 },
+"cdce4feafb7001eacc351ff57ea74b781bb3238be4d31ee1154132ce2f66ac21": {
+"en": "No further assessment is ever needed",
+"t": "Дальнейшее обследование не требуется ни при каких условиях",
+"by": "curated"
+},
 "cdd570abc6b137a251c26e8b9ffc850474e2c0ba6d237fda0ef6bf57a2fa3b88": {
 "en": "lrti",
 "t": "ИНДП"
@@ -12253,6 +12723,11 @@
 "cddf116bc756bab95366dbb43fefe0e0b9fdf5734d314cad793355f8467a4064": {
 "en": "CURB-65 steht für Confusion (Verwirrtheit), Urea (Harnstoff > 7 mmol/l), Respiratory rate (Atemfrequenz ≥ 30/min), Blood pressure (Blutdruck systolisch < 90 oder diastolisch ≤ 60 mmHg) und Alter ≥ 65 Jahre.",
 "t": "CURB-65 обозначает Confusion (спутанность сознания), Urea (мочевина > 7 mmol/l), Respiratory rate (частота дыхания ≥ 30/min), Blood pressure (артериальное давление систолическое < 90 или диастолическое ≤ 60 мм рт. ст.) и возраст ≥ 65 лет.",
+"by": "curated"
+},
+"ce0725393df3333f77bb223b08ea30b18a3b10745374bcf9674745ad7ca98a6c": {
+"en": "WSES recommends abdominal ultrasound as initial imaging for suspected acute calculous cholecystitis.",
+"t": "При подозрении на острый калькулёзный холецистит WSES рекомендует УЗИ брюшной полости как первое исследование.",
 "by": "curated"
 },
 "ce0854c90481784868e2be1c246bf1fd7af6df59620434470f588ca696cd3a1c": {
@@ -12284,6 +12759,11 @@
 "ce745f2b6005d28d894f6c2ebe16d77354d3aed6c9ca8d8419c3054047ada07c": {
 "en": "I see. Could you explain that a bit more simply, please?",
 "t": "Понимаю. Можете объяснить это проще, пожалуйста?"
+},
+"ce7acd26eeda95eb4763db7f057b2b5bab754a670b6d01bb020809366c873179": {
+"en": "Impaired urine outflow changes the problem. Minzdrav recommends emergency drainage for acute secondary pyelonephritis to restore urine flow. Seek urgent hospital and urological assessment rather than relying on an oral prescription alone.",
+"t": "При нарушении оттока мочи одной антибактериальной терапии может быть недостаточно. По Минздраву России при остром вторичном пиелонефрите необходимо экстренное дренирование для восстановления оттока. Срочно организуйте стационарную и урологическую оценку.",
+"by": "curated"
 },
 "ce91099396745b769ef7df656030b99085015a78ac7b747187292c837c2aa4c5": {
 "en": "Tachycardia, JVP not elevated, loud second heart sound not appreciated, no murmurs.",
@@ -12393,6 +12873,11 @@
 "en": "Risk of hypovolaemia and falls.",
 "t": "Риск гиповолемии и падений."
 },
+"d009513207c862227f5243a1f6180ea808b917e6a313846319e31389c31adb63": {
+"en": "Culture and susceptibility testing guide review of initial therapy.",
+"t": "Посев и определение чувствительности помогают пересмотреть начальное лечение.",
+"by": "curated"
+},
 "d00a9cbc01ad66961b0bd69ce442b4d54defe25e2f6061d1dcb3dbffa3b73d76": {
 "en": "Alcohol excess (lactic acidosis risk)",
 "t": "Избыточное употребление алкоголя (риск лактоацидоза)"
@@ -12486,6 +12971,11 @@
 "t": "Неврологический статус: AVPU или ШКГ и капиллярная глюкоза",
 "by": "curated"
 },
+"d12e70ca880f1ab052acad32bb9e8d8f6b81fc04206c11f7a3b296d0d05565f6": {
+"en": "Use clear communication, reorientation and reassurance. Consider involving family, friends or carers.",
+"t": "Спокойно общайтесь с пациентом, помогайте ему ориентироваться и поддерживайте его. При необходимости привлекайте близких или ухаживающих за ним людей.",
+"by": "curated"
+},
 "d16426493b9e768f017eae542dd6d8f0842777b6b340cb744b4d966afffe3fc7": {
 "en": "Explains next steps (further tests/biopsy, urgent specialist team referral)",
 "t": "Объясняет следующие шаги (дополнительные исследования/биопсия, срочное направление к профильным специалистам)"
@@ -12525,6 +13015,11 @@
 "d2b17c4866ca1a4d6d514602477798e19194fb90460ce6038eb99d612c38c2b0": {
 "en": "Recognise the urgent referral pattern",
 "t": "Распознайте признаки для срочного направления",
+"by": "curated"
+},
+"d2e1907ef75bbd897e124034a9051f1ec961a27b43300dbcef11c991de1be13d": {
+"en": "In acute calculous cholecystitis Minzdrav recommends early cholecystectomy, preferably laparoscopic, within the first 72 hours from illness onset when operative arrangements are ready.",
+"t": "При остром калькулёзном холецистите Минздрав России рекомендует раннюю холецистэктомию в первые 72 часа от начала заболевания, предпочтительно лапароскопически, когда подготовлены условия для операции.",
 "by": "curated"
 },
 "d2e1cdda7c70de7cb31dbca36c0adf2fa544167b54f9ad9c51004d22fdb7e3b1": {
@@ -12878,6 +13373,11 @@
 "t": "Адреналин — препарат первой линии, а переднебоковая поверхность бедра — предпочтительное место внутримышечного введения.",
 "by": "curated"
 },
+"d90b4691357d57e5f10b2218e7e587bb8c8e69744dfeb81c3b417e20e0adfb4e": {
+"en": "If a patient is distressed or poses a risk to themselves or others, start with verbal and non-verbal de-escalation.",
+"t": "Если пациент испытывает выраженный дискомфорт или представляет опасность для себя или окружающих, начните со словесных и невербальных методов снижения напряжения.",
+"by": "curated"
+},
 "d935768731ba128223d54e0d6b35c886baea92034f41db9f614c2c35a0d2bfd9": {
 "en": "What is your initial approach? What would you like to ask, examine and order first?",
 "t": "Какова ваша первоначальная тактика? Что вы хотите спросить, исследовать и назначить в первую очередь?"
@@ -12971,6 +13471,11 @@
 "da67ab193b9a96748eef92e002cec1fb0965a0d482eec51f9c4384229776a9b9": {
 "en": "Hypersensitivity including anaphylaxis",
 "t": "Гиперчувствительность, включая анафилаксию"
+},
+"da874ee2e0c3bf5ef0592683d911a3ee08eb557a31b9b4b5dada507270ec15d7": {
+"en": "Plain chest radiography as the biliary test",
+"t": "Обзорную рентгенографию грудной клетки для оценки протоков",
+"by": "curated"
 },
 "da93ff7b6998756eb607de2d5704de91b8e48fda526fa1740af54235d605768c": {
 "en": "German medical exams (M1 / M2, IMPP style)",
@@ -13157,6 +13662,11 @@
 "t": "Что означает положительный Д-димер у стабильного взрослого с низкой клинической вероятностью ТЭЛА?",
 "by": "curated"
 },
+"dd7eaf175a209fd130de540c781630b455f4af0edcf43b3b597264c2b8095750": {
+"en": "Magnetic resonance cholangiopancreatography",
+"t": "Магнитно-резонансную холангиопанкреатографию",
+"by": "curated"
+},
 "dd89a240d3db612b991cb4d3497dc6537b7b7ca3e14db74debd50f9273a6f3be": {
 "en": "Parenteral anticoagulants are recommended in confirmed NSTE-ACS if there is no contraindication.",
 "t": "При подтверждённом ОКСбпST рекомендуется парентеральное введение антикоагулянтов, если нет противопоказаний.",
@@ -13214,6 +13724,11 @@
 "t": "Только повторный анализ ферритина",
 "by": "curated"
 },
+"de8589f154f5af77f2c0bb5fbdeeaf72ec38a45f2ef20e39e281054eaf688998": {
+"en": "Delirium in hospitalized adults",
+"t": "Делирий у взрослых в стационаре",
+"by": "curated"
+},
 "de8a246bacbab0ab5be9541a113f479c643241e923a3391f13136b715f2366a8": {
 "en": "Acute interstitial nephritis (rare)",
 "t": "Острый интерстициальный нефрит (редко)"
@@ -13226,6 +13741,11 @@
 "dea4522919ee567f84e5f8a5d03f8f189dc6bc179da5f2d6b05d2415f828b251": {
 "en": "I smoke about 15 a day, a few beers at weekends. I drive a taxi so I sit most of the day.",
 "t": "Я курю около 15 сигарет в день, по выходным пью немного пива. Я работаю таксистом, так что большую часть дня сижу.",
+"by": "curated"
+},
+"dec02bf27ccea2c7f1743115d73ed2a569c187f82721af2429be40e8a4e5fe99": {
+"en": "Obtain urine culture before antibiotics when feasible",
+"t": "По возможности возьмите мочу на посев до антибиотиков",
 "by": "curated"
 },
 "dec510d4a6f1062d4ca41afd9856f9108a68fea97ad826b3e2f18af599ffaa65": {
@@ -13336,6 +13856,11 @@
 "t": "В ветви вероятного тромбоза по NICE первое УЗИ проксимальных вен отрицательное, а Д-димер положительный. Каков следующий шаг визуализации?",
 "by": "curated"
 },
+"e064a3634094d69b7e5fa8d6ad9d962484711f815c7235914180163d371b484c": {
+"en": "Suspected gallstone disease is being evaluated in a stable adult. Which initial tests does NICE recommend?",
+"t": "Стабильного взрослого обследуют по поводу возможной желчнокаменной болезни. Какие первоначальные исследования рекомендует NICE?",
+"by": "curated"
+},
 "e067b1d1c624e36ea2c14cc73d6b69508ddfc95d972f2ee9d983f94e411089b5": {
 "en": "Unexplained hyponatraemia occurs with hypotension and hyperkalaemia. Which cause should be considered under the Minzdrav adrenal guideline?",
 "t": "Необъяснимая гипонатриемия сочетается с гипотензией и гиперкалиемией. Какую причину нужно рассмотреть по рекомендациям Минздрава России?",
@@ -13354,6 +13879,11 @@
 "e0a992f7e7d81f46fc1fa11c3856925e96e740bb3e7282440190bede8f40813e": {
 "en": "Furosemide alone",
 "t": "Монотерапия фуросемидом"
+},
+"e0d67f4143bb67050d9776b080d164531f4b018be0078f01209ea157dffc9152": {
+"en": "A patient with delirium is distressed. Verbal and non-verbal de-escalation is possible. What should the team try first under NICE?",
+"t": "Пациент с делирием испытывает выраженный дискомфорт. Словесные и невербальные методы снижения напряжения доступны. Что команда должна попробовать в первую очередь по NICE?",
+"by": "curated"
 },
 "e0e52f14859a3fbaedc7726ed08551d6cfbeca087519378f0d4d0d9e26addcb7": {
 "en": "Thank you, doctor. Yes, I'm Mrs Ivanova.",
@@ -13488,6 +14018,11 @@
 "t": "При новой очаговой неврологической симптоматике или нарушениях реакции зрачков может потребоваться нейровизуализация до люмбальной пункции. Если исследование необходимо, сначала возьмите кровь, введите антибиотики и стабилизируйте пациента. Российские рекомендации по менингококковой инфекции также относят нестабильную гемодинамику и септический шок к противопоказаниям к пункции.",
 "by": "curated"
 },
+"e2b6c378b3548578dfa06d6a476ed4ba9adebe9c23e7526128b3a544737b7e72": {
+"en": "An adult treated for pyelonephritis has not started to improve after 48 hours. What does NICE advise?",
+"t": "У взрослого с пиелонефритом через 48 часов лечения улучшение не началось. Что рекомендует NICE?",
+"by": "curated"
+},
 "e2c437e6286db86d77f1e1fe6a2ed646e41d3f1e623b14cb8e524f54a56a22bc": {
 "en": "Oh, thank goodness. But then why was the scan so urgent?",
 "t": "Слава богу. Но почему тогда обследование было таким срочным?",
@@ -13528,6 +14063,11 @@
 "e33bc08cb98507b1a0191853563d784ecb5e7bf856cdbefef6c3024f7fcd1351": {
 "en": "NICE treats conduction abnormalities, long or short QT, and ST-segment or T-wave abnormalities as red flags.",
 "t": "NICE относит нарушения проводимости, удлинённый или укороченный интервал QT, а также изменения сегмента ST или зубца T к тревожным признакам.",
+"by": "curated"
+},
+"e33ddbab2e57f198e51a1300f4792bcbd1e1678c243b034f2816061e3730cf46": {
+"en": "Medication does not replace treatment of causes or supportive care. NICE considers short-term haloperidol if the patient is distressed or poses a risk and de-escalation has failed or is inappropriate. Check contraindications before use. UK MHRA advice specifies Parkinson’s disease and dementia with Lewy bodies as contraindications.",
+"t": "Лекарства не заменяют лечение причин и поддерживающие меры. NICE предлагает рассмотреть кратковременное применение галоперидола, если пациент испытывает выраженный дискомфорт или представляет опасность, а методы снижения напряжения неэффективны или неприменимы. Перед назначением проверьте противопоказания. Британское агентство MHRA указывает, что болезнь Паркинсона и деменция с тельцами Леви относятся к противопоказаниям.",
 "by": "curated"
 },
 "e34028d4297b7ddc4b34a1b78eb74d08d27d0e5c321afe587a7df21f09f5ab3f": {
@@ -13775,6 +14315,11 @@
 "en": "How long has she been thirsty and passing urine so often?",
 "t": "Как давно у нее появилась жажда и столь частое мочеиспускание?"
 },
+"e7fee8e1e2326f396edfb9c850d4293a0b80b60a242d56a29a8d44e79b226bd2": {
+"en": "NICE considers short-term haloperidol for distress or risk only when de-escalation is ineffective or inappropriate.",
+"t": "NICE предлагает рассматривать кратковременное применение галоперидола при выраженном дискомфорте или риске для безопасности только если методы снижения напряжения не помогают или не подходят.",
+"by": "curated"
+},
 "e800ebf0600a6a89f28a1459066d0660c190255f9276e5f623ecb6b2d9e9d584": {
 "en": "Use with caution; NSAIDs can reduce renal function.",
 "t": "Применять с осторожностью; НПВП могут снижать функцию почек.",
@@ -13849,6 +14394,11 @@
 "e8c876c085b861528f94b5d6803226013d60c5b1401d65f68875ca803b526a1c": {
 "en": "Call for help, use ABCDE, give intramuscular adrenaline into the anterolateral thigh as soon as anaphylaxis is recognised and repeat after five minutes if there is no improvement. Give high-flow oxygen, lay the patient flat with legs raised and give an intravenous fluid bolus. Take tryptase. Antihistamines, corticosteroids and bronchodilators are adjuncts only. Observe for a biphasic reaction, prescribe an adrenaline auto-injector with training, give an allergy action plan and refer to allergy services.",
 "t": "Позовите на помощь, используйте алгоритм ABCDE, введите внутримышечно адреналин в переднелатеральную поверхность бедра, как только распознана анафилаксия, и повторите через пять минут при отсутствии улучшения. Обеспечьте подачу высокопоточного кислорода, уложите пациента горизонтально с приподнятыми ногами и введите внутривенный болюс жидкости. Возьмите анализ на триптазу. Антигистаминные препараты, кортикостероиды и бронходилататоры являются лишь вспомогательными средствами. Наблюдайте на предмет двухфазной реакции, выпишите автоинъектор адреналина с проведением инструктажа, предоставьте план действий при аллергии и направьте в службу аллергологии."
+},
+"e8fbf78677d5d7343a04e634731bb194982ea5599cfb167e4eeae712249012c2": {
+"en": "NICE considers magnetic resonance cholangiopancreatography when ultrasound does not show a common bile duct stone but the duct is dilated or liver function tests are abnormal.",
+"t": "NICE предлагает рассмотреть магнитно-резонансную холангиопанкреатографию, если УЗИ не выявило камень общего жёлчного протока, но проток расширен и/или изменены печёночные показатели.",
+"by": "curated"
 },
 "e90e096fa2435a478def0196d52db7af8da0d6cdeed3dd124b309fa939cdea17": {
 "en": "pyelonephritis",
@@ -13957,6 +14507,16 @@
 "en": "D-dimer",
 "t": "D-димер"
 },
+"eab98255ce8ccd380de898724c3466909d32b64c4b150a0415b2d7223561f999": {
+"en": "Look actively for more than one possible cause and address what you find. The Russian recommendation for older adults whose delirium is not due to alcohol or other psychoactive substances includes checking for infection and metabolic disturbances and reviewing medication history.",
+"t": "Активно ищите возможные причины: их может быть несколько. Устраняйте выявленные нарушения. Рекомендации Минздрава России для пациентов пожилого и старческого возраста с делирием, не обусловленным алкоголем или другими психоактивными веществами, предусматривают поиск инфекции и метаболических нарушений и оценку принимаемых лекарств.",
+"by": "curated"
+},
+"eacbd2a2f9037a983f26834c6ae056bba25ed7f68fcef55aa273c86038b50234": {
+"en": "Over one day a patient becomes withdrawn, responds slowly and pays less attention. There is no agitation. What is the best interpretation?",
+"t": "За сутки пациент стал замкнутым, отвечает медленнее и хуже удерживает внимание. Возбуждения нет. Как лучше оценить эти изменения?",
+"by": "curated"
+},
 "ead27d429c50b90525c68763487bd54b3da422b10971fea52f208d42e63dac5d": {
 "en": "Use tests to answer a clinical question",
 "t": "Назначайте исследования для ответа на конкретный вопрос",
@@ -14014,6 +14574,11 @@
 "eb37cef443e8a654d1a88fe9f40d1e4b40fe0310612863ea33bdc32c6f4a0427": {
 "en": "In its closed chest trauma guideline, Minzdrav prioritises identifying and managing impaired breathing and ongoing bleeding when haemodynamics are unstable.",
 "t": "В рекомендациях по закрытой травме груди Минздрав России при нестабильной гемодинамике ставит на первое место выявление и устранение нарушений дыхания и продолжающегося кровотечения.",
+"by": "curated"
+},
+"eb430ab348b76f4c6ff0f734a2cf0ab88514b3003ea16c69d264372304e6dda0": {
+"en": "Separate the new change from baseline dementia",
+"t": "Отличите острые изменения от исходных проявлений деменции",
 "by": "curated"
 },
 "eb4a0c9aafc25b28386519467884bb5c8b86ceb36ee44ac1166390e85d24a2a6": {
@@ -14145,6 +14710,11 @@
 "t": "По NICE при активном кровотечении начинают с переливания компонентов крови в фиксированном соотношении, затем при первой возможности переходят к тактике по результатам исследования свёртывания.",
 "by": "curated"
 },
+"ed349ef62f04a3696a711cdd80adabce6c81573a48c157c4b1890338623e88f4": {
+"en": "Hypoactive delirium may be quiet. A change from baseline in attention or responses warrants assessment.",
+"t": "Гипоактивный делирий может протекать без возбуждения. Изменения внимания или скорости ответов по сравнению с обычным состоянием требуют оценки.",
+"by": "curated"
+},
 "ed35ab1c9fcdefedaba981cd22c840467d915b86baf8f1ce784a9f31d9cf1e4f": {
 "en": "Chest pain and tachycardia; pleuritic nature and DVT signs favour PE.",
 "t": "Боль в груди и тахикардия; плевритический характер боли и признаки ТГВ свидетельствуют в пользу ТЭЛА."
@@ -14208,6 +14778,11 @@
 "edb647fb748080ee62edd629330129d8dbf436cfa3030ce1245bb26e589105a6": {
 "en": "Full blood count",
 "t": "Клинический анализ крови"
+},
+"edc6738fd2ae4e01e1a06ffabd7643d7c348c2ec37df97090771ea3626545729": {
+"en": "Recognise an acute, fluctuating change",
+"t": "Распознайте острое изменение с колебаниями",
+"by": "curated"
 },
 "edd0ebcb1a70dba4edc8122589e2838833aab9502564e2b34920521e6f3093c2": {
 "en": "Reassess after the initial shock bolus",
@@ -14476,6 +15051,11 @@
 "t": "NICE рекомендует оценить глотание с участием обученного специалиста до приёма пищи, жидкости или лекарств внутрь при остром инсульте.",
 "by": "curated"
 },
+"f2af6dd8228b1ecfd73ed1c4459e87ea21a076a0527a456f9bf5e3fd8dff0963": {
+"en": "No sample because the patient has fever",
+"t": "Не брать мочу из-за лихорадки",
+"by": "curated"
+},
 "f2c6288dd43673696afa4916464dad033f6a44eee8f94645fed0757c87d73586": {
 "en": "Photosensitivity",
 "t": "Фотосенсибилизация"
@@ -14483,6 +15063,11 @@
 "f2d7b04aad73668c793f6fbb65ee0ad8394b406317790e5a7e2720654ea64fac": {
 "en": "Keep the patient without oral intake until trained staff have screened swallowing.",
 "t": "Не даю ничего через рот, пока обученный специалист не проверит глотание.",
+"by": "curated"
+},
+"f2dbb2a73a73dfcb3b46e92256f13d1f1f44be44c0158f8713d19b76a09fc6c4": {
+"en": "An adult reports biliary-type pain that has persisted for 7 hours. What does the Minzdrav gallstone guideline suggest?",
+"t": "У взрослого боль по типу желчной колики сохраняется 7 часов. О чём следует подумать по рекомендациям Минздрава России?",
 "by": "curated"
 },
 "f2f5e1874bac8c845d7f117b5b76720f1c8ca6f8f02c99d5458277f59b607510": {
@@ -14538,6 +15123,11 @@
 "f43e167a18a86b8dde6c234f4a7d9bda8fab34b30d94d6e8e6b45f77a64d8489": {
 "en": "Train patients and carers in use of the emergency kit, checking expiry and replacing supplies as needed.",
 "t": "Обучите пациента и близких пользоваться экстренным набором, проверять сроки годности и заменять содержимое при необходимости.",
+"by": "curated"
+},
+"f44672efd7d6846a4c3140d7e8cd06403fc39d5c4019f858fcde239bd7333579": {
+"en": "Emergency drainage restores urine flow in acute secondary pyelonephritis; it is a separate issue from antibiotic selection.",
+"t": "Экстренное дренирование восстанавливает отток мочи при остром вторичном пиелонефрите. Этот вопрос решают отдельно от выбора антибиотика.",
 "by": "curated"
 },
 "f453f4b09a511751fcaf2a55b27d3ca874a225fd3f284ac05f5b1bd720a2886b": {
@@ -14645,6 +15235,11 @@
 "t": "При желтухе в первые 24 часа организуйте медицинский осмотр как можно скорее, не позднее 6 часов, чтобы исключить патологическую причину.",
 "by": "curated"
 },
+"f68151a9bbf118a691f6ff457c1077310ce79024471bf1aecb4a351e535ff190": {
+"en": "If assessment indicates delirium, a healthcare professional with relevant expertise makes the final diagnosis.",
+"t": "Если оценка указывает на делирий, окончательный диагноз ставит медицинский специалист с соответствующей квалификацией.",
+"by": "curated"
+},
 "f68185709c9f2618840501bc18e0e7970243496450a2ab9cb00c1d50d60f1b3e": {
 "en": "Organ failure lasting more than 48 hours",
 "t": "Органная недостаточность длительностью более 48 часов",
@@ -14706,6 +15301,11 @@
 "f6f08030132de2da9c17427c5c84ab0b9c06dbfe97d9586e62fc99c856d01df4": {
 "en": "Contraindicated.",
 "t": "Противопоказано."
+},
+"f6f6dd444d449ce6bbe75f50858c5edb15d3cab7eb11c4315e4652ec0fa2b6e5": {
+"en": "For older patients in whom haloperidol is being considered, MHRA advises a baseline ECG and correcting electrolyte disturbances before treatment, with repeat monitoring during treatment.",
+"t": "Если у пожилого пациента рассматривают галоперидол, MHRA рекомендует исходную ЭКГ и коррекцию электролитных нарушений до начала лечения с повторным контролем во время лечения.",
+"by": "curated"
 },
 "f6fff9a52496ca44b130d5608140a93725f65b208d2739972b888df271a95c16": {
 "en": "Bone marrow biopsy",
@@ -14907,6 +15507,16 @@
 "en": "Some gastrointestinal and bone/joint infections",
 "t": "Некоторые инфекции желудочно-кишечного тракта и костей/суставов"
 },
+"f939cbf245bf7ce5fb43a78f84fe73ef9ec90857c8c400178f4b9d2fe2d14ef0": {
+"en": "The UK MHRA says to avoid haloperidol when contraindicated, including in Parkinson’s disease and dementia with Lewy bodies.",
+"t": "Британское агентство MHRA не рекомендует использовать галоперидол при противопоказаниях, в том числе при болезни Паркинсона и деменции с тельцами Леви.",
+"by": "curated"
+},
+"f9435f90179d7b879c2c3266f904fd237084953e5c46811ab22c40ed2c38ca2b": {
+"en": "Tokyo criteria suspect cholangitis when a sign of systemic inflammation coexists with a sign of cholestasis or relevant biliary imaging.",
+"t": "По Токийским критериям холангит подозревают, если признак системного воспаления сочетается с признаком холестаза или характерными изменениями желчных путей при визуализации.",
+"by": "curated"
+},
 "f94756f03b2b2dad911a5dc02253952c406eeadce83fc704596229d8bb4f4f08": {
 "en": "CT abdomen",
 "t": "КТ брюшной полости",
@@ -14930,6 +15540,11 @@
 "en": "Inhibits conversion of angiotensin I to angiotensin II and reduces bradykinin breakdown, causing vasodilation, reduced aldosterone secretion and reduced afterload.",
 "t": "Ингибирует превращение ангиотензина I в ангиотензин II и снижает распад брадикинина, вызывая вазодилатацию, снижение секреции альдостерона и уменьшение постнагрузки."
 },
+"f98380d3fa9c78fbfe2048237435ad8bbbbb038b3ce54aadf452f77583506182": {
+"en": "Urine for dipstick only",
+"t": "Только мочу для тест-полоски",
+"by": "curated"
+},
 "f98ce12165a7c0d269871dca7423a507f2e91c9af1c3b0f167b6dd688fa85fc0": {
 "en": "No valve investigation if the patient feels well now",
 "t": "Не обследовать клапаны, если сейчас самочувствие хорошее",
@@ -14948,6 +15563,11 @@
 "f9cba2419f6e8777087f9aa368e2aea8b960c6b656ded6cd33a26fd894052ac3": {
 "en": "Within how long from first medical contact should a 12-lead ECG be recorded and interpreted in a patient suspected of ACS?",
 "t": "В течение какого времени от первого медицинского контакта следует зарегистрировать и интерпретировать ЭКГ в 12 отведениях у пациента с подозрением на ОКС?",
+"by": "curated"
+},
+"f9d59a6d70897ccf08c27ff08f3d58219bdd5471f3dc4a006d8d5901245abf70": {
+"en": "Lack of improvement by 48 hours or any deterioration needs reassessment.",
+"t": "Если улучшение не началось в течение 48 часов либо состояние ухудшается, нужна повторная оценка.",
 "by": "curated"
 },
 "f9f160551536e39fbfed4f9e2c25dcc0eeede1389c6626cdf2bd7dcc19decc95": {
@@ -15338,6 +15958,11 @@
 "t": "Преходящая потеря сознания у взрослых",
 "by": "curated"
 },
+"ff6df2a78beca990332029214ea38370d1d051d7b284613030cf3da04d624ffd": {
+"en": "The change must reflect chronic dementia",
+"t": "Изменения обязательно связаны с хронической деменцией",
+"by": "curated"
+},
 "ff72d2f38ccd6a691b2f232a928f7f263098aeda18c0d7c33f20a760cedd4e7c": {
 "en": "Respond",
 "t": "Реакция",
@@ -15365,6 +15990,11 @@
 "ffdf4a44f490a417f575da777197fe3f281dee717900e632db5c12d6daec2e29": {
 "en": "Minzdrav recommends morning total cortisol and adrenocorticotropic hormone in suspected adrenal insufficiency.",
 "t": "При подозрении на надпочечниковую недостаточность Минздрав России рекомендует измерить утром общий кортизол и адренокортикотропный гормон.",
+"by": "curated"
+},
+"fff08a0802f76e6fc8cdedb2863fdecfc168af7c75876e9bf22d04bd1690cfbc": {
+"en": "Keep regional empiric antibiotic recommendations separate",
+"t": "Различайте местные схемы эмпирической терапии",
 "by": "curated"
 }
 }
