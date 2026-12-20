@@ -1,0 +1,306 @@
+{
+  "slug": "venous-thrombosis",
+  "subject_slug": "hematology",
+  "topic_slug": "venous-thrombosis",
+  "title": "Suspected lower-limb deep vein thrombosis in adults",
+  "summary": "Use clinical probability to choose D-dimer or ultrasound first, distinguish suspected from confirmed thrombosis, and follow local scan timing.",
+  "minutes": 10,
+  "sources": {
+    "wells": {
+      "title": "NICE NG158: Venous thromboembolic diseases",
+      "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.2 and table 1, two-level Wells score"
+    },
+    "likely-scan": {
+      "title": "NICE NG158: Venous thromboembolic diseases",
+      "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.3, DVT likely"
+    },
+    "likely-delay": {
+      "title": "NICE NG158: Venous thromboembolic diseases",
+      "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.4, delayed scan in likely DVT"
+    },
+    "unlikely-dimer": {
+      "title": "NICE NG158: Venous thromboembolic diseases",
+      "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.8, DVT unlikely"
+    },
+    "unlikely-negative": {
+      "title": "NICE NG158: Venous thromboembolic diseases",
+      "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.9 referring to 1.1.7, negative D-dimer"
+    },
+    "unlikely-positive": {
+      "title": "NICE NG158: Venous thromboembolic diseases",
+      "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.10, positive D-dimer on unlikely pathway"
+    },
+    "repeat-nice": {
+      "title": "NICE NG158: Venous thromboembolic diseases",
+      "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.6, likely DVT with positive D-dimer and negative first scan"
+    },
+    "stop-interim": {
+      "title": "NICE NG158: Venous thromboembolic diseases",
+      "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.6, interim anticoagulation after first negative scan"
+    },
+    "confirmed": {
+      "title": "NICE NG158: Venous thromboembolic diseases",
+      "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.5, positive proximal leg vein ultrasound"
+    },
+    "unlikely-scan-negative": {
+      "title": "NICE NG158: Venous thromboembolic diseases",
+      "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.11, negative proximal scan after positive D-dimer on the unlikely branch"
+    },
+    "ru-dimer": {
+      "title": "Минздрав России: Тромбоз глубоких вен конечностей",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_518637/981cecc1a741006c819cb01e953bb8243e887b68/",
+      "language": "ru",
+      "section": "2.3. Лабораторные диагностические исследования, низкая клиническая вероятность"
+    },
+    "repeat-ru": {
+      "title": "Минздрав России: Тромбоз глубоких вен конечностей, 2025, reproduced guideline",
+      "url": "https://aintermed.com/klinrek/gematologiya/kr960",
+      "language": "ru",
+      "section": "Инструментальные исследования, повторное сканирование после отрицательного первичного исследования"
+    }
+  },
+  "claims": {
+    "wells": {
+      "text": "The two-level NICE Wells score is likely at 2 points or more and unlikely at 1 point or less.",
+      "quote": "| DVT likely | 2 points or more |\n| DVT unlikely | 1 point or less |",
+      "source_id": "wells"
+    },
+    "likely_scan": {
+      "text": "If DVT is likely, obtain a proximal vein ultrasound result within 4 hours if possible and use D-dimer if the scan is negative.",
+      "quote": "Offer people with a likely DVT Wells score (2 points or more): \n\n- a proximal leg vein ultrasound scan, with the result available within 4 hours if possible (if the scan result cannot be obtained within 4 hours follow recommendation 1.1.4) \n- a D‑dimer test if the scan result is negative.",
+      "source_id": "likely-scan"
+    },
+    "likely_delay": {
+      "text": "If ultrasound cannot be reported within 4 hours in likely DVT, NICE uses D-dimer, interim therapeutic anticoagulation, and a proximal scan result within 24 hours.",
+      "quote": "If a proximal leg vein ultrasound scan result cannot be obtained within 4 hours, offer people with a DVT Wells score of 2 points or more:\n\n- a D‑dimer test, then \n- interim therapeutic anticoagulation (see the section on interim therapeutic anticoagulation for suspected DVT or PE) and\n- a proximal leg vein ultrasound scan with the result available within 24 hours.",
+      "source_id": "likely-delay"
+    },
+    "unlikely_dimer": {
+      "text": "If DVT is unlikely, NICE starts with a D-dimer result within 4 hours, or interim therapeutic anticoagulation if the result cannot be obtained in that time.",
+      "quote": "a D‑dimer test with the result available within 4 hours (see the section on D-dimer testing) or\n- if the D‑dimer test result cannot be obtained within 4 hours, offer interim therapeutic anticoagulation while awaiting the result",
+      "source_id": "unlikely-dimer"
+    },
+    "unlikely_negative": {
+      "text": "If D-dimer is negative on the unlikely pathway, NICE uses the rule-out actions in 1.1.7, including considering other causes and return advice.",
+      "quote": "If the D‑dimer test result is negative, follow the actions in recommendation 1.1.7. [2012]",
+      "source_id": "unlikely-negative"
+    },
+    "unlikely_positive": {
+      "text": "A positive D-dimer on the unlikely pathway prompts proximal ultrasound, with a result within 4 hours if possible, or interim anticoagulation and a result within 24 hours.",
+      "quote": "a proximal leg vein ultrasound scan, with the result available within 4 hours if possible or\n- interim therapeutic anticoagulation (see the section on interim therapeutic anticoagulation for suspected DVT or PE) and a proximal leg vein ultrasound scan with the result available within 24 hours.",
+      "source_id": "unlikely-positive"
+    },
+    "repeat_nice": {
+      "text": "NICE repeats the proximal ultrasound at 6–8 days in the likely branch with a negative first scan and positive D-dimer.",
+      "quote": "- offer a repeat proximal leg vein ultrasound scan 6 to 8 days later and",
+      "source_id": "repeat-nice"
+    },
+    "stop_interim": {
+      "text": "On the NICE likely branch after a negative initial scan and positive D-dimer, stop interim DVT treatment, not long-term secondary prevention or short-term primary prevention for people with COVID-19.",
+      "quote": "For people with a negative proximal leg vein ultrasound scan and a positive D‑dimer test result: \n\n- stop interim therapeutic anticoagulation, but do not stop: \n\n- long-term anticoagulation when used for secondary prevention [2012, amended 2020], or\n- short-term anticoagulation when used for primary venous thromboembolism (VTE) prevention in people with COVID‑19",
+      "source_id": "stop-interim"
+    },
+    "confirmed": {
+      "text": "A positive proximal scan leads to treatment for confirmed disease, not continued use of the label suspected DVT.",
+      "quote": "For people with a positive proximal leg vein ultrasound scan:\n\n- offer or continue anticoagulation treatment (see the section on anticoagulation treatment for confirmed DVT or PE) or\n- if anticoagulation treatment is contraindicated, offer a mechanical intervention",
+      "source_id": "confirmed"
+    },
+    "unlikely_scan_negative": {
+      "text": "On the NICE unlikely branch, a negative proximal ultrasound after a positive D-dimer returns to the rule-out actions, rather than automatically following the likely-branch repeat scan rule.",
+      "quote": "If the proximal leg vein ultrasound scan is:\n\n- positive, follow the actions in recommendation 1.1.5 [2012]\n- negative, follow the actions in recommendation 1.1.7, that is:\n\n- stop interim therapeutic anticoagulation",
+      "source_id": "unlikely-scan-negative"
+    },
+    "ru_dimer": {
+      "text": "Minzdrav considers D-dimer as an alternative to ultrasound to exclude DVT when the clinical Wells probability is low.",
+      "quote": "При низкой клинической вероятности ТГВ по шкале Уэллса (Wells) рекомендуется рассмотреть целесообразность определения концентрации Д-димера в крови (A09.05.051.001) в качестве альтернативы УЗ-исследованию для исключения ТГВ",
+      "source_id": "ru-dimer"
+    },
+    "repeat_ru": {
+      "text": "Minzdrav advises repeat duplex or triplex ultrasound at 7 days after an initially negative study if clinical probability is high and/or D-dimer is elevated.",
+      "quote": "При наличии высокой клинической вероятности ТГВ и/или повышенного уровня Д-димера и при отрицательных результатах первичного ультразвукового исследования рекомендуется повторить дуплексное или триплексное сканирование вен нижних конечностей через 7 дней",
+      "source_id": "repeat-ru"
+    }
+  },
+  "steps": [
+    {
+      "id": "probability",
+      "title": "Estimate clinical probability first",
+      "body": [
+        "Use the two-level Wells score in the NICE pathway for suspected lower-limb thrombosis. 2 or more points is likely; 1 or fewer is unlikely. Probability determines the order of tests and is not diagnostic by itself."
+      ],
+      "cite": [
+        "wells",
+        "likely_scan",
+        "unlikely_dimer"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "likely",
+      "title": "Likely DVT: ultrasound first",
+      "body": [
+        "In the NICE likely branch, aim for a proximal ultrasound result within 4 hours and test D-dimer if that scan is negative. If the scan result cannot be obtained within 4 hours, NICE uses D-dimer, then interim therapeutic anticoagulation and ultrasound reported within 24 hours. This interim step is not confirmation."
+      ],
+      "cite": [
+        "likely_scan",
+        "likely_delay"
+      ],
+      "checks": [
+        {
+          "id": "likely-branch",
+          "stem": "The adult has a DVT Wells score of 3 and ultrasound is available promptly. What comes first under NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "D-dimer alone"
+            },
+            {
+              "key": "B",
+              "text": "Proximal leg vein ultrasound"
+            },
+            {
+              "key": "C",
+              "text": "Three months of anticoagulation without imaging"
+            }
+          ],
+          "correct": "B",
+          "explanation": "A score of 3 is in the likely branch, which uses ultrasound first if it is promptly available.",
+          "claim": "likely_scan"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "unlikely",
+      "title": "Unlikely DVT: D-dimer first",
+      "body": [
+        "In the NICE unlikely branch, aim for a D-dimer result within 4 hours and use interim anticoagulation if that result is delayed. A negative result leads to the rule-out pathway and return advice. With a positive result, obtain proximal ultrasound within 4 hours if possible, or use interim anticoagulation and obtain the scan result within 24 hours. If that scan is negative, NICE returns to the rule-out actions in this branch."
+      ],
+      "cite": [
+        "unlikely_dimer",
+        "unlikely_negative",
+        "unlikely_positive",
+        "unlikely_scan_negative"
+      ],
+      "checks": [
+        {
+          "id": "positive-dimer",
+          "stem": "On the NICE unlikely pathway, D-dimer is positive. What should be arranged?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Proximal leg vein ultrasound"
+            },
+            {
+              "key": "B",
+              "text": "Do not arrange any further tests"
+            },
+            {
+              "key": "C",
+              "text": "A confirmed DVT diagnosis based on D-dimer alone"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Positive D-dimer calls for imaging; it does not confirm DVT.",
+          "claim": "unlikely_positive"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "repeat",
+      "title": "Compare local repeat-scan pathways",
+      "body": [
+        "In the NICE likely branch, a negative proximal scan plus a positive D-dimer triggers repeat proximal imaging in 6–8 days. Stop interim therapeutic anticoagulation in that NICE branch, but preserve anticoagulation already prescribed for secondary prevention or primary prevention in people with COVID-19. Minzdrav recommends repeat duplex or triplex scanning at 7 days after an initially negative ultrasound if probability is high and/or D-dimer is elevated. The eligibility rules as well as the stated timing differ."
+      ],
+      "cite": [
+        "repeat_nice",
+        "repeat_ru",
+        "stop_interim"
+      ],
+      "checks": [
+        {
+          "id": "repeat-proximal",
+          "stem": "In the NICE likely branch, the first proximal scan is negative and D-dimer is positive. What is the next imaging step?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No imaging follow-up"
+            },
+            {
+              "key": "B",
+              "text": "Repeat only if symptoms persist after 3 months"
+            },
+            {
+              "key": "C",
+              "text": "Repeat proximal ultrasound in 6–8 days"
+            }
+          ],
+          "correct": "C",
+          "explanation": "This combination requires repeat proximal imaging in 6–8 days under NICE.",
+          "claim": "repeat_nice"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "russian-scope",
+      "title": "Use the Russian D-dimer recommendation in its own scope",
+      "body": [
+        "At low clinical probability, Minzdrav considers D-dimer as an alternative to ultrasound for exclusion. Do not carry the NICE 4- or 24-hour operational targets over to the Russian pathway."
+      ],
+      "cite": [
+        "ru_dimer",
+        "likely_delay",
+        "unlikely_dimer"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "confirmed",
+      "title": "Move to the confirmed-disease pathway after imaging",
+      "body": [
+        "A positive proximal ultrasound leads to treatment of confirmed DVT. Offer or continue anticoagulation for confirmed proximal disease when appropriate. Select the regimen under the confirmed-disease pathway rather than simply extending temporary treatment given while imaging was pending. If anticoagulation is contraindicated, take the separate specialist pathway instead."
+      ],
+      "cite": [
+        "confirmed",
+        "likely_delay"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "hematology",
+  "source": {
+    "title": "Минздрав России: Тромбоз глубоких вен конечностей",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_518637/981cecc1a741006c819cb01e953bb8243e887b68/",
+    "language": "ru",
+    "section": "2.3. Лабораторные диагностические исследования, низкая клиническая вероятность"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

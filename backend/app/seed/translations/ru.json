@@ -71,6 +71,11 @@
 "en": "Intubate the patient",
 "t": "Интубировать пациента"
 },
+"00fed5b38fb7d7c8f69ae774fdbd45a8ba664af5496b764c13e85f5477f059b2": {
+"en": "Use clinical probability to choose D-dimer or ultrasound first, distinguish suspected from confirmed thrombosis, and follow local scan timing.",
+"t": "Выбирайте первый тест по клинической вероятности, отличайте подозрение от подтверждённого тромбоза и соблюдайте местные сроки УЗИ.",
+"by": "curated"
+},
 "010f7579bec69b2102ec5923e45a1eb87c705a235b80ddec4158d92fd1e8904f": {
 "en": "Vasospastic (Prinzmetal) angina",
 "t": "Вазоспастическая стенокардия (Принцметала)"
@@ -163,6 +168,11 @@
 "02ff0d9bdf969323a978c1bc15667c859529a88e74d314183e49ac22e149338f": {
 "en": "DKA can mimic an acute abdomen; treat DKA first and reassess the abdomen.",
 "t": "DKA может симулировать картину острого живота; сначала проведите лечение DKA, затем повторно оцените состояние живота."
+},
+"02ff923d52f3895777f3b6bf5a916469635e4911545d38c875620f4bebd9cb4a": {
+"en": "NICE repeats the proximal ultrasound at 6–8 days in the likely branch with a negative first scan and positive D-dimer.",
+"t": "В ветви вероятного тромбоза при отрицательном первом УЗИ и положительном Д-димере NICE рекомендует повторить УЗИ проксимальных вен через 6–8 дней.",
+"by": "curated"
 },
 "031762a2f14722577f12e54c86a337a10c43928ed6d9c0954f63fce92fdaa453": {
 "en": "Ultrasound of the right iliac fossa and pelvis",
@@ -265,6 +275,11 @@
 "t": "Подозрение на аортальный стеноз у взрослых",
 "by": "curated"
 },
+"04c2c05a0f805cfdf502cf7a2c5324b0998f101e4f50e43303fc466e0193fa92": {
+"en": "A positive D-dimer on the unlikely pathway prompts proximal ultrasound, with a result within 4 hours if possible, or interim anticoagulation and a result within 24 hours.",
+"t": "При положительном Д-димере в ветви низкой вероятности выполните УЗИ проксимальных вен с результатом в течение 4 часов, если возможно. Иначе назначьте временную антикоагуляцию и получите результат в течение 24 часов.",
+"by": "curated"
+},
 "04d59c6f8d0e810ca0a5c31eefa115761f5c3a061555e742f66af32ccc108976": {
 "en": "Imaging is indicated before lumbar puncture. What happens first?",
 "t": "Перед люмбальной пункцией показана нейровизуализация. Что следует сделать сначала?",
@@ -295,6 +310,11 @@
 "051d9313f849ccf016f7aafa4b828c240a9f2eb1d8631c8e2cfde25fa8dd7de3": {
 "en": "31 mmol/L (about 560 mg/dL).",
 "t": "31 ммоль/л (около 560 мг/дл)."
+},
+"0520d662d908a21911f80710b47a33f16249468728c581d5a158fe3722b5701c": {
+"en": "Ferritin is useful, but it is an acute-phase marker. If inflammation may make ferritin falsely normal, interpret transferrin saturation and the clinical context rather than ruling out iron deficiency.",
+"t": "Ферритин информативен, но относится к белкам острой фазы. Если воспаление могло сделать ферритин ложно нормальным, оцените насыщение трансферрина железом и клиническую картину, прежде чем исключать дефицит.",
+"by": "curated"
 },
 "05afe800669df4d26bd92cce839584f4bd98eaaea7fd4c92400c49b584c9333d": {
 "en": "Addresses whether diabetes can go into remission or is lifelong",
@@ -853,6 +873,11 @@
 "t": "У взрослого с гипотонической гипонатриемией осмоляльность мочи 350 мОсм/кг. Каков следующий шаг по европейскому алгоритму?",
 "by": "curated"
 },
+"0deabda0ced2c72c231acb7acc28e52f6895e6d073ad9d11abc11e935a6b397f": {
+"en": "Move to the confirmed-disease pathway after imaging",
+"t": "После подтверждения по УЗИ перейдите к лечению тромбоза",
+"by": "curated"
+},
 "0e09a49641c497cc778d7e96f7605547484fa4b2940234116c4e373448b02779": {
 "en": "I thought I had to sign today, but I am not sure I want to go ahead yet.",
 "t": "Я думала, что нужно подписать сегодня, но пока не уверена, что хочу соглашаться.",
@@ -1010,6 +1035,11 @@
 "en": "A patient with HIV infection has a CD4 count of 150 cells/mm³. Which prophylaxis should be started?",
 "t": "У пациента с HIV-инфекцией количество клеток CD4 составляет 150 клеток/мм³. Какую профилактику следует начать?"
 },
+"1013f2db71ef478d08bd706f78cc7f03fda502bbd5da25e1f44239a63cbd6023": {
+"en": "Do not rule out deficiency on ferritin alone in inflammation",
+"t": "Не исключайте дефицит по одному ферритину при воспалении",
+"by": "curated"
+},
 "10384a6debdbd0f0e9f39a9f87538cd02815061c1839edfc0d7c5fa293b12377": {
 "en": "Treat suspected hypovolaemia when indicated and reassess after fluids. Do not reflexively give fluid to an overloaded patient. Review potentially harmful medicines and renally cleared doses, with a plan to reassess any temporary hold. Repeat creatinine and track urine output.",
 "t": "При гиповолемии восполняйте объём по показаниям и оценивайте ответ на инфузию. Не вводите жидкость автоматически при перегрузке. Пересмотрите потенциально вредные препараты и дозы лекарств, которые выводятся почками. Если препарат временно отменили, запланируйте пересмотр. Контролируйте креатинин и диурез в динамике.",
@@ -1153,6 +1183,11 @@
 "1265df0445614b7d2c49b52b120cd361c74d989e0c04ba70255f8f0757e110dc": {
 "en": "Ethambutol",
 "t": "Этамбутол"
+},
+"12883b6b23b2bc5a41c3b948546bbf358e6841385371a84205febed924fd82e0": {
+"en": "Define anaemia using haemoglobin below the lower reference limit for the relevant population and laboratory.",
+"t": "Анемию определяют по гемоглобину ниже нижней границы нормы для соответствующей группы и лаборатории.",
+"by": "curated"
 },
 "12a5cb9b73ffdb0eb34415499a6b59d3cdbe671df0e5ad43028c9c5e648b0656": {
 "en": "Measure only serum albumin",
@@ -1298,6 +1333,11 @@
 "en": "Intramuscular adrenaline (epinephrine)",
 "t": "Внутримышечный адреналин (эпинефрин)"
 },
+"1563a421abc2923976434686db3758a93bf1b0b4969bafda12b3ff66c7d642e2": {
+"en": "No imaging follow-up",
+"t": "Дальнейшая визуализация не нужна",
+"by": "curated"
+},
 "1586397c4483b6a8897a36fa928cbaabec9090c930092b092ffc752818f7a8ac": {
 "en": "Central nervous system effects (seizures, confusion)",
 "t": "Эффекты со стороны центральной нервной системы (судороги, спутанность сознания)"
@@ -1318,6 +1358,11 @@
 "15e37e45fb77747a79a6c17e92b7c7203e43d1ca7173fe132112af3c0daacafd": {
 "en": "Blood pressure, glucose, weight, mood",
 "t": "Артериальное давление, глюкоза, масса тела, настроение"
+},
+"15fc6bb263bcd4a1229cf2a3bdcd136035faea111b6350eb6c23f0a6cfe6236c": {
+"en": "The adult has a DVT Wells score of 3 and ultrasound is available promptly. What comes first under NICE?",
+"t": "У взрослого 3 балла по шкале Уэллса и УЗИ доступно без задержки. Какой первый шаг по NICE?",
+"by": "curated"
 },
 "1610c576923513eb8972f7741a1a7edd62d59cca86e78bcd7aa2818d983f075e": {
 "en": "Avoids routine corticosteroids; adjuncts must not delay adrenaline",
@@ -1592,6 +1637,11 @@
 "t": "При 3 баллах CURB65 и более NICE предлагает стационарное лечение, а по показаниям интенсивную терапию. При 2 баллах место лечения выбирают индивидуально; это не основание для автоматической выписки.",
 "by": "curated"
 },
+"1a95e1220794713c16be4036fc1aea88c9738bc5c251d6ebfdd55de5b9b6ca0e": {
+"en": "The ferritin proves gastrointestinal bleeding",
+"t": "Ферритин доказывает кровотечение из пищеварительного тракта",
+"by": "curated"
+},
 "1a978a5ab08be95fb06c74aad067a545ee8e21a928379118319916754a2a73f0": {
 "en": "Tranexamic acid alone",
 "t": "Только транексамовая кислота"
@@ -1705,6 +1755,11 @@
 "t": "Анафилаксия прогрессирует за минуты: лечите немедленно.",
 "by": "curated"
 },
+"1cb2227449ef0c6a87180866f89b1277eb0d6103f7405c5049bcd44abd13d00a": {
+"en": "If DVT is unlikely, NICE starts with a D-dimer result within 4 hours, or interim therapeutic anticoagulation if the result cannot be obtained in that time.",
+"t": "Если тромбоз маловероятен, NICE рекомендует начать с Д-димера с результатом в течение 4 часов. Если результат задерживается, предусмотрена временная антикоагуляция в лечебной дозе.",
+"by": "curated"
+},
 "1d35039a4fd6c080e707a9ed0d7e77649499001c8ba506a67d6e39816dde7c28": {
 "en": "Repeat intramuscular adrenaline according to the local protocol",
 "t": "Повторно ввести адреналин внутримышечно по местному протоколу",
@@ -1768,6 +1823,11 @@
 "1dc7509d7c44ee599c68ba3b65a59f3ba08f07bd2f0c552fdd95e2250635f070": {
 "en": "Dry cough (bradykinin)",
 "t": "Сухой кашель (брадикинин)"
+},
+"1dce95b31033297a0ea331cb3ee1f51440a5c55fde20f435d1e8d96b39e605c3": {
+"en": "For a patient with an established migraine diagnosis, unchanged attacks and no new red flags, NICE advises against neuroimaging solely for reassurance. A change in pattern or new warning sign reopens assessment.",
+"t": "При установленной мигрени, неизменной картине приступов и отсутствии новых тревожных признаков NICE не рекомендует нейровизуализацию только для успокоения пациента. При изменении характера боли или появлении тревожного признака нужна повторная оценка.",
+"by": "curated"
 },
 "1ddd3cefcea7dc93bd067e4acd74ef4dbc18d8deb2eb647b81f39e78d1df2044": {
 "en": "Primary school teacher",
@@ -1893,6 +1953,11 @@
 "202d451ca53c3a804a7e24fe2eb7a5ecc0d55fac92b4cd14762da92f567dd25f": {
 "en": "Tinnitus and salicylate toxicity in overdose (metabolic acidosis with respiratory alkalosis)",
 "t": "Шум в ушах и токсичность салицилатов при передозировке (метаболический ацидоз с респираторным алкалозом)"
+},
+"20629d3e22783981d241e27609c0d33cfcd5e66732e02b78bb7c16f6808b22e2": {
+"en": "Ferritin can be normal despite iron deficiency in inflammation; transferrin saturation can add evidence.",
+"t": "При воспалении ферритин может быть нормальным на фоне дефицита. Насыщение трансферрина даёт дополнительную информацию.",
+"by": "curated"
 },
 "209516dcc8c674e8956e1fe9ee7c15fb8d0efc85333e0b1610a13cfe08ed8e07": {
 "en": "IV calcium protects the heart from potassium-related arrhythmia by countering the effect on cardiac membrane excitability.",
@@ -2142,6 +2207,11 @@
 "t": "Однозначное показание к конкретному вмешательству без оценки специалистом",
 "by": "curated"
 },
+"25748b85aaf91f8e3cd2880ffb14d56cd8bcdec300bd9fd6b2281a6c3d732399": {
+"en": "The UK BSG guideline includes urine testing and coeliac screening for confirmed iron deficiency anaemia. It assesses the need for upper and lower gastrointestinal investigation in context. Age, sex, haemoglobin and mean red blood cell volume help estimate gastrointestinal cancer risk.",
+"t": "Британское руководство BSG при подтверждённой железодефицитной анемии предусматривает анализ мочи и обследование на целиакию. Необходимость исследования верхних и нижних отделов ЖКТ оценивают индивидуально. Возраст, пол, гемоглобин и средний объём эритроцита помогают оценить риск рака ЖКТ.",
+"by": "curated"
+},
 "257787d5ee6180516407c0ec3eeef0bff9424665feec44b66bad361550c7efb3": {
 "en": "In addition to aspirin, prasugrel is preferred to ticagrelor for early invasive treatment (class IIa, level B).",
 "t": "В добавление к АСК при раннем инвазивном лечении прасугрел предпочтительнее тикагрелора (класс IIa, уровень B).",
@@ -2186,6 +2256,11 @@
 "26017c08792f170ca014c6c2a093f0afd9c573d24b562c9bacba77aa99491f33": {
 "en": "Severe headache, vision changes or severe pain below the ribs in pregnancy warrant immediate assessment for pre-eclampsia.",
 "t": "Сильная головная боль, нарушения зрения или сильная боль под рёбрами во время беременности требуют срочной оценки на преэклампсию.",
+"by": "curated"
+},
+"2621fa6fa34a51e402271dcbb9b5ce9a270ba23ee60f582c23b8a73cda0d7bdf": {
+"en": "Complete lumbar puncture immediately at 8 hours",
+"t": "Сразу выполнить люмбальную пункцию через 8 часов",
 "by": "curated"
 },
 "263d60505035eedb1b45d14441b9ef977bdfce91671a4c9d40393ea314b3bfd1": {
@@ -2323,6 +2398,11 @@
 "t": "Составьте план наблюдения до выписки",
 "by": "curated"
 },
+"28c5bea59471ef137654658bce4cd018257685dd3712a142833343f603196c0d": {
+"en": "Gastroscopy and colonoscopy",
+"t": "Гастроскопия и колоноскопия",
+"by": "curated"
+},
 "28d19f2b9848b849e7de2f0b3f47c2e1bb402da476847179a1a5db82b1f99a65": {
 "en": "An adult with suspected PE has haemodynamic instability. What is the best immediate pathway?",
 "t": "У взрослого с подозрением на ТЭЛА нестабильная гемодинамика. Какой алгоритм нужен сразу?",
@@ -2358,6 +2438,11 @@
 "29056b3fbe0a577e9f5b8f8d82e3109e98696482fa70a3acea81d3f51402fa4f": {
 "en": "Escalate severe hypertension",
 "t": "Примите срочные меры при тяжёлой гипертензии",
+"by": "curated"
+},
+"291ff5e0442d08aa56fdf9c5160e8b6127016d01e443bea343b709eac311783a": {
+"en": "Do not usually defer iron replacement while investigating the cause, unless colonoscopy is imminent.",
+"t": "Обычно не откладывайте препараты железа до окончания поиска причины, если колоноскопия не предстоит в ближайшее время.",
 "by": "curated"
 },
 "29287916de49cae58615c64d917582c9de44e2951dba0c3eacc0790e40098478": {
@@ -2491,6 +2576,11 @@
 "2bbbff05b6e644e79a61d9f688ec3c32e34e8d23fc37a7606b4f884c0b52abb6": {
 "en": "Protect the heart when indicated",
 "t": "Защитите миокард по показаниям",
+"by": "curated"
+},
+"2bc578000ef27ac80bb2c1d64374fcb5c2a62697380e11441a908c795ff1353e": {
+"en": "Suspected subarachnoid haemorrhage requires immediate emergency assessment.",
+"t": "Подозрение на субарахноидальное кровоизлияние требует немедленной оценки в отделении неотложной помощи.",
 "by": "curated"
 },
 "2bd912a5c164ce4e4938cd25cf39f9eebbfdfc9063759b20c313f6cf291a976a": {
@@ -2807,6 +2897,11 @@
 "en": "Haemoglobin electrophoresis",
 "t": "Электрофорез гемоглобина"
 },
+"306ada243672ba9dc4a39256e33161805451f364c57d06889a1297af1f64f201": {
+"en": "Manage stable migraine without reassurance imaging",
+"t": "Ведите стабильную мигрень без визуализации только для успокоения",
+"by": "curated"
+},
 "30723167eca0d7333cc70943e6acad56bccef6c0f760b91177f6907d443b6897": {
 "en": "If the initial tracing misses suspected paroxysmal atrial fibrillation, match ambulatory recording to the expected frequency. NICE uses 24-hour monitoring for suspected asymptomatic episodes or symptomatic events less than 24 hours apart.",
 "t": "Если первая ЭКГ не зарегистрировала предполагаемую пароксизмальную фибрилляцию предсердий, подберите продолжительность амбулаторной записи по частоте эпизодов. По NICE 24-часовую запись применяют при предполагаемых бессимптомных эпизодах или интервале между симптомными эпизодами менее 24 часов.",
@@ -2883,6 +2978,11 @@
 "t": "При ранней инвазивной стратегии (коронарография в первые часы с намерением выполнить ЧКВ) какому ингибитору P2Y12-рецепторов рекомендация отдаёт предпочтение?",
 "by": "curated"
 },
+"31129717a29426845013b365fb622b5955b58a79be54683dbdb69457e84cab01": {
+"en": "Repeat only if symptoms persist after 3 months",
+"t": "Повторить только при сохранении симптомов через 3 месяца",
+"by": "curated"
+},
 "311830a7b3fe2c585201e6f7353a4223c722de67f0eb993790869c8d86a7c50c": {
 "en": "Primary hypertension in adults: measure, confirm and recognise emergencies",
 "t": "Первичная артериальная гипертензия у взрослых: измерение, подтверждение и неотложные состояния",
@@ -2945,6 +3045,11 @@
 "32154a4d864fddf9fb1dbb6571fe24d45a5a67647cb43095c68862941ac4235d": {
 "en": "Ankle oedema",
 "t": "Отеки лодыжек"
+},
+"3232847e488cb4ede0f66fe044c56ecfdec3badb43ecb5b35015761b477c3592": {
+"en": "Separate the thunderclap emergency pathway and other secondary warning signs from a stable, recurrent migraine pattern.",
+"t": "Отделите неотложный алгоритм при громоподобной боли и другие признаки вторичной причины от стабильной картины повторных приступов мигрени.",
+"by": "curated"
 },
 "323eec899a5f8e58356047853cfb35ba9e034058cab095eb33aa5ccc00c35f88": {
 "en": "First-day jaundice requires urgent serum measurement, even when the baby otherwise looks well.",
@@ -3030,6 +3135,11 @@
 "t": "Антитела к рецептору тиреотропного гормона",
 "by": "curated"
 },
+"33edd84f00a500fd5bad5838be2e4a88eaf1fa958fef192e04a32379961e3aa2": {
+"en": "On the NICE likely branch after a negative initial scan and positive D-dimer, stop interim DVT treatment, not long-term secondary prevention or short-term primary prevention for people with COVID-19.",
+"t": "В ветке вероятного ТГВ по NICE после отрицательного первого УЗИ и положительного Д-димера отменяют временное лечение предполагаемого ТГВ, а не длительную вторичную профилактику или краткосрочную первичную профилактику у пациентов с COVID-19.",
+"by": "curated"
+},
 "34012f2b329f8e0d438cd9c304eeb629f2f22cff49481da3377d466ee41fc7b1": {
 "en": "I'm not sure what you are asking me to examine. Please be specific about the part of the examination you are performing.",
 "t": "Я не уверен, что именно вы просите меня осмотреть. Пожалуйста, укажите конкретную часть осмотра, которую вы проводите."
@@ -3057,6 +3167,11 @@
 "t": "Федеральный закон № 323-ФЗ: статья 20",
 "by": "curated"
 },
+"34b3585f8d3bfbff64dd908347e564fe8b54d66b7a8d64ac464e3db94998fdac": {
+"en": "No gastrointestinal investigation as long as haemoglobin rises",
+"t": "Не обследовать пищеварительный тракт, если гемоглобин повышается",
+"by": "curated"
+},
 "34ca17c3bbce043b30239bcf5247ade7acd2861b2adc88aa7f6429be61182b8b": {
 "en": "The first urine albumin-to-creatinine ratio is 18 mg/mmol. How should it be confirmed under NICE?",
 "t": "Первое отношение альбумина к креатинину мочи 18 мг/ммоль. Как его подтвердить по NICE?",
@@ -3069,6 +3184,11 @@
 "34f77d11006fb2edbee09f5acbaea1ad94e72ed220abea3e6a9a2665956b6605": {
 "en": "These symptoms can signal agranulocytosis. Stop treatment while urgently checking the blood count.",
 "t": "Эти симптомы могут указывать на агранулоцитоз. Прекратите приём до срочной проверки показателей крови.",
+"by": "curated"
+},
+"352ccc9c30d4e25ebf882ae5c34c22d7098fc515b686c38b8eacc43d8e6f0313": {
+"en": "Investigate the cause even if iron is started",
+"t": "Ищите причину даже после начала приёма железа",
 "by": "curated"
 },
 "3564f166b1c3f72a94b00526a0f0c6c31a9ce7dd1916282c556e8f2d48abfd53": {
@@ -3162,6 +3282,11 @@
 "369515159cd4a5a67334196eb68500ab4a23d50d3c902c556794052769640ee2": {
 "en": "Ein Patient mit Niereninsuffizienz hat ein Serumkalium von 7,1 mmol/l mit spitzen T-Wellen und verbreitertem QRS-Komplex im EKG. Welche Maßnahme ist zuerst indiziert?",
 "t": "У пациента с почечной недостаточностью уровень калия в сыворотке крови составляет 7,1 ммоль/л, на ЭКГ регистрируются заостренные зубцы T и расширение комплекса QRS. Какое вмешательство показано в первую очередь?",
+"by": "curated"
+},
+"36a85dda05808b3fc94899037c9fa4882afa58502e6bd7c1c10f3203964d04c0": {
+"en": "In the NICE likely branch, aim for a proximal ultrasound result within 4 hours and test D-dimer if that scan is negative. If the scan result cannot be obtained within 4 hours, NICE uses D-dimer, then interim therapeutic anticoagulation and ultrasound reported within 24 hours. This interim step is not confirmation.",
+"t": "В ветви вероятного тромбоза NICE рекомендует получить результат УЗИ проксимальных вен в течение 4 часов, а при отрицательном УЗИ определить Д-димер. Если результат УЗИ недоступен в течение 4 часов, определите Д-димер, затем назначьте временную антикоагуляцию в лечебной дозе и получите результат УЗИ в течение 24 часов. Временное лечение не означает подтверждения диагноза.",
 "by": "curated"
 },
 "36abc0ae6ddbce047880ed954a6cb029cf82c3137de51f4be278c145c9fe1c33": {
@@ -3326,6 +3451,11 @@
 "t": "Опираться только на одно измерение АД.",
 "by": "curated"
 },
+"391a5a36ddb573354195c2da8840249c42085bc3ce53c59f1ce2b63b399938d5": {
+"en": "If D-dimer is negative on the unlikely pathway, NICE uses the rule-out actions in 1.1.7, including considering other causes and return advice.",
+"t": "При отрицательном Д-димере в ветви низкой вероятности NICE направляет к пункту 1.1.7: рассмотрите другие причины и объясните, когда обращаться повторно.",
+"by": "curated"
+},
 "392d034f46235f756dc8affac0cf79a0f9bd4236126528e4ec293954e11c8669": {
 "en": "In suspected acute stroke, get urgent non-contrast brain CT or brain MRI under the local stroke pathway.",
 "t": "При подозрении на острый инсульт срочно выполните бесконтрастную КТ или МРТ головного мозга по местному маршруту.",
@@ -3334,6 +3464,11 @@
 "394dbce9b15bcf7390d4f74a337aea24c1db390e2538cc23b43dc05530be268b": {
 "en": "Intravenous insulin with dextrose",
 "t": "Внутривенное введение инсулина с декстрозой"
+},
+"3960984a609d723ebcf1d2e3332fa55ee3651b327318c47f0579582c35a80e20": {
+"en": "Typical aura symptoms are reversible, develop gradually over at least 5 minutes and last 5 to 60 minutes.",
+"t": "Типичные симптомы ауры полностью обратимы, развиваются постепенно в течение не менее 5 минут и длятся 5–60 минут.",
+"by": "curated"
 },
 "3973a306322289f848f115ccec0b335a848f9fe43304509afa5ed53e07bc2b19": {
 "en": "If the pulse is irregular in a person with suspected atrial fibrillation, obtain a 12-lead ECG even if they have no symptoms.",
@@ -3348,6 +3483,11 @@
 "398eff5d6f04e2e13d9927d99cb69320d90db0a2936348dd21ef134ef5665e3c": {
 "en": "Deliver one shock and immediately resume CPR",
 "t": "Произвести один разряд и немедленно возобновить CPR"
+},
+"39b340ae0de0e0f660454f787ef764e4e1ce9f4eb08cc0d14687f2bd468d7247": {
+"en": "Identify a stable recurrent migraine pattern",
+"t": "Распознайте стабильную картину мигрени",
+"by": "curated"
 },
 "39b7370f30a361390476a93a9e57c0654e35aefeda4c0c866aa1fd0dc05cdf19": {
 "en": "Age",
@@ -3366,6 +3506,11 @@
 "39f541bd7a29d2c1150b757e740332c4b676cf8539dfe697782bbce20f4e76da": {
 "en": "Resuscitation comes first; arrange endoscopy promptly after it.",
 "t": "Сначала проводят реанимационные мероприятия, а эндоскопию организуют сразу после них.",
+"by": "curated"
+},
+"3a0dcdce457d675a2b82e8a98f4e906fc470c1f380bbba46d63a09428b0cfa66": {
+"en": "Repeat proximal ultrasound in 6–8 days",
+"t": "Повторить УЗИ проксимальных вен через 6–8 дней",
 "by": "curated"
 },
 "3a15c73d68b9ae910e95caaea7277baa55737b2985c2a18ba9aae2c42544f735": {
@@ -3431,6 +3576,11 @@
 "3b6beba7ef6b4055cce436512a6f6d7ad0b40d2466d1b3394ae44e8286fbfa27": {
 "en": "Sudden breathlessness after knee surgery",
 "t": "Внезапная одышка после операции на коленном суставе"
+},
+"3b6c8912df31345e3cf0d2872b665332e34471e08831291c1797a2c83a92a386": {
+"en": "Refer immediately to emergency care",
+"t": "Немедленно направить за неотложной помощью",
+"by": "curated"
 },
 "3b6cccce9843b2a35257de1c019f5e705157f94af6e4fa9c8155cd31e4ef2d68": {
 "en": "Urine sodium 30 mmol/L or less supports low effective arterial volume.",
@@ -3642,6 +3792,11 @@
 "t": "Снимите ЭКГ в 12 отведениях как можно раньше, не задерживая транспортировку. В стационаре возьмите кровь на высокочувствительный тропонин. Если первая ЭКГ нормальная, но подозрение сохраняется, повторно оцените симптомы и снимите ЭКГ в динамике. Повторные измерения тропонина выполняйте по местному алгоритму.",
 "by": "curated"
 },
+"3e1c4c2549ff6aacd04da7e3f508b87c549640e445f818e54d0fa602b20d28e9": {
+"en": "Minzdrav advises repeat duplex or triplex ultrasound at 7 days after an initially negative study if clinical probability is high and/or D-dimer is elevated.",
+"t": "При отрицательном первичном УЗИ и высокой клинической вероятности и/или повышенном Д-димере Минздрав России рекомендует повторить дуплексное или триплексное сканирование через 7 дней.",
+"by": "curated"
+},
 "3e2f9b12af28e24508fff10531140938ff54becb0310a14057a3947fdce0cb3f": {
 "en": "A weight measurement alone.",
 "t": "Только измерение массы тела.",
@@ -3713,6 +3868,11 @@
 "3f7070ef9299455bf90bebf9151ba05e1c2554da6e8eca66d8f599de6bb52327": {
 "en": "A 24-year-old woman has 18 hours of abdominal pain. Examine her abdomen. Say aloud what you are doing; the examiner will give you the findings when you perform each step. At the end present your findings and a differential diagnosis.",
 "t": "У 24-летней женщины в течение 18 часов отмечаются боли в животе. Проведите обследование живота. Проговаривайте свои действия вслух; экзаменатор будет сообщать вам результаты по мере выполнения каждого этапа. В конце представьте полученные данные и дифференциальный диагноз."
+},
+"3f9f4f477d6ccce869d673d5899b7026e9a9fdb75564e95a86c0ae93c605ba9e": {
+"en": "On the NICE unlikely branch, a negative proximal ultrasound after a positive D-dimer returns to the rule-out actions, rather than automatically following the likely-branch repeat scan rule.",
+"t": "В ветви низкой вероятности по NICE отрицательное УЗИ проксимальных вен после положительного Д-димера ведёт к действиям по исключению тромбоза, а не к автоматическому повтору по ветви высокой вероятности.",
+"by": "curated"
 },
 "3fa605e24b4ec24e733a57f089fb7fbe856e68b65cf85a10d3690a53cb3113f9": {
 "en": "Do you smoke? Any personal or family history of blood clots or cancer?",
@@ -4066,6 +4226,11 @@
 "t": "Одного показателя в диапазоне тяжёлой гипертензии достаточно для срочной эскалации.",
 "by": "curated"
 },
+"44e3d0120a7cbb1dfe41d5e9bdee9800f900b09da7a3e69d3632549d45b8f8d0": {
+"en": "Unlikely DVT: D-dimer first",
+"t": "Тромбоз маловероятен: начните с Д-димера",
+"by": "curated"
+},
 "44e4399390c8c39728c6fdaf442cb032a8d0dd1e83dae03ecd41950380c126e1": {
 "en": "The Russian paediatric guideline advises considering sepsis when signs suggest infection, regardless of temperature.",
 "t": "Российские рекомендации по сепсису у детей предлагают учитывать возможность сепсиса при признаках инфекции независимо от температуры.",
@@ -4137,6 +4302,11 @@
 "45d29b126607994d166b726ade21c2fc937ff5217c04e7bed7435a79750a18af": {
 "en": "dvt and pe",
 "t": "тгв и тэла"
+},
+"45f49a2c6c0f39c6dcfa809d0ac89c712885796233bd7a6b1699feabf066ee0e": {
+"en": "With negative CT after 6 hours, consider puncture; NICE waits at least 12 hours from onset when it is indicated.",
+"t": "При отрицательной КТ более чем через 6 часов рассмотрите пункцию. Если она показана, по NICE её выполняют не ранее чем через 12 часов от начала симптомов.",
+"by": "curated"
 },
 "463151bc255e1d7bac7a4e8af88ba73daafef37a350914e82faac94921d8fa21": {
 "en": "A cold-like prodrome of 1 to 3 days, then persistent cough, fast breathing or recession, and wheeze or crackles supports bronchiolitis.",
@@ -4275,6 +4445,11 @@
 "48270f63a05374dde9f7ceb128dd576a4c447b182f66cc2ea68e4f947838766a": {
 "en": "Coordinate reperfusion decisions",
 "t": "Координация реперфузионного лечения",
+"by": "curated"
+},
+"4843a98050078889442a4ab19b5404dfc991785f610b74d1524a9d67d8263a5d": {
+"en": "Age, sex, haemoglobin and mean red blood cell volume are independent risk predictors for gastrointestinal cancer in iron deficiency anaemia.",
+"t": "Возраст, пол, гемоглобин и средний объём эритроцита независимо помогают оценить риск опухоли пищеварительного тракта при железодефицитной анемии.",
 "by": "curated"
 },
 "4853823f415713bf04c4021a30fde534051569201f784f4094059e25629a8cef": {
@@ -4465,6 +4640,11 @@
 "t": "Определите, когда нужны эхокардиография или срочная консультация, и отличите оценку тяжести порока от решения о вмешательстве.",
 "by": "curated"
 },
+"4b640a4bfbf8f6270ee8cade8e42555aa06fc0b8279106feaacfbb581d10e6ad": {
+"en": "Select who needs upper and lower gastrointestinal investigation",
+"t": "Определите, кому нужно обследование верхних и нижних отделов пищеварительного тракта",
+"by": "curated"
+},
 "4ba1e7f89665dd164dfbcd465ad49ea4ce57b8343055f856e5f22c8729960c6d": {
 "en": "Respiratory rate 25/min",
 "t": "Частота дыхания 25/мин"
@@ -4524,6 +4704,11 @@
 "en": "appendiceal abscess",
 "t": "аппендикулярный абсцесс"
 },
+"4c7a64335aa9a5e0f2de531ea49cac9dca35619349e894f3be1432108c829bc4": {
+"en": "Estimate clinical probability first",
+"t": "Сначала оцените клиническую вероятность",
+"by": "curated"
+},
 "4caef09a11ecb910883224eb469effb3bd1d3709dda22a01ba5b5a3dfb5dc9ff": {
 "en": "Examiner: Bowel sounds are present but reduced. No bruits.",
 "t": "Экзаменатор: Кишечные шумы есть, но ослаблены. Сосудистых шумов нет.",
@@ -4578,6 +4763,11 @@
 "4dd97ba707b69ca8f8e48c4ce7a8589bd77e61a7875facfdd928cc76e5b1864f": {
 "en": "Have a plan if the initial scan is unsuitable or delayed",
 "t": "Запланируйте действия, если выбранное исследование не подходит или задерживается",
+"by": "curated"
+},
+"4e1b9a08496fddba58454eaf6e78312b498b8d454c995bb8aef5f03fb82bdeb6": {
+"en": "Haemoglobin can normalise before iron stores are restored; continue replacement to replenish them.",
+"t": "Гемоглобин может нормализоваться раньше, чем восстановятся запасы железа. Продолжайте лечение, чтобы их пополнить.",
 "by": "curated"
 },
 "4e270311f5f7d951635e41ea93f63969bcce7bb49f2775b6980f49c7895056fe": {
@@ -5080,6 +5270,11 @@
 "t": "По NICE для подтверждения диагноза нужны давление в кабинете 140/90 мм рт. ст. или выше и среднее дневное при суточном мониторировании либо среднее домашнее давление 135/85 мм рт. ст. или выше. Это диагностические пороги, а не цели лечения.",
 "by": "curated"
 },
+"568c4450e2b18e17db4f65720907a76f2a0117f96f20d0b7f98e5cefb76b2f7e": {
+"en": "A sudden severe headache peaking within 1 to 5 minutes is a thunderclap pattern and a red flag for subarachnoid haemorrhage.",
+"t": "Внезапная сильная головная боль с пиком в течение 1–5 минут соответствует громоподобной боли и служит тревожным признаком субарахноидального кровоизлияния.",
+"by": "curated"
+},
 "568ccfce6d3c43973c8d957634e603d95406cc3def8b27d3e7855e132c3c2852": {
 "en": "Check current stability and request the first test",
 "t": "Проверьте стабильность и запросите первое исследование",
@@ -5120,6 +5315,11 @@
 "571c24a8a82d99357f7947aab53be47a1d01f43496912ebf01e61562bdc91274": {
 "en": "Cimetidine",
 "t": "Циметидин"
+},
+"571d6fea30dee4aed7da8437efb2bf7cc678fa682cdee7a842d61034504ab9ff": {
+"en": "Suspected lower-limb deep vein thrombosis in adults",
+"t": "Подозрение на тромбоз глубоких вен нижней конечности у взрослых",
+"by": "curated"
 },
 "574c9799c9a0d049f071d6557c761507aaff16bcabc1d3bcfc364c2f08493a9a": {
 "en": "Minzdrav recommends long-term oral anticoagulation to prevent thromboembolism for men with CHA2DS2-VASc 2 or more and women with 3 or more.",
@@ -5227,6 +5427,11 @@
 "5957139846cac7914a7281b36790677d90fb789fa529d548eab1a618f7c6b05f": {
 "en": "Confirm chronicity, use both estimated filtration and urine albumin to stage risk, and separate routine specialist referral from assessment for acute deterioration.",
 "t": "Подтвердите хронический характер изменений, оцените риск по расчётной фильтрации и альбуминурии и отличите плановое направление от оценки острого ухудшения.",
+"by": "curated"
+},
+"596b3909fedc7611d302daf7ebf387564ab4e64da3926afdce41e0081317586a": {
+"en": "Proximal leg vein ultrasound",
+"t": "УЗИ проксимальных вен нижней конечности",
 "by": "curated"
 },
 "596d420a0007cab670de78b532301b9df1e05c53de58b868b1ebeddcbff5d147": {
@@ -5443,6 +5648,11 @@
 "en": "It started around my belly button and after about 8 hours moved to the lower right side. It's sharp and worse when I move or cough.",
 "t": "Она началась в области пупка и примерно через 8 часов переместилась в правую нижнюю часть. Она острая и усиливается при движении или кашле."
 },
+"5d5a64b4c968eb1ce884bceaf19a952e8beffc89a82ae2a58d5acf08b3aa39ec": {
+"en": "Consider lumbar puncture, no earlier than 12 hours after onset",
+"t": "Рассмотреть люмбальную пункцию не ранее чем через 12 часов от начала симптомов",
+"by": "curated"
+},
 "5d7d1c8f8a54f2908f10c7b1afa80e0c4eebde095c4bc8504bbffcb45a8d509c": {
 "en": "Recognise the reperfusion pathway",
 "t": "Распознайте показания к срочной реперфузии",
@@ -5456,6 +5666,11 @@
 "5dbd41950f96dc81347261c5f9019c06c8ec332e00d509559a3682eb87c0a728": {
 "en": "Give intravenous thrombolysis if indicated when planning thrombectomy.",
 "t": "При планировании тромбэктомии проводите внутривенный тромболизис при наличии показаний.",
+"by": "curated"
+},
+"5dc9d4a398f5b25529e29c0c180db169209197f58c603a8b5285f0f93f67f8be": {
+"en": "Ferritin may be falsely normal; consider transferrin saturation and clinical context",
+"t": "Ферритин может быть ложно нормальным. Оценить насыщение трансферрина и клиническую картину",
 "by": "curated"
 },
 "5dcba1019cf1b0b3ca1aa9f58fa0dbde189459d9d5c52b6c806429dd30a44268": {
@@ -5537,6 +5752,11 @@
 "5f2ec024c113c9b71fae21984258de6b53674cbf9ec5d1398a4bd1844f250291": {
 "en": "NICE offers urgent specialist assessment including echocardiography within 2 weeks for a systolic murmur with exertional syncope, or urgent echocardiography alone if such assessment is unavailable.",
 "t": "При систолическом шуме и обмороке при нагрузке NICE рекомендует срочную оценку специалистом с эхокардиографией в течение 2 недель или срочную эхокардиографию, если такая консультация недоступна.",
+"by": "curated"
+},
+"5f32b317a2470e05a3ef596d77541f0e6adfcb4037fd5b35e215d23697b47e3c": {
+"en": "Upper and lower endoscopy are generally first line in this group.",
+"t": "В этой группе обычно начинают с эндоскопии верхних и нижних отделов пищеварительного тракта.",
 "by": "curated"
 },
 "5f3872d98e4ad2fcb2cdefca214650d5b58bf48a4547bf5a076e1af594aa7d17": {
@@ -5719,6 +5939,11 @@
 "61fe4a20d72d6a5e4319cf09a068898cf457aace1d85e5ca4124702f7b7cc787": {
 "en": "Which of the following drugs is a potent inducer of cytochrome P450 enzymes?",
 "t": "Какой из следующих препаратов является мощным индуктором ферментов цитохрома P450?"
+},
+"6232a6fa760c15c62e2ab262ddaebbfd388cdda5224c751329bddd0c6b0b625c": {
+"en": "If DVT is likely, obtain a proximal vein ultrasound result within 4 hours if possible and use D-dimer if the scan is negative.",
+"t": "Если тромбоз вероятен, получите результат УЗИ проксимальных вен в течение 4 часов, если возможно. При отрицательном результате УЗИ определите Д-димер.",
+"by": "curated"
 },
 "6256e742ffa5f65a7a8d86c6fd3f675dd8134c0cc03defbb6965753f8ff0d30e": {
 "en": "Mrs Petrova, a 52-year-old shop assistant, attended for a routine check and blood tests show an HbA1c of 58 mmol/mol (diabetic range). Explain the diagnosis, address her concerns and agree the next steps.",
@@ -6019,6 +6244,16 @@
 "t": "ДКА разрешился по биохимическим критериям, пациент может есть. Как не допустить перерыва в действии инсулина?",
 "by": "curated"
 },
+"6702669e2f8e19e4a1035094b0048ee417a951ca77a463bc53ea3b8a1d5230f8": {
+"en": "Men and postmenopausal women with newly diagnosed iron deficiency anaemia generally need gastroscopy and colonoscopy as first-line gastrointestinal investigations.",
+"t": "Мужчинам и женщинам после менопаузы с впервые выявленной железодефицитной анемией в качестве первичного обследования пищеварительного тракта обычно нужны гастроскопия и колоноскопия.",
+"by": "curated"
+},
+"67190e58cbeac167df51361c2a0bb7acc390468bbb90ddaf1ec34e42efea70a9": {
+"en": "Make imaging routine in all recurrent migraine",
+"t": "Проводить визуализацию при всех повторных приступах мигрени",
+"by": "curated"
+},
 "6747334c26b58d949dcbcaecc4da91f5090c41503aa45b344d7c65e7c450ec3b": {
 "en": "The Russian guideline recommends revisiting glycaemic goals at least annually, taking functional status, life expectancy, vascular disease and severe hypoglycaemia risk into account.",
 "t": "Российские рекомендации предлагают пересматривать цели гликемического контроля не реже одного раза в год с учётом функционального состояния, ожидаемой продолжительности жизни, сердечно-сосудистых заболеваний и риска тяжёлой гипогликемии.",
@@ -6031,6 +6266,11 @@
 "6765c748c4b68b6af8ff4b09ee8afe3f34d44b2f6b67fca77b8098aff89fe0a2": {
 "en": "Hypertension (less common)",
 "t": "Артериальная гипертензия (встречается реже)"
+},
+"6767b661d791f4da5b25385df94ccee54d79240be2827dcda65f7db70eb83a2d": {
+"en": "Head CT is negative 8 hours after onset, but subarachnoid haemorrhage is still suspected. What does NICE advise?",
+"t": "КТ головы через 8 часов от начала симптомов отрицательная, но подозрение на субарахноидальное кровоизлияние сохраняется. Что рекомендует NICE?",
+"by": "curated"
 },
 "676c1e51481919bab29114073b4daf42ffe5e52ec48d397e71f9881c1a245b20": {
 "en": "Order of treatment: fluids, insulin (after checking potassium), potassium, monitoring, find the cause.",
@@ -6262,6 +6502,11 @@
 "t": "Не устанавливайте диагноз по одному показателю мочи. Минздрав России рекомендует исключить первичную надпочечниковую недостаточность, если необъяснимая гипонатриемия и такие признаки, как гипотензия или гиперкалиемия, вызывают подозрение.",
 "by": "curated"
 },
+"6c2c80f83e42d93a2813701985cbc904280af04a141fb540d771a82f0085ffb2": {
+"en": "After urgent senior evaluation in hospital, unexplained thunderclap headache or other signs of subarachnoid haemorrhage warrant urgent non-contrast head CT.",
+"t": "После срочной оценки старшим специалистом в стационаре при необъяснимой громоподобной боли или других признаках субарахноидального кровоизлияния выполните срочную КТ головы без контраста.",
+"by": "curated"
+},
 "6c3044d177ec40ce8bec685d32adde15ea59e4d60c784e8d30504f3148392c88": {
 "en": "Use paediatric sepsis criteria for the right age band",
 "t": "Применяйте критерии сепсиса для нужной возрастной группы",
@@ -6394,6 +6639,11 @@
 "t": "Считать атонию единственной причиной.",
 "by": "curated"
 },
+"6e45b4c1939b29c528551ae6ab1dae7e6a19e4d341734757624d755be7892e0c": {
+"en": "The Minzdrav migraine guideline describes recurrent attacks of 4 to 72 hours as typical of adult migraine without aura.",
+"t": "В рекомендациях Минздрава России повторные приступы длительностью 4–72 часа характерны для мигрени без ауры у взрослых.",
+"by": "curated"
+},
 "6e56ab6e97336316521ba5a3774d826a0a67a0e140044f270c0e133d56960a2c": {
 "en": "Palpate for the liver, spleen, kidneys and aorta",
 "t": "Пропальпировать печень, селезёнку, почки и аорту",
@@ -6496,6 +6746,11 @@
 "702d2c4ea05e0bc52a5df7de6fb4458e72d0b48b9e1d89070a0dfe3f1c456665": {
 "en": "An adult has continuous convulsions for at least 5 minutes, or repeated seizures without regaining consciousness. Do not wait for spontaneous recovery before activating emergency care. Note the time of onset and what treatment has already been given.",
 "t": "У взрослого непрерывные судороги продолжаются не менее 5 минут либо приступы повторяются без восстановления сознания. Не ждите самостоятельного восстановления, чтобы вызвать неотложную помощь. Зафиксируйте время начала и уже проведённое лечение.",
+"by": "curated"
+},
+"704a9f31a2c756fb0739b6c1c5df8e69f47e79a361490352447f31ce8ca06645": {
+"en": "Minzdrav considers D-dimer as an alternative to ultrasound to exclude DVT when the clinical Wells probability is low.",
+"t": "При низкой клинической вероятности по шкале Уэллса Минздрав России предлагает рассмотреть Д-димер как альтернативу УЗИ для исключения тромбоза.",
 "by": "curated"
 },
 "7055fdf431457d685eaa4dfa4cc0a7cb8afb25e9c8d5e616b3dd1c4a98f7b3d8": {
@@ -6649,6 +6904,11 @@
 "t": "Дождаться аллергологического обследования",
 "by": "curated"
 },
+"72e2f187f866d780703b4220a136e80574bc596d68be3c4aed98b3a70f630f69": {
+"en": "Under BSG guidance, investigate the cause and replace iron in parallel unless colonoscopy is imminent. BSG checks the haemoglobin response within the first 4 weeks of oral iron and generally continues treatment for about 3 months after haemoglobin normalises to replenish iron stores.",
+"t": "Параллельно ищите причину и восполняйте железо, если колоноскопия не предстоит в ближайшее время. Британское общество гастроэнтерологов рекомендует проверить ответ гемоглобина в первые 4 недели приёма препаратов железа внутрь и продолжать лечение около 3 месяцев после нормализации гемоглобина, чтобы пополнить запасы железа.",
+"by": "curated"
+},
 "730a9882ea5e8cd2fd3756b2fe057d7c94267d6fcc958904fe8ecb0571985d6b": {
 "en": "Frischplasma allein",
 "t": "Только свежезамороженная плазма"
@@ -6720,6 +6980,11 @@
 "74961cf2c3f5bd0b61994e420dee9aae10ee261985529427110a830c51163fc2": {
 "en": "Check the pulse manually when atrial fibrillation is suspected.",
 "t": "При подозрении на фибрилляцию предсердий пальпируйте пульс.",
+"by": "curated"
+},
+"7496404b5a3a6fc7b86de36417295115802459e91735a199dc1bda4378e39c77": {
+"en": "Minzdrav describes recurrent 4–72 hour attacks of migraine without aura in adults. Pulsating pain that interferes with activity plus nausea or light and sound sensitivity supports migraine. Typical aura, if present, is fully reversible, builds gradually over at least 5 minutes and lasts 5 to 60 minutes. Reassess new warning features even when migraines are already diagnosed.",
+"t": "В рекомендациях Минздрава России для мигрени без ауры у взрослых характерны повторные приступы длительностью 4–72 часа. Пульсирующая боль, мешающая активности, вместе с тошнотой или сочетанием свето- и звукобоязни указывает на мигрень. Типичная аура, если она есть, полностью обратима, развивается постепенно в течение не менее 5 минут и длится 5–60 минут. При новых тревожных признаках проведите повторную оценку, даже если мигрень уже диагностирована.",
 "by": "curated"
 },
 "7498252643ff45786b531de38fc9ae1a727e73395fb630c7b2510579811aa459": {
@@ -6888,9 +7153,19 @@
 "t": "Для госпитализированных пациентов, которым не нужна немедленная эндоскопия, общий срок NICE составляет 24 часа после поступления. При неварикозном кровотечении одного адреналина для эндоскопического гемостаза недостаточно. Если при эндоскопии выявлены признаки недавнего кровотечения, по NICE назначают ингибитор протонной помпы.",
 "by": "curated"
 },
+"777403e73309a76cdd38bb13f573c9654c01e795927f0d69a60fda7a11c925ac": {
+"en": "At low clinical probability, Minzdrav considers D-dimer as an alternative to ultrasound for exclusion. Do not carry the NICE 4- or 24-hour operational targets over to the Russian pathway.",
+"t": "При низкой клинической вероятности Минздрав России допускает Д-димер как альтернативу УЗИ для исключения тромбоза. Не переносите сроки 4 или 24 часа из алгоритма NICE в российскую практику.",
+"by": "curated"
+},
 "778904449315c5def70a4150c2bf7fed30473ddf9515ce6aeb53c13f189f57fd": {
 "en": "Document the seizure duration, medicines already given, clinical response and any suspected trigger. If recurrence is a concern, agree a rescue plan with the patient and care team and make it easy to find.",
 "t": "Запишите длительность приступа, введённые препараты, ответ на лечение и возможную причину. Если есть риск повторения, согласуйте с пациентом и лечащей командой индивидуальный план неотложной помощи и обеспечьте доступ к нему.",
+"by": "curated"
+},
+"778f8b83af46130cc5f0365c191614f0a11cc786ed89c274ac547a64aa3b4779": {
+"en": "If ultrasound cannot be reported within 4 hours in likely DVT, NICE uses D-dimer, interim therapeutic anticoagulation, and a proximal scan result within 24 hours.",
+"t": "Если при вероятном тромбозе результат УЗИ нельзя получить в течение 4 часов, NICE рекомендует определить Д-димер, назначить временную антикоагуляцию в лечебной дозе и получить результат УЗИ проксимальных вен в течение 24 часов.",
 "by": "curated"
 },
 "7790a952847c6633e2c4172fae89cbd8d9058025805be25ae41c7f596314d4a8": {
@@ -7107,6 +7382,11 @@
 "en": "Oral calcium resonium",
 "t": "Кальция резониум перорально"
 },
+"7b7c7d5227e0b50ceb87c9f6b3aa5b420b684c36d3cccad0b3d37a2fcdc7b549": {
+"en": "Headache triggered by exercise, postural headache, features of giant cell arteritis or acute angle-closure glaucoma, or a substantially changed pattern call for further assessment.",
+"t": "Головная боль при нагрузке, боль, меняющаяся с положением тела, признаки гигантоклеточного артериита или острого приступа закрытоугольной глаукомы либо существенное изменение характера боли требуют дальнейшей оценки.",
+"by": "curated"
+},
 "7b7d1ad9cee0022127f516546b1f9e33847b8bd9faff9a5435a8f11efb3617dc": {
 "en": "NICE considers early discharge for patients with a pre-endoscopy Glasgow–Blatchford score of 0.",
 "t": "NICE предлагает рассмотреть раннюю выписку при результате 0 баллов по шкале Глазго–Блэтчфорда до эндоскопии.",
@@ -7279,6 +7559,11 @@
 "7ed928397f5a611ab763932f8e9fd7ad3735ee9ace9edd8e8b6796f210f4b7ff": {
 "en": "Give intravenous or intramuscular hydrocortisone immediately",
 "t": "Немедленно ввести гидрокортизон внутривенно или внутримышечно",
+"by": "curated"
+},
+"7f10cc3e26e2ad1abe36cc01883a00627ece4ed49a97dcff7ac9cb5872f74aa4": {
+"en": "D-dimer alone",
+"t": "Только Д-димер",
 "by": "curated"
 },
 "7f1584552d1e8991c0ff88043cc6f93565cd61bb1d584e4491799d737f4d772c": {
@@ -7691,6 +7976,11 @@
 "t": "Дополнительные исследования не нужны",
 "by": "curated"
 },
+"86ccf0206dd5824285c2d11bb9401ed822b97ede1d79c5ba72820dbb107e8472": {
+"en": "A sudden severe headache that peaks within about 1 to 5 minutes is a thunderclap pattern and a red flag for subarachnoid haemorrhage. If haemorrhage is suspected outside an acute hospital, refer immediately to emergency care. Do not route a new thunderclap through routine migraine follow-up.",
+"t": "Внезапная сильная боль, достигающая пика примерно за 1–5 минут, соответствует громоподобной головной боли и служит тревожным признаком субарахноидального кровоизлияния. При подозрении на кровоизлияние вне стационара немедленно направьте пациента за неотложной помощью. Не ведите новый громоподобный эпизод как плановую мигрень.",
+"by": "curated"
+},
 "86eb5e7e20b213e1bd66252c5c711f95415ee3b7bbdb89b54dbed9cebc1acf0b": {
 "en": "Give another bolus automatically in all cases.",
 "t": "Автоматически повторить болюс во всех случаях.",
@@ -7724,6 +8014,11 @@
 "8722b85ba194164d5c2d341b31889e8a35fd236f706111d19b659dcfeea4900a": {
 "en": "Use simple dressings with direct pressure to control external bleeding.",
 "t": "Для остановки наружного кровотечения используйте обычную повязку с прямым давлением.",
+"by": "curated"
+},
+"8727f32f60089a0c32b76f783715a4792935cb50fa75d323c6bf264e65339f86": {
+"en": "Do not arrange any further tests",
+"t": "Дальнейшее обследование не нужно",
 "by": "curated"
 },
 "87395035af214bad4e112fe77b63470c7024ab17cf80aeef30cc5907884c8afc": {
@@ -7883,6 +8178,11 @@
 "t": "Если оба метода показаны, они не исключают друг друга. Организуйте эндоваскулярное лечение, не дожидаясь оценки эффекта первого вмешательства.",
 "by": "curated"
 },
+"8a76ac429cb643d73ec62caeb60f45088a6142402c17a6b2dcacf8ae1c44e87f": {
+"en": "A confirmed DVT diagnosis based on D-dimer alone",
+"t": "Подтверждение диагноза только по Д-димеру",
+"by": "curated"
+},
 "8a78fdc675436d528f092f08c87259957a5261cc040a1ce57990926f90430615": {
 "en": "A safe goal depends on the person’s risks and clinical situation; revisit it over time.",
 "t": "Безопасная цель зависит от рисков и клинического состояния пациента. Её нужно пересматривать.",
@@ -7912,6 +8212,11 @@
 "8ade83e7c9dda022932d4a6576e0e87ff293fc8529ddfd00068045fdfa9a1916": {
 "en": "Gives a sensible differential (e.g. aortic dissection, PE, GORD, musculoskeletal)",
 "t": "Приводит разумный дифференциальный диагноз (например, расслоение аорты, PE, GORD, мышечно-скелетная боль)"
+},
+"8b03443f737bdb028ebffa57dc5594c9e54cc4a2ad6e52f20fb0e36c867d5b33": {
+"en": "Minzdrav lists headache with altered consciousness, fever plus meningeal signs, or progressive focal neurological signs as indications for emergency admission.",
+"t": "Минздрав России относит головную боль с нарушением сознания, лихорадкой и менингеальными симптомами либо нарастающей очаговой неврологической симптоматикой к показаниям для экстренной госпитализации.",
+"by": "curated"
 },
 "8b258c970bac387e19eb70b08d0203591fdc6fce696885c8b4049d107b976172": {
 "en": "Prevent recurrence in mild biliary disease",
@@ -8072,6 +8377,11 @@
 "8e142d00c13992194a0bb39303ef05b4ae7c939ae6116b18cb720cbc47eaa099": {
 "en": "Hämodialyse",
 "t": "Гемодиализ"
+},
+"8e41ea9406a43511fff64f43aa3fd4c46cf493a2e428333ce78357d7113bb6c1": {
+"en": "Likely DVT: ultrasound first",
+"t": "Тромбоз вероятен: начните с УЗИ",
+"by": "curated"
 },
 "8e4e9de70eedd7c7db9e7e3afcc3e34af5da5f857204e657785189adc38e1c26": {
 "en": "Binds glucocorticoid receptors, altering gene transcription to suppress inflammatory mediators and immune cell activity; also has mineralocorticoid activity to a lesser degree.",
@@ -8249,6 +8559,11 @@
 "en": "cardiac chest pain",
 "t": "кардиальная боль в груди"
 },
+"918b6f0e41f46003e45b0125c25cb8711e3a89cd263362534dc3af1a544338ec": {
+"en": "On the NICE unlikely pathway, D-dimer is positive. What should be arranged?",
+"t": "В ветви низкой вероятности по NICE Д-димер повышен. Что нужно организовать?",
+"by": "curated"
+},
 "91983e093b8705934cfd17684f892856cd96b6dbdcbf7635185411c5feef092f": {
 "en": "Wait for fever.",
 "t": "Дождаться повышения температуры.",
@@ -8262,6 +8577,11 @@
 "91a62ab60e138456c2375f63c77e97530cd8e866339e337f0c98d6e99955acfd": {
 "en": "Frightening a patient with her mother's fate is not constructive. Acknowledge the fear and explain how complications are prevented.",
 "t": "Пугать пациентку судьбой её матери непродуктивно. Признайте её страх и объясните, как предотвращаются осложнения.",
+"by": "curated"
+},
+"91bf66fb467f9013ee3e9df2eaa833045daa682190d9e22b01812f3e5f0ef4b0": {
+"en": "Use the two-level Wells score in the NICE pathway for suspected lower-limb thrombosis. 2 or more points is likely; 1 or fewer is unlikely. Probability determines the order of tests and is not diagnostic by itself.",
+"t": "При подозрении на тромбоз вен нижней конечности в алгоритме NICE применяйте двухуровневую шкалу Уэллса. При 2 баллах и более тромбоз вероятен, при 1 балле и менее маловероятен. Балл определяет порядок обследования, но сам по себе не устанавливает диагноз.",
 "by": "curated"
 },
 "91fd1a528084f19fed966b9f0a9872abbcb13aff077ee6dde0f92bea8ae52a9e": {
@@ -8301,6 +8621,11 @@
 "925c123e3c38a88a733d93156351da3f30bd4fea6764a9a28ac7d55b8004bcfe": {
 "en": "ketoacidosis",
 "t": "кетоацидоз"
+},
+"928e56c5cf9465f77d7c016be54baae0846003a8a263b87e11d5e2e2be3cbac8": {
+"en": "Use the thunderclap pathway even without sudden onset or other red flags",
+"t": "Использовать алгоритм громоподобной боли даже без внезапного начала и других тревожных признаков",
+"by": "curated"
 },
 "92ac413bb01999ed9c7c07e4944c21671caa900cb96bf7d61310639e0cea48b6": {
 "en": "Neonatal jaundice: age in hours, assessment and escalation",
@@ -8474,6 +8799,11 @@
 "t": "Признаки тяжёлого или жизнеугрожающего обострения астмы требуют экстренного направления в стационар.",
 "by": "curated"
 },
+"963d9211a44d5d938ca4982d0587f36d808485c248116db3a59c23d815155acc": {
+"en": "An adult has started oral iron and the investigation is underway. What monitoring and duration does BSG recommend?",
+"t": "Взрослый начал принимать железо внутрь, обследование продолжается. Как по британскому руководству проверить ответ и определить продолжительность лечения?",
+"by": "curated"
+},
 "963f0cf1771e8dd6ed49ed445cbd35ad6fa13eb803a8f223996bce208dddd3c4": {
 "en": "The four causes can overlap. A contracted uterus does not rule out other sources.",
 "t": "Причины могут сочетаться. Хороший тонус матки не исключает другие источники кровотечения.",
@@ -8487,6 +8817,11 @@
 "965ead872ed2a92542362dc23bc954f7db22a1c5f0283701b77f4ea07d85e5a7": {
 "en": "A 24-year-old woman attends the emergency department with 18 hours of abdominal pain. It began around the umbilicus and has now moved to the right lower abdomen. She feels nauseous and has not eaten today.",
 "t": "24-летняя женщина обратилась в отделение неотложной помощи с жалобами на боль в животе в течение 18 часов. Боль началась в околопупочной области и затем сместилась в правую нижнюю часть живота. Пациентка испытывает тошноту, сегодня ничего не ела."
+},
+"966a7ef4620b67ca9aa398b6cea06d6e212b55bf22173d940f6004ae1a607127": {
+"en": "Look for secondary causes beyond thunderclap",
+"t": "Ищите другие признаки вторичной причины",
+"by": "curated"
 },
 "9670aedc35c06a573c2652c6de32ae5910fd54e5f93d968db23d85eda3c2f98f": {
 "en": "Reserve outpatient decisions for assessed low risk",
@@ -8747,6 +9082,11 @@
 "t": "Разберите причину ДКА до выписки",
 "by": "curated"
 },
+"9a667586f021c3633f06484d52543905c50d9f32384f4581c2f4fedb8ab45434": {
+"en": "A patient in primary care describes a new severe headache that peaked in one minute. Subarachnoid haemorrhage is suspected. What is the next action?",
+"t": "На первичном приёме пациент описывает новый приступ сильной головной боли с пиком за одну минуту. Подозревается субарахноидальное кровоизлияние. Что делать дальше?",
+"by": "curated"
+},
 "9a6e2e274d828eb82659cee8a7dec4866294f47d863d855f7156ae9249a3b210": {
 "en": "A patient with suspected haemorrhage remains unstable despite volume resuscitation. Which imaging strategy fits NICE?",
 "t": "У пациента с подозрением на кровотечение гемодинамика остаётся нестабильной несмотря на восполнение объёма. Какая тактика визуализации соответствует NICE?",
@@ -8908,6 +9248,11 @@
 "9d4b9659cacf143826761553337d83c62857a8ee9ce5510e3d2ef0e2c12ac213": {
 "en": "Takes mast cell tryptase",
 "t": "Берет анализ на триптазу тучных клеток"
+},
+"9d537548a7bc4c767d9b4b27ab71347cd24a6c025d12d40de6085b1d088a1b80": {
+"en": "This combination requires repeat proximal imaging in 6–8 days under NICE.",
+"t": "При таком сочетании NICE рекомендует повторное УЗИ проксимальных вен через 6–8 дней.",
+"by": "curated"
 },
 "9d863d9d34a956b15931a63df21ea4010adb20397555ec3c5feee56f8a8568e4": {
 "en": "Prepare blood cultures and other samples while arranging antimicrobials. Take the samples before the first dose when feasible without avoidable delay; do not wait for culture results before treating a high-risk patient. Use the relevant local antibiotic pathway. The NICE 1-hour target in this lesson is for high risk with the specified NEWS2 assessment, not a rule for every suspected infection.",
@@ -9228,6 +9573,11 @@
 "t": "Магния сульфат применяют при экламптических судорогах. Тяжёлая гипертензия требует отдельной оценки и лечения.",
 "by": "curated"
 },
+"a2d396adcd3dc6a4cca96657b24b55d4d726bc1c121faff6dcbe89569edc97f7": {
+"en": "Stop iron the day haemoglobin first normalises",
+"t": "Отменить железо в день первого нормального результата гемоглобина",
+"by": "curated"
+},
 "a2e539f18a18f8cb1bed95622b7601cb2279765d2870717d36a3fb576ccba4f1": {
 "en": "Acute kidney injury",
 "t": "Острое повреждение почек"
@@ -9294,6 +9644,11 @@
 "t": "Пациент с подозрением на внутреннее кровотечение отвечает на реанимационные мероприятия. Что следует рассмотреть по NICE?",
 "by": "curated"
 },
+"a3c85a5d091b582c98f0629727829fa7a49384d5cfeb1c67b3322b7acae19042": {
+"en": "Do not use neuroimaging solely for reassurance once migraine is diagnosed.",
+"t": "При установленной мигрени не назначайте нейровизуализацию только для успокоения пациента.",
+"by": "curated"
+},
 "a3ccc52de4cd562cace750db627fc87a52b28e81893cf4adca3008c4ff63c1b1": {
 "en": "NSAIDs (GI bleeding)",
 "t": "НПВП (желудочно-кишечное кровотечение)",
@@ -9325,6 +9680,11 @@
 "a421478e6c8019d35524a512f91a46327c9fdbca80791d2eadaf1cf758b7722d": {
 "en": "In the NICE valve pathway, a systolic murmur with exertional syncope calls for urgent specialist assessment including echocardiography within 2 weeks, or urgent echocardiography alone if that assessment is unavailable. Consider the same urgency for a murmur with likely valve-related angina or breathlessness on minimal effort or at rest.",
 "t": "В алгоритме NICE систолический шум и обморок при нагрузке требуют срочной оценки специалистом с эхокардиографией в течение 2 недель. Если такая консультация недоступна, нужна срочная эхокардиография. Рассмотрите такую же срочность при шуме со стенокардией или одышкой при минимальной нагрузке либо в покое, если вероятна клапанная причина.",
+"by": "curated"
+},
+"a435fd06d50ead3b14879a751774f671991e77cb06160065848b790dbb9057a2": {
+"en": "If senior assessment confirms unexplained thunderclap headache or other signs suggesting subarachnoid haemorrhage, arrange urgent non-contrast head CT.",
+"t": "Если старший специалист при оценке в стационаре подтверждает необъяснимую громоподобную боль или другие признаки субарахноидального кровоизлияния, организуйте срочную КТ головы без контраста.",
 "by": "curated"
 },
 "a4412b113e57f9990f8f95969db6f3b1c727ff49fa2448e9ab3006e98f7b63b3": {
@@ -9467,6 +9827,11 @@
 "t": "Зелёная рвота",
 "by": "curated"
 },
+"a68ea5ddea95328e4e9e8d5c898d91d5cbd4e9bd11003a5526de7f67849f6b81": {
+"en": "The BSG adult guideline generally uses gastroscopy and colonoscopy first for men and postmenopausal women with newly diagnosed iron deficiency anaemia. For younger women, after coeliac screening, additional features of concern guide further gastrointestinal testing. Do not apply one uniform endoscopy rule to both groups.",
+"t": "Британское общество гастроэнтерологов рекомендует мужчинам и женщинам после менопаузы с впервые выявленной железодефицитной анемией обычно начинать с гастроскопии и колоноскопии. У молодых женщин после обследования на целиакию дальнейшие исследования выбирают по дополнительным тревожным признакам. Не применяйте одно правило ко всем группам.",
+"by": "curated"
+},
 "a69737a82d2c3cd3a768177d69024c6bcf900d6ea44450f55b5c06a00e887a3e": {
 "en": "Examiner: Noted. The team asks what priority these adjuncts have.",
 "t": "Экзаменатор: Принято. Бригада спрашивает, какой приоритет у этих вспомогательных препаратов.",
@@ -9499,6 +9864,11 @@
 "t": "Российские рекомендации по сепсису у взрослых относят к целям реабилитации коррекцию эмоциональных нарушений и адаптацию к повседневным физическим нагрузкам.",
 "by": "curated"
 },
+"a7a2f94c6b30b24d53cd172cb434d4313e87dcfe8f71ee0dfba90ebbe5b8d929": {
+"en": "Ask how quickly pain reached its peak",
+"t": "Уточните, как быстро боль достигла пика",
+"by": "curated"
+},
 "a7c274107d610621aa997a808e6f450512e75fb7936688c22a4f907da2ccae40": {
 "en": "CT abdomen and pelvis",
 "t": "КТ органов брюшной полости и малого таза",
@@ -9529,6 +9899,11 @@
 "a81caebc194ecd2e10749e109497f19d7e3e701d84d77e7cb3deec2ac0ce85e5": {
 "en": "t1dm",
 "t": "t1dm"
+},
+"a81ee2bec96221b29f02b0cb719ec17beafb2ce772c82b7a54a45fce6088e15c": {
+"en": "Use the suspected haemorrhage pathway",
+"t": "Действуйте по алгоритму подозрения на кровоизлияние",
+"by": "curated"
 },
 "a846e4d4378450f57d76240bb7a75b10a1dd5567a56ee5f95225805cbff74ec2": {
 "en": "Assess urgency with electrocardiography and monitoring. Distinguish myocardial protection, temporary potassium shift and potassium removal, then check for rebound.",
@@ -9607,6 +9982,11 @@
 "en": "Starting palpation over the most painful area instead of away from it.",
 "t": "Начало пальпации с наиболее болезненной области, а не вдали от нее."
 },
+"a9d20ea156e3bd71d59ce53a6a4a8be762bae3db1a5db16dcf86b7b1480b4eaa": {
+"en": "A positive proximal scan leads to treatment for confirmed disease, not continued use of the label suspected DVT.",
+"t": "При положительном УЗИ проксимальных вен переходят к лечению подтверждённого тромбоза, а не продолжают вести случай как подозрение.",
+"by": "curated"
+},
 "a9e9dedfe3d99cc826e0c1ce15d32c07d239e92ceef91d35f642dd30553c5892": {
 "en": "Increased aldosterone",
 "t": "Повышение уровня альдостерона"
@@ -9673,6 +10053,11 @@
 "aad90fec0f883bb556640038630c3cf507664be3afc4bde033a333bc60d7f8f0": {
 "en": "High-flow oxygen at 15 L/min",
 "t": "Высокопоточная кислородотерапия со скоростью 15 L/min"
+},
+"aae4130b5dd39eba31bdfcfce0426eeac6709ddb35b2d541fc04641a3dac262e": {
+"en": "Even with a primary headache diagnosis, new red flags warrant consideration of further investigation or referral.",
+"t": "Даже при установленной первичной головной боли появление тревожных признаков требует рассмотреть дальнейшее обследование или направление к специалисту.",
+"by": "curated"
 },
 "aae8bcdaf05ee914f383a0791ea775bded3907a31e176b0472eff06b44ac269e": {
 "en": "Plan for re-bleeding before handover",
@@ -9805,6 +10190,11 @@
 "t": "NICE NG235: схема помощи при послеродовом кровотечении (сентябрь 2023)",
 "by": "curated"
 },
+"ad016d633690a6bc29f5e93590e40c7e1d3629e46694bff8e1450cd32b7a4fa0": {
+"en": "Start treatment and verify the response",
+"t": "Начните лечение и проверьте ответ",
+"by": "curated"
+},
 "ad1995f036a5e027dc327bf8f19f892dbc4fe3f28fc91f26260a542890dc78be": {
 "en": "Examiner: Percussion note is normal with no shifting dullness.",
 "t": "Экзаменатор: Перкуторный звук нормальный, смещаемой тупости нет.",
@@ -9921,6 +10311,11 @@
 "af3aee7de1f905b75a554fa624e2692cd27ab46efa739ed836875692d4a270e8": {
 "en": "Concordant ESC high-gradient severe aortic stenosis has mean gradient at least 40 mmHg, peak transvalvular velocity at least 4.0 m/s and valve area at most 1 cm².",
 "t": "Согласующиеся критерии тяжёлого высокоградиентного аортального стеноза по европейским рекомендациям: средний градиент не менее 40 мм рт. ст., пиковая скорость через клапан не менее 4,0 м/с и площадь отверстия клапана не более 1 см².",
+"by": "curated"
+},
+"af4a8a808df46d6d739a0f69dd84023dc47974791712ced981016218c89cacfc": {
+"en": "Pulsating pain worsened by routine activity together with nausea, vomiting or sensitivity to light and sound supports a migraine pattern.",
+"t": "Пульсирующая боль, усиливающаяся при обычной активности, вместе с тошнотой, рвотой или свето- и звукобоязнью указывает на возможную мигрень.",
 "by": "curated"
 },
 "af4eacc20881f35de468ea85454bed2059f19672e5722e6748a1da264d07e2a7": {
@@ -10102,6 +10497,11 @@
 "b16b5f52dd4de36df91e668b109e22230747b8c05f7b3d4dd6e1f98ccb74059b": {
 "en": "Treating suspected uterine atony as the only possible cause.",
 "t": "Считать предполагаемую атонию матки единственной возможной причиной.",
+"by": "curated"
+},
+"b198190c80fb437370a33a19d4a1313126bc48fc7d16f19e9754d5999bf4528e": {
+"en": "Acute headache in adults: red flags and recurrent migraine",
+"t": "Острая головная боль у взрослых: тревожные признаки и повторные приступы мигрени",
 "by": "curated"
 },
 "b1a189c679f5b52ff62b9561d53730526ddbaef2ecc416e71dcbf6a316002431": {
@@ -10754,6 +11154,11 @@
 "t": "Ваш неотложный план",
 "by": "curated"
 },
+"bbb97ac952b1013a7f3c06bdde3c035881ef0883620f2088b92078c4ba6297dd": {
+"en": "Exclude bleeding based on migraine history alone",
+"t": "Исключить кровоизлияние только по наличию мигрени в анамнезе",
+"by": "curated"
+},
 "bbc4e9f49a2ea3d347e6801d40238dd778dab22ef25a66f0df53858c53cc889c": {
 "en": "Only a laboratory-confirmed fall in haemoglobin.",
 "t": "Только подтверждённое анализом снижение гемоглобина.",
@@ -10860,6 +11265,11 @@
 "en": "Some tightness climbing stairs over the last month that settled with rest. I ignored it.",
 "t": "В течение последнего месяца при подъеме по лестнице возникало чувство сдавления в груди, которое проходило в покое. Я не обращал на это внимания."
 },
+"bdeddea214586bb6c45f81ee67ab71ed5037eee0c8762d87c8488a9c3a8e9140": {
+"en": "Three months of anticoagulation without imaging",
+"t": "Три месяца антикоагуляции без визуализации",
+"by": "curated"
+},
 "be049daca0a2fcc5de49bb9bc6872504c214db24c1cd001a4a90725bf6cbedc9": {
 "en": "Recent surgery, immobility, oestrogen, unilateral calf swelling, haemoptysis, hypoxia, tachycardia.",
 "t": "Недавнее хирургическое вмешательство, иммобилизация, прием эстрогенов, односторонний отек голени, кровохарканье, гипоксия, тахикардия."
@@ -10938,6 +11348,11 @@
 "bf8cb4480784b7cdaea7e31d409fb4e02800db2910d29d886758d783ae629f11": {
 "en": "Soft, non-tender, no pulsatile mass.",
 "t": "Мягкий, безболезненный, пульсирующие образования не пальпируются."
+},
+"bfd54c244e49ffbed61292da0256e4f0911ecdad36486336684e49c0c918c0f7": {
+"en": "A positive proximal ultrasound leads to treatment of confirmed DVT. Offer or continue anticoagulation for confirmed proximal disease when appropriate. Select the regimen under the confirmed-disease pathway rather than simply extending temporary treatment given while imaging was pending. If anticoagulation is contraindicated, take the separate specialist pathway instead.",
+"t": "Положительное УЗИ проксимальных вен переводит пациента на лечение подтверждённого тромбоза. При подтверждённом проксимальном тромбозе назначьте или продолжите антикоагуляцию по показаниям. Выберите схему по алгоритму подтверждённого тромбоза, а не просто продлевайте временное лечение, назначенное до визуализации. При противопоказаниях к антикоагуляции действуйте по отдельному специализированному алгоритму.",
+"by": "curated"
 },
 "c0090c3380788e7059175d1855beb74e5f7d0daa9129afeb2ded6e215a38b7cc": {
 "en": "High-sensitivity troponin",
@@ -11063,6 +11478,11 @@
 "t": "Новый инвалидизирующий дефицит требует ведения по маршруту острого инсульта и своевременной нейровизуализации.",
 "by": "curated"
 },
+"c206c1087a2bb2d0f33bd29bc5c1723983b9961a5ee96da44093c555953ca401": {
+"en": "Check the haemoglobin response within 4 weeks of oral iron and continue treatment for about 3 months after haemoglobin normalises to replenish stores.",
+"t": "Проверьте ответ гемоглобина в первые 4 недели приёма препаратов железа внутрь. Продолжайте лечение примерно 3 месяца после нормализации гемоглобина, чтобы пополнить запасы железа.",
+"by": "curated"
+},
 "c23b685d99c543d4657e50d83e2bd8dba954272cb08c6db05d26386e61a76b70": {
 "en": "Sulfonamide hypersensitivity is a caution rather than absolute contraindication",
 "t": "Гиперчувствительность к сульфаниламидам требует осторожности, а не является абсолютным противопоказанием"
@@ -11148,6 +11568,11 @@
 "t": "После родов запишите, кто отвечает за наблюдение, как часто измерять АД и при каких симптомах нужно обратиться за помощью.",
 "by": "curated"
 },
+"c37048cc03cb6c9f23df1117b32d2438af382256544fa9d2950f95b822243b63": {
+"en": "Use the Russian D-dimer recommendation in its own scope",
+"t": "Учитывайте область применения Д-димера по Минздраву России",
+"by": "curated"
+},
 "c381d03f72c24984b26772a21e07daf44f6b100ca085832a39e929f860e6e6a6": {
 "en": "In the Minzdrav pathway, a patient with intermediate probability on AAS or AIR has abdominal ultrasound alongside examination. If ultrasound shows no signs of appendicitis, the guideline recommends CT to clarify the diagnosis. A negative ultrasound alone does not settle the case when suspicion remains.",
 "t": "При промежуточной вероятности по AAS или AIR Минздрав рекомендует УЗИ органов брюшной полости в дополнение к осмотру. Если УЗ-признаков аппендицита нет, для уточнения диагноза рекомендуют КТ. При сохраняющемся подозрении отрицательного УЗИ недостаточно.",
@@ -11166,6 +11591,11 @@
 "c3f0cac2785ba50c73c30b3541ed7d76fd651bb5b128d0b3911f16a17433f5a6": {
 "en": "Within 2 weeks",
 "t": "В течение 2 недель",
+"by": "curated"
+},
+"c400bb684f8af205089175dccb64afb2ca95dbcabd99d7766aec9a6ac7aeefbd": {
+"en": "Check haemoglobin against the relevant reference range. Then confirm iron deficiency with iron studies rather than assuming that anaemia is due to iron deficiency. Minzdrav includes ferritin and transferrin saturation in the diagnostic panel for absolute deficiency.",
+"t": "Сопоставьте гемоглобин с подходящим референсным диапазоном. Затем подтвердите дефицит исследованиями обмена железа, не считая любую анемию железодефицитной. Минздрав России включает ферритин и насыщение трансферрина железом в обследование на абсолютный дефицит.",
 "by": "curated"
 },
 "c4017d0d1b34f24932d00a665574fb5c10aa906331c69ea35f507f73c2a5357e": {
@@ -11317,6 +11747,11 @@
 "c663246f9a445a48f2a21c5db1b219d8b9406170c6d18f59f0dd440437b47ab2": {
 "en": "Consider urgent specialist assessment with echocardiography within 2 weeks for a murmur with angina or breathlessness on minimal effort or at rest thought to reflect valve disease.",
 "t": "Рассмотрите консультацию специалиста с эхокардиографией в течение 2 недель при шуме и стенокардии или одышке при минимальной нагрузке либо в покое, если они могут быть связаны с клапанным пороком.",
+"by": "curated"
+},
+"c6771d05e5886a916b8ca0f7f53c236fa64d254a57bc24353a9312726cb66546": {
+"en": "Inflammation can make ferritin appear normal despite iron deficiency.",
+"t": "При воспалении ферритин может оставаться в пределах нормы несмотря на дефицит железа.",
 "by": "curated"
 },
 "c689a8f8faad9618c85bce0f5f20bec31743abd61f3d193d6f32fbbc2b167463": {
@@ -11670,6 +12105,16 @@
 "t": "150–300 мг — нагрузочная доза; 75–100 мг один раз в сутки — поддерживающая доза со вторых суток.",
 "by": "curated"
 },
+"cbb49579d0584b9ebbc3049a2e087b3396f66c3a8f357e330585ddd3abae4c2b": {
+"en": "Confirm iron deficiency even when inflammation complicates ferritin interpretation, investigate the cause, and monitor the response to iron.",
+"t": "Подтвердите дефицит железа с учётом влияния воспаления на ферритин, найдите причину и оцените ответ на лечение.",
+"by": "curated"
+},
+"cbd202d7b313965832a60dbab2307dd3e40ebbe3f4d3358ac9c838140d957ced": {
+"en": "Stable established migraine does not require neuroimaging solely for reassurance.",
+"t": "При стабильной установленной мигрени нейровизуализация только для успокоения не требуется.",
+"by": "curated"
+},
 "cbdb887c573060ee9f1d0fec09033bf4a2a70c7577aec104db210e2f1dbedd94": {
 "en": "Without severe or moderately severe symptoms, there is usually time for diagnostic assessment and cause-specific treatment.",
 "t": "При отсутствии тяжёлых или умеренно тяжёлых симптомов обычно есть время для уточнения причины и направленного лечения.",
@@ -11687,6 +12132,11 @@
 "cc0efd81456e3ba1915739a716d54bd03f1ee95e531ac3ba761291f60b054fce": {
 "en": "24-hour urinary metanephrines",
 "t": "24‑часовые мочевые метанефрины"
+},
+"cc12e6912c98f7d871863910a4be322faec6f7f40814d89d9d16a71b2b42f946": {
+"en": "Minzdrav uses a panel of iron indices including ferritin and transferrin saturation to confirm absolute iron deficiency.",
+"t": "Минздрав России рекомендует оценивать комплекс показателей обмена железа, включая ферритин и насыщение трансферрина железом, для подтверждения абсолютного дефицита.",
+"by": "curated"
 },
 "cc19bbf2109356bf5c62793553ae1b575f61ddd6fe0b2bdcd5707797cebacd2f": {
 "en": "For intermediate probability by AAS or AIR, Minzdrav recommends abdominal ultrasound alongside physical examination.",
@@ -11728,6 +12178,11 @@
 "ccc6b3397346b33956e18f476a9c89a2dc2ae48f0abef66089180cb3aedc1560": {
 "en": "At the start of treatment, aspirin, a P2Y12 platelet-receptor inhibitor and an anticoagulant are recommended together.",
 "t": "В начале лечения рекомендуется сочетание ацетилсалициловой кислоты (АСК), ингибитора P2Y12-рецепторов тромбоцитов и антикоагулянта.",
+"by": "curated"
+},
+"ccf57a44fb5d54775bc3893eabbd4a3a7622f83ece2b12a754c4008058387693": {
+"en": "Iron deficiency is ruled out by normal ferritin",
+"t": "Нормальный ферритин исключает дефицит",
 "by": "curated"
 },
 "cd01bfecbcf8db41314a2bd8af6b16efbff3a620e349a80ebdebdd2b85d825a1": {
@@ -11850,6 +12305,11 @@
 "cee2a776f468eb4147bbac82f977742a56567a08b00232c1bc6e920bd1fe1eb0": {
 "en": "Start the first-response bundle with the team, using uterine massage for suspected atony and arranging the medicines under the local protocol.",
 "t": "Начинаю с бригадой комплекс первичных мероприятий: при подозрении на атонию провожу массаж матки, препараты применяются по местному протоколу.",
+"by": "curated"
+},
+"cef549bd74ea1d881dae6c4b860ba42ac4961bbd02f06a027c30902a3ac39abe": {
+"en": "Confirm anaemia and iron deficiency separately",
+"t": "Отдельно подтвердите анемию и дефицит железа",
 "by": "curated"
 },
 "cefa29af3d4df11cb72717a9f52c837d26b0daf8495c02488489338dfd8ea9cb": {
@@ -12106,6 +12566,11 @@
 "en": "Zollinger-Ellison syndrome",
 "t": "Синдром Золлингера — Эллисона"
 },
+"d3948b148c910f83f449989b668d5a3c463476cc867c5da56f8609ad27bbe9de": {
+"en": "Initial investigation of confirmed iron deficiency anaemia includes urine testing, coeliac screening and upper and lower gastrointestinal endoscopy when appropriate.",
+"t": "Первичное обследование при подтверждённой железодефицитной анемии включает анализ мочи, обследование на целиакию и по показаниям эндоскопию верхних и нижних отделов пищеварительного тракта.",
+"by": "curated"
+},
 "d39cfa42ecdfdf39b5c65d4ed95c5dbe77e0092b4a05c8e30fb1ba3f9842aa49": {
 "en": "Record the suspected or confirmed source, the endoscopic result, the pathway used and who will review the patient. If non-variceal bleeding recurs, re-escalate promptly for repeat endoscopy and further treatment.",
 "t": "Запишите предполагаемый или подтверждённый источник, результаты эндоскопии, применённый алгоритм и ответственного за повторный осмотр. При рецидиве неварикозного кровотечения срочно организуйте повторную эндоскопию и дальнейшее лечение.",
@@ -12251,6 +12716,11 @@
 "d62047b87e35b5d0faddb51dd87fca0f326b446ea81b3b1969001e105dc92dcd": {
 "en": "Treat suspected crisis immediately",
 "t": "Начните лечение при подозрении на криз немедленно",
+"by": "curated"
+},
+"d652dfd02335acc7eaf7196de2de608c5050aa948a5ef7a3510b0e1a2929124b": {
+"en": "Refer suspected subarachnoid haemorrhage immediately to an emergency department from outside an acute hospital setting.",
+"t": "При подозрении на субарахноидальное кровоизлияние вне стационара немедленно направьте пациента в отделение неотложной помощи.",
 "by": "curated"
 },
 "d6725b911cd28dfce9d1632971a58cce621bdc2c505d482c8c35d5d2ee212f48": {
@@ -12739,6 +13209,11 @@
 "t": "Не назначать глюкокортикоиды рутинно. При сохраняющемся свистящем дыхании рассмотреть ингаляционный бронходилататор, не задерживая введение адреналина.",
 "by": "curated"
 },
+"de7791c7acba2741f84cd55581422b707ea0a9db33847c8c847b7f6d9dd0698c": {
+"en": "A repeat ferritin test alone",
+"t": "Только повторный анализ ферритина",
+"by": "curated"
+},
 "de8a246bacbab0ab5be9541a113f479c643241e923a3391f13136b715f2366a8": {
 "en": "Acute interstitial nephritis (rare)",
 "t": "Острый интерстициальный нефрит (редко)"
@@ -12817,6 +13292,11 @@
 "t": "При застое применяйте диуретики по показаниям. Проверяйте функцию почек и электролиты до и после соответствующих изменений терапии. Если симптомы сохраняются несмотря на максимально переносимое лечение ХСН со сниженной фракцией выброса, NICE предлагает рассмотреть переход с ингибитора АПФ на АРНИ под контролем врача. Эти препараты не применяют вместе.",
 "by": "curated"
 },
+"dfe8e8693270ab2283b3f9d9ef0c5fb5f4b6f5fb4c941795d70a71eefabdf001": {
+"en": "Under BSG adult guidance, what is the usual first-line gastrointestinal investigation for a postmenopausal woman with newly diagnosed iron deficiency anaemia?",
+"t": "С какого обследования пищеварительного тракта обычно начинают по британскому руководству у женщины после менопаузы с впервые выявленной железодефицитной анемией?",
+"by": "curated"
+},
 "dffedd21a0f1dab52e74cf9aa9c94a446b5b62a01b95588fafe6f3a910bef58f": {
 "en": "NICE pairs intravenous 0.9% sodium chloride with frequent monitoring of pressure, heart rate, electrolytes and glucose in adrenal crisis.",
 "t": "По NICE при надпочечниковом кризе внутривенное введение раствора натрия хлорида 0,9% сопровождают частым контролем давления, частоты пульса, электролитов и глюкозы.",
@@ -12844,6 +13324,16 @@
 "e04da7b130398054f60317e8f4530ba6fc32cbcf84eda6f356f54c71ecb9d073": {
 "en": "ECG in at-risk patients",
 "t": "ЭКГ у пациентов группы риска",
+"by": "curated"
+},
+"e05a6ae11b628a4b9e1a11fc0ddabfd63af9411ac9174b6563b984b1716d7c38": {
+"en": "A patient with established migraine reports the same recurrent attacks, without new warning signs. What does NICE say about imaging solely for reassurance?",
+"t": "У пациента с установленной мигренью сохраняются привычные повторные приступы без новых тревожных признаков. Что NICE говорит о визуализации только для успокоения?",
+"by": "curated"
+},
+"e061f717b352298534cd7093303d18547d70138823b1c248c7bfd1c99bb7da95": {
+"en": "In the NICE likely branch, the first proximal scan is negative and D-dimer is positive. What is the next imaging step?",
+"t": "В ветви вероятного тромбоза по NICE первое УЗИ проксимальных вен отрицательное, а Д-димер положительный. Каков следующий шаг визуализации?",
 "by": "curated"
 },
 "e067b1d1c624e36ea2c14cc73d6b69508ddfc95d972f2ee9d983f94e411089b5": {
@@ -12919,6 +13409,11 @@
 "t": "Немедленно введите адреналин (эпинефрин) внутримышечно в переднебоковую поверхность бедра; если нарушения проходимости дыхательных путей, дыхания или кровообращения сохраняются, повторите введение через 5 минут. Совет по реанимации Великобритании не рекомендует рутинное применение глюкокортикоидов. Антигистаминный препарат допустим при сохраняющихся кожных симптомах после стабилизации, ингаляционный бронходилататор — при сохраняющемся свистящем дыхании. Ни то ни другое не заменяет и не задерживает введение адреналина.",
 "by": "curated"
 },
+"e183ac8854111629aaa8681461e029ead89f0f7ac200086ed2b450e73a77dad4": {
+"en": "In the 2025 UK pathway, an above-threshold faecal immunochemical test prompts suspected cancer referral for investigation. A below-threshold result without suspicious symptoms still warrants urgent specialist assessment through the non-cancer pathway, where the clinician can decide the timing and scope.",
+"t": "В британском алгоритме 2025 года результат иммунохимического анализа кала выше порога служит основанием для направления по маршруту подозрения на опухоль. При результате ниже порога и без тревожных симптомов всё равно нужна срочная оценка специалистом не по онкологическому маршруту. Специалист определит сроки и объём обследования.",
+"by": "curated"
+},
 "e18b6c12d5147135191b02a2b9beafd497d4d9fe72aec8fe0147d936146d9cea": {
 "en": "An adult presents with acute abdominal pain and looks unwell. Check vital functions and act immediately on threats to airway, breathing or circulation. Pain location matters, but do not start with an organ-specific work-up while the patient is unstable.",
 "t": "Взрослый с острой болью в животе выглядит тяжело больным. Проверьте жизненно важные функции и сразу устраняйте нарушения проходимости дыхательных путей, дыхания или кровообращения. Локализация боли важна, но при нестабильном состоянии не начинайте с обследования отдельного органа.",
@@ -12936,6 +13431,11 @@
 "e1b3530a0326df8b74330d1b0baa086b0d7ca49ed363bfa9a4133317cd3a4f81": {
 "en": "Review at three months to decide duration",
 "t": "Повторный осмотр через три месяца для определения длительности терапии"
+},
+"e1c2a1dcbea398c0328bc0c8749dc5117c6ba69b25256e9894b305cece44ea92": {
+"en": "Below-threshold faecal immunochemical testing without suspicious symptoms still warrants secondary-care assessment by an urgent non-cancer pathway.",
+"t": "При результате иммунохимического анализа кала ниже порога и без тревожных симптомов всё равно нужна срочная оценка специалистом не по онкологическому маршруту.",
+"by": "curated"
 },
 "e1c3cddb08acd263b878a4642053e686ec20bc6c7e3177e7fa67cefffce4beb3": {
 "en": "Ceftriaxone plus gentamicin",
@@ -12957,6 +13457,11 @@
 "e225b453ef9384303c2b8fb36326265d528ae449aa1036e7ddc7b4637026aba1": {
 "en": "Clinic pressure is 148/94 mmHg and mean daytime ambulatory pressure is 138/87 mmHg. Do these meet NICE confirmation thresholds?",
 "t": "Давление в кабинете 148/94 мм рт. ст., среднее дневное при суточном мониторировании 138/87 мм рт. ст. Соответствуют ли они порогам NICE?",
+"by": "curated"
+},
+"e237810e97a1c682eabbe851219aa30b5acc3ad563568a9b93c4b99b8b54996c": {
+"en": "Check haemoglobin response within 4 weeks and continue iron for around 3 months after normalisation",
+"t": "Оценить ответ гемоглобина в первые 4 недели и продолжать приём около 3 месяцев после нормализации",
 "by": "curated"
 },
 "e242277f8dcd55aed3ef1e2eb81e49afd73d8a5f0a10565caa49c0e54da628ec": {
@@ -13015,6 +13520,11 @@
 "en": "Which of the following drugs has been shown to reduce mortality in patients with heart failure with reduced ejection fraction?",
 "t": "Для какого из следующих препаратов было показано снижение смертности у пациентов с сердечной недостаточностью со сниженной фракцией выброса?"
 },
+"e323b10f8f6aefb5775c96515c0a261552ba8ca759aa842f43bd3727339b0273": {
+"en": "No further assessment is needed regardless of timing",
+"t": "Дальнейшее обследование не нужно независимо от срока КТ",
+"by": "curated"
+},
 "e33bc08cb98507b1a0191853563d784ecb5e7bf856cdbefef6c3024f7fcd1351": {
 "en": "NICE treats conduction abnormalities, long or short QT, and ST-segment or T-wave abnormalities as red flags.",
 "t": "NICE относит нарушения проводимости, удлинённый или укороченный интервал QT, а также изменения сегмента ST или зубца T к тревожным признакам.",
@@ -13057,6 +13567,11 @@
 "en": "Lactic acidosis in high-dose therapy (rare)",
 "t": "Лактацидоз при высокодозной терапии (редко)"
 },
+"e44a487ce22acb09e46719295f6e63df6a2c1f73cb85cc98add7284e2f340ef5": {
+"en": "The two-level NICE Wells score is likely at 2 points or more and unlikely at 1 point or less.",
+"t": "По двухуровневой шкале Уэллса в NICE тромбоз вероятен при 2 баллах и более и маловероятен при 1 балле и менее.",
+"by": "curated"
+},
 "e461bc7f0af3bb0eb129bfb02ed31b95acbcce37f0221ab00db04e8e2626b8b9": {
 "en": "Signs of bleeding",
 "t": "Признаки кровотечения"
@@ -13082,6 +13597,11 @@
 "e4a2b314f58b155442b7d0db3a277430d4db9dd80302d316337c33aebc6445a2": {
 "en": "Only the diastolic value determines urgency.",
 "t": "Срочность определяет только диастолическое АД.",
+"by": "curated"
+},
+"e4ae944d5c22068f75f2dd26100754742ed8d4b4bcc17583a1b537dca614bfa5": {
+"en": "An adult with anaemia and active inflammation has a ferritin result in the laboratory reference range. Iron deficiency remains suspected. What is the best interpretation?",
+"t": "У взрослого с анемией и активным воспалением ферритин в референсном диапазоне. Подозрение на дефицит железа сохраняется. Как оценить результат?",
 "by": "curated"
 },
 "e4af8598375a0622a528a60a5d3a7ad071a729504ef868267fac313f3b13c606": {
@@ -13164,6 +13684,11 @@
 "t": "У ребёнка с возможной инфекцией состояние заметно ухудшилось, но температура сейчас нормальная. Какой вывод сделать?",
 "by": "curated"
 },
+"e61e1ef3557d2bf9829ec326184989fdb52aec2b7732585d35ee26001cece1c1": {
+"en": "In the NICE likely branch, a negative proximal scan plus a positive D-dimer triggers repeat proximal imaging in 6–8 days. Stop interim therapeutic anticoagulation in that NICE branch, but preserve anticoagulation already prescribed for secondary prevention or primary prevention in people with COVID-19. Minzdrav recommends repeat duplex or triplex scanning at 7 days after an initially negative ultrasound if probability is high and/or D-dimer is elevated. The eligibility rules as well as the stated timing differ.",
+"t": "В ветке вероятного ТГВ по NICE отрицательное УЗИ проксимальных вен и положительный Д-димер требуют повторного УЗИ проксимальных вен через 6–8 дней. Временное лечение по поводу предполагаемого ТГВ прекращают, но сохраняют антикоагуляцию для вторичной профилактики или первичной профилактики у пациентов с COVID-19. Минздрав рекомендует повторить дуплексное или триплексное сканирование через 7 дней после отрицательного первого УЗИ при высокой вероятности и/или повышенном Д-димере. Различаются и сроки, и условия повторного исследования.",
+"by": "curated"
+},
 "e626c21b861956198ad1ab6c98610ae7d220ff8dcd3086aaf5c3458ab160c79c": {
 "en": "She's been drowsy today and complained of blurry vision for a few weeks; no headache.",
 "t": "Сегодня она была сонливой и в течение нескольких недель жаловалась на нечеткость зрения; головной боли нет."
@@ -13207,6 +13732,11 @@
 "e6aa04e1b3166f7135fca4cdfc535e6cdc2ea6e06373e63f08512fac97dc9b82": {
 "en": "Which first-line drug action is appropriate in this case?",
 "t": "Какое лекарственное действие первой линии подходит в этом случае?",
+"by": "curated"
+},
+"e6bab93483c6c43a570d34eb5348c86e4a1b2cd017097d7da40ebc3baca1a6e1": {
+"en": "Do not refer solely for reassurance",
+"t": "Не направлять на исследование только для успокоения",
 "by": "curated"
 },
 "e6f7ae7707fd629ac231f2b4f0c1ba8ba4d4fcd37c0ed02217e34418ac2bfa0a": {
@@ -13342,6 +13872,11 @@
 "e9825d755f097c8986c3a07bffa2b29ef999876a0cf9398291731dc465df5253": {
 "en": "Confirmed severe symptomatic valve disease warrants an offer of intervention. The specific procedure is a separate decision.",
 "t": "При подтверждённом тяжёлом симптомном клапанном пороке следует предложить вмешательство. Конкретный метод выбирают отдельно.",
+"by": "curated"
+},
+"e983bb02e3dfff56f1c4e7a20e5b3a5b89cce20b3f7a69e413a2572f4cbce75d": {
+"en": "Check only if symptoms worsen and stop iron as soon as symptoms improve",
+"t": "Проверять только при ухудшении и отменить железо при улучшении самочувствия",
 "by": "curated"
 },
 "e98ea17e35e6d8d39e5bcfa1e9c1b88445d5225c95440efc27b9f38e1bdde2a7": {
@@ -13805,6 +14340,11 @@
 "t": "Ребёнок родился на сроке 39 недель. В возрасте 48 часов общий билирубин сыворотки 270 мкмоль/л. Как это значение соотносится с таблицей NICE для данного возраста и срока гестации?",
 "by": "curated"
 },
+"f0988f7e0e9283176bdbca1367a81e01dd42e0c28fd5bbd5101a8e839ba510c2": {
+"en": "Minzdrav advises emergency admission for headache with altered consciousness, fever plus meningeal signs, or progressive focal signs. Separately, NICE flags exertional or postural headache, a substantial change in pattern and clues to giant cell arteritis or acute angle-closure glaucoma. Match the assessment to the suspected cause rather than putting all of these on the same haemorrhage pathway.",
+"t": "По Минздраву России головная боль с нарушением сознания, лихорадкой и менингеальными симптомами либо нарастающими очаговыми признаками требует экстренной госпитализации. Отдельные тревожные признаки по NICE: боль при нагрузке или смене положения тела, существенное изменение характера боли и признаки гигантоклеточного артериита или острого приступа закрытоугольной глаукомы. Выбирайте обследование по вероятной причине, а не направляйте все эти случаи по одному алгоритму поиска кровоизлияния.",
+"by": "curated"
+},
 "f0a341a513129ad4afc9512c1f8ab18d46181c8ee95e0cdbbc6a69deac26958d": {
 "en": "Identify threats in adults with acute non-traumatic abdominal pain, select investigations by the suspected cause, and know when not to wait for test results.",
 "t": "Научитесь распознавать опасные состояния у взрослых с острой нетравматической болью в животе, выбирать исследования по вероятной причине и определять, когда нельзя ждать результатов.",
@@ -13823,6 +14363,11 @@
 "f0d9080c020b6d5a212ba27e93f77c6f56a0a7f60084c99da3da8227494b95c4": {
 "en": "Sofortige Blutdrucksenkung auf unter 120 mmHg",
 "t": "Немедленное снижение артериального давления ниже 120 мм рт. ст."
+},
+"f0e4ccda74533d0d42ff9f11bc27186ded8a1803dceb2467b104f7288a9c04ad": {
+"en": "Confirm iron deficiency with iron studies. Ferritin is usually the most useful marker; transferrin saturation helps if ferritin may be falsely normal.",
+"t": "Подтвердите дефицит железа исследованиями обмена железа. Ферритин обычно наиболее информативен. При подозрении на ложно нормальный ферритин полезно определить насыщение трансферрина железом.",
+"by": "curated"
 },
 "f0f02d306ea3bc10391958008da8f8adc8d48c2734da99b3b3545fb66dc38734": {
 "en": "Give high-flow oxygen by a non-rebreather mask and a rapid intravenous fluid bolus of 0.9% saline, with him lying flat and his legs raised",
@@ -13980,6 +14525,11 @@
 "t": "Не смешивайте профилактику и лечение",
 "by": "curated"
 },
+"f3c8246f8094949586b33dc6027b92a1639ae6e92f1e0032de4c7051e9a1227a": {
+"en": "A score of 3 is in the likely branch, which uses ultrasound first if it is promptly available.",
+"t": "3 балла соответствуют вероятному тромбозу. Если УЗИ доступно быстро, его выполняют первым.",
+"by": "curated"
+},
 "f3d50035ea8c83fef80bc5487a9d7baa0456e8be533dd4b7892377730780224a": {
 "en": "A suggestive history and a supporting objective test.",
 "t": "Характерный анамнез и положительный результат объективного исследования.",
@@ -14032,6 +14582,11 @@
 "f4eeaa7b57d7c226a8e6b1fed940fefe8cc5d788ba8d418dda53d40c6450b711": {
 "en": "ESC separates the intervention decision from the choice of procedure, which depends on life expectancy, expected prosthesis durability, patient preference and trade-offs.",
 "t": "Европейские рекомендации отделяют показания к вмешательству от выбора его вида, который зависит от ожидаемой продолжительности жизни, долговечности протеза, предпочтений пациента и особенностей разных методов.",
+"by": "curated"
+},
+"f51051181108a2c512be5afa44a3012bbcb527f56e9c4b398a5300a7cc3e91e6": {
+"en": "Positive D-dimer calls for imaging; it does not confirm DVT.",
+"t": "Положительный Д-димер требует визуализации, но не подтверждает тромбоз.",
 "by": "curated"
 },
 "f511622c1134ebac8c489aecef78373c0e0a67f6d3d6bc804e08f46e6073b1a4": {
@@ -14110,6 +14665,11 @@
 "t": "При остром заболевании у взрослого с факторами риска, например гиповолемией, сепсисом, хронической болезнью почек или олигурией, определите креатинин и сравните его с прежним уровнем.",
 "by": "curated"
 },
+"f6a6f491413d8c818025549b522fa9d3c6e853406892d61e3ed3feb5aa70e7d0": {
+"en": "Use faecal testing to triage, not to close the work-up",
+"t": "Используйте анализ кала для выбора маршрута, а не для прекращения обследования",
+"by": "curated"
+},
 "f6aa0ced1118a46a269a3ff08484c93ff5dcbc2f684dc3146fb09acc36678c59": {
 "en": "The concordant ESC high-gradient severe pattern combines a mean gradient of at least 40 mmHg, peak velocity of at least 4.0 m/s and valve area no more than 1 cm². These measurements classify severity. They do not choose the procedure.",
 "t": "Согласующийся профиль тяжёлого высокоградиентного стеноза по европейским рекомендациям включает средний градиент не менее 40 мм рт. ст., пиковую скорость не менее 4,0 м/с и площадь клапанного отверстия не более 1 см². Эти показатели определяют тяжесть, а не способ вмешательства.",
@@ -14133,6 +14693,11 @@
 "f6dbdff725eed9d9c994691414802f68d1eab4350ab8f31cc7408655a4d9d33d": {
 "en": "Raised liver enzymes",
 "t": "Повышение активности печеночных ферментов"
+},
+"f6dbe10eb9371037ef00eafbdad1a74ac8b72d681027a428139517e3e1a5bb8f": {
+"en": "Under NICE, if a radiologist reports and documents a negative CT within 6 hours of onset, do not routinely offer lumbar puncture; discuss alternatives and seek specialist advice. If CT was negative more than 6 hours after onset, consider lumbar puncture. If performed for this indication, wait at least 12 hours from onset. These timings are the NICE pathway for suspected subarachnoid haemorrhage.",
+"t": "По NICE, если КТ в течение 6 часов от начала симптомов отрицательная и результат описан и задокументирован рентгенологом, рутинно люмбальную пункцию не проводят. Обсудите другие причины и получите совет специалиста. При отрицательной КТ более чем через 6 часов рассмотрите пункцию. Если она показана при подозрении на кровоизлияние, проводите её не ранее чем через 12 часов от начала симптомов. Эти сроки относятся к алгоритму NICE при подозрении на субарахноидальное кровоизлияние.",
+"by": "curated"
 },
 "f6e883b683fd1972ca94acb615e6f2fb9806ccf29f2e6487c057d5f454347d81": {
 "en": "My left calf has been sore and swollen for the last few days.",
@@ -14193,6 +14758,11 @@
 "t": "Завершение",
 "by": "curated"
 },
+"f7a35b9c44b82d4691177ae03268becc72d9a840485ab95ad80f469d5b243ef7": {
+"en": "After a negative scan more than 6 hours after onset, NICE considers lumbar puncture, performed at least 12 hours from onset if indicated.",
+"t": "При отрицательной КТ, выполненной более чем через 6 часов от начала симптомов, NICE предлагает рассмотреть люмбальную пункцию. Если она показана, выполните её не ранее чем через 12 часов от начала симптомов.",
+"by": "curated"
+},
 "f7cb5d2b29c7a7eed312db1babf5d6f0a0b66777d266201e8710bc1be7291195": {
 "en": "If shock persists after the first bolus in the NICE pathway, give another rapid 10 mL/kg of 0.9% sodium chloride and consider causes other than dehydration.",
 "t": "Если по алгоритму NICE шок сохраняется после первого болюса, быстро введите ещё 10 мл/кг раствора натрия хлорида 0,9% и рассмотрите другие причины, кроме обезвоживания.",
@@ -14201,6 +14771,11 @@
 "f7e537b496e653440136bb5cdef9d4d83a0f5b7879366e84b0106dc002378c62": {
 "en": "To check that I explained it clearly, could you describe the options back to me in your own words?",
 "t": "Чтобы убедиться, что я ясно объяснил, можете своими словами рассказать, какие у вас есть варианты?",
+"by": "curated"
+},
+"f7fcf939dfe0c63d15bd43daa95a61ae8e131ad9302318880948a57fd44a13ba": {
+"en": "When CT is negative within 6 hours and reported and documented by a radiologist, NICE does not routinely offer lumbar puncture. Discuss alternatives with a senior clinician and seek specialist advice.",
+"t": "Если КТ в течение 6 часов не выявила кровоизлияния и врач-рентгенолог описал и задокументировал результат, NICE не рекомендует рутинную люмбальную пункцию. Обсудите другие причины со старшим врачом и получите совет специалиста.",
 "by": "curated"
 },
 "f8013349b124466602b88be5bc5a088031a07e468f467b433b60c3bfc868be3c": {
@@ -14231,6 +14806,11 @@
 "en": "Endocarditis prophylaxis (specific circumstances)",
 "t": "Профилактика эндокардита (в определенных случаях)"
 },
+"f8202e5eae3d3ae356f6e67fed0f60262c1c151d49d286e25f24a070c81ee392": {
+"en": "Arrange a routine headache visit",
+"t": "Назначить плановый приём по поводу головной боли",
+"by": "curated"
+},
 "f84684de5a47536bb610ebe422d4438b6aae09b1a09800b47555639b847e3b7e": {
 "en": "NSAIDs (renal impairment, reduced effect)",
 "t": "НПВП (нарушение функции почек, снижение эффекта)",
@@ -14244,6 +14824,11 @@
 "f85cea1f7e905b8d189d78cabc50cafcb0641abef879295d842b8c16af8b05bd": {
 "en": "What do you already understand about the lump and the proposed procedure?",
 "t": "Что вам уже известно об образовании и предлагаемом вмешательстве?",
+"by": "curated"
+},
+"f85fac752e875ca243cc32fcedc9e195f936e48a17db22339e1227031b8eecf8": {
+"en": "Compare local repeat-scan pathways",
+"t": "Различайте местные правила повторного УЗИ",
 "by": "curated"
 },
 "f862cf6a8b95e1c5b1a935918758cbeca26be6f234463ce57533d520067860e6": {
@@ -14290,6 +14875,11 @@
 "t": "Одно это значение подтверждает острое повреждение почек",
 "by": "curated"
 },
+"f8edfd97c289e9b9f4dcfaa218f406497459c426d39ffef5ac4e41be98360df9": {
+"en": "The UK guidance routes an above-threshold faecal immunochemical test to the suspected cancer pathway for upper and lower gastrointestinal investigation.",
+"t": "В британском руководстве при результате иммунохимического анализа кала выше порога пациента направляют по маршруту подозрения на опухоль для обследования верхних и нижних отделов пищеварительного тракта.",
+"by": "curated"
+},
 "f8f486f43c6688f47e36188fe9a480b7265aa3a5201840aca53f786279e90fda": {
 "en": "Transition to multiple daily injections or pump therapy with specialist team",
 "t": "Переход на множественные ежедневные инъекции или помповую терапию под руководством специализированной бригады"
@@ -14297,6 +14887,11 @@
 "f90127c9bf0ced367e364965ac3269c036ea591a7b5ac3dda8afa8923742b4ff": {
 "en": "Assesses all four major cause categories",
 "t": "Оценивает все четыре основные группы причин",
+"by": "curated"
+},
+"f90b57b3dd1a144a919a3d6220fff6772b139ec4d1e7d91e8d763df497929820": {
+"en": "Iron deficiency anaemia in adults",
+"t": "Железодефицитная анемия у взрослых",
 "by": "curated"
 },
 "f90ed69ce7cac19817c165f2717c3b9b851cef5657170a89ef390e9cbd0c6b16": {
@@ -14488,6 +15083,11 @@
 "en": "She undergoes laparoscopic appendicectomy the same evening; the appendix is inflamed without perforation. She is discharged the next day with advice on wound care and activity.",
 "t": "В тот же вечер ей выполняется лапароскопическая аппендэктомия; червеобразный отросток воспален, без перфорации. На следующий день ее выписывают с рекомендациями по уходу за раной и физической активности."
 },
+"fbb691ce0f2211e40f0c0cbdf3a5d09d88413b3840d78192e1776da0b99a19ee": {
+"en": "A negative CT means different things depending on timing",
+"t": "Значение отрицательной КТ зависит от срока исследования",
+"by": "curated"
+},
 "fbc0152a2166234307fdf01f2b820278dc9ff6e66014ddc50e9e876c20b16c89": {
 "en": "White cell count 15.2 ×10⁹/L with neutrophilia; CRP 62 mg/L.",
 "t": "Количество лейкоцитов 15,2 ×10⁹/л с нейтрофилезом; CRP 62 мг/л."
@@ -14650,6 +15250,11 @@
 "t": "По ответу на болюс определяют, нужна ли дополнительная жидкость или следует усилить помощь.",
 "by": "curated"
 },
+"fd8627a95ccaa84769d201dc9caf51cd9cf9a3157bdda57cd1702367cc45d554": {
+"en": "In the NICE unlikely branch, aim for a D-dimer result within 4 hours and use interim anticoagulation if that result is delayed. A negative result leads to the rule-out pathway and return advice. With a positive result, obtain proximal ultrasound within 4 hours if possible, or use interim anticoagulation and obtain the scan result within 24 hours. If that scan is negative, NICE returns to the rule-out actions in this branch.",
+"t": "В ветви низкой вероятности по NICE получите результат Д-димера в течение 4 часов. Если он задерживается, назначают временную антикоагуляцию. При отрицательном результате следуйте алгоритму исключения тромбоза и объясните, когда обращаться повторно. При положительном результате получите результат УЗИ проксимальных вен в течение 4 часов, если возможно, иначе назначьте временную антикоагуляцию и получите результат УЗИ в течение 24 часов. Если УЗИ отрицательное, NICE возвращается к действиям по исключению тромбоза в этой ветви.",
+"by": "curated"
+},
 "fd911aae223ce9ea121e8c9f51e67e839931a9198766052d90258dc7a0961f12": {
 "en": "It's this chest thing. It's been bothering me for a few weeks and my GP wanted it checked.",
 "t": "Это что-то в груди. Беспокоит уже несколько недель, и мой врач хотел, чтобы это проверили.",
@@ -14658,6 +15263,11 @@
 "fda2beb080351f6cebad807b23bc92ce68fd039e6d1a8ecd6234144f1a0c10d0": {
 "en": "Prolonged vomiting or diarrhoea can prevent oral steroid absorption. In this situation, NICE recommends parenteral hydrocortisone and hospital care, not repeated reliance on oral sick-day dosing.",
 "t": "Длительная рвота или диарея может нарушить всасывание глюкокортикостероидов. В такой ситуации NICE рекомендует парентеральный гидрокортизон и лечение в стационаре, а не повторные попытки принять препарат внутрь.",
+"by": "curated"
+},
+"fdb37d1089c0a46cdcb225c7ef7c98a96ccbd08b528eaa40e927bc2fc055d115": {
+"en": "In younger women, additional concerning features guide further gastrointestinal investigation after coeliac screening.",
+"t": "У молодых женщин после обследования на целиакию необходимость дальнейших исследований пищеварительного тракта определяют по дополнительным тревожным признакам.",
 "by": "curated"
 },
 "fdc5bb9f6136ba68d043ef4d7104c7a8fb6e100726d39a21bb307f468237c88e": {
