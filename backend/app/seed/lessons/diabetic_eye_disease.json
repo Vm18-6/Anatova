@@ -1,0 +1,282 @@
+{
+  "slug": "diabetic-eye-disease",
+  "subject_slug": "ophthalmology",
+  "topic_slug": "diabetic-eye-disease",
+  "title": "Diabetic retinopathy and macular oedema in adults",
+  "summary": "Recognise silent disease and sight-threatening findings, then separate hospital follow-up from specialist treatment.",
+  "minutes": 8,
+  "sources": {
+    "silent": {
+      "title": "Минздрав России: Ретинопатия диабетическая, макулярный отек диабетический, 115_3 (2026), официальный PDF",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=115_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.1, жалобы и анамнез: возможное бессимптомное течение"
+    },
+    "new-vessels": {
+      "title": "Минздрав России: Ретинопатия диабетическая, макулярный отек диабетический, 115_3 (2026), официальный PDF",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=115_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.5, таблица стадий: пролиферативная ретинопатия высокого риска"
+    },
+    "macula": {
+      "title": "Минздрав России: Ретинопатия диабетическая, макулярный отек диабетический, 115_3 (2026), официальный PDF",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=115_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.1, жалобы и анамнез: симптомы макулярного отёка"
+    },
+    "oct": {
+      "title": "Минздрав России: Ретинопатия диабетическая, макулярный отек диабетический, 115_3 (2026), официальный PDF",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=115_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.4, ОКТ при подозрении на диабетический макулярный отёк"
+    },
+    "clinician": {
+      "title": "Минздрав России: Ретинопатия диабетическая, макулярный отек диабетический, 115_3 (2026), официальный PDF",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=115_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.5, офтальмологическая оценка ДР и ДМО"
+    },
+    "monitor": {
+      "title": "NICE NG242: Diabetic retinopathy, management and monitoring",
+      "url": "https://www.nice.org.uk/guidance/ng242/chapter/Recommendations",
+      "language": "en",
+      "section": "1.4.2, hospital monitoring, previously untreated and not receiving treatment"
+    },
+    "intervals": {
+      "title": "NICE NG242: Diabetic retinopathy, management and monitoring",
+      "url": "https://www.nice.org.uk/guidance/ng242/chapter/Recommendations",
+      "language": "en",
+      "section": "1.4.2, moderate vs severe monitoring intervals"
+    },
+    "laser": {
+      "title": "NICE NG242: Diabetic retinopathy, management and monitoring",
+      "url": "https://www.nice.org.uk/guidance/ng242/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.2, panretinal photocoagulation on first diagnosis of proliferative disease"
+    },
+    "rapid": {
+      "title": "NICE NG242: Diabetic retinopathy, management and monitoring",
+      "url": "https://www.nice.org.uk/guidance/ng242/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.2, coordinate before rapid HbA1c reduction"
+    },
+    "risk": {
+      "title": "NICE NG242: Diabetic retinopathy, management and monitoring",
+      "url": "https://www.nice.org.uk/guidance/ng242/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.4, risk factors for intervention and follow-up decisions"
+    }
+  },
+  "claims": {
+    "silent": {
+      "text": "Diabetic retinopathy can cause no symptoms for a long time; later, vision may decline or floaters may develop.",
+      "quote": "возможно отсутствие жалоб в течение продолжительного времени, несмотря на прогрессирование заболевания. Пациенты с ДР могут жаловаться на снижение остроты зрения, плавающие помутнения.",
+      "source_id": "silent"
+    },
+    "new-vessels": {
+      "text": "New vessels at the disc or retina indicate a proliferative pattern and may be accompanied by preretinal or vitreous haemorrhage.",
+      "quote": "Неоваскуляризация диска зрительного нерва более трети его | | |\n| 75 | (высокого риска | площади и преретинальная или витреальная геморрагия",
+      "source_id": "new-vessels"
+    },
+    "macula": {
+      "text": "Diabetic macular oedema may cause distorted vision, a spot in the field of vision or loss of visual acuity.",
+      "quote": "При ДМО пациенты отмечают искажения предметов (метаморфопсии), «пятно» перед взором, снижение остроты зрения",
+      "source_id": "macula"
+    },
+    "oct": {
+      "text": "The Russian guideline uses retinal OCT when technically available to assess suspected or confirmed diabetic macular oedema and monitor treatment.",
+      "quote": "пациентам с ДМО или с подозрением на его наличие при диагностике заболевания, динамическом наблюдении и контроле за лечением с целью его количественной и качественной оценки, а также мониторирования эффективности лечения",
+      "source_id": "oct"
+    },
+    "clinician": {
+      "text": "Patients with diabetic retinopathy or macular oedema require ophthalmic assessment during diagnosis and follow-up.",
+      "quote": "Рекомендуется прием (осмотр, консультация) врача-офтальмолога всем пациентам с ДР и ДМО при диагностике заболевания, динамическом наблюдении и контроле за лечением",
+      "source_id": "clinician"
+    },
+    "monitor": {
+      "text": "The NICE monitoring intervals refer to moderate through very severe non-proliferative disease in hospital eye services, if not previously or currently treated.",
+      "quote": "Hospital eye services should monitor disease progression in people with moderate, severe or very severe non-proliferative retinopathy who are not currently having treatment and have not previously had treatment.",
+      "source_id": "monitor"
+    },
+    "intervals": {
+      "text": "NICE considers visits every 6–12 months for moderate untreated non-proliferative disease and every 3–6 months if severe or very severe.",
+      "quote": "- every 6 to 12 months if they have moderate non-proliferative diabetic retinopathy\n- every 3 to 6 months if they have severe or very severe non-proliferative retinopathy.",
+      "source_id": "intervals"
+    },
+    "laser": {
+      "text": "NICE offers panretinal photocoagulation at first diagnosis of proliferative retinopathy.",
+      "quote": "Offer panretinal photocoagulation to people when they are first diagnosed with proliferative diabetic retinopathy.",
+      "source_id": "laser"
+    },
+    "rapid": {
+      "text": "Notify ophthalmology before starting diabetes treatment likely to cause a rapid, substantial HbA1c fall, so eyes can be assessed before and after the change.",
+      "quote": "When starting a diabetes treatment that is likely to result in a rapid, substantial drop in the person's HbA1c, notify the person's ophthalmologist so they can assess the person's eyes before treatment begins and check for changes afterwards.",
+      "source_id": "rapid"
+    },
+    "risk": {
+      "text": "Coordinate care using retinopathy stage, HbA1c, renal function and blood pressure.",
+      "quote": "When making decisions with someone about ophthalmic interventions and frequency of follow-up appointments, take into account their:\n\n- stage of diabetic retinopathy\n- HbA1c level\n- renal function and\n- blood pressure.",
+      "source_id": "risk"
+    }
+  },
+  "steps": [
+    {
+      "id": "silent",
+      "title": "Do not wait for visual symptoms",
+      "body": [
+        "Diabetic retinopathy can cause no symptoms for a long time; later, vision may decline or floaters may develop.",
+        "Patients with diabetic retinopathy or macular oedema require ophthalmic assessment during diagnosis and follow-up."
+      ],
+      "cite": [
+        "silent",
+        "clinician"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "proliferative",
+      "title": "Identify a proliferative pattern",
+      "body": [
+        "New vessels at the disc or retina indicate a proliferative pattern and may be accompanied by preretinal or vitreous haemorrhage."
+      ],
+      "cite": [
+        "new-vessels"
+      ],
+      "checks": [
+        {
+          "id": "vessels",
+          "stem": "Which finding points to proliferative diabetic retinopathy?",
+          "options": [
+            {
+              "key": "A",
+              "text": "New vessels on the disc or retina"
+            },
+            {
+              "key": "B",
+              "text": "A normal retina without vascular change"
+            },
+            {
+              "key": "C",
+              "text": "Refractive error alone"
+            }
+          ],
+          "correct": "A",
+          "explanation": "New vessels are characteristic of the proliferative stage.",
+          "claim": "new-vessels"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "macular",
+      "title": "Assess suspected diabetic macular oedema",
+      "body": [
+        "Diabetic macular oedema may cause distorted vision, a spot in the field of vision or loss of visual acuity.",
+        "The Russian guideline uses retinal OCT when technically available to assess suspected or confirmed diabetic macular oedema and monitor treatment."
+      ],
+      "cite": [
+        "macula",
+        "oct"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "follow",
+      "title": "Match monitoring to untreated disease severity",
+      "body": [
+        "The NICE monitoring intervals refer to moderate through very severe non-proliferative disease in hospital eye services, if not previously or currently treated.",
+        "NICE considers visits every 6–12 months for moderate untreated non-proliferative disease and every 3–6 months if severe or very severe.",
+        "These are hospital follow-up intervals for diagnosed disease under the conditions above. They are not screening intervals for all people with diabetes."
+      ],
+      "cite": [
+        "monitor",
+        "intervals"
+      ],
+      "checks": [
+        {
+          "id": "interval",
+          "stem": "What hospital monitoring interval does NICE consider for untreated severe non-proliferative disease?",
+          "options": [
+            {
+              "key": "A",
+              "text": "At least five years"
+            },
+            {
+              "key": "B",
+              "text": "Every three to six months"
+            },
+            {
+              "key": "C",
+              "text": "No follow-up without symptoms"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The interval is shorter than for moderate disease; these are specialist monitoring intervals, not routine population screening.",
+          "claim": "intervals"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "treat",
+      "title": "Separate proliferative treatment from observation",
+      "body": [
+        "NICE offers panretinal photocoagulation at first diagnosis of proliferative retinopathy."
+      ],
+      "cite": [
+        "laser"
+      ],
+      "checks": [
+        {
+          "id": "next",
+          "stem": "What treatment does NICE offer when proliferative retinopathy is first diagnosed?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Routine screening alone"
+            },
+            {
+              "key": "B",
+              "text": "No assessment or treatment"
+            },
+            {
+              "key": "C",
+              "text": "Panretinal photocoagulation"
+            }
+          ],
+          "correct": "C",
+          "explanation": "NICE offers panretinal photocoagulation at first diagnosis.",
+          "claim": "laser"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "coordinate",
+      "title": "Coordinate ophthalmology and diabetes management",
+      "body": [
+        "Notify ophthalmology before starting diabetes treatment likely to cause a rapid, substantial HbA1c fall, so eyes can be assessed before and after the change.",
+        "Coordinate care using retinopathy stage, HbA1c, renal function and blood pressure."
+      ],
+      "cite": [
+        "rapid",
+        "risk"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "ophthalmology",
+  "source": {
+    "title": "Минздрав России: Ретинопатия диабетическая, макулярный отек диабетический, 115_3 (2026), официальный PDF",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=115_3&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "2.1, жалобы и анамнез: возможное бессимптомное течение"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

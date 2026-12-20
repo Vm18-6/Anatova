@@ -1,0 +1,308 @@
+{
+  "slug": "renal-replacement-therapy",
+  "subject_slug": "nephrology-electrolytes",
+  "topic_slug": "renal-replacement-therapy",
+  "title": "Planning kidney replacement therapy in advanced CKD",
+  "summary": "Separate planning from starting dialysis, and compare transplant, dialysis and conservative care with the patient.",
+  "minutes": 8,
+  "sources": {
+    "prepare": {
+      "title": "NICE NG107: Renal replacement therapy and conservative management",
+      "url": "https://www.nice.org.uk/guidance/ng107/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.1, assessment at least one year before likely need"
+    },
+    "choice": {
+      "title": "NICE NG107: Renal replacement therapy and conservative management",
+      "url": "https://www.nice.org.uk/guidance/ng107/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.1, replacement and conservative options"
+    },
+    "shared": {
+      "title": "NICE NG107: Renal replacement therapy and conservative management",
+      "url": "https://www.nice.org.uk/guidance/ng107/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.2, shared modality decision based on prognosis, comorbidity and preferences"
+    },
+    "start": {
+      "title": "NICE NG107: Renal replacement therapy and conservative management",
+      "url": "https://www.nice.org.uk/guidance/ng107/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.2, symptomatic and biochemical indications for initiation"
+    },
+    "asymptomatic": {
+      "title": "NICE NG107: Renal replacement therapy and conservative management",
+      "url": "https://www.nice.org.uk/guidance/ng107/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.2, NICE asymptomatic eGFR consideration"
+    },
+    "other": {
+      "title": "NICE NG107: Renal replacement therapy and conservative management",
+      "url": "https://www.nice.org.uk/guidance/ng107/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.4, consider non-renal causes of symptoms"
+    },
+    "transplant": {
+      "title": "NICE NG107: Renal replacement therapy and conservative management",
+      "url": "https://www.nice.org.uk/guidance/ng107/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.6, pre-emptive transplant route for eligible people"
+    },
+    "settings": {
+      "title": "NICE NG107: Renal replacement therapy and conservative management",
+      "url": "https://www.nice.org.uk/guidance/ng107/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.8, home or in-centre dialysis informed by preferences"
+    },
+    "pd": {
+      "title": "Минздрав России: Хроническая болезнь почек, 469_3 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=469_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "Термины и определения, принцип перитонеального диализа"
+    },
+    "av": {
+      "title": "Минздрав России: Хроническая болезнь почек, 469_3 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=469_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "Термины и определения, артериовенозный доступ для гемодиализа"
+    },
+    "access": {
+      "title": "NICE NG107: Renal replacement therapy and conservative management",
+      "url": "https://www.nice.org.uk/guidance/ng107/chapter/Recommendations",
+      "language": "en",
+      "section": "1.4.1, address risks and benefits of access choices"
+    },
+    "revisit": {
+      "title": "NICE NG107: Renal replacement therapy and conservative management",
+      "url": "https://www.nice.org.uk/guidance/ng107/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.3, opportunities to reconsider choices"
+    }
+  },
+  "claims": {
+    "prepare": {
+      "text": "Begin assessing kidney replacement or conservative management at least one year before therapy is likely to be needed, including for a failing transplant.",
+      "quote": "Start assessment for renal replacement therapy (RRT) or conservative management at least 1 year before therapy is likely to be needed, including for those with a failing transplant.",
+      "source_id": "prepare"
+    },
+    "choice": {
+      "text": "Offer eligible adults a discussion of replacement therapy and active conservative management.",
+      "quote": "Offer a choice of RRT or conservative management to people who are likely to need RRT.",
+      "source_id": "choice"
+    },
+    "shared": {
+      "text": "Compare expected quality of life, life expectancy, comorbidities and patient preferences when choosing the approach.",
+      "quote": "- predicted quality of life\n- predicted life expectancy\n- the person's preferences (see the recommendations on information, education and support)\n- other factors such as co-existing conditions.",
+      "source_id": "shared"
+    },
+    "start": {
+      "text": "Consider starting dialysis for uraemic symptoms affecting usual life, biochemical indications or fluid overload that cannot be controlled.",
+      "quote": "Consider starting dialysis when indicated by the impact of symptoms of uraemia on daily living, or biochemical measures or uncontrollable fluid overload",
+      "source_id": "start"
+    },
+    "asymptomatic": {
+      "text": "In the absence of symptoms, NICE considers dialysis at eGFR around 5–7 mL/min/1.73 m²; this is not an automatic threshold for everyone.",
+      "quote": "around 5 to 7 ml/min/1.73 m<sup>2</sup> if there are no symptoms.",
+      "source_id": "asymptomatic"
+    },
+    "other": {
+      "text": "Before starting dialysis for symptoms, consider whether a non-renal condition could be responsible.",
+      "quote": "Before starting dialysis in response to symptoms, be aware that some symptoms may be caused by non-renal conditions.",
+      "source_id": "other"
+    },
+    "transplant": {
+      "text": "If eligible after full assessment, discuss a pre-emptive living donor transplant or pre-emptive listing for a deceased donor transplant.",
+      "quote": "Offer a pre-emptive living donor transplant (when there is a suitable living donor) or pre-emptive listing for deceased donor transplantation to people considered eligible after a full assessment.",
+      "source_id": "transplant"
+    },
+    "settings": {
+      "text": "Discuss home and centre dialysis options in light of medical suitability and patient preference.",
+      "quote": "Offer a choice of dialysis modalities at home or in centre ensuring that the decision is informed by clinical considerations and patient preferences (see recommendation 1.3.2).",
+      "source_id": "settings"
+    },
+    "pd": {
+      "text": "In peritoneal dialysis the peritoneum acts as the membrane for exchange between blood and fluid in the abdominal cavity.",
+      "quote": "фильтрационного и конвекционного переноса через \n«перитонеальную мембрану» (брюшину) низко- и среднемолекулярных и белковых \nсубстанций, а также жидкости из крови в диализирующий раствор, находящийся в полости \nбрюшины.",
+      "source_id": "pd"
+    },
+    "av": {
+      "text": "An arteriovenous fistula is a form of permanent vascular access for haemodialysis.",
+      "quote": "Артерио-венозный доступ – общий термин для обозначения постоянного сосудистого доступа для гемодиализа. Включает: 1) артерио-венозную фистулу",
+      "source_id": "av"
+    },
+    "access": {
+      "text": "Discuss the benefits and risks of access types in advance, including a fistula, graft or dialysis catheter as appropriate.",
+      "quote": "Discuss with the person, their family members and carers (as appropriate) the risk and benefits of the different types of dialysis access, for example, fistula, graft, central venous or peritoneal dialysis catheter.",
+      "source_id": "access"
+    },
+    "revisit": {
+      "text": "Give regular opportunities to revisit modality decisions and changing preferences.",
+      "quote": "Offer people (and their family members or carers, as appropriate) regular opportunities:\n\n- to review the decision regarding RRT modalities or conservative management\n- to discuss any concerns or changes in their preferences.",
+      "source_id": "revisit"
+    }
+  },
+  "steps": [
+    {
+      "id": "prepare",
+      "title": "Plan ahead without starting early by default",
+      "body": [
+        "Begin assessing kidney replacement or conservative management at least one year before therapy is likely to be needed, including for a failing transplant.",
+        "Planning in advance is not an instruction to start dialysis at that visit. Initiation is a separate decision based on indications, symptoms and a discussion with the person."
+      ],
+      "cite": [
+        "prepare"
+      ],
+      "checks": [
+        {
+          "id": "planning",
+          "stem": "When does NICE begin assessment for planned replacement or conservative care?",
+          "options": [
+            {
+              "key": "A",
+              "text": "At least a year before likely need"
+            },
+            {
+              "key": "B",
+              "text": "Only on the first dialysis day"
+            },
+            {
+              "key": "C",
+              "text": "Only after permanent access fails"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Early assessment leaves time to review options; it is not dialysis initiation.",
+          "claim": "prepare"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "indications",
+      "title": "Choose initiation based on the clinical picture",
+      "body": [
+        "Consider starting dialysis for uraemic symptoms affecting usual life, biochemical indications or fluid overload that cannot be controlled.",
+        "In the absence of symptoms, NICE considers dialysis at eGFR around 5–7 mL/min/1.73 m²; this is not an automatic threshold for everyone.",
+        "Before starting dialysis for symptoms, consider whether a non-renal condition could be responsible."
+      ],
+      "cite": [
+        "start",
+        "asymptomatic",
+        "other"
+      ],
+      "checks": [
+        {
+          "id": "start",
+          "stem": "Which finding can support considering dialysis in the NICE pathway?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Any single mildly reduced eGFR result"
+            },
+            {
+              "key": "B",
+              "text": "Availability of a free appointment alone"
+            },
+            {
+              "key": "C",
+              "text": "Uncontrollable fluid overload related to kidney failure"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Symptoms, biochemistry and fluid status are considered, not just one eGFR.",
+          "claim": "start"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "options",
+      "title": "Discuss replacement and conservative options",
+      "body": [
+        "Offer eligible adults a discussion of replacement therapy and active conservative management.",
+        "Compare expected quality of life, life expectancy, comorbidities and patient preferences when choosing the approach."
+      ],
+      "cite": [
+        "choice",
+        "shared"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "transplant",
+      "title": "Consider transplant eligibility before dialysis",
+      "body": [
+        "If eligible after full assessment, discuss a pre-emptive living donor transplant or pre-emptive listing for a deceased donor transplant."
+      ],
+      "cite": [
+        "transplant"
+      ],
+      "checks": [
+        {
+          "id": "eligible",
+          "stem": "What option may be offered to an eligible adult with a suitable living donor before dialysis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No transplant discussion until years of dialysis"
+            },
+            {
+              "key": "B",
+              "text": "Pre-emptive living donor transplantation"
+            },
+            {
+              "key": "C",
+              "text": "A fixed wait for a particular eGFR regardless of evaluation"
+            }
+          ],
+          "correct": "B",
+          "explanation": "NICE supports a pre-emptive option after full assessment.",
+          "claim": "transplant"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "modalities",
+      "title": "Explain how dialysis options differ",
+      "body": [
+        "Discuss home and centre dialysis options in light of medical suitability and patient preference.",
+        "In peritoneal dialysis the peritoneum acts as the membrane for exchange between blood and fluid in the abdominal cavity.",
+        "An arteriovenous fistula is a form of permanent vascular access for haemodialysis."
+      ],
+      "cite": [
+        "settings",
+        "pd",
+        "av"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "access",
+      "title": "Discuss access and revisit the plan",
+      "body": [
+        "Discuss the benefits and risks of access types in advance, including a fistula, graft or dialysis catheter as appropriate.",
+        "Give regular opportunities to revisit modality decisions and changing preferences."
+      ],
+      "cite": [
+        "access",
+        "revisit"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "nephrology",
+  "source": {
+    "title": "Минздрав России: Хроническая болезнь почек, 469_3 (2024)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=469_3&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "Термины и определения, принцип перитонеального диализа"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
