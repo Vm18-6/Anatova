@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "ent-suspected-childhood-epiglottitis-avoid-throat-exam",
+    "subject": "ent",
+    "topic": "upper-airway-emergencies",
+    "skill": "Keep a child with suspected epiglottitis calm and obtain urgent airway-team assessment",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Острый обструктивный ларингит, эпиглоттит, постинтубационный отёк гортани",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=352_3&op=GetClinrecPdf",
+        "section": "Клиническая картина и физикальное обследование при эпиглоттите",
+        "version": "352_3",
+        "region": "RU",
+        "evidence": "Do not examine the pharynx of a child with suspected epiglottitis outside a setting ready for tracheal intubation."
+      },
+      {
+        "title": "NHS Borders: Epiglottitis, paediatric",
+        "url": "https://www.rightdecisions.scot.nhs.uk/nhs-borders-clinical-guidelines/ear-nose-and-throat/epiglottitis-paediatric/",
+        "section": "Immediate management warning",
+        "version": "Version 1, next review April 2028",
+        "region": "UK",
+        "evidence": "Do not attempt oral examination or imaging before stabilising the airway. Contact senior anaesthesia, paediatrics and ENT immediately."
+      }
+    ],
+    "en": {
+      "stem": "A febrile child develops rapid-onset drooling, inspiratory stridor and sits leaning forwards to breathe. Epiglottitis is suspected. What is the safest immediate approach?",
+      "options": [
+        "Keep the child calm and call the senior airway team immediately, without attempting a throat examination",
+        "Use a tongue depressor to examine the pharynx before asking for help",
+        "Make the child lie flat for radiography before airway review",
+        "Take a throat swab first to decide whether urgent review is needed"
+      ],
+      "explanation": "Suspected epiglottitis can cause rapid airway obstruction. Avoid upsetting the child or attempting an unprotected throat examination. Call senior anaesthesia, paediatric and ENT support and prioritise a controlled airway assessment."
+    },
+    "ru": {
+      "stem": "У ребёнка с лихорадкой быстро появились слюнотечение и инспираторный стридор. Чтобы дышать, он сидит, наклонившись вперёд. Подозревается эпиглоттит. Какая немедленная тактика наиболее безопасна?",
+      "options": [
+        "Не тревожить ребёнка, немедленно вызвать специалистов по обеспечению дыхательных путей и не пытаться осматривать глотку",
+        "Осмотреть глотку шпателем до вызова помощи",
+        "Уложить ребёнка для рентгенографии перед оценкой дыхательных путей",
+        "Сначала взять мазок из зева и по его результату решить, нужен ли срочный осмотр"
+      ],
+      "explanation": "При подозрении на эпиглоттит дыхательные пути могут быстро стать непроходимыми. Не следует тревожить ребёнка или осматривать глотку вне условий, где можно обеспечить дыхательные пути. Немедленно привлекают анестезиолога, педиатра и ЛОР-врача для контролируемой оценки."
+    }
+  },
+  {
+    "concept": "rheumatology-childhood-iga-vasculitis-urinalysis-follow-up",
+    "subject": "rheumatology",
+    "topic": "vasculitis",
+    "skill": "Arrange follow-up urine checks even after the rash of childhood IgA vasculitis improves",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России и Союз педиатров России: Болезнь Шенлейна–Геноха у детей",
+        "url": "https://minzdravtuva.ru/images/%D0%A4%D0%9A%D0%90_%D0%B3%D0%B5%D0%BC_%D0%B2%D0%B0%D1%81%D0%BA%D1%83%D0%BB%D0%B8%D1%82.pdf",
+        "section": "Поражение почек и последующее наблюдение",
+        "version": "Russian federal paediatric guidance",
+        "region": "RU",
+        "evidence": "Renal involvement can follow skin symptoms; serial urine assessment can detect haematuria or proteinuria."
+      },
+      {
+        "title": "UK national recommendations: IgA vasculitis in children and young people",
+        "url": "https://adc.bmj.com/content/110/1/67",
+        "section": "Screening for nephritis",
+        "version": "Arch Dis Child, 2025",
+        "region": "UK",
+        "evidence": "Urinalysis is the minimum test for nephritis screening and follow-up is recommended after diagnosis."
+      }
+    ],
+    "en": {
+      "stem": "A child was diagnosed with IgA vasculitis. Two weeks later the rash and joint symptoms have improved, and the first urine test was normal. Which follow-up is most important to detect a complication that can appear later?",
+      "options": [
+        "Stop follow-up once the rash has cleared",
+        "Check hearing only",
+        "Arrange repeat urinalysis for blood and protein through the local follow-up pathway",
+        "Repeat skin photographs alone"
+      ],
+      "explanation": "Kidney involvement can develop after the early symptoms improve. Follow-up urine testing can detect haematuria or proteinuria even when the child has no symptoms. Use the local schedule and assess blood pressure and other kidney findings as indicated."
+    },
+    "ru": {
+      "stem": "У ребёнка диагностирован IgA-васкулит. Через две недели сыпь и суставные симптомы уменьшились, первый анализ мочи был нормальным. Какое наблюдение особенно важно для выявления осложнения, которое может появиться позже?",
+      "options": [
+        "Прекратить наблюдение после исчезновения сыпи",
+        "Проверять только слух",
+        "Проводить повторные анализы мочи на кровь и белок по местному протоколу наблюдения",
+        "Только повторно фотографировать кожу"
+      ],
+      "explanation": "Поражение почек может развиться после уменьшения ранних симптомов. Повторные анализы мочи помогают выявить гематурию или протеинурию даже при отсутствии жалоб. Сроки определяют по местному порядку, а артериальное давление и другие показатели функции почек оценивают по показаниям."
+    }
+  },
+  {
+    "concept": "oncology-checkpoint-inhibitor-new-diarrhoea-possible-colitis",
+    "subject": "oncology",
+    "topic": "complications-of-cancer-therapy",
+    "skill": "Recognise clinically significant new diarrhoea on immunotherapy as possible immune-related enterocolitis",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "RUSSCO: Иммуноопосредованные нежелательные явления",
+        "url": "https://rosoncoweb.ru/standarts/RUSSCO/2025/2025-2-16.pdf",
+        "section": "3.2.3, Диарея и колит",
+        "version": "2025",
+        "region": "RU",
+        "evidence": "Consider immune-mediated enterocolitis when diarrhoea and abdominal pain develop during immune checkpoint inhibitor treatment; assess severity and exclude other causes."
+      },
+      {
+        "title": "ESMO: Management of toxicities from immunotherapy",
+        "url": "https://www.annalsofoncology.org/article/S0923-7534(22)04187-4/fulltext",
+        "section": "IR-gastrointestinal toxicity, Enterocolitis",
+        "version": "2022 ESMO clinical practice guideline",
+        "region": "Europe",
+        "evidence": "Diarrhoea and abdominal pain are key symptoms of immune-related enterocolitis. Investigate possible infectious and other causes during urgent treatment assessment."
+      }
+    ],
+    "en": {
+      "stem": "An adult receiving an immune checkpoint inhibitor develops five additional loose stools per day above baseline and new abdominal cramping. What is the most appropriate next step before their next infusion?",
+      "options": [
+        "Wait until the next planned infusion and do not tell the team unless there is bleeding",
+        "Assume it is caused only by diet and make no clinical assessment",
+        "Continue the infusion on schedule without mentioning the symptoms",
+        "Contact the treating oncology team urgently for assessment of possible immune-related colitis and other causes"
+      ],
+      "explanation": "New diarrhoea and abdominal pain during checkpoint inhibitor treatment can indicate immune-related enterocolitis. Contact the oncology team promptly to assess severity, hydration and alternative causes such as infection before decisions about further treatment. Do not assume the next infusion should proceed as planned."
+    },
+    "ru": {
+      "stem": "У взрослого, получающего ингибитор иммунных контрольных точек, стул стал жидким и участился на пять раз в сутки по сравнению с обычным. Появились спастические боли в животе. Какова наиболее подходящая тактика до следующей инфузии?",
+      "options": [
+        "Дождаться запланированной инфузии и сообщить о симптомах только при кровотечении",
+        "Считать, что причина только в питании, и не обследовать пациента",
+        "Продолжить инфузии по графику, не сообщая о жалобах",
+        "Срочно связаться с лечащей онкологической командой для оценки возможного иммуноопосредованного колита и других причин"
+      ],
+      "explanation": "Новая диарея и боль в животе на фоне ингибитора контрольных точек могут быть признаками иммуноопосредованного энтероколита. Нужно своевременно связаться с онкологической командой, чтобы оценить тяжесть, обезвоживание и другие причины, например инфекцию. Нельзя считать, что следующую инфузию следует проводить без пересмотра плана."
+    }
+  }
+]
