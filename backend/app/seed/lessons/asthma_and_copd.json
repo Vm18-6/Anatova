@@ -1,0 +1,301 @@
+{
+  "slug": "asthma-and-copd",
+  "subject_slug": "respiratory-medicine",
+  "topic_slug": "asthma-and-copd",
+  "title": "Asthma and COPD: two adult pathways",
+  "summary": "Distinguish adult asthma from chronic obstructive pulmonary disease (COPD), choose the right objective tests and understand the different treatment and escalation pathways.",
+  "minutes": 16,
+  "sources": {
+    "ru-asthma": {
+      "title": "Минздрав России: Бронхиальная астма",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_491171/1d60c209fd099d18571378cead8779d20673c26c/",
+      "language": "ru",
+      "section": "Раздел 2: Критерии, которые следует учитывать для установления диагноза"
+    },
+    "asthma-diagnosis": {
+      "title": "BTS/NICE/SIGN NG245: Asthma",
+      "url": "https://www.nice.org.uk/guidance/NG245/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.2 and 1.2.1–1.2.4: Objective confirmation in adults"
+    },
+    "asthma-care": {
+      "title": "BTS/NICE/SIGN NG245: Asthma",
+      "url": "https://www.nice.org.uk/guidance/NG245/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.7, 1.7.1–1.7.3 and 1.14.1: Inhaler technique, pharmacological pathway and self-management"
+    },
+    "asthma-urgent": {
+      "title": "BTS/SIGN: Acute asthma in adults",
+      "url": "https://www.rightdecisions.scot.nhs.uk/asthma-pathway-bts-nice-sign-sign-244/managing-acute-asthma/management-of-acute-asthma-in-adults/acute-asthma-in-adults/",
+      "language": "en",
+      "section": "Assessment of acute severe and life-threatening asthma; hospital referral"
+    },
+    "copd-test": {
+      "title": "NICE NG115: Chronic obstructive pulmonary disease in over 16s",
+      "url": "https://www.nice.org.uk/guidance/ng115/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.1 and 1.1.5–1.1.7: Symptom patterns and spirometry"
+    },
+    "ru-copd": {
+      "title": "Минздрав России: Хроническая обструктивная болезнь легких",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=603_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "Раздел 2: Критерии постановки диагноза, функциональные респираторные показатели"
+    },
+    "copd-care": {
+      "title": "NICE NG115: Chronic obstructive pulmonary disease in over 16s",
+      "url": "https://www.nice.org.uk/guidance/ng115/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.3 and 1.2.10–1.2.11: Smoking cessation and inhaled combination therapy"
+    },
+    "copd-urgent": {
+      "title": "NICE CKS: COPD, acute exacerbation",
+      "url": "https://cks.nice.org.uk/topics/chronic-obstructive-pulmonary-disease/management/acute-exacerbation/",
+      "language": "en",
+      "section": "When should I arrange hospital admission for a person with an acute exacerbation of COPD?"
+    }
+  },
+  "claims": {
+    "episodic": {
+      "text": "Episodic breathlessness, wheeze, chest tightness or cough raise suspicion of asthma. Look for triggers and variation over time.",
+      "quote": "приступы затруднения дыхания, удушья, свистящие хрипы, одышка (преимущественно экспираторная), чувство заложенности в груди и/или приступообразный кашель",
+      "source_id": "ru-asthma"
+    },
+    "objective": {
+      "text": "Confirm asthma with a suggestive history and a supporting objective test.",
+      "quote": "Do not confirm a diagnosis of asthma without a suggestive clinical history and a supporting objective test.",
+      "source_id": "asthma-diagnosis"
+    },
+    "asthma_sequence": {
+      "text": "If neither blood eosinophil count nor FeNO confirms asthma in an adult, the joint UK pathway advises measuring bronchodilator reversibility with spirometry.",
+      "quote": "If asthma is not confirmed by eosinophil count or FeNO level, measure bronchodilator reversibility (BDR) with spirometry.",
+      "source_id": "asthma-diagnosis"
+    },
+    "anti_inflammatory": {
+      "text": "The joint UK guideline offers an as-needed low-dose ICS/formoterol inhaler for newly diagnosed adult asthma. Check local licensing and formulary.",
+      "quote": "Offer a low-dose inhaled corticosteroid (ICS)/formoterol combination inhaler to be taken as needed for symptom relief (as-needed AIR therapy)",
+      "source_id": "asthma-care"
+    },
+    "asthma_plan": {
+      "text": "Offer asthma education and an individual written action plan.",
+      "quote": "Offer an asthma self-management programme, comprising a documented personalised action plan and education.",
+      "source_id": "asthma-care"
+    },
+    "asthma_severe": {
+      "text": "Features of acute severe or life-threatening asthma require urgent hospital referral.",
+      "quote": "Refer to hospital any patients with features of acute severe or life-threatening asthma.",
+      "source_id": "asthma-urgent"
+    },
+    "copd_pattern": {
+      "text": "Suspect COPD when chronic exertional breathlessness, cough or sputum occurs in someone with a relevant exposure history, such as tobacco smoking.",
+      "quote": "who have a risk factor (generally smoking or a history of smoking) and who present with 1 or more of the following symptoms:\n\n- exertional breathlessness\n- chronic cough\n- regular sputum production",
+      "source_id": "copd-test"
+    },
+    "copd_confirm": {
+      "text": "Confirm suspected COPD with post-bronchodilator spirometry, interpreted alongside symptoms and exposure history.",
+      "quote": "Measure post-bronchodilator spirometry to confirm the diagnosis of COPD.",
+      "source_id": "copd-test"
+    },
+    "ru_ratio": {
+      "text": "The Russian guideline lists a low post-bronchodilator FEV1/FVC ratio as a functional finding and includes the lower limit of normal as well as the fixed ratio.",
+      "quote": "ОФВ1/ФЖЕЛ <0,7 или менее нижней границы нормы после БДП",
+      "source_id": "ru-copd"
+    },
+    "copd_long_acting": {
+      "text": "NICE offers dual long-acting bronchodilators (LAMA plus LABA) for spirometrically confirmed COPD without asthmatic or steroid-responsive features when breathlessness or exacerbations persist despite initial measures.",
+      "quote": "Offer LAMA+LABA to people who:\n\n- have spirometrically confirmed COPD and\n- do not have asthmatic features/features suggesting steroid responsiveness and\n- remain breathless or have exacerbations despite:",
+      "source_id": "copd-care"
+    },
+    "smoking": {
+      "text": "Offer practical support with smoking cessation to people with COPD who smoke.",
+      "quote": "advise and encourage every person with COPD who is still smoking (regardless of their age) to stop, and offer them help to do so.",
+      "source_id": "copd-care"
+    },
+    "copd_severe": {
+      "text": "Severe breathlessness or new confusion during an acute COPD exacerbation warrants assessment for emergency admission.",
+      "quote": "Consider emergency admission if the person has any of the following:\n\n- Severe breathlessness.",
+      "source_id": "copd-urgent"
+    },
+    "highly_symptomatic": {
+      "source_id": "asthma-care",
+      "text": "In the joint UK guideline, a highly symptomatic presentation may call for starting low-dose maintenance and reliever therapy, with acute symptoms treated as indicated.",
+      "quote": "If the person needing asthma treatment presents highly symptomatic (for example, regular nocturnal waking) or with a severe exacerbation, start treatment with low-dose MART (maintenance and reliever therapy) in addition to treating the acute symptoms as indicated"
+    },
+    "asthma_device_check": {
+      "source_id": "asthma-care",
+      "text": "Observe how the person uses their inhaler, including the spacer if used, at each asthma review.",
+      "quote": "Observe the person using their inhaler device (and spacer if used) to check they can use it properly: \n\n- at every asthma review"
+    }
+  },
+  "steps": [
+    {
+      "id": "case",
+      "title": "Two patients with wheeze",
+      "body": [
+        "One adult has intermittent wheeze and chest tightness at night; another has gradually worsening exertional breathlessness, daily sputum and a long smoking history. Decide what supports each diagnosis before choosing a treatment pathway."
+      ],
+      "cite": [
+        "episodic",
+        "copd_pattern",
+        "objective",
+        "copd_confirm"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "asthma_assess",
+      "title": "Asthma: confirm variable disease objectively",
+      "body": [
+        "Ask about the timing of symptoms and triggers. In the adult NG245 pathway, blood eosinophils or FeNO come first, followed by bronchodilator reversibility testing if needed. If suspicion persists despite inconclusive tests, follow the next diagnostic step rather than labelling wheeze as asthma."
+      ],
+      "cite": [
+        "episodic",
+        "objective",
+        "asthma_sequence"
+      ],
+      "checks": [
+        {
+          "id": "asthma-confirmation",
+          "stem": "What is needed to confirm asthma in a stable adult?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wheeze on one visit alone."
+            },
+            {
+              "key": "B",
+              "text": "A suggestive history and a supporting objective test."
+            },
+            {
+              "key": "C",
+              "text": "A smoking history alone."
+            }
+          ],
+          "correct": "B",
+          "explanation": "A compatible history prompts investigation; objective evidence supports confirmation.",
+          "claim": "objective"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "asthma_treat",
+      "title": "Asthma: use an anti-inflammatory pathway",
+      "body": [
+        "In the UK NG245 pathway, uncomplicated newly diagnosed adult asthma can start with a licensed low-dose ICS/formoterol inhaler as needed. More symptomatic presentations need a different starting plan. Check inhaler technique, provide a written action plan and urgently refer severe attacks."
+      ],
+      "cite": [
+        "anti_inflammatory",
+        "asthma_plan",
+        "asthma_severe",
+        "highly_symptomatic",
+        "asthma_device_check"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "copd_assess",
+      "title": "COPD: look for persistent post-bronchodilator obstruction",
+      "body": [
+        "Assess chronic symptoms and exposure history, then use spirometry after bronchodilator. Interpret the FEV1/FVC ratio in context, especially if borderline or discordant with symptoms. The Russian guideline includes the lower limit of normal in its functional criteria; NICE also cautions against relying on a fixed ratio alone in people with atypical presentations."
+      ],
+      "cite": [
+        "copd_pattern",
+        "copd_confirm",
+        "ru_ratio"
+      ],
+      "checks": [
+        {
+          "id": "copd-confirmation",
+          "stem": "Which test confirms suspected COPD in the NICE pathway?",
+          "options": [
+            {
+              "key": "A",
+              "text": "FeNO alone."
+            },
+            {
+              "key": "B",
+              "text": "A single resting oxygen saturation."
+            },
+            {
+              "key": "C",
+              "text": "Post-bronchodilator spirometry in clinical context."
+            }
+          ],
+          "correct": "C",
+          "explanation": "Symptoms and exposure raise suspicion; post-bronchodilator spirometry tests for persistent airflow obstruction.",
+          "claim": "copd_confirm"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "copd_treat",
+      "title": "COPD: use the COPD treatment and exacerbation pathways",
+      "body": [
+        "Offer smoking cessation support as part of care. In confirmed COPD without asthmatic or steroid-responsive features, persistent symptoms or exacerbations despite initial treatment can lead to dual long-acting bronchodilators. Do not automatically apply the asthma inhaler pathway. During worsening, severe breathlessness or new confusion changes the urgency."
+      ],
+      "cite": [
+        "smoking",
+        "copd_long_acting",
+        "copd_severe"
+      ],
+      "checks": [
+        {
+          "id": "copd-urgent",
+          "stem": "A patient with COPD becomes confused and severely breathless. What is the best next step?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Arrange emergency assessment for hospital admission."
+            },
+            {
+              "key": "B",
+              "text": "Arrange only routine spirometry."
+            },
+            {
+              "key": "C",
+              "text": "Wait for a routine inhaler review."
+            }
+          ],
+          "correct": "A",
+          "explanation": "These findings can signal a severe exacerbation and require emergency assessment.",
+          "claim": "copd_severe"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "recap",
+      "title": "Keep the pathways separate at follow-up",
+      "body": [
+        "Review the evidence for the diagnosis, rather than the symptom label. For asthma, check technique and the written action plan. For COPD, review symptoms, exacerbations and smoking support. At any visit, a severe acute presentation takes priority over routine testing."
+      ],
+      "cite": [
+        "objective",
+        "asthma_plan",
+        "asthma_severe",
+        "copd_confirm",
+        "copd_long_acting",
+        "smoking",
+        "copd_severe",
+        "asthma_device_check"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "respiratory medicine",
+  "source": {
+    "title": "Минздрав России: Бронхиальная астма",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_491171/1d60c209fd099d18571378cead8779d20673c26c/",
+    "language": "ru",
+    "section": "Раздел 2: Критерии, которые следует учитывать для установления диагноза"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
