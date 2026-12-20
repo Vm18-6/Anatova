@@ -166,6 +166,8 @@ def test_the_curated_translations_line_up_with_the_lesson_and_are_what_ships(lan
     from app.services import translate
 
     for slug, l in lessons.load_all().items():
+        if lang not in l.get("curated_languages", ["ru", "de", "ar"]):
+            continue  # paused languages are preserved in legacy lessons, not required for new ones
         strings = lessons.strings_for(l)
         texts = lessons.curated(slug)[lang]
         assert len(texts) == len(strings), "the lesson changed: update seed/lessons/%s.i18n.json and run python -m app.seed.apply_lesson_translations" % slug.replace("-", "_")
@@ -179,6 +181,8 @@ def test_the_curated_translations_line_up_with_the_lesson_and_are_what_ships(lan
 @pytest.mark.parametrize("lang", ["ru", "de", "ar"])
 def test_drug_names_are_spelled_right_in_every_language(lang):
     for slug, l in lessons.load_all().items():
+        if lang not in l.get("curated_languages", ["ru", "de", "ar"]):
+            continue
         for en, t in zip(lessons.strings_for(l), lessons.curated(slug)[lang]):
             for name, forms in NAMES.items():
                 if name.lower() in en.lower():
@@ -206,3 +210,53 @@ def test_arabic_dual_hours_count_as_the_number_two():
 
     assert translate.valid_translation("In the first 2 hours", "خلال أول ساعتين", "ar")
     assert not translate.valid_translation("In the first 2 hours", "خلال أول ساعة", "ar")
+
+
+def test_topic_lesson_is_linked_only_after_publish_and_has_both_languages(client, admin, student, db):
+    from app.db.models import Subject, Topic
+    from app.services import translate
+
+    slug = 'adult-anaphylaxis'
+    draft = lessons.load_all()[slug]
+    topic = db.query(Topic).join(Subject, Topic.subject_id == Subject.id).filter(
+        Subject.slug == draft['subject_slug'], Topic.slug == draft['topic_slug']).one_or_none()
+    if topic is None:
+        from app.seed.curriculum_2026_12 import ensure_outline
+        from app.seed.clinical_pack_at_2026_12 import stage
+        ensure_outline(db.connection())
+        stage(db.connection())
+        db.commit()
+    h = student['headers']
+    path = f'/api/lessons/{slug}'
+
+    def linked_topic(lang='en'):
+        subjects = client.get('/api/subjects', params={'lang': lang}, headers=h).json()['items']
+        return next(t for s in subjects if s['slug'] == draft['subject_slug'] for t in s['topics'] if t['slug'] == draft['topic_slug'])
+
+    assert client.get(path, headers=h).status_code == 404
+    assert linked_topic()['lesson_slug'] is None
+    admin_path = f'/api/admin/lessons/{slug}'
+    try:
+        assert client.put(admin_path, json={'data': draft, 'published': True}, headers=admin['headers']).status_code == 200
+        assert linked_topic()['lesson_slug'] == linked_topic('ru')['lesson_slug'] == slug
+        translate.load_bundle(db)
+        en = client.get(path, headers=h).json()
+        ru = client.get(path, headers={**h, 'X-Content-Language': 'ru'}).json()
+        assert len(en['steps']) == len(ru['steps']) == 5
+        assert en['title'].startswith('Adult anaphylaxis') and ru['title'].startswith('Анафилаксия у взрослых')
+        assert en['claims']['refer']['quote'] == ru['claims']['refer']['quote']
+        assert ru['claims']['refer']['source_id'] == 'nice'
+        check = ru['steps'][1]['checks'][0]
+        assert 'correct' not in check
+        assert client.post(f'{path}/check', json={'check_id': check['id'], 'choice': 'B'}, headers=h).json()['correct'] is True
+    finally:
+        assert client.put(admin_path, json={'data': draft, 'published': False}, headers=admin['headers']).status_code == 200
+
+
+def test_multi_source_quotes_cannot_be_verified_against_the_wrong_source():
+    l = copy.deepcopy(lessons.load_all()['adult-anaphylaxis'])
+    ru = ' '.join(c['quote'] for c in l['claims'].values() if c['source_id'] == 'minzdrav')
+    assert lessons.check_against_source(l, ru, source_id='minzdrav') == []
+    assert len(lessons.check_against_source(l, ru, source_id='nice')) == 2
+    l['claims']['refer']['source_id'] = 'missing'
+    assert any('unknown source missing' in e for e in lessons.check_offline(l))

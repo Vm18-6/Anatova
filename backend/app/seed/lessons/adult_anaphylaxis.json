@@ -1,0 +1,203 @@
+{
+  "slug": "adult-anaphylaxis",
+  "published": false,
+  "specialty": "emergency medicine",
+  "subject_slug": "emergency-medicine",
+  "topic_slug": "anaphylaxis",
+  "title": "Adult anaphylaxis: recognition, treatment and follow-up",
+  "summary": "Learn to recognise a severe allergic reaction, give first-line treatment, reassess and plan safe follow-up.",
+  "minutes": 10,
+  "source": {
+    "title": "Минздрав России: Анафилактический шок",
+    "url": "https://base.garant.ru/411870096/",
+    "language": "ru",
+    "year": 2025
+  },
+  "sources": {
+    "minzdrav": {
+      "title": "Минздрав России: Анафилактический шок",
+      "url": "https://base.garant.ru/411870096/",
+      "language": "ru",
+      "year": 2025
+    },
+    "nice": {
+      "title": "NICE NG258: Anaphylaxis after emergency treatment",
+      "url": "https://www.nice.org.uk/guidance/ng258/chapter/Discharge-from-AE-or-inpatient-care",
+      "language": "en",
+      "year": 2026
+    }
+  },
+  "claims": {
+    "recognise": {
+      "text": "Suspect anaphylaxis when acute, life-threatening breathing problems or a fall in blood pressure accompany other systemic signs.",
+      "quote": "жизнеугрожающие нарушения со стороны дыхания и/или снижение АД в сочетании с нарушениями со стороны других органов и систем",
+      "source_id": "minzdrav"
+    },
+    "prompt": {
+      "text": "Give adrenaline without delay when anaphylaxis is recognised.",
+      "quote": "рекомендуется незамедлительно ввести эпинефрин** для купирования анафилаксии/АШ",
+      "source_id": "minzdrav"
+    },
+    "thigh": {
+      "text": "Give intramuscular adrenaline in the anterolateral thigh.",
+      "quote": "в/м введение эпинефрина** в переднебоковую поверхность верхней трети бедра",
+      "source_id": "minzdrav"
+    },
+    "repeat": {
+      "text": "If the first intramuscular dose does not work, repeat the intramuscular dose no earlier than 5 minutes after the first.",
+      "quote": "при отсутствии ответа на первую дозу не менее, чем через 5 минут, рекомендуется в/м ввести повторную дозу",
+      "source_id": "minzdrav"
+    },
+    "refractory": {
+      "text": "For adults with an inadequate response to 2 or more muscle injections, intravenous adrenaline is reserved for a monitored setting.",
+      "quote": "при недостаточном ответе на 2 и более дозы эпинефрина**, введенных в/м, рекомендуется внутривенное введение эпинефрина** только при кардиореспираторном мониторинге",
+      "source_id": "minzdrav"
+    },
+    "refer": {
+      "text": "Explain why specialist allergy referral is needed and how it will happen.",
+      "quote": "information about the need for referral to a specialist allergy service and the referral process",
+      "source_id": "nice"
+    },
+    "action-plan": {
+      "text": "Teach what to do if anaphylaxis recurs: use the adrenaline auto-injector and call emergency services.",
+      "quote": "information on what to do if anaphylaxis occurs (use the adrenaline auto-injector and call emergency services)",
+      "source_id": "nice"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognition",
+      "kind": "text",
+      "title": "Recognise the emergency",
+      "body": [
+        "Case: An adult becomes breathless and faint shortly after a suspected allergen exposure. There is widespread itching. Identify which findings make this an emergency rather than an isolated skin reaction."
+      ],
+      "cite": [
+        "recognise"
+      ],
+      "checks": []
+    },
+    {
+      "id": "initial-treatment",
+      "kind": "text",
+      "title": "Start treatment without delay",
+      "body": [
+        "In the case above, choose the first-line medicine and the intended route. Saying only “treat the allergy” is not enough: name the drug and how it is given."
+      ],
+      "cite": [
+        "prompt",
+        "thigh"
+      ],
+      "checks": [
+        {
+          "id": "first-route",
+          "stem": "Which first-line drug action is appropriate in this case?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Give an oral antihistamine and wait"
+            },
+            {
+              "key": "B",
+              "text": "Give intramuscular adrenaline in the anterolateral thigh"
+            },
+            {
+              "key": "C",
+              "text": "Wait for specialist allergy testing"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Adrenaline is the first-line drug, and the anterolateral thigh is the preferred site for intramuscular injection.",
+          "claim": "thigh"
+        }
+      ]
+    },
+    {
+      "id": "reassessment",
+      "kind": "text",
+      "title": "Reassess breathing and circulation",
+      "body": [
+        "The case now continues in a monitored resuscitation area. After the first injection, check whether the life-threatening features have resolved. An inadequate response is a decision point, not a reason to wait for allergy tests."
+      ],
+      "cite": [
+        "repeat",
+        "refractory"
+      ],
+      "checks": [
+        {
+          "id": "repeat-route",
+          "stem": "At 5 minutes after the first injection, the patient remains breathless and hypotensive. What is the most appropriate next drug action?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for all skin symptoms to disappear"
+            },
+            {
+              "key": "B",
+              "text": "Replace adrenaline with an antihistamine"
+            },
+            {
+              "key": "C",
+              "text": "Repeat intramuscular adrenaline according to the local protocol"
+            }
+          ],
+          "correct": "C",
+          "explanation": "With life-threatening symptoms still present at 5 minutes, reassess while repeating the intramuscular dose under the local protocol.",
+          "claim": "repeat"
+        }
+      ]
+    },
+    {
+      "id": "follow-up",
+      "kind": "text",
+      "title": "Plan what happens after stabilisation",
+      "body": [
+        "Once the treating team has decided the patient can be discharged, turn the teaching into an action plan. Explain who will follow up the suspected reaction and have the patient tell you what they would do if it happened again. Follow the local pathway for observation and discharge."
+      ],
+      "cite": [
+        "refer",
+        "action-plan"
+      ],
+      "checks": [
+        {
+          "id": "follow-up-plan",
+          "stem": "Which instruction belongs in the recurrence action plan for a patient given an auto-injector?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Use the auto-injector and call emergency services"
+            },
+            {
+              "key": "B",
+              "text": "Wait until the next clinic appointment"
+            },
+            {
+              "key": "C",
+              "text": "Wait for a rash before seeking help"
+            }
+          ],
+          "correct": "A",
+          "explanation": "An adrenaline auto-injector does not replace calling emergency services.",
+          "claim": "action-plan"
+        }
+      ]
+    },
+    {
+      "id": "recap",
+      "kind": "text",
+      "title": "Review the key decisions",
+      "body": [
+        "Use the case as a recall exercise: describe one sign of severe involvement, name the first-line drug and route, explain when to reconsider treatment, then give one instruction for recurrence. This lesson is for study, not a substitute for a local emergency protocol."
+      ],
+      "cite": [
+        "recognise",
+        "repeat",
+        "action-plan"
+      ],
+      "checks": []
+    }
+  ],
+  "curated_languages": [
+    "ru"
+  ]
+}

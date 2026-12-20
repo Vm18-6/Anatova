@@ -63,7 +63,13 @@ def check_offline(lesson: dict) -> list[str]:
     """Problems that can be found without the source document. Empty list = sound."""
     bad: list[str] = []
     claims = lesson.get("claims", {})
+    sources = lesson.get("sources", {})
+    for sid, source in sources.items():
+        if not source.get("title") or source.get("language") not in ("ru", "en") or not _WEB.match(source.get("url", "")):
+            bad.append(f"source {sid}: title, language and http(s) URL are required")
     for cid, c in claims.items():
+        if c.get("source_id") and c["source_id"] not in sources:
+            bad.append(f"claim {cid}: unknown source {c['source_id']}")
         if not c.get("text") or not c.get("quote"):
             bad.append(f"claim {cid}: text and quote are both required")
             continue
@@ -121,11 +127,13 @@ def check_offline(lesson: dict) -> list[str]:
     return bad
 
 
-def check_against_source(lesson: dict, source_text: str) -> list[str]:
+def check_against_source(lesson: dict, source_text: str, *, source_id: str | None = None) -> list[str]:
     """Every quote must occur in the published document, and its strength label (if given) must stand within 800 characters of it."""
     bad: list[str] = []
     doc = norm(source_text)
     for cid, c in lesson.get("claims", {}).items():
+        if c.get("source_id") != source_id:
+            continue
         q = norm(c["quote"])
         i = doc.find(q)
         if i < 0:
@@ -178,6 +186,12 @@ def catalog(db) -> dict[str, dict]:
 
     ensure_seeded(db)
     return {r.slug: r.data for r in db.scalars(select(Lesson).where(Lesson.published.is_(True)).order_by(Lesson.created_at, Lesson.slug))}
+
+
+def published_topics(db) -> dict[tuple[str, str], str]:
+    """Link the catalogue only to published, topic-mapped lessons."""
+    return {(l["subject_slug"], l["topic_slug"]): slug for slug, l in catalog(db).items()
+            if isinstance(l.get("subject_slug"), str) and isinstance(l.get("topic_slug"), str)}
 
 
 def validate(slug: str, data: dict, *, publish: bool) -> list[str]:

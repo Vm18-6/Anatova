@@ -5,14 +5,14 @@ import { Alert, Badge, Bar, ContentNote, Icon, Loading, PageHeader, useAsync } f
 import { safeHref } from '../lib/safeUrl'
 import { useAuth, useT, useTr } from '../state/app'
 
-interface Claim { text: string; quote: string; class?: string }
+interface Claim { text: string; quote: string; source_id?: string; class?: string }
 interface Option { key: string; text: string }
 interface Check { id: string; stem: string; options: Option[]; claim: string }
 interface AlgNode { q?: string; options?: { label: string; next: string }[]; result?: string; claim?: string }
 interface Figure { image_url: string; alt: string; caption: string; credit: string; license: string; license_url: string; page_url: string }
 interface Step { figure?: Figure; id: string; title: string; kind: 'text' | 'algorithm'; body: string[]; cite: string[]; checks: Check[]; algorithm?: { start: string; nodes: Record<string, AlgNode> } }
-interface Source { title: string; url: string; registry: string; year: number }
-interface Lesson { slug: string; title: string; summary: string; minutes: number; source: Source; claims: Record<string, Claim>; steps: Step[] }
+interface Source { title: string; url: string; registry?: string; year?: number; language?: string }
+interface Lesson { slug: string; title: string; summary: string; minutes: number; source: Source; sources?: Record<string, Source>; claims: Record<string, Claim>; steps: Step[] }
 interface Summary { slug: string; title: string; summary: string; specialty: string; minutes: number; steps: number; checks: number; source: Source }
 interface Verdict { check_id: string; correct: boolean; correct_key: string; explanation: string; claim: string }
 
@@ -43,14 +43,14 @@ function ClaimCard({ claim, source }: { claim: Claim; source: Source }) {
       <p style={{ margin: 0 }}>{claim.text}</p>
       <details className="claim-source">
         <summary>{t('lesson.official')}{cls && <> <Badge tone="blue"><span title={cls.title}>{cls.text}</span></Badge></>}</summary>
-        <blockquote lang="ru" dir="ltr">{claim.quote}</blockquote>
-        <p className="tiny muted" style={{ margin: 0 }}>{t('lesson.officialHint')} <a href={safeHref(source.url)} target="_blank" rel="noreferrer noopener">{t('lesson.openSource')} <Icon name="link" size={12} /></a></p>
+        <blockquote lang={source.language ?? "ru"} dir="ltr">{claim.quote}</blockquote>
+        <p className="tiny muted" style={{ margin: 0 }}>{t('lesson.officialHint')} <a href={safeHref(source.url)} target="_blank" rel="noreferrer noopener">{t("lesson.openSource")}: {source.title} <Icon name="link" size={12} /></a></p>
       </details>
     </div>
   )
 }
 
-function Algorithm({ alg, claims, source }: { alg: NonNullable<Step['algorithm']>; claims: Record<string, Claim>; source: Source }) {
+function Algorithm({ alg, claims, source, sources }: { alg: NonNullable<Step['algorithm']>; claims: Record<string, Claim>; source: Source; sources?: Record<string, Source> }) {
   const t = useT()
   const [path, setPath] = useState<{ node: string; label: string }[]>([])
   const current = path.length ? path[path.length - 1].node : alg.start
@@ -65,14 +65,14 @@ function Algorithm({ alg, claims, source }: { alg: NonNullable<Step['algorithm']
       </>}
       {node.result && <>
         <Alert tone="ok">{node.result}</Alert>
-        {node.claim && claims[node.claim] && <ClaimCard claim={claims[node.claim]} source={source} />}
+        {node.claim && claims[node.claim] && <ClaimCard claim={claims[node.claim]} source={sources?.[claims[node.claim].source_id ?? ""] ?? source} />}
       </>}
       {path.length > 0 && <div><button className="btn sm ghost" onClick={() => setPath([])}>{t('lesson.restartTree')}</button></div>}
     </div>
   )
 }
 
-function CheckBox({ slug, check, claims, source, verdict, onVerdict }: { slug: string; check: Check; claims: Record<string, Claim>; source: Source; verdict?: { choice: string; v: Verdict }; onVerdict: (id: string, choice: string, v: Verdict) => void }) {
+function CheckBox({ slug, check, claims, source, sources, verdict, onVerdict }: { slug: string; check: Check; claims: Record<string, Claim>; source: Source; sources?: Record<string, Source>; verdict?: { choice: string; v: Verdict }; onVerdict: (id: string, choice: string, v: Verdict) => void }) {
   const t = useT()
   const [err, setErr] = useState('')
   const pick = async (choice: string) => {
@@ -93,7 +93,7 @@ function CheckBox({ slug, check, claims, source, verdict, onVerdict }: { slug: s
       </div>
       {verdict && <>
         <Alert tone={verdict.v.correct ? 'ok' : 'warn'}><strong>{verdict.v.correct ? t('lesson.correct') : t('lesson.wrong')}</strong> {verdict.v.explanation}</Alert>
-        {claims[verdict.v.claim] && <ClaimCard claim={claims[verdict.v.claim]} source={source} />}
+        {claims[verdict.v.claim] && <ClaimCard claim={claims[verdict.v.claim]} source={sources?.[claims[verdict.v.claim].source_id ?? ""] ?? source} />}
       </>}
     </fieldset>
   )
@@ -119,7 +119,7 @@ function LessonView() {
       <PageHeader title={lesson.title} sub={lesson.summary} actions={<button className="btn" onClick={() => nav('/lessons')}>{t('common.back')}</button>} />
       <Alert tone="warn">{t('lesson.notice')}</Alert>
       <ContentNote />
-      <p className="small muted" dir="auto">{t('lesson.basedOn')} <a href={safeHref(lesson.source.url)} target="_blank" rel="noreferrer noopener" lang="ru">{lesson.source.title}</a></p>
+      <p className="small muted" dir="auto">{t('lesson.basedOn')} <a href={safeHref(lesson.source.url)} target="_blank" rel="noreferrer noopener" lang={lesson.source.language ?? "ru"}>{lesson.source.title}</a></p>
       <div className="row between"><span className="small muted">{done ? t('lesson.finish') : t('lesson.stepOf', { n: i + 1, total: lesson.steps.length })}</span><span className="small muted">{t('lesson.score', { a: right, b: total })}</span></div>
       <Bar value={(done ? lesson.steps.length : i) / lesson.steps.length} />
       {!done && (
@@ -127,9 +127,9 @@ function LessonView() {
           <h2 id="step-h">{step.title}</h2>
           {step.body.map((p) => <p key={p} style={{ margin: 0 }}>{p}</p>)}
           {step.figure && <FigureView fig={step.figure} />}
-          {step.kind === 'algorithm' && step.algorithm && <Algorithm alg={step.algorithm} claims={lesson.claims} source={lesson.source} />}
-          <div className="col">{step.cite.map((c) => lesson.claims[c] && <ClaimCard key={c} claim={lesson.claims[c]} source={lesson.source} />)}</div>
-          {step.checks.map((c) => <CheckBox key={c.id} slug={lesson.slug} check={c} claims={lesson.claims} source={lesson.source} verdict={answers[c.id]} onVerdict={record} />)}
+          {step.kind === 'algorithm' && step.algorithm && <Algorithm alg={step.algorithm} claims={lesson.claims} source={lesson.source} sources={lesson.sources} />}
+          <div className="col">{step.cite.map((c) => lesson.claims[c] && <ClaimCard key={c} claim={lesson.claims[c]} source={lesson.sources?.[lesson.claims[c].source_id ?? ""] ?? lesson.source} />)}</div>
+          {step.checks.map((c) => <CheckBox key={c.id} slug={lesson.slug} check={c} claims={lesson.claims} source={lesson.source} sources={lesson.sources} verdict={answers[c.id]} onVerdict={record} />)}
           <div className="row between">
             <button className="btn" disabled={i === 0} onClick={() => setI(i - 1)}>{t('common.back')}</button>
             <button className="btn primary" onClick={() => setI(i + 1)}>{i === lesson.steps.length - 1 ? t('lesson.finish') : t('common.next')}</button>
