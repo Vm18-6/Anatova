@@ -1,0 +1,272 @@
+{
+  "slug": "antibiotics",
+  "subject_slug": "pharmacology",
+  "topic_slug": "antibiotics",
+  "title": "Review IV antibiotics before switching to oral therapy",
+  "summary": "In an improving hospitalised adult with community-acquired pneumonia, assess current stability and whether oral treatment is suitable.",
+  "minutes": 8,
+  "sources": {
+    "review": {
+      "title": "NICE NG250: Pneumonia, choice and review of antibiotic route",
+      "url": "https://www.nice.org.uk/guidance/ng250/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.5, IV route review by 48 hours"
+    },
+    "conditional": {
+      "title": "NICE NG250: Pneumonia, choice and review of antibiotic route",
+      "url": "https://www.nice.org.uk/guidance/ng250/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.5, switch only if appropriate"
+    },
+    "stable": {
+      "title": "Минздрав России: Внебольничная пневмония у взрослых, 2024, 654_2, полный текст, копия раздела 3.2.1",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-vnebolnichnaia-pnevmoniia-u-vzroslykh-utv/klinicheskie-rekomendatsii/3/3.2/3.2.1/",
+      "language": "ru",
+      "section": "3.2.1, требование всех критериев клинической стабильности"
+    },
+    "mental": {
+      "title": "Минздрав России: Внебольничная пневмония у взрослых, 2024, 654_2, полный текст, копия раздела 3.2.1",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-vnebolnichnaia-pnevmoniia-u-vzroslykh-utv/klinicheskie-rekomendatsii/3/3.2/3.2.1/",
+      "language": "ru",
+      "section": "3.2.1, состояние сознания"
+    },
+    "vitals": {
+      "title": "Минздрав России: Внебольничная пневмония у взрослых, 2024, 654_2, полный текст, копия раздела 3.2.1",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-vnebolnichnaia-pnevmoniia-u-vzroslykh-utv/klinicheskie-rekomendatsii/3/3.2/3.2.1/",
+      "language": "ru",
+      "section": "3.2.1, частота дыхания, ЧСС и систолическое АД"
+    },
+    "absorption": {
+      "title": "Минздрав России: Внебольничная пневмония у взрослых, 2024, 654_2, полный текст, копия раздела 3.2.1",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-vnebolnichnaia-pnevmoniia-u-vzroslykh-utv/klinicheskie-rekomendatsii/3/3.2/3.2.1/",
+      "language": "ru",
+      "section": "3.2.1, всасывание в ЖКТ"
+    },
+    "oral": {
+      "title": "NICE NG250: Pneumonia, choice and review of antibiotic route",
+      "url": "https://www.nice.org.uk/guidance/ng250/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.4, ability to take oral medicines and illness severity"
+    },
+    "goal": {
+      "title": "Минздрав России: Внебольничная пневмония у взрослых, 2024, 654_2, полный текст, копия раздела 3.2.1",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-vnebolnichnaia-pnevmoniia-u-vzroslykh-utv/klinicheskie-rekomendatsii/3/3.2/3.2.1/",
+      "language": "ru",
+      "section": "3.2.1, цель ступенчатой терапии"
+    },
+    "official": {
+      "title": "Минздрав России: Внебольничная пневмония у взрослых, 2024, 654_2, официальный PDF",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=654_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "Титульный лист, утверждение и разработчики"
+    }
+  },
+  "claims": {
+    "review": {
+      "text": "If a patient has started intravenous antibiotics, NICE calls for a review by 48 hours.",
+      "quote": "If intravenous antibiotics are given, review by 48 hours",
+      "source_id": "review"
+    },
+    "conditional": {
+      "text": "The NICE review is a decision point, not an automatic switch: consider oral treatment if possible.",
+      "quote": "if possible, consider switching to oral antibiotics to complete the course.",
+      "source_id": "conditional"
+    },
+    "stable": {
+      "text": "The Russian CAP guidance supports step-down for hospitalised adults when all of its clinical stability criteria are met.",
+      "quote": "Всем госпитализированным пациентам с ВП рекомендуется перевод с парентерального на пероральный прием АБП системного действия при достижении критериев клинической стабильности (должны присутствовать все ниже перечисленные)",
+      "source_id": "stable"
+    },
+    "mental": {
+      "text": "The Russian stability assessment includes absence of altered consciousness.",
+      "quote": "отсутствие нарушений сознания;",
+      "source_id": "mental"
+    },
+    "vitals": {
+      "text": "Respiratory rate, heart rate and blood pressure are among the Russian stability criteria; improvement in one finding does not establish that all criteria are met.",
+      "quote": "частота дыхания <= 24/мин; - частота сердечных сокращений <= 100/мин; - систолическое АД >= 90 мм рт ст;",
+      "source_id": "vitals"
+    },
+    "absorption": {
+      "text": "Check for impaired gastrointestinal absorption before switching under the Russian guidance.",
+      "quote": "отсутствие нарушений всасывания в ЖКТ.",
+      "source_id": "absorption"
+    },
+    "oral": {
+      "text": "NICE treats the ability to take oral medicines and whether severity still requires IV therapy as separate considerations in choosing the route.",
+      "quote": "if the person can take oral medicines, and the severity of their condition does not require intravenous antibiotics.",
+      "source_id": "oral"
+    },
+    "goal": {
+      "text": "The aim of step-down is to reduce unnecessary parenteral treatment when clinical criteria are met, not to shorten the treatment automatically.",
+      "quote": "с целью сокращения длительности парентеральной АБТ и сроков пребывания в стационаре, уменьшения риска осложнений и стоимости лечения",
+      "source_id": "goal"
+    },
+    "official": {
+      "source_id": "official",
+      "text": "The full Russian guideline was approved by the Ministry of Health’s Scientific and Practical Council.",
+      "quote": "Одобрено Научно-практическим Советом Минздрава России"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Set a review point for IV treatment",
+      "body": [
+        "If a patient has started intravenous antibiotics, NICE calls for a review by 48 hours.",
+        "This Pharmacology example concerns adults hospitalised with community-acquired pneumonia. The full Russian Ministry-approved guideline describes clinical stability for switching. NICE specifies review by 48 hours, not a deadline to switch. The lesson does not teach drug selection, doses or course lengths."
+      ],
+      "cite": [
+        "review",
+        "official"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Separate a review from an automatic route change",
+      "body": [
+        "The NICE review is a decision point, not an automatic switch: consider oral treatment if possible."
+      ],
+      "cite": [
+        "conditional"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "An adult hospitalised with community-acquired pneumonia reaches 48 hours of IV treatment but remains clinically unstable. What does NICE's review point mean?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Review treatment now and consider oral therapy only if it is appropriate"
+            },
+            {
+              "key": "B",
+              "text": "Automatically switch because 48 hours have elapsed"
+            },
+            {
+              "key": "C",
+              "text": "Stop all antibiotics after 48 hours"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The elapsed time triggers review, not a compulsory change in route.",
+          "claim": "conditional"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Check clinical stability under the applicable guideline",
+      "body": [
+        "The Russian CAP guidance supports step-down for hospitalised adults when all of its clinical stability criteria are met.",
+        "The Russian stability assessment includes absence of altered consciousness.",
+        "Respiratory rate, heart rate and blood pressure are among the Russian stability criteria; improvement in one finding does not establish that all criteria are met."
+      ],
+      "cite": [
+        "stable",
+        "mental",
+        "vitals"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "Fever has improved, but other stability criteria in the Russian CAP guideline have not been met. Is improvement in fever alone enough for step-down?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes. Temperature is the sole criterion"
+            },
+            {
+              "key": "B",
+              "text": "No. Assess all of the applicable stability criteria"
+            },
+            {
+              "key": "C",
+              "text": "Yes. Improvement in one symptom always proves stability"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The cited Russian pathway requires the clinical stability criteria as a set.",
+          "claim": "stable"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Check whether oral therapy is feasible",
+      "body": [
+        "Check for impaired gastrointestinal absorption before switching under the Russian guidance.",
+        "NICE treats the ability to take oral medicines and whether severity still requires IV therapy as separate considerations in choosing the route."
+      ],
+      "cite": [
+        "absorption",
+        "oral"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "An adult with CAP is improving, but there is a concern that oral medicines will not be absorbed. What is the best route decision?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Switch automatically because the patient is improving"
+            },
+            {
+              "key": "B",
+              "text": "Assume response to IV therapy proves absorption of oral medicines"
+            },
+            {
+              "key": "C",
+              "text": "Resolve the concern about oral absorption before switching"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Clinical improvement does not establish oral feasibility when absorption is uncertain.",
+          "claim": "absorption"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Distinguish route change from ending the course",
+      "body": [
+        "The aim of step-down is to reduce unnecessary parenteral treatment when clinical criteria are met, not to shorten the treatment automatically."
+      ],
+      "cite": [
+        "goal"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Reconcile the route decision with the applicable guidance",
+      "body": [
+        "The Russian CAP guidance supports step-down for hospitalised adults when all of its clinical stability criteria are met.",
+        "The NICE review is a decision point, not an automatic switch: consider oral treatment if possible."
+      ],
+      "cite": [
+        "stable",
+        "conditional"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "pharmacology",
+  "source": {
+    "title": "Минздрав России: Внебольничная пневмония у взрослых, 2024, 654_2, полный текст, копия раздела 3.2.1",
+    "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-vnebolnichnaia-pnevmoniia-u-vzroslykh-utv/klinicheskie-rekomendatsii/3/3.2/3.2.1/",
+    "language": "ru",
+    "section": "3.2.1, требование всех критериев клинической стабильности"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

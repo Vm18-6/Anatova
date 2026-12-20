@@ -1,0 +1,256 @@
+{
+  "slug": "tuberculosis",
+  "subject_slug": "infectious-diseases",
+  "topic_slug": "tuberculosis",
+  "title": "Recognise possible active pulmonary tuberculosis",
+  "summary": "Identify a concerning symptom pattern and arrange local specialist assessment; do not treat a prior latent-infection result as a current diagnosis.",
+  "minutes": 8,
+  "sources": {
+    "gradual": {
+      "title": "Минздрав России: Туберкулёз у взрослых, редакция 2025 года 16_4, клиническая картина",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_524588/5f081ec6bca20f299f3632a668ec044066ff8045/",
+      "language": "ru",
+      "section": "1.6, развитие клинических проявлений"
+    },
+    "pulmonary": {
+      "title": "Минздрав России: Туберкулёз у взрослых, редакция 2025 года 16_4, клиническая картина",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_524588/5f081ec6bca20f299f3632a668ec044066ff8045/",
+      "language": "ru",
+      "section": "1.6, респираторные проявления"
+    },
+    "constitutional": {
+      "title": "NICE NG33: Tuberculosis, information for the public",
+      "url": "https://www.nice.org.uk/guidance/ng33/ifp/chapter/Tuberculosis",
+      "language": "en",
+      "section": "Common symptoms of active TB"
+    },
+    "timeline": {
+      "title": "Минздрав России: Туберкулёз у взрослых, редакция 2025 года 16_4, клиническая картина",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_524588/5f081ec6bca20f299f3632a668ec044066ff8045/",
+      "language": "ru",
+      "section": "1.6, хронологический анамнез"
+    },
+    "latent": {
+      "title": "NICE NG33: Tuberculosis, information for the public",
+      "url": "https://www.nice.org.uk/guidance/ng33/ifp/chapter/Tuberculosis",
+      "language": "en",
+      "section": "Distinguishing latent infection from active disease"
+    },
+    "notproof": {
+      "title": "Минздрав России: Туберкулёз у взрослых, редакция 2025 года 16_4, клиническая картина",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_524588/5f081ec6bca20f299f3632a668ec044066ff8045/",
+      "language": "ru",
+      "section": "1.6, неспецифичность симптомов"
+    },
+    "refer": {
+      "title": "NICE NG33: Diagnosing active TB, UK referral context",
+      "url": "https://www.nice.org.uk/guidance/ng33/ifp/chapter/Diagnosing-active-TB",
+      "language": "en",
+      "section": "Assessment by local TB services"
+    },
+    "uk": {
+      "title": "NICE NG33: Diagnosing active TB, UK referral context",
+      "url": "https://www.nice.org.uk/guidance/ng33/ifp/chapter/Diagnosing-active-TB",
+      "language": "en",
+      "section": "Service timing for suspected active TB, UK guidance"
+    }
+  },
+  "claims": {
+    "gradual": {
+      "text": "Symptoms can develop gradually and may be mild early on.",
+      "quote": "Симптомы, как правило, развиваются постепенно. На ранних стадиях они могут быть минимальными и не давать возможности установить точную дату начала заболевания",
+      "source_id": "gradual"
+    },
+    "pulmonary": {
+      "text": "Possible pulmonary findings include cough, haemoptysis and chest pain.",
+      "quote": "Респираторная симптоматика включает в себя кашель, с мокротой или сухой, который может сопровождаться кровохарканьем, боль в грудной клетке.",
+      "source_id": "pulmonary"
+    },
+    "constitutional": {
+      "text": "A combination of persistent cough, unintended weight loss, fever or night sweats can raise concern.",
+      "quote": "The most common symptoms of TB include a persistent cough, extreme tiredness, loss of appetite, weight loss, fever and night sweats.",
+      "source_id": "constitutional"
+    },
+    "timeline": {
+      "text": "Clarify the chronology and duration of symptoms and relevant history when assessing possible TB.",
+      "quote": "Сбор анамнеза в хронологическом порядке с уточнением длительности заболевания, клинических проявлений до выявления, метода выявления заболевания, лечения, возможный контакт с больными туберкулезом, сопутствующих заболеваний являются важными для установления диагноза.",
+      "source_id": "timeline"
+    },
+    "latent": {
+      "text": "Latent TB infection is not symptomatic active disease. A prior latent-infection result does not diagnose the cause of new respiratory symptoms.",
+      "quote": "so the person doesn't get ill and isn't infectious. This is called 'latent' TB.",
+      "source_id": "latent"
+    },
+    "notproof": {
+      "text": "A compatible symptom pattern should raise suspicion but is not, by itself, diagnostic of active TB.",
+      "quote": "отсутствие патогномоничных симптомов требует тщательной дифференциальной диагностики.",
+      "source_id": "notproof"
+    },
+    "refer": {
+      "text": "NICE describes assessment through a local TB clinic when active pulmonary TB is suspected; arrange the appropriate specialist route locally.",
+      "quote": "you can refer yourself to a TB clinic for assessment.",
+      "source_id": "refer"
+    },
+    "uk": {
+      "text": "NICE's patient information sets assessment by the TB team within five working days for suspected active TB in its pathway; other settings may set different timelines.",
+      "quote": "If you have suspected active TB, you should be assessed by your TB team within 5 working days.",
+      "source_id": "uk"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Notice gradual or persistent symptoms",
+      "body": [
+        "Symptoms can develop gradually and may be mild early on.",
+        "Possible pulmonary findings include cough, haemoptysis and chest pain.",
+        "The Russian Ministry guideline covers clinical recognition in adults. NICE patient information describes the UK specialist pathway, not a Russian referral deadline. Suspected active TB needs prompt local assessment. This lesson does not cover specimen collection, laboratory procedures or treatment."
+      ],
+      "cite": [
+        "gradual",
+        "pulmonary"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Ask about systemic symptoms and timing",
+      "body": [
+        "Persistent cough, unintended weight loss, fever or night sweats can form a concerning pattern.",
+        "Clarify the chronology and duration of symptoms and relevant history when assessing possible TB."
+      ],
+      "cite": [
+        "constitutional",
+        "timeline"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "Which combination should raise concern for possible active pulmonary TB in an adult?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Persistent cough, unintended weight loss and night sweats"
+            },
+            {
+              "key": "B",
+              "text": "One brief episode of sneezing with no other symptoms"
+            },
+            {
+              "key": "C",
+              "text": "Shoulder soreness after exercise without respiratory symptoms"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The combination warrants assessment but is not diagnostic by itself.",
+          "claim": "constitutional"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Separate a prior latent result from current disease",
+      "body": [
+        "Latent TB infection is not symptomatic active disease. A prior latent-infection result does not diagnose the cause of new respiratory symptoms."
+      ],
+      "cite": [
+        "latent"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "An adult with a previous latent TB result now has persistent cough and weight loss. What does the earlier result establish about the new illness?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It confirms that the current illness is active TB"
+            },
+            {
+              "key": "B",
+              "text": "It does not diagnose the current illness; assess for possible active disease"
+            },
+            {
+              "key": "C",
+              "text": "It rules out active TB now"
+            }
+          ],
+          "correct": "B",
+          "explanation": "New symptoms require their own assessment, regardless of an earlier latent-infection result.",
+          "claim": "latent"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Treat the pattern as suspicion, not confirmation",
+      "body": [
+        "A compatible symptom pattern should raise suspicion but is not, by itself, diagnostic of active TB."
+      ],
+      "cite": [
+        "notproof"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Arrange assessment by a local TB service",
+      "body": [
+        "NICE describes assessment through a local TB clinic when active pulmonary TB is suspected; arrange the appropriate specialist route locally."
+      ],
+      "cite": [
+        "refer"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "After taking the history, you suspect active pulmonary TB. What is the appropriate next step?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for the symptoms to become severe before arranging any review"
+            },
+            {
+              "key": "B",
+              "text": "Use the prior latent result as the final diagnosis"
+            },
+            {
+              "key": "C",
+              "text": "Arrange local specialist TB assessment"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Suspected active disease belongs in the local specialist assessment pathway.",
+          "claim": "refer"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Use the timing that applies in your setting",
+      "body": [
+        "NICE's patient information sets assessment by the TB team within five working days for suspected active TB in its pathway; other settings may set different timelines."
+      ],
+      "cite": [
+        "uk"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "infectious diseases",
+  "source": {
+    "title": "Минздрав России: Туберкулёз у взрослых, редакция 2025 года 16_4, клиническая картина",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_524588/5f081ec6bca20f299f3632a668ec044066ff8045/",
+    "language": "ru",
+    "section": "1.6, развитие клинических проявлений"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

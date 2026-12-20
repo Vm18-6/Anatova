@@ -1,0 +1,256 @@
+{
+  "slug": "sepsis-diagnostic-reassessment",
+  "subject_slug": "infectious-diseases",
+  "topic_slug": "sepsis",
+  "title": "Suspected sepsis: is the organ dysfunction new and attributable to infection?",
+  "summary": "Work through an evolving case by comparing current organ function with baseline, considering competing explanations and reassessing as information changes.",
+  "minutes": 8,
+  "sources": {
+    "definition": {
+      "title": "Минздрав России: Сепсис у взрослых, 898_1, определение и диагностика",
+      "url": "https://cr.minzdrav.gov.ru/view-cr/898_1",
+      "language": "ru",
+      "section": "Термины и определения, острая органная дисфункция"
+    },
+    "link": {
+      "title": "Минздрав России: Сепсис у взрослых, 898_1, определение и диагностика",
+      "url": "https://cr.minzdrav.gov.ru/view-cr/898_1",
+      "language": "ru",
+      "section": "2, связь органной дисфункции с инфекционным процессом"
+    },
+    "baseline": {
+      "title": "Минздрав России: Сепсис у взрослых, 898_1, определение и диагностика",
+      "url": "https://cr.minzdrav.gov.ru/view-cr/898_1",
+      "language": "ru",
+      "section": "2, исходная органная дисфункция при хроническом заболевании"
+    },
+    "mental": {
+      "title": "NICE NG253: Face-to-face assessment and interpreting findings",
+      "url": "https://www.nice.org.uk/guidance/ng253/chapter/Face-to-face-assessment",
+      "language": "en",
+      "section": "1.4.6, new change in mental state"
+    },
+    "compete": {
+      "title": "NICE NG253: Managing suspected sepsis, alternative causes and clinical reassessment",
+      "url": "https://www.nice.org.uk/guidance/ng253/chapter/Managing-suspected-sepsis",
+      "language": "en",
+      "section": "Rationale, alternative causes of organ dysfunction"
+    },
+    "source": {
+      "title": "NICE NG253: Face-to-face assessment and interpreting findings",
+      "url": "https://www.nice.org.uk/guidance/ng253/chapter/Face-to-face-assessment",
+      "language": "en",
+      "section": "1.3.7, examination for a source of infection"
+    },
+    "not-score": {
+      "title": "NICE NG253: Managing suspected sepsis, alternative causes and clinical reassessment",
+      "url": "https://www.nice.org.uk/guidance/ng253/chapter/Managing-suspected-sepsis",
+      "language": "en",
+      "section": "Rationale, clinical judgement and individual needs"
+    },
+    "update": {
+      "title": "NICE NG253: Managing suspected sepsis, alternative causes and clinical reassessment",
+      "url": "https://www.nice.org.uk/guidance/ng253/chapter/Managing-suspected-sepsis",
+      "language": "en",
+      "section": "Rationale, reassessment and escalation"
+    }
+  },
+  "claims": {
+    "definition": {
+      "text": "Sepsis involves acute organ dysfunction from the body's response to infection, rather than infection or inflammation alone.",
+      "quote": "Сепсис – патологический процесс, в основе которого лежит реакция организма в виде генерализованного (системного) воспаления на инфекцию различной природы (бактериальную, вирусную, грибковую), приводящая к остро возникающей органной дисфункции.",
+      "source_id": "definition"
+    },
+    "link": {
+      "text": "The diagnostic question is whether developing or worsening organ dysfunction is related to the current infection.",
+      "quote": "такой диагноз правомочно ставить при выявлении связи развивающейся (прогрессирующей) органной дисфункции с предсуществующим или имеющимся воспалительным или гнойным заболеванием/процессом.",
+      "source_id": "link"
+    },
+    "baseline": {
+      "text": "When pre-existing organ impairment is known, compare current findings with baseline. A chronically abnormal value should not automatically count as new dysfunction.",
+      "quote": "В случае известных хронических заболеваний за нулевое значение органной дисфункции по SOFA может быть взят исходный уровень органных расстройств",
+      "source_id": "baseline"
+    },
+    "mental": {
+      "text": "Compare mental state with normal function; a new change is significant and needs assessment.",
+      "quote": "Interpret a person's mental state in the context of their normal function and treat changes as being significant. [2016]",
+      "source_id": "mental"
+    },
+    "compete": {
+      "text": "New organ dysfunction in someone with an infection may have another cause. Consider both the current infection and credible competing explanations.",
+      "quote": "The dysfunction may be caused either:\n\n- by something other than the current infection or\n- by the body's dysregulated response to the infection leading to organ failure (that is, by sepsis).",
+      "source_id": "compete"
+    },
+    "source": {
+      "text": "Review the evidence for a plausible source of infection rather than assigning the organ abnormality to infection by default.",
+      "quote": "As part of the initial assessment, carry out a thorough clinical examination to look for sources of infection",
+      "source_id": "source"
+    },
+    "not-score": {
+      "text": "A score can support risk assessment but cannot establish the cause of organ dysfunction or rule out sepsis on its own.",
+      "quote": "- clinical judgement is key when considering someone's specific care needs.",
+      "source_id": "not-score"
+    },
+    "update": {
+      "text": "Reassess the working diagnosis when new information appears or the patient fails to improve, and seek timely clinical review if concern persists.",
+      "quote": "following reassessment, there is a higher risk of poor outcomes and prompt intervention may be needed. Because of this, the committee recommended that care for this group should be escalated to a clinician with core competencies in the care of acutely ill patients.",
+      "source_id": "update"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Frame the case around acute dysfunction",
+      "body": [
+        "Sepsis involves acute organ dysfunction from the body's response to infection, rather than infection or inflammation alone.",
+        "The diagnostic question is whether developing or worsening organ dysfunction is related to the current infection.",
+        "This Infectious Diseases lesson uses the Russian Ministry guideline and NICE to work through diagnostic reassessment in adults. Reconsidering the cause does not mean delaying urgent clinical care. The separate Emergency Medicine lesson covers initial management."
+      ],
+      "cite": [
+        "definition",
+        "link"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Compare current function to documented baseline",
+      "body": [
+        "When pre-existing organ impairment is known, compare current findings with baseline. A chronically abnormal value should not automatically count as new dysfunction."
+      ],
+      "cite": [
+        "baseline"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "An adult has suspected infection and a creatinine value as high as their documented stable CKD baseline. What can the creatinine alone establish?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It does not establish new renal dysfunction; compare the trajectory and look for other new findings"
+            },
+            {
+              "key": "B",
+              "text": "Any value above the reference range proves new septic organ dysfunction"
+            },
+            {
+              "key": "C",
+              "text": "A known baseline abnormality excludes sepsis"
+            }
+          ],
+          "correct": "A",
+          "explanation": "A stable chronic abnormality is not evidence of an acute change by itself.",
+          "claim": "baseline"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Identify a clinically important new change",
+      "body": [
+        "Compare mental state with normal function; a new change is significant and needs assessment."
+      ],
+      "cite": [
+        "mental"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Consider infection alongside plausible alternatives",
+      "body": [
+        "New organ dysfunction in someone with an infection may have another cause. Consider both the current infection and credible competing explanations.",
+        "Review the evidence for a plausible source of infection rather than assigning the organ abnormality to infection by default."
+      ],
+      "cite": [
+        "compete",
+        "source"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "The same patient develops confusion, but a separate acute problem could explain it. How should you interpret the new symptom?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Assume all new dysfunction is caused by infection"
+            },
+            {
+              "key": "B",
+              "text": "Assess it promptly and consider both infection-related dysfunction and the competing cause"
+            },
+            {
+              "key": "C",
+              "text": "Ignore confusion if the creatinine is unchanged"
+            }
+          ],
+          "correct": "B",
+          "explanation": "An abnormal finding matters, but the clinical context determines whether it can be attributed to infection.",
+          "claim": "compete"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Use scores to support, not replace, clinical reasoning",
+      "body": [
+        "A score can support risk assessment but cannot establish the cause of organ dysfunction or rule out sepsis on its own."
+      ],
+      "cite": [
+        "not-score"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Update the working diagnosis as the case evolves",
+      "body": [
+        "Reassess the working diagnosis when new information appears or the patient fails to improve, and seek timely clinical review if concern persists."
+      ],
+      "cite": [
+        "update"
+      ],
+      "checks": [
+        {
+          "id": "check-6",
+          "stem": "Later, new observations no longer fit the original working diagnosis. What should the team do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Keep the original diagnosis unchanged regardless of the new findings"
+            },
+            {
+              "key": "B",
+              "text": "Let a single score settle the cause"
+            },
+            {
+              "key": "C",
+              "text": "Reassess the diagnosis and seek timely clinical review if concern persists"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Reassessing the patient can reveal a changing problem or a more likely explanation.",
+          "claim": "update"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "infectious diseases",
+  "source": {
+    "title": "Минздрав России: Сепсис у взрослых, 898_1, определение и диагностика",
+    "url": "https://cr.minzdrav.gov.ru/view-cr/898_1",
+    "language": "ru",
+    "section": "Термины и определения, острая органная дисфункция"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
