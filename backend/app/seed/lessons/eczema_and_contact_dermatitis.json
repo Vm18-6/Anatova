@@ -1,0 +1,305 @@
+{
+  "slug": "eczema-and-contact-dermatitis",
+  "subject_slug": "dermatology",
+  "topic_slug": "eczema-and-contact-dermatitis",
+  "title": "Childhood atopic eczema: everyday care and flares",
+  "summary": "Use emollients regularly, select flare treatment by severity and site, and act immediately on suspected eczema herpeticum.",
+  "minutes": 8,
+  "sources": {
+    "base": {
+      "title": "NICE CG57: Atopic eczema in under 12s",
+      "url": "https://www.nice.org.uk/guidance/cg57/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.1.1, emollients during and between flares"
+    },
+    "ru": {
+      "title": "Минздрав России: Атопический дерматит, 265_3 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=265_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "3.1.1. Увлажняющие и смягчающие средства"
+    },
+    "daily": {
+      "title": "NICE CG57: Atopic eczema in under 12s",
+      "url": "https://www.nice.org.uk/guidance/cg57/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.1.4, daily unperfumed emollients"
+    },
+    "flare": {
+      "title": "NICE CG57: Atopic eczema in under 12s",
+      "url": "https://www.nice.org.uk/guidance/cg57/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.1.3, start treatment promptly"
+    },
+    "potency": {
+      "title": "NICE CG57: Atopic eczema in under 12s",
+      "url": "https://www.nice.org.uk/guidance/cg57/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.1.13, potency according to eczema severity"
+    },
+    "face": {
+      "title": "NICE CG57: Atopic eczema in under 12s",
+      "url": "https://www.nice.org.uk/guidance/cg57/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.1.13, face and neck exception"
+    },
+    "folds": {
+      "title": "NICE CG57: Atopic eczema in under 12s",
+      "url": "https://www.nice.org.uk/guidance/cg57/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.1.13, vulnerable sites"
+    },
+    "infant": {
+      "title": "NICE CG57: Atopic eczema in under 12s",
+      "url": "https://www.nice.org.uk/guidance/cg57/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.1.17, potent preparations in infants"
+    },
+    "signs": {
+      "title": "NICE CG57: Atopic eczema in under 12s",
+      "url": "https://www.nice.org.uk/guidance/cg57/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.1.42, red flags for eczema herpeticum"
+    },
+    "systemic-signs": {
+      "title": "NICE CG57: Atopic eczema in under 12s",
+      "url": "https://www.nice.org.uk/guidance/cg57/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.1.42, possible systemic features"
+    },
+    "urgent": {
+      "title": "NICE CG57: Atopic eczema in under 12s",
+      "url": "https://www.nice.org.uk/guidance/cg57/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.1.40, immediate systemic antiviral and same-day dermatology"
+    },
+    "eyes": {
+      "title": "NICE CG57: Atopic eczema in under 12s",
+      "url": "https://www.nice.org.uk/guidance/cg57/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.1.41, periocular skin involvement"
+    }
+  },
+  "claims": {
+    "base": {
+      "text": "Use emollients even when eczema is clear.",
+      "quote": "- Emollients are the basis of management and should always be used, even when atopic eczema is clear.",
+      "source_id": "base"
+    },
+    "ru": {
+      "text": "Russian guidance recommends topical emollients at every severity.",
+      "quote": "Рекомендуется всем пациентам с атопическим дерматитом независимо от степени тяжести: увлажняющие и смягчающие средства (эмоленты) наружно с целью поддержания водно-липидного баланса, барьерных функций кожи, удлинения периода ремиссии",
+      "source_id": "ru"
+    },
+    "daily": {
+      "text": "Offer unperfumed emollients for daily moisturising.",
+      "quote": "Offer children with atopic eczema a choice of unperfumed emollients to use every day for moisturising.",
+      "source_id": "daily"
+    },
+    "flare": {
+      "text": "Treat a flare as soon as signs or symptoms appear.",
+      "quote": "Start treatment for flares of atopic eczema as soon as signs and symptoms appear",
+      "source_id": "flare"
+    },
+    "potency": {
+      "text": "NICE matches mild, moderate and potent topical corticosteroids to mild, moderate and severe eczema respectively, adjusting for site.",
+      "quote": "- use mild potency for mild atopic eczema\n- use moderate potency for moderate atopic eczema\n- use potent for severe atopic eczema",
+      "source_id": "potency"
+    },
+    "face": {
+      "text": "Use mild potency on face and neck unless a severe flare warrants moderate potency for 3–5 days under NICE.",
+      "quote": "- use mild potency for the face and neck, except for short-term (3 to 5 days) use of moderate potency for severe flares",
+      "source_id": "face"
+    },
+    "folds": {
+      "text": "NICE restricts moderate or potent agents on vulnerable sites including axillae and groin to short courses of 7–14 days.",
+      "quote": "- use moderate or potent preparations for short periods only (7 to 14 days) for flares in vulnerable sites such as axillae and groin",
+      "source_id": "folds"
+    },
+    "infant": {
+      "text": "Do not use potent topical corticosteroids in children younger than 12 months without specialist dermatological supervision.",
+      "quote": "Do not use potent topical corticosteroids in children aged under 12 months without specialist dermatological supervision.",
+      "source_id": "infant"
+    },
+    "signs": {
+      "text": "Rapidly worsening painful eczema, grouped blisters or uniform punched-out erosions suggest eczema herpeticum.",
+      "quote": "- areas of rapidly worsening, painful eczema\n- clustered blisters that look like early-stage cold sores\n- punched-out erosions (circular, depressed, ulcerated lesions), usually 1 mm to 3 mm, that are uniform in appearance (these may combine to form larger areas of erosion with crusting)",
+      "source_id": "signs"
+    },
+    "systemic-signs": {
+      "text": "Fever, lethargy or distress can accompany eczema herpeticum.",
+      "quote": "possible fever, lethargy or distress.",
+      "source_id": "systemic-signs"
+    },
+    "urgent": {
+      "text": "When eczema herpeticum is suspected, start systemic aciclovir immediately and arrange same-day specialist dermatology advice under NICE.",
+      "quote": "If eczema herpeticum (widespread herpes simplex) is suspected in a child with atopic eczema, immediately start treatment with systemic aciclovir and refer the child for same-day specialist dermatological advice.",
+      "source_id": "urgent"
+    },
+    "eyes": {
+      "text": "Periocular involvement requires systemic aciclovir and same-day ophthalmology and dermatology advice.",
+      "quote": "If eczema herpeticum involves the skin around the eyes, treat with systemic aciclovir and refer the child for same-day ophthalmological and dermatological advice.",
+      "source_id": "eyes"
+    }
+  },
+  "steps": [
+    {
+      "id": "base",
+      "title": "Make emollients the baseline",
+      "body": [
+        "Use an unperfumed emollient every day, even when the skin is clear. Russian guidance also recommends topical emollients at every severity. This lesson applies the NICE treatment sequence to children under 12."
+      ],
+      "cite": [
+        "base",
+        "ru",
+        "daily"
+      ],
+      "checks": [
+        {
+          "id": "clear",
+          "stem": "A child’s eczema has cleared. What should the family do with their emollient?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Keep using it regularly"
+            },
+            {
+              "key": "B",
+              "text": "Stop it until the next flare"
+            },
+            {
+              "key": "C",
+              "text": "Replace it with a potent corticosteroid"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Emollients remain the basis of care when eczema is clear.",
+          "claim": "base"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "flare",
+      "title": "Step up when a flare begins",
+      "body": [
+        "Start flare treatment promptly and continue baseline emollients. NICE matches mild, moderate or potent topical corticosteroids to mild, moderate or severe eczema, with a separate decision for each affected site."
+      ],
+      "cite": [
+        "flare",
+        "base",
+        "potency"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "sites",
+      "title": "Adjust potency for site and age",
+      "body": [
+        "For face and neck, NICE uses mild potency unless a severe flare warrants 3–5 days of moderate potency. For axillae or groin, moderate or potent preparations are limited to short courses. Under 12 months, do not use potent preparations without specialist supervision."
+      ],
+      "cite": [
+        "face",
+        "folds",
+        "infant"
+      ],
+      "checks": [
+        {
+          "id": "face",
+          "stem": "Which potency does NICE ordinarily use for a mild facial flare?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Potent"
+            },
+            {
+              "key": "B",
+              "text": "Mild"
+            },
+            {
+              "key": "C",
+              "text": "Very potent"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Use mild potency on face and neck; the short moderate-potency exception is for severe flares.",
+          "claim": "face"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "red-flags",
+      "title": "Recognise possible eczema herpeticum",
+      "body": [
+        "Rapidly worsening painful eczema, grouped vesicles or uniform punched-out erosions raise concern for eczema herpeticum. Fever or lethargy can be present, but are not required. Do not treat this as an ordinary flare."
+      ],
+      "cite": [
+        "signs",
+        "systemic-signs",
+        "urgent"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "urgent",
+      "title": "Escalate on suspicion",
+      "body": [
+        "NICE calls for immediate systemic aciclovir and same-day specialist dermatology advice for suspected eczema herpeticum. Do not wait for the skin to worsen further."
+      ],
+      "cite": [
+        "urgent"
+      ],
+      "checks": [
+        {
+          "id": "action",
+          "stem": "A child with eczema develops painful clustered vesicles and uniform erosions. What is the NICE action for suspected eczema herpeticum?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Arrange only a routine appointment"
+            },
+            {
+              "key": "B",
+              "text": "Increase topical corticosteroid and wait"
+            },
+            {
+              "key": "C",
+              "text": "Start systemic aciclovir immediately and seek same-day dermatology advice"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The escalation applies on suspicion; treatment and referral should not wait.",
+          "claim": "urgent"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "eyes",
+      "title": "Check the skin around the eyes",
+      "body": [
+        "Periocular involvement adds same-day ophthalmology advice to the same-day dermatology pathway and systemic aciclovir.",
+        "The trigger is involvement of skin around the eyes; it does not require established ocular disease."
+      ],
+      "cite": [
+        "eyes",
+        "urgent"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "dermatology",
+  "source": {
+    "title": "Минздрав России: Атопический дерматит, 265_3 (2024)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=265_3&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "3.1.1. Увлажняющие и смягчающие средства"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
