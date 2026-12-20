@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "emergency-medicine-normal-ecg-does-not-exclude-acs",
+    "subject": "emergency-medicine",
+    "topic": "acute-chest-pain-and-dyspnoea",
+    "skill": "Continue acute coronary syndrome evaluation despite an initially normal ECG",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Острый коронарный синдром без подъема сегмента ST",
+        "url": "https://old.scardio.ru/content/Guidelines/2024_09_26.pdf",
+        "section": "Инструментальные диагностические исследования, ЭКГ",
+        "version": "154_4, 2024",
+        "region": "RU",
+        "evidence": "Absence of ischaemic ECG changes does not exclude non-ST-elevation ACS."
+      },
+      {
+        "title": "NICE CG95: Recent-onset chest pain",
+        "url": "https://www.nice.org.uk/guidance/cg95/chapter/recommendations",
+        "section": "1.2.2.5–1.2.2.6 and 1.2.4, ECG and blood tests",
+        "version": "CG95",
+        "region": "UK",
+        "evidence": "Do not exclude ACS after a normal resting ECG; consider serial ECGs and use cardiac troponin testing in appropriate suspected cases."
+      }
+    ],
+    "en": {
+      "stem": "An adult presents to the emergency department after 45 minutes of central chest pressure with sweating. The pain has eased and the first resting 12-lead ECG is normal. Acute coronary syndrome is still suspected. What is the best next step?",
+      "options": [
+        "Exclude acute coronary syndrome because the ECG is normal",
+        "Discharge with a routine outpatient ECG next month",
+        "Continue urgent assessment with cardiac troponin testing and repeat ECGs as indicated by the local pathway",
+        "Wait for recurrent pain before doing any further assessment"
+      ],
+      "explanation": "An initially normal ECG does not exclude acute coronary syndrome. Reassess symptoms and ECG findings and use the local high-sensitivity troponin pathway, including repeat measurements when indicated."
+    },
+    "ru": {
+      "stem": "Взрослый поступает в приёмное отделение после 45-минутного приступа давящей боли за грудиной с потливостью. Боль уменьшилась, первая ЭКГ покоя в 12 отведениях без изменений. Подозрение на острый коронарный синдром сохраняется. Каков следующий шаг?",
+      "options": [
+        "Исключить острый коронарный синдром, поскольку ЭКГ нормальная",
+        "Выписать пациента с рекомендацией выполнить плановую ЭКГ через месяц",
+        "Продолжить срочное обследование с определением сердечного тропонина и повторной ЭКГ по показаниям согласно местному протоколу",
+        "Дождаться повторной боли, прежде чем продолжать обследование"
+      ],
+      "explanation": "Нормальная первая ЭКГ не исключает острый коронарный синдром. Повторно оценивают симптомы и данные ЭКГ и применяют местный алгоритм с высокочувствительным тропонином, включая повторное измерение по показаниям."
+    }
+  },
+  {
+    "concept": "respiratory-medicine-pleural-effusion-ultrasound-before-aspiration",
+    "subject": "respiratory-medicine",
+    "topic": "pleural-disease",
+    "skill": "Use thoracic ultrasound to identify a safe site before pleural fluid aspiration",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Российское респираторное общество и профильные общества: Плевральный выпот",
+        "url": "https://spulmo.ru/upload/plevralnyi_vipot_2025.pdf",
+        "section": "2.4.2, Ультразвуковое исследование",
+        "version": "Society-hosted guideline text",
+        "region": "RU",
+        "evidence": "For indicated thoracentesis, thoracic ultrasound helps identify the optimal and safe puncture site."
+      },
+      {
+        "title": "British Thoracic Society: Clinical Statement on Pleural Procedures",
+        "url": "https://www.brit-thoracic.org.uk/document-library/clinical-statements/pleural-procedures/clinical-statement-on-pleural-procedures",
+        "section": "Pleural aspiration and ultrasound guidance",
+        "version": "2023",
+        "region": "UK",
+        "evidence": "Thoracic ultrasound must be used for pleural effusion aspiration."
+      }
+    ],
+    "en": {
+      "stem": "A stable adult has an unexplained unilateral pleural effusion on chest radiography. The respiratory team has decided that aspiration is indicated. What should guide site selection?",
+      "options": [
+        "Percussion alone",
+        "Thoracic ultrasound in the position planned for aspiration",
+        "A mark estimated from a chest radiograph alone",
+        "The same fixed location in every patient"
+      ],
+      "explanation": "Thoracic ultrasound shows whether fluid is accessible with the patient positioned for the procedure. It helps identify a suitable site and reduces complications compared with an unguided aspiration."
+    },
+    "ru": {
+      "stem": "У взрослого в стабильном состоянии на рентгенограмме выявлен односторонний плевральный выпот неясной причины. Пульмонологи определили показания к пункции. Как следует выбирать место для пункции?",
+      "options": [
+        "Только по данным перкуссии",
+        "С помощью УЗИ грудной клетки в положении, в котором будет выполняться пункция",
+        "Только по ориентиру, определённому на рентгенограмме",
+        "Используя одно и то же место пункции у всех пациентов"
+      ],
+      "explanation": "УЗИ показывает, доступна ли жидкость для пункции в положении пациента, выбранном для процедуры. Оно помогает выбрать подходящее место и снизить риск осложнений по сравнению с пункцией без ультразвукового контроля."
+    }
+  },
+  {
+    "concept": "endocrinology-type2-diabetes-egfr-and-urine-acr-screening",
+    "subject": "endocrinology",
+    "topic": "long-term-diabetes-care",
+    "skill": "Use both estimated GFR and urinary albumin-to-creatinine ratio to assess kidney risk in type 2 diabetes",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Сахарный диабет 2 типа у взрослых",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_422657/328d4b59e66ffb24c6e93d9ec1c87f013190531b/",
+        "section": "Диабетическая нефропатия, диагностика",
+        "version": "Federal clinical recommendation edition reproduced by ConsultantPlus",
+        "region": "RU",
+        "evidence": "Assess urine ACR and eGFR from diagnosis, then at least annually, for kidney complications in type 2 diabetes."
+      },
+      {
+        "title": "NICE NG203: Chronic kidney disease",
+        "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+        "section": "1.1.21, Who should be tested for CKD",
+        "version": "NG203",
+        "region": "UK",
+        "evidence": "Offer both creatinine-based eGFR and urine ACR to adults with diabetes."
+      }
+    ],
+    "en": {
+      "stem": "At a routine type 2 diabetes review, an adult without urinary symptoms has no documented kidney assessment this year. Which combination checks for both reduced kidney filtration and urinary albumin loss?",
+      "options": [
+        "Serum creatinine-based estimated GFR and a spot urine albumin-to-creatinine ratio",
+        "HbA1c and a lipid profile",
+        "Serum creatinine alone",
+        "A urine culture alone"
+      ],
+      "explanation": "Estimated GFR assesses filtration. Urinary albumin-to-creatinine ratio detects albuminuria, which can be present even when estimated GFR is preserved. Use both tests and follow the local monitoring schedule."
+    },
+    "ru": {
+      "stem": "На плановом приёме у взрослого с сахарным диабетом 2 типа нет жалоб со стороны мочевыводящих путей. В этом году обследование почек не проводилось. Какие исследования выявляют и снижение фильтрации, и потерю альбумина с мочой?",
+      "options": [
+        "Расчётная СКФ по креатинину крови и соотношение альбумин/креатинин в разовой порции мочи",
+        "Гликированный гемоглобин и липидограмма",
+        "Только креатинин крови",
+        "Только посев мочи"
+      ],
+      "explanation": "Расчётная СКФ отражает фильтрацию. Соотношение альбумин/креатинин в моче выявляет альбуминурию, которая возможна и при сохранённой расчётной СКФ. Используют оба исследования и соблюдают местный график наблюдения."
+    }
+  }
+]
