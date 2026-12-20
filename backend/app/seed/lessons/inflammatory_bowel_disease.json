@@ -1,0 +1,293 @@
+{
+  "slug": "inflammatory-bowel-disease",
+  "subject_slug": "gastroenterology",
+  "topic_slug": "inflammatory-bowel-disease",
+  "title": "Suspected acute severe ulcerative colitis in adults",
+  "summary": "Recognise possible acute severe colitis, arrange hospital assessment, check for mimics, and monitor response and need for surgery.",
+  "minutes": 11,
+  "sources": {
+    "admit": {
+      "title": "BSG (2025): Guidelines on inflammatory bowel disease in adults",
+      "url": "https://gut.bmj.com/content/74/Suppl_2/s1",
+      "language": "en",
+      "section": "Acute severe ulcerative colitis, admission for assessment and intensive management"
+    },
+    "ru-severe": {
+      "title": "Минздрав России: Язвенный колит, КР 193_2 (2024), взрослые",
+      "url": "https://medinternet.ru/clinical_recommendations/yazvennyj-kolit-193-2",
+      "language": "ru",
+      "section": "Table 2, Truelove-Witts, selected severe-attack thresholds"
+    },
+    "team": {
+      "title": "NICE NG130: Ulcerative colitis: management",
+      "url": "https://www.nice.org.uk/guidance/ng130/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.21, gastroenterology and colorectal surgery collaboration"
+    },
+    "admission-workup": {
+      "title": "BSG (2025): Guidelines on inflammatory bowel disease in adults",
+      "url": "https://gut.bmj.com/content/74/Suppl_2/s1",
+      "language": "en",
+      "section": "Acute severe ulcerative colitis, inpatient investigations"
+    },
+    "mimics": {
+      "title": "BSG (2025): Guidelines on inflammatory bowel disease in adults",
+      "url": "https://gut.bmj.com/content/74/Suppl_2/s1",
+      "language": "en",
+      "section": "Stool cultures for new or worsening IBD symptoms"
+    },
+    "steroids": {
+      "title": "NICE NG130: Ulcerative colitis: management",
+      "url": "https://www.nice.org.uk/guidance/ng130/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.22, intravenous corticosteroids and assessment of surgery likelihood"
+    },
+    "daily": {
+      "title": "NICE NG130: Ulcerative colitis: management",
+      "url": "https://www.nice.org.uk/guidance/ng130/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.26, assess and document surgery likelihood at admission and daily"
+    },
+    "stool-risk": {
+      "title": "NICE NG130: Ulcerative colitis: management",
+      "url": "https://www.nice.org.uk/guidance/ng130/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.27, selected signs of increased surgery likelihood"
+    },
+    "crp-risk": {
+      "title": "NICE NG130: Ulcerative colitis: management",
+      "url": "https://www.nice.org.uk/guidance/ng130/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.27, additional signs of increased surgery likelihood"
+    },
+    "escalate": {
+      "title": "NICE NG130: Ulcerative colitis: management",
+      "url": "https://www.nice.org.uk/guidance/ng130/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.24, step 2 after poor response within 72 hours or deterioration at any time"
+    },
+    "complications": {
+      "title": "BSG (2025): Guidelines on inflammatory bowel disease in adults",
+      "url": "https://gut.bmj.com/content/74/Suppl_2/s1",
+      "language": "en",
+      "section": "Acute severe ulcerative colitis, surgical indications for major complications"
+    }
+  },
+  "claims": {
+    "admit": {
+      "text": "BSG recommends admission for assessment and intensive treatment for adults with acute severe UC defined by Truelove and Witts criteria.",
+      "quote": "- Adult patients with acute severe ulcerative colitis (ASUC) defined by Truelove and Witts’ criteria should be admitted to hospital for assessment and intensive management.",
+      "source_id": "admit"
+    },
+    "ru_severe": {
+      "text": "The Russian table lists at least 6 bloody stools per day plus a systemic criterion, such as pulse above 90/min or temperature above 37.8°C, for a severe attack.",
+      "quote": "| Частота стула с кровью в сутки | <4 | ≥4, если: | ≥6 и: |\n| ЧСС в 1мин | <90 уд/мин | ≤90 уд/мин | >90 уд/мин или |\n| Температура | <37,5°С | ≤37,8°С | >37,8°С или |",
+      "source_id": "ru-severe"
+    },
+    "team": {
+      "text": "NICE calls for a gastroenterologist and colorectal surgeon to collaborate from admission.",
+      "quote": "- ensure that a gastroenterologist and a colorectal surgeon collaborate to provide treatment and management",
+      "source_id": "team"
+    },
+    "admission_workup": {
+      "text": "BSG recommends urgent blood tests, stool culture and a Clostridioides screen, non-invasive imaging and flexible sigmoidoscopy for hospitalized patients with acute severe UC.",
+      "quote": "urgent assessment of blood tests (full blood count (FBC), C-reactive protein (CRP), urea and electrolytes (U&E) and liver function tests (LFTs) including albumin), stool culture, Clostridioides screen, non-invasive imaging and flexible sigmoidoscopy.",
+      "source_id": "admission-workup"
+    },
+    "mimics": {
+      "text": "For new or worsening IBD symptoms BSG recommends stool cultures for enteroinvasive infections and specific testing for Clostridioides difficile.",
+      "quote": "Patients with new or worsening symptoms of IBD should have stool cultures for enteroinvasive bacterial infections and stool Clostridioides difficile assay.",
+      "source_id": "mimics"
+    },
+    "steroids": {
+      "text": "NICE offers intravenous corticosteroids to induce remission for hospitalized acute severe UC, on first presentation or flare, and assesses the likelihood of surgery.",
+      "quote": "For people admitted to hospital with acute severe ulcerative colitis (either a first presentation or an inflammatory exacerbation): \n\n- offer intravenous corticosteroids to induce remission and\n- assess the likelihood that the person will need surgery",
+      "source_id": "steroids"
+    },
+    "daily": {
+      "text": "Assess and document the likelihood of surgery at admission and daily thereafter.",
+      "quote": "Assess and document on admission, and then daily, the likelihood of needing surgery for people admitted to hospital with acute severe ulcerative colitis. [2013]",
+      "source_id": "daily"
+    },
+    "stool_risk": {
+      "text": "NICE lists more than 8 stools a day as a marker of increased likelihood of surgery in acute severe UC, not as an admission definition.",
+      "quote": "Be aware that there may be an increased likelihood of needing surgery for people with any of the following:\n\n- stool frequency more than 8 per day",
+      "source_id": "stool-risk"
+    },
+    "crp_risk": {
+      "text": "NICE also lists CRP above 45 mg/L and low albumin or low haemoglobin among markers of increased likelihood of surgery.",
+      "quote": "low albumin, low haemoglobin, high platelet count or C‑reactive protein above 45 mg/litre",
+      "source_id": "crp-risk"
+    },
+    "escalate": {
+      "text": "NICE advises considering intravenous ciclosporin in addition to intravenous corticosteroids or surgery with little or no improvement within 72 hours of starting IV corticosteroids, or worsening at any time despite corticosteroids.",
+      "quote": "Consider adding intravenous ciclosporin to intravenous corticosteroids or consider surgery for people:\n\n- who have little or no improvement within 72 hours of starting intravenous corticosteroids or\n- whose symptoms worsen at any time despite corticosteroid treatment.",
+      "source_id": "escalate"
+    },
+    "complications": {
+      "text": "Toxic megacolon, severe haemorrhage or perforation requires surgical escalation rather than waiting for completion of rescue therapy.",
+      "quote": "or those with complications (including toxic megacolon, severe haemorrhage or perforation), require subtotal colectomy and ileostomy.",
+      "source_id": "complications"
+    }
+  },
+  "steps": [
+    {
+      "id": "admit",
+      "title": "Arrange urgent hospital assessment",
+      "body": [
+        "A suspected acute severe attack needs hospital assessment rather than routine outpatient follow-up. BSG directs adults who meet the Truelove and Witts criteria for acute severe UC to hospital. NICE calls for collaboration between gastroenterology and colorectal surgery."
+      ],
+      "cite": [
+        "admit",
+        "team"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "activity",
+      "title": "Assess attack severity before using prognostic markers",
+      "body": [
+        "The Russian Truelove-Witts table lists at least 6 bloody stools per day and an additional severity criterion, such as pulse above 90/min or temperature above 37.8°C. These are examples from the table. NICE markers for likelihood of surgery later in the pathway serve a different purpose."
+      ],
+      "cite": [
+        "ru_severe",
+        "stool_risk"
+      ],
+      "checks": [
+        {
+          "id": "severity",
+          "stem": "An adult has 7 bloody stools in 24 hours and a pulse of 105/min. How does the Russian Truelove-Witts table classify this combination?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It meets the listed criteria for a severe attack"
+            },
+            {
+              "key": "B",
+              "text": "It excludes a severe attack because the temperature is unknown"
+            },
+            {
+              "key": "C",
+              "text": "Stool frequency and pulse cannot contribute to severity assessment"
+            }
+          ],
+          "correct": "A",
+          "explanation": "At least six bloody stools plus a pulse above 90/min meets the cited combination; assessment must also consider mimics.",
+          "claim": "ru_severe"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "workup",
+      "title": "Look for infective mimics and assess the bowel",
+      "body": [
+        "BSG recommends urgent blood work including blood count, CRP, renal function/electrolytes and liver tests including albumin. Send stool culture and a Clostridioides difficile test to check for infection. Hospital assessment also includes non-invasive imaging and flexible sigmoidoscopy."
+      ],
+      "cite": [
+        "admission_workup",
+        "mimics"
+      ],
+      "checks": [
+        {
+          "id": "infection",
+          "stem": "Which stool tests does BSG recommend to look for infection in a patient with new or worsening inflammatory bowel disease symptoms?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No stool testing if the patient already has ulcerative colitis"
+            },
+            {
+              "key": "B",
+              "text": "Stool culture and testing for Clostridioides difficile"
+            },
+            {
+              "key": "C",
+              "text": "Only a faecal occult blood test"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Enteric infections can mimic a flare, so stool cultures and C. difficile testing belong in the assessment.",
+          "claim": "mimics"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "initial",
+      "title": "Start specialist-led inpatient treatment",
+      "body": [
+        "NICE offers intravenous corticosteroids to induce remission for an admitted acute severe attack, including an initial presentation. The gastroenterologist and colorectal surgeon coordinate care and assess the likelihood of surgery from admission."
+      ],
+      "cite": [
+        "steroids",
+        "team",
+        "daily"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "monitor",
+      "title": "Reassess daily and escalate if response is poor",
+      "body": [
+        "NICE assesses and documents surgical likelihood on admission and daily. More than 8 stools per day, CRP above 45 mg/L, or low albumin or haemoglobin help flag greater likelihood. NICE considers escalation if there is little or no improvement within 72 hours of starting IV corticosteroids or if symptoms worsen sooner."
+      ],
+      "cite": [
+        "daily",
+        "stool_risk",
+        "crp_risk",
+        "escalate"
+      ],
+      "checks": [
+        {
+          "id": "early-worsening",
+          "stem": "Symptoms worsen on the second day despite IV corticosteroids. What does NICE advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for the full 72 hours regardless of worsening"
+            },
+            {
+              "key": "B",
+              "text": "Continue outpatient observation"
+            },
+            {
+              "key": "C",
+              "text": "Consider escalation now with the specialist team"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Worsening at any time despite corticosteroids is a reason to reassess treatment; the 72-hour marker applies to little or no improvement.",
+          "claim": "escalate"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "complications",
+      "title": "Do not let the response checkpoint delay surgery",
+      "body": [
+        "BSG identifies toxic megacolon, severe haemorrhage and perforation as indications for surgical treatment. Major complications require immediate surgical escalation, not waiting for the steroid-response checkpoint."
+      ],
+      "cite": [
+        "complications",
+        "escalate"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "gastroenterology",
+  "source": {
+    "title": "Минздрав России: Язвенный колит, КР 193_2 (2024), взрослые",
+    "url": "https://medinternet.ru/clinical_recommendations/yazvennyj-kolit-193-2",
+    "language": "ru",
+    "section": "Table 2, Truelove-Witts, selected severe-attack thresholds"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

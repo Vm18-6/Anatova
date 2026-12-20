@@ -1,0 +1,317 @@
+{
+  "slug": "inflammatory-arthritis",
+  "subject_slug": "rheumatology",
+  "topic_slug": "inflammatory-arthritis",
+  "title": "Suspected rheumatoid arthritis in adults",
+  "summary": "Recognise persistent synovitis, refer without waiting for serology, and understand early specialist-led disease-modifying care.",
+  "minutes": 9,
+  "sources": {
+    "history": {
+      "title": "Минздрав России: Ревматоидный артрит, КР 250_3 (2024), взрослые",
+      "url": "https://medvestnik.ru/cr/250_3.html",
+      "language": "ru",
+      "section": "2.1. Жалобы и анамнез"
+    },
+    "refer": {
+      "title": "NICE NG100: Rheumatoid arthritis in adults: management",
+      "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.1, suspected persistent synovitis and normal or negative tests"
+    },
+    "urgent": {
+      "title": "NICE NG100: Rheumatoid arthritis in adults: management",
+      "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.1, three features prompting urgent referral"
+    },
+    "no-delay": {
+      "title": "NICE NG100: Rheumatoid arthritis in adults: management",
+      "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1, Investigations, do not delay referral"
+    },
+    "rf": {
+      "title": "NICE NG100: Rheumatoid arthritis in adults: management",
+      "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.2, rheumatoid factor with synovitis on examination"
+    },
+    "ccp": {
+      "title": "NICE NG100: Rheumatoid arthritis in adults: management",
+      "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.3, anti-CCP after negative rheumatoid factor"
+    },
+    "xray": {
+      "title": "NICE NG100: Rheumatoid arthritis in adults: management",
+      "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.4, hand and foot X-rays in persistent synovitis"
+    },
+    "early-nice": {
+      "title": "NICE NG100: Rheumatoid arthritis in adults: management",
+      "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
+      "language": "en",
+      "section": "1.4.1, first-line conventional DMARD monotherapy in newly diagnosed active RA"
+    },
+    "ru-early": {
+      "title": "Минздрав России: Ревматоидный артрит, консервативное лечение",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_495885/e3a3b485bac0047194c9e6e3953a25ea5598ee49/",
+      "language": "ru",
+      "section": "3.1. Консервативное лечение, стандартные базисные препараты с момента диагноза"
+    },
+    "ru-mtx": {
+      "title": "Минздрав России: Ревматоидный артрит, консервативное лечение",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_495885/e3a3b485bac0047194c9e6e3953a25ea5598ee49/",
+      "language": "ru",
+      "section": "3.1. Консервативное лечение, метотрексат как первая линия"
+    },
+    "target": {
+      "title": "NICE NG100: Rheumatoid arthritis in adults: management",
+      "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.1, treat-to-target in active RA"
+    },
+    "monitor": {
+      "title": "NICE NG100: Rheumatoid arthritis in adults: management",
+      "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.3, monitoring active RA in specialist care"
+    },
+    "nice-hcq": {
+      "title": "NICE NG100: Rheumatoid arthritis in adults: management",
+      "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
+      "language": "en",
+      "section": "1.4.1, alternative in mild or palindromic disease"
+    }
+  },
+  "claims": {
+    "history": {
+      "text": "Russian guidance asks about duration of arthritis symptoms and morning stiffness, the daily pattern of pain, and whether joint signs persist.",
+      "quote": "- При сборе анамнеза рекомендуется у всех пациентов с подозрением на РА уточнять продолжительность симптомов артрита, длительность утренней скованности, наличие суточного ритма боли в суставах, стойкость признаков поражения суставов [11].",
+      "source_id": "history"
+    },
+    "refer": {
+      "text": "NICE refers adults with suspected persistent unexplained synovitis for specialist opinion. A normal acute-phase response, negative anti-CCP or negative rheumatoid factor should not prevent urgent referral when criteria apply.",
+      "quote": "Refer for specialist opinion any adult with suspected persistent synovitis of undetermined cause. Refer urgently (even with a normal acute-phase response, negative anti-cyclic citrullinated peptide [CCP] antibodies or rheumatoid factor) if any of the following apply:",
+      "source_id": "refer"
+    },
+    "urgent": {
+      "text": "NICE urgent referral criteria are any of: small joints of the hands or feet, more than one joint, or a delay of at least 3 months between symptom onset and seeking advice.",
+      "quote": "the small joints of the hands or feet are affected\n- more than one joint is affected\n- there has been a delay of 3 months or longer between onset of symptoms and seeking medical advice.",
+      "source_id": "urgent"
+    },
+    "no_delay": {
+      "text": "Primary-care investigations should not delay specialist referral.",
+      "quote": "If the following investigations are ordered in primary care, they should not delay referral for specialist opinion (see recommendation 1.1.1).",
+      "source_id": "no-delay"
+    },
+    "rf": {
+      "text": "Offer rheumatoid factor testing when rheumatoid arthritis is suspected and synovitis is found on examination.",
+      "quote": "Offer to carry out a blood test for rheumatoid factor in adults with suspected rheumatoid arthritis (RA) who are found to have synovitis on clinical examination. [2009]",
+      "source_id": "rf"
+    },
+    "ccp": {
+      "text": "Consider anti-CCP testing for suspected RA if rheumatoid factor is negative.",
+      "quote": "Consider measuring anti-CCP antibodies in adults with suspected RA if they are negative for rheumatoid factor. [2009, amended 2018]",
+      "source_id": "ccp"
+    },
+    "xray": {
+      "text": "NICE calls for X-rays of the hands and feet in adults with suspected RA and persistent synovitis.",
+      "quote": "X-ray the hands and feet in adults with suspected RA and persistent synovitis. [2009, amended 2018]",
+      "source_id": "xray"
+    },
+    "early_nice": {
+      "text": "For newly diagnosed active RA, NICE offers conventional DMARD monotherapy with oral methotrexate, leflunomide or sulfasalazine as soon as possible, ideally within 3 months of persistent symptom onset.",
+      "quote": "- Offer first-line treatment with cDMARD monotherapy using oral methotrexate, leflunomide or sulfasalazine as soon as possible and ideally within 3 months of onset of persistent symptoms.",
+      "source_id": "early-nice"
+    },
+    "ru_early": {
+      "text": "The Russian guideline recommends initiating conventional DMARDs from diagnosis.",
+      "quote": "рекомендуется назначать всем пациентам с РА (включая пациентов с высокой вероятностью развития РА) с момента постановки диагноза",
+      "source_id": "ru-early"
+    },
+    "ru_mtx": {
+      "text": "The Russian guideline names methotrexate as the first-line drug for diagnosed RA.",
+      "quote": "- МТ** рекомендуется всем пациентам с диагнозом РА, как препарат \"первой линии\" терапии [64 - 74] (приложение Г6 и Г7).",
+      "source_id": "ru-mtx"
+    },
+    "target": {
+      "text": "NICE treats active RA to remission, or to low disease activity if remission cannot be achieved.",
+      "quote": "Treat active RA in adults with the aim of achieving a target of remission or low disease activity if remission cannot be achieved (treat-to-target).",
+      "source_id": "target"
+    },
+    "monitor": {
+      "text": "NICE monitors CRP and a composite disease activity score monthly in specialist care until remission or low activity is reached.",
+      "quote": "In adults with active RA, measure C-reactive protein (CRP) and disease activity (using a composite score such as DAS28) monthly in specialist care until the target of remission or low disease activity is achieved. [2018]",
+      "source_id": "monitor"
+    },
+    "nice_hcq": {
+      "source_id": "nice-hcq",
+      "text": "NICE considers hydroxychloroquine an alternative first-line option for mild or palindromic disease.",
+      "quote": "Consider hydroxychloroquine for first-line treatment as an alternative to oral methotrexate, leflunomide or sulfasalazine for mild or palindromic disease."
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise possible persistent inflammatory synovitis",
+      "body": [
+        "Ask how long joint problems and morning stiffness have lasted, whether symptoms vary during the day, and whether joint signs persist. Examine for synovitis. NICE recommends a specialist opinion if persistent synovitis is suspected and the cause is unclear."
+      ],
+      "cite": [
+        "history",
+        "refer"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "referral",
+      "title": "Refer urgently when clinical features warrant it",
+      "body": [
+        "NICE recommends urgent referral if persistent unexplained synovitis affects small joints of the hands or feet or more than one joint, or if 3 months or more passed between symptom onset and seeking advice. Refer despite negative rheumatoid factor or anti-CCP or normal inflammatory markers. Do not wait for tests to return."
+      ],
+      "cite": [
+        "refer",
+        "urgent",
+        "no_delay"
+      ],
+      "checks": [
+        {
+          "id": "seronegative-urgent",
+          "stem": "An adult has persistent unexplained synovitis affecting several small hand joints. Rheumatoid factor and anti-CCP are negative. What does NICE advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait until an antibody becomes positive"
+            },
+            {
+              "key": "B",
+              "text": "Refer urgently despite negative serology"
+            },
+            {
+              "key": "C",
+              "text": "Stop investigating because rheumatoid arthritis is excluded"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Clinical referral criteria take priority over negative serology.",
+          "claim": "refer"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "tests",
+      "title": "Use tests to support, not gate, referral",
+      "body": [
+        "NICE offers rheumatoid factor testing when examination shows synovitis and RA is suspected. If rheumatoid factor is negative, consider anti-CCP. In adults with suspected RA and persistent synovitis, X-ray the hands and feet. Arrange tests in parallel with referral."
+      ],
+      "cite": [
+        "rf",
+        "ccp",
+        "xray",
+        "no_delay"
+      ],
+      "checks": [
+        {
+          "id": "test-after-rf",
+          "stem": "Which blood test does NICE suggest considering if rheumatoid factor is negative but RA remains suspected?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Anti-CCP antibodies"
+            },
+            {
+              "key": "B",
+              "text": "No additional tests because RA is excluded"
+            },
+            {
+              "key": "C",
+              "text": "An unrelated routine test in place of specialist review"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Anti-CCP testing can support the assessment, but it must not delay referral.",
+          "claim": "ccp"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "nice-early",
+      "title": "Start disease-modifying care early after diagnosis",
+      "body": [
+        "For newly diagnosed active RA, NICE offers monotherapy with a conventional disease-modifying drug: oral methotrexate, leflunomide or sulfasalazine. Start as early as possible, ideally within 3 months of the onset of persistent symptoms. This treatment recommendation follows diagnosis, not the initial suspicion alone.",
+        "NICE separately allows consideration of hydroxychloroquine as an alternative for mild or palindromic disease."
+      ],
+      "cite": [
+        "early_nice",
+        "nice_hcq"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "ru-early",
+      "title": "Keep the Russian first-line recommendation separate",
+      "body": [
+        "The Russian guideline recommends conventional disease-modifying drugs from diagnosis and names methotrexate as first line. Keep that recommendation separate from the NICE first-line options. No doses are addressed here."
+      ],
+      "cite": [
+        "ru_early",
+        "ru_mtx",
+        "early_nice"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "target",
+      "title": "Measure progress towards a treatment target",
+      "body": [
+        "NICE aims for remission, or low disease activity if remission is not achievable. During active RA, specialist care monitors CRP and composite disease activity monthly until the target is reached."
+      ],
+      "cite": [
+        "target",
+        "monitor"
+      ],
+      "checks": [
+        {
+          "id": "treatment-target",
+          "stem": "What is the NICE treatment target for an adult with active RA?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Negative rheumatoid factor in every patient"
+            },
+            {
+              "key": "B",
+              "text": "Pain relief alone, regardless of inflammatory activity"
+            },
+            {
+              "key": "C",
+              "text": "Remission, or low disease activity if remission is not achievable"
+            }
+          ],
+          "correct": "C",
+          "explanation": "NICE manages active RA to a defined disease activity target rather than a serology target.",
+          "claim": "target"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "rheumatology",
+  "source": {
+    "title": "Минздрав России: Ревматоидный артрит, КР 250_3 (2024), взрослые",
+    "url": "https://medvestnik.ru/cr/250_3.html",
+    "language": "ru",
+    "section": "2.1. Жалобы и анамнез"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
