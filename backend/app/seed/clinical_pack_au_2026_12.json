@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "emergency-medicine-sepsis-reassess-after-fluid-bolus",
+    "subject": "emergency-medicine",
+    "topic": "sepsis",
+    "skill": "Reassess perfusion and fluid tolerance after initial fluid resuscitation in adult suspected sepsis",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Сепсис",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_481530/c852cbf4e1b6b98f659f54e9138936da25ccd879/",
+        "section": "3.4.2, Инфузионная терапия",
+        "version": "Applies from 2025",
+        "region": "RU",
+        "evidence": "Continue fluid treatment after the initial phase under dynamic haemodynamic assessment and monitor how well the patient tolerates it."
+      },
+      {
+        "title": "NICE NG253: Suspected sepsis in people aged 16 or over",
+        "url": "https://www.nice.org.uk/guidance/ng253/chapter/Managing-suspected-sepsis",
+        "section": "1.8.8, Reassessment after each fluid bolus",
+        "version": "2025",
+        "region": "UK",
+        "evidence": "Reassess after each fluid bolus before deciding whether more is needed."
+      }
+    ],
+    "en": {
+      "stem": "An adult with suspected sepsis and poor perfusion has just received an IV crystalloid bolus. The team is deciding whether to give more fluid. What should guide its next decision?",
+      "options": [
+        "Reassess perfusion, haemodynamic response and signs of fluid overload now",
+        "Automatically give the next bolus without reassessing",
+        "Use the amount of fluid already given as the sole guide",
+        "Stop looking for ongoing hypoperfusion once any fluid has been prescribed"
+      ],
+      "explanation": "Fluid needs vary. Check the response and how the patient is tolerating fluid before deciding whether more will help. Persistent hypoperfusion or signs of overload need prompt senior review and treatment under the local pathway."
+    },
+    "ru": {
+      "stem": "Взрослому с подозрением на сепсис и признаками гипоперфузии только что ввели болюс кристаллоидного раствора внутривенно. Команда решает, нужна ли дальнейшая инфузия. Чем следует руководствоваться?",
+      "options": [
+        "Сейчас повторно оценить перфузию, гемодинамический ответ и признаки перегрузки жидкостью",
+        "Автоматически ввести следующий болюс без повторной оценки",
+        "Ориентироваться только на уже введённый объём жидкости",
+        "Перестать проверять признаки гипоперфузии после назначения любой инфузии"
+      ],
+      "explanation": "Потребность в жидкости у пациентов различается. Перед следующей инфузией оцените эффект болюса и переносимость жидкости. Сохраняющаяся гипоперфузия или признаки перегрузки требуют быстрой оценки старшим врачом и ведения по местному протоколу."
+    }
+  },
+  {
+    "concept": "respiratory-medicine-uncontrolled-asthma-check-technique-adherence",
+    "subject": "respiratory-medicine",
+    "topic": "asthma-and-copd",
+    "skill": "Check inhaler technique and adherence before escalating stable asthma treatment",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Бронхиальная астма",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-bronkhialnaia-astma-utv-minzdravom-rossii/klinicheskie-rekomendatsii/7/7.1/",
+        "section": "7.1, Трудная для контроля БА",
+        "version": "Clinical recommendations, section 7.1",
+        "region": "RU",
+        "evidence": "Before considering severe asthma, look for poor inhaler technique and low adherence among other common causes."
+      },
+      {
+        "title": "BTS/NICE/SIGN NG245: Asthma diagnosis, monitoring and chronic management",
+        "url": "https://www.nice.org.uk/guidance/ng245/chapter/Recommendations",
+        "section": "1.6.1 and checking adherence and inhaler technique",
+        "version": "2024",
+        "region": "UK",
+        "evidence": "Address modifiable reasons such as suboptimal technique and adherence before adjusting asthma medication."
+      }
+    ],
+    "en": {
+      "stem": "An adult with confirmed asthma reports ongoing symptoms at a routine review. They are currently stable, and nobody has checked how they use their prescribed controller inhaler in several months. What is the most useful first step before increasing the controller dose?",
+      "options": [
+        "Assume severe refractory asthma and decide on a biologic today",
+        "Double treatment without finding out how the current inhaler is used",
+        "Replace the controller with a reliever alone",
+        "Watch them use the inhaler and ask how often they take it, then address any problems"
+      ],
+      "explanation": "Poor technique and missed doses can look like treatment failure. Observe how the inhaler is used, discuss adherence without blame, correct identified problems and reassess control before stepping up long-term treatment."
+    },
+    "ru": {
+      "stem": "На плановом приёме взрослый с подтверждённой бронхиальной астмой сообщает о сохраняющихся симптомах. Сейчас его состояние стабильное. Уже несколько месяцев никто не проверял, как он пользуется ингалятором для базисной терапии. Какой первый шаг наиболее полезен перед увеличением дозы?",
+      "options": [
+        "Сразу считать астму тяжёлой рефрактерной и выбрать биологический препарат",
+        "Удвоить терапию, не выясняя, как используется текущий ингалятор",
+        "Заменить базисную терапию одним препаратом для облегчения симптомов",
+        "Попросить показать технику ингаляции, уточнить регулярность приёма и устранить выявленные проблемы"
+      ],
+      "explanation": "Ошибки техники и пропуски доз могут выглядеть как неэффективность терапии. Посмотрите, как пациент пользуется ингалятором, без обвинений обсудите регулярность лечения, устраните проблемы и повторно оцените контроль перед усилением терапии."
+    }
+  },
+  {
+    "concept": "neurology-acute-stroke-swallow-screen-before-oral-intake",
+    "subject": "neurology",
+    "topic": "stroke",
+    "skill": "Screen swallowing before oral intake in acute stroke",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Ишемический инсульт и транзиторная ишемическая атака у взрослых",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-ishemicheskii-insult-i-tranzitornaia-ishemicheskaia/klinicheskie-rekomendatsii/3/3.1-konservativnaia-terapiia/3.1.1-bazisnaia-terapiia/",
+        "section": "3.1.1, Базисная терапия, скрининг дисфагии перед кормлением",
+        "version": "Clinical recommendations, ID 814",
+        "region": "RU",
+        "evidence": "Screen patients with ischaemic stroke for dysphagia before feeding."
+      },
+      {
+        "title": "NICE NG128: Stroke and TIA in over 16s",
+        "url": "https://www.nice.org.uk/guidance/ng128/chapter/recommendations",
+        "section": "1.6.1, Swallowing assessment at admission",
+        "version": "NG128",
+        "region": "UK",
+        "evidence": "Have an appropriately trained professional screen swallowing before offering oral food, fluid or medication."
+      }
+    ],
+    "en": {
+      "stem": "An alert adult has just arrived on a stroke unit after an acute ischaemic stroke. They ask for a drink. No swallowing assessment has yet been documented. What is the safest next step?",
+      "options": [
+        "Offer fluids because alertness is enough to establish safe swallowing",
+        "Arrange a swallowing screen by trained staff before giving oral fluids",
+        "Give oral medication first, then screen swallowing if the patient coughs",
+        "Wait until tomorrow and allow unrestricted oral food and fluids meanwhile"
+      ],
+      "explanation": "An alert patient can still have dysphagia after stroke. Screen swallowing before oral intake to reduce aspiration risk. If the screen is abnormal, follow the local pathway for specialist assessment and a safe route for hydration, nutrition and medicines."
+    },
+    "ru": {
+      "stem": "Пациент в ясном сознании только что поступил в инсультное отделение с острым ишемическим инсультом и просит пить. Сведения об оценке глотания отсутствуют. Какое действие наиболее безопасно?",
+      "options": [
+        "Дать пить, поскольку ясное сознание подтверждает безопасность глотания",
+        "Организовать скрининг глотания обученным специалистом до приёма жидкости внутрь",
+        "Сначала дать лекарство внутрь и проверять глотание только при кашле",
+        "Отложить оценку до завтра, пока разрешить еду и питьё без ограничений"
+      ],
+      "explanation": "Даже при ясном сознании после инсульта возможна дисфагия. Скрининг перед приёмом внутрь снижает риск аспирации. Если выявлены нарушения, проведите специализированную оценку и определите безопасный способ введения жидкости, питания и лекарств по местному протоколу."
+    }
+  }
+]

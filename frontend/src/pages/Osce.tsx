@@ -43,7 +43,7 @@ function List({ onOpen }: { onOpen: (id: string) => void }) {
       {!data?.items.length ? <Empty /> : <div className="grid g2">{data.items.map((s) => (
         <div className="card" key={s.id}>
           <div className="row between"><h3 style={{ margin: 0 }} dir="auto">{tr(s.title)}</h3>{s.best_score != null && <Badge tone="ok">{pct(s.best_score)}</Badge>}</div>
-          <div className="row mt-s"><Badge tone="brand">{typeName(s.station_type)}</Badge><Badge>{tr(s.specialty)}</Badge><Badge><Icon name="clock" size={11} /> {s.duration_min} {t('common.minutes')}</Badge>{s.interactive && <Badge tone="blue">{t('osce.aiPatient')}</Badge>}</div>
+          <div className="row mt-s"><Badge tone="brand">{typeName(s.station_type)}</Badge><Badge>{s.specialty === 'Clinical communication' ? t('osce.clinicalCommunication') : tr(s.specialty)}</Badge><Badge><Icon name="clock" size={11} /> {s.duration_min} {t('common.minutes')}</Badge>{s.interactive && <Badge tone="blue">{t(s.has_menu ? 'osce.simulatedPatient' : 'osce.aiPatient')}</Badge>}</div>
           <button className="btn primary mt" onClick={() => void start(s.id)} disabled={!!busy}>{t('osce.startStation')}</button>
         </div>))}</div>}
     </>
