@@ -1,9 +1,11 @@
+import { ACTIVE_LANGUAGES } from '../i18n/active'
 import type { AnswerDepth, AnswerFormat, AnswerMode, Lang } from '../api/types'
 
 export const ANSWER_MODES: AnswerMode[] = ['auto', 'disease', 'pharmacology', 'clinical_case', 'emergency', 'oral_exam', 'osce', 'lab_interpretation', 'evidence_based_medicine', 'mind_map', 'active_recall']
 export const DEPTHS: AnswerDepth[] = ['quick', 'exam', 'deep']
 export const FORMATS: AnswerFormat[] = ['balanced', 'visual', 'concise', 'detailed', 'clinical']
-export const LANGS: Lang[] = ['en', 'ar', 'ru', 'de']
+
+export const LANGS = ACTIVE_LANGUAGES
 export const LANG_NAMES: Record<Lang, string> = { en: 'English', ar: 'العربية', ru: 'Русский', de: 'Deutsch' }
 
 /** The backend reports the resolved intent; the selector speaks in mode ids. */

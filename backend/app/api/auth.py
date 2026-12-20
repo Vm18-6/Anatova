@@ -11,6 +11,7 @@ from pydantic import BaseModel, EmailStr, Field
 from sqlalchemy import select, update
 from sqlalchemy.orm import Session
 
+from app.core.languages import ACTIVE_LANGUAGE_PATTERN, active_language
 from app.core.config import settings
 from app.core.netutil import client_ip
 from app.core import captcha
@@ -44,7 +45,7 @@ class RegisterIn(BaseModel):
     email: EmailStr
     password: str = Field(min_length=1, max_length=256)
     full_name: str = Field(default="", max_length=120)
-    language: str = Field(default="en", pattern="^(en|ar|ru|de)$")
+    language: str = Field(default="en", pattern=ACTIVE_LANGUAGE_PATTERN)
     level: str = Field(default="student", pattern="^(premed|student|intern|resident|doctor)$")
     captcha_token: str | None = Field(default=None, max_length=4096)  # only when the CAPTCHA is on
 
@@ -84,7 +85,7 @@ class DeleteAccountIn(BaseModel):
 
 class GoogleIn(BaseModel):
     credential: str = Field(min_length=20, max_length=4096)  # the ID token from Google Identity Services
-    language: str = Field(default="en", pattern="^(en|ar|ru|de)$")  # only used when the sign-in creates a new account
+    language: str = Field(default="en", pattern=ACTIVE_LANGUAGE_PATTERN)  # only used when the sign-in creates a new account
 
 
 def user_out(db: Session, user: User) -> dict:
@@ -234,7 +235,7 @@ def resend_verification(user: User = Depends(get_current_user), db: Session = De
         raise HTTPException(429, "A confirmation e-mail was sent recently. Please wait a minute before asking for another.", headers={"Retry-After": "60"})
     p = db.get(Profile, user.id)
     # sent before answering (unlike at sign-up): this is the person asking "did it work?", so the answer must be the truth, not "queued"
-    if not verification.send_verification(user.id, user.email, p.full_name if p else "", p.language if p else "en"):
+    if not verification.send_verification(user.id, user.email, p.full_name if p else "", active_language(p.language if p else None)):
         limiter.refund(f"verify-min:{user.id}")  # a refused message is not the learner's doing: let them try again at once
         raise HTTPException(502, "The confirmation e-mail could not be sent right now. Please try again in a few minutes.")
     return {"sent": True}
@@ -253,7 +254,7 @@ def password_reset_request(body: PasswordResetRequestIn, request: Request, backg
     user = db.scalar(select(User).where(User.email == email))
     if user:
         p = db.get(Profile, user.id)
-        background.add_task(password_reset.send_reset, user.id, user.email, user.password_hash, p.full_name if p else "", p.language if p else "en")
+        background.add_task(password_reset.send_reset, user.id, user.email, user.password_hash, p.full_name if p else "", active_language(p.language if p else None))
     return reply
 
 

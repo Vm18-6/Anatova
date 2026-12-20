@@ -5,6 +5,7 @@ from pydantic import BaseModel, Field
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
+from app.core.languages import ACTIVE_LANGUAGE_PATTERN
 from app.ai import prompts
 from app.ai import router as llm
 from app.ai.providers import ChatMessage
@@ -44,7 +45,7 @@ class ReviewIn(BaseModel):
 class GenerateIn(BaseModel):
     topic: str = Field(min_length=3, max_length=300)
     count: int = Field(default=8, ge=1, le=20)
-    language: str = Field(default="en", pattern="^(en|ar|ru|de)$")
+    language: str = Field(default="en", pattern=ACTIVE_LANGUAGE_PATTERN)
     subject_id: str | None = None
 
 

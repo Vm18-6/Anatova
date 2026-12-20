@@ -7,6 +7,7 @@ from pydantic import BaseModel, Field
 from sqlalchemy import or_, select
 from sqlalchemy.orm import Session
 
+from app.core.languages import ACTIVE_LANGUAGES, ACTIVE_LANGUAGE_PATTERN
 from app.api.localize import LocalizedRoute
 from app.core.deps import feature_required
 from app.core.security import utcnow
@@ -22,13 +23,13 @@ router = APIRouter(prefix="/osce", tags=["osce"], route_class=LocalizedRoute)
 
 class MessageIn(BaseModel):
     text: str = Field(min_length=1, max_length=600)
-    language: str | None = Field(default=None, pattern="^(en|ar|ru|de)$")
+    language: str | None = Field(default=None, pattern=ACTIVE_LANGUAGE_PATTERN)
 
 
 class FinishIn(BaseModel):
     submission: str = Field(default="", max_length=6000)
     choices: dict[str, list[str]] | None = Field(default=None)  # the conclusion options picked at the end of a menu station: {group id: [option ids]}
-    language: str | None = Field(default=None, pattern="^(en|ar|ru|de)$")
+    language: str | None = Field(default=None, pattern=ACTIVE_LANGUAGE_PATTERN)
 
 
 def _visible(user: User):
@@ -56,7 +57,7 @@ def _attempt_out(att: OSCEAttempt, st: OSCEStation) -> dict:
 
 @router.get("/stations")
 def list_stations(station_type: str | None = None, specialty: str | None = None, user: User = Depends(feature_required("osce")), db: Session = Depends(get_db)):
-    stmt = select(OSCEStation).where(_visible(user))
+    stmt = select(OSCEStation).where(_visible(user), OSCEStation.language.in_(ACTIVE_LANGUAGES))
     if station_type:
         stmt = stmt.where(OSCEStation.station_type == station_type)
     if specialty:
@@ -69,7 +70,7 @@ def list_stations(station_type: str | None = None, specialty: str | None = None,
 
 @router.post("/stations/{sid}/start", status_code=201)
 def start(sid: str, user: User = Depends(feature_required("osce")), db: Session = Depends(get_db)):
-    st = db.scalar(select(OSCEStation).where(OSCEStation.id == sid, _visible(user)))
+    st = db.scalar(select(OSCEStation).where(OSCEStation.id == sid, _visible(user), OSCEStation.language.in_(ACTIVE_LANGUAGES)))
     if not st:
         raise HTTPException(404, "Station not found")
     att = OSCEAttempt(user_id=user.id, station_id=st.id, transcript=[], revealed_topics=[])

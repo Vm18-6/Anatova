@@ -78,7 +78,7 @@ def get_today(user: User = Depends(feature_required("daily")), db: Session = Dep
     mine = db.scalar(select(DailyAnswer).where(DailyAnswer.user_id == user.id, DailyAnswer.day == now))
     out = {"day": now.isoformat(), "question": question_out(q), **_state(db, user), "answered": mine is not None, "result": None}
     if mine:
-        out["result"] = {"your_key": mine.selected_key, "correct": mine.is_correct, "correct_key": q.correct_key, "explanation": q.explanation}
+        out["result"] = {"your_key": mine.selected_key, "correct": mine.is_correct, "correct_key": q.correct_key, "explanation": q.explanation, "references": q.references}
     return out
 
 
@@ -103,7 +103,7 @@ def record(db: Session, user: User, key: str) -> dict:
     except IntegrityError:  # two requests at once
         db.rollback()
         raise HTTPException(409, "You have already answered today's case") from None
-    return {"correct": ok, "correct_key": q.correct_key, "explanation": q.explanation, **_state(db, user)}
+    return {"correct": ok, "correct_key": q.correct_key, "explanation": q.explanation, "references": q.references, **_state(db, user)}
 
 
 @router.post("/answer")

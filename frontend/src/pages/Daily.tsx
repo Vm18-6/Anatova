@@ -2,15 +2,16 @@ import { useState } from 'react'
 import { api, errorMessage } from '../api/client'
 import type { Question } from '../api/types'
 import { Alert, Badge, Loading, PageHeader, useAsync } from '../components/ui'
+import { QuestionSources } from '../components/Question'
 import { ReportQuestion } from '../components/ReportQuestion'
 import { TelegramCard } from '../components/TelegramCard'
 import { useT } from '../state/app'
 
 interface Today {
   day: string; question: Question; streak: number; best_streak: number; last7: boolean[]; total_days: number; answered: boolean
-  result: { your_key: string; correct: boolean; correct_key: string; explanation: string } | null
+  result: { your_key: string; correct: boolean; correct_key: string; explanation: string; references?: Question['references'] } | null
 }
-interface Answered { correct: boolean; correct_key: string; explanation: string; streak: number; best_streak: number }
+interface Answered { correct: boolean; correct_key: string; explanation: string; references?: Question['references']; streak: number; best_streak: number }
 
 export default function Daily() {
   const t = useT()
@@ -54,6 +55,7 @@ export default function Daily() {
           <div className="mt" role="status">
             <Badge tone={done.correct ? 'ok' : 'bad'}>{done.correct ? t('daily.right') : t('daily.wrong')}</Badge>
             {done.explanation && <p className="small" dir="auto" style={{ marginBottom: 0 }}>{done.explanation}</p>}
+            <QuestionSources references={done.references} />
             <p className="small muted">{t('daily.comeBack')}</p>
             <ReportQuestion id={q.id} />
           </div>

@@ -5,6 +5,7 @@ from pydantic import BaseModel, Field
 from sqlalchemy import or_, select
 from sqlalchemy.orm import Session
 
+from app.core.languages import ACTIVE_LANGUAGES, ACTIVE_LANGUAGE_PATTERN
 from app.api.localize import LocalizedRoute
 from app.core.deps import feature_required
 from app.db.models import CaseAttempt, ClinicalCase, Profile, User
@@ -53,12 +54,12 @@ class TextIn(BaseModel):
 
 class TutorIn(BaseModel):
     message: str = Field(min_length=1, max_length=2000)
-    language: str | None = Field(default=None, pattern="^(en|ar|ru|de)$")
+    language: str | None = Field(default=None, pattern=ACTIVE_LANGUAGE_PATTERN)
 
 
 @router.get("/cases")
 def list_cases(specialty: str | None = None, difficulty: int | None = None, user: User = Depends(feature_required("cases")), db: Session = Depends(get_db)):
-    stmt = select(ClinicalCase).where(_visible(user))
+    stmt = select(ClinicalCase).where(_visible(user), ClinicalCase.language.in_(ACTIVE_LANGUAGES))
     if specialty:
         stmt = stmt.where(ClinicalCase.specialty == specialty)
     if difficulty:
@@ -70,7 +71,7 @@ def list_cases(specialty: str | None = None, difficulty: int | None = None, user
 
 @router.post("/cases/{case_id}/start", status_code=201)
 def start_case(case_id: str, user: User = Depends(feature_required("cases")), db: Session = Depends(get_db)):
-    case = db.scalar(select(ClinicalCase).where(ClinicalCase.id == case_id, _visible(user)))
+    case = db.scalar(select(ClinicalCase).where(ClinicalCase.id == case_id, _visible(user), ClinicalCase.language.in_(ACTIVE_LANGUAGES)))
     if not case:
         raise HTTPException(404, "Case not found")
     att = CaseAttempt(user_id=user.id, case_id=case.id, state=svc.new_state())

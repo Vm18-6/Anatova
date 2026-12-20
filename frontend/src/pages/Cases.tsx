@@ -1,3 +1,5 @@
+import { QuestionSources } from '../components/Question'
+import type { CitationReference } from '../api/types'
 import { useState, type FormEvent } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
@@ -157,6 +159,7 @@ function Attempt({ id, onExit }: { id: string; onExit: () => void }) {
                   {strings(feedback.covered).length > 0 && <div className="small" dir="auto">{t('cases.covered')}: {strings(feedback.covered).join('; ')}</div>}
                   {strings(feedback.harmful).length > 0 && <div className="small" style={{ color: 'var(--bad)' }} dir="auto">{t('cases.harmful')}: {strings(feedback.harmful).join('; ')}</div>}
                   {typeof feedback.explanation === 'string' && !('diagnosis' in feedback) && <div className="small mt-s" dir="auto">{feedback.explanation}</div>}
+                  {Array.isArray(feedback.references) && <QuestionSources references={feedback.references as CitationReference[]} />}
                 </div>)}
               <div className="row end mt">
                 {stage === 'followup' ? <button className="btn primary" onClick={() => void finish()} disabled={busy}>{t('cases.finish')}</button> : <button className="btn primary" onClick={() => void advance()} disabled={busy}>{t('cases.advance')}</button>}

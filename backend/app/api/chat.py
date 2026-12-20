@@ -6,6 +6,7 @@ from pydantic import BaseModel, Field
 from sqlalchemy import func, or_, select
 from sqlalchemy.orm import Session
 
+from app.core.languages import ACTIVE_LANGUAGE_PATTERN
 from app.ai.answer_engine import DEPTHS, FORMATS, MODE_TO_INTENT, PROMPT_VERSION, TEMPLATES
 from app.core.deps import feature_required, get_current_user
 from app.db.models import Bookmark, Conversation, Feedback, MedicalSource, Message, User
@@ -23,7 +24,7 @@ _FORMAT = "^(balanced|visual|concise|detailed|clinical)$"
 class ChatIn(BaseModel):
     message: str = Field(min_length=1, max_length=8000)
     conversation_id: str | None = None
-    language: str | None = Field(default=None, pattern="^(en|ar|ru|de)$")
+    language: str | None = Field(default=None, pattern=ACTIVE_LANGUAGE_PATTERN)
     mode: str | None = Field(default=None, pattern=_MODE)  # answer mode; null/"auto" = classify the question
     depth: str | None = Field(default=None, pattern=_DEPTH)
     learning_format: str | None = Field(default=None, pattern=_FORMAT)
@@ -32,7 +33,7 @@ class ChatIn(BaseModel):
 class RegenerateIn(BaseModel):
     conversation_id: str
     message_id: str
-    language: str | None = Field(default=None, pattern="^(en|ar|ru|de)$")
+    language: str | None = Field(default=None, pattern=ACTIVE_LANGUAGE_PATTERN)
     mode: str | None = Field(default=None, pattern=_MODE)
     depth: str | None = Field(default=None, pattern=_DEPTH)
     learning_format: str | None = Field(default=None, pattern=_FORMAT)

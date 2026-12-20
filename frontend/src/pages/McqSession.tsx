@@ -65,8 +65,8 @@ export default function McqSession() {
         <div className="col">
           {data.items.map((q, i) => (
             <div key={q.id}>
-              <div className="row mb"><Badge tone={q.is_correct ? 'ok' : 'bad'}>{i + 1}. {q.is_correct ? t('mcq.correct') : q.answered ? t('mcq.incorrect') : '-'}</Badge></div>
-              <QuestionCard q={q} selected={q.selected_key} onSelect={() => undefined} feedback={{ correct: q.is_correct, correct_key: q.correct_key, explanation: q.explanation, references: q.references }} />
+              <div className="row mb"><Badge tone={!q.answered ? '' : q.is_correct ? 'ok' : 'bad'}>{i + 1}. {q.is_correct ? t('mcq.correct') : q.answered ? t('mcq.incorrect') : t('mcq.skipped')}</Badge></div>
+              <QuestionCard q={q} selected={q.selected_key} onSelect={() => undefined} feedback={{ correct: q.is_correct, skipped: !q.answered, correct_key: q.correct_key, explanation: q.explanation, references: q.references }} />
             </div>
           ))}
         </div>

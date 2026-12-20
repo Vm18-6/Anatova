@@ -13,6 +13,7 @@ from fastapi.routing import APIRoute
 from starlette.concurrency import run_in_threadpool
 
 from app.services import translate
+from app.core.languages import ACTIVE_LANGUAGES
 
 
 class LocalizedRoute(APIRoute):
@@ -22,7 +23,7 @@ class LocalizedRoute(APIRoute):
         async def handler(request: Request) -> Response:
             response = await original(request)
             lang = (request.headers.get("x-content-language") or "").strip().lower()
-            if lang not in translate.TARGET_LANGS or not isinstance(response, JSONResponse) or not 200 <= response.status_code < 300:
+            if lang not in ACTIVE_LANGUAGES or lang not in translate.TARGET_LANGS or not isinstance(response, JSONResponse) or not 200 <= response.status_code < 300:
                 return response
             try:
                 data = json.loads(response.body)

@@ -40,7 +40,7 @@ const ask = async (text: string) => {
 describe('answer preferences helpers', () => {
   it('sends only what the user explicitly chose (auto/default are omitted)', () => {
     expect(prefsBody(DEFAULT_PREFS)).toEqual({})
-    expect(prefsBody({ mode: 'pharmacology', depth: 'quick', lang: 'de', format: 'visual' })).toEqual({ mode: 'pharmacology', depth: 'quick', language: 'de', learning_format: 'visual' })
+    expect(prefsBody({ mode: 'pharmacology', depth: 'quick', lang: 'ru', format: 'visual' })).toEqual({ mode: 'pharmacology', depth: 'quick', language: 'ru', learning_format: 'visual' })
   })
   it('persists choices and ignores corrupt or hostile stored values', () => {
     savePrefs({ mode: 'osce', depth: 'deep', lang: 'ru', format: '' })
@@ -62,7 +62,7 @@ describe('answer mode selector in the chat', () => {
     const labels = within(mode).getAllByRole('option').map((o) => o.textContent)
     expect(labels).toEqual(['Auto', 'Disease', 'Pharmacology', 'Clinical case', 'Emergency', 'Oral exam', 'OSCE', 'Lab interpretation', 'Evidence-based medicine', 'Mind map', 'Active recall'])
     expect(within(screen.getByRole('combobox', { name: 'Depth' })).getAllByRole('option')).toHaveLength(4)
-    expect(within(screen.getByRole('combobox', { name: 'Answer language' })).getAllByRole('option')).toHaveLength(5)
+    expect(within(screen.getByRole('combobox', { name: 'Answer language' })).getAllByRole('option')).toHaveLength(3)
     expect(within(screen.getByRole('combobox', { name: 'Format' })).getAllByRole('option')).toHaveLength(6)
   })
 
@@ -79,11 +79,11 @@ describe('answer mode selector in the chat', () => {
     const { bodies, unmount } = setup(() => sse({ type: 'meta', conversation_id: 'c1' }, done('pharmacology')))
     await userEvent.selectOptions(await screen.findByRole('combobox', { name: 'Answer mode' }), 'pharmacology')
     await userEvent.selectOptions(screen.getByRole('combobox', { name: 'Depth' }), 'quick')
-    await userEvent.selectOptions(screen.getByRole('combobox', { name: 'Answer language' }), 'de')
+    await userEvent.selectOptions(screen.getByRole('combobox', { name: 'Answer language' }), 'ru')
     await userEvent.selectOptions(screen.getByRole('combobox', { name: 'Format' }), 'visual')
     await ask('amiodarone')
     await waitFor(() => expect(bodies).toHaveLength(1))
-    expect(bodies[0]).toMatchObject({ message: 'amiodarone', mode: 'pharmacology', depth: 'quick', language: 'de', learning_format: 'visual' })
+    expect(bodies[0]).toMatchObject({ message: 'amiodarone', mode: 'pharmacology', depth: 'quick', language: 'ru', learning_format: 'visual' })
     unmount()
     setup(() => sse(done('pharmacology')))
     expect(await screen.findByRole('combobox', { name: 'Answer mode' })).toHaveValue('pharmacology')  // choice survives a reload

@@ -7,6 +7,7 @@ from datetime import timedelta
 from sqlalchemy import case, func, select
 from sqlalchemy.orm import Session
 
+from app.core.languages import active_language
 from app.core.security import utcnow
 from app.db.models import Profile, Progress, QuestionAttempt, Subject
 from app.services.learner_prefs import teaching_prefs
@@ -17,7 +18,7 @@ def learner_context(db: Session, user_id: str) -> dict:
     ctx = {
         "level": profile.level if profile else "student",
         "specialty": profile.specialty if profile else "",
-        "language": profile.language if profile else "en",
+        "language": active_language(profile.language if profile else None),
         "learning_style": profile.learning_style if profile else "balanced",
         "target_exam": profile.target_exam if profile else "",
         "teaching": teaching_prefs(profile.preferences if profile else None),

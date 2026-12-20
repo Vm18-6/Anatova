@@ -68,7 +68,7 @@ function Run({ first, onExit }: { first: { attempt_id: string; station: Station 
           ))}</div>
         </div>
         <div className="card mt"><h3>{t('fsp.glossary')}</h3>
-          <div className="table-wrap"><table className="tbl"><tbody>{res.glossary.map((w) => <tr key={w.de}><td lang={st.lang ?? 'de'} dir="ltr"><strong>{w.de}</strong></td><td dir="auto">{w.ar}</td><td className="muted">{w.en}</td></tr>)}</tbody></table></div>
+          <div className="table-wrap"><table className="tbl"><tbody>{res.glossary.map((w) => <tr key={w.de}><td lang={st.lang ?? 'de'} dir="ltr"><strong>{w.de}</strong></td><td className="muted">{w.en}</td></tr>)}</tbody></table></div>
         </div>
         <div className="row end mt"><button className="btn primary" onClick={onExit}>{t('fsp.again')}</button></div>
       </>
@@ -137,7 +137,7 @@ export default function Fsp() {
   if (list.loading) return <Loading />
   return (
     <>
-      <PageHeader title={t('fsp.title')} sub={t('fsp.sub')} />
+      <PageHeader title={t('fsp.title')} sub={t('fsp.russianSub')} />
       {list.data?.items.some((s) => s.review?.status !== 'reviewed') && <Alert tone="warn">{t('fsp.draft')}</Alert>}
       {err && <Alert tone="error">{err}</Alert>}
       <div className="grid g2 mt">

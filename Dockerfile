@@ -18,6 +18,8 @@ ENV VITE_API_BASE_URL=${VITE_API_BASE_URL}
 # the AI chat is hidden unless this is exactly "true" (frontend/src/features.ts); on Render set it as an environment variable and redeploy
 ARG VITE_ENABLE_CHAT=""
 ENV VITE_ENABLE_CHAT=${VITE_ENABLE_CHAT}
+ARG VITE_LEARNER_LANGUAGES="en,ru"
+ENV VITE_LEARNER_LANGUAGES=${VITE_LEARNER_LANGUAGES}
 RUN npm run build
 
 # ---------------------------------------------------------------- stage 2: Python dependencies in an isolated venv

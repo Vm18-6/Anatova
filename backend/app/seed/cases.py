@@ -158,7 +158,8 @@ CASES = [
                     {"text": "Routine sodium bicarbonate", "keywords": [["bicarbonate"]]},
                     {"text": "Subcutaneous insulin only as initial treatment", "keywords": [["subcutaneous insulin"]]},
                 ],
-                "explanation": "Treat with fluids first, then a fixed-rate insulin infusion once potassium is safe (above about 3.3 mmol/L), replacing potassium as needed. Monitor hourly initially, add dextrose when glucose falls to the protocol threshold and continue until ketones clear. In young patients use age-appropriate cautious fluid protocols because of the risk of cerebral oedema.",
+                "explanation": "Start intravenous fluids first and follow an age-specific paediatric DKA protocol, not the adult threshold. Recheck potassium and replace it before insulin when required by the paediatric protocol. Do not give an insulin bolus. Monitor glucose, electrolytes and neurological status closely, and add dextrose once the glucose reaches the protocol threshold. See Canadian Paediatric Society: Current recommendations for management of paediatric diabetic ketoacidosis.",
+                "references": [{"title": "Canadian Paediatric Society: Current recommendations for management of paediatric diabetic ketoacidosis", "url": "https://cps.ca/en/documents/position/current-recommendations-for-management-of-paediatric-diabetic-ketoacidosis"}],
             },
             "followup": {
                 "text": "Over 18 hours her ketones clear and she transitions to subcutaneous basal-bolus insulin. She and her family attend structured diabetes education before discharge.",
