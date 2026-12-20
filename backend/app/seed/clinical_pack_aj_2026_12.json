@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "obgyn-positive-hrhpv-cytology-triage",
+    "subject": "obstetrics-gynaecology",
+    "topic": "cervical-screening",
+    "skill": "Use cytology to triage a positive high-risk HPV screen when the screening pathway calls for it",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Цервикальная интраэпителиальная неоплазия, эрозия и эктропион шейки матки",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=597_3&op=GetClinrecPdf",
+        "section": "Профилактика, мероприятия при положительном ВПЧ-тесте",
+        "version": "597_3, 2024",
+        "region": "RU",
+        "evidence": "Cervical cytology is indicated as part of evaluating a positive HPV screen."
+      },
+      {
+        "title": "ESGO and EFC: Cervical screening position paper",
+        "url": "https://www.nature.com/articles/s41416-020-0920-9",
+        "section": "Triage of HPV-positive women",
+        "version": "2020",
+        "region": "Europe",
+        "evidence": "Cytology is an evidence-supported triage option after a positive high-risk HPV screening result."
+      }
+    ],
+    "en": {
+      "stem": "A cervical screening participant has a positive high-risk HPV result. The local programme uses cervical cytology triage for this result, and no cytology is available yet. What is the best next step?",
+      "options": [
+        "Diagnose cervical cancer from the HPV result alone",
+        "Treat with an excisional procedure without further assessment",
+        "Obtain or process cervical cytology to guide follow-up under the local screening pathway",
+        "Explain that no further assessment is needed unless symptoms appear"
+      ],
+      "explanation": "A positive high-risk HPV result indicates infection, not a diagnosis of cervical cancer. In programmes using cytology triage, the cytology result helps determine the need for colposcopy or surveillance. Follow the local algorithm, which may also use HPV genotype."
+    },
+    "ru": {
+      "stem": "У участницы программы скрининга шейки матки выявлен ВПЧ высокого канцерогенного риска. Для такого результата местная программа предусматривает цитологическое исследование, но его ещё не выполнили. Каков следующий шаг?",
+      "options": [
+        "Поставить диагноз рака шейки матки только по результату ВПЧ-теста",
+        "Выполнить эксцизию без дополнительного обследования",
+        "Выполнить цитологическое исследование шейки матки, чтобы определить дальнейшую тактику по местному алгоритму",
+        "Сообщить, что дополнительное обследование нужно только при появлении симптомов"
+      ],
+      "explanation": "Положительный результат на ВПЧ высокого риска означает наличие инфекции, но не устанавливает диагноз рака шейки матки. Если программа предусматривает цитологическое исследование, его результат помогает выбрать кольпоскопию или наблюдение. Местный алгоритм также может учитывать генотип ВПЧ."
+    }
+  },
+  {
+    "concept": "obgyn-copper-iud-emergency-contraception-and-ongoing-use",
+    "subject": "obstetrics-gynaecology",
+    "topic": "contraception",
+    "skill": "Identify a copper intrauterine device as an emergency and ongoing contraceptive option within the eligible window",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Контрацепция",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=1094_1&op=GetClinrecPdf",
+        "section": "Неотложная (экстренная) контрацепция",
+        "version": "1094_1",
+        "region": "RU",
+        "evidence": "A copper-containing intrauterine device is an emergency contraceptive option within 120 hours after unprotected intercourse."
+      },
+      {
+        "title": "Faculty of Sexual and Reproductive Healthcare: Emergency Contraception",
+        "url": "https://www.cosrh.org/Common/Uploaded%20files/documents/fsrh-guideline-emergency-contraception03dec2020-amendedjuly2023-11jul.pdf",
+        "section": "Effectiveness and timing of copper IUD",
+        "version": "Amended July 2023",
+        "region": "UK",
+        "evidence": "The copper IUD is the most effective emergency contraceptive method, can be fitted within the applicable window, and may remain for ongoing contraception."
+      }
+    ],
+    "en": {
+      "stem": "An adult requests emergency contraception four days after the only episode of unprotected intercourse in this cycle. They also want a long-acting non-hormonal method and have no contraindication to an intrauterine device. What best meets both needs?",
+      "options": [
+        "Offer a copper intrauterine device through an appropriate clinical service",
+        "Offer only a condom for use after this consultation",
+        "Start a routine oral contraceptive and assume it covers the earlier episode",
+        "Wait until the next menstrual period before discussing any emergency option"
+      ],
+      "explanation": "A copper intrauterine device can be fitted for emergency contraception within 120 hours in this scenario. It is the most effective emergency method and can remain for ongoing contraception. Apply the local eligibility and assessment pathway."
+    },
+    "ru": {
+      "stem": "Взрослая пациентка обратилась за экстренной контрацепцией через четыре дня после единственного незащищённого полового контакта в этом цикле. Она также хочет длительный негормональный метод, противопоказаний к внутриматочному средству нет. Какой вариант отвечает обеим целям?",
+      "options": [
+        "Предложить установку медьсодержащего внутриматочного средства в соответствующей медицинской службе",
+        "Предложить только презервативы для будущих контактов",
+        "Начать приём обычных противозачаточных таблеток, считая, что они предотвратят беременность от предыдущего контакта",
+        "Отложить обсуждение экстренной контрацепции до следующей менструации"
+      ],
+      "explanation": "В этой ситуации медьсодержащее внутриматочное средство можно установить в течение 120 часов после контакта. Это наиболее эффективный метод экстренной контрацепции; средство можно оставить для дальнейшего предохранения. Перед установкой оценивают показания и противопоказания по местному порядку."
+    }
+  },
+  {
+    "concept": "orthopaedics-hip-fracture-early-supervised-mobilisation",
+    "subject": "orthopaedics",
+    "topic": "rehabilitation-and-mobility",
+    "skill": "Start supervised mobilisation early after hip fracture surgery when clinically appropriate",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Переломы проксимального отдела бедренной кости",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-perelomy-proksimalnogo-otdela-bedrennoi-kosti/klinicheskie-rekomendatsii/4/",
+        "section": "4, Медицинская реабилитация",
+        "version": "980_1",
+        "region": "RU",
+        "evidence": "Begin multidisciplinary postoperative rehabilitation early, generally during the first postoperative day, with an individual plan."
+      },
+      {
+        "title": "NICE CG124: Hip fracture management",
+        "url": "https://www.nice.org.uk/guidance/cg124/chapter/recommendations",
+        "section": "1.7.1, Mobilisation strategies",
+        "version": "CG124",
+        "region": "UK",
+        "evidence": "Offer physiotherapy assessment and mobilisation the day after surgery unless medically or surgically contraindicated."
+      }
+    ],
+    "en": {
+      "stem": "The day after hip fracture surgery, an older adult is medically stable, pain is controlled and there is no surgical restriction against mobilisation. What should the rehabilitation team do?",
+      "options": [
+        "Keep the patient on bed rest until skin sutures are removed",
+        "Assess with physiotherapy and start supervised mobilisation now",
+        "Delay rehabilitation until a routine outpatient appointment",
+        "Have the patient walk unassisted before checking safety"
+      ],
+      "explanation": "Start supervised mobilisation early when the medical and surgical situation allows it. The team assesses safety and follows individual weight-bearing instructions, including the appropriate level of support."
+    },
+    "ru": {
+      "stem": "На следующий день после операции по поводу перелома проксимального отдела бедренной кости пожилой пациент стабилен, боль контролируется, хирургических ограничений для мобилизации нет. Что должна сделать реабилитационная команда?",
+      "options": [
+        "Сохранять постельный режим до снятия кожных швов",
+        "Оценить состояние с участием специалиста по реабилитации и начать мобилизацию под наблюдением",
+        "Отложить реабилитацию до планового амбулаторного визита",
+        "Предложить ходить без помощи до оценки безопасности"
+      ],
+      "explanation": "Мобилизацию под наблюдением начинают рано, если это позволяет медицинское и хирургическое состояние пациента. Команда оценивает безопасность, учитывает индивидуальные указания о нагрузке на ногу и определяет необходимый объём помощи."
+    }
+  }
+]
