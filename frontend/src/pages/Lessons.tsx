@@ -38,7 +38,12 @@ function FigureView({ fig }: { fig: Figure }) {
 function LessonSourceList({ lesson }: { lesson: Lesson }) {
   const t = useT()
   const cited = Object.values(lesson.claims).map(claim => lesson.sources?.[claim.source_id ?? ''] ?? lesson.source)
-  const documents = [...new Map((cited.length ? cited : [lesson.source]).map(source => [source.url, source])).values()]
+  const documents: Source[] = []
+  // Different chapters or verified copies may have the same title. The overview names
+  // each guideline once; each claim still links to the particular chapter or copy used.
+  for (const source of cited.length ? cited : [lesson.source]) {
+    if (!documents.some(x => x.title === source.title || x.url === source.url)) documents.push(source)
+  }
   return (
     <p className="small muted" dir="auto">
       {t(documents.length === 1 ? 'lesson.basedOn' : 'lesson.sources')} {documents.map((source, index) => (

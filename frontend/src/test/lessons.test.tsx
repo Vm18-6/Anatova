@@ -88,9 +88,9 @@ describe('interactive lessons', () => {
   it('lists each used guideline once and shows the exact section on the corresponding claim', async () => {
     const uk = { title: 'NICE test guideline', url: 'https://www.nice.org.uk/guidance/ng123', language: 'en' }
     const mixed = { ...LESSON,
-      sources: { ecg: { ...uk, section: '1.1: initial ECG' }, risk: { ...uk, section: '1.2: risks' } },
+      sources: { ecg: { ...uk, section: '1.1: initial ECG' }, risk: { ...uk, url: uk.url + '/risk', section: '1.2: risks' } },
       claims: { ...LESSON.claims,
-        ecg: { ...LESSON.claims.ecg, source_id: 'ecg' },
+        ecg: { ...LESSON.claims.ecg, source_id: 'ecg', quote: 'Within 10 minutes of first medical contact' },
         secondUk: { ...LESSON.claims.risk, source_id: 'risk' },
       },
     }
@@ -100,7 +100,7 @@ describe('interactive lessons', () => {
     expect(within(summary).getByRole('link', { name: 'NICE test guideline' })).toHaveAttribute('href', uk.url)
     expect(within(summary).getByRole('link', { name: SOURCE.title })).toHaveAttribute('href', SOURCE.url)
     expect(screen.getByText('1.1: initial ECG')).toBeInTheDocument()
-    expect(screen.getByText('В течение 10 мин от начала первичного медицинского контакта').closest('blockquote')).toHaveAttribute('lang', 'en')
+    expect(screen.getByText('Within 10 minutes of first medical contact').closest('blockquote')).toHaveAttribute('lang', 'en')
   })
 
   it('an illustration always carries its author, licence and source page', async () => {
