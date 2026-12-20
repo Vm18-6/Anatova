@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "anaesthesia-cpot-pain-assessment-nonverbal-icu-adult",
+    "subject": "anaesthesia-critical-care",
+    "topic": "analgesia-and-sedation",
+    "skill": "Use a validated observational pain tool when an ICU patient cannot self-report but behaviours are visible",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Острая ишемия конечностей, шкала боли в ОИТ",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_524041/4655a189ca3c42ecce4227ced8711dcdf3884469/",
+        "section": "Приложение Г3, CPOT",
+        "version": "Russian clinical guideline appendix",
+        "region": "RU",
+        "evidence": "CPOT is an observational tool for assessing pain in intensive care patients who cannot speak."
+      },
+      {
+        "title": "SCCM: PADIS Guidelines",
+        "url": "https://sccm.org/clinical-resources/guidelines/guidelines/guidelines-for-the-prevention-and-management-of-pa",
+        "section": "Pain assessment, behavioural tools and vital signs",
+        "version": "2018",
+        "region": "International",
+        "evidence": "CPOT or BPS can monitor pain when an adult cannot self-report and behaviours are observable; vital signs alone are not valid pain measures."
+      }
+    ],
+    "en": {
+      "stem": "A mechanically ventilated adult cannot reliably self-report pain, but their facial expressions and movements can be observed during care. Which approach should the intensive care team use to assess pain?",
+      "options": [
+        "Use heart rate as a stand-alone pain score",
+        "Record no pain because the patient cannot speak",
+        "Use a validated behavioural scale such as CPOT and reassess the response to care",
+        "Use the level of sedation as the only measure of pain"
+      ],
+      "explanation": "Self-report is preferred when possible. If it is not possible and behaviours can be observed, use an appropriate behavioural scale such as the Critical-Care Pain Observation Tool. Vital sign changes can prompt assessment but should not substitute for it."
+    },
+    "ru": {
+      "stem": "Взрослый пациент на ИВЛ не может надёжно сообщить о боли, но при уходе можно наблюдать за его мимикой и движениями. Как команде ОРИТ следует оценить боль?",
+      "options": [
+        "Использовать частоту пульса как единственную шкалу боли",
+        "Считать, что боли нет, поскольку пациент не может говорить",
+        "Применить валидированную поведенческую шкалу, например CPOT, и повторно оценить состояние после помощи",
+        "Оценивать боль только по уровню седации"
+      ],
+      "explanation": "По возможности используют самооценку пациента. Если она недоступна, но поведение можно наблюдать, подходит валидированная поведенческая шкала, например CPOT. Изменения жизненных показателей могут подсказать необходимость оценки, но не заменяют её."
+    }
+  },
+  {
+    "concept": "anaesthesia-aki-refractory-pulmonary-oedema-renal-replacement",
+    "subject": "anaesthesia-critical-care",
+    "topic": "organ-support-in-intensive-care",
+    "skill": "Escalate refractory fluid overload with pulmonary oedema in AKI for urgent renal replacement assessment",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Сепсис, заместительная почечная терапия",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_516446/d775510b3f62384a7880a6558713e2ac340f58ad/",
+        "section": "Заместительная почечная терапия, гипергидратация",
+        "version": "Russian clinical recommendations",
+        "region": "RU",
+        "evidence": "Renal replacement therapy may be needed for fluid overload when fluid restriction and diuretics are not sufficiently effective."
+      },
+      {
+        "title": "NICE NG148: Acute kidney injury",
+        "url": "https://www.nice.org.uk/guidance/NG148/chapter/recommendations",
+        "section": "1.5.8–1.5.9, Renal replacement therapy",
+        "version": "NG148",
+        "region": "UK",
+        "evidence": "Refer immediately for renal replacement therapy when pulmonary oedema or fluid overload is not responding to medical management."
+      }
+    ],
+    "en": {
+      "stem": "An adult in intensive care develops oliguric acute kidney injury and pulmonary oedema. Oxygenation remains impaired despite appropriate medical treatment for fluid overload. What is the best next step regarding kidney support?",
+      "options": [
+        "Wait for creatinine to reach a fixed number before seeking input",
+        "Disregard fluid overload unless potassium is also elevated",
+        "Delay specialist review because pulmonary oedema is unrelated to kidney support",
+        "Escalate immediately to the intensive care and nephrology teams for renal replacement therapy assessment"
+      ],
+      "explanation": "Pulmonary oedema from fluid overload that persists despite medical treatment is an urgent reason for renal replacement assessment in AKI. The decision concerns the person’s clinical condition, not an isolated creatinine level."
+    },
+    "ru": {
+      "stem": "У взрослого в ОРИТ развилось олигурическое острое повреждение почек с отёком лёгких. Несмотря на соответствующее медикаментозное лечение перегрузки жидкостью, оксигенация остаётся нарушенной. Каков следующий шаг в отношении поддержки функции почек?",
+      "options": [
+        "Дождаться достижения определённого уровня креатинина, прежде чем обращаться к специалистам",
+        "Не учитывать перегрузку жидкостью, если одновременно не повышен калий",
+        "Отложить осмотр специалистами, поскольку отёк лёгких не связан с задачами почечной поддержки",
+        "Немедленно привлечь реаниматологов и нефрологов для оценки показаний к заместительной почечной терапии"
+      ],
+      "explanation": "Отёк лёгких из-за перегрузки жидкостью, сохраняющийся несмотря на медикаментозную помощь, требует срочной оценки показаний к заместительной почечной терапии при остром повреждении почек. Решение основано на состоянии пациента, а не на одном уровне креатинина."
+    }
+  },
+  {
+    "concept": "internal-medicine-postural-dizziness-measure-orthostatic-bp",
+    "subject": "internal-medicine",
+    "topic": "common-outpatient-presentations",
+    "skill": "Measure blood pressure before and after standing when symptoms suggest postural hypotension",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Артериальная гипертензия у взрослых",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_487667/340f3c813a9b24e421cf7bf3d58e61a7fbc639d3/",
+        "section": "Измерение артериального давления в кабинете врача",
+        "version": "Russian clinical recommendations, 2024",
+        "region": "RU",
+        "evidence": "Measure blood pressure after standing to assess for a postural fall; the Russian office protocol includes one- and three-minute readings."
+      },
+      {
+        "title": "NICE NG136: Hypertension in adults",
+        "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+        "section": "1.1.5, Postural hypotension",
+        "version": "NG136",
+        "region": "UK",
+        "evidence": "For postural dizziness or falls, compare baseline blood pressure with a reading after standing for at least one minute."
+      }
+    ],
+    "en": {
+      "stem": "At an outpatient visit, an older adult reports repeated light-headedness shortly after standing. They can stand safely with assistance. What is the most relevant bedside blood pressure assessment?",
+      "options": [
+        "Measure blood pressure at baseline and after standing using the local orthostatic protocol",
+        "Take only a seated reading and rule out a postural fall if it is normal",
+        "Compare two seated readings in the same position only",
+        "Check a single reading while supine and use it to determine the standing pressure"
+      ],
+      "explanation": "A seated or supine reading alone cannot identify a fall on standing. Compare baseline and standing measurements with safe support and use the local protocol for the starting position and timing."
+    },
+    "ru": {
+      "stem": "На амбулаторном приёме пожилой пациент жалуется на повторное головокружение вскоре после вставания. С помощью он может безопасно стоять. Какое измерение давления наиболее информативно?",
+      "options": [
+        "Измерить давление в исходном положении и после вставания по местному ортостатическому протоколу",
+        "Измерить давление только сидя и при нормальном результате исключить его снижение после вставания",
+        "Сравнить только два измерения в одном и том же положении сидя",
+        "Измерить давление только лёжа и по нему определить давление стоя"
+      ],
+      "explanation": "По одному измерению сидя или лёжа нельзя выявить падение давления при вставании. Сравнивают исходное давление и давление стоя, обеспечив безопасность пациента. Исходное положение и сроки измерений определяют по местному протоколу."
+    }
+  }
+]
