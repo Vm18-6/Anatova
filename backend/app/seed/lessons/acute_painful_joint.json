@@ -1,0 +1,256 @@
+{
+  "slug": "acute-painful-joint",
+  "subject_slug": "orthopaedics",
+  "topic_slug": "acute-painful-joint",
+  "title": "Recognise an acute joint bleed in haemophilia",
+  "summary": "Recognise a suspected joint bleed early and follow the patient’s haemophilia plan.",
+  "minutes": 8,
+  "sources": {
+    "early": {
+      "title": "World Federation of Hemophilia: Guidelines, chapter 7",
+      "url": "https://www1.wfh.org/publications/files/pdf-1871.pdf",
+      "language": "en",
+      "section": "7.2, early recognition of joint bleeding"
+    },
+    "symptoms": {
+      "title": "Минздрав России: Гемофилия, клинические рекомендации, раздел 3.4",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_446718/1f64d92cf481e110a12dba37e95df207fb08bde6/",
+      "language": "ru",
+      "section": "3.4, признаки гемартроза"
+    },
+    "function": {
+      "title": "World Federation of Hemophilia: Guidelines, chapter 7",
+      "url": "https://www1.wfh.org/publications/files/pdf-1871.pdf",
+      "language": "en",
+      "section": "7.2, compare movement and limb use with baseline"
+    },
+    "prompt": {
+      "title": "Минздрав России: Гемофилия, клинические рекомендации, раздел 3.4",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_446718/1f64d92cf481e110a12dba37e95df207fb08bde6/",
+      "language": "ru",
+      "section": "3.4, раннее начало заместительной терапии при гемартрозе"
+    },
+    "plan": {
+      "title": "UK Haemophilia Centre Doctors’ Organisation: management of acute joint bleeds and chronic synovitis",
+      "url": "https://www.ukhcdo.org/wp-content/uploads/2017/03/Guidelines-for-the-management-of-acute-joint-bleeds-and-chronic-synovitis-in-haemophilia.pdf",
+      "language": "en",
+      "section": "Non-inhibitor recommendations, individual bleed protocol"
+    },
+    "reassess": {
+      "title": "World Federation of Hemophilia: Guidelines, chapter 7",
+      "url": "https://www1.wfh.org/publications/files/pdf-1871.pdf",
+      "language": "en",
+      "section": "7.2, persisting bleed calls for further assessment"
+    },
+    "support": {
+      "title": "Минздрав России: Гемофилия, клинические рекомендации, раздел 3.4",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_446718/1f64d92cf481e110a12dba37e95df207fb08bde6/",
+      "language": "ru",
+      "section": "3.4, иммобилизация при выраженной боли"
+    },
+    "rehab": {
+      "title": "Минздрав России: Гемофилия, клинические рекомендации, раздел 3.4",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_446718/1f64d92cf481e110a12dba37e95df207fb08bde6/",
+      "language": "ru",
+      "section": "3.4, сроки начала реабилитации"
+    }
+  },
+  "claims": {
+    "early": {
+      "text": "Some people notice tingling or tightness in the joint before visible signs appear.",
+      "quote": "• The onset of bleeding into a joint is often experienced\nby patients as a sensation “aura”,3 described as a tingling\nsensation and tightness within the joint that precedes\nthe appearance of clinical signs. A joint hemorrhage",
+      "source_id": "early"
+    },
+    "symptoms": {
+      "text": "Joint bleeding may cause discomfort, pain, impaired function or fluctuation.",
+      "quote": "кровоизлияния в суставы проявляются дискомфортом, болью, нарушением функции, флюктуацией.",
+      "source_id": "symptoms"
+    },
+    "function": {
+      "text": "Loss of movement or new difficulty using the limb compared with baseline supports suspicion of a bleed.",
+      "quote": "– progressive loss of range of motion or difficulty in\nusing the limb as compared with baseline.",
+      "source_id": "function"
+    },
+    "prompt": {
+      "text": "Where replacement therapy is indicated under the patient’s plan, Russian guidance recommends prompt treatment at the first subjective symptoms.",
+      "quote": "незамедлительное начало заместительной терапии, после возникновения первых субъективных симптомов",
+      "source_id": "prompt"
+    },
+    "plan": {
+      "text": "Use the patient’s written bleed protocol, which should include when to contact the haemophilia centre.",
+      "quote": "2. All patients must have an individual treatment protocol that explains the management of joint and other bleeds with instructions on initial dosage, frequency and when to contact the haemo philia centre for advice (1C).",
+      "source_id": "plan"
+    },
+    "reassess": {
+      "text": "Persistent bleeding after initial management needs reassessment and a revised plan.",
+      "quote": "• If bleeding continues over the next 6-12 hours, a revised plan\nof assessment including further diagnostic assessment (i.e.,\nfactor assays) and/or intensification of factor replacement\ntherapy should be adopted.",
+      "source_id": "reassess"
+    },
+    "support": {
+      "text": "Brief immobilisation may be appropriate for severe pain; it should not continue once pain has resolved.",
+      "quote": "При развитии выраженного болевого синдрома возможно проведение кратковременной иммобилизации, которая должна сниматься сразу после прекращения болей.",
+      "source_id": "support"
+    },
+    "rehab": {
+      "text": "Plan rehabilitation after pain resolves, taking account of the condition of the affected joint.",
+      "quote": "Реабилитационные мероприятия и ЛФК целесообразно начинать после прекращения болевого синдрома, учитывая локальный статус места повреждения.",
+      "source_id": "rehab"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Listen for the patient’s earliest signal",
+      "body": [
+        "Some people notice tingling or tightness in the joint before visible signs appear.",
+        "Joint bleeding may cause discomfort, pain, impaired function or fluctuation."
+      ],
+      "cite": [
+        "early",
+        "symptoms"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "A patient with known haemophilia reports familiar tingling and tightness in their knee but no visible swelling yet. What is important?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A bleed can start before swelling is visible"
+            },
+            {
+              "key": "B",
+              "text": "Visible bruising is required for any concern"
+            },
+            {
+              "key": "C",
+              "text": "Tingling always excludes a joint bleed"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Tingling and tightness can precede clinical signs.",
+          "claim": "early"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Compare movement with usual function",
+      "body": [
+        "Loss of movement or new difficulty using the limb compared with baseline supports suspicion of a bleed."
+      ],
+      "cite": [
+        "function"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Start the patient’s haemostatic plan promptly",
+      "body": [
+        "Where replacement therapy is indicated under the patient’s plan, Russian guidance recommends prompt treatment at the first subjective symptoms.",
+        "Use the patient’s written bleed protocol, which should include when to contact the haemophilia centre.",
+        "The UKHCDO written-protocol recommendation cited here is from the section on patients without inhibitors. For treatment, follow the individual haemophilia-team plan, including for patients with inhibitors or receiving non-factor prophylaxis."
+      ],
+      "cite": [
+        "prompt",
+        "plan"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "An adult with haemophilia has a suspected joint bleed. Which instruction should guide initial treatment and contact with the centre?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A single fixed protocol for everyone with joint pain"
+            },
+            {
+              "key": "B",
+              "text": "The patient’s individual bleed protocol"
+            },
+            {
+              "key": "C",
+              "text": "Wait for complete loss of movement"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The individual protocol gives initial instructions and escalation criteria.",
+          "claim": "plan"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Protect a severely painful joint briefly",
+      "body": [
+        "Brief immobilisation may be appropriate for severe pain; it should not continue once pain has resolved."
+      ],
+      "cite": [
+        "support"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Reassess a bleed that has not settled",
+      "body": [
+        "Persistent bleeding after initial management needs reassessment and a revised plan."
+      ],
+      "cite": [
+        "reassess"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Despite initial care, bleeding into the joint remains a concern and symptoms persist. What is the next principle?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Assume every bleed settles after the first intervention"
+            },
+            {
+              "key": "B",
+              "text": "Begin forceful range-of-motion work"
+            },
+            {
+              "key": "C",
+              "text": "Reassess and revise the care plan with the haemophilia team"
+            }
+          ],
+          "correct": "C",
+          "explanation": "A continuing bleed requires further assessment rather than passive waiting.",
+          "claim": "reassess"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Plan a return to function after pain settles",
+      "body": [
+        "Plan rehabilitation after pain resolves, taking account of the condition of the affected joint."
+      ],
+      "cite": [
+        "rehab"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "orthopaedics",
+  "source": {
+    "title": "Минздрав России: Гемофилия, клинические рекомендации, раздел 3.4",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_446718/1f64d92cf481e110a12dba37e95df207fb08bde6/",
+    "language": "ru",
+    "section": "3.4, признаки гемартроза"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

@@ -1,0 +1,256 @@
+{
+  "slug": "autonomic-pharmacology",
+  "subject_slug": "pharmacology",
+  "topic_slug": "autonomic-pharmacology",
+  "title": "Propranolol can hide a warning sign of hypoglycaemia",
+  "summary": "Recognise that absence of tachycardia does not rule out hypoglycaemia in an adult taking propranolol.",
+  "minutes": 8,
+  "sources": {
+    "mask": {
+      "title": "Анаприлин Реневал: инструкция по медицинскому применению, ЛС-002037",
+      "url": "https://www.renewal.ru/upload/iblock/b19/Anaprilin_Renewal_10mg-56_tabletki.pdf",
+      "language": "ru",
+      "section": "Взаимодействие с другими лекарственными средствами"
+    },
+    "sweat": {
+      "title": "Анаприлин Реневал: инструкция по медицинскому применению, ЛС-002037",
+      "url": "https://www.renewal.ru/upload/iblock/b19/Anaprilin_Renewal_10mg-56_tabletki.pdf",
+      "language": "ru",
+      "section": "Особые указания: потливость как возможный признак"
+    },
+    "interaction": {
+      "title": "UK SmPC: Propranolol, warnings and interactions",
+      "url": "https://www.medicines.org.uk/emc/product/101996/smpc",
+      "language": "en",
+      "section": "4.5, concurrent hypoglycaemic treatment"
+    },
+    "symptoms": {
+      "title": "NHS: Low blood sugar (hypoglycaemia)",
+      "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+      "language": "en",
+      "section": "Symptoms of low blood sugar"
+    },
+    "measure": {
+      "title": "NHS: Low blood sugar (hypoglycaemia)",
+      "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+      "language": "en",
+      "section": "Checking your blood sugar"
+    },
+    "followup": {
+      "title": "NHS: Low blood sugar (hypoglycaemia)",
+      "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+      "language": "en",
+      "section": "Non-urgent advice: recurrent hypoglycaemia or poor awareness"
+    },
+    "severe": {
+      "title": "NHS: Low blood sugar (hypoglycaemia)",
+      "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+      "language": "en",
+      "section": "Symptoms of severe low blood sugar"
+    },
+    "swallow": {
+      "title": "NHS: Low blood sugar (hypoglycaemia)",
+      "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+      "language": "en",
+      "section": "How to treat severe low blood sugar"
+    }
+  },
+  "claims": {
+    "mask": {
+      "text": "Propranolol can mask tachycardia during hypoglycaemia, so a normal pulse does not rule it out.",
+      "quote": "маскирует симптомы развивающейся гипогликемии (тахикардию, повышение артериального \nдавления).",
+      "source_id": "mask"
+    },
+    "sweat": {
+      "text": "Sweating can remain a warning sign while taking propranolol.",
+      "quote": "следует проинструктировать, что основным симптомом гипогликемии во время лечения \nпрепаратом является повышенное потоотделение.",
+      "source_id": "sweat"
+    },
+    "interaction": {
+      "text": "Review concurrent glucose-lowering treatment; the UK product information warns that propranolol can prolong the hypoglycaemic response to insulin.",
+      "quote": "Caution must be exercised in the concurrent use of propranolol and hypoglycaemic therapy in diabetic patients. Propranolol may prolong the hypoglycaemic response to insulin",
+      "source_id": "interaction"
+    },
+    "symptoms": {
+      "text": "Weakness, blurred vision and confusion are possible symptoms of hypoglycaemia.",
+      "quote": "- feeling tired or weak\n- changes in your vision such as blurred vision\n- feeling confused",
+      "source_id": "symptoms"
+    },
+    "measure": {
+      "text": "A person with diabetes and suspected hypoglycaemia should check glucose if able, without waiting for palpitations.",
+      "quote": "If you have diabetes and get any symptoms of low blood sugar, check your blood sugar if you can.",
+      "source_id": "measure"
+    },
+    "followup": {
+      "text": "Review the plan with the diabetes care team if episodes are frequent or the patient does not always recognise them.",
+      "quote": "- you have diabetes and you get low blood sugar (hypos) often, you've had severe hypos or you've had hypos at night\n- you have diabetes and you do not always recognise the symptoms when you have low blood sugar",
+      "source_id": "followup"
+    },
+    "severe": {
+      "text": "Severe hypoglycaemia can cause a seizure or loss of consciousness.",
+      "quote": "If you have severe low blood sugar you may:\n\n- have a seizure or fit\n- become unconscious",
+      "source_id": "severe"
+    },
+    "swallow": {
+      "text": "Do not give food or drink to an unconscious person with suspected hypoglycaemia, because they cannot swallow safely.",
+      "quote": "If someone has very low blood sugar (a severe hypo) and becomes unconscious:\n\n1. Do not give them any food or drink as they will not be able to swallow safely.",
+      "source_id": "swallow"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise a warning sign that may be missing",
+      "body": [
+        "Propranolol can mask tachycardia during hypoglycaemia, so a normal pulse does not rule it out."
+      ],
+      "cite": [
+        "mask"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "An adult with diabetes taking propranolol is at risk of hypoglycaemia. Which statement about their pulse is correct?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A normal pulse does not rule out hypoglycaemia"
+            },
+            {
+              "key": "B",
+              "text": "Hypoglycaemia always causes tachycardia"
+            },
+            {
+              "key": "C",
+              "text": "Propranolol makes tachycardia a more reliable warning"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Propranolol can blunt the tachycardia associated with hypoglycaemia.",
+          "claim": "mask"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Ask about other symptoms",
+      "body": [
+        "Sweating can remain a warning sign while taking propranolol.",
+        "Weakness, blurred vision and confusion are possible symptoms of hypoglycaemia."
+      ],
+      "cite": [
+        "sweat",
+        "symptoms"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Check glucose rather than relying on pulse",
+      "body": [
+        "A person with diabetes and suspected hypoglycaemia should check glucose if able, without waiting for palpitations."
+      ],
+      "cite": [
+        "measure"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "An awake adult with diabetes on propranolol feels sweaty and weak but has no palpitations. A glucose meter is available. What is the immediate check?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for the pulse to rise"
+            },
+            {
+              "key": "B",
+              "text": "Measure blood glucose"
+            },
+            {
+              "key": "C",
+              "text": "Check only blood pressure"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Symptoms are enough to prompt a glucose check when it is available.",
+          "claim": "measure"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Review insulin and other glucose-lowering medicines",
+      "body": [
+        "Review concurrent glucose-lowering treatment; the UK product information warns that propranolol can prolong the hypoglycaemic response to insulin.",
+        "The Russian and UK drug sources are product information. This lesson is about recognising a masked warning sign and reviewing the plan with the care team, not changing either medicine on your own."
+      ],
+      "cite": [
+        "interaction"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Arrange review if episodes become frequent or hard to spot",
+      "body": [
+        "Review the plan with the diabetes care team if episodes are frequent or the patient does not always recognise them."
+      ],
+      "cite": [
+        "followup"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Keep oral intake out of the unconscious patient’s care",
+      "body": [
+        "Severe hypoglycaemia can cause a seizure or loss of consciousness.",
+        "Do not give food or drink to an unconscious person with suspected hypoglycaemia, because they cannot swallow safely."
+      ],
+      "cite": [
+        "severe",
+        "swallow"
+      ],
+      "checks": [
+        {
+          "id": "check-6",
+          "stem": "An unconscious person may have severe hypoglycaemia. Which action is unsafe while emergency help is being arranged?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Checking whether they respond"
+            },
+            {
+              "key": "B",
+              "text": "Telling responders that hypoglycaemia is suspected"
+            },
+            {
+              "key": "C",
+              "text": "Giving a sugary drink by mouth"
+            }
+          ],
+          "correct": "C",
+          "explanation": "An unconscious person cannot swallow safely.",
+          "claim": "swallow"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "pharmacology",
+  "source": {
+    "title": "Анаприлин Реневал: инструкция по медицинскому применению, ЛС-002037",
+    "url": "https://www.renewal.ru/upload/iblock/b19/Anaprilin_Renewal_10mg-56_tabletki.pdf",
+    "language": "ru",
+    "section": "Взаимодействие с другими лекарственными средствами"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

@@ -1,0 +1,256 @@
+{
+  "slug": "diagnostic-test-performance",
+  "subject_slug": "public-health-biostats",
+  "topic_slug": "diagnostic-test-performance",
+  "title": "Sensitivity, specificity and the right denominator",
+  "summary": "Calculate diagnostic test performance by choosing the population in the denominator first.",
+  "minutes": 8,
+  "sources": {
+    "sens": {
+      "title": "Росстандарт: ГОСТ Р 53022.3-2008, клиническая информативность лабораторных тестов",
+      "url": "https://base.garant.ru/70218414/",
+      "language": "ru",
+      "section": "3.3, определение диагностической чувствительности"
+    },
+    "sens-formula": {
+      "title": "Росстандарт: ГОСТ Р 53022.3-2008, клиническая информативность лабораторных тестов",
+      "url": "https://base.garant.ru/70218414/",
+      "language": "ru",
+      "section": "3.3, примечание: знаменатель чувствительности"
+    },
+    "miss": {
+      "title": "NICE glossary: Sensitivity and specificity",
+      "url": "https://www.nice.org.uk/glossary?letter=s",
+      "language": "en",
+      "section": "Sensitivity of a test, example of missed cases"
+    },
+    "spec": {
+      "title": "Росстандарт: ГОСТ Р 53022.3-2008, клиническая информативность лабораторных тестов",
+      "url": "https://base.garant.ru/70218414/",
+      "language": "ru",
+      "section": "3.2, определение диагностической специфичности"
+    },
+    "spec-formula": {
+      "title": "Росстандарт: ГОСТ Р 53022.3-2008, клиническая информативность лабораторных тестов",
+      "url": "https://base.garant.ru/70218414/",
+      "language": "ru",
+      "section": "3.2, примечание: знаменатель специфичности"
+    },
+    "false-positive": {
+      "title": "NICE glossary: Sensitivity and specificity",
+      "url": "https://www.nice.org.uk/glossary?letter=s",
+      "language": "en",
+      "section": "Specificity of a test, example of incorrect positives"
+    },
+    "ppv": {
+      "title": "NICE glossary: Positive predictive value",
+      "url": "https://www.nice.org.uk/glossary?letter=p",
+      "language": "en",
+      "section": "Positive predictive value"
+    },
+    "npv": {
+      "title": "NICE glossary: Negative predictive value",
+      "url": "https://www.nice.org.uk/glossary?letter=n",
+      "language": "en",
+      "section": "Negative predictive value"
+    }
+  },
+  "claims": {
+    "sens": {
+      "text": "Sensitivity is the proportion of all people with the condition whose test correctly identifies it.",
+      "quote": "3.3 клиническая (диагностическая) чувствительность лабораторного теста: Число лиц, точно классифицированных по результатам исследования, как находящихся в определенном состоянии, деленное на число всех лиц в этом состоянии.",
+      "source_id": "sens"
+    },
+    "sens-formula": {
+      "text": "Sensitivity = true positives divided by true positives plus false negatives.",
+      "quote": "Примечание - Клинически истинно положительно классифицированные, деленные на сумму клинически истинно положительно классифицированных и клинически ложно отрицательно классифицированных.",
+      "source_id": "sens-formula"
+    },
+    "miss": {
+      "text": "A sensitivity of 96% means about four of every 100 people with the condition may have a false-negative result.",
+      "quote": "a test with a sensitivity of 96% will, on average, correctly identify 96 people in every 100 who truly have the condition, but incorrectly identify as not having the condition 4 people in every 100 who truly have it.",
+      "source_id": "miss"
+    },
+    "spec": {
+      "text": "Specificity is the proportion of all people without the condition whose test correctly identifies the absence of disease.",
+      "quote": "3.2 клиническая (диагностическая) специфичность лабораторного теста: Число лиц, правильно классифицированных по результатам исследования, как не находящихся в определенном состоянии, деленное на число всех лиц, не находящихся в определенном состоянии.",
+      "source_id": "spec"
+    },
+    "spec-formula": {
+      "text": "Specificity = true negatives divided by true negatives plus false positives.",
+      "quote": "Примечание - Число истинно отрицательно классифицированных лиц, деленное на сумму клинически правильно отрицательно классифицированных и клинически ложно положительно классифицированных.",
+      "source_id": "spec-formula"
+    },
+    "false-positive": {
+      "text": "A specificity of 96% means about four of every 100 people without the condition may be incorrectly classified as positive.",
+      "quote": "a test with a specificity of 96% will, on average, correctly identify 96 people in every 100 who truly do not have the condition, but incorrectly identify as having the condition 4 people in every 100 who truly do not have it.",
+      "source_id": "false-positive"
+    },
+    "ppv": {
+      "text": "Positive predictive value uses all positive results as its denominator and asks how many actually have the condition.",
+      "quote": "The proportion of people with a positive test result who actually have the disease or characteristic. It is different from sensitivity.",
+      "source_id": "ppv"
+    },
+    "npv": {
+      "text": "Negative predictive value uses all negative results as its denominator and asks how many are actually free of the condition.",
+      "quote": "The proportion of people with a negative test result who do not have the disease or characteristic. It is different from specificity.",
+      "source_id": "npv"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Start with people who have the condition",
+      "body": [
+        "Sensitivity is the proportion of all people with the condition whose test correctly identifies it.",
+        "Sensitivity = true positives divided by true positives plus false negatives.",
+        "The Russian source is a national laboratory standard; the examples use hypothetical counts and do not give the performance of a particular clinical test."
+      ],
+      "cite": [
+        "sens",
+        "sens-formula"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "Of 100 people with the condition, 80 test positive and 20 test negative. What is sensitivity?",
+          "options": [
+            {
+              "key": "A",
+              "text": "80%"
+            },
+            {
+              "key": "B",
+              "text": "20%"
+            },
+            {
+              "key": "C",
+              "text": "It cannot be calculated without knowing false positives"
+            }
+          ],
+          "correct": "A",
+          "explanation": "80 true positives divided by 80 true positives plus 20 false negatives equals 80%.",
+          "claim": "sens-formula"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Count missed cases in that same population",
+      "body": [
+        "A sensitivity of 96% means about four of every 100 people with the condition may have a false-negative result."
+      ],
+      "cite": [
+        "miss"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Calculate specificity among people without the condition",
+      "body": [
+        "Specificity is the proportion of all people without the condition whose test correctly identifies the absence of disease.",
+        "Specificity = true negatives divided by true negatives plus false positives."
+      ],
+      "cite": [
+        "spec",
+        "spec-formula"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "Of 100 people without the condition, 90 test negative. What is specificity?",
+          "options": [
+            {
+              "key": "A",
+              "text": "10%"
+            },
+            {
+              "key": "B",
+              "text": "90%"
+            },
+            {
+              "key": "C",
+              "text": "It depends on how many people with disease test positive"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The denominator is everyone without the condition.",
+          "claim": "spec-formula"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Recognise false positives",
+      "body": [
+        "A specificity of 96% means about four of every 100 people without the condition may be incorrectly classified as positive."
+      ],
+      "cite": [
+        "false-positive"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Distinguish positive predictive value",
+      "body": [
+        "Positive predictive value uses all positive results as its denominator and asks how many actually have the condition."
+      ],
+      "cite": [
+        "ppv"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Which measure asks what proportion of positive results are true positives?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sensitivity"
+            },
+            {
+              "key": "B",
+              "text": "Specificity"
+            },
+            {
+              "key": "C",
+              "text": "Positive predictive value"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The question starts with positive results, not with everyone who has the condition.",
+          "claim": "ppv"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Apply the same logic to negative results",
+      "body": [
+        "Negative predictive value uses all negative results as its denominator and asks how many are actually free of the condition."
+      ],
+      "cite": [
+        "npv"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "public health and biostatistics",
+  "source": {
+    "title": "Росстандарт: ГОСТ Р 53022.3-2008, клиническая информативность лабораторных тестов",
+    "url": "https://base.garant.ru/70218414/",
+    "language": "ru",
+    "section": "3.3, определение диагностической чувствительности"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

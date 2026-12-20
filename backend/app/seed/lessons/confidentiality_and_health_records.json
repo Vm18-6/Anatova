@@ -1,0 +1,256 @@
+{
+  "slug": "confidentiality-and-health-records",
+  "subject_slug": "ethics-patient-safety",
+  "topic_slug": "confidentiality-and-health-records",
+  "title": "When relatives ask for a patient update",
+  "summary": "Respect an adult patient’s stated choices and distinguish listening from disclosure.",
+  "minutes": 8,
+  "sources": {
+    "protected": {
+      "title": "Россия: Федеральный закон № 323-ФЗ, статья 13, врачебная тайна",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/",
+      "language": "ru",
+      "section": "Статья 13, часть 1, сведения, составляющие врачебную тайну"
+    },
+    "consent": {
+      "title": "Россия: Федеральный закон № 323-ФЗ, статья 13, врачебная тайна",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/",
+      "language": "ru",
+      "section": "Статья 13, часть 3, письменное согласие"
+    },
+    "exceptions": {
+      "title": "Россия: Федеральный закон № 323-ФЗ, статья 13, врачебная тайна",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/",
+      "language": "ru",
+      "section": "Статья 13, часть 2, исключения предусмотрены законом"
+    },
+    "ask": {
+      "title": "GMC: Sharing information with family members, ethical learning material",
+      "url": "https://www.gmc-uk.org/professional-standards/learning-materials/sharing-information-with-family-members",
+      "language": "en",
+      "section": "What the doctor had to consider, establish the patient’s preferences"
+    },
+    "object": {
+      "title": "GMC: Using and disclosing patient information for direct care",
+      "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality/using-and-disclosing-patient-information-for-direct-care",
+      "language": "en",
+      "section": "Paragraph 37, capable adult refuses disclosure"
+    },
+    "considerate": {
+      "title": "GMC: Sharing information with family members, ethical learning material",
+      "url": "https://www.gmc-uk.org/professional-standards/learning-materials/sharing-information-with-family-members",
+      "language": "en",
+      "section": "What the doctor had to consider, respect confidentiality"
+    },
+    "team": {
+      "title": "GMC: Using and disclosing patient information for direct care",
+      "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality/using-and-disclosing-patient-information-for-direct-care",
+      "language": "en",
+      "section": "Paragraph 29, relevant sharing within direct care"
+    },
+    "minimise": {
+      "title": "GMC: Using and disclosing patient information for direct care",
+      "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality/using-and-disclosing-patient-information-for-direct-care",
+      "language": "en",
+      "section": "Public interest, minimum intrusion"
+    }
+  },
+  "claims": {
+    "protected": {
+      "text": "Russian law protects the fact of seeking care, health status, diagnosis and other information obtained during examination or treatment.",
+      "quote": "1. Сведения о факте обращения гражданина за оказанием медицинской помощи, состоянии его здоровья и диагнозе, иные сведения, полученные при его медицинском обследовании и лечении, составляют врачебную тайну.",
+      "source_id": "protected"
+    },
+    "consent": {
+      "text": "The Russian statute provides a written-consent route for disclosure to other people, including consent recorded within informed voluntary consent for a medical intervention.",
+      "quote": "допускается с письменного согласия гражданина или его законного представителя. Согласие на разглашение сведений, составляющих врачебную тайну, может быть выражено также в информированном добровольном согласии на медицинское вмешательство.",
+      "source_id": "consent"
+    },
+    "exceptions": {
+      "text": "Check whether a statutory basis applies before any disclosure without consent; the general prohibition has exceptions set by law.",
+      "quote": "за исключением случаев, установленных частями 3 и 4 настоящей статьи.",
+      "source_id": "exceptions"
+    },
+    "ask": {
+      "text": "Where possible, ask what the patient wishes to share, with whom and in which circumstances.",
+      "quote": "Where possible, doctors should establish with the patient what information they want shared, with whom, and in what circumstances.",
+      "source_id": "ask"
+    },
+    "object": {
+      "text": "Under GMC guidance, respect a capable patient’s refusal to share with a particular person unless a valid exceptional basis applies.",
+      "quote": "You must, however, abide by the patient’s wishes, unless disclosure would be justified in the public interest",
+      "source_id": "object"
+    },
+    "considerate": {
+      "text": "Respond considerately to concerned relatives while respecting patient confidentiality.",
+      "quote": "- Doctors have a duty to be considerate to those close to their patient and to be sensitive and responsive in giving them information and support, while respecting the patient’s right to confidentiality (paragraph 34).",
+      "source_id": "considerate"
+    },
+    "team": {
+      "text": "The UK direct-care guidance concerns relevant sharing with the care team, subject to patient objections; it does not establish permission to update relatives outside the team.",
+      "quote": "You should share relevant information with those who provide or support direct care to a patient, unless the patient has objected",
+      "source_id": "team"
+    },
+    "minimise": {
+      "text": "If an exceptional public-interest disclosure is being considered under GMC guidance, consider whether harm can be prevented without disclosure or with less intrusion.",
+      "quote": "6. whether the harms can be avoided or benefits gained without breaching the patient’s privacy or, if not, what is the minimum intrusion.",
+      "source_id": "minimise"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise what is confidential",
+      "body": [
+        "Russian law protects the fact of seeking care, health status, diagnosis and other information obtained during examination or treatment.",
+        "The Russian statute provides a written-consent route for disclosure to other people, including consent recorded within informed voluntary consent for a medical intervention.",
+        "Article 13 of Federal Law 323-FZ governs the Russian points. GMC standards and learning material concern UK practice; they do not add exceptions to Russian law. Use the applicable local procedure for any disclosure without consent."
+      ],
+      "cite": [
+        "protected",
+        "consent"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Ask for the patient’s sharing preferences",
+      "body": [
+        "Where possible, ask what the patient wishes to share, with whom and in which circumstances."
+      ],
+      "cite": [
+        "ask"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "What should you clarify before a planned update to family when the adult can decide?",
+          "options": [
+            {
+              "key": "A",
+              "text": "What may be shared, with whom and in what circumstances"
+            },
+            {
+              "key": "B",
+              "text": "Only the relative’s preferred time"
+            },
+            {
+              "key": "C",
+              "text": "Whether the relative asks repeatedly"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The patient’s specific wishes guide the update.",
+          "claim": "ask"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Respect an explicit refusal",
+      "body": [
+        "Under GMC guidance, respect a capable patient’s refusal to share with a particular person unless a valid exceptional basis applies.",
+        "Check whether a statutory basis applies before any disclosure without consent; the general prohibition has exceptions set by law."
+      ],
+      "cite": [
+        "object",
+        "exceptions"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "A capable adult explicitly refuses a family update; no legal exception applies. What is appropriate?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Disclose the diagnosis if the caller is a relative"
+            },
+            {
+              "key": "B",
+              "text": "Do not disclose clinical details"
+            },
+            {
+              "key": "C",
+              "text": "Disclose all results to avoid upsetting the family"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Kinship alone does not override this refusal.",
+          "claim": "object"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Respond considerately without disclosing details",
+      "body": [
+        "Respond considerately to concerned relatives while respecting patient confidentiality."
+      ],
+      "cite": [
+        "considerate"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Distinguish direct-care sharing from family updates",
+      "body": [
+        "The UK direct-care guidance concerns relevant sharing with the care team, subject to patient objections; it does not establish permission to update relatives outside the team."
+      ],
+      "cite": [
+        "team"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Does sharing information within the direct-care team automatically authorise sharing the same information with a relative outside it?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, in all cases"
+            },
+            {
+              "key": "B",
+              "text": "Yes, if the same information is requested"
+            },
+            {
+              "key": "C",
+              "text": "No"
+            }
+          ],
+          "correct": "C",
+          "explanation": "These uses have different purposes and authority.",
+          "claim": "team"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Minimise exceptional disclosure",
+      "body": [
+        "If an exceptional public-interest disclosure is being considered under GMC guidance, consider whether harm can be prevented without disclosure or with less intrusion."
+      ],
+      "cite": [
+        "minimise"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "ethics and patient safety",
+  "source": {
+    "title": "Россия: Федеральный закон № 323-ФЗ, статья 13, врачебная тайна",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/",
+    "language": "ru",
+    "section": "Статья 13, часть 1, сведения, составляющие врачебную тайну"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
