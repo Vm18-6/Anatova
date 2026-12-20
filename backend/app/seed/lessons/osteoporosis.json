@@ -1,0 +1,315 @@
+{
+  "slug": "osteoporosis",
+  "subject_slug": "rheumatology",
+  "topic_slug": "osteoporosis",
+  "title": "Fragility fracture risk and secondary prevention in adults",
+  "summary": "Identify who needs assessment and DXA, choose a prevention pathway after fracture, and plan treatment review.",
+  "minutes": 11,
+  "sources": {
+    "case-finding": {
+      "title": "NICE NG259 (2026): Fragility fracture risk assessment",
+      "url": "https://www.nice.org.uk/guidance/ng259/chapter/fragility-fracture-risk-assessment",
+      "language": "en",
+      "section": "1.1.1, previous fragility fracture in people aged 50 and over or women after menopause"
+    },
+    "fls": {
+      "title": "UK National Osteoporosis Guideline Group: Models of care for fracture prevention",
+      "url": "https://www.nogg.org.uk/full-guideline/section-9-models-care-fracture-prevention",
+      "language": "en",
+      "section": "Section 9, recommendation 1: fracture liaison service"
+    },
+    "prompt": {
+      "title": "UK National Osteoporosis Guideline Group: Summary of main recommendations",
+      "url": "https://www.nogg.org.uk/full-guideline/summary-main-recommendations",
+      "language": "en",
+      "section": "Recommendation 10, postmenopausal women and men aged 50 or older"
+    },
+    "dxafracture": {
+      "title": "NICE NG259 (2026): Fragility fracture risk assessment",
+      "url": "https://www.nice.org.uk/guidance/ng259/chapter/fragility-fracture-risk-assessment",
+      "language": "en",
+      "section": "1.4.1, offer DXA for specified fractures in people aged 30 and over"
+    },
+    "dxa-risk": {
+      "title": "NICE NG259 (2026): Fragility fracture risk assessment",
+      "url": "https://www.nice.org.uk/guidance/ng259/chapter/fragility-fracture-risk-assessment",
+      "language": "en",
+      "section": "1.4.2, consider DXA to guide treatment"
+    },
+    "ru-dxa": {
+      "title": "Минздрав России: Остеопороз, взрослые, КР 87_5 (2025)",
+      "url": "https://bukva.ai/docs/kr87-5",
+      "language": "ru",
+      "section": "2.4. Инструментальные диагностические исследования, DXA при промежуточном FRAX"
+    },
+    "nice-tscore": {
+      "title": "NICE NG259 (2026): Deciding whether pharmacological treatment is appropriate",
+      "url": "https://www.nice.org.uk/guidance/ng259/chapter/deciding-whether-pharmacological-treatment-is-appropriate",
+      "language": "en",
+      "section": "1.7.3, selected treatment criteria for people aged 50 and over and women after menopause"
+    },
+    "ru-frax": {
+      "title": "Минздрав России: Остеопороз, взрослые, КР 87_5 (2025)",
+      "url": "https://bukva.ai/docs/kr87-5",
+      "language": "ru",
+      "section": "2. Диагностика, критерий высокой российской вероятности основных переломов"
+    },
+    "first-line": {
+      "title": "UK National Osteoporosis Guideline Group: Summary of main recommendations",
+      "url": "https://www.nogg.org.uk/full-guideline/summary-main-recommendations",
+      "language": "en",
+      "section": "Recommendation 12, antiresorptives when indicated outside the very-high-risk pathway"
+    },
+    "very-high": {
+      "title": "UK National Osteoporosis Guideline Group: Summary of main recommendations",
+      "url": "https://www.nogg.org.uk/full-guideline/summary-main-recommendations",
+      "language": "en",
+      "section": "Recommendation 11, specialist assessment for very high risk"
+    },
+    "review": {
+      "title": "UK National Osteoporosis Guideline Group: Summary of main recommendations",
+      "url": "https://www.nogg.org.uk/full-guideline/summary-main-recommendations",
+      "language": "en",
+      "section": "Recommendation 17, bisphosphonate duration and fracture risk reassessment"
+    },
+    "denosumab": {
+      "title": "UK National Osteoporosis Guideline Group: Summary of main recommendations",
+      "url": "https://www.nogg.org.uk/full-guideline/summary-main-recommendations",
+      "language": "en",
+      "section": "Recommendation 19, plan follow-on antiresorptive therapy before stopping denosumab"
+    },
+    "no-dxa": {
+      "language": "en",
+      "title": "NICE NG259 (2026): Deciding whether pharmacological treatment is appropriate",
+      "section": "1.7.4, shared decision when DXA cannot or need not be performed",
+      "url": "https://www.nice.org.uk/guidance/ng259/chapter/deciding-whether-pharmacological-treatment-is-appropriate"
+    }
+  },
+  "claims": {
+    "case_finding": {
+      "text": "NICE assesses fragility fracture risk in people aged 50 and over or women after menopause when there is a previous fragility fracture.",
+      "quote": "Assess fragility fracture risk in all people aged 50 and over and women who have experienced menopause with either of the following risk factors: \n\n- a previous fragility fracture",
+      "source_id": "case-finding"
+    },
+    "fls": {
+      "text": "NOGG recommends a coordinated fracture liaison service after fragility fracture, including timely assessment of fracture and falls risk.",
+      "quote": "Multidisciplinary, coordinator-based FLS are recommended to systematically identify men and women with fragility fractures, facilitating timely assessment of fracture and falls risk",
+      "source_id": "fls"
+    },
+    "prompt": {
+      "text": "NOGG recommends starting indicated treatment promptly after fragility fracture because repeat fracture risk is highest immediately after the fracture.",
+      "quote": "Start treatment promptly following a fragility fracture, because risk of re-fracture is highest immediately after a fracture and risk remains elevated.",
+      "source_id": "prompt"
+    },
+    "dxafracture": {
+      "text": "NICE offers DXA to people aged 30 and over with previous hip or vertebral fragility fracture, a major osteoporotic fragility fracture in the past 2 years, or at least 2 fragility fractures.",
+      "quote": "when assessing fragility fracture risk in people aged 30 and over who have had:\n\n- a previous hip or vertebral fragility fracture or\n- a single major osteoporotic fragility fracture in the last 2 years or\n- 2 or more fragility fractures.",
+      "source_id": "dxafracture"
+    },
+    "dxa_risk": {
+      "text": "NICE considers DXA to guide treatment at a 10-year major osteoporotic fracture risk of at least 10%. This is a DXA threshold, not an automatic drug indication.",
+      "quote": "Consider BMD measurement with a DXA scan to help guide treatment decisions for people with a 10‑year risk of major osteoporotic fracture of 10% or more.",
+      "source_id": "dxa-risk"
+    },
+    "ru_dxa": {
+      "text": "The Russian guideline recommends lumbar spine and proximal femur DXA for FRAX probabilities between its low and high fracture-risk boundaries.",
+      "quote": "DXA) поясничного отдела позвоночника и проксимального отдела бедренной кости рекомендуется лицам с индивидуальной 10-летней вероятностью основных патологических переломов (FRAX) в интервале между низкой и высокой вероятностью переломов",
+      "source_id": "ru-dxa"
+    },
+    "nice_tscore": {
+      "text": "For people aged 50 and over or women after menopause, a prior hip or vertebral fragility fracture or a T-score of -2.5 or lower are among NICE reasons to consider treatment.",
+      "quote": "Consider pharmacological treatment for all people aged 50 and over and women who have experienced menopause (see recommendations 1.4.1 and 1.4.2) if they have any of the following:\n\n- a previous hip or vertebral fragility fracture \n- very high-dose systemic glucocorticoids (for example, 15 mg or more prednisolone daily or equivalent) taken for 3 months or more \n- BMD T-score of -2.5 or less",
+      "source_id": "nice-tscore"
+    },
+    "ru_frax": {
+      "text": "Meeting or exceeding the Russian FRAX intervention threshold for major fractures is a diagnostic criterion in the Russian adult guideline regardless of the DXA result.",
+      "quote": "Наличие высокой индивидуальной 10-летней вероятности основных патологических переломов (результат оценки FRAX соответствует Российскому порогу вмешательства и/или превышает его) независимо от показателя рентгеноденситометрии (DXA).",
+      "source_id": "ru-frax"
+    },
+    "first_line": {
+      "text": "NOGG lists oral alendronate or risedronate or intravenous zoledronate among first-line antiresorptive choices when treatment is indicated.",
+      "quote": "offer antiresorptive therapy with oral bisphosphonates (alendronate or risedronate) or intravenous zoledronate",
+      "source_id": "first-line"
+    },
+    "very_high": {
+      "text": "NOGG suggests specialist referral at very high risk. Some patients, particularly with multiple vertebral fractures, may need first-line anabolic treatment.",
+      "quote": "Consider referral of very high risk patients to an osteoporosis specialist in secondary care, for assessment and consideration of parenteral treatment ( some may need first-line anabolic drug treatment, especially if multiple vertebral fractures).",
+      "source_id": "very-high"
+    },
+    "review": {
+      "text": "NOGG plans at least 5 years for oral bisphosphonates or at least 3 years for intravenous bisphosphonates, then reassesses fracture risk.",
+      "quote": "Plan to prescribe oral bisphosphonates for at least 5 years, or intravenous bisphosphonates for at least 3 years and then re-assess fracture risk.",
+      "source_id": "review"
+    },
+    "denosumab": {
+      "text": "NOGG advises not stopping denosumab without a plan for subsequent antiresorptive therapy where renal function permits.",
+      "quote": "19. Do not stop denosumab treatment without a plan for subsequent anti-resorptive therapy, where renal function permits.",
+      "source_id": "denosumab"
+    },
+    "no_dxa": {
+      "source_id": "no-dxa",
+      "text": "When the criteria are met but DXA is not feasible, tolerated or needed for treatment or monitoring decisions, NICE calls for a shared decision about starting treatment without DXA.",
+      "quote": "Make a shared decision with the person about whether to start pharmacological treatment (see recommendation 1.7.1) without a DXA scan if their condition meets the criteria (see recommendations 1.4.1 and 1.4.2) but for whom a DXA scan is either: \n\n- not tolerated or technically feasible, or\n- not needed to inform a decision to start treatment or to provide a baseline for long-term monitoring (for example, for older people living with frailty)."
+    }
+  },
+  "steps": [
+    {
+      "id": "risk",
+      "title": "Start with the fracture history",
+      "body": [
+        "A prior fragility fracture is a reason to assess future fracture risk in people aged 50 and over and women after menopause under NICE. Document the fracture and assess falls risk. NOGG recommends a coordinated fracture liaison service to make sure follow-up assessment happens."
+      ],
+      "cite": [
+        "case_finding",
+        "fls"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "dxa",
+      "title": "Use the DXA criteria for the relevant guideline",
+      "body": [
+        "NICE offers DXA from age 30 after a hip or vertebral fragility fracture, one major osteoporotic fragility fracture in the last 2 years, or at least 2 fragility fractures. It separately considers DXA at a 10-year major fracture risk of at least 10%. The Russian guideline uses lumbar spine and proximal femur DXA in the intermediate zone between its own FRAX boundaries.",
+        "NICE treats the 10% figure as a reason to consider DXA, not an automatic treatment threshold. If DXA cannot be done, is not tolerated, or would not inform treatment or monitoring, use the separate NICE shared-decision route."
+      ],
+      "cite": [
+        "dxafracture",
+        "dxa_risk",
+        "ru_dxa",
+        "no_dxa"
+      ],
+      "checks": [
+        {
+          "id": "dxa-threshold",
+          "stem": "Under NICE NG259, what does a 10-year major osteoporotic fracture risk of at least 10% support?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Consider DXA to help guide treatment decisions"
+            },
+            {
+              "key": "B",
+              "text": "Prescribe medication automatically on this figure alone"
+            },
+            {
+              "key": "C",
+              "text": "Apply the Russian intervention threshold"
+            }
+          ],
+          "correct": "A",
+          "explanation": "NICE uses this result to consider DXA, not as a standalone drug treatment threshold.",
+          "claim": "dxa_risk"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "thresholds",
+      "title": "Do not import one guideline’s thresholds into another",
+      "body": [
+        "Under NICE, for people aged 50 and over or women after menopause, a prior hip or vertebral fragility fracture and a BMD T-score of −2.5 or below are each reasons to consider treatment. These are selected criteria, not the full list. Russia uses its own FRAX intervention threshold as one diagnostic criterion, independently of DXA."
+      ],
+      "cite": [
+        "nice_tscore",
+        "ru_frax"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "secondary",
+      "title": "Act promptly to prevent a second fracture",
+      "body": [
+        "The risk of another fracture is highest soon after a fragility fracture. NOGG recommends prompt indicated treatment for postmenopausal women and men aged 50 or older, alongside a coordinated pathway for fracture and falls risk."
+      ],
+      "cite": [
+        "prompt",
+        "fls"
+      ],
+      "checks": [
+        {
+          "id": "prompt-prevention",
+          "stem": "A man aged 70 has had a fragility fracture, and drug treatment to prevent another fracture is indicated. How does NOGG advise timing it?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Only after a second fracture"
+            },
+            {
+              "key": "B",
+              "text": "Start promptly after the fracture"
+            },
+            {
+              "key": "C",
+              "text": "Wait until fracture risk returns to baseline"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Risk of a further fracture is highest soon after the first fracture.",
+          "claim": "prompt"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "selection",
+      "title": "Select therapy based on the level of risk",
+      "body": [
+        "NOGG includes oral alendronate or risedronate and intravenous zoledronate among antiresorptive choices when indicated. At very high fracture risk, consider specialist review. Patients with multiple vertebral fractures may need first-line anabolic treatment."
+      ],
+      "cite": [
+        "first_line",
+        "very_high"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "follow-up",
+      "title": "Set a review plan before treatment changes",
+      "body": [
+        "NOGG plans at least 5 years of oral or at least 3 years of intravenous bisphosphonate treatment before reassessing fracture risk. Reassessment is not automatic discontinuation. Do not stop denosumab without a plan for subsequent antiresorptive therapy where renal function permits."
+      ],
+      "cite": [
+        "review",
+        "denosumab"
+      ],
+      "checks": [
+        {
+          "id": "review-denosumab",
+          "stem": "A patient taking denosumab is considering stopping. What does NOGG recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Stop at the next appointment without a plan"
+            },
+            {
+              "key": "B",
+              "text": "Use the oral bisphosphonate review interval as an automatic stop rule"
+            },
+            {
+              "key": "C",
+              "text": "Plan subsequent antiresorptive therapy before stopping, where renal function permits"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The denosumab recommendation requires a plan for the next treatment rather than unplanned discontinuation.",
+          "claim": "denosumab"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "rheumatology",
+  "source": {
+    "title": "Минздрав России: Остеопороз, взрослые, КР 87_5 (2025)",
+    "url": "https://bukva.ai/docs/kr87-5",
+    "language": "ru",
+    "section": "2.4. Инструментальные диагностические исследования, DXA при промежуточном FRAX"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

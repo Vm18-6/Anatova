@@ -1,0 +1,303 @@
+{
+  "slug": "gout-and-crystal-arthropathy",
+  "subject_slug": "rheumatology",
+  "topic_slug": "gout-and-crystal-arthropathy",
+  "title": "Acute gout in adults: the hot joint and long-term care",
+  "summary": "Assess the hot joint for infection, interpret urate during flares, and distinguish acute treatment from urate lowering.",
+  "minutes": 10,
+  "sources": {
+    "pattern": {
+      "title": "NICE NG219: Gout: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng219/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.1, symptoms and signs"
+    },
+    "sepsis": {
+      "title": "NICE NG219: Gout: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng219/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.3–1.1.4, differential diagnosis and immediate referral"
+    },
+    "serum": {
+      "title": "NICE NG219: Gout: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng219/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.7, diagnostic use of serum urate"
+    },
+    "repeat": {
+      "title": "NICE NG219: Gout: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng219/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.7, repeat urate after a flare"
+    },
+    "aspirate": {
+      "title": "NICE NG219: Gout: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng219/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.8, aspiration and microscopy if gout is uncertain"
+    },
+    "acute": {
+      "title": "NICE NG219: Gout: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng219/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.1, first-line treatment for a gout flare"
+    },
+    "nice-timing": {
+      "title": "NICE NG219: Gout: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng219/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.4, timing of starting urate-lowering therapy"
+    },
+    "ru-start": {
+      "title": "Минздрав России, КР 936_1 (2025): Идиопатическая подагра, взрослые",
+      "url": "https://medvestnik.ru/cr/936_1.html",
+      "language": "ru",
+      "section": "3.1.2. Уратснижающая терапия, начало после диагноза"
+    },
+    "nice-general": {
+      "title": "NICE NG219: Gout: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng219/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.6, general urate target"
+    },
+    "nice-lower": {
+      "title": "NICE NG219: Gout: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng219/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.7, criteria for considering a lower target"
+    },
+    "ru-general": {
+      "title": "Минздрав России, КР 936_1 (2025): Идиопатическая подагра, взрослые",
+      "url": "https://medvestnik.ru/cr/936_1.html",
+      "language": "ru",
+      "section": "3.1.2. Уратснижающая терапия, общая цель"
+    },
+    "ru-lower": {
+      "title": "Минздрав России, КР 936_1 (2025): Идиопатическая подагра, взрослые",
+      "url": "https://medvestnik.ru/cr/936_1.html",
+      "language": "ru",
+      "section": "3.1.2. Уратснижающая терапия, тофусная подагра и хронический артрит"
+    }
+  },
+  "claims": {
+    "pattern": {
+      "text": "A rapid onset of severe pain, redness and swelling at a first metatarsophalangeal joint suggests gout.",
+      "quote": "- rapid onset (often overnight) of severe pain together with redness and swelling, in 1 or both first metatarsophalangeal (MTP) joints",
+      "source_id": "pattern"
+    },
+    "sepsis": {
+      "text": "Consider septic arthritis, calcium pyrophosphate crystal deposition and inflammatory arthritis in a hot, painful, swollen joint. If septic arthritis is suspected, refer immediately through the local pathway.",
+      "quote": "Assess the possibility of septic arthritis, calcium pyrophosphate crystal deposition and inflammatory arthritis in people presenting with a painful, red, swollen joint.\n\n##### 1.1.4\n\nIf septic arthritis is suspected, refer immediately according to the local care pathway.",
+      "source_id": "sepsis"
+    },
+    "serum": {
+      "text": "NICE uses serum urate at or above 360 micromol/L as support for a clinical diagnosis in people with compatible signs and symptoms.",
+      "quote": "Measure the serum urate level in people with symptoms and signs of gout (see recommendations 1.1.1 and 1.1.2) to confirm the clinical diagnosis (serum urate level of 360 micromol/litre [6 mg/dl] or more).",
+      "source_id": "serum"
+    },
+    "repeat": {
+      "text": "A level below 360 micromol/L during a flare does not exclude gout. If suspicion remains strong, NICE repeats the test at least 2 weeks after the flare has settled.",
+      "quote": "If serum urate level is below 360 micromol/litre (6 mg/dl) during a flare and gout is strongly suspected, repeat the serum urate level measurement at least 2 weeks after the flare has settled.",
+      "source_id": "repeat"
+    },
+    "aspirate": {
+      "text": "Consider aspiration with synovial fluid microscopy if the diagnosis of gout is uncertain or unconfirmed.",
+      "quote": "Consider joint aspiration and microscopy of synovial fluid if a diagnosis of gout remains uncertain or unconfirmed.",
+      "source_id": "aspirate"
+    },
+    "acute": {
+      "text": "NICE offers an NSAID, colchicine or a short oral corticosteroid course for a gout flare according to comorbidities, other medicines and preferences.",
+      "quote": "Offer a non-steroidal anti-inflammatory drug (NSAID), colchicine or a short course of an oral corticosteroid for first-line treatment of a gout flare, taking into account the person's comorbidities, co-prescriptions and preferences.",
+      "source_id": "acute"
+    },
+    "nice_timing": {
+      "text": "NICE generally starts urate-lowering therapy after the flare has settled, with a 2–4 week interval, and allows starting during a flare if flares are more frequent.",
+      "quote": "Start ULT at least 2 to 4 weeks after a gout flare has settled. If flares are more frequent, ULT can be started during a flare (see the section on preventing flares when starting or titrating ULT).",
+      "source_id": "nice-timing"
+    },
+    "ru_start": {
+      "text": "The Russian guideline recommends ongoing urate-lowering therapy for all patients with gout as soon as the diagnosis is made.",
+      "quote": "- Постоянная УСТ рекомендована всем пациентам с подагрой сразу после постановки диагноза [149, 202].",
+      "source_id": "ru-start"
+    },
+    "nice_general": {
+      "text": "The standard NICE urate target on therapy is below 360 micromol/L.",
+      "quote": "Aim for a target serum urate level below 360 micromol/litre (6 mg/dl).",
+      "source_id": "nice-general"
+    },
+    "nice_lower": {
+      "text": "NICE considers a target below 300 micromol/L for tophi, chronic gouty arthritis, or continuing frequent flares despite urate already below 360 micromol/L.",
+      "quote": "Consider a lower target serum urate level below 300 micromol/litre (5 mg/dl) for people with gout who:\n\n- have tophi or chronic gouty arthritis\n- continue to have ongoing frequent flares despite having a serum urate level below 360 micromol/litre (6 mg/dl).",
+      "source_id": "nice-lower"
+    },
+    "ru_general": {
+      "text": "The Russian guideline recommends maintaining serum urate below 360 micromol/L in all patients with gout.",
+      "quote": "- Для всех пациентов с подагрой настоятельно рекомендуется достижение и поддержание целевого уровня МК < 360 мкмоль/л (< 6 мг/дл) [71,147, 152].",
+      "source_id": "ru-general"
+    },
+    "ru_lower": {
+      "text": "The Russian guideline recommends maintaining serum urate below 300 micromol/L in patients with tophaceous gout and chronic arthritis.",
+      "quote": "- Рекомендуется у пациентов с тофусной подагрой и хроническим артритом поддержание сывороточного уровня МК < 300 мкмоль/л [71, 82, 152].",
+      "source_id": "ru-lower"
+    }
+  },
+  "steps": [
+    {
+      "id": "hot-joint",
+      "title": "A hot joint is not automatically gout",
+      "body": [
+        "Rapid severe pain, redness and swelling at the first metatarsophalangeal joint suggests gout. A hot swollen joint still requires assessment for septic arthritis, calcium pyrophosphate crystal deposition and other inflammatory arthritis. If septic arthritis is suspected, refer immediately via the local pathway."
+      ],
+      "cite": [
+        "pattern",
+        "sepsis"
+      ],
+      "checks": [
+        {
+          "id": "septic-referral",
+          "stem": "An adult has an acutely painful, red, swollen knee and septic arthritis is suspected. What comes next under NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for the post-flare urate level"
+            },
+            {
+              "key": "B",
+              "text": "Refer immediately via the local pathway"
+            },
+            {
+              "key": "C",
+              "text": "Treat presumed gout without referral"
+            }
+          ],
+          "correct": "B",
+          "explanation": "NICE calls for immediate referral if septic arthritis is suspected.",
+          "claim": "sepsis"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "urate",
+      "title": "Interpret urate in relation to the flare",
+      "body": [
+        "For compatible symptoms and signs, NICE uses serum urate of 360 micromol/L or more to support the clinical diagnosis. A lower result during a flare does not rule out gout. If it is still strongly suspected, repeat at least 2 weeks after the flare settles."
+      ],
+      "cite": [
+        "serum",
+        "repeat"
+      ],
+      "checks": [
+        {
+          "id": "retest",
+          "stem": "Urate is 320 micromol/L during a flare. Gout remains strongly suspected. What does NICE advise for the test?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Repeat at least 2 weeks after the flare has settled"
+            },
+            {
+              "key": "B",
+              "text": "Rule out gout on this result alone"
+            },
+            {
+              "key": "C",
+              "text": "Do not repeat because urate cannot help at all"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Urate may be below the diagnostic threshold during a flare, so a later result can help.",
+          "claim": "repeat"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "sampling",
+      "title": "Consider synovial fluid when gout is uncertain",
+      "body": [
+        "If gout remains uncertain or unconfirmed, consider joint aspiration and microscopy. Suspected infection still follows an immediate referral pathway and should not wait for a post-flare urate result."
+      ],
+      "cite": [
+        "aspirate",
+        "sepsis"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "acute-treatment",
+      "title": "Treat the flare as its own problem",
+      "body": [
+        "NICE first-line choices for a gout flare include an NSAID, colchicine or a short oral corticosteroid course. Choose according to comorbidities, concurrent medicines and patient preferences. These options treat the flare; they are distinct from long-term urate lowering."
+      ],
+      "cite": [
+        "acute",
+        "ru_start"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "long-term",
+      "title": "Separate rules for starting long-term treatment",
+      "body": [
+        "NICE generally starts urate-lowering therapy 2–4 weeks after the flare has settled, with the option of starting during a flare when flares are more frequent. The Russian guideline recommends ongoing urate-lowering therapy for all patients with diagnosed gout immediately after diagnosis. Do not merge the two pathways."
+      ],
+      "cite": [
+        "nice_timing",
+        "ru_start"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "targets",
+      "title": "Keep treatment targets separate from diagnostic levels",
+      "body": [
+        "Both guidelines use below 360 micromol/L as the standard treatment target. NICE considers below 300 micromol/L for tophi, chronic gouty arthritis or ongoing frequent flares despite urate below 360. The Russian guideline recommends below 300 micromol/L for tophaceous gout and chronic arthritis."
+      ],
+      "cite": [
+        "nice_general",
+        "nice_lower",
+        "ru_general",
+        "ru_lower"
+      ],
+      "checks": [
+        {
+          "id": "target-nice",
+          "stem": "A patient with gout continues to have frequent flares despite serum urate below 360 micromol/L. What lower target does NICE advise considering?",
+          "options": [
+            {
+              "key": "A",
+              "text": "At least 360 micromol/L"
+            },
+            {
+              "key": "B",
+              "text": "No treatment target applies"
+            },
+            {
+              "key": "C",
+              "text": "Below 300 micromol/L"
+            }
+          ],
+          "correct": "C",
+          "explanation": "NICE includes ongoing frequent flares despite urate below 360 as a reason to consider a target below 300.",
+          "claim": "nice_lower"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "rheumatology",
+  "source": {
+    "title": "Минздрав России, КР 936_1 (2025): Идиопатическая подагра, взрослые",
+    "url": "https://medvestnik.ru/cr/936_1.html",
+    "language": "ru",
+    "section": "3.1.2. Уратснижающая терапия, начало после диагноза"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
