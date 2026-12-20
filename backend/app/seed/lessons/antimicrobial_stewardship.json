@@ -1,0 +1,256 @@
+{
+  "slug": "antimicrobial-stewardship",
+  "subject_slug": "infectious-diseases",
+  "topic_slug": "antimicrobial-stewardship",
+  "title": "Avoid routine antibiotics for uncomplicated acute bronchitis",
+  "summary": "Explain the usual course to a low-risk adult and distinguish when a fresh assessment is needed.",
+  "minutes": 8,
+  "sources": {
+    "ru": {
+      "title": "Минздрав России: Острый бронхит у взрослых, действующая редакция 891_1",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=891_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "Антибактериальные препараты системного действия"
+    },
+    "low": {
+      "title": "NICE NG120: Cough (acute), antimicrobial prescribing",
+      "url": "https://www.nice.org.uk/guidance/ng120/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.9, acute bronchitis in a low-risk adult"
+    },
+    "benefit": {
+      "title": "NICE NG120: Cough (acute), antimicrobial prescribing",
+      "url": "https://www.nice.org.uk/guidance/ng120/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.10, limited clinical benefit"
+    },
+    "explain": {
+      "title": "NICE NG120: Cough (acute), antimicrobial prescribing",
+      "url": "https://www.nice.org.uk/guidance/ng120/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.12, explain no antibiotic"
+    },
+    "time": {
+      "title": "NICE NG120: Cough (acute), antimicrobial prescribing",
+      "url": "https://www.nice.org.uk/guidance/ng120/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.5, expected course"
+    },
+    "unwell": {
+      "title": "NICE NG120: Cough (acute), antimicrobial prescribing",
+      "url": "https://www.nice.org.uk/guidance/ng120/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.14, systemic illness is a separate pathway"
+    },
+    "risk": {
+      "title": "NICE NG120: Cough (acute), antimicrobial prescribing",
+      "url": "https://www.nice.org.uk/guidance/ng120/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.15, higher risk with important comorbidity"
+    },
+    "reassess": {
+      "title": "NICE NG120: Cough (acute), antimicrobial prescribing",
+      "url": "https://www.nice.org.uk/guidance/ng120/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.19, reassess deterioration and alternative diagnoses"
+    }
+  },
+  "claims": {
+    "ru": {
+      "text": "Russian guidance advises against routine systemic antibiotics for uncomplicated acute bronchitis.",
+      "quote": "• При остром бронхите применение антибактериальных препаратов системного дей ствия не рекомендовано [18, 25, 26, 34].",
+      "source_id": "ru"
+    },
+    "low": {
+      "text": "Do not routinely offer an antibiotic for acute bronchitis when the adult is not systemically very unwell and is not at higher risk of complications.",
+      "quote": "Do not routinely offer an antibiotic to treat an acute cough associated with acute bronchitis in people who are not systemically very unwell or at higher risk of complications (see recommendation 1.1.15).",
+      "source_id": "low"
+    },
+    "benefit": {
+      "text": "Antibiotics do not improve the overall clinical condition in uncomplicated acute bronchitis and have little effect on cough duration.",
+      "quote": "- antibiotics do not improve the overall clinical condition of people with acute bronchitis\n- antibiotics make little difference to how long symptoms of acute bronchitis last (on average they shorten cough duration by about half a day)",
+      "source_id": "benefit"
+    },
+    "explain": {
+      "text": "Tell the patient why an antibiotic is not needed when none is prescribed.",
+      "quote": "When no antibiotic prescription is given, give advice about why an antibiotic is not needed.",
+      "source_id": "explain"
+    },
+    "time": {
+      "text": "Tell patients that acute cough can last up to three or four weeks.",
+      "quote": "- the usual course of acute cough (lasts up to 3 or 4 weeks)",
+      "source_id": "time"
+    },
+    "unwell": {
+      "text": "Someone with acute cough who is systemically very unwell is outside the uncomplicated low-risk pathway and needs prompt clinical assessment.",
+      "quote": "For people with an acute cough who are identified as systemically very unwell (ideally at a face‑to‑face clinical examination)",
+      "source_id": "unwell"
+    },
+    "risk": {
+      "text": "Significant comorbidity or immunosuppression can make an adult higher risk even without current systemic illness.",
+      "quote": "Be aware that people with an acute cough may be at higher risk of complications if they:\n\n- have a pre-existing comorbidity, such as significant heart, lung, renal, liver or neuromuscular disease, immunosuppression or cystic fibrosis",
+      "source_id": "risk"
+    },
+    "reassess": {
+      "text": "Reassess rapid or significant worsening and consider alternative diagnoses such as pneumonia instead of merely repeating the original advice.",
+      "quote": "Reassess people with an acute cough if their symptoms worsen rapidly or significantly, taking account of:\n\n- alternative diagnoses, such as pneumonia",
+      "source_id": "reassess"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Identify uncomplicated acute bronchitis in a low-risk adult",
+      "body": [
+        "Russian guidance advises against routine systemic antibiotics for uncomplicated acute bronchitis.",
+        "Do not routinely offer an antibiotic for acute bronchitis when the adult is not systemically very unwell and is not at higher risk of complications.",
+        "This lesson concerns uncomplicated acute bronchitis in adults at low risk. The Russian Ministry clinical guideline and NICE guidance are identified separately. Severe illness, substantial risk and possible pneumonia require their own assessment."
+      ],
+      "cite": [
+        "ru",
+        "low"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "A stable adult has uncomplicated acute bronchitis and no factors that raise the risk of complications. What is the usual antibiotic approach?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Do not routinely prescribe an antibiotic"
+            },
+            {
+              "key": "B",
+              "text": "Prescribe an antibiotic to every patient with bronchitis"
+            },
+            {
+              "key": "C",
+              "text": "Prescribe solely because any cough is present"
+            }
+          ],
+          "correct": "A",
+          "explanation": "This low-risk uncomplicated presentation does not call for a routine antibiotic.",
+          "claim": "low"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Explain why antibiotics are not routinely useful",
+      "body": [
+        "Antibiotics do not improve the overall clinical condition in uncomplicated acute bronchitis and have little effect on cough duration.",
+        "Tell the patient why an antibiotic is not needed when none is prescribed."
+      ],
+      "cite": [
+        "benefit",
+        "explain"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Set expectations for cough duration",
+      "body": [
+        "Tell patients that acute cough can last up to three or four weeks."
+      ],
+      "cite": [
+        "time"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Separate severe systemic illness from this pathway",
+      "body": [
+        "Someone with acute cough who is systemically very unwell is outside the uncomplicated low-risk pathway and needs prompt clinical assessment."
+      ],
+      "cite": [
+        "unwell"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Assess complication risk separately",
+      "body": [
+        "Significant comorbidity or immunosuppression can make an adult higher risk even without current systemic illness."
+      ],
+      "cite": [
+        "risk"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Which finding may place a patient with acute cough outside the low-risk pathway even if they are not systemically very unwell now?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The fact that the patient can talk comfortably"
+            },
+            {
+              "key": "B",
+              "text": "Significant immunosuppression"
+            },
+            {
+              "key": "C",
+              "text": "An improving cough without comorbidity"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Complication risk is assessed separately from how unwell the patient appears today.",
+          "claim": "risk"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Reassess if symptoms worsen rapidly",
+      "body": [
+        "Reassess rapid or significant worsening and consider alternative diagnoses such as pneumonia instead of merely repeating the original advice."
+      ],
+      "cite": [
+        "reassess"
+      ],
+      "checks": [
+        {
+          "id": "check-6",
+          "stem": "After an initial low-risk assessment, symptoms worsen rapidly. What is the right next step?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Repeat the original reassurance without checking"
+            },
+            {
+              "key": "B",
+              "text": "Assume the initial assessment still applies"
+            },
+            {
+              "key": "C",
+              "text": "Reassess and look for complications or an alternative diagnosis"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Rapid deterioration changes the clinical assessment and calls for a fresh review.",
+          "claim": "reassess"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "infectious diseases",
+  "source": {
+    "title": "Минздрав России: Острый бронхит у взрослых, действующая редакция 891_1",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=891_1&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "Антибактериальные препараты системного действия"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

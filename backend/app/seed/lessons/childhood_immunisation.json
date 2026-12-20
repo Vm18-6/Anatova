@@ -1,0 +1,258 @@
+{
+  "slug": "childhood-immunisation",
+  "subject_slug": "pediatrics",
+  "topic_slug": "childhood-immunisation",
+  "title": "Continue a documented interrupted childhood immunisation series",
+  "summary": "Count valid doses already given and use the schedule applicable to the child now, without restarting solely because of delay.",
+  "minutes": 8,
+  "sources": {
+    "catchup": {
+      "title": "ФМБА России: информационное письмо от 07.08.2024 № 01-21/1103, методические рекомендации по догоняющей иммунизации",
+      "url": "https://base.garant.ru/411309831/",
+      "language": "ru",
+      "section": "Общие положения, п. 3, цель догоняющей иммунизации"
+    },
+    "record": {
+      "title": "UKHSA: Vaccination of individuals with uncertain or incomplete immunisation status, applies to England, updated 1 October 2026",
+      "url": "https://www.gov.uk/government/publications/vaccination-of-individuals-with-uncertain-or-incomplete-immunisation/vaccination-of-individuals-with-uncertain-or-incomplete-immunisation-status-from-1-july-2025",
+      "language": "en",
+      "section": "General principles, documented vaccine history"
+    },
+    "keep": {
+      "title": "ФМБА России: информационное письмо от 07.08.2024 № 01-21/1103, методические рекомендации по догоняющей иммунизации",
+      "url": "https://base.garant.ru/411309831/",
+      "language": "ru",
+      "section": "Общие положения, п. 6, не повторять предыдущие дозы"
+    },
+    "age-ru": {
+      "title": "ФМБА России: информационное письмо от 07.08.2024 № 01-21/1103, методические рекомендации по догоняющей иммунизации",
+      "url": "https://base.garant.ru/411309831/",
+      "language": "ru",
+      "section": "Общие положения, п. 6, продолжение по возрасту"
+    },
+    "ru-schedule": {
+      "title": "ФМБА России: информационное письмо от 07.08.2024 № 01-21/1103, методические рекомендации по догоняющей иммунизации",
+      "url": "https://base.garant.ru/411309831/",
+      "language": "ru",
+      "section": "Общие положения, п. 5, применимые документы"
+    },
+    "england": {
+      "title": "UKHSA: Vaccination of individuals with uncertain or incomplete immunisation status, applies to England, updated 1 October 2026",
+      "url": "https://www.gov.uk/government/publications/vaccination-of-individuals-with-uncertain-or-incomplete-immunisation/vaccination-of-individuals-with-uncertain-or-incomplete-immunisation-status-from-1-july-2025",
+      "language": "en",
+      "section": "General principles, transition to the applicable schedule"
+    },
+    "resume": {
+      "title": "UKHSA: Vaccination of individuals with uncertain or incomplete immunisation status, applies to England, updated 1 October 2026",
+      "url": "https://www.gov.uk/government/publications/vaccination-of-individuals-with-uncertain-or-incomplete-immunisation/vaccination-of-individuals-with-uncertain-or-incomplete-immunisation-status-from-1-july-2025",
+      "language": "en",
+      "section": "General principles, resume rather than restart"
+    },
+    "plan": {
+      "title": "UKHSA: Vaccination of individuals with uncertain or incomplete immunisation status, applies to England, updated 1 October 2026",
+      "url": "https://www.gov.uk/government/publications/vaccination-of-individuals-with-uncertain-or-incomplete-immunisation/vaccination-of-individuals-with-uncertain-or-incomplete-immunisation-status-from-1-july-2025",
+      "language": "en",
+      "section": "General principles, plan the remaining visits"
+    }
+  },
+  "claims": {
+    "catchup": {
+      "text": "Catch-up immunisation is intended to complete an age-appropriate series when recommended doses were missed.",
+      "quote": "3. Под догоняющей вакцинацией понимают проведение прививок ребенку или взрослому, не получившему всех необходимых по возрасту доз вакцин в рекомендованные сроки, с целью завершения возрастного комплекса прививок и введения в стандартный календарь.",
+      "source_id": "catchup"
+    },
+    "record": {
+      "text": "Start by reviewing the existing dated vaccination record in a documented interrupted series.",
+      "quote": "there is a documented or reliable verbal vaccine history, individuals should be assumed to be unimmunised and a full course of immunisations planned.",
+      "source_id": "record"
+    },
+    "keep": {
+      "text": "Under the Russian FMBA methodology, an interruption alone does not require repetition of previous valid doses.",
+      "quote": "Прерванный цикл прививок не требует повторения предыдущих доз",
+      "source_id": "keep"
+    },
+    "age-ru": {
+      "text": "In the Russian setting, continue according to the doses needed for the child at their current age.",
+      "quote": "вакцинация продолжается в соответствии с числом доз вакцины, необходимых ребенку на данный возраст.",
+      "source_id": "age-ru"
+    },
+    "ru-schedule": {
+      "text": "Use the applicable in-force Russian vaccination schedule and related documents when planning catch-up in Russia.",
+      "quote": "При осуществлении догоняющей вакцинации следует руководствоваться существующими документами по вакцинопрофилактике:",
+      "source_id": "ru-schedule"
+    },
+    "england": {
+      "text": "For people arriving part way through a schedule, the UKHSA page for England says to transfer to the receiving schedule and apply the age-appropriate rules.",
+      "quote": "Individuals coming to the UK part way through their immunisation schedule should be transferred onto the UK schedule and immunised as appropriate for age.",
+      "source_id": "england"
+    },
+    "resume": {
+      "text": "UKHSA guidance for England likewise says to resume a started primary course rather than repeating valid doses or restarting because of the gap.",
+      "quote": "If the primary course has been started but not completed, resume the course – no need to repeat doses or restart course.",
+      "source_id": "resume"
+    },
+    "plan": {
+      "text": "Once the missing doses are identified under the applicable schedule, plan the remaining visits without unnecessary delay.",
+      "quote": "Plan catch-up immunisation schedule with minimum number of visits and within a minimum possible timescale – aim to protect the individual in the shortest time possible.",
+      "source_id": "plan"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Identify the aim of catch-up",
+      "body": [
+        "Catch-up immunisation is intended to complete an age-appropriate series when recommended doses were missed.",
+        "The Russian source is the FMBA methodological letter; the UKHSA source applies to England. The two schedules are not interchangeable. This lesson contains no product-specific catch-up schedule."
+      ],
+      "cite": [
+        "catchup"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Review the documented history first",
+      "body": [
+        "Start by reviewing the existing dated vaccination record in a documented interrupted series."
+      ],
+      "cite": [
+        "record"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "A child has a documented interruption in a vaccination course. What do you review before updating the plan?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The existing vaccination record and which prior doses count"
+            },
+            {
+              "key": "B",
+              "text": "Only the time since the last missed visit"
+            },
+            {
+              "key": "C",
+              "text": "Only the name of the clinic"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The record is the starting point for identifying what remains.",
+          "claim": "record"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Count doses already valid under the applicable rules",
+      "body": [
+        "Under the Russian FMBA methodology, an interruption alone does not require repetition of previous valid doses.",
+        "UKHSA guidance for England likewise says to resume a started primary course rather than repeating valid doses or restarting because of the gap."
+      ],
+      "cite": [
+        "keep",
+        "resume"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "The child's previous doses are documented and valid under the applicable schedule. Does a long delay alone require starting again?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes. Repeat every dose after any delay"
+            },
+            {
+              "key": "B",
+              "text": "No. Count the valid previous doses and continue"
+            },
+            {
+              "key": "C",
+              "text": "Yes. Ignore the documented doses"
+            }
+          ],
+          "correct": "B",
+          "explanation": "A delay does not erase valid doses already given.",
+          "claim": "keep"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Use the Russian schedule in the Russian setting",
+      "body": [
+        "In the Russian setting, continue according to the doses needed for the child at their current age.",
+        "Use the applicable in-force Russian vaccination schedule and related documents when planning catch-up in Russia."
+      ],
+      "cite": [
+        "age-ru",
+        "ru-schedule"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Use the receiving schedule when applicable in England",
+      "body": [
+        "For people arriving part way through a schedule, the UKHSA page for England says to transfer to the receiving schedule and apply the age-appropriate rules."
+      ],
+      "cite": [
+        "england"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "A child now in England has a documented partial series from another country. Which schedule guides the remaining plan?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Follow the former schedule unchanged regardless of local rules"
+            },
+            {
+              "key": "B",
+              "text": "Always disregard valid prior doses on moving country"
+            },
+            {
+              "key": "C",
+              "text": "Use the applicable English schedule for the child's age and assess the valid prior doses against its rules"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The receiving schedule guides catch-up without an automatic restart.",
+          "claim": "england"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Plan only what remains under that schedule",
+      "body": [
+        "Once the missing doses are identified under the applicable schedule, plan the remaining visits without unnecessary delay.",
+        "UKHSA guidance for England likewise says to resume a started primary course rather than repeating valid doses or restarting because of the gap."
+      ],
+      "cite": [
+        "plan",
+        "resume"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "paediatrics",
+  "source": {
+    "title": "ФМБА России: информационное письмо от 07.08.2024 № 01-21/1103, методические рекомендации по догоняющей иммунизации",
+    "url": "https://base.garant.ru/411309831/",
+    "language": "ru",
+    "section": "Общие положения, п. 3, цель догоняющей иммунизации"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

@@ -1,0 +1,258 @@
+{
+  "slug": "skin-and-soft-tissue-infection",
+  "subject_slug": "dermatology",
+  "topic_slug": "skin-and-soft-tissue-infection",
+  "title": "Suspect a necrotising soft-tissue infection",
+  "summary": "Recognise a dangerous pattern in adults and escalate promptly for surgical assessment.",
+  "minutes": 8,
+  "sources": {
+    "pain": {
+      "title": "NICE NG141: Cellulitis and erysipelas, reassessment and referral",
+      "url": "https://www.nice.org.uk/guidance/NG141/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.9, disproportionate pain"
+    },
+    "rapid": {
+      "title": "NICE NG141: Cellulitis and erysipelas, reassessment and referral",
+      "url": "https://www.nice.org.uk/guidance/NG141/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.9, rapid or significant deterioration"
+    },
+    "spread": {
+      "title": "NICE NG141: Cellulitis and erysipelas, reassessment and referral",
+      "url": "https://www.nice.org.uk/guidance/NG141/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.9, spreading redness or swelling"
+    },
+    "systemic": {
+      "title": "NICE NG141: Cellulitis and erysipelas, reassessment and referral",
+      "url": "https://www.nice.org.uk/guidance/NG141/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.9, systemic deterioration"
+    },
+    "image": {
+      "title": "Минздрав России: Сепсис у взрослых, подраздел о некротических инфекциях мягких тканей",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-sepsis-u-vzroslykh-odobreny-minzdravom/klinicheskie-rekomendatsii_1/2/2.4-instrumentalnye-diagnosticheskie-issledovaniia/5_2/",
+      "language": "ru",
+      "section": "5, возможности визуализации при неясной картине"
+    },
+    "limit": {
+      "title": "Минздрав России: Сепсис у взрослых, подраздел о некротических инфекциях мягких тканей",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-sepsis-u-vzroslykh-odobreny-minzdravom/klinicheskie-rekomendatsii_1/2/2.4-instrumentalnye-diagnosticheskie-issledovaniia/5_2/",
+      "language": "ru",
+      "section": "5, пределы визуализации"
+    },
+    "hospital": {
+      "title": "NICE NG141: Cellulitis and erysipelas, reassessment and referral",
+      "url": "https://www.nice.org.uk/guidance/NG141/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.13, hospital referral on suspicion"
+    },
+    "surgery": {
+      "title": "NHS Borders: Necrotising fasciitis, local hospital pathway",
+      "url": "https://www.rightdecisions.scot.nhs.uk/antimicrobial-prescribing-nhs-borders/adult-hospital-guidance/skin-soft-tissue/necrotising-fasciitis/",
+      "language": "en",
+      "section": "Local NHS Borders guidance, urgent surgical referral"
+    }
+  },
+  "claims": {
+    "pain": {
+      "text": "Severe pain out of proportion to the apparent infection is a warning sign requiring reassessment.",
+      "quote": "- has severe pain out of proportion to the infection or",
+      "source_id": "pain"
+    },
+    "rapid": {
+      "text": "Rapid or significant worsening at any time warrants reassessment.",
+      "quote": "Reassess people with cellulitis or erysipelas if symptoms worsen rapidly or significantly at any time, do not start to improve within 2 to 3 days, or the person:",
+      "source_id": "rapid"
+    },
+    "spread": {
+      "text": "Assess swelling and spread as well as redness; redness can be less visible on darker skin.",
+      "quote": "has redness or swelling spreading beyond the initial presentation (taking into account that some initial spreading may occur, and that redness may be less visible on darker skin tones)",
+      "source_id": "spread"
+    },
+    "systemic": {
+      "text": "A patient becoming very unwell systemically is another reason to reassess urgently.",
+      "quote": "- becomes systemically very unwell or",
+      "source_id": "systemic"
+    },
+    "image": {
+      "text": "When the presentation is unclear, imaging may help identify swelling or soft-tissue fluid.",
+      "quote": "При неясной клинической картине выполняют ультразвуковое исследование мягких тканей (одна анатомическая зона) и (или) компьютерную томографию мягких тканей с контрастированием, что позволяет обнаружить отек и скопление жидкости в мягких тканях.",
+      "source_id": "image"
+    },
+    "limit": {
+      "text": "Imaging is not definitive for necrotising fasciitis; the Russian guideline describes operative confirmation.",
+      "quote": "Однако ни один метод визуализации не позволяет поставить окончательный диагноз некротического фасциита, который может быть установлен только во время операции",
+      "source_id": "limit"
+    },
+    "hospital": {
+      "text": "NICE recommends hospital referral when signs suggest necrotising fasciitis or another serious complication.",
+      "quote": "Refer people to hospital if they have any symptoms or signs suggesting a more serious illness or condition, such as orbital cellulitis, osteomyelitis, septic arthritis, necrotising fasciitis or sepsis.",
+      "source_id": "hospital"
+    },
+    "surgery": {
+      "text": "The NHS Borders local pathway calls for urgent surgical referral for suspected necrotising fasciitis; use the emergency surgical route applicable in your setting.",
+      "quote": "Urgent surgical referral.",
+      "source_id": "surgery"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Notice when pain is out of proportion",
+      "body": [
+        "Severe pain out of proportion to the apparent infection is a warning sign requiring reassessment.",
+        "The Russian Ministry source discusses necrotising soft-tissue infection in adult sepsis. NICE covers hospital referral and NHS Borders describes a local surgical escalation pathway. Do not delay urgent assessment for a definitive imaging result."
+      ],
+      "cite": [
+        "pain"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "Which finding should heighten concern when reassessing an adult with a painful soft-tissue infection?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Severe pain out of proportion to the visible findings"
+            },
+            {
+              "key": "B",
+              "text": "Mild discomfort that is steadily improving"
+            },
+            {
+              "key": "C",
+              "text": "A small, unchanged area without symptoms"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Disproportionate pain is a warning sign, not a diagnosis by itself.",
+          "claim": "pain"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Check the trajectory and visible changes",
+      "body": [
+        "Rapid or significant worsening at any time warrants reassessment.",
+        "Assess swelling and spread as well as redness; redness can be less visible on darker skin."
+      ],
+      "cite": [
+        "rapid",
+        "spread"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Assess systemic deterioration",
+      "body": [
+        "A patient becoming very unwell systemically is another reason to reassess urgently."
+      ],
+      "cite": [
+        "systemic"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Use imaging as an adjunct, not a gate",
+      "body": [
+        "When the presentation is unclear, imaging may help identify swelling or soft-tissue fluid.",
+        "Imaging is not definitive for necrotising fasciitis; the Russian guideline describes operative confirmation."
+      ],
+      "cite": [
+        "image",
+        "limit"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "Clinical concern for necrotising fasciitis remains after non-definitive imaging. Can imaging alone settle the diagnosis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes. An equivocal scan rules it out"
+            },
+            {
+              "key": "B",
+              "text": "No. Maintain concern and obtain urgent surgical assessment"
+            },
+            {
+              "key": "C",
+              "text": "Yes. No specialist input is needed"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Imaging is an adjunct and does not replace specialist assessment when suspicion is high.",
+          "claim": "limit"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Refer to hospital when concerned",
+      "body": [
+        "NICE recommends hospital referral when signs suggest necrotising fasciitis or another serious complication."
+      ],
+      "cite": [
+        "hospital"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Escalate to the urgent surgical team",
+      "body": [
+        "The NHS Borders local pathway calls for urgent surgical referral for suspected necrotising fasciitis; use the emergency surgical route applicable in your setting.",
+        "NICE recommends hospital referral when signs suggest necrotising fasciitis or another serious complication."
+      ],
+      "cite": [
+        "surgery",
+        "hospital"
+      ],
+      "checks": [
+        {
+          "id": "check-6",
+          "stem": "An adult has rapidly worsening findings and severe disproportionate pain, and you suspect necrotising infection. What is the appropriate disposition?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Routine outpatient review if symptoms persist"
+            },
+            {
+              "key": "B",
+              "text": "Wait for a definitive imaging report before referral"
+            },
+            {
+              "key": "C",
+              "text": "Urgent hospital assessment with surgical escalation"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Suspected necrotising infection warrants escalation without waiting for certainty.",
+          "claim": "hospital"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "dermatology",
+  "source": {
+    "title": "Минздрав России: Сепсис у взрослых, подраздел о некротических инфекциях мягких тканей",
+    "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-sepsis-u-vzroslykh-odobreny-minzdravom/klinicheskie-rekomendatsii_1/2/2.4-instrumentalnye-diagnosticheskie-issledovaniia/5_2/",
+    "language": "ru",
+    "section": "5, возможности визуализации при неясной картине"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

@@ -1,0 +1,256 @@
+{
+  "slug": "surgical-infection-and-wounds",
+  "subject_slug": "general-surgery",
+  "topic_slug": "surgical-infection-and-wounds",
+  "title": "Recognise possible infection in a caesarean wound",
+  "summary": "Recognise concerning wound changes after caesarean birth and arrange prompt clinical review.",
+  "minutes": 8,
+  "sources": {
+    "local": {
+      "title": "Минздрав России: Послеродовые инфекционные осложнения, критерии ИОХВ",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_481530/4308f8c81a96b68bd85888e79834d9c4d7e93c33/",
+      "language": "ru",
+      "section": "Послеродовые осложнения, местные признаки ИОХВ"
+    },
+    "pus": {
+      "title": "Минздрав России: Послеродовые инфекционные осложнения, критерии ИОХВ",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_481530/4308f8c81a96b68bd85888e79834d9c4d7e93c33/",
+      "language": "ru",
+      "section": "Послеродовые осложнения, гнойное отделяемое"
+    },
+    "fever": {
+      "title": "Минздрав России: Послеродовые инфекционные осложнения, критерии ИОХВ",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_481530/4308f8c81a96b68bd85888e79834d9c4d7e93c33/",
+      "language": "ru",
+      "section": "Послеродовые осложнения, повышение температуры"
+    },
+    "separate": {
+      "title": "NICE NG125: Surgical site infections, recognition and contact advice",
+      "url": "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations",
+      "language": "en",
+      "section": "Terms used, surgical site infection and wound edges"
+    },
+    "trend": {
+      "title": "NHS: Caesarean section recovery, when to get medical advice",
+      "url": "https://www.nhs.uk/tests-and-treatments/caesarean-section/recovery/",
+      "language": "en",
+      "section": "When to get medical advice, worsening wound signs"
+    },
+    "smell": {
+      "title": "NHS: Caesarean section recovery, when to get medical advice",
+      "url": "https://www.nhs.uk/tests-and-treatments/caesarean-section/recovery/",
+      "language": "en",
+      "section": "When to get medical advice, wound discharge"
+    },
+    "contact": {
+      "title": "NICE NG125: Surgical site infections, recognition and contact advice",
+      "url": "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.3, symptoms and who to contact"
+    },
+    "prompt": {
+      "title": "NHS: Caesarean section recovery, when to get medical advice",
+      "url": "https://www.nhs.uk/tests-and-treatments/caesarean-section/recovery/",
+      "language": "en",
+      "section": "When to get medical advice, timing and contact"
+    }
+  },
+  "claims": {
+    "local": {
+      "text": "Local pain, swelling, redness and warmth around the caesarean incision are signs to assess for infection.",
+      "quote": "- локализованная боль, отек, гиперемия, повышение местной температуры уплотнение в области послеоперационной раны.",
+      "source_id": "local"
+    },
+    "pus": {
+      "text": "Purulent drainage from the caesarean wound is a warning sign.",
+      "quote": "- гнойное отделяемое из раны;",
+      "source_id": "pus"
+    },
+    "fever": {
+      "text": "The Russian postpartum guideline lists temperature above 38 °C among its surgical-site infection criteria.",
+      "quote": "- повышение температуры тела > 38 °C;",
+      "source_id": "fever"
+    },
+    "separate": {
+      "text": "A wound infection can interfere with healing and cause the wound edges to separate.",
+      "quote": "Infection in the surgical wound may prevent healing, causing the wound edges to separate",
+      "source_id": "separate"
+    },
+    "trend": {
+      "text": "Increasing redness, pain and swelling are warning changes after caesarean birth.",
+      "quote": "- your wound becomes more red, painful and swollen",
+      "source_id": "trend"
+    },
+    "smell": {
+      "text": "Foul-smelling fluid from the caesarean incision warrants medical advice even without obvious pus.",
+      "quote": "- a discharge of pus or foul-smelling fluid from your wound",
+      "source_id": "smell"
+    },
+    "contact": {
+      "text": "Before discharge, explain what signs to watch for and whom to contact if infection is suspected.",
+      "quote": "Offer patients and carers information and advice about how to recognise a surgical site infection and who to contact if they are concerned.",
+      "source_id": "contact"
+    },
+    "prompt": {
+      "text": "NHS advice is to contact the midwife or GP straight away for concerning symptoms after caesarean birth; use the equivalent contact in your setting.",
+      "quote": "Contact your midwife or a GP straight away if you have any of the following symptoms after a caesarean:",
+      "source_id": "prompt"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Look for local changes around the incision",
+      "body": [
+        "Local pain, swelling, redness and warmth around the caesarean incision are signs to assess for infection.",
+        "This General Surgery topic uses a single postoperative example: a caesarean incision. The Russian Ministry source is the postpartum infection guideline; the UK sources are NICE surgical-site infection guidance and NHS caesarean recovery advice. The Russian criteria are not presented as a universal rule for all operations."
+      ],
+      "cite": [
+        "local"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Ask whether redness, pain or swelling is increasing",
+      "body": [
+        "Increasing redness, pain and swelling are warning changes after caesarean birth."
+      ],
+      "cite": [
+        "trend"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "Which change after caesarean birth makes wound infection more concerning?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Increasing pain, redness and swelling around the incision"
+            },
+            {
+              "key": "B",
+              "text": "Discomfort that is steadily improving"
+            },
+            {
+              "key": "C",
+              "text": "An intact incision without new symptoms"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Worsening local findings warrant review.",
+          "claim": "trend"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Recognise concerning drainage",
+      "body": [
+        "Purulent drainage from the caesarean wound is a warning sign.",
+        "Foul-smelling fluid from the caesarean incision warrants medical advice even without obvious pus."
+      ],
+      "cite": [
+        "pus",
+        "smell"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Check fever and wound healing",
+      "body": [
+        "The Russian postpartum guideline lists temperature above 38 °C among its surgical-site infection criteria.",
+        "A wound infection can interfere with healing and cause the wound edges to separate."
+      ],
+      "cite": [
+        "fever",
+        "separate"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Give the patient a clear contact plan",
+      "body": [
+        "Before discharge, explain what signs to watch for and whom to contact if infection is suspected."
+      ],
+      "cite": [
+        "contact"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "What should a patient know before discharge after caesarean birth?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Only the date of the next routine check"
+            },
+            {
+              "key": "B",
+              "text": "Which wound changes to look for and who to call if concerned"
+            },
+            {
+              "key": "C",
+              "text": "That any concerns should wait until the next routine visit"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Discharge advice should cover both recognition and the contact route.",
+          "claim": "contact"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Arrange prompt clinical review for concern",
+      "body": [
+        "NHS advice is to contact the midwife or GP straight away for concerning symptoms after caesarean birth; use the equivalent contact in your setting."
+      ],
+      "cite": [
+        "prompt"
+      ],
+      "checks": [
+        {
+          "id": "check-6",
+          "stem": "A patient at home notices new pus from the caesarean wound. What is the appropriate next step?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for the routine check regardless of symptoms"
+            },
+            {
+              "key": "B",
+              "text": "Do not contact anyone unless a fever develops"
+            },
+            {
+              "key": "C",
+              "text": "Contact the named postpartum service or clinician promptly for assessment"
+            }
+          ],
+          "correct": "C",
+          "explanation": "A concerning wound change calls for prompt assessment; fever is not a prerequisite.",
+          "claim": "prompt"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "general surgery",
+  "source": {
+    "title": "Минздрав России: Послеродовые инфекционные осложнения, критерии ИОХВ",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_481530/4308f8c81a96b68bd85888e79834d9c4d7e93c33/",
+    "language": "ru",
+    "section": "Послеродовые осложнения, местные признаки ИОХВ"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
