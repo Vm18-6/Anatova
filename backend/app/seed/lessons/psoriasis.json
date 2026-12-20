@@ -1,0 +1,283 @@
+{
+  "slug": "psoriasis",
+  "subject_slug": "dermatology",
+  "topic_slug": "psoriasis",
+  "title": "Adult plaque psoriasis: assessment and referral",
+  "summary": "Recognise plaques, assess impact beyond surface area and distinguish stable disease from urgent presentations.",
+  "minutes": 8,
+  "sources": {
+    "plaques": {
+      "title": "Минздрав России: Псориаз, 234_3 (2026)",
+      "url": "https://cr.minzdrav.gov.ru/view-cr/234_3",
+      "language": "ru",
+      "section": "1.6, клиническая картина бляшечного псориаза"
+    },
+    "extent": {
+      "title": "NICE CG153: Psoriasis, assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg153/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.1.3, extent and high-impact sites"
+    },
+    "life": {
+      "title": "NICE CG153: Psoriasis, assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg153/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.1.7, effect on daily living"
+    },
+    "topical": {
+      "title": "NICE CG153: Psoriasis, assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg153/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.2.1, initial topical treatment of adult trunk/limb psoriasis"
+    },
+    "refer-one": {
+      "title": "NICE CG153: Psoriasis, assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg153/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.1.10, diagnostic uncertainty, extent and inadequate topical control"
+    },
+    "refer-impact": {
+      "title": "NICE CG153: Psoriasis, assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg153/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.1.10, major nail or wellbeing impact"
+    },
+    "today": {
+      "title": "NICE CG153: Psoriasis, assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg153/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.1.11, immediate same-day specialist assessment"
+    },
+    "psa": {
+      "title": "NICE CG153: Psoriasis, assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg153/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.2.1, annual assessment for arthritis"
+    },
+    "pest": {
+      "title": "NICE CG153: Psoriasis, assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg153/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.2.2, screening and axial limitation"
+    },
+    "rheum": {
+      "title": "NICE CG153: Psoriasis, assessment and management",
+      "url": "https://www.nice.org.uk/guidance/cg153/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.2.3, referral when arthritis suspected"
+    }
+  },
+  "claims": {
+    "plaques": {
+      "text": "Plaque psoriasis commonly presents with sharply defined pink-red papules that merge into plaques with silvery-white scale.",
+      "quote": "Псориаз обыкновенный (вульгарный, бляшечный) характеризуется появлением на коже папулезных элементов розово-красного цвета с четкими границами, склонных к слиянию и образованию бляшек различных очертаний и величины, покрытых серебристо-белыми чешуйками.",
+      "source_id": "plaques"
+    },
+    "extent": {
+      "text": "Record affected surface area and check nails and high-impact sites such as the scalp, face, palms, soles, flexures and genital skin.",
+      "quote": "- the body surface area affected\n- any involvement of nails, high-impact and difficult-to-treat sites (for example, the face, scalp, palms, soles, flexures and genitals)",
+      "source_id": "extent"
+    },
+    "life": {
+      "text": "Ask how psoriasis affects daily functioning. The area involved is not the whole severity assessment.",
+      "quote": "what aspects of their daily living are affected by the person's psoriasis",
+      "source_id": "life"
+    },
+    "topical": {
+      "text": "For adult trunk or limb psoriasis, NICE offers a potent topical corticosteroid plus topical vitamin D or a vitamin D analogue as initial treatment for up to four weeks.",
+      "quote": "Offer a potent corticosteroid applied once daily plus vitamin D or a vitamin D analogue applied once daily (applied separately, 1 in the morning and the other in the evening) for up to 4 weeks as initial treatment for adults with trunk or limb psoriasis.",
+      "source_id": "topical"
+    },
+    "refer-one": {
+      "text": "Seek dermatology advice for diagnostic uncertainty, severe or extensive disease (for example over 10% of body surface), or poor control with topical care.",
+      "quote": "- there is diagnostic uncertainty or\n- any type of psoriasis is severe or extensive, for example, more than 10% of the body surface area is affected or\n- any type of psoriasis cannot be controlled with topical treatment or",
+      "source_id": "refer-one"
+    },
+    "refer-impact": {
+      "text": "Major functional or cosmetic nail involvement or substantial physical, psychological or social impact also warrants specialist advice.",
+      "quote": "- nail disease has a major functional or cosmetic impact or\n- any type of psoriasis is having a major impact on a person's physical, psychological or social wellbeing. [2012]",
+      "source_id": "refer-impact"
+    },
+    "today": {
+      "text": "Generalised pustular psoriasis or erythroderma requires immediate same-day specialist assessment and treatment.",
+      "quote": "People with generalised pustular psoriasis or erythroderma should be referred immediately for same-day specialist assessment and treatment.",
+      "source_id": "today"
+    },
+    "psa": {
+      "text": "Offer assessment for psoriatic arthritis at least annually.",
+      "quote": "Offer annual assessment for psoriatic arthritis to people with any type of psoriasis.",
+      "source_id": "psa"
+    },
+    "pest": {
+      "text": "PEST is an adult screening tool but does not detect axial arthritis or inflammatory back pain.",
+      "quote": "Use a validated tool to assess adults for psoriatic arthritis in primary care and specialist settings, for example, the Psoriasis Epidemiological Screening Tool (PEST). Be aware that the PEST does not detect axial arthritis or inflammatory back pain.",
+      "source_id": "pest"
+    },
+    "rheum": {
+      "text": "Refer to a rheumatologist as soon as psoriatic arthritis is suspected.",
+      "quote": "As soon as psoriatic arthritis is suspected, refer the person to a rheumatologist for assessment and advice about planning their care.",
+      "source_id": "rheum"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise the plaque pattern",
+      "body": [
+        "Plaque psoriasis commonly presents with sharply defined pink-red papules that merge into plaques with silvery-white scale."
+      ],
+      "cite": [
+        "plaques"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "measure",
+      "title": "Assess extent, location and daily impact",
+      "body": [
+        "Record affected surface area and check nails and high-impact sites such as the scalp, face, palms, soles, flexures and genital skin.",
+        "Ask how psoriasis affects daily functioning. The area involved is not the whole severity assessment.",
+        "Major functional or cosmetic nail involvement or substantial physical, psychological or social impact also warrants specialist advice."
+      ],
+      "cite": [
+        "extent",
+        "life",
+        "refer-impact"
+      ],
+      "checks": [
+        {
+          "id": "hands",
+          "stem": "Can a small area of psoriasis still justify referral?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No, only surface area matters"
+            },
+            {
+              "key": "B",
+              "text": "Yes, if the impact is major"
+            },
+            {
+              "key": "C",
+              "text": "Only if all plaques are on the back"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Function and wellbeing can determine referral even with limited area.",
+          "claim": "refer-impact"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "stable",
+      "title": "Scope initial topical treatment to the site",
+      "body": [
+        "For adult trunk or limb psoriasis, NICE offers a potent topical corticosteroid plus topical vitamin D or a vitamin D analogue as initial treatment for up to four weeks.",
+        "This example is for trunk and limbs, not face, flexures or genitals."
+      ],
+      "cite": [
+        "topical"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "routine",
+      "title": "Escalate when diagnosis or control is difficult",
+      "body": [
+        "Seek dermatology advice for diagnostic uncertainty, severe or extensive disease (for example over 10% of body surface), or poor control with topical care.",
+        "In the NICE pathway, small affected area does not rule out a need for dermatology advice if difficult sites, nails or wellbeing are substantially affected."
+      ],
+      "cite": [
+        "refer-one"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "urgent",
+      "title": "Recognise a same-day emergency",
+      "body": [
+        "Generalised pustular psoriasis or erythroderma requires immediate same-day specialist assessment and treatment."
+      ],
+      "cite": [
+        "today"
+      ],
+      "checks": [
+        {
+          "id": "pustules",
+          "stem": "What is the route for suspected generalised pustular psoriasis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Immediate same-day specialist assessment"
+            },
+            {
+              "key": "B",
+              "text": "Wait for the next scheduled appointment"
+            },
+            {
+              "key": "C",
+              "text": "Assess only after topical treatment fails"
+            }
+          ],
+          "correct": "A",
+          "explanation": "This unstable form requires immediate specialist assessment.",
+          "claim": "today"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "joints",
+      "title": "Ask about joint and axial symptoms",
+      "body": [
+        "Offer assessment for psoriatic arthritis at least annually.",
+        "PEST is an adult screening tool but does not detect axial arthritis or inflammatory back pain.",
+        "Refer to a rheumatologist as soon as psoriatic arthritis is suspected."
+      ],
+      "cite": [
+        "psa",
+        "pest",
+        "rheum"
+      ],
+      "checks": [
+        {
+          "id": "axial",
+          "stem": "Does a negative PEST exclude inflammatory back pain?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, in all cases"
+            },
+            {
+              "key": "B",
+              "text": "Yes, if skin lesions are limited"
+            },
+            {
+              "key": "C",
+              "text": "No, assess axial symptoms separately"
+            }
+          ],
+          "correct": "C",
+          "explanation": "PEST does not detect axial arthritis.",
+          "claim": "pest"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "dermatology",
+  "source": {
+    "title": "Минздрав России: Псориаз, 234_3 (2026)",
+    "url": "https://cr.minzdrav.gov.ru/view-cr/234_3",
+    "language": "ru",
+    "section": "1.6, клиническая картина бляшечного псориаза"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

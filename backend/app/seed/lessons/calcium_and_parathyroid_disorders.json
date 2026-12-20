@@ -1,0 +1,308 @@
+{
+  "slug": "calcium-and-parathyroid-disorders",
+  "subject_slug": "endocrinology",
+  "topic_slug": "calcium-and-parathyroid-disorders",
+  "title": "Suspected primary hyperparathyroidism in adults",
+  "summary": "Confirm the calcium pattern, interpret parathyroid hormone, and assess renal and skeletal consequences.",
+  "minutes": 8,
+  "sources": {
+    "repeat": {
+      "title": "NICE NG132: Hyperparathyroidism (primary)",
+      "url": "https://www.nice.org.uk/guidance/ng132/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.4, repeat adjusted calcium"
+    },
+    "pth": {
+      "title": "NICE NG132: Hyperparathyroidism (primary)",
+      "url": "https://www.nice.org.uk/guidance/ng132/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.5, PTH after persistent abnormal calcium"
+    },
+    "paired": {
+      "title": "NICE NG132: Hyperparathyroidism (primary)",
+      "url": "https://www.nice.org.uk/guidance/ng132/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.6, measure PTH with concurrent calcium"
+    },
+    "uk-ion": {
+      "title": "NICE NG132: Hyperparathyroidism (primary)",
+      "url": "https://www.nice.org.uk/guidance/ng132/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.3, NICE initial testing"
+    },
+    "ru-ion": {
+      "title": "Минздрав России: Первичный гиперпаратиреоз, 88_5 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=88_5&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.3, исследование кальция и ПТГ при подозрении на ПГПТ"
+    },
+    "pattern": {
+      "title": "Минздрав России: Первичный гиперпаратиреоз, 88_5 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=88_5&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6, гиперкальциемический вариант"
+    },
+    "low": {
+      "title": "NICE NG132: Hyperparathyroidism (primary)",
+      "url": "https://www.nice.org.uk/guidance/ng132/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.10, suppressed PTH suggests alternatives"
+    },
+    "urine": {
+      "title": "NICE NG132: Hyperparathyroidism (primary)",
+      "url": "https://www.nice.org.uk/guidance/ng132/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.2, assess urine calcium to distinguish FHH"
+    },
+    "organ": {
+      "title": "NICE NG132: Hyperparathyroidism (primary)",
+      "url": "https://www.nice.org.uk/guidance/ng132/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.3, renal function, DXA and renal imaging"
+    },
+    "surgeon": {
+      "title": "NICE NG132: Hyperparathyroidism (primary)",
+      "url": "https://www.nice.org.uk/guidance/ng132/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.1, referral criteria after confirmed diagnosis"
+    },
+    "surgeon-route": {
+      "title": "NICE NG132: Hyperparathyroidism (primary)",
+      "url": "https://www.nice.org.uk/guidance/ng132/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.1, surgical assessment after confirmed diagnosis"
+    },
+    "localise": {
+      "title": "NICE NG132: Hyperparathyroidism (primary)",
+      "url": "https://www.nice.org.uk/guidance/ng132/chapter/Recommendations",
+      "language": "en",
+      "section": "1.4.1, preoperative imaging serves surgical planning"
+    }
+  },
+  "claims": {
+    "repeat": {
+      "text": "NICE repeats albumin-adjusted calcium at least once if it is at least 2.6 mmol/L, or at least 2.5 mmol/L with features of primary hyperparathyroidism.",
+      "quote": "Repeat the albumin-adjusted serum calcium measurement at least once if the first measurement is either:\n\n- 2.6 mmol/litre or above or\n- 2.5 mmol/litre or above and features of primary hyperparathyroidism are present.",
+      "source_id": "repeat"
+    },
+    "pth": {
+      "text": "NICE measures PTH after the relevant calcium threshold is met on at least two separate occasions.",
+      "quote": "Measure parathyroid hormone (PTH) for people whose albumin-adjusted serum calcium level is either:\n\n- 2.6 mmol/litre or above on at least 2 separate occasions or\n- 2.5 mmol/litre or above on at least 2 separate occasions and primary hyperparathyroidism is suspected.",
+      "source_id": "pth"
+    },
+    "paired": {
+      "text": "Measure PTH with a concurrent albumin-adjusted calcium to interpret the pair.",
+      "quote": "When measuring PTH, use a random sample and do a concurrent measurement of the albumin-adjusted serum calcium level.",
+      "source_id": "paired"
+    },
+    "uk-ion": {
+      "text": "NICE does not use ionised calcium in its initial diagnostic testing pathway.",
+      "quote": "Do not measure ionised calcium when testing for primary hyperparathyroidism.",
+      "source_id": "uk-ion"
+    },
+    "ru-ion": {
+      "text": "Russian measures total calcium with albumin adjustment and/or ionised calcium with PTH, rather than adopting the NICE restriction on ionised calcium.",
+      "quote": "рекомендуется исследование уровня общего кальция, альбумина (с расчетом альбумин скорректированного кальция) и/или ионизированного кальция, исследование уровня паратиреоидного гормона",
+      "source_id": "ru-ion"
+    },
+    "pattern": {
+      "text": "In the Russian description, the usual hypercalcaemic pattern is elevated calcium with elevated or, less often, high-normal PTH.",
+      "quote": "характеризующийся повышением уровня кальция сыворотки крови в сочетании с повышенным (редко высоко-нормальным) уровнем ПТГ.",
+      "source_id": "pattern"
+    },
+    "low": {
+      "text": "If PTH is below the reference range, investigate alternatives, including malignancy.",
+      "quote": "Look for alternative diagnoses, including malignancy, if the person's PTH is below the lower limit of the reference range.",
+      "source_id": "low"
+    },
+    "urine": {
+      "text": "After the initial assessment, urinary calcium testing helps distinguish primary hyperparathyroidism from familial hypocalciuric hypercalcaemia.",
+      "quote": "To differentiate primary hyperparathyroidism from familial hypocalciuric hypercalcaemia, measure urine calcium excretion using any one of the following tests:",
+      "source_id": "urine"
+    },
+    "organ": {
+      "text": "After confirmation, assess symptoms and comorbidities, renal function, bone density with DXA and the renal tract by ultrasound.",
+      "quote": "- assess symptoms and comorbidities \n- measure eGFR (estimated glomerular filtration rate) or serum creatinine \n- do a DXA (dual-energy X‑ray absorptiometry) scan of the lumbar spine, distal radius and hip\n- do an ultrasound scan of the renal tract.",
+      "source_id": "organ"
+    },
+    "surgeon": {
+      "text": "NICE refers confirmed cases for surgical assessment if there are hypercalcaemic symptoms, end-organ disease, or adjusted calcium of at least 2.85 mmol/L.",
+      "quote": "symptoms of hypercalcaemia such as thirst, frequent or excessive urination, or constipation or\n- end-organ disease (renal stones, fragility fractures or osteoporosis) or\n- an albumin-adjusted serum calcium level of 2.85 mmol/litre or above.",
+      "source_id": "surgeon"
+    },
+    "surgeon-route": {
+      "text": "Refer eligible confirmed cases to a surgeon with expertise in parathyroid surgery.",
+      "quote": "Refer people with a confirmed diagnosis of primary hyperparathyroidism to a surgeon with expertise in parathyroid surgery if they have:",
+      "source_id": "surgeon-route"
+    },
+    "localise": {
+      "text": "Use preoperative imaging when it informs the operative approach, not as the first biochemical diagnostic test.",
+      "quote": "Offer preoperative imaging (usually ultrasound) to people having surgery for primary hyperparathyroidism if it will inform the surgical approach.",
+      "source_id": "localise"
+    }
+  },
+  "steps": [
+    {
+      "id": "repeat",
+      "title": "Confirm the calcium abnormality",
+      "body": [
+        "NICE repeats albumin-adjusted calcium at least once if it is at least 2.6 mmol/L, or at least 2.5 mmol/L with features of primary hyperparathyroidism."
+      ],
+      "cite": [
+        "repeat"
+      ],
+      "checks": [
+        {
+          "id": "repeat",
+          "stem": "Adjusted calcium is 2.67 mmol/L on one stable outpatient sample. What does NICE advise next?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Diagnose from one sample"
+            },
+            {
+              "key": "B",
+              "text": "Repeat adjusted calcium"
+            },
+            {
+              "key": "C",
+              "text": "Start localization imaging first"
+            }
+          ],
+          "correct": "B",
+          "explanation": "NICE repeats the test before proceeding in this routine pathway.",
+          "claim": "repeat"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "pth",
+      "title": "Interpret calcium and PTH together",
+      "body": [
+        "NICE measures PTH after the relevant calcium threshold is met on at least two separate occasions.",
+        "Measure PTH with a concurrent albumin-adjusted calcium to interpret the pair.",
+        "In the Russian description, the usual hypercalcaemic pattern is elevated calcium with elevated or, less often, high-normal PTH."
+      ],
+      "cite": [
+        "pth",
+        "paired",
+        "pattern"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "regions",
+      "title": "Keep the regional testing pathways separate",
+      "body": [
+        "NICE does not use ionised calcium in its initial diagnostic testing pathway.",
+        "Russian 88_5 measures total calcium with albumin adjustment and/or ionised calcium with PTH, rather than adopting the NICE restriction on ionised calcium.",
+        "The two approaches are guideline-specific. Do not import the Russian ionised calcium option into the NICE initial testing sequence."
+      ],
+      "cite": [
+        "uk-ion",
+        "ru-ion"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "alternatives",
+      "title": "Test plausible alternatives",
+      "body": [
+        "If PTH is below the reference range, investigate alternatives, including malignancy.",
+        "After the initial assessment, urinary calcium testing helps distinguish primary hyperparathyroidism from familial hypocalciuric hypercalcaemia."
+      ],
+      "cite": [
+        "low",
+        "urine"
+      ],
+      "checks": [
+        {
+          "id": "suppressed",
+          "stem": "Which finding redirects the evaluation toward causes other than primary hyperparathyroidism?",
+          "options": [
+            {
+              "key": "A",
+              "text": "PTH below its reference range"
+            },
+            {
+              "key": "B",
+              "text": "A history of kidney stones alone"
+            },
+            {
+              "key": "C",
+              "text": "The mere fact that calcium was repeated"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Suppressed PTH prompts evaluation for alternative causes of hypercalcaemia.",
+          "claim": "low"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "damage",
+      "title": "Assess kidneys and bones after confirmation",
+      "body": [
+        "After confirmation, assess symptoms and comorbidities, renal function, bone density with DXA and the renal tract by ultrasound."
+      ],
+      "cite": [
+        "organ"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "referral",
+      "title": "Separate surgical referral from diagnosis",
+      "body": [
+        "Refer eligible confirmed cases to a surgeon with expertise in parathyroid surgery.",
+        "NICE refers confirmed cases for surgical assessment if there are hypercalcaemic symptoms, end-organ disease, or adjusted calcium of at least 2.85 mmol/L.",
+        "Use preoperative imaging when it informs the operative approach, not as the first biochemical diagnostic test."
+      ],
+      "cite": [
+        "surgeon-route",
+        "surgeon",
+        "localise"
+      ],
+      "checks": [
+        {
+          "id": "stone",
+          "stem": "A patient has confirmed primary hyperparathyroidism and renal stones. What does NICE advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for a localizing scan before referral in every case"
+            },
+            {
+              "key": "B",
+              "text": "Exclude disease because there are stones"
+            },
+            {
+              "key": "C",
+              "text": "Refer for parathyroid surgical assessment"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Renal stones are an example of end-organ disease supporting referral.",
+          "claim": "surgeon"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "endocrinology",
+  "source": {
+    "title": "Минздрав России: Первичный гиперпаратиреоз, 88_5 (2025)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=88_5&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "2.3, исследование кальция и ПТГ при подозрении на ПГПТ"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
