@@ -1,0 +1,295 @@
+{
+  "slug": "red-eye",
+  "subject_slug": "ophthalmology",
+  "topic_slug": "red-eye",
+  "title": "Triage of a painful red eye in adults",
+  "summary": "Use pain, vision change, photophobia and contact lens history to distinguish routine presentations from eye emergencies.",
+  "minutes": 9,
+  "sources": {
+    "red-flags": {
+      "title": "NHS: Red eye",
+      "url": "https://www.nhs.uk/symptoms/red-eye/",
+      "language": "en",
+      "section": "Immediate action required for red eye, vision change or photophobia"
+    },
+    "lens-triage": {
+      "title": "NHS: Red eye",
+      "url": "https://www.nhs.uk/symptoms/red-eye/",
+      "language": "en",
+      "section": "Urgent advice for a very painful red eye or a red eye in a contact lens wearer"
+    },
+    "angle-clues": {
+      "title": "Moorfields Eye Hospital: Red eyes and red flags",
+      "url": "https://www.moorfields.nhs.uk/private/refer-to-us/for-healthcare-professionals/news-and-articles/red-eyes-and-red-flags-when-to-refer",
+      "language": "en",
+      "section": "Acute angle closure glaucoma, key characteristics"
+    },
+    "angle-urgent": {
+      "title": "Moorfields Eye Hospital: Red eyes and red flags",
+      "url": "https://www.moorfields.nhs.uk/private/refer-to-us/for-healthcare-professionals/news-and-articles/red-eyes-and-red-flags-when-to-refer",
+      "language": "en",
+      "section": "Acute angle closure glaucoma, referral"
+    },
+    "russia": {
+      "title": "Минздрав России: Глаукома первичная закрытоугольная",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_483686/26c2ad403d4d318305da5817c9552ff2af43d89e/",
+      "language": "ru",
+      "section": "6. Организация оказания медицинской помощи, основные принципы при остром приступе"
+    },
+    "keratitis": {
+      "title": "College of Optometrists: Microbial keratitis, v15 (2026)",
+      "url": "https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines/microbialkeratitis_bacterial_fungal",
+      "language": "en",
+      "section": "Overview, symptoms and contact lens risk"
+    },
+    "k-urgent": {
+      "title": "NICE CKS: Conjunctivitis, infective",
+      "url": "https://cks.nice.org.uk/topics/conjunctivitis-infective/management/referral/",
+      "language": "en",
+      "section": "Who should I refer to ophthalmology? Urgent assessment list, significant keratitis or ulceration"
+    },
+    "lens-cornea": {
+      "title": "NICE CKS: Conjunctivitis, infective",
+      "url": "https://cks.nice.org.uk/topics/conjunctivitis-infective/management/referral/",
+      "language": "en",
+      "section": "Who should I refer to ophthalmology? Urgent assessment list, corneal involvement with soft contact lenses"
+    },
+    "same-day": {
+      "title": "College of Optometrists: Microbial keratitis, v15 (2026)",
+      "url": "https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines/microbialkeratitis_bacterial_fungal",
+      "language": "en",
+      "section": "Plain language summary, same-day referral for more serious microbial keratitis"
+    },
+    "conj": {
+      "title": "NHS: Conjunctivitis",
+      "url": "https://www.nhs.uk/conditions/conjunctivitis/",
+      "language": "en",
+      "section": "Symptoms of conjunctivitis"
+    },
+    "routine": {
+      "title": "Moorfields Eye Hospital: When to refer",
+      "url": "https://www.moorfields.nhs.uk/for-health-professionals/referring/when-to-refer",
+      "language": "en",
+      "section": "Not emergencies, routine referral if unable to manage in practice"
+    }
+  },
+  "claims": {
+    "red_flags": {
+      "text": "NHS public triage advises immediate emergency assessment for a red eye with new visual change or pain on looking at light.",
+      "quote": "## Immediate action required: Call 999 or go to A&E if: \n\nYou have a red eye and:\n\n- you have any changes to your sight, like wavy lines, flashing or loss of vision\n- it hurts to look at light",
+      "source_id": "red-flags"
+    },
+    "lens_triage": {
+      "text": "A very painful red eye, or any red eye in a contact lens wearer, needs urgent assessment under NHS triage. More severe red flags follow the immediate emergency pathway.",
+      "quote": "## Urgent advice: Ask for an urgent appointment with a GP or optician, or get help from NHS 111 if: \n\n- your baby has red eyes and they're less than 28 days old\n- your eye is very painful and red\n- you have a red eye and wear contact lenses – you could have an eye infection",
+      "source_id": "lens-triage"
+    },
+    "angle_clues": {
+      "text": "Acute angle closure can present with a suddenly painful, usually unilateral red eye, halos and sometimes headache or nausea.",
+      "quote": "Sudden increase in the pressure within one eye which becomes red and painful.\n- Usually unilateral presentation.\n- Acute or chronic history such as occasional glare and haloes around lights, especially at night when pupils are dilated.\n- Sometimes associated gentle frontal headache, nausea",
+      "source_id": "angle-clues"
+    },
+    "angle_urgent": {
+      "text": "Moorfields advises immediate referral when acute angle closure is suspected.",
+      "quote": "If you suspect an angle closure, it needs an immediate referral.",
+      "source_id": "angle-urgent"
+    },
+    "russia": {
+      "text": "The Russian guideline describes emergency measures before hospital and early admission if the acute attack has not resolved.",
+      "quote": "2) Проведение комплекса неотложных лечебных мероприятий на догоспитальном этапе.\n\n3) Ранняя госпитализация при отсутствии купирования острого приступа глаукомы.",
+      "source_id": "russia"
+    },
+    "keratitis": {
+      "text": "Microbial keratitis can cause unilateral pain and redness, marked photophobia, blurred vision and sometimes discharge. Contact lens use is an important clue.",
+      "quote": "Usually unilateral, it can cause moderate to severe pain, redness, potentially severe photophobia, discharge and blurred vision. The most likely cause is contact lens wear",
+      "source_id": "keratitis"
+    },
+    "k_urgent": {
+      "text": "NICE CKS advises urgent ophthalmology assessment for significant keratitis or corneal ulceration.",
+      "quote": "- Severe disease, for example, corneal ulceration, significant keratitis or presence of pseudomembrane.",
+      "source_id": "k-urgent"
+    },
+    "lens_cornea": {
+      "text": "NICE CKS advises urgent ophthalmology assessment for corneal involvement associated with soft contact lenses.",
+      "quote": "- Corneal involvement associated with soft contact lens use:",
+      "source_id": "lens-cornea"
+    },
+    "same_day": {
+      "text": "The College of Optometrists advises same-day ophthalmology referral for more serious cases of microbial keratitis.",
+      "quote": "More serious cases will need to be referred on the same day to an ophthalmologist (specialist eye doctor).",
+      "source_id": "same-day"
+    },
+    "conj": {
+      "text": "Typical conjunctivitis often affects both eyes. Grittiness, itching, watering or discharge sticking to the lashes can fit.",
+      "quote": "It usually affects both eyes and makes them:\n\n- red\n- burn or feel gritty\n- produce pus that sticks to lashes\n- itch\n- water",
+      "source_id": "conj"
+    },
+    "routine": {
+      "text": "Mild or moderate conjunctivitis and allergic conjunctivitis are not emergencies on the Moorfields referral pathway.",
+      "quote": "#### NOT EMERGENCIES\n\nRoutine referral if unable to manage in practice\n\n- Allergic conjunctivitis\n- Mild – mod conjunctivitis",
+      "source_id": "routine"
+    }
+  },
+  "steps": [
+    {
+      "id": "initial",
+      "title": "Screen for sight-threatening illness first",
+      "body": [
+        "Ask about change in vision, pain on looking at light and contact lens use. A red eye with new visual change or photophobia needs immediate emergency assessment under NHS public guidance. A very painful red eye or red eye in a contact lens wearer also needs urgent assessment even without those immediate red flags."
+      ],
+      "cite": [
+        "red_flags",
+        "lens_triage"
+      ],
+      "checks": [
+        {
+          "id": "red-flag",
+          "stem": "An adult has a red eye with new visual change and pain on looking at light. What urgency does NHS public guidance give?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Routine review if it persists"
+            },
+            {
+              "key": "B",
+              "text": "Immediate emergency assessment"
+            },
+            {
+              "key": "C",
+              "text": "Home treatment for presumed conjunctivitis"
+            }
+          ],
+          "correct": "B",
+          "explanation": "New visual change or painful light sensitivity with a red eye warrants immediate emergency assessment.",
+          "claim": "red_flags"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "angle",
+      "title": "Recognise possible acute angle closure",
+      "body": [
+        "A suddenly painful red eye, usually unilateral, with halos around lights, headache or nausea raises concern for acute angle closure. Arrange immediate ophthalmology referral if suspected."
+      ],
+      "cite": [
+        "angle_clues",
+        "angle_urgent"
+      ],
+      "checks": [
+        {
+          "id": "angle-closure",
+          "stem": "A patient has sudden pain and redness in one eye with halos and nausea. What is the appropriate next step if acute angle closure is suspected?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for it to settle before deciding"
+            },
+            {
+              "key": "B",
+              "text": "Arrange a routine visit"
+            },
+            {
+              "key": "C",
+              "text": "Arrange immediate ophthalmology referral"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Suspected acute angle closure is an ophthalmic emergency.",
+          "claim": "angle_urgent"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "russian-pathway",
+      "title": "Treat an acute glaucoma attack as an emergency",
+      "body": [
+        "In the Russian primary angle closure guideline, emergency measures begin before hospital, and early admission is called for if the attack is not resolved. This is a separate referral context from the UK pathway."
+      ],
+      "cite": [
+        "russia",
+        "angle_urgent"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "keratitis",
+      "title": "Escalate suspected corneal infection",
+      "body": [
+        "A painful red eye with photophobia or blurred vision can reflect microbial keratitis, especially with contact lens use. Discharge does not rule it out. NICE CKS calls for urgent ophthalmology assessment for significant keratitis, ulceration or contact lens-related corneal involvement. The College of Optometrists advises same-day referral for more serious cases."
+      ],
+      "cite": [
+        "keratitis",
+        "k_urgent",
+        "lens_cornea",
+        "same_day"
+      ],
+      "checks": [
+        {
+          "id": "contact-lens",
+          "stem": "A soft contact lens wearer has painful redness and suspected corneal involvement. What does NICE CKS recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Urgent ophthalmology assessment"
+            },
+            {
+              "key": "B",
+              "text": "Observe until discharge becomes purulent"
+            },
+            {
+              "key": "C",
+              "text": "Treat as routine allergic conjunctivitis"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Corneal involvement with soft contact lens use warrants urgent ophthalmology assessment.",
+          "claim": "lens_cornea"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "conjunctivitis",
+      "title": "Identify a lower-risk conjunctivitis pattern",
+      "body": [
+        "Bilateral grittiness, itching, watering or sticky lashes can fit uncomplicated conjunctivitis. Mild or moderate uncomplicated cases are not emergencies on the Moorfields pathway. Do not default to this diagnosis when there is true photophobia or a new change in vision."
+      ],
+      "cite": [
+        "conj",
+        "routine",
+        "red_flags"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "triage",
+      "title": "Use the highest applicable urgency",
+      "body": [
+        "Immediate care for suspected angle closure or red eye with new visual change or photophobia takes priority over a less urgent route. Significant corneal infection needs urgent eye assessment. A routine conjunctivitis pathway is for cases without those concerning findings."
+      ],
+      "cite": [
+        "red_flags",
+        "angle_urgent",
+        "k_urgent",
+        "routine"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "ophthalmology",
+  "source": {
+    "title": "Минздрав России: Глаукома первичная закрытоугольная",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_483686/26c2ad403d4d318305da5817c9552ff2af43d89e/",
+    "language": "ru",
+    "section": "6. Организация оказания медицинской помощи, основные принципы при остром приступе"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
