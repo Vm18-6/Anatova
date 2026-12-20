@@ -53,3 +53,7 @@ This authored simulation is staged as a draft by migration 0066. Use the ordinar
 ## Suspected acute stroke: first assessment and escalation (2026-12-20)
 
 Migration 0069 stages a second bilingual, authored station as a draft. It tests activating the local stroke team, focused signs, observed onset or last known well, glucose, swallowing safety, urgent imaging and handover. It does not test a drug choice or provide a patient-specific treatment plan. See the Russian Ministry's stroke sections 2.1 and 2.4.1 and NICE NG128 sections 1.1, 1.3 and 1.6. The station carries the same guideline-based editorial review and no-physician-sign-off disclosure as the elective consent simulation.
+
+## Primary postpartum haemorrhage: first response and handover (2026-12-20)
+
+Migration 0073 stages this authored station without enabling learner access. The simulated vaginal-birth case tests measuring blood loss and recognising haemodynamic change, calling senior help, allocating roles, stabilising circulation while checking the four cause categories, initiating the local first-response bundle, and escalating with a structured handover. It does not test drug doses. See the Russian Ministry of Health 2025 guideline section 3.1; WHO/FIGO/ICM 2025 recommendations 22 and 29; and NICE NG235's illustrated team roles and four-cause assessment (not its drug sequence). This station follows the owner's explicit direction to use source-based editorial review. It has not had independent physician review and is not guidance for treating a patient.

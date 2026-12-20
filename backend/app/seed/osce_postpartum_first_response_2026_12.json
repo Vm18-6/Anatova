@@ -1,0 +1,198 @@
+{
+  "title": "Primary postpartum haemorrhage: first response and handover",
+  "station_type": "emergency",
+  "specialty": "Obstetrics and gynaecology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "You are called to a birth room after a vaginal delivery because bleeding continues and the patient feels faint. Demonstrate first response, cause assessment and handover with the midwife. Do not give drug doses or provide actual patient care in this simulation. Checked against guidelines; not independently reviewed by a physician.",
+  "patient_state": {
+    "mode": "examiner",
+    "written_response": false,
+    "references": [
+      {
+        "title": "Минздрав России: Послеродовое кровотечение (2025)",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_513696/e3a3b485bac0047194c9e6e3953a25ea5598ee49/",
+        "section": "3.1: Консервативное лечение, мультидисциплинарная бригада, массаж матки и утеротоники"
+      },
+      {
+        "title": "WHO/FIGO/ICM: Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage (2025)",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK619236/table/fm-ch2.tab1/",
+        "section": "Recommendations 22 and 29: recognition threshold and first-response bundle"
+      },
+      {
+        "title": "NICE NG235: Intrapartum care (PPH visual summary, September 2023)",
+        "url": "https://www.nice.org.uk/guidance/ng235/resources/management-of-postpartum-haemorrhage-visual-summary-pdf-13187003437",
+        "section": "Team roles and simultaneous resuscitation and cause assessment (4 Ts)"
+      }
+    ],
+    "opening": "The midwife says: Blood is still collecting in the calibrated drape. She has become pale and says she feels faint. What do you do?",
+    "default_reply": "The examiner has no additional finding for that action.",
+    "facts": [
+      {
+        "id": "f1",
+        "topic": "measured-loss",
+        "keywords": [
+          "objective blood loss",
+          "vital signs",
+          "measure blood loss"
+        ],
+        "reveal": "Twenty minutes after birth the drape contains 360 mL, still increasing. Pulse is 118 beats/min and blood pressure is falling."
+      },
+      {
+        "id": "f2",
+        "topic": "causes",
+        "keywords": [
+          "uterine tone",
+          "placenta",
+          "genital tract"
+        ],
+        "reveal": "The uterus is soft on initial assessment. The team will also check for retained tissue, trauma and clotting problems."
+      }
+    ],
+    "menu": {
+      "groups": [
+        {
+          "title": "Recognise and call the team",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Activate the postpartum haemorrhage pathway now, call senior obstetric and anaesthetic help and allocate roles.",
+              "reply": "The multidisciplinary team is alerted and the midwife starts recording events."
+            },
+            {
+              "id": "a2",
+              "text": "Check objective blood loss and vital signs while help is being called.",
+              "fact": "f1"
+            },
+            {
+              "id": "a3",
+              "text": "Wait until the objectively measured loss is 500 mL before escalating.",
+              "reply": "The midwife reports ongoing bleeding and worsening pallor.",
+              "bad": true,
+              "why": "Do not wait in an unstable patient. The measured loss and abnormal vital signs in this case already support immediate first response."
+            }
+          ]
+        },
+        {
+          "title": "Resuscitate and look for the cause in parallel",
+          "options": [
+            {
+              "id": "b1",
+              "text": "Begin circulatory support now: reassess vital signs, arrange IV access and send blood for full blood count, coagulation and compatibility testing.",
+              "reply": "The team is arranging access and blood samples while the cause is being assessed."
+            },
+            {
+              "id": "b2",
+              "text": "Check uterine tone, placental completeness, genital tract trauma and whether clotting could be impaired.",
+              "fact": "f2"
+            },
+            {
+              "id": "b3",
+              "text": "Start the first-response bundle with the team, using uterine massage for suspected atony and arranging the medicines under the local protocol.",
+              "reply": "The senior team coordinates cause-directed measures and resuscitation."
+            },
+            {
+              "id": "b4",
+              "text": "Assume the soft uterus is the only possible cause and stop looking for other sources.",
+              "reply": "The midwife asks what other causes still need to be assessed.",
+              "bad": true,
+              "why": "Atony is likely, but tissue, trauma and clotting disorders can contribute and must still be considered."
+            }
+          ]
+        }
+      ],
+      "conclusion": [
+        {
+          "id": "handover",
+          "label": "Choose the handover and escalation plan",
+          "multi": false,
+          "options": [
+            {
+              "id": "p1",
+              "text": "Handover the birth time, measured loss and trend, vital signs, suspected causes and actions already taken. Escalate again promptly if bleeding persists.",
+              "good": true
+            },
+            {
+              "id": "p2",
+              "text": "Record the initial estimated loss and defer further escalation until the next routine review.",
+              "good": false,
+              "why": "Ongoing bleeding or instability needs reassessment and escalation, not routine observation."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "checklist": [
+    {
+      "id": "c1",
+      "domain": "safety",
+      "text": "Activates the postpartum haemorrhage pathway and calls senior help",
+      "critical": true,
+      "points": 2,
+      "keywords": [
+        [
+          "activate the postpartum haemorrhage pathway now"
+        ]
+      ]
+    },
+    {
+      "id": "c2",
+      "domain": "examination",
+      "text": "Checks objective loss and vital signs",
+      "critical": true,
+      "points": 2,
+      "topic": "measured-loss"
+    },
+    {
+      "id": "c3",
+      "domain": "management",
+      "text": "Arranges circulatory support and blood tests in parallel",
+      "critical": true,
+      "points": 2,
+      "keywords": [
+        [
+          "begin circulatory support now"
+        ]
+      ]
+    },
+    {
+      "id": "c4",
+      "domain": "assessment",
+      "text": "Assesses all four major cause categories",
+      "critical": false,
+      "points": 1,
+      "topic": "causes"
+    },
+    {
+      "id": "c5",
+      "domain": "management",
+      "text": "Starts the first-response bundle with the team",
+      "critical": true,
+      "points": 2,
+      "keywords": [
+        [
+          "start the first-response bundle"
+        ]
+      ]
+    },
+    {
+      "id": "c6",
+      "domain": "communication",
+      "text": "Hands over the trend and escalates persistent bleeding",
+      "critical": true,
+      "points": 2,
+      "keywords": [
+        [
+          "escalate again promptly if bleeding persists"
+        ]
+      ]
+    }
+  ],
+  "common_mistakes": [
+    "Waiting for a higher blood-loss threshold despite abnormal vital signs.",
+    "Treating suspected uterine atony as the only possible cause."
+  ],
+  "model_approach": "Call the multidisciplinary team, assess objective blood loss and vital signs, and begin circulatory support while looking for tone, tissue, trauma and clotting problems. Start the local first-response bundle, reassess and hand over the trend, causes and actions. Escalate promptly if bleeding is not controlled."
+}
