@@ -1,0 +1,46 @@
+[
+  {
+    "concept": "respiratory-copd-acute-targeted-oxygen",
+    "subject": "respiratory-medicine",
+    "topic": "asthma-and-copd",
+    "skill": "Select the initial oxygen saturation target in a hypoxaemic COPD exacerbation",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {"title": "Минздрав России: Хроническая обструктивная болезнь лёгких", "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=603_3&op=GetClinrecPdf", "section": "3.4. Лечение обострений ХОБЛ: кислородотерапия", "version": "2024, 603_3", "region": "RU", "evidence": "For acute respiratory failure during a COPD exacerbation, oxygen therapy targets an SpO₂ of 88–92%."},
+      {"title": "NICE QS10: Chronic obstructive pulmonary disease in adults", "url": "https://www.nice.org.uk/guidance/qs10/chapter/quality-statement-6-emergency-oxygen-during-an-exacerbation", "section": "Quality statement 6, Emergency oxygen during an exacerbation", "version": "QS10, last updated 2023", "region": "UK", "evidence": "Maintain oxygen saturation at 88–92% for people receiving emergency oxygen during an acute COPD exacerbation."}
+    ],
+    "en": {
+      "stem": "A 68-year-old with known COPD presents with an acute exacerbation and an SpO₂ of 85% breathing room air. The patient is alert and haemodynamically stable. Emergency oxygen is being started and a blood gas is being obtained. What initial oxygen saturation range should the team target?",
+      "options": ["80–85%", "88–92%", "94–98%", "100% for everyone"],
+      "explanation": "Give controlled supplemental oxygen promptly and initially target SpO₂ 88–92% in this setting. Do not leave the patient hypoxaemic while waiting for the blood gas, and do not aim for 100% as a default. Excess oxygen can worsen carbon dioxide retention in susceptible patients. Reassess oxygenation, ventilation and the target once blood gases and the clinical response are known."
+    },
+    "ru": {
+      "stem": "Пациент 68 лет с известной хронической обструктивной болезнью лёгких (ХОБЛ) поступает с обострением. При дыхании атмосферным воздухом SpO₂ составляет 85%. Сознание ясное, гемодинамика стабильна. Начинают неотложную кислородотерапию, берут кровь для анализа газового состава. Каков начальный целевой диапазон SpO₂?",
+      "options": ["80–85%", "88–92%", "94–98%", "100% у всех пациентов"],
+      "explanation": "В этой ситуации контролируемую кислородотерапию начинают немедленно, ориентируясь на SpO₂ 88–92%. Не следует оставлять гипоксемию без коррекции до получения результатов анализа или стремиться к 100% у всех пациентов. Избыток кислорода у предрасположенных пациентов может усилить задержку углекислого газа. После оценки газового состава крови и клинической динамики повторно оценивают оксигенацию, вентиляцию и целевой диапазон."
+    }
+  },
+  {
+    "concept": "cardiology-af-long-term-stroke-prevention",
+    "subject": "cardiology",
+    "topic": "arrhythmias",
+    "skill": "Choose long-term stroke prevention in atrial fibrillation with established thromboembolic risk",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {"title": "Минздрав России: Фибрилляция и трепетание предсердий", "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=382_2&op=GetClinrecPdf", "section": "3.1.1. Профилактика инсульта и системной тромбоэмболии", "version": "2025, 382_2", "region": "RU", "evidence": "Long-term oral anticoagulation is recommended for stroke and systemic embolism prevention in men with atrial fibrillation and CHA₂DS₂-VASc scores of 2 or above."},
+      {"title": "NICE NG196: Atrial fibrillation", "url": "https://www.nice.org.uk/guidance/ng196/chapter/Recommendations", "section": "1.6.3 and 1.6.14, Stroke prevention", "version": "NG196, last updated 2021", "region": "UK", "evidence": "Offer oral anticoagulation when indicated by stroke risk after considering bleeding risk. Aspirin monotherapy should not be used solely to prevent AF-related stroke."}
+    ],
+    "en": {
+      "stem": "A 72-year-old man with hypertension and a transient ischaemic attack two years ago has ECG-confirmed atrial fibrillation. He is clinically stable, has no active bleeding or known contraindication to anticoagulation, and has neither a mechanical heart valve nor moderate-to-severe mitral stenosis. Which long-term strategy is most appropriate to reduce his risk of an AF-related stroke?",
+      "options": ["Aspirin alone", "Clopidogrel alone", "Rate control alone, with no stroke-prevention therapy", "Offer oral anticoagulation after reviewing bleeding risk and discussing the choice with him"],
+      "explanation": "Age, hypertension and previous TIA together indicate elevated thromboembolic risk. Offer oral anticoagulation after assessing modifiable bleeding risks, relevant comorbidities and medicine interactions. A direct oral anticoagulant is usually preferred in eligible patients without a mechanical valve or moderate-to-severe mitral stenosis. Antiplatelet monotherapy and rate control alone are not substitutes for anticoagulation when it is indicated."
+    },
+    "ru": {
+      "stem": "У мужчины 72 лет с артериальной гипертензией и транзиторной ишемической атакой два года назад фибрилляция предсердий подтверждена на ЭКГ. Состояние стабильное, активного кровотечения и известных противопоказаний к антикоагуляции нет. Нет механического клапанного протеза или умеренного либо тяжёлого митрального стеноза. Какую долгосрочную тактику следует выбрать для снижения риска инсульта, связанного с фибрилляцией предсердий?",
+      "options": ["Только ацетилсалициловая кислота", "Только клопидогрел", "Только контроль частоты сердечных сокращений, без профилактики инсульта", "Предложить пероральный антикоагулянт после оценки риска кровотечения и обсуждения выбора с пациентом"],
+      "explanation": "Возраст, артериальная гипертензия и ТИА в анамнезе указывают на повышенный риск тромбоэмболии. Пероральный антикоагулянт предлагают после оценки модифицируемых факторов риска кровотечения, сопутствующих заболеваний и лекарственных взаимодействий. Если пациент подходит для такого лечения, при отсутствии механического клапанного протеза и умеренного или тяжёлого митрального стеноза обычно предпочитают прямой пероральный антикоагулянт. Монотерапия антиагрегантом или один лишь контроль частоты сердечных сокращений не заменяют показанную антикоагуляцию."
+    }
+  }
+]
