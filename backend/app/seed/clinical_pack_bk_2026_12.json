@@ -1,0 +1,156 @@
+[
+  {
+    "concept": "psoriasis-negative-pest-with-suspected-axial-disease",
+    "subject": "dermatology",
+    "topic": "psoriasis",
+    "skill": "Recognise that a negative PEST does not exclude inflammatory axial disease",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "NICE CG153: Psoriasis, assessment and management",
+        "url": "https://www.nice.org.uk/guidance/cg153/chapter/Recommendations",
+        "region": "UK",
+        "version": "NICE CG153",
+        "section": "1.2.2.2, screening and axial limitation",
+        "evidence": "Use a validated tool to assess adults for psoriatic arthritis in primary care and specialist settings, for example, the Psoriasis Epidemiological Screening Tool (PEST). Be aware that the PEST does not detect axial arthritis or inflammatory back pain."
+      },
+      {
+        "title": "NICE CG153: Psoriasis, assessment and management",
+        "url": "https://www.nice.org.uk/guidance/cg153/chapter/Recommendations",
+        "region": "UK",
+        "version": "NICE CG153",
+        "section": "1.2.2.3, referral when arthritis suspected",
+        "evidence": "As soon as psoriatic arthritis is suspected, refer the person to a rheumatologist for assessment and advice about planning their care."
+      },
+      {
+        "title": "Минздрав России: Псориаз, 234_3 (2026)",
+        "url": "https://cr.minzdrav.gov.ru/view-cr/234_3",
+        "region": "RU",
+        "version": "Minzdrav 234_3 (2026)",
+        "section": "2.4, ежегодный скрининг псориатического артрита",
+        "evidence": "Рекомендуется пациентам с псориазом ежегодно проводить скрининг псориатического артрита"
+      }
+    ],
+    "en": {
+      "stem": "An adult with psoriasis reports several months of lower back pain, prolonged morning stiffness and improvement with movement. Their Psoriasis Epidemiological Screening Tool (PEST) result is negative. Which next step fits NICE guidance if axial psoriatic arthritis is suspected?",
+      "options": [
+        "Rule out psoriatic arthritis because the PEST result is negative",
+        "Refer to rheumatology despite the negative PEST result",
+        "Wait until peripheral joints swell before considering a referral",
+        "Repeat the questionnaire next year instead of assessing the current symptoms"
+      ],
+      "explanation": "PEST does not detect axial arthritis or inflammatory back pain. Under NICE, suspected psoriatic arthritis warrants rheumatology referral. The Russian guideline also recommends annual screening for psoriatic arthritis, but screening does not settle this symptomatic presentation."
+    },
+    "ru": {
+      "stem": "У взрослого с псориазом несколько месяцев сохраняется боль в пояснице с длительной утренней скованностью, которая уменьшается при движении. Результат опросника PEST отрицательный. Что рекомендует NICE при подозрении на псориатический артрит с поражением позвоночника?",
+      "options": [
+        "Исключить псориатический артрит из-за отрицательного результата PEST",
+        "Направить к ревматологу несмотря на отрицательный результат PEST",
+        "Дождаться припухлости периферических суставов, прежде чем рассматривать направление",
+        "Повторить опросник через год вместо оценки текущих симптомов"
+      ],
+      "explanation": "PEST не выявляет аксиальный артрит или воспалительную боль в спине. NICE рекомендует направить к ревматологу при подозрении на псориатический артрит. Российское руководство также рекомендует ежегодный скрининг псориатического артрита, но скрининг не заменяет оценку уже появившихся симптомов."
+    }
+  },
+  {
+    "concept": "primary-hyperparathyroidism-concurrent-calcium-with-pth",
+    "subject": "endocrinology",
+    "topic": "calcium-and-parathyroid-disorders",
+    "skill": "Interpret PTH with the contemporaneous calcium measurement in the NICE pathway",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "NICE NG132: Hyperparathyroidism (primary)",
+        "url": "https://www.nice.org.uk/guidance/ng132/chapter/Recommendations",
+        "region": "UK",
+        "version": "NICE NG132",
+        "section": "1.1.6, measure PTH with concurrent calcium",
+        "evidence": "When measuring PTH, use a random sample and do a concurrent measurement of the albumin-adjusted serum calcium level."
+      },
+      {
+        "title": "NICE NG132: Hyperparathyroidism (primary)",
+        "url": "https://www.nice.org.uk/guidance/ng132/chapter/Recommendations",
+        "region": "UK",
+        "version": "NICE NG132",
+        "section": "1.4.1, preoperative imaging serves surgical planning",
+        "evidence": "Offer preoperative imaging (usually ultrasound) to people having surgery for primary hyperparathyroidism if it will inform the surgical approach."
+      },
+      {
+        "title": "Минздрав России: Первичный гиперпаратиреоз, 88_5 (2025)",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=88_5&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "Minzdrav 88_5 (2025)",
+        "section": "2.3, исследование кальция и ПТГ при подозрении на ПГПТ",
+        "evidence": "рекомендуется исследование уровня общего кальция, альбумина (с расчетом альбумин скорректированного кальция) и/или ионизированного кальция, исследование уровня паратиреоидного гормона"
+      }
+    ],
+    "en": {
+      "stem": "An adult meets the NICE albumin-adjusted calcium threshold for PTH testing on two separate visits. The clinician is ordering PTH to investigate suspected primary hyperparathyroidism. Which companion test should be taken at the same time in this pathway?",
+      "options": [
+        "Albumin-adjusted serum calcium",
+        "Parathyroid localisation ultrasound instead of a calcium measurement",
+        "No companion measurement because PTH is interpreted in isolation",
+        "Urinary calcium as the only concurrent measurement, without serum calcium"
+      ],
+      "explanation": "NICE advises measuring albumin-adjusted serum calcium at the same time as PTH. Localisation imaging is for operative planning, not a substitute for biochemical assessment. The Russian guideline also pairs PTH with calcium assessment but allows total calcium adjusted for albumin and/or ionised calcium."
+    },
+    "ru": {
+      "stem": "У взрослого на двух отдельных приёмах альбумин-скорректированный кальций достиг порога NICE для определения ПТГ. Врач назначает ПТГ при подозрении на первичный гиперпаратиреоз. Какое исследование нужно выполнить одновременно по этому алгоритму?",
+      "options": [
+        "Альбумин-скорректированный кальций сыворотки",
+        "УЗИ для локализации паращитовидной железы вместо измерения кальция",
+        "Дополнительное исследование не нужно, поскольку ПТГ оценивают отдельно",
+        "Только кальций мочи без одновременного определения кальция сыворотки"
+      ],
+      "explanation": "NICE рекомендует измерять альбумин-скорректированный кальций сыворотки одновременно с ПТГ. Визуализация для локализации помогает планировать операцию, но не заменяет биохимическую оценку. Российское руководство тоже сочетает измерение кальция с ПТГ, но допускает общий кальций с поправкой на альбумин и/или ионизированный кальций."
+    }
+  },
+  {
+    "concept": "endometriosis-no-hormonal-suppression-to-improve-conception",
+    "subject": "obstetrics-gynaecology",
+    "topic": "pelvic-pain-endometriosis-and-infertility",
+    "skill": "Separate pain treatment from the goal of spontaneous conception",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "NICE NG73: Endometriosis: diagnosis and management",
+        "url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations",
+        "region": "UK",
+        "version": "NICE NG73",
+        "section": "1.10.4, avoid hormonal therapy to improve conception in those trying",
+        "evidence": "Do not offer hormonal treatment alone or in combination with surgery to women or people with endometriosis who are trying to conceive, because it does not improve spontaneous pregnancy rates."
+      },
+      {
+        "title": "Минздрав России: Эндометриоз, 259_2 (2024)",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=259_2&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "Minzdrav 259_2 (2024)",
+        "section": "1.6, основные проявления",
+        "evidence": "Наиболее значимыми клиническими проявлениями эндометриоза являются тазовая боль (дисменорея, диспареуния, дисхезия и хроническая тазовая боль (ХТБ) [15], [16], бесплодие"
+      }
+    ],
+    "en": {
+      "stem": "An adult with confirmed endometriosis is now trying to conceive. They ask for hormonal treatment specifically to improve their chance of spontaneous pregnancy. What advice matches NICE?",
+      "options": [
+        "Offer a combined oral contraceptive to increase spontaneous pregnancy rates while trying",
+        "Use a progestogen because any reduction in pain increases spontaneous pregnancy rates",
+        "Add hormonal treatment to surgery specifically to raise spontaneous pregnancy rates",
+        "Do not offer hormonal treatment for this purpose; discuss fertility management separately"
+      ],
+      "explanation": "Under NICE, hormonal treatment alone or with surgery does not improve spontaneous pregnancy rates for people with endometriosis who are trying to conceive. The Russian source identifies infertility as a common presenting concern; the statement about hormonal treatment here is specifically attributed to NICE."
+    },
+    "ru": {
+      "stem": "Взрослая пациентка с подтверждённым эндометриозом сейчас пытается забеременеть. Она просит назначить гормональное лечение именно для повышения вероятности самостоятельного зачатия. Какой совет соответствует NICE?",
+      "options": [
+        "Назначить комбинированный оральный контрацептив для повышения вероятности зачатия во время попыток беременности",
+        "Назначить гестаген, потому что любое уменьшение боли увеличивает вероятность самостоятельной беременности",
+        "Добавить гормональное лечение к операции именно для повышения вероятности самостоятельной беременности",
+        "Не назначать гормональное лечение с этой целью; отдельно обсудить помощь при проблемах с зачатием"
+      ],
+      "explanation": "По NICE гормональное лечение отдельно или в сочетании с операцией не повышает вероятность самостоятельной беременности у людей с эндометриозом, которые пытаются зачать. В российском источнике бесплодие названо частой жалобой; рекомендация о гормональном лечении здесь относится именно к NICE."
+    }
+  }
+]
