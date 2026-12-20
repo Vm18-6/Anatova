@@ -1,0 +1,102 @@
+[
+  {
+    "concept": "surgery-appendicitis-pregnancy-indeterminate-ultrasound",
+    "subject": "general-surgery",
+    "topic": "appendicitis",
+    "skill": "Choose second-line imaging when ultrasound does not exclude suspected appendicitis during pregnancy",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Острый аппендицит у взрослых",
+        "url": "https://cr.minzdrav.gov.ru/view-cr/325_2/",
+        "section": "2.4. Инструментальные диагностические исследования",
+        "version": "2023, 325_2",
+        "region": "RU",
+        "evidence": "Start with ultrasound in pregnancy and use MRI when ultrasound is nondiagnostic and MRI is available."
+      },
+      {
+        "title": "WSES: 2025 Jerusalem Guidelines for Acute Appendicitis",
+        "url": "https://jamanetwork.com/journals/jamasurgery/article-abstract/2844195",
+        "section": "Recommendation 4, pregnant patients",
+        "version": "2025 guideline, published 2026",
+        "region": "International",
+        "evidence": "Suggest MRI when initial ultrasound is negative or inconclusive and clinical suspicion persists in pregnancy."
+      },
+      {
+        "title": "BJS: Guidelines on general surgical emergencies in pregnancy",
+        "url": "https://academic.oup.com/bjs/article/111/3/znae051/7627861",
+        "section": "Imaging to diagnose appendicitis during pregnancy",
+        "version": "2024, znae051",
+        "region": "Europe",
+        "evidence": "Ultrasound or non-contrast MRI is preferred regardless of trimester; avoid delaying a definitive diagnosis."
+      }
+    ],
+    "en": {
+      "stem": "A patient who is 22 weeks pregnant has persistent right-sided abdominal pain and focal tenderness. The surgical team still suspects acute appendicitis. She is haemodynamically stable. An initial abdominal ultrasound does not visualise the appendix and does not show another cause. MRI is available promptly. What is the best next imaging test?",
+      "options": [
+        "Plain abdominal X-ray",
+        "CT abdomen and pelvis instead of the available MRI",
+        "Non-contrast MRI of the abdomen",
+        "No further imaging because the appendix was not seen on ultrasound"
+      ],
+      "explanation": "A nonvisualised appendix does not rule out appendicitis when clinical suspicion remains. MRI is the preferred next test in this situation when it can be obtained promptly. It avoids ionising radiation. Continue surgical and obstetric assessment in parallel; the patient should not be reassured or sent home solely because ultrasound did not identify the appendix."
+    },
+    "ru": {
+      "stem": "У пациентки на 22-й неделе беременности сохраняются боль справа в животе и локальная болезненность при пальпации. Хирург по-прежнему подозревает острый аппендицит. Гемодинамика стабильна. При первом УЗИ брюшной полости червеобразный отросток не визуализируется, другая причина боли не выявлена. МРТ можно выполнить без задержки. Какое исследование следует выбрать следующим?",
+      "options": [
+        "Обзорная рентгенография брюшной полости",
+        "КТ брюшной полости и таза вместо доступной МРТ",
+        "МРТ брюшной полости без контрастирования",
+        "Отказаться от дальнейшей визуализации, поскольку отросток не виден при УЗИ"
+      ],
+      "explanation": "Если подозрение на аппендицит сохраняется, отсутствие визуализации отростка при УЗИ не исключает диагноз. При быстрой доступности следующим методом выбора является МРТ, которая не связана с ионизирующим излучением. Хирургическую и акушерскую оценку продолжают параллельно. Отправлять пациентку домой только потому, что отросток не виден при УЗИ, нельзя."
+    }
+  },
+  {
+    "concept": "hematology-dvt-likely-venous-ultrasound",
+    "subject": "hematology",
+    "topic": "venous-thrombosis",
+    "skill": "Select the first imaging test for likely lower-limb deep vein thrombosis",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Тромбоз глубоких вен конечностей",
+        "url": "https://cr.minzdrav.gov.ru/view-cr/960_1",
+        "section": "Шкала Уэллса; 2.4. Инструментальные диагностические исследования",
+        "version": "2025, 960_1",
+        "region": "RU",
+        "evidence": "Estimate clinical probability with the Wells scale. Verify suspected DVT with duplex or triplex venous ultrasound, directed at the suspected location."
+      },
+      {
+        "title": "NICE NG158: Venous thromboembolic diseases",
+        "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
+        "section": "1.1.2–1.1.4, DVT likely",
+        "version": "NG158, last updated 2023",
+        "region": "UK",
+        "evidence": "Offer prompt proximal leg vein ultrasound when the two-level Wells score is at least 2, with a separate pathway if scanning is delayed or the first result is negative."
+      }
+    ],
+    "en": {
+      "stem": "A 64-year-old develops unilateral leg swelling and tenderness after a recent hospital stay. There is no chest pain or shortness of breath. The two-level DVT Wells score is 3, and ultrasound is available promptly. Which investigation should be arranged first to assess for lower-limb deep vein thrombosis?",
+      "options": [
+        "D-dimer alone, without a plan for imaging",
+        "Compression ultrasound of the deep veins of the symptomatic leg",
+        "CT pulmonary angiography",
+        "Plain radiography of the symptomatic leg"
+      ],
+      "explanation": "A two-level DVT Wells score of at least 2 indicates likely DVT, not a confirmed diagnosis. Arrange prompt venous ultrasound rather than using a D-dimer alone to exclude DVT. NICE specifies proximal leg vein ultrasound; local protocols may use targeted duplex or whole-leg scanning. If scanning is delayed or the first scan is negative, follow the local diagnostic pathway rather than interpreting the result in isolation."
+    },
+    "ru": {
+      "stem": "У пациента 64 лет после недавней госпитализации появились односторонний отёк ноги и болезненность. Боли в груди и одышки нет. По двухуровневой шкале Уэллса для тромбоза глубоких вен (ТГВ) — 3 балла. УЗИ доступно без задержки. Какое исследование следует назначить первым для выявления ТГВ нижней конечности?",
+      "options": [
+        "Только анализ на D-димер без плана визуализации",
+        "Компрессионное УЗИ глубоких вен поражённой ноги",
+        "КТ-ангиография лёгочных артерий",
+        "Обзорная рентгенография поражённой ноги"
+      ],
+      "explanation": "Два балла и более по двухуровневой шкале Уэллса означают, что ТГВ вероятен, но не подтверждён. Нужно без задержки выполнить УЗИ вен, а не исключать ТГВ только по D-димеру. NICE указывает на УЗИ проксимальных вен нижней конечности; объём дуплексного исследования зависит от местного протокола. При задержке исследования или отрицательном первом результате следует действовать по местному диагностическому алгоритму, а не оценивать результат изолированно."
+    }
+  }
+]
