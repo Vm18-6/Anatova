@@ -1,0 +1,269 @@
+{
+  "slug": "rhinosinusitis-and-epistaxis",
+  "subject_slug": "ent",
+  "topic_slug": "rhinosinusitis-and-epistaxis",
+  "title": "Adult epistaxis: first aid and escalation",
+  "summary": "Apply forward-leaning pressure correctly and recognise bleeding that needs emergency or ENT assessment.",
+  "minutes": 8,
+  "sources": {
+    "lean": {
+      "title": "NHS: Nosebleed",
+      "url": "https://www.nhs.uk/conditions/nosebleed/",
+      "language": "en",
+      "section": "Immediate first aid, sit and lean forward"
+    },
+    "pinch": {
+      "title": "NHS: Nosebleed",
+      "url": "https://www.nhs.uk/conditions/nosebleed/",
+      "language": "en",
+      "section": "Immediate first aid, compress above nostrils"
+    },
+    "ru": {
+      "title": "Минздрав России: Носовое кровотечение, 977_1 (2025), приложение В",
+      "url": "https://base.garant.ru/413218621/c9c989f1e999992b41b30686f0032f7d/",
+      "language": "ru",
+      "section": "Приложение В, прижатие крыльев носа"
+    },
+    "urgent": {
+      "title": "NHS: Nosebleed",
+      "url": "https://www.nhs.uk/conditions/nosebleed/",
+      "language": "en",
+      "section": "When to go to A&E, prolonged/excessive bleeding and swallowing blood"
+    },
+    "instability": {
+      "title": "NHS: Nosebleed",
+      "url": "https://www.nhs.uk/conditions/nosebleed/",
+      "language": "en",
+      "section": "When to go to A&E, symptoms and head injury"
+    },
+    "assess": {
+      "title": "NHS Lothian RefHelp: Adult epistaxis",
+      "url": "https://apps.nhslothian.scot/refhelp/guidelines/entadult/nose/epistaxis/",
+      "language": "en",
+      "section": "Examination, vitals and possible posterior bleeding"
+    },
+    "medicines": {
+      "title": "NHS Lothian RefHelp: Adult epistaxis",
+      "url": "https://apps.nhslothian.scot/refhelp/guidelines/entadult/nose/epistaxis/",
+      "language": "en",
+      "section": "Investigation, anticoagulants and coagulopathy"
+    },
+    "recurrent": {
+      "title": "NHS Lothian RefHelp: Adult epistaxis",
+      "url": "https://apps.nhslothian.scot/refhelp/guidelines/entadult/nose/epistaxis/",
+      "language": "en",
+      "section": "ENT referral, recurrent bleeding with anaemia or clotting history"
+    },
+    "lesion": {
+      "title": "NHS Lothian RefHelp: Adult epistaxis",
+      "url": "https://apps.nhslothian.scot/refhelp/guidelines/entadult/nose/epistaxis/",
+      "language": "en",
+      "section": "ENT referral, unilateral bleeding with a lesion or significant symptoms"
+    }
+  },
+  "claims": {
+    "lean": {
+      "text": "Sit upright and lean forward, with your mouth open; do not tilt the head back.",
+      "quote": "- sit down and lean forward, with your head tilted forward and your mouth open",
+      "source_id": "lean"
+    },
+    "pinch": {
+      "text": "Pinch the soft part just above the nostrils continuously for 10–15 minutes in the NHS advice.",
+      "quote": "- pinch your nose just above your nostrils for 10 to 15 minutes",
+      "source_id": "pinch"
+    },
+    "ru": {
+      "text": "The Russian patient appendix also advises leaning forward and pinching the nasal wings, initially for at least five minutes, continuing to a full 15 minutes if bleeding persists.",
+      "quote": "наклониться вперед и зажать крылья носа как минимум на 5 минут. Если кровотечение из носа не прекратится, продолжайте удерживать его в течение полных 15 минут.",
+      "source_id": "ru"
+    },
+    "urgent": {
+      "text": "NHS advises emergency assessment if bleeding lasts longer than 10–15 minutes, seems excessive, or swallowed blood causes vomiting.",
+      "quote": "- your nosebleed lasts longer than 10 to 15 minutes\n- the bleeding seems excessive\n- you're swallowing a large amount of blood that makes you vomit",
+      "source_id": "urgent"
+    },
+    "instability": {
+      "text": "Head injury, weakness or dizziness, or difficulty breathing are reasons for emergency assessment.",
+      "quote": "- the bleeding started after a blow to your head\n- you're feeling weak or dizzy\n- you're having difficulty breathing",
+      "source_id": "instability"
+    },
+    "assess": {
+      "text": "With active bleeding, assess pulse and blood pressure. A source not seen anteriorly, bleeding from both sides or blood in the oropharynx may suggest posterior bleeding.",
+      "quote": "- BP, pulse if active bleeding\n- Anterior rhinoscopy – ?bleeding point, visible vessels in Little’s area, crusting, septal perforation, mass present\n- Posterior epistaxis indicated by failure to visualise an anterior source, haemorrhage from both sides or oro-pharyngeal blood.",
+      "source_id": "assess"
+    },
+    "medicines": {
+      "text": "Check for anticoagulants or a suspected bleeding disorder; clinician-directed tests may include clotting, renal and liver function.",
+      "quote": "- If on anticoagulants or suspect coagulopathy check clotting, renal and liver function.",
+      "source_id": "medicines"
+    },
+    "recurrent": {
+      "text": "NHS Lothian advises urgent ENT review for recurrent bleeding with a significant haemoglobin drop or a history of haematological problems.",
+      "quote": "- If recurrent epistaxis resulting in significant drop in Hb or has history of haematological problem (low platelets/abnormal clotting) refer as urgent for review in Outpatients.",
+      "source_id": "recurrent"
+    },
+    "lesion": {
+      "source_id": "lesion",
+      "text": "NHS Lothian also advises urgent outpatient ENT review for unilateral bleeding with a visible anterior lesion or significant pain or obstruction.",
+      "quote": "If epistaxis is unilateral and associated with lesion visualised in anterior nose or significant pain/obstruction refer as urgent for review in Outpatients."
+    }
+  },
+  "steps": [
+    {
+      "id": "position",
+      "title": "Position forward, not backward",
+      "body": [
+        "Sit upright and lean forward, with your mouth open; do not tilt the head back."
+      ],
+      "cite": [
+        "lean"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "pressure",
+      "title": "Hold uninterrupted pressure",
+      "body": [
+        "Pinch the soft part just above the nostrils continuously for 10–15 minutes in the NHS advice.",
+        "The Russian patient appendix also advises leaning forward and pinching the nasal wings, initially for at least five minutes, continuing to a full 15 minutes if bleeding persists."
+      ],
+      "cite": [
+        "pinch",
+        "ru"
+      ],
+      "checks": [
+        {
+          "id": "pinch",
+          "stem": "Where should pressure be applied during first aid?",
+          "options": [
+            {
+              "key": "A",
+              "text": "On the bony bridge"
+            },
+            {
+              "key": "B",
+              "text": "On the soft part just above the nostrils"
+            },
+            {
+              "key": "C",
+              "text": "On the back of the neck"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Use continuous pressure on the soft part.",
+          "claim": "pinch"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "escalate",
+      "title": "Recognise emergency features",
+      "body": [
+        "NHS advises emergency assessment if bleeding lasts longer than 10–15 minutes, seems excessive, or swallowed blood causes vomiting.",
+        "Head injury, weakness or dizziness, or difficulty breathing are reasons for emergency assessment.",
+        "Use the applicable local route. The Russian compression instructions are not the NHS emergency-department threshold. With breathing difficulty, do not wait to finish a timed compression attempt."
+      ],
+      "cite": [
+        "urgent",
+        "instability"
+      ],
+      "checks": [
+        {
+          "id": "breathing",
+          "stem": "Active epistaxis is accompanied by difficulty breathing. What next?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Seek emergency assessment"
+            },
+            {
+              "key": "B",
+              "text": "Wait for a routine appointment"
+            },
+            {
+              "key": "C",
+              "text": "Tilt the head back and lie down"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Breathing difficulty requires emergency assessment without waiting for the compression timer.",
+          "claim": "instability"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "assess",
+      "title": "Assess ongoing bleeding and its likely source",
+      "body": [
+        "With active bleeding, assess pulse and blood pressure. A source not seen anteriorly, bleeding from both sides or blood in the oropharynx may suggest posterior bleeding."
+      ],
+      "cite": [
+        "assess"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "risk",
+      "title": "Identify medicine and bleeding risk",
+      "body": [
+        "Check for anticoagulants or a suspected bleeding disorder; clinician-directed tests may include clotting, renal and liver function."
+      ],
+      "cite": [
+        "medicines"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "follow",
+      "title": "Escalate concerning recurrent or one-sided bleeding",
+      "body": [
+        "NHS Lothian advises urgent ENT review for recurrent bleeding with a significant haemoglobin drop or a history of haematological problems.",
+        "NHS Lothian also advises urgent outpatient ENT review for unilateral bleeding with a visible anterior lesion or significant pain or obstruction."
+      ],
+      "cite": [
+        "recurrent",
+        "lesion"
+      ],
+      "checks": [
+        {
+          "id": "unilateral",
+          "stem": "A patient has recurrent one-sided bleeding and a visible nasal lesion. Which route fits the cited local NHS pathway?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ignore because it is one-sided"
+            },
+            {
+              "key": "B",
+              "text": "Rely on home pressure indefinitely"
+            },
+            {
+              "key": "C",
+              "text": "Urgent ENT review"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Unilateral bleeding with a lesion warrants urgent specialist review.",
+          "claim": "recurrent"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "ENT",
+  "source": {
+    "title": "Минздрав России: Носовое кровотечение, 977_1 (2025), приложение В",
+    "url": "https://base.garant.ru/413218621/c9c989f1e999992b41b30686f0032f7d/",
+    "language": "ru",
+    "section": "Приложение В, прижатие крыльев носа"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

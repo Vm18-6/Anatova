@@ -1,0 +1,257 @@
+{
+  "slug": "haematuria-and-uro-oncology",
+  "subject_slug": "urology",
+  "topic_slug": "haematuria-and-uro-oncology",
+  "title": "Visible haematuria and suspected urinary tract cancer",
+  "summary": "Recognise when visible haematuria needs cancer-pathway assessment and separate referral from diagnosis.",
+  "minutes": 8,
+  "sources": {
+    "painless": {
+      "title": "Минздрав России: Рак мочевого пузыря, клиническая картина",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_546780/5f081ec6bca20f299f3632a668ec044066ff8045/",
+      "language": "ru",
+      "section": "1.6, безболевая гематурия"
+    },
+    "referral": {
+      "title": "NICE NG12: Suspected cancer, recognition and referral",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.6.4, bladder cancer pathway for unexplained visible haematuria"
+    },
+    "after": {
+      "title": "NICE NG12: Suspected cancer, recognition and referral",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.6.4, persistent or recurrent blood after successful treatment"
+    },
+    "renal": {
+      "title": "NICE NG12: Suspected cancer, recognition and referral",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.6.6, matching visible haematuria referral for renal cancer"
+    },
+    "nonvisible": {
+      "title": "NICE NG12: Suspected cancer, recognition and referral",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.6.4, separate non-visible haematuria criterion"
+    },
+    "ultrasound": {
+      "title": "Минздрав России: Рак мочевого пузыря, 11_4 (2026)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=11_4&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.4, первичное УЗИ при макрогематурии"
+    },
+    "cysto": {
+      "title": "Минздрав России: Рак мочевого пузыря, 11_4 (2026)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=11_4&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.5.1, цистоскопия при подозрении на рак мочевого пузыря"
+    },
+    "tissue": {
+      "title": "Минздрав России: Рак мочевого пузыря, 11_4 (2026)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=11_4&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2, морфологические методы диагностики"
+    }
+  },
+  "claims": {
+    "painless": {
+      "text": "Painless haematuria is a common presenting feature of bladder cancer; absence of pain is not reassuring.",
+      "quote": "Безболевая гематурия является самым распространенным проявлением РМП.",
+      "source_id": "painless"
+    },
+    "referral": {
+      "text": "NICE refers adults aged 45 or older with unexplained visible haematuria and no urinary infection through a suspected bladder cancer pathway.",
+      "quote": "Refer people using a suspected cancer pathway referral for bladder cancer if they are:\n\n- aged 45 and over and have:\n\n- unexplained visible haematuria without urinary tract infection",
+      "source_id": "referral"
+    },
+    "after": {
+      "text": "NICE also refers in this age group if visible blood persists or recurs after successful treatment of a urinary infection.",
+      "quote": "visible haematuria that persists or recurs after successful treatment of urinary tract infection",
+      "source_id": "after"
+    },
+    "renal": {
+      "text": "The same visible-haematuria triggers at 45 or older also warrant the NICE suspected renal cancer pathway.",
+      "quote": "Refer people using a suspected cancer pathway referral for renal cancer if they are aged 45 and over and have:\n\n- unexplained visible haematuria without urinary tract infection, or\n- visible haematuria that persists or recurs after successful treatment of urinary tract infection.",
+      "source_id": "renal"
+    },
+    "nonvisible": {
+      "text": "NICE has a separate bladder-cancer criterion: unexplained non-visible haematuria at age 60 or older plus dysuria or a raised blood white-cell count.",
+      "quote": "aged 60 and over and have unexplained non‑visible haematuria and either dysuria or a raised white cell count on a blood test.",
+      "source_id": "nonvisible"
+    },
+    "ultrasound": {
+      "text": "The Russian bladder-cancer guideline uses kidney and bladder ultrasound for initial evaluation of visible haematuria.",
+      "quote": "Рекомендуется выполнение УЗИ почек и мочевого пузыря всем пациентам с макрогематурией в качестве метода первичного выявления РМП",
+      "source_id": "ultrasound"
+    },
+    "cysto": {
+      "text": "The Russian guideline recommends cystoscopy when bladder cancer is suspected.",
+      "quote": "Рекомендуется всем пациентам с подозрением на РМП выполнять цистоскопию",
+      "source_id": "cysto"
+    },
+    "tissue": {
+      "text": "Morphological assessment of abnormal tissue and/or urinary cytology is part of the specialist diagnostic evaluation.",
+      "quote": "Результаты морфологических методов диагностики (патолого-анатомического исследования измененной ткани мочевого пузыря и/или цитологического исследования мочи",
+      "source_id": "tissue"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Take painless visible blood seriously",
+      "body": [
+        "Painless haematuria is a common presenting feature of bladder cancer; absence of pain is not reassuring."
+      ],
+      "cite": [
+        "painless"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "refer",
+      "title": "Use the visible-haematuria referral rule",
+      "body": [
+        "NICE refers adults aged 45 or older with unexplained visible haematuria and no urinary infection through a suspected bladder cancer pathway.",
+        "The same visible-haematuria triggers at 45 or older also warrant the NICE suspected renal cancer pathway."
+      ],
+      "cite": [
+        "referral",
+        "renal"
+      ],
+      "checks": [
+        {
+          "id": "visible",
+          "stem": "A 57-year-old has painless visible blood without a urinary infection. What fits NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Suspected cancer pathway referral"
+            },
+            {
+              "key": "B",
+              "text": "No evaluation because there is no pain"
+            },
+            {
+              "key": "C",
+              "text": "Wait for blood to become visible a second time"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Unexplained visible haematuria at this age meets the referral criterion.",
+          "claim": "referral"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "uti",
+      "title": "Reassess blood after a treated infection",
+      "body": [
+        "NICE also refers in this age group if visible blood persists or recurs after successful treatment of a urinary infection."
+      ],
+      "cite": [
+        "after"
+      ],
+      "checks": [
+        {
+          "id": "persistent",
+          "stem": "Visible haematuria persists in a 62-year-old after successful treatment of a urinary infection. What next under NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Attribute it to the resolved infection"
+            },
+            {
+              "key": "B",
+              "text": "Refer through the suspected cancer pathway"
+            },
+            {
+              "key": "C",
+              "text": "Wait until pain develops"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Persistence after successful treatment is a referral trigger.",
+          "claim": "after"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "distinguish",
+      "title": "Separate visible from non-visible findings",
+      "body": [
+        "NICE has a separate bladder-cancer criterion: unexplained non-visible haematuria at age 60 or older plus dysuria or a raised blood white-cell count."
+      ],
+      "cite": [
+        "nonvisible"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "initial",
+      "title": "Understand the role of initial imaging",
+      "body": [
+        "The Russian bladder-cancer guideline uses kidney and bladder ultrasound for initial evaluation of visible haematuria.",
+        "Initial imaging is not itself a cancer diagnosis.",
+        "The Russian initial ultrasound recommendation should not be used to delay a NICE suspected-cancer referral in someone meeting its criteria."
+      ],
+      "cite": [
+        "ultrasound"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "specialist",
+      "title": "Separate referral and specialist diagnosis",
+      "body": [
+        "The Russian guideline recommends cystoscopy when bladder cancer is suspected.",
+        "Morphological assessment of abnormal tissue and/or urinary cytology is part of the specialist diagnostic evaluation."
+      ],
+      "cite": [
+        "cysto",
+        "tissue"
+      ],
+      "checks": [
+        {
+          "id": "scope",
+          "stem": "Which specialist investigation is recommended in Russian guidance for suspected bladder cancer?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A routine symptom score only"
+            },
+            {
+              "key": "B",
+              "text": "No examination in painless cases"
+            },
+            {
+              "key": "C",
+              "text": "Cystoscopy"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Cystoscopy is part of the specialist diagnostic pathway.",
+          "claim": "cysto"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "urology",
+  "source": {
+    "title": "Минздрав России: Рак мочевого пузыря, клиническая картина",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_546780/5f081ec6bca20f299f3632a668ec044066ff8045/",
+    "language": "ru",
+    "section": "1.6, безболевая гематурия"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
