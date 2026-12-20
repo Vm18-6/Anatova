@@ -1,0 +1,311 @@
+{
+  "slug": "urinary-tract-infection",
+  "subject_slug": "urology",
+  "topic_slug": "urinary-tract-infection",
+  "title": "Acute pyelonephritis in adults",
+  "summary": "Recognise upper urinary infection, obtain culture, escalate severe or obstructed infection and choose antibiotics in the local context.",
+  "minutes": 10,
+  "sources": {
+    "systemic": {
+      "title": "Минздрав России: Острый пиелонефрит",
+      "url": "https://base.garant.ru/411241815/",
+      "language": "ru",
+      "section": "1.6. Клиническая картина, боль и системные признаки"
+    },
+    "culture": {
+      "title": "NICE NG111: Acute pyelonephritis, antimicrobial prescribing",
+      "url": "https://www.nice.org.uk/guidance/ng111/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.2, urine sample and culture"
+    },
+    "empiric": {
+      "title": "NICE NG111: Acute pyelonephritis, antimicrobial prescribing",
+      "url": "https://www.nice.org.uk/guidance/ng111/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.5, previous microbiology and antibiotic exposure"
+    },
+    "sepsis": {
+      "title": "NICE NG111: Acute pyelonephritis, antimicrobial prescribing",
+      "url": "https://www.nice.org.uk/guidance/ng111/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.9, hospital referral"
+    },
+    "refer-risk": {
+      "title": "NICE NG111: Acute pyelonephritis, antimicrobial prescribing",
+      "url": "https://www.nice.org.uk/guidance/ng111/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.10, referral or specialist advice for dehydration, inability to take oral therapy or pregnancy"
+    },
+    "ru-admit": {
+      "title": "Минздрав России: Острый пиелонефрит",
+      "url": "https://base.garant.ru/411241815/",
+      "language": "ru",
+      "section": "6. Организация оказания медицинской помощи, показания для экстренной госпитализации"
+    },
+    "drain": {
+      "title": "Минздрав России: Острый пиелонефрит",
+      "url": "https://base.garant.ru/411241815/",
+      "language": "ru",
+      "section": "3.3. Оперативное лечение, экстренное дренирование при остром вторичном пиелонефрите"
+    },
+    "oral": {
+      "title": "NICE NG111: Acute pyelonephritis, antimicrobial prescribing",
+      "url": "https://www.nice.org.uk/guidance/ng111/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.2, route of antibiotic therapy"
+    },
+    "uk-fq": {
+      "title": "NICE NG111: Acute pyelonephritis, antimicrobial prescribing",
+      "url": "https://www.nice.org.uk/guidance/ng111/chapter/recommendations",
+      "language": "en",
+      "section": "1.3, table 1, ciprofloxacin restriction for non-pregnant adults"
+    },
+    "ru-fq": {
+      "title": "Минздрав России: Острый пиелонефрит",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_495703/392a0b8e5fff74606dbc32b0608e29ddbe7db0b7/",
+      "language": "ru",
+      "section": "3.2. Медикаментозная терапия, нетяжёлый неосложнённый пиелонефрит"
+    },
+    "target": {
+      "title": "NICE NG111: Acute pyelonephritis, antimicrobial prescribing",
+      "url": "https://www.nice.org.uk/guidance/ng111/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.6, use susceptibility results"
+    },
+    "reassessment": {
+      "title": "NICE NG111: Acute pyelonephritis, antimicrobial prescribing",
+      "url": "https://www.nice.org.uk/guidance/ng111/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.7, advice on worsening or lack of early improvement"
+    }
+  },
+  "claims": {
+    "systemic": {
+      "text": "Flank pain with fever, rigors, malaise, nausea or vomiting can indicate acute pyelonephritis.",
+      "quote": "помимо боли в поясничной области в проекции пораженной почки, складывается из симптомов системного воспаления (лихорадка, озноб, недомогание, тошнота, рвота)",
+      "source_id": "systemic"
+    },
+    "culture": {
+      "text": "NICE obtains a midstream urine sample before antibiotics and sends it for culture and susceptibility testing.",
+      "quote": "In people aged 16 years and over with acute pyelonephritis, obtain a midstream urine sample before antibiotics are taken and send for culture and susceptibility testing.",
+      "source_id": "culture"
+    },
+    "empiric": {
+      "text": "Choose empirical therapy with previous culture results and antibiotic exposure in mind.",
+      "quote": "- previous urine culture and susceptibility results\n- previous antibiotic use, which may have led to resistant bacteria.",
+      "source_id": "empiric"
+    },
+    "sepsis": {
+      "text": "Refer adults with acute pyelonephritis to hospital when sepsis or another serious illness is suspected.",
+      "quote": "Refer people aged 16 years and over with acute pyelonephritis to hospital if they have any symptoms or signs suggesting a more serious illness or condition (for example, sepsis).",
+      "source_id": "sepsis"
+    },
+    "refer_risk": {
+      "text": "NICE considers referral or specialist advice for significant dehydration, inability to take oral fluids and medicines, pregnancy or higher risk of complications.",
+      "quote": "Consider referring or seeking specialist advice for people aged 16 years and over with acute pyelonephritis if they:\n\n- are significantly dehydrated or unable to take oral fluids and medicines or\n- are pregnant or\n- have a higher risk of developing complications (for example, people with known or suspected structural or functional abnormality of the genitourinary tract or underlying disease [such as diabetes or immunosuppression]).",
+      "source_id": "refer-risk"
+    },
+    "ru_admit": {
+      "text": "Minzdrav lists complicating factors such as stones, diabetes, impaired urinary drainage or catheters and a severe presentation as emergency admission indications.",
+      "quote": "1. наличие осложняющих факторов в анамнезе (мочекаменная болезнь, сахарный диабет, нарушения уродинамики мочевыводящих путей, наличие дренажей и катетеров в мочевыводящих путях);\n\n2. тяжелое состояние пациента (лихорадка с ознобом, рвота, тахикардия, одышка).",
+      "source_id": "ru-admit"
+    },
+    "drain": {
+      "text": "Minzdrav recommends emergency drainage to restore urine flow in acute secondary pyelonephritis.",
+      "quote": "Всем пациентам с острым вторичным пиелонефритом рекомендуется провести экстренное дренирование почки: установку внутреннего стента для восстановления пассажа мочи",
+      "source_id": "drain"
+    },
+    "oral": {
+      "text": "NICE uses oral antibiotics first when the patient can take them and disease severity does not require intravenous therapy.",
+      "quote": "Give oral antibiotics first line if the person can take oral medicines, and the severity of their condition does not require intravenous antibiotics.",
+      "source_id": "oral"
+    },
+    "uk_fq": {
+      "text": "The NICE oral table for non-pregnant adults reserves ciprofloxacin for when other first-choice options are unsuitable.",
+      "quote": "Ciprofloxacin (only if other first-choice antibiotics are unsuitable)",
+      "source_id": "uk-fq"
+    },
+    "ru_fq": {
+      "text": "Minzdrav names oral fluoroquinolones for non-severe uncomplicated disease if regional E. coli resistance is below 10%.",
+      "quote": "острого неосложненного пиелонефрита нетяжелого течения в качестве терапии первой линии пероральное назначение фторхинолонов (левофлоксацин**, ципрофлоксацин**) на срок 7 - 10 дней как препаратов выбора, если уровень резистентности E. coli к ним в данном регионе составляет < 10%",
+      "source_id": "ru-fq"
+    },
+    "target": {
+      "text": "Review antibiotics when cultures return; change if resistant and use a narrow-spectrum antibiotic wherever possible.",
+      "quote": "When results of urine cultures are available:\n\n- review the choice of antibiotic and\n- change the antibiotic according to susceptibility results if the bacteria are resistant, using a narrow spectrum antibiotic wherever possible.",
+      "source_id": "target"
+    },
+    "reassessment": {
+      "text": "Seek medical help if symptoms worsen at any time, do not begin to improve within 48 hours, or the patient becomes systemically very unwell.",
+      "quote": "- seeking medical help if:\n\n- symptoms worsen at any time or\n- symptoms do not start to improve within 48 hours of taking the antibiotic or\n- the person becomes systemically very unwell.",
+      "source_id": "reassessment"
+    },
+    "uk_fq_precautions": {
+      "source_id": "uk-fq",
+      "text": "NICE points to MHRA restrictions and precautions because of disabling and potentially long-lasting or irreversible adverse effects.",
+      "quote": "See the MHRA January 2024 advice on restrictions and precautions for using fluoroquinolone antibiotics because of the risk of disabling and potentially long‑lasting or irreversible side effects."
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise an upper urinary tract infection",
+      "body": [
+        "Flank pain with fever, rigors, malaise, nausea or vomiting suggests acute pyelonephritis. Assess the general condition and look for sepsis or an impaired urine outflow rather than treating this as a simple lower urinary infection."
+      ],
+      "cite": [
+        "systemic",
+        "sepsis",
+        "drain"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "culture",
+      "title": "Obtain urine culture before antibiotics when feasible",
+      "body": [
+        "Send a midstream urine sample for culture and susceptibility testing before antibiotics if feasible. Use previous cultures and antibiotic exposure to choose initial therapy. Do not make urgent referral for suspected sepsis wait for culture results."
+      ],
+      "cite": [
+        "culture",
+        "empiric",
+        "sepsis"
+      ],
+      "checks": [
+        {
+          "id": "first-sample",
+          "stem": "A stable adult with suspected acute pyelonephritis can provide urine now. What sample does NICE recommend before antibiotics?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No sample because the patient has fever"
+            },
+            {
+              "key": "B",
+              "text": "Midstream urine for culture and susceptibility"
+            },
+            {
+              "key": "C",
+              "text": "Urine for dipstick only"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Culture and susceptibility testing guide review of initial therapy.",
+          "claim": "culture"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "admit",
+      "title": "Escalate serious or high-risk presentations",
+      "body": [
+        "NICE refers to hospital for suspected sepsis. Consider referral or specialist advice for significant dehydration, inability to drink or take medicines, pregnancy or higher risk of complications. Minzdrav lists complicating factors such as stones, diabetes, impaired drainage and catheters, or severe illness, as emergency admission indications."
+      ],
+      "cite": [
+        "sepsis",
+        "refer_risk",
+        "ru_admit"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "obstruction",
+      "title": "Treat possible obstruction as urgent",
+      "body": [
+        "Impaired urine outflow changes the problem. Minzdrav recommends emergency drainage for acute secondary pyelonephritis to restore urine flow. Seek urgent hospital and urological assessment rather than relying on an oral prescription alone."
+      ],
+      "cite": [
+        "ru_admit",
+        "drain"
+      ],
+      "checks": [
+        {
+          "id": "infected-obstruction",
+          "stem": "A febrile patient has acute pyelonephritis with obstructed urine outflow. Which approach reflects the Minzdrav guidance?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Emergency assessment for urinary drainage"
+            },
+            {
+              "key": "B",
+              "text": "Wait at home for culture results"
+            },
+            {
+              "key": "C",
+              "text": "Treat only as uncomplicated cystitis"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Emergency drainage restores urine flow in acute secondary pyelonephritis; it is a separate issue from antibiotic selection.",
+          "claim": "drain"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "antibiotics",
+      "title": "Keep regional empiric antibiotic recommendations separate",
+      "body": [
+        "NICE uses oral therapy if the patient can take it and does not need intravenous treatment. For non-pregnant adults, its oral table restricts ciprofloxacin to situations where other first-choice drugs are unsuitable. Minzdrav names oral fluoroquinolones for non-severe uncomplicated disease only under its specified regional resistance condition: E. coli resistance below 10%. Do not transfer that Russian criterion to NICE or to severe, obstructed or pregnant patients."
+      ],
+      "cite": [
+        "oral",
+        "uk_fq",
+        "ru_fq",
+        "uk_fq_precautions"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "follow-up",
+      "title": "Check response and tailor treatment",
+      "body": [
+        "Review treatment when culture and susceptibilities return. Change therapy for resistance and use a narrower agent where possible. Reassess if symptoms worsen at any time, improvement has not started within 48 hours of treatment, or the patient becomes very unwell."
+      ],
+      "cite": [
+        "target",
+        "reassessment"
+      ],
+      "checks": [
+        {
+          "id": "recheck",
+          "stem": "An adult treated for pyelonephritis has not started to improve after 48 hours. What does NICE advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait until the entire course has finished"
+            },
+            {
+              "key": "B",
+              "text": "Stop seeking help if oral intake is still possible"
+            },
+            {
+              "key": "C",
+              "text": "Seek medical help and reassessment"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Lack of improvement by 48 hours or any deterioration needs reassessment.",
+          "claim": "reassessment"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "urology",
+  "source": {
+    "title": "Минздрав России: Острый пиелонефрит",
+    "url": "https://base.garant.ru/411241815/",
+    "language": "ru",
+    "section": "1.6. Клиническая картина, боль и системные признаки"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
