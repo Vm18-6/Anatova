@@ -1,0 +1,68 @@
+[
+  {
+    "concept": "orthopaedics-occult-hip-fracture-negative-radiographs",
+    "subject": "orthopaedics",
+    "topic": "fractures-and-dislocations",
+    "skill": "Recognise the need for further imaging when initial hip radiographs do not explain persistent clinical findings",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {"title": "Минздрав России: Переломы проксимального отдела бедренной кости", "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=980_1&op=GetClinrecPdf", "section": "2.4. Инструментальные диагностические исследования", "version": "2025, 980_1", "region": "RU", "evidence": "Recommend CT or MRI to verify the diagnosis when the clinical findings and radiographs do not agree."},
+      {"title": "NICE CG124: Hip fracture management", "url": "https://www.nice.org.uk/guidance/cg124/chapter/Recommendations", "section": "1.1.1, Imaging options in occult hip fracture", "version": "CG124, last updated 2023", "region": "UK", "evidence": "Offer MRI when adequate X-rays are negative but a hip fracture remains suspected; consider CT if MRI cannot be done within 24 hours or is contraindicated."}
+    ],
+    "en": {
+      "stem": "An 81-year-old has persistent groin pain after falling onto her side. Despite analgesia, she cannot bear weight and has pain on gentle passive rotation of the hip. Initial hip radiographs are of adequate quality but show no fracture. A proximal femoral fracture is still suspected. What is the safest next diagnostic step?",
+      "options": ["Exclude fracture and discharge based on the X-rays", "Arrange only a bone-density test", "Arrange prompt CT or MRI through the local pathway for a possible occult hip fracture", "Wait for bruising to appear before making any further assessment"],
+      "explanation": "Persistent pain on hip movement and inability to bear weight after a fall can indicate an occult fracture despite negative radiographs. Arrange further imaging without relying on the first X-rays. NICE prefers MRI and considers CT if MRI cannot be performed promptly or is contraindicated. Russian guidance allows CT or MRI when the clinical and radiographic findings disagree. Follow the local urgent imaging pathway."
+    },
+    "ru": {
+      "stem": "У женщины 81 года после падения на бок сохраняется боль в паху. Несмотря на обезболивание, она не может опереться на ногу, а осторожное пассивное вращение в тазобедренном суставе вызывает боль. Первичные рентгенограммы выполнены качественно, но перелома не видно. Подозрение на перелом проксимального отдела бедренной кости сохраняется. Каков следующий диагностический шаг?",
+      "options": ["Исключить перелом и выписать пациентку на основании рентгенограмм", "Назначить только денситометрию", "Без задержки выполнить КТ или МРТ по местному алгоритму при подозрении на скрытый перелом", "Отложить дальнейшую оценку до появления кровоподтёка"],
+      "explanation": "Стойкая боль при движениях в тазобедренном суставе и невозможность опоры после падения могут указывать на скрытый перелом даже при отрицательной рентгенографии. Требуется дальнейшая визуализация. NICE отдаёт предпочтение МРТ, а при недоступности исследования в нужный срок или противопоказаниях рассматривает КТ. Российские рекомендации допускают КТ или МРТ при несоответствии клинических и рентгенологических данных. Исследование проводят по местному неотложному алгоритму."
+    }
+  },
+  {
+    "concept": "dermatology-childhood-atopic-eczema-emollient-maintenance",
+    "subject": "dermatology",
+    "topic": "eczema-and-contact-dermatitis",
+    "skill": "Choose maintenance skin care for childhood atopic eczema between flares",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {"title": "Минздрав России: Атопический дерматит", "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=265_3&op=GetClinrecPdf", "section": "3.1.1. Увлажняющие и смягчающие средства", "version": "2024, 265_3", "region": "RU", "evidence": "Recommend topical emollients regardless of disease severity to support the skin barrier and prolong remission."},
+      {"title": "NICE CG57: Atopic eczema in under 12s", "url": "https://www.nice.org.uk/guidance/cg57/chapter/recommendations", "section": "1.5.1.1 and 1.5.1.4, Stepped approach and emollients", "version": "CG57, last updated 2025", "region": "UK", "evidence": "Emollients are the basis of management even when eczema is clear; offer a choice of daily unperfumed emollients."}
+    ],
+    "en": {
+      "stem": "A 7-year-old with atopic eczema has no inflamed patches today after treatment of a flare. The parent asks what skin care to continue between flares. Which recommendation is most appropriate?",
+      "options": ["Continue a suitable unperfumed emollient every day, even when the eczema is clear", "Apply moisturiser only when the child develops another rash", "Replace moisturiser with a daily fragranced soap scrub", "Use a topical antibiotic every day instead of moisturiser"],
+      "explanation": "Regular emollient use supports the skin barrier and remains the foundation of care even when visible eczema has settled. Choose a suitable unperfumed product the child can use regularly. The plan for treating inflammation during a flare is separate. Routine antibiotic use and harsh fragranced washes do not replace emollients."
+    },
+    "ru": {
+      "stem": "У ребёнка 7 лет с атопическим дерматитом после лечения обострения сейчас нет воспалённых участков кожи. Родители спрашивают, как ухаживать за кожей между обострениями. Какую рекомендацию следует дать?",
+      "options": ["Ежедневно применять подходящий эмолент без отдушек, даже если высыпаний нет", "Применять увлажняющее средство только после появления новых высыпаний", "Вместо увлажняющего средства ежедневно очищать кожу ароматизированным мылом со скрабом", "Вместо увлажняющего средства ежедневно наносить местный антибиотик"],
+      "explanation": "Регулярное применение эмолентов поддерживает кожный барьер и остаётся основой ухода даже после исчезновения высыпаний. Выбирают подходящее средство без отдушек, которое ребёнок может регулярно использовать. Противовоспалительную терапию обострения назначают отдельно. Местные антибиотики без показаний и агрессивные ароматизированные средства не заменяют эмоленты."
+    }
+  },
+  {
+    "concept": "rheumatology-persistent-small-joint-synovitis-referral",
+    "subject": "rheumatology",
+    "topic": "inflammatory-arthritis",
+    "skill": "Refer suspected inflammatory arthritis promptly despite reassuring blood tests",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {"title": "Минздрав России: Ревматоидный артрит", "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=250_3&op=GetClinrecPdf", "section": "6.1. Показания к направлению к врачу-ревматологу", "version": "2024, 250_3", "region": "RU", "evidence": "Refer patients with clinically suspected rheumatoid arthritis to a rheumatologist to clarify diagnosis and arrange treatment."},
+      {"title": "NICE NG100: Rheumatoid arthritis in adults", "url": "https://www.nice.org.uk/guidance/ng100/chapter/recommendations", "section": "1.1.1–1.1.3, Referral and investigations", "version": "NG100, last updated 2020", "region": "UK", "evidence": "Refer persistent synovitis involving small joints or multiple joints urgently, even with normal inflammatory markers or negative antibodies. Tests must not delay referral."}
+    ],
+    "en": {
+      "stem": "A 43-year-old has six weeks of swelling of several metacarpophalangeal and proximal interphalangeal joints, with morning stiffness lasting an hour. Examination shows persistent synovitis. C-reactive protein is normal and rheumatoid factor is negative. What is the most appropriate next action?",
+      "options": ["Exclude inflammatory arthritis because the blood tests are normal", "Repeat rheumatoid factor in six months before deciding about referral", "Recommend only analgesia and wait for an X-ray erosion before considering referral", "Arrange prompt rheumatology assessment without waiting for further blood tests"],
+      "explanation": "Persistent synovitis of multiple small joints raises suspicion for inflammatory arthritis. Normal inflammatory markers and a negative rheumatoid factor do not rule it out. Refer promptly so a specialist can clarify the diagnosis and start appropriate treatment when indicated. Additional tests can be arranged in parallel and should not delay referral."
+    },
+    "ru": {
+      "stem": "У пациента 43 лет в течение шести недель сохраняется припухлость нескольких пястно-фаланговых и проксимальных межфаланговых суставов, утренняя скованность продолжается около часа. При осмотре выявлен стойкий синовит. С-реактивный белок в норме, ревматоидный фактор отрицательный. Что следует сделать дальше?",
+      "options": ["Исключить воспалительный артрит на основании результатов анализов", "Повторить анализ на ревматоидный фактор через шесть месяцев и лишь тогда решать вопрос о направлении", "Назначить только обезболивание и отложить направление до появления эрозий на рентгенограммах", "В ближайшее время направить пациента к ревматологу, не дожидаясь дополнительных анализов"],
+      "explanation": "Стойкий синовит нескольких мелких суставов позволяет заподозрить воспалительный артрит. Нормальный уровень маркеров воспаления и отрицательный ревматоидный фактор не исключают его. Пациента направляют к ревматологу без промедления для уточнения диагноза и назначения лечения при наличии показаний. Дополнительные анализы можно организовать параллельно, не откладывая направление."
+    }
+  }
+]
