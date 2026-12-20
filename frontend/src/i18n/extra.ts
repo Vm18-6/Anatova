@@ -350,6 +350,8 @@ const T = {
   'subjects.ready': ['Ready for practice', 'جاهز للتدريب', 'Есть вопросы', 'Bereit zum Üben'],
   'subjects.planned': ['In progress', 'قيد الإعداد', 'В разработке', 'In Arbeit'],
   'subjects.guides': ['Guideline directories', 'فهارس الإرشادات', 'Каталоги рекомендаций', 'Leitlinienverzeichnisse'],
+  'exams.escalationTitle': ['Acute care: escalation and reassessment', '', 'Неотложная помощь: эскалация и повторная оценка', ''],
+  'exams.escalationNote': ['Use case-based questions to practise reassessment and escalation in acute care. It is not a licensing exam.', '', 'Клинические задачи на повторную оценку состояния и своевременное усиление помощи. Это не экзамен для допуска к профессии.', ''],
   'exams.acuteCareTitle': ['Acute care: time-critical decisions', '', 'Неотложная помощь: решения, требующие быстрых действий', ''],
   'exams.acuteCareNote': ['A short medical school practice block on urgent clinical decisions. It is not a licensing exam.', '', 'Короткий тренировочный блок по неотложным клиническим решениям. Это не экзамен для допуска к профессии.', ''],
   'osce.simulatedPatient': ['Simulated patient', 'مريض مُحاكى', 'Симулированный пациент', 'Simulierter Patient'],

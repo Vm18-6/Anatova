@@ -11,7 +11,7 @@ from sqlalchemy.orm import Session
 from app.api.localize import LocalizedRoute
 from app.core.deps import feature_required, get_current_user
 from app.core.security import utcnow
-from app.core.languages import ACUTE_CARE_EXAM, ACTIVE_LANGUAGES, ACTIVE_LANGUAGE_PATTERN, active_language, exam_languages, published_exam, question_languages
+from app.core.languages import ACTIVE_LANGUAGES, ACTIVE_LANGUAGE_PATTERN, LOCALE_EXCLUSIVE_EXAMS, active_language, exam_languages, published_exam, question_languages
 from app.db.models import Exam, PracticeSession, Profile, Progress, Question, QuestionAttempt, QuestionExam, Subject, Topic, User
 from app.db.session import get_db
 from app.services import entitlements as ent
@@ -74,7 +74,7 @@ def _profile_language(db: Session, user: User) -> str | None:
 def _exam_locale(code: str, request: Request, db: Session, user: User, explicit: str | None = None) -> str | None:
     fallback = _profile_language(db, user)
     requested = explicit or request.headers.get("x-content-language", "").strip().lower()
-    return requested if code == ACUTE_CARE_EXAM and requested in ACTIVE_LANGUAGES else fallback
+    return requested if code in LOCALE_EXCLUSIVE_EXAMS and requested in ACTIVE_LANGUAGES else fallback
 
 
 @router.get("/questions")
@@ -93,7 +93,7 @@ def list_questions(
         stmt = stmt.where(Question.difficulty == difficulty)
     lang = active_language(_profile_language(db, user))
     pool = exam_languages(e.code, _exam_locale(e.code, request, db, user, language)) if e else question_languages(lang)
-    stmt = stmt.where(Question.language.in_(pool) if not language or (e and e.code == ACUTE_CARE_EXAM) else Question.language == language)
+    stmt = stmt.where(Question.language.in_(pool) if not language or (e and e.code in LOCALE_EXCLUSIVE_EXAMS) else Question.language == language)
     if q:
         stmt = stmt.where(Question.stem.ilike(f"%{q}%"))
     if e:
@@ -183,7 +183,7 @@ def _select_questions(db: Session, user: User, body: SessionIn, exam: Exam | Non
     ordinary_practice = body.mode in ("practice", "adaptive") and not exam
     lang = active_language((body.preferred_language if ordinary_practice else None) or _profile_language(db, user))
     pool = exam_languages(exam.code, _exam_locale(exam.code, request, db, user, body.language)) if exam else question_languages(lang)
-    stmt = stmt.where(Question.language.in_(pool) if not body.language or (exam and exam.code == ACUTE_CARE_EXAM) else Question.language == body.language)
+    stmt = stmt.where(Question.language.in_(pool) if not body.language or (exam and exam.code in LOCALE_EXCLUSIVE_EXAMS) else Question.language == body.language)
     if ordinary_practice and not body.language and len(pool) > 1:
         stmt = select(Question).where(Question.id.in_(preferred_variant_ids(stmt, lang)))
     if exam:

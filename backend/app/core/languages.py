@@ -11,6 +11,8 @@ _requested = set(os.getenv("ANATOVA_LEARNER_LANGUAGES", "en,ru").lower().replace
 ACTIVE_LANGUAGES = tuple(code for code in SUPPORTED_LANGUAGES if code == "en" or code in _requested)
 ACTIVE_LANGUAGE_PATTERN = "^(" + "|".join(map(re.escape, ACTIVE_LANGUAGES)) + ")$"
 ACUTE_CARE_EXAM = "acute-care-practice"
+ESCALATION_EXAM = "acute-care-escalation"
+LOCALE_EXCLUSIVE_EXAMS = frozenset({ACUTE_CARE_EXAM, ESCALATION_EXAM})
 EXAM_LANGUAGES = {"german-staatsexamen": "de"}
 
 
@@ -24,7 +26,7 @@ def question_languages(value: str | None) -> tuple[str, ...]:
 
 
 def exam_languages(code: str, ui_lang: str | None) -> tuple[str, ...]:
-    if code == ACUTE_CARE_EXAM:
+    if code in LOCALE_EXCLUSIVE_EXAMS:
         return (active_language(ui_lang),)  # paired, locale-exclusive bank
     if code in EXAM_LANGUAGES:
         return (EXAM_LANGUAGES[code],)
