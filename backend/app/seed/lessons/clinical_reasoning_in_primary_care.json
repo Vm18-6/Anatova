@@ -1,0 +1,256 @@
+{
+  "slug": "clinical-reasoning-in-primary-care",
+  "subject_slug": "internal-medicine",
+  "topic_slug": "clinical-reasoning-in-primary-care",
+  "title": "Uncomplicated acute low back pain: when imaging helps",
+  "summary": "Recognise when not to image at first contact and when to reconsider.",
+  "minutes": 8,
+  "sources": {
+    "reconsider": {
+      "title": "NICE NG59: Low back pain and sciatica",
+      "url": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations/",
+      "language": "en",
+      "section": "1.1.1, alternative diagnoses with new or changed symptoms"
+    },
+    "no-routine": {
+      "title": "NICE NG59: Low back pain and sciatica",
+      "url": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations/",
+      "language": "en",
+      "section": "1.1.4, non-specialist imaging"
+    },
+    "ru-acute": {
+      "title": "Минздрав России: Скелетно-мышечные (неспецифические) боли в нижней части спины",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_463947/0a25843893dd966befef3247b81e4e23a74873cf/",
+      "language": "ru",
+      "section": "2.4, типичная острая боль без красных флажков"
+    },
+    "ru-red": {
+      "title": "Минздрав России: Скелетно-мышечные (неспецифические) боли в нижней части спины",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_463947/0a25843893dd966befef3247b81e4e23a74873cf/",
+      "language": "ru",
+      "section": "2.4, красные флажки"
+    },
+    "referral": {
+      "title": "NICE NG59: Low back pain and sciatica",
+      "url": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations/",
+      "language": "en",
+      "section": "1.1.5, explain that referral does not guarantee imaging"
+    },
+    "change": {
+      "title": "NICE NG59: Low back pain and sciatica",
+      "url": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations/",
+      "language": "en",
+      "section": "1.1.6, specialist imaging when management will change"
+    },
+    "support": {
+      "title": "NICE NG59: Low back pain and sciatica",
+      "url": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations/",
+      "language": "en",
+      "section": "1.2.1, tailored advice"
+    },
+    "activity": {
+      "title": "NICE NG59: Low back pain and sciatica",
+      "url": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations/",
+      "language": "en",
+      "section": "1.2.1, continue normal activities"
+    }
+  },
+  "claims": {
+    "reconsider": {
+      "text": "Review the diagnosis if symptoms are new or change. Consider specific or serious causes rather than assuming the pain is still nonspecific.",
+      "quote": "Think about alternative diagnoses when examining or reviewing people with low back pain, particularly if they develop new or changed symptoms. Exclude specific causes of low back pain, for example, cancer, infection, trauma or inflammatory disease such as spondyloarthritis.",
+      "source_id": "reconsider"
+    },
+    "no-routine": {
+      "text": "Do not routinely offer imaging in a non-specialist setting for low back pain with or without sciatica.",
+      "quote": "Do not routinely offer imaging in a non-specialist setting for people with low back pain with or without sciatica. [2016]",
+      "source_id": "no-routine"
+    },
+    "ru-acute": {
+      "text": "Russian guidance also advises against imaging for typical acute nonspecific pain of less than four weeks without red flags in adults aged 18–50.",
+      "quote": "При типичной клинической картине острой (менее 4 недель) скелетно-мышечной БНЧС (отсутствие признаков \"опасных\" заболеваний, \"красных флажков\") у пациентов в возрасте 18 - 50 лет не рекомендуется проведение инструментальных",
+      "source_id": "ru-acute"
+    },
+    "ru-red": {
+      "text": "Russian guidance recommends instrumental investigation when red flags are present.",
+      "quote": "При наличии у пациента с БНЧС \"красных флажков\" (таблицы 2, 3) рекомендуется провести инструментальные обследования",
+      "source_id": "ru-red"
+    },
+    "referral": {
+      "text": "Explain that a specialist referral does not necessarily mean imaging will be needed.",
+      "quote": "Explain to people with low back pain with or without sciatica that if they are being referred for specialist opinion, they may not need imaging. [2016]",
+      "source_id": "referral"
+    },
+    "change": {
+      "text": "Consider specialist imaging only when the result is likely to change management.",
+      "quote": "Consider imaging in specialist settings of care (for example, a musculoskeletal interface clinic or hospital) for people with low back pain with or without sciatica only if the result is likely to change management. [2016]",
+      "source_id": "change"
+    },
+    "support": {
+      "text": "Provide self-management information tailored to the patient’s needs and abilities.",
+      "quote": "Provide people with advice and information, tailored to their needs and capabilities, to help them self-manage their low back pain with or without sciatica, at all steps of the treatment pathway. Include:",
+      "source_id": "support"
+    },
+    "activity": {
+      "text": "Encourage continuing usual activities as part of self-management.",
+      "quote": "- encouragement to continue with normal activities. [2016]",
+      "source_id": "activity"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Reassess if the picture changes",
+      "body": [
+        "Review the diagnosis if symptoms are new or change. Consider specific or serious causes rather than assuming the pain is still nonspecific.",
+        "Russian guidance recommends instrumental investigation when red flags are present."
+      ],
+      "cite": [
+        "reconsider",
+        "ru-red"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Avoid routine imaging at first contact",
+      "body": [
+        "Do not routinely offer imaging in a non-specialist setting for low back pain with or without sciatica.",
+        "Russian guidance also advises against imaging for typical acute nonspecific pain of less than four weeks without red flags in adults aged 18–50.",
+        "The Russian no-imaging statement is limited to the exact age range, duration and absence of red flags above. The separate NICE statement addresses routine imaging in a non-specialist setting."
+      ],
+      "cite": [
+        "no-routine",
+        "ru-acute"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "A 35-year-old has one week of typical mechanical low back pain without red flags. Should primary care order routine imaging?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No"
+            },
+            {
+              "key": "B",
+              "text": "Yes, MRI for everyone"
+            },
+            {
+              "key": "C",
+              "text": "Yes, CT is mandatory"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Typical uncomplicated pain does not justify routine imaging.",
+          "claim": "no-routine"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Explain what specialist referral means",
+      "body": [
+        "Explain that a specialist referral does not necessarily mean imaging will be needed."
+      ],
+      "cite": [
+        "referral"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Ask whether a result would change management",
+      "body": [
+        "Consider specialist imaging only when the result is likely to change management."
+      ],
+      "cite": [
+        "change"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "In specialist care, when should imaging be considered under NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "For every referral regardless of the question"
+            },
+            {
+              "key": "B",
+              "text": "When the result is likely to change management"
+            },
+            {
+              "key": "C",
+              "text": "Only after the patient stops all activity"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The decision depends on whether imaging is likely to affect care.",
+          "claim": "change"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Offer advice matched to the person",
+      "body": [
+        "Provide self-management information tailored to the patient’s needs and abilities."
+      ],
+      "cite": [
+        "support"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Encourage normal activity",
+      "body": [
+        "Encourage continuing usual activities as part of self-management."
+      ],
+      "cite": [
+        "activity"
+      ],
+      "checks": [
+        {
+          "id": "check-6",
+          "stem": "What fits NICE advice for uncomplicated low back pain?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Prescribe strict bed rest in every case"
+            },
+            {
+              "key": "B",
+              "text": "Avoid self-management advice"
+            },
+            {
+              "key": "C",
+              "text": "Encourage continuation of normal activities"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Continuing normal activity is part of NICE self-management advice.",
+          "claim": "activity"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "internal medicine",
+  "source": {
+    "title": "Минздрав России: Скелетно-мышечные (неспецифические) боли в нижней части спины",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_463947/0a25843893dd966befef3247b81e4e23a74873cf/",
+    "language": "ru",
+    "section": "2.4, типичная острая боль без красных флажков"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

@@ -1,0 +1,282 @@
+{
+  "slug": "common-solid-tumours",
+  "subject_slug": "oncology",
+  "topic_slug": "common-solid-tumours",
+  "title": "Suspected breast cancer: symptomatic referral and diagnosis",
+  "summary": "Identify referral triggers for symptomatic adults and separate imaging from tissue confirmation.",
+  "minutes": 8,
+  "sources": {
+    "lump": {
+      "title": "NICE NG12: Suspected cancer, recommendations organised by site",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.4.1, suspected cancer pathway: unexplained breast lump aged 30 and over"
+    },
+    "nipple": {
+      "title": "NICE NG12: Suspected cancer, recommendations organised by site",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.4.1, one nipple: discharge, retraction or concerning changes aged 50 and over"
+    },
+    "skin": {
+      "title": "NICE NG12: Suspected cancer, recommendations organised by site",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.4.2, consider suspected cancer referral: skin and axilla"
+    },
+    "younger": {
+      "title": "NICE NG12: Suspected cancer, recommendations organised by site",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.4.3, consider non-urgent referral under age 30"
+    },
+    "manifestation": {
+      "title": "Рекомендации профессионального общества: Российское общество клинической онкологии, рак молочной железы (2025)",
+      "url": "https://www.rosoncoweb.ru/standarts/RUSSCO/2025/2025-1-2-01.pdf",
+      "language": "ru",
+      "section": "2.1, клинический осмотр"
+    },
+    "mammography": {
+      "title": "Рекомендации профессионального общества: Российское общество клинической онкологии, рак молочной железы (2025)",
+      "url": "https://www.rosoncoweb.ru/standarts/RUSSCO/2025/2025-1-2-01.pdf",
+      "language": "ru",
+      "section": "2.1, двусторонняя маммография"
+    },
+    "ultrasound": {
+      "title": "Рекомендации профессионального общества: Российское общество клинической онкологии, рак молочной железы (2025)",
+      "url": "https://www.rosoncoweb.ru/standarts/RUSSCO/2025/2025-1-2-01.pdf",
+      "language": "ru",
+      "section": "2.1, УЗИ молочных желёз и регионарных лимфоузлов"
+    },
+    "tissue": {
+      "title": "Рекомендации профессионального общества: Российское общество клинической онкологии, рак молочной железы (2025)",
+      "url": "https://www.rosoncoweb.ru/standarts/RUSSCO/2025/2025-1-2-01.pdf",
+      "language": "ru",
+      "section": "2.1, биопсия и морфологическое подтверждение"
+    },
+    "triple": {
+      "title": "NICE QS12: Timely diagnosis of breast cancer",
+      "url": "https://www.nice.org.uk/guidance/qs12/chapter/quality-statement-1-timely-diagnosis",
+      "language": "en",
+      "section": "Definition, triple diagnostic assessment"
+    },
+    "esmo-imaging": {
+      "title": "ESMO: Early breast cancer clinical practice guideline (2024)",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2823%2905104-9/fulltext",
+      "language": "en",
+      "section": "Diagnosis, clinical examination and imaging"
+    }
+  },
+  "claims": {
+    "lump": {
+      "text": "NICE recommends a suspected cancer pathway for people aged 30 or over with an unexplained breast lump, with or without pain.",
+      "quote": "Refer people using a suspected cancer pathway referral for breast cancer if they are:\n\n- aged 30 and over and have an unexplained breast lump with or without pain, or",
+      "source_id": "lump"
+    },
+    "nipple": {
+      "text": "NICE recommends the suspected breast cancer pathway at age 50 or above for discharge, retraction or other concerning change affecting only one nipple.",
+      "quote": "- aged 50 and over with any of the following symptoms in 1 nipple only:\n\n- discharge \n- retraction \n- other changes of concern. [2015]",
+      "source_id": "nipple"
+    },
+    "skin": {
+      "text": "Consider the suspected cancer pathway for skin changes suggestive of breast cancer, or an unexplained axillary lump in someone aged 30 or over.",
+      "quote": "Consider a suspected cancer pathway referral for breast cancer in people:\n\n- with skin changes that suggest breast cancer, or\n- aged 30 and over with an unexplained lump in the axilla. [2015]",
+      "source_id": "skin"
+    },
+    "younger": {
+      "text": "For an unexplained breast lump in someone under 30, NICE advises considering non-urgent referral. Assess other concerning findings on their own merits.",
+      "quote": "Consider non-urgent referral in people aged under 30 with an unexplained breast lump with or without pain.",
+      "source_id": "younger"
+    },
+    "manifestation": {
+      "text": "The Russian Society of Clinical Oncology recommendations include clinical examination and palpation of the breasts and regional nodes in the diagnostic workup.",
+      "quote": "общий осмотр, пальпацию молочных желез и зон регионарного метастазиро вания (подмышечных, над-, подключичных)",
+      "source_id": "manifestation"
+    },
+    "mammography": {
+      "text": "The Russian professional-society workup includes bilateral mammography.",
+      "quote": "билатеральную маммографию + УЗИ молочных желез и лимфатических узлов регионарных зон",
+      "source_id": "mammography"
+    },
+    "ultrasound": {
+      "text": "That same workup includes ultrasound of the breasts and regional lymph nodes.",
+      "quote": "билатеральную маммографию + УЗИ молочных желез и лимфатических узлов регионарных зон",
+      "source_id": "ultrasound"
+    },
+    "tissue": {
+      "text": "The Russian professional society uses biopsy tissue for pathological confirmation; imaging alone does not provide a tissue diagnosis.",
+      "quote": "Патоморфологический диагноз устанавливается с помощью биопсии первичной  \nопухоли",
+      "source_id": "tissue"
+    },
+    "triple": {
+      "source_id": "triple",
+      "text": "NICE describes specialist triple assessment as clinical assessment, breast imaging and needle sampling when appropriate. This is a diagnostic pathway, not routine screening.",
+      "quote": "This consists of clinical assessment, mammography and/or ultrasound imaging, and fine-needle aspiration or core biopsy."
+    },
+    "esmo-imaging": {
+      "source_id": "esmo-imaging",
+      "text": "Separately, the ESMO early breast cancer guideline describes diagnostic workup using clinical examination and imaging in the symptomatic setting. It does not establish the NICE age thresholds for referral.",
+      "quote": "Further diagnostic work-up is based on clinical examination and imaging, including bilateral mammography and ultrasound (US) of both breasts and regional lymph nodes (LNs) or two-dimensional digital mammography in the symptomatic setting"
+    }
+  },
+  "steps": [
+    {
+      "id": "lump",
+      "title": "Recognise an unexplained breast lump",
+      "body": [
+        "The Russian Society of Clinical Oncology recommendations include clinical examination and palpation of the breasts and regional nodes in the diagnostic workup.",
+        "NICE recommends a suspected cancer pathway for people aged 30 or over with an unexplained breast lump, with or without pain.",
+        "The age thresholds in the referral steps are from NICE. The separately labelled 2025 Russian source is professional-society guidance, not a Russian Ministry guideline."
+      ],
+      "cite": [
+        "manifestation",
+        "lump"
+      ],
+      "checks": [
+        {
+          "id": "lump",
+          "stem": "A 34-year-old has a new unexplained breast lump that is painful. What does NICE advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Refer using the suspected cancer pathway"
+            },
+            {
+              "key": "B",
+              "text": "Exclude cancer because the lump hurts"
+            },
+            {
+              "key": "C",
+              "text": "Wait for the next routine screening invitation"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The referral criterion applies with or without pain.",
+          "claim": "lump"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "nipple",
+      "title": "Check unilateral nipple changes",
+      "body": [
+        "NICE recommends the suspected breast cancer pathway at age 50 or above for discharge, retraction or other concerning change affecting only one nipple."
+      ],
+      "cite": [
+        "nipple"
+      ],
+      "checks": [
+        {
+          "id": "nipple",
+          "stem": "A 56-year-old reports a new retraction of one nipple. Which route does NICE recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Routine screening only"
+            },
+            {
+              "key": "B",
+              "text": "Suspected breast cancer pathway"
+            },
+            {
+              "key": "C",
+              "text": "No action without a breast lump"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Unilateral retraction at 50 or over meets this criterion.",
+          "claim": "nipple"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "skin",
+      "title": "Assess the skin and axilla",
+      "body": [
+        "Consider the suspected cancer pathway for skin changes suggestive of breast cancer, or an unexplained axillary lump in someone aged 30 or over."
+      ],
+      "cite": [
+        "skin"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "younger",
+      "title": "Apply the age rule without dismissing symptoms",
+      "body": [
+        "For an unexplained breast lump in someone under 30, NICE advises considering non-urgent referral. Assess other concerning findings on their own merits."
+      ],
+      "cite": [
+        "younger"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "imaging",
+      "title": "Understand what imaging can show",
+      "body": [
+        "The Russian professional-society workup includes bilateral mammography.",
+        "That same workup includes ultrasound of the breasts and regional lymph nodes.",
+        "NICE describes specialist triple assessment as clinical assessment, breast imaging and needle sampling when appropriate. This is a diagnostic pathway, not routine screening.",
+        "Separately, the ESMO early breast cancer guideline describes diagnostic workup using clinical examination and imaging in the symptomatic setting. It does not establish the NICE age thresholds for referral."
+      ],
+      "cite": [
+        "mammography",
+        "ultrasound",
+        "triple",
+        "esmo-imaging"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "biopsy",
+      "title": "Confirm the diagnosis with a tissue sample",
+      "body": [
+        "The Russian professional society uses biopsy tissue for pathological confirmation; imaging alone does not provide a tissue diagnosis."
+      ],
+      "cite": [
+        "tissue"
+      ],
+      "checks": [
+        {
+          "id": "confirmation",
+          "stem": "What provides tissue for pathological confirmation of a suspicious breast lesion in the Russian professional-society recommendations?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Symptom history alone"
+            },
+            {
+              "key": "B",
+              "text": "Mammography without a tissue sample"
+            },
+            {
+              "key": "C",
+              "text": "Biopsy of the lesion"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Imaging can assess extent; the biopsy provides tissue for morphological evaluation.",
+          "claim": "tissue"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "oncology",
+  "source": {
+    "title": "Рекомендации профессионального общества: Российское общество клинической онкологии, рак молочной железы (2025)",
+    "url": "https://www.rosoncoweb.ru/standarts/RUSSCO/2025/2025-1-2-01.pdf",
+    "language": "ru",
+    "section": "2.1, клинический осмотр"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

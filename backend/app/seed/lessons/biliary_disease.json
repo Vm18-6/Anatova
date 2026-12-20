@@ -1,0 +1,256 @@
+{
+  "slug": "biliary-disease",
+  "subject_slug": "gastroenterology",
+  "topic_slug": "biliary-disease",
+  "title": "Suspected gallstones: outpatient diagnostic pathway",
+  "summary": "Choose initial tests, investigate possible duct stones and distinguish incidental stones from symptomatic disease.",
+  "minutes": 8,
+  "sources": {
+    "start": {
+      "title": "NICE CG188: Gallstone disease",
+      "url": "https://www.nice.org.uk/guidance/cg188/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.1, liver tests and ultrasound"
+    },
+    "ru-uncomplicated": {
+      "title": "Минздрав России: Желчнокаменная болезнь, 877_1 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=877_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.5, неосложнённые формы"
+    },
+    "mrcp": {
+      "title": "NICE CG188: Gallstone disease",
+      "url": "https://www.nice.org.uk/guidance/cg188/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.2, no duct stones on ultrasound but suspicion remains"
+    },
+    "eus": {
+      "title": "NICE CG188: Gallstone disease",
+      "url": "https://www.nice.org.uk/guidance/cg188/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.3, persistent diagnostic uncertainty"
+    },
+    "other": {
+      "title": "NICE CG188: Gallstone disease",
+      "url": "https://www.nice.org.uk/guidance/cg188/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.4, investigate other suspected conditions"
+    },
+    "incidental": {
+      "title": "NICE CG188: Gallstone disease",
+      "url": "https://www.nice.org.uk/guidance/cg188/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.1, asymptomatic stones, normal gallbladder and tree"
+    },
+    "symptomatic": {
+      "title": "NICE CG188: Gallstone disease",
+      "url": "https://www.nice.org.uk/guidance/cg188/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.2, symptomatic gallbladder stones"
+    },
+    "duct": {
+      "title": "NICE CG188: Gallstone disease",
+      "url": "https://www.nice.org.uk/guidance/cg188/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.1, common bile duct clearance"
+    }
+  },
+  "claims": {
+    "start": {
+      "text": "Offer liver function tests and ultrasound when gallstone disease is suspected.",
+      "quote": "Offer liver function tests and ultrasound to people with suspected gallstone disease",
+      "source_id": "start"
+    },
+    "ru-uncomplicated": {
+      "text": "Russian guidance distinguishes uncomplicated asymptomatic gallbladder stones from other gallstone presentations.",
+      "quote": "Неосложненное течение: - бессимптомный холецистолитиаз",
+      "source_id": "ru-uncomplicated"
+    },
+    "mrcp": {
+      "text": "Consider MRCP if ultrasound detects no duct stones but the bile duct is dilated or liver tests are abnormal.",
+      "quote": "Consider magnetic resonance cholangiopancreatography (MRCP) if ultrasound has not detected common bile duct stones but the:\n\n- bile duct is dilated and/or\n- liver function test results are abnormal.",
+      "source_id": "mrcp"
+    },
+    "eus": {
+      "text": "Consider endoscopic ultrasound if MRCP does not establish a diagnosis.",
+      "quote": "Consider endoscopic ultrasound (EUS) if MRCP does not allow a diagnosis to be made.",
+      "source_id": "eus"
+    },
+    "other": {
+      "text": "Pursue further investigation when a condition other than gallstone disease is suspected.",
+      "quote": "Refer people for further investigations if conditions other than gallstone disease are suspected.",
+      "source_id": "other"
+    },
+    "incidental": {
+      "text": "Asymptomatic stones in a normal gallbladder and normal biliary tree do not require treatment unless symptoms develop.",
+      "quote": "Reassure people with asymptomatic gallbladder stones found in a normal gallbladder and normal biliary tree that they do not need treatment unless they develop symptoms.",
+      "source_id": "incidental"
+    },
+    "symptomatic": {
+      "text": "NICE offers laparoscopic cholecystectomy for diagnosed symptomatic gallbladder stones.",
+      "quote": "Offer laparoscopic cholecystectomy to people diagnosed with symptomatic gallbladder stones.",
+      "source_id": "symptomatic"
+    },
+    "duct": {
+      "text": "The NICE approach to confirmed common bile duct stones differs from incidental gallbladder stones: offer duct clearance and cholecystectomy, whether the duct stones cause symptoms or not.",
+      "quote": "Offer bile duct clearance and laparoscopic cholecystectomy to people with symptomatic or asymptomatic common bile duct stones.",
+      "source_id": "duct"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Choose the first tests",
+      "body": [
+        "Offer liver function tests and ultrasound when gallstone disease is suspected.",
+        "This pathway addresses suspected gallstones in outpatient care. Use the local urgent pathway for an acutely unwell patient. The testing and treatment sequence in this lesson follows NICE CG188."
+      ],
+      "cite": [
+        "start"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "What are the initial tests in NICE for suspected gallstone disease?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Liver tests and ultrasound"
+            },
+            {
+              "key": "B",
+              "text": "Endoscopic ultrasound in everyone"
+            },
+            {
+              "key": "C",
+              "text": "No assessment unless jaundice develops"
+            }
+          ],
+          "correct": "A",
+          "explanation": "NICE pairs liver tests with ultrasound.",
+          "claim": "start"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Look for duct disease even if no stone is seen initially",
+      "body": [
+        "Consider MRCP if ultrasound detects no duct stones but the bile duct is dilated or liver tests are abnormal."
+      ],
+      "cite": [
+        "mrcp"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "Ultrasound shows no duct stone, but the common bile duct is dilated. Which test should be considered?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No further assessment"
+            },
+            {
+              "key": "B",
+              "text": "MRCP"
+            },
+            {
+              "key": "C",
+              "text": "A plain radiograph alone"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Duct dilatation supports considering MRCP despite non-visualisation of a stone.",
+          "claim": "mrcp"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Use targeted follow-up when uncertainty remains",
+      "body": [
+        "Consider endoscopic ultrasound if MRCP does not establish a diagnosis.",
+        "Pursue further investigation when a condition other than gallstone disease is suspected."
+      ],
+      "cite": [
+        "eus",
+        "other"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Identify truly incidental gallbladder stones",
+      "body": [
+        "Russian guidance distinguishes uncomplicated asymptomatic gallbladder stones from other gallstone presentations.",
+        "Asymptomatic stones in a normal gallbladder and normal biliary tree do not require treatment unless symptoms develop."
+      ],
+      "cite": [
+        "ru-uncomplicated",
+        "incidental"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "Asymptomatic gallbladder stones are found incidentally, and the gallbladder and biliary tree are otherwise normal. What does NICE advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Immediate surgery for every incidental stone"
+            },
+            {
+              "key": "B",
+              "text": "Treat as a confirmed common bile duct stone"
+            },
+            {
+              "key": "C",
+              "text": "No treatment unless symptoms develop"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The no-treatment recommendation is for this specific incidental finding.",
+          "claim": "incidental"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Discuss treatment for symptomatic gallbladder stones",
+      "body": [
+        "NICE offers laparoscopic cholecystectomy for diagnosed symptomatic gallbladder stones."
+      ],
+      "cite": [
+        "symptomatic"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Distinguish confirmed duct stones",
+      "body": [
+        "The NICE approach to confirmed common bile duct stones differs from incidental gallbladder stones: offer duct clearance and cholecystectomy, whether the duct stones cause symptoms or not."
+      ],
+      "cite": [
+        "duct"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "gastroenterology",
+  "source": {
+    "title": "Минздрав России: Желчнокаменная болезнь, 877_1 (2024)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=877_1&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "1.5, неосложнённые формы"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

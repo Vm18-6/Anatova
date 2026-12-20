@@ -1,0 +1,255 @@
+{
+  "slug": "suicide-risk-assessment",
+  "subject_slug": "psychiatry",
+  "topic_slug": "suicide-risk-assessment",
+  "title": "Assessing immediate suicide risk in adults with depression",
+  "summary": "Ask directly, assess current safety and arrange support at the right level.",
+  "minutes": 8,
+  "sources": {
+    "direct": {
+      "title": "NICE NG222: Depression in adults",
+      "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations/",
+      "language": "en",
+      "section": "1.2.8, ask directly"
+    },
+    "russian": {
+      "title": "Минздрав России: Депрессивный эпизод, рекуррентное депрессивное расстройство, 301_3 (2024)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_484489/4ab63d0711a1c2e85ad751dda3b0c36900bab2e0/",
+      "language": "ru",
+      "section": "2.5, факторы риска суицида"
+    },
+    "support": {
+      "title": "NICE NG222: Depression in adults",
+      "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations/",
+      "language": "en",
+      "section": "1.2.8, assess support and sources of help"
+    },
+    "help": {
+      "title": "NICE NG222: Depression in adults",
+      "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations/",
+      "language": "en",
+      "section": "1.2.8, match help to need and advise on deterioration"
+    },
+    "urgent": {
+      "title": "NICE NG222: Depression in adults",
+      "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations/",
+      "language": "en",
+      "section": "1.2.9, considerable immediate risk"
+    },
+    "starting": {
+      "title": "NICE NG222: Depression in adults",
+      "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations/",
+      "language": "en",
+      "section": "1.2.10, early treatment and access to help"
+    },
+    "continue": {
+      "title": "NICE NG222: Depression in adults",
+      "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations/",
+      "language": "en",
+      "section": "1.2.12, do not withhold depression treatment"
+    },
+    "follow": {
+      "title": "NICE NG222: Depression in adults",
+      "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations/",
+      "language": "en",
+      "section": "1.2.12, consider increasing support"
+    }
+  },
+  "claims": {
+    "direct": {
+      "text": "Ask people with depression directly about suicidal thoughts and intent.",
+      "quote": "Always ask people with depression directly about suicidal ideation and intent.",
+      "source_id": "direct"
+    },
+    "russian": {
+      "text": "The Russian depression guideline assesses current suicidal thoughts, intent and behaviour, and records previous attempts.",
+      "quote": "наличие суицидальных мыслей, намерений, планов и поведения; наличие суицидальных попыток в прошлом",
+      "source_id": "russian"
+    },
+    "support": {
+      "text": "If risk is identified, assess available social support and whether the person knows where to seek help.",
+      "quote": "- assess whether the person has adequate social support and is aware of sources of help",
+      "source_id": "support"
+    },
+    "help": {
+      "text": "Arrange help proportionate to the need and explain how to seek help if the situation worsens.",
+      "quote": "- arrange help appropriate to the level of need\n- advise the person to seek further help if the situation deteriorates. [2009]",
+      "source_id": "help"
+    },
+    "urgent": {
+      "text": "If a person with depression presents considerable immediate risk to themselves or others, refer urgently to specialist mental health services.",
+      "quote": "If a person with depression presents considerable immediate risk to themselves or others, refer them urgently to specialist mental health services. [2009]",
+      "source_id": "urgent"
+    },
+    "starting": {
+      "text": "At the start of treatment, discuss possible worsening agitation, anxiety or suicidal thoughts, and make sure the person can seek help promptly.",
+      "quote": "Advise people with depression of the potential for increased agitation, anxiety and suicidal ideation in the initial stages of treatment. Check if they have any of these symptoms and:\n\n- ensure that the person knows how to seek help promptly",
+      "source_id": "starting"
+    },
+    "continue": {
+      "text": "Do not withhold depression treatment solely because of suicide risk.",
+      "quote": "- do not withhold treatment for depression on the basis of their suicide risk",
+      "source_id": "continue"
+    },
+    "follow": {
+      "text": "Consider more frequent contact when additional support is warranted.",
+      "quote": "- consider increasing the level of support provided, such as more frequent in-person, video call or telephone contact",
+      "source_id": "follow"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ask directly and sensitively",
+      "body": [
+        "Ask people with depression directly about suicidal thoughts and intent.",
+        "The Russian depression guideline assesses current suicidal thoughts, intent and behaviour, and records previous attempts."
+      ],
+      "cite": [
+        "direct",
+        "russian"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "Someone with depression has not volunteered suicidal thoughts. Should the clinician ask directly?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, ask directly about thoughts and intent"
+            },
+            {
+              "key": "B",
+              "text": "No, ask only if the person raises the subject"
+            },
+            {
+              "key": "C",
+              "text": "Only ask about appetite"
+            }
+          ],
+          "correct": "A",
+          "explanation": "NICE advises asking directly in depression assessment.",
+          "claim": "direct"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Check support and access to help",
+      "body": [
+        "If risk is identified, assess available social support and whether the person knows where to seek help.",
+        "Arrange help proportionate to the need and explain how to seek help if the situation worsens."
+      ],
+      "cite": [
+        "support",
+        "help"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Escalate considerable immediate risk",
+      "body": [
+        "If a person with depression presents considerable immediate risk to themselves or others, refer urgently to specialist mental health services."
+      ],
+      "cite": [
+        "urgent"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "An adult with depression presents considerable immediate risk to themselves. What does NICE recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Routine review in a month"
+            },
+            {
+              "key": "B",
+              "text": "Urgent specialist mental health referral"
+            },
+            {
+              "key": "C",
+              "text": "No action if they attended alone"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Immediate risk requires urgent specialist involvement.",
+          "claim": "urgent"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Discuss early-treatment warning signs",
+      "body": [
+        "At the start of treatment, discuss possible worsening agitation, anxiety or suicidal thoughts, and make sure the person can seek help promptly."
+      ],
+      "cite": [
+        "starting"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Continue depression care with appropriate support",
+      "body": [
+        "Do not withhold depression treatment solely because of suicide risk."
+      ],
+      "cite": [
+        "continue"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Does suicide risk by itself justify withholding all depression treatment?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, no depression treatment should be offered"
+            },
+            {
+              "key": "B",
+              "text": "Yes, until family members request care"
+            },
+            {
+              "key": "C",
+              "text": "No; provide treatment with safeguards and appropriate support"
+            }
+          ],
+          "correct": "C",
+          "explanation": "NICE explicitly says not to withhold depression treatment on that basis.",
+          "claim": "continue"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Increase contact when needed",
+      "body": [
+        "Consider more frequent contact when additional support is warranted."
+      ],
+      "cite": [
+        "follow"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "psychiatry",
+  "source": {
+    "title": "Минздрав России: Депрессивный эпизод, рекуррентное депрессивное расстройство, 301_3 (2024)",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_484489/4ab63d0711a1c2e85ad751dda3b0c36900bab2e0/",
+    "language": "ru",
+    "section": "2.5, факторы риска суицида"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

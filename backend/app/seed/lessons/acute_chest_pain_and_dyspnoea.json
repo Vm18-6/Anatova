@@ -1,0 +1,256 @@
+{
+  "slug": "acute-chest-pain-and-dyspnoea",
+  "subject_slug": "emergency-medicine",
+  "topic_slug": "acute-chest-pain-and-dyspnoea",
+  "title": "Acute chest pain: suspect thoracic aortic dissection",
+  "summary": "Recognise high-risk features and arrange definitive imaging without false reassurance from initial tests.",
+  "minutes": 8,
+  "sources": {
+    "pain": {
+      "title": "Минздрав России: Расслоение аорты, 946_1 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=946_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.1, острая боль и иррадиация"
+    },
+    "history": {
+      "title": "Goodacre et al., BMJ: Acute aortic syndrome (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11422790/",
+      "language": "en",
+      "section": "ADD-RS table, high-risk conditions"
+    },
+    "exam": {
+      "title": "Goodacre et al., BMJ: Acute aortic syndrome (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11422790/",
+      "language": "en",
+      "section": "ADD-RS table, high-risk examination features"
+    },
+    "compare": {
+      "title": "Минздрав России: Расслоение аорты, 946_1 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=946_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.2, сравнение АД и оценка пульсации"
+    },
+    "xray": {
+      "title": "RCEM/RCR: Diagnosis of Thoracic Aortic Dissection in the Emergency Department (2026)",
+      "url": "https://www.rcr.ac.uk/media/t2scc0wc/diagnosis-of-thoracic-aortic-dissection-in-the-ed-updated-june-2026.pdf",
+      "language": "en",
+      "section": "Chest X-Ray, normal film does not exclude"
+    },
+    "time": {
+      "title": "RCEM/RCR: Diagnosis of Thoracic Aortic Dissection in the Emergency Department (2026)",
+      "url": "https://www.rcr.ac.uk/media/t2scc0wc/diagnosis-of-thoracic-aortic-dissection-in-the-ed-updated-june-2026.pdf",
+      "language": "en",
+      "section": "Summary recommendation 4, time-critical emergency"
+    },
+    "cta": {
+      "title": "RCEM/RCR: Diagnosis of Thoracic Aortic Dissection in the Emergency Department (2026)",
+      "url": "https://www.rcr.ac.uk/media/t2scc0wc/diagnosis-of-thoracic-aortic-dissection-in-the-ed-updated-june-2026.pdf",
+      "language": "en",
+      "section": "Imaging, CT aortogram"
+    },
+    "referral": {
+      "title": "RCEM/RCR: Diagnosis of Thoracic Aortic Dissection in the Emergency Department (2026)",
+      "url": "https://www.rcr.ac.uk/media/t2scc0wc/diagnosis-of-thoracic-aortic-dissection-in-the-ed-updated-june-2026.pdf",
+      "language": "en",
+      "section": "Summary recommendation 6, urgent specialist pathways"
+    }
+  },
+  "claims": {
+    "pain": {
+      "text": "Sudden severe chest or abdominal pain spreading to the back or elsewhere may suggest aortic dissection.",
+      "quote": "— острая резкая, ломящая или пульсирующая боль в груди или животе, которая может \nраспространяться на спину, ягодицы, пах или ноги и наводить на мысль о РА или другом \nОАС, лучше всего описывается как «ощущение разрыва»;",
+      "source_id": "pain"
+    },
+    "history": {
+      "text": "A known thoracic aneurysm, Marfan syndrome or family history of aortic disease raises suspicion.",
+      "quote": "| • Marfan syndrome • Family history of aortic disease • Known aortic valve disease • Recent aortic manipulation • Known thoracic aortic aneurysm | 1 point if any present |",
+      "source_id": "history"
+    },
+    "exam": {
+      "text": "Pulse deficit, unequal blood pressure, focal neurological signs with pain, or shock are high-risk examination features.",
+      "quote": "| • Pulse deficit or systolic blood pressure differential • Focal neurological deficit (with pain) • Murmur of aortic insufficiency (new, with pain) • Hypotension or shock state | 1 point if any present |",
+      "source_id": "exam"
+    },
+    "compare": {
+      "text": "Compare blood pressure in the arms and assess peripheral pulses as part of the examination.",
+      "quote": "Также необходимо сравнивать АД на обеих \nверхних конечностях, оценивать пульсацию на БЦА, нижних конечностях.",
+      "source_id": "compare"
+    },
+    "xray": {
+      "text": "A normal chest radiograph does not exclude thoracic aortic dissection.",
+      "quote": "A normal PA CXR does not exclude or confirm TAD.",
+      "source_id": "xray"
+    },
+    "time": {
+      "text": "Thoracic aortic dissection is a time-critical emergency requiring rapid access to CT aortography.",
+      "quote": "**4.** Thoracic aortic dissection is a time critical emergency and provision must be available for the ED to rapidly access CT Aortograms throughout the whole 24hr period.",
+      "source_id": "time"
+    },
+    "cta": {
+      "text": "RCEM/RCR identifies CT aortography as the diagnostic imaging modality of choice.",
+      "quote": "**CTA -** The diagnostic modality of choice is the Computed Tomography Aortogram (CTA), which has high diagnostic accuracy in discriminating the various components of TAD [7].",
+      "source_id": "cta"
+    },
+    "referral": {
+      "text": "After a diagnosis, activate the local urgent specialist pathway as appropriate.",
+      "quote": "**6.** All emergency departments should have a local protocol or pathway detailing the actions to be taken once a diagnosis of TAD has been made. This should include details of blood pressure management and local urgent referral pathways to specialist surgical centres, where appropriate.",
+      "source_id": "referral"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise high-risk pain and history",
+      "body": [
+        "Sudden severe chest or abdominal pain spreading to the back or elsewhere may suggest aortic dissection.",
+        "A known thoracic aneurysm, Marfan syndrome or family history of aortic disease raises suspicion."
+      ],
+      "cite": [
+        "pain",
+        "history"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Look for pulse and perfusion warning signs",
+      "body": [
+        "Pulse deficit, unequal blood pressure, focal neurological signs with pain, or shock are high-risk examination features.",
+        "Compare blood pressure in the arms and assess peripheral pulses as part of the examination."
+      ],
+      "cite": [
+        "exam",
+        "compare"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "Sudden back and chest pain accompanies a new pulse deficit. What should remain high in the differential?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Acute aortic syndrome, including dissection"
+            },
+            {
+              "key": "B",
+              "text": "Uncomplicated muscular pain only"
+            },
+            {
+              "key": "C",
+              "text": "No serious cause if the patient can speak"
+            }
+          ],
+          "correct": "A",
+          "explanation": "A pulse deficit with acute pain is a high-risk feature.",
+          "claim": "exam"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Do not exclude dissection from a normal X-ray",
+      "body": [
+        "A normal chest radiograph does not exclude thoracic aortic dissection."
+      ],
+      "cite": [
+        "xray"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "Can normal chest radiography exclude thoracic aortic dissection?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, if there is no mediastinal widening"
+            },
+            {
+              "key": "B",
+              "text": "No"
+            },
+            {
+              "key": "C",
+              "text": "Yes, if the image is clear"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Normal radiography does not rule it out.",
+          "claim": "xray"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Treat it as time-critical",
+      "body": [
+        "Thoracic aortic dissection is a time-critical emergency requiring rapid access to CT aortography.",
+        "The June 2026 RCEM/RCR recommendation concerns UK emergency departments. The Russian recommendations cited here describe symptoms and examination; use the local emergency imaging and surgical pathway."
+      ],
+      "cite": [
+        "time"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Arrange definitive imaging",
+      "body": [
+        "RCEM/RCR identifies CT aortography as the diagnostic imaging modality of choice."
+      ],
+      "cite": [
+        "cta"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Which imaging study is preferred in the RCEM/RCR emergency department guideline?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A routine chest radiograph alone"
+            },
+            {
+              "key": "B",
+              "text": "Elective abdominal radiography"
+            },
+            {
+              "key": "C",
+              "text": "CT aortography"
+            }
+          ],
+          "correct": "C",
+          "explanation": "CT aortography is the diagnostic method of choice in this pathway.",
+          "claim": "cta"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Activate the specialist pathway",
+      "body": [
+        "After a diagnosis, activate the local urgent specialist pathway as appropriate."
+      ],
+      "cite": [
+        "referral"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "emergency medicine",
+  "source": {
+    "title": "Минздрав России: Расслоение аорты, 946_1 (2025)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=946_1&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "2.1, острая боль и иррадиация"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
