@@ -1,0 +1,284 @@
+{
+  "slug": "schizophrenia",
+  "subject_slug": "psychiatry",
+  "topic_slug": "schizophrenia",
+  "title": "First-episode psychosis in adults",
+  "summary": "Recognise a first presentation, assess safety and alternative causes, and arrange early specialist care.",
+  "minutes": 9,
+  "sources": {
+    "signs": {
+      "title": "Минздрав России: Шизофрения, 451_3 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=451_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6, продуктивные симптомы психотического приступа"
+    },
+    "exclusion": {
+      "title": "Минздрав России: Шизофрения, 451_3 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=451_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2, исключение органического или связанного с веществами расстройства"
+    },
+    "access": {
+      "title": "NICE CG178: Psychosis and schizophrenia in adults",
+      "url": "https://www.nice.org.uk/guidance/cg178/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.1.1, early intervention for first presentations"
+    },
+    "rapid": {
+      "title": "NICE CG178: Psychosis and schizophrenia in adults",
+      "url": "https://www.nice.org.uk/guidance/cg178/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.1.2, no delay and use a crisis pathway when needed"
+    },
+    "safety": {
+      "title": "NICE CG178: Psychosis and schizophrenia in adults",
+      "url": "https://www.nice.org.uk/guidance/cg178/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.3.1, psychiatric risk and substance/drug history"
+    },
+    "physical": {
+      "title": "NICE CG178: Psychosis and schizophrenia in adults",
+      "url": "https://www.nice.org.uk/guidance/cg178/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.3.1, medical history and physical assessment"
+    },
+    "primary": {
+      "title": "NICE CG178: Psychosis and schizophrenia in adults",
+      "url": "https://www.nice.org.uk/guidance/cg178/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.2.1, no primary-care initiation without psychiatrist consultation"
+    },
+    "treatment": {
+      "title": "NICE CG178: Psychosis and schizophrenia in adults",
+      "url": "https://www.nice.org.uk/guidance/cg178/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.4.1, combined treatment offer"
+    },
+    "metabolic": {
+      "title": "NICE CG178: Psychosis and schizophrenia in adults",
+      "url": "https://www.nice.org.uk/guidance/cg178/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.6.1, baseline measurements before antipsychotic initiation"
+    },
+    "movement": {
+      "title": "NICE CG178: Psychosis and schizophrenia in adults",
+      "url": "https://www.nice.org.uk/guidance/cg178/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.6.1, baseline movement and lifestyle assessment"
+    }
+  },
+  "claims": {
+    "signs": {
+      "text": "Delusions, hallucinations and disordered thinking are possible positive features of a psychotic episode.",
+      "quote": "манифестация или усиление продуктивной психопатологической симптоматики в виде бреда, галлюцинаций, нарушений мышления",
+      "source_id": "signs"
+    },
+    "exclusion": {
+      "text": "The Russian schizophrenia criteria exclude presentations attributable to organic brain disease or substance intoxication, dependence or withdrawal.",
+      "quote": "Расстройство не может быть приписано органическому заболеванию мозга (как оно изложено в F00-F09) или алкогольной или наркотической интоксикации (Flx.O), зависимости (F1x.2) или состоянию отмены (F1x.3 и F1x.4).",
+      "source_id": "exclusion"
+    },
+    "access": {
+      "text": "The NICE early-intervention pathway is open to people with first-episode or first-presentation psychosis.",
+      "quote": "Early intervention in psychosis services should be accessible to all people with a first episode or first presentation of psychosis, irrespective of the person's age or the duration of untreated psychosis.",
+      "source_id": "access"
+    },
+    "rapid": {
+      "text": "Assess without delay; if the early-intervention service cannot respond urgently to a crisis, use the crisis team pathway.",
+      "quote": "People presenting to early intervention in psychosis services should be assessed without delay. If the service cannot provide urgent intervention for people in a crisis, refer the person to a crisis resolution and home treatment team (with support from early intervention in psychosis services).",
+      "source_id": "rapid"
+    },
+    "safety": {
+      "text": "Assess risk of harm to self or others and ask about alcohol and prescribed and non-prescribed drugs.",
+      "quote": "psychiatric (mental health problems, risk of harm to self or others, alcohol consumption and prescribed and non-prescribed drug history)",
+      "source_id": "safety"
+    },
+    "physical": {
+      "text": "Assess medical history and examine for illness or prescribed treatment that could cause psychosis.",
+      "quote": "medical, including medical history and full physical examination to identify physical illness (including organic brain disorders) and prescribed drug treatments that may result in psychosis",
+      "source_id": "physical"
+    },
+    "primary": {
+      "text": "Do not start an antipsychotic for a first presentation of sustained symptoms in primary care without consultant psychiatrist input.",
+      "quote": "Do not start antipsychotic medication for a first presentation of sustained psychotic symptoms in primary care unless it is done in consultation with a consultant psychiatrist.",
+      "source_id": "primary"
+    },
+    "treatment": {
+      "text": "Specialists offer oral antipsychotic medication with psychological interventions, including family intervention and individual CBT.",
+      "quote": "For people with first episode psychosis offer:\n\n- oral antipsychotic medication (see the section on how to use antipsychotic medication) in conjunction with\n- psychological interventions (family intervention and individual CBT",
+      "source_id": "treatment"
+    },
+    "metabolic": {
+      "text": "Before an antipsychotic, document baseline weight, waist, blood pressure and pulse, glycaemia or HbA1c, lipids and prolactin.",
+      "quote": "Before starting antipsychotic medication, undertake and record the following baseline investigations:\n\n- weight (plotted on a chart)\n- waist circumference\n- pulse and blood pressure\n- fasting blood glucose or glycosylated haemoglobin (HbA1c)\n- blood lipid profile and prolactin levels",
+      "source_id": "metabolic"
+    },
+    "movement": {
+      "text": "Baseline assessment also includes movement disorders, nutritional status, diet and activity.",
+      "quote": "assessment of any movement disorders\n- assessment of nutritional status, diet and level of physical activity.",
+      "source_id": "movement"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise psychosis without assigning the final diagnosis",
+      "body": [
+        "New delusions, hallucinations or disorganised thinking can indicate psychosis. A first episode is a presentation, not automatically a diagnosis of schizophrenia. Check for medical and substance-related explanations.",
+        "The Russian criteria are cited to support the differential diagnosis. They are not used here to relabel every first episode as schizophrenia."
+      ],
+      "cite": [
+        "signs",
+        "exclusion",
+        "physical"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "triage",
+      "title": "Assess immediate safety and causes",
+      "body": [
+        "Ask about risk of harm to self or others and about alcohol, other substances and medicines. A physical assessment and medical history help identify non-primary-psychiatric causes. Use an urgent local crisis pathway when immediate safety or medical needs cannot wait."
+      ],
+      "cite": [
+        "safety",
+        "physical",
+        "exclusion",
+        "rapid"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "refer",
+      "title": "Arrange early specialist assessment without delay",
+      "body": [
+        "Refer first presentations to early intervention in psychosis or the local specialist service without waiting for a final diagnosis. If the early intervention service cannot respond urgently to a crisis, NICE directs referral through a crisis team.",
+        "A provisional diagnosis is enough to refer for assessment. The early-intervention route does not require a prior diagnosis of schizophrenia."
+      ],
+      "cite": [
+        "access",
+        "rapid"
+      ],
+      "checks": [
+        {
+          "id": "referral",
+          "stem": "An adult presents with new sustained hallucinations and delusions. What is the NICE route?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Arrange specialist early assessment without delay"
+            },
+            {
+              "key": "B",
+              "text": "Wait for a schizophrenia diagnosis before referral"
+            },
+            {
+              "key": "C",
+              "text": "Use a routine appointment only after symptoms resolve"
+            }
+          ],
+          "correct": "A",
+          "explanation": "NICE early intervention assesses first presentations without delay.",
+          "claim": "rapid"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "primary",
+      "title": "Do not start unsupervised treatment in primary care",
+      "body": [
+        "For a first presentation of sustained psychotic symptoms, NICE does not start antipsychotics in primary care except in consultation with a consultant psychiatrist. Do not delay specialist assessment to see whether an empirical trial works."
+      ],
+      "cite": [
+        "primary",
+        "rapid"
+      ],
+      "checks": [
+        {
+          "id": "start",
+          "stem": "When may an antipsychotic be started in primary care for a first presentation of sustained psychotic symptoms under NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Routinely before referring"
+            },
+            {
+              "key": "B",
+              "text": "In consultation with a consultant psychiatrist"
+            },
+            {
+              "key": "C",
+              "text": "Only after a routine brain scan confirms psychosis"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The NICE exception requires consultant psychiatrist involvement.",
+          "claim": "primary"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "specialist",
+      "title": "Describe combined care after evaluation",
+      "body": [
+        "For first-episode psychosis, NICE offers oral antipsychotic treatment alongside family intervention and individual cognitive behavioural therapy in the specialist pathway. This is not a primary-care drug or dose selection."
+      ],
+      "cite": [
+        "treatment",
+        "primary"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "baseline",
+      "title": "Record physical health before starting medication",
+      "body": [
+        "Before an antipsychotic, obtain the baseline physical and metabolic data needed for monitoring, including weight, waist, pulse, blood pressure, glycaemia or HbA1c, lipids and prolactin. Assess existing movement symptoms, nutrition and activity."
+      ],
+      "cite": [
+        "metabolic",
+        "movement"
+      ],
+      "checks": [
+        {
+          "id": "baseline",
+          "stem": "Which measurements belong to baseline assessment before starting an antipsychotic?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No physical measurements"
+            },
+            {
+              "key": "B",
+              "text": "Only a symptom score"
+            },
+            {
+              "key": "C",
+              "text": "Weight, blood pressure, glucose or HbA1c and lipids"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Baseline measurements allow later assessment of physical health and treatment effects.",
+          "claim": "metabolic"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "psychiatry",
+  "source": {
+    "title": "Минздрав России: Шизофрения, 451_3 (2024)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=451_3&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "1.6, продуктивные симптомы психотического приступа"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

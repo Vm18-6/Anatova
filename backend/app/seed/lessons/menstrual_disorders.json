@@ -1,0 +1,304 @@
+{
+  "slug": "menstrual-disorders",
+  "subject_slug": "obstetrics-gynaecology",
+  "topic_slug": "menstrual-disorders",
+  "title": "Heavy menstrual bleeding in adults",
+  "summary": "Assess impact and urgency, choose investigations by likely cause, and discuss the first treatment options.",
+  "minutes": 9,
+  "sources": {
+    "quality": {
+      "title": "NICE NG88: Heavy menstrual bleeding: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng88/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.1, quality-of-life impact"
+    },
+    "acute": {
+      "title": "Минздрав России: Аномальные маточные кровотечения, 645_2 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=645_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "Термины и определения, острое аномальное маточное кровотечение"
+    },
+    "pregnancy": {
+      "title": "Минздрав России: Аномальные маточные кровотечения, 645_2 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=645_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.3, исключение беременности при АМК"
+    },
+    "labs-ru": {
+      "title": "Минздрав России: Аномальные маточные кровотечения, 645_2 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=645_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.3, российский лабораторный набор при АМК"
+    },
+    "fbc": {
+      "title": "NICE NG88: Heavy menstrual bleeding: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng88/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.6, full blood count"
+    },
+    "coagulation": {
+      "title": "NICE NG88: Heavy menstrual bleeding: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng88/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.7, when to consider a bleeding disorder workup"
+    },
+    "hysteroscopy": {
+      "title": "NICE NG88: Heavy menstrual bleeding: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng88/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.4, suspected uterine cavity or endometrial pathology"
+    },
+    "ultrasound": {
+      "title": "NICE NG88: Heavy menstrual bleeding: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng88/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.12, pelvic ultrasound for possible larger fibroids"
+    },
+    "low": {
+      "title": "NICE NG88: Heavy menstrual bleeding: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng88/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.1, low-risk history or examination"
+    },
+    "ius": {
+      "title": "NICE NG88: Heavy menstrual bleeding: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng88/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.2, NICE first option for defined low-risk groups"
+    },
+    "alternatives": {
+      "title": "NICE NG88: Heavy menstrual bleeding: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng88/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.3, non-hormonal options when IUS is declined or unsuitable"
+    },
+    "txa-ru": {
+      "title": "Минздрав России: Аномальные маточные кровотечения, 645_2 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=645_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "3.1, первая линия негормональной терапии у взрослых"
+    }
+  },
+  "claims": {
+    "quality": {
+      "text": "Assess HMB by its impact on daily life, and aim to improve that impact.",
+      "quote": "Recognise that heavy menstrual bleeding (HMB) has a major impact on a woman's quality of life, and ensure that any intervention aims to improve this rather than focusing on blood loss.",
+      "source_id": "quality"
+    },
+    "acute": {
+      "text": "Acute abnormal uterine bleeding requiring immediate intervention is outside routine HMB care.",
+      "quote": "Острое АМК – эпизод кровотечения, требующий немедленного вмешательства для \nпредотвращения массивной кровопотери [1].",
+      "source_id": "acute"
+    },
+    "pregnancy": {
+      "text": "Russian AUB guidance calls for excluding pregnancy when relevant and assessing haemoglobin and iron stores.",
+      "quote": "При АМК необходимо исключить наличие беременности у женщин, живущих половой жизнью, оценить влияние кровопотери на уровень гемоглобина, запасы железа",
+      "source_id": "pregnancy"
+    },
+    "labs-ru": {
+      "text": "The Russian AUB laboratory recommendation includes serum hCG, full blood count, coagulation profile and ferritin.",
+      "quote": "Рекомендуется исследование уровня хорионического гонадотропина в крови, общий (клинический) анализ крови, коагулограмма (ориентировочное исследование системы гемостаза), исследование уровня ферритина в крови у пациенток с АМК с целью уточнения причины кровотечения и диагностики анемии",
+      "source_id": "labs-ru"
+    },
+    "fbc": {
+      "text": "NICE obtains a full blood count in all HMB cases in parallel with treatment.",
+      "quote": "Carry out a full blood count test for all women with HMB, in parallel with any HMB treatment offered.",
+      "source_id": "fbc"
+    },
+    "coagulation": {
+      "text": "Consider inherited bleeding disorder testing if HMB began when periods started and personal or family history suggests a bleeding disorder.",
+      "quote": "Testing for coagulation disorders (for example, von Willebrand's disease) should be considered for women who:\n\n- have had HMB since their periods started and\n- have a personal or family history suggesting a coagulation disorder. [2007]",
+      "source_id": "coagulation"
+    },
+    "hysteroscopy": {
+      "text": "Offer outpatient hysteroscopy when history suggests submucosal fibroids, polyps or endometrial pathology, for example with persistent intermenstrual bleeding.",
+      "quote": "Offer outpatient hysteroscopy to women with HMB if their history suggests submucosal fibroids, polyps or endometrial pathology because:\n\n- they have symptoms such as persistent intermenstrual bleeding",
+      "source_id": "hysteroscopy"
+    },
+    "ultrasound": {
+      "text": "Use pelvic ultrasound when the uterus is palpable abdominally, a mass is suspected or examination is difficult or inconclusive.",
+      "quote": "Offer pelvic ultrasound to women with HMB if any of the following apply:\n\n- their uterus is palpable abdominally\n- history or examination suggests a pelvic mass\n- examination is inconclusive or difficult, for example in women who are obese. [2018]",
+      "source_id": "ultrasound"
+    },
+    "low": {
+      "text": "Consider starting treatment without investigating the cause first when history or examination suggests a low risk of structural or histological pathology.",
+      "quote": "Consider starting pharmacological treatment for HMB without investigating the cause if the woman's history and/or examination suggests a low risk of fibroids, uterine cavity abnormality, histological abnormality or adenomyosis.",
+      "source_id": "low"
+    },
+    "ius": {
+      "text": "Consider an LNG-IUS first for no identified pathology, non-distorting fibroids smaller than 3 cm, or suspected or diagnosed adenomyosis.",
+      "quote": "Consider an LNG-IUS as the first treatment for HMB in women with:\n\n- no identified pathology or\n- fibroids less than 3 cm in diameter, which are not causing distortion of the uterine cavity or \n- suspected or diagnosed adenomyosis.",
+      "source_id": "ius"
+    },
+    "alternatives": {
+      "text": "If the LNG-IUS is not suitable or declined, NICE non-hormonal options include tranexamic acid and NSAIDs.",
+      "quote": "If a woman with HMB declines an LNG-IUS or it is not suitable, consider the following pharmacological treatments:\n\n- non-hormonal: \n\n- tranexamic acid\n- NSAIDs (non-steroidal anti-inflammatory drugs)",
+      "source_id": "alternatives"
+    },
+    "txa-ru": {
+      "text": "Russia lists tranexamic acid as first-line non-hormonal treatment for adult AUB.",
+      "quote": "Рекомендуется использовать у взрослых пациенток с АМК в качестве первой линии негормональной терапии транексамовую кислоту** для снижения объема кровопотери",
+      "source_id": "txa-ru"
+    }
+  },
+  "steps": [
+    {
+      "id": "priorities",
+      "title": "Assess impact and urgency first",
+      "body": [
+        "Ask how the bleeding affects work, daily life and wellbeing. This is the planned pathway for adult HMB. Acute bleeding requiring immediate intervention to prevent major blood loss needs emergency assessment instead."
+      ],
+      "cite": [
+        "quality",
+        "acute"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "labs",
+      "title": "Check for anaemia and relevant alternative causes",
+      "body": [
+        "NICE obtains a full blood count in parallel with treatment. The Russian abnormal uterine bleeding guideline includes hCG, full blood count, coagulation profile and ferritin. Exclude pregnancy when pregnancy is possible. These are separately scoped laboratory pathways."
+      ],
+      "cite": [
+        "fbc",
+        "labs-ru",
+        "pregnancy"
+      ],
+      "checks": [
+        {
+          "id": "count",
+          "stem": "Which test does NICE obtain for all women with HMB in parallel with treatment?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A routine female hormone panel"
+            },
+            {
+              "key": "B",
+              "text": "Full blood count"
+            },
+            {
+              "key": "C",
+              "text": "Pelvic MRI for every patient"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Full blood count is part of the routine NICE HMB assessment.",
+          "claim": "fbc"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "bleeding-risk",
+      "title": "Ask whether heavy bleeding began at menarche",
+      "body": [
+        "Under NICE, consider testing for a bleeding disorder when HMB has been present since menarche and the personal or family history suggests a coagulation disorder."
+      ],
+      "cite": [
+        "coagulation"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "target",
+      "title": "Choose investigation according to suspected cause",
+      "body": [
+        "Persistent intermenstrual bleeding can point to a uterine cavity or endometrial cause and support outpatient hysteroscopy. A palpable uterus or suspected mass favours pelvic ultrasound. In a low-risk presentation, NICE allows considering treatment before a cause is investigated.",
+        "Persistent bleeding between periods should not be dismissed as a routine heavy-period symptom. Reassess the cause and follow the applicable investigation or referral pathway."
+      ],
+      "cite": [
+        "hysteroscopy",
+        "ultrasound",
+        "low"
+      ],
+      "checks": [
+        {
+          "id": "hysteroscopy",
+          "stem": "HMB is accompanied by persistent intermenstrual bleeding and a suspected endometrial polyp. Which first investigation fits NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Outpatient hysteroscopy"
+            },
+            {
+              "key": "B",
+              "text": "No assessment because the periods are heavy"
+            },
+            {
+              "key": "C",
+              "text": "A hormone panel instead of evaluating the uterine cavity"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Suspected uterine cavity pathology supports outpatient hysteroscopy.",
+          "claim": "hysteroscopy"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "first-option",
+      "title": "Discuss the NICE first option when appropriate",
+      "body": [
+        "NICE considers an LNG-IUS first for HMB with no identified pathology, fibroids smaller than 3 cm that do not distort the uterine cavity, or suspected or diagnosed adenomyosis. Discuss suitability and the patient’s goals."
+      ],
+      "cite": [
+        "ius",
+        "quality"
+      ],
+      "checks": [
+        {
+          "id": "first",
+          "stem": "In the NICE pathway, a patient has HMB, no identified pathology and wants an appropriate intrauterine option. What is a first option to discuss?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Immediate hysterectomy for every patient"
+            },
+            {
+              "key": "B",
+              "text": "No treatment because no pathology was identified"
+            },
+            {
+              "key": "C",
+              "text": "A levonorgestrel-releasing intrauterine system"
+            }
+          ],
+          "correct": "C",
+          "explanation": "NICE considers an LNG-IUS first in this defined group when appropriate.",
+          "claim": "ius"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "alternatives",
+      "title": "Offer suitable non-hormonal options",
+      "body": [
+        "If the LNG-IUS is declined or unsuitable, NICE options include tranexamic acid or an NSAID when appropriate. The Russian AUB guideline lists tranexamic acid as first-line non-hormonal treatment in adults. Neither recommendation replaces evaluation of acute bleeding or signs of another cause."
+      ],
+      "cite": [
+        "alternatives",
+        "txa-ru",
+        "acute"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "obstetrics and gynaecology",
+  "source": {
+    "title": "Минздрав России: Аномальные маточные кровотечения, 645_2 (2024)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=645_2&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "Термины и определения, острое аномальное маточное кровотечение"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
