@@ -1,0 +1,308 @@
+{
+  "slug": "acute-loss-of-vision",
+  "subject_slug": "ophthalmology",
+  "topic_slug": "acute-loss-of-vision",
+  "title": "Sudden painless monocular visual loss",
+  "summary": "Recognise retinal artery occlusion and retinal detachment patterns, start assessment, and activate the appropriate emergency pathway.",
+  "minutes": 9,
+  "sources": {
+    "abrupt": {
+      "title": "Минздрав России: Ретинальные артериальные окклюзии, 1012_1 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=1012_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.1, жалобы и анамнез"
+    },
+    "ischemic": {
+      "title": "AHA scientific statement: Management of Central Retinal Artery Occlusion",
+      "url": "https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000366",
+      "language": "en",
+      "section": "Abstract, CRAO as acute ischaemic stroke"
+    },
+    "ed": {
+      "title": "AHA scientific statement: Management of Central Retinal Artery Occlusion",
+      "url": "https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000366",
+      "language": "en",
+      "section": "Acute treatment, emergency department triage"
+    },
+    "ru-oph": {
+      "title": "Минздрав России: Ретинальные артериальные окклюзии, 1012_1 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=1012_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.5, незамедлительная офтальмологическая оценка"
+    },
+    "ru-neuro": {
+      "title": "Минздрав России: Ретинальные артериальные окклюзии, 1012_1 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=1012_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.5, незамедлительная консультация невролога"
+    },
+    "examination": {
+      "title": "NHS Highland: Sudden visual loss",
+      "url": "https://www.rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/adult-therapeutic-guidelines/eyes/ophthalmology-emergencies-guidelines/sudden-visual-loss-guidelines/",
+      "language": "en",
+      "section": "Central retinal artery occlusion, initial eye signs"
+    },
+    "early-fundus": {
+      "title": "AHA scientific statement: Management of Central Retinal Artery Occlusion",
+      "url": "https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000366",
+      "language": "en",
+      "section": "Diagnosis, early fundus can appear normal"
+    },
+    "arteritis": {
+      "title": "NHS Highland: Sudden visual loss",
+      "url": "https://www.rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/adult-therapeutic-guidelines/eyes/ophthalmology-emergencies-guidelines/sudden-visual-loss-guidelines/",
+      "language": "en",
+      "section": "Central retinal artery occlusion, giant cell arteritis screen"
+    },
+    "rd-warning": {
+      "title": "Минздрав России: Регматогенная отслойка сетчатки, 97_2 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=97_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.1, фотопсии, мушки и завеса"
+    },
+    "rd-now": {
+      "title": "NICE CKS: Management of suspected retinal detachment",
+      "url": "https://cks.nice.org.uk/topics/retinal-detachment/management/management-of-suspected-retinal-detachment/",
+      "language": "en",
+      "section": "Immediate same-day retinal specialist assessment for sight-threatening signs"
+    },
+    "rd-24": {
+      "title": "NICE CKS: Management of suspected retinal detachment",
+      "url": "https://cks.nice.org.uk/topics/retinal-detachment/management/management-of-suspected-retinal-detachment/",
+      "language": "en",
+      "section": "Urgent review within 24 hours if no listed sight-threatening signs"
+    },
+    "diagnose": {
+      "title": "AHA scientific statement: Management of Central Retinal Artery Occlusion",
+      "url": "https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000366",
+      "language": "en",
+      "section": "Diagnosis, specialist funduscopic assessment"
+    }
+  },
+  "claims": {
+    "abrupt": {
+      "text": "Retinal artery occlusion can cause partial or complete visual loss in one eye within seconds.",
+      "quote": "для РАО характерны жалобы пациентов на внезапную полную или частичную потерю зрения на одном глазу, которая происходит в течение нескольких секунд.",
+      "source_id": "abrupt"
+    },
+    "ischemic": {
+      "text": "Central retinal artery occlusion with retinal infarction is a form of acute ischaemic stroke.",
+      "quote": "Central retinal artery occlusion (CRAO) is a form of acute ischemic stroke that causes severe visual loss and is a harbinger of further cerebrovascular and cardiovascular events.",
+      "source_id": "ischemic"
+    },
+    "ed": {
+      "text": "AHA triages acute CRAO immediately to emergency care without waiting for further outpatient evaluation.",
+      "quote": "immediate triage to an emergency department is necessary and should not be delayed to obtain further outpatient evaluation or institute other treatments.",
+      "source_id": "ed"
+    },
+    "ru-oph": {
+      "text": "Russian guidance calls for immediate ophthalmology assessment in suspected retinal artery occlusion.",
+      "quote": "незамедлительный (в кратчайшие сроки с \nмомента появления жалоб на монокулярную безболезненную потерю зрения) прием (осмотр, \nконсультация) врача-офтальмолога",
+      "source_id": "ru-oph"
+    },
+    "ru-neuro": {
+      "text": "The Russian pathway also calls for immediate neurological assessment.",
+      "quote": "Рекомендуется всем пациентам с наличием (или подозрением) на РАО с целью уточнения диагноза и определения тактики лечения незамедлительный прием (осмотр, консультация) врача-невролога",
+      "source_id": "ru-neuro"
+    },
+    "examination": {
+      "text": "Assess visual acuity, pupils for a relative afferent defect, and the fundus for retinal pallor and a cherry-red spot.",
+      "quote": "Visual acuity: usually only counting fingers or worse.\n- Relative afferent pupillary defect present\n- Pale retina (subtle) with cherry red spot at fovea may be visible on fundoscopy",
+      "source_id": "examination"
+    },
+    "early-fundus": {
+      "text": "A relatively normal early fundus does not rule out CRAO.",
+      "quote": "Early in the occlusive event, the fundus may appear relatively normal and seemingly perfused.",
+      "source_id": "early-fundus"
+    },
+    "arteritis": {
+      "text": "Assess for giant cell arteritis in patients over 50, including relevant symptoms such as jaw claudication and inflammatory markers.",
+      "quote": "Must exclude Giant cell arteritis (GCA) if over 50 years old-\n\n- History of GCA symptoms/ polymyalgia (jaw claudication, etc)\n- Raised inflammatory markers PV/ESR, CRP",
+      "source_id": "arteritis"
+    },
+    "rd-warning": {
+      "text": "Flashes, new or increasing floaters, and a curtain or veil with visual loss suggest retinal traction, tear or detachment.",
+      "quote": "наличие недавно появившихся или увеличившихся «чёрных точек» или «летающих мушек»; искривление, искажение предметов — метаморфопсии; жалобы на завесу или вуаль перед глазом с последующим снижением зрения вплоть до светоощущения",
+      "source_id": "rd-warning"
+    },
+    "rd-now": {
+      "text": "NICE CKS advises immediate same-day referral to a retinal surgeon or ophthalmologist with retinal surgery expertise when suspected detachment has a field or acuity change or relevant fundus signs.",
+      "quote": "- Arrange immediate referral to an ophthalmologist with retinal surgery expertise to be seen on the same da y if there are signs of sight-threatening disease, such as:\n\n- Visual field loss or changes in visual acuity.\n- Fundoscopic signs of retinal detachment or vitreous haemorrhage.",
+      "source_id": "rd-now"
+    },
+    "rd-24": {
+      "text": "NICE CKS recommends an examination by a competent practitioner within 24 hours when there is no field loss, acuity change or fundus sign of detachment or vitreous haemorrhage.",
+      "quote": "- Arrange urgent referral to a practitioner competent in the use of slit lamp examination and indirect ophthalmoscopy to be seen within 24 hours if there are:\n\n- No visual field loss.\n- No change in visual acuity.\n- No fundoscopic sign of retinal detachment or vitreous haemorrhage.",
+      "source_id": "rd-24"
+    },
+    "diagnose": {
+      "text": "Ophthalmic assessment with dilated fundoscopy or appropriate fundus photography helps confirm CRAO and exclude alternatives.",
+      "quote": "An ophthalmological evaluation including a dilated funduscopic examination or a nonmydriatic color fundus photograph is necessary to confirm the diagnosis of CRAO",
+      "source_id": "diagnose"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise the sudden ischaemic pattern",
+      "body": [
+        "Clarify exact onset and whether the loss is truly monocular. Sudden painless monocular loss over seconds, especially marked visual loss, suggests retinal artery occlusion. Acute central retinal artery occlusion with retinal infarction is an ischaemic stroke."
+      ],
+      "cite": [
+        "abrupt",
+        "ischemic",
+        "ru-oph"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "assessment",
+      "title": "Take focused measurements without delaying transfer",
+      "body": [
+        "Check visual acuity, pupils and the fundus if feasible without delay. A relative afferent pupillary defect, retinal pallor and a cherry-red spot can support the diagnosis; the early fundus can look relatively normal. Specialist fundoscopy or appropriate fundus photography helps confirm the cause."
+      ],
+      "cite": [
+        "examination",
+        "early-fundus",
+        "diagnose",
+        "ed"
+      ],
+      "checks": [
+        {
+          "id": "fundus",
+          "stem": "Does a relatively normal early fundus rule out acute central retinal artery occlusion?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, if the eye is painless"
+            },
+            {
+              "key": "B",
+              "text": "Yes, if the loss is limited to one eye"
+            },
+            {
+              "key": "C",
+              "text": "No, keep the emergency pathway active"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Early retinal changes may be subtle or absent.",
+          "claim": "early-fundus"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "stroke",
+      "title": "Activate the local acute retinal ischaemia route",
+      "body": [
+        "The AHA directs immediate emergency department triage rather than further outpatient testing. The Russian retinal occlusion guidance calls for immediate ophthalmological assessment plus immediate neurological assessment. Use the local stroke-capable emergency route; do not arrange a routine eye appointment."
+      ],
+      "cite": [
+        "ed",
+        "ru-oph",
+        "ru-neuro",
+        "ischemic"
+      ],
+      "checks": [
+        {
+          "id": "stroke",
+          "stem": "A patient has abrupt painless profound loss in one eye and suspected acute CRAO. What is the priority?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Immediate emergency stroke-capable assessment"
+            },
+            {
+              "key": "B",
+              "text": "Outpatient imaging before arranging transfer"
+            },
+            {
+              "key": "C",
+              "text": "Routine optometry next week"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Acute CRAO needs emergency triage without waiting for outpatient testing.",
+          "claim": "ed"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "gca",
+      "title": "Screen for arteritis when relevant",
+      "body": [
+        "In patients over 50 with suspected retinal artery occlusion, consider giant cell arteritis. Ask about symptoms such as jaw claudication and arrange urgent assessment including relevant inflammatory markers without slowing emergency care."
+      ],
+      "cite": [
+        "arteritis",
+        "ed"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "detachment",
+      "title": "Recognise the detachment warning pattern",
+      "body": [
+        "New flashes or increasing floaters followed by a peripheral shadow or curtain, field loss or acuity change suggest a retinal tear or detachment. NICE CKS calls for immediate same-day ophthalmology when there is field loss, acuity change or other sight-threatening signs."
+      ],
+      "cite": [
+        "rd-warning",
+        "rd-now"
+      ],
+      "checks": [
+        {
+          "id": "curtain",
+          "stem": "New flashes and floaters are followed by a dark curtain and field loss. What does NICE CKS advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Routine review if the eye is painless"
+            },
+            {
+              "key": "B",
+              "text": "Immediate ophthalmology referral for same-day retinal assessment"
+            },
+            {
+              "key": "C",
+              "text": "Wait to see whether visual acuity declines further"
+            }
+          ],
+          "correct": "B",
+          "explanation": "A new field defect with suspected detachment is a same-day emergency.",
+          "claim": "rd-now"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "scope",
+      "title": "Do not use the 24-hour route for vision loss",
+      "body": [
+        "NICE CKS uses urgent examination within 24 hours for new flashes or floaters only when there is no field loss, acuity change or relevant fundus sign. This does not replace the immediate route for field or acuity loss, or the emergency stroke route for suspected acute retinal artery occlusion.",
+        "The same-day retinal-surgery referral and the immediate emergency stroke route are different decisions. If the cause is unclear and retinal artery occlusion remains a possibility, do not use the slower route to rule it out."
+      ],
+      "cite": [
+        "rd-24",
+        "rd-now",
+        "ed"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "ophthalmology",
+  "source": {
+    "title": "Минздрав России: Ретинальные артериальные окклюзии, 1012_1 (2025)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=1012_1&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "2.1, жалобы и анамнез"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

@@ -1,0 +1,309 @@
+{
+  "slug": "severe-drug-eruptions",
+  "subject_slug": "dermatology",
+  "topic_slug": "severe-drug-eruptions",
+  "title": "Suspected SJS/TEN in adults: recognise and escalate",
+  "summary": "Recognise a painful mucocutaneous eruption, assess the medication timeline, stop suspected culprit drugs and arrange urgent care without waiting for biopsy.",
+  "minutes": 9,
+  "sources": {
+    "history": {
+      "title": "British Association of Dermatologists: UK SJS/TEN guidance in adults (2016)",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/bjd.14530",
+      "language": "en",
+      "section": "7.5.1, all medications in the previous two months"
+    },
+    "timing": {
+      "title": "British Association of Dermatologists: UK SJS/TEN guidance in adults (2016)",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/bjd.14530",
+      "language": "en",
+      "section": "7.5.1, likely latency and shorter interval after a previous reaction"
+    },
+    "pain": {
+      "title": "British Association of Dermatologists: UK SJS/TEN guidance in adults (2016)",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/bjd.14530",
+      "language": "en",
+      "section": "7.4.1, prodrome and painful rash"
+    },
+    "skin": {
+      "title": "British Association of Dermatologists: UK SJS/TEN guidance in adults (2016)",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/bjd.14530",
+      "language": "en",
+      "section": "7.4.1, atypical targets, purpuric macules, bullae and detachment"
+    },
+    "mucosa": {
+      "title": "Исторические российские рекомендации 2016 года: токсический эпидермальный некролиз",
+      "url": "https://medi.ru/klinicheskie-rekomendatsii/nekroliz-toksicheskij-epidermalnyj-sindrom-stivensa-dzhonsona_14105/",
+      "language": "ru",
+      "section": "1.6, поражение слизистых и болезненные эрозии"
+    },
+    "stop": {
+      "title": "British Association of Dermatologists: UK SJS/TEN guidance in adults (2016)",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/bjd.14530",
+      "language": "en",
+      "section": "7.4, discontinue potential culprit immediately on suspicion"
+    },
+    "urgent": {
+      "title": "British Association of Dermatologists: UK SJS/TEN guidance in adults (2016)",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/bjd.14530",
+      "language": "en",
+      "section": "7.4, immediate management protocol"
+    },
+    "initial": {
+      "title": "British Association of Dermatologists: UK SJS/TEN guidance in adults (2016)",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/bjd.14530",
+      "language": "en",
+      "section": "7.4.1, vital signs and oxygen saturation"
+    },
+    "biopsy": {
+      "title": "British Association of Dermatologists: UK SJS/TEN guidance in adults (2016)",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/bjd.14530",
+      "language": "en",
+      "section": "7.3, biopsy supports assessment and excludes mimics"
+    },
+    "mimic": {
+      "title": "Минздрав России: Буллезный пемфигоид, 231_2 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=231_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6, клиническая картина, сходство с ССД и ТЭН при паранеопластическом пемфигоиде"
+    },
+    "eye": {
+      "title": "German AWMF S3 guideline: Epidermal necrolysis, Part 1",
+      "url": "https://publications.rwth-aachen.de/record/1007757/files/1007757.pdf",
+      "language": "en",
+      "section": "Initial care, ophthalmological examination within 24 hours"
+    },
+    "centre": {
+      "title": "British Association of Dermatologists: UK SJS/TEN guidance in adults (2016)",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/bjd.14530",
+      "language": "en",
+      "section": "8.1.1, specialist burn or intensive care admission when epidermal loss exceeds 10%"
+    }
+  },
+  "claims": {
+    "history": {
+      "text": "Record all medicines, including non-prescription products, taken in the two months before symptoms.",
+      "quote": "List all medications (including OTC preparations) taken by the patient over a period of 2 months prior to the onset of symptoms.",
+      "source_id": "history"
+    },
+    "timing": {
+      "text": "A 5–28 day interval after starting a culprit drug is most likely in UK guidance; it may be shorter after a previous reaction to that drug.",
+      "quote": "5–28 days following drug initiation is the most likely period, unless there is a history of a previous reaction to the same drug, in which case the latency may be shorter.",
+      "source_id": "timing"
+    },
+    "pain": {
+      "text": "Ask about a prodrome and the onset of a painful rash, including early eye, mouth, nasal or genital involvement.",
+      "quote": "Ask about symptoms suggestive of SJS/TEN, including a prodromal illness (fever, malaise, upper respiratory tract symptoms); onset of a painful rash, initially on the face and chest; and involvement of mucosal sites (eyes, mouth, nose, genitalia).",
+      "source_id": "pain"
+    },
+    "skin": {
+      "text": "Look for atypical targets, purpuric macules, blisters and epidermal detachment.",
+      "quote": "Look for target lesions (particularly atypical targets), purpuric macules, blisters and areas of epidermal detachment.",
+      "source_id": "skin"
+    },
+    "mucosa": {
+      "text": "Oral, nasal or genital mucosal blisters can break down into extensive painful erosions.",
+      "quote": "Наиболее тяжелое поражение наблюдается на слизистых оболочках полости рта, носа, половых органов, коже красной кайме губ и в перианальной области, где появляются пузыри, которые быстро вскрываются, обнажая обширные, резко болезненные эрозии",
+      "source_id": "mucosa"
+    },
+    "stop": {
+      "text": "Stop any potential culprit drug immediately when SJS/TEN is suspected.",
+      "quote": "If SJS/TEN is suspected, discontinue any potential culprit drug immediately.",
+      "source_id": "stop"
+    },
+    "urgent": {
+      "text": "Assess the acutely ill patient and put the emergency management plan in place without delay.",
+      "quote": "Institution of an immediate management protocol is necessary as soon as the patient has been assessed.",
+      "source_id": "urgent"
+    },
+    "initial": {
+      "text": "Record vital signs and check oxygen saturation in the initial evaluation.",
+      "quote": "Record the vital signs and measure oxygen saturation with a pulse oximeter.",
+      "source_id": "initial"
+    },
+    "biopsy": {
+      "text": "Skin biopsy supports the clinical diagnosis and helps exclude other blistering disorders.",
+      "quote": "Although a diagnosis of SJS/TEN is suggested by the physical signs, histopathology of a skin biopsy is necessary to support the clinical assessment and exclude other blistering dermatoses",
+      "source_id": "biopsy"
+    },
+    "mimic": {
+      "text": "The Russian bullous pemphigoid guideline notes that paraneoplastic cases can resemble SJS or TEN.",
+      "quote": "В случаях паранеоплазии картина буллезного пемфигоида \nможет напоминать вульгарную форму аутоиммунной пузырчатки, синдром Стивенса \nДжонсона и синдром Лайела",
+      "source_id": "mimic"
+    },
+    "eye": {
+      "text": "The German guideline calls for ophthalmological examination within 24 hours when epidermal necrolysis is clinically probable.",
+      "quote": "In cases of a clinically probable diagnosis of\n\nEN, an ophthalmological examination shall be performed within 24 hours.",
+      "source_id": "eye"
+    },
+    "centre": {
+      "text": "UK guidance directs transfer without delay to a burns centre or experienced ICU for greater than 10% body surface area epidermal loss.",
+      "quote": "Patients with SJS/TEN with > 10% BSA epidermal loss should be admitted without delay to a burn centre or to an ICU with experience of treating patients with SJS/TEN and facilities to manage the logistics of extensive skin loss wound care.",
+      "source_id": "centre"
+    }
+  },
+  "steps": [
+    {
+      "id": "timeline",
+      "title": "Build a medication timeline",
+      "body": [
+        "Ask when the first symptom began and list prescription and non-prescription products used in the preceding two months. UK guidance identifies 5–28 days after starting a culprit as the most likely interval, with potentially shorter latency after a previous reaction. Timing supports suspicion; it does not safely exclude SJS/TEN."
+      ],
+      "cite": [
+        "history",
+        "timing"
+      ],
+      "checks": [
+        {
+          "id": "latency",
+          "stem": "Painful skin and mucosal lesions start 16 days after a new drug. How does that timing affect suspicion?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is too late for a drug to be involved"
+            },
+            {
+              "key": "B",
+              "text": "It fits the most likely UK guidance window"
+            },
+            {
+              "key": "C",
+              "text": "It confirms the diagnosis without examination"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The 5–28 day interval supports suspicion but does not establish the diagnosis.",
+          "claim": "timing"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "recognise",
+      "title": "Look beyond a routine drug rash",
+      "body": [
+        "Painful rash, dusky or purpuric areas, flat atypical targets, blistering or skin detachment should raise concern. Ask about fever or malaise, and examine the eyes, mouth and genital mucosa for pain, blisters or erosions.",
+        "The 2016 Russian source is historical and is included only for its description of mucosal lesions. Use the cited UK and German pathways for the immediate assessment decisions in this lesson."
+      ],
+      "cite": [
+        "pain",
+        "skin",
+        "mucosa"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "act",
+      "title": "Stop suspect drugs and escalate immediately",
+      "body": [
+        "Suspected SJS/TEN is an emergency. Immediately withdraw potential culprit drugs and arrange hospital assessment. Check vital signs and oxygen saturation, and start emergency supportive care as indicated. Do not wait for a definitive diagnosis."
+      ],
+      "cite": [
+        "stop",
+        "urgent",
+        "initial"
+      ],
+      "checks": [
+        {
+          "id": "action",
+          "stem": "An adult has a painful dusky rash, oral erosions and new blistering after a recently started drug. What comes first?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Stop potential culprit drugs and arrange immediate hospital assessment"
+            },
+            {
+              "key": "B",
+              "text": "Continue the drug until biopsy confirms SJS/TEN"
+            },
+            {
+              "key": "C",
+              "text": "Arrange a routine appointment only"
+            }
+          ],
+          "correct": "A",
+          "explanation": "UK guidance advises immediate culprit withdrawal as soon as SJS/TEN is suspected.",
+          "claim": "stop"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "biopsy",
+      "title": "Use biopsy in parallel, not as a gate",
+      "body": [
+        "A skin biopsy supports the clinical assessment and helps distinguish other blistering diseases, including pemphigoid in the differential. Arrange sampling through the receiving team in parallel; emergency referral and treatment do not wait for the result."
+      ],
+      "cite": [
+        "biopsy",
+        "mimic",
+        "stop",
+        "urgent"
+      ],
+      "checks": [
+        {
+          "id": "biopsy",
+          "stem": "How should biopsy affect the emergency response when SJS/TEN is suspected?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for the result before stopping the suspected drug"
+            },
+            {
+              "key": "B",
+              "text": "Refer routinely if biopsy is unavailable"
+            },
+            {
+              "key": "C",
+              "text": "Use biopsy to support diagnosis without delaying emergency care"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Biopsy supports diagnosis; urgent actions are based on suspicion.",
+          "claim": "biopsy"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "eyes",
+      "title": "Request early ophthalmology",
+      "body": [
+        "Look for eye pain, redness or mucosal injury. The German S3 guideline calls for ophthalmology within 24 hours when epidermal necrolysis is clinically probable. This timing is for specialist assessment, not permission to wait before initial emergency care."
+      ],
+      "cite": [
+        "pain",
+        "eye",
+        "urgent"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "transfer",
+      "title": "Match the receiving unit to severity",
+      "body": [
+        "Inform the receiving team about progression and the extent of epidermal loss. UK guidance calls for immediate admission to a burns centre or experienced ICU if more than 10% of body surface has epidermal loss. Do not wait for that threshold to initiate emergency assessment.",
+        "Extensive skin loss changes the destination, not whether suspected SJS/TEN is an emergency."
+      ],
+      "cite": [
+        "skin",
+        "centre",
+        "urgent"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "dermatology",
+  "source": {
+    "title": "Исторические российские рекомендации 2016 года: токсический эпидермальный некролиз",
+    "url": "https://medi.ru/klinicheskie-rekomendatsii/nekroliz-toksicheskij-epidermalnyj-sindrom-stivensa-dzhonsona_14105/",
+    "language": "ru",
+    "section": "1.6, поражение слизистых и болезненные эрозии"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
