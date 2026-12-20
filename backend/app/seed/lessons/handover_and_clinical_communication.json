@@ -1,0 +1,256 @@
+{
+  "slug": "handover-and-clinical-communication",
+  "subject_slug": "ethics-patient-safety",
+  "topic_slug": "handover-and-clinical-communication",
+  "title": "Structured clinical handover with SBAR",
+  "summary": "State what is happening, why it matters and who needs to act by when.",
+  "minutes": 8,
+  "sources": {
+    "id": {
+      "title": "Росздравнадзор: Практические рекомендации по внутреннему контролю качества и безопасности, раздел 2.7",
+      "url": "https://sudact.ru/law/predlozheniia-prakticheskie-rekomendatsii-po-organizatsii-vnutrennego-kontrolia_1/2/2.7-preemstvennost-meditsinskoi-pomoshchi/",
+      "language": "ru",
+      "section": "2.7, идентификация специалиста и пациента"
+    },
+    "situation": {
+      "title": "Росздравнадзор: Практические рекомендации по внутреннему контролю качества и безопасности, раздел 2.7",
+      "url": "https://sudact.ru/law/predlozheniia-prakticheskie-rekomendatsii-po-organizatsii-vnutrennego-kontrolia_1/2/2.7-preemstvennost-meditsinskoi-pomoshchi/",
+      "language": "ru",
+      "section": "2.7, причина обращения и срочность"
+    },
+    "background": {
+      "title": "Росздравнадзор: Практические рекомендации по внутреннему контролю качества и безопасности, раздел 2.7",
+      "url": "https://sudact.ru/law/predlozheniia-prakticheskie-rekomendatsii-po-organizatsii-vnutrennego-kontrolia_1/2/2.7-preemstvennost-meditsinskoi-pomoshchi/",
+      "language": "ru",
+      "section": "2.7, краткое описание анамнеза"
+    },
+    "assessment": {
+      "title": "Росздравнадзор: Практические рекомендации по внутреннему контролю качества и безопасности, раздел 2.7",
+      "url": "https://sudact.ru/law/predlozheniia-prakticheskie-rekomendatsii-po-organizatsii-vnutrennego-kontrolia_1/2/2.7-preemstvennost-meditsinskoi-pomoshchi/",
+      "language": "ru",
+      "section": "2.7, состояние, показатели и риски"
+    },
+    "uncertain": {
+      "title": "NHS: SBAR implementation and training guide",
+      "url": "https://www.england.nhs.uk/improvement-hub/wp-content/uploads/sites/44/2017/11/SBAR-Implementation-and-Training-Guide.pdf",
+      "language": "en",
+      "section": "A: Assessment, communicating uncertainty"
+    },
+    "recommend": {
+      "title": "NHS: SBAR implementation and training guide",
+      "url": "https://www.england.nhs.uk/improvement-hub/wp-content/uploads/sites/44/2017/11/SBAR-Implementation-and-Training-Guide.pdf",
+      "language": "en",
+      "section": "R: Recommendation, specific request and time frame"
+    },
+    "expect": {
+      "title": "NHS: SBAR implementation and training guide",
+      "url": "https://www.england.nhs.uk/improvement-hub/wp-content/uploads/sites/44/2017/11/SBAR-Implementation-and-Training-Guide.pdf",
+      "language": "en",
+      "section": "R: Recommendation, clarify expectations"
+    },
+    "readback": {
+      "title": "NHS: SBAR implementation and training guide",
+      "url": "https://www.england.nhs.uk/improvement-hub/wp-content/uploads/sites/44/2017/11/SBAR-Implementation-and-Training-Guide.pdf",
+      "language": "en",
+      "section": "Readback, accuracy and clarity"
+    }
+  },
+  "claims": {
+    "id": {
+      "text": "Identify yourself, the unit or location and the patient using the local process.",
+      "quote": "1. Идентификация - ФИО кто звонит, отделение, палата, данные о пациенте;",
+      "source_id": "id"
+    },
+    "situation": {
+      "text": "State the reason for contact and the level of urgency.",
+      "quote": "2. Краткое описание ситуации - причина звонка/обращения, степень срочности;",
+      "source_id": "situation"
+    },
+    "background": {
+      "text": "Give relevant background, such as why the patient is admitted and current treatment.",
+      "quote": "3. Краткое описание анамнеза - время поступления, диагноз, получаемое лечение;",
+      "source_id": "background"
+    },
+    "assessment": {
+      "text": "Summarise current observations, clinical assessment and main risks.",
+      "quote": "4. Краткое описание состояния больного - основные показатели (АД, ЧДД, пульс и т.д.), оценка состояния, риски;",
+      "source_id": "assessment"
+    },
+    "uncertain": {
+      "text": "If you do not know the cause, say so and state what concerns you.",
+      "quote": "*‘I’m not sure what the*\n*problem is, but I am worried*",
+      "source_id": "uncertain"
+    },
+    "recommend": {
+      "text": "State the action you need and how soon you need it.",
+      "quote": "• Explain what you need - be specific about the request and time\nframe",
+      "source_id": "recommend"
+    },
+    "expect": {
+      "text": "Clarify what the caller and recipient expect to happen next.",
+      "quote": "• Clarify expectations.",
+      "source_id": "expect"
+    },
+    "readback": {
+      "text": "Have the receiver read back a short summary to check accuracy and clarity.",
+      "quote": "Following any communication using SBAR, it is important that the\nreceiver of the information ‘reads back’ a summary of the information\nto ensure accuracy and clarity. The readback will follow the same SBAR\nformat. For example:",
+      "source_id": "readback"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Identify who is calling and why",
+      "body": [
+        "Identify yourself, the unit or location and the patient using the local process.",
+        "State the reason for contact and the level of urgency.",
+        "The Russian source is a practical internal quality-control recommendation for hospitals; the England NHS source is a training guide. Use the established local handover and escalation process."
+      ],
+      "cite": [
+        "id",
+        "situation"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Give the relevant background",
+      "body": [
+        "Give relevant background, such as why the patient is admitted and current treatment."
+      ],
+      "cite": [
+        "background"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "State your assessment and uncertainty",
+      "body": [
+        "Summarise current observations, clinical assessment and main risks.",
+        "If you do not know the cause, say so and state what concerns you."
+      ],
+      "cite": [
+        "assessment",
+        "uncertain"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "You are concerned about deterioration but do not know the cause. What should you say?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Say the cause is uncertain and describe the concern"
+            },
+            {
+              "key": "B",
+              "text": "Invent a definite diagnosis"
+            },
+            {
+              "key": "C",
+              "text": "Omit the assessment entirely"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Communicate uncertainty rather than disguising it.",
+          "claim": "uncertain"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Request a specific action and deadline",
+      "body": [
+        "State the action you need and how soon you need it."
+      ],
+      "cite": [
+        "recommend"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "Which recommendation best closes an urgent request?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Can you do something sometime?"
+            },
+            {
+              "key": "B",
+              "text": "Please review the patient at the bedside now"
+            },
+            {
+              "key": "C",
+              "text": "No action requested"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Name the action and the time frame.",
+          "claim": "recommend"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Confirm responsibilities and next steps",
+      "body": [
+        "Clarify what the caller and recipient expect to happen next."
+      ],
+      "cite": [
+        "expect"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Ask for readback",
+      "body": [
+        "Have the receiver read back a short summary to check accuracy and clarity."
+      ],
+      "cite": [
+        "readback"
+      ],
+      "checks": [
+        {
+          "id": "check-6",
+          "stem": "Which step confirms that the plan was heard correctly?",
+          "options": [
+            {
+              "key": "A",
+              "text": "End the call as soon as the caller finishes"
+            },
+            {
+              "key": "B",
+              "text": "Rely on silence as agreement"
+            },
+            {
+              "key": "C",
+              "text": "The receiving clinician reads back the key information and plan"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Readback lets both sides catch misunderstandings.",
+          "claim": "readback"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "ethics and patient safety",
+  "source": {
+    "title": "Росздравнадзор: Практические рекомендации по внутреннему контролю качества и безопасности, раздел 2.7",
+    "url": "https://sudact.ru/law/predlozheniia-prakticheskie-rekomendatsii-po-organizatsii-vnutrennego-kontrolia_1/2/2.7-preemstvennost-meditsinskoi-pomoshchi/",
+    "language": "ru",
+    "section": "2.7, идентификация специалиста и пациента"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

@@ -1,0 +1,258 @@
+{
+  "slug": "adverse-events-and-medication-safety",
+  "subject_slug": "ethics-patient-safety",
+  "topic_slug": "adverse-events-and-medication-safety",
+  "title": "Medication safety: prolonged NSAID use in CKD",
+  "summary": "Identify non-prescription exposure, review interacting medicines and plan renal follow-up.",
+  "minutes": 8,
+  "sources": {
+    "chronic": {
+      "title": "NICE NG203: Chronic kidney disease, NSAID-related kidney risk",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.8, chronic NSAID exposure and progression"
+    },
+    "acute": {
+      "title": "NICE NG203: Chronic kidney disease, NSAID-related kidney risk",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.8, acute use and filtration"
+    },
+    "caution": {
+      "title": "NICE NG203: Chronic kidney disease, NSAID-related kidney risk",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.8, use caution and monitor GFR"
+    },
+    "frequency": {
+      "title": "NICE NG203: Chronic kidney disease, NSAID-related kidney risk",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.20, at least annual GFR in chronic exposure"
+    },
+    "review": {
+      "title": "NICE NG203: Chronic kidney disease, NSAID-related kidney risk",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.3, tailor monitoring after treatment changes"
+    },
+    "ru-combination": {
+      "title": "Минздрав России: Хроническая болезнь почек у взрослых (2024), общие подходы к лечению",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-khronicheskaia-bolezn-pochek-khbp-utv/klinicheskie-rekomendatsii/3/3.1-obshchie-podkhody-k-lecheniiu/",
+      "language": "ru",
+      "section": "3.1, блокада РАС и оценка взаимодействий"
+    },
+    "risk": {
+      "title": "NICE NG203: Chronic kidney disease, NSAID-related kidney risk",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.7, risk factors for CKD progression"
+    },
+    "education": {
+      "title": "NICE NG203: Chronic kidney disease, NSAID-related kidney risk",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.4.1, tailored information in CKD"
+    }
+  },
+  "claims": {
+    "chronic": {
+      "text": "Prolonged NSAID use may be associated with CKD progression in adults.",
+      "quote": "In adults with CKD the chronic use of NSAIDs may be associated with progression",
+      "source_id": "chronic"
+    },
+    "acute": {
+      "text": "Short-term NSAID exposure can be associated with a reversible decrease in GFR.",
+      "quote": "acute use is associated with a reversible decrease in GFR.",
+      "source_id": "acute"
+    },
+    "caution": {
+      "text": "Use caution with prolonged NSAID treatment and monitor GFR, particularly if it is already low or other progression risks are present.",
+      "quote": "Exercise caution when giving NSAIDs to people with CKD over prolonged periods of time. Monitor the effects on GFR, particularly in people with a low baseline GFR and/or in the presence of other risks for progression.",
+      "source_id": "caution"
+    },
+    "frequency": {
+      "text": "NICE specifies at least annual GFR monitoring for people on long-term NSAIDs; individual risk can require more frequent checks.",
+      "quote": "Monitor GFR at least annually in adults, children and young people who are taking medicines that can adversely affect kidney function, such as calcineurin inhibitors (for example, ciclosporin or tacrolimus), lithium or non-steroidal anti-inflammatory drugs (long-term chronic use of NSAIDs). [2021]",
+      "source_id": "frequency"
+    },
+    "review": {
+      "text": "Adjust the monitoring plan for treatment changes such as NSAID use, as well as kidney trends and other risk factors.",
+      "quote": "- the rate of decline in eGFR or increase in ACR (but be aware that CKD progression is often non-linear)\n- other risk factors, including heart failure, diabetes and hypertension\n- changes to their treatment (such as renin–angiotensin–aldosterone system [RAAS] antagonists, NSAIDs and diuretics)",
+      "source_id": "review"
+    },
+    "ru-combination": {
+      "text": "In patients treated with renin–angiotensin system blockers, Russian CKD guidance emphasises checking medicine interactions and preventing undesirable combinations with NSAIDs.",
+      "quote": "Существенное значение в профилактике имеет тщательная оценка лекарственных взаимодействий и предупреждение использования нежелательных комбинаций лекарств (например, с нестероидными противовоспалительными препаратами (НПВП) или ингибиторами кальцинейрина).",
+      "source_id": "ru-combination"
+    },
+    "risk": {
+      "text": "NICE lists chronic NSAID use among risk factors for CKD progression that the clinical team should address with the patient.",
+      "quote": "- smoking\n- African, African-Caribbean or Asian family origin\n- chronic use of NSAIDs",
+      "source_id": "risk"
+    },
+    "education": {
+      "text": "Tailor the discussion of medicine safety to the person’s CKD severity, complications and risk of progression.",
+      "quote": "education and information tailored to the severity and cause of CKD, the associated complications and the risk of progression.",
+      "source_id": "education"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Identify prolonged exposure during medicine review",
+      "body": [
+        "Prolonged NSAID use may be associated with CKD progression in adults.",
+        "Short-term NSAID exposure can be associated with a reversible decrease in GFR."
+      ],
+      "cite": [
+        "chronic",
+        "acute"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "An adult with CKD has been taking an OTC NSAID for weeks. Why should it be reviewed?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Prolonged use may contribute to CKD progression"
+            },
+            {
+              "key": "B",
+              "text": "Non-prescription medicines cannot affect the kidneys"
+            },
+            {
+              "key": "C",
+              "text": "Kidney risk depends only on age"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Chronic exposure is a recognised risk factor.",
+          "claim": "chronic"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Check the whole medicine list",
+      "body": [
+        "In patients treated with renin–angiotensin system blockers, Russian CKD guidance emphasises checking medicine interactions and preventing undesirable combinations with NSAIDs."
+      ],
+      "cite": [
+        "ru-combination"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Treat prolonged use as a modifiable risk",
+      "body": [
+        "NICE lists chronic NSAID use among risk factors for CKD progression that the clinical team should address with the patient."
+      ],
+      "cite": [
+        "risk"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "An adult with CKD lists a daily non-prescription NSAID. What should the team do at the medicine review?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Leave it off the list because it is non-prescription"
+            },
+            {
+              "key": "B",
+              "text": "Discuss its ongoing use as a progression risk and review whether it is needed"
+            },
+            {
+              "key": "C",
+              "text": "Assume kidney risk starts only when symptoms appear"
+            }
+          ],
+          "correct": "B",
+          "explanation": "NICE identifies chronic NSAID exposure as a progression risk the team should address with the patient.",
+          "claim": "risk"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Check renal function during ongoing treatment",
+      "body": [
+        "Use caution with prolonged NSAID treatment and monitor GFR, particularly if it is already low or other progression risks are present.",
+        "NICE specifies at least annual GFR monitoring for people on long-term NSAIDs; individual risk can require more frequent checks.",
+        "The at-least-annual interval is a NICE monitoring recommendation, not permission to continue NSAIDs or a substitute for individually timed checks in adults with CKD. The Russian excerpt covers avoiding undesirable combinations with RAS blockers."
+      ],
+      "cite": [
+        "caution",
+        "frequency"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "If prolonged NSAID treatment continues in an adult with CKD, what should the team monitor?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Only the brand name"
+            },
+            {
+              "key": "B",
+              "text": "Nothing unless the patient reports pain"
+            },
+            {
+              "key": "C",
+              "text": "GFR, with particular attention if baseline GFR is low"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The guidance explicitly advises monitoring effects on filtration.",
+          "claim": "caution"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Adapt follow-up after a medicine change",
+      "body": [
+        "Adjust the monitoring plan for treatment changes such as NSAID use, as well as kidney trends and other risk factors."
+      ],
+      "cite": [
+        "review"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Explain the reason for follow-up",
+      "body": [
+        "Tailor the discussion of medicine safety to the person’s CKD severity, complications and risk of progression.",
+        "Adjust the monitoring plan for treatment changes such as NSAID use, as well as kidney trends and other risk factors."
+      ],
+      "cite": [
+        "education",
+        "review"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "ethics and patient safety",
+  "source": {
+    "title": "Минздрав России: Хроническая болезнь почек у взрослых (2024), общие подходы к лечению",
+    "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-khronicheskaia-bolezn-pochek-khbp-utv/klinicheskie-rekomendatsii/3/3.1-obshchie-podkhody-k-lecheniiu/",
+    "language": "ru",
+    "section": "3.1, блокада РАС и оценка взаимодействий"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

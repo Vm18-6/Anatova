@@ -1,0 +1,259 @@
+{
+  "slug": "epidemiology-and-study-design",
+  "subject_slug": "public-health-biostats",
+  "topic_slug": "epidemiology-and-study-design",
+  "title": "Randomisation, allocation concealment and masking",
+  "summary": "Read a trial methods section and distinguish how assignments were generated, concealed and masked.",
+  "minutes": 8,
+  "sources": {
+    "chance": {
+      "title": "ЕАЭС: Правила надлежащей клинической практики, Решение Совета ЕЭК № 79",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_207651/2a67ae2f171ae3168d7cac1230b2e495fe518876/",
+      "language": "ru",
+      "section": "1.52, рандомизация"
+    },
+    "sequence": {
+      "title": "NICE glossary: Randomisation",
+      "url": "https://www.nice.org.uk/glossary?letter=r",
+      "language": "en",
+      "section": "Randomisation, methods of generating a sequence"
+    },
+    "balance": {
+      "title": "EMA / ICH E9: Statistical principles for clinical trials",
+      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf",
+      "language": "en",
+      "section": "2.3.2, expected balance in prognostic factors"
+    },
+    "predictable": {
+      "title": "EMA / ICH E9: Statistical principles for clinical trials",
+      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf",
+      "language": "en",
+      "section": "2.3.2, assignment predictability creates bias risk"
+    },
+    "conceal": {
+      "title": "EMA / ICH E9: Statistical principles for clinical trials",
+      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf",
+      "language": "en",
+      "section": "2.3.2, keep assignment undisclosed until eligibility and entry are confirmed"
+    },
+    "mask": {
+      "title": "ЕАЭС: Правила надлежащей клинической практики, Решение Совета ЕЭК № 79",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_207651/2a67ae2f171ae3168d7cac1230b2e495fe518876/",
+      "language": "ru",
+      "section": "1.56, слепой метод (маскировка)"
+    },
+    "outcomes": {
+      "title": "EMA / ICH E9: Statistical principles for clinical trials",
+      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf",
+      "language": "en",
+      "section": "2.3.1, impact of knowing treatment on outcome assessment"
+    },
+    "open": {
+      "title": "EMA / ICH E9: Statistical principles for clinical trials",
+      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf",
+      "language": "en",
+      "section": "2.3.1, open-label definition"
+    }
+  },
+  "claims": {
+    "chance": {
+      "text": "Randomisation assigns participants to intervention or control groups by chance to reduce subjectivity.",
+      "quote": "1.52. \"рандомизация\" (randomization) - процесс распределения субъектов исследования по группам лечения или контроля случайным образом, позволяющий свести к минимуму субъективность;",
+      "source_id": "chance"
+    },
+    "sequence": {
+      "text": "A random number table or computer-generated random sequence can be used to generate assignments.",
+      "quote": "it could involve using a random numbers table or a computer-generated random sequence.",
+      "source_id": "sequence"
+    },
+    "balance": {
+      "text": "Randomisation tends to produce groups with similar distributions of known and unknown prognostic factors; it does not promise identical groups.",
+      "quote": "It also tends to produce treatment groups in which the distributions of prognostic factors, known and unknown, are similar.",
+      "source_id": "balance"
+    },
+    "predictable": {
+      "text": "Predictability of assignments can introduce bias during participant selection and allocation.",
+      "quote": "randomisation helps to avoid possible bias in the selection and allocation of subjects arising from the predictability of treatment assignments.",
+      "source_id": "predictable"
+    },
+    "conceal": {
+      "text": "With allocation concealment, the next treatment assignment is unavailable to those enrolling a participant until entry into the trial is confirmed.",
+      "quote": "The appropriate number and associated treatment for the next subject should only be allocated when entry of that subject to the randomised part of the trial has been confirmed.",
+      "source_id": "conceal"
+    },
+    "mask": {
+      "text": "Masking means that one or more parties in the trial do not know which treatment a participant was assigned.",
+      "quote": "метод, при применении которого одной или нескольким участвующим в клиническом исследовании сторонам неизвестно, какое лечение назначено субъекту исследования.",
+      "source_id": "mask"
+    },
+    "outcomes": {
+      "text": "Knowledge of treatment can bias the assessment of outcomes; masking outcome assessors is separate from the act of random assignment.",
+      "quote": "their subsequent care, the attitudes of subjects to the treatments, the assessment of end-points, the handling of withdrawals",
+      "source_id": "outcomes"
+    },
+    "open": {
+      "text": "In an open-label trial the treatments are known; that alone does not tell you whether allocation was random.",
+      "quote": "In an open-label trial the identity of treatment is known to all.",
+      "source_id": "open"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Look for a genuine element of chance",
+      "body": [
+        "Randomisation assigns participants to intervention or control groups by chance to reduce subjectivity.",
+        "A random number table or computer-generated random sequence can be used to generate assignments."
+      ],
+      "cite": [
+        "chance",
+        "sequence"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "Staff alternate assignments A, B, A, B as participants arrive. Is that randomisation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No. Alternation is fixed and does not use chance"
+            },
+            {
+              "key": "B",
+              "text": "Yes. The arms are of similar size"
+            },
+            {
+              "key": "C",
+              "text": "Yes, as long as the outcomes are binary"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Alternation makes the next assignment predictable.",
+          "claim": "chance"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Explain why similar does not mean identical",
+      "body": [
+        "Randomisation tends to produce groups with similar distributions of known and unknown prognostic factors; it does not promise identical groups."
+      ],
+      "cite": [
+        "balance"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Ask when staff can see the next assignment",
+      "body": [
+        "Predictability of assignments can introduce bias during participant selection and allocation.",
+        "With allocation concealment, the next treatment assignment is unavailable to those enrolling a participant until entry into the trial is confirmed."
+      ],
+      "cite": [
+        "predictable",
+        "conceal"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "A computer generates a random sequence, but recruiters can view it before confirming enrolment. What is missing?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Random sequence generation"
+            },
+            {
+              "key": "B",
+              "text": "Allocation concealment"
+            },
+            {
+              "key": "C",
+              "text": "A requirement for identical group sizes"
+            }
+          ],
+          "correct": "B",
+          "explanation": "A random sequence can still be visible too early.",
+          "claim": "conceal"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Ask who knew the treatment",
+      "body": [
+        "Masking means that one or more parties in the trial do not know which treatment a participant was assigned."
+      ],
+      "cite": [
+        "mask"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Separate outcome assessment from allocation",
+      "body": [
+        "Knowledge of treatment can bias the assessment of outcomes; masking outcome assessors is separate from the act of random assignment.",
+        "Masking means that one or more parties in the trial do not know which treatment a participant was assigned."
+      ],
+      "cite": [
+        "outcomes",
+        "mask"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "A clinician assessing outcomes does not know which treatment a participant received. What design feature is this?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Computer generation of the allocation sequence"
+            },
+            {
+              "key": "B",
+              "text": "Predictable assignment"
+            },
+            {
+              "key": "C",
+              "text": "Masking the outcome assessor"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Masking concerns who knows the assigned treatment.",
+          "claim": "mask"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Check randomisation independently in an open-label trial",
+      "body": [
+        "In an open-label trial the treatments are known; that alone does not tell you whether allocation was random.",
+        "Randomisation assigns participants to intervention or control groups by chance to reduce subjectivity."
+      ],
+      "cite": [
+        "open",
+        "chance"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "public health and biostatistics",
+  "source": {
+    "title": "ЕАЭС: Правила надлежащей клинической практики, Решение Совета ЕЭК № 79",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_207651/2a67ae2f171ae3168d7cac1230b2e495fe518876/",
+    "language": "ru",
+    "section": "1.52, рандомизация"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

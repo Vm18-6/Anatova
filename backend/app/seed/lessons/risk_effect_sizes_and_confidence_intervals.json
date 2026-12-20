@@ -1,0 +1,256 @@
+{
+  "slug": "risk-effect-sizes-and-confidence-intervals",
+  "subject_slug": "public-health-biostats",
+  "topic_slug": "risk-effect-sizes-and-confidence-intervals",
+  "title": "Explain an effect size without losing the baseline risk",
+  "summary": "Use absolute and relative measures, a shared time horizon, and a confidence interval.",
+  "minutes": 8,
+  "sources": {
+    "risk": {
+      "title": "Доказательная кардиология: словарь терминов, профессиональный методический источник",
+      "url": "https://www.mediasphera.ru/issues/dokazatelnaya-kardiologiya/2018/4/1230522012018041039",
+      "language": "ru",
+      "section": "Абсолютный риск"
+    },
+    "ratio": {
+      "title": "Доказательная кардиология: словарь терминов, профессиональный методический источник",
+      "url": "https://www.mediasphera.ru/issues/dokazatelnaya-kardiologiya/2018/4/1230522012018041039",
+      "language": "ru",
+      "section": "Относительный риск"
+    },
+    "difference": {
+      "title": "Доказательная кардиология: словарь терминов, профессиональный методический источник",
+      "url": "https://www.mediasphera.ru/issues/dokazatelnaya-kardiologiya/2018/4/1230522012018041039",
+      "language": "ru",
+      "section": "Снижение абсолютного риска"
+    },
+    "relative-reduction": {
+      "title": "Доказательная кардиология: словарь терминов, профессиональный методический источник",
+      "url": "https://www.mediasphera.ru/issues/dokazatelnaya-kardiologiya/2018/4/1230522012018041039",
+      "language": "ru",
+      "section": "Снижение относительного риска"
+    },
+    "frequencies": {
+      "title": "NICE NG197: Shared decision making, communicating risks",
+      "url": "https://www.nice.org.uk/guidance/ng197/chapter/recommendations",
+      "language": "en",
+      "section": "1.4, use natural frequencies and a common denominator"
+    },
+    "time": {
+      "title": "NICE NG197: Shared decision making, communicating risks",
+      "url": "https://www.nice.org.uk/guidance/ng197/chapter/recommendations",
+      "language": "en",
+      "section": "1.4, use a defined period"
+    },
+    "interval": {
+      "title": "Доказательная кардиология: словарь терминов, профессиональный методический источник",
+      "url": "https://www.mediasphera.ru/issues/dokazatelnaya-kardiologiya/2018/4/1230522012018041039",
+      "language": "ru",
+      "section": "Доверительный интервал"
+    },
+    "null": {
+      "title": "NICE: Database of treatment effects, user guide",
+      "url": "https://www.nice.org.uk/guidance/ng56/resources/database-of-treatment-effects-user-guide-pdf-2610552206",
+      "language": "en",
+      "section": "3, interpreting a risk ratio interval that crosses one"
+    }
+  },
+  "claims": {
+    "risk": {
+      "text": "Absolute risk is the probability of a specified outcome over a specified period.",
+      "quote": "вероятность того, что у конкретного лица определенный клинический исход возникнет в течение определенного периода времени.",
+      "source_id": "risk"
+    },
+    "ratio": {
+      "text": "The risk ratio divides the outcome risk in the treatment group by the outcome risk in the comparison group.",
+      "quote": "отношение вероятностей развития определенного исхода в группах сравнения.",
+      "source_id": "ratio"
+    },
+    "difference": {
+      "text": "Absolute risk reduction subtracts the intervention risk from the control risk when the outcome is less frequent with intervention.",
+      "quote": "рассчитывается вычитанием абсолютного риска (АР; см. выше) в основной группе из АР в контрольной группе.",
+      "source_id": "difference"
+    },
+    "relative-reduction": {
+      "text": "Relative risk reduction is one minus the risk ratio.",
+      "quote": "Снижение относительного риска, СОР (relative risk reduction, RRR): относительное снижение риска развития определенного исхода в основной группе по сравнению с контрольной; СОР=1 – ОР.",
+      "source_id": "relative-reduction"
+    },
+    "frequencies": {
+      "text": "To explain comparative risks, use natural frequencies with a common denominator, such as events per 100 people.",
+      "quote": "Use natural frequencies (for example, 10 in 100) rather than percentages (10%).\n\n##### 1.4.9\n\nBe consistent when using data. For example, use the same denominator when comparing risk: 7 in 100 for one risk and 20 in 100 for another, rather than 1 in 14 and 1 in 5.",
+      "source_id": "frequencies"
+    },
+    "time": {
+      "text": "Specify how long people were followed when communicating risks that depend on time.",
+      "quote": "Present a risk over a defined period of time (months or years) if relevant. For example, if 100 people have treatment for 1 year, 10 will experience a given side effect.",
+      "source_id": "time"
+    },
+    "interval": {
+      "text": "A confidence interval conveys precision. Do not say the true effect has a 95% probability of lying inside the particular 95% frequentist interval.",
+      "quote": "нельзя утверждать, что истинный размер эффекта (который точно никогда не известен) с 95% вероятностью будет находиться в пределах 95% Д.И.",
+      "source_id": "interval"
+    },
+    "null": {
+      "text": "An interval for a risk ratio that includes one is compatible with no difference in risk; if it crosses one, it also includes effects in both directions.",
+      "quote": "If the confidence intervals for the risk ratio of a treatment cross one then the concept of numbers needed to treat shifts considerably. A risk ratio lower than one suggests a drug reduces the likelihood of an outcome whereas a risk ratio of greater than one suggests a drug increases the likelihood of an outcome.",
+      "source_id": "null"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Name the outcome and time horizon",
+      "body": [
+        "Absolute risk is the probability of a specified outcome over a specified period.",
+        "Specify how long people were followed when communicating risks that depend on time.",
+        "The examples are hypothetical. The Russian source is a professional cardiology methods glossary, not clinical guidance."
+      ],
+      "cite": [
+        "risk",
+        "time"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Give both absolute frequencies",
+      "body": [
+        "To explain comparative risks, use natural frequencies with a common denominator, such as events per 100 people."
+      ],
+      "cite": [
+        "frequencies"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "In a hypothetical 1-year trial, 10 of 100 controls and 5 of 100 treated participants had an event. Which wording communicates absolute risk?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Over one year, 10 in 100 without treatment and 5 in 100 with treatment had the event"
+            },
+            {
+              "key": "B",
+              "text": "The risk was cut in half"
+            },
+            {
+              "key": "C",
+              "text": "The treatment prevented all events"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The outcome, common denominator and follow-up are all stated.",
+          "claim": "frequencies"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Calculate the absolute difference",
+      "body": [
+        "Absolute risk reduction subtracts the intervention risk from the control risk when the outcome is less frequent with intervention."
+      ],
+      "cite": [
+        "difference"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "Risk falls from 10% to 5%. What is the absolute risk reduction?",
+          "options": [
+            {
+              "key": "A",
+              "text": "50 percentage points"
+            },
+            {
+              "key": "B",
+              "text": "5 percentage points"
+            },
+            {
+              "key": "C",
+              "text": "2 percentage points"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Subtract 5% from 10%; that is five fewer events per 100.",
+          "claim": "difference"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Distinguish relative measures",
+      "body": [
+        "The risk ratio divides the outcome risk in the treatment group by the outcome risk in the comparison group.",
+        "Relative risk reduction is one minus the risk ratio."
+      ],
+      "cite": [
+        "ratio",
+        "relative-reduction"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Interpret an interval around a risk ratio",
+      "body": [
+        "An interval for a risk ratio that includes one is compatible with no difference in risk; if it crosses one, it also includes effects in both directions."
+      ],
+      "cite": [
+        "null"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "A risk ratio is 0.80 with a 95% confidence interval of 0.60 to 1.10. What can you say?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The treatment conclusively reduces risk"
+            },
+            {
+              "key": "B",
+              "text": "The treatments have been shown equivalent"
+            },
+            {
+              "key": "C",
+              "text": "The point estimate favours treatment for an undesirable outcome, but the interval includes no difference"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The interval includes a risk ratio of one, which represents equal risks.",
+          "claim": "null"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "State uncertainty without assigning a probability to the true value",
+      "body": [
+        "A confidence interval conveys precision. Do not say the true effect has a 95% probability of lying inside the particular 95% frequentist interval."
+      ],
+      "cite": [
+        "interval"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "public health and biostatistics",
+  "source": {
+    "title": "Доказательная кардиология: словарь терминов, профессиональный методический источник",
+    "url": "https://www.mediasphera.ru/issues/dokazatelnaya-kardiologiya/2018/4/1230522012018041039",
+    "language": "ru",
+    "section": "Абсолютный риск"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

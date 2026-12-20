@@ -1,0 +1,269 @@
+{
+  "slug": "shock-and-haemodynamic-support",
+  "subject_slug": "anaesthesia-critical-care",
+  "topic_slug": "shock-and-haemodynamic-support",
+  "title": "Cardiogenic shock complicating acute myocardial infarction",
+  "summary": "Recognise hypoperfusion, activate the emergency coronary pathway and reassess during support.",
+  "minutes": 8,
+  "sources": {
+    "pump": {
+      "title": "Минздрав России: Инфаркт миокарда с подъёмом сегмента ST (2024), кардиогенный шок",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_492126/c2b71452510bc4809910f6af4adb97cd7905ed5a/",
+      "language": "ru",
+      "section": "Кардиогенный шок: снижение сердечного выброса"
+    },
+    "perfusion": {
+      "title": "Минздрав России: Инфаркт миокарда с подъёмом сегмента ST (2024), кардиогенный шок",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_492126/c2b71452510bc4809910f6af4adb97cd7905ed5a/",
+      "language": "ru",
+      "section": "Кардиогенный шок: клинические признаки гипоперфузии"
+    },
+    "urgent": {
+      "title": "Минздрав России: Инфаркт миокарда с подъёмом сегмента ST (2024), кардиогенный шок",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_492126/c2b71452510bc4809910f6af4adb97cd7905ed5a/",
+      "language": "ru",
+      "section": "Лечение истинного кардиогенного шока: срочная реваскуляризация"
+    },
+    "early": {
+      "title": "ESC 2023 Guidelines for the management of acute coronary syndromes (original EHJ PDF, Ulm University Hospital mirror)",
+      "url": "https://www.uniklinik-ulm.de/fileadmin/default/09_Sonstige/Klinische-Chemie/Downloads/ESC_Guideline_ACS_2023.pdf",
+      "language": "en",
+      "section": "7.2, early revascularisation in acute MI with cardiogenic shock"
+    },
+    "angiography": {
+      "title": "ESC 2023 Guidelines for the management of acute coronary syndromes (original EHJ PDF, Ulm University Hospital mirror)",
+      "url": "https://www.uniklinik-ulm.de/fileadmin/default/09_Sonstige/Klinische-Chemie/Downloads/ESC_Guideline_ACS_2023.pdf",
+      "language": "en",
+      "section": "Key messages: emergency angiography in ACS with cardiogenic shock"
+    },
+    "culprit": {
+      "title": "ESC 2023 Guidelines for the management of acute coronary syndromes (original EHJ PDF, Ulm University Hospital mirror)",
+      "url": "https://www.uniklinik-ulm.de/fileadmin/default/09_Sonstige/Klinische-Chemie/Downloads/ESC_Guideline_ACS_2023.pdf",
+      "language": "en",
+      "section": "Recommendation Table 11, acute cardiogenic shock with multivessel disease"
+    },
+    "mechanical": {
+      "title": "Минздрав России: Инфаркт миокарда с подъёмом сегмента ST (2024), кардиогенный шок",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_492126/c2b71452510bc4809910f6af4adb97cd7905ed5a/",
+      "language": "ru",
+      "section": "Кардиогенный шок: механические причины"
+    },
+    "team": {
+      "title": "ESC 2023 Guidelines for the management of acute coronary syndromes (original EHJ PDF, Ulm University Hospital mirror)",
+      "url": "https://www.uniklinik-ulm.de/fileadmin/default/09_Sonstige/Klinische-Chemie/Downloads/ESC_Guideline_ACS_2023.pdf",
+      "language": "en",
+      "section": "7.2, Heart Team discussion for a mechanical complication"
+    },
+    "monitor": {
+      "title": "Минздрав России: Инфаркт миокарда с подъёмом сегмента ST (2024), кардиогенный шок",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_492126/c2b71452510bc4809910f6af4adb97cd7905ed5a/",
+      "language": "ru",
+      "section": "Кардиогенный шок: повторный осмотр и мониторирование"
+    }
+  },
+  "claims": {
+    "pump": {
+      "text": "Cardiogenic shock in STEMI is life-threatening and results from a marked fall in cardiac output with organ and tissue hypoperfusion.",
+      "quote": "Кардиогенный шок является жизнеугрожающим состоянием, вызванным резким снижением сердечного выброса и проявляющимся признаками выраженной гипоперфузией органов и тканей и тканевой гипоксией",
+      "source_id": "pump"
+    },
+    "perfusion": {
+      "text": "Cool mottled skin, falling urine output and changes in mental status are signs of hypoperfusion in this setting.",
+      "quote": "снижением температуры кожных покровов и их мраморностью, снижением темпа диуреза (40 мл/ч), изменениями психического статуса и сознания.",
+      "source_id": "perfusion"
+    },
+    "urgent": {
+      "text": "Russian STEMI guidance recommends urgent revascularisation for cardiogenic shock when revascularisation has not already been performed or was incomplete.",
+      "quote": "- При появлении признаков наличии острой левожелудочковой недостаточности/кардиогенного шока у пациентов с ИМпST рекомендуется срочная реваскуляризация. миокарда, если она ранее не проводилась или была неполной [157, 375, 376].",
+      "source_id": "urgent"
+    },
+    "early": {
+      "text": "ESC recommends early revascularisation with PCI or CABG in acute MI complicated by cardiogenic shock.",
+      "quote": "Early revascularization with either PCI or CABG is recommended for\npatients with AMI complicated by CS, based on the results of the",
+      "source_id": "early"
+    },
+    "angiography": {
+      "text": "The ESC guideline calls for emergency coronary angiography when cardiogenic shock complicates ACS.",
+      "quote": "with CS complicating ACS, emergency coronary angiography is recom­\nmended,",
+      "source_id": "angiography"
+    },
+    "culprit": {
+      "text": "If a patient has ACS, multivessel disease and cardiogenic shock, ESC recommends limiting initial PCI to the infarct-related artery.",
+      "quote": "IRA-only PCI during the index procedure is\nrecommended.404,505",
+      "source_id": "culprit"
+    },
+    "mechanical": {
+      "text": "Acute mitral regurgitation and ventricular septal rupture are potential mechanical causes of shock after MI.",
+      "quote": "острая митральная недостаточность, 4% - разрыв межжелудочковой перегородки",
+      "source_id": "mechanical"
+    },
+    "team": {
+      "text": "For shock caused by an MI-related mechanical complication, the Heart Team should discuss the surgical or percutaneous strategy.",
+      "quote": "In the presence\nof CS due to AMI-related mechanical complications, surgical or percu­\ntaneous treatment may also be indicated and the strategy should be\ndecided based on discussion between members of the Heart Team.",
+      "source_id": "team"
+    },
+    "monitor": {
+      "text": "Repeat clinical assessment and monitor vital functions to gauge severity and response to treatment.",
+      "quote": "рекомендуется клинический осмотр не реже 1 раза в час и мониторирование жизненно важных функций с целью определения клинической тяжести и реакции на лечение",
+      "source_id": "monitor"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise low-output organ hypoperfusion",
+      "body": [
+        "Cardiogenic shock in STEMI is life-threatening and results from a marked fall in cardiac output with organ and tissue hypoperfusion.",
+        "Cool mottled skin, falling urine output and changes in mental status are signs of hypoperfusion in this setting."
+      ],
+      "cite": [
+        "pump",
+        "perfusion"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "A patient with STEMI becomes cool and mottled, produces less urine and is newly confused. What do these changes suggest?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Organ hypoperfusion"
+            },
+            {
+              "key": "B",
+              "text": "Adequate organ perfusion"
+            },
+            {
+              "key": "C",
+              "text": "Stable recovery after infarction"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The skin, kidneys and mental status give complementary clues to impaired perfusion.",
+          "claim": "perfusion"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Activate the emergency coronary pathway",
+      "body": [
+        "The ESC guideline calls for emergency coronary angiography when cardiogenic shock complicates ACS.",
+        "Russian STEMI guidance recommends urgent revascularisation for cardiogenic shock when revascularisation has not already been performed or was incomplete."
+      ],
+      "cite": [
+        "angiography",
+        "urgent"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "A patient develops cardiogenic shock during STEMI before any coronary intervention. Which coronary strategy is time-critical?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Outpatient stress testing"
+            },
+            {
+              "key": "B",
+              "text": "Urgent assessment for revascularisation"
+            },
+            {
+              "key": "C",
+              "text": "Elective review after discharge"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Urgent coronary assessment and revascularisation address the underlying infarction.",
+          "claim": "urgent"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Choose the revascularisation approach with the specialist team",
+      "body": [
+        "ESC recommends early revascularisation with PCI or CABG in acute MI complicated by cardiogenic shock."
+      ],
+      "cite": [
+        "early"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Distinguish initial culprit treatment from treatment of other vessels",
+      "body": [
+        "If a patient has ACS, multivessel disease and cardiogenic shock, ESC recommends limiting initial PCI to the infarct-related artery.",
+        "This is the ESC recommendation for the initial PCI in ACS with both cardiogenic shock and multivessel disease. It does not rule out later staged treatment or direct management of shock from other causes."
+      ],
+      "cite": [
+        "culprit"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "The patient has ACS, multivessel disease and cardiogenic shock. If proceeding with PCI, what does ESC recommend treating during the initial procedure?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Routinely treat every stenosis at once"
+            },
+            {
+              "key": "B",
+              "text": "Treat only vessels unrelated to the infarct"
+            },
+            {
+              "key": "C",
+              "text": "Treat only the infarct-related artery"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The recommendation concerns the initial PCI procedure in shock.",
+          "claim": "culprit"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Consider a mechanical complication",
+      "body": [
+        "Acute mitral regurgitation and ventricular septal rupture are potential mechanical causes of shock after MI.",
+        "For shock caused by an MI-related mechanical complication, the Heart Team should discuss the surgical or percutaneous strategy."
+      ],
+      "cite": [
+        "mechanical",
+        "team"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Reassess severity and response",
+      "body": [
+        "Repeat clinical assessment and monitor vital functions to gauge severity and response to treatment."
+      ],
+      "cite": [
+        "monitor"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "anaesthesia and critical care",
+  "source": {
+    "title": "Минздрав России: Инфаркт миокарда с подъёмом сегмента ST (2024), кардиогенный шок",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_492126/c2b71452510bc4809910f6af4adb97cd7905ed5a/",
+    "language": "ru",
+    "section": "Кардиогенный шок: снижение сердечного выброса"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
