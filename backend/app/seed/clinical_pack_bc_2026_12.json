@@ -1,0 +1,164 @@
+[
+  {
+    "concept": "hypotonic-hyponatraemia-with-seizure-prioritise-monitored-treatment",
+    "subject": "nephrology-electrolytes",
+    "topic": "hyponatraemia",
+    "skill": "Prioritise the severe-symptom pathway while keeping aetiological assessment separate",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "ESE/ESICM/ERA-EDTA clinical practice guideline on hyponatraemia",
+        "url": "https://academic.oup.com/ndt/article-abstract/29/suppl_2/i1/1904943",
+        "region": "Europe",
+        "version": "2014",
+        "section": "7.1.1.1, first-hour treatment",
+        "evidence": "We recommend prompt i.v. infusion of 150 ml 3% hypertonic over 20 min (1D)."
+      },
+      {
+        "title": "ESE/ESICM/ERA-EDTA clinical practice guideline on hyponatraemia",
+        "url": "https://academic.oup.com/ndt/article-abstract/29/suppl_2/i1/1904943",
+        "region": "Europe",
+        "version": "2014",
+        "section": "7.1.1.4, close monitoring",
+        "evidence": "Manage patients with severely symptomatic hyponatraemia in an environment where close biochemical and clinical monitoring can be provided (not graded)."
+      },
+      {
+        "title": "Минздрав России: Первичная надпочечниковая недостаточность",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_503998/0f39dc4f9729cb587e4c97ca85073d91738f8276/",
+        "region": "RU",
+        "version": "Minzdrav primary adrenal insufficiency",
+        "section": "2.1. Жалобы и анамнез, показания к исключению первичной недостаточности",
+        "evidence": "Обследование с целью исключения 1-НН рекомендуется у пациентов с необъяснимыми другой патологией симптомами, подозрительными относительно наличия 1-НН: снижение веса, гипотензия, гипонатриемия, гиперкалиемия"
+      }
+    ],
+    "en": {
+      "stem": "An adult in hospital has a new seizure, a serum sodium of 112 mmol/L and low measured serum osmolality. The team judges that hyponatraemia is the likely cause of the seizure. What is the priority specific to the sodium problem?",
+      "options": [
+        "Wait for paired urine results to establish the final cause before treating",
+        "Treat with routine fluid restriction alone while awaiting ward review",
+        "Start the severe-symptom pathway with clinician-directed hypertonic saline and close monitoring",
+        "Aim to normalise serum sodium immediately without repeat measurement"
+      ],
+      "explanation": "The European adult hypotonic hyponatraemia guideline treats severe attributable symptoms urgently with hypertonic saline and close monitoring. Use the local regimen and correction limits. The Minzdrav adrenal insufficiency recommendation helps assess an unexplained cause when other features raise suspicion; it is not a sodium correction protocol."
+    },
+    "ru": {
+      "stem": "У взрослого в стационаре впервые возникли судороги, натрий сыворотки 112 ммоль/л, измеренная осмоляльность сыворотки снижена. Команда считает гипонатриемию вероятной причиной судорог. Какое действие приоритетно именно при нарушении уровня натрия?",
+      "options": [
+        "Дождаться парных анализов мочи и крови для установления окончательной причины",
+        "Ограничить потребление жидкости и дождаться планового осмотра",
+        "Начать лечение тяжёлой симптоматической гипонатриемии гипертоническим раствором под контролем врача и с тщательным наблюдением",
+        "Сразу нормализовать уровень натрия без повторных измерений"
+      ],
+      "explanation": "Европейские рекомендации по гипотонической гипонатриемии у взрослых предусматривают неотложное введение гипертонического раствора и тщательный контроль, если тяжёлые симптомы связаны с гипонатриемией. Схему и пределы коррекции определяет местный протокол. Рекомендация Минздрава об исключении надпочечниковой недостаточности относится к поиску причины, а не к коррекции натрия."
+    }
+  },
+  {
+    "concept": "confirmed-neutropenic-sepsis-outpatient-selection-after-risk-review",
+    "subject": "hematology",
+    "topic": "neutropenia",
+    "skill": "Apply the later NICE low-risk outpatient decision only after initial emergency care",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "NICE CG151: Neutropenic sepsis in people with cancer",
+        "url": "https://www.nice.org.uk/guidance/cg151/chapter/recommendations",
+        "region": "UK",
+        "version": "CG151",
+        "section": "1.5.1.1",
+        "evidence": "with competence in managing complications of anticancer treatment should assess the patient's risk of septic complications within 24 hours of presentation to secondary or tertiary care, basing the risk assessment on presentation features and using a validated risk scoring system."
+      },
+      {
+        "title": "NICE CG151: Neutropenic sepsis in people with cancer",
+        "url": "https://www.nice.org.uk/guidance/cg151/chapter/recommendations",
+        "region": "UK",
+        "version": "CG151",
+        "section": "1.5.2.1",
+        "evidence": "Consider outpatient antibiotic therapy for patients with confirmed neutropenic sepsis and a low risk of developing septic complications, taking into account the patient's social and clinical circumstances and discussing with them the need to return to hospital promptly if a problem develops."
+      },
+      {
+        "title": "Минздрав России: Лимфома маргинальной зоны",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_465053/0a7648c63235acd8a1b564118fc0771ce7e04588/",
+        "region": "RU",
+        "version": "Minzdrav marginal zone lymphoma",
+        "section": "Антимикробная терапия, эмпирический подход при фебрильной нейтропении",
+        "evidence": "основным принципом терапии инфекционных осложнений у больных с фебрильной нейтропенией является эмпирический подход к назначению антибактериальных препаратов, когда их применяют при первых признаках инфекции, при лихорадке до идентификации возбудителей инфекции."
+      }
+    ],
+    "en": {
+      "stem": "An adult with confirmed neutropenic sepsis has already received emergency empiric treatment. The team is considering outpatient antibiotic care. Under NICE, what must inform that later decision?",
+      "options": [
+        "A normal temperature after the first dose is enough",
+        "A negative initial culture is enough",
+        "A low score is enough even if the patient cannot return promptly",
+        "Specialist low-risk assessment using clinical findings and a validated tool, with suitable circumstances and clear return advice"
+      ],
+      "explanation": "NICE calls for assessment of septic complications within 24 hours of presentation by a clinician with the relevant oncology expertise. Outpatient therapy is considered for selected, confirmed low-risk patients with suitable social and clinical circumstances. The Russian marginal zone lymphoma source supports early empiric treatment in its setting, not this later outpatient selection rule."
+    },
+    "ru": {
+      "stem": "Взрослый с подтверждённым нейтропеническим сепсисом уже получил неотложную эмпирическую терапию. Команда рассматривает амбулаторную антибиотикотерапию. Что по NICE следует учесть при этом последующем решении?",
+      "options": [
+        "Достаточно нормальной температуры после первой дозы",
+        "Достаточно отрицательного результата первого посева",
+        "Достаточно низкого балла, даже если пациент не сможет быстро вернуться в стационар",
+        "Заключение специалиста о низком риске по клиническим данным и валидированной шкале, подходящие условия и чёткие инструкции о повторном обращении"
+      ],
+      "explanation": "NICE предусматривает оценку риска септических осложнений специалистом в течение 24 часов после поступления. Амбулаторное лечение рассматривают при подтверждённом диагнозе, низком риске и подходящих клинических и бытовых условиях. Рекомендации Минздрава по лимфоме маргинальной зоны описывают раннее эмпирическое лечение в рамках этой болезни, а не правила амбулаторного отбора."
+    }
+  },
+  {
+    "concept": "term-newborn-prolonged-jaundice-pale-stools-conjugated-bilirubin",
+    "subject": "pediatrics",
+    "topic": "neonatal-jaundice",
+    "skill": "Recognise the prolonged jaundice and possible cholestasis pathway rather than applying the phototherapy threshold",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "NICE CG98: Jaundice in newborn babies under 28 days",
+        "url": "https://www.nice.org.uk/guidance/CG98/chapter/Recommendations",
+        "region": "UK",
+        "version": "CG98",
+        "section": "1.7.1, prolonged jaundice, stool/urine and conjugated bilirubin",
+        "evidence": "In babies with a gestational age of 37 weeks or more with jaundice lasting more than 14 days, and in babies with a gestational age of less than 37 weeks and jaundice lasting more than 21 days: \n\n- look for pale chalky stools and/or dark urine that stains the nappy\n- measure the conjugated bilirubin"
+      },
+      {
+        "title": "NICE CG98: Jaundice in newborn babies under 28 days",
+        "url": "https://www.nice.org.uk/guidance/CG98/chapter/Recommendations",
+        "region": "UK",
+        "version": "CG98",
+        "section": "1.7.2, specialist advice",
+        "evidence": "Follow expert advice about care for babies with a conjugated bilirubin level greater than 25 micromol/litre because this may indicate serious liver disease."
+      },
+      {
+        "title": "Минздрав России: Неонатальный холестаз",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_517910/3303e1af1fff1692d1ee4fe282b6cca8eaa7a3d7/",
+        "region": "RU",
+        "version": "Minzdrav neonatal cholestasis",
+        "section": "2.1. Жалобы и анамнез, симптомы в дебюте",
+        "evidence": "у пациентов с синдромом холестаза в дебюте следует отметить сроки появления желтухи, обесцвеченного стула, гепатомегалии и спленомегалии."
+      }
+    ],
+    "en": {
+      "stem": "An infant born at 39 weeks remains jaundiced on day 17 and has chalky pale stools and dark urine staining the nappy. Which pathway addresses the key concern?",
+      "options": [
+        "Use the 48-hour phototherapy table and stop assessment if total bilirubin is below its threshold",
+        "Assess promptly for cholestasis or other causes of prolonged jaundice, including measuring conjugated bilirubin",
+        "Use only transcutaneous bilirubin and omit fractionation",
+        "Wait until day 22 because the same time boundary applies to term and preterm babies"
+      ],
+      "explanation": "This term infant meets NICE prolonged-jaundice criteria, and pale stools and dark urine are warning features requiring assessment. Measure conjugated bilirubin; NICE calls for expert advice above 25 µmol/L. The dedicated Minzdrav cholestasis guideline asks about timing of jaundice and pale stools. Phototherapy thresholds answer a different question."
+    },
+    "ru": {
+      "stem": "Ребёнок, рождённый на сроке 39 недель, остаётся желтушным на 17-й день. Стул очень светлый, моча тёмная и окрашивает подгузник. Какая тактика отвечает основной диагностической задаче?",
+      "options": [
+        "Воспользоваться таблицей фототерапии для возраста 48 часов и прекратить обследование, если общий билирубин ниже порога",
+        "Без промедления обследовать на холестаз и другие причины затяжной желтухи, в том числе измерить конъюгированный билирубин",
+        "Измерить билирубин только транскутанно без определения фракций",
+        "Дождаться 22-го дня, поскольку срок одинаков для доношенных и недоношенных детей"
+      ],
+      "explanation": "У доношенного ребёнка желтуха соответствует критериям затяжной по NICE. Светлый стул и тёмная моча требуют оценки. Измеряют конъюгированный билирубин; при результате выше 25 мкмоль/л NICE рекомендует получить консультацию специалиста. В рекомендациях Минздрава по холестазу уточняют сроки появления желтухи и обесцвеченного стула. Пороги фототерапии предназначены для другой задачи."
+    }
+  }
+]
