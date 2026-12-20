@@ -1,0 +1,295 @@
+{
+  "slug": "pelvic-pain-endometriosis-and-infertility",
+  "subject_slug": "obstetrics-gynaecology",
+  "topic_slug": "pelvic-pain-endometriosis-and-infertility",
+  "title": "Suspected endometriosis in adults",
+  "summary": "Recognise suggestive pain patterns, use appropriate imaging and referral, and clarify whether fertility is a priority.",
+  "minutes": 8,
+  "sources": {
+    "ru-symptoms": {
+      "title": "Минздрав России: Эндометриоз, 259_2 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=259_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6, основные проявления"
+    },
+    "cyclical": {
+      "title": "NICE NG73: Endometriosis: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.1, cyclic bowel and bladder symptoms"
+    },
+    "family": {
+      "title": "NICE NG73: Endometriosis: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.2, first-degree family history"
+    },
+    "tvs": {
+      "title": "NICE NG73: Endometriosis: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.2, offer transvaginal ultrasound even with normal examination"
+    },
+    "alternative": {
+      "title": "NICE NG73: Endometriosis: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.3, alternative imaging if transvaginal unsuitable"
+    },
+    "normal": {
+      "title": "NICE NG73: Endometriosis: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.4, normal examination and ultrasound do not exclude"
+    },
+    "refer": {
+      "title": "NICE NG73: Endometriosis: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.5, gynaecology referral criteria"
+    },
+    "centre": {
+      "title": "NICE NG73: Endometriosis: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.6, specialist endometriosis centre indications"
+    },
+    "centre-route": {
+      "title": "NICE NG73: Endometriosis: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.6, specialist service referral"
+    },
+    "lap": {
+      "title": "NICE NG73: Endometriosis: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.11, laparoscopy can be considered with normal imaging"
+    },
+    "fertility": {
+      "title": "NICE NG73: Endometriosis: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations",
+      "language": "en",
+      "section": "1.10.4, avoid hormonal therapy to improve conception in those trying"
+    }
+  },
+  "claims": {
+    "ru-symptoms": {
+      "text": "Pelvic pain including painful periods or intercourse, painful defecation and infertility are common presenting concerns in Russian guidance.",
+      "quote": "Наиболее значимыми клиническими проявлениями эндометриоза являются тазовая боль (дисменорея, диспареуния, дисхезия и хроническая тазовая боль (ХТБ) [15], [16], бесплодие",
+      "source_id": "ru-symptoms"
+    },
+    "cyclical": {
+      "text": "Ask about cyclic bowel or urinary symptoms and infertility occurring alongside other suggestive symptoms.",
+      "quote": "- period-related or cyclical gastrointestinal symptoms, in particular, painful bowel movements\n- period-related or cyclical urinary symptoms, in particular, blood in the urine or pain passing urine\n- infertility in association with 1 or more of the above. [2017]",
+      "source_id": "cyclical"
+    },
+    "family": {
+      "text": "Ask whether a first-degree relative has endometriosis; this increases the likelihood.",
+      "quote": "Ask if any first-degree relatives have a history of endometriosis, as this increases the likelihood of endometriosis.",
+      "source_id": "family"
+    },
+    "tvs": {
+      "text": "NICE offers transvaginal ultrasound to all with suspected endometriosis, even with a normal examination, to look for endometriomas or deep disease.",
+      "quote": "Offer a transvaginal ultrasound scan to all women or people with suspected endometriosis, even if pelvic or abdominal examination is normal, to:\n\n- identify ovarian endometriomas and deep endometriosis, including that involving the bowel, bladder or ureter",
+      "source_id": "tvs"
+    },
+    "alternative": {
+      "text": "Consider transabdominal pelvic ultrasound if a transvaginal scan is declined or unsuitable.",
+      "quote": "If a transvaginal ultrasound scan is declined or not suitable for the person, consider a transabdominal ultrasound scan of the pelvis.",
+      "source_id": "alternative"
+    },
+    "normal": {
+      "text": "Normal examination and ultrasound do not rule out endometriosis, and referral may still be needed.",
+      "quote": "Do not exclude the possibility of endometriosis if the abdominal or pelvic examination and ultrasound scan are normal, and recognise that referral may still be necessary even with a normal scan.",
+      "source_id": "normal"
+    },
+    "refer": {
+      "text": "Refer to gynaecology when initial treatment is ineffective, unsuitable or poorly tolerated, or symptoms persist, recur or substantially affect daily life.",
+      "quote": "initial treatment is not effective, is not tolerated or is contraindicated, or\n- they have symptoms of endometriosis which have a detrimental impact on activities of daily living, or\n- they have persistent or recurrent symptoms of endometriosis, or",
+      "source_id": "refer"
+    },
+    "centre": {
+      "text": "Refer suspected or confirmed endometrioma, deep disease or disease outside the pelvis to a specialist endometriosis service.",
+      "quote": "if they have suspected or confirmed: \n\n- endometrioma, or\n- deep endometriosis, including that involving the bowel, bladder or ureter, or\n- endometriosis outside the pelvic cavity.",
+      "source_id": "centre"
+    },
+    "centre-route": {
+      "text": "The NICE route is a specialist endometriosis centre for the defined presentations.",
+      "quote": "Refer women or people to a specialist endometriosis service",
+      "source_id": "centre-route"
+    },
+    "lap": {
+      "text": "A specialist can consider diagnostic laparoscopy despite normal ultrasound or MRI.",
+      "quote": "Consider laparoscopy to diagnose endometriosis in women or people with suspected endometriosis, even if the ultrasound scan or MRI scan was normal.",
+      "source_id": "lap"
+    },
+    "fertility": {
+      "text": "Do not offer hormonal treatment to improve spontaneous pregnancy rates in someone currently trying to conceive.",
+      "quote": "Do not offer hormonal treatment alone or in combination with surgery to women or people with endometriosis who are trying to conceive, because it does not improve spontaneous pregnancy rates.",
+      "source_id": "fertility"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise the symptom pattern",
+      "body": [
+        "Pelvic pain including painful periods or intercourse, painful defecation and infertility are common presenting concerns in Russian guidance.",
+        "Ask about cyclic bowel or urinary symptoms and infertility occurring alongside other suggestive symptoms.",
+        "Ask whether a first-degree relative has endometriosis; this increases the likelihood."
+      ],
+      "cite": [
+        "ru-symptoms",
+        "cyclical",
+        "family"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "scan",
+      "title": "Offer first-line imaging",
+      "body": [
+        "NICE offers transvaginal ultrasound to all with suspected endometriosis, even with a normal examination, to look for endometriomas or deep disease.",
+        "Consider transabdominal pelvic ultrasound if a transvaginal scan is declined or unsuitable."
+      ],
+      "cite": [
+        "tvs",
+        "alternative"
+      ],
+      "checks": [
+        {
+          "id": "scan",
+          "stem": "The examination is normal but symptoms strongly suggest endometriosis. What does NICE offer?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Transvaginal ultrasound if suitable"
+            },
+            {
+              "key": "B",
+              "text": "No imaging because examination is normal"
+            },
+            {
+              "key": "C",
+              "text": "A repeat examination only in one year"
+            }
+          ],
+          "correct": "A",
+          "explanation": "A normal examination does not remove the indication for ultrasound.",
+          "claim": "tvs"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "normal",
+      "title": "Do not rule out disease on a normal scan",
+      "body": [
+        "Normal examination and ultrasound do not rule out endometriosis, and referral may still be needed.",
+        "A specialist can consider diagnostic laparoscopy despite normal ultrasound or MRI.",
+        "With persistent suggestive symptoms, continue assessment even when ultrasound is normal."
+      ],
+      "cite": [
+        "normal",
+        "lap"
+      ],
+      "checks": [
+        {
+          "id": "normal",
+          "stem": "Can a normal ultrasound rule out endometriosis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, even with persistent symptoms"
+            },
+            {
+              "key": "B",
+              "text": "Yes, if no ovarian cyst is seen"
+            },
+            {
+              "key": "C",
+              "text": "No, use the symptoms and referral criteria"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Normal imaging does not exclude endometriosis.",
+          "claim": "normal"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "gynaecology",
+      "title": "Refer for persistent or disabling symptoms",
+      "body": [
+        "Refer to gynaecology when initial treatment is ineffective, unsuitable or poorly tolerated, or symptoms persist, recur or substantially affect daily life."
+      ],
+      "cite": [
+        "refer"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "specialist",
+      "title": "Distinguish specialist centre indications",
+      "body": [
+        "The NICE route is a specialist endometriosis centre for the defined presentations.",
+        "Refer suspected or confirmed endometrioma, deep disease or disease outside the pelvis to a specialist endometriosis service."
+      ],
+      "cite": [
+        "centre-route",
+        "centre"
+      ],
+      "checks": [
+        {
+          "id": "deep",
+          "stem": "Suspected deep endometriosis involves the bladder. Which referral fits NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No referral after a normal initial examination"
+            },
+            {
+              "key": "B",
+              "text": "A specialist endometriosis service"
+            },
+            {
+              "key": "C",
+              "text": "Treat only as routine period pain"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Possible deep organ involvement warrants a specialist endometriosis service.",
+          "claim": "centre"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "fertility",
+      "title": "Clarify whether pregnancy is a current goal",
+      "body": [
+        "Do not offer hormonal treatment to improve spontaneous pregnancy rates in someone currently trying to conceive."
+      ],
+      "cite": [
+        "fertility"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "obstetrics and gynaecology",
+  "source": {
+    "title": "Минздрав России: Эндометриоз, 259_2 (2024)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=259_2&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "1.6, основные проявления"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
