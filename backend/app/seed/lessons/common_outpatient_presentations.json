@@ -1,0 +1,256 @@
+{
+  "slug": "common-outpatient-presentations",
+  "subject_slug": "internal-medicine",
+  "topic_slug": "common-outpatient-presentations",
+  "title": "Postural dizziness: measure lying and standing blood pressure",
+  "summary": "Check for postural hypotension before attributing symptoms to a single resting reading.",
+  "minutes": 8,
+  "sources": {
+    "trigger": {
+      "title": "NICE NG136: Hypertension in adults",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.5, symptoms prompting measurement"
+    },
+    "baseline": {
+      "title": "NICE NG136: Hypertension in adults",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.5, supine baseline measurement"
+    },
+    "standing": {
+      "title": "NICE NG136: Hypertension in adults",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.5, repeat after at least one minute upright"
+    },
+    "drop": {
+      "title": "NICE NG136: Hypertension in adults",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.6, significant postural fall"
+    },
+    "meds": {
+      "title": "NICE NG136: Hypertension in adults",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.6, review contributors and measure standing"
+    },
+    "repeat": {
+      "title": "NICE NG136: Hypertension in adults",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.7, repeat from supine if seated test is unrevealing"
+    },
+    "refer": {
+      "title": "NICE NG136: Hypertension in adults",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.8, specialist consideration when measurements do not confirm"
+    },
+    "russian": {
+      "title": "Минздрав России: Артериальная гипертензия у взрослых, измерение АД в кабинете врача",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_487667/340f3c813a9b24e421cf7bf3d58e61a7fbc639d3/",
+      "language": "ru",
+      "section": "Кабинетное измерение, ортостатическая проба при первом визите"
+    }
+  },
+  "claims": {
+    "trigger": {
+      "text": "Consider postural hypotension when a patient reports dizziness on standing or falls.",
+      "quote": "In people with symptoms of postural hypotension, including falls or postural dizziness:",
+      "source_id": "trigger"
+    },
+    "baseline": {
+      "text": "Measure baseline blood pressure lying on the back, using a seated baseline if lying measurement is inconvenient.",
+      "quote": "- measure blood pressure with the person lying on their back (or consider a seated position, if it is inconvenient to measure blood pressure with the person lying down)",
+      "source_id": "baseline"
+    },
+    "standing": {
+      "text": "Repeat blood pressure after the person has stood for at least one minute.",
+      "quote": "- measure blood pressure again after the person has been standing for at least 1 minute. [2004, amended 2023]",
+      "source_id": "standing"
+    },
+    "drop": {
+      "text": "NICE uses a fall of at least 20 mmHg systolic or at least 10 mmHg diastolic after at least one minute standing as a trigger for action.",
+      "quote": "If the person's systolic blood pressure falls by 20 mmHg or more, or their diastolic blood pressure falls by 10 mmHg or more, after the person has been standing for at least 1 minute:",
+      "source_id": "drop"
+    },
+    "meds": {
+      "text": "If the threshold is met, review possible contributors including medicines.",
+      "quote": "- consider likely causes, including reviewing their current medication",
+      "source_id": "meds"
+    },
+    "repeat": {
+      "text": "If symptoms fit but a seated-baseline test misses the threshold, repeat starting with the patient lying down.",
+      "quote": "If the blood pressure drop is less than the thresholds in recommendation 1.1.6 despite suggestive symptoms and the baseline measurement was previously taken from a seated position, repeat the measurements this time starting with the person lying on their back. [2023]",
+      "source_id": "repeat"
+    },
+    "refer": {
+      "text": "Consider specialist assessment if symptoms still suggest postural hypotension despite measurements that do not confirm it.",
+      "quote": "Consider referring the person for further specialist assessment if blood pressure measurements do not confirm postural hypotension despite suggestive symptoms. [2023]",
+      "source_id": "refer"
+    },
+    "russian": {
+      "text": "At the initial office visit, Russian adult hypertension guidance calls for measurements at one and three minutes after rising from sitting.",
+      "quote": "Необходимо измерять АД на 1-й и 3-й минуте после перехода в вертикальное положение из положения сидя всем пациентам при первом посещении для исключения ортостатической гипотензии.",
+      "source_id": "russian"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise symptoms linked to standing",
+      "body": [
+        "Consider postural hypotension when a patient reports dizziness on standing or falls."
+      ],
+      "cite": [
+        "trigger"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Use the correct sequence for the protocol",
+      "body": [
+        "Measure baseline blood pressure lying on the back, using a seated baseline if lying measurement is inconvenient.",
+        "Repeat blood pressure after the person has stood for at least one minute.",
+        "At the initial office visit, Russian adult hypertension guidance calls for measurements at one and three minutes after rising from sitting."
+      ],
+      "cite": [
+        "baseline",
+        "standing",
+        "russian"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "When should standing blood pressure be repeated under NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "After at least one minute standing"
+            },
+            {
+              "key": "B",
+              "text": "Before standing only"
+            },
+            {
+              "key": "C",
+              "text": "Only at the next visit"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Use the same protocol for the recorded baseline and standing readings.",
+          "claim": "standing"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Assess the size of the fall",
+      "body": [
+        "NICE uses a fall of at least 20 mmHg systolic or at least 10 mmHg diastolic after at least one minute standing as a trigger for action."
+      ],
+      "cite": [
+        "drop"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "At one minute standing, systolic pressure drops 22 mmHg from the baseline. Does this meet NICE’s systolic threshold?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No, the systolic fall must be at least 40 mmHg"
+            },
+            {
+              "key": "B",
+              "text": "Yes"
+            },
+            {
+              "key": "C",
+              "text": "No, only the diastolic change matters"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The systolic threshold is a fall of 20 mmHg or more.",
+          "claim": "drop"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Review contributing factors and medicines",
+      "body": [
+        "If the threshold is met, review possible contributors including medicines."
+      ],
+      "cite": [
+        "meds"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Repeat a negative seated-baseline test if symptoms fit",
+      "body": [
+        "If symptoms fit but a seated-baseline test misses the threshold, repeat starting with the patient lying down."
+      ],
+      "cite": [
+        "repeat"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Symptoms fit but the seated-baseline test was below threshold. What does NICE advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Exclude postural hypotension from this test alone"
+            },
+            {
+              "key": "B",
+              "text": "Repeat only the seated pressure"
+            },
+            {
+              "key": "C",
+              "text": "Repeat with a supine baseline"
+            }
+          ],
+          "correct": "C",
+          "explanation": "NICE advises a supine baseline when the seated test was unrevealing.",
+          "claim": "repeat"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Escalate persistent diagnostic uncertainty",
+      "body": [
+        "Consider specialist assessment if symptoms still suggest postural hypotension despite measurements that do not confirm it.",
+        "These are different protocols: NICE describes evaluating symptoms with a supine baseline where possible; the Russian hypertension guidance describes its first-visit office test starting seated. Do not merge the time points or thresholds."
+      ],
+      "cite": [
+        "refer"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "internal medicine",
+  "source": {
+    "title": "Минздрав России: Артериальная гипертензия у взрослых, измерение АД в кабинете врача",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_487667/340f3c813a9b24e421cf7bf3d58e61a7fbc639d3/",
+    "language": "ru",
+    "section": "Кабинетное измерение, ортостатическая проба при первом визите"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

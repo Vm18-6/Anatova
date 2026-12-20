@@ -1,0 +1,256 @@
+{
+  "slug": "dose-adjustment-and-monitoring",
+  "subject_slug": "pharmacology",
+  "topic_slug": "dose-adjustment-and-monitoring",
+  "title": "ACE inhibitor monitoring in adults with CKD",
+  "summary": "Check potassium and kidney function around initiation and dose increases.",
+  "minutes": 8,
+  "sources": {
+    "baseline": {
+      "title": "NICE NG203: Chronic kidney disease, renin–angiotensin system antagonists",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.14, before starting"
+    },
+    "repeat": {
+      "title": "NICE NG203: Chronic kidney disease, renin–angiotensin system antagonists",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.14, repeat after initiation and each dose increase"
+    },
+    "before-high": {
+      "title": "NICE NG203: Chronic kidney disease, renin–angiotensin system antagonists",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.15, baseline serum potassium above 5.0 mmol/L"
+    },
+    "contra": {
+      "title": "Минздрав России: Артериальная гипертензия у взрослых (2024), таблица П20/А3",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_487667/1e984ae77efd839603d41472c39a0856ca32f2a9/",
+      "language": "ru",
+      "section": "Таблица П20/А3, противопоказания к ингибиторам АПФ"
+    },
+    "more": {
+      "title": "NICE NG203: Chronic kidney disease, renin–angiotensin system antagonists",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.17, consider more frequent potassium checks with interacting medicines"
+    },
+    "small": {
+      "title": "NICE NG203: Chronic kidney disease, renin–angiotensin system antagonists",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.19, changes below action thresholds"
+    },
+    "larger": {
+      "title": "NICE NG203: Chronic kidney disease, renin–angiotensin system antagonists",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.21, investigate significant kidney function changes"
+    },
+    "adjust": {
+      "title": "NICE NG203: Chronic kidney disease, renin–angiotensin system antagonists",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.21, action if no other cause found"
+    }
+  },
+  "claims": {
+    "baseline": {
+      "text": "In adults with CKD, measure serum potassium and estimate GFR before starting an ACE inhibitor.",
+      "quote": "Measure serum potassium concentrations and estimate the GFR before starting renin–angiotensin system antagonists in adults with CKD.",
+      "source_id": "baseline"
+    },
+    "repeat": {
+      "text": "NICE repeats both measures one to two weeks after initiation and after each dose increase.",
+      "quote": "Repeat these measurements between 1 and 2 weeks after starting renin–angiotensin system antagonists and after each dose increase.",
+      "source_id": "repeat"
+    },
+    "before-high": {
+      "text": "NICE advises against routinely starting a renin–angiotensin system antagonist in CKD if pretreatment potassium is above 5.0 mmol/L.",
+      "quote": "Do not routinely offer a renin–angiotensin system antagonist to adults with CKD if their pretreatment serum potassium concentration is greater than 5.0 mmol/litre. [2008, amended 2014]",
+      "source_id": "before-high"
+    },
+    "contra": {
+      "text": "Russian adult hypertension guidance lists hyperkalaemia, pregnancy, previous angioedema and bilateral renal artery stenosis among ACE inhibitor contraindications.",
+      "quote": "Ингибиторы АПФ | Беременность Ангионевротический отек в анамнезе Гиперкалиемия (уровень калия > 5,5 ммоль/л) Двусторонний стеноз почечных артерий",
+      "source_id": "contra"
+    },
+    "more": {
+      "text": "More frequent potassium checks may be needed if other prescribed medicines also raise potassium.",
+      "quote": "Be aware that more frequent monitoring of serum potassium concentration may be needed if medicines known to promote hyperkalaemia are prescribed alongside renin–angiotensin system antagonists. [2008]",
+      "source_id": "more"
+    },
+    "small": {
+      "text": "NICE does not change the dose solely for an eGFR fall below 25% or a creatinine rise below 30% from baseline.",
+      "quote": "After introducing or increasing the dose of renin–angiotensin system antagonists in adults, do not modify the dose if either: \n\n- the GFR decrease from pretreatment baseline is less than 25% or\n- the serum creatinine increase from baseline is less than 30%. [2008]",
+      "source_id": "small"
+    },
+    "larger": {
+      "text": "For an eGFR fall of 25% or more or creatinine rise of 30% or more, investigate causes such as volume depletion or concurrent NSAIDs.",
+      "quote": "If an adult's eGFR change is 25% or more, or the change in serum creatinine is 30% or more: \n\n- investigate other causes of a deterioration in kidney function, such as volume depletion or concurrent medication (for example, NSAIDs)",
+      "source_id": "larger"
+    },
+    "adjust": {
+      "text": "If no other cause is found, NICE recommends stopping the antagonist or returning to a previously tolerated lower dose.",
+      "quote": "if no other cause for the deterioration in kidney function is found, stop the renin–angiotensin system antagonist or reduce the dose to a previously tolerated lower dose",
+      "source_id": "adjust"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Establish pretreatment values",
+      "body": [
+        "In adults with CKD, measure serum potassium and estimate GFR before starting an ACE inhibitor."
+      ],
+      "cite": [
+        "baseline"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "Which baseline tests does NICE advise before starting an ACE inhibitor in an adult with CKD?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Serum potassium and estimated GFR"
+            },
+            {
+              "key": "B",
+              "text": "Glucose only"
+            },
+            {
+              "key": "C",
+              "text": "No baseline laboratory testing"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Both potassium and kidney function are needed for safe follow-up.",
+          "claim": "baseline"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Check contraindications and baseline potassium",
+      "body": [
+        "NICE advises against routinely starting a renin–angiotensin system antagonist in CKD if pretreatment potassium is above 5.0 mmol/L.",
+        "Russian adult hypertension guidance lists hyperkalaemia, pregnancy, previous angioedema and bilateral renal artery stenosis among ACE inhibitor contraindications.",
+        "The NICE timing and thresholds apply to adults with CKD starting or increasing a renin–angiotensin system antagonist. The Russian antihypertensive table describes contraindications to ACE inhibitors; do not use its hyperkalaemia threshold as the NICE pretreatment threshold."
+      ],
+      "cite": [
+        "before-high",
+        "contra"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Book the repeat at initiation and titration",
+      "body": [
+        "NICE repeats both measures one to two weeks after initiation and after each dose increase.",
+        "More frequent potassium checks may be needed if other prescribed medicines also raise potassium."
+      ],
+      "cite": [
+        "repeat",
+        "more"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "The ACE inhibitor dose was increased today. When does NICE repeat potassium and eGFR?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Only if symptoms develop"
+            },
+            {
+              "key": "B",
+              "text": "In one to two weeks"
+            },
+            {
+              "key": "C",
+              "text": "In one year"
+            }
+          ],
+          "correct": "B",
+          "explanation": "NICE repeats testing after each dose increase.",
+          "claim": "repeat"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Interpret small changes in context",
+      "body": [
+        "NICE does not change the dose solely for an eGFR fall below 25% or a creatinine rise below 30% from baseline."
+      ],
+      "cite": [
+        "small"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Investigate a larger change",
+      "body": [
+        "For an eGFR fall of 25% or more or creatinine rise of 30% or more, investigate causes such as volume depletion or concurrent NSAIDs."
+      ],
+      "cite": [
+        "larger"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "After initiation, creatinine rises 35% from baseline. What does NICE advise first?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ignore the change"
+            },
+            {
+              "key": "B",
+              "text": "Automatically increase the dose"
+            },
+            {
+              "key": "C",
+              "text": "Investigate other causes, including volume depletion and medicines such as NSAIDs"
+            }
+          ],
+          "correct": "C",
+          "explanation": "A rise of 30% or more requires investigation of other contributors.",
+          "claim": "larger"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Adjust the medicine if no other cause is found",
+      "body": [
+        "If no other cause is found, NICE recommends stopping the antagonist or returning to a previously tolerated lower dose."
+      ],
+      "cite": [
+        "adjust"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "pharmacology",
+  "source": {
+    "title": "Минздрав России: Артериальная гипертензия у взрослых (2024), таблица П20/А3",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_487667/1e984ae77efd839603d41472c39a0856ca32f2a9/",
+    "language": "ru",
+    "section": "Таблица П20/А3, противопоказания к ингибиторам АПФ"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

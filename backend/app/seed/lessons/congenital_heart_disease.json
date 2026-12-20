@@ -1,0 +1,273 @@
+{
+  "slug": "congenital-heart-disease",
+  "subject_slug": "pediatrics",
+  "topic_slug": "congenital-heart-disease",
+  "title": "Newborn pulse oximetry: act on a persistently abnormal result",
+  "summary": "Use the local protocol and escalate an abnormal reading rather than treating it as a diagnosis.",
+  "minutes": 8,
+  "sources": {
+    "setup": {
+      "title": "BAPM: Routine Pulse Oximetry Testing for Newborn Babies (2024)",
+      "url": "https://hubble-live-assets.s3.eu-west-1.amazonaws.com/bapm/file_asset/file/3015/Routine_PulseOx_Testing_BAPM_Framework_Oct_24.pdf",
+      "language": "en",
+      "section": "Executive summary, preductal and postductal measurements"
+    },
+    "scope": {
+      "title": "BAPM: Routine Pulse Oximetry Testing for Newborn Babies (2024)",
+      "url": "https://hubble-live-assets.s3.eu-west-1.amazonaws.com/bapm/file_asset/file/3015/Routine_PulseOx_Testing_BAPM_Framework_Oct_24.pdf",
+      "language": "en",
+      "section": "Executive summary, asymptomatic newborns from 34 weeks"
+    },
+    "bapm-time": {
+      "title": "BAPM: Routine Pulse Oximetry Testing for Newborn Babies (2024)",
+      "url": "https://hubble-live-assets.s3.eu-west-1.amazonaws.com/bapm/file_asset/file/3015/Routine_PulseOx_Testing_BAPM_Framework_Oct_24.pdf",
+      "language": "en",
+      "section": "Executive summary, testing time"
+    },
+    "ru-time": {
+      "title": "Минздрав России: Здоровый новорождённый, рождённый в условиях стационара, 924_1 (2025)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=924_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "Исследования для выявления ВПС, сроки стационарного скрининга"
+    },
+    "review": {
+      "title": "BAPM: Routine Pulse Oximetry Testing for Newborn Babies (2024)",
+      "url": "https://hubble-live-assets.s3.eu-west-1.amazonaws.com/bapm/file_asset/file/3015/Routine_PulseOx_Testing_BAPM_Framework_Oct_24.pdf",
+      "language": "en",
+      "section": "Amber pathway, clinical review"
+    },
+    "amber": {
+      "title": "BAPM: Routine Pulse Oximetry Testing for Newborn Babies (2024)",
+      "url": "https://hubble-live-assets.s3.eu-west-1.amazonaws.com/bapm/file_asset/file/3015/Routine_PulseOx_Testing_BAPM_Framework_Oct_24.pdf",
+      "language": "en",
+      "section": "Amber pathway, repeat if no concerns"
+    },
+    "persistent": {
+      "title": "BAPM: Routine Pulse Oximetry Testing for Newborn Babies (2024)",
+      "url": "https://hubble-live-assets.s3.eu-west-1.amazonaws.com/bapm/file_asset/file/3015/Routine_PulseOx_Testing_BAPM_Framework_Oct_24.pdf",
+      "language": "en",
+      "section": "After repeat, remaining borderline becomes red"
+    },
+    "red": {
+      "title": "BAPM: Routine Pulse Oximetry Testing for Newborn Babies (2024)",
+      "url": "https://hubble-live-assets.s3.eu-west-1.amazonaws.com/bapm/file_asset/file/3015/Routine_PulseOx_Testing_BAPM_Framework_Oct_24.pdf",
+      "language": "en",
+      "section": "Red pathway, urgent clinical review"
+    },
+    "limits": {
+      "title": "BAPM: Routine Pulse Oximetry Testing for Newborn Babies (2024)",
+      "url": "https://hubble-live-assets.s3.eu-west-1.amazonaws.com/bapm/file_asset/file/3015/Routine_PulseOx_Testing_BAPM_Framework_Oct_24.pdf",
+      "language": "en",
+      "section": "Green pathway, a negative result does not exclude illness"
+    }
+  },
+  "claims": {
+    "setup": {
+      "text": "Measure preductal saturation on the right hand and postductal saturation on either foot.",
+      "quote": "• BAPM recommends the same protocol irrespective of birth location. This involves measuring oxygen saturations from two sites; pre-ductal saturations from the right hand and post ductal from either foot.",
+      "source_id": "setup"
+    },
+    "scope": {
+      "text": "The BAPM routine testing framework applies to asymptomatic infants born from 34 weeks’ gestation.",
+      "quote": "• BAPM recommends routine pulse oximetry testing using a standardised protocol for all asymptomatic newborn babies born at 34 weeks gestation and above.",
+      "source_id": "scope"
+    },
+    "bapm-time": {
+      "text": "BAPM prefers testing within the first day, ideally four to eight hours after birth.",
+      "quote": "Testing should ideally be performed in the first 24 hours following birth and suggested optimal timing is between 4 and 8 hours.",
+      "source_id": "bapm-time"
+    },
+    "ru-time": {
+      "text": "Russian hospital newborn guidance specifies screening for congenital heart defects at 36–48 hours of life.",
+      "quote": "Скрининг на ВПС проводится в 36-48 часов жизни новорожденного",
+      "source_id": "ru-time"
+    },
+    "review": {
+      "text": "For a borderline result, arrange clinical review by a team member experienced in recognising an unwell newborn.",
+      "quote": "Infants should then have a review by a team member experienced in recognising ill babies (e.g. senior midwife/neonatal nurse/ANNP or tier 1 doctor). The purpose of this review is to ascertain if the baby is currently well.",
+      "source_id": "review"
+    },
+    "amber": {
+      "text": "If the baby is well and there are no additional concerns, repeat the test after one to two hours.",
+      "quote": "If there are no additional concerns the baby can remain with parents and have a repeat PulseOx Test 1–2 hours after the initial test.",
+      "source_id": "amber"
+    },
+    "persistent": {
+      "text": "A persistently borderline result on repeat moves to the red pathway rather than cycling through amber again.",
+      "quote": "• After a repeat PulseOx Test, there are only 2 potential pathways: Green or Red. If the saturations remain borderline or there is a difference of 3% of more, the newborn cannot be allocated the amber pathway again, they should be treated through the red pathway. Red pathway – Positive Result",
+      "source_id": "persistent"
+    },
+    "red": {
+      "text": "BAPM requires urgent clinical review on the red pathway; neonatal unit admission is usually the default.",
+      "quote": "• All infants on the Red pathway must have an urgent clinical review and the default is usually admission to the Neonatal Unit.",
+      "source_id": "red"
+    },
+    "limits": {
+      "text": "A normal test is reassuring, but does not rule out all underlying disease.",
+      "quote": "• This is reassuring and no further action is required but this does not completely rule out potential illness or an underlying condition.",
+      "source_id": "limits"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Check the population and measurement sites",
+      "body": [
+        "The BAPM routine testing framework applies to asymptomatic infants born from 34 weeks’ gestation.",
+        "Measure preductal saturation on the right hand and postductal saturation on either foot."
+      ],
+      "cite": [
+        "scope",
+        "setup"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "Which sites does BAPM use for paired measurements?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Right hand and either foot"
+            },
+            {
+              "key": "B",
+              "text": "Both hands only"
+            },
+            {
+              "key": "C",
+              "text": "One foot only"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The right hand is preductal and the foot is postductal.",
+          "claim": "setup"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Keep the timing protocols separate",
+      "body": [
+        "BAPM prefers testing within the first day, ideally four to eight hours after birth.",
+        "Russian hospital newborn guidance specifies screening for congenital heart defects at 36–48 hours of life.",
+        "The BAPM timetable and its green, amber and red pathways belong to that framework and are not the Russian maternity-hospital schedule. This lesson is about routine screening, not assessment of a symptomatic baby."
+      ],
+      "cite": [
+        "bapm-time",
+        "ru-time"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Review and repeat only when appropriate",
+      "body": [
+        "For a borderline result, arrange clinical review by a team member experienced in recognising an unwell newborn.",
+        "If the baby is well and there are no additional concerns, repeat the test after one to two hours."
+      ],
+      "cite": [
+        "review",
+        "amber"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Escalate persistently abnormal results",
+      "body": [
+        "A persistently borderline result on repeat moves to the red pathway rather than cycling through amber again.",
+        "BAPM requires urgent clinical review on the red pathway; neonatal unit admission is usually the default."
+      ],
+      "cite": [
+        "persistent",
+        "red"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "An otherwise well baby’s repeat result remains borderline under BAPM. Which pathway is next?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Repeat amber checks indefinitely"
+            },
+            {
+              "key": "B",
+              "text": "Red pathway with urgent clinical review"
+            },
+            {
+              "key": "C",
+              "text": "Discharge on the basis of appearance alone"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Persistently borderline findings after a repeat are not assigned amber again.",
+          "claim": "persistent"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Do not treat a normal test as a guarantee",
+      "body": [
+        "A normal test is reassuring, but does not rule out all underlying disease."
+      ],
+      "cite": [
+        "limits"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Does a normal newborn pulse oximetry result exclude all underlying illness?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, if it was completed once"
+            },
+            {
+              "key": "B",
+              "text": "Yes, so later symptoms can be ignored"
+            },
+            {
+              "key": "C",
+              "text": "No"
+            }
+          ],
+          "correct": "C",
+          "explanation": "A normal result is reassuring, not a guarantee.",
+          "claim": "limits"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Use clinical assessment, not the reading alone",
+      "body": [
+        "BAPM requires urgent clinical review on the red pathway; neonatal unit admission is usually the default.",
+        "A normal test is reassuring, but does not rule out all underlying disease."
+      ],
+      "cite": [
+        "red",
+        "limits"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "paediatrics",
+  "source": {
+    "title": "Минздрав России: Здоровый новорождённый, рождённый в условиях стационара, 924_1 (2025)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=924_1&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "Исследования для выявления ВПС, сроки стационарного скрининга"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
