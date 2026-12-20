@@ -1,0 +1,302 @@
+{
+  "slug": "headache",
+  "subject_slug": "neurology",
+  "topic_slug": "headache",
+  "title": "Acute headache in adults: red flags and recurrent migraine",
+  "summary": "Separate the thunderclap emergency pathway and other secondary warning signs from a stable, recurrent migraine pattern.",
+  "minutes": 10,
+  "sources": {
+    "thunderclap": {
+      "title": "NICE NG228: Subarachnoid haemorrhage caused by a ruptured aneurysm",
+      "url": "https://www.nice.org.uk/guidance/NG228/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.3, thunderclap as a red flag"
+    },
+    "immediate-referral": {
+      "title": "NICE NG228: Subarachnoid haemorrhage caused by a ruptured aneurysm",
+      "url": "https://www.nice.org.uk/guidance/NG228/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.5, outside an acute hospital"
+    },
+    "urgent-ct": {
+      "title": "NICE NG228: Subarachnoid haemorrhage caused by a ruptured aneurysm",
+      "url": "https://www.nice.org.uk/guidance/NG228/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.7, urgent non-contrast CT after senior secondary care review"
+    },
+    "negative-early": {
+      "title": "NICE NG228: Subarachnoid haemorrhage caused by a ruptured aneurysm",
+      "url": "https://www.nice.org.uk/guidance/NG228/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.11, radiologist-reported negative CT within six hours"
+    },
+    "negative-late": {
+      "title": "NICE NG228: Subarachnoid haemorrhage caused by a ruptured aneurysm",
+      "url": "https://www.nice.org.uk/guidance/NG228/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.12–1.1.13, negative CT after six hours; timing of lumbar puncture"
+    },
+    "ru-emergency": {
+      "title": "Минздрав России: Мигрень",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_489415/cfd695f70645e90d554ea78f7e9ebb2a9c8650d4/",
+      "language": "ru",
+      "section": "6. Организация оказания медицинской помощи: показания для экстренной госпитализации"
+    },
+    "other-secondary": {
+      "title": "NICE CG150: Headaches in over 12s",
+      "url": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.1, selected secondary warning features"
+    },
+    "recurrent-duration": {
+      "title": "Минздрав России: Мигрень у взрослых (2024)",
+      "url": "https://base.garant.ru/410613100/",
+      "language": "ru",
+      "section": "2.1. Жалобы и анамнез: клинические признаки мигрени у взрослых"
+    },
+    "migraine-pattern": {
+      "title": "Минздрав России: Мигрень у взрослых (2024)",
+      "url": "https://base.garant.ru/410613100/",
+      "language": "ru",
+      "section": "2.1. Жалобы и анамнез: клинические признаки мигрени у взрослых"
+    },
+    "typical-aura": {
+      "title": "NICE CG150: Headaches in over 12s",
+      "url": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.2, temporal features of aura"
+    },
+    "no-reassurance-scan": {
+      "title": "NICE CG150: Headaches in over 12s",
+      "url": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.3, no neuroimaging solely for reassurance"
+    },
+    "new-red-flag": {
+      "title": "NICE CG150: Headaches in over 12s",
+      "url": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.2, new warning features after diagnosis"
+    }
+  },
+  "claims": {
+    "thunderclap": {
+      "text": "A sudden severe headache peaking within 1 to 5 minutes is a thunderclap pattern and a red flag for subarachnoid haemorrhage.",
+      "quote": "A 'thunderclap' headache (a sudden severe headache, typically peaking in intensity within 1 to 5 minutes) is a red-flag symptom of subarachnoid haemorrhage.",
+      "source_id": "thunderclap"
+    },
+    "immediate_referral": {
+      "text": "Refer suspected subarachnoid haemorrhage immediately to an emergency department from outside an acute hospital setting.",
+      "quote": "Refer people with suspected subarachnoid haemorrhage seen outside of acute hospital settings to an emergency department immediately for further assessment.",
+      "source_id": "immediate-referral"
+    },
+    "urgent_ct": {
+      "text": "If senior assessment confirms unexplained thunderclap headache or other signs suggesting subarachnoid haemorrhage, arrange urgent non-contrast head CT.",
+      "quote": "Refer the person for an urgent non-contrast CT head scan if review in secondary care by a senior clinical decision-maker confirms unexplained thunderclap headache, or other signs and symptoms that suggest subarachnoid haemorrhage.",
+      "source_id": "urgent-ct"
+    },
+    "negative_early": {
+      "text": "When CT is negative within 6 hours and reported and documented by a radiologist, NICE does not routinely offer lumbar puncture. Discuss alternatives with a senior clinician and seek specialist advice.",
+      "quote": "done within 6 hours of symptom onset and reported and documented by a radiologist shows no evidence of a subarachnoid haemorrhage:\n\n- do not routinely offer a lumbar puncture\n- think about alternative diagnoses and discuss with a senior clinical decision-maker\n- seek advice from a specialist.",
+      "source_id": "negative-early"
+    },
+    "negative_late": {
+      "text": "After a negative scan more than 6 hours after onset, NICE considers lumbar puncture, performed at least 12 hours from onset if indicated.",
+      "quote": "If a CT head scan done more than 6 hours after symptom onset shows no evidence of a subarachnoid haemorrhage, consider a lumbar puncture. \n\n1.1.13\n\nAllow at least 12 hours after symptom onset before doing a lumbar puncture to diagnose a subarachnoid haemorrhage.",
+      "source_id": "negative-late"
+    },
+    "ru_emergency": {
+      "text": "Minzdrav lists headache with altered consciousness, fever plus meningeal signs, or progressive focal neurological signs as indications for emergency admission.",
+      "quote": "1. Головная боль, сопровождающаяся изменением сознания;\n\n2. Головная боль, сопровождающаяся лихорадкой и менингеальными симптомами;\n\n3. Головная боль с нарастающей очаговой неврологической симптоматикой;",
+      "source_id": "ru-emergency"
+    },
+    "other_secondary": {
+      "text": "Headache triggered by exercise, postural headache, features of giant cell arteritis or acute angle-closure glaucoma, or a substantially changed pattern call for further assessment.",
+      "quote": "headache triggered by exercise\n- orthostatic headache (headache that changes with posture) \n- symptoms suggestive of giant cell arteritis\n- symptoms and signs of acute narrow angle glaucoma\n- a substantial change in the characteristics of their headache.",
+      "source_id": "other-secondary"
+    },
+    "recurrent_duration": {
+      "text": "The Minzdrav migraine guideline describes recurrent attacks of 4 to 72 hours as typical of adult migraine without aura.",
+      "quote": "повторяющиеся приступы односторонней пульсирующей ГБ в лобно-височной или теменной области, средней или выраженной интенсивности (более 7 баллов по визуальной аналоговой шкале боли (ВАШ, Приложение Г2), продолжительностью 4 - 72 часа",
+      "source_id": "recurrent-duration"
+    },
+    "migraine_pattern": {
+      "text": "Pulsating pain worsened by routine activity together with nausea, vomiting or sensitivity to light and sound supports a migraine pattern.",
+      "quote": "повторяющиеся приступы односторонней пульсирующей ГБ в лобно-височной или теменной области, средней или выраженной интенсивности (более 7 баллов по визуальной аналоговой шкале боли (ВАШ, Приложение Г2), продолжительностью 4 - 72 часа, которая ухудшается от обычной физической активности, сопровождается тошнотой и/или рвотой, а также повышенной чувствительностью к свету и звукам",
+      "source_id": "migraine-pattern"
+    },
+    "typical_aura": {
+      "text": "Typical aura symptoms are reversible, develop gradually over at least 5 minutes and last 5 to 60 minutes.",
+      "quote": "Suspect aura in people who present with or without headache and with neurological symptoms that: \n\n- are fully reversible and\n- develop gradually, either alone or in succession, over at least 5 minutes and\n- last for 5 to 60 minutes. [2012]",
+      "source_id": "typical-aura"
+    },
+    "no_reassurance_scan": {
+      "text": "Do not use neuroimaging solely for reassurance once migraine is diagnosed.",
+      "quote": "Do not refer people diagnosed with tension‑type headache, migraine, cluster headache or medication overuse headache for neuroimaging solely for reassurance. [2012]",
+      "source_id": "no-reassurance-scan"
+    },
+    "new_red_flag": {
+      "text": "Even with a primary headache diagnosis, new red flags warrant consideration of further investigation or referral.",
+      "quote": "Consider further investigations and/or referral if a person diagnosed with a headache disorder develops any of the features listed in recommendation 1.1.1. [2012]",
+      "source_id": "new-red-flag"
+    }
+  },
+  "steps": [
+    {
+      "id": "onset",
+      "title": "Ask how quickly pain reached its peak",
+      "body": [
+        "A sudden severe headache that peaks within about 1 to 5 minutes is a thunderclap pattern and a red flag for subarachnoid haemorrhage. If haemorrhage is suspected outside an acute hospital, refer immediately to emergency care. Do not route a new thunderclap through routine migraine follow-up."
+      ],
+      "cite": [
+        "thunderclap",
+        "immediate_referral"
+      ],
+      "checks": [
+        {
+          "id": "thunderclap-disposition",
+          "stem": "A patient in primary care describes a new severe headache that peaked in one minute. Subarachnoid haemorrhage is suspected. What is the next action?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Arrange a routine headache visit"
+            },
+            {
+              "key": "B",
+              "text": "Refer immediately to emergency care"
+            },
+            {
+              "key": "C",
+              "text": "Exclude bleeding based on migraine history alone"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Suspected subarachnoid haemorrhage requires immediate emergency assessment.",
+          "claim": "immediate_referral"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "ct",
+      "title": "Use the suspected haemorrhage pathway",
+      "body": [
+        "After urgent senior evaluation in hospital, unexplained thunderclap headache or other signs of subarachnoid haemorrhage warrant urgent non-contrast head CT."
+      ],
+      "cite": [
+        "urgent_ct"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "negative-ct",
+      "title": "A negative CT means different things depending on timing",
+      "body": [
+        "Under NICE, if a radiologist reports and documents a negative CT within 6 hours of onset, do not routinely offer lumbar puncture; discuss alternatives and seek specialist advice. If CT was negative more than 6 hours after onset, consider lumbar puncture. If performed for this indication, wait at least 12 hours from onset. These timings are the NICE pathway for suspected subarachnoid haemorrhage."
+      ],
+      "cite": [
+        "negative_early",
+        "negative_late"
+      ],
+      "checks": [
+        {
+          "id": "negative-late-ct",
+          "stem": "Head CT is negative 8 hours after onset, but subarachnoid haemorrhage is still suspected. What does NICE advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No further assessment is needed regardless of timing"
+            },
+            {
+              "key": "B",
+              "text": "Complete lumbar puncture immediately at 8 hours"
+            },
+            {
+              "key": "C",
+              "text": "Consider lumbar puncture, no earlier than 12 hours after onset"
+            }
+          ],
+          "correct": "C",
+          "explanation": "With negative CT after 6 hours, consider puncture; NICE waits at least 12 hours from onset when it is indicated.",
+          "claim": "negative_late"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "other-red-flags",
+      "title": "Look for secondary causes beyond thunderclap",
+      "body": [
+        "Minzdrav advises emergency admission for headache with altered consciousness, fever plus meningeal signs, or progressive focal signs. Separately, NICE flags exertional or postural headache, a substantial change in pattern and clues to giant cell arteritis or acute angle-closure glaucoma. Match the assessment to the suspected cause rather than putting all of these on the same haemorrhage pathway."
+      ],
+      "cite": [
+        "ru_emergency",
+        "other_secondary"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "migraine",
+      "title": "Identify a stable recurrent migraine pattern",
+      "body": [
+        "Minzdrav describes recurrent 4–72 hour attacks of migraine without aura in adults. Pulsating pain that interferes with activity plus nausea or light and sound sensitivity supports migraine. Typical aura, if present, is fully reversible, builds gradually over at least 5 minutes and lasts 5 to 60 minutes. Reassess new warning features even when migraines are already diagnosed."
+      ],
+      "cite": [
+        "recurrent_duration",
+        "migraine_pattern",
+        "typical_aura",
+        "new_red_flag"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "stable",
+      "title": "Manage stable migraine without reassurance imaging",
+      "body": [
+        "For a patient with an established migraine diagnosis, unchanged attacks and no new red flags, NICE advises against neuroimaging solely for reassurance. A change in pattern or new warning sign reopens assessment."
+      ],
+      "cite": [
+        "no_reassurance_scan",
+        "new_red_flag"
+      ],
+      "checks": [
+        {
+          "id": "stable-migraine",
+          "stem": "A patient with established migraine reports the same recurrent attacks, without new warning signs. What does NICE say about imaging solely for reassurance?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Do not refer solely for reassurance"
+            },
+            {
+              "key": "B",
+              "text": "Make imaging routine in all recurrent migraine"
+            },
+            {
+              "key": "C",
+              "text": "Use the thunderclap pathway even without sudden onset or other red flags"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Stable established migraine does not require neuroimaging solely for reassurance.",
+          "claim": "no_reassurance_scan"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "neurology",
+  "source": {
+    "title": "Минздрав России: Мигрень",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_489415/cfd695f70645e90d554ea78f7e9ebb2a9c8650d4/",
+    "language": "ru",
+    "section": "6. Организация оказания медицинской помощи: показания для экстренной госпитализации"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

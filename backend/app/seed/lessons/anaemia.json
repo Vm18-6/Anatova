@@ -1,0 +1,302 @@
+{
+  "slug": "anaemia",
+  "subject_slug": "hematology",
+  "topic_slug": "anaemia",
+  "title": "Iron deficiency anaemia in adults",
+  "summary": "Confirm iron deficiency even when inflammation complicates ferritin interpretation, investigate the cause, and monitor the response to iron.",
+  "minutes": 10,
+  "sources": {
+    "anaemia": {
+      "title": "British Society of Gastroenterology: Management of iron deficiency anaemia in adults",
+      "url": "https://gut.bmj.com/content/70/11/2030",
+      "language": "en",
+      "section": "Definitions, recommendation 3"
+    },
+    "iron-studies": {
+      "title": "British Society of Gastroenterology: Management of iron deficiency anaemia in adults",
+      "url": "https://gut.bmj.com/content/70/11/2030",
+      "language": "en",
+      "section": "Definitions, recommendation 4"
+    },
+    "inflammation": {
+      "title": "British Society of Gastroenterology: Management of iron deficiency anaemia in adults",
+      "url": "https://gut.bmj.com/content/70/11/2030",
+      "language": "en",
+      "section": "Definitions, serum markers: ferritin as an acute-phase protein"
+    },
+    "ru-panel": {
+      "title": "Минздрав России: Железодефицитная анемия",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=669_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.3. Лабораторные диагностические исследования, показатели обмена железа"
+    },
+    "initial-cause": {
+      "title": "British Society of Gastroenterology: Management of iron deficiency anaemia in adults",
+      "url": "https://gut.bmj.com/content/70/11/2030",
+      "language": "en",
+      "section": "Initial clinical assessment, recommendations 6–7, screening"
+    },
+    "risk": {
+      "title": "British Society of Gastroenterology: Management of iron deficiency anaemia in adults",
+      "url": "https://gut.bmj.com/content/70/11/2030",
+      "language": "en",
+      "section": "Initial clinical assessment, recommendation 9"
+    },
+    "bidirectional": {
+      "title": "British Society of Gastroenterology: Management of iron deficiency anaemia in adults",
+      "url": "https://gut.bmj.com/content/70/11/2030",
+      "language": "en",
+      "section": "Initial clinical assessment, recommendation 11"
+    },
+    "younger": {
+      "title": "British Society of Gastroenterology: Management of iron deficiency anaemia in adults",
+      "url": "https://gut.bmj.com/content/70/11/2030",
+      "language": "en",
+      "section": "Special situations, young women, executive summary recommendation 2"
+    },
+    "fit-high": {
+      "title": "BSG/ACPGBI 2025: Faecal immunochemical testing in the endoscopic investigation of iron deficiency anaemia",
+      "url": "https://www.bsg.org.uk/getmedia/a25f5f4a-e86a-4f60-b8b1-35b30046f3d3/flgastro-2025-103329.pdf",
+      "language": "en",
+      "section": "Recommendations for newly presenting iron deficiency anaemia, 2"
+    },
+    "fit-low": {
+      "title": "BSG/ACPGBI 2025: Faecal immunochemical testing in the endoscopic investigation of iron deficiency anaemia",
+      "url": "https://www.bsg.org.uk/getmedia/a25f5f4a-e86a-4f60-b8b1-35b30046f3d3/flgastro-2025-103329.pdf",
+      "language": "en",
+      "section": "Recommendations for newly presenting iron deficiency anaemia, 4"
+    },
+    "start-iron": {
+      "title": "British Society of Gastroenterology: Management of iron deficiency anaemia in adults",
+      "url": "https://gut.bmj.com/content/70/11/2030",
+      "language": "en",
+      "section": "Treatment of IDA, executive summary recommendation 1"
+    },
+    "monitor": {
+      "title": "British Society of Gastroenterology: Management of iron deficiency anaemia in adults",
+      "url": "https://gut.bmj.com/content/70/11/2030",
+      "language": "en",
+      "section": "Treatment of IDA, executive summary recommendation 4"
+    }
+  },
+  "claims": {
+    "anaemia": {
+      "text": "Define anaemia using haemoglobin below the lower reference limit for the relevant population and laboratory.",
+      "quote": "anaemia is defined as a haemoglobin (Hb) concentration below the lower limit of normal for the relevant population and laboratory performing the test",
+      "source_id": "anaemia"
+    },
+    "iron_studies": {
+      "text": "Confirm iron deficiency with iron studies. Ferritin is usually the most useful marker; transferrin saturation helps if ferritin may be falsely normal.",
+      "quote": "iron deficiency should be confirmed by iron studies prior to investigation. Serum ferritin is the single most useful marker of IDA, but other blood tests (eg, transferrin saturation) can be helpful if a false-normal ferritin is suspected",
+      "source_id": "iron-studies"
+    },
+    "inflammation": {
+      "text": "Inflammation can make ferritin appear normal despite iron deficiency.",
+      "quote": "As SF is an acute phase protein, however, apparently normal levels may occur with iron deficiency in the context of an inflammatory disease process.",
+      "source_id": "inflammation"
+    },
+    "ru_panel": {
+      "text": "Minzdrav uses a panel of iron indices including ferritin and transferrin saturation to confirm absolute iron deficiency.",
+      "quote": "исследование уровня ферритина в крови, исследование\n\nуровня трансферрина сыворотки крови, исследование железосвязывающей способность сыворотки (ОЖСС), исследование уровня железа сыворотки крови и исследование насыщения трансферрина железом (НТЖ) для верификации наличия абсолютного дефицита железа",
+      "source_id": "ru-panel"
+    },
+    "initial_cause": {
+      "text": "Initial investigation of confirmed iron deficiency anaemia includes urine testing, coeliac screening and upper and lower gastrointestinal endoscopy when appropriate.",
+      "quote": "initial investigation of confirmed IDA should include urinalysis or urine microscopy, screening for coeliac disease (CD) and in appropriate cases, endoscopic examination of the upper and lower GI tract",
+      "source_id": "initial-cause"
+    },
+    "risk": {
+      "text": "Age, sex, haemoglobin and mean red blood cell volume are independent risk predictors for gastrointestinal cancer in iron deficiency anaemia.",
+      "quote": "Age, sex, Hb concentration and mean cell volume are all independent predictors of risk of GI cancer in IDA, and need to be considered as part of a holistic risk assessment.",
+      "source_id": "risk"
+    },
+    "bidirectional": {
+      "text": "Men and postmenopausal women with newly diagnosed iron deficiency anaemia generally need gastroscopy and colonoscopy as first-line gastrointestinal investigations.",
+      "quote": "in men and postmenopausal women with newly diagnosed IDA, gastroscopy and colonoscopy should generally be the first-line GI investigations.",
+      "source_id": "bidirectional"
+    },
+    "younger": {
+      "text": "In younger women, additional concerning features guide further gastrointestinal investigation after coeliac screening.",
+      "quote": "Underlying GI pathology is uncommon in young women with IDA, and so after screening for CD, we recommend that further investigation is warranted only if there are additional clinical features of concern—as detailed in the text",
+      "source_id": "younger"
+    },
+    "fit_high": {
+      "text": "The UK guidance routes an above-threshold faecal immunochemical test to the suspected cancer pathway for upper and lower gastrointestinal investigation.",
+      "quote": "Patients with FIT above threshold should be referred from primary to secondary care under the relevant suspected cancer pathway for UGI and lower GI investigation.",
+      "source_id": "fit-high"
+    },
+    "fit_low": {
+      "text": "Below-threshold faecal immunochemical testing without suspicious symptoms still warrants secondary-care assessment by an urgent non-cancer pathway.",
+      "quote": "Patients with a FIT below threshold without suspicious symptoms should undergo clinical assessment in secondary care via a relevant urgent non-cancer pathway.",
+      "source_id": "fit-low"
+    },
+    "start_iron": {
+      "text": "Do not usually defer iron replacement while investigating the cause, unless colonoscopy is imminent.",
+      "quote": "IRT should not be deferred while awaiting investigations for IDA unless colonoscopy is imminent",
+      "source_id": "start-iron"
+    },
+    "monitor": {
+      "text": "Check the haemoglobin response within 4 weeks of oral iron and continue treatment for about 3 months after haemoglobin normalises to replenish stores.",
+      "quote": "patients should be monitored in the first 4 weeks for an Hb response to oral iron, and treatment should be continued for a period of around 3 months after normalisation of the Hb level, to ensure adequate repletion of the marrow iron stores",
+      "source_id": "monitor"
+    }
+  },
+  "steps": [
+    {
+      "id": "confirm",
+      "title": "Confirm anaemia and iron deficiency separately",
+      "body": [
+        "Check haemoglobin against the relevant reference range. Then confirm iron deficiency with iron studies rather than assuming that anaemia is due to iron deficiency. Minzdrav includes ferritin and transferrin saturation in the diagnostic panel for absolute deficiency."
+      ],
+      "cite": [
+        "anaemia",
+        "iron_studies",
+        "ru_panel"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "inflammation",
+      "title": "Do not rule out deficiency on ferritin alone in inflammation",
+      "body": [
+        "Ferritin is useful, but it is an acute-phase marker. If inflammation may make ferritin falsely normal, interpret transferrin saturation and the clinical context rather than ruling out iron deficiency."
+      ],
+      "cite": [
+        "iron_studies",
+        "inflammation"
+      ],
+      "checks": [
+        {
+          "id": "ferritin-inflammatory",
+          "stem": "An adult with anaemia and active inflammation has a ferritin result in the laboratory reference range. Iron deficiency remains suspected. What is the best interpretation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Iron deficiency is ruled out by normal ferritin"
+            },
+            {
+              "key": "B",
+              "text": "Ferritin may be falsely normal; consider transferrin saturation and clinical context"
+            },
+            {
+              "key": "C",
+              "text": "The ferritin proves gastrointestinal bleeding"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Ferritin can be normal despite iron deficiency in inflammation; transferrin saturation can add evidence.",
+          "claim": "iron_studies"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "cause",
+      "title": "Investigate the cause even if iron is started",
+      "body": [
+        "The UK BSG guideline includes urine testing and coeliac screening for confirmed iron deficiency anaemia. It assesses the need for upper and lower gastrointestinal investigation in context. Age, sex, haemoglobin and mean red blood cell volume help estimate gastrointestinal cancer risk."
+      ],
+      "cite": [
+        "initial_cause",
+        "risk"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "endoscopy",
+      "title": "Select who needs upper and lower gastrointestinal investigation",
+      "body": [
+        "The BSG adult guideline generally uses gastroscopy and colonoscopy first for men and postmenopausal women with newly diagnosed iron deficiency anaemia. For younger women, after coeliac screening, additional features of concern guide further gastrointestinal testing. Do not apply one uniform endoscopy rule to both groups."
+      ],
+      "cite": [
+        "bidirectional",
+        "younger"
+      ],
+      "checks": [
+        {
+          "id": "new-ida",
+          "stem": "Under BSG adult guidance, what is the usual first-line gastrointestinal investigation for a postmenopausal woman with newly diagnosed iron deficiency anaemia?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Gastroscopy and colonoscopy"
+            },
+            {
+              "key": "B",
+              "text": "No gastrointestinal investigation as long as haemoglobin rises"
+            },
+            {
+              "key": "C",
+              "text": "A repeat ferritin test alone"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Upper and lower endoscopy are generally first line in this group.",
+          "claim": "bidirectional"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "fit",
+      "title": "Use faecal testing to triage, not to close the work-up",
+      "body": [
+        "In the 2025 UK pathway, an above-threshold faecal immunochemical test prompts suspected cancer referral for investigation. A below-threshold result without suspicious symptoms still warrants urgent specialist assessment through the non-cancer pathway, where the clinician can decide the timing and scope."
+      ],
+      "cite": [
+        "fit_high",
+        "fit_low"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "response",
+      "title": "Start treatment and verify the response",
+      "body": [
+        "Under BSG guidance, investigate the cause and replace iron in parallel unless colonoscopy is imminent. BSG checks the haemoglobin response within the first 4 weeks of oral iron and generally continues treatment for about 3 months after haemoglobin normalises to replenish iron stores."
+      ],
+      "cite": [
+        "start_iron",
+        "monitor"
+      ],
+      "checks": [
+        {
+          "id": "iron-monitor",
+          "stem": "An adult has started oral iron and the investigation is underway. What monitoring and duration does BSG recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Check only if symptoms worsen and stop iron as soon as symptoms improve"
+            },
+            {
+              "key": "B",
+              "text": "Stop iron the day haemoglobin first normalises"
+            },
+            {
+              "key": "C",
+              "text": "Check haemoglobin response within 4 weeks and continue iron for around 3 months after normalisation"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Haemoglobin can normalise before iron stores are restored; continue replacement to replenish them.",
+          "claim": "monitor"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "hematology",
+  "source": {
+    "title": "Минздрав России: Железодефицитная анемия",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=669_2&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "2.3. Лабораторные диагностические исследования, показатели обмена железа"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
