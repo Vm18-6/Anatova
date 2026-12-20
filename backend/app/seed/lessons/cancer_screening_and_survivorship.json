@@ -1,0 +1,258 @@
+{
+  "slug": "cancer-screening-and-survivorship",
+  "subject_slug": "oncology",
+  "topic_slug": "cancer-screening-and-survivorship",
+  "title": "Colonoscopy surveillance after rectal cancer resection",
+  "summary": "Plan postoperative surveillance and distinguish schedules from different guidelines.",
+  "minutes": 8,
+  "sources": {
+    "purpose": {
+      "title": "Минздрав России: Рак прямой кишки, 554_4 (2025)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_508920/74ae616dbe79373dec174d636d794b528dd4a52d/",
+      "language": "ru",
+      "section": "5, цель колоноскопического наблюдения"
+    },
+    "periop": {
+      "title": "ESGE and ESDO: Endoscopic surveillance after colorectal cancer resection (2019)",
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2019_a_0831_2522.pdf",
+      "language": "en",
+      "section": "Main recommendations 2, high-quality perioperative colonoscopy"
+    },
+    "one-year": {
+      "title": "ESGE and ESDO: Endoscopic surveillance after colorectal cancer resection (2019)",
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2019_a_0831_2522.pdf",
+      "language": "en",
+      "section": "Main recommendations 3, first surveillance colonoscopy"
+    },
+    "russian": {
+      "title": "Минздрав России: Рак прямой кишки, 554_4 (2025)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_508920/74ae616dbe79373dec174d636d794b528dd4a52d/",
+      "language": "ru",
+      "section": "5, интервалы после резекции первичной опухоли"
+    },
+    "europe": {
+      "title": "ESGE and ESDO: Endoscopic surveillance after colorectal cancer resection (2019)",
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2019_a_0831_2522.pdf",
+      "language": "en",
+      "section": "Main recommendations 5, second and third surveillance colonoscopies"
+    },
+    "shorter": {
+      "title": "ESGE and ESDO: Endoscopic surveillance after colorectal cancer resection (2019)",
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2019_a_0831_2522.pdf",
+      "language": "en",
+      "section": "Main recommendations 5, high-risk lesions"
+    },
+    "no-annual": {
+      "title": "ESGE and ESDO: Endoscopic surveillance after colorectal cancer resection (2019)",
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2019_a_0831_2522.pdf",
+      "language": "en",
+      "section": "Main recommendations 4, no routine annual strategy"
+    },
+    "exam": {
+      "title": "Минздрав России: Рак прямой кишки, 554_4 (2025)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_508920/74ae616dbe79373dec174d636d794b528dd4a52d/",
+      "language": "ru",
+      "section": "5, анамнез и физикальное обследование"
+    }
+  },
+  "claims": {
+    "purpose": {
+      "text": "Russian guidance uses postoperative colonoscopy to detect metachronous cancer or remove newly found colorectal polyps.",
+      "quote": "с целью выявления метахронной опухоли или удаления обнаруженных полипов толстой кишки.",
+      "source_id": "purpose"
+    },
+    "periop": {
+      "text": "ESGE/ESDO recommends high-quality colonoscopy before colorectal cancer surgery or within six months afterward.",
+      "quote": "2 We recommend a high quality perioperative colonoscopy \nbefore surgery for CRC or within 6 months following sur \ngery.",
+      "source_id": "periop"
+    },
+    "one-year": {
+      "text": "ESGE/ESDO recommends surveillance colonoscopy one year after colorectal cancer surgery.",
+      "quote": "3 We recommend performing surveillance colonoscopy \n1 year after CRC surgery.",
+      "source_id": "one-year"
+    },
+    "russian": {
+      "text": "The Russian rectal cancer guideline recommends colonoscopy at one and three years after primary tumour resection, then every five years.",
+      "quote": "колоноскопия через 1 и 3 года после резекции первичной опухоли, далее каждые 5 лет",
+      "source_id": "russian"
+    },
+    "europe": {
+      "text": "ESGE/ESDO suggests the second surveillance colonoscopy three years after the first, and the third five years after the second.",
+      "quote": "5 After the first surveillance colonoscopy following CRC sur \ngery, we suggest the second colonoscopy should be per \nformed 3 years later, and the third 5 years after the second.",
+      "source_id": "europe"
+    },
+    "shorter": {
+      "text": "Shorter intervals may be considered if additional high-risk neoplastic lesions are found.",
+      "quote": "If additional high risk neoplastic lesions are detected, sub \nsequent surveillance examinations at shorter intervals may \nbe considered.",
+      "source_id": "shorter"
+    },
+    "no-annual": {
+      "text": "ESGE/ESDO does not recommend routine annual surveillance colonoscopy for standard follow-up because benefit is unproven.",
+      "quote": "4 We do not recommend an intensive endoscopic surveil \nlance strategy, e. g. annual colonoscopy, because of a lack \nof proven benefit.",
+      "source_id": "no-annual"
+    },
+    "exam": {
+      "text": "Post-treatment follow-up includes history and examination, including digital rectal examination in the Russian rectal cancer guidance.",
+      "quote": "- анамнез и физикальное обследование (пальцевое исследование прямой кишки);",
+      "source_id": "exam"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Identify the aim of postoperative surveillance",
+      "body": [
+        "Russian guidance uses postoperative colonoscopy to detect metachronous cancer or remove newly found colorectal polyps.",
+        "Post-treatment follow-up includes history and examination, including digital rectal examination in the Russian rectal cancer guidance."
+      ],
+      "cite": [
+        "purpose",
+        "exam"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Complete the perioperative colonoscopy",
+      "body": [
+        "ESGE/ESDO recommends high-quality colonoscopy before colorectal cancer surgery or within six months afterward."
+      ],
+      "cite": [
+        "periop"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Plan the standard one-year examination",
+      "body": [
+        "ESGE/ESDO recommends surveillance colonoscopy one year after colorectal cancer surgery.",
+        "The Russian rectal cancer guideline recommends colonoscopy at one and three years after primary tumour resection, then every five years."
+      ],
+      "cite": [
+        "one-year",
+        "russian"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "After curative colorectal cancer surgery, when does ESGE/ESDO recommend the first routine surveillance colonoscopy?",
+          "options": [
+            {
+              "key": "A",
+              "text": "One year after surgery"
+            },
+            {
+              "key": "B",
+              "text": "Only after new symptoms develop"
+            },
+            {
+              "key": "C",
+              "text": "Five years after surgery"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The one-year surveillance examination is distinct from the perioperative colonoscopy.",
+          "claim": "one-year"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Keep each guideline’s later intervals separate",
+      "body": [
+        "The Russian rectal cancer guideline recommends colonoscopy at one and three years after primary tumour resection, then every five years.",
+        "ESGE/ESDO suggests the second surveillance colonoscopy three years after the first, and the third five years after the second.",
+        "Keep the clocks separate: the Russian rectal cancer schedule counts from primary tumour resection, whereas the second and third European surveillance intervals count from the preceding surveillance colonoscopy."
+      ],
+      "cite": [
+        "russian",
+        "europe"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "Under ESGE/ESDO, when is the second surveillance colonoscopy generally suggested after a normal first surveillance exam?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Three years after surgery regardless of the first surveillance date"
+            },
+            {
+              "key": "B",
+              "text": "Three years after the first surveillance exam"
+            },
+            {
+              "key": "C",
+              "text": "Every year thereafter"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The European interval runs from the first surveillance examination, not from surgery.",
+          "claim": "europe"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Individualise the interval for high-risk findings",
+      "body": [
+        "Shorter intervals may be considered if additional high-risk neoplastic lesions are found."
+      ],
+      "cite": [
+        "shorter"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Avoid automatic annual surveillance",
+      "body": [
+        "ESGE/ESDO does not recommend routine annual surveillance colonoscopy for standard follow-up because benefit is unproven."
+      ],
+      "cite": [
+        "no-annual"
+      ],
+      "checks": [
+        {
+          "id": "check-6",
+          "stem": "Does ESGE/ESDO recommend annual colonoscopy for standard postoperative surveillance in everyone?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, even after repeated normal examinations"
+            },
+            {
+              "key": "B",
+              "text": "Yes, and it replaces clinical follow-up"
+            },
+            {
+              "key": "C",
+              "text": "No, benefit for that routine strategy is unproven"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Routine annual surveillance is not recommended.",
+          "claim": "no-annual"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "oncology",
+  "source": {
+    "title": "Минздрав России: Рак прямой кишки, 554_4 (2025)",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_508920/74ae616dbe79373dec174d636d794b528dd4a52d/",
+    "language": "ru",
+    "section": "5, цель колоноскопического наблюдения"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

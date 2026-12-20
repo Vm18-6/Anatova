@@ -1,0 +1,307 @@
+{
+  "slug": "liver-disease",
+  "subject_slug": "gastroenterology",
+  "topic_slug": "liver-disease",
+  "title": "Persistent cholestasis: suspect primary biliary cholangitis",
+  "summary": "Recognise the biochemical pattern and interpret disease-specific antibodies in context.",
+  "minutes": 8,
+  "sources": {
+    "pattern": {
+      "title": "BSG and UK-PBC: Primary biliary cholangitis guideline",
+      "url": "https://gut.bmj.com/content/67/9/1568",
+      "language": "en",
+      "section": "Diagnosis, liver biochemistry"
+    },
+    "suspect": {
+      "title": "BSG and UK-PBC: Primary biliary cholangitis guideline",
+      "url": "https://gut.bmj.com/content/67/9/1568",
+      "language": "en",
+      "section": "Summary, otherwise unexplained repeated elevation"
+    },
+    "antibodies": {
+      "title": "Минздрав России: Первичный билиарный холангит, 1033_1",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_534274/375651a650dc1306ad7f8415f58123547b77b3e9/",
+      "language": "ru",
+      "section": "Критерии диагноза, специфические аутоантитела"
+    },
+    "ru-biochem": {
+      "title": "Минздрав России: Первичный билиарный холангит, 1033_1",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_534274/375651a650dc1306ad7f8415f58123547b77b3e9/",
+      "language": "ru",
+      "section": "Критерии диагноза, стойкие биохимические изменения"
+    },
+    "ru-histo": {
+      "title": "Минздрав России: Первичный билиарный холангит, 1033_1",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_534274/375651a650dc1306ad7f8415f58123547b77b3e9/",
+      "language": "ru",
+      "section": "Критерии диагноза, типичная гистология"
+    },
+    "ru-criteria": {
+      "title": "Минздрав России: Первичный билиарный холангит, 1033_1",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_534274/375651a650dc1306ad7f8415f58123547b77b3e9/",
+      "language": "ru",
+      "section": "Критерии диагноза, три признака и правило двух"
+    },
+    "combined": {
+      "title": "BSG and UK-PBC: Primary biliary cholangitis guideline",
+      "url": "https://gut.bmj.com/content/67/9/1568",
+      "language": "en",
+      "section": "Recommendation 1, serology in clinical context"
+    },
+    "overlap": {
+      "title": "BSG and UK-PBC: Primary biliary cholangitis guideline",
+      "url": "https://gut.bmj.com/content/67/9/1568",
+      "language": "en",
+      "section": "Recommendation 8, suspected overlap with autoimmune hepatitis"
+    },
+    "first-line": {
+      "title": "BSG and UK-PBC: Primary biliary cholangitis guideline",
+      "url": "https://gut.bmj.com/content/67/9/1568",
+      "language": "en",
+      "section": "Recommendation 5, first-line therapy"
+    },
+    "risk": {
+      "title": "BSG and UK-PBC: Primary biliary cholangitis guideline",
+      "url": "https://gut.bmj.com/content/67/9/1568",
+      "language": "en",
+      "section": "Recommendation 4, response at one year"
+    },
+    "follow": {
+      "title": "BSG and UK-PBC: Primary biliary cholangitis guideline",
+      "url": "https://gut.bmj.com/content/67/9/1568",
+      "language": "en",
+      "section": "Recommendation 2, structured follow-up"
+    },
+    "ru-timing-comment": {
+      "title": "Минздрав России: Первичный билиарный холангит, 1033_1",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_534274/375651a650dc1306ad7f8415f58123547b77b3e9/",
+      "language": "ru",
+      "section": "Критерии диагноза: уточнение в комментарии"
+    }
+  },
+  "claims": {
+    "pattern": {
+      "text": "Raised alkaline phosphatase and gamma-glutamyl transferase are typical early biochemical findings.",
+      "quote": "PBC is characterised, in its early stages, by elevation in serum ALP and GGT.",
+      "source_id": "pattern"
+    },
+    "suspect": {
+      "text": "Consider PBC when repeat testing shows an otherwise unexplained cholestatic pattern.",
+      "quote": "PBC should always be considered in patients with otherwise unexplained repeated elevation of usually serum alkaline phosphatase (ALP), but also gamma-glutamyl transferase (GGT).",
+      "source_id": "suspect"
+    },
+    "antibodies": {
+      "text": "Russian guidance includes AMA/AMA-M2 and PBC-specific antinuclear antibodies among diagnostic criteria.",
+      "quote": "б) патогномоничные аутоантитела (АМА/АМА-М2, и (или) анти-spl00, и (или) анти-gp210);",
+      "source_id": "antibodies"
+    },
+    "ru-biochem": {
+      "text": "The Russian biochemical criterion uses alkaline phosphatase above 1.5 times the upper limit of normal for more than 24 weeks, accompanied by elevated gamma-glutamyl transferase.",
+      "quote": "а) повышение активности сывороточной ЩФ > 1,5 ВГН в течение более 24 нед., сопровождающееся повышением активности ГГТ;",
+      "source_id": "ru-biochem"
+    },
+    "ru-histo": {
+      "text": "Typical liver histology is a separate Russian diagnostic criterion.",
+      "quote": "в) типичные для ПБХ гистологические признаки (негнойный деструктивный холангит, утрата междольковых желчных протоков).",
+      "source_id": "ru-histo"
+    },
+    "ru-criteria": {
+      "text": "The Russian guidance requires two of the diagnostic criteria it lists.",
+      "quote": "Для постановки диагноза достаточно выявить два критерия [43, 47, 135, 161, 178].",
+      "source_id": "ru-criteria"
+    },
+    "combined": {
+      "text": "BSG/UK-PBC usually accepts characteristic antibodies plus cholestatic biochemistry, with no alternative explanation, for diagnosis.",
+      "quote": "1. The presence of antimitochondrial antibodies (>1 in 40) or highly PBC-specific antinuclear antibodies, in the appropriate context of cholestatic liver biochemistry, without alternative explanation, is usually sufficient for confidently reaching the diagnosis of PBC (Strong; High).",
+      "source_id": "combined"
+    },
+    "overlap": {
+      "text": "If overlap with autoimmune hepatitis is suspected, BSG/UK-PBC advises liver biopsy with expert clinicopathological review.",
+      "quote": "8. True overlap with autoimmune hepatitis is probably rare and we suggest that, when suspected, liver biopsy with expert clinicopathological review is needed to make the diagnosis and guide treatment (Strong; Moderate).",
+      "source_id": "overlap"
+    },
+    "first-line": {
+      "text": "Ursodeoxycholic acid is first-line pharmacotherapy for established PBC.",
+      "quote": "5. We recommend oral UDCA at 13–15 mg/kg/day is used as the first-line pharmacotherapy in all patients with PBC. If tolerated, treatment should usually be life-long (Strong; High).",
+      "source_id": "first-line"
+    },
+    "risk": {
+      "text": "BSG/UK-PBC recommends stratifying progression risk using biochemical response after one year of ursodeoxycholic acid.",
+      "quote": "To identify those at greatest risk of disease progression, we recommend that all patients have individualised risk stratification using biochemical response indices following 1 year of UDCA therapy",
+      "source_id": "risk"
+    },
+    "follow": {
+      "text": "Offer structured lifelong follow-up, tailored to the person’s disease course.",
+      "quote": "2. All patients with PBC should be offered structured life-long follow-up, recognising that different patients have different disease courses and may require different intensity of follow-up (Strong; Moderate).",
+      "source_id": "follow"
+    },
+    "ru-timing-comment": {
+      "source_id": "ru-timing-comment",
+      "text": "The accompanying Russian commentary describes at least two elevated results over 24 weeks. Read the two wordings in context rather than using this period to delay evaluation.",
+      "quote": "минимум двукратное выявление ее повышения в течение 24 нед."
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise persistent cholestasis",
+      "body": [
+        "Raised alkaline phosphatase and gamma-glutamyl transferase are typical early biochemical findings.",
+        "Consider PBC when repeat testing shows an otherwise unexplained cholestatic pattern."
+      ],
+      "cite": [
+        "pattern",
+        "suspect"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Choose targeted serology",
+      "body": [
+        "Russian guidance includes AMA/AMA-M2 and PBC-specific antinuclear antibodies among diagnostic criteria."
+      ],
+      "cite": [
+        "antibodies"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "What serology is useful in persistent unexplained cholestasis when PBC is suspected?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Antimitochondrial antibodies"
+            },
+            {
+              "key": "B",
+              "text": "Antibodies to thyroid peroxidase alone"
+            },
+            {
+              "key": "C",
+              "text": "No serology in any case"
+            }
+          ],
+          "correct": "A",
+          "explanation": "AMA is part of the PBC diagnostic workup.",
+          "claim": "antibodies"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Interpret serology alongside liver tests",
+      "body": [
+        "BSG/UK-PBC usually accepts characteristic antibodies plus cholestatic biochemistry, with no alternative explanation, for diagnosis.",
+        "The Russian guidance requires two of the diagnostic criteria it lists.",
+        "The Russian biochemical criterion uses alkaline phosphatase above 1.5 times the upper limit of normal for more than 24 weeks, accompanied by elevated gamma-glutamyl transferase.",
+        "Typical liver histology is a separate Russian diagnostic criterion.",
+        "The accompanying Russian commentary describes at least two elevated results over 24 weeks. Read the two wordings in context rather than using this period to delay evaluation."
+      ],
+      "cite": [
+        "combined",
+        "ru-criteria",
+        "ru-biochem",
+        "ru-histo",
+        "ru-timing-comment"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "When do characteristic antibodies usually suffice with the other clinical evidence?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Whenever antibodies are reported, regardless of context"
+            },
+            {
+              "key": "B",
+              "text": "With cholestatic tests and no alternative explanation"
+            },
+            {
+              "key": "C",
+              "text": "Only if all liver tests are normal"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Do not interpret a positive antibody result without its biochemical context.",
+          "claim": "combined"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Investigate suspected overlap separately",
+      "body": [
+        "If overlap with autoimmune hepatitis is suspected, BSG/UK-PBC advises liver biopsy with expert clinicopathological review."
+      ],
+      "cite": [
+        "overlap"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Recognise first-line therapy after diagnosis",
+      "body": [
+        "Ursodeoxycholic acid is first-line pharmacotherapy for established PBC."
+      ],
+      "cite": [
+        "first-line"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Plan a response check and long-term follow-up",
+      "body": [
+        "BSG/UK-PBC recommends stratifying progression risk using biochemical response after one year of ursodeoxycholic acid.",
+        "Offer structured lifelong follow-up, tailored to the person’s disease course."
+      ],
+      "cite": [
+        "risk",
+        "follow"
+      ],
+      "checks": [
+        {
+          "id": "check-6",
+          "stem": "When do BSG and UK-PBC recommend using biochemical response to stratify risk after starting first-line therapy?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Only if symptoms recur after five years"
+            },
+            {
+              "key": "B",
+              "text": "Never if treatment is tolerated"
+            },
+            {
+              "key": "C",
+              "text": "After one year of therapy"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Risk is reassessed even when symptoms are stable.",
+          "claim": "risk"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "gastroenterology",
+  "source": {
+    "title": "Минздрав России: Первичный билиарный холангит, 1033_1",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_534274/375651a650dc1306ad7f8415f58123547b77b3e9/",
+    "language": "ru",
+    "section": "Критерии диагноза, специфические аутоантитела"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

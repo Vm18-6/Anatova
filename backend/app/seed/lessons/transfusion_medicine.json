@@ -1,0 +1,256 @@
+{
+  "slug": "transfusion-medicine",
+  "subject_slug": "hematology",
+  "topic_slug": "transfusion-medicine",
+  "title": "Suspected acute transfusion reaction: first response",
+  "summary": "Stop and assess a possible acute reaction without waiting to classify it.",
+  "minutes": 8,
+  "sources": {
+    "signs": {
+      "title": "British Society for Haematology: Investigation and management of acute transfusion reactions (2023)",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/bjh.18789",
+      "language": "en",
+      "section": "Symptoms and signs of ATR, respiratory and circulatory findings"
+    },
+    "stop": {
+      "title": "British Society for Haematology: Investigation and management of acute transfusion reactions (2023)",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/bjh.18789",
+      "language": "en",
+      "section": "Immediate management, stop and maintain access"
+    },
+    "abc": {
+      "title": "British Society for Haematology: Investigation and management of acute transfusion reactions (2023)",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/bjh.18789",
+      "language": "en",
+      "section": "Immediate management, assess airway, breathing and circulation"
+    },
+    "verify": {
+      "title": "British Society for Haematology: Investigation and management of acute transfusion reactions (2023)",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/bjh.18789",
+      "language": "en",
+      "section": "Immediate management, identity and component label"
+    },
+    "severe": {
+      "title": "British Society for Haematology: Investigation and management of acute transfusion reactions (2023)",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/bjh.18789",
+      "language": "en",
+      "section": "Severe reactions, escalation"
+    },
+    "haemorrhage": {
+      "title": "British Society for Haematology: Investigation and management of acute transfusion reactions (2023)",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/bjh.18789",
+      "language": "en",
+      "section": "Immediate management, hypotension with active haemorrhage"
+    },
+    "keep-unit": {
+      "title": "Минздрав России: Лимфома из клеток мантии, приложение А3.2, таблица 3.2.1 (2024)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_490272/3b00e9350260188389aed45dc32f3b8c4cfe5043/",
+      "language": "ru",
+      "section": "Приложение А3.2, передача контейнера для оценки"
+    },
+    "observe": {
+      "title": "British Society for Haematology: Investigation and management of acute transfusion reactions (2023)",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/bjh.18789",
+      "language": "en",
+      "section": "Standard observations, direct observation"
+    }
+  },
+  "claims": {
+    "signs": {
+      "text": "New breathlessness, wheeze, hypoxia, hypotension or pain during transfusion may indicate an acute reaction.",
+      "quote": "- Respiratory symptoms and signs including dyspnoea, stridor, wheeze and hypoxia\n- Hypotension\n- Pain",
+      "source_id": "signs"
+    },
+    "stop": {
+      "text": "Stop the component initially if new symptoms or signs develop during transfusion and maintain venous access.",
+      "quote": "If a patient develops new symptoms or signs during a transfusion, this should be stopped temporarily but venous access should be maintained.",
+      "source_id": "stop"
+    },
+    "abc": {
+      "text": "Assess airway, breathing and circulation promptly.",
+      "quote": "The patient's airway, breathing and circulation (‘ABC’) must be assessed.",
+      "source_id": "abc"
+    },
+    "verify": {
+      "text": "Check identification against the patient’s identity band and the component compatibility label.",
+      "quote": "Identification details should be checked between the patient, their identity band and the compatibility label of the blood component.",
+      "source_id": "verify"
+    },
+    "severe": {
+      "text": "For a severe or life-threatening presumed reaction, call a doctor immediately and discontinue the implicated transfusion.",
+      "quote": "If the presumed ATR is severe or life-threatening, a doctor should be called immediately and the blood transfusion should be discontinued.",
+      "source_id": "severe"
+    },
+    "haemorrhage": {
+      "text": "Do not assume hypotension during transfusion for active haemorrhage is a reaction. Urgent risk assessment must distinguish ongoing bleeding from a component reaction.",
+      "quote": "If a patient being transfused for haemorrhage develops hypotension, careful clinical risk assessment is required. If the hypotension is caused by haemorrhage, continuation of the transfusion may be life-saving.",
+      "source_id": "haemorrhage"
+    },
+    "keep-unit": {
+      "text": "The Russian appendix directs transfer of the implicated blood container under the established procedure for quality and safety assessment.",
+      "quote": "<*> Контейнер с компонентом крови, при трансфузии которого возникла реакция или осложнение, передается в установленном порядке для оценки параметров качества и безопасности.",
+      "source_id": "keep-unit"
+    },
+    "observe": {
+      "text": "Monitor vital signs and observe the patient directly until the clinical picture has improved.",
+      "quote": "A patient who has experienced a transfusion reaction should be observed directly until the clinical picture has improved.",
+      "source_id": "observe"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise an acute change",
+      "body": [
+        "New breathlessness, wheeze, hypoxia, hypotension or pain during transfusion may indicate an acute reaction."
+      ],
+      "cite": [
+        "signs"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Stop the implicated component and maintain access",
+      "body": [
+        "Stop the component initially if new symptoms or signs develop during transfusion and maintain venous access."
+      ],
+      "cite": [
+        "stop"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "A stable nonbleeding patient develops new dyspnoea during a transfusion. What is the initial transfusion action?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Stop it and maintain venous access"
+            },
+            {
+              "key": "B",
+              "text": "Finish the component first"
+            },
+            {
+              "key": "C",
+              "text": "Remove all venous access"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Do not wait to classify a suspected acute reaction before stopping the component.",
+          "claim": "stop"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Assess ABC and verify identity",
+      "body": [
+        "Assess airway, breathing and circulation promptly.",
+        "Check identification against the patient’s identity band and the component compatibility label."
+      ],
+      "cite": [
+        "abc",
+        "verify"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "What should the team check after stopping the component and initiating assessment?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Only the ward room number"
+            },
+            {
+              "key": "B",
+              "text": "Patient identity band against the component compatibility label"
+            },
+            {
+              "key": "C",
+              "text": "Only the time of the next transfusion"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Verify the patient and component using their identification details.",
+          "claim": "verify"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Escalate severe reactions and distinguish haemorrhage",
+      "body": [
+        "For a severe or life-threatening presumed reaction, call a doctor immediately and discontinue the implicated transfusion.",
+        "Do not assume hypotension during transfusion for active haemorrhage is a reaction. Urgent risk assessment must distinguish ongoing bleeding from a component reaction."
+      ],
+      "cite": [
+        "severe",
+        "haemorrhage"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Retain the implicated container for investigation",
+      "body": [
+        "The Russian appendix directs transfer of the implicated blood container under the established procedure for quality and safety assessment.",
+        "The Russian source is an appendix to the mantle cell lymphoma guideline and is cited here only for handling the implicated container. The immediate reaction pathway is from the British Society for Haematology."
+      ],
+      "cite": [
+        "keep-unit"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "What should happen to the implicated container under the Russian appendix procedure?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Discard it immediately without recording it"
+            },
+            {
+              "key": "B",
+              "text": "Resume use for another patient"
+            },
+            {
+              "key": "C",
+              "text": "Transfer it under the established quality and safety procedure"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The container may be needed to investigate the reaction.",
+          "claim": "keep-unit"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Continue direct observation",
+      "body": [
+        "Monitor vital signs and observe the patient directly until the clinical picture has improved."
+      ],
+      "cite": [
+        "observe"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "haematology",
+  "source": {
+    "title": "Минздрав России: Лимфома из клеток мантии, приложение А3.2, таблица 3.2.1 (2024)",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_490272/3b00e9350260188389aed45dc32f3b8c4cfe5043/",
+    "language": "ru",
+    "section": "Приложение А3.2, передача контейнера для оценки"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

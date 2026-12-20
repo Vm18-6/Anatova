@@ -1,0 +1,261 @@
+{
+  "slug": "haematological-malignancy",
+  "subject_slug": "hematology",
+  "topic_slug": "haematological-malignancy",
+  "title": "Suspected leukaemia in adults: initial assessment",
+  "summary": "Know when to arrange a very urgent blood count and why it is only the first step.",
+  "minutes": 8,
+  "sources": {
+    "urgent": {
+      "title": "NICE NG12: Suspected cancer, leukaemia in adults",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.10.1, very urgent full blood count"
+    },
+    "general": {
+      "title": "NICE NG12: Suspected cancer, leukaemia in adults",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.10.1, pallor, fatigue, fever and infection"
+    },
+    "bleed": {
+      "title": "NICE NG12: Suspected cancer, leukaemia in adults",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.10.1, bruising, bleeding and petechiae"
+    },
+    "nodes": {
+      "title": "NICE NG12: Suspected cancer, leukaemia in adults",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "language": "en",
+      "section": "1.10.1, lymph nodes"
+    },
+    "marrow": {
+      "title": "Минздрав России: Острые миелоидные лейкозы, 131_2 (2024), взрослые",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=131_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6, проявления замещения кроветворной ткани"
+    },
+    "variable": {
+      "title": "Минздрав России: Острые миелоидные лейкозы, 131_2 (2024), взрослые",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=131_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6, варианты анализа крови"
+    },
+    "no-blasts": {
+      "title": "Минздрав России: Острые миелоидные лейкозы, 131_2 (2024), взрослые",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=131_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6, бласты могут отсутствовать в периферической крови"
+    },
+    "specialist": {
+      "title": "Минздрав России: Острые миелоидные лейкозы, 131_2 (2024), взрослые",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=131_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.3, исследование костного мозга при подозрении на ОМЛ"
+    }
+  },
+  "claims": {
+    "urgent": {
+      "text": "NICE advises considering a very urgent full blood count for adults with features of leukaemia.",
+      "quote": "Consider a very urgent full blood count to assess for leukaemia in adults with any of the following:",
+      "source_id": "urgent"
+    },
+    "general": {
+      "text": "Possible triggers include pallor, persistent fatigue, unexplained fever and unexplained persistent or recurrent infection.",
+      "quote": "- pallor\n- persistent fatigue\n- unexplained fever\n- unexplained persistent or recurrent infection",
+      "source_id": "general"
+    },
+    "bleed": {
+      "text": "Unexplained bruising, bleeding or petechiae also warrant considering a very urgent blood count.",
+      "quote": "- unexplained bruising\n- unexplained bleeding\n- unexplained petechiae",
+      "source_id": "bleed"
+    },
+    "nodes": {
+      "text": "Generalised lymphadenopathy is another NICE trigger for considering a very urgent blood count.",
+      "quote": "- generalised lymphadenopathy",
+      "source_id": "nodes"
+    },
+    "marrow": {
+      "text": "In acute myeloid leukaemia, replacement of normal marrow can cause anaemia, thrombocytopenia and granulocytopenia.",
+      "quote": "В основном клинические проявления связаны с замещением нормальной \nгемопоэтической ткани опухолевыми клетками (анемия, тромбоцитопения, \nгранулоцитопения), инфильтрацией ими различных органов и продукцией различных",
+      "source_id": "marrow"
+    },
+    "variable": {
+      "text": "The white count may be low or high; some patients instead present with anaemia, thrombocytopenia or several cytopenias.",
+      "quote": "неспецифические изменения: трехростковая цитопения или анемия, или только \nлейкопения или лейкоцитоз, или тромбоцитопения. Бластные клетки могут не",
+      "source_id": "variable"
+    },
+    "no-blasts": {
+      "text": "Circulating blasts can be absent in acute myeloid leukaemia.",
+      "quote": "Бластные клетки могут не \nопределяться в анализе периферической крови",
+      "source_id": "no-blasts"
+    },
+    "specialist": {
+      "text": "Russian AML guidance includes marrow aspiration and cytological examination as part of specialist investigation.",
+      "quote": "получение цитологического препарата костного мозга путем пункции и цитологическое исследование мазка костного мозга (миелограмма) при подозрении на ОМЛ",
+      "source_id": "specialist"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise symptoms that warrant testing",
+      "body": [
+        "NICE advises considering a very urgent full blood count for adults with features of leukaemia.",
+        "Possible triggers include pallor, persistent fatigue, unexplained fever and unexplained persistent or recurrent infection.",
+        "Generalised lymphadenopathy is another NICE trigger for considering a very urgent blood count."
+      ],
+      "cite": [
+        "urgent",
+        "general",
+        "nodes"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Take unexplained bleeding signs seriously",
+      "body": [
+        "Unexplained bruising, bleeding or petechiae also warrant considering a very urgent blood count.",
+        "NICE advises considering a very urgent full blood count for adults with features of leukaemia."
+      ],
+      "cite": [
+        "bleed",
+        "urgent"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "An adult reports persistent fatigue and unexplained bruises. What initial test should be considered under NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Very urgent full blood count"
+            },
+            {
+              "key": "B",
+              "text": "Routine urinalysis alone"
+            },
+            {
+              "key": "C",
+              "text": "No tests until lymph nodes appear"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Several features meet NICE criteria for a very urgent blood count.",
+          "claim": "urgent"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Link cytopenias to marrow involvement",
+      "body": [
+        "In acute myeloid leukaemia, replacement of normal marrow can cause anaemia, thrombocytopenia and granulocytopenia."
+      ],
+      "cite": [
+        "marrow"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Expect variable initial blood results",
+      "body": [
+        "The white count may be low or high; some patients instead present with anaemia, thrombocytopenia or several cytopenias.",
+        "Circulating blasts can be absent in acute myeloid leukaemia."
+      ],
+      "cite": [
+        "variable",
+        "no-blasts"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "Do absent circulating blasts by themselves exclude acute myeloid leukaemia?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, in all adults"
+            },
+            {
+              "key": "B",
+              "text": "No"
+            },
+            {
+              "key": "C",
+              "text": "Yes, if platelets are low"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Peripheral blood can lack detectable blasts.",
+          "claim": "no-blasts"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Distinguish initial testing from specialist confirmation",
+      "body": [
+        "Russian AML guidance includes marrow aspiration and cytological examination as part of specialist investigation."
+      ],
+      "cite": [
+        "specialist"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Which is part of the specialist AML diagnostic workup?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Repeat urinalysis only"
+            },
+            {
+              "key": "B",
+              "text": "Observation without further investigation"
+            },
+            {
+              "key": "C",
+              "text": "Bone marrow aspiration with cytology"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The Russian AML guideline includes marrow cytology in suspected disease.",
+          "claim": "specialist"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Avoid reassurance from a single absent feature",
+      "body": [
+        "NICE advises considering a very urgent full blood count for adults with features of leukaemia.",
+        "Circulating blasts can be absent in acute myeloid leukaemia."
+      ],
+      "cite": [
+        "urgent",
+        "no-blasts"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "haematology",
+  "source": {
+    "title": "Минздрав России: Острые миелоидные лейкозы, 131_2 (2024), взрослые",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=131_2&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "1.6, проявления замещения кроветворной ткани"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

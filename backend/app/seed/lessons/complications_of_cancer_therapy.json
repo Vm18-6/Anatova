@@ -1,0 +1,268 @@
+{
+  "slug": "complications-of-cancer-therapy",
+  "subject_slug": "oncology",
+  "topic_slug": "complications-of-cancer-therapy",
+  "title": "New diarrhoea on checkpoint inhibitor therapy",
+  "summary": "Recognise possible immune-related enterocolitis and escalate according to severity.",
+  "minutes": 8,
+  "sources": {
+    "symptoms": {
+      "title": "ESMO Clinical Practice Guideline: Management of toxicities from immunotherapy (2022)",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2822%2904187-4/fulltext",
+      "language": "en",
+      "section": "Immune-related enterocolitis, clinical presentation"
+    },
+    "timing": {
+      "title": "ESMO Clinical Practice Guideline: Management of toxicities from immunotherapy (2022)",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2822%2904187-4/fulltext",
+      "language": "en",
+      "section": "Immune-related enterocolitis, onset"
+    },
+    "complications": {
+      "title": "ESMO Clinical Practice Guideline: Management of toxicities from immunotherapy (2022)",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2822%2904187-4/fulltext",
+      "language": "en",
+      "section": "Immune-related enterocolitis, severe complications"
+    },
+    "endoscopy": {
+      "title": "ESMO Clinical Practice Guideline: Management of toxicities from immunotherapy (2022)",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2822%2904187-4/fulltext",
+      "language": "en",
+      "section": "GI recommendations, endoscopy and biopsy for grade >1"
+    },
+    "ct": {
+      "title": "ESMO Clinical Practice Guideline: Management of toxicities from immunotherapy (2022)",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2822%2904187-4/fulltext",
+      "language": "en",
+      "section": "GI recommendations, insufficient CT sensitivity for diagnosis"
+    },
+    "admit": {
+      "title": "ESMO Clinical Practice Guideline: Management of toxicities from immunotherapy (2022)",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2822%2904187-4/fulltext",
+      "language": "en",
+      "section": "GI recommendations, hospitalise grade 3–4 colitis"
+    },
+    "russian": {
+      "title": "Минздрав России: Меланома кожи и слизистых оболочек, 921_1 (2025), раздел 3.6.3",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-melanoma-kozhi-i-slizistykh-obolochek_5/klinicheskie-rekomendatsii/3/3.6/3.6.3/",
+      "language": "ru",
+      "section": "3.6.3, маршрут по отдельным рекомендациям"
+    },
+    "russco": {
+      "title": "RUSSCO: Иммуноопосредованные нежелательные явления (2025)",
+      "url": "https://rosoncoweb.ru/standarts/RUSSCO/2025/2025-2-16.pdf",
+      "language": "ru",
+      "section": "Таблица определений и симптомов, гастроэнтероколит"
+    },
+    "resume": {
+      "title": "ESMO Clinical Practice Guideline: Management of toxicities from immunotherapy (2022)",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2822%2904187-4/fulltext",
+      "language": "en",
+      "section": "GI recommendations, case-by-case multidisciplinary decision"
+    }
+  },
+  "claims": {
+    "symptoms": {
+      "text": "Diarrhoea and abdominal pain are typical; blood in the stool and fever can also occur.",
+      "quote": "The hallmark symptoms of IR-enterocolitis are diarrhoea and abdominal pain; haematochezia and fever are less frequent.",
+      "source_id": "symptoms"
+    },
+    "timing": {
+      "text": "Immune-related enterocolitis may develop after checkpoint inhibitor therapy has stopped.",
+      "quote": "The maximum delay between ICI discontinuation and IR-enterocolitis is 2 months with anti-CTLA-4 and 1 year with anti-PD-1.",
+      "source_id": "timing"
+    },
+    "complications": {
+      "text": "Severe colitis can cause dehydration, toxic megacolon or perforation, particularly if diagnosis is delayed.",
+      "quote": "Severe acute colitis can lead to dehydration, toxic megacolon, colonic perforation (seen in 1%-6.6% of patients) and death, especially in cases of diagnostic delay.",
+      "source_id": "complications"
+    },
+    "endoscopy": {
+      "text": "For diarrhoea above grade 1 on checkpoint inhibitors, ESMO recommends flexible sigmoidoscopy or colonoscopy with biopsies.",
+      "quote": "Flexible sigmoidoscopy or colonoscopy and biopsies in patients treated with ICIs experiencing grade >1 diarrhoea should be carried out [IV, A].",
+      "source_id": "endoscopy"
+    },
+    "ct": {
+      "text": "ESMO does not recommend CT to establish immune-related enterocolitis itself because sensitivity is insufficient.",
+      "quote": "A CT scan to diagnose IR-enterocolitis is not recommended because of insufficient sensitivity [IV, E].",
+      "source_id": "ct"
+    },
+    "admit": {
+      "text": "ESMO recommends hospitalisation for grade 3–4 checkpoint inhibitor-related colitis.",
+      "quote": "Grade 3-4 colitis should be treated by hospitalisation, with i.v. CSs",
+      "source_id": "admit"
+    },
+    "russian": {
+      "text": "Russian melanoma guidance directs clinicians to separate practical recommendations for managing immune-mediated adverse events.",
+      "quote": "у пациентов с меланомой кожи соответствуют принципам, изложенным в методических рекомендациях ПРАКТИЧЕСКИЕ РЕКОМЕНДАЦИИ ПО УПРАВЛЕНИЮ ИММУНООПОСРЕДОВАННЫМИ НЕЖЕЛАТЕЛЬНЫМИ ЯВЛЕНИЯМИ\" [547].",
+      "source_id": "russian"
+    },
+    "russco": {
+      "text": "RUSSCO also lists diarrhoea, abdominal pain and disturbances of fluid and electrolyte balance in immune-mediated gastroenterocolitis.",
+      "quote": "| Гастроэнтеро колит | Иммуноопосредованное поражение слизистой ЖКТ, чаще — дистальных отделов | Диарея, боли в животе, нарушение водно-электро литного обмена. Возможна перфорация кишки с развитием кровотечения и перитонита |",
+      "source_id": "russco"
+    },
+    "resume": {
+      "text": "Any return to checkpoint inhibitor treatment after a gastrointestinal immune adverse event requires case-by-case multidisciplinary discussion.",
+      "quote": "Resuming ICI therapy in patients who have experienced GI irAEs should be discussed on a case-by-case and multidisciplinary basis [IV, A].",
+      "source_id": "resume"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise symptoms and treatment timing",
+      "body": [
+        "Diarrhoea and abdominal pain are typical; blood in the stool and fever can also occur.",
+        "Immune-related enterocolitis may develop after checkpoint inhibitor therapy has stopped."
+      ],
+      "cite": [
+        "symptoms",
+        "timing"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "A patient receiving a checkpoint inhibitor develops new diarrhoea with abdominal pain. What should the clinician consider?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Possible immune-related enterocolitis"
+            },
+            {
+              "key": "B",
+              "text": "An expected symptom that never needs assessment"
+            },
+            {
+              "key": "C",
+              "text": "A diagnosis can be made from the drug name alone"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The combination is typical but is not diagnostic by itself.",
+          "claim": "symptoms"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Identify possible severe complications",
+      "body": [
+        "Severe colitis can cause dehydration, toxic megacolon or perforation, particularly if diagnosis is delayed."
+      ],
+      "cite": [
+        "complications"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Use the specialist gastrointestinal workup",
+      "body": [
+        "For diarrhoea above grade 1 on checkpoint inhibitors, ESMO recommends flexible sigmoidoscopy or colonoscopy with biopsies.",
+        "ESMO does not recommend CT to establish immune-related enterocolitis itself because sensitivity is insufficient."
+      ],
+      "cite": [
+        "endoscopy",
+        "ct"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "What does ESMO recommend for assessment of diarrhoea above grade 1 on a checkpoint inhibitor?",
+          "options": [
+            {
+              "key": "A",
+              "text": "CT alone to rule out immune colitis"
+            },
+            {
+              "key": "B",
+              "text": "Flexible sigmoidoscopy or colonoscopy with biopsies"
+            },
+            {
+              "key": "C",
+              "text": "No assessment until treatment ends"
+            }
+          ],
+          "correct": "B",
+          "explanation": "CT is not a substitute for the recommended endoscopic workup.",
+          "claim": "endoscopy"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Escalate severe colitis to hospital",
+      "body": [
+        "ESMO recommends hospitalisation for grade 3–4 checkpoint inhibitor-related colitis."
+      ],
+      "cite": [
+        "admit"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "The specialist assessment identifies grade 3 immune-related colitis. What level of care is recommended?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Routine follow-up only"
+            },
+            {
+              "key": "B",
+              "text": "Unsupervised home management"
+            },
+            {
+              "key": "C",
+              "text": "Hospital admission"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Grade 3 or 4 colitis requires hospital treatment.",
+          "claim": "admit"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Use a toxicity-specific pathway",
+      "body": [
+        "Russian melanoma guidance directs clinicians to separate practical recommendations for managing immune-mediated adverse events.",
+        "RUSSCO also lists diarrhoea, abdominal pain and disturbances of fluid and electrolyte balance in immune-mediated gastroenterocolitis."
+      ],
+      "cite": [
+        "russian",
+        "russco"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Do not resume therapy automatically",
+      "body": [
+        "Any return to checkpoint inhibitor treatment after a gastrointestinal immune adverse event requires case-by-case multidisciplinary discussion."
+      ],
+      "cite": [
+        "resume"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "oncology",
+  "source": {
+    "title": "Минздрав России: Меланома кожи и слизистых оболочек, 921_1 (2025), раздел 3.6.3",
+    "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-melanoma-kozhi-i-slizistykh-obolochek_5/klinicheskie-rekomendatsii/3/3.6/3.6.3/",
+    "language": "ru",
+    "section": "3.6.3, маршрут по отдельным рекомендациям"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

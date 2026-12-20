@@ -1,0 +1,255 @@
+{
+  "slug": "antenatal-care-and-labour",
+  "subject_slug": "obstetrics-gynaecology",
+  "topic_slug": "antenatal-care-and-labour",
+  "title": "Reduced fetal movements: when to seek assessment",
+  "summary": "Use change from the individual pattern and arrange prompt maternity assessment.",
+  "minutes": 8,
+  "sources": {
+    "pattern": {
+      "title": "RCOG: Your baby’s movements in pregnancy, patient information",
+      "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/your-babys-movements-in-pregnancy",
+      "language": "en",
+      "section": "Normal movements, individual pattern"
+    },
+    "russian": {
+      "title": "Минздрав России: Нормальная беременность, 288_2 (2023)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=288_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.2, действия при субъективном снижении шевелений"
+    },
+    "now": {
+      "title": "RCOG: Your baby’s movements in pregnancy, patient information",
+      "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/your-babys-movements-in-pregnancy",
+      "language": "en",
+      "section": "Key points, immediate maternity assessment"
+    },
+    "no-home": {
+      "title": "RCOG: Your baby’s movements in pregnancy, patient information",
+      "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/your-babys-movements-in-pregnancy",
+      "language": "en",
+      "section": "What to do, home heartbeat kits"
+    },
+    "counts": {
+      "title": "RCOG Green-top Guideline No. 57: Reduced Fetal Movements (2026)",
+      "url": "https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70198",
+      "language": "en",
+      "section": "Key recommendations, formal count threshold"
+    },
+    "assessment": {
+      "title": "RCOG Green-top Guideline No. 57: Reduced Fetal Movements (2026)",
+      "url": "https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70198",
+      "language": "en",
+      "section": "Key recommendations, assessment components"
+    },
+    "ctg": {
+      "title": "RCOG Green-top Guideline No. 57: Reduced Fetal Movements (2026)",
+      "url": "https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70198",
+      "language": "en",
+      "section": "Key recommendations, computerised CTG at 26+0 weeks or later"
+    },
+    "again": {
+      "title": "RCOG Green-top Guideline No. 57: Reduced Fetal Movements (2026)",
+      "url": "https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70198",
+      "language": "en",
+      "section": "Key recommendations, recurrence after normal assessment"
+    }
+  },
+  "claims": {
+    "pattern": {
+      "text": "There is no one normal count. A reduction or change from the baby’s usual pattern is what matters.",
+      "quote": "There is no specific number of movements that is normal. During your pregnancy, you will become aware of your baby’s individual pattern of movements. A reduction or a change in your baby’s movements is what is important.",
+      "source_id": "pattern"
+    },
+    "russian": {
+      "text": "The Russian normal pregnancy guideline advises immediate contact with a specialised maternity hospital or antenatal clinic if activity or frequency seems reduced.",
+      "quote": "при субъективном снижении активности и/или частоты шевелений плода, ей следует незамедлительно обратиться в специализированный стационар или женскую консультацию для проведения дополнительного обследования.",
+      "source_id": "russian"
+    },
+    "now": {
+      "text": "RCOG patient information advises attending a maternity department immediately if movements slow or change.",
+      "quote": "- If your baby’s movements have slowed down or changed, it may be an early sign that your baby is unwell. You should attend a maternity department immediately for further checks if you notice this happening.",
+      "source_id": "now"
+    },
+    "no-home": {
+      "text": "Do not rely on a home fetal heartbeat device to assess wellbeing.",
+      "quote": "Do not rely on any home kits you may have for listening to your baby’s heartbeat as this alone does not assess your baby’s wellbeing.",
+      "source_id": "no-home"
+    },
+    "counts": {
+      "text": "RCOG does not recommend formal fetal movement counting to a set number because evidence is insufficient.",
+      "quote": "- There is insufficient evidence to recommend formal fetal movement counting using specified numbers. [Grade A]",
+      "source_id": "counts"
+    },
+    "assessment": {
+      "text": "Clinical assessment includes blood pressure, urinalysis and symphysis-fundal height if serial growth scans are not being performed.",
+      "quote": "- Clinical assessment of a woman with RFM should include assessment of fetal size by measuring symphysis-fundal height (if not having serial growth scans), blood pressure and urinalysis. [Grade C]",
+      "source_id": "assessment"
+    },
+    "ctg": {
+      "text": "After confirming fetal viability, RCOG recommends arranging computerised CTG at 26 weeks and 0 days or later to look for acute compromise.",
+      "quote": "after fetal viability has been confirmed, arrangements should be made for a woman to have a computerised cardiotocograph (CTG) to exclude acute fetal compromise if the pregnancy is 26<sup>+0</sup> weeks of gestation or later",
+      "source_id": "ctg"
+    },
+    "again": {
+      "text": "A new episode after normal investigations is a new reason to contact the maternity unit for reassessment.",
+      "quote": "- If women who have normal investigations after one presentation with RFM have another episode of RFM, they should be advised to contact their maternity unit for further assessment as indicated in Section 8 of this guideline. [Grade B]",
+      "source_id": "again"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Know the individual movement pattern",
+      "body": [
+        "There is no one normal count. A reduction or change from the baby’s usual pattern is what matters.",
+        "RCOG does not recommend formal fetal movement counting to a set number because evidence is insufficient."
+      ],
+      "cite": [
+        "pattern",
+        "counts"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Seek maternity assessment immediately",
+      "body": [
+        "RCOG patient information advises attending a maternity department immediately if movements slow or change.",
+        "The Russian normal pregnancy guideline advises immediate contact with a specialised maternity hospital or antenatal clinic if activity or frequency seems reduced."
+      ],
+      "cite": [
+        "now",
+        "russian"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "At 34 weeks the baby is moving less than usual. What should the pregnant person do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Seek immediate maternity assessment"
+            },
+            {
+              "key": "B",
+              "text": "Wait for the next routine appointment"
+            },
+            {
+              "key": "C",
+              "text": "Wait overnight and count again"
+            }
+          ],
+          "correct": "A",
+          "explanation": "A clear reduction from the usual pattern warrants prompt assessment.",
+          "claim": "now"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Do not rely on home heartbeat monitoring",
+      "body": [
+        "Do not rely on a home fetal heartbeat device to assess wellbeing."
+      ],
+      "cite": [
+        "no-home"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "Movements are reduced but a home device seems to detect a heartbeat. Does that replace assessment?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, if a heartbeat can be heard"
+            },
+            {
+              "key": "B",
+              "text": "No, seek maternity assessment"
+            },
+            {
+              "key": "C",
+              "text": "Yes, if the device is new"
+            }
+          ],
+          "correct": "B",
+          "explanation": "A home heartbeat check alone cannot assess fetal wellbeing.",
+          "claim": "no-home"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Assess maternal and fetal findings",
+      "body": [
+        "Clinical assessment includes blood pressure, urinalysis and symphysis-fundal height if serial growth scans are not being performed."
+      ],
+      "cite": [
+        "assessment"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Use gestation to guide monitoring",
+      "body": [
+        "After confirming fetal viability, RCOG recommends arranging computerised CTG at 26 weeks and 0 days or later to look for acute compromise."
+      ],
+      "cite": [
+        "ctg"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Return with another episode",
+      "body": [
+        "A new episode after normal investigations is a new reason to contact the maternity unit for reassessment."
+      ],
+      "cite": [
+        "again"
+      ],
+      "checks": [
+        {
+          "id": "check-6",
+          "stem": "Yesterday’s assessment was normal, but movements are reduced again today. What now?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Use yesterday’s result as reassurance until the next visit"
+            },
+            {
+              "key": "B",
+              "text": "Wait until there are no movements at all"
+            },
+            {
+              "key": "C",
+              "text": "Contact maternity services again for reassessment"
+            }
+          ],
+          "correct": "C",
+          "explanation": "A normal earlier assessment does not remove the need to assess a new episode.",
+          "claim": "again"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "obstetrics",
+  "source": {
+    "title": "Минздрав России: Нормальная беременность, 288_2 (2023)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=288_2&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "2.2, действия при субъективном снижении шевелений"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

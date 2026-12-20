@@ -1,0 +1,255 @@
+{
+  "slug": "developmental-milestones",
+  "subject_slug": "pediatrics",
+  "topic_slug": "developmental-milestones",
+  "title": "Developmental regression and possible autism",
+  "summary": "Distinguish loss of acquired skills from delay and choose the referral route.",
+  "minutes": 8,
+  "sources": {
+    "listen": {
+      "title": "NICE CG128: Autism spectrum disorder in under 19s",
+      "url": "https://www.nice.org.uk/guidance/cg128/chapter/recommendations",
+      "language": "en",
+      "section": "1.2, take concerns seriously"
+    },
+    "features": {
+      "title": "Минздрав России: Расстройства аутистического спектра, 594_3 (2024)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_484575/41ecbc3aacdf5327d503004a3d4be88786e29207/",
+      "language": "ru",
+      "section": "1.6, социальное взаимодействие и коммуникация"
+    },
+    "under-three": {
+      "title": "NICE CG128: Autism spectrum disorder in under 19s",
+      "url": "https://www.nice.org.uk/guidance/cg128/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.1, language or social regression under age 3"
+    },
+    "other-route": {
+      "title": "NICE CG128: Autism spectrum disorder in under 19s",
+      "url": "https://www.nice.org.uk/guidance/cg128/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.2, older language regression and motor regression"
+    },
+    "settings": {
+      "title": "NICE CG128: Autism spectrum disorder in under 19s",
+      "url": "https://www.nice.org.uk/guidance/cg128/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.3, factors to consider for possible autism"
+    },
+    "information": {
+      "title": "NICE CG128: Autism spectrum disorder in under 19s",
+      "url": "https://www.nice.org.uk/guidance/cg128/chapter/recommendations",
+      "language": "en",
+      "section": "1.4.5, seek additional information if needed"
+    },
+    "sensory": {
+      "title": "NICE CG128: Autism spectrum disorder in under 19s",
+      "url": "https://www.nice.org.uk/guidance/cg128/chapter/recommendations",
+      "language": "en",
+      "section": "1.4, include hearing and vision assessment findings"
+    },
+    "tool": {
+      "title": "NICE CG128: Autism spectrum disorder in under 19s",
+      "url": "https://www.nice.org.uk/guidance/cg128/chapter/recommendations",
+      "language": "en",
+      "section": "1.5, do not diagnose from one tool"
+    }
+  },
+  "claims": {
+    "listen": {
+      "text": "Take parental or carer concerns about development seriously even if others have not noticed the same concerns.",
+      "quote": "Always take parents' or carers' concerns and, if appropriate, the child's or young person's concerns, about behaviour or development seriously, even if these are not shared by others. [2011]",
+      "source_id": "listen"
+    },
+    "features": {
+      "text": "The Russian autism guidance describes reduced use of gaze and gestures during interaction in young children as possible features.",
+      "quote": "малая способность использовать зрительный контакт, жестикуляцию, мимику и позу для регуляции социального взаимодействия",
+      "source_id": "features"
+    },
+    "under-three": {
+      "text": "NICE recommends referral to the autism team when a child younger than three loses language or social skills.",
+      "quote": "Refer children younger than 3 years to the autism team if there is regression in language or social skills. [2011]",
+      "source_id": "under-three"
+    },
+    "other-route": {
+      "text": "Refer first to paediatrics or paediatric neurology for language regression in children older than three, or motor regression at any age.",
+      "quote": "Refer first to a paediatrician or paediatric neurologist (who can refer to the autism team if necessary) children and young people:\n\n- older than 3 years with regression in language \n- of any age with regression in motor skills. [2011]",
+      "source_id": "other-route"
+    },
+    "settings": {
+      "text": "Consider duration and severity and whether features are present in more than one setting.",
+      "quote": "- the severity and duration of the features suggesting possible autism\n- the extent to which the features suggesting possible autism are present across different settings (for example, home and school)",
+      "source_id": "settings"
+    },
+    "information": {
+      "text": "If information is insufficient, gather relevant professional reports and seek school or other agency information with appropriate consent.",
+      "quote": "gather any available information from healthcare professionals. With consent from parents or carers and, if appropriate, the child or young person, seek information from schools or other agencies.",
+      "source_id": "information"
+    },
+    "sensory": {
+      "text": "Gather relevant existing hearing and vision assessment results as part of the diagnostic referral pathway.",
+      "quote": "- gather any additional health or social care information, including results from hearing and vision assessments. [2011]",
+      "source_id": "sensory"
+    },
+    "tool": {
+      "text": "Do not diagnose autism using an autism-specific tool alone.",
+      "quote": "Do not rely on any autism-specific diagnostic tool alone to diagnose autism. [2011]",
+      "source_id": "tool"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Take the family’s concerns seriously",
+      "body": [
+        "Take parental or carer concerns about development seriously even if others have not noticed the same concerns.",
+        "The Russian autism guidance describes reduced use of gaze and gestures during interaction in young children as possible features."
+      ],
+      "cite": [
+        "listen",
+        "features"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Recognise language or social regression under age three",
+      "body": [
+        "NICE recommends referral to the autism team when a child younger than three loses language or social skills."
+      ],
+      "cite": [
+        "under-three"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "A two-year-old stops using words and gestures they previously used socially. What route does NICE recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Autism team"
+            },
+            {
+              "key": "B",
+              "text": "Routine review only after school starts"
+            },
+            {
+              "key": "C",
+              "text": "No referral if a questionnaire is normal"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Loss of acquired language or social skills below age three meets the referral criterion.",
+          "claim": "under-three"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Use the paediatric route for motor regression",
+      "body": [
+        "Refer first to paediatrics or paediatric neurology for language regression in children older than three, or motor regression at any age."
+      ],
+      "cite": [
+        "other-route"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "A child loses previously acquired motor skills. Who should assess first under NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for a school assessment alone"
+            },
+            {
+              "key": "B",
+              "text": "Paediatrician or paediatric neurologist"
+            },
+            {
+              "key": "C",
+              "text": "No assessment if language is unchanged"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Motor regression at any age follows the paediatric or paediatric neurology route.",
+          "claim": "other-route"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Check how features vary across settings",
+      "body": [
+        "Consider duration and severity and whether features are present in more than one setting."
+      ],
+      "cite": [
+        "settings"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Gather additional information with consent",
+      "body": [
+        "If information is insufficient, gather relevant professional reports and seek school or other agency information with appropriate consent.",
+        "Gather relevant existing hearing and vision assessment results as part of the diagnostic referral pathway."
+      ],
+      "cite": [
+        "information",
+        "sensory"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Do not diagnose from a single result",
+      "body": [
+        "Do not diagnose autism using an autism-specific tool alone."
+      ],
+      "cite": [
+        "tool"
+      ],
+      "checks": [
+        {
+          "id": "check-6",
+          "stem": "Can one autism-specific diagnostic tool establish autism on its own?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, regardless of history"
+            },
+            {
+              "key": "B",
+              "text": "Yes, provided parents agree with the score"
+            },
+            {
+              "key": "C",
+              "text": "No, use it as part of a wider assessment"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The tool does not replace clinical assessment.",
+          "claim": "tool"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "paediatrics",
+  "source": {
+    "title": "Минздрав России: Расстройства аутистического спектра, 594_3 (2024)",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_484575/41ecbc3aacdf5327d503004a3d4be88786e29207/",
+    "language": "ru",
+    "section": "1.6, социальное взаимодействие и коммуникация"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

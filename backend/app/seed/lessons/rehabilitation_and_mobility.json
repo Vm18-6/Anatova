@@ -1,0 +1,256 @@
+{
+  "slug": "rehabilitation-and-mobility",
+  "subject_slug": "orthopaedics",
+  "topic_slug": "rehabilitation-and-mobility",
+  "title": "Early rehabilitation after hip fracture surgery",
+  "summary": "Set early mobility goals, review progress and plan safe supported discharge.",
+  "minutes": 8,
+  "sources": {
+    "first": {
+      "title": "NICE CG124: Hip fracture management",
+      "url": "https://www.nice.org.uk/guidance/cg124/chapter/recommendations",
+      "language": "en",
+      "section": "1.7.1, physiotherapy assessment and mobilisation after surgery"
+    },
+    "russian": {
+      "title": "Минздрав России: Переломы проксимального отдела бедренной кости, 980_1 (2025), раздел 4",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-perelomy-proksimalnogo-otdela-bedrennoi-kosti/klinicheskie-rekomendatsii/4/",
+      "language": "ru",
+      "section": "4, активизация в течение первых 24 часов"
+    },
+    "daily": {
+      "title": "NICE CG124: Hip fracture management",
+      "url": "https://www.nice.org.uk/guidance/cg124/chapter/recommendations",
+      "language": "en",
+      "section": "1.7.2, daily mobilisation and review"
+    },
+    "weight": {
+      "title": "NICE CG124: Hip fracture management",
+      "url": "https://www.nice.org.uk/guidance/cg124/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.1, weight-bearing aim of surgery"
+    },
+    "goals": {
+      "title": "NICE CG124: Hip fracture management",
+      "url": "https://www.nice.org.uk/guidance/cg124/chapter/recommendations",
+      "language": "en",
+      "section": "1.8.1, individual rehabilitation goals"
+    },
+    "team": {
+      "title": "NICE CG124: Hip fracture management",
+      "url": "https://www.nice.org.uk/guidance/cg124/chapter/recommendations",
+      "language": "en",
+      "section": "1.8.1, coordinated multidisciplinary review"
+    },
+    "discharge": {
+      "title": "NICE CG124: Hip fracture management",
+      "url": "https://www.nice.org.uk/guidance/cg124/chapter/recommendations",
+      "language": "en",
+      "section": "1.8.4, early supported discharge criteria"
+    },
+    "care-home": {
+      "title": "NICE CG124: Hip fracture management",
+      "url": "https://www.nice.org.uk/guidance/cg124/chapter/recommendations",
+      "language": "en",
+      "section": "1.8.6, include people from care homes"
+    }
+  },
+  "claims": {
+    "first": {
+      "text": "NICE recommends physiotherapy assessment and mobilisation on the day after surgery unless medically or surgically contraindicated.",
+      "quote": "Offer people a physiotherapy assessment and, unless medically or surgically contraindicated, mobilisation on the day after surgery. [2011]",
+      "source_id": "first"
+    },
+    "russian": {
+      "text": "Russian guidance recommends starting postoperative mobilisation within 24 hours.",
+      "quote": "- Активизацию пациента рекомендуется начать в течение 24-х часов после операции [128, 141].",
+      "source_id": "russian"
+    },
+    "daily": {
+      "text": "Offer mobilisation at least daily and review regularly with physiotherapy.",
+      "quote": "Offer people mobilisation at least once a day and ensure regular physiotherapy review. [2011]",
+      "source_id": "daily"
+    },
+    "weight": {
+      "text": "NICE sets unrestricted immediate postoperative weight-bearing as a surgical aim, not as a blanket instruction to disregard individual orders.",
+      "quote": "Operate on people with the aim to allow them to fully weight bear (without restriction) in the immediate postoperative period. [2011]",
+      "source_id": "weight"
+    },
+    "goals": {
+      "text": "Agree early goals for mobility and independence, including return to the previous place of residence where feasible.",
+      "quote": "- early identification of individual goals for multidisciplinary rehabilitation to recover mobility and independence, and to facilitate return to pre‑fracture residence and long-term wellbeing",
+      "source_id": "goals"
+    },
+    "team": {
+      "text": "Continue coordinated orthogeriatric and multidisciplinary review throughout rehabilitation.",
+      "quote": "- continued, coordinated, orthogeriatric and multidisciplinary review",
+      "source_id": "team"
+    },
+    "discharge": {
+      "text": "Early supported discharge requires medical stability, ability to participate in rehabilitation and ability to transfer and mobilise short distances, with rehabilitation still needed.",
+      "quote": "- is medically stable and\n- has the mental ability to participate in continued rehabilitation and\n- is able to transfer and mobilise short distances and\n- has not yet achieved their full rehabilitation potential, as discussed with the person, carer and family. [2011]",
+      "source_id": "discharge"
+    },
+    "care-home": {
+      "text": "Do not exclude care-home residents from hospital or community rehabilitation or early supported discharge programmes.",
+      "quote": "People admitted from care or nursing homes should not be excluded from rehabilitation programmes in the community or hospital, or as part of an early supported discharge programme. [2011]",
+      "source_id": "care-home"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Start mobilisation early when safe",
+      "body": [
+        "NICE recommends physiotherapy assessment and mobilisation on the day after surgery unless medically or surgically contraindicated.",
+        "Russian guidance recommends starting postoperative mobilisation within 24 hours."
+      ],
+      "cite": [
+        "first",
+        "russian"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "An adult is medically stable after hip fracture surgery and has no surgical restriction on mobilisation. When does NICE recommend trying mobilisation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "On the day after surgery"
+            },
+            {
+              "key": "B",
+              "text": "Only after hospital discharge"
+            },
+            {
+              "key": "C",
+              "text": "After several weeks of bed rest"
+            }
+          ],
+          "correct": "A",
+          "explanation": "NICE pairs early mobilisation with physiotherapy assessment.",
+          "claim": "first"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Check the individual weight-bearing plan",
+      "body": [
+        "NICE sets unrestricted immediate postoperative weight-bearing as a surgical aim, not as a blanket instruction to disregard individual orders.",
+        "The Russian interval is measured from surgery; NICE phrases its goal as the day after surgery and explicitly gives contraindications."
+      ],
+      "cite": [
+        "weight"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Mobilise daily and review progress",
+      "body": [
+        "Offer mobilisation at least daily and review regularly with physiotherapy."
+      ],
+      "cite": [
+        "daily"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "Once mobilising, how often should the patient be offered mobilisation under NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Once a week"
+            },
+            {
+              "key": "B",
+              "text": "At least daily"
+            },
+            {
+              "key": "C",
+              "text": "Only on discharge day"
+            }
+          ],
+          "correct": "B",
+          "explanation": "NICE recommends daily mobilisation and regular physiotherapy review.",
+          "claim": "daily"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Set goals with the team",
+      "body": [
+        "Agree early goals for mobility and independence, including return to the previous place of residence where feasible.",
+        "Continue coordinated orthogeriatric and multidisciplinary review throughout rehabilitation."
+      ],
+      "cite": [
+        "goals",
+        "team"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Check readiness for supported discharge",
+      "body": [
+        "Early supported discharge requires medical stability, ability to participate in rehabilitation and ability to transfer and mobilise short distances, with rehabilitation still needed."
+      ],
+      "cite": [
+        "discharge"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Which finding supports early discharge with continued team rehabilitation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Unstable medical status"
+            },
+            {
+              "key": "B",
+              "text": "Inability to transfer or mobilise short distances"
+            },
+            {
+              "key": "C",
+              "text": "Medical stability and ability to transfer, mobilise short distances and participate"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Physical and medical readiness must be assessed alongside the continued need for rehabilitation.",
+          "claim": "discharge"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Keep rehabilitation available to care-home residents",
+      "body": [
+        "Do not exclude care-home residents from hospital or community rehabilitation or early supported discharge programmes."
+      ],
+      "cite": [
+        "care-home"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "orthopaedics",
+  "source": {
+    "title": "Минздрав России: Переломы проксимального отдела бедренной кости, 980_1 (2025), раздел 4",
+    "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-perelomy-proksimalnogo-otdela-bedrennoi-kosti/klinicheskie-rekomendatsii/4/",
+    "language": "ru",
+    "section": "4, активизация в течение первых 24 часов"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
