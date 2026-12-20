@@ -40,3 +40,29 @@ def test_pack_au_visible_only_after_ordinary_admin_approval(client, admin, premi
     finally:
         db.execute(delete(Question).where(Question.id.in_(ids)))
         db.commit()
+
+
+def test_adult_sepsis_source_migration_preserves_draft_status_answers_and_bilingual_ids():
+    from importlib.util import module_from_spec, spec_from_file_location
+    from pathlib import Path
+    from sqlalchemy import update
+
+    path = Path(__file__).parents[1] / 'alembic' / 'versions' / '0070_correct_adult_sepsis_source.py'
+    spec = spec_from_file_location('adult_sepsis_source_migration', path)
+    edit = module_from_spec(spec)
+    spec.loader.exec_module(edit)
+    engine = create_engine('sqlite://')
+    Base.metadata.create_all(engine)
+    with engine.begin() as c:
+        ensure_outline(c)
+        stage(c)
+        q = Question.__table__
+        ids = [stable_id(BATCH, edit.CONCEPT, lang) for lang in LANGS]
+        rows = list(c.execute(select(q).where(q.c.id.in_(ids))).mappings())
+        for row in rows:
+            c.execute(update(q).where(q.c.id == row['id']).values(references=[{'url': edit.OLD_URL}, row['references'][1]]))
+        assert edit.replace_adult_source(c) == 2 and edit.replace_adult_source(c) == 0
+        before = {r['id']: {k: v for k, v in r.items() if k != 'updated_at'} for r in rows}
+        after = {r['id']: {k: v for k, v in r.items() if k != 'updated_at'} for r in c.execute(select(q).where(q.c.id.in_(ids))).mappings()}
+        assert after == before
+    engine.dispose()
