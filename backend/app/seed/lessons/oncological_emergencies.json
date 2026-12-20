@@ -1,0 +1,319 @@
+{
+  "slug": "oncological-emergencies",
+  "subject_slug": "oncology",
+  "topic_slug": "oncological-emergencies",
+  "title": "Suspected metastatic spinal cord compression",
+  "summary": "Recognise neurological warning signs, activate the oncology emergency pathway, and distinguish urgent MRI from the pain-only pathway.",
+  "minutes": 9,
+  "sources": {
+    "pain": {
+      "title": "NICE NG234: Spinal metastases and metastatic spinal cord compression",
+      "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.1 box 1, pain features suggesting spinal metastases"
+    },
+    "neuro": {
+      "title": "NICE NG234: Spinal metastases and metastatic spinal cord compression",
+      "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.1 box 1, symptoms and signs suggesting cord compression"
+    },
+    "emergency": {
+      "title": "NICE NG234: Spinal metastases and metastatic spinal cord compression",
+      "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.2, immediate oncology emergency escalation"
+    },
+    "pain-advice": {
+      "title": "NICE NG234: Spinal metastases and metastatic spinal cord compression",
+      "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.3, suspicious pain without cord-compression features"
+    },
+    "immobilise": {
+      "title": "NICE NG234: Spinal metastases and metastatic spinal cord compression",
+      "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations",
+      "language": "en",
+      "section": "1.4.1, immobilise when signs suggest spinal instability"
+    },
+    "mri-now": {
+      "title": "NICE NG234: Spinal metastases and metastatic spinal cord compression",
+      "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.2, MRI as soon as possible and within 24 hours"
+    },
+    "mri-week": {
+      "title": "NICE NG234: Spinal metastases and metastatic spinal cord compression",
+      "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.3, MRI within one week for suspected metastases without MSCC"
+    },
+    "whole": {
+      "title": "NICE NG234: Spinal metastases and metastatic spinal cord compression",
+      "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.5, whole-spine MRI sequences"
+    },
+    "ru-mri": {
+      "title": "Минздрав России: Множественная миелома, 144_2",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=144_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.4, МРТ при подозрении на компрессию в рекомендациях по миеломе"
+    },
+    "ct": {
+      "title": "NICE NG234: Spinal metastases and metastatic spinal cord compression",
+      "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.7, use CT when MRI is contraindicated"
+    },
+    "no-xray": {
+      "title": "NICE NG234: Spinal metastases and metastatic spinal cord compression",
+      "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations",
+      "language": "en",
+      "section": "1.5.9, plain X-ray is not a rule-out test"
+    },
+    "dex": {
+      "title": "NICE NG234: Spinal metastases and metastatic spinal cord compression",
+      "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations",
+      "language": "en",
+      "section": "1.8.1, prompt dexamethasone when there are neurological symptoms or signs"
+    },
+    "haem": {
+      "title": "NICE NG234: Spinal metastases and metastatic spinal cord compression",
+      "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations",
+      "language": "en",
+      "section": "1.8.6, haematology advice before corticosteroids in defined patients without neurological signs"
+    }
+  },
+  "claims": {
+    "pain": {
+      "text": "Severe unremitting, progressive, mechanical or sleep-disturbing back pain and local tenderness raise concern for spinal metastases.",
+      "quote": "- severe unremitting back pain \n- progressive back pain \n- mechanical pain (aggravated by standing, sitting or moving)\n- back pain aggravated by straining (for example, coughing, sneezing or bowel movements)\n- night-time back pain disturbing sleep\n- localised tenderness",
+      "source_id": "pain"
+    },
+    "neuro": {
+      "text": "New bowel or bladder dysfunction, gait disturbance, limb weakness, sensory changes or radicular pain can be signs of cord compression.",
+      "quote": "- bladder or bowel dysfunction\n- gait disturbance or difficulty walking\n- limb weakness\n- neurological signs of spinal cord or cauda equina compression\n- numbness, paraesthesia or sensory loss\n- radicular pain.",
+      "source_id": "neuro"
+    },
+    "emergency": {
+      "text": "Contact the MSCC coordinator immediately when a person with past or current cancer presents with signs or symptoms of cord compression.",
+      "quote": "Immediately contact the MSCC coordinator if a person with a past or current diagnosis of cancer presents with the symptoms or signs of cord compression listed in box 1. Treat this as an oncological emergency.",
+      "source_id": "emergency"
+    },
+    "pain-advice": {
+      "text": "With past or current cancer and pain suggesting spinal metastases, seek MSCC coordinator advice within 24 hours.",
+      "quote": "Seek advice through the MSCC coordinator (within 24 hours) if a person with a past or current diagnosis of cancer presents with pain with the characteristics suggesting spinal metastases listed in box 1.",
+      "source_id": "pain-advice"
+    },
+    "immobilise": {
+      "text": "Start immobilisation without delay, including during transfer, for suspected or confirmed MSCC with neurological signs suggesting instability.",
+      "quote": "Start immobilisation without delay (including for transfer to hospital) for people with:\n\n- suspected or confirmed MSCC and\n- neurological symptoms or signs suggesting spinal instability",
+      "source_id": "immobilise"
+    },
+    "mri-now": {
+      "text": "For suspected MSCC, MRI should be as soon as possible and always within 24 hours.",
+      "quote": "Offer an MRI scan to people with suspected MSCC (see recommendation 1.3.2), to be done:\n\n- as soon as possible (and always within 24 hours)",
+      "source_id": "mri-now"
+    },
+    "mri-week": {
+      "text": "If spinal metastases are suspected without concern for MSCC, NICE obtains MRI within one week.",
+      "quote": "Offer an MRI scan to guide treatment options for people with clinical suspicion of spinal metastases but without suspicion of MSCC (see recommendation 1.3.3), to be done: \n\n- within 1 week \n- at the local hospital.",
+      "source_id": "mri-week"
+    },
+    "whole": {
+      "text": "NICE includes sagittal imaging of the whole spine to identify spinal metastases.",
+      "quote": "sagittal T1 and/or short TI inversion recovery (STIR) sequences of the whole spine, to identify spinal metastases",
+      "source_id": "whole"
+    },
+    "ru-mri": {
+      "text": "The Russian myeloma guideline recommends MRI of all spinal regions and the pelvis in its suspected cord-compression context.",
+      "quote": "при подозрении на компрессию спинного мозга (для визуализации оболочек спинного мозга) рекомендуется выполнение магнитно-резонансной томографии всех отделов позвоночника и органов малого таза",
+      "source_id": "ru-mri"
+    },
+    "ct": {
+      "text": "If MRI is contraindicated, NICE uses CT.",
+      "quote": "If MRI is contraindicated, carry out a CT scan for people with suspected spinal metastases or MSCC.",
+      "source_id": "ct"
+    },
+    "no-xray": {
+      "text": "Plain spine X-rays should not be used to diagnose or rule out spinal metastases or MSCC.",
+      "quote": "Do not do a plain X-ray of the spine to diagnose or rule out spinal metastases or MSCC.",
+      "source_id": "no-xray"
+    },
+    "dex": {
+      "source_id": "dex",
+      "text": "NICE offers prompt dexamethasone for people with neurological symptoms or signs of MSCC.",
+      "quote": "For people with neurological symptoms or signs of MSCC:\n\n- Offer 16 mg of oral dexamethasone (or equivalent parenteral dose) as soon as possible."
+    },
+    "haem": {
+      "source_id": "haem",
+      "text": "For radiologically suspected lymphoma or myeloma with spinal metastases and no neurological symptoms or signs, NICE advises specialist haematology input before corticosteroids.",
+      "quote": "Seek specialist haematological advice before starting corticosteroid treatment for people presenting with radiologically suspected lymphoma or myeloma with spinal metastases without neurological symptoms or signs."
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Look for neurological change in a person with cancer",
+      "body": [
+        "With past or current cancer, ask about walking difficulty, limb weakness, sensory change, radicular pain and new bladder or bowel problems. Progressive or night-time back pain also raises concern for spinal metastases."
+      ],
+      "cite": [
+        "neuro",
+        "pain"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "emergency",
+      "title": "Activate the emergency route immediately",
+      "body": [
+        "Past or current cancer plus symptoms or signs of cord compression is an oncological emergency under NICE. Immediately contact the MSCC coordinator or local equivalent; do not wait for routine imaging or an outpatient visit."
+      ],
+      "cite": [
+        "emergency",
+        "neuro",
+        "dex"
+      ],
+      "checks": [
+        {
+          "id": "activate",
+          "stem": "A patient with a cancer history develops worsening back pain, leg weakness and new bladder dysfunction. What is the priority?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Obtain a routine spine radiograph first"
+            },
+            {
+              "key": "B",
+              "text": "Activate the emergency spinal cord compression pathway immediately"
+            },
+            {
+              "key": "C",
+              "text": "Wait one week for outpatient review"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Neurological signs with past or current cancer trigger immediate escalation.",
+          "claim": "emergency"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "transfer",
+      "title": "Protect the spine if instability is suspected",
+      "body": [
+        "When suspected or confirmed compression is accompanied by neurological findings suggesting instability, NICE starts immobilisation without delay, including for transport. This is part of the emergency pathway, not a substitute for assessment."
+      ],
+      "cite": [
+        "immobilise",
+        "emergency"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "imaging",
+      "title": "Arrange urgent MRI for suspected compression",
+      "body": [
+        "NICE obtains MRI as soon as possible and within 24 hours for suspected metastatic cord compression, including whole-spine sequences. The Russian myeloma guideline separately recommends imaging all spinal regions and the pelvis in its suspected-compression setting.",
+        "The 24-hour limit is a maximum, not a target to wait for. The pelvis recommendation is from the Russian myeloma guideline and is not a generic requirement for all cancer patients."
+      ],
+      "cite": [
+        "mri-now",
+        "whole",
+        "ru-mri"
+      ],
+      "checks": [
+        {
+          "id": "timing",
+          "stem": "When should MRI be performed for suspected metastatic spinal cord compression in the NICE pathway?",
+          "options": [
+            {
+              "key": "A",
+              "text": "As soon as possible and always within 24 hours"
+            },
+            {
+              "key": "B",
+              "text": "Within one week if leg weakness is present"
+            },
+            {
+              "key": "C",
+              "text": "Only after an outpatient visit"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Suspected compression uses the urgent MRI pathway.",
+          "claim": "mri-now"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "alternative",
+      "title": "Do not substitute plain radiography",
+      "body": [
+        "Plain radiographs cannot diagnose or exclude spinal metastases or cord compression in this pathway. If MRI is contraindicated, use CT according to NICE and coordinate the next step with the urgent spine or oncology team."
+      ],
+      "cite": [
+        "ct",
+        "no-xray",
+        "emergency"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "pain-only",
+      "title": "Use the separate pain-only pathway",
+      "body": [
+        "With cancer and suspicious spinal pain but no suspicion of compression, NICE seeks coordinator advice within 24 hours and obtains MRI within one week. If neurological signs appear, switch immediately to the metastatic cord compression emergency pathway."
+      ],
+      "cite": [
+        "pain",
+        "pain-advice",
+        "mri-week",
+        "emergency",
+        "haem"
+      ],
+      "checks": [
+        {
+          "id": "pain-only",
+          "stem": "Past cancer and suspicious spinal pain suggest metastases, but cord compression is not suspected. What is the NICE MRI window?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No imaging unless paralysis develops"
+            },
+            {
+              "key": "B",
+              "text": "Wait until the next annual review"
+            },
+            {
+              "key": "C",
+              "text": "Within one week"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The one-week MRI window applies only when cord compression is not suspected.",
+          "claim": "mri-week"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "oncology",
+  "source": {
+    "title": "Минздрав России: Множественная миелома, 144_2",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=144_2&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "2.4, МРТ при подозрении на компрессию в рекомендациях по миеломе"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
