@@ -1,0 +1,256 @@
+{
+  "slug": "hiv-reactive-screen",
+  "subject_slug": "infectious-diseases",
+  "topic_slug": "hiv",
+  "title": "Explain a reactive HIV screen confidentially",
+  "summary": "Explain that an existing reactive adult screening result is preliminary and arrange clinician-led confirmation and follow-up.",
+  "minutes": 8,
+  "sources": {
+    "preliminary": {
+      "title": "Минздрав России: ВИЧ-инфекция у взрослых, 79_2, подтверждение результата",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-vich-infektsiia-u-vzroslykh-utv-minzdravom/klinicheskie-rekomendatsii/2/2.3-laboratornaia-diagnostika/",
+      "language": "ru",
+      "section": "2.3, подтверждение результата"
+    },
+    "private": {
+      "title": "Федеральный закон РФ № 323-ФЗ, статья 13, врачебная тайна",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_121895/9f906d460f9454a8a0d290738d9fc2798c1e865a/",
+      "language": "ru",
+      "section": "Статья 13, ч. 1, врачебная тайна"
+    },
+    "respect": {
+      "title": "ECDC: European standards of HIV prevention and care, module on HIV testing",
+      "url": "https://www.ecdc.europa.eu/sites/default/files/documents/European-Standards-of-HIV-prevention-and-Care-Module-on-HIV-testing.pdf",
+      "language": "en",
+      "section": "6.2, confidential and non-stigmatising services"
+    },
+    "prompt": {
+      "title": "ECDC: European standards of HIV prevention and care, module on HIV testing",
+      "url": "https://www.ecdc.europa.eu/sites/default/files/documents/European-Standards-of-HIV-prevention-and-Care-Module-on-HIV-testing.pdf",
+      "language": "en",
+      "section": "5.2, timely confirmation after a reactive screen"
+    },
+    "link": {
+      "title": "ECDC: European standards of HIV prevention and care, module on HIV testing",
+      "url": "https://www.ecdc.europa.eu/sites/default/files/documents/European-Standards-of-HIV-prevention-and-Care-Module-on-HIV-testing.pdf",
+      "language": "en",
+      "section": "5, pathways from testing services to clinical care"
+    },
+    "support": {
+      "title": "ECDC: European standards of HIV prevention and care, module on HIV testing",
+      "url": "https://www.ecdc.europa.eu/sites/default/files/documents/European-Standards-of-HIV-prevention-and-Care-Module-on-HIV-testing.pdf",
+      "language": "en",
+      "section": "5.1, peer support and relevant information"
+    },
+    "protected": {
+      "title": "ECDC: European standards of HIV prevention and care, module on HIV testing",
+      "url": "https://www.ecdc.europa.eu/sites/default/files/documents/European-Standards-of-HIV-prevention-and-Care-Module-on-HIV-testing.pdf",
+      "language": "en",
+      "section": "7.1, confidentiality of collected information"
+    },
+    "record": {
+      "title": "Минздрав России: ВИЧ-инфекция у взрослых, 79_2, обоснование диагноза",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_481674/9a2273043a5d72aabb2e7417f54e43b9dd6ea906/",
+      "language": "ru",
+      "section": "Обоснование диагноза, документирование"
+    }
+  },
+  "claims": {
+    "preliminary": {
+      "text": "An existing reactive HIV screening result is preliminary, not a confirmed HIV diagnosis; Russian guidance requires confirmation.",
+      "quote": "Для подтверждения результатов в отношении ВИЧ рекомендуется применять подтверждающие тесты",
+      "source_id": "preliminary"
+    },
+    "private": {
+      "text": "Russian law treats information obtained in medical assessment as confidential medical information, including a result discussed before diagnosis is confirmed.",
+      "quote": "1. Сведения о факте обращения гражданина за оказанием медицинской помощи, состоянии его здоровья и диагнозе, иные сведения, полученные при его медицинском обследовании и лечении, составляют врачебную тайну.",
+      "source_id": "private"
+    },
+    "respect": {
+      "text": "Discuss the result with the patient privately and use neutral, non-stigmatising language.",
+      "quote": "in a non-judgmental and non-stigmatising manner, ensuring the confidentiality of the clients",
+      "source_id": "respect"
+    },
+    "prompt": {
+      "text": "The ECDC service standard calls for a prompt offer of confirmation after a reactive result. Follow the clinician-led confirmation pathway in the applicable setting.",
+      "quote": "A confirmatory test should be offered within 5 working days of a reactive HIV test",
+      "source_id": "prompt"
+    },
+    "link": {
+      "text": "Give the patient a clear follow-up route rather than leaving them to interpret or act on the result alone.",
+      "quote": "ensure pathways are in place from all testing sites to care facilities for timely initiation of care and treatment",
+      "source_id": "link"
+    },
+    "support": {
+      "text": "Offer appropriate information and access to support along the referral pathway.",
+      "quote": "support/navigators and relevant health information",
+      "source_id": "support"
+    },
+    "protected": {
+      "text": "Keep records and result communications confidential under the applicable local rules.",
+      "quote": "All data collected should be treated as confidential",
+      "source_id": "protected"
+    },
+    "record": {
+      "text": "The Russian recommendation calls for documenting an established diagnosis and its justification; a preliminary result should not be recorded as a confirmed diagnosis.",
+      "quote": "При постановке диагноза ВИЧ инфекции в медицинскую документацию записывают диагноз и его обоснование.",
+      "source_id": "record"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Distinguish a screening result from a diagnosis",
+      "body": [
+        "An existing reactive HIV screening result is preliminary, not a confirmed HIV diagnosis; Russian guidance requires confirmation.",
+        "The Russian Ministry clinical guideline covers confirmation of a screening result. Article 13 of Russian federal law covers medical confidentiality; ECDC supplies service standards. This lesson concerns an existing result, the patient conversation and follow-up. It does not teach how to perform a test."
+      ],
+      "cite": [
+        "preliminary"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "An adult asks whether their reactive HIV screening result means they definitely have HIV. What is the correct response?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The screening result is preliminary and requires clinical confirmation"
+            },
+            {
+              "key": "B",
+              "text": "This result alone is a confirmed diagnosis"
+            },
+            {
+              "key": "C",
+              "text": "There is nothing to follow up"
+            }
+          ],
+          "correct": "A",
+          "explanation": "A reactive screen warrants confirmation rather than a premature diagnosis.",
+          "claim": "preliminary"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Choose a private and respectful way to talk",
+      "body": [
+        "Russian law treats information obtained in medical assessment as confidential medical information, including a result discussed before diagnosis is confirmed.",
+        "Discuss the result with the patient privately and use neutral, non-stigmatising language."
+      ],
+      "cite": [
+        "private",
+        "respect"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "How should a clinician give this preliminary result to the adult?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Aloud in a shared waiting area"
+            },
+            {
+              "key": "B",
+              "text": "Privately, using neutral and respectful language"
+            },
+            {
+              "key": "C",
+              "text": "Through an unapproved third party for convenience"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The communication must preserve confidentiality and avoid stigma.",
+          "claim": "respect"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Arrange prompt clinician-led confirmation",
+      "body": [
+        "The ECDC operational standard calls for a prompt offer of confirmation after a reactive result; follow the clinician-led confirmation pathway in the applicable setting."
+      ],
+      "cite": [
+        "prompt"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Explain how follow-up will happen",
+      "body": [
+        "Give the patient a clear follow-up route rather than leaving them to interpret or act on the result alone."
+      ],
+      "cite": [
+        "link"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "After explaining the reactive screen, what part of the conversation helps ensure that care continues?",
+          "options": [
+            {
+              "key": "A",
+              "text": "End the discussion without a plan"
+            },
+            {
+              "key": "B",
+              "text": "Ask the patient to decide whether the preliminary result is a diagnosis"
+            },
+            {
+              "key": "C",
+              "text": "Explain how clinician-led confirmation and follow-up will be arranged"
+            }
+          ],
+          "correct": "C",
+          "explanation": "A clear linkage plan helps the patient get timely follow-up.",
+          "claim": "link"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Offer information and support",
+      "body": [
+        "Offer appropriate information and access to support along the referral pathway."
+      ],
+      "cite": [
+        "support"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Keep the record confidential and accurate",
+      "body": [
+        "Keep records and result communications confidential under the applicable local rules.",
+        "The Russian recommendation calls for documenting an established diagnosis and its justification; a preliminary result should not be recorded as a confirmed diagnosis."
+      ],
+      "cite": [
+        "protected",
+        "record"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "infectious diseases",
+  "source": {
+    "title": "Минздрав России: ВИЧ-инфекция у взрослых, 79_2, подтверждение результата",
+    "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-vich-infektsiia-u-vzroslykh-utv-minzdravom/klinicheskie-rekomendatsii/2/2.3-laboratornaia-diagnostika/",
+    "language": "ru",
+    "section": "2.3, подтверждение результата"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
