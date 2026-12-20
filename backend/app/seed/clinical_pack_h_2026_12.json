@@ -1,0 +1,69 @@
+[
+  {
+    "concept": "primary-care-recurrent-falls-check-orthostatic-blood-pressure",
+    "subject": "internal-medicine",
+    "topic": "geriatric-syndromes-and-falls",
+    "skill": "Include orthostatic blood-pressure assessment in the evaluation of recurrent falls in an older adult",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {"title": "Минздрав России: Старческая астения", "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=613_2&op=GetClinrecPdf", "section": "2.2. Физикальное обследование: ортостатическая проба", "version": "2024, 613_2", "region": "RU", "evidence": "Include blood-pressure and pulse measurement with an orthostatic test in older people, especially those with frailty."},
+      {"title": "NICE NG249: Falls assessment and prevention", "url": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations", "section": "1.1.3 and 1.2.1–1.2.2, Comprehensive falls assessment", "version": "NG249, 2025", "region": "UK", "evidence": "Two or more falls in the previous year warrant comprehensive assessment, which includes a cardiovascular examination with lying and standing blood pressure where appropriate."}
+    ],
+    "en": {
+      "stem": "A 79-year-old with frailty has fallen twice in three months and sometimes feels lightheaded when standing. There is no acute injury or current instability. A comprehensive falls assessment is underway in primary care. Which cardiovascular check is particularly relevant to these episodes?",
+      "options": ["Measure blood pressure only while the patient is seated", "Skip cardiovascular assessment because there was no loss of consciousness", "Measure blood pressure lying and after standing, with support and supervision as needed", "Order a routine exercise stress test without first assessing postural symptoms"],
+      "explanation": "Lightheadedness on standing and recurrent falls make orthostatic hypotension an important possibility. A supervised lying-to-standing blood pressure assessment can identify a postural fall in blood pressure that a single seated reading may miss. Interpret the result as part of a broader assessment, including medicines, gait, balance and other risks."
+    },
+    "ru": {
+      "stem": "У пациента 79 лет со старческой астенией было два падения за три месяца. Иногда при вставании у него возникает головокружение. Острой травмы и признаков нестабильного состояния сейчас нет. В поликлинике начата комплексная оценка риска падений. Какое исследование сердечно-сосудистой системы особенно полезно в этой ситуации?",
+      "options": ["Измерить давление только в положении сидя", "Не обследовать сердечно-сосудистую систему, поскольку потери сознания не было", "Измерить давление лёжа и после вставания, при необходимости обеспечивая опору и наблюдение", "Сразу назначить плановую нагрузочную пробу без оценки симптомов при вставании"],
+      "explanation": "Головокружение при вставании и повторные падения заставляют предположить ортостатическую гипотонию. Контролируемое измерение давления лёжа и после вставания позволяет выявить снижение давления, которое можно пропустить при однократном измерении сидя. Результат оценивают вместе с другими факторами риска, в том числе лекарствами, походкой и равновесием."
+    }
+  },
+  {
+    "concept": "oncology-febrile-neutropenia-urgent-empiric-antibiotics",
+    "subject": "oncology",
+    "topic": "oncological-emergencies",
+    "skill": "Treat febrile neutropenia after cytotoxic chemotherapy as an emergency",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {"title": "RUSSCO: Фебрильная нейтропения", "url": "https://www.rosoncoweb.ru/standarts/RUSSCO/2025/2025-2-04.pdf", "section": "2. Эмпирическая антибиотикотерапия", "version": "2025, 15(3s2), doi:10.18027/2224-5057-2025-15-3s2-2-04", "region": "RU", "evidence": "Begin empiric antibiotic treatment as early as possible, usually immediately after blood cultures are drawn."},
+      {"title": "Минздрав России: Рак носоглотки", "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=535_3&op=GetClinrecPdf", "section": "Поддерживающая терапия: фебрильная нейтропения и инфекционные осложнения", "version": "2026, 535_3", "region": "RU", "evidence": "Recommends prevention and treatment of febrile neutropenia and infectious complications during cancer care."},
+      {"title": "NICE CG151: Neutropenic sepsis", "url": "https://www.nice.org.uk/guidance/cg151/chapter/1-Recommendations", "section": "1.4.1.1, Initial assessment and treatment", "version": "CG151, 2012", "region": "UK", "evidence": "Treat suspected neutropenic sepsis as an acute medical emergency and give empiric antibiotics immediately."}
+    ],
+    "en": {
+      "stem": "An adult receiving cytotoxic chemotherapy for nasopharyngeal cancer presents to the emergency department with a temperature of 38.6 °C and an absolute neutrophil count of 0.3 × 10⁹/L. Blood pressure is currently stable and there is no obvious source of infection. What is the most appropriate immediate management?",
+      "options": ["Activate the febrile neutropenia pathway and give empiric antibiotics promptly, obtaining cultures without delaying treatment", "Wait for culture results before giving antibiotics", "Give an antipyretic alone and arrange review the next day", "Delay antibiotics until a repeat blood count confirms the neutropenia"],
+      "explanation": "Fever with marked neutropenia after chemotherapy is an emergency even without an obvious focus or current hypotension. Start empiric antibacterial treatment promptly under the local neutropenic sepsis protocol. Obtain cultures promptly if this does not delay treatment, and reassess risk and possible sources in parallel. Do not wait for culture results or a repeat blood count."
+    },
+    "ru": {
+      "stem": "Взрослый пациент, получающий цитотоксическую химиотерапию по поводу рака носоглотки, поступил в приёмное отделение с температурой 38,6 °C и абсолютным числом нейтрофилов 0,3 × 10⁹/л. Артериальное давление пока стабильное, явного очага инфекции нет. Какова первоначальная тактика?",
+      "options": ["Начать лечение по неотложному протоколу фебрильной нейтропении, своевременно назначив эмпирические антибиотики и взяв материал на посев без задержки лечения", "Дождаться результатов посева перед назначением антибиотиков", "Ограничиться жаропонижающим и назначить осмотр на следующий день", "Отложить антибиотики до подтверждения нейтропении повторным анализом крови"],
+      "explanation": "Лихорадка на фоне выраженной нейтропении после химиотерапии требует неотложной помощи даже при отсутствии явного очага или гипотензии. Эмпирическую антибактериальную терапию начинают без промедления по местному протоколу. Материал для посева берут своевременно, если это не задерживает введение антибиотика. Параллельно оценивают риски и ищут очаг инфекции. Ждать результата посева или повторного анализа не следует."
+    }
+  },
+  {
+    "concept": "critical-care-septic-shock-first-line-vasopressor",
+    "subject": "anaesthesia-critical-care",
+    "topic": "shock-and-haemodynamic-support",
+    "skill": "Select the initial vasopressor for an adult with septic shock",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {"title": "Минздрав России: Сепсис (у взрослых)", "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=898_1&op=GetClinrecPdf", "section": "3.4.3. Вазопрессорная терапия", "version": "2024, 898_1", "region": "RU", "evidence": "Recommend norepinephrine as the first-line vasopressor for adult septic shock."},
+      {"title": "Surviving Sepsis Campaign (SCCM and ESICM), adult guidelines", "url": "https://survivingsepsis.org/guidelines-and-resources/surviving-sepsis-campaign-adult-guidelines", "section": "IV vasopressors, first-line agent", "version": "2026 adult guidance", "region": "International", "evidence": "Use norepinephrine as the first-line vasopressor over dopamine or epinephrine in adult septic shock."}
+    ],
+    "en": {
+      "stem": "An adult with septic shock remains hypotensive with signs of poor perfusion despite initial crystalloid resuscitation. The team is reassessing volume status and treating the infection. There is no separate indication for a different vasoactive drug. Which vasopressor is the preferred first-line agent?",
+      "options": ["Dopamine", "Norepinephrine", "Epinephrine", "Vasopressin alone"],
+      "explanation": "Norepinephrine is the preferred first-line vasopressor for adult septic shock. Vasopressin can be added if support remains inadequate; other agents are chosen according to the clinical response and local critical-care protocol. Vasopressor support is part of resuscitation and does not replace infection treatment or source control."
+    },
+    "ru": {
+      "stem": "У взрослого пациента с септическим шоком после начальной инфузии кристаллоидов сохраняются артериальная гипотензия и признаки недостаточной перфузии. Команда повторно оценивает волемический статус и лечит инфекцию. Отдельных показаний к выбору другого вазоактивного препарата нет. Какой вазопрессор предпочтителен в первой линии?",
+      "options": ["Допамин", "Норэпинефрин (норадреналин)", "Эпинефрин (адреналин)", "Только вазопрессин"],
+      "explanation": "Норэпинефрин — предпочтительный вазопрессор первой линии при септическом шоке у взрослых. При недостаточной эффективности можно добавить вазопрессин; другие препараты выбирают по клинической динамике и местному протоколу интенсивной терапии. Вазопрессорная поддержка входит в комплекс реанимационных мероприятий и не заменяет лечение инфекции и контроль её источника."
+    }
+  }
+]
