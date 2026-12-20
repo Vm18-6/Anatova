@@ -1,0 +1,156 @@
+[
+  {
+    "concept": "inflammation-normal-ferritin-interpret-iron-indices",
+    "subject": "hematology",
+    "topic": "anaemia",
+    "skill": "Recognise that apparent normal ferritin during inflammation does not exclude iron deficiency",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "British Society of Gastroenterology: Management of iron deficiency anaemia in adults",
+        "url": "https://gut.bmj.com/content/70/11/2030",
+        "region": "UK",
+        "version": "BSG 2021",
+        "section": "Definitions, serum markers: ferritin as an acute-phase protein",
+        "evidence": "As SF is an acute phase protein, however, apparently normal levels may occur with iron deficiency in the context of an inflammatory disease process."
+      },
+      {
+        "title": "British Society of Gastroenterology: Management of iron deficiency anaemia in adults",
+        "url": "https://gut.bmj.com/content/70/11/2030",
+        "region": "UK",
+        "version": "BSG 2021",
+        "section": "Definitions, recommendation 4",
+        "evidence": "iron deficiency should be confirmed by iron studies prior to investigation. Serum ferritin is the single most useful marker of IDA, but other blood tests (eg, transferrin saturation) can be helpful if a false-normal ferritin is suspected"
+      },
+      {
+        "title": "Минздрав России: Железодефицитная анемия",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=669_2&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "Minzdrav iron deficiency anaemia 669_2",
+        "section": "2.3. Лабораторные диагностические исследования, показатели обмена железа",
+        "evidence": "исследование уровня ферритина в крови, исследование\n\nуровня трансферрина сыворотки крови, исследование железосвязывающей способность сыворотки (ОЖСС), исследование уровня железа сыворотки крови и исследование насыщения трансферрина железом (НТЖ) для верификации наличия абсолютного дефицита железа"
+      }
+    ],
+    "en": {
+      "stem": "An adult with active inflammatory disease has anaemia and a ferritin result within the laboratory reference range. Iron deficiency remains plausible. Which interpretation is best?",
+      "options": [
+        "Ferritin can appear normal during inflammation; interpret transferrin saturation and the wider iron studies in context",
+        "A normal ferritin rules out iron deficiency in all inflammatory conditions",
+        "Anaemia alone is sufficient to diagnose absolute iron deficiency",
+        "Measure serum iron alone and ignore the rest of the panel"
+      ],
+      "explanation": "Ferritin is an acute-phase marker and can be falsely normal. BSG advises using additional iron indices such as transferrin saturation if this is suspected. The Russian guideline likewise uses a panel including ferritin and transferrin saturation when investigating absolute iron deficiency."
+    },
+    "ru": {
+      "stem": "У взрослого с активным воспалительным заболеванием выявлена анемия, а ферритин находится в референсном диапазоне лаборатории. Дефицит железа по-прежнему возможен. Как интерпретировать результат?",
+      "options": [
+        "При воспалении ферритин может быть ложно нормальным; оцените насыщение трансферрина и другие показатели обмена железа с учётом клинической картины",
+        "Нормальный ферритин исключает дефицит железа при любом воспалении",
+        "Одной анемии достаточно для диагноза абсолютного дефицита железа",
+        "Достаточно определить только сывороточное железо и не учитывать остальные показатели"
+      ],
+      "explanation": "Ферритин относится к белкам острой фазы, поэтому его нормальное значение может быть ложным. BSG рекомендует учитывать дополнительные показатели, например насыщение трансферрина. Минздрав также включает ферритин и насыщение трансферрина в панель для оценки абсолютного дефицита железа."
+    }
+  },
+  {
+    "concept": "nice-unlikely-dvt-negative-ultrasound-after-positive-dimer",
+    "subject": "hematology",
+    "topic": "venous-thrombosis",
+    "skill": "Apply NICE rule-out actions after a negative proximal scan on the initially unlikely branch",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "NICE NG158: Venous thromboembolic diseases",
+        "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
+        "region": "UK",
+        "version": "NG158",
+        "section": "1.1.11, negative proximal scan after positive D-dimer on the unlikely branch",
+        "evidence": "If the proximal leg vein ultrasound scan is:\n\n- positive, follow the actions in recommendation 1.1.5 [2012]\n- negative, follow the actions in recommendation 1.1.7, that is:\n\n- stop interim therapeutic anticoagulation"
+      },
+      {
+        "title": "NICE NG158: Venous thromboembolic diseases",
+        "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
+        "region": "UK",
+        "version": "NG158",
+        "section": "1.1.6, likely DVT with positive D-dimer and negative first scan",
+        "evidence": "- offer a repeat proximal leg vein ultrasound scan 6 to 8 days later and"
+      },
+      {
+        "title": "Минздрав России: Тромбоз глубоких вен конечностей (960_1)",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=960_1&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "Minzdrav limb DVT 960_1",
+        "section": "Инструментальные исследования, повторное сканирование после отрицательного первичного исследования",
+        "evidence": "При наличии высокой клинической вероятности ТГВ и/или повышенного уровня Д-димера и при отрицательных результатах первичного ультразвукового исследования рекомендуется повторить дуплексное или триплексное сканирование вен нижних конечностей через 7 дней"
+      }
+    ],
+    "en": {
+      "stem": "An adult in the NICE DVT pathway has a two-level Wells score of 1, a positive D-dimer and a negative proximal leg-vein ultrasound. No new clinical concern has emerged. Which instruction applies to this branch?",
+      "options": [
+        "Diagnose DVT from the positive D-dimer despite negative imaging",
+        "Apply the 6-to-8-day repeat rule for the likely branch automatically",
+        "Follow the rule-out actions with alternative diagnoses and advice on when to seek help",
+        "Stop every anticoagulant irrespective of its original indication"
+      ],
+      "explanation": "NICE 1.1.11 returns this initially unlikely branch to the rule-out actions after a negative proximal scan. Its 6-to-8-day repeat scan is a separate likely-branch rule. The Russian repeat scan after seven days has its own trigger and is not substituted into the NICE pathway."
+    },
+    "ru": {
+      "stem": "В алгоритме NICE у взрослого 1 балл по двухуровневой шкале Уэллса, положительный Д-димер и отрицательное УЗИ проксимальных вен ноги. Новых настораживающих признаков нет. Какая тактика относится к этой ветке?",
+      "options": [
+        "Подтвердить ТГВ только по положительному Д-димеру, несмотря на отрицательное УЗИ",
+        "Автоматически повторить УЗИ через 6–8 дней по правилу ветки вероятного ТГВ",
+        "Перейти к действиям при исключении ТГВ: рассмотреть другие причины и объяснить, когда обращаться за помощью",
+        "Отменить все антикоагулянты независимо от исходного показания"
+      ],
+      "explanation": "После отрицательного УЗИ проксимальных вен в исходно маловероятной ветке NICE 1.1.11 отсылает к алгоритму исключения. Повторное УЗИ через 6–8 дней относится к отдельной ветке вероятного ТГВ. Российское правило повторного УЗИ через 7 дней имеет свои условия и не заменяет алгоритм NICE."
+    }
+  },
+  {
+    "concept": "suspected-sah-early-negative-radiologist-ct-no-routine-lp",
+    "subject": "neurology",
+    "topic": "headache",
+    "skill": "Apply NICE negative early CT qualifiers without dismissing the initial emergency or skipping senior review",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "NICE NG228: Subarachnoid haemorrhage caused by a ruptured aneurysm",
+        "url": "https://www.nice.org.uk/guidance/NG228/chapter/Recommendations",
+        "region": "UK",
+        "version": "NG228",
+        "section": "1.1.11, radiologist-reported negative CT within six hours",
+        "evidence": "done within 6 hours of symptom onset and reported and documented by a radiologist shows no evidence of a subarachnoid haemorrhage:\n\n- do not routinely offer a lumbar puncture\n- think about alternative diagnoses and discuss with a senior clinical decision-maker\n- seek advice from a specialist."
+      },
+      {
+        "title": "Минздрав России: Мигрень",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_489415/cfd695f70645e90d554ea78f7e9ebb2a9c8650d4/",
+        "region": "RU",
+        "version": "Minzdrav adult migraine 295_4",
+        "section": "6. Организация оказания медицинской помощи: показания для экстренной госпитализации",
+        "evidence": "1. Головная боль, сопровождающаяся изменением сознания;\n\n2. Головная боль, сопровождающаяся лихорадкой и менингеальными симптомами;\n\n3. Головная боль с нарастающей очаговой неврологической симптоматикой;"
+      }
+    ],
+    "en": {
+      "stem": "An adult is being assessed in hospital for suspected subarachnoid haemorrhage after a new thunderclap headache. Non-contrast CT was obtained 4 hours after symptom onset and the negative result is documented by a radiologist. What does the NICE pathway advise next?",
+      "options": [
+        "Offer lumbar puncture routinely because CT was obtained before 6 hours",
+        "Do not routinely offer lumbar puncture; consider alternatives with a senior clinician and seek specialist advice",
+        "Discharge automatically without considering other causes",
+        "Order lumbar puncture immediately because the CT was negative"
+      ],
+      "explanation": "Under NICE NG228, this early negative CT branch specifically requires scanning within 6 hours and a radiologist reporting and documenting the result. The next decision still includes senior discussion and specialist advice. Minzdrav emergency admission criteria for headache red flags address initial triage rather than specifying this investigation branch."
+    },
+    "ru": {
+      "stem": "В стационаре обследуют взрослого с подозрением на субарахноидальное кровоизлияние после новой громоподобной боли. КТ без контраста выполнена через 4 часа от начала симптомов, отрицательный результат документирован рентгенологом. Что дальше по NICE?",
+      "options": [
+        "Выполнить люмбальную пункцию всем, поскольку КТ проведена раньше 6 часов",
+        "Не выполнять люмбальную пункцию рутинно; обсудить альтернативы со старшим врачом и получить совет специалиста",
+        "Автоматически выписать пациента без оценки других причин",
+        "Немедленно выполнить люмбальную пункцию из-за отрицательной КТ"
+      ],
+      "explanation": "Эта ветка NICE NG228 требует КТ в пределах 6 часов и документированного заключения рентгенолога. Она сохраняет обсуждение с опытным врачом и консультацию специалиста. Критерии экстренной госпитализации Минздрава при опасных признаках относятся к первичной сортировке, а не к этому этапу обследования."
+    }
+  }
+]
