@@ -1,0 +1,298 @@
+{
+  "slug": "glaucoma-and-cataract",
+  "subject_slug": "ophthalmology",
+  "topic_slug": "glaucoma-and-cataract",
+  "title": "Suspected chronic open-angle glaucoma in adults",
+  "summary": "Use structural, functional and pressure findings together, and distinguish referral thresholds from diagnosis.",
+  "minutes": 9,
+  "sources": {
+    "definition": {
+      "title": "Минздрав России: Глаукома первичная открытоугольная, 96_2 (2024)",
+      "url": "https://medvestnik.ru/cr/96_2.html",
+      "language": "ru",
+      "section": "1.1, первичная открытоугольная глаукома как прогрессирующая оптиконейропатия"
+    },
+    "structure": {
+      "title": "Минздрав России: Глаукома первичная открытоугольная, 96_2 (2024)",
+      "url": "https://medvestnik.ru/cr/96_2.html",
+      "language": "ru",
+      "section": "2, структурные изменения, поле зрения и открытый угол"
+    },
+    "non-contact": {
+      "title": "NICE NG81: Glaucoma: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng81/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.2, non-contact tonometry alone"
+    },
+    "repeat": {
+      "title": "NICE NG81: Glaucoma: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng81/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.4, repeat measures unless urgent"
+    },
+    "referral": {
+      "title": "NICE NG81: Glaucoma: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng81/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.5, independent criteria for referral"
+    },
+    "fields": {
+      "title": "NICE NG81: Glaucoma: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng81/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.1, diagnostic fields and optic disc examination"
+    },
+    "measures": {
+      "title": "NICE NG81: Glaucoma: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng81/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.1, Goldmann IOP, gonioscopy and central corneal thickness"
+    },
+    "gonio": {
+      "title": "Минздрав России: Глаукома первичная открытоугольная, 96_2 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=96_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.4, роль гониоскопии"
+    },
+    "oct": {
+      "title": "Минздрав России: Глаукома первичная открытоугольная, 96_2 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=96_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.4, ограничение ОКТ"
+    },
+    "transmit": {
+      "title": "NICE NG81: Glaucoma: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng81/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.6, send test results with referral"
+    },
+    "low-pressure": {
+      "title": "Минздрав России: Глаукома первичная открытоугольная, 96_2 (2024)",
+      "url": "https://medvestnik.ru/cr/96_2.html",
+      "language": "ru",
+      "section": "1.1, формы ПОУГ с глаукомой низкого давления"
+    }
+  },
+  "claims": {
+    "definition": {
+      "text": "Primary open-angle glaucoma is a chronic progressive optic neuropathy.",
+      "quote": "Первичная открытоугольная глаукома (ПОУГ) – это хроническая прогрессирующая оптиконейропатия",
+      "source_id": "definition"
+    },
+    "structure": {
+      "text": "Look for optic disc and nerve fibre layer damage, corresponding typical visual field defects and an open angle on gonioscopy.",
+      "quote": "- структурные патологические изменения ДЗН и СНВС;\n- типичные дефекты ПЗ, соответствующие повреждению ДЗН и СНВС;\n- открытый УПК (подтвержденный гониоскопией).",
+      "source_id": "structure"
+    },
+    "non-contact": {
+      "text": "Do not base referral only on non-contact tonometry.",
+      "quote": "Do not base a decision to refer solely on IOP measurement using non-contact tonometry.",
+      "source_id": "non-contact"
+    },
+    "repeat": {
+      "text": "Consider repeating visual fields and IOP when confirming a defect or pressure of at least 24 mmHg, unless urgent or emergency referral is indicated.",
+      "quote": "Before deciding to refer, consider repeating visual field assessment and IOP measurement on another occasion to confirm a visual field defect or IOP of 24 mmHg or more, unless clinical circumstances indicate urgent or emergency referral is needed.",
+      "source_id": "repeat"
+    },
+    "referral": {
+      "text": "Refer for disc damage, a glaucomatous visual field defect or Goldmann-type IOP of 24 mmHg or higher under NICE.",
+      "quote": "- there is optic nerve head damage on stereoscopic slit lamp biomicroscopy or\n- there is a visual field defect consistent with glaucoma or\n- IOP is 24 mmHg or more using Goldmann‑type applanation tonometry. [2017]",
+      "source_id": "referral"
+    },
+    "fields": {
+      "text": "Specialist assessment includes central threshold automated perimetry and stereoscopic dilated optic nerve and fundus examination.",
+      "quote": "- visual field assessment using standard automated perimetry (central thresholding test), repeated if necessary to establish severity at diagnosis\n- optic nerve assessment and fundus examination using stereoscopic slit lamp biomicroscopy, with pupil dilatation",
+      "source_id": "fields"
+    },
+    "measures": {
+      "text": "Diagnostic assessment includes Goldmann tonometry, gonioscopy and central corneal thickness.",
+      "quote": "- IOP measurement using Goldmann applanation tonometry (slit lamp mounted)\n- peripheral anterior chamber configuration and depth assessments using gonioscopy\n- central corneal thickness (CCT) measurement. [2017]",
+      "source_id": "measures"
+    },
+    "gonio": {
+      "text": "Gonioscopy helps differentiate open-angle and angle-closure forms.",
+      "quote": "Гониоскопия позволяет провести дифференциальную диагностику между закрыто- и открытоугольной формами глаукомы",
+      "source_id": "gonio"
+    },
+    "oct": {
+      "text": "OCT data alone should not be interpreted as a final diagnosis.",
+      "quote": "Данные, полученные при помощи ОКТ, не следует трактовать как окончательный диагноз.",
+      "source_id": "oct"
+    },
+    "transmit": {
+      "text": "Include results from examinations and tests in the referral.",
+      "quote": "Provide results of all examinations and tests with the referral.",
+      "source_id": "transmit"
+    },
+    "low-pressure": {
+      "text": "Russian guidance includes a low-pressure form within primary open-angle glaucoma.",
+      "quote": "ПОУГ включает четыре клинико-патогенетические формы: псевдоэксфолиативную глаукому (ПЭГ), хроническую (простую), глаукому низкого давления (ГНД), пигментную глаукому (ПГ).",
+      "source_id": "low-pressure"
+    }
+  },
+  "steps": [
+    {
+      "id": "concept",
+      "title": "Think optic nerve, not pressure alone",
+      "body": [
+        "This lesson covers suspected chronic open-angle glaucoma. Primary open-angle glaucoma is progressive optic nerve disease. Pressure is relevant, but a reading below the usual referral threshold cannot rule out damage; the Russian guideline includes a low-pressure form."
+      ],
+      "cite": [
+        "definition",
+        "structure",
+        "low-pressure"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "case-finding",
+      "title": "Use credible primary eye care measurements",
+      "body": [
+        "Do not rely on an air-puff measurement alone. NICE uses Goldmann-type pressure measurement and considers repeating pressure and visual fields in non-urgent cases before referral. An urgent or emergency presentation should not wait for repeat testing."
+      ],
+      "cite": [
+        "non-contact",
+        "repeat",
+        "referral"
+      ],
+      "checks": [
+        {
+          "id": "tonometry",
+          "stem": "A single elevated air-puff reading is the only finding in a stable patient. How should it be used?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Diagnose glaucoma immediately"
+            },
+            {
+              "key": "B",
+              "text": "Do not base the referral decision on that reading alone"
+            },
+            {
+              "key": "C",
+              "text": "Dismiss the result and never reassess"
+            }
+          ],
+          "correct": "B",
+          "explanation": "NICE does not use non-contact tonometry alone to decide referral.",
+          "claim": "non-contact"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "refer",
+      "title": "Use the independent NICE referral triggers",
+      "body": [
+        "Refer for optic nerve head damage, a compatible visual field defect, or IOP at least 24 mmHg measured by Goldmann-type applanation. These are alternative referral triggers, not conditions that all have to be met. Include findings with the referral.",
+        "A pressure below 24 mmHg does not cancel referral for optic nerve damage or a compatible field defect."
+      ],
+      "cite": [
+        "referral",
+        "transmit",
+        "low-pressure"
+      ],
+      "checks": [
+        {
+          "id": "field",
+          "stem": "A repeatable glaucomatous field defect is present, but Goldmann IOP is 19 mmHg. What does NICE advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Do not refer unless IOP rises to 24 mmHg"
+            },
+            {
+              "key": "B",
+              "text": "Diagnose cataract on the pressure reading"
+            },
+            {
+              "key": "C",
+              "text": "Refer for diagnostic assessment"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The field defect is an independent reason for referral.",
+          "claim": "referral"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "diagnose",
+      "title": "Combine structure, function and angle",
+      "body": [
+        "Specialist assessment combines visual fields, optic disc assessment, Goldmann IOP, angle evaluation and central corneal thickness. Gonioscopy helps distinguish open-angle disease from angle closure."
+      ],
+      "cite": [
+        "fields",
+        "measures",
+        "gonio",
+        "structure"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "oct",
+      "title": "Interpret OCT alongside the examination",
+      "body": [
+        "OCT adds structural information, but Russian guidance says not to treat the result as the final diagnosis. Compare it with visual fields and the optic nerve examination."
+      ],
+      "cite": [
+        "oct",
+        "fields",
+        "structure"
+      ],
+      "checks": [
+        {
+          "id": "oct",
+          "stem": "An isolated OCT result is flagged as abnormal. What is the next interpretive step?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Compare it with the clinical and visual field findings"
+            },
+            {
+              "key": "B",
+              "text": "Declare glaucoma on OCT alone"
+            },
+            {
+              "key": "C",
+              "text": "Ignore the optic nerve examination"
+            }
+          ],
+          "correct": "A",
+          "explanation": "OCT supports structural assessment but does not settle the diagnosis alone.",
+          "claim": "oct"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "handover",
+      "title": "Keep referral and diagnosis distinct",
+      "body": [
+        "Document the measurement method, test results and reason for referral. The NICE pressure cutoff is a rule for referral, not a stand-alone diagnosis or a reason to ignore disc or field changes below the cutoff."
+      ],
+      "cite": [
+        "referral",
+        "transmit",
+        "low-pressure"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "ophthalmology",
+  "source": {
+    "title": "Минздрав России: Глаукома первичная открытоугольная, 96_2 (2024)",
+    "url": "https://medvestnik.ru/cr/96_2.html",
+    "language": "ru",
+    "section": "1.1, первичная открытоугольная глаукома как прогрессирующая оптиконейропатия"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
