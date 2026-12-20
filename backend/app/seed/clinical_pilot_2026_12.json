@@ -1,0 +1,134 @@
+[
+  {
+    "concept": "ped-bronchiolitis-no-routine-imaging",
+    "subject": "pediatrics",
+    "topic": "bronchiolitis-and-croup",
+    "skill": "Choose an appropriate investigation in uncomplicated infant bronchiolitis",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {"title":"Минздрав России: Острый бронхиолит","url":"https://apicr.minzdrav.gov.ru/api.ashx?id=360_3&op=GetClinrecPdf","section":"2.4. Инструментальные диагностические исследования","version":"2024, 360_3","region":"RU","evidence":"Routine chest radiography is not recommended in bronchiolitis if there are no features suspicious for pneumonia."},
+      {"title":"NICE NG9: Bronchiolitis in children","url":"https://www.nice.org.uk/guidance/ng9/chapter/recommendations","section":"1.3.7, assessment","version":"NG9, last updated 2021","region":"UK","evidence":"Do not routinely order chest X-ray. Radiographic changes can mimic pneumonia and should not drive antibiotic use."}
+    ],
+    "en": {
+      "stem":"A 7-month-old has two days of coryza followed by cough and mild tachypnoea. There are bilateral crackles and wheeze with no focal signs. Temperature is 37.6 °C, oxygen saturation is 96% in room air, and feeding is adequate. The infant has no apnoea or cyanosis. What is the most appropriate approach to chest imaging?",
+      "options":["Order a chest X-ray to decide whether to prescribe antibiotics","Order a chest CT to assess severity","Do not order routine chest imaging","Repeat chest X-rays daily until the cough settles"],
+      "explanation":"The pattern fits uncomplicated bronchiolitis, with no focal findings or other concern for pneumonia. Routine imaging is not indicated. A chest X-ray may show nonspecific changes that resemble pneumonia, so it should not be ordered to decide on antibiotics. CT and serial X-rays add no value to the initial assessment in this scenario. Reassess if symptoms become atypical or the infant deteriorates."
+    },
+    "ru": {
+      "stem":"У ребёнка 7 месяцев после двух дней насморка появились кашель и умеренное учащение дыхания. Выслушиваются двусторонние крепитирующие и свистящие хрипы, очаговых изменений нет. Температура 37,6 °C, сатурация на воздухе 96%, питание сохранено. Апноэ и цианоза нет. Какая тактика в отношении визуализации лёгких наиболее обоснована?",
+      "options":["Выполнить рентгенографию, чтобы решить вопрос об антибиотиках","Выполнить КТ грудной клетки для оценки тяжести","Не проводить рутинную визуализацию лёгких","Повторять рентгенографию ежедневно до исчезновения кашля"],
+      "explanation":"Картина соответствует неосложнённому бронхиолиту без очаговых признаков или других оснований подозревать пневмонию. Рутинная визуализация не показана. Неспецифические изменения на рентгенограмме могут напоминать пневмонию, поэтому снимок не должен определять назначение антибиотиков. КТ и повторные снимки не нужны при первичной оценке в этом случае. При нетипичном течении или ухудшении состояния оценку повторяют."
+    }
+  },
+  {
+    "concept":"ped-gastroenteritis-oral-rehydration",
+    "subject":"pediatrics",
+    "topic":"childhood-diarrhoea-and-dehydration",
+    "skill":"Choose initial fluid replacement for childhood gastroenteritis without shock",
+    "difficulty":2,
+    "correct_key":"B",
+    "references":[
+      {"title":"Минздрав России: Вирусные кишечные инфекции (гастроэнтериты) у детей","url":"https://apicr.minzdrav.gov.ru/api.ashx?id=925_1&op=GetClinrecPdf","section":"3.1. Консервативное лечение, оральная регидратация","version":"2025, 925_1","region":"RU","evidence":"Use oral electrolyte solutions to restore water and electrolyte balance, guided by age, body weight and dehydration severity."},
+      {"title":"NICE CG84: Diarrhoea and vomiting caused by gastroenteritis in under 5s","url":"https://www.nice.org.uk/guidance/cg84/chapter/recommendations","section":"1.3.2.2 and 1.3.3.1, oral fluid and IV escalation","version":"CG84","region":"UK","evidence":"Give low-osmolarity oral rehydration solution frequently in small amounts and reassess. IV fluid is indicated for shock, clinical deterioration in specified circumstances or persistent inability to tolerate ORS."}
+    ],
+    "en":{
+      "stem":"A 2-year-old with 24 hours of watery diarrhoea has fewer wet nappies and a dry mouth. The child is alert, has warm extremities and capillary refill under 2 seconds, and readily drinks small sips. There is no blood in the stool or persistent vomiting. What is the best initial rehydration strategy?",
+      "options":["Offer undiluted fruit juice as the primary replacement fluid","Give oral rehydration solution in frequent small amounts and reassess","Give an immediate IV fluid bolus without attempting oral rehydration","Withhold fluids until the diarrhoea stops"],
+      "explanation":"This child has clinical dehydration but no signs of shock and can drink. Start oral electrolyte rehydration solution in frequent small amounts and reassess response. Fruit juice is not a substitute for ORS. IV fluid is not the initial choice here; escalate if perfusion worsens or oral rehydration fails. Withholding fluids would worsen the deficit."
+    },
+    "ru":{
+      "stem":"У ребёнка 2 лет в течение суток водянистая диарея. Он реже мочится, слизистая рта сухая. Ребёнок в сознании, конечности тёплые, время наполнения капилляров менее 2 секунд. Он охотно пьёт маленькими глотками. Крови в стуле и упорной рвоты нет. Как лучше начать регидратацию?",
+      "options":["Восполнять потери в первую очередь неразбавленным фруктовым соком","Давать раствор для оральной регидратации часто и небольшими порциями с повторной оценкой состояния","Сразу ввести внутривенный болюс, не пытаясь проводить оральную регидратацию","Не давать жидкость до прекращения диареи"],
+      "explanation":"У ребёнка есть признаки обезвоживания, но нет признаков шока, и он может пить. Следует начать оральную регидратацию солевым раствором: давать часто, небольшими порциями и оценивать результат. Сок не заменяет раствор для оральной регидратации. Внутривенная инфузия не нужна как первая мера в этом случае; тактику меняют при ухудшении перфузии или неэффективности оральной регидратации. Ограничение питья усугубляет дефицит жидкости."
+    }
+  },
+  {
+    "concept":"ob-pre-eclampsia-severe-symptoms",
+    "subject":"obstetrics-gynaecology",
+    "topic":"pre-eclampsia",
+    "skill":"Recognise severe hypertensive warning signs in pregnancy and escalate immediately",
+    "difficulty":3,
+    "correct_key":"A",
+    "references":[
+      {"title":"Минздрав России: Преэклампсия. Эклампсия и гипертензивные расстройства при беременности","url":"https://cr.minzdrav.gov.ru/view-cr/637_2","section":"1.5–1.6. Классификация и клиническая картина, предвестники эклампсии","version":"2024, 637_2","region":"RU","evidence":"Severe hypertension and neurological warning symptoms, including increasing headache and visual disturbance, are high-risk findings in pregnancy."},
+      {"title":"NICE NG133: Hypertension in pregnancy","url":"https://www.nice.org.uk/guidance/ng133/chapter/recommendations","section":"1.1.1 and 1.5.2, warning symptoms and admission criteria","version":"NG133, last updated 2023","region":"UK","evidence":"Severe headache or visual symptoms require immediate professional attention; severe hypertension and signs of impending eclampsia are reasons for hospital assessment and intervention."}
+    ],
+    "en":{
+      "stem":"At 32 weeks of pregnancy, a patient presents to a community clinic with a new severe headache and flashing lights in her vision. Blood pressure is 168/112 mmHg and remains in the severe range on repeat measurement. The clinic has no immediate urine protein result. What is the most appropriate next step?",
+      "options":["Arrange urgent hospital obstetric assessment without waiting for urine results","Wait to refer until a 24-hour urine collection confirms proteinuria","Advise rest at home and a repeat blood pressure check next week","Treat presumed migraine and arrange routine follow-up after delivery"],
+      "explanation":"Persistent severe hypertension with new headache and visual symptoms after mid-pregnancy raises concern for severe pre-eclampsia or impending eclampsia. This requires urgent assessment. Urine protein testing is part of the workup but must not delay referral. Home monitoring next week or a routine migraine pathway understates the immediate maternal and fetal risk."
+    },
+    "ru":{
+      "stem":"На сроке 32 недели беременная обратилась в поликлинику из-за новой сильной головной боли и вспышек перед глазами. АД 168/112 мм рт. ст.; при повторном измерении оно остаётся в диапазоне тяжёлой гипертензии. Результат анализа мочи на белок пока недоступен. Какое действие наиболее обосновано?",
+      "options":["Срочно направить пациентку в акушерский стационар, не ожидая результата анализа мочи","Направить пациентку только после подтверждения протеинурии в суточной моче","Рекомендовать покой дома и контроль АД через неделю","Лечить предполагаемую мигрень и запланировать осмотр после родов"],
+      "explanation":"Стойкое выраженное повышение АД, новая головная боль и нарушения зрения во второй половине беременности заставляют подозревать тяжёлую преэклампсию или угрозу эклампсии. Необходима срочная оценка в стационаре. Анализ мочи на белок входит в обследование, но не должен задерживать направление. Домашнее наблюдение или лечение предполагаемой мигрени не учитывают риск для матери и плода."
+    }
+  },
+  {
+    "concept":"ob-gdm-risk-ogtt",
+    "subject":"obstetrics-gynaecology",
+    "topic":"gestational-diabetes",
+    "skill":"Select the test for gestational diabetes in a pregnancy with a common risk factor",
+    "difficulty":2,
+    "correct_key":"D",
+    "references":[
+      {"title":"Минздрав России: Гестационный сахарный диабет","url":"https://cr.minzdrav.gov.ru/view-cr/841_1","section":"2.3. Лабораторные диагностические исследования, ПГТТ","version":"2024, 841_1","region":"RU","evidence":"Offer a 75 g OGTT at 24–28 weeks if diabetes or impaired carbohydrate metabolism was not already identified. Do not diagnose GDM using HbA1c alone."},
+      {"title":"NICE NG3: Diabetes in pregnancy","url":"https://www.nice.org.uk/guidance/ng3/chapter/recommendations","section":"1.2.2, 1.2.5 and 1.2.7, risk factors and testing","version":"NG3, last updated 2020","region":"UK","evidence":"BMI ≥30 kg/m² is a risk factor. In the absence of prior GDM, offer a 75 g 2-hour OGTT at 24–28 weeks for patients with risk factors."}
+    ],
+    "en":{
+      "stem":"At 25 weeks of pregnancy, a patient with a pre-pregnancy BMI of 35 kg/m² has no history of diabetes or gestational diabetes. Early fasting plasma glucose was normal and no glucose tolerance test has been done. What test is most appropriate now to assess for gestational diabetes?",
+      "options":["A urine glucose dipstick alone","HbA1c alone","A single random capillary glucose measurement alone","A 75 g oral glucose tolerance test"],
+      "explanation":"Obesity is a relevant risk factor, and normal early glucose does not replace testing in the 24–28 week window. A 75 g oral glucose tolerance test is appropriate in both cited pathways for this patient. Urine glucose, HbA1c alone or a single random capillary result are not substitutes. Use local criteria for interpreting the test; this question does not assume that Russia and NICE use identical diagnostic thresholds."
+    },
+    "ru":{
+      "stem":"Срок беременности 25 недель; ИМТ до беременности 35 кг/м². Сахарного диабета, в том числе гестационного, ранее не было. Глюкоза венозной плазмы натощак на раннем сроке была нормальной, пероральный глюкозотолерантный тест не проводился. Какое исследование сейчас наиболее обосновано для выявления гестационного сахарного диабета?",
+      "options":["Только определение глюкозы в моче тест-полоской","Только определение HbA1c","Только однократное измерение случайной капиллярной глюкозы","Пероральный глюкозотолерантный тест с 75 г глюкозы"],
+      "explanation":"Ожирение относится к факторам риска, а нормальный показатель на раннем сроке не отменяет обследование в 24–28 недель. Для этой пациентки оба руководства предусматривают пероральный глюкозотолерантный тест с 75 г глюкозы. Глюкозурия, HbA1c или единичное определение случайной капиллярной глюкозы не заменяют тест. Результат оценивают по местным критериям: диагностические пороги в российских рекомендациях и NICE не обязательно совпадают."
+    }
+  },
+  {
+    "concept":"psych-depression-screen-for-mood-elevation",
+    "subject":"psychiatry",
+    "topic":"depression",
+    "skill":"Distinguish a depressive episode from a potentially bipolar course before selecting treatment",
+    "difficulty":3,
+    "correct_key":"B",
+    "references":[
+      {"title":"Минздрав России: Депрессивный эпизод, рекуррентное депрессивное расстройство","url":"https://apicr.minzdrav.gov.ru/api.ashx?id=301_3&op=GetClinrecPdf","section":"2.1. Жалобы и анамнез, целенаправленный опрос для исключения БАР","version":"2024, 301_3","region":"RU","evidence":"Ask specifically about a history of mania, hypomania or mixed episodes when assessing a person with a depressive episode."},
+      {"title":"NICE NG222: Depression in adults","url":"https://www.nice.org.uk/guidance/ng222/chapter/recommendations","section":"1.2.7, initial assessment and history of mood elevation","version":"NG222, 2022","region":"UK","evidence":"Assess past mood elevation to determine whether the depression may be part of bipolar disorder; assess meaningfully beyond current symptoms."}
+    ],
+    "en":{
+      "stem":"A 30-year-old has four weeks of low mood, loss of interest and difficulty working. A symptom questionnaire supports a depressive episode. Before deciding that this is unipolar depression, which additional assessment is most useful?",
+      "options":["Use only the current symptom score to distinguish the diagnosis","Ask about previous periods of elevated or irritable mood with increased energy, reduced need for sleep or uncharacteristic behaviour","Assume the absence of a previous psychiatric admission excludes bipolar disorder","Repeat the same questionnaire before taking a longitudinal history"],
+      "explanation":"A depressive episode can occur in bipolar disorder. Explore prior periods of mood elevation, irritability, increased energy and altered sleep or behaviour, together with duration and functional impact, as part of a full assessment. A current depression score does not capture that history. Neither absence of psychiatric admission nor repeating the same questionnaire rules out hypomania or mania."
+    },
+    "ru":{
+      "stem":"У пациента 30 лет в течение четырёх недель снижено настроение, утрачены интересы и нарушена работоспособность. Результат опросника соответствует депрессивному эпизоду. Что особенно важно дополнительно выяснить, прежде чем считать депрессию униполярной?",
+      "options":["Определить диагноз только по текущему баллу опросника","Расспросить о периодах повышенного или раздражительного настроения с приливом энергии, меньшей потребностью во сне или необычным поведением","Считать отсутствие психиатрических госпитализаций доказательством отсутствия биполярного расстройства","Повторить тот же опросник до сбора анамнеза заболевания"],
+      "explanation":"Депрессивный эпизод возможен и при биполярном расстройстве. В рамках полной оценки уточняют прежние периоды подъёма или раздражительности, повышенной активности и изменений сна либо поведения, их продолжительность и влияние на повседневную жизнь. Текущий балл опросника не отражает анамнез. Отсутствие госпитализаций и повторение опросника не исключают манию или гипоманию."
+    }
+  },
+  {
+    "concept":"psych-generalised-anxiety-pattern",
+    "subject":"psychiatry",
+    "topic":"anxiety-disorders",
+    "skill":"Recognise persistent, uncontrolled worry across domains rather than episodic or trigger-bound fear",
+    "difficulty":2,
+    "correct_key":"A",
+    "references":[
+      {"title":"Минздрав России: Генерализованное тревожное расстройство","url":"https://cr.minzdrav.gov.ru/view-cr/457_3","section":"1.1 и 1.6. Определение и клиническая картина","version":"2024, 457_3","region":"RU","evidence":"Generalized anxiety is persistent, is not limited to particular circumstances, and can substantially affect functioning. The described sustained pattern exceeds six months."},
+      {"title":"NICE CG113: Generalised anxiety disorder and panic disorder in adults","url":"https://www.nice.org.uk/guidance/cg113/chapter/Recommendations","section":"1.2.2–1.2.6, identification and assessment","version":"CG113, last updated 2020","region":"UK","evidence":"Consider GAD when the person repeatedly worries across a wide range of issues; assess controllability, distress and functional impairment in a comprehensive evaluation."}
+    ],
+    "en":{
+      "stem":"For 10 months, a 28-year-old has been unable to control daily worries about work, money and the health of relatives. There is poor sleep and muscle tension, and concentration at work has suffered. There are no abrupt attacks of intense fear or single situations that reliably trigger the anxiety. Which diagnosis best fits this pattern?",
+      "options":["Generalised anxiety disorder","Panic disorder","Social anxiety disorder","Specific phobia"],
+      "explanation":"Persistent, hard-to-control worry across many areas with tension, sleep disturbance and impaired functioning is characteristic of generalised anxiety disorder. Panic disorder centres on recurrent unexpected panic attacks. Social anxiety centres on social scrutiny, and a specific phobia is tied to a particular stimulus. In clinical practice assess other causes and comorbidities before confirming the diagnosis."
+    },
+    "ru":{
+      "stem":"В течение 10 месяцев пациент 28 лет ежедневно испытывает трудно контролируемую тревогу из-за работы, денег и здоровья близких. Он плохо спит, ощущает мышечное напряжение и хуже концентрируется на работе. Внезапных приступов сильного страха нет; тревога не ограничена какой-то одной ситуацией. Какой диагноз лучше всего соответствует описанной картине?",
+      "options":["Генерализованное тревожное расстройство","Паническое расстройство","Социальное тревожное расстройство","Специфическая фобия"],
+      "explanation":"Для генерализованного тревожного расстройства характерна устойчивая, трудно контролируемая тревога по разным поводам, сопровождающаяся напряжением, нарушением сна и снижением повседневной работоспособности. При паническом расстройстве ведущими являются повторные неожиданные панические приступы. Социальная тревога связана с оценкой окружающих, а специфическая фобия — с конкретным объектом или ситуацией. На практике перед подтверждением диагноза нужно оценить другие возможные причины и сопутствующие расстройства."
+    }
+  }
+]
