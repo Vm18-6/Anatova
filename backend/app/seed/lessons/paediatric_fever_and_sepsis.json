@@ -1,0 +1,290 @@
+{
+  "slug": "paediatric-fever-and-sepsis",
+  "subject_slug": "pediatrics",
+  "topic_slug": "paediatric-fever-and-sepsis",
+  "title": "Paediatric fever and suspected sepsis",
+  "summary": "Use the fever pathway for children aged 3 months to under 5 years and age-banded sepsis assessment through age 15. Infants younger than 3 months are covered here only for recognition and urgent referral, not treatment.",
+  "minutes": 16,
+  "sources": {
+    "fever-exam": {
+      "title": "NICE NG143: Fever in under 5s",
+      "url": "https://www.nice.org.uk/guidance/ng143/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.5 and 1.2.8: High-risk signs and routine observations"
+    },
+    "fever-age": {
+      "title": "NICE NG143: Fever in under 5s",
+      "url": "https://www.nice.org.uk/guidance/ng143/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.12–1.2.13, 1.4.2–1.4.3 and 1.5.2–1.5.7: Fever thresholds, urgent referral and specialist assessment of infants under 3 months"
+    },
+    "antipyretic": {
+      "title": "NICE NG143: Fever in under 5s",
+      "url": "https://www.nice.org.uk/guidance/ng143/chapter/Recommendations",
+      "language": "en",
+      "section": "1.4.8: Interpreting the response to antipyretics"
+    },
+    "paed-ru": {
+      "title": "Минздрав России: Сепсис (дети, 2025)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_516446/1b6826513fe95bf79fbe88fc1469fa41a66307cf/",
+      "language": "ru",
+      "section": "1.6: Клиническая картина заболевания или состояния"
+    },
+    "age-bands": {
+      "title": "NICE NG254: Suspected sepsis in under 16s",
+      "url": "https://www.nice.org.uk/guidance/ng254/chapter/Evaluating-risk-level",
+      "language": "en",
+      "section": "1.5.1–1.5.2 and tables 1–3: Grading risk by age"
+    },
+    "transfer": {
+      "title": "NICE NG254: Suspected sepsis in under 16s",
+      "url": "https://www.nice.org.uk/guidance/ng254/chapter/Managing-suspected-sepsis",
+      "language": "en",
+      "section": "1.6.1–1.6.2: Immediate transfer and hospital pre-alert"
+    },
+    "acute": {
+      "title": "NICE NG254: Suspected sepsis in under 16s",
+      "url": "https://www.nice.org.uk/guidance/ng254/chapter/Managing-suspected-sepsis",
+      "language": "en",
+      "section": "1.7.2, 1.7.9–1.7.11: Acute hospital treatment and monitoring for high-risk patients"
+    },
+    "home": {
+      "title": "NICE NG143: Fever in under 5s",
+      "url": "https://www.nice.org.uk/guidance/ng143/chapter/Recommendations",
+      "language": "en",
+      "section": "1.4.4–1.4.5 and 1.7.3: Safety net and when to seek further help"
+    }
+  },
+  "claims": {
+    "very_young": {
+      "text": "A temperature of 38°C or higher in an infant younger than 3 months is a high-risk sign for serious illness in NICE guidance; use the separate young-infant pathway.",
+      "quote": "children younger than 3 months with a temperature of 38°C or higher are in a high-risk group for serious illness.",
+      "source_id": "fever-age"
+    },
+    "young_infants": {
+      "text": "For children aged 3 to 6 months, NICE treats 39°C or higher as at least an intermediate-risk sign for serious illness.",
+      "quote": "children aged 3 to 6 months with a temperature of 39°C or higher are in at least an intermediate-risk group for serious illness.",
+      "source_id": "fever-age"
+    },
+    "observations": {
+      "text": "For a child under five with fever, measure temperature, heart rate, respiratory rate and capillary refill time.",
+      "quote": "Measure and record temperature, heart rate, respiratory rate and capillary refill time as part of the routine assessment of a child with fever.",
+      "source_id": "fever-exam"
+    },
+    "red_signs": {
+      "text": "In the under-five fever pathway, failure to wake or stay awake when roused is a high-risk sign.",
+      "quote": "high-risk group for serious illness:\n\n- pale/mottled/ashen/blue skin, lips or tongue\n- no response to social cues\n- appearing ill to a healthcare professional\n- does not wake or if roused does not stay awake",
+      "source_id": "fever-exam"
+    },
+    "not_by_temperature": {
+      "text": "A fall in temperature after an antipyretic does not distinguish serious from non-serious illness.",
+      "quote": "do not rely on a decrease or lack of decrease in temperature to differentiate between serious and non‑serious illness.",
+      "source_id": "antipyretic"
+    },
+    "no_fever_needed": {
+      "text": "The Russian paediatric guideline advises considering sepsis when signs suggest infection, regardless of temperature.",
+      "quote": "Если у ребенка есть признаки или симптомы, указывающие на возможную инфекцию, независимо от температуры, следует рассмотреть возможность сепсиса.",
+      "source_id": "paed-ru"
+    },
+    "use_age_tables": {
+      "text": "NICE uses different child sepsis risk criteria for those under 5, aged 5 to 11 and aged 12 to 15.",
+      "quote": "criteria based on age (see table 1: criteria for stratification of risk from sepsis in under 5s, table 2: criteria for stratification of risk from sepsis in children aged 5 to 11 and table 3: criteria for stratification of risk from sepsis in young people aged 12 to 15)",
+      "source_id": "age-bands"
+    },
+    "emergency": {
+      "text": "For suspected sepsis outside hospital with any high-risk criterion, pre-alert hospital staff and transfer immediately.",
+      "quote": "Pre-alert secondary care (through GP or ambulance service) when any high risk criteria are met in a person under 16 with suspected sepsis outside of an acute hospital, and transfer them immediately.",
+      "source_id": "transfer"
+    },
+    "antimicrobial": {
+      "text": "In hospital, the NICE high-risk paediatric pathway gives broad-spectrum antimicrobials without delay, within 1 hour of identifying a high-risk criterion if none has yet been given for this episode.",
+      "quote": "give a broad-spectrum antimicrobial without delay (within 1 hour of identifying that they meet any high risk criteria), if antibiotics have not already been given for this episode of sepsis",
+      "source_id": "acute"
+    },
+    "observe_high": {
+      "text": "NICE monitors children with high-risk suspected sepsis continuously or at least every 30 minutes depending on the setting.",
+      "quote": "Monitor people under 16 with suspected sepsis who meet any high risk criteria continuously, or a minimum of once every 30 minutes depending on setting.",
+      "source_id": "acute"
+    },
+    "home_low_risk": {
+      "text": "Under NICE’s under-five fever pathway, home care is an option when all findings are green, with no amber or red features and with clear advice to carers.",
+      "quote": "Children with 'green' features and none of the 'amber' or 'red' features can be cared for at home with appropriate advice for parents and carers",
+      "source_id": "home"
+    },
+    "return": {
+      "text": "For a child receiving home care for fever, parents should seek further medical advice if the child has a seizure, develops a non-blanching rash, becomes less well or causes increased concern.",
+      "quote": "the child has a fit\n- the child develops a non-blanching rash\n- the parent or carer feels that the child is less well than when they previously sought advice\n- the parent or carer is more worried than when they previously sought advice",
+      "source_id": "home"
+    },
+    "urgent_young_referral": {
+      "source_id": "fever-age",
+      "text": "NICE urgently refers children with red features to specialist paediatric care if there is no immediate threat to life. If illness is immediately life-threatening, refer for emergency medical care immediately.",
+      "quote": "Children whose symptoms or combination of symptoms and signs suggest an immediately life-threatening illness (see the recommendation on identifying life-threatening features) should be referred immediately for emergency medical care by the most appropriate means of transport (usually 999 ambulance). [2007]\n\n##### 1.4.3\n\nChildren with any 'red' features but who are not considered to have an immediately life-threatening illness should be referred urgently to the care of a paediatric specialist."
+    }
+  },
+  "steps": [
+    {
+      "id": "case",
+      "title": "Start with the age and the overall condition",
+      "body": [
+        "A 4-year-old had fever earlier and is now difficult to rouse. Start by assessing severity, not by comparing temperatures. NICE’s fever guideline covers children under 5 and includes a separate management branch for infants younger than 3 months. Fever at or above 38°C in that age group warrants urgent paediatric assessment, or immediate emergency care when the illness is life-threatening. NICE’s separate suspected sepsis guideline covers children through age 15."
+      ],
+      "cite": [
+        "very_young",
+        "red_signs",
+        "no_fever_needed",
+        "use_age_tables",
+        "urgent_young_referral"
+      ],
+      "checks": [
+        {
+          "id": "separate-infant",
+          "stem": "A 2-month-old infant has a measured temperature of 38°C. Which approach fits NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Use the home-care pathway for an older child without reassessment."
+            },
+            {
+              "key": "B",
+              "text": "Treat this as a high-risk finding and arrange urgent assessment on the young-infant pathway."
+            },
+            {
+              "key": "C",
+              "text": "Wait to see if an antipyretic rules out serious illness."
+            }
+          ],
+          "correct": "B",
+          "explanation": "Fever at this age is high risk even if the infant does not look very unwell.",
+          "claim": "very_young"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "assess_fever",
+      "title": "Measure vital signs and look for danger signs",
+      "body": [
+        "In children under 5 with fever, record temperature, heart rate, respiratory rate and capillary refill. Assess alertness carefully. Age matters: at 3 to 6 months, a temperature of at least 39°C is at least intermediate risk in NICE guidance. A fall in fever after antipyretics is not reassuring by itself."
+      ],
+      "cite": [
+        "observations",
+        "red_signs",
+        "young_infants",
+        "not_by_temperature"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "sepsis_risk",
+      "title": "Use paediatric sepsis criteria for the right age band",
+      "body": [
+        "When infection is possible, consider sepsis even if the current temperature is normal or the fever has fallen. Use the relevant NICE sepsis table: under 5, ages 5 to 11 or ages 12 to 15. These are separate from the under-5 fever assessment. Do not apply adult cutoffs to children."
+      ],
+      "cite": [
+        "no_fever_needed",
+        "use_age_tables",
+        "not_by_temperature"
+      ],
+      "checks": [
+        {
+          "id": "no-temperature-ruleout",
+          "stem": "A child who may have an infection looks much more unwell, but the current temperature is normal. What should you conclude?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sepsis remains possible; reassess and use age-specific risk criteria."
+            },
+            {
+              "key": "B",
+              "text": "Normal temperature rules out sepsis."
+            },
+            {
+              "key": "C",
+              "text": "Wait for fever to recur before reassessing."
+            }
+          ],
+          "correct": "A",
+          "explanation": "The Russian paediatric guideline describes serious deterioration with normal temperature as possible in sepsis.",
+          "claim": "no_fever_needed"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "escalate",
+      "title": "Escalate high-risk suspected sepsis immediately",
+      "body": [
+        "For suspected sepsis with a high-risk criterion outside hospital, pre-alert the receiving team and arrange immediate transfer. Do not replace emergency care with a routine appointment."
+      ],
+      "cite": [
+        "emergency",
+        "use_age_tables",
+        "red_signs"
+      ],
+      "checks": [
+        {
+          "id": "high-risk-transfer",
+          "stem": "A child outside hospital meets a high-risk criterion for suspected sepsis. What should happen next?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Book a routine follow-up appointment."
+            },
+            {
+              "key": "B",
+              "text": "Wait for the temperature to rise again."
+            },
+            {
+              "key": "C",
+              "text": "Pre-alert the hospital and transfer immediately."
+            }
+          ],
+          "correct": "C",
+          "explanation": "The high-risk category calls for emergency transfer.",
+          "claim": "emergency"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "hospital",
+      "title": "Start timely treatment and monitor the response",
+      "body": [
+        "Use the local paediatric hospital sepsis pathway. Under NICE, a child at high risk who has not already received antibiotics for the episode needs broad-spectrum antimicrobials within 1 hour of meeting a high-risk criterion. Monitor closely after escalation and repeat assessment as the condition changes."
+      ],
+      "cite": [
+        "antimicrobial",
+        "observe_high"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "home",
+      "title": "Give explicit advice if home care is appropriate",
+      "body": [
+        "In the low-risk under-5 fever branch, explain what to watch for and how to seek help. Give specific examples: a seizure, a rash that does not blanch on pressure, worsening condition or increasing caregiver concern. This advice does not replace emergency referral for a high-risk child."
+      ],
+      "cite": [
+        "home_low_risk",
+        "return",
+        "emergency"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "paediatrics",
+  "source": {
+    "title": "Минздрав России: Сепсис (дети, 2025)",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_516446/1b6826513fe95bf79fbe88fc1469fa41a66307cf/",
+    "language": "ru",
+    "section": "1.6: Клиническая картина заболевания или состояния"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

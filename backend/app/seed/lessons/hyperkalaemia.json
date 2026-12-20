@@ -1,0 +1,266 @@
+{
+  "slug": "hyperkalaemia",
+  "subject_slug": "nephrology-electrolytes",
+  "topic_slug": "hyperkalaemia",
+  "title": "Acute hyperkalaemia in adults",
+  "summary": "Assess urgency with electrocardiography and monitoring. Distinguish myocardial protection, temporary potassium shift and potassium removal, then check for rebound.",
+  "minutes": 15,
+  "sources": {
+    "initial": {
+      "title": "UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)",
+      "url": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf",
+      "language": "en",
+      "section": "Section II: Guidelines 13.1, 14.1–14.2 and 15.3: Assessment, electrocardiography, monitoring and pseudohyperkalaemia"
+    },
+    "therapy": {
+      "title": "UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)",
+      "url": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf",
+      "language": "en",
+      "section": "Section II: Guidelines 16.2a–16.3.2 and 16.6.1a: Calcium, insulin-glucose and potassium removal"
+    },
+    "calcium-rationale": {
+      "title": "UK Kidney Association: Hyperkalaemia in Hospital",
+      "url": "https://guidelines.ukkidney.org/hyperkalaemia/11-1-ii-hyperkalaemia-in-hospital/11-1-4-ii-hyperkalaemia-in-hospital-16-1-16-6/",
+      "language": "en",
+      "section": "Rationale for Guidelines 16.2a and 16.2b: Cardiac membrane effect of intravenous calcium"
+    },
+    "checks": {
+      "title": "UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)",
+      "url": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf",
+      "language": "en",
+      "section": "Section II: Guidelines 17.1.1, 17.2 and 19.6: Serial potassium, glucose and urgent renal replacement decision"
+    },
+    "ru-rrt": {
+      "title": "Минздрав России: Сепсис (у взрослых)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_495762/fe21c536d6ba61fda285cb4660bf8535f01f9b0f/",
+      "language": "ru",
+      "section": "Приложение А.3.8: Абсолютные и относительные показания для начала заместительной почечной терапии при остром повреждении почек"
+    }
+  },
+  "claims": {
+    "cause_review": {
+      "text": "Review the medical and drug history and examine the patient to help identify the cause of hyperkalaemia.",
+      "quote": "all patients presenting with hyperkalaemia undergo a comprehensive medical and drug \nhistory and clinical examination to determine the cause of hyperkalaemia.",
+      "source_id": "initial"
+    },
+    "ecg": {
+      "text": "The UK Kidney Association recommends an urgent 12-lead ECG for hospitalised adults with potassium of at least 6.0 mmol/L.",
+      "quote": "all hospitalised patients with a serum K + level ≥ 6.0 mmol/L have an urgent 12-lead ECG \n(electrocardiogram) performed and assessed for changes of hyperkalaemia.",
+      "source_id": "initial"
+    },
+    "rhythm": {
+      "text": "The UKKA guideline recommends continuous ECG monitoring at potassium of 6.5 mmol/L or higher, with hyperkalaemic changes on a 12-lead ECG, or at 6.0–6.4 mmol/L if the patient is unwell or a rapid rise is anticipated.",
+      "quote": "continuous 3-lead ECG monitoring for all patients with a serum K + ≥ 6.5 \nmmol/L, patients with features of hyperkalaemia on 12-lead ECG, and in patients with a serum K + 6.0-6.4 \nmmol/L who are clinically unwell or in whom a rapid rise in serum K + is anticipated",
+      "source_id": "initial"
+    },
+    "pseudo": {
+      "text": "When pseudohyperkalaemia is suspected, promptly repeat sampling for formal laboratory confirmation.",
+      "quote": "We recommend that urea and electrolytes are measured using paired lithium heparin and clotted serum \nsamples from a large vein using gentle traction with prompt laboratory analysis if pseudo-hyperkalaemia is \nsuspected.",
+      "source_id": "initial"
+    },
+    "iv_calcium": {
+      "text": "UK guidance uses IV calcium when hyperkalaemia causes ECG changes. Use the local choice of salt, dose and method of administration.",
+      "quote": "IV calcium is given to patients with hyperkalaemia in the \npresence of ECG changes",
+      "source_id": "therapy"
+    },
+    "membrane": {
+      "text": "IV calcium protects the heart from potassium-related arrhythmia by countering the effect on cardiac membrane excitability.",
+      "quote": "IV calcium antagonises the cardiac membrane excitability provoked by excess potassium, thereby protecting the heart against arrhythmias.",
+      "source_id": "calcium-rationale"
+    },
+    "shift": {
+      "text": "IV insulin with glucose is a potassium-shifting treatment in severe hyperkalaemia.",
+      "quote": "Shift K + into cells; insulin-glucose infusion \nWe recommend that insulin-glucose (10 units soluble insulin in 25g glucose) by intravenous infusion is used \nto treat severe hyperkalaemia",
+      "source_id": "therapy"
+    },
+    "glucose_checks": {
+      "text": "Measure blood glucose at regular intervals after insulin-glucose treatment.",
+      "quote": "blood glucose concentration is monitored at regular intervals (0, 30, 60, 90, 120, \n180, 240, 300 and 360 minutes) after administration of insulin-glucose infusion in all patients with \nhyperkalaemia.",
+      "source_id": "checks"
+    },
+    "removal": {
+      "text": "Potassium binders remove potassium from the body. The UK guideline uses sodium zirconium cyclosilicate as a removal option in severe hyperkalaemia.",
+      "quote": "Remove K + from body; Potassium binders \nWe recommend that Sodium Zirconium Cyclosilicate is used in the emergency management of severe \nhyperkalaemia (serum K + ≥ 6.5 mmol/l).",
+      "source_id": "therapy"
+    },
+    "dialysis": {
+      "text": "Life-threatening hyperkalaemia at presentation or despite initial treatment requires an urgent specialist decision about renal replacement therapy.",
+      "quote": "decision on timing, suitability and modality for initiation of RRT in patients with \nlife-threatening hyperkalaemia, either from the outset or resistant to initial medical therapy, is taken \nurgently by a nephrologist or critical care specialist.",
+      "source_id": "checks"
+    },
+    "ru_scope": {
+      "text": "In the Russian adult sepsis guideline’s AKI appendix, potassium above 6 mmol/L with ECG changes is an absolute indication for renal replacement therapy. This table is for sepsis-associated AKI, not a universal threshold for all patients.",
+      "quote": "Гиперкалиемия > 6 ммоль/л и электрокардиографические изменения | Абсолютное",
+      "source_id": "ru-rrt"
+    },
+    "rebound": {
+      "text": "Recheck potassium after treatment to assess effectiveness and detect rebound as the early effect wears off.",
+      "quote": "We recommend that the serum K + is monitored closely in all patients with hyperkalaemia to assess efficacy \nof treatment and to monitor for rebound hyperkalaemia after the initial response to treatment wanes.",
+      "source_id": "checks"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognition",
+      "title": "Assess urgency and look for the cause",
+      "body": [
+        "An adult with worsening kidney function has a high laboratory potassium result. Assess the patient, review relevant medicines and get an urgent ECG in line with the local adult pathway. If the result may be spurious, organise prompt confirmation while clinical assessment continues."
+      ],
+      "cite": [
+        "cause_review",
+        "ecg",
+        "pseudo"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "monitor",
+      "title": "Use the ECG to assess risk, and keep monitoring",
+      "body": [
+        "In the July 2026 UKKA guideline, obtain an urgent 12-lead ECG at potassium of 6.0 mmol/L or higher in hospitalised adults. The continuous-monitoring rule is separate: monitor at 6.5 mmol/L or higher even without initial ECG changes, with hyperkalaemic ECG changes at any potassium level, or at 6.0–6.4 mmol/L if the patient is unwell or a rapid rise is expected."
+      ],
+      "cite": [
+        "ecg",
+        "rhythm"
+      ],
+      "checks": [
+        {
+          "id": "normal-trace",
+          "stem": "The potassium is in the severe range, but the first ECG has no typical changes. What does UK guidance recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "End monitoring based on the first tracing."
+            },
+            {
+              "key": "B",
+              "text": "Continue cardiac monitoring and assess and treat the hyperkalaemia."
+            },
+            {
+              "key": "C",
+              "text": "Wait for arrhythmia before providing monitored care."
+            }
+          ],
+          "correct": "B",
+          "explanation": "Severe hyperkalaemia itself meets the UK monitoring criterion.",
+          "claim": "rhythm"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "stabilise",
+      "title": "Protect the heart when indicated",
+      "body": [
+        "When hyperkalaemia causes ECG changes, IV calcium is used for membrane stabilisation under the local protocol. Its role is to protect the heart, not to shift or remove potassium. Choose the calcium preparation and dose for the setting rather than importing a regimen from another guideline."
+      ],
+      "cite": [
+        "iv_calcium",
+        "membrane",
+        "shift",
+        "removal"
+      ],
+      "checks": [
+        {
+          "id": "calcium-role",
+          "stem": "What is the immediate role of IV calcium for hyperkalaemia with ECG changes?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Stabilise the cardiac membrane and reduce the arrhythmia risk."
+            },
+            {
+              "key": "B",
+              "text": "Remove potassium from the body."
+            },
+            {
+              "key": "C",
+              "text": "Replace the need for follow-up potassium checks."
+            }
+          ],
+          "correct": "A",
+          "explanation": "Calcium protects the heart; potassium-shifting and removal treatments have separate roles.",
+          "claim": "membrane"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "shift",
+      "title": "Shift potassium temporarily and check glucose",
+      "body": [
+        "Protocol-led insulin with glucose shifts potassium into cells. Check blood glucose at the prescribed intervals because insulin can cause hypoglycaemia. Keep checking potassium: an early fall does not show that excess potassium has left the body."
+      ],
+      "cite": [
+        "shift",
+        "glucose_checks",
+        "rebound"
+      ],
+      "checks": [
+        {
+          "id": "post-insulin",
+          "stem": "Which additional blood measurement is required on a schedule after insulin-glucose treatment?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cholesterol."
+            },
+            {
+              "key": "B",
+              "text": "Glycated haemoglobin."
+            },
+            {
+              "key": "C",
+              "text": "Blood glucose."
+            }
+          ],
+          "correct": "C",
+          "explanation": "Insulin can cause hypoglycaemia after treatment.",
+          "claim": "glucose_checks"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "remove",
+      "title": "Plan to remove potassium and escalate if needed",
+      "body": [
+        "Assess potassium removal options. The UK pathway includes a potassium binder in severe cases and urgent specialist input for life-threatening or refractory hyperkalaemia when deciding on renal replacement therapy. The Russian example concerns adults with sepsis-associated acute kidney injury and is not a general dosing protocol."
+      ],
+      "cite": [
+        "removal",
+        "dialysis",
+        "ru_scope"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "recheck",
+      "title": "Plan repeat measurements and handover",
+      "body": [
+        "Document the ECG, treatment already given, the plan for potassium removal and the next potassium and glucose checks. Reassess for rebound and escalate if the response is inadequate."
+      ],
+      "cite": [
+        "rebound",
+        "glucose_checks",
+        "rhythm",
+        "dialysis"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "nephrology",
+  "source": {
+    "title": "Минздрав России: Сепсис (у взрослых)",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_495762/fe21c536d6ba61fda285cb4660bf8535f01f9b0f/",
+    "language": "ru",
+    "section": "Приложение А.3.8: Абсолютные и относительные показания для начала заместительной почечной терапии при остром повреждении почек"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

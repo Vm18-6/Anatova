@@ -1,0 +1,282 @@
+{
+  "slug": "gastrointestinal-bleeding",
+  "subject_slug": "gastroenterology",
+  "topic_slug": "gastrointestinal-bleeding",
+  "title": "Acute upper gastrointestinal bleeding in adults",
+  "summary": "Recognise upper gastrointestinal bleeding, organise resuscitation and endoscopy, and distinguish suspected variceal bleeding from the non-variceal pathway.",
+  "minutes": 15,
+  "sources": {
+    "ru-ulcer": {
+      "title": "Минздрав России: Язвенная болезнь (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=277_2&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6: Клиническая картина, язвенные гастродуоденальные кровотечения"
+    },
+    "risk-nice": {
+      "title": "NICE CG141: Acute upper gastrointestinal bleeding in over 16s",
+      "url": "https://www.nice.org.uk/guidance/cg141/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.1–1.1.2: Risk assessment and early discharge"
+    },
+    "risk-esge": {
+      "title": "ESGE: Endoscopic diagnosis and management of peptic ulcer bleeding, update 2026",
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2026_a-2863-8314.pdf",
+      "language": "en",
+      "section": "1.3: Patient risk stratification"
+    },
+    "timing": {
+      "title": "NICE CG141: Acute upper gastrointestinal bleeding in over 16s",
+      "url": "https://www.nice.org.uk/guidance/cg141/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.1–1.3.2: Timing of endoscopy"
+    },
+    "non-variceal": {
+      "title": "NICE CG141: Acute upper gastrointestinal bleeding in over 16s",
+      "url": "https://www.nice.org.uk/guidance/cg141/chapter/recommendations",
+      "language": "en",
+      "section": "1.4.1 and 1.4.4: Endoscopic haemostasis and treatment after endoscopy"
+    },
+    "var-nice": {
+      "title": "NICE CG141: Acute upper gastrointestinal bleeding in over 16s",
+      "url": "https://www.nice.org.uk/guidance/cg141/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.2–1.5.3: Antibiotic prophylaxis and treatment of oesophageal variceal bleeding"
+    },
+    "var-esge": {
+      "title": "ESGE: Endoscopic diagnosis and management of esophagogastric variceal hemorrhage (2022)",
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2022_a-1939-4887.pdf",
+      "language": "en",
+      "section": "Main recommendations 5 and 8: Vasoactive therapy and timing of variceal endoscopy"
+    },
+    "rebleeding": {
+      "title": "NICE CG141: Acute upper gastrointestinal bleeding in over 16s",
+      "url": "https://www.nice.org.uk/guidance/cg141/chapter/recommendations",
+      "language": "en",
+      "section": "1.4.6–1.4.7: Re-bleeding after endoscopic treatment"
+    }
+  },
+  "claims": {
+    "presentation": {
+      "text": "Vomiting blood or coffee-ground material and black tarry stools are possible signs of bleeding from a gastroduodenal ulcer.",
+      "quote": "Рвота малоизменённой кровью со сгустками или\n\nсодержимым типа «кофейной гущи» (гематемезис) более характерна для кровотечения из язвы\n\nжелудка, а чёрный дёгтеобразный стул (мелена)",
+      "source_id": "ru-ulcer"
+    },
+    "unstable_timing": {
+      "text": "NICE offers endoscopy immediately after resuscitation to unstable adults with severe acute upper gastrointestinal bleeding.",
+      "quote": "Offer endoscopy to unstable patients with severe acute upper gastrointestinal bleeding immediately after resuscitation.",
+      "source_id": "timing"
+    },
+    "gbs_nice": {
+      "text": "NICE considers early discharge for patients with a pre-endoscopy Glasgow–Blatchford score of 0.",
+      "quote": "Consider early discharge for patients with a pre-endoscopy Blatchford score of 0.",
+      "source_id": "risk-nice"
+    },
+    "gbs_esge": {
+      "text": "The full ESGE 2026 peptic-ulcer bleeding guideline allows outpatient care with outpatient endoscopy when the pre-endoscopy Glasgow–Blatchford score is 1 or less. It requires timely follow-up, clear advice on recurrence, and a way to return if needed.",
+      "quote": "Patients with a GBS ≤1 can be safely managed as outpatients with outpatient endoscopy. Strong recommendation, moderate quality evidence.\n\nGralnek Ian M et al. Endoscopic diagnosis and … Endoscopy 2026; 58: 899–924 | © 2026. European Society of Gastrointestinal Endoscopy. All rights reserved. 909\n\nGiven the lack of new evidence directly comparing outcomes between patients admitted to hospital and those discharged from the emergency department based on pre-endoscopic risk stratification scores, we did not change the recommendation from the previous guideline [10]. To ensure safe and feasible outpatient management, the patient must receive prompt outpatient GI/endoscopy follow-up, have the ability to return to the emergency department if needed, be instructed to be aware of any recurrent signs/symptoms of bleeding, and have an understanding of the follow-up clinical plan. The guideline group also wished to reiterate that no risk stratification tool should replace clinicians’ judgement.",
+      "source_id": "risk-esge"
+    },
+    "within_24": {
+      "text": "For other adult upper gastrointestinal bleeding admissions not needing immediate endoscopy, NICE offers endoscopy within 24 hours of admission.",
+      "quote": "Offer endoscopy within 24 hours of admission to all other patients with upper gastrointestinal bleeding.",
+      "source_id": "timing"
+    },
+    "adrenaline": {
+      "text": "Do not use adrenaline alone for endoscopic treatment of non-variceal upper gastrointestinal bleeding.",
+      "quote": "Do not use adrenaline as monotherapy for the endoscopic treatment of non-variceal upper gastrointestinal bleeding.",
+      "source_id": "non-variceal"
+    },
+    "ppi": {
+      "text": "NICE offers a proton pump inhibitor for non-variceal bleeding with endoscopic evidence of recent haemorrhage.",
+      "quote": "Offer proton pump inhibitors to patients with non-variceal upper gastrointestinal bleeding and stigmata of recent haemorrhage shown at endoscopy.",
+      "source_id": "non-variceal"
+    },
+    "vasoactive": {
+      "text": "For suspected acute variceal bleeding, ESGE recommends starting a vasoactive drug at presentation.",
+      "quote": "ESGE recommends the vasoactive agents terlipressin, octreotide, or somatostatin be initiated at the time of presentation in patients with suspected acute variceal bleeding",
+      "source_id": "var-esge"
+    },
+    "antibiotic": {
+      "text": "NICE gives prophylactic antibiotics at presentation for suspected or confirmed variceal bleeding.",
+      "quote": "Offer prophylactic antibiotic therapy at presentation to patients with suspected or confirmed variceal bleeding.",
+      "source_id": "var-nice"
+    },
+    "variceal_12": {
+      "text": "ESGE recommends endoscopy within 12 hours of presentation for suspected variceal haemorrhage once haemodynamic resuscitation has been completed.",
+      "quote": "in patients with suspected variceal hemorrhage, endoscopic evaluation should take place within 12 hours from the time of patient presentation provided the patient has been hemodynamically resuscitated.",
+      "source_id": "var-esge"
+    },
+    "band": {
+      "text": "Band ligation is the NICE endoscopic treatment for bleeding from oesophageal varices.",
+      "quote": "Use band ligation in patients with upper gastrointestinal bleeding from oesophageal varices.",
+      "source_id": "var-nice"
+    },
+    "repeat": {
+      "text": "If bleeding recurs after endoscopic treatment for non-variceal bleeding, NICE offers repeat endoscopy with a view to further treatment.",
+      "quote": "Offer a repeat endoscopy to patients who re-bleed with a view to further endoscopic treatment or emergency surgery.",
+      "source_id": "rebleeding"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise the bleed and assess stability",
+      "body": [
+        "An adult has haematemesis and black tarry stool. Assess haemodynamics immediately. In severe bleeding with instability, organise resuscitation and an urgent endoscopy team response rather than applying a low-risk discharge rule."
+      ],
+      "cite": [
+        "presentation",
+        "unstable_timing"
+      ],
+      "checks": [
+        {
+          "id": "unstable-timing",
+          "stem": "An adult with severe upper gastrointestinal bleeding is haemodynamically unstable. How does NICE time endoscopy?",
+          "options": [
+            {
+              "key": "A",
+              "text": "At routine outpatient follow-up."
+            },
+            {
+              "key": "B",
+              "text": "Immediately after resuscitation."
+            },
+            {
+              "key": "C",
+              "text": "Before attending to the unstable circulation."
+            }
+          ],
+          "correct": "B",
+          "explanation": "Resuscitation comes first; arrange endoscopy promptly after it.",
+          "claim": "unstable_timing"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "risk",
+      "title": "Use a risk score without mixing thresholds",
+      "body": [
+        "After immediate threats have been addressed, use the pre-endoscopy Glasgow–Blatchford score. NICE considers early discharge at 0. The full ESGE 2026 peptic-ulcer bleeding guidance allows outpatient management at 1 or less, with timely outpatient endoscopy, clear advice on recurrent bleeding and a way to return. Follow the locally adopted pathway and do not use the score alone to make a discharge decision."
+      ],
+      "cite": [
+        "gbs_nice",
+        "gbs_esge",
+        "unstable_timing"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "nonvariceal",
+      "title": "Follow the non-variceal pathway",
+      "body": [
+        "For admitted patients who do not need immediate endoscopy, NICE gives a general window of 24 hours from admission. In non-variceal bleeding, adrenaline alone is not adequate endoscopic treatment. Offer a proton pump inhibitor when endoscopy shows signs of recent haemorrhage under the NICE pathway."
+      ],
+      "cite": [
+        "within_24",
+        "adrenaline",
+        "ppi"
+      ],
+      "checks": [
+        {
+          "id": "no-adrenaline-alone",
+          "stem": "Which option should not be used as the sole endoscopic treatment for a non-variceal bleed?",
+          "options": [
+            {
+              "key": "A",
+              "text": "An appropriate mechanical clip."
+            },
+            {
+              "key": "B",
+              "text": "An appropriate mechanical method with adjunct adrenaline."
+            },
+            {
+              "key": "C",
+              "text": "Adrenaline injection alone."
+            }
+          ],
+          "correct": "C",
+          "explanation": "NICE advises against adrenaline monotherapy.",
+          "claim": "adrenaline"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "variceal_early",
+      "title": "Start treatment when variceal bleeding is suspected",
+      "body": [
+        "When the clinical context suggests variceal haemorrhage, organise the variceal pathway while stabilising the patient. ESGE advises starting vasoactive treatment at presentation; NICE also advises prophylactic antibiotics at presentation for suspected or confirmed variceal bleeding. Follow local medicine restrictions and protocols."
+      ],
+      "cite": [
+        "vasoactive",
+        "antibiotic",
+        "variceal_12"
+      ],
+      "checks": [
+        {
+          "id": "variceal-before-scope",
+          "stem": "Variceal haemorrhage is suspected. When does NICE advise giving prophylactic antibiotics?",
+          "options": [
+            {
+              "key": "A",
+              "text": "At presentation."
+            },
+            {
+              "key": "B",
+              "text": "Only after endoscopy confirms bleeding."
+            },
+            {
+              "key": "C",
+              "text": "Only after discharge."
+            }
+          ],
+          "correct": "A",
+          "explanation": "The recommendation applies at presentation for suspected as well as confirmed variceal bleeding.",
+          "claim": "antibiotic"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "variceal_scope",
+      "title": "Use the variceal endoscopy timeline",
+      "body": [
+        "For suspected variceal bleeding, ESGE specifies endoscopy within 12 hours from presentation after haemodynamic resuscitation. NICE offers band ligation for confirmed bleeding from oesophageal varices. This is a site-specific treatment, not a rule for every variceal source."
+      ],
+      "cite": [
+        "variceal_12",
+        "band",
+        "unstable_timing"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "recheck",
+      "title": "Plan for re-bleeding before handover",
+      "body": [
+        "Record the suspected or confirmed source, the endoscopic result, the pathway used and who will review the patient. If non-variceal bleeding recurs, re-escalate promptly for repeat endoscopy and further treatment."
+      ],
+      "cite": [
+        "repeat",
+        "adrenaline",
+        "ppi"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "gastroenterology",
+  "source": {
+    "title": "Минздрав России: Язвенная болезнь (2024)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=277_2&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "1.6: Клиническая картина, язвенные гастродуоденальные кровотечения"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
