@@ -1,0 +1,279 @@
+{
+  "slug": "appendicitis",
+  "subject_slug": "general-surgery",
+  "topic_slug": "appendicitis",
+  "title": "Suspected acute appendicitis in adults",
+  "summary": "Use urgent surgical assessment, combine clinical risk with selected imaging, and distinguish uncomplicated from complicated disease.",
+  "minutes": 10,
+  "sources": {
+    "exam": {
+      "title": "Минздрав России: Острый аппендицит у взрослых",
+      "url": "https://cr.minzdrav.gov.ru/view-cr/325_2/",
+      "language": "ru",
+      "section": "2.2. Физикальное обследование, пальпация живота"
+    },
+    "referral": {
+      "title": "Минздрав России: Острый аппендицит у взрослых",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-ostryi-appenditsit-u-vzroslykh-utv/klinicheskie-rekomendatsii/6/pokazaniia-dlia-ekstrennoi-gospitalizatsii/",
+      "language": "ru",
+      "section": "6. Организация оказания медицинской помощи, показания для экстренной госпитализации"
+    },
+    "risk": {
+      "title": "WSES Jerusalem: Acute appendicitis, 2025 edition (JAMA Surgery abstract)",
+      "url": "https://jamanetwork.com/journals/jamasurgery/article-abstract/2844195",
+      "language": "en",
+      "section": "Abstract, Findings: diagnostic approach"
+    },
+    "ru-complicated": {
+      "title": "Минздрав России: Острый аппендицит у взрослых",
+      "url": "https://cr.minzdrav.gov.ru/view-cr/325_2/",
+      "language": "ru",
+      "section": "Термины и определения, осложнённый острый аппендицит"
+    },
+    "nonoperative": {
+      "title": "WSES Jerusalem: Acute appendicitis, 2025 edition (JAMA Surgery abstract)",
+      "url": "https://jamanetwork.com/journals/jamasurgery/article-abstract/2844195",
+      "language": "en",
+      "section": "Abstract, Findings: selected uncomplicated disease"
+    },
+    "ru-delay": {
+      "title": "Минздрав России: Острый аппендицит у взрослых",
+      "url": "https://cr.minzdrav.gov.ru/view-cr/325_2/",
+      "language": "ru",
+      "section": "3.2. Хирургическое лечение, сроки в зависимости от осложнений"
+    },
+    "abscess": {
+      "title": "Минздрав России: Острый аппендицит у взрослых",
+      "url": "https://cr.minzdrav.gov.ru/view-cr/325_2/",
+      "language": "ru",
+      "section": "3.2. Хирургическое лечение, периаппендикулярный абсцесс без прорыва"
+    },
+    "ru-risk": {
+      "language": "ru",
+      "url": "https://cr.minzdrav.gov.ru/view-cr/325_2/",
+      "section": "2.4. Инструментальные диагностические исследования: выбор визуализации по шкалам вероятности",
+      "title": "Минздрав России: Острый аппендицит у взрослых"
+    },
+    "ru-us": {
+      "language": "ru",
+      "url": "https://cr.minzdrav.gov.ru/view-cr/325_2/",
+      "section": "2.4. Инструментальные диагностические исследования: УЗИ при промежуточной вероятности",
+      "title": "Минздрав России: Острый аппендицит у взрослых"
+    },
+    "ru-ct": {
+      "language": "ru",
+      "url": "https://cr.minzdrav.gov.ru/view-cr/325_2/",
+      "section": "2.4. Инструментальные диагностические исследования: КТ после отрицательного УЗИ",
+      "title": "Минздрав России: Острый аппендицит у взрослых"
+    }
+  },
+  "claims": {
+    "exam": {
+      "text": "Minzdrav assesses right iliac fossa tenderness at McBurney’s point and signs of peritoneal irritation.",
+      "quote": "При пальпации живота у пациента с подозрением на ОА рекомендуется обратить внимание на болезненность в точке Мак-Берни, а также определить наличие перитонеальных симптомов.",
+      "source_id": "exam"
+    },
+    "referral": {
+      "text": "Minzdrav lists confirmed or reasonably suspected acute appendicitis as grounds for emergency hospital admission.",
+      "quote": "Показания для экстренной госпитализации\n\n:\n\n- установленный диагноз ОА;\n\n- обоснованное предположение о наличии ОА.",
+      "source_id": "referral"
+    },
+    "risk": {
+      "text": "The WSES guideline summary reports that clinical risk scores and imaging improve diagnosis and reduce negative appendectomy rates.",
+      "quote": "clinical risk scores and imaging improve diagnostic accuracy and reduce negative appendectomy rates",
+      "source_id": "risk"
+    },
+    "ru_complicated": {
+      "text": "Minzdrav describes complicated appendicitis by spread of intra-abdominal infection, including appendiceal infiltrate, abscess and local or generalised peritonitis.",
+      "quote": "Осложненный ОА – признаки распространения инфекции в брюшной полости с развитием аппендикулярного инфильтрата, абсцесса(-во), местного или распространенного перитонита, забрюшинной флегмоны, пилефлебита.",
+      "source_id": "ru-complicated"
+    },
+    "nonoperative": {
+      "text": "WSES supports antibiotics as a nonoperative option in selected patients with uncomplicated appendicitis; this is not a blanket alternative to surgery.",
+      "quote": "nonoperative management with antibiotics is safe and effective in selected patients with uncomplicated appendicitis, with recommendations tailored for specific populations",
+      "source_id": "nonoperative"
+    },
+    "ru_delay": {
+      "text": "Minzdrav advises the shortest possible operative timing for complicated disease when appendectomy is indicated. For uncomplicated disease a delay up to 24 hours is allowed only in hospital with surgical observation.",
+      "quote": "При осложнённом ОА рекомендуется проведение аппендэктомии в максимально короткие сроки. При неосложнённом ОА возможна отсрочка хирургического лечения до 24 часов при условии нахождения пациента в стационаре под наблюдением врача-хирурга",
+      "source_id": "ru-delay"
+    },
+    "abscess": {
+      "text": "Minzdrav recommends drainage when an appendiceal abscess is identified before surgery and there are no signs of peritonitis.",
+      "quote": "При выявлении аппендикулярного абсцесса на дооперационном этапе без признаков перитонита рекомендуется выполнить дренирование абсцесса чрескожным доступом под ультразвуковым или КТ-наведением",
+      "source_id": "abscess"
+    },
+    "ru_risk": {
+      "source_id": "ru-risk",
+      "text": "Minzdrav uses clinical risk assessment with AIR, RIPASA or AAS to help select imaging.",
+      "quote": "В выборе оптимального метода инструментальной визуализации с целью диагностики ОА рекомендуется опираться на предварительную оценку вероятности ОА, проведенную по шкалам AIR (Appendicitis Inflammatory Response Score), RIPASA (Raja Isteri Pengiran Anak Saleha Appendicitis) и AAS (Adult Appendicitis Score), представленным в Приложении Г1–Г3"
+    },
+    "ru_us": {
+      "source_id": "ru-us",
+      "text": "For intermediate probability by AAS or AIR, Minzdrav recommends abdominal ultrasound alongside physical examination.",
+      "quote": "У пациентов со средней вероятностью ОА (по AAS/AIR) рекомендуется УЗИ ОБП (комплексное) как обязательное дополнение к физикальному обследованию с целью исключения другой абдоминальной патологии и подтверждения диагноза"
+    },
+    "ru_ct": {
+      "source_id": "ru-ct",
+      "text": "If ultrasound shows no appendicitis findings in the intermediate-risk pathway, Minzdrav recommends CT to clarify the diagnosis.",
+      "quote": "КТ ОБП рекомендуется пациентам со средней вероятностью ОА (по AAS/AIR) при отсутствии ультразвуковых признаков аппендицита с целью подтверждения диагноза"
+    }
+  },
+  "steps": [
+    {
+      "id": "first-assessment",
+      "title": "Suspect appendicitis and arrange urgent assessment",
+      "body": [
+        "In an adult with suspected appendicitis, assess local tenderness and peritoneal signs. Minzdrav lists both a confirmed diagnosis and reasonable suspicion as indications for emergency hospital evaluation. Do not wait for outpatient imaging to arrange it."
+      ],
+      "cite": [
+        "exam",
+        "referral"
+      ],
+      "checks": [
+        {
+          "id": "referral",
+          "stem": "An adult has focal right iliac fossa tenderness and acute appendicitis is reasonably suspected. What does Minzdrav advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for an outpatient scan before deciding"
+            },
+            {
+              "key": "B",
+              "text": "Arrange emergency hospital assessment"
+            },
+            {
+              "key": "C",
+              "text": "Arrange routine elective surgery review only"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Reasonable suspicion is enough for the emergency hospital pathway.",
+          "claim": "referral"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "risk",
+      "title": "Use clinical and laboratory risk to guide testing",
+      "body": [
+        "Use a score based on clinical findings and tests to guide further assessment. WSES supports scores and imaging for improving diagnostic accuracy. Minzdrav uses scores such as AIR, RIPASA and AAS when choosing imaging. A score is not a stand-alone diagnosis."
+      ],
+      "cite": [
+        "risk",
+        "ru_risk"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "imaging",
+      "title": "Choose imaging for the patient and setting",
+      "body": [
+        "In the Minzdrav pathway, a patient with intermediate probability on AAS or AIR has abdominal ultrasound alongside examination. If ultrasound shows no signs of appendicitis, the guideline recommends CT to clarify the diagnosis. A negative ultrasound alone does not settle the case when suspicion remains."
+      ],
+      "cite": [
+        "ru_us",
+        "ru_ct"
+      ],
+      "checks": [
+        {
+          "id": "imaging-choice",
+          "stem": "An adult has an intermediate probability of appendicitis on AIR. Which initial imaging does Minzdrav recommend alongside examination?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Abdominal ultrasound"
+            },
+            {
+              "key": "B",
+              "text": "A routine plain abdominal radiograph"
+            },
+            {
+              "key": "C",
+              "text": "No imaging, regardless of uncertainty"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Minzdrav recommends abdominal ultrasound at intermediate probability and CT if ultrasound shows no appendicitis findings.",
+          "claim": "ru_us"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "classify",
+      "title": "Separate inflammation from complicated disease",
+      "body": [
+        "Assess whether infection has spread. Minzdrav classifies appendicitis with an appendiceal infiltrate, abscess, or local or generalised peritonitis as complicated. This changes the urgent surgical assessment and treatment choices."
+      ],
+      "cite": [
+        "ru_complicated"
+      ],
+      "checks": [
+        {
+          "id": "complicated-finding",
+          "stem": "Which finding is evidence of complicated appendicitis under the Minzdrav definition?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Right iliac fossa pain alone"
+            },
+            {
+              "key": "B",
+              "text": "Nausea alone"
+            },
+            {
+              "key": "C",
+              "text": "An appendiceal abscess"
+            }
+          ],
+          "correct": "C",
+          "explanation": "An appendiceal abscess is evidence of local spread of infection and meets the definition.",
+          "claim": "ru_complicated"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "uncomplicated",
+      "title": "Uncomplicated disease: plan treatment under surgical care",
+      "body": [
+        "The WSES summary supports antibiotics without surgery for selected patients with uncomplicated disease. The Russian surgical-delay rule is separate: up to 24 hours for uncomplicated disease only in hospital with surgical observation. Neither finding is a reason to delay initial referral."
+      ],
+      "cite": [
+        "nonoperative",
+        "ru_delay",
+        "referral"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "complicated",
+      "title": "Complicated disease: escalate with attention to the subtype",
+      "body": [
+        "Minzdrav recommends the shortest possible time to appendectomy when it is indicated in complicated disease. A preoperatively identified appendiceal abscess without peritonitis has a distinct drainage pathway. Do not assume the same operation or timing for every complication."
+      ],
+      "cite": [
+        "abscess",
+        "ru_delay"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "surgery",
+  "source": {
+    "title": "Минздрав России: Острый аппендицит у взрослых",
+    "url": "https://cr.minzdrav.gov.ru/view-cr/325_2/",
+    "language": "ru",
+    "section": "2.2. Физикальное обследование, пальпация живота"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

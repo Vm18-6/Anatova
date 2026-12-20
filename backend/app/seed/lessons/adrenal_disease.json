@@ -1,0 +1,302 @@
+{
+  "slug": "adrenal-disease",
+  "subject_slug": "endocrinology",
+  "topic_slug": "adrenal-disease",
+  "title": "Primary adrenal insufficiency and suspected adrenal crisis",
+  "summary": "Distinguish stable suspected insufficiency from an emergency, choose the right time for testing, and teach prevention.",
+  "minutes": 10,
+  "sources": {
+    "suspect-stable": {
+      "title": "Минздрав России: Первичная надпочечниковая недостаточность",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_503998/0f39dc4f9729cb587e4c97ca85073d91738f8276/",
+      "language": "ru",
+      "section": "2.1. Жалобы и анамнез, когда исключать первичную недостаточность"
+    },
+    "crisis-signs": {
+      "title": "NICE NG243: Adrenal insufficiency: identification and management",
+      "url": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+      "language": "en",
+      "section": "1.6.1, critically unwell patients"
+    },
+    "hydrocortisone": {
+      "title": "NICE NG243: Adrenal insufficiency: identification and management",
+      "url": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+      "language": "en",
+      "section": "1.7.1, age 16 and over"
+    },
+    "transfer": {
+      "title": "NICE NG243: Adrenal insufficiency: identification and management",
+      "url": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+      "language": "en",
+      "section": "1.7.2, immediate ambulance transfer"
+    },
+    "support": {
+      "title": "NICE NG243: Adrenal insufficiency: identification and management",
+      "url": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+      "language": "en",
+      "section": "1.7.3–1.7.4, saline and monitoring"
+    },
+    "safe-testing": {
+      "title": "Минздрав России: Первичная надпочечниковая недостаточность",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_503998/7cfe7d51adc01de20ddc1765fc119c8b919adfe3/",
+      "language": "ru",
+      "section": "1.4. Лечение аддисонического криза, комментарий о диагностике"
+    },
+    "morning-nice": {
+      "title": "NICE NG243: Adrenal insufficiency: identification and management",
+      "url": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.9, non-emergency initial cortisol"
+    },
+    "morning-ru": {
+      "title": "Минздрав России: Первичная надпочечниковая недостаточность",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_503998/dd17be47b43c82f7f5712c6b201c0dda04c210b4/",
+      "language": "ru",
+      "section": "2.3. Лабораторные диагностические исследования, утренний кортизол и АКТГ"
+    },
+    "replacement": {
+      "title": "NICE NG243: Adrenal insufficiency: identification and management",
+      "url": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.1, routine corticosteroid replacement"
+    },
+    "education": {
+      "title": "NICE NG243: Adrenal insufficiency: identification and management",
+      "url": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+      "language": "en",
+      "section": "1.4.10, illness education"
+    },
+    "kit": {
+      "title": "NICE NG243: Adrenal insufficiency: identification and management",
+      "url": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.11, emergency kit training"
+    },
+    "vomiting": {
+      "title": "NICE NG243: Adrenal insufficiency: identification and management",
+      "url": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+      "language": "en",
+      "section": "1.4.6, inability to absorb oral glucocorticoids"
+    }
+  },
+  "claims": {
+    "suspect_stable": {
+      "text": "Minzdrav advises evaluating unexplained weight loss, hypotension, hyponatraemia, hyperkalaemia or hyperpigmentation for possible primary adrenal insufficiency.",
+      "quote": "Обследование с целью исключения 1-НН рекомендуется у пациентов с необъяснимыми другой патологией симптомами, подозрительными относительно наличия 1-НН: снижение веса, гипотензия, гипонатриемия, гиперкалиемия, лихорадка, боли в животе, гиперпигментация, гипогликемия",
+      "source_id": "suspect-stable"
+    },
+    "crisis_signs": {
+      "text": "Consider adrenal crisis in a critically unwell person with hypotension, hyponatraemia, shock or collapse, or who fails to respond to initial treatment.",
+      "quote": "low blood pressure (including postural hypotension)\n- hyperpigmentation (primary adrenal insufficiency only)\n- hyponatraemia\n- hypoglycaemia (particularly in children)\n- circulatory shock or collapse\n- condition failing to respond to initial treatments.",
+      "source_id": "crisis-signs"
+    },
+    "hydrocortisone": {
+      "text": "Give intravenous or intramuscular hydrocortisone immediately when adrenal crisis is suspected.",
+      "quote": "Give intravenous or intramuscular hydrocortisone for suspected adrenal crisis immediately",
+      "source_id": "hydrocortisone"
+    },
+    "transfer": {
+      "text": "Arrange immediate hospital transfer by ambulance without waiting for a referral.",
+      "quote": "Advise people having an adrenal crisis to immediately go to hospital in an ambulance without needing a referral.",
+      "source_id": "transfer"
+    },
+    "support": {
+      "text": "NICE pairs intravenous 0.9% sodium chloride with frequent monitoring of pressure, heart rate, electrolytes and glucose in adrenal crisis.",
+      "quote": "Give 1 litre of 0.9% sodium chloride intravenous infusion over 30 minutes to the person having an adrenal crisis. \n\n##### 1.7.4\n\nEnsure frequent monitoring of blood pressure, heart rate, electrolyte, and glucose status during adrenal crisis.",
+      "source_id": "support"
+    },
+    "safe_testing": {
+      "text": "In crisis, Minzdrav takes diagnostic blood before glucocorticoids if feasible without delay, gives treatment without waiting for results, and allows confirmatory testing after stabilisation under supervision.",
+      "quote": "Несвоевременное лечение значительно увеличивает летальность, поэтому не должно быть отсрочено до получения результатов анализов. У тяжелых пациентов с клиническими признаками НН предварительно необходимо провести забор крови в диагностических целях и, не дожидаясь результатов, начинать лечение ГК. Перед назначением ГК в первую очередь исследуют уровень АКТГ и кортизола. Подтверждающее тестирование может быть выполнено после лечения, на фоне временной отмены терапии, когда состояние пациента стабилизировано",
+      "source_id": "safe-testing"
+    },
+    "morning_nice": {
+      "text": "For stable suspected adrenal insufficiency in adults, NICE uses an 8 to 9 am serum cortisol test.",
+      "quote": "Offer an 8 am to 9 am serum cortisol test to people aged 1 year and over with suspected adrenal insufficiency. Follow table 1 to interpret the results and aid decision making.",
+      "source_id": "morning-nice"
+    },
+    "morning_ru": {
+      "text": "Minzdrav recommends morning total cortisol and adrenocorticotropic hormone in suspected adrenal insufficiency.",
+      "quote": "- Пациентам с клиническими симптомами, подозрительными на НН, для уточнения диагноза рекомендуется исследование уровней общего кортизола и АКТГ в крови утром [30, 31].",
+      "source_id": "morning-ru"
+    },
+    "replacement": {
+      "text": "NICE uses glucocorticoid replacement and, if needed, mineralocorticoid replacement for primary adrenal insufficiency.",
+      "quote": "Offer glucocorticoids and mineralocorticoid (if needed) for people with primary adrenal insufficiency or congenital adrenal hyperplasia.",
+      "source_id": "replacement"
+    },
+    "education": {
+      "text": "Teach the patient and carers daily dosing, sick-day rules and emergency management during physiological stress.",
+      "quote": "Give people with, or at high risk of, adrenal insufficiency and their family and carers information on daily dosing, sick-day rules and crisis management during periods of physiological stress.",
+      "source_id": "education"
+    },
+    "kit": {
+      "text": "Train patients and carers in use of the emergency kit, checking expiry and replacing supplies as needed.",
+      "quote": "Provide training on how to use emergency management kits. Advise people with adrenal insufficiency and their families and carers to check the expiry date on hydrocortisone, needles and syringes and replace as necessary.",
+      "source_id": "kit"
+    },
+    "vomiting": {
+      "text": "If illness prevents absorption of oral glucocorticoids, such as prolonged vomiting and diarrhoea, NICE recommends hospital admission and parenteral hydrocortisone.",
+      "quote": "Admit the person to hospital during periods of physiological stress if they are unable to absorb oral glucocorticoids, for example, during prolonged diarrhoea and vomiting. Give 100 mg intramuscular or intravenous hydrocortisone.",
+      "source_id": "vomiting"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise possible primary adrenal insufficiency",
+      "body": [
+        "Consider primary adrenal insufficiency with unexplained weight loss, low blood pressure, hyperpigmentation, low sodium or high potassium. Stable symptoms call for assessment; a critically unwell patient with hypotension, shock or collapse needs the crisis pathway now."
+      ],
+      "cite": [
+        "suspect_stable",
+        "crisis_signs"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "crisis",
+      "title": "Treat suspected crisis immediately",
+      "body": [
+        "Give hydrocortisone intravenously or intramuscularly without delay and arrange immediate ambulance transfer. The NICE hospital pathway includes intravenous isotonic saline and frequent haemodynamic and laboratory monitoring, including glucose."
+      ],
+      "cite": [
+        "hydrocortisone",
+        "transfer",
+        "support"
+      ],
+      "checks": [
+        {
+          "id": "do-not-wait",
+          "stem": "An adult is hypotensive and acutely unwell with suspected adrenal crisis. What is the steroid priority?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for the morning cortisol result"
+            },
+            {
+              "key": "B",
+              "text": "Give intravenous or intramuscular hydrocortisone immediately"
+            },
+            {
+              "key": "C",
+              "text": "Book a routine test before deciding"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Suspected crisis is an emergency. Hydrocortisone is given immediately.",
+          "claim": "hydrocortisone"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "test-crisis",
+      "title": "Do not let testing delay crisis treatment",
+      "body": [
+        "Minzdrav advises sampling cortisol and adrenocorticotropic hormone before glucocorticoids if possible without delaying treatment. Do not wait for results. If confirmation is still needed, arrange specialist testing once the patient is stable. Patients should not independently stop replacement to obtain a sample."
+      ],
+      "cite": [
+        "safe_testing",
+        "hydrocortisone"
+      ],
+      "checks": [
+        {
+          "id": "after-crisis",
+          "stem": "The patient received emergency hydrocortisone and confirmation is still needed. When should confirmatory testing be arranged?",
+          "options": [
+            {
+              "key": "A",
+              "text": "During ongoing haemodynamic instability"
+            },
+            {
+              "key": "B",
+              "text": "After the patient independently stops treatment"
+            },
+            {
+              "key": "C",
+              "text": "After stabilisation, with specialist oversight"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Minzdrav allows confirmatory testing after treatment once stable, rather than delaying crisis care.",
+          "claim": "safe_testing"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "stable-tests",
+      "title": "In a stable patient, start with morning testing",
+      "body": [
+        "In stable suspected adrenal insufficiency NICE uses serum cortisol from 8 to 9 am. Minzdrav specifies morning total cortisol and adrenocorticotropic hormone for suspected primary disease. Apply the local assay and guideline for interpretation rather than combining their cut-offs."
+      ],
+      "cite": [
+        "morning_nice",
+        "morning_ru"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "prevention",
+      "title": "Teach daily treatment and sick-day actions",
+      "body": [
+        "For confirmed primary adrenal insufficiency, NICE uses glucocorticoid replacement and mineralocorticoid when needed. Explain daily dosing and sick-day rules, and train the patient and family to use the emergency kit and check its expiry."
+      ],
+      "cite": [
+        "replacement",
+        "education",
+        "kit"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "cannot-absorb",
+      "title": "Escalate when tablets cannot be absorbed",
+      "body": [
+        "Prolonged vomiting or diarrhoea can prevent oral steroid absorption. In this situation, NICE recommends parenteral hydrocortisone and hospital care, not repeated reliance on oral sick-day dosing."
+      ],
+      "cite": [
+        "vomiting"
+      ],
+      "checks": [
+        {
+          "id": "prolonged-vomiting",
+          "stem": "An adult with known adrenal insufficiency cannot retain or absorb oral steroids during prolonged vomiting. What pathway does NICE advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Parenteral hydrocortisone and hospital care"
+            },
+            {
+              "key": "B",
+              "text": "Only routine follow-up"
+            },
+            {
+              "key": "C",
+              "text": "Wait until the next normal dose without seeking help"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Inability to absorb oral glucocorticoids during illness calls for parenteral treatment and hospital assessment.",
+          "claim": "vomiting"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "endocrinology",
+  "source": {
+    "title": "Минздрав России: Первичная надпочечниковая недостаточность",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_503998/0f39dc4f9729cb587e4c97ca85073d91738f8276/",
+    "language": "ru",
+    "section": "2.1. Жалобы и анамнез, когда исключать первичную недостаточность"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

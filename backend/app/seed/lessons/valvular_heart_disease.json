@@ -1,0 +1,315 @@
+{
+  "slug": "valvular-heart-disease",
+  "subject_slug": "cardiology",
+  "topic_slug": "valvular-heart-disease",
+  "title": "Suspected aortic stenosis in adults",
+  "summary": "Know when to request echocardiography or urgent review, then distinguish valve severity from the decision to intervene.",
+  "minutes": 10,
+  "sources": {
+    "murmur": {
+      "title": "NICE NG208: Heart valve disease presenting in adults",
+      "url": "https://www.nice.org.uk/guidance/ng208/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.1, isolated murmur"
+    },
+    "echo-features": {
+      "title": "NICE NG208: Heart valve disease presenting in adults",
+      "url": "https://www.nice.org.uk/guidance/ng208/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.2, indications to offer echocardiography"
+    },
+    "ru-echo": {
+      "title": "Минздрав России: Аортальный стеноз",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_522479/794e6358963249b5368990d544066a9c85ad6505/",
+      "language": "ru",
+      "section": "2.4.1. Неинвазивные методы исследования, эхокардиография"
+    },
+    "syncope": {
+      "title": "NICE NG208: Heart valve disease presenting in adults",
+      "url": "https://www.nice.org.uk/guidance/ng208/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.3, systolic murmur with exertional syncope"
+    },
+    "severe-symptoms": {
+      "title": "NICE NG208: Heart valve disease presenting in adults",
+      "url": "https://www.nice.org.uk/guidance/ng208/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.3, murmur with severe symptoms"
+    },
+    "refer-diagnosed": {
+      "title": "NICE NG208: Heart valve disease presenting in adults",
+      "url": "https://www.nice.org.uk/guidance/ng208/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.5, specialist referral after diagnosis"
+    },
+    "esc-high-gradient": {
+      "title": "2025 ESC/EACTS Guidelines: Valvular heart disease",
+      "url": "https://pure.amsterdamumc.nl/ws/portalfiles/portal/156870993/2025-esceacts-guidelines-for-the-management-of-valvular-heart-disease.pdf",
+      "language": "en",
+      "section": "8.2.1, concordant criteria for high-gradient severe aortic stenosis"
+    },
+    "low-gradient": {
+      "title": "Минздрав России: Аортальный стеноз",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_522479/794e6358963249b5368990d544066a9c85ad6505/",
+      "language": "ru",
+      "section": "2.4.1. Неинвазивные методы исследования, добутаминовая стресс-эхокардиография"
+    },
+    "intervention": {
+      "title": "NICE NG208: Heart valve disease presenting in adults",
+      "url": "https://www.nice.org.uk/guidance/ng208/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.1, symptomatic severe disease"
+    },
+    "asymptomatic-esc": {
+      "title": "2025 ESC/EACTS Guidelines: Official slides (Recommendation Table 4)",
+      "url": "https://www.cardioschool.org/uploads/Guidelines/2025/ESC%20-%20VHD/2025%20official%20slides_VHD.pdf",
+      "language": "en",
+      "section": "New recommendations, indications for intervention in severe aortic stenosis (Recommendation Table 4; IIa A)"
+    },
+    "surveillance": {
+      "title": "NICE NG208: Heart valve disease presenting in adults",
+      "url": "https://www.nice.org.uk/guidance/ng208/chapter/recommendations",
+      "language": "en",
+      "section": "1.4.1, monitoring when intervention is not currently needed"
+    },
+    "procedure": {
+      "title": "2025 ESC/EACTS Guidelines: Valvular heart disease",
+      "url": "https://pure.amsterdamumc.nl/ws/portalfiles/portal/156870993/2025-esceacts-guidelines-for-the-management-of-valvular-heart-disease.pdf",
+      "language": "en",
+      "section": "8.5, selection of valve intervention modality"
+    },
+    "blackout": {
+      "language": "en",
+      "title": "NICE CG109: Transient loss of consciousness in over 16s",
+      "section": "1.1.4.2, prioritising red-flag cardiovascular referrals",
+      "url": "https://www.nice.org.uk/guidance/cg109/chapter/recommendations"
+    }
+  },
+  "claims": {
+    "murmur": {
+      "text": "Consider echocardiography for an adult with an isolated murmur if its character, family history, age or medical history suggests valve disease.",
+      "quote": "Consider an echocardiogram for adults with a murmur and no other signs or symptoms if valve disease is suspected based on:\n\n- the nature of the murmur\n- family history\n- age (especially if over 75), or\n- medical history (for example, a history of atrial fibrillation).",
+      "source_id": "murmur"
+    },
+    "echo_features": {
+      "text": "When valve disease is suspected, offer echocardiography for a murmur with symptoms, signs or an abnormal ECG, or for an ejection systolic murmur with a reduced second heart sound even without other features.",
+      "quote": "signs (such as peripheral oedema) or symptoms (such as angina or breathlessness) or an abnormal ECG, or\n- an ejection systolic murmur with a reduced second heart sound but no other signs or symptoms.",
+      "source_id": "echo-features"
+    },
+    "ru_echo": {
+      "text": "Minzdrav recommends echocardiography to diagnose and grade suspected or known aortic stenosis.",
+      "quote": "ЭхоКГ рекомендуется всем пациентам с подозрением на АС или ранее диагностированным АС для диагностики и оценки тяжести АС",
+      "source_id": "ru-echo"
+    },
+    "syncope": {
+      "text": "NICE offers urgent specialist assessment including echocardiography within 2 weeks for a systolic murmur with exertional syncope, or urgent echocardiography alone if such assessment is unavailable.",
+      "quote": "Offer urgent (within 2 weeks) specialist assessment that includes echocardiogram or if not available an urgent echocardiogram alone to adults with a systolic murmur and exertional syncope.",
+      "source_id": "syncope"
+    },
+    "severe_symptoms": {
+      "text": "Consider urgent specialist assessment with echocardiography within 2 weeks for a murmur with angina or breathlessness on minimal effort or at rest thought to reflect valve disease.",
+      "quote": "Consider urgent (within 2 weeks) specialist assessment that includes echocardiogram for adults with a murmur and severe symptoms (angina or breathlessness on minimal exertion or at rest) thought to be related to valvular heart disease.",
+      "source_id": "severe-symptoms"
+    },
+    "refer_diagnosed": {
+      "text": "NICE refers adults with moderate or severe valve disease, or bicuspid aortic valve disease of any severity, for specialist assessment.",
+      "quote": "Offer referral to a specialist to:\n\n- adults with moderate or severe valve disease of any type\n- adults with bicuspid aortic valve disease of any severity (including mild valve disease).",
+      "source_id": "refer-diagnosed"
+    },
+    "esc_high_gradient": {
+      "text": "Concordant ESC high-gradient severe aortic stenosis has mean gradient at least 40 mmHg, peak transvalvular velocity at least 4.0 m/s and valve area at most 1 cm².",
+      "quote": "High-gradient AS [mean gradient ≥40 mmHg, Vmax ≥4.0 m/s,\nAVA ≤1 cm2\n(or ≤0.6 cm2\n/m2\n)] is considered severe irrespective of LV function and flow conditions.",
+      "source_id": "esc-high-gradient"
+    },
+    "low_gradient": {
+      "text": "For aortic stenosis with low gradient or low velocity and left ventricular ejection fraction below 50%, Minzdrav advises considering dobutamine stress echocardiography to assess severity.",
+      "quote": "возможность выполнения добутаминовой стресс-эхокардиографии (эхокардиографии с фармакологической нагрузкой) для оценки выраженности стеноза АК и \"сократительного резерва\" миокарда у пациентов с АС и низким градиентом/низкой скоростью кровотока при наличии дисфункции ЛЖ (ФВ ЛЖ менее 50%)",
+      "source_id": "low-gradient"
+    },
+    "intervention": {
+      "text": "Offer intervention to adults with symptomatic severe valve disease.",
+      "quote": "Offer an intervention to adults with symptomatic severe heart valve disease.",
+      "source_id": "intervention"
+    },
+    "asymptomatic_esc": {
+      "text": "For asymptomatic severe high-gradient aortic stenosis with left ventricular ejection fraction of at least 50% and low procedural risk, ESC/EACTS considers early intervention an alternative to close surveillance. Confirm symptom status by exercise testing if feasible.",
+      "quote": "Intervention should be considered in asymptomatic patients (confirmed by a normal exercise test, if feasible) with severe, high-gradient AS and LVEF ≥50%, as an alternative to close active surveillance, if the procedural risk is low.",
+      "source_id": "asymptomatic-esc"
+    },
+    "surveillance": {
+      "text": "When an intervention is suitable but not currently needed, NICE offers clinical review and echocardiography every 6 to 12 months for asymptomatic severe valve disease.",
+      "quote": "Offer clinical review every 6 to 12 months, with an echocardiogram, to adults with asymptomatic severe valve disease if an intervention is suitable but not currently needed.",
+      "source_id": "surveillance"
+    },
+    "procedure": {
+      "text": "ESC separates the intervention decision from the choice of procedure, which depends on life expectancy, expected prosthesis durability, patient preference and trade-offs.",
+      "quote": "The mode of AV intervention depends on the estimated life expectancy, expected prosthesis durability, patient preference, and\nspecific trade-offs associated with different treatment options",
+      "source_id": "procedure"
+    },
+    "blackout_priority": {
+      "source_id": "blackout",
+      "text": "For true transient loss of consciousness during exertion or with a murmur, the separate NICE blackout pathway calls for urgent cardiovascular referral reviewed and prioritised within 24 hours. The valve echo timeline does not replace that triage.",
+      "quote": "Refer urgently for cardiovascular assessment, with the referral reviewed and prioritised by an appropriate specialist within 24 hours, anyone with TLoC who also has any of the following:\n\n- an ECG abnormality (see recommendations 1.1.2.2 and 1.1.2.3)\n- heart failure (history or physical signs)\n- TLoC during exertion\n- family history of sudden cardiac death in people aged younger than 40 years and/or an inherited cardiac condition\n- new or unexplained breathlessness\n- a heart murmur."
+    }
+  },
+  "steps": [
+    {
+      "id": "request-echo",
+      "title": "Know when to request echocardiography",
+      "body": [
+        "Consider echocardiography for an isolated murmur when the murmur, age or history suggests valve disease. In NICE, offer it for suspected valve disease with a murmur plus symptoms, signs or abnormal ECG, or an ejection systolic murmur with a reduced second heart sound. Minzdrav recommends echocardiography to diagnose and grade suspected aortic stenosis."
+      ],
+      "cite": [
+        "murmur",
+        "echo_features",
+        "ru_echo"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "urgent",
+      "title": "Recognise the urgent referral pattern",
+      "body": [
+        "In the NICE valve pathway, a systolic murmur with exertional syncope calls for urgent specialist assessment including echocardiography within 2 weeks, or urgent echocardiography alone if that assessment is unavailable. Consider the same urgency for a murmur with likely valve-related angina or breathlessness on minimal effort or at rest.",
+        "For a new blackout, follow the separate urgent cardiovascular referral pathway first. The 2-week valve assessment recommendation is not permission to delay red-flag triage."
+      ],
+      "cite": [
+        "syncope",
+        "severe_symptoms",
+        "blackout_priority"
+      ],
+      "checks": [
+        {
+          "id": "urgent-echo",
+          "stem": "An adult with a systolic murmur fainted on exertion. The urgent cardiovascular referral is already in place. When organising the echocardiogram under the NICE valve guideline, which pathway applies?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Annual review without echocardiography"
+            },
+            {
+              "key": "B",
+              "text": "Urgent specialist assessment with echocardiography within 2 weeks, or urgent echocardiography if the assessment is unavailable"
+            },
+            {
+              "key": "C",
+              "text": "No valve investigation if the patient feels well now"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The combination of exertional syncope and a systolic murmur warrants urgent evaluation.",
+          "claim": "syncope"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "grade",
+      "title": "Grade the stenosis using concordant echo findings",
+      "body": [
+        "The concordant ESC high-gradient severe pattern combines a mean gradient of at least 40 mmHg, peak velocity of at least 4.0 m/s and valve area no more than 1 cm². These measurements classify severity. They do not choose the procedure."
+      ],
+      "cite": [
+        "esc_high_gradient",
+        "procedure"
+      ],
+      "checks": [
+        {
+          "id": "concordant",
+          "stem": "The mean gradient is 48 mmHg, peak velocity 4.4 m/s and valve area 0.8 cm². What pattern do these measurements support?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Concordant high-gradient severe aortic stenosis"
+            },
+            {
+              "key": "B",
+              "text": "Mild stenosis because the area is below 1 cm²"
+            },
+            {
+              "key": "C",
+              "text": "A definite indication for one specific procedure without specialist assessment"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The three values meet the concordant high-gradient severe criteria; procedure selection is a separate decision.",
+          "claim": "esc_high_gradient"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "discordant",
+      "title": "Investigate discordant findings rather than downgrading automatically",
+      "body": [
+        "A low gradient is not enough to settle severity in all patients. In its low-gradient or low-velocity pathway with reduced left ventricular ejection fraction below 50%, Minzdrav advises considering dobutamine stress echocardiography. NICE refers adults with moderate or severe valve disease and those with bicuspid aortic valve disease of any severity for specialist assessment."
+      ],
+      "cite": [
+        "low_gradient",
+        "refer_diagnosed"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "intervention",
+      "title": "Separate the decision to intervene from the choice of procedure",
+      "body": [
+        "NICE offers intervention for confirmed severe symptomatic valve disease. The ESC/EACTS guideline weighs life expectancy, prosthesis durability, patient preferences and procedural trade-offs when choosing a procedure. A severity label alone is not a procedure decision."
+      ],
+      "cite": [
+        "intervention",
+        "procedure"
+      ],
+      "checks": [
+        {
+          "id": "intervention-choice",
+          "stem": "A specialist confirms severe aortic stenosis that explains a patient’s exertional breathlessness. Which management principle applies under NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No intervention should be discussed until the patient develops syncope"
+            },
+            {
+              "key": "B",
+              "text": "The echo result selects the specific procedure automatically"
+            },
+            {
+              "key": "C",
+              "text": "Offer valve intervention; choose the method separately"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Confirmed severe symptomatic valve disease warrants an offer of intervention. The specific procedure is a separate decision.",
+          "claim": "intervention"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "follow-up",
+      "title": "Plan follow-up if an intervention is not currently needed",
+      "body": [
+        "In asymptomatic severe disease, assess the case rather than assuming every patient waits or every patient proceeds to treatment. ESC/EACTS 2025 considers early intervention as an alternative to close surveillance in patients with severe high-gradient stenosis, left ventricular ejection fraction at least 50%, low procedural risk and no symptoms confirmed by normal exercise testing if feasible. When suitable intervention is not currently needed, NICE advises review with echocardiography every 6 to 12 months."
+      ],
+      "cite": [
+        "asymptomatic_esc",
+        "surveillance"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "cardiology",
+  "source": {
+    "title": "Минздрав России: Аортальный стеноз",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_522479/794e6358963249b5368990d544066a9c85ad6505/",
+    "language": "ru",
+    "section": "2.4.1. Неинвазивные методы исследования, эхокардиография"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
