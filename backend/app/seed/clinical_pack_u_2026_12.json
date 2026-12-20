@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "neurology-isolated-optic-neuritis-neurology-referral",
+    "subject": "neurology",
+    "topic": "demyelinating-disease",
+    "skill": "Recognise the need for neurological assessment after confirmed optic neuritis",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Рассеянный склероз",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=739_2&op=GetClinrecPdf",
+        "section": "Клиническая картина и консультация невролога при признаках оптического неврита",
+        "version": "739_2",
+        "region": "RU",
+        "evidence": "An initial neurology assessment is recommended when optic neuritis is present or documented in the history to evaluate for multiple sclerosis."
+      },
+      {
+        "title": "NICE NG220: Multiple sclerosis in adults",
+        "url": "https://www.nice.org.uk/guidance/NG220/chapter/recommendations",
+        "section": "1.1.9, Optic neuritis and neuromyelitis optica spectrum disorder",
+        "version": "NG220",
+        "region": "UK",
+        "evidence": "Refer an ophthalmologist-confirmed isolated episode of optic neuritis to a consultant neurologist for further assessment."
+      }
+    ],
+    "en": {
+      "stem": "A young adult has a first episode of painful monocular visual loss. An ophthalmologist confirms optic neuritis after evaluating other eye emergencies. Which next step is most appropriate for assessing a possible demyelinating cause?",
+      "options": [
+        "Refer to neurology for further assessment",
+        "Confirm multiple sclerosis from the single episode alone",
+        "Discharge from follow-up if central vision improves",
+        "Order only a hearing test and no neurological assessment"
+      ],
+      "explanation": "An episode of confirmed optic neuritis can be the first manifestation of demyelinating disease but does not by itself establish multiple sclerosis. Arrange neurology assessment for causes and further investigations, even if vision improves."
+    },
+    "ru": {
+      "stem": "У молодого взрослого впервые снизилось зрение на один глаз, движения глаза болезненны. Офтальмолог исключил другие неотложные заболевания глаза и подтвердил оптический неврит. Каков следующий шаг для оценки возможной демиелинизирующей причины?",
+      "options": [
+        "Направить к неврологу для дальнейшего обследования",
+        "Подтвердить рассеянный склероз только по одному эпизоду",
+        "Прекратить наблюдение при улучшении центрального зрения",
+        "Ограничиться проверкой слуха без неврологического обследования"
+      ],
+      "explanation": "Подтверждённый оптический неврит может быть первым проявлением демиелинизирующего заболевания, но сам по себе не устанавливает диагноз рассеянного склероза. Даже при улучшении зрения необходим осмотр невролога для уточнения причин и выбора дальнейших исследований."
+    }
+  },
+  {
+    "concept": "urology-unexplained-visible-haematuria-prompt-referral",
+    "subject": "urology",
+    "topic": "haematuria-and-uro-oncology",
+    "skill": "Recognise unexplained visible haematuria as a reason for prompt urological work-up",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Рак мочевого пузыря",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=11_4&op=GetClinrecPdf",
+        "section": "2.1 Жалобы и анамнез; первичное выявление при макрогематурии",
+        "version": "11_4",
+        "region": "RU",
+        "evidence": "Visible haematuria is a presentation of bladder cancer that warrants investigation, including initial urinary tract imaging where appropriate."
+      },
+      {
+        "title": "NICE NG12: Suspected cancer, recognition and referral",
+        "url": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer",
+        "section": "1.6.4 and 1.6.6, Bladder and renal cancer",
+        "version": "NG12",
+        "region": "UK",
+        "evidence": "Use a suspected cancer pathway for unexplained visible haematuria without urinary tract infection in people aged 45 and over."
+      }
+    ],
+    "en": {
+      "stem": "A 62-year-old reports painless visible blood in their urine. There is no dysuria or fever, and testing does not suggest a urinary tract infection. What is the best next step?",
+      "options": [
+        "Prescribe antibiotics without evidence of infection and do not review",
+        "Reassure if the bleeding stops after one episode",
+        "Refer promptly for urological assessment of unexplained visible haematuria",
+        "Repeat a dipstick next year and take no other action"
+      ],
+      "explanation": "Visible haematuria without a clear infection or other established explanation needs prompt urological assessment. Causes include bladder and kidney cancer as well as benign disease. The need for assessment does not depend on the bleeding persisting or being painful."
+    },
+    "ru": {
+      "stem": "Пациент 62 лет заметил видимую примесь крови в моче без боли. Дизурии и лихорадки нет, результаты исследований не указывают на инфекцию мочевых путей. Какова лучшая дальнейшая тактика?",
+      "options": [
+        "Назначить антибиотик без признаков инфекции и не планировать осмотр",
+        "Успокоить пациента, если кровь исчезла после одного эпизода",
+        "В ближайшее время направить к урологу для обследования по поводу необъяснимой макрогематурии",
+        "Повторить анализ тест-полоской через год без других действий"
+      ],
+      "explanation": "Видимая кровь в моче без подтверждённой инфекции или другой установленной причины требует своевременного урологического обследования. Причинами могут быть опухоли мочевого пузыря или почки, а также доброкачественные заболевания. Обследование нужно даже после однократного безболезненного эпизода."
+    }
+  },
+  {
+    "concept": "nephrology-kidney-failure-uncontrollable-overload-dialysis-assessment",
+    "subject": "nephrology-electrolytes",
+    "topic": "renal-replacement-therapy",
+    "skill": "Prioritise urgent renal replacement assessment for persistent volume overload in advanced kidney disease",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Хроническая болезнь почек",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_514718/53cbb6e2c2f3e0d2a1e4f58db08629d512430ece/",
+        "section": "3.1.6 Заместительная почечная терапия",
+        "version": "469_3",
+        "region": "RU",
+        "evidence": "Timing of dialysis depends on a dynamic clinical assessment and potentially life-threatening complications, not eGFR alone."
+      },
+      {
+        "title": "NICE NG107: Renal replacement therapy and conservative management",
+        "url": "https://www.nice.org.uk/guidance/ng107/chapter/recommendations",
+        "section": "1.1.2, When to start dialysis",
+        "version": "NG107",
+        "region": "UK",
+        "evidence": "Consider dialysis when symptoms, biochemical abnormalities or uncontrollable fluid overload indicate it; a numerical eGFR alone is not required in such a presentation."
+      }
+    ],
+    "en": {
+      "stem": "A hospitalised adult with advanced chronic kidney disease remains breathless and hypoxic with pulmonary oedema despite appropriate medical treatment. Their estimated GFR is 9 mL/min/1.73 m². While breathing and circulation are being supported, what is the most appropriate next step?",
+      "options": [
+        "Wait for eGFR to fall below a fixed threshold before discussing dialysis",
+        "Increase oral fluid intake and defer review",
+        "Arrange routine outpatient follow-up because eGFR is above 5",
+        "Request urgent nephrology assessment for renal replacement therapy"
+      ],
+      "explanation": "Persistent, clinically significant fluid overload despite medical treatment can warrant urgent renal replacement therapy. Continue stabilisation and involve nephrology promptly. Do not use eGFR alone to rule out dialysis in a patient with an urgent complication."
+    },
+    "ru": {
+      "stem": "У взрослого в стационаре с тяжёлой хронической болезнью почек сохраняются одышка и гипоксемия на фоне отёка лёгких, несмотря на адекватное медикаментозное лечение. Расчётная СКФ составляет 9 мл/мин/1,73 м². Проводят поддержку дыхания и кровообращения. Что следует сделать дальше?",
+      "options": [
+        "Ждать снижения рСКФ ниже фиксированного порога, прежде чем обсуждать диализ",
+        "Увеличить объём жидкости внутрь и отложить осмотр",
+        "Назначить плановое амбулаторное наблюдение, поскольку рСКФ выше 5",
+        "Срочно привлечь нефролога для оценки показаний к заместительной почечной терапии"
+      ],
+      "explanation": "Клинически значимая перегрузка жидкостью, сохраняющаяся на фоне лечения, может потребовать срочной заместительной почечной терапии. Следует продолжать стабилизацию состояния и незамедлительно привлечь нефролога. При неотложном осложнении нельзя исключать диализ только по значению рСКФ."
+    }
+  }
+]
