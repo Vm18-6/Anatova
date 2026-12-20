@@ -1,0 +1,269 @@
+{
+  "slug": "haemostasis",
+  "subject_slug": "hematology",
+  "topic_slug": "haemostasis",
+  "title": "Suspected von Willebrand disease",
+  "summary": "Recognise the bleeding pattern and understand the limits of screening tests.",
+  "minutes": 8,
+  "sources": {
+    "symptoms": {
+      "title": "Минздрав России: Болезнь Виллебранда, 123_6",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=123_6&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6, клиническая картина"
+    },
+    "family": {
+      "title": "Минздрав России: Болезнь Виллебранда, 123_6",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=123_6&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.1, семейный анамнез"
+    },
+    "historytool": {
+      "title": "Минздрав России: Болезнь Виллебранда, 123_6",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=123_6&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.1, шкалы кровоточивости"
+    },
+    "haematology": {
+      "title": "Минздрав России: Болезнь Виллебранда, 123_6",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=123_6&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.2, консультация гематолога"
+    },
+    "aptt": {
+      "title": "UKHCDO and BSH: Laboratory diagnosis and monitoring of von Willebrand disease (2024)",
+      "url": "https://www.ukhcdo.org/wp-content/uploads/2024/07/Br-J-Haematol-2024-Platton-Guideline-for-laboratory-diagnosis-and-monitoring-of-von-Willebrand-disease-A-joint.pdf",
+      "language": "en",
+      "section": "Screening tests, APTT"
+    },
+    "factor": {
+      "title": "UKHCDO and BSH: Laboratory diagnosis and monitoring of von Willebrand disease (2024)",
+      "url": "https://www.ukhcdo.org/wp-content/uploads/2024/07/Br-J-Haematol-2024-Platton-Guideline-for-laboratory-diagnosis-and-monitoring-of-von-Willebrand-disease-A-joint.pdf",
+      "language": "en",
+      "section": "Initial tests, measurement of FVIII:C"
+    },
+    "antigen": {
+      "title": "UKHCDO and BSH: Laboratory diagnosis and monitoring of von Willebrand disease (2024)",
+      "url": "https://www.ukhcdo.org/wp-content/uploads/2024/07/Br-J-Haematol-2024-Platton-Guideline-for-laboratory-diagnosis-and-monitoring-of-von-Willebrand-disease-A-joint.pdf",
+      "language": "en",
+      "section": "Initial tests, assays of VWF antigen"
+    },
+    "activity": {
+      "title": "Минздрав России: Болезнь Виллебранда, 123_6",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=123_6&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.3, специфическое лабораторное исследование фактора Виллебранда"
+    },
+    "repeat": {
+      "title": "UKHCDO and BSH: Laboratory diagnosis and monitoring of von Willebrand disease (2024)",
+      "url": "https://www.ukhcdo.org/wp-content/uploads/2024/07/Br-J-Haematol-2024-Platton-Guideline-for-laboratory-diagnosis-and-monitoring-of-von-Willebrand-disease-A-joint.pdf",
+      "language": "en",
+      "section": "Intralaboratory and intraindividual variations"
+    }
+  },
+  "claims": {
+    "symptoms": {
+      "text": "Easy bruising, mucosal bleeding, heavy menstrual bleeding and bleeding after procedures are clues to type 1 or type 2 von Willebrand disease.",
+      "quote": "При БВ 1 и 2 типов преобладает микроциркуляторный тип кровоточивости: экхимозы, кровотечения из слизистых (десневые, носовые, луночковые), меноррагии, кровотечения при проведении хирургических вмешательств",
+      "source_id": "symptoms"
+    },
+    "family": {
+      "text": "Ask about heavy menstrual bleeding, bleeding in other settings and a family history of von Willebrand disease.",
+      "quote": "− любые обильные маточные кровотечения, которые длятся более 7–10 дней; \n− признаки ангиодисплазии; \n− наличие забрюшинных гематом или гемартрозов в анамнезе; \n− БВ в семейном анамнезе. \nСбор жалоб и анамнеза позволит определить объем обследования пациента.",
+      "source_id": "family"
+    },
+    "historytool": {
+      "text": "A bleeding assessment tool can structure the history, but pronounced bleeding warrants investigation without waiting for a score.",
+      "quote": "проводить оценку \nгеморрагического синдрома по шкалам кровоточивости с учётом их возрастной и половой \nспецифичности (приложения Г1, Г2) [12,18].У пациентов с выраженными \nгеморрагическими проявлениями показано проведение обследования без оценки по шкалам \nкровоточивости.",
+      "source_id": "historytool"
+    },
+    "haematology": {
+      "text": "Russian guidance recommends haematology assessment to verify suspected disease and plan management.",
+      "quote": "Рекомендуется при подозрении на БВ прием (осмотр, консультация) врача гематолога первичный (при необходимости – повторный) для верификации диагноза и определения тактики терапии [52].",
+      "source_id": "haematology"
+    },
+    "aptt": {
+      "text": "Normal activated partial thromboplastin time does not exclude von Willebrand disease. Specific investigation is still needed if it is suspected.",
+      "quote": "Normal APTT results do not exclude a diagnosis of VWD/AVWS. A full initial investigation for suspected VWD/AVWS should be performed regardless of the APTT.",
+      "source_id": "aptt"
+    },
+    "factor": {
+      "text": "Factor VIII activity alone cannot diagnose or exclude von Willebrand disease.",
+      "quote": "A VWD/AVWS diagnosis may be missed if the clinical request is for FVIII:C only, 9,10 so a FVIII:C assay alone is not enough to make or exclude a diagnosis of VWD/AVWS.",
+      "source_id": "factor"
+    },
+    "antigen": {
+      "text": "Measurement of von Willebrand factor antigen is part of the initial investigation.",
+      "quote": "VWF:Ag should be measured in all individuals suspected of VWD or AVWS.",
+      "source_id": "antigen"
+    },
+    "activity": {
+      "text": "Russian guidance also includes von Willebrand factor activity testing, distinct from measuring the amount of antigen.",
+      "quote": "исследование активности и свойств фактора Виллебранда в крови (vWF:Rco) (Исследование активности фактора Виллебранда в крови методом иммунотурбидиметрии), исследование уровня антигена фактора Виллебранда (vWF:Ag)",
+      "source_id": "activity"
+    },
+    "repeat": {
+      "text": "The UK guideline recommends confirming a diagnosis with testing on two occasions because results can vary.",
+      "quote": "Diagnosis of VWD/AVWS should be confirmed by testing on two occasions, but it should be noted that both intralabo ratory imprecision and intraindividual variation have the potential to give false-normal results and false-abnormal results.",
+      "source_id": "repeat"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise the bleeding pattern",
+      "body": [
+        "Easy bruising, mucosal bleeding, heavy menstrual bleeding and bleeding after procedures are clues to type 1 or type 2 von Willebrand disease.",
+        "Ask about heavy menstrual bleeding, bleeding in other settings and a family history of von Willebrand disease."
+      ],
+      "cite": [
+        "symptoms",
+        "family"
+      ],
+      "checks": [
+        {
+          "id": "check-1",
+          "stem": "Which pattern fits possible von Willebrand disease?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Easy bruising and recurrent nosebleeds"
+            },
+            {
+              "key": "B",
+              "text": "Isolated dry cough"
+            },
+            {
+              "key": "C",
+              "text": "An isolated ankle sprain without bleeding"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Skin and mucosal bleeding are typical clues.",
+          "claim": "symptoms"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Structure the history without blocking assessment",
+      "body": [
+        "A bleeding assessment tool can structure the history, but pronounced bleeding warrants investigation without waiting for a score."
+      ],
+      "cite": [
+        "historytool"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Do not rule it out with normal APTT",
+      "body": [
+        "Normal activated partial thromboplastin time does not exclude von Willebrand disease. Specific investigation is still needed if it is suspected."
+      ],
+      "cite": [
+        "aptt"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "The bleeding history suggests von Willebrand disease but APTT is normal. What next?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Exclude the disease"
+            },
+            {
+              "key": "B",
+              "text": "Continue the specific workup"
+            },
+            {
+              "key": "C",
+              "text": "Stop assessment unless APTT changes"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Normal APTT cannot exclude the diagnosis.",
+          "claim": "aptt"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Use targeted tests",
+      "body": [
+        "Factor VIII activity alone cannot diagnose or exclude von Willebrand disease.",
+        "Measurement of von Willebrand factor antigen is part of the initial investigation.",
+        "Russian guidance also includes von Willebrand factor activity testing, distinct from measuring the amount of antigen.",
+        "Normal screening results do not end the workup when the bleeding history points to von Willebrand disease."
+      ],
+      "cite": [
+        "factor",
+        "antigen",
+        "activity"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Confirm on repeat testing",
+      "body": [
+        "The UK guideline recommends confirming a diagnosis with testing on two occasions because results can vary."
+      ],
+      "cite": [
+        "repeat"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Why does the UK guideline generally call for testing on two occasions to confirm the diagnosis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The disease is always detectable by APTT alone"
+            },
+            {
+              "key": "B",
+              "text": "The bleeding history never matters"
+            },
+            {
+              "key": "C",
+              "text": "Results may vary between samples or tests"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Variability can produce misleading isolated results.",
+          "claim": "repeat"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Involve haematology",
+      "body": [
+        "Russian guidance recommends haematology assessment to verify suspected disease and plan management."
+      ],
+      "cite": [
+        "haematology"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "haematology",
+  "source": {
+    "title": "Минздрав России: Болезнь Виллебранда, 123_6",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=123_6&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "1.6, клиническая картина"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

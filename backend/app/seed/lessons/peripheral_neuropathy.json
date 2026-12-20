@@ -1,0 +1,256 @@
+{
+  "slug": "peripheral-neuropathy",
+  "subject_slug": "neurology",
+  "topic_slug": "peripheral-neuropathy",
+  "title": "Neurological presentations of vitamin B12 deficiency",
+  "summary": "Recognise a treatable cause of sensory and gait symptoms and know when not to wait for test results.",
+  "minutes": 8,
+  "sources": {
+    "sensory": {
+      "title": "NICE NG239: Vitamin B12 deficiency in over 16s",
+      "url": "https://www.nice.org.uk/guidance/ng239/chapter/recommendations",
+      "language": "en",
+      "section": "Box 1, neurological signs"
+    },
+    "ru": {
+      "title": "Минздрав России: Витамин-B12-дефицитная анемия (2024)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_491660/5f081ec6bca20f299f3632a668ec044066ff8045/",
+      "language": "ru",
+      "section": "1.6, неврологические проявления В12-дефицитной анемии"
+    },
+    "no-anaemia": {
+      "title": "NICE NG239: Vitamin B12 deficiency in over 16s",
+      "url": "https://www.nice.org.uk/guidance/ng239/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.3, absence of anaemia or macrocytosis"
+    },
+    "initial": {
+      "title": "NICE NG239: Vitamin B12 deficiency in over 16s",
+      "url": "https://www.nice.org.uk/guidance/ng239/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.1, initial test and exceptions"
+    },
+    "sample": {
+      "title": "NICE NG239: Vitamin B12 deficiency in over 16s",
+      "url": "https://www.nice.org.uk/guidance/ng239/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.4, sample before replacement"
+    },
+    "urgent": {
+      "title": "NICE NG239: Vitamin B12 deficiency in over 16s",
+      "url": "https://www.nice.org.uk/guidance/ng239/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.6, do not wait for results"
+    },
+    "mma": {
+      "title": "NICE NG239: Vitamin B12 deficiency in over 16s",
+      "url": "https://www.nice.org.uk/guidance/ng239/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.13, further testing with indeterminate result"
+    },
+    "supplement": {
+      "title": "NICE NG239: Vitamin B12 deficiency in over 16s",
+      "url": "https://www.nice.org.uk/guidance/ng239/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.5, prior supplements"
+    }
+  },
+  "claims": {
+    "sensory": {
+      "text": "B12 deficiency can cause paraesthesia, gait disturbance or sensory ataxia, through peripheral neuropathy or central nervous system involvement.",
+      "quote": "Common symptoms and signs of vitamin B12 deficiency\n\n- abnormal findings on a blood count such as anaemia or macrocytosis\n- cognitive difficulties such as difficulty concentrating or short-term memory loss (sometimes described as 'brain fog'), which can also be symptoms of delirium or dementia\n- eyesight problems related to optic nerve dysfunction:\n\n- blurred vision\n- optic atrophy\n- visual field loss (scotoma)\n- glossitis \n- neurological or mobility problems related to peripheral neuropathy, or to central nervous system disease including myelopathy (spinal cord disease): \n\n- balance issues and falls caused by impaired proprioception (the ability to sense movement, action and location) and linked to sensory ataxia (which may have been caused by spinal cord damage) \n- impaired gait \n- pins and needles or numbness (paraesthesia)",
+      "source_id": "sensory"
+    },
+    "ru": {
+      "text": "The Russian B12-deficiency anaemia guideline lists leg weakness and paraesthesia among possible presenting features.",
+      "quote": "Основные клинические проявления B12-дефицитной анемии включают постепенно нарастающую слабость, апатию, непереносимость физических нагрузок, сердцебиение, боли в сердце, диспепсические расстройства, а также - слабость в ногах и парестезии",
+      "source_id": "ru"
+    },
+    "no-anaemia": {
+      "text": "Do not rule out B12 deficiency only because anaemia or macrocytosis is absent.",
+      "quote": "Do not rule out a diagnosis of vitamin B12 deficiency based solely on the absence of either anaemia or macrocytosis.",
+      "source_id": "no-anaemia"
+    },
+    "initial": {
+      "text": "Use total or active B12 initially in most patients. Pregnancy and suspected nitrous oxide-related deficiency use different initial testing.",
+      "quote": "Use either total B12 (serum cobalamin) or active B12 (serum holotranscobalamin) as the initial test for suspected vitamin B12 deficiency unless:\n\n- the test needs to be done during pregnancy, or\n- recreational nitrous oxide use is the suspected cause of deficiency.",
+      "source_id": "initial"
+    },
+    "sample": {
+      "text": "Take diagnostic blood samples before starting vitamin B12 replacement.",
+      "quote": "Take blood samples for diagnostic tests before starting vitamin B12 replacement.",
+      "source_id": "sample"
+    },
+    "urgent": {
+      "text": "Do not delay B12 replacement while waiting for results when megaloblastic anaemia and neurological symptoms are suspected.",
+      "quote": "Do not delay vitamin B12 replacement while waiting for the test results of people with suspected megaloblastic anaemia and neurological symptoms",
+      "source_id": "urgent"
+    },
+    "mma": {
+      "text": "Consider serum methylmalonic acid if there are compatible symptoms or signs and an indeterminate total or active B12 result.",
+      "quote": "Consider a further test to measure serum MMA concentrations in people who have symptoms or signs of vitamin B12 deficiency and an indeterminate total or active B12 test result",
+      "source_id": "mma"
+    },
+    "supplement": {
+      "text": "Ask about existing over-the-counter vitamin B12 use, including formulation and dose, before interpreting testing.",
+      "quote": "ask the person if they are already using an over-the-counter preparation that contains vitamin B12 (including vitamin B12 tablets, injections or transdermal patches), and what type and dosage they are using.",
+      "source_id": "supplement"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise sensory and gait symptoms",
+      "body": [
+        "B12 deficiency can cause paraesthesia, gait disturbance or sensory ataxia, through peripheral neuropathy or central nervous system involvement.",
+        "The Russian B12-deficiency anaemia guideline lists leg weakness and paraesthesia among possible presenting features."
+      ],
+      "cite": [
+        "sensory",
+        "ru"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "caution",
+      "title": "Do not exclude deficiency from the blood count alone",
+      "body": [
+        "Do not rule out B12 deficiency only because anaemia or macrocytosis is absent.",
+        "The Russian excerpt describes neurological manifestations in the B12-deficiency anaemia guideline. The advice about absence of anaemia or macrocytosis and about treatment while awaiting results is specifically NICE."
+      ],
+      "cite": [
+        "no-anaemia"
+      ],
+      "checks": [
+        {
+          "id": "count",
+          "stem": "Can B12 deficiency be ruled out because there is no anaemia or macrocytosis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No"
+            },
+            {
+              "key": "B",
+              "text": "Yes, if gait is impaired"
+            },
+            {
+              "key": "C",
+              "text": "Yes, without exception"
+            }
+          ],
+          "correct": "A",
+          "explanation": "NICE warns against excluding deficiency on this basis alone.",
+          "claim": "no-anaemia"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "initial",
+      "title": "Choose an initial test and ask about supplements",
+      "body": [
+        "Use total or active B12 initially in most patients. Pregnancy and suspected nitrous oxide-related deficiency use different initial testing.",
+        "Ask about existing over-the-counter vitamin B12 use, including formulation and dose, before interpreting testing."
+      ],
+      "cite": [
+        "initial",
+        "supplement"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "sample",
+      "title": "Collect blood before replacement",
+      "body": [
+        "Take diagnostic blood samples before starting vitamin B12 replacement."
+      ],
+      "cite": [
+        "sample"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "escalate",
+      "title": "Do not wait where neurological harm may progress",
+      "body": [
+        "Do not delay B12 replacement while waiting for results when megaloblastic anaemia and neurological symptoms are suspected."
+      ],
+      "cite": [
+        "urgent"
+      ],
+      "checks": [
+        {
+          "id": "wait",
+          "stem": "Blood has been taken. Megaloblastic anaemia with neurological symptoms is suspected. What does NICE advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for all results"
+            },
+            {
+              "key": "B",
+              "text": "Do not delay B12 replacement while waiting"
+            },
+            {
+              "key": "C",
+              "text": "Defer all care to a routine visit"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Neurological symptoms alongside suspected megaloblastic anaemia are the stated exception to waiting.",
+          "claim": "urgent"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "indeterminate",
+      "title": "Follow up an indeterminate result",
+      "body": [
+        "Consider serum methylmalonic acid if there are compatible symptoms or signs and an indeterminate total or active B12 result."
+      ],
+      "cite": [
+        "mma"
+      ],
+      "checks": [
+        {
+          "id": "mma",
+          "stem": "Symptoms fit, but the initial total B12 result is indeterminate. What additional test may help?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Serum sodium"
+            },
+            {
+              "key": "B",
+              "text": "A repeat full blood count alone"
+            },
+            {
+              "key": "C",
+              "text": "Serum methylmalonic acid"
+            }
+          ],
+          "correct": "C",
+          "explanation": "NICE suggests considering methylmalonic acid in this situation.",
+          "claim": "mma"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "neurology",
+  "source": {
+    "title": "Минздрав России: Витамин-B12-дефицитная анемия (2024)",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_491660/5f081ec6bca20f299f3632a668ec044066ff8045/",
+    "language": "ru",
+    "section": "1.6, неврологические проявления В12-дефицитной анемии"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

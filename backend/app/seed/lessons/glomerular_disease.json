@@ -1,0 +1,256 @@
+{
+  "slug": "glomerular-disease",
+  "subject_slug": "nephrology-electrolytes",
+  "topic_slug": "glomerular-disease",
+  "title": "Suspected IgA nephropathy in adults",
+  "summary": "Recognise a glomerular presentation, consider biopsy with nephrology and track kidney risk.",
+  "minutes": 8,
+  "sources": {
+    "presentation": {
+      "title": "Минздрав России: Гломерулярные болезни: иммуноглобулин А-нефропатия, 894_1 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=894_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "1.6, клиническая презентация"
+    },
+    "referral": {
+      "title": "Минздрав России: Гломерулярные болезни: иммуноглобулин А-нефропатия, 894_1 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=894_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2, направление к нефрологу"
+    },
+    "baseline": {
+      "title": "Минздрав России: Гломерулярные болезни: иммуноглобулин А-нефропатия, 894_1 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=894_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2.3.1, базовая лабораторная оценка"
+    },
+    "confirmation": {
+      "title": "KDIGO 2025 IgAN and IgAV guideline",
+      "url": "https://kdigo.org/wp-content/uploads/2025/09/KDIGO-2025-IgAN-IgAV-Guideline.pdf",
+      "language": "en",
+      "section": "Chapter 1, practice point 1.1.1: diagnosis"
+    },
+    "threshold": {
+      "title": "KDIGO 2025 IgAN and IgAV guideline",
+      "url": "https://kdigo.org/wp-content/uploads/2025/09/KDIGO-2025-IgAN-IgAV-Guideline.pdf",
+      "language": "en",
+      "section": "Chapter 1, practice point 1.1.1: consider biopsy"
+    },
+    "unbiopsied": {
+      "title": "ERA Immunonephrology Working Group: Perspective on the KDIGO 2025 IgAN update",
+      "url": "https://academic.oup.com/ckj/article/18/11/sfaf324/8297122",
+      "language": "en",
+      "section": "European biopsy approach, surveillance without biopsy"
+    },
+    "risk": {
+      "title": "KDIGO 2025 IgAN and IgAV guideline",
+      "url": "https://kdigo.org/wp-content/uploads/2025/09/KDIGO-2025-IgAN-IgAV-Guideline.pdf",
+      "language": "en",
+      "section": "Chapter 1, practice point 1.2.1: risk stratification"
+    },
+    "goal": {
+      "title": "ERA Immunonephrology Working Group: Perspective on the KDIGO 2025 IgAN update",
+      "url": "https://academic.oup.com/ckj/article/18/11/sfaf324/8297122",
+      "language": "en",
+      "section": "Progression, proteinuria target"
+    }
+  },
+  "claims": {
+    "presentation": {
+      "text": "IgA nephropathy can present with microscopic haematuria and proteinuria, a chronic nephritic picture or an episode of visible haematuria.",
+      "quote": "В большинстве случаев дебютирует лабораторными изменениями мочи (протеинурией и микрогематурией), хроническим нефритическим синдромом и/или эпизодом макрогематурии.",
+      "source_id": "presentation"
+    },
+    "referral": {
+      "text": "Russian guidance recommends nephrology referral for persistent proteinuria or haematuria, or recurrent visible haematuria when investigating possible IgA nephropathy.",
+      "quote": "направлять пациентов с наличием стойкой протеинурии и/или стойкой гематурии и/или рецидивов макрогематурии к врачу-нефрологу для проведения специализированной нефрологической диагностики",
+      "source_id": "referral"
+    },
+    "baseline": {
+      "text": "The Russian guideline uses the basic CKD laboratory workup in adults with suspected IgA nephropathy to assess kidney dysfunction and prognosis.",
+      "quote": "Для оценки выраженности дисфункции почек, прогноза и определения объема неиммуносупрессивной терапии у пациентов с подозрением на IgAN мы рекомендуем проведение лабораторной диагностики в базовом объеме, предусмотренном рекомендациями по ХБП",
+      "source_id": "baseline"
+    },
+    "confirmation": {
+      "text": "KDIGO states that only kidney biopsy can confirm IgA nephropathy; there is no validated diagnostic blood or urine biomarker.",
+      "quote": "• **IgAN can be diagnosed only with a kidney biopsy, as there are no validated serum or urine**\n**biomarkers for the diagnosis of IgAN.**",
+      "source_id": "confirmation"
+    },
+    "threshold": {
+      "text": "In an adult with possible IgA nephropathy and proteinuria of at least 0.5 g/day or equivalent, consider kidney biopsy if not contraindicated.",
+      "quote": "• **To ensure an early diagnosis and prompt treatment of IgAN, a kidney biopsy should be**\n**considered in all adults with proteinuria ≥0.5 g/d (or equivalent) in whom IgAN is a possible**\n**diagnosis and kidney biopsy is not contraindicated.**",
+      "source_id": "threshold"
+    },
+    "unbiopsied": {
+      "text": "If biopsy is not done, the ERA perspective stresses close monitoring of proteinuria and estimated GFR.",
+      "quote": "Without biopsy, close monitoring of proteinuria and eGFR remains mandatory, given the often-progressive nature of IgAN",
+      "source_id": "unbiopsied"
+    },
+    "risk": {
+      "text": "Clinical and histological information at biopsy can help stratify progression risk.",
+      "quote": "• **Clinical and histologic data at the time of kidney biopsy can be used for risk stratification.**",
+      "source_id": "risk"
+    },
+    "goal": {
+      "text": "The ERA perspective summarises the KDIGO treatment target as proteinuria below 0.5 g/day, ideally below 0.3 g/day.",
+      "quote": "KDIGO recommendation to reduce proteinuria to <0.5 g/day, ideally <0.3 g/day.",
+      "source_id": "goal"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise the urinary pattern",
+      "body": [
+        "IgA nephropathy can present with microscopic haematuria and proteinuria, a chronic nephritic picture or an episode of visible haematuria."
+      ],
+      "cite": [
+        "presentation"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Refer and assess kidney function",
+      "body": [
+        "Russian guidance recommends nephrology referral for persistent proteinuria or haematuria, or recurrent visible haematuria when investigating possible IgA nephropathy.",
+        "The Russian guideline uses the basic CKD laboratory workup in adults with suspected IgA nephropathy to assess kidney dysfunction and prognosis."
+      ],
+      "cite": [
+        "referral",
+        "baseline"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "Urine testing repeatedly shows protein and blood with possible glomerular disease. What is the next step in the Russian IgA pathway?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Refer for nephrology assessment"
+            },
+            {
+              "key": "B",
+              "text": "Wait until severe oedema develops"
+            },
+            {
+              "key": "C",
+              "text": "Diagnose IgA nephropathy from urine alone"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Persistent urinary abnormalities support nephrology referral.",
+          "claim": "referral"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Distinguish suspicion from confirmation",
+      "body": [
+        "KDIGO states that only kidney biopsy can confirm IgA nephropathy; there is no validated diagnostic blood or urine biomarker."
+      ],
+      "cite": [
+        "confirmation"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "Which test confirms IgA nephropathy?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Urine dipstick alone"
+            },
+            {
+              "key": "B",
+              "text": "Kidney biopsy"
+            },
+            {
+              "key": "C",
+              "text": "A single serum IgA result"
+            }
+          ],
+          "correct": "B",
+          "explanation": "KDIGO identifies no validated serum or urine diagnostic substitute for biopsy.",
+          "claim": "confirmation"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Consider biopsy in the right context",
+      "body": [
+        "In an adult with possible IgA nephropathy and proteinuria of at least 0.5 g/day or equivalent, consider kidney biopsy if not contraindicated.",
+        "The KDIGO threshold includes exactly 0.5 g/day. It is a reason to consider biopsy in the stated clinical setting, not an automatic indication or a treatment target."
+      ],
+      "cite": [
+        "threshold"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "An adult with suspected IgA nephropathy has proteinuria of 0.8 g/day and no biopsy contraindication. What does KDIGO advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait until dialysis is needed"
+            },
+            {
+              "key": "B",
+              "text": "Confirm the diagnosis from proteinuria alone"
+            },
+            {
+              "key": "C",
+              "text": "Consider kidney biopsy"
+            }
+          ],
+          "correct": "C",
+          "explanation": "This is above the threshold for considering biopsy when IgA nephropathy is possible.",
+          "claim": "threshold"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Monitor when biopsy is deferred",
+      "body": [
+        "If biopsy is not done, the ERA perspective stresses close monitoring of proteinuria and estimated GFR."
+      ],
+      "cite": [
+        "unbiopsied"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Use results to guide follow-up",
+      "body": [
+        "Clinical and histological information at biopsy can help stratify progression risk.",
+        "The ERA perspective summarises the KDIGO treatment target as proteinuria below 0.5 g/day, ideally below 0.3 g/day."
+      ],
+      "cite": [
+        "risk",
+        "goal"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "nephrology",
+  "source": {
+    "title": "Минздрав России: Гломерулярные болезни: иммуноглобулин А-нефропатия, 894_1 (2024)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=894_1&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "1.6, клиническая презентация"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
