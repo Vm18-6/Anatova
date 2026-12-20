@@ -1,0 +1,94 @@
+[
+  {
+    "concept": "public-health-hcv-reactive-screen-current-infection",
+    "subject": "public-health-biostats",
+    "topic": "screening-and-prevention-programmes",
+    "skill": "Distinguish a reactive hepatitis C antibody screen from evidence of current infection",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Хронический вирусный гепатит С",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=516_3&op=GetClinrecPdf",
+        "section": "2. Диагностика: скрининг и выявление РНК ВГС",
+        "version": "516_3, posted 2026",
+        "region": "RU",
+        "evidence": "A reactive anti-HCV screen should be followed by an HCV RNA test; core antigen can be an alternative when RNA testing is unavailable."
+      },
+      {
+        "title": "European Centre for Disease Prevention and Control: Hepatitis C factsheet",
+        "url": "https://www.ecdc.europa.eu/en/hepatitis-c/facts",
+        "section": "Diagnosis and virological testing",
+        "version": "Current factsheet, reviewed December 2026",
+        "region": "Europe",
+        "evidence": "Anti-HCV tests show exposure. After a positive antibody test, direct testing for viral RNA or core antigen distinguishes current infection from a past resolved infection."
+      }
+    ],
+    "en": {
+      "stem": "An adult's hepatitis C antibody test is reactive in a screening programme. There is no previous result available and an HCV RNA test is readily available. Which next test establishes whether the person has current hepatitis C infection?",
+      "options": [
+        "Repeat the same hepatitis C antibody test as the only follow-up",
+        "Check only serum alanine aminotransferase",
+        "Test the blood for HCV RNA",
+        "Perform liver ultrasound instead of virological testing"
+      ],
+      "explanation": "A reactive antibody screen can reflect either current infection or previous exposure after the virus has cleared. Test for HCV RNA when available to look for current infection. Liver enzymes and ultrasound can support clinical assessment, but neither establishes whether HCV is present. Repeating only the antibody test does not make that distinction."
+    },
+    "ru": {
+      "stem": "У взрослого участника программы скрининга выявлены антитела к вирусу гепатита С. Результатов предыдущих исследований нет. Анализ на РНК вируса доступен. Какое исследование позволит установить, есть ли у пациента текущая инфекция вирусом гепатита С?",
+      "options": [
+        "Ограничиться повторным анализом на те же антитела",
+        "Определить только активность аланинаминотрансферазы в сыворотке крови",
+        "Определить РНК вируса гепатита С в крови",
+        "Заменить вирусологическое исследование УЗИ печени"
+      ],
+      "explanation": "Положительный анализ на антитела возможен как при текущей инфекции, так и после перенесённой инфекции с элиминацией вируса. При доступности анализа на РНК ВГС его используют для выявления текущей инфекции. Показатели печёночных ферментов и УЗИ могут дополнять обследование, но не подтверждают наличие вируса. Повторное определение только антител не позволяет отличить эти состояния."
+    }
+  },
+  {
+    "concept": "ethics-shared-decision-before-elective-procedure-consent",
+    "subject": "ethics-patient-safety",
+    "topic": "shared-decision-making",
+    "skill": "Support an informed voluntary choice before a non-urgent medical procedure",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Российская Федерация: Федеральный закон № 323-ФЗ об основах охраны здоровья граждан",
+        "url": "https://epp.genproc.gov.ru/upload/iblock/8a1/6d0vzp5jtwb2moygriwep5mnjigxj16s/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%D1%82%2021_11_2011%20N%20323-%D0%A4%D0%97%20%D0%9E%D0%B1%20%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B0%D1%85%20%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D1%8B%20%D0%B7%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D1%8C%D1%8F%20%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%20%D0%B2%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8%20(%D1%81..._%D0%A2%D0%B5%D0%BA%D1%81%D1%82.pdf",
+        "section": "Статья 20, часть 1: информированное добровольное согласие",
+        "version": "Consolidated text with amendments through 4 August 2026",
+        "region": "RU",
+        "evidence": "Before a medical intervention, informed voluntary consent is based on accessible, complete information on aims, methods, risks, options, consequences and expected results."
+      },
+      {
+        "title": "NICE NG197: Shared decision making",
+        "url": "https://www.nice.org.uk/guidance/ng197/chapter/Recommendations",
+        "section": "1.2.8–1.2.10, Putting shared decision making into practice",
+        "version": "NG197, 2021",
+        "region": "UK",
+        "evidence": "Discuss the patient's goals, the aims, risks and benefits of the available options, and the possibility of no change or no treatment."
+      }
+    ],
+    "en": {
+      "stem": "An adult with decision-making capacity is considering a non-urgent procedure. There are two reasonable treatment options, and continuing observation is also clinically appropriate. The patient asks which option fits their goals. What should the clinician do before seeking consent?",
+      "options": [
+        "Choose the option the clinician prefers and ask for a signature without discussing alternatives",
+        "Explain the options, benefits, risks and likely outcomes in plain language, including observation, and explore what matters to the patient",
+        "Discuss risks only after the patient has signed the form",
+        "Treat the patient's attendance at the appointment as consent to the procedure"
+      ],
+      "explanation": "An informed choice is based on a discussion, not merely a signature. Explain reasonable options and their benefits, risks and likely consequences in a way the patient understands, including observation where appropriate. Ask what matters to the patient and invite questions before seeking a voluntary decision."
+    },
+    "ru": {
+      "stem": "Совершеннолетний пациент способен самостоятельно принимать решения и рассматривает плановое вмешательство. Есть два обоснованных варианта лечения; продолжение наблюдения тоже допустимо. Пациент спрашивает, какой вариант лучше соответствует его целям. Что должен сделать врач до получения согласия?",
+      "options": [
+        "Выбрать предпочтительный для врача вариант и попросить подпись, не обсуждая альтернативы",
+        "Понятно объяснить варианты, их пользу, риски и вероятные результаты, включая наблюдение, и выяснить, что важно для пациента",
+        "Обсудить риски только после подписания формы",
+        "Считать сам факт явки на приём согласием на вмешательство"
+      ],
+      "explanation": "Информированный выбор основан на обсуждении, а не только на подписи. Врач доступно объясняет обоснованные варианты, их пользу, риски и вероятные последствия, в том числе возможность наблюдения, если она допустима. До получения добровольного решения важно выяснить приоритеты пациента и дать ему возможность задать вопросы."
+    }
+  }
+]
