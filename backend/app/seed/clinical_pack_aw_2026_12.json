@@ -1,0 +1,186 @@
+[
+  {
+    "concept": "aki-recognise-oliguria-before-creatinine-rises",
+    "subject": "nephrology-electrolytes",
+    "topic": "acute-kidney-injury",
+    "skill": "Recognise AKI by sustained oliguria without waiting for a creatinine rise",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Сепсис (у взрослых)",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_495762/38612c92d2d4d70a4720459e5add732d254e118a/",
+        "region": "RU",
+        "version": "Minzdrav adult sepsis guideline",
+        "section": "Приложение А.3.7: стадия I ОПП, диурез и примечание",
+        "evidence": "< 0,5 мл/кг/час 6 - 12 часов"
+      },
+      {
+        "title": "NICE NG148: Acute kidney injury: prevention, detection and management",
+        "url": "https://www.nice.org.uk/guidance/NG148/chapter/recommendations",
+        "region": "UK",
+        "version": "NG148",
+        "section": "1.3.1: detecting acute kidney injury",
+        "evidence": "a fall in urine output to less than 0.5 ml/kg/hour for more than 6 hours in adults"
+      }
+    ],
+    "en": {
+      "stem": "An adult being treated for sepsis has a patent urinary catheter. Measured urine output has been 0.3 mL/kg/hour for 8 hours, but serum creatinine has not risen from baseline. How should these findings be interpreted?",
+      "options": [
+        "Exclude AKI because creatinine has stayed at baseline",
+        "Recognise AKI by the urine-output criterion and assess the cause",
+        "Wait until the creatinine rises before assessing for AKI",
+        "Diagnose chronic kidney disease on the urine output alone"
+      ],
+      "explanation": "Sustained oliguria can meet an AKI criterion before creatinine rises. A low urine output does not establish the cause, so assess perfusion, fluid status and possible obstruction, and follow creatinine and urine output."
+    },
+    "ru": {
+      "stem": "У взрослого пациента на фоне лечения сепсиса мочевой катетер проходим. За последние 8 часов диурез составил 0,3 мл/кг/ч, а креатинин сыворотки не вырос относительно исходного уровня. Как интерпретировать данные?",
+      "options": [
+        "Исключить острое повреждение почек (ОПП), так как креатинин на исходном уровне",
+        "Распознать ОПП по критерию диуреза и выяснить причину",
+        "Дождаться повышения креатинина и только тогда оценивать наличие ОПП",
+        "Диагностировать хроническую болезнь почек только по диурезу"
+      ],
+      "explanation": "Стойкая олигурия может соответствовать критерию ОПП ещё до повышения креатинина. Низкий диурез не указывает на причину: оцените перфузию, водный баланс и вероятность обструкции, а также отслеживайте креатинин и диурез в динамике."
+    }
+  },
+  {
+    "concept": "copd-confirm-stable-symptoms-post-bronchodilator-spirometry",
+    "subject": "respiratory-medicine",
+    "topic": "asthma-and-copd",
+    "skill": "Choose post-bronchodilator spirometry to confirm suspected COPD",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Хроническая обструктивная болезнь легких",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=603_3&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "Minzdrav ID 603_3",
+        "section": "Раздел 2: функциональные респираторные критерии ХОБЛ",
+        "evidence": "ОФВ1/ФЖЕЛ <0,7 или менее нижней границы нормы после БДП"
+      },
+      {
+        "title": "NICE NG115: Chronic obstructive pulmonary disease in over 16s",
+        "url": "https://www.nice.org.uk/guidance/ng115/chapter/Recommendations",
+        "region": "UK",
+        "version": "NG115",
+        "section": "1.1.5: post-bronchodilator spirometry",
+        "evidence": "Measure post-bronchodilator spirometry to confirm the diagnosis of COPD."
+      }
+    ],
+    "en": {
+      "stem": "A 61-year-old former smoker reports several years of exertional breathlessness, daily sputum and no abrupt change in symptoms. Oxygen saturation is normal at rest. Which test is used to confirm suspected COPD?",
+      "options": [
+        "Chest radiograph alone",
+        "Two weeks of serial peak flow as the sole test",
+        "Resting pulse oximetry alone",
+        "Post-bronchodilator spirometry"
+      ],
+      "explanation": "Compatible symptoms and exposure history raise suspicion of COPD. Confirm persistent airflow obstruction with post-bronchodilator spirometry and interpret the result in clinical context. A normal resting oxygen saturation does not rule out airflow obstruction."
+    },
+    "ru": {
+      "stem": "У 61-летнего пациента, ранее курившего, несколько лет сохраняются одышка при нагрузке и ежедневное отделение мокроты. Резкого ухудшения не было. Сатурация в покое нормальная. Какое исследование используют для подтверждения ХОБЛ?",
+      "options": [
+        "Только рентгенография грудной клетки",
+        "Только пикфлоуметрия в течение двух недель",
+        "Только пульсоксиметрия в покое",
+        "Спирометрия после введения бронходилататора"
+      ],
+      "explanation": "Симптомы и анамнез курения позволяют заподозрить ХОБЛ. Стойкое ограничение воздушного потока подтверждают спирометрией после введения бронходилататора и оценивают в клиническом контексте. Нормальная сатурация в покое не исключает обструкцию."
+    }
+  },
+  {
+    "concept": "pph-first-response-objective-loss-with-tachycardia",
+    "subject": "obstetrics-gynaecology",
+    "topic": "postpartum-haemorrhage",
+    "skill": "Start the first response promptly when measured postpartum blood loss meets the WHO threshold with an abnormal vital sign",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Послеродовое кровотечение (2025)",
+        "url": "https://base.garant.ru/412610237/",
+        "region": "RU",
+        "version": "Minzdrav 2025, ID 119_3",
+        "section": "2.5.1: объективная оценка кровопотери и симптомы гиповолемии",
+        "evidence": "При оценке дефицита объема циркулирующей крови у женщин с послеродовым кровотечением рекомендовано оценивать клинические симптомы гиповолемии"
+      },
+      {
+        "title": "WHO/FIGO/ICM: Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage (2025)",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK619236/table/fm-ch2.tab1/",
+        "region": "International",
+        "version": "WHO/FIGO/ICM 2025",
+        "section": "Recommendation 22: when to start first-response treatment",
+        "evidence": "objectively measured blood loss threshold of ≥300 mL with any abnormal haemodynamic sign (pulse >100 bpm, shock index >1, systolic blood pressure <100 mmHg, or diastolic blood pressure <60 mmHg), or objectively measured blood loss of ≥500 mL, whichever occurs first within 24 hours after birth"
+      }
+    ],
+    "en": {
+      "stem": "Twenty minutes after a vaginal birth, objectively measured blood loss is 360 mL and increasing. The pulse is 118 beats/min and the woman is becoming faint. Using the WHO/FIGO/ICM criteria, what is the best next action?",
+      "options": [
+        "Start the first-response bundle now and call for help",
+        "Wait for a measured loss of 500 mL before starting a response",
+        "Repeat the blood pressure in an hour without treatment",
+        "Wait for the haemoglobin to fall before starting a response"
+      ],
+      "explanation": "WHO/FIGO/ICM recommends first-response treatment at measured loss of at least 300 mL with an abnormal haemodynamic sign, such as pulse over 100 beats/min, or measured loss of at least 500 mL, whichever occurs first within 24 hours. This patient already meets the earlier trigger, so do not wait for greater blood loss."
+    },
+    "ru": {
+      "stem": "Через 20 минут после вагинальных родов объективно измеренная кровопотеря составила 360 мл и продолжает расти. Пульс 118 уд/мин, у женщины предобморочное состояние. Как следует действовать по критериям ВОЗ, FIGO и ICM?",
+      "options": [
+        "Немедленно начать первичные лечебные мероприятия и позвать на помощь",
+        "Не начинать первичные мероприятия до кровопотери 500 мл",
+        "Повторно измерить давление через час, не начиная лечение",
+        "Не начинать первичные мероприятия до снижения гемоглобина"
+      ],
+      "explanation": "ВОЗ, FIGO и ICM рекомендуют начать первичные лечебные мероприятия при измеренной кровопотере от 300 мл с нарушением гемодинамики, например пульсом выше 100 уд/мин, или при кровопотере от 500 мл, в зависимости от того, что наступит раньше в первые 24 часа. Первый критерий уже выполнен, ждать большей кровопотери не нужно."
+    }
+  },
+  {
+    "concept": "aki-refractory-hyperkalemia-immediate-rrt-referral",
+    "subject": "nephrology-electrolytes",
+    "topic": "acute-kidney-injury",
+    "skill": "Escalate AKI with persistent hyperkalaemia despite initial medical treatment",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Сепсис (у взрослых)",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_495762/fe21c536d6ba61fda285cb4660bf8535f01f9b0f/",
+        "region": "RU",
+        "version": "Minzdrav adult sepsis guideline",
+        "section": "Приложение А.3.8: показания к заместительной почечной терапии",
+        "evidence": "Гиперкалиемия > 6 ммоль/л и электрокардиографические изменения | Абсолютное"
+      },
+      {
+        "title": "NICE NG148: Acute kidney injury: prevention, detection and management",
+        "url": "https://www.nice.org.uk/guidance/NG148/chapter/recommendations",
+        "region": "UK",
+        "version": "NG148",
+        "section": "1.5.8: immediate referral for renal replacement therapy",
+        "evidence": "immediately for renal replacement therapy if any of the following are not responding to medical management: \n\n- hyperkalaemia"
+      }
+    ],
+    "en": {
+      "stem": "An adult in hospital has sepsis-associated AKI. After initial emergency medical treatment, potassium is still 6.7 mmol/L and ECG changes persist. While continuing emergency care, what should the team arrange now?",
+      "options": [
+        "Review again tomorrow if the creatinine has risen",
+        "Wait for the patient to become anuric before referring",
+        "Immediate specialist referral for urgent renal replacement therapy",
+        "Routine outpatient nephrology follow-up after discharge"
+      ],
+      "explanation": "Persistent hyperkalaemia with ECG changes despite initial treatment is an emergency. Continue acute medical care and monitoring while arranging immediate specialist assessment for renal replacement therapy. Do not wait for an isolated creatinine threshold."
+    },
+    "ru": {
+      "stem": "У взрослого пациента в стационаре развилось острое повреждение почек на фоне сепсиса. После первичного неотложного лечения калий остаётся на уровне 6,7 ммоль/л, изменения на ЭКГ сохраняются. Что нужно организовать сейчас, продолжая неотложную помощь?",
+      "options": [
+        "Повторно оценить состояние завтра, если креатинин повысится",
+        "Обратиться к специалисту только после развития анурии",
+        "Немедленно привлечь специалиста для срочной заместительной почечной терапии",
+        "После выписки направить на плановую консультацию нефролога"
+      ],
+      "explanation": "Гиперкалиемия с изменениями на ЭКГ, сохраняющаяся после первичного лечения, требует неотложной помощи. Продолжайте лечение и мониторинг, одновременно привлекая специалиста для срочной заместительной почечной терапии. Не ждите достижения определённого уровня креатинина."
+    }
+  }
+]
