@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "obstetrics-antepartum-bleeding-avoid-digital-exam-before-placental-location",
+    "subject": "obstetrics-gynaecology",
+    "topic": "antepartum-haemorrhage",
+    "skill": "Defer digital vaginal examination until placenta praevia is excluded in antepartum bleeding",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Преждевременные роды",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_487088/682ae28d4672a145fc189ccd8678ba1ff03fcf89/",
+        "section": "2.2 Физикальное обследование",
+        "version": "Applies from January 2025",
+        "region": "RU",
+        "evidence": "Examine the cervix digitally only once ultrasound has excluded placenta praevia and other relevant contraindications have been considered."
+      },
+      {
+        "title": "RCOG Green-top Guideline 63: Antepartum haemorrhage",
+        "url": "https://www.rcog.org.uk/media/pwdi1tef/gtg_63.pdf",
+        "section": "7.3, Digital vaginal examination",
+        "version": "First edition; revision in development as of December 2026",
+        "region": "UK",
+        "evidence": "If placenta praevia is possible, do not perform digital vaginal examination until ultrasound has excluded it."
+      }
+    ],
+    "en": {
+      "stem": "At 32 weeks of pregnancy, a patient presents to the maternity unit with painless vaginal bleeding. Placental location is not yet known. Maternal assessment and fetal monitoring are underway. Which action should be deferred until ultrasound excludes placenta praevia?",
+      "options": [
+        "Digital vaginal examination to assess the cervix",
+        "Checking maternal vital signs",
+        "Assessing the fetal heart rate",
+        "Obtaining intravenous access when indicated"
+      ],
+      "explanation": "Painless third-trimester bleeding can occur with placenta praevia. Digital vaginal examination may trigger severe bleeding and should wait until ultrasound excludes praevia. This does not delay maternal stabilisation, fetal assessment or specialist obstetric care."
+    },
+    "ru": {
+      "stem": "На сроке 32 недели беременная поступила в акушерский стационар с безболезненным кровотечением из половых путей. Расположение плаценты пока неизвестно. Оценивают состояние матери и плода. Какое действие следует отложить до исключения предлежания плаценты по УЗИ?",
+      "options": [
+        "Пальцевое влагалищное исследование для оценки шейки матки",
+        "Измерение основных показателей состояния матери",
+        "Оценку частоты сердечных сокращений плода",
+        "Обеспечение венозного доступа при наличии показаний"
+      ],
+      "explanation": "Безболезненное кровотечение в третьем триместре возможно при предлежании плаценты. Пальцевое влагалищное исследование может усилить кровотечение, поэтому его откладывают до исключения предлежания по УЗИ. Это не должно задерживать стабилизацию матери, оценку состояния плода и помощь акушеров."
+    }
+  },
+  {
+    "concept": "ent-suspected-quinsy-unilateral-pain-trismus-urgent-assessment",
+    "subject": "ent",
+    "topic": "sore-throat-and-deep-neck-infection",
+    "skill": "Recognise suspected peritonsillar abscess and arrange emergency ENT assessment",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Паратонзиллярный абсцесс",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=664_2&op=GetClinrecPdf",
+        "section": "2.1 Жалобы и анамнез; хирургическое лечение",
+        "version": "664_2",
+        "region": "RU",
+        "evidence": "Progressive unilateral symptoms and trismus are characteristic; peritonsillar abscess commonly requires surgical drainage."
+      },
+      {
+        "title": "NHS Greater Glasgow and Clyde: Quinsy",
+        "url": "https://www.rightdecisions.scot.nhs.uk/ggc-primary-care/ear-nose-and-throat-ent/ear-nose-and-throat-ent-referral-guidance/throat-conditions/throat-painodnyophagia/quinsy/",
+        "section": "Referral guidance",
+        "version": "Reviewed May 2025",
+        "region": "UK",
+        "evidence": "Suspected quinsy warrants an emergency ENT referral for possible same-day review."
+      }
+    ],
+    "en": {
+      "stem": "An adult has worsening one-sided throat pain, trismus and a muffled voice. The soft palate bulges on the painful side. There is no current stridor. What is the most appropriate next step?",
+      "options": [
+        "Treat as routine viral sore throat without follow-up",
+        "Wait for a throat swab before arranging further assessment",
+        "Arrange emergency same-day ENT assessment for suspected peritonsillar abscess",
+        "Schedule a routine appointment next week if pain persists"
+      ],
+      "explanation": "Unilateral throat pain with trismus, a muffled voice and a soft-palate bulge suggests a peritonsillar abscess. Refer urgently for ENT assessment and possible drainage; absence of stridor does not make it routine. Escalate immediately if airway compromise develops."
+    },
+    "ru": {
+      "stem": "У взрослого усиливается односторонняя боль в горле, появились тризм и приглушённый голос. На стороне боли выбухает мягкое нёбо. Стридора сейчас нет. Какова наиболее подходящая дальнейшая тактика?",
+      "options": [
+        "Лечить как обычную вирусную инфекцию горла без наблюдения",
+        "Дождаться результата мазка из зева, прежде чем направлять на осмотр",
+        "Организовать экстренный осмотр ЛОР-врача в тот же день при подозрении на паратонзиллярный абсцесс",
+        "Назначить плановый осмотр на следующую неделю, если боль сохранится"
+      ],
+      "explanation": "Односторонняя боль в горле с тризмом, приглушённым голосом и выбуханием мягкого нёба позволяет заподозрить паратонзиллярный абсцесс. Нужен срочный осмотр ЛОР-врача для решения вопроса о дренировании. Отсутствие стридора не делает ситуацию плановой. При угрозе дыхательным путям помощь требуется немедленно."
+    }
+  },
+  {
+    "concept": "gastroenterology-cirrhosis-ascites-fever-diagnostic-paracentesis",
+    "subject": "gastroenterology",
+    "topic": "cirrhosis-and-portal-hypertension",
+    "skill": "Recognise the need for prompt diagnostic paracentesis when ascitic infection is suspected",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Цирроз и фиброз печени",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_512583/08ca164b4ede1d6d52f92492e5760879bbe5796b/",
+        "section": "Критерии оценки качества медицинской помощи, пункт 4",
+        "version": "2025",
+        "region": "RU",
+        "evidence": "Perform diagnostic paracentesis and evaluate ascitic fluid when infected ascites is suspected or there is new-onset ascites."
+      },
+      {
+        "title": "BSG/BASL Guidelines on the Management of Ascites in Cirrhosis",
+        "url": "https://gut.bmj.com/content/70/1/9",
+        "section": "2.1–2.2, Spontaneous bacterial peritonitis",
+        "version": "2021",
+        "region": "UK",
+        "evidence": "Perform diagnostic paracentesis without delay in hospitalised cirrhotic patients with ascites, particularly in those with fever or signs of systemic inflammation."
+      }
+    ],
+    "en": {
+      "stem": "An adult with cirrhosis and known ascites is admitted with fever and new abdominal discomfort. Spontaneous bacterial peritonitis is suspected. Which investigation is most important to arrange promptly?",
+      "options": [
+        "Liver biopsy",
+        "A routine upper gastrointestinal endoscopy as the only test",
+        "Repeat measurement of abdominal girth alone",
+        "Diagnostic paracentesis with ascitic fluid testing"
+      ],
+      "explanation": "Fever or new abdominal symptoms in a patient with cirrhotic ascites should prompt assessment for spontaneous bacterial peritonitis. Obtain ascitic fluid promptly for cell count and culture and manage suspected infection under the local protocol. Do not delay urgently needed treatment in an unstable patient."
+    },
+    "ru": {
+      "stem": "Взрослый с циррозом печени и известным асцитом госпитализирован с лихорадкой и впервые возникшим дискомфортом в животе. Подозревается спонтанный бактериальный перитонит. Какое исследование важнее всего организовать без промедления?",
+      "options": [
+        "Биопсию печени",
+        "Только плановую эзофагогастродуоденоскопию",
+        "Только повторное измерение окружности живота",
+        "Диагностический парацентез с исследованием асцитической жидкости"
+      ],
+      "explanation": "Лихорадка или новые абдоминальные симптомы у пациента с циррозом и асцитом требуют исключить спонтанный бактериальный перитонит. Асцитическую жидкость без промедления исследуют для подсчёта клеток и посева, а при подозрении на инфекцию действуют по местному протоколу. У нестабильного пациента нельзя откладывать неотложное лечение."
+    }
+  }
+]
