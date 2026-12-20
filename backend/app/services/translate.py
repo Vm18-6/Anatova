@@ -80,6 +80,13 @@ def translatable(text: str) -> bool:
 def _walk(node: Any, key: str | None, out: list[tuple[Any, Any, str]]) -> None:
     if isinstance(node, dict):
         for k, v in node.items():
+            if k == "claims" and isinstance(v, dict):
+                # Lesson claim keys are editorial IDs, not response field names.
+                # An ID such as "status" must not cause the whole claim to be skipped.
+                for claim in v.values():
+                    if isinstance(claim, dict):
+                        _walk(claim, None, out)
+                continue
             if k in SKIP_KEYS:
                 continue
             if isinstance(v, str):

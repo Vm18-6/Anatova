@@ -383,3 +383,18 @@ def test_a_machine_translation_stored_earlier_that_fails_the_checks_is_dropped_w
     assert db.scalar(sql_select(ContentTranslation).where(ContentTranslation.text_hash == h, ContentTranslation.lang == "de")) is None
     db.execute(__import__("sqlalchemy").delete(ContentTranslation).where(ContentTranslation.text_hash == h))
     db.commit()
+
+
+def test_lesson_claim_ids_do_not_shadow_prose_fields():
+    sentence = "Combine assessment findings and input from the person, those close to them and the team to judge whether the person is deteriorating, stable or improving."
+    quote = "Use all the information gathered to determine whether the person is deteriorating."
+    payload = {"status": "keep this metadata unchanged", "claims": {"status": {"text": sentence, "quote": quote, "source_id": "status"}},
+               "steps": [{"body": [sentence]}]}
+    assert translate.strings_in(payload) == [sentence]
+    expected = translate.read_bundle("ru")[translate.text_hash(sentence)]["t"]
+    with dbsession.SessionLocal() as db:
+        translate.store(db, {sentence: expected}, "ru", model="curated")
+    result = translate.localize(payload, "ru", runtime=False)
+    assert result["status"] == "keep this metadata unchanged"
+    assert result["steps"][0]["body"] == [expected]
+    assert result["claims"]["status"] == {"text": expected, "quote": quote, "source_id": "status"}
