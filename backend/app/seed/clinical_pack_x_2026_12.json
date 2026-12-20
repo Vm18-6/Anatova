@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "ophthalmology-chemical-eye-splash-immediate-irrigation",
+    "subject": "ophthalmology",
+    "topic": "eye-trauma",
+    "skill": "Start immediate irrigation after a liquid chemical splash into an eye",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Ожоги глаз",
+        "url": "https://base.garant.ru/410530947/",
+        "section": "3.1 Неотложная помощь: при химическом ожоге",
+        "version": "106_2, 2024",
+        "region": "RU",
+        "evidence": "Immediately irrigate the conjunctival sac with water or normal saline. Other interventions should not delay the initial rinse."
+      },
+      {
+        "title": "NHS Scotland: Chemical injury, conjunctival",
+        "url": "https://www.eyes.nhs.scot/eyecare-guidelines/section-3-conjunctiva/31-chemical-injury-conjunctival/",
+        "section": "Treatment and management category",
+        "version": "Current Scottish eye care guidance",
+        "region": "UK",
+        "evidence": "Start copious irrigation using saline, or tap water if saline is not immediately available."
+      }
+    ],
+    "en": {
+      "stem": "An adult gets a liquid cleaning chemical in one eye and presents immediately with pain and tearing. Clean running water is available now; sterile saline is not yet available. What is the priority?",
+      "options": [
+        "Wait for sterile saline before rinsing",
+        "Cover the eye and wait for specialist review before rinsing",
+        "Neutralise the chemical with a different chemical",
+        "Start copious irrigation immediately with clean running water and arrange urgent assessment"
+      ],
+      "explanation": "Irrigation should start immediately to remove the harmful material. Use suitable clean water if saline is not immediately available. Do not wait for specialist assessment or attempt chemical neutralisation. Arrange urgent clinical evaluation after starting irrigation."
+    },
+    "ru": {
+      "stem": "Взрослому попало в глаз жидкое чистящее средство. Сразу появились боль и слезотечение. Чистая проточная вода доступна, стерильного физиологического раствора пока нет. Какое действие приоритетно?",
+      "options": [
+        "Дождаться стерильного физиологического раствора перед промыванием",
+        "Закрыть глаз повязкой и ждать осмотра специалиста до промывания",
+        "Попытаться нейтрализовать средство другим химическим веществом",
+        "Немедленно начать обильное промывание чистой проточной водой и организовать срочный осмотр"
+      ],
+      "explanation": "Промывание начинают сразу, чтобы удалить повреждающее вещество. Если физиологический раствор недоступен, используют пригодную чистую воду. Не следует ждать специалиста или пытаться химически нейтрализовать вещество. После начала промывания организуют срочный осмотр."
+    }
+  },
+  {
+    "concept": "hematology-pallor-unexplained-bruising-urgent-full-blood-count",
+    "subject": "hematology",
+    "topic": "haematological-malignancy",
+    "skill": "Request a very urgent full blood count in an adult with symptoms that can indicate leukaemia",
+    "difficulty": 2,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Острые миелоидные лейкозы",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=586_3&op=GetClinrecPdf",
+        "section": "Клиническая картина и обследование при подозрении на ОМЛ",
+        "version": "586_3",
+        "region": "RU",
+        "evidence": "Anaemia and thrombocytopenia can present with weakness or pallor and spontaneous bleeding or bruising; initial evaluation includes blood counts and further assessment as indicated."
+      },
+      {
+        "title": "NICE NG12: Suspected cancer recognition and referral",
+        "url": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer",
+        "section": "1.10.1, Leukaemia in adults",
+        "version": "NG12",
+        "region": "UK",
+        "evidence": "Consider a very urgent full blood count for adults with pallor, persistent fatigue, unexplained bruising or other listed features."
+      }
+    ],
+    "en": {
+      "stem": "An adult reports several weeks of persistent fatigue and new unexplained bruises. Examination reveals pallor. Which initial investigation is most important to arrange very urgently to assess for possible leukaemia?",
+      "options": [
+        "Serum iron as the only test",
+        "Full blood count with differential",
+        "Routine abdominal ultrasound as the first and only investigation",
+        "A routine review in two months without blood tests"
+      ],
+      "explanation": "Persistent fatigue, pallor and unexplained bruising can reflect abnormalities of more than one blood cell line. A very urgent full blood count with differential is an appropriate initial test. It does not itself establish the subtype and concerning findings need prompt specialist review."
+    },
+    "ru": {
+      "stem": "Взрослый несколько недель отмечает стойкую утомляемость и новые синяки без понятной причины. При осмотре выявлена бледность. Какое первичное исследование нужно организовать в срочном порядке, чтобы оценить вероятность лейкоза?",
+      "options": [
+        "Только определение сывороточного железа",
+        "Общий анализ крови с лейкоцитарной формулой",
+        "Плановое УЗИ брюшной полости как первое и единственное исследование",
+        "Плановый осмотр через два месяца без анализов крови"
+      ],
+      "explanation": "Стойкая утомляемость, бледность и необъяснимые синяки могут отражать нарушения нескольких клеточных линий крови. Первым исследованием служит срочный общий анализ крови с лейкоцитарной формулой. Он не устанавливает подтип лейкоза сам по себе; настораживающие результаты требуют своевременной оценки гематологом."
+    }
+  },
+  {
+    "concept": "cardiology-typical-stable-exertional-angina-pattern",
+    "subject": "cardiology",
+    "topic": "chronic-coronary-syndromes",
+    "skill": "Recognise the clinical pattern of typical, stable exertional angina",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Стабильная ишемическая болезнь сердца",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=155_2&op=GetClinrecPdf",
+        "section": "2.1 Жалобы и анамнез, признаки типичной стенокардии напряжения",
+        "version": "155_2",
+        "region": "RU",
+        "evidence": "The clinical pattern includes substernal discomfort provoked by exertion and improving when exertion ceases."
+      },
+      {
+        "title": "NICE CG95: Recent-onset chest pain of suspected cardiac origin",
+        "url": "https://www.nice.org.uk/guidance/cg95/chapter/recommendations",
+        "section": "1.3.3.1, Diagnosing stable angina",
+        "version": "CG95",
+        "region": "UK",
+        "evidence": "Typical angina is constricting discomfort in a characteristic location, provoked by exertion and relieved by rest or GTN within about five minutes."
+      }
+    ],
+    "en": {
+      "stem": "An adult reports several months of unchanged central chest pressure predictably brought on by walking uphill and relieved within three minutes of rest. There is no pain at rest or recent worsening. Which symptom pattern does this most closely fit?",
+      "options": [
+        "Pleuritic chest pain",
+        "Chest wall pain reproducible on palpation",
+        "Typical stable exertional angina",
+        "A pattern that reliably excludes coronary disease"
+      ],
+      "explanation": "Constricting central chest discomfort provoked by exertion and relieved promptly by rest is a typical angina pattern. Clinical assessment is still needed to investigate the cause. New, progressively worse or resting pain would warrant assessment for an acute coronary syndrome."
+    },
+    "ru": {
+      "stem": "У взрослого несколько месяцев возникает одинаковая давящая боль за грудиной при ходьбе в гору, которая проходит в течение трёх минут отдыха. Боли в покое или недавнего ухудшения нет. Какому клиническому варианту это соответствует лучше всего?",
+      "options": [
+        "Плевритической боли",
+        "Боли грудной стенки, воспроизводимой при пальпации",
+        "Типичной стабильной стенокардии напряжения",
+        "Картине, надёжно исключающей коронарную болезнь"
+      ],
+      "explanation": "Сдавливающая загрудинная боль при физической нагрузке, быстро проходящая в покое, характерна для типичной стенокардии. Для уточнения причины всё равно требуется клиническое обследование. Новая, нарастающая или возникающая в покое боль требует исключить острый коронарный синдром."
+    }
+  }
+]
