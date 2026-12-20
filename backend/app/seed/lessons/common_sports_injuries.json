@@ -1,0 +1,255 @@
+{
+  "slug": "common-sports-injuries",
+  "subject_slug": "orthopaedics",
+  "topic_slug": "common-sports-injuries",
+  "title": "Acute lateral ankle sprain in adults",
+  "summary": "Exclude fracture when indicated and plan supported recovery.",
+  "minutes": 8,
+  "sources": {
+    "xray": {
+      "title": "Vuurberg et al.: Evidence-based clinical guideline for ankle sprains (2018)",
+      "url": "https://bjsm.bmj.com/content/52/15/956",
+      "language": "en",
+      "section": "Diagnostic tools, Ottawa ankle rules"
+    },
+    "tender": {
+      "title": "Минздрав России: Закрытые повреждения мягких тканей конечностей (2025)",
+      "url": "https://pravo.ppt.ru/klinicheskie-rekomendatsii/323933",
+      "language": "ru",
+      "section": "2.4, болезненность наружной лодыжки"
+    },
+    "function": {
+      "title": "Vuurberg et al.: Evidence-based clinical guideline for ankle sprains (2018)",
+      "url": "https://bjsm.bmj.com/content/52/15/956",
+      "language": "en",
+      "section": "Treatment, immobilisation recommendation"
+    },
+    "short": {
+      "title": "Vuurberg et al.: Evidence-based clinical guideline for ankle sprains (2018)",
+      "url": "https://bjsm.bmj.com/content/52/15/956",
+      "language": "en",
+      "section": "Treatment, brief immobilisation exception"
+    },
+    "brace": {
+      "title": "Vuurberg et al.: Evidence-based clinical guideline for ankle sprains (2018)",
+      "url": "https://bjsm.bmj.com/content/52/15/956",
+      "language": "en",
+      "section": "Treatment, functional support"
+    },
+    "exercise": {
+      "title": "Vuurberg et al.: Evidence-based clinical guideline for ankle sprains (2018)",
+      "url": "https://bjsm.bmj.com/content/52/15/956",
+      "language": "en",
+      "section": "Treatment, exercise therapy"
+    },
+    "balance": {
+      "title": "Vuurberg et al.: Evidence-based clinical guideline for ankle sprains (2018)",
+      "url": "https://bjsm.bmj.com/content/52/15/956",
+      "language": "en",
+      "section": "Prevention, exercise therapy"
+    },
+    "modifiers": {
+      "title": "Vuurberg et al.: Evidence-based clinical guideline for ankle sprains (2018)",
+      "url": "https://bjsm.bmj.com/content/52/15/956",
+      "language": "en",
+      "section": "Risk factors, modifiable deficits"
+    }
+  },
+  "claims": {
+    "xray": {
+      "text": "Use the Ottawa ankle rules to determine when radiography is indicated to exclude fracture in acute ankle injury.",
+      "quote": "In case of a severe ankle sprain, a fracture should be excluded by proper use of the Ottawa ankle rules (OAR), and if indicated, conventional radiographic imaging should be undertaken (table 5).",
+      "source_id": "xray"
+    },
+    "tender": {
+      "text": "The Russian guideline lists bone tenderness at the posterior edge or tip of the lateral malleolus among radiography criteria for acute ankle trauma.",
+      "quote": "1) болезненность при пальпации кости на протяжении 6 см по заднему краю малоберцовой кости или верхушки наружной лодыжки,",
+      "source_id": "tender"
+    },
+    "function": {
+      "text": "For acute lateral ankle sprain, functional support plus exercise is preferred to immobilisation.",
+      "quote": "Use of functional support and exercise therapy is preferred as it provides better outcomes compared with immobilisation.",
+      "source_id": "function"
+    },
+    "short": {
+      "text": "If immobilisation is used for pain or oedema, the guideline limits it to a maximum of 10 days before functional treatment.",
+      "quote": "If immobilisation is applied to treat pain or oedema, it should be for a maximum of 10 days after which functional treatment should be commenced",
+      "source_id": "short"
+    },
+    "brace": {
+      "text": "A brace or tape can protect the ankle while allowing some load, unlike rigid immobilisation.",
+      "quote": "Functional supports in the form of an ankle brace or tape are often used following acute LAS. These external supports differ from rigid immobilisation and allow the patient to load the damaged tissues in a protected manner.",
+      "source_id": "brace"
+    },
+    "exercise": {
+      "text": "Recovery exercises include neuromuscular and proprioceptive work; the guideline supports starting exercise therapy early.",
+      "quote": "Exercise therapy programmes mainly consist of neuromuscular and proprioceptive exercises. Exercise therapy programmes that are initiated early following an acute LAS injury have established efficacy.",
+      "source_id": "exercise"
+    },
+    "balance": {
+      "text": "Coordination and balance training help prevent recurrent ankle sprains.",
+      "quote": "Coordination and balance training have been shown to prevent recurrent ankle sprains.",
+      "source_id": "balance"
+    },
+    "modifiers": {
+      "text": "Look for modifiable limitations in proprioception and range of motion and include them in rehabilitation when possible.",
+      "quote": "When treating patients with an acute LAS, modifiable risk factors such as deficiencies in proprioception and ROM should be identified and if possible included in a prevention and/or rehabilitation programme to mitigate the risk for recurrent sprains",
+      "source_id": "modifiers"
+    }
+  },
+  "steps": [
+    {
+      "id": "exclude",
+      "title": "Assess fracture risk first",
+      "body": [
+        "Use the Ottawa ankle rules to determine when radiography is indicated to exclude fracture in acute ankle injury.",
+        "The Russian guideline lists bone tenderness at the posterior edge or tip of the lateral malleolus among radiography criteria for acute ankle trauma."
+      ],
+      "cite": [
+        "xray",
+        "tender"
+      ],
+      "checks": [
+        {
+          "id": "tender",
+          "stem": "After acute ankle trauma, pressing the posterior edge of the lateral malleolus elicits focal bony pain. What should this prompt?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Assess for fracture and obtain indicated radiography"
+            },
+            {
+              "key": "B",
+              "text": "Assume a minor sprain without assessment"
+            },
+            {
+              "key": "C",
+              "text": "Treat as a chronic tendon problem"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Posterior lateral malleolar bone tenderness is an imaging criterion after acute injury.",
+          "claim": "tender"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "choose",
+      "title": "Prefer functional recovery after evaluation",
+      "body": [
+        "For acute lateral ankle sprain, functional support plus exercise is preferred to immobilisation."
+      ],
+      "cite": [
+        "function"
+      ],
+      "checks": [
+        {
+          "id": "functional",
+          "stem": "Fracture is excluded and lateral ankle sprain is confirmed. What is the usual preferred approach?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Prolonged rigid immobilisation for everyone"
+            },
+            {
+              "key": "B",
+              "text": "Functional support plus exercise"
+            },
+            {
+              "key": "C",
+              "text": "No planned recovery exercises"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The guideline prefers functional support and exercise to routine immobilisation.",
+          "claim": "function"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "brief",
+      "title": "Keep immobilisation brief when needed",
+      "body": [
+        "If immobilisation is used for pain or oedema, the guideline limits it to a maximum of 10 days before functional treatment."
+      ],
+      "cite": [
+        "short"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "support",
+      "title": "Protect the ankle during loading",
+      "body": [
+        "A brace or tape can protect the ankle while allowing some load, unlike rigid immobilisation."
+      ],
+      "cite": [
+        "brace"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "rehab",
+      "title": "Start appropriate rehabilitation",
+      "body": [
+        "Recovery exercises include neuromuscular and proprioceptive work; the guideline supports starting exercise therapy early.",
+        "Look for modifiable limitations in proprioception and range of motion and include them in rehabilitation when possible."
+      ],
+      "cite": [
+        "exercise",
+        "modifiers"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "prevent",
+      "title": "Train balance to reduce recurrence",
+      "body": [
+        "Coordination and balance training help prevent recurrent ankle sprains."
+      ],
+      "cite": [
+        "balance"
+      ],
+      "checks": [
+        {
+          "id": "recurrence",
+          "stem": "Which training helps prevent another sprain?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Strict rest alone"
+            },
+            {
+              "key": "B",
+              "text": "Avoiding all movement indefinitely"
+            },
+            {
+              "key": "C",
+              "text": "Coordination and balance training"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Balance and coordination work helps reduce recurrence.",
+          "claim": "balance"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "orthopaedics",
+  "source": {
+    "title": "Минздрав России: Закрытые повреждения мягких тканей конечностей (2025)",
+    "url": "https://pravo.ppt.ru/klinicheskie-rekomendatsii/323933",
+    "language": "ru",
+    "section": "2.4, болезненность наружной лодыжки"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

@@ -1,0 +1,262 @@
+{
+  "slug": "eye-trauma",
+  "subject_slug": "ophthalmology",
+  "topic_slug": "eye-trauma",
+  "title": "Accidental chemical eye injury: immediate care",
+  "summary": "Start irrigation immediately and arrange prompt specialist assessment.",
+  "minutes": 8,
+  "sources": {
+    "symptoms": {
+      "title": "College of Optometrists: Clinical Management Guideline, Trauma (chemical), 2026",
+      "url": "https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines/trauma_chemical",
+      "language": "en",
+      "section": "How chemical trauma is managed, symptoms"
+    },
+    "start": {
+      "title": "College of Optometrists: Clinical Management Guideline, Trauma (chemical), 2026",
+      "url": "https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines/trauma_chemical",
+      "language": "en",
+      "section": "How chemical trauma is managed, immediate flush"
+    },
+    "ru-clock": {
+      "title": "Минздрав России: Ожоги глаз, 3.1. Неотложная помощь (2024)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_488275/3ec809d96ed785510caf0389428d727668a79392/",
+      "language": "ru",
+      "section": "3.1, немедленное промывание, российский ориентир"
+    },
+    "history": {
+      "title": "Минздрав России: Ожоги глаз, 3.1. Неотложная помощь (2024)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_488275/3ec809d96ed785510caf0389428d727668a79392/",
+      "language": "ru",
+      "section": "3.1, сбор анамнеза не должен задерживать промывание"
+    },
+    "recheck": {
+      "title": "NHS Greater Glasgow and Clyde: Ocular Chemical Injury Acute Management, v6 (2025)",
+      "url": "https://www.rightdecisions.scot.nhs.uk/media/x3aa4kfp/v6-ocular-chemical-injury-acute-071.pdf",
+      "language": "en",
+      "section": "Chemical injury, pH recheck after irrigation"
+    },
+    "assess": {
+      "title": "NHS Greater Glasgow and Clyde: Ocular Chemical Injury Acute Management, v6 (2025)",
+      "url": "https://www.rightdecisions.scot.nhs.uk/media/x3aa4kfp/v6-ocular-chemical-injury-acute-071.pdf",
+      "language": "en",
+      "section": "Chemical Injury, history and examination"
+    },
+    "same-day": {
+      "title": "College of Optometrists: Clinical Management Guideline, Trauma (chemical), 2026",
+      "url": "https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines/trauma_chemical",
+      "language": "en",
+      "section": "How chemical trauma is managed, ophthalmology referral"
+    },
+    "prior": {
+      "title": "Минздрав России: Ожоги глаз, 3.1. Неотложная помощь (2024)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_488275/3ec809d96ed785510caf0389428d727668a79392/",
+      "language": "ru",
+      "section": "3.1, предшествующее промывание"
+    }
+  },
+  "claims": {
+    "symptoms": {
+      "text": "Pain, redness, tearing and possible vision loss can follow a chemical exposure to the eye.",
+      "quote": "Chemical injury to the eye usually results in pain, redness and watering of the eye, all of which may be severe. It may also cause loss of vision.",
+      "source_id": "symptoms"
+    },
+    "start": {
+      "text": "Start flushing immediately with sterile saline if available, or tap water if it is not. The College of Optometrists advises irrigation for at least 20 minutes.",
+      "quote": "It is important to flush the eye immediately with sterile salt solution, or if not available with tap water, and continue to irrigate the eye for at least 20 minutes",
+      "source_id": "start"
+    },
+    "ru-clock": {
+      "text": "Russian eye-burn guidance specifies immediate irrigation with water or 0.9% sodium chloride for at least 15 minutes.",
+      "quote": "Рекомендуется выполнять незамедлительно промывание конъюнктивальной полости водой или раствором натрия хлорида** 0,9% однократно в течение не менее 15 мин",
+      "source_id": "ru-clock"
+    },
+    "history": {
+      "text": "Take the history during or after initial irrigation rather than delaying the flush.",
+      "quote": "Комментарии: Выяснение жалоб и деталей анамнеза или какие-либо другие действия рекомендуется проводить только после первичного промывания или в ходе него.",
+      "source_id": "history"
+    },
+    "recheck": {
+      "text": "In the NHS clinical pathway, recheck ocular surface pH after irrigation and continue irrigating if pH is not neutral.",
+      "quote": "Check pH 5mins after end of irrigation, continue till pH neutral",
+      "source_id": "recheck"
+    },
+    "assess": {
+      "text": "Clinical assessment documents the substance and exposure history and checks visual acuity.",
+      "quote": "##### • Chemical- type, volume, length of exposure\n\n• Eye protection History •Time initial irrigation \n• Mechanism of injury • Emergency tx received \n• Time of injury \n• Activity leading to injury •Other injuries \n• Visual Acuity • IOP",
+      "source_id": "assess"
+    },
+    "same-day": {
+      "text": "After first aid, the College of Optometrists recommends arranging ophthalmology assessment as soon as possible on the same day.",
+      "quote": "After this first aid, the optometrist will arrange for the ophthalmologist (specialist eye doctor) to see the patient as soon as possible on the same day.",
+      "source_id": "same-day"
+    },
+    "prior": {
+      "text": "The Russian guideline advises ophthalmologists not to assume that any irrigation before arrival was adequate.",
+      "quote": "Помощь офтальмолога должна основываться на предположении, что любое предшествовавшее промывание глаз, выполненное сразу же после ожога, было недостаточным.",
+      "source_id": "prior"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise accidental exposure",
+      "body": [
+        "Pain, redness, tearing and possible vision loss can follow a chemical exposure to the eye."
+      ],
+      "cite": [
+        "symptoms"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Start flushing without delay",
+      "body": [
+        "Start flushing immediately with sterile saline if available, or tap water if it is not. The College of Optometrists advises irrigation for at least 20 minutes.",
+        "Russian eye-burn guidance specifies immediate irrigation with water or 0.9% sodium chloride for at least 15 minutes.",
+        "Start irrigation without delay. The minimum durations are stated by different guidelines, and hospital rechecking of ocular surface pH is a separate clinical step."
+      ],
+      "cite": [
+        "start",
+        "ru-clock"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "A cleaning product splashes into an eye and sterile saline is not immediately available. What should happen first?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Start flushing with tap water immediately"
+            },
+            {
+              "key": "B",
+              "text": "Wait for saline"
+            },
+            {
+              "key": "C",
+              "text": "Wait to see whether vision changes"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Immediate irrigation takes priority; the UK guideline accepts tap water when saline is unavailable.",
+          "claim": "start"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Collect details without delaying care",
+      "body": [
+        "Take the history during or after initial irrigation rather than delaying the flush.",
+        "Clinical assessment documents the substance and exposure history and checks visual acuity."
+      ],
+      "cite": [
+        "history",
+        "assess"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "When should a detailed accident history be taken?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Before irrigation in every case"
+            },
+            {
+              "key": "B",
+              "text": "During or after initial irrigation"
+            },
+            {
+              "key": "C",
+              "text": "Only at a routine later visit"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The history should not delay the initial flush.",
+          "claim": "history"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Check irrigation has achieved its purpose",
+      "body": [
+        "The Russian guideline advises ophthalmologists not to assume that any irrigation before arrival was adequate.",
+        "In the NHS clinical pathway, recheck ocular surface pH after irrigation and continue irrigating if pH is not neutral."
+      ],
+      "cite": [
+        "prior",
+        "recheck"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "In the NHS clinical pathway, pH after irrigation is still not neutral. What next?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Assume treatment is complete"
+            },
+            {
+              "key": "B",
+              "text": "Wait for outpatient review before acting"
+            },
+            {
+              "key": "C",
+              "text": "Continue irrigation and reassess pH"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The clinical pathway calls for irrigation until pH is neutral.",
+          "claim": "recheck"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Arrange specialist assessment",
+      "body": [
+        "After first aid, the College of Optometrists recommends arranging ophthalmology assessment as soon as possible on the same day."
+      ],
+      "cite": [
+        "same-day"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Keep local times and clinical endpoints separate",
+      "body": [
+        "Start flushing immediately with sterile saline if available, or tap water if it is not. The College of Optometrists advises irrigation for at least 20 minutes.",
+        "Russian eye-burn guidance specifies immediate irrigation with water or 0.9% sodium chloride for at least 15 minutes.",
+        "In the NHS clinical pathway, recheck ocular surface pH after irrigation and continue irrigating if pH is not neutral."
+      ],
+      "cite": [
+        "start",
+        "ru-clock",
+        "recheck"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "ophthalmology",
+  "source": {
+    "title": "Минздрав России: Ожоги глаз, 3.1. Неотложная помощь (2024)",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_488275/3ec809d96ed785510caf0389428d727668a79392/",
+    "language": "ru",
+    "section": "3.1, немедленное промывание, российский ориентир"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

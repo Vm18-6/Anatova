@@ -1,0 +1,256 @@
+{
+  "slug": "geriatric-syndromes-and-falls",
+  "subject_slug": "internal-medicine",
+  "topic_slug": "geriatric-syndromes-and-falls",
+  "title": "Falls in older adults: assessment and prevention",
+  "summary": "Use the fall history to choose assessment and address modifiable risks.",
+  "minutes": 8,
+  "sources": {
+    "ask": {
+      "title": "NICE NG249: Falls assessment and prevention (2025)",
+      "url": "https://www.nice.org.uk/guidance/ng249/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.2, take a falls history"
+    },
+    "repeat": {
+      "title": "NICE NG249: Falls assessment and prevention (2025)",
+      "url": "https://www.nice.org.uk/guidance/ng249/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.3, comprehensive assessment criteria"
+    },
+    "injury": {
+      "title": "NICE NG249: Falls assessment and prevention (2025)",
+      "url": "https://www.nice.org.uk/guidance/ng249/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.3, frailty, injury or loss of consciousness"
+    },
+    "gait": {
+      "title": "NICE NG249: Falls assessment and prevention (2025)",
+      "url": "https://www.nice.org.uk/guidance/ng249/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.4, gait and balance after a lower-risk fall"
+    },
+    "bp": {
+      "title": "NICE NG249: Falls assessment and prevention (2025)",
+      "url": "https://www.nice.org.uk/guidance/ng249/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.2, cardiovascular examination"
+    },
+    "meds": {
+      "title": "NICE NG249: Falls assessment and prevention (2025)",
+      "url": "https://www.nice.org.uk/guidance/ng249/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.2, structured medication review"
+    },
+    "home": {
+      "title": "NICE NG249: Falls assessment and prevention (2025)",
+      "url": "https://www.nice.org.uk/guidance/ng249/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.5, home hazard assessment"
+    },
+    "hospital": {
+      "title": "Минздрав России: Старческая астения (2024)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_478292/e42b00ef7a7440ca6b58549a2551a221ae849efa/",
+      "language": "ru",
+      "section": "7.1.3, профилактика при госпитализации"
+    }
+  },
+  "claims": {
+    "ask": {
+      "text": "Ask about falls and their circumstances at presentation and during routine care, including falls in the previous year.",
+      "quote": "In community settings, ask people about the details of any falls. This can be done:\n\n- when a person presents after a fall or\n- by opportunistically asking people (for example, in routine appointments and annual health checks) whether they have fallen in the last year.",
+      "source_id": "ask"
+    },
+    "repeat": {
+      "text": "After a fall in the past year, inability to get up independently or at least two falls in the year qualifies for comprehensive falls assessment and management.",
+      "quote": "- Have been unable to get up independently after a fall. \n- Have had 2 or more falls in the last year. See the sections on:",
+      "source_id": "repeat"
+    },
+    "injury": {
+      "text": "Frailty, an injury needing medical treatment or loss of consciousness also prompt comprehensive assessment in the community pathway.",
+      "quote": "Are living with frailty (also see the section on how to assess frailty in the NICE guideline on multimorbidity).\n- Were injured in a fall and needed medical (including surgical) treatment.\n- Have experienced a loss of consciousness related to a fall",
+      "source_id": "injury"
+    },
+    "gait": {
+      "text": "After a fall without the comprehensive-assessment criteria, assess gait and balance.",
+      "quote": "For people who have fallen in the last year and who do not have any of the criteria for comprehensive falls assessment and comprehensive falls management in recommendation 1.1.3, assess their gait and balance (this can be carried out in the same service or involve an appropriate referral).",
+      "source_id": "gait"
+    },
+    "bp": {
+      "text": "Include cardiovascular examination and lying and standing blood pressure when appropriate.",
+      "quote": "- Cardiovascular examination (including a lying and standing blood pressure test).",
+      "source_id": "bp"
+    },
+    "meds": {
+      "text": "Consider a structured medication review to identify and address medicines that may increase falling risk.",
+      "quote": "Consider carrying out a structured medication review: \n\n- to identify any medicines that may increase the person's risk of falls and\n- consider adjusting their medicines to reduce that risk.",
+      "source_id": "meds"
+    },
+    "home": {
+      "text": "For community comprehensive management, offer a home hazard assessment and intervention using a validated tool.",
+      "quote": "Offer a home hazard assessment and intervention using a validated tool.",
+      "source_id": "home"
+    },
+    "hospital": {
+      "text": "The Russian frailty guideline calls for assessing fall risk on hospital admission and taking preventive measures in older patients, especially those with frailty.",
+      "quote": "- Рекомендуется определять риск падений в момент госпитализации и осуществлять мероприятия, направленные на профилактику падений у всех пациентов пожилого и старческого возраста, особенно, со старческой астенией [34, 215, 216].",
+      "source_id": "hospital"
+    }
+  },
+  "steps": [
+    {
+      "id": "ask",
+      "title": "Ask about falls over the past year",
+      "body": [
+        "Ask about falls and their circumstances at presentation and during routine care, including falls in the previous year."
+      ],
+      "cite": [
+        "ask"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "comprehensive",
+      "title": "Recognise criteria for a comprehensive assessment",
+      "body": [
+        "After a fall in the past year, inability to get up independently or at least two falls in the year qualifies for comprehensive falls assessment and management.",
+        "Frailty, an injury needing medical treatment or loss of consciousness also prompt comprehensive assessment in the community pathway."
+      ],
+      "cite": [
+        "repeat",
+        "injury"
+      ],
+      "checks": [
+        {
+          "id": "repeat",
+          "stem": "An older adult living at home reports two falls in the past year. What does NICE recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Offer comprehensive falls assessment and management"
+            },
+            {
+              "key": "B",
+              "text": "Only ask them to be more careful"
+            },
+            {
+              "key": "C",
+              "text": "Wait for an injury before assessing"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Two or more falls in the past year meet a comprehensive-assessment criterion.",
+          "claim": "repeat"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "gait",
+      "title": "Check gait and balance when the comprehensive criteria are absent",
+      "body": [
+        "After a fall without the comprehensive-assessment criteria, assess gait and balance."
+      ],
+      "cite": [
+        "gait"
+      ],
+      "checks": [
+        {
+          "id": "gait",
+          "stem": "An older adult had one fall without any of the comprehensive-assessment criteria. What is the next assessment?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Order brain imaging routinely"
+            },
+            {
+              "key": "B",
+              "text": "Assess gait and balance"
+            },
+            {
+              "key": "C",
+              "text": "No assessment is needed"
+            }
+          ],
+          "correct": "B",
+          "explanation": "NICE still recommends checking gait and balance after a fall.",
+          "claim": "gait"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "find",
+      "title": "Look for treatable clinical risks",
+      "body": [
+        "Include cardiovascular examination and lying and standing blood pressure when appropriate.",
+        "Consider a structured medication review to identify and address medicines that may increase falling risk."
+      ],
+      "cite": [
+        "bp",
+        "meds"
+      ],
+      "checks": [
+        {
+          "id": "med",
+          "stem": "Several medicines may contribute to recurrent falls. What is appropriate?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Stop all medicines at once"
+            },
+            {
+              "key": "B",
+              "text": "Ignore the medication list"
+            },
+            {
+              "key": "C",
+              "text": "Consider a structured medication review"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Review identifies contributors and supports planned adjustment.",
+          "claim": "meds"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "home",
+      "title": "Address risks at home",
+      "body": [
+        "For community comprehensive management, offer a home hazard assessment and intervention using a validated tool."
+      ],
+      "cite": [
+        "home"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "hospital",
+      "title": "Assess risk on hospital admission",
+      "body": [
+        "The Russian frailty guideline calls for assessing fall risk on hospital admission and taking preventive measures in older patients, especially those with frailty.",
+        "The Russian citation describes prevention at hospital admission. The earlier community assessment examples follow NICE and should not be read as admission rules."
+      ],
+      "cite": [
+        "hospital"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "geriatrics",
+  "source": {
+    "title": "Минздрав России: Старческая астения (2024)",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_478292/e42b00ef7a7440ca6b58549a2551a221ae849efa/",
+    "language": "ru",
+    "section": "7.1.3, профилактика при госпитализации"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
