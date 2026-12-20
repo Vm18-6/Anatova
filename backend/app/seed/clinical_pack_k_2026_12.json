@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "ophthalmology-curtain-with-new-flashes-urgent-retinal-assessment",
+    "subject": "ophthalmology",
+    "topic": "acute-loss-of-vision",
+    "skill": "Recognise symptoms of possible retinal detachment and refer urgently",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Регматогенная отслойка сетчатки",
+        "url": "https://dpoaps.ru/docs/clinical-recommendations/97_2/97_2.pdf",
+        "section": "1.6 Клиническая картина; 3.3 Хирургическое лечение",
+        "version": "97_2, 2025",
+        "region": "RU",
+        "evidence": "New photopsias and a dark peripheral shadow advancing like a curtain can indicate retinal detachment; timely diagnosis and treatment protect vision."
+      },
+      {
+        "title": "NICE CKS: Management of suspected retinal detachment",
+        "url": "https://cks.nice.org.uk/topics/retinal-detachment/management/management-of-suspected-retinal-detachment/",
+        "section": "Arranging immediate referral to an ophthalmologist with retinal surgery expertise",
+        "version": "Current CKS, reviewed December 2026",
+        "region": "UK",
+        "evidence": "A new visual field defect or reduced acuity with flashes or floaters warrants immediate referral for same-day specialist assessment."
+      }
+    ],
+    "en": {
+      "stem": "An adult reports sudden flashes and new floaters in one eye, then a dark curtain advancing across the side of the visual field. There is no eye pain. What is the best next step?",
+      "options": [
+        "Arrange routine refraction in four weeks",
+        "Recommend lubricating drops and reassess in a week",
+        "Refer immediately for same-day emergency ophthalmology assessment",
+        "Reassure because painless symptoms cannot threaten vision"
+      ],
+      "explanation": "Flashes, new floaters and a curtain-like monocular field defect suggest retinal detachment. Arrange emergency ophthalmology assessment the same day. Retinal detachment can be painless; do not delay referral for a routine eye test."
+    },
+    "ru": {
+      "stem": "У взрослого внезапно появились вспышки света и новые «мушки» перед одним глазом, затем тёмная «занавеска» стала надвигаться с края поля зрения. Глаз не болит. Какова лучшая дальнейшая тактика?",
+      "options": [
+        "Назначить плановую проверку рефракции через четыре недели",
+        "Рекомендовать увлажняющие капли и повторный осмотр через неделю",
+        "Немедленно направить на экстренный осмотр офтальмолога в тот же день",
+        "Успокоить пациента, поскольку отсутствие боли исключает угрозу зрению"
+      ],
+      "explanation": "Вспышки, новые «мушки» и выпадение части поля зрения по типу «занавески» в одном глазу позволяют заподозрить отслойку сетчатки. Нужен экстренный осмотр офтальмолога в тот же день. Отслойка может быть безболезненной, поэтому ждать планового осмотра нельзя."
+    }
+  },
+  {
+    "concept": "cardiology-syncope-initial-twelve-lead-ecg",
+    "subject": "cardiology",
+    "topic": "syncope",
+    "skill": "Include a 12-lead ECG in the initial assessment of a transient loss of consciousness",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Синкопальные состояния",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_549453/e5bfe2968e0bbe79db801e229641cc715c5c81a8/",
+        "section": "2.4.1 Электрокардиография в 12-ти отведениях",
+        "version": "2026",
+        "region": "RU",
+        "evidence": "Record a 12-lead ECG at initial assessment for risk stratification and evaluation of an arrhythmic cause."
+      },
+      {
+        "title": "NICE CG109: Transient loss of consciousness in over 16s",
+        "url": "https://www.nice.org.uk/guidance/cg109/chapter/recommendations",
+        "section": "1.1.2.2–1.1.2.3, Initial assessment",
+        "version": "CG109",
+        "region": "UK",
+        "evidence": "Record a 12-lead ECG, using manual recording and competent review if automated interpretation is unavailable."
+      }
+    ],
+    "en": {
+      "stem": "An adult briefly collapses and loses consciousness while standing. They recover quickly and completely. They are now alert without focal neurological signs. Which test should be part of the initial assessment alongside history and examination?",
+      "options": [
+        "A 12-lead ECG",
+        "A routine EEG in all patients",
+        "A routine brain MRI before any cardiac tests",
+        "A tilt-table test as the first investigation"
+      ],
+      "explanation": "A 12-lead ECG helps detect conduction abnormalities, arrhythmias and other findings that change the urgency of assessment. A normal tracing does not rule out an intermittent arrhythmia. EEG, brain imaging and tilt testing are not routine first tests for everyone who faints."
+    },
+    "ru": {
+      "stem": "Взрослый ненадолго потерял сознание стоя и упал, затем быстро и полностью пришёл в себя. Сейчас он в ясном сознании, очаговых неврологических симптомов нет. Какое исследование следует включить в первичное обследование наряду со сбором анамнеза и осмотром?",
+      "options": [
+        "ЭКГ в 12 отведениях",
+        "Рутинную ЭЭГ всем пациентам",
+        "Плановую МРТ головного мозга до любых исследований сердца",
+        "Тилт-тест в качестве первого исследования"
+      ],
+      "explanation": "ЭКГ в 12 отведениях помогает выявить нарушения проводимости, аритмии и другие изменения, влияющие на срочность обследования. Нормальная ЭКГ не исключает преходящую аритмию. ЭЭГ, нейровизуализация и тилт-тест не нужны всем пациентам в качестве первого исследования."
+    }
+  },
+  {
+    "concept": "urology-renal-colic-nsaid-in-uncomplicated-presentation",
+    "subject": "urology",
+    "topic": "renal-colic-and-stones",
+    "skill": "Select appropriate initial analgesia for uncomplicated renal colic",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Мочекаменная болезнь",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=374_3&op=GetClinrecPdf",
+        "section": "3.1.1 Почечная колика",
+        "version": "374_3",
+        "region": "RU",
+        "evidence": "Treat pain promptly; initial non-opioid options include NSAIDs when suitable, with opioids considered when non-opioid treatment is inadequate."
+      },
+      {
+        "title": "EAU Guidelines on Urolithiasis",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+        "section": "3.4.1 Renal colic, Summary of evidence and recommendations for the management of renal colic",
+        "version": "EAU Urolithiasis, 2026",
+        "region": "Europe",
+        "evidence": "Offer an NSAID as first choice depending on cardiovascular risks and adverse effects; opioids are a second choice."
+      }
+    ],
+    "en": {
+      "stem": "An adult presents with acute unilateral colicky flank pain and a ureteric stone. They are afebrile, have normal renal function and have no known contraindication to NSAIDs. Which initial analgesic option is appropriate while assessment continues?",
+      "options": [
+        "An antibiotic alone for pain relief",
+        "An alpha-blocker alone for immediate analgesia",
+        "A strong opioid before trying suitable non-opioid analgesia",
+        "An NSAID"
+      ],
+      "explanation": "An NSAID is an appropriate initial option for uncomplicated renal colic when no contraindication applies. Consider renal, gastrointestinal and cardiovascular risks. Antibiotics and alpha-blockers do not replace acute analgesia; use alternatives if an NSAID is unsuitable or ineffective."
+    },
+    "ru": {
+      "stem": "У взрослого возникла острая приступообразная односторонняя боль в боку, обнаружен камень мочеточника. Лихорадки нет, функция почек сохранена, противопоказаний к НПВП не выявлено. Какой вариант начального обезболивания подходит, пока продолжается обследование?",
+      "options": [
+        "Только антибиотик для купирования боли",
+        "Только альфа-адреноблокатор для немедленного обезболивания",
+        "Сильный опиоид до применения подходящего неопиоидного анальгетика",
+        "Нестероидный противовоспалительный препарат"
+      ],
+      "explanation": "При неосложнённой почечной колике НПВП подходит для начального обезболивания при отсутствии противопоказаний. Учитывают риски для почек, желудочно-кишечного тракта и сердечно-сосудистой системы. Антибиотик и альфа-адреноблокатор не заменяют обезболивание. При противопоказаниях к НПВП или недостаточном эффекте выбирают другой препарат."
+    }
+  }
+]
