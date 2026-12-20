@@ -1,0 +1,269 @@
+{
+  "slug": "assessment-of-the-acute-abdomen",
+  "subject_slug": "general-surgery",
+  "topic_slug": "assessment-of-the-acute-abdomen",
+  "title": "Initial assessment of the acute abdomen",
+  "summary": "Identify threats in adults with acute non-traumatic abdominal pain, select investigations by the suspected cause, and know when not to wait for test results.",
+  "minutes": 15,
+  "sources": {
+    "resus": {
+      "title": "Resuscitation Council UK: The ABCDE Approach",
+      "url": "https://www.resus.org.uk/library/abcde-approach",
+      "language": "en",
+      "section": "Underlying principles, points 1–3"
+    },
+    "general": {
+      "title": "Dutch multidisciplinary guideline: Diagnostic pathway in patients with acute abdominal pain (2015)",
+      "url": "https://pure.amsterdamumc.nl/ws/portalfiles/portal/174616526/Guideline-for-the-diagnostic-pathway-in-patients-with-acute-abdominal-pain.pdf",
+      "language": "en",
+      "section": "Introduction: First step in the diagnostic pathway; Abstract, diagnostic accuracy of clinical assessment"
+    },
+    "rcem-triage": {
+      "title": "Royal College of Emergency Medicine: Adults who may require emergency laparotomy (2024)",
+      "url": "https://rcem.ac.uk/wp-content/uploads/2024/10/RCEM-Advisory-Statement-regarding-the-management-of-adults-presenting-to-the-Emergency-Department-who-may-require-an-emergency-laparotomy-2-2.pdf",
+      "language": "en",
+      "section": "Recommendations: High-risk patients; relief of symptoms; pregnancy test"
+    },
+    "rcem-escalate": {
+      "title": "Royal College of Emergency Medicine: Adults who may require emergency laparotomy (2024)",
+      "url": "https://rcem.ac.uk/wp-content/uploads/2024/10/RCEM-Advisory-Statement-regarding-the-management-of-adults-presenting-to-the-Emergency-Department-who-may-require-an-emergency-laparotomy-2-2.pdf",
+      "language": "en",
+      "section": "Recommendations: Surgical sepsis, senior review and referral before imaging, negative scan with ongoing symptoms"
+    },
+    "ru-appendix": {
+      "title": "Минздрав России: Острый аппендицит у взрослых (2023)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_463029/03a77a1e9b6fca7139a65507e5d9dd9824a5706b/",
+      "language": "ru",
+      "section": "2: Диагностика, осмотр хирурга при подозрении на острый аппендицит"
+    },
+    "ischemia": {
+      "title": "World Society of Emergency Surgery: Acute mesenteric ischemia, updated guidelines (2022)",
+      "url": "https://link.springer.com/article/10.1186/s13017-022-00443-x",
+      "language": "en",
+      "section": "Clinical findings and role of imaging: Pain out of proportion and immediate CT angiography"
+    }
+  },
+  "claims": {
+    "stabilise": {
+      "text": "In a critically ill patient, assess airway, breathing, circulation, neurological status and exposure, treating immediate life threats as they are found.",
+      "quote": "Use the Airway, Breathing, Circulation, Disability, Exposure (ABCDE) approach to assess and treat the patient. \n2. Do a complete initial assessment and re-assess regularly. \n3. Treat life-threatening problems before moving to the next part of assessment.",
+      "source_id": "resus"
+    },
+    "first_history": {
+      "text": "Start the diagnostic work-up with clinical evaluation: history and physical examination, with laboratory tests where relevant.",
+      "quote": "The first step in the diagnostic pathway is clinical evalua-\ntion. In daily practice, a preliminary diagnosis will be made\nbased on medical history, physical examination, and, in\nsome cases, laboratory parameters.",
+      "source_id": "general"
+    },
+    "subtle_signs": {
+      "text": "Signs of peritonism can be limited or absent in groups at high risk of delayed recognition, including frail older adults where serious pathology is suspected.",
+      "quote": "signs of peritonism (e.g. guarding, rebound) may be very limited or absent and as such may benefit from having their clinical assessment prioritised.",
+      "source_id": "rcem-triage"
+    },
+    "analgesia": {
+      "text": "Prioritise relief of pain and vomiting during initial assessment.",
+      "quote": "The relief of symptoms (pain and vomiting) should be prioritised",
+      "source_id": "rcem-triage"
+    },
+    "pregnancy_test": {
+      "text": "Request a pregnancy test when assessing acute abdominal pain in patients of reproductive potential.",
+      "quote": "A urinary pregnancy test or serum βhCG should be requested for all females of childbearing age.",
+      "source_id": "rcem-triage"
+    },
+    "labs_not_gate": {
+      "text": "A C-reactive protein result and white blood cell count alone cannot distinguish urgent from non-urgent causes.",
+      "quote": "CRP and WBC count alone are\ninsufficient to discriminate urgent from nonurgent diagno-\nses.",
+      "source_id": "general"
+    },
+    "ru_surgeon": {
+      "text": "The Russian adult appendicitis guideline recommends surgical assessment in the emergency department when appendicitis is suspected.",
+      "quote": "При поступлении в приемное отделение пациента с подозрением на ОА рекомендуется прием (осмотр, консультация) врача-хирурга с целью исключения или подтверждения данного диагноза и определения дальнейшей тактики",
+      "source_id": "ru-appendix"
+    },
+    "do_not_wait_ct": {
+      "text": "For high-risk adults who may need emergency laparotomy, do not delay surgical referral while requesting or waiting for cross-sectional imaging.",
+      "quote": "Referral to the surgical team should not be delayed by the requesting or reporting of cross sectional imaging.",
+      "source_id": "rcem-escalate"
+    },
+    "out_of_proportion": {
+      "text": "Severe pain out of proportion to the findings on examination should raise concern for acute mesenteric ischaemia.",
+      "quote": "Severe abdominal pain out of proportion to physical examination findings should be assumed to be AMI until disproven.",
+      "source_id": "ischemia"
+    },
+    "cta_now": {
+      "text": "When acute mesenteric ischaemia is suspected, WSES recommends CT angiography without delay.",
+      "quote": "Computed tomography angiography (CTA) should be performed without delay in any patient with suspicion for AMI.",
+      "source_id": "ischemia"
+    },
+    "surgical_sepsis": {
+      "text": "Suspected sepsis from an intra-abdominal surgical source calls for the sepsis pathway, timely IV antibiotics under local guidance and early surgical referral.",
+      "quote": "Patients identified as potentially having sepsis from a surgical source, should receive a sepsis care bundle, including timely intravenous antibiotics in keeping with national guidance [4] (see appendix 1), and early referral to the surgical team.",
+      "source_id": "rcem-escalate"
+    },
+    "ongoing_after_scan": {
+      "text": "A negative scan does not end care if ongoing signs or symptoms still require treatment or observation.",
+      "quote": "negative scan’ but on-going symptoms or signs requiring treatment or observation.",
+      "source_id": "rcem-escalate"
+    }
+  },
+  "steps": [
+    {
+      "id": "first_look",
+      "title": "Decide first whether the patient is unstable",
+      "body": [
+        "An adult presents with acute abdominal pain and looks unwell. Check vital functions and act immediately on threats to airway, breathing or circulation. Pain location matters, but do not start with an organ-specific work-up while the patient is unstable."
+      ],
+      "cite": [
+        "stabilise",
+        "first_history"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "focused_exam",
+      "title": "Take a focused history and reassess the examination",
+      "body": [
+        "Ask about onset, evolution and location of pain and associated symptoms. Assess abdominal findings alongside the overall condition. In high-risk patients, a relatively soft abdomen does not exclude serious disease. Relieve pain and vomiting as assessment continues."
+      ],
+      "cite": [
+        "first_history",
+        "subtle_signs",
+        "analgesia"
+      ],
+      "checks": [
+        {
+          "id": "soft-abdomen",
+          "stem": "A frail older patient has worsening abdominal pain but little guarding. What should you conclude?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Serious disease is ruled out."
+            },
+            {
+              "key": "B",
+              "text": "Signs may be subtle; reassess urgently if serious pathology is possible."
+            },
+            {
+              "key": "C",
+              "text": "Defer examination until analgesia has fully worn off."
+            }
+          ],
+          "correct": "B",
+          "explanation": "Limited peritonism can occur in patients at higher risk of delayed recognition.",
+          "claim": "subtle_signs"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "tests",
+      "title": "Use tests to answer a clinical question",
+      "body": [
+        "Choose tests based on the likely diagnosis. Check for pregnancy when possible in a patient of reproductive potential. Inflammatory markers supplement the assessment but cannot by themselves rule a time-sensitive cause in or out. If appendicitis is suspected, the Russian guideline calls for surgical assessment in the emergency department."
+      ],
+      "cite": [
+        "pregnancy_test",
+        "labs_not_gate",
+        "ru_surgeon"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "imaging",
+      "title": "Choose imaging for the suspected threat",
+      "body": [
+        "If the pain is severe but abdominal findings do not explain its intensity, consider acute mesenteric ischaemia. When suspected, use its urgent CT angiography pathway. This is a targeted imaging decision, not a universal scan for every abdominal pain presentation."
+      ],
+      "cite": [
+        "out_of_proportion",
+        "cta_now"
+      ],
+      "checks": [
+        {
+          "id": "suspect-ischaemia",
+          "stem": "Clinical findings raise suspicion of acute mesenteric ischaemia. What imaging does the WSES guideline recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Routine outpatient ultrasound next week."
+            },
+            {
+              "key": "B",
+              "text": "Imaging only if first-line inflammatory markers rise."
+            },
+            {
+              "key": "C",
+              "text": "CT angiography without delay."
+            }
+          ],
+          "correct": "C",
+          "explanation": "Suspected acute mesenteric ischaemia needs time-sensitive vascular imaging.",
+          "claim": "cta_now"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "escalate",
+      "title": "Refer before all the results are back",
+      "body": [
+        "If emergency laparotomy may be needed, arrange early senior and surgical review while investigations proceed. For possible sepsis from a surgical source, activate the local sepsis pathway, including timely antibiotics and surgical involvement. Do not turn a pending scan into a condition for referral."
+      ],
+      "cite": [
+        "do_not_wait_ct",
+        "surgical_sepsis",
+        "stabilise"
+      ],
+      "checks": [
+        {
+          "id": "surgery-with-scan-pending",
+          "stem": "An adult may need emergency laparotomy, and the CT report is still pending. What is the best next action?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Refer to the surgical team now while assessment continues."
+            },
+            {
+              "key": "B",
+              "text": "Wait for the final report before calling the surgeon."
+            },
+            {
+              "key": "C",
+              "text": "Discharge if the patient is waiting comfortably."
+            }
+          ],
+          "correct": "A",
+          "explanation": "High-risk surgical referral should not wait for imaging or its report.",
+          "claim": "do_not_wait_ct"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "reassess",
+      "title": "Close the reassessment loop",
+      "body": [
+        "Do not use a negative scan as the only reason to end assessment when symptoms or signs persist. Record the remaining concern, what has been done and who will reassess the patient. Communicate what would trigger earlier escalation."
+      ],
+      "cite": [
+        "ongoing_after_scan",
+        "subtle_signs",
+        "do_not_wait_ct"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "general surgery",
+  "source": {
+    "title": "Минздрав России: Острый аппендицит у взрослых (2023)",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_463029/03a77a1e9b6fca7139a65507e5d9dd9824a5706b/",
+    "language": "ru",
+    "section": "2: Диагностика, осмотр хирурга при подозрении на острый аппендицит"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

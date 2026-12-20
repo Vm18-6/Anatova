@@ -1,0 +1,270 @@
+{
+  "slug": "pulmonary-embolism",
+  "subject_slug": "respiratory-medicine",
+  "topic_slug": "pulmonary-embolism",
+  "title": "Suspected pulmonary embolism in adults",
+  "summary": "Distinguish a stable diagnostic work-up from an emergency presentation, then connect pretest probability, D-dimer and imaging to the next decision. This lesson excludes pregnancy.",
+  "minutes": 15,
+  "sources": {
+    "assess": {
+      "title": "NICE NG158: Venous thromboembolic diseases",
+      "url": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.15–1.1.17: Signs and symptoms, clinical assessment, rule-out criteria and Wells score"
+    },
+    "dimer": {
+      "title": "NICE NG158: Venous thromboembolic diseases",
+      "url": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.14 and 1.1.21: Age adjustment and PE-unlikely pathway"
+    },
+    "imaging": {
+      "title": "NICE NG158: Venous thromboembolic diseases",
+      "url": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.18: Immediate imaging, alternatives and interim anticoagulation"
+    },
+    "flow": {
+      "title": "NICE NG158: Venous thromboembolic diseases (visual summary)",
+      "url": "https://www.nice.org.uk/guidance/ng158/resources/visual-summary-pdf-11193380893",
+      "language": "en",
+      "section": "Pulmonary embolism: D-dimer results and diagnosis"
+    },
+    "esc-high": {
+      "title": "2019 ESC/ERS Guidelines for the diagnosis and management of acute pulmonary embolism",
+      "url": "https://erj.ersjournals.com/content/54/3/1901647?ctkey=shareline",
+      "language": "en",
+      "section": "3.3: Early death risk, Table 4 and paragraph on high-risk PE; section 7 diagnostic strategy"
+    },
+    "ru-echo": {
+      "title": "Минздрав России: Тромбоз глубоких вен конечностей",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_518637/ae1ee131f61c3211c82ce15fc9d8321744308962/",
+      "language": "ru",
+      "section": "Инструментальная диагностика у пациентов с ТГВ и подозрением на ТЭЛА: нестабильная гемодинамика"
+    }
+  },
+  "claims": {
+    "presenting_signs": {
+      "text": "In adults with chest pain, breathlessness or haemoptysis suggesting PE, take a history, examine and use chest radiography to look for alternative causes.",
+      "quote": "For people who present with signs or symptoms of PE, such as chest pain, shortness of breath or coughing up blood, assess their general medical history, do a physical examination and offer a chest X‑ray to exclude other causes.",
+      "source_id": "assess"
+    },
+    "unstable": {
+      "text": "High-risk suspected PE with haemodynamic instability requires emergency diagnostic assessment.",
+      "quote": "high-risk PE requires an emergency diagnostic (upon suspicion) and therapeutic (upon confirmation or if the level of suspicion is sufficiently high) strategy, as outlined in section 7.",
+      "source_id": "esc-high"
+    },
+    "low_suspicion_rule": {
+      "text": "Consider the pulmonary embolism rule-out criteria only when overall clinical suspicion is low and another diagnosis is plausible. NICE notes they have not been validated in people with COVID-19.",
+      "quote": "If clinical suspicion of PE is low based on the overall clinical impression (from general medical history, physical examination and any initial investigations such as electrocardiography or chest X-ray), and other diagnoses are feasible, consider using the pulmonary embolism rule-out criteria (PERC) to help determine whether any further investigations for PE are needed. Be aware that the PERC rule has not been validated in people with COVID‑19.",
+      "source_id": "assess"
+    },
+    "likely_scan": {
+      "text": "In the stable NICE pathway, a two-level PE Wells score above 4 means PE is likely: request immediate CT pulmonary angiography if possible.",
+      "quote": "For people with a likely PE Wells score (more than 4 points):\n\n- offer a computed tomography pulmonary angiogram (CTPA) immediately if possible",
+      "source_id": "imaging"
+    },
+    "ru_bedside": {
+      "text": "In patients with deep vein thrombosis, high probability of PE and haemodynamic instability, the Russian guideline recommends emergency echocardiography if CT pulmonary angiography cannot be performed urgently.",
+      "quote": "у пациентов с ТГВ и высокой вероятностью ТЭЛА и нестабильной гемодинамикой рекомендуется экстренное выполнение эхокардиографии (A04.10.002) (ЭХО-КГ) при невозможности экстренного выполнения КТ-ангиопульмонографии",
+      "source_id": "ru-echo"
+    },
+    "unlikely_test": {
+      "text": "For stable adults in the NICE PE-unlikely group (Wells score 4 or less), use a D-dimer test rather than sending everyone directly for imaging.",
+      "quote": "Offer people with an unlikely PE Wells score (4 points or less):\n\n- a D‑dimer test with the result available within 4 hours if possible",
+      "source_id": "dimer"
+    },
+    "age_adjust": {
+      "text": "NICE advises considering an age-adjusted D-dimer threshold in people older than 50.",
+      "quote": "consider an age‑adjusted D‑dimer test threshold for people aged over 50.",
+      "source_id": "dimer"
+    },
+    "positive_needs_imaging": {
+      "text": "A positive D-dimer in the PE-unlikely pathway leads to imaging; it does not itself diagnose PE.",
+      "quote": "D-dimer positive → Immediate CTPA² (CT pulmonary angiogram)",
+      "source_id": "flow"
+    },
+    "alternative_scan": {
+      "text": "If iodinated contrast allergy or severe renal impairment makes CT pulmonary angiography unsuitable, NICE assesses ventilation/perfusion imaging as an alternative.",
+      "quote": "allergy to contrast media, severe renal impairment (estimated creatinine clearance less than 30 ml/min) or a high risk from irradiation, assess the suitability of a ventilation/perfusion single photon emission computed tomography (V/Q SPECT) scan",
+      "source_id": "imaging"
+    },
+    "interim": {
+      "text": "When indicated imaging cannot be done immediately, NICE offers interim therapeutic anticoagulation while awaiting imaging; apply the local pathway and contraindications.",
+      "quote": "If a CTPA, V/Q SPECT or V/Q planar scan cannot be done immediately, offer interim therapeutic anticoagulation",
+      "source_id": "imaging"
+    },
+    "negative_plan": {
+      "text": "After an in-pathway negative D-dimer makes PE unlikely, provide advice on symptoms and when and where to seek further help.",
+      "quote": "tell the person that it is not likely they have PE. Discuss with them the signs and symptoms of PE and when and where to seek further medical help.",
+      "source_id": "dimer"
+    },
+    "confirmed_plan": {
+      "text": "If CT pulmonary angiography confirms PE, move from investigation to the appropriate treatment pathway.",
+      "quote": "CTPA positive → Diagnose PE and offer or continue treatment",
+      "source_id": "flow"
+    }
+  },
+  "steps": [
+    {
+      "id": "case",
+      "title": "Start with the urgent branch",
+      "body": [
+        "An adult has sudden breathlessness and chest pain. Assess vital signs and whether circulation is stable. Take a focused history, examine and look for alternative causes, without delaying an emergency response if the patient is unstable."
+      ],
+      "cite": [
+        "presenting_signs",
+        "unstable"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "unstable",
+      "title": "Use a different pathway in haemodynamic instability",
+      "body": [
+        "Suspected high-risk PE is an emergency, not a case for routine D-dimer triage. The Russian deep vein thrombosis guideline specifically recommends emergency echocardiography when there is known deep vein thrombosis, high probability of PE and unstable haemodynamics and urgent CT pulmonary angiography cannot be performed."
+      ],
+      "cite": [
+        "unstable",
+        "ru_bedside"
+      ],
+      "checks": [
+        {
+          "id": "unstable-not-dimer",
+          "stem": "An adult with suspected PE has haemodynamic instability. What is the best immediate pathway?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for a routine D-dimer before escalating."
+            },
+            {
+              "key": "B",
+              "text": "Arrange emergency assessment for suspected high-risk PE."
+            },
+            {
+              "key": "C",
+              "text": "Schedule outpatient assessment next week."
+            }
+          ],
+          "correct": "B",
+          "explanation": "The stable-patient diagnostic sequence does not apply to haemodynamic instability.",
+          "claim": "unstable"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "probability",
+      "title": "Use pretest probability before ordering tests",
+      "body": [
+        "Consider the PE rule-out checklist only if overall suspicion is low and other diagnoses are plausible. If further PE assessment is needed in a stable patient, use the two-level Wells pathway. More than 4 points goes to immediate imaging if possible; 4 or fewer goes to D-dimer."
+      ],
+      "cite": [
+        "low_suspicion_rule",
+        "likely_scan",
+        "unlikely_test"
+      ],
+      "checks": [
+        {
+          "id": "likely-scan",
+          "stem": "A stable adult has a PE Wells score above 4. What does NICE recommend next if available?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Immediate CT pulmonary angiography."
+            },
+            {
+              "key": "B",
+              "text": "A D-dimer to decide whether any imaging is warranted."
+            },
+            {
+              "key": "C",
+              "text": "Discharge based on haemodynamic stability alone."
+            }
+          ],
+          "correct": "A",
+          "explanation": "In the PE-likely branch, the next step is imaging, not D-dimer gating.",
+          "claim": "likely_scan"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "tests",
+      "title": "Interpret D-dimer inside the pathway",
+      "body": [
+        "In the stable PE-unlikely group, interpret D-dimer against the appropriate threshold. NICE considers an age-adjusted threshold over age 50. A positive result calls for imaging; it does not establish the diagnosis. A valid negative result leads to review of alternative causes and clear return advice."
+      ],
+      "cite": [
+        "unlikely_test",
+        "age_adjust",
+        "positive_needs_imaging",
+        "negative_plan"
+      ],
+      "checks": [
+        {
+          "id": "positive-dimer",
+          "stem": "In a stable adult in the PE-unlikely group, what does a positive D-dimer mean?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It confirms PE on its own."
+            },
+            {
+              "key": "B",
+              "text": "It rules out PE."
+            },
+            {
+              "key": "C",
+              "text": "It indicates a need for imaging, not a confirmed diagnosis."
+            }
+          ],
+          "correct": "C",
+          "explanation": "The result selects the next test; it does not locate a clot.",
+          "claim": "positive_needs_imaging"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "imaging",
+      "title": "Have a plan if the initial scan is unsuitable or delayed",
+      "body": [
+        "When CT pulmonary angiography is unsuitable, assess alternative imaging under the local pathway. If indicated imaging is delayed, review contraindications and use the local interim anticoagulation protocol. Do not treat delays as a reason to leave the patient without a diagnostic plan."
+      ],
+      "cite": [
+        "alternative_scan",
+        "interim",
+        "likely_scan"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "close_loop",
+      "title": "Act on the result and communicate what follows",
+      "body": [
+        "Start or continue the treatment pathway after imaging confirms PE. If PE is unlikely after the appropriate work-up, discuss alternative diagnoses and what should prompt urgent review. Document who will check results that are still pending."
+      ],
+      "cite": [
+        "confirmed_plan",
+        "negative_plan",
+        "interim"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "respiratory medicine",
+  "source": {
+    "title": "Минздрав России: Тромбоз глубоких вен конечностей",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_518637/ae1ee131f61c3211c82ce15fc9d8321744308962/",
+    "language": "ru",
+    "section": "Инструментальная диагностика у пациентов с ТГВ и подозрением на ТЭЛА: нестабильная гемодинамика"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

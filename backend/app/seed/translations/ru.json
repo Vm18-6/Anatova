@@ -93,6 +93,11 @@
 "t": "Применение автоинъектора с адреналином не заменяет вызов экстренной помощи.",
 "by": "curated"
 },
+"020a71bf59adf59675882245ce0d6c7821d0c8812dbd1a1094960db64479e830": {
+"en": "Imaging only if first-line inflammatory markers rise.",
+"t": "Визуализацию только при повышении маркеров воспаления.",
+"by": "curated"
+},
 "0212d87aedf9241004ad1146c84c921a4cce38127e53e39d1e200eb34166e277": {
 "en": "12-lead ECG",
 "t": "ЭКГ в 12 отведениях",
@@ -205,6 +210,11 @@
 "t": "Перед люмбальной пункцией показана нейровизуализация. Что следует сделать сначала?",
 "by": "curated"
 },
+"04da961676722307c5bbd7337298f8b0559957413098a8ecb030e7297c65d4e8": {
+"en": "The stable-patient diagnostic sequence does not apply to haemodynamic instability.",
+"t": "Алгоритм для стабильных пациентов не применяют при нестабильной гемодинамике.",
+"by": "curated"
+},
 "04dc0abd6132c78b0a9ad1dfd1088f54b62c532b892042e0b06280218c53e37d": {
 "en": "Ovarian torsion or ruptured ovarian cyst",
 "t": "Перекрут яичника или разрыв кисты яичника"
@@ -314,9 +324,19 @@
 "en": "Start oral iron and discharge without further tests",
 "t": "Начать прием пероральных препаратов железа и выписать без дальнейших исследований"
 },
+"0717027b06008f2a1ba2e2d6f076c8f4bcbe4f8968e2811fc435fba710c329a1": {
+"en": "Use pretest probability before ordering tests",
+"t": "Оцените клиническую вероятность до назначения исследований",
+"by": "curated"
+},
 "07885329a2b204b13de86b13ed34601f23f673dcf5a9be3e806c98d7ea5a7dda": {
 "en": "Bei Anaphylaxie ist die sofortige intramuskuläre Gabe von Adrenalin (Oberschenkel, lateral) die Therapie der ersten Wahl. Glukokortikoide, Antihistaminika und Bronchodilatatoren sind Zusatzmaßnahmen und dürfen die Adrenalingabe nicht verzögern.",
 "t": "При анафилаксии немедленное внутримышечное введение адреналина (в латеральную широкую мышцу бедра) является терапией первой линии. Глюкокортикоиды, антигистаминные препараты и бронходилататоры являются вспомогательными мерами и не должны задерживать введение адреналина."
+},
+"0792d27a93fe25af2e49fb81ec7ba7c700536beb7758d73e444bd68a00232141": {
+"en": "Start the diagnostic work-up with clinical evaluation: history and physical examination, with laboratory tests where relevant.",
+"t": "Начните диагностику с клинической оценки: соберите анамнез и проведите осмотр, по показаниям назначьте лабораторные исследования.",
+"by": "curated"
 },
 "079ddcf60da8c2ae8492e26aa0851fd583c620ed6ba59c5d07718a4705c4659e": {
 "en": "Visible convulsions may stop while electrographic seizures continue.",
@@ -367,6 +387,11 @@
 "08656c059c61ca3aaf4fb60c20e302c8f43caac14629aa039a829e41004eb4e5": {
 "en": "After ischaemic stroke, rehabilitation should involve a multidisciplinary team.",
 "t": "После ишемического инсульта реабилитацию проводит мультидисциплинарная команда.",
+"by": "curated"
+},
+"0875565caa0a5032261c9716aa7e8b0dad4298ab97f9f13ee9c64d2bd24d48a2": {
+"en": "Wait for a routine D-dimer before escalating.",
+"t": "Дождаться планового анализа на Д-димер перед направлением.",
 "by": "curated"
 },
 "0879e16abca2b5db62269d62cc18acc62777d9ca954be4f4aa7338feddefb2be": {
@@ -480,6 +505,11 @@
 "0b4465269475d817f3a1652bdc08cbd78deb8e262f748fc39a12eb5b061fba57": {
 "en": "150-300 mg, chewed and swallowed",
 "t": "150–300 мг, таблетку разжевать и проглотить",
+"by": "curated"
+},
+"0b61c8f01de5d1611c0bdc6fac7fec2da0ef47a509be29698fd288dad16f0d53": {
+"en": "If CT pulmonary angiography confirms PE, move from investigation to the appropriate treatment pathway.",
+"t": "Если компьютерно-томографическая ангиография подтверждает ТЭЛА, переходите от диагностики к соответствующему алгоритму лечения.",
 "by": "curated"
 },
 "0b9a06efc1f7ae03e90b931fb3b540b987026189b28ce2e9b239364327d5bf02": {
@@ -737,6 +767,16 @@
 "t": "NICE предлагает выжидательную тактику при стабильном состоянии без боли, трубной беременности размером менее 35 мм без видимого сердцебиения, уровне ХГЧ не выше 1 000 МЕ/л и возможности наблюдения. При соблюдении остальных критериев её рассматривают при уровне ХГЧ выше 1 000 и ниже 1 500 МЕ/л.",
 "by": "curated"
 },
+"114908426cb67623113357a03055551a808f59ba3bcc5dd60576d5d76821f00c": {
+"en": "A severely injured adult has an obvious bleeding source and signs of shock. Which intervention must be prioritised?",
+"t": "У взрослого с тяжёлой травмой есть очевидный источник кровотечения и признаки шока. Что необходимо сделать в первую очередь?",
+"by": "curated"
+},
+"11503baf6b3ae893d35f109dbb360e9dd1bac8d3619b5c0138692abbac66b90c": {
+"en": "CT angiography without delay.",
+"t": "Компьютерно-томографическую ангиографию без задержки.",
+"by": "curated"
+},
 "11bf972b2a53f104586d17b9a57e92cd78161db93e0450c95947f1ec328e3585": {
 "en": "WHO/FIGO/ICM recommend early IV tranexamic acid within 3 hours of birth as an addition to standard PPH treatment after vaginal birth or caesarean section.",
 "t": "ВОЗ, FIGO и ICM рекомендуют раннее внутривенное введение транексамовой кислоты в течение 3 часов после родов в дополнение к стандартному лечению ПРК как после вагинальных родов, так и после кесарева сечения.",
@@ -790,6 +830,11 @@
 "12d6fb50b06d9d9f35feb51a8d491f34cdc249f9c87e6c2997fbd95492eef8fe": {
 "en": "Modified-release metformin plus an SGLT2 inhibitor.",
 "t": "Метформин с модифицированным высвобождением и ингибитор НГЛТ-2.",
+"by": "curated"
+},
+"1319703f6183d52e6583c1fe291cc03776af1a7cb726ccffd057d634cab6c376": {
+"en": "Initial assessment of undifferentiated shock",
+"t": "Первичная оценка шока неясной причины",
 "by": "curated"
 },
 "1340bd02d8ca832e9b511670e6f2cc035c329904b20cdb86b70c64a14a030cbe": {
@@ -912,6 +957,11 @@
 "1636e8434bbe9dc6c12a54c7266447f6361890ad05b58a67a13113ffa1c9ff9d": {
 "en": "Serum potassium may be normal or high in DKA despite a large total-body deficit; insulin will lower it quickly.",
 "t": "Калий сыворотки может быть нормальным или повышенным при DKA, несмотря на значительный дефицит в организме; инсулин быстро снизит его уровень."
+},
+"1681e59870d672b6497767c2e9cffdd8e480e4221b1f75b2e9e2d87f318c73f2": {
+"en": "An adult may need emergency laparotomy, and the CT report is still pending. What is the best next action?",
+"t": "Взрослому может потребоваться экстренная лапаротомия, а заключение компьютерной томографии ещё не готово. Что следует сделать?",
+"by": "curated"
 },
 "16827f3f1d692d269d6aa5ff5af99563828bbfe8b6138dc521ae3ea320cc846f": {
 "en": "0.9% saline infusion",
@@ -1120,6 +1170,11 @@
 "en": "myopericarditis",
 "t": "миоперикардит"
 },
+"1adf8b7cf7bc3ebe859919d8ffba0cd3ede86a2b7bb720a2ea03da594164838f": {
+"en": "An obvious bleeding source requires urgent control in the trauma pathway.",
+"t": "При очевидном источнике кровотечения алгоритм помощи при травме предусматривает срочный гемостаз.",
+"by": "curated"
+},
 "1afe1f9d10648882c9afc8e4e44abe938385c579c5e361ff9b12d61a1d1eeca6": {
 "en": "Choose treatment only after checking eligibility",
 "t": "Выбирайте лечение только после проверки показаний",
@@ -1154,6 +1209,11 @@
 "1beed0973eb52c9f74fe4fbcef28290402b288411b53b2815018a829e2b55352": {
 "en": "Repeat creatinine during admission at a frequency based on clinical need, and follow urine output to assess the trajectory.",
 "t": "Контролируйте креатинин в стационаре с частотой, соответствующей состоянию пациента, и отслеживайте диурез в динамике.",
+"by": "curated"
+},
+"1c00cc3e591f768ed9147f64408142b9373228f9aa6fdb7db74386be47ff843d": {
+"en": "It indicates a need for imaging, not a confirmed diagnosis.",
+"t": "Он указывает на необходимость визуализации, но не подтверждает диагноз.",
 "by": "curated"
 },
 "1c6cbc1d2038aeb4dc923a7cf6a3f16b16b81aabb0c2f3ee09c03a0393a6d859": {
@@ -1633,6 +1693,11 @@
 "t": "Составьте план наблюдения до выписки",
 "by": "curated"
 },
+"28d19f2b9848b849e7de2f0b3f47c2e1bb402da476847179a1a5db82b1f99a65": {
+"en": "An adult with suspected PE has haemodynamic instability. What is the best immediate pathway?",
+"t": "У взрослого с подозрением на ТЭЛА нестабильная гемодинамика. Какой алгоритм нужен сразу?",
+"by": "curated"
+},
 "28d498206a88fcb790c31eb7a02af6c8566e45f03963fe6f78e1737353c892c3": {
 "en": "High-risk criteria: NSTEMI; transient ST elevation; dynamic ST-segment shift or T-wave changes; GRACE 1.0 score above 140.",
 "t": "Критерии высокого риска: ИМбпST; преходящий подъём сегмента ST; динамическое смещение сегмента ST или изменения зубца T; сумма баллов по шкале GRACE 1.0 больше 140.",
@@ -1837,6 +1902,11 @@
 "t": "Рефрактерная боль в грудной клетке — критерий очень высокого риска: применяется немедленная инвазивная стратегия (первые 2 часа) независимо от тропонина, ЭКГ и шкал.",
 "by": "curated"
 },
+"2db4b1c025bd2d1ff687303e21f5d3fc0e074cad2998cc78576f9d6876b7d60d": {
+"en": "Repeat bedside perfusion assessment and review response to each intervention. If shock persists after initial fluid resuscitation, assess fluid responsiveness before giving additional fluid. Do not apply a fixed fluid volume or vasopressor strategy across all mechanisms.",
+"t": "Повторно оцените перфузию у постели пациента и ответ на каждое вмешательство. Если шок сохраняется после начальной инфузии, прежде чем вводить дополнительную жидкость, оцените реакцию на инфузионную нагрузку. Не применяйте фиксированный объём жидкости или одну схему вазопрессоров при всех механизмах шока.",
+"by": "curated"
+},
 "2db60681d48a822b1a8e6ba131a9a6cdad20912e1ab373ce52de7cfa5951a1fd": {
 "en": "Subcutaneous insulin only as initial treatment",
 "t": "Только подкожное введение инсулина в качестве начальной терапии"
@@ -1909,6 +1979,11 @@
 "en": "Protein binding of metabolites",
 "t": "Связывание метаболитов с белками"
 },
+"2fe835cd809d44eb1dd2dd6381d8426bb4264c968e9c92744c8bc01818a42d42": {
+"en": "Serious disease is ruled out.",
+"t": "Серьёзное заболевание исключено.",
+"by": "curated"
+},
 "2ff0e6763df179cb9809c11b4ebb3eb560b8130cb78c7b12014a170c9823584a": {
 "en": "Beta-2 receptor blockade",
 "t": "Блокада бета-2-рецепторов"
@@ -1930,6 +2005,11 @@
 "303a4386240646e26e0e1c2812fc2b49045fa7567a097bf83f45054fd78d3434": {
 "en": "General appearance",
 "t": "Общий вид"
+},
+"303c93e5830a6c527990a8b123954b28ce2030c8c0c7ac881fdeb29b7fa6e300": {
+"en": "Choose imaging for the suspected threat",
+"t": "Выбирайте метод визуализации по предполагаемой угрозе",
+"by": "curated"
 },
 "3049af8dfdd2d20b1d89eda10526fd62fefeb5885a4cc773806edf2a0dbfecf9": {
 "en": "No, nothing like that. Is that important?",
@@ -2071,6 +2151,11 @@
 "3344934a09cc1ed2cbd452bccf1215aff2bec2ffe4fbcf2eccedd037530acd05": {
 "en": "Case: An adult suddenly develops a drooping face, right arm weakness and slurred speech while eating breakfast. A family member saw the change and can tell the stroke team when the patient was last known to be well.",
 "t": "Случай: у взрослого за завтраком внезапно появились асимметрия лица, слабость правой руки и нечёткая речь. Близкий человек видел, как это началось, и может сообщить команде, когда пациента последний раз видели без этих симптомов.",
+"by": "curated"
+},
+"334642f194336348ad415365b83012436278c85a72312fc9cdc1dc26ffb6eba0": {
+"en": "Assess airway, breathing, circulation, neurological status and exposure systematically, treating life threats as they are identified.",
+"t": "Последовательно оцените проходимость дыхательных путей, дыхание, кровообращение, неврологический статус и проведите общий осмотр. Устраняйте угрозы жизни сразу при их выявлении.",
 "by": "curated"
 },
 "334f25ab77cde45fb6bb670a4329512844690481019b48a4dff3be0eb66a826d": {
@@ -2269,6 +2354,11 @@
 "t": "Два пациента со свистящими хрипами",
 "by": "curated"
 },
+"383183483db8a8972851559ba2c3198a94f79d30cbece42c46660a894b2c9f93": {
+"en": "Suspected sepsis from an intra-abdominal surgical source calls for the sepsis pathway, timely IV antibiotics under local guidance and early surgical referral.",
+"t": "При подозрении на сепсис из внутрибрюшного источника хирургического профиля действуйте по алгоритму сепсиса, своевременно введите антибиотики внутривенно по местным рекомендациям и рано привлеките хирурга.",
+"by": "curated"
+},
 "383a4e58aae8576e7e7e8b15db5d1bdb120c4811469c9c2c5ab0bd1d40103dd3": {
 "en": "Watch for hypoglycaemia during recovery",
 "t": "Наблюдение на предмет гипогликемии в период восстановления"
@@ -2292,9 +2382,19 @@
 "t": "Дождаться очередного планового анализа на креатинин.",
 "by": "curated"
 },
+"38c0eabffea55002c624e0949fdf3903820326286570e67c007d8d90971c5224": {
+"en": "Consider the PE rule-out checklist only if overall suspicion is low and other diagnoses are plausible. If further PE assessment is needed in a stable patient, use the two-level Wells pathway. More than 4 points goes to immediate imaging if possible; 4 or fewer goes to D-dimer.",
+"t": "Рассматривайте критерии исключения ТЭЛА только при низком общем подозрении и наличии правдоподобных альтернативных диагнозов. Если стабильного пациента нужно обследовать дальше, используйте двухуровневую шкалу Уэллса. При результате более 4 баллов по возможности сразу выполняют визуализацию, при 4 баллах и менее определяют Д-димер.",
+"by": "curated"
+},
 "38f6544ad01a22a6fe35302f40a26c45c98e005df70f6cb69de5eec37bd12dee": {
 "en": "Warehouse supervisor",
 "t": "Заведующий складом"
+},
+"390dc017523e13162dd5ac97fe16e217e15ecfd4c5d11ed5db0e0201fc9f911b": {
+"en": "Base the decision only on one blood pressure reading.",
+"t": "Опираться только на одно измерение АД.",
+"by": "curated"
 },
 "392d034f46235f756dc8affac0cf79a0f9bd4236126528e4ec293954e11c8669": {
 "en": "In suspected acute stroke, get urgent non-contrast brain CT or brain MRI under the local stroke pathway.",
@@ -2338,6 +2438,11 @@
 "t": "Устраняйте застой и контролируйте безопасность после изменений",
 "by": "curated"
 },
+"3ade141d78762bff102ec2e5b80f87e375f874f8cf6b0e56402e6a03688d8b10": {
+"en": "For high-risk adults who may need emergency laparotomy, do not delay surgical referral while requesting or waiting for cross-sectional imaging.",
+"t": "У взрослых высокого риска, которым может потребоваться экстренная лапаротомия, не откладывайте вызов хирурга из-за оформления направления на томографию или ожидания заключения.",
+"by": "curated"
+},
 "3b02c2e6a7c8117757bbc631091f45496d88b1c7b6b2a546bc7198a051fdeb29": {
 "en": "Manage cardiovascular risk beyond HbA1c",
 "t": "Снижайте сердечно-сосудистый риск независимо от HbA1c",
@@ -2346,6 +2451,11 @@
 "3b0b867660a3d8666704844c5c24668a2b203e08ce0195a8318aed95f652938f": {
 "en": "Prevent aspiration during acute care",
 "t": "Профилактика аспирации в остром периоде",
+"by": "curated"
+},
+"3b1d41843ec901f64dec09f3956da223df49fd6645c69ba4d4d7f14396d4eccf": {
+"en": "Suspected high-risk PE is an emergency, not a case for routine D-dimer triage. The Russian deep vein thrombosis guideline specifically recommends emergency echocardiography when there is known deep vein thrombosis, high probability of PE and unstable haemodynamics and urgent CT pulmonary angiography cannot be performed.",
+"t": "При подозрении на ТЭЛА высокого риска нужна экстренная диагностика, а не ожидание анализа на Д-димер. Российские рекомендации по тромбозу глубоких вен предусматривают экстренную эхокардиографию, если при тромбозе глубоких вен, высокой вероятности ТЭЛА и нестабильной гемодинамике нельзя срочно выполнить компьютерно-томографическую ангиографию.",
 "by": "curated"
 },
 "3b35db45a70fe271b407bceb5a5be206ed09434e4a981290384c53004df3b31f": {
@@ -2451,6 +2561,11 @@
 "t": "Если первичное ЧКВ нельзя выполнить вовремя, оцените возможность фибринолиза с учётом применимого временного окна и местного протокола.",
 "by": "curated"
 },
+"3d1afa6f4127a2042bf733188263d0f343efa165a0987f0aac86a67f8e45d7f1": {
+"en": "For stable adults in the NICE PE-unlikely group (Wells score 4 or less), use a D-dimer test rather than sending everyone directly for imaging.",
+"t": "У стабильных взрослых в группе низкой вероятности ТЭЛА по NICE (4 балла по шкале Уэллса или меньше) определите Д-димер, а не направляйте всех сразу на визуализацию.",
+"by": "curated"
+},
 "3d3143f3a665296fb2891de21f3d239eb254aff7c7e3107559a6d23bf92745f1": {
 "en": "Gabe von Glukose 40 %",
 "t": "Введение 40 % глюкозы"
@@ -2472,6 +2587,11 @@
 "3d7022765e04598f48df1d0b3801a322fc40d29d6fe952a0cab8386a761e5c8d": {
 "en": "I would like to take the information home and ask the team about recovery before deciding.",
 "t": "Я хотела бы взять информацию домой и спросить у специалистов о восстановлении, прежде чем принять решение.",
+"by": "curated"
+},
+"3da8f522c457ee9f2193eb5f024a3edd971884c97c8d1153584ea4d355f3f611": {
+"en": "When indicated imaging cannot be done immediately, NICE offers interim therapeutic anticoagulation while awaiting imaging; apply the local pathway and contraindications.",
+"t": "Если показанное исследование нельзя провести сразу, NICE предлагает временную антикоагуляцию в лечебной дозе до визуализации. Следуйте местному протоколу и учитывайте противопоказания.",
 "by": "curated"
 },
 "3dab441dbfb3d4ff6bccd1c49739c49b3c99eac67cd4bfecfa270c7355af0bf0": {
@@ -2787,6 +2907,11 @@
 "en": "Gallstones and alcohol together account for roughly 70-80% of cases. Hypertriglyceridaemia, drugs, post-ERCP, hypercalcaemia and autoimmune causes are less common.",
 "t": "На долю желчных камней и алкоголя в совокупности приходится примерно 70–80% случаев. Гипертриглицеридемия, лекарственные препараты, состояния после ERCP, гиперкальциемия и аутоиммунные причины встречаются реже."
 },
+"4453c4257089f732b0b725028917fff78c391d03321e62b382114880c91352a1": {
+"en": "The indications and targets for haemodynamic support depend on the shock mechanism and the patient’s condition.",
+"t": "Показания и цели гемодинамической поддержки зависят от механизма шока и состояния пациента.",
+"by": "curated"
+},
 "4461982b07d0c93f07d007467e6cb9da213689f01b61e89846ffb68f8c185b5a": {
 "en": "pneumothorax",
 "t": "пневмоторакс"
@@ -3073,6 +3198,11 @@
 "en": "Troponin and BNP",
 "t": "Тропонин и BNP"
 },
+"4ac78d9984b712d5b572dd91bde9ab46541c3b925109dfcf2cf796dc03f389e6": {
+"en": "ESICM suggests echocardiography as first-line imaging to help distinguish shock type.",
+"t": "Европейское общество интенсивной терапии предлагает эхокардиографию как метод визуализации первой линии для уточнения типа шока.",
+"by": "curated"
+},
 "4ac995cdeac92151a2b4022839f34cd319e378e742fedbffde9bf687f7165c6d": {
 "en": "Examiner: Pain in the right iliac fossa when the left iliac fossa is palpated (Rovsing sign positive); psoas sign positive.",
 "t": "Экзаменатор: Боль в правой подвздошной области при пальпации левой подвздошной области (симптом Ровзинга положителен), симптом поясничной мышцы положителен.",
@@ -3116,6 +3246,11 @@
 "4be52fff46f3255d8537265323503e55a04b0533635e3b0d74dbec4d6b5b03de": {
 "en": "Kussmaul respiration is respiratory compensation for metabolic acidosis.",
 "t": "Дыхание Куссмауля — это респираторная компенсация метаболического ацидоза."
+},
+"4bfe34f1e34de5e3153a6c30303dd4933eb9d3b16a331b2693dd8169c7ba8512": {
+"en": "Communicate the unresolved threat",
+"t": "Передайте информацию о сохраняющейся угрозе",
+"by": "curated"
 },
 "4c1a4e19440f7dac0b1c39b409a9f0993143d2f4f783a865db7334cfac010254": {
 "en": "It rubs on my work clothes, but I have a busy week and want to plan any time off.",
@@ -3183,6 +3318,11 @@
 "4d92fabe68ae3fc6aabeabbd4812c4d75735ac08dd765297fe5bfcb3cd56e200": {
 "en": "Bleeding continues despite a well-contracted uterus. What should the team do next?",
 "t": "Кровотечение продолжается, хотя матка хорошо сократилась. Что следует сделать команде?",
+"by": "curated"
+},
+"4dd97ba707b69ca8f8e48c4ce7a8589bd77e61a7875facfdd928cc76e5b1864f": {
+"en": "Have a plan if the initial scan is unsuitable or delayed",
+"t": "Запланируйте действия, если выбранное исследование не подходит или задерживается",
 "by": "curated"
 },
 "4e270311f5f7d951635e41ea93f63969bcce7bb49f2775b6980f49c7895056fe": {
@@ -3317,6 +3457,11 @@
 "512dac5deeff2a2f4c50975b0f26dccf07db538b566a375f71ed64bc76686791": {
 "en": "Wait for MRI before any treatment",
 "t": "Ожидание результатов МРТ перед началом любого лечения",
+"by": "curated"
+},
+"51449bdda76fc18c9c716b54f2982285aa48d5d04411f123a17ff21e7754c40b": {
+"en": "In a critically ill patient, assess airway, breathing, circulation, neurological status and exposure, treating immediate life threats as they are found.",
+"t": "При критическом состоянии оцените проходимость дыхательных путей, дыхание, кровообращение, неврологический статус и проведите общий осмотр. Устраняйте угрозы жизни сразу при их выявлении.",
 "by": "curated"
 },
 "5156515cb15fc1631abae8e819dfd1b784cc52d1dfae6122b2d7cff3864ba330": {
@@ -3502,6 +3647,11 @@
 "en": "Which bedside tests establish the diagnosis in minutes?",
 "t": "Какие экспресс-тесты у постели больного позволяют установить диагноз за считанные минуты?"
 },
+"55635bf2e99a1856a087b6b295e051713d989ae0ede786bb5b6c929f99dfb30e": {
+"en": "A D-dimer to decide whether any imaging is warranted.",
+"t": "Анализ на Д-димер, чтобы решить, нужна ли визуализация.",
+"by": "curated"
+},
 "557228c9f0d8d74c8b5175388d7d25cfe508dc63863bc6c93f064b01893fb137": {
 "en": "Have you travelled abroad recently?",
 "t": "Выезжали ли вы недавно за границу?",
@@ -3514,6 +3664,11 @@
 "559c54aa40f4f43582609d6877bd96435c17d417dc5d7aa07866dc15871cddbf": {
 "en": "I get a bit short of breath and clammy with it. No vomiting and I haven't fainted.",
 "t": "Появляется небольшая одышка и холодный пот. Рвоты нет, и я не терял сознание.",
+"by": "curated"
+},
+"55ee69a00445bbed3b7b1e0fd4395b4017c7d8694d2ced2bc92be059097f8871": {
+"en": "An adult has sudden breathlessness and chest pain. Assess vital signs and whether circulation is stable. Take a focused history, examine and look for alternative causes, without delaying an emergency response if the patient is unstable.",
+"t": "У взрослого внезапно появились одышка и боль в груди. Оцените жизненные показатели и стабильность гемодинамики. Соберите целевой анамнез, осмотрите пациента и оцените возможные альтернативные причины, не задерживая экстренную помощь при нестабильности.",
 "by": "curated"
 },
 "562853d6df1f55e868e9af1155f765532c04839ea1cd1f913a3308c08fdfa807": {
@@ -3659,6 +3814,11 @@
 "t": "Повторно оценить гемодинамику и клинический ответ.",
 "by": "curated"
 },
+"598f114f073b6795bfb66db2f626611b9b52f2e6bcf444bd9a504c487e6ea577": {
+"en": "Signs of peritonism can be limited or absent in groups at high risk of delayed recognition, including frail older adults where serious pathology is suspected.",
+"t": "У пациентов с высоким риском поздней диагностики, в том числе у пожилых со старческой астенией при подозрении на серьёзную патологию, признаки раздражения брюшины могут быть слабыми или отсутствовать.",
+"by": "curated"
+},
 "59a886cce86bf0128fb83937dba593a5bd6daeb593ed0c30a162a7ee4030dd89": {
 "en": "Consistent with appendicitis, no perforation. (In a young woman ultrasound is preferred first-line to limit radiation.)",
 "t": "Соответствует картине аппендицита, перфорации нет. (У молодых женщин УЗИ является предпочтительным методом первой линии для ограничения лучевой нагрузки.)"
@@ -3680,6 +3840,16 @@
 "5a2bc474322a518d6b347e80d408f79c4dff1b8cece63b31c1fe5200d5b0087a": {
 "en": "Ventilation-perfusion scan",
 "t": "Вентиляционно-перфузионная сцинтиграфия"
+},
+"5a43d7fca422aa1f375f5a88d7276b04ff8196512913b565b85b9796cd8cf936": {
+"en": "Prioritise relief of pain and vomiting during initial assessment.",
+"t": "Во время первичной оценки не откладывайте обезболивание и помощь при рвоте.",
+"by": "curated"
+},
+"5a640dcdd2968d19caced7f8b0732471f6a3d17407dfb7f39ad22b73473ea21e": {
+"en": "Tissue hypoperfusion can be present before a decrease in blood pressure.",
+"t": "Тканевая гипоперфузия может появиться раньше снижения АД.",
+"by": "curated"
 },
 "5a94be71c1ee086efb74873f7f6eb0f9f2bd26d27af28a5b69b7039e7e25f295": {
 "en": "What must be started immediately, and what should be reviewed about her medication?",
@@ -3817,6 +3987,16 @@
 "t": "Медсестра подтверждает новую асимметрию лица справа, опускание правой руки при пробе и заметное нарушение речи.",
 "by": "curated"
 },
+"5e2f8f8b012c07a4df6e672288268839e81d487956fc3fb00d2fbb664de1ed87": {
+"en": "Assess capillary refill, with skin temperature and mottling as additional signs of peripheral perfusion.",
+"t": "Оцените время капиллярного наполнения, а также температуру и мраморность кожи как дополнительные признаки периферической перфузии.",
+"by": "curated"
+},
+"5e44f63461b51ab37095ee8c725ce0feea2f600f7da9b30c6f0657a35788f088": {
+"en": "A C-reactive protein result and white blood cell count alone cannot distinguish urgent from non-urgent causes.",
+"t": "По одним лишь показателям С-реактивного белка и числа лейкоцитов нельзя отличить неотложную причину от неэкстренной.",
+"by": "curated"
+},
 "5e45623d69fd31bf697e901e0762d47fc1738b6b5cbfa59ff7ecd0e70266280b": {
 "en": "What matters most to you when weighing those options?",
 "t": "Что для вас важнее всего при выборе между этими вариантами?",
@@ -3891,6 +4071,11 @@
 "t": "В первичном звене используйте CRB65, а в стационаре, где можно определить мочевину, CURB65. В обеих шкалах учитывают состояние сознания, частоту дыхания, АД и возраст. Баллы помогают выбрать место лечения, но не заменяют клиническую оценку. При подозрении на сепсис или сердечно-лёгочную недостаточность не откладывайте срочную помощь ради расчёта баллов.",
 "by": "curated"
 },
+"60366ae83625febca5240415447aab5bc4f011bef115a4ab99a843bb0ef0294f": {
+"en": "Decide first whether the patient is unstable",
+"t": "Сначала определите, стабильно ли состояние",
+"by": "curated"
+},
 "604a472f0440e18047804d963bb12ac3262975f98026914a9b8abcba8e649e24": {
 "en": "Refractory hyperkalaemia is a time-sensitive complication, regardless of whether creatinine has risen further.",
 "t": "Не поддающаяся лечению гиперкалиемия требует срочной помощи, даже если креатинин больше не повышался.",
@@ -3957,6 +4142,11 @@
 "t": "Медсестра говорит: у пациента внезапно изменилась речь и ослабла правая рука. Рядом близкий человек. Что нам делать в первую очередь?",
 "by": "curated"
 },
+"61d0a4d49b68f9e20ddc2b9b70804044fd339ad3755b3ff903297e997b484a67": {
+"en": "Start with the urgent branch",
+"t": "Сначала определите, нужна ли экстренная помощь",
+"by": "curated"
+},
 "61fa10205ed834ebbaeb47349dd5d4f8ae5ffd4633eed05429d9eb10fed85470": {
 "en": "Inflammatory and autoimmune diseases (for example rheumatoid arthritis, vasculitis, inflammatory bowel disease)",
 "t": "Воспалительные и аутоиммунные заболевания (например, ревматоидный артрит, васкулит, воспалительные заболевания кишечника)"
@@ -4015,6 +4205,11 @@
 "62fd1802a0619c98a34f912987d1c7536dba2bbdb94516ea6e3eb1aa950657c1": {
 "en": "Chest tightness on exertion — focused history",
 "t": "Чувство стеснения в груди при физической нагрузке — направленный анамнез"
+},
+"63202937a2cd3937e357a62b5ddd1791eac4e3d00132fca49564873daca285fe": {
+"en": "Suspected acute mesenteric ischaemia needs time-sensitive vascular imaging.",
+"t": "При подозрении на острую мезентериальную ишемию нужна срочная визуализация сосудов.",
+"by": "curated"
 },
 "6341592133f56f62d8d8b483dc1d551ecf549d3c774318b149eaf9837fbf39db": {
 "en": "Clinical communication",
@@ -4143,6 +4338,11 @@
 "65a8ad36f4b6b68b20f1ed569e5d9fcbc79c85bb210403a12207e59594ed03e5": {
 "en": "An adult with type 1 diabetes has vomiting and missed insulin during an illness. The first glucose value is not strikingly high. Decide which tests to obtain, what to monitor during treatment and how to know when IV insulin can stop.",
 "t": "У взрослого пациента с сахарным диабетом 1-го типа на фоне болезни появилась рвота; он пропустил инсулин. При первом измерении глюкоза повышена незначительно. Определите, какие исследования нужны, что контролировать во время лечения и когда можно прекратить внутривенное введение инсулина.",
+"by": "curated"
+},
+"65bc3279cd5fcd2edd1f7d5459e163c946812a3a4487a18f028351ce0fb7c185": {
+"en": "It confirms PE on its own.",
+"t": "Он сам по себе подтверждает ТЭЛА.",
 "by": "curated"
 },
 "65e9bfd00d2239aa0c701557f783e1ddd90a5c5ceb2f774ab908a7b2ad70f931": {
@@ -4316,6 +4516,11 @@
 "t": "Представьтесь и подтвердите личность пациента, затем начните с открытого вопроса. Охарактеризуйте боль по шкале SOCRATES (локализация, начало, характер, иррадиация, сопутствующие симптомы, динамика во времени, провоцирующие/облегчающие факторы, интенсивность). Спросите конкретно о боли в покое, затем исключите плевральный/позиционный характер боли и симптомы ТГВ. Соберите анамнез сердечно-сосудистых факторов риска, принимаемых препаратов, аллергологический, семейный и социальный анамнез. Выясните представления, опасения и ожидания пациента, подведите итог и сформулируйте рабочий диагноз (острый коронарный синдром / нестабильная стенокардия) с дифференциальным диагнозом и ближайшим планом действий (ЭКГ, тропонин, консультация старшего коллеги).",
 "by": "curated"
 },
+"6a71a936cd5ba4a29c35cb06be0e8d28a090a9dc26d9aeeefdd7aa0a27579584": {
+"en": "Discharge if the patient is waiting comfortably.",
+"t": "Выписать пациента, если ожидание не вызывает дискомфорта.",
+"by": "curated"
+},
 "6a74ad155567ed409707db3ef4320d44f4b259aa56b629dd65ac5322be05eba2": {
 "en": "Would it be easier if I recorded that you agreed so we can get this booked?",
 "t": "Давайте я сразу отмечу, что вы согласны, и запишу вас?",
@@ -4328,6 +4533,11 @@
 "6a958bef7225bec4cce628386f8fe4112797b49de878c2f919228db5aa74a832": {
 "en": "What should happen immediately after a fluid bolus?",
 "t": "Что следует сделать сразу после введения болюса жидкости?",
+"by": "curated"
+},
+"6aac9d8f9e3b9aacd253b8203359477620ee87c24bc34f4a4ae0125999d0a78e": {
+"en": "In patients with deep vein thrombosis, high probability of PE and haemodynamic instability, the Russian guideline recommends emergency echocardiography if CT pulmonary angiography cannot be performed urgently.",
+"t": "При тромбозе глубоких вен, высокой вероятности ТЭЛА и нестабильной гемодинамике российские рекомендации предусматривают экстренную эхокардиографию, если компьютерно-томографическую ангиографию лёгочных артерий нельзя выполнить срочно.",
 "by": "curated"
 },
 "6ad2967d288977da08d1d3f80e7a4c419acb7fe9da3c6f2dd3243e9f0c2eca6c": {
@@ -4347,6 +4557,11 @@
 "6b3228d17a38451f97a6cdfff81a8974c31623a8de289ac00116ba3b18329ac1": {
 "en": "In high-risk patients angiography within the first 24 hours of hospitalisation is also recommended, to reduce recurrent ischaemia and shorten hospital stay (class IIa, level A).",
 "t": "У пациентов высокого риска рекомендуется также выполнить коронарографию в первые 24 часа после госпитализации, чтобы снизить вероятность рецидива ишемии и сократить длительность госпитализации (класс IIa, уровень A).",
+"by": "curated"
+},
+"6bad586d24a774ba1c808f275ae96da7a6ae48fa601c81436f717e8aeb24a71e": {
+"en": "Refer to the surgical team now while assessment continues.",
+"t": "Вызвать хирурга сейчас, продолжая обследование.",
 "by": "curated"
 },
 "6bb2a9d0a4e5ec4605fc01dc9a6286c88699cb3840c83884311956042c8fdbd3": {
@@ -4429,6 +4644,11 @@
 "6d36dd0c15103c6e33bf371c61685db177d0b99c94772f83699d26a9a437a2fb": {
 "en": "Auscultates bowel sounds",
 "t": "Аускультирует кишечные шумы"
+},
+"6d3e5a9144726edb11f77caec99bd1a571f2be39c4bdb1ed8d95bc129a379751": {
+"en": "Call for appropriate help early and distribute tasks so monitoring, IV access and assessment can happen in parallel.",
+"t": "Рано вызовите необходимую помощь и распределите обязанности, чтобы оценка состояния, подключение мониторов и венозный доступ не ждали друг друга.",
+"by": "curated"
 },
 "6d4767e77a8bf3efeb2995e2e72e2fba52b46d319226ddcc0d0e9f322ef0e72d": {
 "en": "The Russian adult sepsis guideline calls for daily review of whether antimicrobial therapy can be de-escalated.",
@@ -4513,6 +4733,11 @@
 "6f454f9bcc87c6f57768225475a1a2c4c362a166f3d73ceed2548324448418b0": {
 "en": "Measure potassium early and repeat it during treatment. Abnormal potassium requires review of replacement and senior input when indicated.",
 "t": "Определите уровень калия в начале лечения и контролируйте его в динамике. При отклонениях пересмотрите схему коррекции калия и по показаниям привлеките старшего врача.",
+"by": "curated"
+},
+"6f6103e739df8ea24d4b3035817d1786dfe9975ca4a18584054fd47208dad80f": {
+"en": "The blood pressure is not low, but the patient has signs of tissue hypoperfusion. Which conclusion is safest?",
+"t": "АД не снижено, но у пациента есть признаки тканевой гипоперфузии. Какой вывод наиболее безопасен?",
 "by": "curated"
 },
 "6f946f1fff68429495a6c76274a79a001846e0f46a98fed2ae1f8bc590c4b015": {
@@ -4611,6 +4836,11 @@
 "72159757f4db1632e2bb9c5f6c8a813188a30b6e7a3234c22ee2816869c6bf2f": {
 "en": "Asks about radiation",
 "t": "Спрашивает об иррадиации"
+},
+"723f032369c64d4890dbac4dc670abc65cf3fb4a56231a5673152f8c992791d4": {
+"en": "Wait for the next lactate result before addressing bleeding.",
+"t": "Дождаться следующего анализа на лактат перед гемостазом.",
+"by": "curated"
 },
 "72915140c0e9b9926ccc247d208a7d55b30b9f0401ddb7f552e154b81d327653": {
 "en": "Stimulates beta-2 receptors on airway smooth muscle, increasing cyclic AMP and producing rapid bronchodilation.",
@@ -4719,6 +4949,11 @@
 "74f7d33c217bdcf769db0565d20dfc4db7e6bebc4b76a04ceb131634fe5c2866": {
 "en": "Not performed. (Not indicated.)",
 "t": "Не проводилось. (Не показано.)"
+},
+"74fc0cb8f8456a27149dee1644a3adc8cdd80f497eaac0d392ca8be8dbd31196": {
+"en": "Persistent shock does not prove that the patient will benefit from more fluid.",
+"t": "Сохранение шока не доказывает, что дополнительная жидкость принесёт пользу.",
+"by": "curated"
 },
 "74ffb8eb75693ab90633995a147c5715deab2d9ff15c402b89b1ced20b358bb2": {
 "en": "Migration of pain from the periumbilical region to the right iliac fossa is a classic feature.",
@@ -4837,6 +5072,11 @@
 "t": "Во всех случаях провести весь курс внутривенно.",
 "by": "curated"
 },
+"77f26682488ebe68f5ad6ba4f61214cd9e48633f7861a8a8ada58f64fbc1814c": {
+"en": "Take a focused history and reassess the examination",
+"t": "Соберите целевой анамнез и повторно оцените данные осмотра",
+"by": "curated"
+},
 "7825317bdb2458ecd05737ba049042291f84444d5ee6b9d0a2e5fbd7c3df1e58": {
 "en": "MRI brain with gadolinium",
 "t": "МРТ головного мозга с гадолинием",
@@ -4867,6 +5107,11 @@
 "7893db21444c4f6d872a3069024a6dc3500510041b75d0da483c6c8ee214e600": {
 "en": "Gastro-oesophageal reflux (GORD)",
 "t": "Гастроэзофагеальный рефлюкс",
+"by": "curated"
+},
+"78972ee152a9c95461377c4858453ed2ea26586e752186391cfcf61f4f4b112d": {
+"en": "Reassess before repeating treatment",
+"t": "Переоцените состояние перед повторением лечения",
 "by": "curated"
 },
 "78a2e02a132104a029e5cd9d487523d7ac5d972df8bd45cefdfa88e6313f906b": {
@@ -4991,6 +5236,11 @@
 "7b791af88327513e203434af146f36188d9131145fc5938468b9e76b983fcdd2": {
 "en": "Oral calcium resonium",
 "t": "Кальция резониум перорально"
+},
+"7ba58c0e8be53e62acd986e709e71717f9d14727068fc4414a817c932011798e": {
+"en": "If shock persists after initial fluid resuscitation, assess fluid responsiveness before giving more fluid.",
+"t": "Если шок сохраняется после начальной инфузионной терапии, оцените чувствительность к инфузионной нагрузке, прежде чем вводить дополнительную жидкость.",
+"by": "curated"
 },
 "7bab76e44646f1c6e923174891e292e927e7cc6bad3bae0d78b5772fe2074ae6": {
 "en": "ACE inhibitor and ARNI together as the initial combination.",
@@ -5140,6 +5390,11 @@
 "t": "Передаю время начала симптомов или последнего наблюдения без них, очаговые симптомы и уровень глюкозы. Вместе с инсультной командой организую срочную нейровизуализацию.",
 "by": "curated"
 },
+"80c76489a3f9fc67f99128ae821d3855c26438187216d3dae31bf0a7345bb5cc": {
+"en": "Treat the likely cause alongside support",
+"t": "Устраняйте вероятную причину параллельно с поддержкой",
+"by": "curated"
+},
 "80cd81f346c9256f7caad9f436d8ddf73ce218dfad8cf247e900204f5caf4771": {
 "en": "Starting aspirin in NSTE-ACS before hospital has no proven efficacy or safety advantage compared with starting it in hospital.",
 "t": "Начало приёма АСК при ОКСбпST на догоспитальном этапе не имеет доказательств эффективности и безопасности по сравнению с началом приёма в стационаре.",
@@ -5215,6 +5470,11 @@
 "82dc0e6aaa61b97184164eeca6b64c6949275c4f4114934e592f5205b40bd0e2": {
 "en": "Identify and address likely triggers, such as intercurrent illness or missed insulin, before discharge.",
 "t": "До выписки выясните и по возможности устраните вероятные причины ДКА, например сопутствующее острое заболевание или пропуск инсулина.",
+"by": "curated"
+},
+"82e326b4e0453acd5f27bb5480d1035903207dfc894c51c9e159bf7d5df504eb": {
+"en": "Look for clues to volume loss, pump failure, obstruction or distributive shock, and allow for more than one mechanism. Use focused bedside echocardiography when available to help clarify the pattern while care continues. Select support by the likely mechanism and the patient’s response.",
+"t": "Ищите признаки потери объёма, насосной недостаточности сердца, обструкции кровотока или распределительного шока. Учитывайте, что механизмы могут сочетаться. Если доступна прицельная эхокардиография у постели пациента, используйте её для уточнения механизма параллельно с оказанием помощи. Подбирайте поддержку по вероятной причине и ответу пациента.",
 "by": "curated"
 },
 "82ed6fd85c1949824fbfd1964f3fbe490901e4556a76fb608e1837985fb0b6ac": {
@@ -5299,6 +5559,11 @@
 "en": "Methanol (via formic acid) adds unmeasured anions, raising the anion gap. Diarrhoea, renal tubular acidosis, acetazolamide and saline-induced hyperchloraemia cause normal anion gap (hyperchloraemic) acidosis. Mnemonic for raised gap: MUDPILES.",
 "t": "Метанол (посредством муравьиной кислоты) увеличивает количество неизмеряемых анионов, повышая анионную разницу. Диарея, почечный канальцевый ацидоз, ацетазоламид и гиперхлоремия, вызванная введением физиологического раствора, приводят к ацидозу с нормальной анионной разницей (гиперхлоремическому). Мнемоника для повышенной анионной разницы: MUDPILES."
 },
+"851557faec147821327a95ba7db64f4827d9db591bceeb45254c0ed5cbebae94": {
+"en": "Signs may be subtle; reassess urgently if serious pathology is possible.",
+"t": "Признаки могут быть слабыми. При подозрении на серьёзную патологию нужна срочная повторная оценка.",
+"by": "curated"
+},
 "8537e82a411436c37c1378104d5751fbfeaa9b6d757fe5f2ed430a3e28fe0288": {
 "en": "Hypokalaemia, hyponatraemia, hypomagnesaemia, hypocalcaemia",
 "t": "Гипокалиемия, гипонатриемия, гипомагниемия, гипокальциемия"
@@ -5320,6 +5585,11 @@
 "85a4c655b2518caffa0793dd92f1b7709dfd278b95c65624deca49e036006b91": {
 "en": "Wait for the culture result before starting antibiotics.",
 "t": "Дождаться результата посева перед началом терапии.",
+"by": "curated"
+},
+"85cd793452ee618bcfecb881463b6f9cb82b5746716a36b0e0567638f26aa9b4": {
+"en": "In the PE-likely branch, the next step is imaging, not D-dimer gating.",
+"t": "При высокой вероятности ТЭЛА следующий шаг — визуализация, а не решение по Д-димеру.",
 "by": "curated"
 },
 "85cedcba7717f82958b52e3004efc34e609e27a1cf3fbb83376eaeacab84197e": {
@@ -5370,6 +5640,11 @@
 "868ec8557aa741fb6e70584873760750795cf1dbddfa872d1b7873f741771696": {
 "en": "Adrenal insufficiency replacement (physiological doses)",
 "t": "Заместительная терапия при надпочечниковой недостаточности (физиологические дозы)"
+},
+"86eb5e7e20b213e1bd66252c5c711f95415ee3b7bbdb89b54dbed9cebc1acf0b": {
+"en": "Give another bolus automatically in all cases.",
+"t": "Автоматически повторить болюс во всех случаях.",
+"by": "curated"
 },
 "86f64414aadc47667b4895b6f2ce61675dd2ce23376ca4ff69ac0bb559f9ac72": {
 "en": "With at least one very-high-risk criterion, angiography with the intention to revascularise is recommended as early as possible after admission (first 2 hours).",
@@ -5428,6 +5703,11 @@
 "883b4f3980181302c5899fcc6f43335195c124c992b7e8dfecf81df8979a11df": {
 "en": "The symptoms alone cannot establish the stroke type or eligibility for reperfusion.",
 "t": "По одним симптомам нельзя определить тип инсульта или показания к реперфузии.",
+"by": "curated"
+},
+"883c0cbca3f0bb7f7ed567efc61e11f56ce124d8e8b302a0fb0c3fa6e1915aef": {
+"en": "When CT pulmonary angiography is unsuitable, assess alternative imaging under the local pathway. If indicated imaging is delayed, review contraindications and use the local interim anticoagulation protocol. Do not treat delays as a reason to leave the patient without a diagnostic plan.",
+"t": "Если компьютерно-томографическая ангиография не подходит, оцените альтернативные исследования по местному алгоритму. Если показанная визуализация задерживается, проверьте противопоказания и следуйте местному протоколу временной антикоагуляции. При задержке всё равно должен быть определён дальнейший план диагностики.",
 "by": "curated"
 },
 "88402853fd7951b56d259aedc81b3d479026498cb331c37363fdc00afd9a3f8e": {
@@ -5635,6 +5915,11 @@
 "en": "Severe hypokalaemia or hyponatraemia",
 "t": "Тяжелая гипокалиемия или гипонатриемия"
 },
+"8dcf7ac5f033c56a971c439f45c8aa53fd1c751f449d9174c0ab326a469f152c": {
+"en": "Assess fluid responsiveness and the clinical situation before giving more.",
+"t": "До введения дополнительной жидкости оценить реакцию на инфузионную нагрузку и клиническую ситуацию.",
+"by": "curated"
+},
 "8de21908f3b0680d076ae6cc3fe5da04db99406b66ce6e29f7250392f024d4b8": {
 "en": "Deliver reperfusion as quickly as possible in eligible patients with acute STEMI.",
 "t": "При остром ИМ с подъёмом ST и наличии показаний проведите реперфузию как можно быстрее.",
@@ -5685,6 +5970,11 @@
 "8ea83f7a83668906c15b4be366be83bfa564840223849ab1d92971c587a39fd7": {
 "en": "Normalising glucose proves the DKA is over.",
 "t": "Нормализация глюкозы доказывает, что ДКА разрешился.",
+"by": "curated"
+},
+"8ea8cca6d939cc4e5a454647f080c53ac3b07a2145f61a954b2a27fa3719ab48": {
+"en": "Arrange emergency assessment for suspected high-risk PE.",
+"t": "Организовать экстренную оценку при подозрении на ТЭЛА высокого риска.",
 "by": "curated"
 },
 "8ec76e95b3f89a4ccadda67dcf9d0d39b4018f18677a53e09687ea5db41c6d90": {
@@ -5778,6 +6068,11 @@
 "914ac1b6778cbc337a96ddc97c75497b7e0eba6ec4f550c3988950ac7df2f007": {
 "en": "Review the key decisions",
 "t": "Повторение ключевых решений",
+"by": "curated"
+},
+"915bd46b808c38d190f777582e3f04f4e30822122dc62b3fb88699d444be7b56": {
+"en": "Start or continue the treatment pathway after imaging confirms PE. If PE is unlikely after the appropriate work-up, discuss alternative diagnoses and what should prompt urgent review. Document who will check results that are still pending.",
+"t": "При подтверждении ТЭЛА по данным визуализации начните или продолжите лечение по соответствующему алгоритму. Если после обследования ТЭЛА маловероятна, обсудите альтернативные диагнозы и признаки, при которых нужна срочная оценка. Укажите, кто проверит ещё не готовые результаты.",
 "by": "curated"
 },
 "916cd48238e17c001cbfb14a143c885bfcf74ad65519501ee64d20a2343a776e": {
@@ -5877,6 +6172,11 @@
 "942300933883958b06871b7338d3eb1a7046e91418ac94d6480171dc4670d8de": {
 "en": "Clopidogrel (CYP2C19 inhibition; reduced activation)",
 "t": "Клопидогрел (ингибирование CYP2C19; снижение активации)"
+},
+"94317b7d21388998f0b0e2a2ebd109f1870ed1d78b817afeaf355e70f4ee6cff": {
+"en": "When acute mesenteric ischaemia is suspected, WSES recommends CT angiography without delay.",
+"t": "При подозрении на острую мезентериальную ишемию Всемирное общество неотложной хирургии рекомендует безотлагательную компьютерно-томографическую ангиографию.",
+"by": "curated"
 },
 "9475411aed1f035e1fa13ce896f0797734ae457a115ec2037451ba10499a0504": {
 "en": "In men and postmenopausal women iron deficiency should be assumed to be from gastrointestinal blood loss until proven otherwise; upper and lower endoscopy are required to exclude malignancy, in addition to iron replacement and treatment of the cause.",
@@ -6198,6 +6498,11 @@
 "en": "Asks about severity",
 "t": "Спрашивает об интенсивности боли"
 },
+"9bef6b5b411ba38ddb56b2d281fe9bd664b1fe1f88bd40b36195fdcfd17c3809": {
+"en": "If iodinated contrast allergy or severe renal impairment makes CT pulmonary angiography unsuitable, NICE assesses ventilation/perfusion imaging as an alternative.",
+"t": "Если компьютерно-томографическая ангиография не подходит из-за аллергии на йодсодержащий контраст или тяжёлого нарушения функции почек, NICE предлагает оценить возможность вентиляционно-перфузионного исследования.",
+"by": "curated"
+},
 "9bfc01b6a12e55affad9ccf536c927157a0f32548ba7fc5d2d63dc8e4e0835fb": {
 "en": "Peripheral pulses and oedema",
 "t": "Периферический пульс и отеки"
@@ -6287,6 +6592,11 @@
 "t": "Сообщите о диагнозе сепсиса пациенту и врачу первичного звена. Объясните, чего ожидать при восстановлении, оцените потребность в физической и психологической реабилитации и организуйте наблюдение. При новом подозрении на сепсис помните последовательность: оценить риск, быстро начать лечение, проверить ответ и устранить очаг.",
 "by": "curated"
 },
+"9e3f63ccd3957a91b259804dad2ad82315e53defb18e6239d8353b0c2243a5fa": {
+"en": "Recognise hypoperfusion without waiting for hypotension",
+"t": "Распознайте гипоперфузию, не дожидаясь падения АД",
+"by": "curated"
+},
 "9e5e7007c8e76abfdb49ec54e94635d148fcfa0952a9506d78d8cb3fbe94f3af": {
 "en": "When was her last period and could she be pregnant?",
 "t": "Когда была последняя менструация и может ли она быть беременна?"
@@ -6299,6 +6609,11 @@
 "9e968d8cd38a17b191b52ad601f01c517c264191f0fadfe90aa73748365540b4": {
 "en": "Increasing congestion despite treatment calls for review of adherence, alternative causes and specialist input. Sudden severe symptoms suggesting acute heart failure need urgent assessment; do not wait for outpatient echo or the next routine review.",
 "t": "При усилении застоя на фоне лечения проверьте, как пациент принимает препараты, оцените другие причины и привлеките специалиста. При внезапных тяжёлых симптомах с подозрением на острую сердечную недостаточность нужна срочная оценка. Не ждите амбулаторной эхокардиографии или очередного приёма.",
+"by": "curated"
+},
+"9ea7d86c0344c443b0dcbfc1089fc5f036fa9dd59b14386a74a2a2d94bf9f622": {
+"en": "Shock persists after initial fluid resuscitation. What should guide whether to continue giving fluid?",
+"t": "Шок сохраняется после начальной инфузии. Чем руководствоваться при решении о дополнительном введении жидкости?",
 "by": "curated"
 },
 "9eb0bb7c682f38225b87348c31d86816827e4d7f0ccfda472e7f4797e0ff6795": {
@@ -6427,6 +6742,11 @@
 "t": "Не гарантируйте результат. Обсудите возможные риски и уточните сведения, в которых не уверены.",
 "by": "curated"
 },
+"a174469273edaf87d0db3f4a3991f8f2530451fa3b221cd339263163f257c638": {
+"en": "Wait for the final report before calling the surgeon.",
+"t": "Дождаться окончательного заключения, прежде чем вызвать хирурга.",
+"by": "curated"
+},
 "a18b2bc5a37bd0ac9cf2873af646e5c2e398fe1a90c140d89b4b03a093d845d4": {
 "en": "A single resting oxygen saturation.",
 "t": "Однократное измерение сатурации в покое.",
@@ -6510,6 +6830,11 @@
 "t": "Это небольшая процедура, поэтому рисков нет.",
 "by": "curated"
 },
+"a36963bd547952251f4e31db6f7bbdb5314f61c68e5af3d5d73fb17096c822e6": {
+"en": "Repeated tissue perfusion assessment helps track the course of shock and response to treatment.",
+"t": "Повторная оценка тканевой перфузии помогает проследить динамику шока и ответ на лечение.",
+"by": "curated"
+},
 "a381e65bc824d29557a1fa7cded151fa4ce76030d7a9f1d4681850c721ae4957": {
 "en": "Explain what recovery may involve and arrange follow-up, including after critical illness when relevant.",
 "t": "Обсудите, чего ожидать в период восстановления, и организуйте дальнейшее наблюдение, в том числе после лечения в отделении интенсивной терапии, если это необходимо.",
@@ -6553,6 +6878,11 @@
 "a49977c3f0ab3506d34ffb85296975d43d51d1bb91517be7eb594269957f35ff": {
 "en": "For suitable patients, NICE offers methotrexate when the tubal ectopic is unruptured and less than 35 mm, no heartbeat is visible, pain is not significant, serum hCG is below 1,500 IU/L, ultrasound shows no intrauterine pregnancy, and follow-up is possible.",
 "t": "Если метод подходит пациентке, NICE предлагает метотрексат при неразорвавшейся трубной беременности размером менее 35 мм без видимого сердцебиения, при отсутствии выраженной боли, уровне ХГЧ ниже 1 500 МЕ/л, отсутствии маточной беременности по УЗИ и возможности наблюдения.",
+"by": "curated"
+},
+"a4f38eb00d1ea61521d31a76ba8567968ba0f94f45c73b1fac9a6863b00c362e": {
+"en": "Shock may be hypovolaemic, cardiogenic, obstructive, distributive or a combination.",
+"t": "Шок может быть гиповолемическим, кардиогенным, обструктивным, распределительным или смешанным.",
 "by": "curated"
 },
 "a52c0653d9e2666f90d4cf936de172148747f0e21f4531d301961fbc6a88b83d": {
@@ -6865,6 +7195,11 @@
 "t": "Важна динамика",
 "by": "curated"
 },
+"ac808d41ff622f026ffa2438ff53a395fb38409a0861d94de093d452642814d9": {
+"en": "Recognise hypoperfusion in adults, support vital functions while identifying the likely mechanism, and reassess the response to targeted treatment. This is an assessment lesson, not a universal drug or fluid protocol.",
+"t": "Научитесь распознавать гипоперфузию у взрослых, поддерживать жизненно важные функции параллельно с поиском вероятного механизма шока и оценивать ответ на направленное лечение. Урок посвящён оценке состояния, а не универсальной схеме инфузий или назначения вазопрессоров.",
+"by": "curated"
+},
 "ac8409afcbec11182e77ab8965d43a89397afbe5049c51151a8cc0231e318d86": {
 "en": "Check all four causes, even if atony is likely",
 "t": "Проверьте все четыре причины, даже если вероятна атония",
@@ -6924,6 +7259,11 @@
 "en": "Which antithyroid drug is preferred in the first trimester of pregnancy?",
 "t": "Какой антитиреоидный препарат предпочтителен в первом триместре беременности?"
 },
+"ad63655fbe85232a741ee5490b6d2ed1d5db371b112e9b5fdf178a69a188c9b0": {
+"en": "Close the reassessment loop",
+"t": "Организуйте повторную оценку",
+"by": "curated"
+},
 "ad7f174958c985c047d60137ebe17e306fa4c109bca02d6fbb73645da403b13c": {
 "en": "Hello doctor. The receptionist said you had my blood results. Is something wrong?",
 "t": "Здравствуйте, доктор. Ресепшн сказал, что у вас есть мои результаты крови. Что-то не так?"
@@ -6954,6 +7294,11 @@
 "ae689ed28656ee62ac32052f530bc87237136d8492d8675dbc25ba5bd6ce06f6": {
 "en": "Dry mucous membranes, reduced skin turgor, sunken eyes.",
 "t": "Сухие слизистые оболочки, сниженный тургор кожи, запавшие глаза."
+},
+"ae89009e386c13193740a773cec8c37d93d6c392d8eff1c6c529ca5a34c802b0": {
+"en": "Initial assessment of the acute abdomen",
+"t": "Первичная оценка острого живота",
+"by": "curated"
 },
 "ae983cc6f3ca523c0038567c181c2c1138e3ec552e8092957bd02d74a923943d": {
 "en": "Your GP will sort the next steps and you will hear in a few weeks.",
@@ -7050,6 +7395,11 @@
 "en": "Drugs needing acid for absorption (for example ketoconazole, iron)",
 "t": "Препараты, требующие кислой среды для всасывания (например, кетоконазол, железо)"
 },
+"b04c61033f9dc7c62744d8dba9cce1547576f28e6d4330810e85d964d2c34649": {
+"en": "It rules out PE.",
+"t": "Он исключает ТЭЛА.",
+"by": "curated"
+},
 "b060d82324d0b21826b89b3a2e6b8279ab48e416ab7c1f20e596c59b0a96d39b": {
 "en": "When bleeding continues, move to theatre and reassess the source. Consider uterine balloon tamponade when appropriate before surgical options.",
 "t": "Если кровотечение продолжается, переведите пациентку в операционную и повторно оцените источник. По показаниям рассмотрите баллонную тампонаду матки перед хирургическим вмешательством.",
@@ -7104,6 +7454,11 @@
 "en": "Intravenous fluid resuscitation with 0.9% saline (careful, guideline-based volumes)",
 "t": "Внутривенная регидратационная терапия 0.9% раствором хлорида натрия (осторожно, в объемах согласно клиническим рекомендациям)"
 },
+"b162cb5fea067c9bf90bb121db9f08b2dd78a7b6603b7c11c3a153b6c66eb053": {
+"en": "Keep the four mechanisms in mind",
+"t": "Рассмотрите четыре механизма шока",
+"by": "curated"
+},
 "b16b5f52dd4de36df91e668b109e22230747b8c05f7b3d4dd6e1f98ccb74059b": {
 "en": "Treating suspected uterine atony as the only possible cause.",
 "t": "Считать предполагаемую атонию матки единственной возможной причиной.",
@@ -7128,9 +7483,19 @@
 "t": "Повторная оценка дыхания и кровообращения",
 "by": "curated"
 },
+"b1ee3fbb2d38105e32fd0b02ab5976130a22eb2cd48deb5ac0022f0bbb774de3": {
+"en": "Act on the result and communicate what follows",
+"t": "Действуйте по результату и объясните дальнейший план",
+"by": "curated"
+},
 "b1f1877690e4862c620517706d24cecd15cb2b04aa9736e3c8f78db6d92fce09": {
 "en": "False reassurance: type 2 diabetes needs treatment and monitoring, and the patient will lose trust when she finds out.",
 "t": "Ложное успокоение: диабет 2 типа требует лечения и наблюдения, и пациентка потеряет доверие, когда это выяснится.",
+"by": "curated"
+},
+"b217b4396888315cddfa3af36414283212169c7a153d442cdccd8214fa504606": {
+"en": "Limited peritonism can occur in patients at higher risk of delayed recognition.",
+"t": "У пациентов с высоким риском поздней диагностики признаки раздражения брюшины могут быть слабыми.",
 "by": "curated"
 },
 "b223e703e26c6940c96bfb8a0e88ddba4dd341552c5d62daa64dbf954df7cde0": {
@@ -7140,6 +7505,11 @@
 "b22e5d6c6feb0ce381a4ab89e380d381b8a02121600c0e0d61f75b5cfb0a14cf": {
 "en": "Wait and see whether he improves on his own",
 "t": "Подождать и посмотреть, не станет ли ему лучше само",
+"by": "curated"
+},
+"b24f669e1d98449b757cf2d06fe0a1c6cec59b486dbfd8da72cec6723039fb85": {
+"en": "Clinical findings raise suspicion of acute mesenteric ischaemia. What imaging does the WSES guideline recommend?",
+"t": "По клиническим данным подозревается острая мезентериальная ишемия. Какое исследование рекомендует Всемирное общество неотложной хирургии?",
 "by": "curated"
 },
 "b252162caba549a4a311ddaa8daaeaf1fceba36f32f16d4cc9d62e7397e74108": {
@@ -7163,6 +7533,11 @@
 "b2e7b179efafccdfe6f301723ac0ba53abb7cf0489fa4c52ac51977f018ae08e": {
 "en": "Exclude hypoglycaemia as a cause of sudden neurological symptoms.",
 "t": "Исключите гипогликемию как причину внезапных неврологических симптомов.",
+"by": "curated"
+},
+"b309236663cdf7b0a7010558ee89bfbe52c790427efb30dc9e87479997d77fe5": {
+"en": "Wait for a lower pressure before starting assessment.",
+"t": "Отложить оценку до снижения АД.",
 "by": "curated"
 },
 "b311557d4c957e8e635faa12f5580f70166f390b395d7ebcd1c55a565469d432": {
@@ -7314,6 +7689,11 @@
 "en": "Clostridioides difficile-associated diarrhoea",
 "t": "Диарея, ассоциированная с Clostridioides difficile"
 },
+"b62421ddb94ff960ea178b77e7a5f48fd38cc60a231d6ef6898d7b3c35fc1feb": {
+"en": "Defer examination until analgesia has fully worn off.",
+"t": "Отложить осмотр до полного окончания действия обезболивания.",
+"by": "curated"
+},
 "b6250eb4b6f68c8b7c75349232e40de036501aeade75afbed5c61af389864f99": {
 "en": "When giving IV crystalloid, reassess blood pressure, consciousness and the overall perfusion response after each bolus. Ongoing hypotension or other signs of hypoperfusion despite initial treatment need escalation and discussion of vasopressors, not automatic repeat boluses. Bolus protocols and escalation arrangements depend on the setting; use the locally applicable guideline.",
 "t": "При внутривенном введении кристаллоидов после каждого болюса оценивайте АД, сознание и другие признаки перфузии. Если после первичного лечения сохраняются гипотензия или другие признаки гипоперфузии, привлеките специалистов и обсудите вазопрессоры, а не повторяйте болюсы автоматически. Схемы введения жидкости и порядок эскалации помощи зависят от условий работы. Следуйте местному протоколу.",
@@ -7382,6 +7762,11 @@
 "b76be3c099c56e98cf489bb3ff69b4927bf078870d958a7a94d0f28e7b6852ac": {
 "en": "Binds penicillin-binding proteins and inhibits peptidoglycan cross-linking, causing bacterial cell wall lysis; bactericidal. Susceptible to beta-lactamases unless combined with clavulanate.",
 "t": "Связывается с пенициллинсвязывающими белками и ингибирует перекрестное связывание пептидогликана, вызывая лизис клеточной стенки бактерий; оказывает бактерицидное действие. Чувствителен к бета-лактамазам, если не комбинируется с клавуланатом."
+},
+"b76dbafa78b402b8d111cc53925eb4de07395c6761f386beb37bd3290ad3c857": {
+"en": "Refer before all the results are back",
+"t": "Привлеките хирурга, не дожидаясь всех результатов",
+"by": "curated"
 },
 "b79cac926e0b2e347e72cc91d5174037c9e17ae7733fd7bdb570f71b10cd7bfc": {
 "en": "Help",
@@ -7544,6 +7929,11 @@
 "t": "Да. Я хочу понять, какие у меня есть варианты.",
 "by": "curated"
 },
+"bb9db64c9538ea1da2e25290181ccba6add5c963737654e4f441448a1a599508": {
+"en": "Choose tests based on the likely diagnosis. Check for pregnancy when possible in a patient of reproductive potential. Inflammatory markers supplement the assessment but cannot by themselves rule a time-sensitive cause in or out. If appendicitis is suspected, the Russian guideline calls for surgical assessment in the emergency department.",
+"t": "Выбирайте исследования по предполагаемой причине. У пациентки, у которой возможна беременность, выполните тест на беременность. Маркеры воспаления дополняют оценку, но сами по себе не подтверждают и не исключают неотложную причину. При подозрении на аппендицит российские рекомендации предусматривают осмотр хирурга в приёмном отделении.",
+"by": "curated"
+},
 "bba7fbcd9d76870f047b2418b37fa7059de3f49e951fa43462ad868925c66808": {
 "en": "Your immediate plan",
 "t": "Ваш неотложный план",
@@ -7561,6 +7951,11 @@
 "bc47d6ce22defbfad66c2ccfacf67691371b834fc2320947a16b113df7582912": {
 "en": "Make sure follow-up has an owner",
 "t": "Укажите ответственного за дальнейшее наблюдение",
+"by": "curated"
+},
+"bc4b962ded7c4cf85d8633b5d17e6d06745825f62a882fee227124a71813c703": {
+"en": "Schedule outpatient assessment next week.",
+"t": "Назначить амбулаторный осмотр на следующей неделе.",
 "by": "curated"
 },
 "bc882fc101246edb6d09ea5a123a460d83382c868ef67ec931417b84ee294f8d": {
@@ -7648,6 +8043,11 @@
 "en": "Infection and scorpion venom",
 "t": "Инфекция и яд скорпиона"
 },
+"bf289d32afb40c8aaa0b6e45eef365586135e05764efc7fd5494df50cb9abb5d": {
+"en": "Do not use a negative scan as the only reason to end assessment when symptoms or signs persist. Record the remaining concern, what has been done and who will reassess the patient. Communicate what would trigger earlier escalation.",
+"t": "Не завершайте оценку только на основании отрицательного результата томографии, если симптомы или признаки сохраняются. Укажите, что ещё вызывает опасения, что уже сделано и кто повторно осмотрит пациента. Передайте, при каких изменениях помощь нужно усилить раньше.",
+"by": "curated"
+},
 "bf425760214ab2087d2a1a041589be16ea48fdf5cd816ac0351f9b2c55f339ed": {
 "en": "Smoking cessation and risk-factor control",
 "t": "Отказ от курения и контроль факторов риска"
@@ -7705,6 +8105,11 @@
 "t": "При положительном тесте и стабильном состоянии выполните трансвагинальное ультразвуковое исследование для поиска плодного яйца. Если локализация не определена, не ставьте диагноз внематочной беременности только по отсутствию плодного яйца в матке или однократному анализу на хорионический гонадотропин. Продолжайте обследование по алгоритму беременности неясной локализации.",
 "by": "curated"
 },
+"c0e0afc4807354d989d794e55db6e60e497d8cce044f433fa15513a6ec2057e1": {
+"en": "A stable adult has a PE Wells score above 4. What does NICE recommend next if available?",
+"t": "У стабильного взрослого результат по шкале Уэллса для ТЭЛА выше 4 баллов. Что NICE рекомендует выполнить при доступности?",
+"by": "curated"
+},
 "c10a32a59214d6fd47da97de24cfb30ba98521c8e496c6c58f560990903588e8": {
 "en": "Reassess for chronic thromboembolic pulmonary hypertension if breathlessness persists",
 "t": "Провести повторную оценку на предмет хронической тромбоэмболической легочной гипертензии, если одышка сохраняется"
@@ -7738,6 +8143,11 @@
 "en": "Single-choice questions in the style of the Ärztliche Prüfung (Physikum / Hammerexamen). ANATOVA practice format: 40-question blocks.",
 "t": "Вопросы с одним вариантом ответа в стиле Ärztliche Prüfung (Physikum / Hammerexamen). Формат практики ANATOVA: блоки из 40 вопросов."
 },
+"c1f7326a4c31d3e373f338954cce74b3700f9cafd663be962b469e32a35652ca": {
+"en": "In the stable NICE pathway, a two-level PE Wells score above 4 means PE is likely: request immediate CT pulmonary angiography if possible.",
+"t": "В алгоритме NICE для стабильного пациента более 4 баллов по двухуровневой шкале Уэллса означают высокую вероятность ТЭЛА. По возможности сразу организуйте компьютерно-томографическую ангиографию лёгочных артерий.",
+"by": "curated"
+},
 "c2019cc818ac5f01dfcbe71b7513950cdf4ec188310319f6ab413a2b7d5dda70": {
 "en": "A new disabling deficit needs the acute stroke pathway and timely imaging.",
 "t": "Новый инвалидизирующий дефицит требует ведения по маршруту острого инсульта и своевременной нейровизуализации.",
@@ -7746,6 +8156,11 @@
 "c23b685d99c543d4657e50d83e2bd8dba954272cb08c6db05d26386e61a76b70": {
 "en": "Sulfonamide hypersensitivity is a caution rather than absolute contraindication",
 "t": "Гиперчувствительность к сульфаниламидам требует осторожности, а не является абсолютным противопоказанием"
+},
+"c242cda65006da57dcb69250a15a66374f962c93e6cdf89956c3c686180893f6": {
+"en": "Severe pain out of proportion to the findings on examination should raise concern for acute mesenteric ischaemia.",
+"t": "Сильная боль, несоразмерная данным осмотра, должна вызвать подозрение на острую мезентериальную ишемию.",
+"by": "curated"
 },
 "c27f59f19b85ce8c7d9bf08a1baff9989caefe76d8595153ed647796e65bbd73": {
 "en": "gord",
@@ -7833,6 +8248,11 @@
 "t": "NICE NG197: совместное принятие решений",
 "by": "curated"
 },
+"c428e2793a33e4cd8e79fffedcedb7e634bb5e55f11878592c6d22c187f33940": {
+"en": "Interpret D-dimer inside the pathway",
+"t": "Интерпретируйте Д-димер в рамках алгоритма",
+"by": "curated"
+},
 "c444c62159e4b59baa5fd1134a7c52c029646ce7ada2117cade3d241fdc04819": {
 "en": "The Russian guideline defines the severe blood pressure range as systolic at least 160 mmHg or diastolic at least 110 mmHg; either value is enough to prompt escalation.",
 "t": "В российских рекомендациях критерием тяжёлой гипертензии служит систолическое АД не ниже 160 мм рт. ст. или диастолическое АД не ниже 110 мм рт. ст. Для срочной эскалации достаточно одного из этих показателей.",
@@ -7873,6 +8293,11 @@
 "c57652657fa91b89e62cd82a867555e2571ff7388027a873c661ab3a0dbe9827": {
 "en": "Megaloblastic anaemia",
 "t": "Мегалобластная анемия"
+},
+"c59050ad3e61efe6388be83b21f75add9d35a118824e2d7fe9d35fdd00ded601": {
+"en": "A frail older patient has worsening abdominal pain but little guarding. What should you conclude?",
+"t": "У пожилого пациента со старческой астенией усиливается боль в животе, но защитное напряжение мышц выражено слабо. Какой вывод сделать?",
+"by": "curated"
 },
 "c5a0665d419ad4eaab039a0eaee222787f2af55b85ae57ebb52ecc620fd593e1": {
 "en": "Does heart disease run in your family?",
@@ -7918,6 +8343,11 @@
 "c6376ecb80f38e169fddd21b63d95e4031beacbc84a6bd8ed77ad1b676728ba3": {
 "en": "It rules out DKA.",
 "t": "Оно исключает ДКА.",
+"by": "curated"
+},
+"c63ccb8f43b818717141771d1b69c4e0df4ef0770afd0faefb4aef8b3bbf47d3": {
+"en": "High-risk suspected PE with haemodynamic instability requires emergency diagnostic assessment.",
+"t": "При подозрении на ТЭЛА высокого риска с нестабильной гемодинамикой требуется экстренная диагностика.",
 "by": "curated"
 },
 "c659187e3c9dc5ab3c5e330396d7f383c82ab663a6463e4a1904058e76c82e52": {
@@ -8090,6 +8520,11 @@
 "en": "Which test is mandatory before any imaging in this patient?",
 "t": "Какое исследование является обязательным перед проведением любой визуализации у этой пациентки?"
 },
+"c9fa9b402c8cc4f7ac3f1c5960a7d3383c03485bda88699cf1e69f48c38ee9a9": {
+"en": "NICE advises considering an age-adjusted D-dimer threshold in people older than 50.",
+"t": "Пациентам старше 50 лет NICE предлагает рассмотреть применение порога Д-димера с поправкой на возраст.",
+"by": "curated"
+},
 "c9fbeda8b97220272875a334b791bfd6a799745cb500cd21777d5f765f6d04df": {
 "en": "The team is arranging access and blood samples while the cause is being assessed.",
 "t": "Бригада обеспечивает доступ и берёт анализы, одновременно выясняя причину.",
@@ -8115,6 +8550,11 @@
 "cae421cb59ea09c4833e91f7fb99c6e8ac10f997ca2560d639696fbb3a8b3c08": {
 "en": "Inspects the abdomen (scars, distension, movement with respiration)",
 "t": "Осматривает живот (рубцы, вздутие, участие в акте дыхания)"
+},
+"caeb0ffc93ac5c6b85d8c2e71922953742dcdae8ff6c6976e509e43ff24078a9": {
+"en": "A negative scan does not end care if ongoing signs or symptoms still require treatment or observation.",
+"t": "Отрицательный результат томографии не завершает обследование и помощь, если сохраняющиеся признаки или симптомы требуют лечения или наблюдения.",
+"by": "curated"
 },
 "cb03da3c0eccce7b09c5b7946eff25d4313cbf0f57f030f57fd12d83f07bdbc8": {
 "en": "No free gas. (Not indicated: no suspicion of perforated viscus at presentation.)",
@@ -8170,9 +8610,19 @@
 "en": "Warfarin (raised INR)",
 "t": "Варфарин (повышение INR)"
 },
+"cba00c092d9f81aa4c5b23c21eb9f9e1a5a27ff740fa40955b35e51356b6db5d": {
+"en": "If the pain is severe but abdominal findings do not explain its intensity, consider acute mesenteric ischaemia. When suspected, use its urgent CT angiography pathway. This is a targeted imaging decision, not a universal scan for every abdominal pain presentation.",
+"t": "Если боль сильная, но осмотр живота не объясняет её интенсивность, заподозрите острую мезентериальную ишемию. При таком подозрении безотлагательно организуйте компьютерно-томографическую ангиографию. Это целевое исследование, а не универсальный метод при любой боли в животе.",
+"by": "curated"
+},
 "cbaebac61a90ae89a58dd749cbf0fd5f5f30b5b877d47e33532f360d3df7576e": {
 "en": "150-300 mg is the loading dose; 75-100 mg once daily is the maintenance dose from the second day.",
 "t": "150–300 мг — нагрузочная доза; 75–100 мг один раз в сутки — поддерживающая доза со вторых суток.",
+"by": "curated"
+},
+"cbf58c7632d2ca68f07656d467ac09be37581ced7b4fecfb4560bd3f46af48d2": {
+"en": "In adults with chest pain, breathlessness or haemoptysis suggesting PE, take a history, examine and use chest radiography to look for alternative causes.",
+"t": "При боли в груди, одышке или кровохарканье с подозрением на ТЭЛА соберите анамнез, осмотрите пациента и используйте рентгенографию грудной клетки для поиска других причин.",
 "by": "curated"
 },
 "cc027f3c5220a43a898754e8f891d2924c828817529f9539c57d6d328fa0945a": {
@@ -8237,6 +8687,11 @@
 "en": "Screens for alternative causes (pleuritic, positional, cough/fever, calf swelling)",
 "t": "Проводит скрининг на наличие альтернативных причин (плевральный характер боли, зависимость от положения тела, кашель/лихорадка, припухлость в области икроножных мышц)"
 },
+"cda044709f78aa099c51405e9c1c7013e86eabb64a5d7f9ba981bf6f4594f2eb": {
+"en": "High-risk surgical referral should not wait for imaging or its report.",
+"t": "При высоком риске обращение к хирургу не должно ждать томографии или её заключения.",
+"by": "curated"
+},
 "cdafdb7db3f645e19a32ca0bb988acbed7af0cbf989b75b603c110272ff896e5": {
 "en": "The joint UK guideline offers an as-needed low-dose ICS/formoterol inhaler for newly diagnosed adult asthma. Check local licensing and formulary.",
 "t": "Совместные британские рекомендации предлагают взрослым с впервые установленной астмой ингалятор с низкой дозой ИГКС/формотерола по потребности. Учитывайте местную регистрацию препаратов и формуляр.",
@@ -8277,6 +8732,11 @@
 "en": "Troponin marginally elevated at 22 ng/L; NT-proBNP normal.",
 "t": "Тропонин незначительно повышен до 22 нг/л; NT-proBNP в норме."
 },
+"ce5db626b29850546a4ba95747793729c92d040dd2bfd6af028c632c1c771481": {
+"en": "An adult becomes confused and mottled with delayed capillary refill, but the first blood pressure reading is not low. Treat the pattern as concerning for shock and assess trends, including urine output where measurable. Lactate can support the assessment, alongside bedside findings.",
+"t": "У взрослого появилась спутанность сознания, кожа мраморная, капиллярное наполнение замедлено, но первое измерение АД не показало гипотензии. Заподозрите шок и оценивайте показатели в динамике, включая диурез, если его можно измерить. Лактат дополняет клиническую оценку.",
+"by": "curated"
+},
 "ce71df4dc560de1e3e3d08a85db646710b493e3106c7af94ae10372d61f9eda8": {
 "en": "pid",
 "t": "ВЗОМТ"
@@ -8292,6 +8752,11 @@
 "ceb370c3b2b0686d74b5527f01b5fa3c8d3743d1a5b18efdf641e7b299f9099f": {
 "en": "MRCP then wait one week",
 "t": "MRCP, затем ожидание в течение одной недели"
+},
+"cebd231fa4f11e71f0cbeef5caf65a90e9773a19427f45f589cd1509339ebd69": {
+"en": "Request a pregnancy test when assessing acute abdominal pain in patients of reproductive potential.",
+"t": "При острой боли в животе у пациенток, у которых возможна беременность, назначьте тест на беременность.",
+"by": "curated"
 },
 "cecdf4f47014750d3e2d2cd5c9420b35105ab28ec1fac782c50222b5f90cc3dd": {
 "en": "Gives a warning shot before the news",
@@ -8309,6 +8774,11 @@
 "cf18dd47ff6d9613fd235079d28dda6cd2cf3921382e0af223bcbf37ce10b0ba": {
 "en": "Respond to an eclamptic seizure",
 "t": "Окажите помощь при экламптических судорогах",
+"by": "curated"
+},
+"cf2229325253199f354d7f2372329e0865ba2bdf24e8b188f19e2b5988e181e8": {
+"en": "Discharge based on haemodynamic stability alone.",
+"t": "Выписку только на основании стабильной гемодинамики.",
 "by": "curated"
 },
 "cf2befb0f1a62829287ee4fda7df90334ccdc12a1ba046fff131fb81381e3bbd": {
@@ -8422,6 +8892,11 @@
 "en": "Diuretics (hypokalaemia)",
 "t": "Диуретики (гипокалиемия)"
 },
+"d106d7e1aaf7e9417d86d2b1ee958f04fbf9d6da7cc5abd9814c52d24cefd4a5": {
+"en": "Lactate is often elevated in shock and is one part of the overall perfusion assessment.",
+"t": "При шоке лактат часто повышен. Его оценивают как один из показателей перфузии.",
+"by": "curated"
+},
 "d10ca198381de348acfe9303963f67125eedcb4db4dd517f6ed7d125475ec086": {
 "en": "Sofortiger Beginn der Insulininfusion",
 "t": "Немедленное начало инфузии инсулина"
@@ -8483,6 +8958,11 @@
 "d3de002595731ac2bcbfaa858d1ad4179073571ee920f3854cfa6bc1d970eb4a": {
 "en": "B12 deficiency damages the dorsal columns and peripheral nerves (subacute combined degeneration), causing loss of vibration and proprioception. Folate deficiency causes the same haematological changes without neurological damage, which is why folate must not be given alone before B12 deficiency is excluded.",
 "t": "Дефицит B12 поражает задние столбы спинного мозга и периферические нервы (подострая комбинированная дегенерация), вызывая утрату вибрационной и проприоцептивной чувствительности. Дефицит фолатов вызывает аналогичные гематологические изменения без неврологических нарушений, поэтому фолаты нельзя назначать в виде монотерапии до исключения дефицита B12."
+},
+"d3df5e0a2b7bb62e8b547b1882be95dca79fe578e375ff4a729086c6e57a8ad6": {
+"en": "In the stable PE-unlikely group, interpret D-dimer against the appropriate threshold. NICE considers an age-adjusted threshold over age 50. A positive result calls for imaging; it does not establish the diagnosis. A valid negative result leads to review of alternative causes and clear return advice.",
+"t": "У стабильного пациента с низкой вероятностью ТЭЛА сопоставьте Д-димер с применимым порогом. У пациентов старше 50 лет NICE предлагает учитывать возрастную поправку. При положительном результате нужна визуализация; сам анализ диагноз не подтверждает. При надёжном отрицательном результате оцените другие причины и объясните, когда обратиться повторно.",
+"by": "curated"
 },
 "d3f6621a0d74f925fe27eb3f26573a066a78c30cd859ee4b32e738fd980c70dc": {
 "en": "Start with goals and competing risks",
@@ -8546,6 +9026,11 @@
 "d58701d7e808547517d81e2de0802cc08a458e2ce3ff95433522aeeaf2529892": {
 "en": "Record the initial estimated loss and defer further escalation until the next routine review.",
 "t": "Записываю первоначальную оценку объёма и откладываю дальнейшие действия до планового осмотра.",
+"by": "curated"
+},
+"d5ba0a078a10090cecee3ac4e1fc6f0b8d7ae75b7bba7bc2aba4c0ccd087d24e": {
+"en": "The Russian adult appendicitis guideline recommends surgical assessment in the emergency department when appendicitis is suspected.",
+"t": "Российские рекомендации по острому аппендициту у взрослых предусматривают консультацию хирурга в приёмном отделении при подозрении на аппендицит.",
 "by": "curated"
 },
 "d610b069119d52282989fa2c8fe124afaca559376ecaa5e56d301fa9172a2a46": {
@@ -8673,6 +9158,11 @@
 "t": "Правые грудные отведения ЭКГ (V4R)",
 "by": "curated"
 },
+"d8bf88c9135f5310445cab7da8b986adaf8cc3c05dfbf24f7c0081dae6c1a9e8": {
+"en": "Tell the receiving team which signs of hypoperfusion are present, the leading mechanism and alternatives, what was done and how the patient responded. Highlight ongoing deterioration and what urgent help or further reassessment is needed.",
+"t": "Сообщите принимающей команде, какие признаки гипоперфузии есть, какой механизм наиболее вероятен, какие есть альтернативы, что уже сделано и как ответил пациент. Отдельно передайте сведения о продолжающемся ухудшении и о том, какая срочная помощь или повторная оценка необходима.",
+"by": "curated"
+},
 "d8c5aa6979865f7f1e1c238ae563bf0de879801ce191f3ad678ef58b60f458a3": {
 "en": "Arrange a routine chest X-ray in six weeks",
 "t": "Назначить плановую рентгенографию грудной клетки через шесть недель",
@@ -8703,6 +9193,11 @@
 "d950b904f50cde013a7648bb2e64b032cf820a40ff6fc0f08d4318acae22eae8": {
 "en": "Acute myocardial infarction (STEMI)",
 "t": "Острый инфаркт миокарда (STEMI)"
+},
+"d960a3f15e1c80e8ccf003b8aeea2b38d76ebac5a823eb36ee9dfeec119637d9": {
+"en": "Shock is possible without hypotension; assess urgently.",
+"t": "Шок возможен без гипотензии. Нужна срочная оценка.",
+"by": "curated"
 },
 "d960c38144a702d69cc30871daa8a5de242422aec698c2a8576e9c42deeac71c": {
 "en": "Intravenous calcium gluconate",
@@ -8793,6 +9288,11 @@
 "en": "Additive hypotension with other antihypertensives",
 "t": "Аддитивная гипотензия при совместном применении с другими антигипертензивными препаратами"
 },
+"db7516945d0ab247d6ac6725d51200dced57c6dbb51f463a5fa317d93cb14aa8": {
+"en": "For suspected septic shock, the Russian adult sepsis guideline calls for identifying an anatomical focus that requires urgent source control.",
+"t": "При подозрении на септический шок российские рекомендации по сепсису у взрослых предусматривают поиск анатомического очага инфекции, требующего экстренного контроля.",
+"by": "curated"
+},
 "db7b78063806e719a6f74d4bc5544e4630943f357822718a9ab80a748867eb8f": {
 "en": "Normal cardiac silhouette, normal mediastinal width, clear lung fields.",
 "t": "Нормальный силуэт сердца, нормальная ширина средостения, легочные поля чистые."
@@ -8882,6 +9382,16 @@
 "en": "Antibiotics (avoiding penicillin — documented allergy)",
 "t": "Антибиотики (избегая пенициллина — задокументированная аллергия)"
 },
+"dd5d1b09df6b7b2b3f4bf7feda28495675bf07df6715209e53036f10b63d0a99": {
+"en": "The result selects the next test; it does not locate a clot.",
+"t": "Результат определяет следующий шаг обследования, но не выявляет тромб.",
+"by": "curated"
+},
+"dd7711d7fd9b7cda018bb8aa3299e03d14339ef6c5c4d8d84edb046321b12988": {
+"en": "In a stable adult in the PE-unlikely group, what does a positive D-dimer mean?",
+"t": "Что означает положительный Д-димер у стабильного взрослого с низкой клинической вероятностью ТЭЛА?",
+"by": "curated"
+},
 "dd89a240d3db612b991cb4d3497dc6537b7b7ca3e14db74debd50f9273a6f3be": {
 "en": "Parenteral anticoagulants are recommended in confirmed NSTE-ACS if there is no contraindication.",
 "t": "При подтверждённом ОКСбпST рекомендуется парентеральное введение антикоагулянтов, если нет противопоказаний.",
@@ -8948,6 +9458,11 @@
 "t": "Вводите внутривенно только глюкозу и прекратите инсулин независимо от кетонов.",
 "by": "curated"
 },
+"df241513c744b5ba9e16738fa1e0be549946e0aaadc57e88eb03dd0296834b55": {
+"en": "Assess airway, breathing, circulation, neurological status and exposure, treating life threats as you find them. Ask for appropriate help early. Let the team assess, attach monitors and obtain IV access in parallel.",
+"t": "Оцените проходимость дыхательных путей, дыхание, кровообращение, неврологический статус и проведите общий осмотр. Устраняйте угрозы жизни сразу при выявлении. Рано вызовите необходимую помощь и распределите оценку, подключение мониторов и обеспечение венозного доступа между участниками команды.",
+"by": "curated"
+},
 "df74612927f208e7124fcb1484b514b298a76cb5c1a7870015365f78879a202f": {
 "en": "When did it start and what were you doing?",
 "t": "Когда она началась и что вы делали в этот момент?"
@@ -8974,6 +9489,11 @@
 "e042fc2690f189a1e690f22d66aafb699c9f9397da07f98c055465a8b62c83fb": {
 "en": "In high-risk patients angiography with the intention to revascularise is recommended before discharge from hospital (class I, level A).",
 "t": "У пациентов высокого риска рекомендуется коронарография с намерением выполнить реваскуляризацию до выписки из стационара (класс I, уровень A).",
+"by": "curated"
+},
+"e04a9db7d306dfee15bb44dd3ca67eb92342058d5f31a7f9f711c8feba935b65": {
+"en": "Shock is excluded by the blood pressure.",
+"t": "Нормальное АД исключает шок.",
 "by": "curated"
 },
 "e04da7b130398054f60317e8f4530ba6fc32cbcf84eda6f356f54c71ecb9d073": {
@@ -9010,6 +9530,11 @@
 "t": "Используйте NT-proBNP для выбора срочности, а не категории ХСН",
 "by": "curated"
 },
+"e159923d27bca4ec871ae4d4aba916bb87ce8ae71650cd7e54bb282e1ae5c961": {
+"en": "If emergency laparotomy may be needed, arrange early senior and surgical review while investigations proceed. For possible sepsis from a surgical source, activate the local sepsis pathway, including timely antibiotics and surgical involvement. Do not turn a pending scan into a condition for referral.",
+"t": "Если может потребоваться экстренная лапаротомия, рано привлеките старшего врача и хирурга параллельно с обследованием. При возможном сепсисе из хирургического очага действуйте по местному алгоритму, включая своевременное введение антибиотиков и помощь хирурга. Не откладывайте вызов хирурга до завершения томографии.",
+"by": "curated"
+},
 "e169334f6fa625a423c80a3d739e4be04aab9bdf4ccd62257c262b79cd7341a8": {
 "en": "A 30-year-old man collapses in the department shortly after eating at a restaurant. You are the first doctor to arrive. Manage the emergency using an ABCDE approach. Say aloud each assessment and treatment; the examiner will give findings when you assess. At the end summarise your management and disposition.",
 "t": "30-летний мужчина теряет сознание в отделении вскоре после еды в ресторане. Вы — первый прибывший врач. Окажите неотложную помощь, используя подход ABCDE. Проговаривайте вслух каждое действие по оценке и лечению; экзаменатор будет сообщать результаты по мере проведения оценки. В конце обобщите свои действия по ведению и дальнейшей тактике."
@@ -9017,6 +9542,11 @@
 "e17cd357426cd9fc9548015960cbb72f778b494525452fe15c068bb04bb9260a": {
 "en": "Give intramuscular adrenaline (epinephrine) into the anterolateral thigh immediately; repeat after 5 minutes if airway, breathing or circulation problems persist. Resuscitation Council UK does not advise routine corticosteroids. Antihistamines can help persistent skin symptoms after stabilisation, and an inhaled bronchodilator can be added for persistent wheeze; neither replaces or delays adrenaline.",
 "t": "Немедленно введите адреналин (эпинефрин) внутримышечно в переднебоковую поверхность бедра; если нарушения проходимости дыхательных путей, дыхания или кровообращения сохраняются, повторите введение через 5 минут. Совет по реанимации Великобритании не рекомендует рутинное применение глюкокортикоидов. Антигистаминный препарат допустим при сохраняющихся кожных симптомах после стабилизации, ингаляционный бронходилататор — при сохраняющемся свистящем дыхании. Ни то ни другое не заменяет и не задерживает введение адреналина.",
+"by": "curated"
+},
+"e18b6c12d5147135191b02a2b9beafd497d4d9fe72aec8fe0147d936146d9cea": {
+"en": "An adult presents with acute abdominal pain and looks unwell. Check vital functions and act immediately on threats to airway, breathing or circulation. Pain location matters, but do not start with an organ-specific work-up while the patient is unstable.",
+"t": "Взрослый с острой болью в животе выглядит тяжело больным. Проверьте жизненно важные функции и сразу устраняйте нарушения проходимости дыхательных путей, дыхания или кровообращения. Локализация боли важна, но при нестабильном состоянии не начинайте с обследования отдельного органа.",
 "by": "curated"
 },
 "e1a8fb5a8b098446cb6f9c21cc00ffe4b0cecad730439032a87765d1eff40eed": {
@@ -9030,6 +9560,11 @@
 "e1c3cddb08acd263b878a4642053e686ec20bc6c7e3177e7fa67cefffce4beb3": {
 "en": "Ceftriaxone plus gentamicin",
 "t": "Цефтриаксон плюс гентамицин"
+},
+"e20a2b1c76f7b4e2c1fc81b47c0573621d17c976dfd7a75c1c8cecf0dfb42eb5": {
+"en": "Call early and treat threats during assessment",
+"t": "Рано вызовите помощь и устраняйте угрозы жизни во время оценки",
+"by": "curated"
 },
 "e20cdcad42ec7f133eea37d3f370e2ab611dcad3f07d69582a40f35f55ec700f": {
 "en": "Grapefruit juice in large amounts",
@@ -9260,6 +9795,11 @@
 "t": "Применять с осторожностью; НПВП могут снижать функцию почек.",
 "by": "curated"
 },
+"e8047a2d4061fce3073095940c180c04f94e5426bfe3166a034c140b0a6a632d": {
+"en": "After an in-pathway negative D-dimer makes PE unlikely, provide advice on symptoms and when and where to seek further help.",
+"t": "Если отрицательный Д-димер в рамках диагностического алгоритма делает ТЭЛА маловероятной, объясните, при каких симптомах, когда и куда обратиться за помощью.",
+"by": "curated"
+},
 "e8118732a1cd31fab020370e8eaddc95c4981b86924f54aabb89e29c4f039396": {
 "en": "Assess whether the patient is hypovolaemic or overloaded before giving IV fluid. Resuscitate when indicated and reassess rather than giving fluid routinely for AKI.",
 "t": "Перед внутривенной инфузией оцените, есть ли гиповолемия или перегрузка жидкостью. Восполняйте объём по показаниям и повторно оценивайте состояние. Не назначайте инфузию автоматически из-за самого факта ОПП.",
@@ -9282,6 +9822,11 @@
 "e84833fd6990415245db9ee87e74d2f72dd733588385f1f59cc44534bd927694": {
 "en": "Systolic BP is in the severe range but diastolic BP is below the severe threshold. What is the safest interpretation?",
 "t": "Систолическое АД соответствует тяжёлой гипертензии, а диастолическое ниже порога. Как оценить ситуацию?",
+"by": "curated"
+},
+"e8574b0a0d93f72de656d6b0d7e5d965afecd5f036a1240e051f580b737db2f9": {
+"en": "Use a different pathway in haemodynamic instability",
+"t": "При нестабильной гемодинамике используйте другой алгоритм",
 "by": "curated"
 },
 "e878a745483c40253afa9f8bc01b6410b04f32c51fa3c3f1427efb32ef6eff15": {
@@ -9387,6 +9932,11 @@
 "en": "D-dimer",
 "t": "D-димер"
 },
+"ead27d429c50b90525c68763487bd54b3da422b10971fea52f208d42e63dac5d": {
+"en": "Use tests to answer a clinical question",
+"t": "Назначайте исследования для ответа на конкретный вопрос",
+"by": "curated"
+},
 "eae24ed4959f0078d94c09c3356cad1cbe7d32a2cd144c870d4c77b337bae00c": {
 "en": "The Russian adult diabetes guideline recommends testing blood or urine ketones in people with established type 1 diabetes to assess metabolic disturbance. This recommendation is not, by itself, a DKA definition.",
 "t": "Российские рекомендации для взрослых с установленным СД 1 предусматривают определение кетоновых тел в крови или моче для оценки метаболических нарушений. Само по себе это исследование не устанавливает диагноз ДКА.",
@@ -9433,6 +9983,11 @@
 "eb52668b117e0eba44cea4ee7e5840ae06387c6009970e76d551682fbd257cb4": {
 "en": "Article 20(1) and (3)-(4)",
 "t": "Статья 20, части 1, 3 и 4",
+"by": "curated"
+},
+"eb64702de184dc238bcb0b312d0d7bfd5cbfcd09f9fad41ec90c0382d387d297": {
+"en": "Start the specific emergency pathway as the leading mechanism emerges. In major trauma with obvious bleeding or extreme haemorrhagic shock and suspected bleeding, prioritise haemorrhage control. In suspected septic shock, identify whether there is an infectious focus that needs urgent source control. These are cause-specific pathways, not interchangeable regimens.",
+"t": "Как только вероятный механизм проясняется, переходите к профильному неотложному алгоритму. При тяжёлой травме с очевидным кровотечением или при крайне тяжёлом геморрагическом шоке с подозрением на кровотечение приоритетом становится гемостаз. При подозрении на септический шок ищите очаг инфекции, который требует экстренного контроля. Эти алгоритмы зависят от причины и не взаимозаменяемы.",
 "by": "curated"
 },
 "eb9aa6d246d46baa2f91ff7ed2826effdb736c99fd18e97f482f20143bd62d76": {
@@ -9562,6 +10117,11 @@
 "en": "inferior wall mi",
 "t": "инфаркт миокарда нижней стенки"
 },
+"ee20ec0c65255c6544b463402c033be8f9d3053c7a040197b4319c0958e9ebcb": {
+"en": "Consider the pulmonary embolism rule-out criteria only when overall clinical suspicion is low and another diagnosis is plausible. NICE notes they have not been validated in people with COVID-19.",
+"t": "Рассматривайте критерии исключения ТЭЛА, только если общая клиническая вероятность низкая и правдоподобен другой диагноз. NICE отмечает, что у пациентов с COVID-19 эти критерии не валидированы.",
+"by": "curated"
+},
 "ee648fb57f85079ff66a0c866bbca0d0e631f56a25b88784d863cb3588e65ba4": {
 "en": "Bilateral renal artery stenosis",
 "t": "Двусторонний стеноз почечных артерий"
@@ -9620,6 +10180,11 @@
 "t": "Сразу определите глюкозу, кетоны крови и показатели кислотно-основного состояния по венозной крови. Российские рекомендации по СД 1 у взрослых предусматривают измерение кетонов для оценки метаболических нарушений. Британский алгоритм JBDS для подтверждения ДКА также требует признаков метаболического ацидоза, в том числе при умеренном повышении глюкозы у пациента с известным диабетом.",
 "by": "curated"
 },
+"f003923f4fc688716c9b0e1d54f253c96a61b6e945c1f596731495ed3abd8b81": {
+"en": "Immediate CT pulmonary angiography.",
+"t": "Немедленную компьютерно-томографическую ангиографию лёгочных артерий.",
+"by": "curated"
+},
 "f01a042bbfb3dad3690ca485a4e242b31e1d541322ea37ff5be9115003ba6759": {
 "en": "30 minutes",
 "t": "30 минут",
@@ -9635,9 +10200,19 @@
 "t": "Называть цифру до подтверждения диагноза неправильно и пугающе. Честно признайте неопределённость.",
 "by": "curated"
 },
+"f0a341a513129ad4afc9512c1f8ab18d46181c8ee95e0cdbbc6a69deac26958d": {
+"en": "Identify threats in adults with acute non-traumatic abdominal pain, select investigations by the suspected cause, and know when not to wait for test results.",
+"t": "Научитесь распознавать опасные состояния у взрослых с острой нетравматической болью в животе, выбирать исследования по вероятной причине и определять, когда нельзя ждать результатов.",
+"by": "curated"
+},
 "f0a7c81ad5a8805f0b1afb0bdd904f3f2e6375f5150e18a8d55bdca7484f9046": {
 "en": "(She looks stricken.) I don't know what to say.",
 "t": "(Она выглядит потрясённой.) Не знаю, что сказать.",
+"by": "curated"
+},
+"f0bfa724e27e06e428e53b502d90ec53df66ffa43f97d76dd0a81a0adf68e325": {
+"en": "Ask about onset, evolution and location of pain and associated symptoms. Assess abdominal findings alongside the overall condition. In high-risk patients, a relatively soft abdomen does not exclude serious disease. Relieve pain and vomiting as assessment continues.",
+"t": "Уточните начало, динамику, локализацию боли и сопутствующие симптомы. Соотнесите данные осмотра живота с общим состоянием. У пациентов высокого риска относительно мягкий живот не исключает серьёзное заболевание. Купируйте боль и рвоту параллельно с обследованием.",
 "by": "curated"
 },
 "f0d9080c020b6d5a212ba27e93f77c6f56a0a7f60084c99da3da8227494b95c4": {
@@ -9647,6 +10222,11 @@
 "f0f02d306ea3bc10391958008da8f8adc8d48c2734da99b3b3545fb66dc38734": {
 "en": "Give high-flow oxygen by a non-rebreather mask and a rapid intravenous fluid bolus of 0.9% saline, with him lying flat and his legs raised",
 "t": "Дать кислород высоким потоком через маску без возвратного дыхания и быстрый внутривенный болюс 0,9% раствора натрия хлорида, пациент лежит с приподнятыми ногами",
+"by": "curated"
+},
+"f0f8fdf0a9cf549d913116e372d8392e0a66f1d2760a90ea516813c0bb217942": {
+"en": "Routine outpatient ultrasound next week.",
+"t": "Плановое амбулаторное ультразвуковое исследование на следующей неделе.",
 "by": "curated"
 },
 "f1052c60d15ef1ca0503c5e4c20700e5fa74a95af02d3a13372a1d411d81901c": {
@@ -9666,6 +10246,11 @@
 "f16066f5ae267a21148ffa61a55923520524d886b5fd497a49f99a26eae52fef": {
 "en": "Bei einem Patienten mit diabetischer Ketoazidose beträgt das Serumkalium bei Aufnahme 3,0 mmol/l. Was ist vor Beginn der Insulintherapie erforderlich?",
 "t": "У пациента с диабетическим кетоацидозом уровень калия в сыворотке крови при поступлении составляет 3,0 ммоль/л. Что необходимо сделать перед началом инсулинотерапии?"
+},
+"f16ee0e8d76c620dd894f113f2cc2ed24216e4d1ea40807adb29601cfb90f9ac": {
+"en": "A positive D-dimer in the PE-unlikely pathway leads to imaging; it does not itself diagnose PE.",
+"t": "Положительный результат анализа на Д-димер при низкой вероятности ТЭЛА служит основанием для визуализации, но сам по себе не подтверждает диагноз.",
+"by": "curated"
 },
 "f1709ed8dd1d6a199fe5380c2c41aed87ba808eb158172a831e453fcd0a559c8": {
 "en": "Normal. (Low yield without epigastric pain.)",
@@ -9694,6 +10279,11 @@
 "f1a5030640016f1106dc9fd3abc7892cb26b0f54119b644270632ba7704603f7": {
 "en": "What are your initial thoughts and priorities?",
 "t": "Каковы ваши первоначальные мысли и приоритеты?"
+},
+"f1ecd467f82d3835b08e3bdb582dd19140f23d843cc2fc17eb393ff16faac2d0": {
+"en": "Adult circulatory shock can be present without hypotension. Look for abnormal skin perfusion, low urine output or altered mental status.",
+"t": "У взрослого шок возможен без артериальной гипотензии. Ищите признаки нарушения кожной перфузии, снижения диуреза или изменения сознания.",
+"by": "curated"
 },
 "f1feb9b2b46f215b10cbaedcd848dd7cdfa4e40f99d511b483ea8fecb3ea0d4f": {
 "en": "Hyperkalaemia (adjunct)",
@@ -9809,6 +10399,11 @@
 "f580c381002e0560860225f9087def724410c939290d92a9cfd3e1198bf66cd8": {
 "en": "Recognise the emergency",
 "t": "Распознавание неотложного состояния",
+"by": "curated"
+},
+"f5e92c55f8d2d1fac6c35d4b241d6e02915be0587e93c43629316a5b71c8ada0": {
+"en": "In trauma, an obvious bleeding source or suspected bleeding with haemorrhagic shock in extremis requires immediate bleeding control under the European trauma guideline.",
+"t": "По европейским рекомендациям при травме очевидный источник кровотечения или подозрение на кровотечение у пациента в крайне тяжёлом геморрагическом шоке требуют немедленного гемостаза.",
 "by": "curated"
 },
 "f5f07cb2db7a5ddd9125df08f64ebcce1c588489c704371cb059bede48e28ccc": {
@@ -10050,6 +10645,11 @@
 "t": "Тромбоэмболия лёгочной артерии",
 "by": "curated"
 },
+"faa072252b1612b25499daf19d642ae4395921a2e2ec496299ca901c50c7cc88": {
+"en": "Give the same treatment used for every cause of shock.",
+"t": "Назначить одинаковое лечение для всех причин шока.",
+"by": "curated"
+},
 "fabb599560f5be37e66787e513c4ac1f5ce3c822c206f09f1b3b4b988fb3f267": {
 "en": "Gastrointestinal upset, headache",
 "t": "Желудочно-кишечные расстройства, головная боль"
@@ -10085,6 +10685,11 @@
 "fb089ff0d2897d3153e09ea06fc27a1aba3f7e85be9328fb7ec1f1898d856b2c": {
 "en": "Electroencephalogram",
 "t": "Электроэнцефалограмма"
+},
+"fb12b1b6725a4de3040db3820247a53380d8ac90b1e4a0080f4855e9a053ffd0": {
+"en": "Distinguish a stable diagnostic work-up from an emergency presentation, then connect pretest probability, D-dimer and imaging to the next decision. This lesson excludes pregnancy.",
+"t": "Научитесь отличать план обследования стабильного пациента от экстренного алгоритма, оценивать клиническую вероятность ТЭЛА и выбирать дальнейшие действия по результатам анализа на Д-димер и визуализации. Беременность в уроке не рассматривается.",
+"by": "curated"
 },
 "fb1e774995639891058a5e5460b8b5644d48267e45889e5f0f89c1390edbc1da": {
 "en": "Urine pregnancy test",
@@ -10140,6 +10745,11 @@
 "en": "Reduced bone density and fracture risk with prolonged high-dose use",
 "t": "Снижение плотности костной ткани и риск переломов при длительном применении в высоких дозах"
 },
+"fc5aae928896fb725ec4b1e78e367689f0e2ded53b5add6ec18aff2931d13b11": {
+"en": "Organise immediate control of the bleeding.",
+"t": "Организовать немедленную остановку кровотечения.",
+"by": "curated"
+},
 "fc6ab023806679dfbcde101de1f98c45893f4a181fed83f17c210b5b7fba9d1b": {
 "en": "Ultrasound is first-line in young women, children and pregnancy; use CT or MRI when it is inconclusive.",
 "t": "УЗИ является методом первой линии у молодых женщин, детей и при беременности; используйте КТ или МРТ, если результаты неубедительны.",
@@ -10175,6 +10785,11 @@
 "fd0289f9cf4e67e7ac22fce73274b23abadc23909eaca74a391458df479ad965": {
 "en": "Do not routinely perform neuroimaging before lumbar puncture. When the specific red flags are present, defer lumbar puncture until they resolve.",
 "t": "Не проводите нейровизуализацию перед люмбальной пункцией рутинно. При наличии перечисленных опасных признаков отложите пункцию до их разрешения.",
+"by": "curated"
+},
+"fd0b77a1dbe3060f751982dae3052c00a71281182a52622dae182904523c590a": {
+"en": "Suspected pulmonary embolism in adults",
+"t": "Подозрение на тромбоэмболию лёгочной артерии у взрослых",
 "by": "curated"
 },
 "fd365cee8a442d5c5825df27eb6f6d7048e827b18cae14dd56191cdaaafce252": {
