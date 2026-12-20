@@ -13,7 +13,7 @@ bcrypt==5.0.0
 PyJWT==2.15.0
 cryptography==50.0.0  # RS256 verification of Google ID tokens (PyJWT needs it for RSA)
 python-multipart==0.0.32
-pypdf==6.19.0
+pypdf==6.21.4
 openpyxl==3.1.5
 python-dotenv==1.2.3
 tzdata==2026.4
