@@ -1,0 +1,301 @@
+{
+  "slug": "hypertension",
+  "subject_slug": "cardiology",
+  "topic_slug": "hypertension",
+  "title": "Primary hypertension in adults: measure, confirm and recognise emergencies",
+  "summary": "Take a reliable clinic measurement, confirm it outside the clinic when appropriate, and distinguish severe readings from signs that need same-day review.",
+  "minutes": 10,
+  "sources": {
+    "technique": {
+      "title": "NICE NG136: Hypertension in adults",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.4"
+    },
+    "nice-repeat": {
+      "title": "NICE NG136: Hypertension in adults",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.2"
+    },
+    "ru-repeat": {
+      "title": "Минздрав России: Артериальная гипертензия у взрослых",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_487667/340f3c813a9b24e421cf7bf3d58e61a7fbc639d3/",
+      "language": "ru",
+      "section": "Измерение артериального давления в кабинете врача, таблица методики"
+    },
+    "abpm": {
+      "title": "NICE NG136: Hypertension in adults",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.3"
+    },
+    "home-option": {
+      "title": "NICE NG136: Hypertension in adults",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.4"
+    },
+    "home-days": {
+      "title": "NICE NG136: Hypertension in adults",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.7, duration and averaging"
+    },
+    "confirm": {
+      "title": "NICE NG136: Hypertension in adults",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.8"
+    },
+    "severe-assess": {
+      "title": "NICE NG136: Hypertension in adults",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.1, investigation"
+    },
+    "severe-review": {
+      "title": "NICE NG136: Hypertension in adults",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.1, if no target organ damage"
+    },
+    "severe-damage": {
+      "title": "NICE NG136: Hypertension in adults",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.1, if target organ damage is identified"
+    },
+    "same-day": {
+      "title": "NICE NG136: Hypertension in adults",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.2, same-day assessment"
+    },
+    "ru-crisis": {
+      "title": "Минздрав России: Артериальная гипертензия у взрослых",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-arterialnaia-gipertenziia-u-vzroslykh-odobreny/klinicheskie-rekomendatsii/3/3.7/",
+      "language": "ru",
+      "section": "3.7. Неотложные состояния при артериальной гипертензии: гипертонический криз"
+    }
+  },
+  "claims": {
+    "technique": {
+      "text": "Use a quiet setting, seat the patient with the arm supported, and select a cuff that fits.",
+      "quote": "When measuring blood pressure in the clinic or in the home, standardise the environment and provide a relaxed, temperate setting, with the person quiet and seated, and their arm outstretched and supported. Use an appropriate cuff size for the person's arm.",
+      "source_id": "technique"
+    },
+    "nice_repeat": {
+      "text": "For clinic blood pressure at least 140/90 mmHg, NICE calls for a second reading, then a third if the second differs substantially. Record the lower of the last two.",
+      "quote": "If blood pressure measured in the clinic is 140/90 mmHg or higher:\n\n- Take a second measurement during the consultation.\n- If the second measurement is substantially different from the first, take a third measurement. Record the lower of the last 2 measurements as the clinic blood pressure.",
+      "source_id": "nice-repeat"
+    },
+    "ru_repeat": {
+      "text": "Minzdrav uses three office readings 1 to 2 minutes apart, with an additional reading if the first two differ by more than 10 mmHg. Record the mean of the final two.",
+      "quote": "Следует произвести три измерения АД с интервалами в 1 - 2 минуты, дополнительное измерение необходимо только в том случае, если первые два результата отличаются друг от друга на >10 мм рт. ст. Регистрируется АД, являющееся средним из двух последних измерений",
+      "source_id": "ru-repeat"
+    },
+    "abpm": {
+      "text": "NICE offers ambulatory monitoring for clinic readings from 140/90 mmHg up to but not including the severe 180/120 mmHg pathway.",
+      "quote": "If clinic blood pressure is between 140/90 mmHg and 180/120 mmHg, offer ambulatory blood pressure monitoring (ABPM) to confirm the diagnosis of hypertension.",
+      "source_id": "abpm"
+    },
+    "home_option": {
+      "text": "Offer home monitoring when ambulatory monitoring is unsuitable or not tolerated.",
+      "quote": "If ABPM is unsuitable or the person is unable to tolerate it, offer home blood pressure monitoring (HBPM) to confirm the diagnosis of hypertension.",
+      "source_id": "home-option"
+    },
+    "home_days": {
+      "text": "For NICE home confirmation, record at least 4 days, ideally 7, discard day one and average the rest.",
+      "quote": "blood pressure recording continues for at least 4 days, ideally for 7 days. Discard the measurements taken on the first day and use the average value of all the remaining measurements to confirm a diagnosis of hypertension.",
+      "source_id": "home-days"
+    },
+    "confirm": {
+      "text": "Under NICE, clinic blood pressure at least 140/90 mmHg plus daytime ambulatory or home mean at least 135/85 mmHg confirms hypertension.",
+      "quote": "Confirm diagnosis of hypertension in people with a:\n\n- clinic blood pressure of 140/90 mmHg or higher and\n- ABPM daytime average or HBPM average of 135/85 mmHg or higher. [2019]",
+      "source_id": "confirm"
+    },
+    "severe_assess": {
+      "text": "At clinic blood pressure 180/120 mmHg or above without same-day warning signs or symptoms, NICE calls for prompt investigation for target organ damage.",
+      "quote": "If a person has severe hypertension (clinic blood pressure of 180/120 mmHg or higher), but no symptoms or signs indicating same-day referral (see recommendation 1.5.2), carry out investigations for target organ damage (see recommendation 1.3.3 ) as soon as possible",
+      "source_id": "severe-assess"
+    },
+    "severe_review": {
+      "text": "If no target organ damage is found, NICE confirms by clinic repeat within 7 days, or out-of-office monitoring with clinical review within 7 days.",
+      "quote": "If no target organ damage is identified, confirm diagnosis by: repeating clinic blood pressure measurement within 7 days, or considering monitoring using ABPM (or HBPM if ABPM is not suitable or not tolerated), following recommendations 1.2.6 and 1.2.7, and ensuring a clinical review within 7 days.",
+      "source_id": "severe-review"
+    },
+    "severe_damage": {
+      "text": "If target organ damage is identified in this severe-reading pathway, consider starting antihypertensive treatment without waiting for ambulatory or home results.",
+      "quote": "If target organ damage is identified, consider starting antihypertensive drug treatment immediately, without waiting for the results of ABPM or HBPM.",
+      "source_id": "severe-damage"
+    },
+    "same_day": {
+      "text": "NICE calls for same-day specialist assessment at clinic blood pressure 180/120 mmHg or above with retinal haemorrhage or papilloedema, or life-threatening features such as new confusion, chest pain, signs of heart failure or acute kidney injury.",
+      "quote": "Refer people for specialist assessment, carried out on the same day, if they have a clinic blood pressure of 180/120 mmHg and higher with: signs of retinal haemorrhage or papilloedema ( accelerated hypertension ) or life-threatening symptoms such as new onset confusion, chest pain, signs of heart failure, or acute kidney injury.",
+      "source_id": "same-day"
+    },
+    "ru_crisis": {
+      "text": "Minzdrav defines hypertensive crisis by a marked rise in blood pressure with acute target organ damage requiring immediate care.",
+      "quote": "Гипертонический криз (ГК) - состояние, при котором значительное повышение АД ассоциируется с острым поражением органов-мишеней, нередко жизнеугрожающим, требующее немедленных квалифицированных действий",
+      "source_id": "ru-crisis"
+    }
+  },
+  "steps": [
+    {
+      "id": "measurement",
+      "title": "Get a reliable clinic reading",
+      "body": [
+        "Use a quiet setting, seat the patient, support the arm and choose an appropriately sized cuff. With a raised clinic reading, NICE records the lower of the last two readings. The Minzdrav clinic technique averages the final two readings after a three-reading sequence and any indicated extra reading. Do not mix these methods."
+      ],
+      "cite": [
+        "technique",
+        "nice_repeat",
+        "ru_repeat"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "out-of-office",
+      "title": "Confirm routine clinic elevation outside the office",
+      "body": [
+        "NICE offers ambulatory monitoring for clinic readings from 140/90 mmHg below its severe-reading pathway. Use home monitoring if ambulatory monitoring is unsuitable or not tolerated. Record at least 4 days at home, ideally 7. Discard the first day and average the remaining measurements."
+      ],
+      "cite": [
+        "abpm",
+        "home_option",
+        "home_days"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "threshold",
+      "title": "Pair clinic and out-of-office values",
+      "body": [
+        "The NICE confirmation thresholds are clinic blood pressure at least 140/90 mmHg and a mean daytime ambulatory or home value at least 135/85 mmHg. These are diagnosis thresholds in this pathway, not treatment targets."
+      ],
+      "cite": [
+        "confirm"
+      ],
+      "checks": [
+        {
+          "id": "confirm-bp",
+          "stem": "Clinic pressure is 148/94 mmHg and mean daytime ambulatory pressure is 138/87 mmHg. Do these meet NICE confirmation thresholds?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No, ambulatory pressure must reach 140/90 mmHg"
+            },
+            {
+              "key": "B",
+              "text": "Yes, both clinic and daytime thresholds are met"
+            },
+            {
+              "key": "C",
+              "text": "No, the clinic pressure must be 180/120 mmHg"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The NICE diagnostic thresholds are 140/90 mmHg in clinic and 135/85 mmHg for mean daytime or home readings.",
+          "claim": "confirm"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "severe",
+      "title": "Severe reading without same-day features",
+      "body": [
+        "At 180/120 mmHg or above without same-day warning signs, check promptly for target organ damage. If present, consider starting treatment without waiting for home or ambulatory results. If absent, NICE calls for clinic repeat within 7 days or out-of-office confirmation and clinical review within 7 days."
+      ],
+      "cite": [
+        "severe_assess",
+        "severe_review",
+        "severe_damage"
+      ],
+      "checks": [
+        {
+          "id": "severe-followup",
+          "stem": "A patient has severe clinic hypertension but no same-day red flags. Prompt assessment finds no target organ damage. What does NICE advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Repeat in clinic within 7 days, or arrange out-of-office confirmation with review within 7 days"
+            },
+            {
+              "key": "B",
+              "text": "Wait for annual review"
+            },
+            {
+              "key": "C",
+              "text": "Treat the measurement alone as proof of acute organ damage"
+            }
+          ],
+          "correct": "A",
+          "explanation": "No target organ damage does not remove the need for prompt confirmation and review.",
+          "claim": "severe_review"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "red-flags",
+      "title": "Escalate same-day red flags",
+      "body": [
+        "At 180/120 mmHg or above, retinal haemorrhage, papilloedema, new confusion, chest pain, signs of heart failure or acute kidney injury warrant same-day specialist assessment in the NICE pathway. Do not send these patients home to complete a monitoring diary."
+      ],
+      "cite": [
+        "same_day"
+      ],
+      "checks": [
+        {
+          "id": "red-flag",
+          "stem": "Which finding with a clinic pressure of 190/122 mmHg requires same-day specialist assessment under NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Preference for home measurements"
+            },
+            {
+              "key": "B",
+              "text": "No symptoms and no target organ damage"
+            },
+            {
+              "key": "C",
+              "text": "New confusion"
+            }
+          ],
+          "correct": "C",
+          "explanation": "New confusion is a life-threatening warning feature in the NICE severe hypertension pathway.",
+          "claim": "same_day"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "russian-scope",
+      "title": "Keep the Russian crisis definition separate",
+      "body": [
+        "Minzdrav defines a hypertensive crisis as a marked elevation with acute target organ damage requiring immediate care. A high value alone does not establish that definition. Use the local pathway rather than applying NICE timing to Russian practice."
+      ],
+      "cite": [
+        "ru_crisis"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "cardiology",
+  "source": {
+    "title": "Минздрав России: Артериальная гипертензия у взрослых",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_487667/340f3c813a9b24e421cf7bf3d58e61a7fbc639d3/",
+    "language": "ru",
+    "section": "Измерение артериального давления в кабинете врача, таблица методики"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "childhood-diarrhoea-and-dehydration",
+  "subject_slug": "pediatrics",
+  "topic_slug": "childhood-diarrhoea-and-dehydration",
+  "title": "Acute gastroenteritis and dehydration in children under five",
+  "summary": "Recognise likely gastroenteritis, assess hydration and perfusion, and separate oral rehydration from shock resuscitation.",
+  "minutes": 10,
+  "sources": {
+    "recognise": {
+      "title": "NICE CG84: Diarrhoea and vomiting caused by gastroenteritis in under 5s",
+      "url": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.1.1"
+    },
+    "alternative": {
+      "title": "NICE CG84: Diarrhoea and vomiting caused by gastroenteritis in under 5s",
+      "url": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.1.4, features suggesting an alternative diagnosis"
+    },
+    "high-risk": {
+      "title": "NICE CG84: Diarrhoea and vomiting caused by gastroenteritis in under 5s",
+      "url": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.1.2, age and birth weight"
+    },
+    "clinical-red": {
+      "title": "NICE CG84: Diarrhoea and vomiting caused by gastroenteritis in under 5s",
+      "url": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.1.1, clinical assessment"
+    },
+    "shock-signs": {
+      "title": "NICE CG84: Diarrhoea and vomiting caused by gastroenteritis in under 5s",
+      "url": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.1.3, table 1 (face-to-face assessment)"
+    },
+    "oral-nice": {
+      "title": "NICE CG84: Diarrhoea and vomiting caused by gastroenteritis in under 5s",
+      "url": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.2.2, oral rehydration fluid deficit and delivery"
+    },
+    "oral-minzdrav": {
+      "title": "Минздрав России: Вирусные кишечные инфекции (гастроэнтериты) у детей",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-virusnye-kishechnye-infektsii-gastroenterity-u/klinicheskie-rekomendatsii/3/3.1/",
+      "language": "ru",
+      "section": "3.1. Консервативное лечение, оральная регидратация"
+    },
+    "reassess": {
+      "title": "NICE CG84: Diarrhoea and vomiting caused by gastroenteritis in under 5s",
+      "url": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.2.2, monitor response"
+    },
+    "transfer": {
+      "title": "NICE CG84: Diarrhoea and vomiting caused by gastroenteritis in under 5s",
+      "url": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations",
+      "language": "en",
+      "section": "1.7.1.2, emergency transfer"
+    },
+    "bolus": {
+      "title": "NICE CG84: Diarrhoea and vomiting caused by gastroenteritis in under 5s",
+      "url": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.3.2, first bolus"
+    },
+    "persists": {
+      "title": "NICE CG84: Diarrhoea and vomiting caused by gastroenteritis in under 5s",
+      "url": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.3.3, shock after the first bolus"
+    },
+    "home": {
+      "title": "NICE CG84: Diarrhoea and vomiting caused by gastroenteritis in under 5s",
+      "url": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations",
+      "language": "en",
+      "section": "1.7.1.2, safety net for home care"
+    }
+  },
+  "claims": {
+    "recognise": {
+      "text": "Suspect gastroenteritis with a sudden change to loose or watery stools, sudden vomiting, or both.",
+      "quote": "Suspect gastroenteritis if there is a sudden change in stool consistency to loose or watery stools, and/or a sudden onset of vomiting.",
+      "source_id": "recognise"
+    },
+    "alternative": {
+      "text": "A non-blanching rash, blood or mucus in stool, green vomit, or severe or localised abdominal pain can point to an alternative diagnosis.",
+      "quote": "non-blanching rash\n- blood and/or mucus in stool\n- bilious (green) vomit\n- severe or localised abdominal pain",
+      "source_id": "alternative"
+    },
+    "high_risk": {
+      "text": "Infants under one year, especially under 6 months, and infants born with low birth weight are at increased risk of dehydration.",
+      "quote": "Recognise that the following are at increased risk of dehydration:\n\n- children younger than 1 year, particularly those younger than 6 months\n- infants who were of low birth weight",
+      "source_id": "high-risk"
+    },
+    "clinical_red": {
+      "text": "Ask about illness appearance, irritability or lethargy, reduced urine, pale or mottled skin and cold extremities.",
+      "quote": "During remote or face-to-face assessment ask whether the child:\n\n- appears unwell\n- has altered responsiveness, for example is irritable or lethargic\n- has decreased urine output\n- has pale or mottled skin\n- has cold extremities.",
+      "source_id": "clinical-red"
+    },
+    "shock_signs": {
+      "text": "Weak peripheral pulses and prolonged capillary refill are signs of possible shock.",
+      "quote": "| Normal peripheral pulses | Normal peripheral pulses | Weak peripheral pulses |\n| Normal capillary refill time | Normal capillary refill time | Prolonged capillary refill time |",
+      "source_id": "shock-signs"
+    },
+    "oral_nice": {
+      "text": "For clinical dehydration on the NICE oral pathway, give 50 mL/kg over 4 hours for deficit replacement in addition to maintenance, in frequent small amounts.",
+      "quote": "- give 50 ml/kg for fluid deficit replacement over 4 hours as well as maintenance fluid \n- give the ORS solution frequently and in small amounts",
+      "source_id": "oral-nice"
+    },
+    "oral_minzdrav": {
+      "text": "Minzdrav recommends oral rehydration salts in paediatric viral gastroenteritis, taking age, weight and degree of dehydration into account.",
+      "quote": "Рекомендуется назначение оральной регидратации с целью восстановления водно-электролитного баланса с использованием пероральных солевых составов для регидратации (с учетом возраста детей, массы тела и степени дегидратации)",
+      "source_id": "oral-minzdrav"
+    },
+    "reassess": {
+      "text": "Check the response to oral rehydration by repeated clinical assessment.",
+      "quote": "monitor the response to oral rehydration therapy by regular clinical assessment.",
+      "source_id": "reassess"
+    },
+    "transfer": {
+      "text": "Arrange emergency transfer to secondary care if symptoms or signs suggest shock.",
+      "quote": "arrange emergency transfer to secondary care for children with symptoms or signs suggesting shock",
+      "source_id": "transfer"
+    },
+    "bolus": {
+      "text": "In the NICE under-five gastroenteritis pathway, clinicians treat suspected or confirmed shock with a rapid intravenous bolus of 10 mL/kg of 0.9% sodium chloride.",
+      "quote": "Treat suspected or confirmed shock with a rapid intravenous infusion of 10 ml/kg of 0.9% sodium chloride solution.",
+      "source_id": "bolus"
+    },
+    "persists": {
+      "text": "If shock persists after the first bolus in the NICE pathway, give another rapid 10 mL/kg of 0.9% sodium chloride and consider causes other than dehydration.",
+      "quote": "If a child remains shocked after the first rapid intravenous infusion:\n\n- immediately give another rapid intravenous infusion of 10 ml/kg of 0.9% sodium chloride solution and\n- consider possible causes of shock other than dehydration.",
+      "source_id": "persists"
+    },
+    "home": {
+      "text": "For home care, explain how to spot developing red flags, get immediate help and arrange follow-up when needed.",
+      "quote": "information for parents and carers on how to recognise developing red flag symptoms (see table 1) and\n- information on how to get immediate help from an appropriate healthcare professional if red flag symptoms develop and\n- arrangements for follow-up at a specified time and place, if necessary.",
+      "source_id": "home"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise the pattern, but check for another cause",
+      "body": [
+        "Sudden watery or loose stools or sudden vomiting suggest gastroenteritis. Green vomit, blood or mucus in stool, severe or localised abdominal pain and a non-blanching rash can point to a different diagnosis; do not assume these are routine gastroenteritis."
+      ],
+      "cite": [
+        "recognise",
+        "alternative"
+      ],
+      "checks": [
+        {
+          "id": "other-cause",
+          "stem": "Which finding should prompt consideration of another diagnosis in a child with sudden vomiting?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vomiting that began suddenly"
+            },
+            {
+              "key": "B",
+              "text": "Green vomit"
+            },
+            {
+              "key": "C",
+              "text": "A sudden loose stool"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Bilious, green vomiting is an alternative-diagnosis warning in NICE.",
+          "claim": "alternative"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "exam",
+      "title": "Assess dehydration and circulation separately",
+      "body": [
+        "Infants, especially under 6 months, are vulnerable. Ask about reduced urine and changes in responsiveness, including irritability or lethargy. Check for pale or mottled skin and cold extremities. Weak peripheral pulses and prolonged capillary refill suggest shock."
+      ],
+      "cite": [
+        "high_risk",
+        "clinical_red",
+        "shock_signs"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "rehydrate",
+      "title": "Use an oral rehydration solution when shock is not suspected",
+      "body": [
+        "For clinical dehydration on its oral pathway, NICE gives 50 mL/kg of oral rehydration solution over 4 hours for the deficit, in addition to maintenance, frequently and in small amounts. Reassess regularly. Minzdrav also recommends oral salts for paediatric viral gastroenteritis, with age, weight and degree of dehydration informing therapy. The NICE volume is not a Russian threshold."
+      ],
+      "cite": [
+        "oral_nice",
+        "oral_minzdrav",
+        "reassess"
+      ],
+      "checks": [
+        {
+          "id": "oral-plan",
+          "stem": "A child with clinical dehydration is suitable for oral rehydration in the NICE pathway. How should the solution be given?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Frequently in small amounts"
+            },
+            {
+              "key": "B",
+              "text": "Give the whole deficit volume at once"
+            },
+            {
+              "key": "C",
+              "text": "Give no fluids until diarrhoea stops"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The oral pathway gives the solution frequently in small amounts while replacing the deficit over 4 hours.",
+          "claim": "oral_nice"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "shock",
+      "title": "Treat suspected shock as an emergency",
+      "body": [
+        "Suspected shock calls for emergency transfer, not a trial of routine oral rehydration. The initial rapid intravenous bolus in the NICE under-five gastroenteritis pathway is 10 mL/kg of 0.9% sodium chloride. This is a clinician-directed shock intervention."
+      ],
+      "cite": [
+        "transfer",
+        "bolus"
+      ],
+      "checks": [
+        {
+          "id": "emergency-transfer",
+          "stem": "A child with diarrhoea has weak peripheral pulses and delayed capillary refill. Shock is suspected. What is the escalation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Send home to see whether the child drinks"
+            },
+            {
+              "key": "B",
+              "text": "Arrange a routine check in several days"
+            },
+            {
+              "key": "C",
+              "text": "Arrange emergency transfer"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Suspected shock requires emergency secondary care. The routine oral plan is a separate pathway.",
+          "claim": "transfer"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "persistent-shock",
+      "title": "Reassess after the initial shock bolus",
+      "body": [
+        "If shock persists after the first bolus, NICE gives another rapid 10 mL/kg of 0.9% sodium chloride and asks the team to consider causes other than dehydration."
+      ],
+      "cite": [
+        "persists"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "home",
+      "title": "Give clear instructions for seeking help",
+      "body": [
+        "If home care is appropriate, explain what to watch for and how to get immediate help. Use concrete examples: worsening appearance, unusual irritability or lethargy, less urine, pale or mottled skin, or cold extremities. Agree where and when reassessment is needed."
+      ],
+      "cite": [
+        "home",
+        "clinical_red"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "paediatrics",
+  "source": {
+    "title": "Минздрав России: Вирусные кишечные инфекции (гастроэнтериты) у детей",
+    "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-virusnye-kishechnye-infektsii-gastroenterity-u/klinicheskie-rekomendatsii/3/3.1/",
+    "language": "ru",
+    "section": "3.1. Консервативное лечение, оральная регидратация"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

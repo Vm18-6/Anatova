@@ -1,0 +1,303 @@
+{
+  "slug": "chronic-kidney-disease",
+  "subject_slug": "nephrology-electrolytes",
+  "topic_slug": "chronic-kidney-disease",
+  "title": "Chronic kidney disease in adults: recognition, staging and referral",
+  "summary": "Confirm chronicity, use both estimated filtration and urine albumin to stage risk, and separate routine specialist referral from assessment for acute deterioration.",
+  "minutes": 10,
+  "sources": {
+    "paired-tests": {
+      "title": "NICE NG203: Chronic kidney disease: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.15, incidental unexplained proteinuria"
+    },
+    "chronicity": {
+      "title": "Минздрав России: Хроническая болезнь почек",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_491488/7b10e97d75f4d7429162bdfc2994c0cd926ba367/",
+      "language": "ru",
+      "section": "1.1. Определение заболевания или состояния"
+    },
+    "repeat-egfr": {
+      "title": "NICE NG203: Chronic kidney disease: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.8"
+    },
+    "exclude-aki": {
+      "title": "NICE NG203: Chronic kidney disease: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.3.4, new reduced GFR"
+    },
+    "urine-ratio": {
+      "title": "NICE NG203: Chronic kidney disease: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.12, initial proteinuria test"
+    },
+    "urine-repeat": {
+      "title": "NICE NG203: Chronic kidney disease: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.12, confirming urine albumin-to-creatinine ratio"
+    },
+    "stage": {
+      "title": "NICE NG203: Chronic kidney disease: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.1, classification by filtration and albuminuria"
+    },
+    "example-g3b": {
+      "title": "NICE NG203: Chronic kidney disease: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.2, table 1, G3b category and risk by albuminuria"
+    },
+    "nice-failure-risk": {
+      "title": "NICE NG203: Chronic kidney disease: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.5, four-variable Kidney Failure Risk Equation"
+    },
+    "nice-urine-referral": {
+      "title": "NICE NG203: Chronic kidney disease: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+      "language": "en",
+      "section": "1.5.5, urine findings indicating specialist assessment"
+    },
+    "ru-specialist": {
+      "title": "Минздрав России: Хроническая болезнь почек у взрослых, 2024",
+      "url": "https://diseases.medelement.com/disease/%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C-%D0%BF%D0%BE%D1%87%D0%B5%D0%BA-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2024/18325",
+      "language": "ru",
+      "section": "Диагностика: определение этиологической причины ХБП; направление при отсутствии ресурсов"
+    },
+    "ru-acute-route": {
+      "title": "Минздрав России: Хроническая болезнь почек у взрослых, 2024",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=469_3&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "6. Организация оказания медицинской помощи, основные показания к экстренной госпитализации"
+    }
+  },
+  "claims": {
+    "paired_tests": {
+      "text": "When a urine strip incidentally detects unexplained proteinuria, NICE recommends estimating glomerular filtration from creatinine and measuring urine albumin-to-creatinine ratio.",
+      "quote": "If unexplained proteinuria is an incidental finding on a reagent strip, offer testing for CKD using eGFRcreatinine and ACR. [2021]",
+      "source_id": "paired-tests"
+    },
+    "chronicity": {
+      "text": "Minzdrav defines clinical chronic kidney disease by markers of kidney damage persisting for at least three months.",
+      "quote": "диагноз ХБП следует устанавливать при выявлении в процессе клинического обследования любых маркеров, указывающих на повреждение почек и персистирующих в течение трех месяцев или больше",
+      "source_id": "chronicity"
+    },
+    "repeat_egfr": {
+      "text": "For a previously untested adult with estimated glomerular filtration rate below 60 mL/min/1.73 m², NICE repeats it within 2 weeks.",
+      "quote": "Confirm an eGFR result of less than 60 ml/min/1.73 m<sup>2</sup> in an adult not previously tested by repeating the test within 2 weeks.",
+      "source_id": "repeat-egfr"
+    },
+    "exclude_aki": {
+      "text": "A new drop in estimated filtration needs assessment for acute deterioration, such as acute kidney injury. This early repeat is not evidence of chronicity by itself.",
+      "quote": "In adults with a new finding of reduced GFR, repeat the GFR within 2 weeks to exclude causes of acute deterioration of GFR. For example, acute kidney injury",
+      "source_id": "exclude-aki"
+    },
+    "urine_ratio": {
+      "text": "Use urine albumin-to-creatinine ratio rather than protein-to-creatinine ratio to detect low-level proteinuria.",
+      "quote": "use urine ACR rather than protein:creatinine ratio (PCR) because of the greater sensitivity for low levels of proteinuria",
+      "source_id": "urine-ratio"
+    },
+    "urine_repeat": {
+      "text": "NICE confirms a urine albumin-to-creatinine ratio from 3 to below 70 mg/mmol in a later early-morning sample. No repeat is needed to confirm this test result if the initial value is at least 70 mg/mmol.",
+      "quote": "check an ACR between 3 mg/mmol and 70 mg/mmol in a subsequent early morning sample to confirm the result. A repeat sample is not needed if the initial ACR is 70 mg/mmol or more.",
+      "source_id": "urine-repeat"
+    },
+    "stage": {
+      "text": "Classify adult chronic kidney disease with both filtration and albuminuria categories.",
+      "quote": "Classify CKD in adults using a combination of GFR and ACR categories (as described in table 1).",
+      "source_id": "stage"
+    },
+    "example_g3b": {
+      "text": "In the NICE classification, filtration from 30 to 44 mL/min/1.73 m² is G3b; albuminuria category still changes the risk assessment.",
+      "quote": "| GFR category G3b: moderate to severe reduction (30 to 44 ml/min/1.73 m2) | High risk | Very high risk | Very high risk |",
+      "source_id": "example-g3b"
+    },
+    "nice_failure_risk": {
+      "text": "NICE refers adults with chronic kidney disease if the four-variable equation estimates a greater than 5% five-year risk of needing kidney replacement therapy, with preferences and comorbidities taken into account.",
+      "quote": "Refer adults with CKD for specialist assessment (taking into account their wishes and comorbidities) if they have any of the following:\n\n- a 5-year risk of needing renal replacement therapy of greater than 5% (measured using the 4-variable Kidney Failure Risk Equation)",
+      "source_id": "nice-failure-risk"
+    },
+    "nice_urine_referral": {
+      "text": "NICE referral triggers include urine albumin-to-creatinine ratio at least 70 mg/mmol unless attributable to diabetes and already appropriately treated, or more than 30 mg/mmol together with haematuria.",
+      "quote": "- an ACR of 70 mg/mmol or more, unless known to be caused by diabetes and already appropriately treated (see recommendations 1.6.7 to 1.6.10)\n- an ACR of more than 30 mg/mmol (ACR category A3), together with haematuria",
+      "source_id": "nice-urine-referral"
+    },
+    "ru_specialist": {
+      "text": "Minzdrav recommends referral to a facility with appropriate resources when the cause of established chronic kidney disease cannot be determined locally.",
+      "quote": "отсутствия соответствующих ресурсов для определения этиологической причины развития ХБП в конкретном медицинском учреждении мы рекомендуем, чтобы пациент с этим диагнозом был направлен в медицинское учреждение, обладающее возможностями для проведения такой диагностики",
+      "source_id": "ru-specialist"
+    },
+    "ru_acute_route": {
+      "text": "Minzdrav lists a newly detected filtration rate below 30 mL/min/1.73 m² as an indication for emergency hospitalisation in its Russian pathway.",
+      "quote": "впервые выявленное снижение СКФ <30 мл/мин/1,73 м 2.",
+      "source_id": "ru-acute-route"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognition",
+      "title": "Look for kidney damage and establish how long it has been present",
+      "body": [
+        "Unexplained proteinuria on a urine strip is a reason to check creatinine-based estimated filtration and urine albumin-to-creatinine ratio. Look for prior results. Under Minzdrav guidance, persistence of kidney damage markers for at least 3 months establishes chronicity."
+      ],
+      "cite": [
+        "paired_tests",
+        "chronicity"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "acute",
+      "title": "Check newly reduced filtration for acute deterioration",
+      "body": [
+        "For a previously untested adult with estimated filtration below 60 mL/min/1.73 m², NICE repeats the result within 2 weeks. If the presentation suggests acute kidney injury, assess it promptly rather than waiting for routine repeat testing. The early repeat does not establish the 3-month chronicity requirement."
+      ],
+      "cite": [
+        "repeat_egfr",
+        "exclude_aki",
+        "chronicity"
+      ],
+      "checks": [
+        {
+          "id": "early-repeat",
+          "stem": "A previously untested adult has estimated filtration of 52 mL/min/1.73 m². What does NICE recommend for initial repeat testing?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Only once a year"
+            },
+            {
+              "key": "B",
+              "text": "Within 2 weeks"
+            },
+            {
+              "key": "C",
+              "text": "No further testing is needed"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The first low value needs an early repeat; chronicity is a separate question.",
+          "claim": "repeat_egfr"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "albumin",
+      "title": "Measure and confirm urine albumin",
+      "body": [
+        "Use the urine albumin-to-creatinine ratio to detect low-level proteinuria. NICE confirms an initial value from 3 to below 70 mg/mmol in a later early-morning sample. At 70 mg/mmol or more, a repeat is not needed to confirm that measurement; this is not a waiver of the chronicity requirement."
+      ],
+      "cite": [
+        "urine_ratio",
+        "urine_repeat",
+        "chronicity"
+      ],
+      "checks": [
+        {
+          "id": "repeat-albumin",
+          "stem": "The first urine albumin-to-creatinine ratio is 18 mg/mmol. How should it be confirmed under NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Repeat in a later early-morning urine sample"
+            },
+            {
+              "key": "B",
+              "text": "No repeat is needed for this result"
+            },
+            {
+              "key": "C",
+              "text": "Measure only serum albumin"
+            }
+          ],
+          "correct": "A",
+          "explanation": "An initial ratio of 18 mg/mmol is in the range NICE confirms with a later early-morning sample.",
+          "claim": "urine_repeat"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "classify",
+      "title": "Stage with filtration and albuminuria together",
+      "body": [
+        "After confirming chronic kidney disease, record both the filtration category and the albuminuria category. For example, an estimated filtration of 38 mL/min/1.73 m² is G3b in the NICE table, but the albuminuria category still affects risk."
+      ],
+      "cite": [
+        "stage",
+        "example_g3b"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "nice-referral",
+      "title": "Apply the NICE referral criteria in their own setting",
+      "body": [
+        "After considering patient preferences and comorbidities, refer when the four-variable Kidney Failure Risk Equation estimates a greater than 5% five-year risk of kidney replacement therapy. Other NICE triggers include urine albumin-to-creatinine ratio at least 70 mg/mmol unless due to diabetes and already appropriately treated, or above 30 mg/mmol with haematuria. These are selected triggers, not the entire list."
+      ],
+      "cite": [
+        "nice_failure_risk",
+        "nice_urine_referral"
+      ],
+      "checks": [
+        {
+          "id": "kidney-failure-risk",
+          "stem": "An adult with confirmed chronic kidney disease has a five-year kidney replacement therapy risk of 6% on the four-variable equation. What does this mean under NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "This is below the referral threshold"
+            },
+            {
+              "key": "B",
+              "text": "This alone proves acute kidney injury"
+            },
+            {
+              "key": "C",
+              "text": "The risk meets a specialist referral criterion"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Six percent exceeds the NICE five-year referral threshold of greater than 5%.",
+          "claim": "nice_failure_risk"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "minzdrav-referral",
+      "title": "Keep Minzdrav referral and emergency routing separate",
+      "body": [
+        "In Russia, Minzdrav recommends referring established chronic kidney disease to an equipped facility if local services cannot determine its cause. Separately, a newly detected filtration rate below 30 mL/min/1.73 m² is an emergency hospitalisation indication in that guideline. Do not interchange that acute pathway with the NICE long-term risk criterion."
+      ],
+      "cite": [
+        "ru_specialist",
+        "ru_acute_route"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "nephrology",
+  "source": {
+    "title": "Минздрав России: Хроническая болезнь почек",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_491488/7b10e97d75f4d7429162bdfc2994c0cd926ba367/",
+    "language": "ru",
+    "section": "1.1. Определение заболевания или состояния"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
