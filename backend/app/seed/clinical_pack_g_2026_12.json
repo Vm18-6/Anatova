@@ -1,0 +1,68 @@
+[
+  {
+    "concept": "urology-suspected-adolescent-testicular-torsion-emergency",
+    "subject": "urology",
+    "topic": "acute-scrotal-pain",
+    "skill": "Recognise possible testicular torsion and choose immediate specialist assessment",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {"title": "Минздрав России: Острые заболевания и травмы органов мошонки и полового члена у детей", "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=1014_1&op=GetClinrecPdf", "section": "2. Диагностика; 3. Лечение перекрута яичка", "version": "2025, 1014_1", "region": "RU", "evidence": "Suspected acute scrotal disease in a child needs urgent paediatric surgical assessment, with emergency treatment for torsion."},
+      {"title": "European Association of Urology: Paediatric Urology", "url": "https://uroweb.org/guidelines/paediatric-urology/chapter/acute-scrotum", "section": "8.2 and 8.3.2, Acute scrotum and testicular torsion", "version": "Live guideline chapter, reviewed December 2026", "region": "Europe", "evidence": "Suspected torsion is time-sensitive. Doppler ultrasound is useful but should not delay intervention; urgent surgical exploration is recommended for torsion."}
+    ],
+    "en": {
+      "stem": "A 15-year-old presents to a community clinic with sudden severe left scrotal pain that began two hours ago, accompanied by nausea. The left testis is high-riding and very tender. He has no dysuria, fever or reported trauma. There is no on-site ultrasound. What is the most appropriate next action?",
+      "options": ["Book outpatient Doppler ultrasound for the next day", "Arrange immediate emergency assessment by a paediatric surgical or urology team for suspected torsion", "Start oral antibiotics and review in two days", "Observe in the clinic until a change in the testicular position confirms the diagnosis"],
+      "explanation": "This presentation raises strong concern for testicular torsion, which can compromise blood flow and requires immediate specialist assessment. Doppler ultrasound may help through the emergency pathway but must not cause a delay. Do not wait for outpatient imaging or a trial of antibiotics when torsion is suspected."
+    },
+    "ru": {
+      "stem": "Подросток 15 лет обратился в поликлинику с внезапной сильной болью в левой половине мошонки, начавшейся два часа назад, и тошнотой. Левое яичко расположено высоко и резко болезненно. Дизурии, лихорадки и указаний на травму нет. УЗИ на месте недоступно. Какое действие наиболее обосновано?",
+      "options": ["Записать подростка на амбулаторное УЗИ с допплерографией на следующий день", "Немедленно направить подростка на экстренную оценку детским хирургом или урологом при подозрении на перекрут яичка", "Назначить антибиотик внутрь и повторный осмотр через два дня", "Наблюдать в поликлинике до изменения положения яичка, чтобы подтвердить диагноз"],
+      "explanation": "Картина заставляет подозревать перекрут яичка. Он может нарушить кровоснабжение и требует немедленной оценки специалистом. УЗИ с допплерографией может помочь в рамках экстренного обследования, но не должно задерживать помощь. При подозрении на перекрут нельзя ждать амбулаторного УЗИ или эффекта антибиотика."
+    }
+  },
+  {
+    "concept": "ent-childhood-acute-otitis-media-oral-analgesia",
+    "subject": "ent",
+    "topic": "otitis-and-hearing-loss",
+    "skill": "Offer appropriate pain relief for a child with acute otitis media",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {"title": "Минздрав России: Отит средний острый", "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=314_3&op=GetClinrecPdf", "section": "3.1. Консервативное лечение: купирование боли и лихорадки", "version": "2024, 314_3", "region": "RU", "evidence": "Treat pain and fever in children with an age-appropriate systemic analgesic, such as paracetamol or ibuprofen."},
+      {"title": "NICE NG91: Otitis media (acute)", "url": "https://www.nice.org.uk/guidance/ng91/chapter/recommendations", "section": "1.1.4, Managing acute otitis media", "version": "NG91, last updated 2022", "region": "UK", "evidence": "Offer paracetamol or ibuprofen for pain, using the appropriate dose for the child's age or weight."}
+    ],
+    "en": {
+      "stem": "A 7-year-old with acute otitis media has significant ear pain but is alert and drinking normally. There are no signs of a complication and no contraindications to paracetamol or ibuprofen. Which immediate measure is appropriate for pain relief regardless of the separate decision about antibiotics?",
+      "options": ["Offer oral paracetamol or ibuprofen in an age- or weight-appropriate dose", "Wait to provide pain relief until an antibiotic has taken effect", "Use aspirin as the usual first choice for pain in this child", "Use a nasal decongestant instead of an analgesic"],
+      "explanation": "Pain relief is part of treatment whether or not antibiotics are indicated. Use paracetamol or ibuprofen at an appropriate dose for the child. An antibiotic, when needed, does not replace prompt pain relief. Aspirin is not routine analgesia in children, and a nasal decongestant is not a substitute for analgesia."
+    },
+    "ru": {
+      "stem": "У ребёнка 7 лет с острым средним отитом сильно болит ухо. Сознание ясное, ребёнок пьёт как обычно. Признаков осложнений и противопоказаний к парацетамолу или ибупрофену нет. Какую меру для обезболивания следует предложить сразу, независимо от отдельного решения об антибиотике?",
+      "options": ["Дать парацетамол или ибупрофен внутрь в дозе, подходящей по возрасту или массе тела", "Отложить обезболивание до начала действия антибиотика", "Выбрать ацетилсалициловую кислоту как обычное средство первой линии у ребёнка", "Вместо анальгетика применить сосудосуживающее средство в нос"],
+      "explanation": "Обезболивание необходимо независимо от показаний к антибиотикам. Используют парацетамол или ибупрофен в подходящей для ребёнка дозе. Антибиотик, если он показан, не заменяет своевременное обезболивание. Ацетилсалициловую кислоту не используют как стандартный анальгетик у детей, а сосудосуживающее средство в нос не заменяет анальгетик."
+    }
+  },
+  {
+    "concept": "ophthalmology-acute-angle-closure-emergency-referral",
+    "subject": "ophthalmology",
+    "topic": "red-eye",
+    "skill": "Recognise an acute angle-closure presentation and arrange immediate ophthalmology care",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {"title": "Минздрав России: Глаукома первичная закрытоугольная", "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=631_2&op=GetClinrecPdf", "section": "1.6. Клиническая картина: острый приступ", "version": "2024, 631_2", "region": "RU", "evidence": "Acute angle closure can cause sudden eye pain, reduced vision, coloured haloes, nausea, corneal oedema and high intraocular pressure."},
+      {"title": "NICE CKS: Glaucoma", "url": "https://cks.nice.org.uk/topics/glaucoma/", "section": "Diagnosis and management, suspected acute angle closure", "version": "Last revised July 2025", "region": "UK", "evidence": "Recognise a painful red eye with associated visual and systemic symptoms and arrange immediate ophthalmology assessment when acute angle closure is suspected."}
+    ],
+    "en": {
+      "stem": "A 66-year-old presents with sudden severe pain in a red eye, blurred vision, coloured haloes around lights and nausea. The cornea looks hazy and the pupil is mid-dilated and poorly reactive. What is the most appropriate immediate action?",
+      "options": ["Reassure the patient that it is uncomplicated conjunctivitis", "Arrange a routine eye appointment in several weeks", "Treat as uncomplicated migraine and watch for resolution", "Arrange immediate emergency ophthalmology assessment for suspected acute angle closure"],
+      "explanation": "The combination of a painful red eye, blurred vision, haloes, corneal haze and a poorly reactive mid-dilated pupil suggests acute angle closure. This can raise intraocular pressure rapidly and threaten vision. Arrange emergency ophthalmology assessment rather than waiting for a routine appointment or treating it as conjunctivitis or migraine."
+    },
+    "ru": {
+      "stem": "У пациента 66 лет внезапно появились сильная боль и покраснение глаза, затуманивание зрения, радужные круги вокруг источников света и тошнота. Роговица выглядит мутной, зрачок умеренно расширен и слабо реагирует на свет. Какое действие необходимо предпринять немедленно?",
+      "options": ["Заверить пациента, что это неосложнённый конъюнктивит", "Записать пациента на плановый осмотр через несколько недель", "Лечить как неосложнённую мигрень и ждать исчезновения симптомов", "Немедленно направить пациента на экстренный осмотр офтальмологом при подозрении на острое закрытие угла передней камеры глаза"],
+      "explanation": "Сочетание боли и покраснения глаза, затуманивания зрения, радужных кругов, помутнения роговицы и слабой реакции умеренно расширенного зрачка позволяет заподозрить острое закрытие угла передней камеры. Внутриглазное давление может быстро повыситься, создавая угрозу зрению. Нужен экстренный осмотр офтальмологом, а не ожидание планового приёма или лечение как при конъюнктивите либо мигрени."
+    }
+  }
+]
