@@ -1,0 +1,316 @@
+{
+  "slug": "neonatal-jaundice",
+  "subject_slug": "pediatrics",
+  "topic_slug": "neonatal-jaundice",
+  "title": "Neonatal jaundice: age in hours, assessment and escalation",
+  "summary": "Measure bilirubin urgently on day one, select the correct gestational-age tool, and recognise prolonged jaundice and clues to cholestasis.",
+  "minutes": 10,
+  "sources": {
+    "measure-first": {
+      "title": "NICE CG98: Jaundice in newborn babies under 28 days",
+      "url": "https://www.nice.org.uk/guidance/CG98/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.10, visible jaundice in the first 24 hours"
+    },
+    "review-first": {
+      "title": "NICE CG98: Jaundice in newborn babies under 28 days",
+      "url": "https://www.nice.org.uk/guidance/CG98/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.12, urgent first-day medical review"
+    },
+    "ru-first": {
+      "title": "Минздрав России: Неонатальная желтуха",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_507173/981cecc1a741006c819cb01e953bb8243e887b68/",
+      "language": "ru",
+      "section": "2.3. Лабораторные диагностические исследования, комментарий о желтухе в первые 24 часа"
+    },
+    "serum": {
+      "title": "NICE CG98: Jaundice in newborn babies under 28 days",
+      "url": "https://www.nice.org.uk/guidance/CG98/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.15, when serum bilirubin is required"
+    },
+    "skin": {
+      "title": "NICE CG98: Jaundice in newborn babies under 28 days",
+      "url": "https://www.nice.org.uk/guidance/CG98/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.16, transcutaneous assessment after 24 hours"
+    },
+    "skin-to-serum": {
+      "title": "NICE CG98: Jaundice in newborn babies under 28 days",
+      "url": "https://www.nice.org.uk/guidance/CG98/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.16, when to confirm a transcutaneous result"
+    },
+    "hours": {
+      "title": "NICE CG98: Jaundice in newborn babies under 28 days",
+      "url": "https://www.nice.org.uk/guidance/CG98/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.13, interpretation by hours"
+    },
+    "threshold-example": {
+      "title": "NICE CG98: Jaundice in newborn babies under 28 days",
+      "url": "https://www.nice.org.uk/guidance/CG98/chapter/Recommendations",
+      "language": "en",
+      "section": "Threshold table, gestational age 38 weeks or more, 48-hour row; columns for phototherapy and exchange transfusion"
+    },
+    "total": {
+      "title": "NICE CG98: Jaundice in newborn babies under 28 days",
+      "url": "https://www.nice.org.uk/guidance/CG98/chapter/Recommendations",
+      "language": "en",
+      "section": "1.3.6, total rather than subtraction"
+    },
+    "prolonged": {
+      "title": "NICE CG98: Jaundice in newborn babies under 28 days",
+      "url": "https://www.nice.org.uk/guidance/CG98/chapter/Recommendations",
+      "language": "en",
+      "section": "1.7.1, prolonged jaundice, stool/urine and conjugated bilirubin"
+    },
+    "expert": {
+      "title": "NICE CG98: Jaundice in newborn babies under 28 days",
+      "url": "https://www.nice.org.uk/guidance/CG98/chapter/Recommendations",
+      "language": "en",
+      "section": "1.7.2, specialist advice"
+    },
+    "cholestasis": {
+      "title": "Минздрав России: Неонатальный холестаз",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_517910/3303e1af1fff1692d1ee4fe282b6cca8eaa7a3d7/",
+      "language": "ru",
+      "section": "2.1. Жалобы и анамнез, симптомы в дебюте"
+    },
+    "ru-scope": {
+      "language": "ru",
+      "url": "https://medvestnik.ru/cr/916_1.html",
+      "section": "1.1. Определение заболевания или состояния: исключения",
+      "title": "Минздрав России: Неонатальная желтуха"
+    }
+  },
+  "claims": {
+    "measure_first": {
+      "text": "Measure and record serum bilirubin urgently, within 2 hours, if jaundice is suspected or obvious in the first 24 hours of life.",
+      "quote": "In all babies with suspected or obvious jaundice in the first 24 hours of life, measure and record the serum bilirubin level urgently (within 2 hours). [2010]",
+      "source_id": "measure-first"
+    },
+    "review_first": {
+      "text": "Arrange urgent medical review as soon as possible and within 6 hours for jaundice in the first 24 hours, to exclude pathological causes.",
+      "quote": "Arrange a referral to ensure that an urgent medical review is conducted (as soon as possible and within 6 hours) for babies with suspected or obvious jaundice in the first 24 hours of life to exclude pathological causes of jaundice. [2010]",
+      "source_id": "review-first"
+    },
+    "ru_first": {
+      "text": "In its neonatal jaundice guideline scope, Minzdrav identifies jaundice in the first 24 hours as an indication for laboratory total and fractionated bilirubin.",
+      "quote": "Показания к стандартному лабораторному исследованию уровня общего билирубина в крови и исследованию уровня свободного и связанного билирубина в крови: всем новорожденным, при желтухе в первые 24 часа",
+      "source_id": "ru-first"
+    },
+    "serum": {
+      "text": "Use serum bilirubin in the first 24 hours of life or when gestational age is under 35 weeks.",
+      "quote": "Use serum bilirubin measurement for babies:\n\n- in the first 24 hours of life or\n- who have a gestational age of less than 35 weeks. [2016]",
+      "source_id": "serum"
+    },
+    "skin": {
+      "text": "At gestational age 35 weeks or more and postnatal age over 24 hours, NICE starts with transcutaneous bilirubin if the device is available, otherwise serum.",
+      "quote": "In babies who have a gestational age of 35 weeks or more and who are over 24 hours old:\n\n- use a transcutaneous bilirubinometer to measure the bilirubin level\n- if a transcutaneous bilirubinometer is not available, measure the serum bilirubin",
+      "source_id": "skin"
+    },
+    "skin_to_serum": {
+      "text": "Check a transcutaneous reading above 250 micromol/L with serum. Use serum at or above the relevant treatment threshold and for subsequent measurements.",
+      "quote": "if a transcutaneous bilirubinometer measurement indicates a bilirubin level greater than 250 micromol/litre, measure the serum bilirubin to check the result\n- use serum bilirubin measurement if bilirubin levels are at or above the relevant treatment thresholds for their age, and for all subsequent measurements.",
+      "source_id": "skin-to-serum"
+    },
+    "hours": {
+      "text": "Interpret bilirubin by postnatal age in hours and use the treatment threshold table or graph appropriate for the infant.",
+      "quote": "Interpret bilirubin levels according to the baby's postnatal age in hours and manage hyperbilirubinaemia according to the threshold table and the treatment threshold graphs. [2010]",
+      "source_id": "hours"
+    },
+    "threshold_example": {
+      "text": "At 48 hours and gestational age 38 weeks or more, the NICE table shows greater than 250 micromol/L for phototherapy and greater than 450 micromol/L for exchange transfusion.",
+      "quote": "Consensus‑based bilirubin thresholds for management of babies 38 weeks or more gestational age with hyperbilirubinaemia\n\nNote that there is variability between assays from different manufacturers in reported bilirubin measurement. Healthcare professionals should consult their local pathology laboratory when interpreting threshold tables.\n\n| Age (hours) | Bilirubin measurement (micromol/litre) | |\n| --- | --- | --- |\n| 0 | >100 | >100 |\n| 6 | >125 | >150 |\n| 12 | >150 | >200 |\n| 18 | >175 | >250 |\n| 24 | >200 | >300 |\n| 30 | >212 | >350 |\n| 36 | >225 | >400 |\n| 42 | >237 | >450 |\n| 48 | >250 | >450 |\n| 54 | >262 | >450 |\n| 60 | >275 | >450 |\n| 66 | >287 | >450 |\n| 72 | >300 | >450 |\n| 78 | >312 | >450 |\n| 84 | >325 | >450 |\n| 90 | >337 | >450 |\n| 96+ | >350 | >450 |\n| Action | Start phototherapy | Perform an exchange transfusion unless the bilirubin level falls below threshold while the treatment is being prepared |",
+      "source_id": "threshold-example"
+    },
+    "total": {
+      "text": "Do not subtract conjugated bilirubin from total serum bilirubin when applying management thresholds.",
+      "quote": "Do not subtract conjugated bilirubin from total serum bilirubin when making decisions about the management of hyperbilirubinaemia",
+      "source_id": "total"
+    },
+    "prolonged": {
+      "text": "For jaundice lasting more than 14 days at gestational age 37 weeks or more, or more than 21 days before 37 weeks, NICE checks for pale stools or dark urine and measures conjugated bilirubin.",
+      "quote": "In babies with a gestational age of 37 weeks or more with jaundice lasting more than 14 days, and in babies with a gestational age of less than 37 weeks and jaundice lasting more than 21 days: \n\n- look for pale chalky stools and/or dark urine that stains the nappy\n- measure the conjugated bilirubin",
+      "source_id": "prolonged"
+    },
+    "expert": {
+      "text": "NICE advises following expert advice for conjugated bilirubin above 25 micromol/L because it can indicate serious liver disease.",
+      "quote": "Follow expert advice about care for babies with a conjugated bilirubin level greater than 25 micromol/litre because this may indicate serious liver disease.",
+      "source_id": "expert"
+    },
+    "cholestasis": {
+      "text": "The Minzdrav neonatal cholestasis guideline asks about the onset of jaundice, pale stools and liver or spleen enlargement.",
+      "quote": "у пациентов с синдромом холестаза в дебюте следует отметить сроки появления желтухи, обесцвеченного стула, гепатомегалии и спленомегалии.",
+      "source_id": "cholestasis"
+    },
+    "ru_exclusions": {
+      "source_id": "ru-scope",
+      "text": "The Russian neonatal jaundice guideline excludes jaundice due to isoimmunisation and jaundice related to preterm birth before 35 weeks’ gestation.",
+      "quote": "Неонатальная желтуха (за исключением желтухи, обусловленной изоиммунизацией и преждевременным родоразрешением на сроках беременности менее 35 недель)"
+    }
+  },
+  "steps": [
+    {
+      "id": "first-day",
+      "title": "First-day jaundice needs urgent assessment",
+      "body": [
+        "Record the baby’s age in hours. For suspected or obvious jaundice in the first 24 hours, NICE recommends serum bilirubin within 2 hours and urgent medical review as soon as possible and within 6 hours. The Minzdrav neonatal jaundice guideline also flags first-day jaundice for laboratory total and fractionated bilirubin in its own scope. The NICE time targets are not Russian time targets."
+      ],
+      "cite": [
+        "measure_first",
+        "review_first",
+        "ru_first",
+        "hours",
+        "ru_exclusions"
+      ],
+      "checks": [
+        {
+          "id": "first-24-hours",
+          "stem": "A newborn looks jaundiced at 14 hours of life. What is the NICE timing for bilirubin measurement?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Measure by skin at the next routine visit"
+            },
+            {
+              "key": "B",
+              "text": "Measure serum bilirubin within 2 hours"
+            },
+            {
+              "key": "C",
+              "text": "Wait until 24 hours of life"
+            }
+          ],
+          "correct": "B",
+          "explanation": "First-day jaundice requires urgent serum measurement, even when the baby otherwise looks well.",
+          "claim": "measure_first"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "sample",
+      "title": "Choose serum or transcutaneous bilirubin by age",
+      "body": [
+        "Use serum in the first day or below 35 weeks’ gestation. At 35 weeks or more and over 24 hours of age, NICE starts with transcutaneous bilirubin when available. Confirm a transcutaneous value above 250 micromol/L in serum. At or above the relevant treatment threshold, use serum and continue subsequent measurements with serum."
+      ],
+      "cite": [
+        "serum",
+        "skin",
+        "skin_to_serum"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "chart",
+      "title": "Match the threshold to postnatal and gestational age",
+      "body": [
+        "Read the age in hours against the relevant gestational-age graph or table. The NICE threshold table is for gestational age 38 weeks or more; its 48-hour phototherapy threshold is greater than 250 micromol/L, distinct from its exchange transfusion threshold. Do not transfer that example to a baby with a different age or gestation."
+      ],
+      "cite": [
+        "hours",
+        "threshold_example"
+      ],
+      "checks": [
+        {
+          "id": "apply-threshold",
+          "stem": "A baby born at 39 weeks has total serum bilirubin 270 micromol/L at 48 hours. How does this compare with the NICE table for this exact age and gestation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It exceeds the phototherapy threshold but not the exchange transfusion threshold"
+            },
+            {
+              "key": "B",
+              "text": "It is below the phototherapy threshold"
+            },
+            {
+              "key": "C",
+              "text": "It exceeds both treatment thresholds"
+            }
+          ],
+          "correct": "A",
+          "explanation": "At 48 hours in this ≥38-week table, the thresholds are above 250 and above 450 micromol/L, respectively.",
+          "claim": "threshold_example"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "total",
+      "title": "Use total serum bilirubin at treatment thresholds",
+      "body": [
+        "Do not subtract the conjugated fraction when comparing total serum bilirubin with hyperbilirubinaemia treatment thresholds. Assess conjugated bilirubin separately if prolonged jaundice or cholestasis is the question."
+      ],
+      "cite": [
+        "total",
+        "prolonged"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "prolonged",
+      "title": "Give prolonged jaundice a separate work-up",
+      "body": [
+        "NICE uses the prolonged jaundice pathway after 14 days for babies born at 37 weeks or more, and after 21 days for those born before 37 weeks. Examine for pale chalky stools or dark urine that stains the nappy, and measure conjugated bilirubin."
+      ],
+      "cite": [
+        "prolonged"
+      ],
+      "checks": [
+        {
+          "id": "prolonged-jaundice",
+          "stem": "A baby born at 39 weeks is still jaundiced at age 17 days. What is part of the NICE prolonged jaundice assessment?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait until the jaundice has lasted more than 21 days before assessing it"
+            },
+            {
+              "key": "B",
+              "text": "Measure only transcutaneous bilirubin"
+            },
+            {
+              "key": "C",
+              "text": "Check stool and urine colour and measure conjugated bilirubin"
+            }
+          ],
+          "correct": "C",
+          "explanation": "For babies born at 37 weeks or more, jaundice lasting over 14 days triggers a separate assessment including conjugated bilirubin.",
+          "claim": "prolonged"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "cholestasis",
+      "title": "Recognise a possible cholestatic pattern",
+      "body": [
+        "The Minzdrav cholestasis guideline asks when jaundice and pale stools began and notes enlargement of the liver or spleen. In the NICE prolonged jaundice pathway, conjugated bilirubin above 25 micromol/L warrants expert advice because serious liver disease is possible. Do not use a phototherapy threshold to decide whether to investigate cholestasis."
+      ],
+      "cite": [
+        "cholestasis",
+        "expert",
+        "total"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "paediatrics",
+  "source": {
+    "title": "Минздрав России: Неонатальная желтуха",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_507173/981cecc1a741006c819cb01e953bb8243e887b68/",
+    "language": "ru",
+    "section": "2.3. Лабораторные диагностические исследования, комментарий о желтухе в первые 24 часа"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
