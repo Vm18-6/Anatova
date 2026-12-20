@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "severe-hypertension-new-confusion-same-day-referral",
+    "subject": "cardiology",
+    "topic": "hypertension",
+    "skill": "Recognise same-day assessment when severe clinic hypertension accompanies signs of acute organ involvement",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "NICE NG136: Hypertension in adults",
+        "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+        "region": "UK",
+        "version": "NG136",
+        "section": "1.5.2, same-day assessment",
+        "evidence": "Refer people for specialist assessment, carried out on the same day, if they have a clinic blood pressure of 180/120 mmHg and higher with: signs of retinal haemorrhage or papilloedema ( accelerated hypertension ) or life-threatening symptoms such as new onset confusion, chest pain, signs of heart failure, or acute kidney injury."
+      },
+      {
+        "title": "Минздрав России: Артериальная гипертензия у взрослых",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-arterialnaia-gipertenziia-u-vzroslykh-odobreny/klinicheskie-rekomendatsii/3/3.7/",
+        "region": "RU",
+        "version": "Minzdrav adult hypertension",
+        "section": "3.7. Неотложные состояния при артериальной гипертензии: гипертонический криз",
+        "evidence": "Гипертонический криз (ГК) - состояние, при котором значительное повышение АД ассоциируется с острым поражением органов-мишеней, нередко жизнеугрожающим, требующее немедленных квалифицированных действий"
+      }
+    ],
+    "en": {
+      "stem": "An adult has a confirmed clinic blood pressure of 188/122 mmHg and new confusion. What is the appropriate disposition under NICE?",
+      "options": [
+        "Arrange urgent specialist assessment on the same day",
+        "Use home readings for a week before deciding whether the confusion matters",
+        "Repeat in clinic within seven days without assessing the acute symptom",
+        "Schedule routine ambulatory monitoring and defer review until reporting"
+      ],
+      "explanation": "NICE requests same-day specialist assessment when severe clinic hypertension is accompanied by new confusion, other life-threatening features, or retinal haemorrhage or papilloedema. Minzdrav distinguishes hypertensive crisis from a high reading alone by acute target organ damage requiring immediate care."
+    },
+    "ru": {
+      "stem": "У взрослого подтверждено артериальное давление в кабинете 188/122 мм рт. ст., появилась спутанность сознания. Какая тактика соответствует NICE?",
+      "options": [
+        "Организовать срочную оценку специалистом в тот же день",
+        "В течение недели измерять давление дома и лишь затем оценить спутанность сознания",
+        "Повторить измерение в кабинете в течение семи дней без оценки нового симптома",
+        "Назначить плановое суточное мониторирование и отложить осмотр до результатов"
+      ],
+      "explanation": "NICE рекомендует оценку специалистом в тот же день при тяжёлой гипертензии и впервые возникшей спутанности сознания, других опасных признаках, кровоизлиянии в сетчатку или отёке диска зрительного нерва. По определению Минздрава, при кризе высокое давление сопровождается острым поражением органов-мишеней и требует неотложной помощи."
+    }
+  },
+  {
+    "concept": "gastroenteritis-child-persistent-shock-after-first-bolus",
+    "subject": "pediatrics",
+    "topic": "childhood-diarrhoea-and-dehydration",
+    "skill": "Reassess persistent shock after the first bolus and consider other causes while continuing emergency care",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "NICE CG84: Diarrhoea and vomiting caused by gastroenteritis in under 5s",
+        "url": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations",
+        "region": "UK",
+        "version": "CG84",
+        "section": "1.3.3.3, shock after the first bolus",
+        "evidence": "If a child remains shocked after the first rapid intravenous infusion:\n\n- immediately give another rapid intravenous infusion of 10 ml/kg of 0.9% sodium chloride solution and\n- consider possible causes of shock other than dehydration."
+      },
+      {
+        "title": "Минздрав России: Вирусные кишечные инфекции (гастроэнтериты) у детей",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-virusnye-kishechnye-infektsii-gastroenterity-u/klinicheskie-rekomendatsii/3/3.1/",
+        "region": "RU",
+        "version": "Minzdrav paediatric viral gastroenteritis",
+        "section": "3.1. Консервативное лечение, оральная регидратация",
+        "evidence": "Рекомендуется назначение оральной регидратации с целью восстановления водно-электролитного баланса с использованием пероральных солевых составов для регидратации (с учетом возраста детей, массы тела и степени дегидратации)"
+      }
+    ],
+    "en": {
+      "stem": "A two-year-old with suspected gastroenteritis was given the first clinician-directed IV bolus for shock in hospital. The child still has weak peripheral pulses and prolonged capillary refill. What is the next step in the NICE gastroenteritis pathway?",
+      "options": [
+        "Change to routine oral rehydration and recheck in four hours",
+        "Assume dehydration is the only possible cause and stop reassessing",
+        "Wait until shock has resolved on its own before considering IV treatment again",
+        "Give the next rapid IV bolus as specified by the shock pathway and consider other causes of shock"
+      ],
+      "explanation": "The NICE shock pathway calls for a further rapid bolus and consideration of causes other than dehydration if shock persists after the first. The Russian paediatric viral gastroenteritis recommendation for oral rehydration does not replace emergency shock care."
+    },
+    "ru": {
+      "stem": "Двухлетнему ребёнку с подозрением на гастроэнтерит в стационаре ввели первый внутривенный болюс для лечения шока. Периферический пульс остаётся слабым, наполнение капилляров замедлено. Каков следующий шаг по алгоритму NICE?",
+      "options": [
+        "Перейти на обычную пероральную регидратацию и повторно оценить ребёнка через четыре часа",
+        "Считать обезвоживание единственной причиной и прекратить оценку",
+        "Дождаться самостоятельного разрешения шока перед решением о повторной инфузии",
+        "Быстро ввести следующий внутривенный болюс по алгоритму шока и оценить другие возможные причины"
+      ],
+      "explanation": "Если после первого болюса шок сохраняется, NICE предусматривает ещё один быстрый болюс и поиск других причин, кроме обезвоживания. Российская рекомендация по оральной регидратации при вирусном гастроэнтерите у детей не заменяет неотложную помощь при шоке."
+    }
+  },
+  {
+    "concept": "new-egfr-below-thirty-minzdrav-emergency-route",
+    "subject": "nephrology-electrolytes",
+    "topic": "chronic-kidney-disease",
+    "skill": "Distinguish newly detected low filtration requiring the Minzdrav emergency route from routine follow-up of established CKD",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Хроническая болезнь почек у взрослых, 2024",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=469_3&op=GetClinrecPdf",
+        "region": "RU",
+        "version": "Minzdrav adult CKD 2024, 469_3",
+        "section": "6. Организация оказания медицинской помощи, основные показания к экстренной госпитализации",
+        "evidence": "впервые выявленное снижение СКФ <30 мл/мин/1,73 м 2."
+      },
+      {
+        "title": "NICE NG203: Chronic kidney disease: assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations",
+        "region": "UK",
+        "version": "NG203",
+        "section": "1.3.4, new reduced GFR",
+        "evidence": "In adults with a new finding of reduced GFR, repeat the GFR within 2 weeks to exclude causes of acute deterioration of GFR. For example, acute kidney injury"
+      }
+    ],
+    "en": {
+      "stem": "An adult in a Russian care setting has a newly detected filtration rate of 24 mL/min/1.73 m² and no prior renal results. What action fits Minzdrav section 6 for this first detection?",
+      "options": [
+        "Wait three months to confirm chronicity before arranging assessment",
+        "Treat the first result as proof of established chronic kidney disease and book routine follow-up",
+        "Use the emergency hospitalisation pathway and assess for acute deterioration",
+        "Use the NICE five-year risk equation as the admission criterion"
+      ],
+      "explanation": "The Russian CKD guideline lists a newly detected filtration rate below 30 mL/min/1.73 m² among indications for emergency hospitalisation. This first result does not prove chronicity. NICE also advises assessing whether a newly low GFR reflects acute deterioration."
+    },
+    "ru": {
+      "stem": "У взрослого в России впервые выявлена СКФ 24 мл/мин/1,73 м². Предыдущих анализов функции почек нет. Какое действие соответствует разделу 6 рекомендаций Минздрава для впервые выявленного снижения?",
+      "options": [
+        "Подождать три месяца, чтобы подтвердить хронический характер, и только затем организовать обследование",
+        "Считать первый результат доказательством хронической болезни почек и назначить плановый осмотр",
+        "Использовать алгоритм экстренной госпитализации и оценить возможное острое ухудшение",
+        "Использовать формулу пятилетнего риска NICE как критерий госпитализации"
+      ],
+      "explanation": "Российские рекомендации относят впервые выявленную СКФ ниже 30 мл/мин/1,73 м² к показаниям для экстренной госпитализации. Первый результат не доказывает хронический характер. NICE также рекомендует исключить острое ухудшение при впервые выявленном снижении СКФ."
+    }
+  }
+]
