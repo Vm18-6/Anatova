@@ -1,0 +1,328 @@
+{
+  "slug": "gestational-diabetes",
+  "subject_slug": "obstetrics-gynaecology",
+  "topic_slug": "gestational-diabetes",
+  "title": "Gestational diabetes: testing and initial management",
+  "summary": "Compare who is tested, how to read the glucose tolerance test and how to start treatment under NICE and Russian guidance.",
+  "minutes": 10,
+  "sources": {
+    "nice-risk": {
+      "title": "NICE NG3: Diabetes in pregnancy",
+      "url": "https://www.nice.org.uk/guidance/ng3/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.7, testing with risk factors other than previous GDM"
+    },
+    "nice-previous": {
+      "title": "NICE NG3: Diabetes in pregnancy",
+      "url": "https://www.nice.org.uk/guidance/ng3/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.6, previous GDM, earlier testing or monitoring"
+    },
+    "nice-cutoff": {
+      "title": "NICE NG3: Diabetes in pregnancy",
+      "url": "https://www.nice.org.uk/guidance/ng3/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.8, diagnostic thresholds"
+    },
+    "ru-first": {
+      "title": "Минздрав России: Гестационный сахарный диабет, КР 841_1 (2024)",
+      "url": "https://medinternet.ru/clinical_recommendations/gestatsionnyj-saharnyj-diabet",
+      "language": "ru",
+      "section": "2.3. Лабораторные диагностические исследования, при первом обращении"
+    },
+    "ru-screen": {
+      "title": "Минздрав России: Гестационный сахарный диабет, КР 841_1 (2024)",
+      "url": "https://medinternet.ru/clinical_recommendations/gestatsionnyj-saharnyj-diabet",
+      "language": "ru",
+      "section": "2.3. Лабораторные диагностические исследования, ПГТТ в 24–28 недель"
+    },
+    "ru-cutoff": {
+      "title": "Минздрав России: Гестационный сахарный диабет, КР 841_1 (2024)",
+      "url": "https://medinternet.ru/clinical_recommendations/gestatsionnyj-saharnyj-diabet",
+      "language": "ru",
+      "section": "2.3. Лабораторные диагностические исследования, таблица порогов ПГТТ"
+    },
+    "nice-life": {
+      "title": "NICE NG3: Diabetes in pregnancy",
+      "url": "https://www.nice.org.uk/guidance/ng3/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.18, diet and exercise trial at fasting glucose below 7"
+    },
+    "ru-life": {
+      "title": "Минздрав России: Гестационный сахарный диабет, КР 841_1 (2024)",
+      "url": "https://medinternet.ru/clinical_recommendations/gestatsionnyj-saharnyj-diabet",
+      "language": "ru",
+      "section": "3.1. Консервативное лечение, питание и активность"
+    },
+    "ru-monitor": {
+      "title": "Минздрав России: Гестационный сахарный диабет, КР 841_1 (2024)",
+      "url": "https://medinternet.ru/clinical_recommendations/gestatsionnyj-saharnyj-diabet",
+      "language": "ru",
+      "section": "3.2. Контроль уровня глюкозы, ежедневный самоконтроль"
+    },
+    "nice-met": {
+      "title": "NICE NG3: Diabetes in pregnancy",
+      "url": "https://www.nice.org.uk/guidance/ng3/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.19, metformin after one to two weeks if above targets"
+    },
+    "nice-immediate": {
+      "title": "NICE NG3: Diabetes in pregnancy",
+      "url": "https://www.nice.org.uk/guidance/ng3/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.22, immediate insulin pathway at high fasting glucose"
+    },
+    "ru-insulin": {
+      "title": "Минздрав России: Гестационный сахарный диабет, КР 841_1 (2024)",
+      "url": "https://medinternet.ru/clinical_recommendations/gestatsionnyj-saharnyj-diabet",
+      "language": "ru",
+      "section": "3.3. Инсулинотерапия, нецелевые значения в течение 1–2 недель"
+    },
+    "nice-exception": {
+      "title": "NICE NG3: Diabetes in pregnancy",
+      "url": "https://www.nice.org.uk/guidance/ng3/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.23: earlier insulin consideration with complications"
+    },
+    "nice-insulin-alt": {
+      "title": "NICE NG3: Diabetes in pregnancy",
+      "url": "https://www.nice.org.uk/guidance/ng3/chapter/recommendations",
+      "language": "en",
+      "section": "1.2.20 and 1.2.21: when to offer insulin"
+    }
+  },
+  "claims": {
+    "nice_risk": {
+      "text": "NICE offers a 75 g two-hour oral glucose tolerance test at 24–28 weeks when other GDM risk factors are present.",
+      "quote": "Offer women with any of the other risk factors for gestational diabetes (see recommendation 1.2.2) a 75-g 2‑hour OGTT at 24 to 28 weeks. [2015]",
+      "source_id": "nice-risk"
+    },
+    "nice_previous": {
+      "text": "After previous GDM, NICE offers early self-monitoring or a 75 g two-hour test soon after booking, with repeat testing at 24–28 weeks if the early test is normal.",
+      "quote": "early self‑monitoring of blood glucose or\n- a 75-g 2‑hour OGTT as soon as possible after booking (whether in the first or second trimester), and a further 75-g 2‑hour OGTT at 24 to 28 weeks if the results of the first OGTT are normal.",
+      "source_id": "nice-previous"
+    },
+    "nice_cutoff": {
+      "text": "NICE diagnoses GDM with fasting plasma glucose ≥5.6 mmol/L or two-hour plasma glucose ≥7.8 mmol/L.",
+      "quote": "Diagnose gestational diabetes if the woman has either:\n\n- a fasting plasma glucose level of 5.6 mmol/litre or above or\n- a 2‑hour plasma glucose level of 7.8 mmol/litre or above.",
+      "source_id": "nice-cutoff"
+    },
+    "ru_first": {
+      "text": "Russian guidance recommends fasting venous plasma glucose at first contact between about 6–7 and 24 weeks.",
+      "quote": "Рекомендуется исследование уровня глюкозы в крови (венозной плазмы) натощак при первом обращении беременной к врачу любой специальности (врачу-акушеру-гинекологу, врачу-терапевту, врачу общей практики) начиная с 6-7 до 24 недели",
+      "source_id": "ru-first"
+    },
+    "ru_screen": {
+      "text": "Russian guidance recommends a 24–28 week OGTT for pregnant women without pregestational diabetes when early testing found no glucose disorder or was not done.",
+      "quote": "Рекомендуется проведение ПГТТ между 24-й и 28-й неделями всем беременным женщинам без прегестационного СД, у которых не было выявлено нарушение углеводного обмена в первой половине беременности или не проводилось обследование на ранних сроках беременности для выявления ГСД",
+      "source_id": "ru-screen"
+    },
+    "ru_cutoff": {
+      "text": "Russian GDM thresholds are fasting venous plasma glucose ≥5.1 but <7.0 mmol/L, one hour ≥10.0, or two hours ≥8.5 but <11.1.",
+      "quote": "| Натощак | ≥ 5,1, но < 7,0 |\n| Через 1 час | ≥ 10,0 |\n| Через 2 часа | ≥ 8,5, но < 11,1 |",
+      "source_id": "ru-cutoff"
+    },
+    "nice_life": {
+      "text": "NICE offers a trial of diet and exercise if fasting plasma glucose at GDM diagnosis is below 7 mmol/L.",
+      "quote": "For women with gestational diabetes who have a fasting plasma glucose level below 7 mmol/litre at diagnosis, offer a trial of diet and exercise changes. [2015]",
+      "source_id": "nice-life"
+    },
+    "ru_life": {
+      "text": "Russia recommends nutrition and physical activity changes for all pregnant women with GDM.",
+      "quote": "- Рекомендуется модификация образа жизни (изменение режима питания и физической активности) всем беременным с ГСД для профилактики акушерских и перинатальных осложнений [39].",
+      "source_id": "ru-life"
+    },
+    "ru_monitor": {
+      "text": "Russia recommends daily glucose self-monitoring through the rest of pregnancy for all women with GDM.",
+      "quote": "- Рекомендуется проведение ежедневного самоконтроля гликемии до конца беременности всем беременным женщинами с ГСД для оценки компенсации углеводного обмена [45-49].",
+      "source_id": "ru-monitor"
+    },
+    "nice_met": {
+      "text": "Under NICE, offer metformin if glucose targets are not met after one to two weeks of diet and exercise changes.",
+      "quote": "If blood glucose targets are not met with diet and exercise changes within 1 to 2 weeks, offer metformin. [2015]",
+      "source_id": "nice-met"
+    },
+    "nice_immediate": {
+      "text": "At fasting glucose ≥7.0 mmol/L when GDM is diagnosed in the NICE pathway, offer immediate insulin with or without metformin, plus diet and exercise changes.",
+      "quote": "For women with gestational diabetes who have a fasting plasma glucose level of 7.0 mmol/litre or above at diagnosis, offer: \n\n- immediate treatment with insulin, with or without metformin and\n- diet and exercise changes.",
+      "source_id": "nice-immediate"
+    },
+    "ru_insulin": {
+      "text": "Russian guidance recommends insulin when two or more monitored glucose values are above target over one to two weeks despite following diet and exercise guidance.",
+      "quote": "Рекомендуется инсулинотерапия при невозможности достижения целевых показателей гликемии (два и более нецелевых значений гликемии при соблюдении рекомендаций по диетотерапии и физической активности) в течение 1-2 недель самоконтроля",
+      "source_id": "ru-insulin"
+    },
+    "nice_exception": {
+      "source_id": "nice-exception",
+      "text": "At a fasting value of 6.0 to 6.9 mmol/L with complications such as macrosomia or hydramnios, NICE considers immediate insulin with or without metformin plus diet and exercise changes.",
+      "quote": "For women with gestational diabetes who have a fasting plasma glucose level of between 6.0 and 6.9 mmol/litre and complications such as macrosomia or hydramnios, consider:\n\n- immediate treatment with insulin, with or without metformin and\n- diet and exercise changes."
+    },
+    "nice_insulin_alt": {
+      "source_id": "nice-insulin-alt",
+      "text": "NICE offers insulin if metformin is contraindicated or unacceptable, and also when lifestyle changes plus metformin do not meet glucose targets.",
+      "quote": "If metformin is contraindicated or unacceptable to the woman, offer insulin. [2015]\n\n##### 1.2.21\n\nIf blood glucose targets are not met with diet and exercise changes plus metformin, offer insulin as well."
+    }
+  },
+  "steps": [
+    {
+      "id": "nice-screen",
+      "title": "Use risk-based testing in the NICE pathway",
+      "body": [
+        "NICE uses a 75 g, two-hour oral glucose tolerance test (OGTT) at 24–28 weeks when risk factors are present other than previous gestational diabetes. After previous gestational diabetes, offer early glucose self-monitoring or an early OGTT and repeat at 24–28 weeks if the early test is normal."
+      ],
+      "cite": [
+        "nice_risk",
+        "nice_previous"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "ru-screen",
+      "title": "Use early fasting testing and then the Russian OGTT pathway",
+      "body": [
+        "The Russian guideline starts with fasting venous plasma glucose at first contact from about 6–7 through 24 weeks. A 24–28 week OGTT is recommended in women without pregestational diabetes when early assessment found no glucose disorder or was not done."
+      ],
+      "cite": [
+        "ru_first",
+        "ru_screen"
+      ],
+      "checks": [
+        {
+          "id": "ru-screen",
+          "stem": "In the Russian pathway, there is no pregestational diabetes and early assessment did not find a glucose disorder. When is the standard OGTT window?",
+          "options": [
+            {
+              "key": "A",
+              "text": "After delivery only"
+            },
+            {
+              "key": "B",
+              "text": "24–28 weeks"
+            },
+            {
+              "key": "C",
+              "text": "There is never a reason to test after a normal early result"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Normal early testing does not remove the recommendation for an OGTT at 24–28 weeks.",
+          "claim": "ru_screen"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "diagnose",
+      "title": "Read the result using the threshold set that applies",
+      "body": [
+        "NICE diagnoses GDM if fasting plasma glucose is at least 5.6 mmol/L or the two-hour value is at least 7.8 mmol/L. The Russian GDM table uses venous glucose of 5.1 to below 7.0 fasting, at least 10.0 at one hour, or 8.5 to below 11.1 at two hours. Do not move cutoffs between pathways."
+      ],
+      "cite": [
+        "nice_cutoff",
+        "ru_cutoff"
+      ],
+      "checks": [
+        {
+          "id": "nice-threshold",
+          "stem": "A 75 g OGTT gives fasting glucose 5.3 and two-hour glucose 8.0 mmol/L. Does this meet the cited NICE GDM criterion?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, the two-hour result meets the NICE threshold"
+            },
+            {
+              "key": "B",
+              "text": "No, NICE requires both values to be elevated"
+            },
+            {
+              "key": "C",
+              "text": "It cannot be assessed without a one-hour result under NICE"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Either a fasting value at least 5.6 or a two-hour value at least 7.8 is sufficient under NICE.",
+          "claim": "nice_cutoff"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "initial",
+      "title": "Start lifestyle advice and agree on glucose monitoring",
+      "body": [
+        "NICE generally offers a diet and exercise trial when fasting glucose at diagnosis is below 7.0 mmol/L. Russian guidance advises nutrition and exercise changes for all women with GDM and daily glucose self-monitoring through pregnancy. Keep monitoring targets separate from diagnostic cutoffs.",
+        "Check the exception for fasting glucose of 6.0 to 6.9 mmol/L with complications before applying the less-than-7.0 pathway."
+      ],
+      "cite": [
+        "nice_life",
+        "ru_life",
+        "ru_monitor",
+        "nice_exception"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "nice-med",
+      "title": "Escalate within the NICE pathway",
+      "body": [
+        "If targets are not reached after one to two weeks of diet and exercise, NICE offers metformin. The NICE pathway is different when fasting glucose at diagnosis is at least 7.0 mmol/L: offer immediate insulin with or without metformin plus lifestyle changes."
+      ],
+      "cite": [
+        "nice_met",
+        "nice_immediate",
+        "nice_exception",
+        "nice_insulin_alt"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "ru-med",
+      "title": "Keep Russian insulin escalation separate",
+      "body": [
+        "In the Russian guideline, two or more non-target glucose values during one to two weeks of monitoring despite recommended nutrition and activity support starting insulin. This recommendation is distinct from the NICE metformin step."
+      ],
+      "cite": [
+        "ru_insulin",
+        "nice_met"
+      ],
+      "checks": [
+        {
+          "id": "ru-insulin",
+          "stem": "Despite following nutrition and activity advice, a patient has several non-target glucose readings over two weeks of monitoring. What does the Russian guideline recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Do not revisit treatment until after delivery"
+            },
+            {
+              "key": "B",
+              "text": "Apply the NICE metformin step as a Russian rule"
+            },
+            {
+              "key": "C",
+              "text": "Start insulin therapy under the Russian pathway"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The Russian guideline uses persistent non-target readings despite lifestyle measures to trigger insulin therapy.",
+          "claim": "ru_insulin"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "obstetrics and gynaecology",
+  "source": {
+    "title": "Минздрав России: Гестационный сахарный диабет, КР 841_1 (2024)",
+    "url": "https://medinternet.ru/clinical_recommendations/gestatsionnyj-saharnyj-diabet",
+    "language": "ru",
+    "section": "2.3. Лабораторные диагностические исследования, при первом обращении"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

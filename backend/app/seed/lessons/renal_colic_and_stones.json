@@ -1,0 +1,316 @@
+{
+  "slug": "renal-colic-and-stones",
+  "subject_slug": "urology",
+  "topic_slug": "renal-colic-and-stones",
+  "title": "Suspected renal colic in adults",
+  "summary": "Choose initial imaging and pain relief, and recognise when infection or anuria makes obstruction an emergency.",
+  "minutes": 10,
+  "sources": {
+    "nice-ct": {
+      "title": "NICE NG118: Renal and ureteric stones",
+      "url": "https://www.nice.org.uk/guidance/ng118/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.1, adult urgent imaging and pregnancy exception"
+    },
+    "ru-ct": {
+      "title": "Минздрав России: Почечная колика, инструментальная диагностика",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_493010/2c469693bd67c9e70ae7d474360dc1e3524b00b5/",
+      "language": "ru",
+      "section": "2.4. Инструментальные диагностические исследования, бесконтрастная КТ"
+    },
+    "ea-confirm": {
+      "title": "EAU Guidelines on Urolithiasis",
+      "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+      "language": "en",
+      "section": "3.3.1, acute flank pain, CT after ultrasound"
+    },
+    "ea-immediate": {
+      "title": "EAU Guidelines on Urolithiasis",
+      "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+      "language": "en",
+      "section": "3.3.1, immediate imaging indications"
+    },
+    "nice-nsaid": {
+      "title": "NICE NG118: Renal and ureteric stones",
+      "url": "https://www.nice.org.uk/guidance/ng118/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.1, first-line analgesia"
+    },
+    "nice-para": {
+      "title": "NICE NG118: Renal and ureteric stones",
+      "url": "https://www.nice.org.uk/guidance/ng118/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.2, intravenous paracetamol if NSAID unsuitable or insufficient"
+    },
+    "ru-nsaid": {
+      "title": "Минздрав России: Почечная колика, медикаментозное лечение",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_493010/1c79439d698c5ce65932266985b6c2737674ba7b/",
+      "language": "ru",
+      "section": "3.1.1. Медикаментозное лечение, НПВП"
+    },
+    "ru-alt": {
+      "title": "Минздрав России: Почечная колика, медикаментозное лечение",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_493010/1c79439d698c5ce65932266985b6c2737674ba7b/",
+      "language": "ru",
+      "section": "3.1.1. Медикаментозное лечение, метамизол как альтернатива"
+    },
+    "emergency": {
+      "title": "EAU Guidelines on Urolithiasis",
+      "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+      "language": "en",
+      "section": "3.4.2, obstruction with urinary infection and/or anuria"
+    },
+    "decompress": {
+      "title": "EAU Guidelines on Urolithiasis",
+      "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+      "language": "en",
+      "section": "3.4.2.a, urgent decompression and deferred definitive treatment"
+    },
+    "antibiotics": {
+      "title": "EAU Guidelines on Urolithiasis",
+      "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+      "language": "en",
+      "section": "3.4.2, cultures and immediate antibiotics"
+    },
+    "ru-mri": {
+      "title": "Минздрав России: Почечная колика, инструментальная диагностика",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_493010/2c469693bd67c9e70ae7d474360dc1e3524b00b5/",
+      "language": "ru",
+      "section": "2.4. Инструментальные диагностические исследования, МРТ при беременности после неинформативного УЗИ"
+    },
+    "antispasmodic": {
+      "title": "NICE NG118: Renal and ureteric stones",
+      "url": "https://www.nice.org.uk/guidance/ng118/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.4: avoid antispasmodics for suspected renal colic"
+    }
+  },
+  "claims": {
+    "nice_ct": {
+      "text": "NICE offers low-dose noncontrast CT within 24 hours of presentation in adults with suspected renal colic; in pregnancy offer ultrasound instead.",
+      "quote": "Offer urgent (within 24 hours of presentation) low-dose non-contrast CT to adults with suspected renal colic. If a woman is pregnant, offer ultrasound instead of CT.",
+      "source_id": "nice-ct"
+    },
+    "ru_ct": {
+      "text": "Russian guidance recommends noncontrast multislice CT of the kidneys and urinary tract for suspected renal colic.",
+      "quote": "Рекомендуется пациентам с подозрением на почечную колику выполнение мультиспиральной компьютерной томографии почек и мочевыводящих путей без контрастного усиления",
+      "source_id": "ru-ct"
+    },
+    "ea_confirm": {
+      "text": "EAU recommends noncontrast CT to confirm a stone after initial ultrasound in patients with acute flank pain.",
+      "quote": "| Use non-contrast-enhanced computed tomography to confirm stone diagnosis in patients with acute flank pain following initial ultrasound assessment. | Strong |",
+      "source_id": "ea-confirm"
+    },
+    "ea_immediate": {
+      "text": "EAU calls for immediate imaging if there is fever, a solitary kidney, or diagnostic uncertainty.",
+      "quote": "| Immediate imaging is indicated with pyrexia or a solitary kidney, and when diagnosis is uncertain. | Strong |",
+      "source_id": "ea-immediate"
+    },
+    "nice_nsaid": {
+      "text": "NICE uses an NSAID as first-line analgesia for suspected renal colic when suitable.",
+      "quote": "Offer a non-steroidal anti-inflammatory drug (NSAID) by any route as first-line treatment for adults, children and young people with suspected renal colic.",
+      "source_id": "nice-nsaid"
+    },
+    "nice_para": {
+      "text": "NICE offers intravenous paracetamol if NSAIDs are contraindicated or do not give adequate pain relief.",
+      "quote": "Offer intravenous paracetamol to adults, children and young people with suspected renal colic if NSAIDs are contraindicated or are not giving sufficient pain relief.",
+      "source_id": "nice-para"
+    },
+    "ru_nsaid": {
+      "text": "Russian guidance also recommends NSAIDs for renal colic pain relief.",
+      "quote": "Пациентам с почечной коликой рекомендуется назначение нестероидных противовоспалительных препаратов (M01A)",
+      "source_id": "ru-nsaid"
+    },
+    "ru_alt": {
+      "text": "Russian guidance lists metamizole sodium as an alternative when NSAIDs cannot be used.",
+      "quote": "- Рекомендуется пациентам с почечной коликой и невозможностью назначения НПВП (в том числе из-за аллергических реакций) применение метамизола натрия с целью обезболивания в качестве альтернативы НПВП [56, 59, 65, 66, 67].",
+      "source_id": "ru-alt"
+    },
+    "emergency": {
+      "text": "An obstructed kidney with signs of urinary tract infection and/or anuria is a urological emergency.",
+      "quote": "The obstructed kidney with all signs of urinary tract infection (UTI) and/or anuria is a urological emergency.",
+      "source_id": "emergency"
+    },
+    "decompress": {
+      "text": "In stone obstruction with sepsis, EAU recommends urgent drainage or ureteral stenting and postpones definitive stone treatment until sepsis resolves.",
+      "quote": "| Urgently decompress the collecting system in case of sepsis with obstructing stones using percutaneous drainage or ureteral stenting. | Strong |\n| Delay definitive treatment of the stone until sepsis is resolved. | Strong |",
+      "source_id": "decompress"
+    },
+    "antibiotics": {
+      "text": "For an obstructed and infected collecting system, obtain urine and blood cultures and initiate antibiotics immediately alongside urgent decompression.",
+      "quote": "Along with urgent decompression of the obstructed and infected urinary collecting system, both urine and blood samples should be sent for culture-antibiogram sensitivity testing and antibiotics should be initiated immediately",
+      "source_id": "antibiotics"
+    },
+    "ru_mri": {
+      "text": "In pregnancy, Russian guidance recommends renal MRI as second-line imaging when ultrasound does not establish the diagnosis.",
+      "quote": "При подозрении на почечную колику у беременных пациенток и невозможности постановки диагноза после выполнения ультразвукового исследования, рекомендуется выполнять магнитно-резонансную томографию (МРТ) почек в качестве диагностического метода второй линии",
+      "source_id": "ru-mri"
+    },
+    "antispasmodic": {
+      "source_id": "antispasmodic",
+      "text": "NICE advises against antispasmodics for suspected renal colic.",
+      "quote": "Do not offer antispasmodics to adults, children and young people with suspected renal colic."
+    }
+  },
+  "steps": [
+    {
+      "id": "triage",
+      "title": "Identify higher-risk presentations first",
+      "body": [
+        "Fever, a solitary kidney or an uncertain diagnosis warrants immediate imaging under EAU. Suspected obstruction with urinary infection or anuria needs emergency urological assessment, not the routine imaging timetable."
+      ],
+      "cite": [
+        "ea_immediate",
+        "emergency"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "imaging",
+      "title": "Attribute the adult imaging sequence",
+      "body": [
+        "For nonpregnant adults NICE offers urgent low-dose noncontrast CT within 24 hours of presentation. Russian guidance recommends noncontrast multislice CT to establish the diagnosis. EAU instead describes noncontrast CT confirmation after initial ultrasound assessment."
+      ],
+      "cite": [
+        "nice_ct",
+        "ru_ct",
+        "ea_confirm"
+      ],
+      "checks": [
+        {
+          "id": "ct-schedule",
+          "stem": "What does NICE offer a nonpregnant adult with suspected renal colic?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Routine imaging in several weeks"
+            },
+            {
+              "key": "B",
+              "text": "Urgent low-dose noncontrast CT within 24 hours of presentation"
+            },
+            {
+              "key": "C",
+              "text": "Contrast CT as the universal first test"
+            }
+          ],
+          "correct": "B",
+          "explanation": "NICE specifies a low-dose noncontrast study and an urgent timetable from presentation.",
+          "claim": "nice_ct"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "analgesia",
+      "title": "Treat pain without importing another region’s drug sequence",
+      "body": [
+        "NICE and Russian guidance both use NSAIDs for pain relief when suitable. If NSAIDs are contraindicated or insufficient, NICE uses intravenous paracetamol. Russian guidance lists metamizole as an alternative when NSAIDs cannot be used. This is not the pregnancy analgesia pathway."
+      ],
+      "cite": [
+        "nice_nsaid",
+        "nice_para",
+        "ru_nsaid",
+        "ru_alt",
+        "antispasmodic"
+      ],
+      "checks": [
+        {
+          "id": "alternative-nice",
+          "stem": "Under NICE, what should be offered if an NSAID is contraindicated for suspected renal colic?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Intravenous paracetamol"
+            },
+            {
+              "key": "B",
+              "text": "No pain relief until imaging"
+            },
+            {
+              "key": "C",
+              "text": "The Russian alternative as a NICE rule"
+            }
+          ],
+          "correct": "A",
+          "explanation": "NICE offers intravenous paracetamol if NSAIDs are contraindicated or insufficient.",
+          "claim": "nice_para"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "emergency",
+      "title": "Act urgently when obstruction is infected or there is anuria",
+      "body": [
+        "An obstructed kidney plus urinary infection signs or anuria is an emergency. In sepsis with obstructing stones, EAU recommends urgent decompression by percutaneous drainage or ureteral stenting."
+      ],
+      "cite": [
+        "emergency",
+        "decompress"
+      ],
+      "checks": [
+        {
+          "id": "infected-obstruction",
+          "stem": "An adult has an obstructing stone and sepsis. What is the EAU management priority?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for spontaneous passage at home"
+            },
+            {
+              "key": "B",
+              "text": "Proceed only to scheduled definitive stone removal"
+            },
+            {
+              "key": "C",
+              "text": "Urgent decompression of the collecting system"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Sepsis with an obstructing stone requires urgent drainage. Definitive stone treatment is deferred until sepsis resolves.",
+          "claim": "decompress"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "sepsis",
+      "title": "Separate urgent source control from definitive stone treatment",
+      "body": [
+        "With infected obstruction, send blood and urine cultures and start antibiotics immediately alongside urgent decompression. EAU defers definitive stone treatment until sepsis resolves."
+      ],
+      "cite": [
+        "antibiotics",
+        "decompress"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "pregnancy",
+      "title": "Start with ultrasound in pregnancy",
+      "body": [
+        "NICE offers ultrasound instead of CT as initial imaging in pregnancy. If ultrasound does not establish the diagnosis, the Russian guideline recommends renal MRI as a second-line test. Do not automatically apply the nonpregnant CT pathway."
+      ],
+      "cite": [
+        "nice_ct",
+        "ru_mri"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "urology",
+  "source": {
+    "title": "Минздрав России: Почечная колика, инструментальная диагностика",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_493010/2c469693bd67c9e70ae7d474360dc1e3524b00b5/",
+    "language": "ru",
+    "section": "2.4. Инструментальные диагностические исследования, бесконтрастная КТ"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
