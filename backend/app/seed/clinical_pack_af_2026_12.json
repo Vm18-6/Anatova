@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "general-surgery-suspected-appendicitis-risk-score-and-assessment",
+    "subject": "general-surgery",
+    "topic": "assessment-of-the-acute-abdomen",
+    "skill": "Use an adult appendicitis risk score within urgent clinical assessment, not as a standalone diagnosis",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Острый аппендицит у взрослых",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_463029/03a77a1e9b6fca7139a65507e5d9dd9824a5706b/",
+        "section": "2, Диагностика заболевания",
+        "version": "325_2, effective 2024",
+        "region": "RU",
+        "evidence": "Assess the likelihood of appendicitis using a validated risk score such as AIR or AAS."
+      },
+      {
+        "title": "World Society of Emergency Surgery: Jerusalem guidelines for acute appendicitis",
+        "url": "https://reader.assets.udocz.com/uploads/book/raw/2259354/5-apendicitis-2025-jerusalem-dx-tto.pdf",
+        "section": "Recommendations 1 and 2, Diagnostic work-up",
+        "version": "2025 edition",
+        "region": "International",
+        "evidence": "Use scores based on clinical and laboratory findings to stratify risk and guide the need for imaging or observation."
+      }
+    ],
+    "en": {
+      "stem": "An adult presents with worsening right lower abdominal pain and focal tenderness; appendicitis is possible but not certain. The patient is haemodynamically stable. How should a validated appendicitis score be used?",
+      "options": [
+        "As part of urgent clinical assessment to estimate risk and guide the need for imaging, observation or surgical review",
+        "To confirm appendicitis on its own and bypass further assessment in every patient",
+        "Only after a final diagnosis has already been made",
+        "In place of reassessment if pain persists or worsens"
+      ],
+      "explanation": "Scores such as AIR or AAS combine clinical and laboratory findings to help estimate the chance of appendicitis. Use the result with clinical judgment and the local pathway. A score does not replace reevaluation when symptoms change."
+    },
+    "ru": {
+      "stem": "Взрослый обратился с нарастающей болью и локальной болезненностью в правой подвздошной области. Аппендицит возможен, но диагноз пока неясен. Гемодинамика стабильна. Как следует использовать валидированную шкалу оценки вероятности аппендицита?",
+      "options": [
+        "В рамках срочной клинической оценки определить риск и решить, нужны ли визуализация, наблюдение или осмотр хирургом",
+        "Во всех случаях подтверждать аппендицит только по шкале и не проводить дальнейшее обследование",
+        "Применять только после окончательной постановки диагноза",
+        "Заменять шкалой повторный осмотр при сохранении или усилении боли"
+      ],
+      "explanation": "Шкалы AIR и AAS объединяют клинические и лабораторные данные для оценки вероятности аппендицита. Результат используют вместе с клинической оценкой и местным алгоритмом. При изменении симптомов балльная оценка не заменяет повторный осмотр."
+    }
+  },
+  {
+    "concept": "respiratory-medicine-copd-review-observe-inhaler-technique",
+    "subject": "respiratory-medicine",
+    "topic": "chronic-respiratory-follow-up",
+    "skill": "Observe inhaler use and correct technique during a COPD follow-up visit",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "НМИЦ терапии и профилактической медицины: Диспансерное наблюдение при ХОБЛ",
+        "url": "https://gnicpm.ru/wp-content/uploads/2024/03/mr-dn-hobl.pdf",
+        "section": "Оценка лечения во время диспансерного приёма",
+        "version": "2024 methodological guidance",
+        "region": "RU",
+        "evidence": "Check that the patient performs each part of the inhalation technique correctly for their regular and rescue medicines."
+      },
+      {
+        "title": "NICE QS10: COPD inhaler technique",
+        "url": "https://www.nice.org.uk/guidance/qs10/chapter/quality-statement-2-inhaler-technique",
+        "section": "Quality statement 2",
+        "version": "Updated 2023",
+        "region": "UK",
+        "evidence": "Assess technique when prescribing or changing inhaled treatment and at least annually thereafter."
+      }
+    ],
+    "en": {
+      "stem": "At a planned COPD review, a patient has persistent exertional breathlessness but no features of an acute exacerbation. The patient says they take the prescribed inhaler regularly. Which action directly checks whether the prescribed inhaled treatment is being delivered effectively?",
+      "options": [
+        "Assume that regular refills prove correct use",
+        "Add another inhaler without checking how the current one is used",
+        "Watch the patient demonstrate their inhaler, correct errors and ask them to show the technique again",
+        "Ask only whether they recognised the name of the inhaler"
+      ],
+      "explanation": "Having an inhaler and taking it regularly do not prove correct technique. Observe use of the actual device, teach the device-specific steps and recheck performance before drawing conclusions about treatment failure."
+    },
+    "ru": {
+      "stem": "На плановом приёме пациент с ХОБЛ жалуется на сохраняющуюся одышку при нагрузке, но признаков острого обострения нет. По его словам, он регулярно пользуется назначенным ингалятором. Как непосредственно проверить, правильно ли он получает ингаляционное лечение?",
+      "options": [
+        "Считать, что регулярное получение препарата подтверждает правильное применение",
+        "Добавить ещё один ингалятор, не проверяя использование текущего",
+        "Попросить показать применение ингалятора, исправить ошибки и попросить повторить технику",
+        "Уточнить только, помнит ли пациент название ингалятора"
+      ],
+      "explanation": "Наличие ингалятора и регулярное применение не доказывают, что техника правильная. Следует посмотреть, как пациент пользуется своим устройством, объяснить нужные действия и повторно проверить их перед выводом о неэффективности лечения."
+    }
+  },
+  {
+    "concept": "obgyn-unexpected-bleeding-assess-for-pregnancy",
+    "subject": "obstetrics-gynaecology",
+    "topic": "menstrual-disorders",
+    "skill": "Exclude pregnancy early when assessing unexpected bleeding in a person who could be pregnant",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Аномальные маточные кровотечения",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-anomalnye-matochnye-krovotecheniia-utv-minzdravom/klinicheskie-rekomendatsii/2/2.3/",
+        "section": "2.3, Лабораторные диагностические исследования",
+        "version": "645 guideline, 2024",
+        "region": "RU",
+        "evidence": "Exclude pregnancy in sexually active patients presenting with abnormal uterine bleeding; the listed investigations include blood hCG."
+      },
+      {
+        "title": "NICE NG126: Ectopic pregnancy and miscarriage",
+        "url": "https://www.nice.org.uk/guidance/ng126/chapter/symptoms-and-signs-of-ectopic-pregnancy-and-initial-assessment",
+        "section": "1.3.3, Initial assessment",
+        "version": "NG126",
+        "region": "UK",
+        "evidence": "Consider pregnancy and offer pregnancy testing when appropriate even if symptoms are non-specific."
+      }
+    ],
+    "en": {
+      "stem": "A sexually active 28-year-old presents with unexpected vaginal bleeding after a late period. Bleeding is light, vital signs are normal, and there is no abdominal pain. Which test is an important part of the initial evaluation before assuming a menstrual disorder?",
+      "options": [
+        "Serum FSH to assess ovarian reserve",
+        "Cervical screening alone",
+        "Serum progesterone as a replacement for pregnancy testing",
+        "Pregnancy testing with hCG"
+      ],
+      "explanation": "Unexpected bleeding can be pregnancy-related even without pain or instability. Check for pregnancy with hCG rather than assuming a menstrual disorder. A positive result requires assessment through the local early-pregnancy pathway according to symptoms and findings."
+    },
+    "ru": {
+      "stem": "Пациентка 28 лет, живущая половой жизнью, обратилась по поводу необычных кровянистых выделений после задержки менструации. Выделения скудные, жизненные показатели нормальные, боли в животе нет. Какое исследование важно на первом этапе, прежде чем считать это нарушением менструального цикла?",
+      "options": [
+        "Определить ФСГ для оценки овариального резерва",
+        "Ограничиться скринингом рака шейки матки",
+        "Определить прогестерон вместо теста на беременность",
+        "Проверить наличие беременности с помощью теста на ХГЧ"
+      ],
+      "explanation": "Кровянистые выделения могут быть связаны с беременностью, даже если боли и признаков нестабильности нет. Определяют ХГЧ, прежде чем считать причиной нарушение менструального цикла. При положительном результате дальнейшее обследование проводят по местному маршруту ведения ранней беременности с учётом симптомов и данных осмотра."
+    }
+  }
+]
