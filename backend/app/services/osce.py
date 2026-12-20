@@ -5,6 +5,7 @@ from __future__ import annotations
 import logging
 import random
 import re
+from urllib.parse import urlsplit
 
 from sqlalchemy.orm import Session
 
@@ -350,6 +351,9 @@ def mark(db: Session, st: OSCEStation, att: OSCEAttempt, language: str = "en", c
     }
     if st.origin == 'seed' and st.title == CLINICAL_CORRECTIONS['osce']['title'] and st.model_approach == CLINICAL_CORRECTIONS['osce']['after_approach']:
         feedback['references'] = [CLINICAL_CORRECTIONS['references']['anaphylaxis']]
+    refs = (st.patient_state or {}).get("references", [])
+    if valid_station_references(refs) and refs:
+        feedback['references'] = refs
     if has_menu(st):
         feedback["choices_review"] = _choices_review(st, att, choices)
         feedback["choice_penalty"] = round(penalty, 3)
@@ -373,6 +377,21 @@ def opening_line(st: OSCEStation) -> str:
     return (st.patient_state or {}).get("opening", "")
 
 
+def valid_station_references(refs: object) -> bool:
+    if not isinstance(refs, list) or len(refs) > 10:
+        return False
+    for ref in refs:
+        if not isinstance(ref, dict) or any(not isinstance(ref.get(k), str) or not ref[k].strip() for k in ("title", "section", "url")):
+            return False
+        try:
+            url = urlsplit(ref["url"])
+            if url.scheme != "https" or not url.hostname or url.username or url.password:
+                return False
+        except ValueError:
+            return False
+    return True
+
+
 def validate_station_schema(data: dict) -> list[str]:
     issues = []
     if not data.get("checklist"):
@@ -380,7 +399,10 @@ def validate_station_schema(data: dict) -> list[str]:
     ids = [c.get("id") for c in data.get("checklist", [])]
     if len(ids) != len(set(ids)):
         issues.append("duplicate checklist ids")
-    facts = (data.get("patient_state") or {}).get("facts", [])
+    state = data.get("patient_state") or {}
+    if not valid_station_references(state.get("references", [])):
+        issues.append("station references need a title, section and HTTPS URL")
+    facts = state.get("facts", [])
     topics = {f.get("topic") for f in facts}
     for c in data.get("checklist", []):
         if c.get("topic") and c["topic"] not in topics:
