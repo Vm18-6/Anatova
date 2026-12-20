@@ -1,0 +1,255 @@
+{
+  "slug": "substance-use-and-withdrawal",
+  "subject_slug": "psychiatry",
+  "topic_slug": "substance-use-and-withdrawal",
+  "title": "Acute alcohol withdrawal in adults",
+  "summary": "Recognise withdrawal after a reduction in intake, identify severe-risk presentations, and use supervised pathways.",
+  "minutes": 8,
+  "sources": {
+    "history": {
+      "title": "Минздрав России: Синдром отмены алкоголя, 784_1 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=784_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2, прекращение или снижение употребления"
+    },
+    "symptoms": {
+      "title": "Минздрав России: Синдром отмены алкоголя, 784_1 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=784_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2, тремор, потливость, тошнота, тахикардия"
+    },
+    "different": {
+      "title": "Минздрав России: Синдром отмены алкоголя, 784_1 (2024)",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=784_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "2, исключение альтернативных причин"
+    },
+    "admit": {
+      "title": "NICE CG100: Alcohol-use disorders, physical complications",
+      "url": "https://www.nice.org.uk/guidance/cg100/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.1.1, admission for seizures, delirium tremens or high risk"
+    },
+    "monitor": {
+      "title": "NICE CG100: Alcohol-use disorders, physical complications",
+      "url": "https://www.nice.org.uk/guidance/cg100/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.2.2, protocol and withdrawal scale adjunct"
+    },
+    "trained": {
+      "title": "NICE CG100: Alcohol-use disorders, physical complications",
+      "url": "https://www.nice.org.uk/guidance/cg100/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.2.3, immediate skilled assessment on admission"
+    },
+    "supervised": {
+      "title": "NICE CG100: Alcohol-use disorders, physical complications",
+      "url": "https://www.nice.org.uk/guidance/cg100/chapter/Recommendations",
+      "language": "en",
+      "section": "1.1.3.4, symptom-triggered treatment only with continuous assessment capability"
+    },
+    "wernicke": {
+      "title": "NICE CG100: Alcohol-use disorders, physical complications",
+      "url": "https://www.nice.org.uk/guidance/cg100/chapter/Recommendations",
+      "language": "en",
+      "section": "1.2.1.4, parenteral thiamine for suspected Wernicke encephalopathy"
+    }
+  },
+  "claims": {
+    "history": {
+      "text": "Ask about a recent stop or substantial reduction after prolonged or heavy drinking.",
+      "quote": "1. Четких данных о недавнем прекращении приема или снижении доз алкоголя после его употребления в течение длительного времени и/или в высоких дозах.",
+      "source_id": "history"
+    },
+    "symptoms": {
+      "text": "Tremor, sweating, nausea or vomiting, tachycardia and agitation support the withdrawal pattern.",
+      "quote": "тремор языка, век или вытянутых рук; потливость; тошнота или рвота; чувство недомогания или слабости; тахикардия или артериальная гипертензия; психомоторное возбуждение",
+      "source_id": "symptoms"
+    },
+    "different": {
+      "text": "Consider alternative medical, psychiatric or behavioural explanations before attributing symptoms to withdrawal.",
+      "quote": "3. Имеющиеся симптомы не обусловлены медицинским расстройством, не имеющим отношение к употреблению алкоголя, и не могут лучше объяснены другим психическим или поведенческим расстройством.",
+      "source_id": "different"
+    },
+    "admit": {
+      "text": "Admit adults with acute withdrawal seizures or delirium tremens, or a high risk of either, for medically assisted withdrawal.",
+      "quote": "For people in acute alcohol withdrawal with, or who are assessed to be at high risk of developing, alcohol withdrawal seizures or delirium tremens, offer admission to hospital for medically assisted alcohol withdrawal.",
+      "source_id": "admit"
+    },
+    "monitor": {
+      "text": "Use a local assessment and monitoring protocol. CIWA-Ar may support, but not replace, clinical judgement.",
+      "quote": "Follow locally specified protocols to assess and monitor patients in acute alcohol withdrawal. Consider using a tool (such as the Clinical Institute Withdrawal Assessment – Alcohol, revised [CIWA–Ar] scale) as an adjunct to clinical judgement.",
+      "source_id": "monitor"
+    },
+    "trained": {
+      "text": "Provide immediate skilled assessment on hospital admission.",
+      "quote": "People in acute alcohol withdrawal should be assessed immediately on admission to hospital by a healthcare professional skilled in the management of alcohol withdrawal.",
+      "source_id": "trained"
+    },
+    "supervised": {
+      "text": "Use symptom-triggered treatment in hospital or a setting with 24-hour assessment and monitoring capability, not as an unsupervised home plan.",
+      "quote": "Follow a symptom-triggered regimen for drug treatment for people in acute alcohol withdrawal who are:\n\n- in hospital or\n- in other settings where 24‑hour assessment and monitoring are available. [2010]",
+      "source_id": "supervised"
+    },
+    "wernicke": {
+      "text": "Suspected Wernicke encephalopathy calls for parenteral thiamine in the NICE pathway.",
+      "quote": "Offer parenteral thiamine to people with suspected Wernicke's encephalopathy.",
+      "source_id": "wernicke"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Relate symptoms to a recent change in intake",
+      "body": [
+        "Ask about a recent stop or substantial reduction after prolonged or heavy drinking.",
+        "Tremor, sweating, nausea or vomiting, tachycardia and agitation support the withdrawal pattern."
+      ],
+      "cite": [
+        "history",
+        "symptoms"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "differential",
+      "title": "Consider other explanations",
+      "body": [
+        "Consider alternative medical, psychiatric or behavioural explanations before attributing symptoms to withdrawal."
+      ],
+      "cite": [
+        "different"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "escalate",
+      "title": "Admit severe or high-risk withdrawal",
+      "body": [
+        "Admit adults with acute withdrawal seizures or delirium tremens, or a high risk of either, for medically assisted withdrawal."
+      ],
+      "cite": [
+        "admit"
+      ],
+      "checks": [
+        {
+          "id": "seizure",
+          "stem": "An adult has an alcohol withdrawal seizure. What fits NICE?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Unsupervised home withdrawal"
+            },
+            {
+              "key": "B",
+              "text": "Routine appointment next week"
+            },
+            {
+              "key": "C",
+              "text": "Hospital admission for medically assisted withdrawal"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Seizures and delirium are hospital indications.",
+          "claim": "admit"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "assess",
+      "title": "Assess without delay and monitor clinically",
+      "body": [
+        "Provide immediate skilled assessment on hospital admission.",
+        "Use a local assessment and monitoring protocol. CIWA-Ar may support, but not replace, clinical judgement."
+      ],
+      "cite": [
+        "trained",
+        "monitor"
+      ],
+      "checks": [
+        {
+          "id": "scale",
+          "stem": "How should CIWA-Ar be used?",
+          "options": [
+            {
+              "key": "A",
+              "text": "As an adjunct to clinical judgement"
+            },
+            {
+              "key": "B",
+              "text": "As the only diagnostic evidence"
+            },
+            {
+              "key": "C",
+              "text": "Instead of clinical monitoring"
+            }
+          ],
+          "correct": "A",
+          "explanation": "A severity scale helps but does not replace judgement.",
+          "claim": "monitor"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "setting",
+      "title": "Keep symptom-triggered treatment supervised",
+      "body": [
+        "Use symptom-triggered treatment in hospital or a setting with 24-hour assessment and monitoring capability, not as an unsupervised home plan."
+      ],
+      "cite": [
+        "supervised"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "nutritional-risk",
+      "title": "Recognise a separate Wernicke indication",
+      "body": [
+        "Suspected Wernicke encephalopathy calls for parenteral thiamine in the NICE pathway."
+      ],
+      "cite": [
+        "wernicke"
+      ],
+      "checks": [
+        {
+          "id": "thiamine",
+          "stem": "What does NICE offer for suspected Wernicke encephalopathy?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No thiamine until symptoms disappear"
+            },
+            {
+              "key": "B",
+              "text": "Parenteral thiamine"
+            },
+            {
+              "key": "C",
+              "text": "Only routine follow-up"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Suspected Wernicke encephalopathy needs parenteral treatment.",
+          "claim": "wernicke"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "psychiatry",
+  "source": {
+    "title": "Минздрав России: Синдром отмены алкоголя, 784_1 (2024)",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=784_1&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "2, прекращение или снижение употребления"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
