@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "respiratory-copd-persistent-acidotic-hypercapnic-failure-niv",
+    "subject": "respiratory-medicine",
+    "topic": "respiratory-failure",
+    "skill": "Choose monitored non-invasive ventilation for persistent acidotic hypercapnic respiratory failure in COPD",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Хроническая обструктивная болезнь лёгких",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=603_3&op=GetClinrecPdf",
+        "section": "Лечение обострения ХОБЛ: неинвазивная вентиляция лёгких",
+        "version": "603_3",
+        "region": "RU",
+        "evidence": "Acute respiratory acidosis with hypercapnia is a sign of a severe COPD exacerbation; non-invasive ventilation is indicated in appropriate patients without contraindications."
+      },
+      {
+        "title": "NICE QS10: Chronic obstructive pulmonary disease, non-invasive ventilation",
+        "url": "https://www.nice.org.uk/guidance/qs10/chapter/quality-statement-7-non-invasive-ventilation",
+        "section": "Quality statement 7",
+        "version": "QS10",
+        "region": "UK",
+        "evidence": "Offer non-invasive ventilation for persistent acidotic hypercapnic ventilatory failure not improving after one hour of optimal therapy."
+      }
+    ],
+    "en": {
+      "stem": "An adult admitted with a COPD exacerbation has persistent hypercapnia and respiratory acidosis (arterial pH 7.28) after an hour of optimal initial treatment. They are alert and cooperative, can protect their airway and are haemodynamically stable. What is the most appropriate next step?",
+      "options": [
+        "Continue the same treatment and defer ventilatory support until tomorrow",
+        "Start monitored non-invasive ventilation and reassess promptly",
+        "Stop controlled oxygen and discharge once breathlessness improves",
+        "Give a sedative as the only treatment for respiratory distress"
+      ],
+      "explanation": "Persistent acidotic hypercapnic respiratory failure despite initial treatment supports monitored non-invasive ventilation when there is no contraindication. Reassess the clinical response and blood gases, and have a clear escalation plan if the patient deteriorates or ventilation fails."
+    },
+    "ru": {
+      "stem": "У взрослого, госпитализированного с обострением ХОБЛ, через час оптимальной начальной терапии сохраняются гиперкапния и дыхательный ацидоз (pH артериальной крови 7,28). Пациент в сознании, сотрудничает, может защищать дыхательные пути, гемодинамика стабильна. Какова наиболее подходящая дальнейшая тактика?",
+      "options": [
+        "Продолжить прежнее лечение и отложить вентиляционную поддержку до завтра",
+        "Начать неинвазивную вентиляцию под мониторингом и вскоре повторно оценить состояние",
+        "Прекратить контролируемую кислородотерапию и выписать пациента при уменьшении одышки",
+        "Ограничиться назначением седативного средства при дыхательной недостаточности"
+      ],
+      "explanation": "Сохраняющаяся гиперкапническая дыхательная недостаточность с ацидозом после начального лечения служит показанием к неинвазивной вентиляции под мониторингом при отсутствии противопоказаний. Оценивают клинический ответ и газы крови и заранее определяют тактику при ухудшении или неэффективности вентиляции."
+    }
+  },
+  {
+    "concept": "urology-acute-pyelonephritis-urine-before-empiric-antibiotic",
+    "subject": "urology",
+    "topic": "urinary-tract-infection",
+    "skill": "Obtain urine for culture and susceptibility before the first antibiotic when feasible in acute pyelonephritis",
+    "difficulty": 2,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Минздрав России: Острый пиелонефрит",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=9_3&op=GetClinrecPdf",
+        "section": "2.3 Лабораторные диагностические исследования",
+        "version": "9_3",
+        "region": "RU",
+        "evidence": "Obtain urine for microbiological culture and susceptibility before starting empirical antimicrobial therapy."
+      },
+      {
+        "title": "NICE NG111: Pyelonephritis (acute), antimicrobial prescribing",
+        "url": "https://www.nice.org.uk/guidance/ng111/chapter/recommendations",
+        "section": "1.1.2, Managing acute pyelonephritis",
+        "version": "NG111",
+        "region": "UK",
+        "evidence": "Obtain a midstream urine sample before antibiotics and send it for culture and susceptibility testing in people aged 16 or over."
+      }
+    ],
+    "en": {
+      "stem": "A nonpregnant adult has fever, flank pain and urinary symptoms consistent with acute pyelonephritis. The patient is stable and can give a urine sample immediately. What should the team do before giving the first empiric antibiotic dose?",
+      "options": [
+        "Wait for symptoms to resolve before collecting any sample",
+        "Rely on a urine dipstick alone to choose the definitive antibiotic",
+        "Wait for susceptibility results before giving any treatment",
+        "Collect a midstream urine sample for culture and susceptibility testing"
+      ],
+      "explanation": "Collect the urine sample before the first antibiotic when it can be obtained promptly. Start indicated treatment without waiting for culture results, then review treatment in light of susceptibility. Sampling should not delay urgently needed treatment in an unstable patient."
+    },
+    "ru": {
+      "stem": "У небеременного взрослого лихорадка, боль в боку и мочевые симптомы, характерные для острого пиелонефрита. Пациент стабилен и может сразу сдать мочу. Что следует сделать до первой дозы эмпирического антибиотика?",
+      "options": [
+        "Дождаться исчезновения симптомов, прежде чем брать образец",
+        "Выбрать окончательный антибиотик только по тест-полоске мочи",
+        "Отложить любое лечение до получения результата чувствительности",
+        "Собрать среднюю порцию мочи для посева и определения чувствительности"
+      ],
+      "explanation": "Если образец можно получить без промедления, мочу собирают до первой дозы антибиотика. Показанное лечение начинают, не ожидая посева, а затем пересматривают с учётом чувствительности. Сбор образца не должен задерживать неотложное лечение нестабильного пациента."
+    }
+  },
+  {
+    "concept": "endocrinology-pituitary-incidentaloma-near-chiasm-visual-fields",
+    "subject": "endocrinology",
+    "topic": "pituitary-disease",
+    "skill": "Arrange formal visual field assessment for a pituitary lesion contacting the optic chiasm",
+    "difficulty": 2,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Российские клинические рекомендации: Инциденталомы гипофиза",
+        "url": "https://www.probl-endojournals.ru/jour/article/download/7723/5554",
+        "section": "Рекомендация 1.4; базовое исследование полей зрения",
+        "version": "Проблемы эндокринологии, 2015",
+        "region": "RU",
+        "evidence": "Formal baseline visual field assessment is recommended for a pituitary incidentaloma near or compressing the optic chiasm, even without visual complaints."
+      },
+      {
+        "title": "Pituitary Society: Pituitary incidentaloma international consensus statement",
+        "url": "https://nature.com/articles/s41574-025-01134-8/figures/1",
+        "section": "Figure 1, Assessment of incidentally discovered pituitary adenoma",
+        "version": "2025",
+        "region": "International",
+        "evidence": "Initial assessment includes formal visual assessment and field testing, with follow-up informed by lesion size and proximity to the chiasm."
+      }
+    ],
+    "en": {
+      "stem": "An adult has an incidental pituitary macroadenoma on MRI that contacts the optic chiasm. The patient has not noticed visual changes. Which assessment is specifically needed because of the lesion’s location?",
+      "options": [
+        "Formal visual field testing",
+        "Routine hearing assessment only",
+        "A visual acuity check alone, with no field testing if it is normal",
+        "Waiting for visual symptoms before arranging any eye assessment"
+      ],
+      "explanation": "Contact with the optic chiasm creates a risk of field loss that the patient may not notice. Arrange formal visual field testing as part of specialist assessment. A normal acuity check does not exclude a field defect, and endocrine assessment is also needed."
+    },
+    "ru": {
+      "stem": "На МРТ у взрослого случайно обнаружена макроаденома гипофиза, которая прилежит к зрительному перекрёсту. Пациент не замечает изменений зрения. Какое обследование необходимо именно из-за расположения образования?",
+      "options": [
+        "Исследование полей зрения методом периметрии",
+        "Только плановая проверка слуха",
+        "Только проверка остроты зрения без исследования полей, если острота нормальная",
+        "Ожидание жалоб на зрение перед любым офтальмологическим обследованием"
+      ],
+      "explanation": "При контакте со зрительным перекрёстом возможно выпадение части поля зрения, которого пациент не замечает. В рамках обследования у специалиста проводят периметрию. Нормальная острота зрения не исключает дефект поля зрения. Также необходима эндокринологическая оценка."
+    }
+  }
+]
