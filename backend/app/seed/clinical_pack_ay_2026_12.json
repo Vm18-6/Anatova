@@ -1,0 +1,210 @@
+[
+  {
+    "concept": "ugi-suspected-varices-prophylaxis-at-presentation",
+    "subject": "gastroenterology",
+    "topic": "gastrointestinal-bleeding",
+    "skill": "Start prophylactic antibiotics at presentation when acute variceal bleeding is suspected",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "NICE CG141: Acute upper gastrointestinal bleeding in over 16s",
+        "url": "https://www.nice.org.uk/guidance/cg141/chapter/recommendations",
+        "region": "UK",
+        "version": "CG141",
+        "section": "1.5.2–1.5.3: Antibiotic prophylaxis and treatment of oesophageal variceal bleeding",
+        "evidence": "Offer prophylactic antibiotic therapy at presentation to patients with suspected or confirmed variceal bleeding."
+      },
+      {
+        "title": "Минздрав России: Цирроз и фиброз печени",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_512583/c90c97a381632a019b8f73cb7c00567d45f5b56a/",
+        "region": "RU",
+        "version": "2025, 715_2",
+        "section": "3.2.2: лечение цирроза печени с острым варикозным кровотечением",
+        "evidence": "Антибиотикопрофилактику необходимо начинать незамедлительно при возникновении варикозного кровотечения"
+      }
+    ],
+    "en": {
+      "stem": "An adult with known cirrhosis presents with haematemesis. The team is resuscitating the patient and treating suspected variceal haemorrhage. Endoscopy has not yet taken place. Under NICE, when should prophylactic antibiotics be given?",
+      "options": [
+        "Only when endoscopy has confirmed the variceal source",
+        "At presentation, while the urgent pathway continues",
+        "Only if blood cultures subsequently grow an organism",
+        "Only after initial endoscopic haemostasis fails"
+      ],
+      "explanation": "The NICE recommendation applies at presentation for both suspected and confirmed variceal bleeding. Prophylaxis need not wait for endoscopic confirmation or blood cultures."
+    },
+    "ru": {
+      "stem": "У взрослого с известным циррозом появилась рвота кровью. Команда стабилизирует пациента и ведёт его по алгоритму при подозрении на варикозное кровотечение. Эндоскопию пока не провели. Когда по NICE следует ввести профилактические антибиотики?",
+      "options": [
+        "Только после подтверждения варикозного источника на эндоскопии",
+        "При поступлении, не прерывая неотложные мероприятия",
+        "Только если позднее посев крови выявит микроорганизм",
+        "Только если первичный эндоскопический гемостаз окажется неэффективным"
+      ],
+      "explanation": "NICE рекомендует профилактические антибиотики при поступлении как при подозрении на варикозное кровотечение, так и при подтверждённом диагнозе. Ждать эндоскопии или результатов посева не нужно."
+    }
+  },
+  {
+    "concept": "ugi-nonvariceal-rebleeding-repeat-endoscopy",
+    "subject": "gastroenterology",
+    "topic": "gastrointestinal-bleeding",
+    "skill": "Recognise and escalate rebleeding after initial non-variceal endoscopic haemostasis",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "NICE CG141: Acute upper gastrointestinal bleeding in over 16s",
+        "url": "https://www.nice.org.uk/guidance/cg141/chapter/recommendations",
+        "region": "UK",
+        "version": "CG141",
+        "section": "1.4.6–1.4.7: Re-bleeding after endoscopic treatment",
+        "evidence": "Offer a repeat endoscopy to patients who re-bleed with a view to further endoscopic treatment or emergency surgery."
+      },
+      {
+        "title": "Минздрав России: Язвенная болезнь",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_495926/dc7574f491707bc96b2c580065815fdc506340ef/",
+        "region": "RU",
+        "version": "2024, 277_2",
+        "section": "Лечение пациентов с рецидивирующими язвенными гастродуоденальными кровотечениями",
+        "evidence": "При первом эпизоде рецидива язвенного кровотечения рекомендуется повторный эндоскопический гемостаз"
+      }
+    ],
+    "en": {
+      "stem": "An adult with a bleeding gastric ulcer had successful initial endoscopic haemostasis. Several hours later, the patient has a new episode of haematemesis with a fall in blood pressure. The team is resuscitating them. Which procedure does NICE advise for the recurrent bleed?",
+      "options": [
+        "Book an elective diagnostic endoscopy after discharge",
+        "Observe on acid suppression alone until the next day",
+        "Use oesophageal variceal banding irrespective of the source",
+        "Arrange repeat endoscopy with a view to further treatment"
+      ],
+      "explanation": "After initial endoscopic treatment, new bleeding needs prompt reassessment. NICE recommends repeat endoscopy for rebleeding, with a view to further treatment or emergency surgery."
+    },
+    "ru": {
+      "stem": "У взрослого с кровоточащей язвой желудка первоначальный эндоскопический гемостаз был успешным. Через несколько часов рвота кровью повторилась, артериальное давление снизилось. Команда проводит реанимационные мероприятия. Какое вмешательство рекомендует NICE при рецидиве?",
+      "options": [
+        "Назначить плановую диагностическую эндоскопию после выписки",
+        "До следующего дня наблюдать на фоне одной антисекреторной терапии",
+        "Лигировать варикозные вены пищевода независимо от источника",
+        "Организовать повторную эндоскопию для дальнейшего лечения"
+      ],
+      "explanation": "Возобновление кровотечения после эндоскопического гемостаза требует срочной переоценки. NICE рекомендует повторную эндоскопию для дальнейшего лечения или решения вопроса об экстренной операции."
+    }
+  },
+  {
+    "concept": "hyperkalaemia-unwell-moderate-continuous-monitoring",
+    "subject": "nephrology-electrolytes",
+    "topic": "hyperkalaemia",
+    "skill": "Distinguish an initial 12-lead ECG from continuous monitoring in clinically unwell adults with moderate hyperkalaemia",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)",
+        "url": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf",
+        "region": "UK",
+        "version": "UKKA July 2026 full guideline",
+        "section": "Section II: Guidelines 13.1, 14.1–14.2 and 15.3: Assessment, electrocardiography, monitoring and pseudohyperkalaemia",
+        "evidence": "all hospitalised patients with a serum K + level ≥ 6.0 mmol/L have an urgent 12-lead ECG \n(electrocardiogram) performed and assessed for changes of hyperkalaemia."
+      },
+      {
+        "title": "UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)",
+        "url": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf",
+        "region": "UK",
+        "version": "UKKA July 2026 full guideline",
+        "section": "Section II: Guidelines 13.1, 14.1–14.2 and 15.3: Assessment, electrocardiography, monitoring and pseudohyperkalaemia",
+        "evidence": "continuous 3-lead ECG monitoring for all patients with a serum K + ≥ 6.5 \nmmol/L, patients with features of hyperkalaemia on 12-lead ECG, and in patients with a serum K + 6.0-6.4 \nmmol/L who are clinically unwell or in whom a rapid rise in serum K + is anticipated"
+      },
+      {
+        "title": "Минздрав России: Сепсис (у взрослых)",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_495762/fe21c536d6ba61fda285cb4660bf8535f01f9b0f/",
+        "region": "RU",
+        "version": "Minzdrav adult sepsis",
+        "section": "Приложение А.3.8: Абсолютные и относительные показания для начала заместительной почечной терапии при остром повреждении почек",
+        "evidence": "Гиперкалиемия > 6 ммоль/л и электрокардиографические изменения | Абсолютное"
+      }
+    ],
+    "en": {
+      "stem": "A hospitalised adult with acute kidney injury is clinically unwell and has a confirmed potassium of 6.2 mmol/L. The initial 12-lead ECG has no typical hyperkalaemic changes. What is the monitoring plan in the full UK Kidney Association guideline?",
+      "options": [
+        "Continue cardiac monitoring while assessing and treating the patient",
+        "Use only intermittent ECGs because potassium is below 6.5 mmol/L",
+        "Stop cardiac monitoring once the initial ECG is reassuring",
+        "Defer monitoring until a repeat result confirms severe hyperkalaemia"
+      ],
+      "explanation": "The urgent ECG threshold and continuous monitoring criteria are different. A clinically unwell patient at 6.0–6.4 mmol/L meets the UKKA continuous-monitoring criterion despite no typical changes on the initial ECG. The Russian adult sepsis AKI table addresses a separate question of renal replacement therapy; it does not define the UKKA monitoring threshold."
+    },
+    "ru": {
+      "stem": "Госпитализированный взрослый с острым повреждением почек клинически тяжёл, калий 6,2 ммоль/л подтверждён. На первой ЭКГ в 12 отведениях нет характерных изменений. Как вести мониторинг по полному тексту рекомендаций UKKA?",
+      "options": [
+        "Продолжить непрерывный мониторинг ЭКГ на фоне оценки и лечения",
+        "Снимать ЭКГ только периодически, поскольку калий ниже 6,5 ммоль/л",
+        "Прекратить мониторинг после первой ЭКГ без характерных изменений",
+        "Отложить мониторинг до подтверждения тяжёлой гиперкалиемии повторным анализом"
+      ],
+      "explanation": "Порог для срочной ЭКГ и показания к непрерывному мониторингу различаются. При калии 6,0–6,4 ммоль/л у клинически тяжёлого пациента показан непрерывный мониторинг, даже если первая ЭКГ не выявила характерных изменений. Российская таблица по острому повреждению почек при сепсисе касается отдельного вопроса о заместительной почечной терапии, а не порога мониторинга UKKA."
+    }
+  },
+  {
+    "concept": "paediatric-fever-home-care-explicit-return-advice",
+    "subject": "pediatrics",
+    "topic": "paediatric-fever-and-sepsis",
+    "skill": "Give explicit return advice for a low-risk child cared for at home instead of using fever response as a safety test",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "NICE NG143: Fever in under 5s",
+        "url": "https://www.nice.org.uk/guidance/ng143/chapter/Recommendations",
+        "region": "UK",
+        "version": "NG143",
+        "section": "1.4.4–1.4.5 and 1.7.3: Safety net and when to seek further help",
+        "evidence": "Children with 'green' features and none of the 'amber' or 'red' features can be cared for at home with appropriate advice for parents and carers"
+      },
+      {
+        "title": "NICE NG143: Fever in under 5s",
+        "url": "https://www.nice.org.uk/guidance/ng143/chapter/Recommendations",
+        "region": "UK",
+        "version": "NG143",
+        "section": "1.4.4–1.4.5 and 1.7.3: Safety net and when to seek further help",
+        "evidence": "the child has a fit\n- the child develops a non-blanching rash\n- the parent or carer feels that the child is less well than when they previously sought advice\n- the parent or carer is more worried than when they previously sought advice"
+      },
+      {
+        "title": "NICE NG143: Fever in under 5s",
+        "url": "https://www.nice.org.uk/guidance/ng143/chapter/Recommendations",
+        "region": "UK",
+        "version": "NG143",
+        "section": "1.4.8: Interpreting the response to antipyretics",
+        "evidence": "do not rely on a decrease or lack of decrease in temperature to differentiate between serious and non‑serious illness."
+      },
+      {
+        "title": "Минздрав России: Острая респираторная вирусная инфекция у детей",
+        "url": "https://cr.minzdrav.gov.ru/view-cr/25_3",
+        "region": "RU",
+        "version": "2026, 25_3",
+        "section": "1.5: температура не определяет тяжесть ОРИ",
+        "evidence": "Значения температуры тела у детей не показательны в отношении определения степени тяжести состояния пациента с острой респираторной инфекцией"
+      }
+    ],
+    "en": {
+      "stem": "A three-year-old with fever was examined and has no amber or red features. Home care is appropriate, and the family can obtain further care. What is the best safety-net advice?",
+      "options": [
+        "Return only when the temperature is higher than it was today",
+        "Return only if fever does not fall after antipyretics",
+        "Explain how to get help promptly if there is a seizure, a non-blanching rash, deterioration, or increasing caregiver concern",
+        "No further advice is needed because all findings are green"
+      ],
+      "explanation": "NICE uses home care for eligible children with clear return advice. A seizure, a non-blanching rash, worsening or increasing caregiver concern warrants further medical advice. The temperature response to antipyretics does not rule out serious illness."
+    },
+    "ru": {
+      "stem": "Трёхлетнего ребёнка с лихорадкой осмотрели. Признаков промежуточного или высокого риска нет, можно лечиться дома, и семья может обратиться за помощью повторно. Что лучше объяснить перед уходом?",
+      "options": [
+        "Обращаться повторно только при температуре выше сегодняшней",
+        "Обращаться повторно только если температура не снизится после жаропонижающего",
+        "Объяснить, как быстро получить помощь при судорогах, небледнеющей при надавливании сыпи, ухудшении состояния или усилении тревоги родителей",
+        "Дополнительные рекомендации не нужны, поскольку все признаки относятся к низкому риску"
+      ],
+      "explanation": "Если ребёнку допустим уход дома, NICE рекомендует дать понятные указания о повторном обращении. Судороги, небледнеющая сыпь, ухудшение состояния или растущая тревога родителей требуют медицинской консультации. Снижение температуры после жаропонижающего не исключает серьёзное заболевание."
+    }
+  }
+]
