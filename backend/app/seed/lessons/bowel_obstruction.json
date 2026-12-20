@@ -1,0 +1,316 @@
+{
+  "slug": "bowel-obstruction",
+  "subject_slug": "general-surgery",
+  "topic_slug": "bowel-obstruction",
+  "title": "Suspected small-bowel obstruction in adults",
+  "summary": "Recognise possible bowel ischaemia, use CT without delaying urgent care, and select patients for monitored nonoperative treatment.",
+  "minutes": 10,
+  "sources": {
+    "symptoms": {
+      "title": "WSES Bologna guideline: Adhesive small-bowel obstruction, 2017 update",
+      "url": "https://link.springer.com/article/10.1186/s13017-018-0185-2",
+      "language": "en",
+      "section": "History taking and physical examination"
+    },
+    "pain": {
+      "title": "Минздрав России: Острая неопухолевая кишечная непроходимость",
+      "url": "https://www.mediasphera.ru/issues/khirurgiya-zhurnal-im-n-i-pirogova/2025/11/1002312072025111007",
+      "language": "ru",
+      "section": "2.1. Жалобы и анамнез, боль"
+    },
+    "limits": {
+      "title": "WSES Bologna guideline: Adhesive small-bowel obstruction, 2017 update",
+      "url": "https://link.springer.com/article/10.1186/s13017-018-0185-2",
+      "language": "en",
+      "section": "History taking and physical examination, sensitivity for strangulation"
+    },
+    "ru-surgery": {
+      "title": "Минздрав России: Острая неопухолевая кишечная непроходимость",
+      "url": "https://www.mediasphera.ru/issues/khirurgiya-zhurnal-im-n-i-pirogova/2025/11/1002312072025111007",
+      "language": "ru",
+      "section": "2.2. Физикальное обследование, показания к экстренной операции"
+    },
+    "ct": {
+      "title": "Минздрав России: Острая неопухолевая кишечная непроходимость",
+      "url": "https://www.mediasphera.ru/issues/khirurgiya-zhurnal-im-n-i-pirogova/2025/11/1002312072025111007",
+      "language": "ru",
+      "section": "2.4. Инструментальные диагностические исследования, КТ"
+    },
+    "ct-flags": {
+      "title": "WSES Bologna guideline: Adhesive small-bowel obstruction, 2017 update",
+      "url": "https://link.springer.com/article/10.1186/s13017-018-0185-2",
+      "language": "en",
+      "section": "CT scans, findings suggesting surgery without delay"
+    },
+    "eligible": {
+      "title": "WSES Bologna guideline: Adhesive small-bowel obstruction, 2017 update",
+      "url": "https://link.springer.com/article/10.1186/s13017-018-0185-2",
+      "language": "en",
+      "section": "Initial decision making, exclusions from nonoperative management"
+    },
+    "stable": {
+      "title": "Минздрав России: Острая неопухолевая кишечная непроходимость, неоперативное лечение",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_492848/acd1e3b86cb24796c28241c33947e4cb345145dd/",
+      "language": "ru",
+      "section": "3.1. Неоперативное лечение, стабильные пациенты"
+    },
+    "support": {
+      "title": "WSES Bologna guideline: Adhesive small-bowel obstruction, 2017 update",
+      "url": "https://link.springer.com/article/10.1186/s13017-018-0185-2",
+      "language": "en",
+      "section": "Non-operative management, fasting and decompression"
+    },
+    "stop": {
+      "title": "Минздрав России: Острая неопухолевая кишечная непроходимость, неоперативное лечение",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_492848/acd1e3b86cb24796c28241c33947e4cb345145dd/",
+      "language": "ru",
+      "section": "3.1. Неоперативное лечение, признаки прекращения"
+    },
+    "contrast": {
+      "title": "WSES Bologna guideline: Adhesive small-bowel obstruction, 2017 update",
+      "url": "https://link.springer.com/article/10.1186/s13017-018-0185-2",
+      "language": "en",
+      "section": "Water-soluble contrast studies, reassessment 24 hours after administration"
+    },
+    "window": {
+      "title": "WSES Bologna guideline: Adhesive small-bowel obstruction, 2017 update",
+      "url": "https://link.springer.com/article/10.1186/s13017-018-0185-2",
+      "language": "en",
+      "section": "Non-operative management, duration of monitored trial"
+    },
+    "support-fluid": {
+      "title": "WSES Bologna guideline: Adhesive small-bowel obstruction, 2017 update",
+      "url": "https://link.springer.com/article/10.1186/s13017-018-0185-2",
+      "language": "en",
+      "section": "Non-operative management, resuscitation and prevention of complications"
+    }
+  },
+  "claims": {
+    "symptoms": {
+      "text": "Intermittent colicky pain, distension, nausea or vomiting, with or without absence of stool, can suggest adhesive small-bowel obstruction.",
+      "quote": "Traditionally, ASBO is clinically diagnosed in a patient with intermittent colicky abdominal pain, distention, and nausea (with or without vomiting), with or without absence of stools.",
+      "source_id": "symptoms"
+    },
+    "pain": {
+      "text": "Severe, continuous abdominal pain not relieved by analgesia can signal ischaemia or perforation.",
+      "quote": "Интенсивная постоянная абдоминальная боль, не купирующаяся анальгетиками, сопровождающаяся беспокойным поведением и вынужденным положением пациента, указывается как симптом ишемии и перфорации кишечника",
+      "source_id": "pain"
+    },
+    "limits": {
+      "text": "History and examination have low sensitivity for strangulation and bowel ischaemia.",
+      "quote": "The evaluation of ASBO by history taking and physical examination has a low sensitivity for detecting bowel strangulation and ischemia.",
+      "source_id": "limits"
+    },
+    "ru_surgery": {
+      "text": "Russian guidance calls for emergency surgery without additional instrumental tests in obstruction with obvious clinical intestinal ischaemia and peritonitis.",
+      "quote": "Пациентам с КН и очевидными клиническими признаками интестинальной ишемии (в том числе странгуляционной КН) и перитонита рекомендовано экстренное оперативное лечение без дополнительного инструментального обследования",
+      "source_id": "ru-surgery"
+    },
+    "ct": {
+      "text": "Russian guidance recommends abdominal CT when feasible, to diagnose obstruction, determine its cause and assess for ischaemia.",
+      "quote": "КТ брюшной полости является наиболее точным методом диагностики КН и ее этиологии, а также кишечной ишемии и при технической возможности рекомендуется всем пациентам с КН",
+      "source_id": "ct"
+    },
+    "ct_flags": {
+      "text": "On CT, a closed loop, bowel ischaemia or free fluid suggests the need for surgery without delay in suspected adhesive small-bowel obstruction.",
+      "quote": "Signs of a closed loop, bowel ischemia, and free fluid are signs that suggest the need for surgery without delay.",
+      "source_id": "ct-flags"
+    },
+    "eligible": {
+      "text": "WSES recommends a nonoperative trial for adhesive small-bowel obstruction unless there are signs of peritonitis, strangulation or bowel ischaemia.",
+      "quote": "Non-operative management should always be tried in patients with adhesive small bowel obstruction, unless there are signs of peritonitis, strangulation, or bowel ischemia",
+      "source_id": "eligible"
+    },
+    "stable": {
+      "text": "Russian guidance limits initial nonoperative care to stable patients without signs of ischaemia or peritonitis.",
+      "quote": "- Стабильным пациентам с КН без признаков кишечной ишемии (в т.ч. странгуляционной КН) и перитонита рекомендовано начальное неоперативное лечение [34, 41, 42, 46].",
+      "source_id": "stable"
+    },
+    "support": {
+      "text": "Nonoperative care includes nil by mouth and gastrointestinal decompression.",
+      "quote": "The cornerstone of non-operative management is nil per os and decompression using a naso-gastric tube or long intestinal tube.",
+      "source_id": "support"
+    },
+    "stop": {
+      "text": "Russian guidance advises ending nonoperative treatment and operating when organ dysfunction, pain severity or systemic inflammatory response develops or worsens with persistent obstruction.",
+      "quote": "- При появлении или нарастании органной дисфункции, интенсивности болевого синдрома и синдрома системной воспалительной реакции на фоне сохраняющейся КН рекомендуется прекращение неоперативного лечения и выполнение операции [75].",
+      "source_id": "stop"
+    },
+    "contrast": {
+      "text": "In the WSES water-soluble contrast pathway, failure to reach the colon on an X-ray at 24 hours after administration suggests failure of nonoperative management.",
+      "quote": "If the contrast has not reached the colon on an abdominal X-ray taken 24 h following administration of the contrast, this is highly indicative of failure of non-operative management.",
+      "source_id": "contrast"
+    },
+    "window": {
+      "text": "WSES considers a 72-hour trial appropriate in selected uncomplicated adhesive cases but notes that evidence on optimal duration is lacking.",
+      "quote": "Evidence for the optimal duration of non-operative treatment is absent, but most authors and the panel consider a 72-h period as safe and appropriate",
+      "source_id": "window"
+    },
+    "support_fluid": {
+      "source_id": "support-fluid",
+      "text": "WSES also includes fluid resuscitation, correction of electrolyte disturbances, nutritional support and aspiration prevention in nonoperative care.",
+      "quote": "Non-operative management should further include fluid resuscitation, correction of electrolyte disturbances, nutritional support, and prevention of aspiration."
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise obstruction and screen for ischaemia",
+      "body": [
+        "Colicky pain, distension, nausea or vomiting and possible obstipation suggest small-bowel obstruction. Severe continuous pain raises concern for ischaemia. A less striking history or examination does not reliably exclude ischaemia or strangulation."
+      ],
+      "cite": [
+        "symptoms",
+        "pain",
+        "limits"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "urgent",
+      "title": "Do not delay urgent surgery for extra tests",
+      "body": [
+        "Seek immediate surgical assessment when ischaemia, strangulation or peritonitis is suspected. Russian guidance specifies emergency surgery without additional imaging when obstruction has obvious clinical signs of ischaemia and peritonitis."
+      ],
+      "cite": [
+        "ru_surgery",
+        "eligible"
+      ],
+      "checks": [
+        {
+          "id": "emergency",
+          "stem": "An adult with obstruction has obvious clinical evidence of ischaemia and peritonitis. What does the Russian guideline recommend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Emergency surgery without additional instrumental assessment"
+            },
+            {
+              "key": "B",
+              "text": "Wait for a contrast study at 24 hours"
+            },
+            {
+              "key": "C",
+              "text": "Begin a routine nonoperative trial"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Obvious clinical ischaemia with peritonitis calls for emergency surgery, not delayed testing.",
+          "claim": "ru_surgery"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "ct",
+      "title": "Use CT to assess cause and warning findings",
+      "body": [
+        "CT can establish the cause of obstruction and assess for ischaemia when imaging is appropriate. In WSES, a closed loop, signs of ischaemia or free fluid on CT suggests the need for surgery without delay."
+      ],
+      "cite": [
+        "ct",
+        "ct_flags"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "eligible",
+      "title": "Select stable patients for monitored nonoperative care",
+      "body": [
+        "A monitored nonoperative trial is appropriate for stable adhesive small-bowel obstruction without peritonitis, strangulation or bowel ischaemia. Initial measures include nil by mouth and gastrointestinal decompression.",
+        "Monitored care also includes fluid resuscitation and correction of electrolyte disturbances. Observation is not a substitute for treatment or repeat surgical assessment."
+      ],
+      "cite": [
+        "eligible",
+        "stable",
+        "support",
+        "support_fluid"
+      ],
+      "checks": [
+        {
+          "id": "appropriate-trial",
+          "stem": "Who may be suitable for a WSES nonoperative trial?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A patient with a closed-loop finding and ischaemia"
+            },
+            {
+              "key": "B",
+              "text": "A stable patient with adhesive obstruction and no signs of peritonitis, strangulation or ischaemia"
+            },
+            {
+              "key": "C",
+              "text": "A patient with new signs of peritonitis"
+            }
+          ],
+          "correct": "B",
+          "explanation": "The trial is for cases without those warning signs and requires close reassessment.",
+          "claim": "eligible"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "contrast",
+      "title": "Interpret the 24-hour contrast check in context",
+      "body": [
+        "In the WSES contrast pathway, failure of water-soluble contrast to reach the colon at 24 hours after administration suggests the trial is failing. This interval is measured from contrast administration, not from presentation, and does not defer earlier surgery for deterioration."
+      ],
+      "cite": [
+        "contrast",
+        "stop"
+      ],
+      "checks": [
+        {
+          "id": "contrast-time",
+          "stem": "In the WSES contrast pathway, an X-ray 24 hours after water-soluble contrast shows that it has not reached the colon. What does this suggest?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Possible success of nonoperative treatment is established"
+            },
+            {
+              "key": "B",
+              "text": "The result rules out obstruction"
+            },
+            {
+              "key": "C",
+              "text": "Nonoperative management is likely failing"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Absent progression to the colon at this checkpoint predicts likely failure of the trial.",
+          "claim": "contrast"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "reassess",
+      "title": "Reassess sooner if the patient worsens",
+      "body": [
+        "WSES considers a 72-hour monitored trial appropriate for selected adhesive cases but notes uncertainty in the evidence. That is not a commitment to wait. The Russian guideline calls for ending nonoperative care if persistent obstruction is accompanied by worsening pain, organ dysfunction or systemic inflammatory response."
+      ],
+      "cite": [
+        "window",
+        "stop"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "general surgery",
+  "source": {
+    "title": "Минздрав России: Острая неопухолевая кишечная непроходимость",
+    "url": "https://www.mediasphera.ru/issues/khirurgiya-zhurnal-im-n-i-pirogova/2025/11/1002312072025111007",
+    "language": "ru",
+    "section": "2.1. Жалобы и анамнез, боль"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

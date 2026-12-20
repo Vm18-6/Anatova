@@ -1,0 +1,295 @@
+{
+  "slug": "acute-scrotal-pain",
+  "subject_slug": "urology",
+  "topic_slug": "acute-scrotal-pain",
+  "title": "Suspected testicular torsion in adolescents and adults",
+  "summary": "Recognise the surgical emergency, consider epididymitis without delaying exploration, and apply age-scoped guidance.",
+  "minutes": 9,
+  "sources": {
+    "sudden": {
+      "title": "IUSTI Europe: 2024 European guideline on epididymo-orchitis",
+      "url": "https://iusti.org/wp-content/uploads/2025/10/2024-European-guideline-on-the-management-of-epididymo%E2%80%90orchitis.pdf",
+      "language": "en",
+      "section": "Diagnosis and differential diagnosis, torsion emergency in young men or adolescents"
+    },
+    "ru-pain": {
+      "title": "Минздрав России, КР 1014_1: Острые заболевания и травмы органов мошонки и полового члена у детей",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_524223/52b534cc40d5fba77f656309c390de861e548aa4/",
+      "language": "ru",
+      "section": "1.6.1. Перекрут яичка, клиническая картина у детей"
+    },
+    "age": {
+      "title": "IUSTI Europe: 2024 European guideline on epididymo-orchitis",
+      "url": "https://iusti.org/wp-content/uploads/2025/10/2024-European-guideline-on-the-management-of-epididymo%E2%80%90orchitis.pdf",
+      "language": "en",
+      "section": "Diagnosis, age and torsion probability"
+    },
+    "urgent": {
+      "title": "Irish Association for Emergency Medicine: Testicular Torsion in Adults and Paediatrics",
+      "url": "https://www.iaem.ie/wp-content/uploads/2022/08/Clinical-Guideline-Testicular-Torsion-in-Adults-and-Peadiatrics.pdf",
+      "language": "en",
+      "section": "Treatment, urgent referral for potential operative exploration"
+    },
+    "timing": {
+      "title": "EAU Paediatric Urology: Acute scrotum",
+      "url": "https://uroweb.org/guidelines/paediatric-urology/chapter/acute-scrotum",
+      "language": "en",
+      "section": "8.3.2. Testicular torsion, paediatric summary of evidence"
+    },
+    "late": {
+      "title": "Irish Association for Emergency Medicine: Testicular Torsion in Adults and Paediatrics",
+      "url": "https://www.iaem.ie/wp-content/uploads/2022/08/Clinical-Guideline-Testicular-Torsion-in-Adults-and-Peadiatrics.pdf",
+      "language": "en",
+      "section": "Treatment, delayed presentation"
+    },
+    "tenderness": {
+      "title": "EAU Paediatric Urology: Acute scrotum",
+      "url": "https://uroweb.org/guidelines/paediatric-urology/chapter/acute-scrotum",
+      "language": "en",
+      "section": "8.2. Diagnosis, testis versus epididymis tenderness"
+    },
+    "infective": {
+      "title": "IUSTI Europe: 2024 European guideline on epididymo-orchitis",
+      "url": "https://iusti.org/wp-content/uploads/2025/10/2024-European-guideline-on-the-management-of-epididymo%E2%80%90orchitis.pdf",
+      "language": "en",
+      "section": "Clinical features of epididymo-orchitis"
+    },
+    "image": {
+      "title": "IUSTI Europe: 2024 European guideline on epididymo-orchitis",
+      "url": "https://iusti.org/wp-content/uploads/2025/10/2024-European-guideline-on-the-management-of-epididymo%E2%80%90orchitis.pdf",
+      "language": "en",
+      "section": "Diagnosis and differential diagnosis, Doppler cannot exclude torsion and must not delay exploration"
+    },
+    "flow": {
+      "title": "EAU Paediatric Urology: Acute scrotum",
+      "url": "https://uroweb.org/guidelines/paediatric-urology/chapter/acute-scrotum",
+      "language": "en",
+      "section": "8.2. Diagnosis, persistent flow in paediatric torsion"
+    },
+    "ru-team": {
+      "title": "Минздрав России, КР 1014_1: Острые заболевания и травмы органов мошонки и полового члена у детей",
+      "url": "https://medinternet.ru/clinical_recommendations/ostrye-zabolevaniya-i-travmy-organov-moshonki-i-polovogo-chlena-u-detej",
+      "language": "ru",
+      "section": "Критерии установления диагноза, осмотр детского хирурга в приёмном отделении"
+    }
+  },
+  "claims": {
+    "sudden": {
+      "text": "In adolescents and young adults, a suddenly painful swollen testicle should be treated as possible torsion until proven otherwise.",
+      "quote": "Testicular torsion is the main differential diagnosis. This is a surgical emergency. If a young man or adolescent presents with a painful swollen testicle of sudden onset, then the diagnosis is testicular torsion until proven otherwise. 24 The patient should be promptly referred to a urologist.",
+      "source_id": "sudden"
+    },
+    "ru_pain": {
+      "text": "The Russian paediatric guideline describes acute and rapidly intensifying pain as the most frequent symptom.",
+      "quote": "Острая боль с быстро нарастающей интенсивностью является наиболее частым симптомом",
+      "source_id": "ru-pain"
+    },
+    "age": {
+      "text": "Torsion is more likely in younger patients but can occur at any age.",
+      "quote": "• The patient is under 20 years (but can occur at any age)",
+      "source_id": "age"
+    },
+    "urgent": {
+      "text": "The IAEM mixed-age emergency guideline calls for urgent referral of all suspected cases to urology or general surgery for potential exploration.",
+      "quote": "Urgent referral to local Urology or General Surgery service for all suspected cases for potential operative exploration and repair is paramount.",
+      "source_id": "urgent"
+    },
+    "timing": {
+      "text": "EAU paediatric guidance describes intervention ideally within 4–6 hours of symptom onset.",
+      "quote": "| The earlier surgical intervention for testicular torsion is performed, the better the outcome for testicular histology. Ideally within 4-6 hours after the onset of symptoms. | 3 |",
+      "source_id": "timing"
+    },
+    "late": {
+      "text": "Delayed diagnosis is not a reason to omit scrotal exploration.",
+      "quote": "Even if the diagnosis has been delayed, the scrotum should still be explored.",
+      "source_id": "late"
+    },
+    "tenderness": {
+      "text": "Tenderness mainly over the testis favours torsion; epididymal tenderness favours epididymitis in the EAU paediatric differential.",
+      "quote": "Patients with acute epididymitis experience a tender epididymis, whereas patients with testicular torsion are more likely to have a tender testicle",
+      "source_id": "tenderness"
+    },
+    "infective": {
+      "text": "Scrotal pain with dysuria, urethral discharge or fever can support infection, but is not a reason by itself to dismiss torsion.",
+      "quote": "Acute onset scrotal pain (typically unilateral) with or without swelling. 15\n\nTenderness on palpation. Urethral discharge or dysuria. 16–18\n\nPyrexia.",
+      "source_id": "infective"
+    },
+    "image": {
+      "text": "IUSTI Europe cautions that Doppler cannot exclude torsion and arranging ultrasound must not delay exploration.",
+      "quote": "Although colour Doppler has high sensitivity for diagnos ing torsion, it cannot be used to exclude the condition. 27,28 If there is suspicion of testicular torsion, arranging an ultra sound should not delay surgical exploration.",
+      "source_id": "image"
+    },
+    "flow": {
+      "text": "Flow may persist in early, partial or intermittent paediatric torsion; preserved arterial flow does not exclude torsion.",
+      "quote": "It may also show a misleading arterial flow in the early phases of torsion and in partial or intermittent torsion. Of key importance, persistent arterial flow does not exclude testicular torsion",
+      "source_id": "flow"
+    },
+    "ru_team": {
+      "text": "Russian paediatric guidance routes suspected acute scrotal disease in the emergency department to paediatric surgical assessment to determine admission and emergency surgery indications.",
+      "quote": "выполнить прием (осмотр, консультация) врача-детского хирурга с целью исключения или подтверждения диагноза и определения показаний к госпитализации и экстренному хирургическому лечению",
+      "source_id": "ru-team"
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Recognise possible torsion at any age",
+      "body": [
+        "Sudden testicular pain, often with swelling, should prompt consideration of torsion, especially in adolescents or young adults. Russian paediatric guidance describes pain that starts acutely and intensifies quickly. Torsion can still occur at other ages."
+      ],
+      "cite": [
+        "sudden",
+        "ru_pain",
+        "age"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "urgent",
+      "title": "Arrange urgent surgical assessment",
+      "body": [
+        "Treat suspicion of torsion as a surgical emergency. The IAEM guideline for adults and children calls for urgent urology or general surgery referral for possible exploration. The Russian child-specific guideline calls for assessment by a paediatric surgeon in the emergency department."
+      ],
+      "cite": [
+        "sudden",
+        "urgent",
+        "ru_team"
+      ],
+      "checks": [
+        {
+          "id": "urgent-referral",
+          "stem": "An adult presents with sudden severe unilateral testicular pain and suspected torsion. What is the next step in the IAEM pathway?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Arrange routine follow-up"
+            },
+            {
+              "key": "B",
+              "text": "Refer urgently to urology or surgery for possible exploration"
+            },
+            {
+              "key": "C",
+              "text": "Wait for the urine culture before referral"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Suspected torsion requires urgent surgical evaluation.",
+          "claim": "urgent"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "time",
+      "title": "Treat the 4–6 hour window as a reason to act now",
+      "body": [
+        "The paediatric EAU guideline gives an ideal interval of 4–6 hours from symptom onset to intervention. It is not permission to wait and not a reason to abandon referral if presentation is later. The mixed-age IAEM guidance still calls for exploration when diagnosis was delayed."
+      ],
+      "cite": [
+        "timing",
+        "late"
+      ],
+      "checks": [
+        {
+          "id": "late-presentation",
+          "stem": "The diagnosis of torsion was delayed. What does IAEM advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The scrotum should still be explored"
+            },
+            {
+              "key": "B",
+              "text": "Do not explore any late presentation"
+            },
+            {
+              "key": "C",
+              "text": "Assume the pain must have been epididymitis"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Delayed diagnosis does not remove the need for exploration.",
+          "claim": "late"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "differential",
+      "title": "Compare with epididymitis without losing urgency",
+      "body": [
+        "Testicular tenderness can favour torsion, while epididymal tenderness can favour epididymitis in the paediatric EAU differential. Dysuria, urethral discharge or fever can support infection. None of these clues should delay surgical assessment if torsion is suspected."
+      ],
+      "cite": [
+        "tenderness",
+        "infective",
+        "urgent"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "imaging",
+      "title": "Use ultrasound only if it does not delay exploration",
+      "body": [
+        "Doppler can support the assessment, but it cannot reliably exclude torsion. Arterial flow may persist in early, partial or intermittent torsion. If torsion is suspected, arranging ultrasound should not delay surgical exploration."
+      ],
+      "cite": [
+        "image",
+        "flow"
+      ],
+      "checks": [
+        {
+          "id": "doppler-delay",
+          "stem": "Clinical suspicion of torsion is high and Doppler ultrasound would delay exploration. What should happen?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for Doppler to exclude torsion"
+            },
+            {
+              "key": "B",
+              "text": "Defer surgery until repeat imaging the next day"
+            },
+            {
+              "key": "C",
+              "text": "Do not delay exploration for Doppler"
+            }
+          ],
+          "correct": "C",
+          "explanation": "A scan is an adjunct and should not delay time-critical surgery.",
+          "claim": "image"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "scope",
+      "title": "Apply the correct age-specific guidance",
+      "body": [
+        "EAU acute scrotum guidance and Russian КР 1014_1 are paediatric sources. IAEM addresses adults and children, and IUSTI Europe specifically flags acute torsion in adolescents and young men. Do not treat a ideal paediatric interval as a universal rule for adults."
+      ],
+      "cite": [
+        "timing",
+        "ru_team",
+        "urgent",
+        "sudden"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "urology",
+  "source": {
+    "title": "Минздрав России, КР 1014_1: Острые заболевания и травмы органов мошонки и полового члена у детей",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_524223/52b534cc40d5fba77f656309c390de861e548aa4/",
+    "language": "ru",
+    "section": "1.6.1. Перекрут яичка, клиническая картина у детей"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
