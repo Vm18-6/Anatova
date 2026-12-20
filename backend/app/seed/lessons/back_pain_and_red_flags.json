@@ -1,0 +1,304 @@
+{
+  "slug": "back-pain-and-red-flags",
+  "subject_slug": "orthopaedics",
+  "topic_slug": "back-pain-and-red-flags",
+  "title": "Low back pain in adults: suspected cauda equina syndrome",
+  "summary": "Identify new bladder, bowel or saddle symptoms and distinguish the emergency MRI pathway from uncomplicated back pain.",
+  "minutes": 9,
+  "sources": {
+    "nice-ref": {
+      "title": "NICE NG127: Suspected neurological conditions, adults",
+      "url": "https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16",
+      "language": "en",
+      "section": "1.7.3, severe low back pain with new bladder, bowel, sexual or perineal symptoms"
+    },
+    "g-ref": {
+      "title": "NHS England GIRFT: National Suspected Cauda Equina Syndrome Pathway, March 2026",
+      "url": "https://gettingitrightfirsttime.co.uk/wp-content/uploads/2026/04/National-Suspected-Cauda-Equina-Pathway-March-2026.pdf",
+      "language": "en",
+      "section": "Symptoms, emergency referral for recent or worsening features"
+    },
+    "bladder": {
+      "title": "NHS England GIRFT: National Suspected Cauda Equina Syndrome Pathway, March 2026",
+      "url": "https://gettingitrightfirsttime.co.uk/wp-content/uploads/2026/04/National-Suspected-Cauda-Equina-Pathway-March-2026.pdf",
+      "language": "en",
+      "section": "Symptoms, difficulty initiating urination or altered flow sensation"
+    },
+    "saddle": {
+      "title": "NHS England GIRFT: National Suspected Cauda Equina Syndrome Pathway, March 2026",
+      "url": "https://gettingitrightfirsttime.co.uk/wp-content/uploads/2026/04/National-Suspected-Cauda-Equina-Pathway-March-2026.pdf",
+      "language": "en",
+      "section": "Symptoms, new altered perianal, perineal or genital sensation"
+    },
+    "bowel": {
+      "title": "NHS England GIRFT: National Suspected Cauda Equina Syndrome Pathway, March 2026",
+      "url": "https://gettingitrightfirsttime.co.uk/wp-content/uploads/2026/04/National-Suspected-Cauda-Equina-Pathway-March-2026.pdf",
+      "language": "en",
+      "section": "Symptoms, loss of sensation of rectal fullness"
+    },
+    "ru-hosp": {
+      "title": "Минздрав России: Скелетно-мышечные (неспецифические) боли в нижней части спины",
+      "url": "https://medi.ru/klinicheskie-rekomendatsii/28316/",
+      "language": "ru",
+      "section": "6. Организация оказания медицинской помощи, экстренная госпитализация"
+    },
+    "mri": {
+      "title": "NHS England GIRFT: National Suspected Cauda Equina Syndrome Pathway, March 2026",
+      "url": "https://gettingitrightfirsttime.co.uk/wp-content/uploads/2026/04/National-Suspected-Cauda-Equina-Pathway-March-2026.pdf",
+      "language": "en",
+      "section": "Imaging, time standard from request to radiology"
+    },
+    "pvr": {
+      "title": "NHS England GIRFT: National Suspected Cauda Equina Syndrome Pathway, March 2026",
+      "url": "https://gettingitrightfirsttime.co.uk/wp-content/uploads/2026/04/National-Suspected-Cauda-Equina-Pathway-March-2026.pdf",
+      "language": "en",
+      "section": "Bladder scan, post-void residual interpretation"
+    },
+    "adjunct": {
+      "title": "NHS England GIRFT: National Suspected Cauda Equina Syndrome Pathway, March 2026",
+      "url": "https://gettingitrightfirsttime.co.uk/wp-content/uploads/2026/04/National-Suspected-Cauda-Equina-Pathway-March-2026.pdf",
+      "language": "en",
+      "section": "Bladder scan, not used alone to decide MRI"
+    },
+    "no-image": {
+      "title": "NICE NG59: Low back pain and sciatica",
+      "url": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations",
+      "language": "en",
+      "section": "1.1.4, no routine imaging in non-specialist settings"
+    },
+    "ru-no-image": {
+      "title": "Минздрав России: Скелетно-мышечные (неспецифические) боли в нижней части спины, визуализация",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_463947/0a25843893dd966befef3247b81e4e23a74873cf/",
+      "language": "ru",
+      "section": "2.4. Инструментальные диагностические исследования, age 18–50, acute typical nonspecific back pain"
+    },
+    "mri-transfer": {
+      "title": "NHS England GIRFT: National Suspected Cauda Equina Syndrome Pathway, March 2026",
+      "url": "https://gettingitrightfirsttime.co.uk/wp-content/uploads/2026/04/National-Suspected-Cauda-Equina-Pathway-March-2026.pdf",
+      "language": "en",
+      "section": "Imaging, transferred patients"
+    }
+  },
+  "claims": {
+    "nice_ref": {
+      "text": "NICE advises immediate referral according to the local pathway for adults with severe low back pain radiating into the leg and new bladder, bowel or sexual dysfunction, or new perineal numbness.",
+      "quote": "Refer immediately, in line with local pathways, adults who have severe low back pain radiating into the leg and new-onset disturbance of bladder, bowel or sexual function, or new-onset perineal numbness, to have an assessment for cauda equina syndrome.",
+      "source_id": "nice-ref"
+    },
+    "g_ref": {
+      "text": "The GIRFT emergency MRI pathway applies with back and/or leg pain and a listed feature that started within 14 days or is deteriorating.",
+      "quote": "An emergency referral to the nearest facility with Emergency MRI provision is warranted for a patient presenting with leg pain and/or back pain, **plus**: recent onset (14 days or fewer) **or** deterioration of **any** of the following symptoms:",
+      "source_id": "g-ref"
+    },
+    "bladder": {
+      "text": "Ask about difficulty starting urination or reduced sensation of urine flow, rather than waiting for incontinence.",
+      "quote": "difficulty initiating micturition or impaired sensation of urinary flow which may lead to incontinence",
+      "source_id": "bladder"
+    },
+    "saddle": {
+      "text": "Ask about altered perianal, perineal or genital sensation, even if the affected area is small.",
+      "quote": "• altered perianal, perineal or genital sensation S2-S5 dermatomes – the area may be small or as big as a horse’s saddle (subjectively reported or objectively tested);",
+      "source_id": "saddle"
+    },
+    "bowel": {
+      "text": "Loss of sensation of rectal fullness is a bowel red flag in the pathway.",
+      "quote": "• loss of sensation of rectal fullness;",
+      "source_id": "bowel"
+    },
+    "ru_hosp": {
+      "text": "The Russian guideline lists suspected cauda equina root compression as an indication for emergency hospitalization.",
+      "quote": "Показания для экстренной госпитализации:\n\n1) подозрение на синдром компрессии корешков конского хвоста;",
+      "source_id": "ru-hosp"
+    },
+    "mri": {
+      "text": "GIRFT specifies emergency MRI as soon as possible and within four hours of the request to radiology.",
+      "quote": "An emergency MRI for suspected CES should be undertaken as soon as possible, and certainly within four hours of request to radiology.",
+      "source_id": "mri"
+    },
+    "pvr": {
+      "text": "A post-void residual below 200 mL does not exclude cauda equina syndrome.",
+      "quote": "o if PVR <200ml this could not exclude CES;",
+      "source_id": "pvr"
+    },
+    "adjunct": {
+      "text": "A bladder scan is an adjunct, not an independent decision rule for MRI or emergency surgery.",
+      "quote": "Bladder scans should NOT be used in isolation or as a discriminator in deciding to request an MRI or undertake\nemergency surgery.",
+      "source_id": "adjunct"
+    },
+    "no_image": {
+      "text": "NICE advises against routine imaging in non-specialist care for low back pain with or without sciatica.",
+      "quote": "Do not routinely offer imaging in a non-specialist setting for people with low back pain with or without sciatica. [2016]",
+      "source_id": "no-image"
+    },
+    "ru_no_image": {
+      "text": "The Russian nonspecific low-back pain guideline advises against instrumental imaging for typical acute pain lasting under four weeks, without red flags, in adults aged 18–50.",
+      "quote": "При типичной клинической картине острой (менее 4 недель) скелетно-мышечной БНЧС (отсутствие признаков \"опасных\" заболеваний, \"красных флажков\") у пациентов в возрасте 18 - 50 лет не рекомендуется проведение инструментальных",
+      "source_id": "ru-no-image"
+    },
+    "mri_transfer": {
+      "source_id": "mri-transfer",
+      "text": "For transferred patients, GIRFT specifies scanning as soon as possible after clinical assessment by the receiving unit and within four hours of that MRI request.",
+      "quote": "In cases where patients have been transferred for MRI, scanning should be undertaken as soon as possible after receiving unit clinical assessment, and certainly within four hours of this MRI request."
+    }
+  },
+  "steps": [
+    {
+      "id": "recognise",
+      "title": "Ask directly about new bladder, bowel and saddle symptoms",
+      "body": [
+        "Ask whether urination is harder to start or urine flow feels different, whether the patient can sense rectal fullness, and whether sensation around the anus, genitals or perineum has changed. NICE also includes new sexual dysfunction. Do not wait for established incontinence."
+      ],
+      "cite": [
+        "bladder",
+        "bowel",
+        "saddle",
+        "nice_ref"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "urgent",
+      "title": "Use the emergency pathway for suspected compression",
+      "body": [
+        "NICE directs immediate referral via the local pathway for severe back pain radiating into a leg with new bladder, bowel or sexual disturbance or perineal numbness. The Russian guideline also lists suspected cauda equina compression as an indication for emergency hospital admission."
+      ],
+      "cite": [
+        "nice_ref",
+        "ru_hosp"
+      ],
+      "checks": [
+        {
+          "id": "immediate-referral",
+          "stem": "An adult has severe low back pain radiating down a leg, new perineal numbness and altered sensation of urine flow. What does NICE advise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wait for complete urinary retention"
+            },
+            {
+              "key": "B",
+              "text": "Refer immediately for cauda equina assessment"
+            },
+            {
+              "key": "C",
+              "text": "Use the uncomplicated back pain pathway"
+            }
+          ],
+          "correct": "B",
+          "explanation": "New perineal or bladder symptoms with severe radiating low back pain meet the immediate referral recommendation.",
+          "claim": "nice_ref"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "service",
+      "title": "Keep service criteria distinct from clinical triage",
+      "body": [
+        "GIRFT uses back and/or leg pain plus a listed recent feature (within 14 days) or a deteriorating feature for its emergency MRI pathway. This is a service pathway, not a standalone rule to exclude cauda equina syndrome."
+      ],
+      "cite": [
+        "g_ref",
+        "nice_ref"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "mri",
+      "title": "Obtain emergency MRI without waiting for a clock target",
+      "body": [
+        "In England’s GIRFT pathway, obtain MRI as soon as possible and certainly within four hours of requesting it from radiology. This is measured from the request, not symptom onset, and is not permission to wait four hours."
+      ],
+      "cite": [
+        "mri",
+        "mri_transfer"
+      ],
+      "checks": [
+        {
+          "id": "mri-clock",
+          "stem": "What starts the four-hour GIRFT emergency MRI service clock?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The request to radiology"
+            },
+            {
+              "key": "B",
+              "text": "First onset of back pain"
+            },
+            {
+              "key": "C",
+              "text": "The first episode of complete incontinence"
+            }
+          ],
+          "correct": "A",
+          "explanation": "The pathway specifies as soon as possible and within four hours of the request to radiology.",
+          "claim": "mri"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "adjunct",
+      "title": "Do not let a low bladder residual rule it out",
+      "body": [
+        "Bladder scanning can add information, but it cannot decide by itself whether emergency MRI is needed. In the GIRFT pathway, a residual below 200 mL does not exclude the diagnosis."
+      ],
+      "cite": [
+        "pvr",
+        "adjunct"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "uncomplicated",
+      "title": "Avoid routine imaging only in the uncomplicated pathway",
+      "body": [
+        "NICE does not routinely image uncomplicated low back pain with or without sciatica in non-specialist care. Russian guidance also advises no imaging for typical acute nonspecific pain under four weeks without red flags in adults aged 18–50. Neither routine pathway applies to suspected cauda equina syndrome."
+      ],
+      "cite": [
+        "no_image",
+        "ru_no_image",
+        "nice_ref"
+      ],
+      "checks": [
+        {
+          "id": "routine-imaging",
+          "stem": "An adult has uncomplicated low back pain without concerning features in non-specialist care. What does NICE advise about imaging?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Immediate MRI for everyone"
+            },
+            {
+              "key": "B",
+              "text": "Cross-sectional imaging is always required before advice"
+            },
+            {
+              "key": "C",
+              "text": "Do not routinely offer imaging"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Routine imaging advice is for the uncomplicated pathway, not suspected cauda equina compression.",
+          "claim": "no_image"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "orthopaedics",
+  "source": {
+    "title": "Минздрав России: Скелетно-мышечные (неспецифические) боли в нижней части спины",
+    "url": "https://medi.ru/klinicheskie-rekomendatsii/28316/",
+    "language": "ru",
+    "section": "6. Организация оказания медицинской помощи, экстренная госпитализация"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
