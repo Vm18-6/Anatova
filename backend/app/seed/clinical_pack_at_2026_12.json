@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "emergency-medicine-anaphylaxis-persistent-after-first-im-dose",
+    "subject": "emergency-medicine",
+    "topic": "anaphylaxis",
+    "skill": "Reassess at five minutes and repeat intramuscular adrenaline for persistent life-threatening anaphylaxis",
+    "difficulty": 3,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Анафилактический шок",
+        "url": "https://base.garant.ru/411870096/",
+        "section": "Рекомендация 16, повторная внутримышечная доза",
+        "version": "263_2, 2025",
+        "region": "RU",
+        "evidence": "If response to the first intramuscular dose is inadequate, repeat intramuscular epinephrine no earlier than five minutes after it."
+      },
+      {
+        "title": "Resuscitation Council UK: Anaphylaxis algorithm",
+        "url": "https://www.resus.org.uk/sites/default/files/2021-04/Anaphylaxis%20algorithm%202021.pdf",
+        "section": "Reassessment and repeat adrenaline",
+        "version": "2021",
+        "region": "UK",
+        "evidence": "Repeat intramuscular adrenaline after five minutes for ongoing life-threatening features of anaphylaxis while supporting airway, breathing and circulation."
+      }
+    ],
+    "en": {
+      "stem": "An adult with anaphylaxis received an initial intramuscular dose of adrenaline. Five minutes later, wheeze and hypotension persist despite supportive measures. The resuscitation team is present. What is the most appropriate next drug action?",
+      "options": [
+        "Give an oral antihistamine instead of further adrenaline",
+        "Wait for an allergy blood test before repeating treatment",
+        "Repeat intramuscular adrenaline under the local anaphylaxis protocol",
+        "Give an undiluted intravenous adrenaline bolus as routine second-line treatment"
+      ],
+      "explanation": "Persistent life-threatening breathing or circulation features after five minutes call for another intramuscular adrenaline dose while resuscitation continues. Antihistamines do not reverse shock or airway compromise. Further escalation should follow the local refractory-anaphylaxis pathway."
+    },
+    "ru": {
+      "stem": "Взрослому с анафилаксией ввели первую дозу адреналина внутримышечно. Через пять минут, несмотря на поддерживающие меры, сохраняются свистящее дыхание и гипотензия. Реанимационная команда уже рядом. Какое следующее лекарственное действие наиболее обосновано?",
+      "options": [
+        "Дать антигистаминный препарат внутрь вместо дальнейшего введения адреналина",
+        "Дождаться анализа на аллергию перед повторным лечением",
+        "Повторно ввести адреналин внутримышечно по местному протоколу анафилаксии",
+        "Рутинно ввести неразведённый адреналин внутривенно струйно как препарат второй линии"
+      ],
+      "explanation": "Если через пять минут сохраняются угрожающие нарушения дыхания или кровообращения, адреналин вводят повторно внутримышечно и продолжают реанимационные мероприятия. Антигистаминные препараты не устраняют шок или нарушение проходимости дыхательных путей. Дальнейшую помощь оказывают по местному алгоритму рефрактерной анафилаксии."
+    }
+  },
+  {
+    "concept": "neurology-early-anterior-lvo-activate-thrombectomy-without-waiting",
+    "subject": "neurology",
+    "topic": "stroke",
+    "skill": "Activate thrombectomy promptly for eligible proximal anterior large-vessel occlusion without waiting for thrombolysis response",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Ишемический инсульт и транзиторная ишемическая атака",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-ishemicheskii-insult-i-tranzitornaia-ishemicheskaia_1/klinicheskie-rekomendatsii/3/3.1/3.1.2/3.1.2.1/3.1.2.1.2/",
+        "section": "3.1.2.1.2, Механическая реканализация",
+        "version": "Russian clinical recommendations, 2024",
+        "region": "RU",
+        "evidence": "Give intravenous thrombolysis if indicated but do not delay endovascular thrombectomy to see whether thrombolysis works."
+      },
+      {
+        "title": "NICE NG128: Stroke and TIA in over 16s",
+        "url": "https://www.nice.org.uk/guidance/ng128/chapter/recommendations",
+        "section": "1.4.5 and 1.4.8, Thrombectomy for acute ischaemic stroke",
+        "version": "NG128",
+        "region": "UK",
+        "evidence": "Offer early thrombectomy for an appropriate confirmed proximal anterior circulation occlusion, together with thrombolysis if indicated."
+      }
+    ],
+    "en": {
+      "stem": "An independent adult presents two hours after a disabling ischaemic stroke. CTA shows a proximal middle cerebral artery occlusion. The stroke team confirms eligibility for both intravenous thrombolysis and thrombectomy. Thrombolysis is being started. What should the team do about endovascular treatment?",
+      "options": [
+        "Activate the thrombectomy pathway immediately without waiting for the clinical response to thrombolysis",
+        "Wait for several hours to see whether the weakness improves before contacting the endovascular team",
+        "Cancel thrombectomy because any intravenous thrombolysis excludes it",
+        "Wait until a routine follow-up brain scan the next day before arranging transfer"
+      ],
+      "explanation": "Intravenous thrombolysis and endovascular thrombectomy can be complementary in eligible patients. Confirmed proximal large-vessel occlusion with disabling deficits calls for timely thrombectomy; do not postpone it to assess the response to thrombolysis."
+    },
+    "ru": {
+      "stem": "У взрослого, ранее независимого в повседневной жизни, два часа назад произошёл ишемический инсульт с инвалидизирующими симптомами. КТ-ангиография выявила окклюзию проксимального отдела средней мозговой артерии. Команда подтвердила показания и к внутривенному тромболизису, и к тромбэктомии. Тромболизис начинают. Как действовать в отношении эндоваскулярного лечения?",
+      "options": [
+        "Немедленно активировать маршрут тромбэктомии, не дожидаясь клинического ответа на тромболизис",
+        "Несколько часов наблюдать, уменьшится ли слабость, прежде чем связываться с эндоваскулярной командой",
+        "Отменить тромбэктомию, поскольку внутривенный тромболизис её исключает",
+        "Дождаться плановой контрольной томографии на следующий день перед организацией перевода"
+      ],
+      "explanation": "При наличии показаний внутривенный тромболизис и эндоваскулярная тромбэктомия дополняют друг друга. Подтверждённая окклюзия крупной проксимальной артерии с инвалидизирующими симптомами требует своевременной тромбэктомии. Не следует откладывать её в ожидании ответа на тромболизис."
+    }
+  },
+  {
+    "concept": "cardiology-stemi-rapidly-available-primary-pci",
+    "subject": "cardiology",
+    "topic": "acute-coronary-syndrome",
+    "skill": "Choose timely primary PCI as the preferred reperfusion approach for STEMI when it is immediately available",
+    "difficulty": 3,
+    "correct_key": "B",
+    "references": [
+      {
+        "title": "Минздрав России: Острый инфаркт миокарда с подъёмом сегмента ST",
+        "url": "https://base.garant.ru/410995878/7d71c10fbea2bf0eae1531e9fc0bf0d5/",
+        "section": "Приложение Б2, Варианты реперфузии",
+        "version": "Russian clinical recommendations, 2024",
+        "region": "RU",
+        "evidence": "Choose primary PCI when the expected time from diagnosis to coronary guidewire passage meets the guideline target."
+      },
+      {
+        "title": "NICE NG185: Acute coronary syndromes",
+        "url": "https://www.nice.org.uk/guidance/ng185/chapter/recommendations",
+        "section": "1.1.6, Coronary angiography with follow-on primary PCI",
+        "version": "NG185",
+        "region": "UK",
+        "evidence": "Prefer coronary angiography with primary PCI, if indicated, for recently presenting STEMI when it can be delivered in the recommended timeframe."
+      }
+    ],
+    "en": {
+      "stem": "An adult has ongoing ischaemic chest pain that began 80 minutes ago and diagnostic ST elevation on ECG. The patient is already at a PCI-capable hospital and the catheter laboratory confirms immediate availability within the local reperfusion target. What reperfusion strategy is preferred?",
+      "options": [
+        "Fibrinolysis first as routine practice despite immediate access to PCI",
+        "Activate urgent coronary angiography and primary PCI if indicated",
+        "Wait for a troponin rise before activating reperfusion",
+        "Start routine outpatient monitoring instead of reperfusion"
+      ],
+      "explanation": "When primary PCI is available promptly for an eligible patient with STEMI, coronary angiography with primary PCI if indicated is the preferred reperfusion strategy. Apply the local pathway to decide how to proceed if timely PCI is not available."
+    },
+    "ru": {
+      "stem": "У взрослого сохраняется ишемическая боль в груди, начавшаяся 80 минут назад. ЭКГ соответствует инфаркту миокарда с подъёмом сегмента ST. Пациент уже в стационаре, где проводят ЧКВ, и рентгеноперационная готова принять его в пределах целевого срока реперфузии. Какой способ реперфузии предпочтителен?",
+      "options": [
+        "Рутинно начать с тромболизиса, несмотря на возможность немедленного ЧКВ",
+        "Организовать срочную коронарографию и первичное ЧКВ по показаниям",
+        "Дождаться повышения тропонина перед активацией реперфузии",
+        "Заменить реперфузию плановым амбулаторным наблюдением"
+      ],
+      "explanation": "Если пациенту с ИМпST можно своевременно выполнить первичное ЧКВ, предпочтительна срочная коронарография с первичным ЧКВ по показаниям. Если своевременное ЧКВ недоступно, тактику определяют по местному маршруту реперфузии."
+    }
+  }
+]
