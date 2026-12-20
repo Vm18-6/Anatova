@@ -1,0 +1,140 @@
+[
+  {
+    "concept": "dermatology-sjs-ten-stop-suspected-drug",
+    "subject": "dermatology",
+    "topic": "severe-drug-eruptions",
+    "skill": "Withdraw the likely culprit drug immediately in suspected SJS/TEN",
+    "difficulty": 3,
+    "correct_key": "D",
+    "references": [
+      {
+        "title": "Российское общество дерматовенерологов и косметологов: Некролиз токсический эпидермальный",
+        "url": "https://medi.ru/klinicheskie-rekomendatsii/nekroliz-toksicheskij-epidermalnyj-sindrom-stivensa-dzhonsona_14105/",
+        "section": "3.1, Консервативное лечение",
+        "version": "2016",
+        "region": "RU",
+        "evidence": "Immediate withdrawal of the drug that triggered the reaction is recommended."
+      },
+      {
+        "title": "German Dermatological Society: S3 epidermal necrolysis guideline, Part 1",
+        "url": "https://publications.rwth-aachen.de/record/1007757/files/1007757.pdf",
+        "section": "Cessation of drugs",
+        "version": "2024",
+        "region": "Europe",
+        "evidence": "Discontinue medications considered suspected or highly suspected triggers of epidermal necrolysis."
+      }
+    ],
+    "en": {
+      "stem": "An adult arrives at the emergency department with fever, painful dusky skin lesions, blistering and oral and ocular erosions. The only recently started medicine was introduced two weeks ago. Stevens–Johnson syndrome or toxic epidermal necrolysis is suspected. What should the treating team do about the likely culprit medicine?",
+      "options": [
+        "Continue it until the biopsy report confirms the diagnosis",
+        "Give another dose under observation to check causality",
+        "Reduce the dose while waiting for the skin findings to progress",
+        "Stop the suspected culprit immediately and arrange urgent specialist management"
+      ],
+      "explanation": "A painful blistering eruption with mucosal erosions can indicate SJS/TEN. Stop the likely culprit promptly and arrange urgent specialist assessment and supportive care. Do not wait for biopsy confirmation or deliberately re-expose the patient."
+    },
+    "ru": {
+      "stem": "В приёмное отделение поступает взрослый с лихорадкой, болезненными багровыми высыпаниями, пузырями и эрозиями слизистых оболочек рта и глаз. Единственный новый препарат начали принимать две недели назад. Подозревается синдром Стивенса–Джонсона или токсический эпидермальный некролиз. Что следует сделать с препаратом, который мог вызвать реакцию?",
+      "options": [
+        "Продолжить приём до подтверждения диагноза по результату биопсии",
+        "Дать ещё одну дозу под наблюдением для проверки причинной связи",
+        "Снизить дозу и дождаться дальнейшего развития поражения кожи",
+        "Немедленно отменить подозреваемый препарат и организовать неотложную помощь специалистов"
+      ],
+      "explanation": "Болезненные высыпания с пузырями и эрозиями слизистых могут указывать на синдром Стивенса–Джонсона или токсический эпидермальный некролиз. Вероятный причинный препарат сразу отменяют и организуют срочную оценку специалистами и поддерживающую помощь. Не следует ждать результата биопсии или повторно назначать препарат для проверки."
+    }
+  },
+  {
+    "concept": "pediatrics-symptomatic-new-type1-diabetes-urgent-referral",
+    "subject": "pediatrics",
+    "topic": "diabetes-in-children",
+    "skill": "Arrange urgent same-day assessment for a child with symptomatic hyperglycaemia and suspected new type 1 diabetes",
+    "difficulty": 3,
+    "correct_key": "A",
+    "references": [
+      {
+        "title": "Минздрав России: Сахарный диабет 1 типа у детей",
+        "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-sakharnyi-diabet-1-tipa-u/klinicheskie-rekomendatsii/6/pokazaniia-dlia-gospitalizatsii-v-meditsinskuiu/",
+        "section": "6, Показания для госпитализации",
+        "version": "287_3, 2025",
+        "region": "RU",
+        "evidence": "Initial presentation with hyperglycaemia and clinical manifestations of diabetes or ketosis is an indication for urgent inpatient care."
+      },
+      {
+        "title": "NICE NG18: Diabetes in children and young people",
+        "url": "https://www.nice.org.uk/guidance/ng18/chapter/recommendations",
+        "section": "1.1.2, Diagnosis",
+        "version": "NG18",
+        "region": "UK",
+        "evidence": "Refer suspected childhood type 1 diabetes immediately, on the same day, to a paediatric diabetes team."
+      }
+    ],
+    "en": {
+      "stem": "A nine-year-old develops marked thirst, frequent urination and weight loss. Random capillary glucose in clinic is 18 mmol/L. The child is alert and has no vomiting. New type 1 diabetes is suspected. What is the best next step?",
+      "options": [
+        "Arrange immediate same-day assessment through the local paediatric diabetes or emergency pathway",
+        "Wait for a fasting glucose next week before involving paediatrics",
+        "Arrange only a routine dietetic appointment",
+        "Reassure because the child is alert and has no vomiting"
+      ],
+      "explanation": "Symptoms plus marked hyperglycaemia raise concern for new type 1 diabetes. Assessment cannot wait for fasting blood tests, even if the child looks well. The receiving team assesses for ketosis and ketoacidosis and provides immediate care; follow the local urgent referral or admission pathway."
+    },
+    "ru": {
+      "stem": "У девятилетнего ребёнка появились выраженная жажда, частое мочеиспускание и снижение массы тела. Глюкоза капиллярной крови при случайном измерении в поликлинике составляет 18 ммоль/л. Ребёнок в сознании, рвоты нет. Подозревается впервые выявленный сахарный диабет 1 типа. Каков следующий шаг?",
+      "options": [
+        "Немедленно организовать осмотр в тот же день по местному маршруту детской диабетологической или неотложной помощи",
+        "Дождаться анализа глюкозы натощак на следующей неделе и лишь затем обратиться к педиатрам",
+        "Записать ребёнка только на плановую консультацию по питанию",
+        "Успокоить семью, поскольку ребёнок в сознании и рвоты нет"
+      ],
+      "explanation": "Симптомы в сочетании с выраженной гипергликемией позволяют заподозрить сахарный диабет 1 типа. Обследование нельзя откладывать до анализа натощак, даже если ребёнок выглядит удовлетворительно. Принимающая команда оценивает наличие кетоза и кетоацидоза и оказывает необходимую помощь по местному маршруту неотложного обращения или госпитализации."
+    }
+  },
+  {
+    "concept": "dermatology-changing-pigmented-lesion-trained-dermoscopy",
+    "subject": "dermatology",
+    "topic": "skin-cancer-and-suspicious-lesions",
+    "skill": "Choose dermoscopy by a trained specialist during assessment of a suspicious pigmented lesion",
+    "difficulty": 2,
+    "correct_key": "C",
+    "references": [
+      {
+        "title": "Минздрав России: Меланома кожи и слизистых оболочек",
+        "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=546_3&op=GetClinrecPdf",
+        "section": "2.2, Физикальное обследование",
+        "version": "546_3",
+        "region": "RU",
+        "evidence": "Use dermoscopy in assessment of a pigmented skin lesion, with examination by a trained clinician."
+      },
+      {
+        "title": "NICE NG14: Melanoma assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng14/chapter/recommendations",
+        "section": "1.3.1, Dermoscopy and other visualisation techniques",
+        "version": "NG14",
+        "region": "UK",
+        "evidence": "Use dermoscopy performed by a trained professional for referred pigmented lesions in secondary or tertiary care."
+      }
+    ],
+    "en": {
+      "stem": "A patient has been referred to a skin cancer clinic for a pigmented lesion that has enlarged and become irregular in colour. Which technique should a clinician trained in skin cancer assessment use to examine the pigmented lesion?",
+      "options": [
+        "A Wood lamp as the main method for ruling out melanoma",
+        "Serum tumour markers instead of examining the lesion",
+        "Dermoscopy to examine the lesion, followed by biopsy when indicated",
+        "Photographs alone without clinical examination"
+      ],
+      "explanation": "A trained clinician uses dermoscopy as part of specialist assessment. Dermoscopy helps identify suspicious features, but it does not replace histopathology when a biopsy is indicated."
+    },
+    "ru": {
+      "stem": "Пациента направили в клинику для обследования пигментного образования, которое увеличилось и стало неоднородным по цвету. Какой метод должен использовать специалист, обученный диагностике опухолей кожи?",
+      "options": [
+        "Осмотр под лампой Вуда как основной способ исключить меланому",
+        "Определение сывороточных онкомаркеров вместо осмотра образования",
+        "Дерматоскопию с последующей биопсией по показаниям",
+        "Только фотографии без клинического осмотра"
+      ],
+      "explanation": "Обученный специалист включает дерматоскопию в обследование пигментного образования. Она помогает выявить подозрительные признаки, но не заменяет гистологическое исследование, если показана биопсия."
+    }
+  }
+]
