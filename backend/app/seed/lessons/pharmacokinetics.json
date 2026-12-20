@@ -1,0 +1,258 @@
+{
+  "slug": "pharmacokinetics",
+  "subject_slug": "pharmacology",
+  "topic_slug": "pharmacokinetics",
+  "title": "Loading dose and maintenance dosing answer different questions",
+  "summary": "Use volume of distribution for an initial target and clearance for a steady-state maintenance rate in a simple model.",
+  "minutes": 8,
+  "sources": {
+    "purpose": {
+      "title": "РНИМУ им. Н. И. Пирогова: Режим дозирования ЛС, методическая разработка кафедры фармакологии, 2024",
+      "url": "https://rsmu.ru/fileadmin/templates/DOC/Faculties/PF/Pharmacology/Rezhim_dozirovanija_LS._Vlijanie_faktorov_na_FD_i_FK.pdf",
+      "language": "ru",
+      "section": "Виды доз, нагрузочная доза"
+    },
+    "volume": {
+      "title": "Evan J. Begg, Instant Clinical Pharmacology, 2nd ed., Blackwell: Clinical Pharmacokinetics",
+      "url": "https://www.blackwellpublishing.com/content/bpl_images/content_store/sample_chapter/9781405150460/9781405150460_4_001.pdf",
+      "language": "en",
+      "section": "What the body does to the drug, volume of distribution"
+    },
+    "calculation": {
+      "title": "Evan J. Begg, Instant Clinical Pharmacology, 2nd ed., Blackwell: Clinical Pharmacokinetics",
+      "url": "https://www.blackwellpublishing.com/content/bpl_images/content_store/sample_chapter/9781405150460/9781405150460_4_001.pdf",
+      "language": "en",
+      "section": "Volume of distribution, loading calculation"
+    },
+    "maintenance": {
+      "title": "РНИМУ им. Н. И. Пирогова: Режим дозирования ЛС, методическая разработка кафедры фармакологии, 2024",
+      "url": "https://rsmu.ru/fileadmin/templates/DOC/Faculties/PF/Pharmacology/Rezhim_dozirovanija_LS._Vlijanie_faktorov_na_FD_i_FK.pdf",
+      "language": "ru",
+      "section": "Виды доз, поддерживающая доза"
+    },
+    "clearance": {
+      "title": "Evan J. Begg, Instant Clinical Pharmacology, 2nd ed., Blackwell: Clinical Pharmacokinetics",
+      "url": "https://www.blackwellpublishing.com/content/bpl_images/content_store/sample_chapter/9781405150460/9781405150460_4_001.pdf",
+      "language": "en",
+      "section": "What the body does to the drug, clearance"
+    },
+    "half": {
+      "title": "Evan J. Begg, Instant Clinical Pharmacology, 2nd ed., Blackwell: Clinical Pharmacokinetics",
+      "url": "https://www.blackwellpublishing.com/content/bpl_images/content_store/sample_chapter/9781405150460/9781405150460_4_001.pdf",
+      "language": "en",
+      "section": "What the body does to the drug, half-life"
+    },
+    "route": {
+      "title": "РНИМУ им. Н. И. Пирогова: Режим дозирования ЛС, методическая разработка кафедры фармакологии, 2024",
+      "url": "https://rsmu.ru/fileadmin/templates/DOC/Faculties/PF/Pharmacology/Rezhim_dozirovanija_LS._Vlijanie_faktorov_na_FD_i_FK.pdf",
+      "language": "ru",
+      "section": "Формула нагрузочной дозы и биодоступность"
+    },
+    "check": {
+      "title": "РНИМУ им. Н. И. Пирогова: Режим дозирования ЛС, методическая разработка кафедры фармакологии, 2024",
+      "url": "https://rsmu.ru/fileadmin/templates/DOC/Faculties/PF/Pharmacology/Rezhim_dozirovanija_LS._Vlijanie_faktorov_na_FD_i_FK.pdf",
+      "language": "ru",
+      "section": "Режим дозирования при снижении клиренса"
+    }
+  },
+  "claims": {
+    "purpose": {
+      "text": "A loading dose aims to reach a target drug concentration promptly in the apparent distribution volume.",
+      "quote": "• нагрузочная – количество ЛС, которое необходимо для заполнения объема распределения в те рапевтической концентрации;",
+      "source_id": "purpose"
+    },
+    "volume": {
+      "text": "At the same target concentration and route, a larger apparent distribution volume requires a larger loading dose in the simple model.",
+      "quote": "● The volume of distribution (Vd) – determines the loading dose (LD)",
+      "source_id": "volume"
+    },
+    "calculation": {
+      "text": "In the simple intravenous model, multiply target concentration by apparent volume of distribution to estimate the loading dose.",
+      "quote": "It follows from the above, that to achieve a target Cp, the Vd of the drug must be known.\n\nLD Vd target Cp",
+      "source_id": "calculation"
+    },
+    "maintenance": {
+      "text": "Maintenance doses replace the drug eliminated between administrations to sustain the intended concentration.",
+      "quote": "• поддерживающая – вводимое в течение длительного времени количество ЛС с целью поддержа ния терапевтической концентрации в плазме крови, компенсирующее его потери за интервал времени между введениями;",
+      "source_id": "maintenance"
+    },
+    "clearance": {
+      "text": "At a fixed target concentration, clearance determines the maintenance dosing rate; lower clearance means a lower rate is needed in the simple model.",
+      "quote": "● The clearance (CL) – determines the maintenance dose-rate",
+      "source_id": "clearance"
+    },
+    "half": {
+      "text": "Half-life helps determine how long repeated maintenance dosing takes to approach steady state; it is not the primary loading dose parameter.",
+      "quote": "● The half-life (t½) – determines the time to steady state and the dosing interval",
+      "source_id": "half"
+    },
+    "route": {
+      "text": "For a route with incomplete bioavailability, the calculation must account for the fraction reaching the systemic circulation.",
+      "quote": "НД =\n\nСss ∙Vd F , где\n\nНД – нагрузочная доза, Css – стационарная концентрация, Vd – кажущийся объем распределения,\n\nF – биодоступность.",
+      "source_id": "route"
+    },
+    "check": {
+      "text": "If kidney or liver disease lowers clearance of a medicine, review the maintenance regimen rather than assuming a normal dosing rate will remain appropriate.",
+      "quote": "• При выраженных заболеваниях почек или печени, поддерживающая доза ЛС снижается с учетом уменьшения его клиренса.",
+      "source_id": "check"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Set the purpose of the first dose",
+      "body": [
+        "A loading dose aims to reach a target drug concentration promptly in the apparent distribution volume.",
+        "The Russian source is the Pirogov University pharmacology department teaching material; Blackwell is a textbook. All calculations are simplified examples for an unnamed drug, not a real dosing regimen."
+      ],
+      "cite": [
+        "purpose"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Use the apparent distribution volume for loading",
+      "body": [
+        "At the same target concentration and route, a larger apparent distribution volume requires a larger loading dose in the simple model.",
+        "In the simple intravenous model, multiply target concentration by apparent volume of distribution to estimate the loading dose."
+      ],
+      "cite": [
+        "volume",
+        "calculation"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "In a simplified teaching model for an unnamed IV drug, the target is 2 mg/L and apparent volume of distribution is 25 L. What is the model loading amount?",
+          "options": [
+            {
+              "key": "A",
+              "text": "50 mg"
+            },
+            {
+              "key": "B",
+              "text": "12.5 mg"
+            },
+            {
+              "key": "C",
+              "text": "27 mg"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Multiply the target concentration by apparent distribution volume. This is a model, not a prescribing instruction.",
+          "claim": "calculation"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Check the route and bioavailability",
+      "body": [
+        "For a route with incomplete bioavailability, the calculation must account for the fraction reaching the systemic circulation."
+      ],
+      "cite": [
+        "route"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Relate maintenance dosing to drug elimination",
+      "body": [
+        "Maintenance doses replace the drug eliminated between administrations to sustain the intended concentration.",
+        "At a fixed target concentration, clearance determines the maintenance dosing rate; lower clearance means a lower rate is needed in the simple model."
+      ],
+      "cite": [
+        "maintenance",
+        "clearance"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "In a simple model with unchanged target concentration and bioavailability, what happens to the required maintenance rate when clearance falls?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It rises"
+            },
+            {
+              "key": "B",
+              "text": "It falls"
+            },
+            {
+              "key": "C",
+              "text": "It is unrelated to clearance"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Less drug needs to be replaced per unit time when elimination slows.",
+          "claim": "clearance"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Use half-life to reason about time",
+      "body": [
+        "Half-life helps determine how long repeated maintenance dosing takes to approach steady state; it is not the primary loading dose parameter."
+      ],
+      "cite": [
+        "half"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Which parameter mainly helps estimate the time to approach steady state when using repeated maintenance doses without loading?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Container volume"
+            },
+            {
+              "key": "B",
+              "text": "Time of the first clinic visit"
+            },
+            {
+              "key": "C",
+              "text": "Elimination half-life"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Half-life helps estimate the approach to steady state in a simple model.",
+          "claim": "half"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Review the regimen when clearance changes",
+      "body": [
+        "If kidney or liver disease lowers clearance of a medicine, review the maintenance regimen rather than assuming a normal dosing rate will remain appropriate.",
+        "At a fixed target concentration, clearance determines the maintenance dosing rate; lower clearance means a lower rate is needed in the simple model."
+      ],
+      "cite": [
+        "check",
+        "clearance"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "pharmacology",
+  "source": {
+    "title": "РНИМУ им. Н. И. Пирогова: Режим дозирования ЛС, методическая разработка кафедры фармакологии, 2024",
+    "url": "https://rsmu.ru/fileadmin/templates/DOC/Faculties/PF/Pharmacology/Rezhim_dozirovanija_LS._Vlijanie_faktorov_na_FD_i_FK.pdf",
+    "language": "ru",
+    "section": "Виды доз, нагрузочная доза"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

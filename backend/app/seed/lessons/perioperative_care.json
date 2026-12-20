@@ -1,0 +1,269 @@
+{
+  "slug": "perioperative-care",
+  "subject_slug": "general-surgery",
+  "topic_slug": "perioperative-care",
+  "title": "Recognise and respond to malignant hyperthermia",
+  "summary": "Recognise a perioperative crisis and act before fever becomes obvious.",
+  "minutes": 8,
+  "sources": {
+    "trigger": {
+      "title": "European Malignant Hyperthermia Group: Recognising and managing an MH crisis, v2024",
+      "url": "https://www.emhg.org/recommendations-1/2024/11/4/recognising-and-managing-a-malignant-hyperthermia-crisis-v2024",
+      "language": "en",
+      "section": "Recognition, trigger agents"
+    },
+    "co2": {
+      "title": "European Malignant Hyperthermia Group: Recognising and managing an MH crisis, v2024",
+      "url": "https://www.emhg.org/recommendations-1/2024/11/4/recognising-and-managing-a-malignant-hyperthermia-crisis-v2024",
+      "language": "en",
+      "section": "Recognition, metabolic signs"
+    },
+    "rigidity": {
+      "title": "European Malignant Hyperthermia Group: Recognising and managing an MH crisis, v2024",
+      "url": "https://www.emhg.org/recommendations-1/2024/11/4/recognising-and-managing-a-malignant-hyperthermia-crisis-v2024",
+      "language": "en",
+      "section": "Recognition, muscle signs"
+    },
+    "late": {
+      "title": "European Malignant Hyperthermia Group: Recognising and managing an MH crisis, v2024",
+      "url": "https://www.emhg.org/recommendations-1/2024/11/4/recognising-and-managing-a-malignant-hyperthermia-crisis-v2024",
+      "language": "en",
+      "section": "Recognition, later signs"
+    },
+    "stop": {
+      "title": "Федерация анестезиологов и реаниматологов: Диагностика, лечение и профилактика злокачественной гипертермии, 2023",
+      "url": "https://gkb05.ru/wp-content/uploads/2023/10/kr_po_zg_i_pzg.pdf",
+      "language": "ru",
+      "section": "3.1.2, прекращение введения триггерных препаратов"
+    },
+    "team": {
+      "title": "European Malignant Hyperthermia Group: Recognising and managing an MH crisis, v2024",
+      "url": "https://www.emhg.org/recommendations-1/2024/11/4/recognising-and-managing-a-malignant-hyperthermia-crisis-v2024",
+      "language": "en",
+      "section": "Immediate treatment, get help and communicate"
+    },
+    "dantrolene": {
+      "title": "Федерация анестезиологов и реаниматологов: Диагностика, лечение и профилактика злокачественной гипертермии, 2023",
+      "url": "https://gkb05.ru/wp-content/uploads/2023/10/kr_po_zg_i_pzg.pdf",
+      "language": "ru",
+      "section": "3.1.4, введение дантролена"
+    },
+    "observe": {
+      "title": "European Malignant Hyperthermia Group: Recognising and managing an MH crisis, v2024",
+      "url": "https://www.emhg.org/recommendations-1/2024/11/4/recognising-and-managing-a-malignant-hyperthermia-crisis-v2024",
+      "language": "en",
+      "section": "Monitoring, minimum observation after crisis"
+    },
+    "russian-label": {
+      "title": "Дантролен: сведения об инструкции к российскому препарату (ЛП-007925), справочник Видаль",
+      "section": "Показания к применению",
+      "url": "https://www.vidal.ru/drugs/dantrolene",
+      "language": "ru"
+    }
+  },
+  "claims": {
+    "trigger": {
+      "text": "Volatile inhalational anaesthetics and succinylcholine can trigger malignant hyperthermia in a susceptible person.",
+      "quote": "Trigger agents are\n\n- all volatile (inhalation) anaesthetic agents\n- succinylcholine",
+      "source_id": "trigger"
+    },
+    "co2": {
+      "text": "An inappropriate rise in end-tidal carbon dioxide is an early warning sign during anaesthesia.",
+      "quote": "- Inappropriately elevated CO2 production (raised end-tidal CO2 on capnography, tachypnoea if breathing spontaneously).",
+      "source_id": "co2"
+    },
+    "rigidity": {
+      "text": "Masseter spasm after succinylcholine or generalised rigidity adds to concern.",
+      "quote": "- Masseter spasm if succinylcholine has been used.\n- Generalised muscle rigidity.",
+      "source_id": "rigidity"
+    },
+    "late": {
+      "text": "A rapid rise in core temperature can be a late sign, so do not wait for it before acting on a suspicious pattern.",
+      "quote": "Later signs\n\n- Hyperkalaemia.\n- Rapid increase in core body temperature.\n- Grossly elevated blood creatine kinase (CK) levels.",
+      "source_id": "late"
+    },
+    "stop": {
+      "text": "Stop all trigger agents immediately when malignant hyperthermia is suspected.",
+      "quote": "**рекомендовано прежде всего немедленно прекратить введение пациенту всех триггерных препаратов [10, 11, 46, 55, 57].**",
+      "source_id": "stop"
+    },
+    "team": {
+      "text": "Declare an emergency, call for help, ventilate with high-flow oxygen and inform the surgeon.",
+      "quote": "- Hyperventilate (use a minute volume 2–3 times normal) with 100% O2 at high flow.\n- Declare an emergency and call for help.\n- Change to non-trigger anaesthesia (TIVA, total intravenous anaesthesia).\n- Inform the surgeon and ask for termination/postponement of surgery.",
+      "source_id": "team"
+    },
+    "dantrolene": {
+      "text": "Give intravenous dantrolene promptly according to the local crisis protocol.",
+      "quote": "При развитии злокачественной гипертермии пациенту рекомендуется как можно быстрее ввести дантролен",
+      "source_id": "dantrolene"
+    },
+    "observe": {
+      "text": "Continue monitoring for at least 24 hours in critical care or recovery because signs can recur.",
+      "quote": "Monitor the patient for a minimum of 24 h (critical care or recovery unit). If signs of MH should reoccur",
+      "source_id": "observe"
+    },
+    "russian-label": {
+      "source_id": "russian-label",
+      "text": "Russian product information lists malignant hyperthermia syndrome as the indication for dantrolene.",
+      "quote": "Лечение синдрома злокачественной гипертермии."
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Identify trigger exposure",
+      "body": [
+        "Volatile inhalational anaesthetics and succinylcholine can trigger malignant hyperthermia in a susceptible person.",
+        "The Russian source is the 2023 Federation of Anesthesiologists and Reanimatologists professional recommendation. The available copy does not establish federal approval. EMHG is a European specialist group. This lesson is an anaesthesia-team recognition exercise, not a dose guide."
+      ],
+      "cite": [
+        "trigger"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Recognise the early pattern",
+      "body": [
+        "An inappropriate rise in end-tidal carbon dioxide is an early warning sign during anaesthesia.",
+        "Masseter spasm after succinylcholine or generalised rigidity adds to concern.",
+        "A rapid rise in core temperature can be a late sign, so do not wait for it before acting on a suspicious pattern."
+      ],
+      "cite": [
+        "co2",
+        "rigidity",
+        "late"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "During anaesthesia with a volatile agent, end-tidal carbon dioxide rises unexpectedly and the patient becomes rigid. Core temperature is not yet raised. What is the best interpretation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Suspect malignant hyperthermia now; marked fever can come later"
+            },
+            {
+              "key": "B",
+              "text": "Exclude malignant hyperthermia because the temperature is normal"
+            },
+            {
+              "key": "C",
+              "text": "Wait for a routine postoperative temperature check"
+            }
+          ],
+          "correct": "A",
+          "explanation": "A temperature rise may be late. Early signs should prompt action.",
+          "claim": "late"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Stop the triggers",
+      "body": [
+        "Stop all trigger agents immediately when malignant hyperthermia is suspected."
+      ],
+      "cite": [
+        "stop"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "Which change should the anaesthesia team make immediately when it suspects this crisis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Continue the volatile agent until a laboratory result returns"
+            },
+            {
+              "key": "B",
+              "text": "Stop all trigger agents"
+            },
+            {
+              "key": "C",
+              "text": "Give another dose of succinylcholine"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Removing ongoing trigger exposure is an immediate priority.",
+          "claim": "stop"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Mobilise the team and start support",
+      "body": [
+        "Declare an emergency, call for help, ventilate with high-flow oxygen and inform the surgeon."
+      ],
+      "cite": [
+        "team"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Give the specific treatment promptly",
+      "body": [
+        "Give intravenous dantrolene promptly according to the local crisis protocol.",
+        "Russian product information lists malignant hyperthermia syndrome as the indication for dantrolene."
+      ],
+      "cite": [
+        "dantrolene",
+        "russian-label"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Which drug is specific treatment for an acute malignant hyperthermia crisis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Intravenous naloxone"
+            },
+            {
+              "key": "B",
+              "text": "Intravenous dexamethasone"
+            },
+            {
+              "key": "C",
+              "text": "Intravenous dantrolene"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Dantrolene should be given promptly under the crisis protocol.",
+          "claim": "dantrolene"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Monitor for recurrence in a suitable unit",
+      "body": [
+        "Continue monitoring for at least 24 hours in critical care or recovery because signs can recur."
+      ],
+      "cite": [
+        "observe"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "general surgery",
+  "source": {
+    "title": "Федерация анестезиологов и реаниматологов: Диагностика, лечение и профилактика злокачественной гипертермии, 2023",
+    "url": "https://gkb05.ru/wp-content/uploads/2023/10/kr_po_zg_i_pzg.pdf",
+    "language": "ru",
+    "section": "3.1.2, прекращение введения триггерных препаратов"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

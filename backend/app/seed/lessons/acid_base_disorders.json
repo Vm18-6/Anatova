@@ -1,0 +1,256 @@
+{
+  "slug": "acid-base-disorders",
+  "subject_slug": "nephrology-electrolytes",
+  "topic_slug": "acid-base-disorders",
+  "title": "Interpret the anion gap in metabolic acidosis",
+  "summary": "Confirm the acid-base process and interpret the gap in the context of albumin and possible bicarbonate loss.",
+  "minutes": 8,
+  "sources": {
+    "low": {
+      "title": "SRLF/SFMU: Diagnosis and management of metabolic acidosis, French expert panel",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6695455/",
+      "language": "en",
+      "section": "R1.1, blood gas when plasma bicarbonate is low"
+    },
+    "mechanism": {
+      "title": "SRLF/SFMU: Diagnosis and management of metabolic acidosis, French expert panel",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6695455/",
+      "language": "en",
+      "section": "R1.1 rationale, acid accumulation or bicarbonate loss"
+    },
+    "gap": {
+      "title": "SRLF/SFMU: Diagnosis and management of metabolic acidosis, French expert panel",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6695455/",
+      "language": "en",
+      "section": "R1.3 rationale, serum gap without potassium"
+    },
+    "albumin": {
+      "title": "SRLF/SFMU: Diagnosis and management of metabolic acidosis, French expert panel",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6695455/",
+      "language": "en",
+      "section": "R1.3, prefer albumin-corrected gap"
+    },
+    "correction": {
+      "title": "SRLF/SFMU: Diagnosis and management of metabolic acidosis, French expert panel",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6695455/",
+      "language": "en",
+      "section": "R1.3 rationale, correction formula in g/L"
+    },
+    "normal": {
+      "title": "SRLF/SFMU: Diagnosis and management of metabolic acidosis, French expert panel",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6695455/",
+      "language": "en",
+      "section": "R1.6 rationale, differential in a normal-gap acidosis"
+    },
+    "context": {
+      "title": "SRLF/SFMU: Diagnosis and management of metabolic acidosis, French expert panel",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6695455/",
+      "language": "en",
+      "section": "R1.5 rationale, clinical context"
+    },
+    "ckd": {
+      "title": "Минздрав России: Хроническая болезнь почек, 3.2, коррекция метаболических нарушений",
+      "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-khronicheskaia-bolezn-pochek-khbp-utv/klinicheskie-rekomendatsii/3/3.2-korrektsiia-metabolicheskikh-i-gomeostaticheskikh/",
+      "language": "ru",
+      "section": "3.2, бикарбонат при ХБП C3–C5"
+    }
+  },
+  "claims": {
+    "low": {
+      "text": "A low bicarbonate should prompt review of blood gases when evaluating for metabolic acidosis, because respiratory alkalosis and mixed disorders can complicate interpretation.",
+      "quote": "R1.1—The experts suggest that arterial blood gas measurements be performed in patients with a decreased plasma bicarbonate level so as to eliminate respiratory alkalosis, confirm the diagnosis of metabolic acidosis, and test for mixed acidosis (EXPERT OPINION).",
+      "source_id": "low"
+    },
+    "mechanism": {
+      "text": "Low bicarbonate in metabolic acidosis can reflect buffering of accumulated acid or excessive bicarbonate loss.",
+      "quote": "In the case of metabolic acidosis, the decrease in plasma bicarbonate either reflects the intervention of the buffer system related to an accumulation of non-respiratory acids, or excessive loss of bicarbonate.",
+      "source_id": "mechanism"
+    },
+    "gap": {
+      "text": "Without potassium, calculate the serum anion gap as sodium minus the sum of chloride and bicarbonate.",
+      "quote": "AG = Na + − (Cl − + HCO 3 −) = 12 ± 4 mmol/L",
+      "source_id": "gap"
+    },
+    "albumin": {
+      "text": "Prefer an albumin-corrected gap when using it to distinguish increased acid load from base deficit.",
+      "quote": "R1.3—The anion gap corrected for albumin should probably be used rather than the uncorrected anion gap to differentiate acidosis related to acid load from acidosis related to base deficit (GRADE 2+, STRONG AGREEMENT).",
+      "source_id": "albumin"
+    },
+    "correction": {
+      "text": "In the cited formula, add 0.25 times the difference between 40 g/L and the measured albumin in g/L to the uncorrected gap.",
+      "quote": "* cAG = AG + (40 − [albuminemia]) × 0.25, with albuminemia in g/L.",
+      "source_id": "correction"
+    },
+    "normal": {
+      "text": "Gastrointestinal bicarbonate loss and renal tubular acidosis are possible mechanisms in normal-gap metabolic acidosis.",
+      "quote": "In acidosis with a normal anion gap, ammonium distinguishes between acidosis related to gastrointestinal loss of bicarbonate (negative urinary anion gap), acidosis linked to tubular acidosis, or hyporeninemic hypoaldosteronism",
+      "source_id": "normal"
+    },
+    "context": {
+      "text": "Interpret the gap alongside the clinical history and examination rather than using it as a standalone diagnosis.",
+      "quote": "It is always essential to collect data by clinical history taking and physical examination",
+      "source_id": "context"
+    },
+    "ckd": {
+      "text": "The Russian adult CKD guideline uses low serum bicarbonate to guide evaluation and management of metabolic acidosis in CKD stages G3–G5; this is not a general emergency treatment threshold.",
+      "quote": "Пациентам с ХБП C3 - C5 и концентрацией иона бикарбоната в сыворотке крови < 20 ммоль/л мы рекомендуем пероральную терапию",
+      "source_id": "ckd"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Check whether low bicarbonate reflects metabolic acidosis",
+      "body": [
+        "A low bicarbonate should prompt review of blood gases when evaluating for metabolic acidosis, because respiratory alkalosis and mixed disorders can complicate interpretation.",
+        "Low bicarbonate in metabolic acidosis can reflect buffering of accumulated acid or excessive bicarbonate loss.",
+        "The French expert panel source provides the assessment and calculation. Use the stated albumin units and interpret the result against the local laboratory range. The Russian CKD guideline addresses CKD-specific management, not a general emergency treatment threshold."
+      ],
+      "cite": [
+        "low",
+        "mechanism"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Calculate the gap without potassium",
+      "body": [
+        "Without potassium, calculate the serum anion gap as sodium minus the sum of chloride and bicarbonate."
+      ],
+      "cite": [
+        "gap"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "Sodium is 140, chloride 109 and bicarbonate 18 mmol/L. What is the uncorrected gap without potassium?",
+          "options": [
+            {
+              "key": "A",
+              "text": "13 mmol/L"
+            },
+            {
+              "key": "B",
+              "text": "31 mmol/L"
+            },
+            {
+              "key": "C",
+              "text": "49 mmol/L"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Subtract the sum of chloride and bicarbonate from sodium: 140 − (109 + 18) = 13.",
+          "claim": "gap"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Apply the albumin correction when indicated",
+      "body": [
+        "Prefer an albumin-corrected gap when using it to distinguish increased acid load from base deficit.",
+        "In the cited formula, add 0.25 times the difference between 40 g/L and the measured albumin in g/L to the uncorrected gap."
+      ],
+      "cite": [
+        "albumin",
+        "correction"
+      ],
+      "checks": [
+        {
+          "id": "check-3",
+          "stem": "The uncorrected gap is 13 mmol/L and albumin is 20 g/L. What is the corrected gap using the cited formula?",
+          "options": [
+            {
+              "key": "A",
+              "text": "8 mmol/L"
+            },
+            {
+              "key": "B",
+              "text": "18 mmol/L"
+            },
+            {
+              "key": "C",
+              "text": "13 mmol/L"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Add 0.25 × (40 − 20) = 5 mmol/L to the uncorrected value.",
+          "claim": "correction"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Think through mechanisms when the gap is normal",
+      "body": [
+        "Gastrointestinal bicarbonate loss and renal tubular acidosis are possible mechanisms in normal-gap metabolic acidosis."
+      ],
+      "cite": [
+        "normal"
+      ],
+      "checks": [
+        {
+          "id": "check-4",
+          "stem": "What mechanism can cause normal-gap metabolic acidosis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "An isolated rise in respiratory carbon dioxide"
+            },
+            {
+              "key": "B",
+              "text": "Increased bicarbonate retention without acid accumulation"
+            },
+            {
+              "key": "C",
+              "text": "Gastrointestinal loss of bicarbonate"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Gastrointestinal bicarbonate loss is a recognised cause of normal-gap acidosis.",
+          "claim": "normal"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Reconcile the calculation with the clinical context",
+      "body": [
+        "Interpret the gap alongside the clinical history and examination rather than using it as a standalone diagnosis."
+      ],
+      "cite": [
+        "context"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Distinguish CKD management from emergency treatment",
+      "body": [
+        "The Russian adult CKD guideline uses low serum bicarbonate to guide evaluation and management of metabolic acidosis in CKD stages G3–G5; this is not a general emergency treatment threshold."
+      ],
+      "cite": [
+        "ckd"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "nephrology and electrolytes",
+  "source": {
+    "title": "Минздрав России: Хроническая болезнь почек, 3.2, коррекция метаболических нарушений",
+    "url": "https://sudact.ru/law/klinicheskie-rekomendatsii-khronicheskaia-bolezn-pochek-khbp-utv/klinicheskie-rekomendatsii/3/3.2-korrektsiia-metabolicheskikh-i-gomeostaticheskikh/",
+    "language": "ru",
+    "section": "3.2, бикарбонат при ХБП C3–C5"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}

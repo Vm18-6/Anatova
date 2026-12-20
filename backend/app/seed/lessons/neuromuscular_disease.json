@@ -1,0 +1,256 @@
+{
+  "slug": "neuromuscular-disease",
+  "subject_slug": "neurology",
+  "topic_slug": "neuromuscular-disease",
+  "title": "Recognise Guillain–Barré syndrome and monitor breathing",
+  "summary": "Recognise acute progressive weakness and assess respiratory risk even when early tests are not diagnostic.",
+  "minutes": 8,
+  "sources": {
+    "pattern": {
+      "title": "EAN/PNS: Guideline on diagnosis and treatment of Guillain–Barré syndrome, 2023",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ene.16073",
+      "language": "en",
+      "section": "Clinical diagnosis, main criteria"
+    },
+    "csf": {
+      "title": "EAN/PNS: Guideline on diagnosis and treatment of Guillain–Barré syndrome, 2023",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ene.16073",
+      "language": "en",
+      "section": "CSF examination, supportive findings"
+    },
+    "normal": {
+      "title": "EAN/PNS: Guideline on diagnosis and treatment of Guillain–Barré syndrome, 2023",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ene.16073",
+      "language": "en",
+      "section": "CSF examination, early limitations"
+    },
+    "cells": {
+      "title": "EAN/PNS: Guideline on diagnosis and treatment of Guillain–Barré syndrome, 2023",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ene.16073",
+      "language": "en",
+      "section": "CSF examination, consider alternatives"
+    },
+    "risk": {
+      "title": "EAN/PNS guideline, respiratory monitoring section (Ovid publication)",
+      "url": "https://www.ovid.com/journals/ejneu/fulltext/10.1111/ene.16073~european-academy-of-neurologyperipheral-nerve-society",
+      "language": "en",
+      "section": "PICO 7, respiratory failure risk"
+    },
+    "red": {
+      "title": "EAN/PNS guideline, respiratory monitoring section (Ovid publication)",
+      "url": "https://www.ovid.com/journals/ejneu/fulltext/10.1111/ene.16073~european-academy-of-neurologyperipheral-nerve-society",
+      "language": "en",
+      "section": "PICO 7, risk factors for mechanical ventilation"
+    },
+    "fvc": {
+      "title": "EAN/PNS guideline, respiratory monitoring section (Ovid publication)",
+      "url": "https://www.ovid.com/journals/ejneu/fulltext/10.1111/ene.16073~european-academy-of-neurologyperipheral-nerve-society",
+      "language": "en",
+      "section": "PICO 7, serial ventilatory function assessments"
+    },
+    "cidp": {
+      "title": "Минздрав России: ХВДП, 2024, раздел дифференциальной диагностики",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_489313/d6d2c218f4e47667a6a7bb270d1824c749817ef3/",
+      "language": "ru",
+      "section": "Дизиммунные нейропатии, дифференциальная диагностика"
+    }
+  },
+  "claims": {
+    "pattern": {
+      "text": "Progressive limb weakness with reduced or absent reflexes in the affected limbs is a core diagnostic pattern.",
+      "quote": "- Progressive weakness of arms and legs\n- Absent or decreased deep tendon reflexes in affected limbs\n- Progressive worsening for no more than 4 weeks",
+      "source_id": "pattern"
+    },
+    "csf": {
+      "text": "Raised cerebrospinal fluid protein with a normal or only slightly increased white cell count supports GBS.",
+      "quote": "Results supportive of GBS are an increased CSF protein concentration, and a normal or only slightly increased CSF white blood cell count",
+      "source_id": "csf"
+    },
+    "normal": {
+      "text": "Normal CSF protein during the first week does not rule out GBS.",
+      "quote": "- Normal CSF protein is common during the first week of the disease and does not exclude GBS.",
+      "source_id": "normal"
+    },
+    "cells": {
+      "text": "A CSF white cell count above 50 cells per microlitre should prompt consideration of other diagnoses.",
+      "quote": "- A CSF white blood cell count of >50 cells/μL should raise suspicion for alternative diagnoses (Table 2).",
+      "source_id": "cells"
+    },
+    "risk": {
+      "text": "Assess the risk of respiratory failure early in the illness.",
+      "quote": "- The TF advises assessing the risk of respiratory failure early in the course of GBS.",
+      "source_id": "risk"
+    },
+    "red": {
+      "text": "Rapid weakness progression, bulbar weakness and inability to cough are warning signs for respiratory deterioration.",
+      "quote": "rapid progression of limb weakness during hospital admission; GBS‐DS grade 4 (unable to walk 10 m even with aid); neck flexion, facial or bulbar weakness, and especially the inability to cough",
+      "source_id": "red"
+    },
+    "fvc": {
+      "text": "Measure forced vital capacity and single-breath count regularly to detect declining respiratory function.",
+      "quote": "The TF advises regularly assessing any decline in respiratory function by measuring forced vital capacity (FVC), and single breath count (SBC).",
+      "source_id": "fvc"
+    },
+    "cidp": {
+      "text": "If weakness keeps progressing beyond 8 weeks, reconsider the diagnosis and assess for chronic inflammatory demyelinating polyneuropathy.",
+      "quote": "ХВДП следует заподозрить в случае прогрессирования симптомов в течение более 8 недель",
+      "source_id": "cidp"
+    }
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Recognise the clinical pattern",
+      "body": [
+        "Progressive limb weakness with reduced or absent reflexes in the affected limbs is a core diagnostic pattern.",
+        "EAN/PNS is the European source for GBS assessment and respiratory monitoring. The Russian guideline concerns the differential diagnosis in CIDP; it is not the Russian source for acute GBS respiratory monitoring."
+      ],
+      "cite": [
+        "pattern"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-2",
+      "title": "Use CSF as supporting evidence",
+      "body": [
+        "Raised cerebrospinal fluid protein with a normal or only slightly increased white cell count supports GBS.",
+        "Normal CSF protein during the first week does not rule out GBS."
+      ],
+      "cite": [
+        "csf",
+        "normal"
+      ],
+      "checks": [
+        {
+          "id": "check-2",
+          "stem": "An adult has progressive symmetric weakness and absent reflexes. CSF protein is normal on day three. Does this rule out GBS?",
+          "options": [
+            {
+              "key": "A",
+              "text": "No. CSF protein can be normal in the first week"
+            },
+            {
+              "key": "B",
+              "text": "Yes, GBS always raises CSF protein on the first day"
+            },
+            {
+              "key": "C",
+              "text": "Yes, provided the reflexes are absent"
+            }
+          ],
+          "correct": "A",
+          "explanation": "Early normal CSF protein does not exclude the syndrome.",
+          "claim": "normal"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-3",
+      "title": "Reconsider alternatives if the CSF cell count is high",
+      "body": [
+        "A CSF white cell count above 50 cells per microlitre should prompt consideration of other diagnoses."
+      ],
+      "cite": [
+        "cells"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-4",
+      "title": "Assess the risk to breathing early",
+      "body": [
+        "Assess the risk of respiratory failure early in the illness.",
+        "Rapid weakness progression, bulbar weakness and inability to cough are warning signs for respiratory deterioration."
+      ],
+      "cite": [
+        "risk",
+        "red"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "step-5",
+      "title": "Measure respiratory function repeatedly",
+      "body": [
+        "Measure forced vital capacity and single-breath count regularly to detect declining respiratory function."
+      ],
+      "cite": [
+        "fvc"
+      ],
+      "checks": [
+        {
+          "id": "check-5",
+          "stem": "Which repeated bedside measurement directly helps track ventilatory function in suspected GBS?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Visual acuity"
+            },
+            {
+              "key": "B",
+              "text": "Forced vital capacity"
+            },
+            {
+              "key": "C",
+              "text": "An isolated repeat measurement of CSF protein"
+            }
+          ],
+          "correct": "B",
+          "explanation": "Serial forced vital capacity measurements can show a decline in respiratory function.",
+          "claim": "fvc"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "step-6",
+      "title": "Reconsider the diagnosis if progression is prolonged",
+      "body": [
+        "If weakness keeps progressing beyond 8 weeks, reconsider the diagnosis and assess for chronic inflammatory demyelinating polyneuropathy."
+      ],
+      "cite": [
+        "cidp"
+      ],
+      "checks": [
+        {
+          "id": "check-6",
+          "stem": "Weakness continues to progress 10 weeks after onset. Which alternative should be reconsidered?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A benign process that needs no follow-up"
+            },
+            {
+              "key": "B",
+              "text": "Acute GBS as the only possible diagnosis"
+            },
+            {
+              "key": "C",
+              "text": "Chronic inflammatory demyelinating polyneuropathy"
+            }
+          ],
+          "correct": "C",
+          "explanation": "Progression past 8 weeks calls for reassessment for a chronic inflammatory neuropathy.",
+          "claim": "cidp"
+        }
+      ],
+      "kind": "text"
+    }
+  ],
+  "specialty": "neurology",
+  "source": {
+    "title": "Минздрав России: ХВДП, 2024, раздел дифференциальной диагностики",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_489313/d6d2c218f4e47667a6a7bb270d1824c749817ef3/",
+    "language": "ru",
+    "section": "Дизиммунные нейропатии, дифференциальная диагностика"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
