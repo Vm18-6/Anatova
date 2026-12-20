@@ -1,0 +1,308 @@
+{
+  "slug": "contraception",
+  "subject_slug": "obstetrics-gynaecology",
+  "topic_slug": "contraception",
+  "title": "Emergency contraception: choose the method and plan follow-up",
+  "summary": "Compare timing and drug interactions, then plan ongoing contraception without mixing Russian and UK pathways.",
+  "minutes": 9,
+  "sources": {
+    "early": {
+      "title": "BNF on NICE: Emergency contraception",
+      "url": "https://bnf.nice.org.uk/treatment-summaries/emergency-contraception/",
+      "language": "en",
+      "section": "Hormonal methods, offer promptly if copper IUD not suitable or acceptable"
+    },
+    "effective": {
+      "title": "BNF on NICE: Emergency contraception",
+      "url": "https://bnf.nice.org.uk/treatment-summaries/emergency-contraception/",
+      "language": "en",
+      "section": "Copper intra-uterine devices, most effective method"
+    },
+    "uk-cu": {
+      "title": "BNF on NICE: Emergency contraception",
+      "url": "https://bnf.nice.org.uk/treatment-summaries/emergency-contraception/",
+      "language": "en",
+      "section": "Copper intra-uterine devices, whichever timing window is later"
+    },
+    "ru-window": {
+      "title": "Минздрав России: Контрацепция. Наблюдение за применением противозачаточных средств (2026), 1094_1",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=1094_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "3.1.1, российские сроки для таблеток и медьсодержащей ВМС"
+    },
+    "ru-methods": {
+      "title": "Минздрав России: Контрацепция. Наблюдение за применением противозачаточных средств (2026), 1094_1",
+      "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=1094_1&op=GetClinrecPdf",
+      "language": "ru",
+      "section": "3.1.1, таблетки левоноргестрела и мифепристона, метод Юзпе"
+    },
+    "uk-oral": {
+      "title": "BNF on NICE: Emergency contraception",
+      "url": "https://bnf.nice.org.uk/treatment-summaries/emergency-contraception/",
+      "language": "en",
+      "section": "Hormonal methods, oral method windows and unlicensed interval"
+    },
+    "late": {
+      "title": "BNF on NICE: Emergency contraception",
+      "url": "https://bnf.nice.org.uk/treatment-summaries/emergency-contraception/",
+      "language": "en",
+      "section": "Hormonal methods, ulipristal preferred oral option at 96–120 hours"
+    },
+    "induce": {
+      "title": "NHS Highland: Emergency Contraception",
+      "url": "https://www.rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/adult-therapeutic-guidelines/sexual-health/contraception-guidelines/emergency-contraception-guidelines/",
+      "language": "en",
+      "section": "Current or recent enzyme-inducing drug use (past four weeks)"
+    },
+    "keep": {
+      "title": "BNF on NICE: Emergency contraception",
+      "url": "https://bnf.nice.org.uk/treatment-summaries/emergency-contraception/",
+      "language": "en",
+      "section": "Starting hormonal contraception, copper IUD supplies ongoing cover"
+    },
+    "lng-start": {
+      "title": "BNF on NICE: Emergency contraception",
+      "url": "https://bnf.nice.org.uk/treatment-summaries/emergency-contraception/",
+      "language": "en",
+      "section": "Starting hormonal contraception after levonorgestrel"
+    },
+    "upa-start": {
+      "title": "BNF on NICE: Emergency contraception",
+      "url": "https://bnf.nice.org.uk/treatment-summaries/emergency-contraception/",
+      "language": "en",
+      "section": "Starting hormonal contraception after ulipristal, usual pathway"
+    },
+    "follow": {
+      "title": "NHS Highland: Emergency Contraception",
+      "url": "https://www.rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/adult-therapeutic-guidelines/sexual-health/contraception-guidelines/emergency-contraception-guidelines/",
+      "language": "en",
+      "section": "After unprotected intercourse, pregnancy test at three weeks"
+    }
+  },
+  "claims": {
+    "early": {
+      "text": "Offer oral emergency contraception as soon as possible if the copper IUD is unsuitable or unacceptable and intercourse was within the last five days.",
+      "quote": "should be offered as soon as possible if a copper intra-uterine device is not appropriate or is not acceptable to the patient and there has been UPSI within the last 5 days; either drug should be taken as soon as possible to increase efficacy.",
+      "source_id": "early"
+    },
+    "effective": {
+      "text": "When appropriate, the copper IUD is the most effective method of emergency contraception.",
+      "quote": "Insertion of a copper intra-uterine device (see intra-uterine contraceptive devices (copper)) is the most effective form of emergency contraception",
+      "source_id": "effective"
+    },
+    "uk-cu": {
+      "text": "UK BNF allows insertion within 120 hours of the first unprotected intercourse in a natural cycle or within five days of earliest estimated ovulation, whichever is later.",
+      "quote": "A copper intra-uterine contraceptive device can be inserted up to 120 hours (5 days) after the first UPSI in a natural menstrual cycle, or up to 5 days after the earliest estimated date of ovulation (i.e. within the minimum period before implantation), whichever is later.",
+      "source_id": "uk-cu"
+    },
+    "ru-window": {
+      "text": "The Russian recommendation gives a 72-hour window for the listed oral methods and 120 hours for a copper IUD after intercourse.",
+      "quote": "в ближайшие 72 часа после полового контакта или медьсодержащие внутриматочные спирали в ближайшие 120 часов",
+      "source_id": "ru-window"
+    },
+    "ru-methods": {
+      "text": "The Russian document lists levonorgestrel, mifepristone for patients older than 18, and the Yuzpe regimen as oral options.",
+      "quote": "таблетки, со \nдержащие Левоноргестрел (ЛНГ) (1,5мг однократно внутрь или по 0,75мг внутрь дважды с \nинтервалом 12 часа) или мифепристон (10мг однократно внутрь у пациенток старше 18 лет), \nили метод Юзпе",
+      "source_id": "ru-methods"
+    },
+    "uk-oral": {
+      "text": "UK BNF specifies levonorgestrel within 72 hours, possible UK unlicensed use at 72–96 hours with falling efficacy, and ulipristal acetate within 120 hours.",
+      "quote": "Levonorgestrel is effective if taken within 72 hours (3 days) of UPSI and may also be used between 72 and 96 hours after UPSI [unlicensed use], but efficacy decreases with time. Ulipristal acetate is effective if taken within 120 hours (5 days) of UPSI.",
+      "source_id": "uk-oral"
+    },
+    "late": {
+      "text": "UK BNF considers ulipristal acetate first-line oral emergency contraception at 96–120 hours if suitable.",
+      "quote": "Ulipristal acetate should be considered as the first-line oral emergency contraceptive for females who have had UPSI within the last 96–120 hours",
+      "source_id": "late"
+    },
+    "induce": {
+      "text": "With current or recent enzyme inducers, the UK pathway prefers a copper IUD and does not use ulipristal; if the IUD is declined, the NHS Highland pathway uses double-dose levonorgestrel off-label.",
+      "quote": "- copper-IUD most effective EC. If declined, give double dose (3mg) of LNG-EC*. Don’t use UPA-EC (SPC advice).",
+      "source_id": "induce"
+    },
+    "keep": {
+      "text": "A copper IUD provides ongoing protection immediately; oral emergency contraception does not.",
+      "quote": "The copper intra-uterine device immediately provides effective ongoing contraception, whereas oral emergency hormonal contraception methods do not.",
+      "source_id": "keep"
+    },
+    "lng-start": {
+      "text": "Start suitable hormonal contraception immediately after levonorgestrel; use condoms or abstain until it is effective.",
+      "quote": "After taking levonorgestrel, females should start suitable hormonal contraception immediately. They must use condoms reliably or abstain from intercourse until contraception becomes effective.",
+      "source_id": "lng-start"
+    },
+    "upa-start": {
+      "text": "Usually wait five days after ulipristal before starting hormonal contraception, using condoms or abstaining until the method is effective.",
+      "quote": "Females should wait 5 days after taking ulipristal acetate before starting suitable hormonal contraception; they must use condoms reliably or abstain from intercourse during the 5 day waiting period and also until their contraceptive method is effective.",
+      "source_id": "upa-start"
+    },
+    "follow": {
+      "text": "Arrange advice on a pregnancy test three weeks after the unprotected intercourse and ongoing contraception.",
+      "quote": "advise condom use for remainder of cycle. Pregnancy test in 3 weeks advisable.",
+      "source_id": "follow"
+    }
+  },
+  "steps": [
+    {
+      "id": "timing",
+      "title": "Act promptly and establish timing",
+      "body": [
+        "Ask when unprotected intercourse occurred in this cycle and whether contraception failed. Discuss the copper IUD if suitable. When it is unsuitable or declined, assess oral options promptly rather than waiting for the deadline."
+      ],
+      "cite": [
+        "early",
+        "effective",
+        "uk-cu"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "copper",
+      "title": "Compare copper IUD windows",
+      "body": [
+        "The copper IUD is most effective and can provide ongoing contraception. The Russian guideline specifies 120 hours after intercourse. UK BNF counts from first unprotected intercourse in a natural cycle or from earliest estimated ovulation, using whichever five-day window ends later."
+      ],
+      "cite": [
+        "effective",
+        "ru-window",
+        "uk-cu",
+        "keep"
+      ],
+      "checks": [],
+      "kind": "text"
+    },
+    {
+      "id": "oral",
+      "title": "Do not mix national oral options",
+      "body": [
+        "The Russian 2026 text lists levonorgestrel, mifepristone for patients older than 18 and the Yuzpe regimen within 72 hours. UK BNF gives levonorgestrel a usual 72-hour window, describes 72–96 hours as unlicensed and less effective, and considers ulipristal up to 120 hours."
+      ],
+      "cite": [
+        "ru-methods",
+        "ru-window",
+        "uk-oral",
+        "late"
+      ],
+      "checks": [
+        {
+          "id": "late",
+          "stem": "In the UK pathway, 108 hours have elapsed, a copper IUD is declined, and there are no relevant interactions. Which oral option is preferred?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Levonorgestrel as the usual licensed option"
+            },
+            {
+              "key": "B",
+              "text": "Ulipristal acetate"
+            },
+            {
+              "key": "C",
+              "text": "Wait until the next cycle"
+            }
+          ],
+          "correct": "B",
+          "explanation": "UK BNF considers ulipristal the first-line oral option at 96–120 hours if suitable.",
+          "claim": "late"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "interactions",
+      "title": "Check for enzyme-inducing medicines",
+      "body": [
+        "Ask about enzyme-inducing medicines taken now or within the last four weeks. In the UK pathway, offer a copper IUD if appropriate and avoid ulipristal. If the IUD is not used, seek advice on the UK off-label levonorgestrel option rather than assuming standard oral dosing is reliable."
+      ],
+      "cite": [
+        "induce",
+        "effective"
+      ],
+      "checks": [
+        {
+          "id": "inducer",
+          "stem": "What is the preferred emergency method with recent enzyme-inducing medicine use in this UK pathway, if suitable?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ulipristal without checking interactions"
+            },
+            {
+              "key": "B",
+              "text": "Standard-dose levonorgestrel as equally effective"
+            },
+            {
+              "key": "C",
+              "text": "Copper IUD"
+            }
+          ],
+          "correct": "C",
+          "explanation": "The copper IUD is preferred; the enzyme inducer changes the oral options.",
+          "claim": "induce"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "ongoing",
+      "title": "Plan when ongoing contraception starts",
+      "body": [
+        "The copper IUD can provide ongoing protection; oral emergency contraception does not. Under UK guidance, suitable hormonal contraception can start immediately after levonorgestrel. After ulipristal it usually starts after five days; check method-specific exceptions and use condoms or abstain until effective.",
+        "The interval is counted from taking ulipristal, not from intercourse. A later episode of unprotected intercourse may require a new assessment."
+      ],
+      "cite": [
+        "keep",
+        "lng-start",
+        "upa-start"
+      ],
+      "checks": [
+        {
+          "id": "restart",
+          "stem": "After ulipristal for unprotected intercourse, when does a person usually start a new hormonal method in the UK pathway?",
+          "options": [
+            {
+              "key": "A",
+              "text": "After waiting five days"
+            },
+            {
+              "key": "B",
+              "text": "Immediately in every case"
+            },
+            {
+              "key": "C",
+              "text": "Only after three months"
+            }
+          ],
+          "correct": "A",
+          "explanation": "In the usual UK pathway, wait five days and cover the interval and time to contraceptive effectiveness.",
+          "claim": "upa-start"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "id": "follow-up",
+      "title": "Give follow-up and protection advice",
+      "body": [
+        "Discuss ongoing contraception and a pregnancy test three weeks after unprotected intercourse. Explain that another unprotected episode after oral emergency contraception can create a new risk."
+      ],
+      "cite": [
+        "follow",
+        "keep"
+      ],
+      "checks": [],
+      "kind": "text"
+    }
+  ],
+  "specialty": "obstetrics and gynaecology",
+  "source": {
+    "title": "Минздрав России: Контрацепция. Наблюдение за применением противозачаточных средств (2026), 1094_1",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=1094_1&op=GetClinrecPdf",
+    "language": "ru",
+    "section": "3.1.1, российские сроки для таблеток и медьсодержащей ВМС"
+  },
+  "curated_languages": [
+    "ru"
+  ],
+  "published": false
+}
