@@ -29,7 +29,7 @@ def _lesson(slug: str, db: Session) -> dict:
 def list_lessons(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     return {"items": [
         {"slug": s, "title": x["title"], "summary": x["summary"], "specialty": x["specialty"], "minutes": x["minutes"], "steps": len(x["steps"]),
-         "checks": sum(len(st.get("checks", [])) for st in x["steps"]), "source": x["source"]}
+         "checks": sum(len(st.get("checks", [])) for st in x["steps"]), "source": x["source"], "curated_languages": x.get("curated_languages", [])}
         for s, x in lessons.catalog(db).items()
     ]}
 

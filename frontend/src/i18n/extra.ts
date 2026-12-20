@@ -547,6 +547,7 @@ const T = {
     'Пока нет ни одного урока. Урок публикуется только после того, как каждое утверждение в нём привязано к предложению официальной рекомендации и проверено.',
     'Es gibt noch keine Lektion. Eine Lektion wird erst veröffentlicht, wenn jede Aussage darin an einen Satz einer offiziellen Empfehlung gebunden und geprüft ist.',
   ],
+  'lesson.curatedTranslation': ['This translation was checked against the lesson text.', '', 'Перевод сверен с текстом урока.', ''],
   'lesson.notice': [
     'Written with AI help and checked by a program against the official text (every quoted sentence and every number). A physician has not reviewed it yet: for study only, not for treating patients.',
     'كُتب بمساعدة الذكاء الاصطناعي وتحقق منه برنامج مقابل النص الرسمي (كل جملة مقتبسة وكل رقم). لم يراجعه طبيب بعد: للدراسة فقط، وليس لعلاج المرضى.',
