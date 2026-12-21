@@ -68,7 +68,7 @@ SPECS: list[Spec] = [
     _spec("MANUAL_BILLING_TELEGRAM_URL", "Subscription contact: Telegram link", "Contact and prices", "url", _env("MANUAL_BILLING_TELEGRAM_URL"), help="At least one of the three contacts must stay filled, or nobody can subscribe."),
     _spec("MANUAL_BILLING_WHATSAPP_URL", "Subscription contact: WhatsApp link", "Contact and prices", "url", _env("MANUAL_BILLING_WHATSAPP_URL")),
     _spec("MANUAL_BILLING_EMAIL", "Subscription contact: e-mail", "Contact and prices", "email", _env("MANUAL_BILLING_EMAIL")),
-    _spec("MANUAL_PRICE_PRO", "Price shown for PRO (text with the currency, per month)", "Contact and prices", "str", _env("MANUAL_PRICE_PRO"), maxlen=40, help='For example "300 EGP". Display only: it never grants anything.'),
+    _spec("MANUAL_PRICE_PRO", "Price shown for PRO (text with the currency, per 30 days)", "Contact and prices", "str", _env("MANUAL_PRICE_PRO"), maxlen=40, help='For example "300 EGP". Display only: it never grants anything.'),
     _spec("MANUAL_PRICE_PREMIUM", "Price shown for PREMIUM", "Contact and prices", "str", _env("MANUAL_PRICE_PREMIUM"), maxlen=40),
     _spec("ALLOW_REGISTRATION", "Allow new sign-ups", "Access", "bool", _env("ALLOW_REGISTRATION")),
     _spec("NEW_USER_TRIAL_PLAN", "Plan a new account gets for the trial", "Access", "choice", _env("NEW_USER_TRIAL_PLAN"), choices=("FREE", "PRO", "PREMIUM")),

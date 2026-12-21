@@ -42,7 +42,7 @@ Names only - put the values in the git-ignored `.env` / `.env.deploy`, never in 
 |---|---|
 | `MANUAL_BILLING_TELEGRAM_URL` | e.g. `https://t.me/Anatova_admin`. Also receives "forgot password" help unless `SUPPORT_TELEGRAM_URL` is set |
 | `MANUAL_BILLING_WHATSAPP_URL`, `MANUAL_BILLING_EMAIL` | optional further channels; only the ones you set are shown |
-| `MANUAL_PRICE_PRO`, `MANUAL_PRICE_PREMIUM` | display-only monthly price with its currency, e.g. `990 RUB` (the UI adds "/ month"); blank hides the price. Never grants anything |
+| `MANUAL_PRICE_PRO`, `MANUAL_PRICE_PREMIUM` | display-only price for 30 days with its currency, e.g. `990 RUB` (the UI adds "/ 30 days"); blank hides the price. Plans do not renew or charge automatically. |
 | `PAYMENTS_MODE` | `simulated` (development only) or `disabled` |
 
 **Production refuses to start unless at least one `MANUAL_BILLING_*` channel is set** - otherwise nobody could subscribe.

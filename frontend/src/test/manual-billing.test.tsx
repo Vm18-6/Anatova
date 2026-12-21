@@ -78,7 +78,7 @@ describe('manual subscription - user side', () => {
     const buttons = await screen.findAllByRole('button', { name: 'Subscribe' })
     await userEvent.click(buttons[0])
     expect(await screen.findByText('Contact to subscribe')).toBeInTheDocument()
-    expect(screen.getByText(/activated manually/)).toBeInTheDocument()
+    expect(screen.getByText(/no automatic renewal/)).toBeInTheDocument()
     await userEvent.click(screen.getByRole('radio', { name: 'Email' }))
     expect(screen.queryByRole('link', { name: 'Continue via Email' })).toBeNull()
     await userEvent.click(screen.getByRole('button', { name: 'Send request' }))
@@ -125,7 +125,7 @@ describe('manual subscription - user side', () => {
   it('shows the admin-configured price as written (currency included) in the request dialog', async () => {
     setupSub({ '/subscription': () => json(billingWithManual({ contacts: { telegram: 'https://t.me/anatova' }, prices: { PRO: '990 ₽', PREMIUM: null } })) })
     await userEvent.click((await screen.findAllByRole('button', { name: 'Subscribe' }))[0])
-    expect(await screen.findByText(/990 ₽ \/ month, paid manually/)).toBeInTheDocument()
+    expect(await screen.findByText(/990 ₽ \/ 30 days, paid manually/)).toBeInTheDocument()
   })
 
   it('development-only simulated mode is clearly labelled and uses the simulated endpoint', async () => {
