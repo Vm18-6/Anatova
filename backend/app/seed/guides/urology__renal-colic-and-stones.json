@@ -1,0 +1,118 @@
+{
+ "subject": "urology",
+ "topic": "renal-colic-and-stones",
+ "sources": {
+  "m": {
+   "title": "Минздрав России: Мочекаменная болезнь. Клинические рекомендации 2024 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BC%D0%BE%D1%87%D0%B5%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C-%D0%BA%D1%80-%D1%80%D1%84-2024/18339",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "m",
+   "quote": "Мочекаменная болезнь (МКБ) – это хроническое системное заболевание, являющееся следствием метаболических нарушений"
+  },
+  {
+   "source": "m",
+   "quote": "может осуществляться по этиологии, составу, локализации, размеру и рентгенконтрастности камней"
+  },
+  {
+   "source": "m",
+   "quote": "Почечная колика вызвана внезапным повышением давления в мочевых путях и стенке мочеточника"
+  },
+  {
+   "source": "m",
+   "quote": "компьютерной томографии (МСКТ) почек и мочевыводящих путей без контрастного усиления"
+  },
+  {
+   "source": "m",
+   "quote": "пациентам c камнями мочеточника размерами ≤ 7 мм и отсутствием показаний к оперативному лечению"
+  },
+  {
+   "source": "m",
+   "quote": "тамсулозина** (0,4 мг 1 раз в день с последующей оценкой эффективности)"
+  },
+  {
+   "source": "m",
+   "quote": "силодозина (8 мг в день до 28 дней с последующей оценкой эффективности)"
+  },
+  {
+   "source": "m",
+   "quote": "выполнение дренирования ВМП посредством установки мочеточникового катетера либо чрескожной пункционной нефростомии"
+  },
+  {
+   "source": "m",
+   "quote": "на объем диуреза, который должен составлять не менее 2,5 литров в сутки"
+  },
+  {
+   "source": "m",
+   "quote": "при удалении крупных (>10 мм) камней верхней трети мочеточника"
+  }
+ ],
+ "en": {
+  "title": "Urinary stone disease and renal colic",
+  "definition": [
+   "A chronic systemic disease from metabolic disorders and environmental factors that shows as stones in the urinary tract."
+  ],
+  "classification": [
+   "By cause: metabolic, infective and others.",
+   "By composition (calcium oxalate, phosphate, uric acid, struvite, cystine), site (calyx, pelvis, ureter by thirds), size and radio-opacity. Site, size and composition decide treatment."
+  ],
+  "causes": [
+   "Low urine volume, diet, obesity, metabolic disorders (hypercalciuria, hyperoxaluria, hyperuricaemia), infection with urease-producing bacteria, anatomical stasis."
+  ],
+  "mechanism": [
+   "Urine becomes supersaturated, crystals form, grow and aggregate. A stone that blocks the ureter raises pressure and causes colic."
+  ],
+  "diagnosis": [
+   "Severe waves of loin pain not relieved by position, nausea, haematuria; fever means possible infection.",
+   "Urinalysis, urine culture, creatinine, blood count, CRP, urate, calcium.",
+   "Ultrasound, then non-contrast CT of the kidneys and urinary tract. Analyse the stone."
+  ],
+  "writing": [
+   "State: urinary stone disease, site, side, size, composition if known, complications, first or recurrent.",
+   "Example: Urinary stone disease. 6 mm stone in the lower third of the left ureter. Left renal colic."
+  ],
+  "treatment": [
+   "Relieve pain promptly (the cited recommendation gives no adult analgesic doses; follow local protocol).",
+   "Ureteric stone 7 mm or smaller without indication for surgery: alpha blocker, tamsulosin 0.4 mg 1 time a day, or silodosin 8 mg a day for up to 28 days (both off-label).",
+   "Obstructed kidney with infection or uncontrollable colic: urgent drainage by ureteric catheter or percutaneous nephrostomy, culture, antibiotics.",
+   "Removal: extracorporeal shock wave lithotripsy, ureteroscopy or percutaneous surgery by size and site; ureteroscopy clears stones over 10 mm in the upper ureter better.",
+   "Prevention: urine output at least 2.5 litres a day (caution in heart failure); diet and drugs by stone composition."
+  ]
+ },
+ "ru": {
+  "title": "Мочекаменная болезнь и почечная колика",
+  "definition": [
+   "Хроническое системное заболевание вследствие метаболических нарушений и внешних факторов, проявляющееся камнями мочевых путей."
+  ],
+  "classification": [
+   "По этиологии: метаболические, инфекционные и другие.",
+   "По составу (оксалаты, фосфаты, ураты, струвиты, цистин), локализации (чашечки, лоханка, трети мочеточника), размеру и рентгеноконтрастности. Локализация, размер и состав определяют лечение."
+  ],
+  "causes": [
+   "Малый объем мочи, питание, ожирение, метаболические нарушения (гиперкальциурия, гипероксалурия, гиперурикемия), уреазообразующая инфекция, нарушения оттока."
+  ],
+  "mechanism": [
+   "Перенасыщение мочи, образование, рост и агрегация кристаллов. Камень, блокирующий мочеточник, повышает давление и вызывает колику."
+  ],
+  "diagnosis": [
+   "Сильная приступообразная боль в пояснице, не зависящая от положения, тошнота, гематурия; лихорадка означает возможную инфекцию.",
+   "Общий анализ и посев мочи, креатинин, общий анализ крови, СРБ, мочевая кислота, кальций.",
+   "УЗИ, затем бесконтрастная МСКТ почек и мочевых путей. Анализ камня."
+  ],
+  "writing": [
+   "Указать: МКБ, локализацию, сторону, размер, состав, осложнения, впервые или рецидив.",
+   "Пример: МКБ. Камень нижней трети левого мочеточника 6 мм. Левосторонняя почечная колика."
+  ],
+  "treatment": [
+   "Быстро купировать боль (в цитируемых рекомендациях доз анальгетиков для взрослых нет; по локальному протоколу).",
+   "Камень мочеточника 7 мм и меньше без показаний к операции: альфа-адреноблокатор, тамсулозин 0,4 мг 1 раз в день или силодозин 8 мг в день до 28 дней (вне инструкции).",
+   "Обструкция с инфекцией или некупируемой коликой: срочное дренирование катетером или чрескожной нефростомией, посев, антибиотики.",
+   "Удаление: ДУВЛ, уретеро- или нефролитотрипсия по размеру и локализации; при камнях более 10 мм в верхней трети мочеточника уретеролитотрипсия эффективнее.",
+   "Профилактика: диурез не менее 2,5 литра в сутки (осторожно при ХСН); диета и препараты по составу камня."
+  ]
+ }
+}

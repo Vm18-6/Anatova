@@ -1,0 +1,114 @@
+{
+ "subject": "dermatology",
+ "topic": "psoriasis",
+ "sources": {
+  "p": {
+   "title": "Минздрав России: Псориаз. Клинические рекомендации 2023 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BF%D1%81%D0%BE%D1%80%D0%B8%D0%B0%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2023/17540",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "p",
+   "quote": "Псориаз – хроническое заболевание мультифакториальной природы с доминирующим значением в развитии генетических факторов"
+  },
+  {
+   "source": "p",
+   "quote": "принято выделять несклько клинических форм псориаза – обыкновенный (вульгарный, бляшечный), себорейный, каплевидный, пустулезный"
+  },
+  {
+   "source": "p",
+   "quote": "значение имеют наследственная предрасположенность, нарушения функции иммунной, эндокринной, нервной систем"
+  },
+  {
+   "source": "p",
+   "quote": "наносить на пораженные участки кожи 2 раза в сутки в течение 3–4 недель"
+  },
+  {
+   "source": "p",
+   "quote": "кальципотриол 0,005% мазь для наружного применения 2 раза в сутки наносить на пораженные участки кожи в течение 6–8 недель"
+  },
+  {
+   "source": "p",
+   "quote": "бетаметазон + кальципотриол мазь 1 раз в сутки взрослым на срок не более 4 недель"
+  },
+  {
+   "source": "p",
+   "quote": "10–15–20 мг, при необходимости – до 25–30 мг, 1 раз в неделю"
+  },
+  {
+   "source": "p",
+   "quote": "фолиевой кислоты** перорально 5 мг 1 раз в неделю через 24 часа после приема метотрексата"
+  },
+  {
+   "source": "p",
+   "quote": "апремиласт** взрослым пациентам по 30 мг 2 раза в день"
+  }
+ ],
+ "en": {
+  "title": "Psoriasis",
+  "definition": [
+   "A chronic multifactorial immune-associated disease, mainly genetic, with rapid keratinocyte proliferation, disturbed differentiation and an inflammatory cytokine imbalance."
+  ],
+  "classification": [
+   "Forms: plaque (vulgaris), seborrhoeic, guttate, pustular, inverse, erythrodermic, psoriatic arthritis.",
+   "Stage: progressive, stationary, regressing. Severity by area and PASI. Form and severity decide topical or systemic therapy."
+  ],
+  "causes": [
+   "Hereditary predisposition with immune, endocrine and nervous factors; triggers such as infection, stress, trauma and some drugs."
+  ],
+  "mechanism": [
+   "Activated T cells and cytokines drive keratinocyte hyperproliferation, giving thick scaly plaques."
+  ],
+  "diagnosis": [
+   "Clinical: well-defined red plaques with silvery scale on extensor surfaces and scalp; the psoriatic triad on scraping; nail changes.",
+   "Ask about joint pain and screen for psoriatic arthritis. Biopsy if uncertain.",
+   "Before systemic drugs: blood count, liver and kidney tests, hepatitis, HIV and tuberculosis screening."
+  ],
+  "writing": [
+   "State: psoriasis, form, stage, extent or severity, joint involvement.",
+   "Example: Plaque psoriasis, progressive stage, moderate."
+  ],
+  "treatment": [
+   "Mild: topical glucocorticoid such as betamethasone 2 times a day for 3-4 weeks.",
+   "Calcipotriol 0.005% ointment 2 times a day for 6-8 weeks, or betamethasone with calcipotriol 1 time a day for up to 4 weeks.",
+   "Moderate to severe: phototherapy (narrow-band UVB or PUVA) or systemic therapy.",
+   "Methotrexate 10-20 mg, up to 25-30 mg, 1 time a week, with folic acid 5 mg 1 time a week 24 hours after the dose.",
+   "Alternatives: ciclosporin, apremilast 30 mg 2 times a day after titration, biological agents."
+  ]
+ },
+ "ru": {
+  "title": "Псориаз",
+  "definition": [
+   "Хроническое мультифакториальное иммуноассоциированное заболевание с ведущей ролью генетики, ускоренной пролиферацией кератиноцитов, нарушением их дифференцировки и дисбалансом цитокинов."
+  ],
+  "classification": [
+   "Формы: обыкновенный (бляшечный), себорейный, каплевидный, пустулезный, инверсный, эритродермия, псориатический артрит.",
+   "Стадия: прогрессирующая, стационарная, регрессирующая. Тяжесть по площади и PASI. Форма и тяжесть определяют местное или системное лечение."
+  ],
+  "causes": [
+   "Наследственная предрасположенность, нарушения иммунной, эндокринной и нервной систем; провокаторы: инфекция, стресс, травма, некоторые лекарства."
+  ],
+  "mechanism": [
+   "Активированные Т-лимфоциты и цитокины вызывают гиперпролиферацию кератиноцитов с образованием шелушащихся бляшек."
+  ],
+  "diagnosis": [
+   "Клинически: четкие красные бляшки с серебристыми чешуйками на разгибательных поверхностях и голове; псориатическая триада; поражение ногтей.",
+   "Расспросить о болях в суставах, исключить псориатический артрит. При сомнении биопсия.",
+   "Перед системной терапией: общий анализ крови, функция печени и почек, гепатиты, ВИЧ, туберкулез."
+  ],
+  "writing": [
+   "Указать: псориаз, форму, стадию, распространенность или тяжесть, поражение суставов.",
+   "Пример: Обыкновенный (бляшечный) псориаз, прогрессирующая стадия, средней тяжести."
+  ],
+  "treatment": [
+   "Легкое течение: местный глюкокортикоид, например бетаметазон 2 раза в сутки 3-4 недели.",
+   "Кальципотриол 0,005% мазь 2 раза в сутки 6-8 недель или бетаметазон с кальципотриолом 1 раз в сутки до 4 недель.",
+   "Средняя и тяжелая степень: фототерапия (узкополосная UVB или ПУВА) или системная терапия.",
+   "Метотрексат 10-20 мг, до 25-30 мг, 1 раз в неделю, с фолиевой кислотой 5 мг 1 раз в неделю через 24 часа.",
+   "Альтернативы: циклоспорин, апремиласт 30 мг 2 раза в день после титрования, генно-инженерные препараты."
+  ]
+ }
+}

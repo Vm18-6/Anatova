@@ -1,0 +1,289 @@
+[
+ {
+  "concept": "ksd-ct",
+  "subject": "urology",
+  "topic": "renal-colic-and-stones",
+  "difficulty": 2,
+  "skill": "Image a suspected stone",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Мочекаменная болезнь. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BC%D0%BE%D1%87%D0%B5%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C-%D0%BA%D1%80-%D1%80%D1%84-2024/18339",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Diagnosis",
+    "evidence": "компьютерной томографии (МСКТ) почек и мочевыводящих путей без контрастного усиления"
+   }
+  ],
+  "en": {
+   "stem": "Which imaging study is recommended to define a kidney or ureteric stone before treatment?",
+   "options": [
+    "Contrast MRI of the brain and spine",
+    "Non-contrast CT of the urinary tract",
+    "Radioisotope bone scan of the pelvis",
+    "Plain radiograph of the chest only"
+   ],
+   "explanation": "Non-contrast multislice CT of the kidneys and urinary tract is recommended. Based on medical recommendations: Минздрав России: Мочекаменная болезнь. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какое исследование рекомендуется для уточнения камня почки или мочеточника перед лечением?",
+   "options": [
+    "МРТ головного и спинного мозга с контрастом",
+    "Бесконтрастная МСКТ почек и мочевых путей",
+    "Радиоизотопное сканирование костей таза",
+    "Только рентгенограмма органов грудной клетки"
+   ],
+   "explanation": "Рекомендуется МСКТ почек и мочевыводящих путей без контрастирования. По клиническим рекомендациям: Минздрав России: Мочекаменная болезнь. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "ksd-met",
+  "subject": "urology",
+  "topic": "renal-colic-and-stones",
+  "difficulty": 2,
+  "skill": "Offer medical expulsive therapy",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Мочекаменная болезнь. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BC%D0%BE%D1%87%D0%B5%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C-%D0%BA%D1%80-%D1%80%D1%84-2024/18339",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "тамсулозина** (0,4 мг 1 раз в день с последующей оценкой эффективности)"
+   }
+  ],
+  "en": {
+   "stem": "A 5 mm ureteric stone causes no infection or obstruction needing surgery. Which drug helps it pass?",
+   "options": [
+    "Tamsulosin 0.4 mg once daily",
+    "Allopurinol 900 mg at night",
+    "Furosemide 250 mg once daily",
+    "Finasteride 5 mg once daily"
+   ],
+   "explanation": "Alpha blockers such as tamsulosin 0.4 mg speed passage of ureteric stones of 7 mm or less. Based on medical recommendations: Минздрав России: Мочекаменная болезнь. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Камень мочеточника 5 мм, инфекции и показаний к операции нет. Какой препарат помогает его отхождению?",
+   "options": [
+    "Тамсулозин 0,4 мг 1 раз в день",
+    "Аллопуринол 900 мг на ночь",
+    "Фуросемид 250 мг 1 раз в день",
+    "Финастерид 5 мг 1 раз в день"
+   ],
+   "explanation": "Альфа-адреноблокаторы, например тамсулозин 0,4 мг, ускоряют отхождение камней 7 мм и меньше. По клиническим рекомендациям: Минздрав России: Мочекаменная болезнь. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "ksd-obstructed-infected",
+  "subject": "urology",
+  "topic": "renal-colic-and-stones",
+  "difficulty": 3,
+  "skill": "Recognise an obstructed infected kidney",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Мочекаменная болезнь. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BC%D0%BE%D1%87%D0%B5%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C-%D0%BA%D1%80-%D1%80%D1%84-2024/18339",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "выполнение дренирования ВМП посредством установки мочеточникового катетера либо чрескожной пункционной нефростомии"
+   }
+  ],
+  "en": {
+   "stem": "A patient with a ureteric stone has uncontrolled colic, fever and signs of urinary infection. What is needed urgently?",
+   "options": [
+    "Oral fluids at home and review in a week",
+    "Elective lithotripsy next month",
+    "Alpha blocker alone and discharge",
+    "Drainage by ureteric catheter or nephrostomy"
+   ],
+   "explanation": "Obstruction with infection needs drainage to prevent sepsis and destructive pyelonephritis. Based on medical recommendations: Минздрав России: Мочекаменная болезнь. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У пациента с камнем мочеточника некупируемая колика, лихорадка и признаки мочевой инфекции. Что нужно срочно?",
+   "options": [
+    "Питье дома и осмотр через неделю",
+    "Плановая литотрипсия в следующем месяце",
+    "Только альфа-адреноблокатор и выписка",
+    "Дренирование катетером или нефростомией"
+   ],
+   "explanation": "Обструкция с инфекцией требует дренирования для предотвращения сепсиса. По клиническим рекомендациям: Минздрав России: Мочекаменная болезнь. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "ksd-diuresis",
+  "subject": "urology",
+  "topic": "renal-colic-and-stones",
+  "difficulty": 1,
+  "skill": "Advise on fluid intake",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Мочекаменная болезнь. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BC%D0%BE%D1%87%D0%B5%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C-%D0%BA%D1%80-%D1%80%D1%84-2024/18339",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "на объем диуреза, который должен составлять не менее 2,5 литров в сутки"
+   }
+  ],
+  "en": {
+   "stem": "What daily urine output is advised to prevent stone recurrence?",
+   "options": [
+    "No more than 1 litre",
+    "About 500 millilitres",
+    "At least 2.5 litres",
+    "Exactly 800 millilitres"
+   ],
+   "explanation": "A urine output of at least 2.5 litres a day is advised, with caution in heart failure. Based on medical recommendations: Минздрав России: Мочекаменная болезнь. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какой суточный диурез рекомендуют для профилактики повторного камнеобразования?",
+   "options": [
+    "Не более 1 литра",
+    "Около 500 миллилитров",
+    "Не менее 2,5 литра",
+    "Ровно 800 миллилитров"
+   ],
+   "explanation": "Диурез не менее 2,5 л в сутки; осторожно при ХСН. По клиническим рекомендациям: Минздрав России: Мочекаменная болезнь. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "pso-topical-combo",
+  "subject": "dermatology",
+  "topic": "psoriasis",
+  "difficulty": 2,
+  "skill": "Prescribe topical therapy",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Псориаз. Клинические рекомендации 2023 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BF%D1%81%D0%BE%D1%80%D0%B8%D0%B0%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2023/17540",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "бетаметазон + кальципотриол мазь 1 раз в сутки взрослым на срок не более 4 недель"
+   }
+  ],
+  "en": {
+   "stem": "For how long may betamethasone with calcipotriol ointment be used once daily in an adult?",
+   "options": [
+    "Only for 2 days",
+    "Up to 4 weeks",
+    "Without any limit",
+    "Up to 2 years"
+   ],
+   "explanation": "The combination is applied once daily for no more than 4 weeks. Based on medical recommendations: Минздрав России: Псориаз. Клинические рекомендации 2023 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Как долго взрослый может применять мазь бетаметазон + кальципотриол 1 раз в сутки?",
+   "options": [
+    "Только 2 дня",
+    "Не более 4 недель",
+    "Без ограничения",
+    "До 2 лет"
+   ],
+   "explanation": "Комбинацию наносят 1 раз в сутки не более 4 недель. По клиническим рекомендациям: Минздрав России: Псориаз. Клинические рекомендации 2023 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "pso-methotrexate-frequency",
+  "subject": "dermatology",
+  "topic": "psoriasis",
+  "difficulty": 2,
+  "skill": "Prescribe methotrexate safely",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Псориаз. Клинические рекомендации 2023 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BF%D1%81%D0%BE%D1%80%D0%B8%D0%B0%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2023/17540",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "10–15–20 мг, при необходимости – до 25–30 мг, 1 раз в неделю"
+   }
+  ],
+  "en": {
+   "stem": "How often is methotrexate taken for moderate to severe psoriasis?",
+   "options": [
+    "Once a week",
+    "Every other day",
+    "Once a day",
+    "Twice a day"
+   ],
+   "explanation": "Methotrexate is given once weekly; daily dosing is a dangerous error. Based on medical recommendations: Минздрав России: Псориаз. Клинические рекомендации 2023 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Как часто принимают метотрексат при среднетяжелом и тяжелом псориазе?",
+   "options": [
+    "1 раз в неделю",
+    "Через день",
+    "1 раз в день",
+    "2 раза в день"
+   ],
+   "explanation": "Метотрексат назначают 1 раз в неделю; ежедневный прием — опасная ошибка. По клиническим рекомендациям: Минздрав России: Псориаз. Клинические рекомендации 2023 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "pso-folic-acid",
+  "subject": "dermatology",
+  "topic": "psoriasis",
+  "difficulty": 2,
+  "skill": "Reduce methotrexate toxicity",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Псориаз. Клинические рекомендации 2023 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BF%D1%81%D0%BE%D1%80%D0%B8%D0%B0%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2023/17540",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "фолиевой кислоты** перорально 5 мг 1 раз в неделю через 24 часа после приема метотрексата"
+   }
+  ],
+  "en": {
+   "stem": "What is added to weekly methotrexate to lower the risk of adverse effects?",
+   "options": [
+    "Aspirin 300 mg on the same day",
+    "Iron 200 mg three times daily",
+    "Vitamin K 10 mg with each dose",
+    "Folic acid 5 mg weekly, 24 hours later"
+   ],
+   "explanation": "Folic acid 5 mg once weekly is taken 24 hours after methotrexate. Based on medical recommendations: Минздрав России: Псориаз. Клинические рекомендации 2023 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Что добавляют к еженедельному метотрексату для снижения риска нежелательных явлений?",
+   "options": [
+    "Аспирин 300 мг в тот же день",
+    "Железо 200 мг три раза в день",
+    "Витамин K 10 мг с каждой дозой",
+    "Фолиевую кислоту 5 мг в неделю через 24 часа"
+   ],
+   "explanation": "Фолиевая кислота 5 мг 1 раз в неделю через 24 часа после метотрексата. По клиническим рекомендациям: Минздрав России: Псориаз. Клинические рекомендации 2023 (копия на MedElement)."
+  }
+ }
+]
