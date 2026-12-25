@@ -22,7 +22,7 @@
   "en": {
    "stem": "Which history meets the clinical definition of epilepsy?",
    "options": [
-    "Two faints on standing within one hour",
+    "Two faints on standing from a chair within the same hour of a hot day",
     "Two unprovoked seizures more than 24 hours apart",
     "One seizure during severe hypoglycaemia",
     "One febrile convulsion in infancy"
@@ -66,7 +66,7 @@
     "When the recurrence risk is at least 60%",
     "When the seizure lasted under one minute",
     "Whenever the patient is over 40",
-    "Only after a second seizure, with no exception"
+    "Only after a second unprovoked seizure has occurred, with no exceptions"
    ],
    "explanation": "A single seizure qualifies if recurrence risk approaches that after two seizures, at least 60% over the following years. Based on medical recommendations: Минздрав России: Эпилепсия и эпилептический статус у взрослых и детей. Клинические рекомендации 2022 (копия на MedElement)."
   },
@@ -76,7 +76,7 @@
     "Когда риск повторения не менее 60%",
     "Когда приступ длился менее минуты",
     "Всегда, если пациент старше 40 лет",
-    "Только после второго приступа без исключений"
+    "Только после второго неспровоцированного приступа, без каких-либо исключений"
    ],
    "explanation": "Одного приступа достаточно, если риск повторения не меньше, чем после двух: 60% и выше в последующие годы. По клиническим рекомендациям: Минздрав России: Эпилепсия и эпилептический статус у взрослых и детей. Клинические рекомендации 2022 (копия на MedElement)."
   }
@@ -105,7 +105,7 @@
    "stem": "What is the first step in the ILAE classification of an epilepsy?",
    "options": [
     "Grade the disability",
-    "Name the epilepsy syndrome",
+    "Name the epilepsy syndrome first and then work back to the seizures",
     "Measure the drug level",
     "Define the seizure type: focal, generalised or unknown onset"
    ],
@@ -230,7 +230,7 @@
     "IV valproate 20-30 mg/kg",
     "Oral levetiracetam tomorrow",
     "A second neuroimaging study before any drug",
-    "IV glucose only"
+    "Repeated intravenous glucose boluses without any antiseizure drug"
    ],
    "explanation": "An intravenous antiseizure drug such as valproate is the second line. Based on medical recommendations: Минздрав России: Эпилепсия и эпилептический статус у взрослых и детей. Клинические рекомендации 2022 (копия на MedElement)."
   },
@@ -240,7 +240,7 @@
     "Вальпроевая кислота в/в 20–30 мг/кг",
     "Леветирацетам внутрь завтра",
     "Повторная нейровизуализация до любых препаратов",
-    "Только глюкоза в/в"
+    "Повторные введения глюкозы в/в без противоэпилептических препаратов"
    ],
    "explanation": "Вторая очередь: внутривенный противоэпилептический препарат, например вальпроевая кислота. По клиническим рекомендациям: Минздрав России: Эпилепсия и эпилептический статус у взрослых и детей. Клинические рекомендации 2022 (копия на MedElement)."
   }
@@ -268,7 +268,7 @@
   "en": {
    "stem": "Status epilepticus persists 15 minutes after second-line drugs. What is the next step?",
    "options": [
-    "Add an oral antiseizure drug only",
+    "Add an oral antiseizure drug on the general ward and review in the morning",
     "Wait another two hours",
     "Discharge with a seizure diary",
     "Anaesthetic agents with airway support in intensive care"
