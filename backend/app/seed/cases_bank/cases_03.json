@@ -1,0 +1,602 @@
+[
+ {
+  "title": "Sudden weakness at breakfast",
+  "specialty": "Neurology",
+  "subject": "neurology",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 68,
+    "sex": "male",
+    "occupation": "Retired engineer"
+   },
+   "presentation": {
+    "text": "A 68-year-old man suddenly dropped his cup at breakfast an hour ago and cannot move his right arm.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "When was he last completely normal?",
+      "answer": "At 8:00, one hour ago, according to his wife.",
+      "key": true,
+      "keywords": [
+       "when",
+       "last",
+       "normal",
+       "onset",
+       "time"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Any headache, seizure or head injury?",
+      "answer": "None of those.",
+      "key": true,
+      "keywords": [
+       "headache",
+       "seizure",
+       "injury",
+       "trauma"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Past illnesses?",
+      "answer": "High blood pressure and an irregular heartbeat.",
+      "key": true,
+      "keywords": [
+       "medical",
+       "history",
+       "illness"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Any blood thinners, recent surgery or bleeding?",
+      "answer": "He stopped his anticoagulant a month ago. No surgery or bleeding.",
+      "key": true,
+      "keywords": [
+       "anticoag",
+       "thinner",
+       "surgery",
+       "bleed"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Could it be low sugar? Diabetes?",
+      "answer": "He is not diabetic.",
+      "key": false,
+      "keywords": [
+       "sugar",
+       "diabet",
+       "glucose"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Blood pressure 178/96 mmHg, pulse irregularly irregular 92/min, SpO2 97%.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Neurology",
+      "finding": "Right face and arm weakness, expressive aphasia, NIHSS 11.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Consciousness",
+      "finding": "Alert.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Heart",
+      "finding": "Irregular rhythm, no murmur.",
+      "key": false
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Capillary glucose",
+      "result": "6.4 mmol/L.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Non-contrast CT head",
+      "result": "No haemorrhage; no large established infarct.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "CT angiography",
+      "result": "Occlusion of the left middle cerebral artery, first segment.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "ECG",
+      "result": "Atrial fibrillation.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i5",
+      "label": "Lumbar puncture",
+      "result": "Not indicated.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Ischaemic stroke",
+      "synonyms": [
+       "ischaemic stroke",
+       "ischemic stroke",
+       "stroke",
+       "cerebral infarction"
+      ],
+      "required": true,
+      "why": "Sudden focal deficit without haemorrhage on CT."
+     },
+     {
+      "name": "Intracerebral haemorrhage",
+      "synonyms": [
+       "haemorrhage",
+       "hemorrhage",
+       "bleed"
+      ],
+      "required": true,
+      "why": "Excluded by CT before any thrombolysis."
+     },
+     {
+      "name": "Hypoglycaemia",
+      "synonyms": [
+       "hypoglycaemia",
+       "hypoglycemia"
+      ],
+      "required": false,
+      "why": "Mimic; glucose is normal."
+     },
+     {
+      "name": "Todd paresis after a seizure",
+      "synonyms": [
+       "todd",
+       "seizure"
+      ],
+      "required": false,
+      "why": "No seizure."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "cardioembolic ischaemic stroke",
+     "ischaemic stroke",
+     "ischemic stroke",
+     "left middle cerebral artery stroke",
+     "acute ischaemic stroke"
+    ],
+    "partial": [
+     "stroke",
+     "cva"
+    ],
+    "display": "Acute ischaemic stroke, cardioembolic, left middle cerebral artery territory; atrial fibrillation",
+    "explanation": "Sudden right-sided weakness and aphasia, no blood on CT, MCA occlusion and atrial fibrillation off anticoagulation."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Intravenous thrombolysis within 4.5 hours (alteplase 0.9 mg/kg, maximum 90 mg, or tenecteplase 0.25 mg/kg) after checking contraindications",
+      "keywords": [
+       [
+        "thrombolysis",
+        "alteplase",
+        "tenecteplase"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Refer at once for mechanical thrombectomy (large-vessel occlusion)",
+      "keywords": [
+       [
+        "thrombectomy",
+        "endovascular"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Keep blood pressure no higher than 185/110 before and 180/105 after thrombolysis",
+      "keywords": [
+       [
+        "blood pressure",
+        "185",
+        "180"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Stroke unit: swallow screen, glucose, temperature and neurological monitoring",
+      "keywords": [
+       [
+        "swallow",
+        "stroke unit",
+        "monitor"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Plan anticoagulation and secondary prevention after the acute phase",
+      "keywords": [
+       [
+        "anticoag",
+        "prevention",
+        "statin"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "He receives thrombolysis and thrombectomy and regains most arm strength; anticoagulation is restarted once safe.",
+    "key_points": [
+     "Record the last-known-well time first.",
+     "Exclude haemorrhage before thrombolysis.",
+     "Large-vessel occlusion needs thrombectomy as well."
+    ]
+   },
+   "teaching_points": [
+    "Record the last-known-well time first.",
+    "Exclude haemorrhage before thrombolysis.",
+    "Large-vessel occlusion needs thrombectomy as well.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on ischaemic stroke and TIA, 2024. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Think of sudden focal deficit and an irregular pulse."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "Girdle pain after a heavy meal",
+  "specialty": "Gastroenterology",
+  "subject": "gastroenterology",
+  "difficulty": 2,
+  "data": {
+   "patient": {
+    "age": 45,
+    "sex": "female",
+    "occupation": "Accountant"
+   },
+   "presentation": {
+    "text": "A 45-year-old woman has severe upper abdominal pain going through to her back, with repeated vomiting, since last night.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "Where is the pain and how did it start?",
+      "answer": "Upper middle, spreading around like a belt, after a fatty meal.",
+      "key": true,
+      "keywords": [
+       "pain",
+       "where",
+       "start"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Alcohol?",
+      "answer": "Very little.",
+      "key": true,
+      "keywords": [
+       "alcohol",
+       "drink"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Known gallstones or similar attacks?",
+      "answer": "An ultrasound last year showed gallstones.",
+      "key": true,
+      "keywords": [
+       "gallstone",
+       "before",
+       "previous"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Medicines?",
+      "answer": "None.",
+      "key": false,
+      "keywords": [
+       "medicine",
+       "drug"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Fever or yellow eyes?",
+      "answer": "No fever; my urine looks dark.",
+      "key": true,
+      "keywords": [
+       "fever",
+       "jaundice",
+       "urine"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Temperature 37.6 C, pulse 108/min, blood pressure 118/76, respiratory rate 20, SpO2 96%.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Abdomen",
+      "finding": "Epigastric tenderness, mild distension, no rigidity.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Skin and eyes",
+      "finding": "Mild scleral jaundice.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Serum lipase",
+      "result": "Eight times the upper limit of normal.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Liver tests",
+      "result": "Bilirubin and transaminases raised.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Abdominal ultrasound",
+      "result": "Gallstones; common bile duct slightly dilated; oedematous pancreas.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "CRP, creatinine, calcium and blood count",
+      "result": "CRP 60, creatinine normal, calcium 2.3, white cells 13.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i5",
+      "label": "Immediate CT",
+      "result": "Not needed for diagnosis on day one.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Acute pancreatitis",
+      "synonyms": [
+       "pancreatitis",
+       "acute pancreatitis",
+       "biliary pancreatitis"
+      ],
+      "required": true,
+      "why": "Typical pain and lipase above 3 times normal."
+     },
+     {
+      "name": "Acute cholecystitis or cholangitis",
+      "synonyms": [
+       "cholecystitis",
+       "cholangitis"
+      ],
+      "required": true,
+      "why": "Gallstones; watch for fever and jaundice."
+     },
+     {
+      "name": "Perforated ulcer",
+      "synonyms": [
+       "perforat",
+       "ulcer"
+      ],
+      "required": false,
+      "why": "Would cause rigidity and free gas."
+     },
+     {
+      "name": "Myocardial infarction",
+      "synonyms": [
+       "myocardial infarction",
+       "mi",
+       "acs"
+      ],
+      "required": false,
+      "why": "Record an ECG in upper abdominal pain."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "acute biliary pancreatitis",
+     "acute pancreatitis",
+     "gallstone pancreatitis"
+    ],
+    "partial": [
+     "pancreatitis"
+    ],
+    "display": "Acute biliary pancreatitis, mild on admission; gallstone disease",
+    "explanation": "Typical pain, lipase far above threshold and gallstones; no organ failure so far."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Admit and assess severity and organ function repeatedly (for example SOFA)",
+      "keywords": [
+       [
+        "admit",
+        "severity",
+        "sofa",
+        "monitor"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Adequate pain relief",
+      "keywords": [
+       [
+        "analgesi",
+        "pain relief",
+        "pain"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Careful intravenous fluids with monitoring, avoiding overload",
+      "keywords": [
+       [
+        "fluid"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "No routine prophylactic antibiotics",
+      "keywords": [
+       [
+        "no antibiotic",
+        "not antibiotic",
+        "without antibiotic"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Surgical review for the bile duct and planned gallbladder surgery",
+      "keywords": [
+       [
+        "surg",
+        "cholecystectomy",
+        "ercp"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Pain settles in three days, liver tests fall and she is booked for cholecystectomy.",
+    "key_points": [
+     "Diagnosis: typical pain plus enzymes at least 3 times normal or imaging.",
+     "Grade by organ failure and local complications.",
+     "Treat the cause to prevent recurrence."
+    ]
+   },
+   "teaching_points": [
+    "Diagnosis: typical pain plus enzymes at least 3 times normal or imaging.",
+    "Grade by organ failure and local complications.",
+    "Treat the cause to prevent recurrence.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on acute pancreatitis, 2024. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Link the pain pattern with the enzyme result."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ }
+]
