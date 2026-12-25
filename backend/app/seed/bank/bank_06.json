@@ -1,0 +1,369 @@
+[
+ {
+  "concept": "asthma-reversibility-threshold",
+  "subject": "respiratory-medicine",
+  "topic": "asthma-and-copd",
+  "difficulty": 1,
+  "skill": "Interpret bronchodilator testing",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Бронхиальная астма. Клинические рекомендации 2024",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/359-bronhialnaya-astma",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "2.4 Инструментальная диагностика",
+    "evidence": "прирост ОФВ1 не менее чем на 12% и 200 мл"
+   }
+  ],
+  "en": {
+   "stem": "A 24-year-old woman with episodic wheeze undergoes spirometry before and after a bronchodilator. Which change in FEV1 counts as a positive reversibility test?",
+   "options": [
+    "A rise of at least 8% with any volume",
+    "A rise of at least 12% and 200 ml",
+    "A fall of at least 12% and 200 ml",
+    "A rise of at least 5% and 100 ml"
+   ],
+   "explanation": "A positive test is an FEV1 rise of at least 12% and 200 ml; a negative test does not exclude asthma. Based on medical recommendations: Минздрав России: Бронхиальная астма. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Женщине 24 лет с эпизодами свистящих хрипов проводят спирометрию до и после бронхолитика. Какое изменение ОФВ1 считают положительной пробой?",
+   "options": [
+    "Прирост на 8% при любом объеме",
+    "Прирост не менее чем на 12% и 200 мл",
+    "Снижение не менее чем на 12% и 200 мл",
+    "Прирост не менее чем на 5% и 100 мл"
+   ],
+   "explanation": "Положительная проба: прирост ОФВ1 не менее 12% и 200 мл; отрицательная проба астму не исключает. По клиническим рекомендациям: Минздрав России: Бронхиальная астма. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "asthma-mild-reliever",
+  "subject": "respiratory-medicine",
+  "topic": "asthma-and-copd",
+  "difficulty": 2,
+  "skill": "Choose the reliever in mild asthma",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Бронхиальная астма. Клинические рекомендации 2024",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/359-bronhialnaya-astma",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.1 Лечение стабильной БА",
+    "evidence": "160/4,5 мкг по 1–2 ингаляции, желательно не более 6 ингаляций в сутки; максимальная суточная доза по потребности — 12 ингаляций"
+   }
+  ],
+  "en": {
+   "stem": "A 19-year-old man has mild asthma with occasional symptoms. Which as-needed treatment is preferred?",
+   "options": [
+    "Low-dose budesonide-formoterol",
+    "Oral prednisolone",
+    "Salbutamol alone",
+    "Salmeterol alone"
+   ],
+   "explanation": "Over age 12 with mild asthma, as-needed budesonide-formoterol is preferred; it provides an inhaled corticosteroid with each relief dose. Based on medical recommendations: Минздрав России: Бронхиальная астма. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У юноши 19 лет легкая астма с редкими симптомами. Какая терапия по потребности предпочтительна?",
+   "options": [
+    "Будесонид с формотеролом в низкой дозе",
+    "Преднизолон внутрь",
+    "Сальбутамол в монотерапии",
+    "Сальметерол в монотерапии"
+   ],
+   "explanation": "Старше 12 лет при легкой астме предпочтительна комбинация будесонид+формотерол по потребности: с каждой дозой поступает ингаляционный ГКС. По клиническим рекомендациям: Минздрав России: Бронхиальная астма. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "asthma-life-threatening-signs",
+  "subject": "respiratory-medicine",
+  "topic": "asthma-and-copd",
+  "difficulty": 2,
+  "skill": "Recognise life-threatening asthma",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Бронхиальная астма. Клинические рекомендации 2024",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/359-bronhialnaya-astma",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.3 Обострение БА",
+    "evidence": "ПСВ <33% от лучшего значения, SpO2 <92%"
+   }
+  ],
+  "en": {
+   "stem": "A patient with acute asthma is assessed in the emergency department. Which finding marks the attack as life-threatening?",
+   "options": [
+    "Respiratory rate of 22 with diffuse wheeze",
+    "SpO2 below 92% with a silent chest",
+    "Peak flow 60% of personal best",
+    "Heart rate of 100 with full sentences"
+   ],
+   "explanation": "Peak flow under 33% of best, SpO2 under 92%, silent chest, altered consciousness or hypotension indicate a life-threatening attack. Based on medical recommendations: Минздрав России: Бронхиальная астма. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Пациента с обострением астмы осматривают в приемном отделении. Какой признак указывает на жизнеугрожающее обострение?",
+   "options": [
+    "ЧДД 22 и рассеянные свистящие хрипы",
+    "SpO2 ниже 92% и «немое легкое»",
+    "ПСВ 60% от лучшего значения",
+    "ЧСС 100 и речь полными фразами"
+   ],
+   "explanation": "ПСВ ниже 33% от лучшего, SpO2 ниже 92%, «немое легкое», нарушение сознания или гипотензия говорят о жизнеугрожающей астме. По клиническим рекомендациям: Минздрав России: Бронхиальная астма. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "asthma-attack-steroid-course",
+  "subject": "respiratory-medicine",
+  "topic": "asthma-and-copd",
+  "difficulty": 2,
+  "skill": "Prescribe steroids for an attack",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Бронхиальная астма. Клинические рекомендации 2024",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/359-bronhialnaya-astma",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.3 Обострение БА",
+    "evidence": "преднизолон 40–50 мг/сут обычно 5–7 дней"
+   }
+  ],
+  "en": {
+   "stem": "An adult with a moderate asthma exacerbation needs oral corticosteroids. Which prednisolone course is usual?",
+   "options": [
+    "40-50 mg daily for 4 weeks",
+    "5-10 mg daily for 5-7 days",
+    "100-200 mg as a single dose only",
+    "40-50 mg daily for 5-7 days"
+   ],
+   "explanation": "The adult action plan uses prednisolone 40-50 mg a day, usually for 5-7 days. Based on medical recommendations: Минздрав России: Бронхиальная астма. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Взрослому с обострением астмы средней тяжести нужны пероральные ГКС. Какая схема преднизолона обычна?",
+   "options": [
+    "40-50 мг в сутки 4 недели",
+    "5-10 мг в сутки 5-7 дней",
+    "100-200 мг однократно",
+    "40-50 мг в сутки 5-7 дней"
+   ],
+   "explanation": "Взрослым назначают преднизолон 40-50 мг/сут обычно 5-7 дней. По клиническим рекомендациям: Минздрав России: Бронхиальная астма. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "copd-spirometry-criterion",
+  "subject": "respiratory-medicine",
+  "topic": "asthma-and-copd",
+  "difficulty": 1,
+  "skill": "Confirm airflow limitation",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/603-hronicheskaya-obstruktivnaya-bolezn-legkih",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "2.4 Инструментальная диагностика",
+    "evidence": "постбронходилатационный ОФВ1/ФЖЕЛ <0,7"
+   }
+  ],
+  "en": {
+   "stem": "A 62-year-old smoker has progressive breathlessness. Which spirometry result confirms the airflow limitation of COPD?",
+   "options": [
+    "Pre-bronchodilator FEV1 below 100%",
+    "FVC below 80% with a normal ratio",
+    "Peak flow variability above 20%",
+    "Post-bronchodilator FEV1/FVC below 0.7"
+   ],
+   "explanation": "COPD is confirmed by post-bronchodilator FEV1/FVC below 0.7. Based on medical recommendations: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У курильщика 62 лет нарастает одышка. Какой результат спирометрии подтверждает ограничение воздушного потока при ХОБЛ?",
+   "options": [
+    "ОФВ1 до бронхолитика ниже 100%",
+    "ФЖЕЛ ниже 80% при нормальном индексе",
+    "Вариабельность ПСВ выше 20%",
+    "Постбронходилатационный ОФВ1/ФЖЕЛ ниже 0,7"
+   ],
+   "explanation": "ХОБЛ подтверждается постбронходилатационным ОФВ1/ФЖЕЛ ниже 0,7. По клиническим рекомендациям: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "copd-gold-grade-fev1-42",
+  "subject": "respiratory-medicine",
+  "topic": "asthma-and-copd",
+  "difficulty": 2,
+  "skill": "Grade airflow obstruction",
+  "exams": [],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/603-hronicheskaya-obstruktivnaya-bolezn-legkih",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.5 Классификация",
+    "evidence": "GOLD I — ОФВ1 ≥80%, II — 50–<80%, III — 30–<50%, IV — <30%"
+   }
+  ],
+  "en": {
+   "stem": "A man with confirmed COPD has a post-bronchodilator FEV1 of 42% predicted and no chronic respiratory failure. What is his spirometric grade?",
+   "options": [
+    "GOLD IV",
+    "GOLD III",
+    "GOLD II",
+    "GOLD I"
+   ],
+   "explanation": "FEV1 from 30% to under 50% of predicted is GOLD III. Based on medical recommendations: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У мужчины с подтвержденной ХОБЛ постбронходилатационный ОФВ1 составляет 42% от должного, хронической дыхательной недостаточности нет. Какова степень обструкции?",
+   "options": [
+    "GOLD IV",
+    "GOLD III",
+    "GOLD II",
+    "GOLD I"
+   ],
+   "explanation": "ОФВ1 от 30% до менее 50% от должного соответствует GOLD III. По клиническим рекомендациям: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "copd-exacerbation-steroid",
+  "subject": "respiratory-medicine",
+  "topic": "asthma-and-copd",
+  "difficulty": 2,
+  "skill": "Treat a COPD exacerbation",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/603-hronicheskaya-obstruktivnaya-bolezn-legkih",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.2 Терапия обострения",
+    "evidence": "преднизолон 30–40 мг/сут 5–7 дней"
+   }
+  ],
+  "en": {
+   "stem": "A patient with a COPD exacerbation requires systemic corticosteroids. Which prednisolone regimen is usual?",
+   "options": [
+    "80-100 mg daily for 14 days",
+    "30-40 mg daily for 5-7 days",
+    "30-40 mg daily for 6 weeks",
+    "5 mg daily for 5-7 days"
+   ],
+   "explanation": "The usual course is prednisolone 30-40 mg a day for 5-7 days. Based on medical recommendations: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Пациенту с обострением ХОБЛ нужны системные ГКС. Какая схема преднизолона обычна?",
+   "options": [
+    "80-100 мг в сутки 14 дней",
+    "30-40 мг в сутки 5-7 дней",
+    "30-40 мг в сутки 6 недель",
+    "5 мг в сутки 5-7 дней"
+   ],
+   "explanation": "Обычная схема: преднизолон 30-40 мг/сут 5-7 дней. По клиническим рекомендациям: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "copd-oxygen-titration",
+  "subject": "respiratory-medicine",
+  "topic": "asthma-and-copd",
+  "difficulty": 2,
+  "skill": "Titrate oxygen in exacerbation",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/603-hronicheskaya-obstruktivnaya-bolezn-legkih",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.3 Кислородотерапия",
+    "evidence": "PaO2 55–65 мм рт. ст. и SpO2 88–92%"
+   }
+  ],
+  "en": {
+   "stem": "A patient with a COPD exacerbation and hypoxaemia is started on oxygen. To which SpO2 range should it be titrated?",
+   "options": [
+    "80-85%",
+    "94-98%",
+    "88-92%",
+    "98-100%"
+   ],
+   "explanation": "Oxygen is titrated to SpO2 88-92% to avoid worsening hypercapnia. Based on medical recommendations: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Пациенту с обострением ХОБЛ и гипоксемией начата кислородотерапия. До какого уровня SpO2 следует титровать кислород?",
+   "options": [
+    "80-85%",
+    "94-98%",
+    "88-92%",
+    "98-100%"
+   ],
+   "explanation": "Кислород титруют до SpO2 88-92%, чтобы не усугубить гиперкапнию. По клиническим рекомендациям: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "copd-ltot-threshold",
+  "subject": "respiratory-medicine",
+  "topic": "asthma-and-copd",
+  "difficulty": 3,
+  "skill": "Select long-term oxygen candidates",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/603-hronicheskaya-obstruktivnaya-bolezn-legkih",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.3 Длительная кислородотерапия",
+    "evidence": "PaO2 <55 мм рт. ст. или SpO2 ≤88%"
+   }
+  ],
+  "en": {
+   "stem": "A stable patient with severe COPD is assessed for long-term home oxygen. Which value is an absolute indication?",
+   "options": [
+    "SpO2 of 88% or lower",
+    "SpO2 of 93% on exertion",
+    "PaO2 of 70 mmHg at rest",
+    "FEV1 below 50% predicted"
+   ],
+   "explanation": "PaO2 below 55 mmHg or SpO2 of 88% or less is the absolute threshold. Based on medical recommendations: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Пациента со стабильной тяжелой ХОБЛ оценивают для длительной домашней кислородотерапии. Какой показатель является абсолютным показанием?",
+   "options": [
+    "SpO2 88% и ниже",
+    "SpO2 93% при нагрузке",
+    "PaO2 70 мм рт. ст. в покое",
+    "ОФВ1 ниже 50% от должного"
+   ],
+   "explanation": "Абсолютный порог: PaO2 ниже 55 мм рт. ст. или SpO2 88% и менее. По клиническим рекомендациям: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024."
+  }
+ }
+]

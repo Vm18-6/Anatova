@@ -1,0 +1,160 @@
+{
+ "subject": "respiratory-medicine",
+ "topic": "asthma-and-copd",
+ "sources": {
+  "a": {
+   "title": "Минздрав России: Бронхиальная астма. Клинические рекомендации 2024",
+   "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/359-bronhialnaya-astma",
+   "region": "RU",
+   "version": "Минздрав России (2024)"
+  },
+  "c": {
+   "title": "Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024",
+   "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/603-hronicheskaya-obstruktivnaya-bolezn-legkih",
+   "region": "RU",
+   "version": "Минздрав России (2024)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "a",
+   "quote": "гетерогенное хроническое воспалительное заболевание дыхательных путей с вариабельными симптомами"
+  },
+  {
+   "source": "a",
+   "quote": "прирост ОФВ1 не менее чем на 12% и 200 мл"
+  },
+  {
+   "source": "a",
+   "quote": "Интермиттирующая БА Легкая персистирующая БА Персистирующая БА средней тяжести Тяжелая персистирующая БА"
+  },
+  {
+   "source": "a",
+   "quote": "160/4,5 мкг по 1–2 ингаляции, желательно не более 6 ингаляций в сутки; максимальная суточная доза по потребности — 12 ингаляций"
+  },
+  {
+   "source": "a",
+   "quote": "преднизолон 40–50 мг/сут обычно 5–7 дней"
+  },
+  {
+   "source": "a",
+   "quote": "400 мкг (4 ингаляции по 100 мкг"
+  },
+  {
+   "source": "a",
+   "quote": "ПСВ <33% от лучшего значения, SpO2 <92%"
+  },
+  {
+   "source": "a",
+   "quote": "SpO2 менее 90% необходим осмотр анестезиологом-реаниматологом"
+  },
+  {
+   "source": "c",
+   "quote": "гетерогенное состояние легких, характеризующееся хроническими респираторными симптомами"
+  },
+  {
+   "source": "c",
+   "quote": "постбронходилатационный ОФВ1/ФЖЕЛ <0,7. Степень обструкции: GOLD I — ОФВ1 ≥80%, II — 50–<80%, III — 30–<50%, IV — <30%"
+  },
+  {
+   "source": "c",
+   "quote": "CAT ≥10 или mMRC ≥2. Высокий риск обострений устанавливают при двух и более обострениях за год"
+  },
+  {
+   "source": "c",
+   "quote": "Курение остается основной причиной ХОБЛ"
+  },
+  {
+   "source": "c",
+   "quote": "преднизолон 30–40 мг/сут 5–7 дней"
+  },
+  {
+   "source": "c",
+   "quote": "PaO2 55–65 мм рт. ст. и SpO2 88–92%"
+  },
+  {
+   "source": "c",
+   "quote": "PaO2 <55 мм рт. ст. или SpO2 ≤88%"
+  },
+  {
+   "source": "c",
+   "quote": "эозинофилах крови >300 клеток/мкл"
+  }
+ ],
+ "en": {
+  "title": "Asthma and COPD",
+  "definition": [
+   "Asthma: a heterogeneous chronic inflammatory airway disease with variable symptoms and reversible or partly reversible obstruction.",
+   "COPD: a heterogeneous lung condition with chronic respiratory symptoms from airway and/or alveolar damage, causing persistent and often progressive airflow limitation."
+  ],
+  "classification": [
+   "Asthma severity (newly diagnosed): intermittent, mild persistent, moderate persistent, severe persistent. On treatment, severity is judged by the treatment needed for control.",
+   "Asthma phenotypes: allergic, non-allergic (including aspirin-sensitive) and others; control: controlled, partly controlled, uncontrolled.",
+   "COPD obstruction (post-bronchodilator FEV1/FVC below 0.7): GOLD I FEV1 at least 80%, II 50 to under 80%, III 30 to under 50%, IV under 30%.",
+   "COPD groups A, B, E: symptoms marked if CAT 10 or more or mMRC 2 or more; high risk if 2 or more exacerbations a year or 1 needing admission."
+  ],
+  "causes": [
+   "Asthma: genetic predisposition to atopy and airway hyper-reactivity, obesity; allergens, viral infection, occupational agents, smoke and pollutants.",
+   "COPD: smoking is the main cause; biomass smoke, occupational dust and fumes, pollution; alpha-1 antitrypsin deficiency is rare."
+  ],
+  "mechanism": [
+   "Asthma: eosinophilic or non-eosinophilic airway inflammation gives hyper-responsiveness, bronchoconstriction, mucus and, over time, remodelling.",
+   "COPD: chronic inflammation causes small-airway narrowing and alveolar destruction (emphysema), loss of elastic recoil, hyperinflation and gas-exchange failure."
+  ],
+  "diagnosis": [
+   "Asthma: variable symptoms plus variable airflow limitation; positive bronchodilator test is an FEV1 rise of at least 12% and 200 ml. A negative test does not exclude asthma.",
+   "COPD: exposure history, symptoms and post-bronchodilator FEV1/FVC below 0.7.",
+   "Severe or life-threatening asthma attack: PEF under 33% of best, SpO2 under 92%, silent chest, altered consciousness or hypotension."
+  ],
+  "writing": [
+   "Asthma: phenotype or cause, severity, control level, exacerbation and its severity, respiratory failure grade, comorbidity.",
+   "Example: Bronchial asthma, allergic, moderate, partly controlled. Respiratory failure grade 0.",
+   "COPD: severity of obstruction (GOLD), symptoms, exacerbation risk or group, complications, comorbidity. Example: COPD, GOLD II, marked symptoms, high exacerbation risk (group E)."
+  ],
+  "treatment": [
+   "Asthma, mild (over 12 years): as-needed budesonide-formoterol 160/4.5 mcg 1-2 puffs, preferably no more than 6 a day, never more than 12. Every step includes an inhaled corticosteroid.",
+   "Asthma attack: salbutamol 400 mcg by inhaler with spacer, repeated as needed; prednisolone 40-50 mg a day for 5-7 days (adults); oxygen; SpO2 under 90% needs an intensive care doctor.",
+   "COPD stable: stop smoking, vaccination, pulmonary rehabilitation; long-acting bronchodilators (LAMA+LABA when symptoms or risk are marked); add inhaled corticosteroid (triple) for continuing exacerbations, especially eosinophils above 300 cells/mcl.",
+   "COPD exacerbation: short-acting bronchodilators; prednisolone 30-40 mg a day for 5-7 days; antibiotics when sputum becomes purulent with more dyspnoea or volume; oxygen titrated to SpO2 88-92%.",
+   "Long-term oxygen: PaO2 below 55 mmHg or SpO2 88% or less."
+  ]
+ },
+ "ru": {
+  "title": "Бронхиальная астма и ХОБЛ",
+  "definition": [
+   "БА: гетерогенное хроническое воспалительное заболевание дыхательных путей с вариабельными симптомами и обратимой или частично обратимой обструкцией.",
+   "ХОБЛ: гетерогенное состояние легких с хроническими респираторными симптомами из-за поражения дыхательных путей и/или альвеол и персистирующим, часто прогрессирующим ограничением воздушного потока."
+  ],
+  "classification": [
+   "Тяжесть впервые выявленной БА: интермиттирующая, легкая, средней тяжести и тяжелая персистирующая. На фоне лечения тяжесть оценивают по объему терапии, нужной для контроля.",
+   "Фенотипы БА: аллергическая, неаллергическая (в том числе аспириновая) и другие; контроль: контролируемая, частично контролируемая, неконтролируемая.",
+   "Обструкция при ХОБЛ (постбронходилатационный ОФВ1/ФЖЕЛ ниже 0,7): GOLD I ОФВ1 не менее 80%, II 50 до менее 80%, III 30 до менее 50%, IV менее 30%.",
+   "Группы ХОБЛ A, B, E: симптомы выражены при CAT 10 и более или mMRC 2 и более; высокий риск при 2 и более обострениях в год или 1 с госпитализацией."
+  ],
+  "causes": [
+   "БА: генетическая предрасположенность к атопии и гиперреактивности, ожирение; аллергены, вирусные инфекции, профессиональные факторы, дым и поллютанты.",
+   "ХОБЛ: основная причина курение; дым биомассы, профессиональная пыль и газы, загрязнение воздуха; редко дефицит альфа-1-антитрипсина."
+  ],
+  "mechanism": [
+   "БА: эозинофильное или неэозинофильное воспаление вызывает гиперреактивность, бронхоспазм, гиперсекрецию и со временем ремоделирование.",
+   "ХОБЛ: хроническое воспаление сужает мелкие дыхательные пути и разрушает альвеолы (эмфизема), снижается эластическая тяга, возникают гиперинфляция и нарушения газообмена."
+  ],
+  "diagnosis": [
+   "БА: вариабельные симптомы и вариабельная обструкция; положительная бронходилатационная проба: прирост ОФВ1 не менее 12% и 200 мл. Отрицательная проба БА не исключает.",
+   "ХОБЛ: факторы риска, симптомы и постбронходилатационный ОФВ1/ФЖЕЛ ниже 0,7.",
+   "Жизнеугрожающее обострение БА: ПСВ ниже 33% от лучшего, SpO2 ниже 92%, «немое легкое», нарушение сознания или гипотензия."
+  ],
+  "writing": [
+   "БА: фенотип или этиология, тяжесть, уровень контроля, обострение и его тяжесть, степень ДН, сопутствующие.",
+   "Пример: Бронхиальная астма, аллергическая, среднетяжелого течения, частично контролируемая. ДН 0 ст.",
+   "ХОБЛ: степень обструкции (GOLD), выраженность симптомов, риск обострений или группа, осложнения, сопутствующие. Пример: ХОБЛ, GOLD II, выраженные симптомы, высокий риск обострений (группа E)."
+  ],
+  "treatment": [
+   "Легкая БА (старше 12 лет): будесонид+формотерол по потребности 160/4,5 мкг 1-2 ингаляции, желательно не более 6 в сутки, максимум 12. На каждой ступени есть ингаляционный ГКС.",
+   "Обострение БА: сальбутамол 400 мкг через ДАИ со спейсером с повторами по необходимости; преднизолон 40-50 мг/сут 5-7 дней (взрослые); кислород; при SpO2 ниже 90% осмотр реаниматолога.",
+   "Стабильная ХОБЛ: отказ от курения, вакцинация, реабилитация; длительнодействующие бронхолитики (ДДАХ+ДДБА при выраженных симптомах или риске); добавить иГКС (тройная терапия) при сохраняющихся обострениях, особенно при эозинофилах выше 300 кл/мкл.",
+   "Обострение ХОБЛ: короткодействующие бронхолитики; преднизолон 30-40 мг/сут 5-7 дней; антибиотик при гнойной мокроте с усилением одышки или объема; кислород до SpO2 88-92%.",
+   "Длительная кислородотерапия: PaO2 ниже 55 мм рт. ст. или SpO2 88% и менее."
+  ]
+ }
+}
