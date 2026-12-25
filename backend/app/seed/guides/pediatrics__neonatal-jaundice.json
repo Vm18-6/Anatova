@@ -1,0 +1,100 @@
+{
+ "subject": "pediatrics",
+ "topic": "neonatal-jaundice",
+ "sources": {
+  "j": {
+   "title": "Минздрав России: Неонатальная желтуха. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BD%D0%B5%D0%BE%D0%BD%D0%B0%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B6%D0%B5%D0%BB%D1%82%D1%83%D1%85%D0%B0-%D0%BA%D0%BF-%D1%80%D1%84-2025/18751",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "j",
+   "quote": "патологическим приростом концентрации в крови непрямого (неконъюгированного) билирубина"
+  },
+  {
+   "source": "j",
+   "quote": "всем новорожденным, при желтухе в первые 24 часа"
+  },
+  {
+   "source": "j",
+   "quote": "билирубиновая энцефалопатия (ядерная желтуха)"
+  },
+  {
+   "source": "j",
+   "quote": "(прямая проба Кумбса) новорожденному"
+  },
+  {
+   "source": "j",
+   "quote": "в диапазоне светового излучения 425-475 нм"
+  },
+  {
+   "source": "j",
+   "quote": "перерывы на кормление и манипуляции (не более 30 минут)"
+  },
+  {
+   "source": "j",
+   "quote": "в зависимости от постнатального возраста в часах"
+  }
+ ],
+ "en": {
+  "title": "Neonatal jaundice",
+  "definition": [
+   "Visible yellowing from raised bilirubin in a newborn; most is unconjugated."
+  ],
+  "classification": [
+   "Physiological or pathological; unconjugated or conjugated. Jaundice in the first 24 hours is always pathological; conjugated jaundice needs urgent work-up."
+  ],
+  "causes": [
+   "Haemolysis (ABO, Rh, G6PD deficiency), bruising, polycythaemia, prematurity, breast-milk related, infection, hypothyroidism, biliary atresia."
+  ],
+  "mechanism": [
+   "High bilirubin load with immature conjugation; free bilirubin can cross the blood-brain barrier and cause kernicterus."
+  ],
+  "diagnosis": [
+   "Serum total and direct bilirubin for any jaundice in the first 24 hours; plot against age in hours.",
+   "Blood groups, direct Coombs test, blood count, reticulocytes; look for sepsis."
+  ],
+  "writing": [
+   "State: neonatal jaundice, type, cause, age, peak bilirubin, complications.",
+   "Example: Haemolytic disease of the newborn (ABO), unconjugated hyperbilirubinaemia, age 20 hours."
+  ],
+  "treatment": [
+   "Phototherapy (blue light 425-475 nm) when bilirubin crosses the threshold for age in hours and gestation; continuous, with breaks of no more than 30 minutes for feeds; protect the eyes.",
+   "Keep feeding often; give extra fluid only if needed.",
+   "Exchange transfusion when exchange thresholds are reached or signs of encephalopathy appear.",
+   "Check hearing after treatment."
+  ]
+ },
+ "ru": {
+  "title": "Неонатальная желтуха",
+  "definition": [
+   "Видимое желтое окрашивание из-за повышения билирубина у новорожденного; чаще непрямого."
+  ],
+  "classification": [
+   "Физиологическая или патологическая; непрямая или прямая. Желтуха в первые 24 часа всегда патологическая; прямая требует срочного обследования."
+  ],
+  "causes": [
+   "Гемолиз (АВО, резус, дефицит Г6ФД), кефалогематомы, полицитемия, недоношенность, желтуха грудного вскармливания, инфекция, гипотиреоз, атрезия желчных путей."
+  ],
+  "mechanism": [
+   "Высокая нагрузка билирубином при незрелой конъюгации; свободный билирубин проникает через гематоэнцефалический барьер и вызывает ядерную желтуху."
+  ],
+  "diagnosis": [
+   "Общий и прямой билирубин при любой желтухе в первые 24 часа; оценка по возрасту в часах.",
+   "Группы крови, прямая проба Кумбса, общий анализ крови, ретикулоциты; исключить сепсис."
+  ],
+  "writing": [
+   "Указать: неонатальную желтуху, тип, причину, возраст, максимум билирубина, осложнения.",
+   "Пример: Гемолитическая болезнь новорожденного по АВО, непрямая гипербилирубинемия, возраст 20 часов."
+  ],
+  "treatment": [
+   "Фототерапия (синий свет 425-475 нм) при превышении порога для возраста в часах и гестации; непрерывно, перерывы не более 30 минут на кормление; защита глаз.",
+   "Частое кормление; дополнительная жидкость только по показаниям.",
+   "Заменное переливание при достижении порогов или признаках энцефалопатии.",
+   "После лечения проверить слух."
+  ]
+ }
+}

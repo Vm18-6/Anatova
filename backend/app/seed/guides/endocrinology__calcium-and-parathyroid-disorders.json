@@ -1,0 +1,110 @@
+{
+ "subject": "endocrinology",
+ "topic": "calcium-and-parathyroid-disorders",
+ "sources": {
+  "p": {
+   "title": "Минздрав России: Первичный гиперпаратиреоз. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BF%D0%B5%D1%80%D0%B2%D0%B8%D1%87%D0%BD%D1%8B%D0%B9-%D0%B3%D0%B8%D0%BF%D0%B5%D1%80%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%B8%D1%80%D0%B5%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2025/18622",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "p",
+   "quote": "эндокринное заболевание, характеризующееся избыточной секрецией ПТГ при верхне-нормальном или повышенном уровне кальция крови"
+  },
+  {
+   "source": "p",
+   "quote": "Хирургическое лечение является единственным радикальным и эффективным методом лечения ПГПТ"
+  },
+  {
+   "source": "p",
+   "quote": "всем пациентам с симптомным (манифестным) ПГПТ"
+  },
+  {
+   "source": "p",
+   "quote": "пациентам моложе 50 лет"
+  },
+  {
+   "source": "p",
+   "quote": "на 0,25 ммоль/л (1 мг/дл) относительно верхней"
+  },
+  {
+   "source": "p",
+   "quote": "снижении скорости клубочковой фильтрации менее 60 мл/мин/1,73 м2"
+  },
+  {
+   "source": "p",
+   "quote": "суточной экскреция кальция более 10 ммоль (400 мг)"
+  },
+  {
+   "source": "p",
+   "quote": "в качестве метода первой линии рекомендуется проведение сцинтиграфии"
+  },
+  {
+   "source": "p",
+   "quote": "Доза цинакальцета** при необходимости может достигать 360 мг в сутки"
+  }
+ ],
+ "en": {
+  "title": "Calcium disorders: primary hyperparathyroidism",
+  "definition": [
+   "Excess parathyroid hormone secretion from a primary gland disorder, with high or high-normal calcium."
+  ],
+  "classification": [
+   "Symptomatic (bone, kidney), asymptomatic, and normocalcaemic. The form decides surgery or observation.",
+   "Secondary and tertiary hyperparathyroidism are separate. Hypercalcaemia has other causes, mainly cancer."
+  ],
+  "causes": [
+   "Usually a single adenoma; sometimes hyperplasia or, rarely, carcinoma; familial syndromes such as MEN1."
+  ],
+  "mechanism": [
+   "PTH raises bone resorption, kidney calcium reabsorption and vitamin D activation."
+  ],
+  "diagnosis": [
+   "Calcium (albumin-adjusted or ionised) with PTH, on repeat; phosphate, creatinine, vitamin D, urine calcium.",
+   "Exclude familial hypocalciuric hypercalcaemia.",
+   "Bone densitometry, kidney ultrasound; localise the gland with ultrasound and scintigraphy before surgery."
+  ],
+  "writing": [
+   "State: primary hyperparathyroidism, form, cause if known, organ damage.",
+   "Example: Primary hyperparathyroidism, symptomatic form, nephrolithiasis and osteoporosis."
+  ],
+  "treatment": [
+   "Parathyroidectomy is the only cure: for all symptomatic patients, age under 50, calcium 0.25 mmol/L or more above normal, osteoporosis, eGFR below 60, or urine calcium over 10 mmol a day.",
+   "If not operated: monitor, correct vitamin D, antiresorptive therapy for bone, cinacalcet for high calcium (dose titrated, up to 360 mg a day).",
+   "Severe hypercalcaemia: isotonic saline first, then antiresorptive drugs, in hospital."
+  ]
+ },
+ "ru": {
+  "title": "Нарушения обмена кальция: первичный гиперпаратиреоз",
+  "definition": [
+   "Избыточная секреция паратгормона из-за первичной патологии околощитовидных желез при повышенном или верхне-нормальном кальции."
+  ],
+  "classification": [
+   "Симптомный (костный, почечный), бессимптомный и нормокальциемический. Форма определяет операцию или наблюдение.",
+   "Вторичный и третичный гиперпаратиреоз — отдельные состояния. У гиперкальциемии есть и другие причины, прежде всего опухоли."
+  ],
+  "causes": [
+   "Обычно одиночная аденома; реже гиперплазия или карцинома; семейные синдромы (МЭН-1)."
+  ],
+  "mechanism": [
+   "ПТГ усиливает резорбцию кости, реабсорбцию кальция в почках и активацию витамина D."
+  ],
+  "diagnosis": [
+   "Кальций (скорректированный или ионизированный) и ПТГ повторно; фосфор, креатинин, витамин D, кальций мочи.",
+   "Исключить семейную гипокальциурическую гиперкальциемию.",
+   "Денситометрия, УЗИ почек; топическая диагностика (УЗИ, сцинтиграфия) перед операцией."
+  ],
+  "writing": [
+   "Указать: первичный гиперпаратиреоз, форму, причину, поражение органов.",
+   "Пример: Первичный гиперпаратиреоз, манифестная форма, нефролитиаз, остеопороз."
+  ],
+  "treatment": [
+   "Паратиреоидэктомия — единственный радикальный метод: всем симптомным, моложе 50 лет, при кальции выше нормы на 0,25 ммоль/л и более, остеопорозе, СКФ менее 60, кальциурии более 10 ммоль в сутки.",
+   "Без операции: наблюдение, коррекция витамина D, антирезорбтивная терапия, цинакальцет при гиперкальциемии (доза титруется, до 360 мг в сутки).",
+   "Тяжелая гиперкальциемия: сначала изотонический раствор натрия хлорида, затем антирезорбтивные препараты в стационаре."
+  ]
+ }
+}

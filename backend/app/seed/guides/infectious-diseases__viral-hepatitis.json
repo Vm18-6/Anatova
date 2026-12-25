@@ -1,0 +1,100 @@
+{
+ "subject": "infectious-diseases",
+ "topic": "viral-hepatitis",
+ "sources": {
+  "h": {
+   "title": "Минздрав России: Хронический вирусный гепатит С у взрослых. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B2%D0%B8%D1%80%D1%83%D1%81%D0%BD%D1%8B%D0%B9-%D0%B3%D0%B5%D0%BF%D0%B0%D1%82%D0%B8%D1%82-%D1%81-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2025/19142",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "h",
+   "quote": "Выделяют 8 генотипов (ГТ)"
+  },
+  {
+   "source": "h",
+   "quote": "Скрининг на наличие ХВГС основан на выявлении anti-HCV. Если обнаружены anti-HCV, следует обязательно провести анализ на РНК ВГС"
+  },
+  {
+   "source": "h",
+   "quote": "качественное исследование через 12 и 24 недели"
+  },
+  {
+   "source": "h",
+   "quote": "Велпатасвир+Софосбувир** + #Рибавирин** (ВЕЛ+СОФ** (100/400 мг) 1 таб. 1р/д"
+  },
+  {
+   "source": "h",
+   "quote": "Глекапревир+Пибрентасвир**"
+  },
+  {
+   "source": "h",
+   "quote": "схема глекапревир+пибрентасвир** (300/120 мг) в течение 12 недель"
+  },
+  {
+   "source": "h",
+   "quote": "пибрентасвир** (300/120 мг) в течение 16 недель"
+  }
+ ],
+ "en": {
+  "title": "Chronic hepatitis C (with viral hepatitis overview)",
+  "definition": [
+   "Liver disease from hepatitis C virus infection persisting more than 6 months. Viral hepatitis also includes A, E (usually acute) and B, D (can be chronic)."
+  ],
+  "classification": [
+   "Genotype (8 described) and fibrosis stage 0-4; compensated or decompensated cirrhosis. Stage decides follow-up and regimen."
+  ],
+  "causes": [
+   "Mainly blood-borne: shared needles, unsafe procedures; less often sexual or mother-to-child spread."
+  ],
+  "mechanism": [
+   "Immune-mediated liver injury with persistent viraemia leads to fibrosis, cirrhosis and carcinoma."
+  ],
+  "diagnosis": [
+   "Screen with anti-HCV; if positive, test HCV RNA.",
+   "Assess fibrosis (elastography), liver function and coinfection with hepatitis B and HIV."
+  ],
+  "writing": [
+   "State: chronic viral hepatitis C, genotype, activity, fibrosis stage, complications.",
+   "Example: Chronic hepatitis C, genotype 3, fibrosis F2."
+  ],
+  "treatment": [
+   "Direct-acting antivirals for all with viraemia, pangenotypic where possible.",
+   "Sofosbuvir with velpatasvir 400/100 mg one tablet daily for 12 weeks.",
+   "Or glecaprevir with pibrentasvir 300/120 mg daily; duration (8, 12 or 16 weeks) depends on cirrhosis and previous treatment.",
+   "Cure is undetectable HCV RNA 12 weeks after treatment; keep cancer surveillance in cirrhosis."
+  ]
+ },
+ "ru": {
+  "title": "Хронический гепатит C (и обзор вирусных гепатитов)",
+  "definition": [
+   "Заболевание печени, вызванное вирусом гепатита C, при персистенции более 6 месяцев. К вирусным гепатитам относятся также A, E (обычно острые) и B, D (могут быть хроническими)."
+  ],
+  "classification": [
+   "Генотип (описано 8) и стадия фиброза 0-4; компенсированный или декомпенсированный цирроз. Стадия определяет наблюдение и схему."
+  ],
+  "causes": [
+   "В основном через кровь: общие иглы, небезопасные манипуляции; реже половой и вертикальный путь."
+  ],
+  "mechanism": [
+   "Иммуноопосредованное повреждение печени при персистирующей виремии ведет к фиброзу, циррозу и карциноме."
+  ],
+  "diagnosis": [
+   "Скрининг anti-HCV; при положительном результате РНК ВГС.",
+   "Оценить фиброз (эластография), функцию печени, коинфекцию гепатитом B и ВИЧ."
+  ],
+  "writing": [
+   "Указать: хронический вирусный гепатит C, генотип, активность, стадию фиброза, осложнения.",
+   "Пример: Хронический вирусный гепатит C, генотип 3, фиброз F2."
+  ],
+  "treatment": [
+   "Противовирусные препараты прямого действия всем с виремией, предпочтительно пангенотипные.",
+   "Софосбувир с велпатасвиром 400/100 мг 1 таблетка в сутки 12 недель.",
+   "Или глекапревир с пибрентасвиром 300/120 мг в сутки; срок (8, 12 или 16 недель) зависит от цирроза и прежнего лечения.",
+   "Излечение: РНК ВГС не определяется через 12 недель после терапии; при циррозе продолжать скрининг рака."
+  ]
+ }
+}

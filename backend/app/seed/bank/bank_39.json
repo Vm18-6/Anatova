@@ -1,0 +1,412 @@
+[
+ {
+  "concept": "gdm-fasting",
+  "subject": "obstetrics-gynaecology",
+  "topic": "gestational-diabetes",
+  "difficulty": 2,
+  "skill": "Diagnose gestational diabetes",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Гестационный сахарный диабет. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B3%D0%B5%D1%81%D1%82%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9-%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82-%D0%BA%D1%80-%D1%80%D1%84-2024/18405",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "натощак >5,1 ммоль/л, но <7,0 ммоль/л"
+   }
+  ],
+  "en": {
+   "stem": "At 12 weeks, fasting venous plasma glucose is 5.4 mmol/L and confirmed. What does this mean?",
+   "options": [
+    "Overt type 2 diabetes",
+    "Gestational diabetes",
+    "Normal result for pregnancy",
+    "A glucose tolerance test is still required to decide"
+   ],
+   "explanation": "Fasting glucose 5.1 to below 7.0 mmol/L establishes gestational diabetes. Based on medical recommendations: Минздрав России: Гестационный сахарный диабет. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "В 12 недель глюкоза венозной плазмы натощак 5,4 ммоль/л (подтверждено). Что это означает?",
+   "options": [
+    "Манифестный диабет 2 типа",
+    "Гестационный сахарный диабет",
+    "Норма для беременности",
+    "Для решения обязателен глюкозотолерантный тест"
+   ],
+   "explanation": "Натощак 5,1 и менее 7,0 ммоль/л — это ГСД. По клиническим рекомендациям: Минздрав России: Гестационный сахарный диабет. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "gdm-insulin",
+  "subject": "obstetrics-gynaecology",
+  "topic": "gestational-diabetes",
+  "difficulty": 2,
+  "skill": "Escalate therapy in gestational diabetes",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Гестационный сахарный диабет. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B3%D0%B5%D1%81%D1%82%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9-%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82-%D0%BA%D1%80-%D1%80%D1%84-2024/18405",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "два и более нецелевых значений гликемии"
+   }
+  ],
+  "en": {
+   "stem": "A woman with gestational diabetes follows her diet but has repeated readings above target over two weeks. What is the next step?",
+   "options": [
+    "Start insulin",
+    "Deliver immediately",
+    "Continue diet alone until delivery",
+    "Stop home monitoring"
+   ],
+   "explanation": "Failure to reach targets on diet within 1-2 weeks is an indication for insulin. Based on medical recommendations: Минздрав России: Гестационный сахарный диабет. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Женщина с ГСД соблюдает диету, но за две недели несколько значений гликемии выше целевых. Следующий шаг?",
+   "options": [
+    "Назначить инсулин",
+    "Немедленно родоразрешить",
+    "Продолжать только диету до родов",
+    "Прекратить самоконтроль"
+   ],
+   "explanation": "Недостижение целей за 1-2 недели диеты — показание к инсулину. По клиническим рекомендациям: Минздрав России: Гестационный сахарный диабет. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "hcv-screen",
+  "subject": "infectious-diseases",
+  "topic": "viral-hepatitis",
+  "difficulty": 1,
+  "skill": "Confirm active hepatitis C",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Хронический вирусный гепатит С у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B2%D0%B8%D1%80%D1%83%D1%81%D0%BD%D1%8B%D0%B9-%D0%B3%D0%B5%D0%BF%D0%B0%D1%82%D0%B8%D1%82-%D1%81-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2025/19142",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "Скрининг на наличие ХВГС основан на выявлении anti-HCV. Если обнаружены anti-HCV, следует обязательно провести анализ на РНК ВГС"
+   }
+  ],
+  "en": {
+   "stem": "A screening test for anti-HCV is positive. What is the next test?",
+   "options": [
+    "Liver biopsy at once",
+    "Repeat anti-HCV after five years",
+    "HBs antibody titre",
+    "HCV RNA"
+   ],
+   "explanation": "Antibodies show exposure; RNA shows current infection. Based on medical recommendations: Минздрав России: Хронический вирусный гепатит С у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Скрининг на anti-HCV положительный. Следующее исследование?",
+   "options": [
+    "Сразу биопсия печени",
+    "Повторить anti-HCV через пять лет",
+    "Титр антител к HBs",
+    "РНК вируса гепатита C"
+   ],
+   "explanation": "Антитела показывают контакт, РНК — текущую инфекцию. По клиническим рекомендациям: Минздрав России: Хронический вирусный гепатит С у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "kd-criteria",
+  "subject": "pediatrics",
+  "topic": "kawasaki-disease",
+  "difficulty": 2,
+  "skill": "Recognise Kawasaki disease",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Слизисто-кожный лимфонодулярный синдром [Кавасаки] (синдром/болезнь Кавасаки) у детей. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%81%D0%BB%D0%B8%D0%B7%D0%B8%D1%81%D1%82%D0%BE-%D0%BA%D0%BE%D0%B6%D0%BD%D1%8B%D0%B9-%D0%BB%D0%B8%D0%BC%D1%84%D0%BE%D0%BD%D0%BE%D0%B4%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9-%D1%81%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC-%D0%BA%D0%B0%D0%B2%D0%B0%D1%81%D0%B0%D0%BA%D0%B8-%D1%81%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C-%D0%BA%D0%B0%D0%B2%D0%B0%D1%81%D0%B0%D0%BA%D0%B8-%D1%83-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D0%B8-%D1%80%D1%84/15970",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "длительностью минимум 5 дней и наличие хотя бы четырех из приведенных ниже пяти признаков"
+   }
+  ],
+  "en": {
+   "stem": "A 3-year-old has had fever for 6 days, red eyes without discharge, cracked lips, a rash and swollen red palms. What is the most likely diagnosis?",
+   "options": [
+    "Roseola",
+    "Scarlet fever",
+    "Kawasaki disease",
+    "Measles"
+   ],
+   "explanation": "Fever of 5 days or more with at least four of the five features fits Kawasaki disease. Based on medical recommendations: Минздрав России: Слизисто-кожный лимфонодулярный синдром [Кавасаки] (синдром/болезнь Кавасаки) у детей. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У ребенка 3 лет лихорадка 6 дней, инъекция конъюнктив без гноя, трещины губ, сыпь, отек и покраснение ладоней. Наиболее вероятный диагноз?",
+   "options": [
+    "Внезапная экзантема",
+    "Скарлатина",
+    "Болезнь Кавасаки",
+    "Корь"
+   ],
+   "explanation": "Лихорадка 5 дней и более и не менее 4 из 5 признаков — болезнь Кавасаки. По клиническим рекомендациям: Минздрав России: Слизисто-кожный лимфонодулярный синдром [Кавасаки] (синдром/болезнь Кавасаки) у детей. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "kd-ivig",
+  "subject": "pediatrics",
+  "topic": "kawasaki-disease",
+  "difficulty": 2,
+  "skill": "Treat Kawasaki disease early",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Слизисто-кожный лимфонодулярный синдром [Кавасаки] (синдром/болезнь Кавасаки) у детей. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%81%D0%BB%D0%B8%D0%B7%D0%B8%D1%81%D1%82%D0%BE-%D0%BA%D0%BE%D0%B6%D0%BD%D1%8B%D0%B9-%D0%BB%D0%B8%D0%BC%D1%84%D0%BE%D0%BD%D0%BE%D0%B4%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9-%D1%81%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC-%D0%BA%D0%B0%D0%B2%D0%B0%D1%81%D0%B0%D0%BA%D0%B8-%D1%81%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C-%D0%BA%D0%B0%D0%B2%D0%B0%D1%81%D0%B0%D0%BA%D0%B8-%D1%83-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D0%B8-%D1%80%D1%84/15970",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "в дозе 2 г/кг массы тела сразу после установления диагноза, желательно в течение первых 7-10 дней заболевания"
+   }
+  ],
+  "en": {
+   "stem": "Which treatment given early in Kawasaki disease lowers the risk of coronary aneurysms?",
+   "options": [
+    "Paracetamol alone",
+    "Intravenous immunoglobulin 2 g/kg",
+    "Aciclovir",
+    "Oral amoxicillin"
+   ],
+   "explanation": "Immunoglobulin 2 g/kg, ideally within 7-10 days, with aspirin. Based on medical recommendations: Минздрав России: Слизисто-кожный лимфонодулярный синдром [Кавасаки] (синдром/болезнь Кавасаки) у детей. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какое лечение, начатое рано при болезни Кавасаки, снижает риск аневризм коронарных артерий?",
+   "options": [
+    "Только парацетамол",
+    "Внутривенный иммуноглобулин 2 г/кг",
+    "Ацикловир",
+    "Амоксициллин внутрь"
+   ],
+   "explanation": "Иммуноглобулин 2 г/кг, лучше в первые 7-10 дней, вместе с аспирином. По клиническим рекомендациям: Минздрав России: Слизисто-кожный лимфонодулярный синдром [Кавасаки] (синдром/болезнь Кавасаки) у детей. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "nj-first-day",
+  "subject": "pediatrics",
+  "topic": "neonatal-jaundice",
+  "difficulty": 1,
+  "skill": "Recognise pathological jaundice",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Неонатальная желтуха. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BD%D0%B5%D0%BE%D0%BD%D0%B0%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B6%D0%B5%D0%BB%D1%82%D1%83%D1%85%D0%B0-%D0%BA%D0%BF-%D1%80%D1%84-2025/18751",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "всем новорожденным, при желтухе в первые 24 часа"
+   }
+  ],
+  "en": {
+   "stem": "A term baby is visibly jaundiced at 12 hours of age. What should happen?",
+   "options": [
+    "Measure serum bilirubin urgently and look for haemolysis",
+    "Stop breastfeeding permanently",
+    "Reassure: this is physiological",
+    "Review at six weeks"
+   ],
+   "explanation": "Jaundice in the first 24 hours is pathological until proven otherwise. Based on medical recommendations: Минздрав России: Неонатальная желтуха. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У доношенного новорожденного желтуха в возрасте 12 часов. Что делать?",
+   "options": [
+    "Срочно определить билирубин и искать гемолиз",
+    "Навсегда прекратить грудное вскармливание",
+    "Успокоить: это физиологично",
+    "Осмотреть в 6 недель"
+   ],
+   "explanation": "Желтуха в первые 24 часа патологическая. По клиническим рекомендациям: Минздрав России: Неонатальная желтуха. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "hpt-diagnosis",
+  "subject": "endocrinology",
+  "topic": "calcium-and-parathyroid-disorders",
+  "difficulty": 2,
+  "skill": "Interpret calcium with PTH",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Первичный гиперпаратиреоз. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BF%D0%B5%D1%80%D0%B2%D0%B8%D1%87%D0%BD%D1%8B%D0%B9-%D0%B3%D0%B8%D0%BF%D0%B5%D1%80%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%B8%D1%80%D0%B5%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2025/18622",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "эндокринное заболевание, характеризующееся избыточной секрецией ПТГ при верхне-нормальном или повышенном уровне кальция крови"
+   }
+  ],
+  "en": {
+   "stem": "Repeated tests show high serum calcium with a parathyroid hormone level at the upper limit of normal. What is the most likely cause?",
+   "options": [
+    "Hypercalcaemia of malignancy",
+    "Hypoparathyroidism",
+    "Vitamin D deficiency",
+    "Primary hyperparathyroidism"
+   ],
+   "explanation": "PTH should be suppressed when calcium is high; a high-normal value points to the parathyroids. Based on medical recommendations: Минздрав России: Первичный гиперпаратиреоз. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Повторно: кальций крови повышен, ПТГ на верхней границе нормы. Наиболее вероятная причина?",
+   "options": [
+    "Гиперкальциемия при опухоли",
+    "Гипопаратиреоз",
+    "Дефицит витамина D",
+    "Первичный гиперпаратиреоз"
+   ],
+   "explanation": "При высоком кальции ПТГ должен подавляться; верхне-нормальный уровень указывает на ОЩЖ. По клиническим рекомендациям: Минздрав России: Первичный гиперпаратиреоз. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "hpt-surgery",
+  "subject": "endocrinology",
+  "topic": "calcium-and-parathyroid-disorders",
+  "difficulty": 2,
+  "skill": "Select patients for parathyroidectomy",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Первичный гиперпаратиреоз. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BF%D0%B5%D1%80%D0%B2%D0%B8%D1%87%D0%BD%D1%8B%D0%B9-%D0%B3%D0%B8%D0%BF%D0%B5%D1%80%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%B8%D1%80%D0%B5%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2025/18622",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "пациентам моложе 50 лет"
+   }
+  ],
+  "en": {
+   "stem": "Which patient with asymptomatic primary hyperparathyroidism meets an indication for surgery?",
+   "options": [
+    "Nobody without symptoms",
+    "A 72-year-old with calcium barely above normal and normal bones and kidneys",
+    "A 38-year-old, whatever the other results",
+    "Only those with a calcium above 4 mmol/L"
+   ],
+   "explanation": "Age under 50 is itself an indication. Based on medical recommendations: Минздрав России: Первичный гиперпаратиреоз. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какому пациенту с бессимптомным первичным гиперпаратиреозом показана операция?",
+   "options": [
+    "Никому без симптомов",
+    "72 года, кальций чуть выше нормы, кости и почки в норме",
+    "38 лет, независимо от остальных показателей",
+    "Только при кальции выше 4 ммоль/л"
+   ],
+   "explanation": "Возраст моложе 50 лет — самостоятельное показание. По клиническим рекомендациям: Минздрав России: Первичный гиперпаратиреоз. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "bd-type2",
+  "subject": "psychiatry",
+  "topic": "bipolar-disorder",
+  "difficulty": 2,
+  "skill": "Distinguish bipolar I and II",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Биполярное аффективное расстройство. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B1%D0%B8%D0%BF%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D0%BE%D0%B5-%D0%B0%D1%84%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5-%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D0%BF-%D1%80%D1%84-2025/18839",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "и II типа (наличие хотя бы одного гипоманиакального эпизода"
+   }
+  ],
+  "en": {
+   "stem": "A woman has had recurrent depressions and one 5-day period of hypomania, never full mania. What is the diagnosis?",
+   "options": [
+    "Bipolar I disorder",
+    "Bipolar II disorder",
+    "Recurrent depressive disorder",
+    "Schizophrenia"
+   ],
+   "explanation": "Hypomania plus depression without mania defines type II. Based on medical recommendations: Минздрав России: Биполярное аффективное расстройство. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У женщины повторные депрессии и один 5-дневный эпизод гипомании, развернутой мании не было. Диагноз?",
+   "options": [
+    "БАР I типа",
+    "БАР II типа",
+    "Рекуррентное депрессивное расстройство",
+    "Шизофрения"
+   ],
+   "explanation": "Гипомания и депрессия без мании — II тип. По клиническим рекомендациям: Минздрав России: Биполярное аффективное расстройство. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "bd-lithium-level",
+  "subject": "psychiatry",
+  "topic": "bipolar-disorder",
+  "difficulty": 2,
+  "skill": "Monitor lithium",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Биполярное аффективное расстройство. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B1%D0%B8%D0%BF%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D0%BE%D0%B5-%D0%B0%D1%84%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5-%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D0%BF-%D1%80%D1%84-2025/18839",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "Терапевтическая концентрация лития в плазме - 0.6-1,0 ммоль/л"
+   }
+  ],
+  "en": {
+   "stem": "Which serum lithium concentration is the usual therapeutic range?",
+   "options": [
+    "0.6-1.0 mmol/L",
+    "0.1-0.2 mmol/L",
+    "3-5 mmol/L",
+    "1.8-2.5 mmol/L"
+   ],
+   "explanation": "The range is 0.6-1.0 mmol/L; above 1.2 risks toxicity. Based on medical recommendations: Минздрав России: Биполярное аффективное расстройство. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какая концентрация лития в плазме является обычной терапевтической?",
+   "options": [
+    "0,6-1,0 ммоль/л",
+    "0,1-0,2 ммоль/л",
+    "3-5 ммоль/л",
+    "1,8-2,5 ммоль/л"
+   ],
+   "explanation": "0,6-1,0 ммоль/л; выше 1,2 риск токсичности. По клиническим рекомендациям: Минздрав России: Биполярное аффективное расстройство. Клинические рекомендации (копия на MedElement)."
+  }
+ }
+]

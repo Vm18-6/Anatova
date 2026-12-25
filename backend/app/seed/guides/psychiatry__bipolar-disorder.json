@@ -1,0 +1,104 @@
+{
+ "subject": "psychiatry",
+ "topic": "bipolar-disorder",
+ "sources": {
+  "b": {
+   "title": "Минздрав России: Биполярное аффективное расстройство. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B1%D0%B8%D0%BF%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D0%BE%D0%B5-%D0%B0%D1%84%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5-%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D0%BF-%D1%80%D1%84-2025/18839",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "b",
+   "quote": "БАР I типа (наличие хотя бы одного развернутого маниакального или смешанного эпизода"
+  },
+  {
+   "source": "b",
+   "quote": "и II типа (наличие хотя бы одного гипоманиакального эпизода"
+  },
+  {
+   "source": "b",
+   "quote": "сохраняется по меньшей мере 4 дня подряд"
+  },
+  {
+   "source": "b",
+   "quote": "Терапевтическая концентрация лития в плазме - 0.6-1,0 ммоль/л"
+  },
+  {
+   "source": "b",
+   "quote": "300-600 мг 3 раза в сутки. Концентрация лития в плазме крови не должна превышать 1,2"
+  },
+  {
+   "source": "b",
+   "quote": "#оланзапин** (5-20 мг/сут)"
+  },
+  {
+   "source": "b",
+   "quote": "начальная доза ламотриджина составляет 25 мг/сут. Доза увеличивается еженедельно на 25 мг до достижения 200 мг/сут"
+  }
+ ],
+ "en": {
+  "title": "Bipolar disorder",
+  "definition": [
+   "A recurrent mood disorder with episodes of mania or hypomania and, usually, depression."
+  ],
+  "classification": [
+   "Type I: at least one full manic or mixed episode. Type II: hypomania and depression, never full mania. The type changes treatment.",
+   "Current episode: manic, depressive, mixed; rapid cycling."
+  ],
+  "causes": [
+   "Strong genetic contribution; triggers include sleep loss, stress, antidepressants and substances."
+  ],
+  "mechanism": [
+   "Dysregulation of monoamine signalling, circadian rhythms and neuroplasticity; not fully understood."
+  ],
+  "diagnosis": [
+   "Clinical history, including past highs; hypomania lasts at least 4 days.",
+   "Exclude substances, thyroid and neurological disease; assess suicide risk.",
+   "Before lithium: kidney, thyroid, calcium, pregnancy test, ECG."
+  ],
+  "writing": [
+   "State: bipolar disorder, type, current episode, severity, psychotic features.",
+   "Example: Bipolar I disorder, current manic episode without psychotic symptoms."
+  ],
+  "treatment": [
+   "Lithium: 300-600 mg 3 times a day guided by levels, target 0.6-1.0 mmol/L, never above 1.2.",
+   "Mania: lithium, valproate or an antipsychotic such as olanzapine 5-20 mg a day; stop antidepressants. Avoid valproate in women who could become pregnant.",
+   "Depression: avoid antidepressant alone; quetiapine, lamotrigine (25 mg a day, increased by 25 mg weekly to 200 mg) or olanzapine with fluoxetine.",
+   "Long-term maintenance and relapse plan."
+  ]
+ },
+ "ru": {
+  "title": "Биполярное аффективное расстройство",
+  "definition": [
+   "Рекуррентное расстройство настроения с эпизодами мании или гипомании и, как правило, депрессии."
+  ],
+  "classification": [
+   "I тип: хотя бы один развернутый маниакальный или смешанный эпизод. II тип: гипомания и депрессии без развернутой мании. Тип меняет лечение.",
+   "Текущий эпизод: маниакальный, депрессивный, смешанный; быстрые циклы."
+  ],
+  "causes": [
+   "Большой генетический вклад; триггеры: недосыпание, стресс, антидепрессанты, ПАВ."
+  ],
+  "mechanism": [
+   "Нарушение моноаминовой передачи, циркадных ритмов и нейропластичности; изучено не полностью."
+  ],
+  "diagnosis": [
+   "Анамнез, включая прошлые подъемы; гипомания длится не менее 4 дней.",
+   "Исключить ПАВ, болезни щитовидной железы и неврологические; оценить риск суицида.",
+   "Перед литием: почки, щитовидная железа, кальций, тест на беременность, ЭКГ."
+  ],
+  "writing": [
+   "Указать: БАР, тип, текущий эпизод, тяжесть, психотические симптомы.",
+   "Пример: БАР I типа, текущий маниакальный эпизод без психотических симптомов."
+  ],
+  "treatment": [
+   "Литий: 300-600 мг 3 раза в сутки под контролем концентрации, цель 0,6-1,0 ммоль/л, не выше 1,2.",
+   "Мания: литий, вальпроат или антипсихотик, например оланзапин 5-20 мг в сутки; отменить антидепрессанты. Избегать вальпроата у женщин, способных забеременеть.",
+   "Депрессия: не назначать антидепрессант в монотерапии; кветиапин, ламотриджин (25 мг в сутки, с увеличением на 25 мг в неделю до 200 мг) или оланзапин с флуоксетином.",
+   "Длительная поддерживающая терапия и план на случай рецидива."
+  ]
+ }
+}

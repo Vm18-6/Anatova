@@ -1,0 +1,106 @@
+{
+ "subject": "obstetrics-gynaecology",
+ "topic": "gestational-diabetes",
+ "sources": {
+  "g": {
+   "title": "Минздрав России: Гестационный сахарный диабет. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B3%D0%B5%D1%81%D1%82%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9-%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82-%D0%BA%D1%80-%D1%80%D1%84-2024/18405",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "g",
+   "quote": "характеризующееся гипергликемией, впервые выявленной во время беременности, но не соответствующей критериям «манифестного» сахарного диабета"
+  },
+  {
+   "source": "g",
+   "quote": "натощак >5,1 ммоль/л, но <7,0 ммоль/л"
+  },
+  {
+   "source": "g",
+   "quote": "раствор декстрозы, состоящий из 75 грамм"
+  },
+  {
+   "source": "g",
+   "quote": "Натощак ≥ 5,1, но < 7,0"
+  },
+  {
+   "source": "g",
+   "quote": "Через 1 час ≥ 10,0 Через 2 часа"
+  },
+  {
+   "source": "g",
+   "quote": "Через 2 часа ≥ 8,5, но < 11,1"
+  },
+  {
+   "source": "g",
+   "quote": "два и более нецелевых значений гликемии"
+  },
+  {
+   "source": "g",
+   "quote": "в течение 1-2 недель самоконтроля"
+  },
+  {
+   "source": "g",
+   "quote": "через 4-12 недель после родов"
+  }
+ ],
+ "en": {
+  "title": "Gestational diabetes",
+  "definition": [
+   "Hyperglycaemia first detected in pregnancy that does not meet the criteria for overt diabetes."
+  ],
+  "classification": [
+   "By treatment: diet, or diet plus insulin. Distinguish from overt diabetes (fasting 7.0 mmol/L or more, or HbA1c 6.5% or more)."
+  ],
+  "causes": [
+   "Risk factors: overweight, previous gestational diabetes or large baby, family history, age, polycystic ovary syndrome."
+  ],
+  "mechanism": [
+   "Placental hormones raise insulin resistance; disease appears when the pancreas cannot compensate."
+  ],
+  "diagnosis": [
+   "Fasting venous plasma glucose 5.1 to below 7.0 mmol/L is enough.",
+   "Otherwise a 75 g glucose tolerance test: fasting 5.1 or more, 1 hour 10.0 or more, 2 hours 8.5 to below 11.1 mmol/L."
+  ],
+  "writing": [
+   "State: pregnancy week, gestational diabetes, treatment, fetal complications.",
+   "Example: Pregnancy 28 weeks. Gestational diabetes, diet controlled."
+  ],
+  "treatment": [
+   "Diet, physical activity and home glucose monitoring first.",
+   "Insulin if targets are missed (two or more values) over 1-2 weeks, or if there is fetal diabetic fetopathy; oral agents are not routine under the Russian guideline.",
+   "Retest glucose 4-12 weeks after birth."
+  ]
+ },
+ "ru": {
+  "title": "Гестационный сахарный диабет",
+  "definition": [
+   "Гипергликемия, впервые выявленная во время беременности и не соответствующая критериям манифестного диабета."
+  ],
+  "classification": [
+   "По лечению: диетотерапия или диета и инсулин. Отличать от манифестного диабета (натощак 7,0 ммоль/л и выше или HbA1c 6,5% и выше)."
+  ],
+  "causes": [
+   "Факторы риска: избыточная масса, ГСД или крупный плод в анамнезе, семейный анамнез, возраст, синдром поликистозных яичников."
+  ],
+  "mechanism": [
+   "Гормоны плаценты повышают инсулинорезистентность; болезнь возникает при недостаточной компенсации поджелудочной железой."
+  ],
+  "diagnosis": [
+   "Достаточно глюкозы венозной плазмы натощак 5,1 и менее 7,0 ммоль/л.",
+   "Иначе тест с 75 г глюкозы: натощак 5,1 и выше, через 1 час 10,0 и выше, через 2 часа 8,5 и менее 11,1 ммоль/л."
+  ],
+  "writing": [
+   "Указать срок беременности, ГСД, лечение, осложнения плода.",
+   "Пример: Беременность 28 недель. Гестационный сахарный диабет, диетотерапия."
+  ],
+  "treatment": [
+   "Сначала диета, физическая активность и самоконтроль гликемии.",
+   "Инсулин при двух и более нецелевых значениях за 1-2 недели или признаках диабетической фетопатии; таблетированные препараты по российской рекомендации не рутинны.",
+   "Повторить исследование глюкозы через 4-12 недель после родов."
+  ]
+ }
+}
