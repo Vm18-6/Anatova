@@ -1,0 +1,322 @@
+[
+ {
+  "concept": "cap-definition-48h",
+  "subject": "respiratory-medicine",
+  "topic": "pneumonia",
+  "difficulty": 1,
+  "skill": "Distinguish community from hospital pneumonia",
+  "exams": [],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/654-vnebolnichnaya-pnevmoniya-u-vzroslyh",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.1 Определение",
+    "evidence": "ВП - развившаяся вне стационара либо диагностированная в первые 48 ч с момента госпитализации."
+   }
+  ],
+  "en": {
+   "stem": "A 61-year-old woman is admitted for an elective hip operation. On admission day 1 she is found to have fever, productive cough and a new lobar infiltrate. How should this pneumonia be classified?",
+   "options": [
+    "Ventilator-associated pneumonia",
+    "Community-acquired pneumonia",
+    "Hospital-acquired pneumonia",
+    "Postoperative aspiration pneumonia"
+   ],
+   "explanation": "Pneumonia diagnosed within the first 48 hours of admission counts as community-acquired. Based on medical recommendations: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Женщина 61 года госпитализирована для плановой операции на тазобедренном суставе. В первые сутки выявлены лихорадка, кашель с мокротой и новая долевая инфильтрация. Как классифицировать пневмонию?",
+   "options": [
+    "Вентилятор-ассоциированная пневмония",
+    "Внебольничная пневмония",
+    "Нозокомиальная пневмония",
+    "Послеоперационная аспирационная пневмония"
+   ],
+   "explanation": "Пневмония, диагностированная в первые 48 часов госпитализации, считается внебольничной. По клиническим рекомендациям: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "cap-commonest-agent",
+  "subject": "respiratory-medicine",
+  "topic": "pneumonia",
+  "difficulty": 1,
+  "skill": "Recall the commonest cause",
+  "exams": [],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/654-vnebolnichnaya-pnevmoniya-u-vzroslyh",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.2 Этиология",
+    "evidence": "S. pneumoniae – самый частый возбудитель, на его долю приходится до 30-50% случаев ВП установленной этиологии"
+   }
+  ],
+  "en": {
+   "stem": "A previously healthy 40-year-old man has community-acquired lobar pneumonia. Which organism is the most likely cause?",
+   "options": [
+    "Staphylococcus aureus",
+    "Pseudomonas aeruginosa",
+    "Legionella pneumophila",
+    "Streptococcus pneumoniae"
+   ],
+   "explanation": "Streptococcus pneumoniae causes about 30-50% of community-acquired pneumonia with a known cause. Based on medical recommendations: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У ранее здорового мужчины 40 лет внебольничная долевая пневмония. Какой возбудитель наиболее вероятен?",
+   "options": [
+    "Staphylococcus aureus",
+    "Pseudomonas aeruginosa",
+    "Legionella pneumophila",
+    "Streptococcus pneumoniae"
+   ],
+   "explanation": "Streptococcus pneumoniae вызывает около 30-50% случаев внебольничной пневмонии с установленной этиологией. По клиническим рекомендациям: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "cap-definite-diagnosis",
+  "subject": "respiratory-medicine",
+  "topic": "pneumonia",
+  "difficulty": 2,
+  "skill": "Apply diagnostic criteria",
+  "exams": [],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/654-vnebolnichnaya-pnevmoniya-u-vzroslyh",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Критерии установления диагноза",
+    "evidence": "рентгенологически подтвержденной очаговой инфильтрации легочной ткани и, по крайней мере, двух клинических симптомов и признаков"
+   }
+  ],
+  "en": {
+   "stem": "A patient has a fever of 38.6 C from the start of the illness and a cough with sputum. Which additional finding is required before community-acquired pneumonia can be called definite?",
+   "options": [
+    "A positive sputum culture for a bacterial pathogen",
+    "A third clinical sign such as dullness to percussion",
+    "Focal pulmonary infiltration confirmed on imaging",
+    "A raised serum procalcitonin concentration"
+   ],
+   "explanation": "A definite diagnosis needs imaging-confirmed focal infiltration plus at least two clinical features. Based on medical recommendations: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У пациента с начала болезни температура 38,6 С и кашель с мокротой. Что еще необходимо, чтобы диагноз внебольничной пневмонии был определенным?",
+   "options": [
+    "Положительный посев мокроты на бактериальный возбудитель",
+    "Третий клинический признак, например притупление звука",
+    "Рентгенологически подтвержденная очаговая инфильтрация легких",
+    "Повышение уровня прокальцитонина в сыворотке крови"
+   ],
+   "explanation": "Определенный диагноз требует подтвержденной на снимке очаговой инфильтрации и минимум двух клинических признаков. По клиническим рекомендациям: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "cap-outpatient-first-line",
+  "subject": "respiratory-medicine",
+  "topic": "pneumonia",
+  "difficulty": 2,
+  "skill": "Choose first-line outpatient therapy",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/654-vnebolnichnaya-pnevmoniya-u-vzroslyh",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.2 Амбулаторное лечение",
+    "evidence": "Пациентам с ВП без значимых сопутствующих заболеваний и других факторов риска инфицирования редкими и/или ПРВ рекомендуется в качестве препарата выбора: амоксициллин**, альтернативы – макролиды"
+   }
+  ],
+  "en": {
+   "stem": "A 29-year-old man with no chronic illness and no recent antibiotics has non-severe community-acquired pneumonia and will be treated at home. Which drug is preferred?",
+   "options": [
+    "Ciprofloxacin",
+    "Ceftriaxone",
+    "Levofloxacin",
+    "Amoxicillin"
+   ],
+   "explanation": "Without significant comorbidity or resistance risk, amoxicillin is the drug of choice; a macrolide is the alternative. Based on medical recommendations: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У мужчины 29 лет без хронических болезней и недавнего приема антибиотиков нетяжелая внебольничная пневмония, лечение амбулаторное. Какой препарат предпочтителен?",
+   "options": [
+    "Ципрофлоксацин",
+    "Цефтриаксон",
+    "Левофлоксацин",
+    "Амоксициллин"
+   ],
+   "explanation": "Без значимых сопутствующих заболеваний и факторов риска препарат выбора амоксициллин, альтернатива макролид. По клиническим рекомендациям: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "cap-outpatient-comorbid",
+  "subject": "respiratory-medicine",
+  "topic": "pneumonia",
+  "difficulty": 2,
+  "skill": "Adjust therapy for comorbidity",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/654-vnebolnichnaya-pnevmoniya-u-vzroslyh",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.2 Амбулаторное лечение",
+    "evidence": "в качестве препаратов выбора: амоксициллин+клавулановая кислота**, альтернативы – респираторные фторхинолоны (РХ), цефподоксим или цефдиторен"
+   }
+  ],
+  "en": {
+   "stem": "A 68-year-old man with diabetes and COPD has non-severe community-acquired pneumonia and is suitable for home treatment. Which drug is preferred?",
+   "options": [
+    "Doxycycline alone",
+    "Amoxicillin alone",
+    "Amoxicillin-clavulanate",
+    "Azithromycin alone"
+   ],
+   "explanation": "Significant comorbidity or resistance risk calls for amoxicillin-clavulanate; respiratory fluoroquinolones, cefpodoxime or cefditoren are alternatives. Based on medical recommendations: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У мужчины 68 лет с диабетом и ХОБЛ нетяжелая внебольничная пневмония, возможно лечение дома. Какой препарат предпочтителен?",
+   "options": [
+    "Доксициклин в монотерапии",
+    "Амоксициллин в монотерапии",
+    "Амоксициллин с клавулановой кислотой",
+    "Азитромицин в монотерапии"
+   ],
+   "explanation": "При значимых сопутствующих заболеваниях выбирают амоксициллин/клавуланат; альтернативы: респираторные фторхинолоны, цефподоксим, цефдиторен. По клиническим рекомендациям: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "cap-antibiotic-timing-shock",
+  "subject": "respiratory-medicine",
+  "topic": "pneumonia",
+  "difficulty": 2,
+  "skill": "Time antibiotics in septic shock",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/654-vnebolnichnaya-pnevmoniya-u-vzroslyh",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.2 Антибактериальная терапия",
+    "evidence": "не позднее 4 ч с момента установления диагноза, 1 ч – при ТВП"
+   }
+  ],
+  "en": {
+   "stem": "A patient has severe community-acquired pneumonia with septic shock. Within what time of diagnosis should systemic antibiotics be given?",
+   "options": [
+    "After blood culture results are available",
+    "Within 8 hours",
+    "Within 4 hours",
+    "Within 1 hour"
+   ],
+   "explanation": "Antibiotics are due within 4 hours of diagnosis, and within 1 hour in severe pneumonia complicated by septic shock. Based on medical recommendations: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У пациента тяжелая внебольничная пневмония с септическим шоком. В какой срок от установления диагноза нужно ввести системный антибиотик?",
+   "options": [
+    "После получения результатов посева крови",
+    "В течение 8 часов",
+    "В течение 4 часов",
+    "В течение 1 часа"
+   ],
+   "explanation": "Антибиотик назначают не позднее 4 часов от диагноза, а при тяжелой ВП с септическим шоком в течение 1 часа. По клиническим рекомендациям: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "cap-reassessment-window",
+  "subject": "respiratory-medicine",
+  "topic": "pneumonia",
+  "difficulty": 1,
+  "skill": "Plan reassessment",
+  "exams": [],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/654-vnebolnichnaya-pnevmoniya-u-vzroslyh",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.2 Оценка эффективности",
+    "evidence": "через 48-72 ч после начала лечения рекомендуется оценка эффективности и безопасности"
+   }
+  ],
+  "en": {
+   "stem": "Antibiotic treatment has been started for community-acquired pneumonia. When should its effect and safety be formally reassessed?",
+   "options": [
+    "At 48-72 hours",
+    "At 6-12 hours",
+    "Only when the course ends",
+    "At 5-7 days"
+   ],
+   "explanation": "The starting regimen is reassessed 48-72 hours after treatment begins. Based on medical recommendations: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Начата антибактериальная терапия внебольничной пневмонии. Когда следует оценить ее эффективность и безопасность?",
+   "options": [
+    "Через 48-72 часа",
+    "Через 6-12 часов",
+    "Только по окончании курса",
+    "Через 5-7 дней"
+   ],
+   "explanation": "Стартовый режим оценивают через 48-72 часа после начала лечения. По клиническим рекомендациям: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "cap-oxygen-target-copd",
+  "subject": "respiratory-medicine",
+  "topic": "pneumonia",
+  "difficulty": 2,
+  "skill": "Set oxygen targets",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/654-vnebolnichnaya-pnevmoniya-u-vzroslyh",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.3 Респираторная поддержка",
+    "evidence": "SpO2 88–92% и PaO2 55–80"
+   }
+  ],
+  "en": {
+   "stem": "A patient with COPD is receiving oxygen for community-acquired pneumonia. Which SpO2 target range is appropriate?",
+   "options": [
+    "80-85%",
+    "88-92%",
+    "96-100%",
+    "92-96%"
+   ],
+   "explanation": "In COPD and other chronic respiratory disease the target is SpO2 88-92%. Based on medical recommendations: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Пациент с ХОБЛ получает кислород по поводу внебольничной пневмонии. Какой целевой диапазон SpO2 подходит?",
+   "options": [
+    "80-85%",
+    "88-92%",
+    "96-100%",
+    "92-96%"
+   ],
+   "explanation": "При ХОБЛ и других хронических респираторных заболеваниях цель SpO2 88-92%. По клиническим рекомендациям: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024."
+  }
+ }
+]

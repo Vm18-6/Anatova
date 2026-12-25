@@ -1,0 +1,172 @@
+{
+ "subject": "respiratory-medicine",
+ "topic": "pneumonia",
+ "sources": {
+  "ru": {
+   "title": "Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024",
+   "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/654-vnebolnichnaya-pnevmoniya-u-vzroslyh",
+   "region": "RU",
+   "version": "Минздрав России (2024)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "ru",
+   "quote": "ВП - развившаяся вне стационара либо диагностированная в первые 48 ч с момента госпитализации."
+  },
+  {
+   "source": "ru",
+   "quote": "S. pneumoniae – самый частый возбудитель, на его долю приходится до 30-50% случаев ВП установленной этиологии"
+  },
+  {
+   "source": "ru",
+   "quote": "рентгенологически подтвержденной очаговой инфильтрации легочной ткани и, по крайней мере, двух клинических симптомов и признаков"
+  },
+  {
+   "source": "ru",
+   "quote": "остро возникшая лихорадка в начале заболевания (t0 > 38,0"
+  },
+  {
+   "source": "ru",
+   "quote": "не позднее 4 ч с момента установления диагноза, 1 ч – при ТВП"
+  },
+  {
+   "source": "ru",
+   "quote": "длительность ее применения в большинстве случаев не превышает 5-7 дней"
+  },
+  {
+   "source": "ru",
+   "quote": "лейкоцитоз > 10х109/л и/или палочкоядерный сдвиг (> 10%)"
+  },
+  {
+   "source": "ru",
+   "quote": "целевые значения: SpO2 92–96%"
+  },
+  {
+   "source": "ru",
+   "quote": "SpO2 88–92% и PaO2 55–80"
+  },
+  {
+   "source": "ru",
+   "quote": "При SрО2 < 90% или PaО2 в артериальной крови < 60 мм рт. ст."
+  },
+  {
+   "source": "ru",
+   "quote": "Пациентам с ВП без значимых сопутствующих заболеваний и других факторов риска инфицирования редкими и/или ПРВ рекомендуется в качестве препарата выбора: амоксициллин**, альтернативы – макролиды"
+  },
+  {
+   "source": "ru",
+   "quote": "в качестве препаратов выбора: амоксициллин+клавулановая кислота**, альтернативы – респираторные фторхинолоны (РХ), цефподоксим или цефдиторен"
+  },
+  {
+   "source": "ru",
+   "quote": "0,5-1 г внутрь каждые 8 ч"
+  },
+  {
+   "source": "ru",
+   "quote": "0,5 г внутрь каждые 8 ч или 0,875 г внутрь каждые 12 ч"
+  },
+  {
+   "source": "ru",
+   "quote": "Азитромицин*** 0,5 г внутрь каждые 24 ч"
+  },
+  {
+   "source": "ru",
+   "quote": "Кларитромицин** 0,5 г внутрь каждые 12 ч"
+  },
+  {
+   "source": "ru",
+   "quote": "Моксифлоксацин** 0,4 г внутрь или в/в каждые 24 ч"
+  },
+  {
+   "source": "ru",
+   "quote": "Цефтриаксон** 2,0 г в/в, в/м каждые 12-24 ч"
+  },
+  {
+   "source": "ru",
+   "quote": "Осельтамивир** 75 мг внутрь каждые 12 ч"
+  },
+  {
+   "source": "ru",
+   "quote": "через 48-72 ч после начала лечения рекомендуется оценка эффективности и безопасности"
+  }
+ ],
+ "en": {
+  "title": "Community-acquired pneumonia in adults",
+  "definition": [
+   "Acute focal infection of the lung with exudate in the alveoli, arising outside hospital or diagnosed within the first 48 hours of admission."
+  ],
+  "classification": [
+   "Community-acquired versus hospital-acquired.",
+   "By severity: non-severe or severe (ATS/IDSA criteria, SMART-COP); severe needs intensive care.",
+   "By empirical-therapy group: with or without significant comorbidity and risk factors for unusual or resistant organisms.",
+   "By cause (pneumococcal, legionella and so on) and immune status."
+  ],
+  "causes": [
+   "Streptococcus pneumoniae is the commonest, about 30-50% of cases with a known cause.",
+   "Mycoplasma and Chlamydophila pneumoniae (mild disease), Haemophilus influenzae, respiratory viruses, Enterobacterales, Staphylococcus aureus, Legionella."
+  ],
+  "mechanism": [
+   "Organisms reach the alveoli mostly by micro-aspiration from the oropharynx, also by inhalation or spread through blood.",
+   "Alveolar inflammation and exudate cause consolidation, ventilation-perfusion mismatch and hypoxaemia; severe cases lead to sepsis and respiratory failure."
+  ],
+  "diagnosis": [
+   "Definite: new focal infiltrate on imaging plus at least 2 of: fever above 38.0 C at onset; cough with sputum; focal signs (crackles, bronchial breathing, dullness); white cells above 10 x10^9/L or band shift above 10%.",
+   "Respiratory rate, blood pressure, mental state, pulse oximetry in everyone.",
+   "Severity and place of care: CURB-65 or CRB-65. Admitted patients: blood count, biochemistry, CRP, sputum and blood cultures, urinary antigens when severe."
+  ],
+  "writing": [
+   "State: community-acquired pneumonia, cause if known, side and lobe, severity, complications, respiratory failure grade, then comorbidity.",
+   "Example: Community-acquired pneumococcal pneumonia of the right lower lobe, severe. Complication: acute respiratory failure. Comorbidity: type 2 diabetes."
+  ],
+  "treatment": [
+   "Start antibiotics early: within 4 hours of diagnosis; within 1 hour in septic shock.",
+   "Outpatient without significant comorbidity: amoxicillin 0.5-1 g every 8 hours; alternative a macrolide (azithromycin 0.5 g every 24 hours or clarithromycin 0.5 g every 12 hours).",
+   "Outpatient with comorbidity or risk factors: amoxicillin-clavulanate 0.5 g every 8 hours or 0.875 g every 12 hours; alternatives a respiratory fluoroquinolone (moxifloxacin 0.4 g every 24 hours) or cefpodoxime or cefditoren.",
+   "Admitted, non-severe: parenteral ampicillin, amoxicillin-clavulanate or ampicillin-sulbactam; with comorbidity also ceftriaxone 2.0 g every 12-24 hours or a respiratory fluoroquinolone.",
+   "Severe: intravenous combination (a beta-lactam such as ceftriaxone plus a macrolide, or plus a fluoroquinolone), widened for MRSA or Pseudomonas risk.",
+   "Influenza suspected: oseltamivir 75 mg every 12 hours.",
+   "Oxygen if SpO2 below 90%; targets 92-96%, or 88-92% with COPD.",
+   "Reassess at 48-72 hours; non-severe outpatient courses usually 5 days, up to 7."
+  ]
+ },
+ "ru": {
+  "title": "Внебольничная пневмония у взрослых",
+  "definition": [
+   "Острое очаговое инфекционное поражение легких с внутриальвеолярной экссудацией, развившееся вне стационара или диагностированное в первые 48 часов госпитализации."
+  ],
+  "classification": [
+   "Внебольничная и нозокомиальная.",
+   "По тяжести: нетяжелая и тяжелая (критерии АТО/АОИБ, SMART-COP); тяжелая требует ОРИТ.",
+   "По группам эмпирической терапии: с сопутствующими заболеваниями и факторами риска редких/резистентных возбудителей или без них.",
+   "По возбудителю (пневмококковая, легионеллезная и др.) и состоянию иммунитета."
+  ],
+  "causes": [
+   "Чаще всего Streptococcus pneumoniae, около 30-50% случаев с установленной этиологией.",
+   "Mycoplasma и Chlamydophila pneumoniae (нетяжелое течение), Haemophilus influenzae, респираторные вирусы, энтеробактерии, Staphylococcus aureus, Legionella."
+  ],
+  "mechanism": [
+   "Возбудители попадают в альвеолы в основном при микроаспирации из ротоглотки, также ингаляционно и гематогенно.",
+   "Воспаление и экссудат вызывают уплотнение, нарушение вентиляционно-перфузионных отношений и гипоксемию; в тяжелых случаях сепсис и дыхательную недостаточность."
+  ],
+  "diagnosis": [
+   "Определенный диагноз: новая очаговая инфильтрация на снимке и минимум 2 признака: лихорадка выше 38,0 С в начале; кашель с мокротой; физикальные признаки (крепитация, бронхиальное дыхание, притупление); лейкоциты выше 10х10^9/л или палочкоядерный сдвиг выше 10%.",
+   "ЧДД, АД, сознание и пульсоксиметрия всем.",
+   "Тяжесть и место лечения: CURB-65 или CRB-65. Госпитализированным: общий и биохимический анализ, СРБ, посевы мокроты и крови, антигены в моче при тяжелой ВП."
+  ],
+  "writing": [
+   "Указать: внебольничная пневмония, возбудитель (если известен), сторона и доля, тяжесть, осложнения, степень дыхательной недостаточности, затем сопутствующие.",
+   "Пример: Внебольничная пневмококковая пневмония нижней доли правого легкого, тяжелая. Осложнение: острая дыхательная недостаточность. Сопутствующий: сахарный диабет 2 типа."
+  ],
+  "treatment": [
+   "Антибиотик рано: в пределах 4 часов от диагноза, при септическом шоке в пределах 1 часа.",
+   "Амбулаторно без значимых сопутствующих: амоксициллин 0,5-1 г каждые 8 часов; альтернатива макролид (азитромицин 0,5 г каждые 24 часа или кларитромицин 0,5 г каждые 12 часов).",
+   "Амбулаторно с сопутствующими или факторами риска: амоксициллин/клавуланат 0,5 г каждые 8 часов или 0,875 г каждые 12 часов; альтернативы: респираторный фторхинолон (моксифлоксацин 0,4 г каждые 24 часа), цефподоксим или цефдиторен.",
+   "Госпитализированным с нетяжелой ВП: парентерально ампициллин, амоксициллин/клавуланат или ампициллин/сульбактам; при сопутствующих также цефтриаксон 2,0 г каждые 12-24 часа или респираторный фторхинолон.",
+   "Тяжелая ВП: внутривенная комбинация (бета-лактам, например цефтриаксон, плюс макролид или фторхинолон), с расширением при риске MRSA или синегнойной палочки.",
+   "При подозрении на грипп: осельтамивир 75 мг каждые 12 часов.",
+   "Кислород при SpO2 ниже 90%; цель 92-96%, при ХОБЛ 88-92%.",
+   "Оценить эффект через 48-72 часа; амбулаторный курс при нетяжелой ВП обычно 5 дней, до 7."
+  ]
+ }
+}
