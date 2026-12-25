@@ -1,0 +1,453 @@
+[
+ {
+  "concept": "hypona-severe-bolus",
+  "subject": "nephrology-electrolytes",
+  "topic": "hyponatraemia",
+  "difficulty": 2,
+  "skill": "Treat severe symptomatic hyponatraemia",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)",
+    "url": "https://www.european-renal-best-practice.org/sites/default/files/u33/short%20version%20hyponatraemia%20English%20FINAL.pdf",
+    "region": "Europe",
+    "version": "2014",
+    "section": "Recommendation",
+    "evidence": "We recommend prompt intravenous infusion of 150 mL 3% hypertonic saline"
+   }
+  ],
+  "en": {
+   "stem": "A patient with sodium 112 mmol/L has a seizure. What is the first-line emergency treatment?",
+   "options": [
+    "Fluid restriction to 500 mL a day",
+    "150 mL of 3% saline over 20 minutes",
+    "Oral urea tablets with the next meal",
+    "One litre of 5% glucose over an hour"
+   ],
+   "explanation": "Severe symptoms call for 150 mL of 3% hypertonic saline over 20 minutes, whatever the duration. Based on medical recommendations: ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)."
+  },
+  "ru": {
+   "stem": "У пациента с натрием 112 ммоль/л развились судороги. Какова неотложная терапия первой линии?",
+   "options": [
+    "Ограничение жидкости до 500 мл в сутки",
+    "150 мл 3% раствора NaCl за 20 минут",
+    "Таблетки мочевины со следующим приемом пищи",
+    "Один литр 5% глюкозы за один час"
+   ],
+   "explanation": "При тяжелых симптомах вводят 150 мл 3% NaCl за 20 минут независимо от давности. По клиническим рекомендациям: ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)."
+  }
+ },
+ {
+  "concept": "hypona-limit-24h",
+  "subject": "nephrology-electrolytes",
+  "topic": "hyponatraemia",
+  "difficulty": 2,
+  "skill": "Set a safe correction limit",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)",
+    "url": "https://www.european-renal-best-practice.org/sites/default/files/u33/short%20version%20hyponatraemia%20English%20FINAL.pdf",
+    "region": "Europe",
+    "version": "2014",
+    "section": "Recommendation",
+    "evidence": "total of 10 mmol/L during the first 24 hours and an additional 8 mmol/L"
+   }
+  ],
+  "en": {
+   "stem": "What is the upper limit for the rise in serum sodium during the first 24 hours of treatment?",
+   "options": [
+    "10 mmol/L",
+    "2 mmol/L",
+    "25 mmol/L",
+    "40 mmol/L"
+   ],
+   "explanation": "Limit the rise to 10 mmol/L in the first 24 hours and 8 mmol/L in each following 24 hours. Based on medical recommendations: ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)."
+  },
+  "ru": {
+   "stem": "Каков предельный прирост натрия сыворотки за первые 24 часа лечения?",
+   "options": [
+    "10 ммоль/л",
+    "2 ммоль/л",
+    "25 ммоль/л",
+    "40 ммоль/л"
+   ],
+   "explanation": "Не более 10 ммоль/л за первые сутки и 8 ммоль/л за каждые следующие. По клиническим рекомендациям: ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)."
+  }
+ },
+ {
+  "concept": "hypona-definition-grade",
+  "subject": "nephrology-electrolytes",
+  "topic": "hyponatraemia",
+  "difficulty": 1,
+  "skill": "Grade hyponatraemia",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)",
+    "url": "https://www.european-renal-best-practice.org/sites/default/files/u33/short%20version%20hyponatraemia%20English%20FINAL.pdf",
+    "region": "Europe",
+    "version": "2014",
+    "section": "Classification",
+    "evidence": "sodium concentration < 125 mmol/L as measured"
+   }
+  ],
+  "en": {
+   "stem": "A serum sodium of 121 mmol/L belongs to which biochemical grade?",
+   "options": [
+    "Normal",
+    "Moderate",
+    "Mild",
+    "Profound"
+   ],
+   "explanation": "Mild is 130-135, moderate 125-129 and profound below 125 mmol/L. Based on medical recommendations: ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)."
+  },
+  "ru": {
+   "stem": "К какой биохимической степени относится натрий сыворотки 121 ммоль/л?",
+   "options": [
+    "Норма",
+    "Умеренная",
+    "Легкая",
+    "Глубокая"
+   ],
+   "explanation": "Легкая 130-135, умеренная 125-129, глубокая ниже 125 ммоль/л. По клиническим рекомендациям: ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)."
+  }
+ },
+ {
+  "concept": "hypona-urine-osm",
+  "subject": "nephrology-electrolytes",
+  "topic": "hyponatraemia",
+  "difficulty": 3,
+  "skill": "Interpret urine osmolality",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)",
+    "url": "https://www.european-renal-best-practice.org/sites/default/files/u33/short%20version%20hyponatraemia%20English%20FINAL.pdf",
+    "region": "Europe",
+    "version": "2014",
+    "section": "Diagnosis",
+    "evidence": "If urine osmolality ≤ 100 mOsm/kg, we recommend accepting relative excess"
+   }
+  ],
+  "en": {
+   "stem": "A patient with hypotonic hyponatraemia has a urine osmolality of 70 mOsm/kg. What does this point to?",
+   "options": [
+    "Adrenal insufficiency",
+    "Syndrome of inappropriate antidiuresis",
+    "Excess water intake",
+    "Loop diuretic effect"
+   ],
+   "explanation": "Urine osmolality of 100 mOsm/kg or less indicates relative excess water intake. Based on medical recommendations: ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)."
+  },
+  "ru": {
+   "stem": "У пациента с гипотонической гипонатриемией осмоляльность мочи 70 мОсм/кг. На что это указывает?",
+   "options": [
+    "Надпочечниковая недостаточность",
+    "Синдром неадекватной секреции АДГ",
+    "Избыточное потребление воды",
+    "Действие петлевого диуретика"
+   ],
+   "explanation": "Осмоляльность мочи 100 мОсм/кг и ниже говорит об избытке потребляемой воды. По клиническим рекомендациям: ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)."
+  }
+ },
+ {
+  "concept": "hypona-siad-first",
+  "subject": "nephrology-electrolytes",
+  "topic": "hyponatraemia",
+  "difficulty": 2,
+  "skill": "Treat SIAD",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)",
+    "url": "https://www.european-renal-best-practice.org/sites/default/files/u33/short%20version%20hyponatraemia%20English%20FINAL.pdf",
+    "region": "Europe",
+    "version": "2014",
+    "section": "Recommendation",
+    "evidence": "we suggest restricting fluid intake"
+   }
+  ],
+  "en": {
+   "stem": "A stable patient has moderate hyponatraemia from the syndrome of inappropriate antidiuresis. What is first-line treatment?",
+   "options": [
+    "Start lithium carbonate",
+    "Restrict fluid intake",
+    "Start demeclocycline",
+    "Infuse 0.9% saline rapidly"
+   ],
+   "explanation": "Fluid restriction is first line; demeclocycline and lithium are not recommended. Based on medical recommendations: ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)."
+  },
+  "ru": {
+   "stem": "У стабильного пациента умеренная гипонатриемия при синдроме неадекватной антидиуретической активности. Что является первой линией?",
+   "options": [
+    "Назначить карбонат лития",
+    "Ограничение жидкости",
+    "Назначить демеклоциклин",
+    "Быстрая инфузия 0,9% NaCl"
+   ],
+   "explanation": "Первая линия — ограничение жидкости; демеклоциклин и литий не рекомендуются. По клиническим рекомендациям: ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)."
+  }
+ },
+ {
+  "concept": "hypona-overcorrection",
+  "subject": "nephrology-electrolytes",
+  "topic": "hyponatraemia",
+  "difficulty": 3,
+  "skill": "Manage overcorrection",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)",
+    "url": "https://www.european-renal-best-practice.org/sites/default/files/u33/short%20version%20hyponatraemia%20English%20FINAL.pdf",
+    "region": "Europe",
+    "version": "2014",
+    "section": "Recommendation",
+    "evidence": "10 mL/kg body weight of electrolyte-free water"
+   }
+  ],
+  "en": {
+   "stem": "Sodium has risen by 14 mmol/L in the first 12 hours and hypertonic saline is still running. What is the right response?",
+   "options": [
+    "Stop it, get expert advice and consider relowering sodium",
+    "Add a vasopressin antagonist to the infusion",
+    "Continue until sodium reaches 140 mmol/L",
+    "Switch to 3% saline at double the rate"
+   ],
+   "explanation": "A rise above 10 mmol/L in 24 hours needs prompt action to stop treatment and consider relowering. Based on medical recommendations: ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)."
+  },
+  "ru": {
+   "stem": "Натрий вырос на 14 ммоль/л за первые 12 часов, гипертонический раствор еще вводится. Что делать?",
+   "options": [
+    "Остановить, привлечь эксперта и решить вопрос о снижении натрия",
+    "Добавить антагонист вазопрессина к инфузии",
+    "Продолжать, пока натрий не достигнет 140 ммоль/л",
+    "Удвоить скорость введения 3% раствора NaCl"
+   ],
+   "explanation": "Прирост более 10 ммоль/л за сутки требует остановки лечения и решения о повторном снижении натрия. По клиническим рекомендациям: ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)."
+  }
+ },
+ {
+  "concept": "pleural-ph-drain",
+  "subject": "respiratory-medicine",
+  "topic": "pleural-disease",
+  "difficulty": 2,
+  "skill": "Decide on drainage in pleural infection",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "British Thoracic Society Guideline for pleural disease (Thorax 2023)",
+    "url": "https://thorax.bmj.com/content/78/11/1143",
+    "region": "UK",
+    "version": "BTS 2023",
+    "section": "Recommendation",
+    "evidence": "If pleural fluid pH ≤7.2 this implies a high risk of CPPE or pleural infection"
+   }
+  ],
+  "en": {
+   "stem": "Pneumonia is complicated by an effusion. The aspirated fluid is not pus and its pH is 7.05. What next?",
+   "options": [
+    "Give a diuretic and reassess next month",
+    "Repeat the chest radiograph in six weeks",
+    "Stop antibiotics and observe the effusion",
+    "Insert an intercostal drain if safe on ultrasound"
+   ],
+   "explanation": "A pleural pH of 7.2 or lower means high risk of infection; a drain should be inserted. Based on medical recommendations: British Thoracic Society Guideline for pleural disease (Thorax 2023)."
+  },
+  "ru": {
+   "stem": "Пневмония осложнилась выпотом. Жидкость не гнойная, pH 7,05. Что делать дальше?",
+   "options": [
+    "Назначить диуретик и осмотреть через месяц",
+    "Повторить рентгенограмму через шесть недель",
+    "Отменить антибиотики и наблюдать выпот",
+    "Установить дренаж, если по УЗИ это безопасно"
+   ],
+   "explanation": "pH 7,2 и ниже означает высокий риск инфекции плевры: нужен дренаж. По клиническим рекомендациям: British Thoracic Society Guideline for pleural disease (Thorax 2023)."
+  }
+ },
+ {
+  "concept": "pleural-drain-size",
+  "subject": "respiratory-medicine",
+  "topic": "pleural-disease",
+  "difficulty": 2,
+  "skill": "Choose a chest drain",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "British Thoracic Society Guideline for pleural disease (Thorax 2023)",
+    "url": "https://thorax.bmj.com/content/78/11/1143",
+    "region": "UK",
+    "version": "BTS 2023",
+    "section": "Recommendation",
+    "evidence": "should be undertaken using a small bore chest tube (14F or smaller)"
+   }
+  ],
+  "en": {
+   "stem": "Which drain is suggested for the initial drainage of pleural infection?",
+   "options": [
+    "Repeated needle aspiration every hour",
+    "A surgical tube of 32F or larger",
+    "A small-bore tube of 14F or smaller",
+    "A central venous catheter left open"
+   ],
+   "explanation": "Initial drainage of pleural infection uses a small-bore tube, 14F or smaller. Based on medical recommendations: British Thoracic Society Guideline for pleural disease (Thorax 2023)."
+  },
+  "ru": {
+   "stem": "Какой дренаж предлагается для начального дренирования при инфекции плевры?",
+   "options": [
+    "Повторные пункции иглой каждый час",
+    "Хирургическая трубка 32F или больше",
+    "Тонкий дренаж 14F или меньше",
+    "Открытый центральный венозный катетер"
+   ],
+   "explanation": "Начальное дренирование — тонкой трубкой 14F или меньше. По клиническим рекомендациям: British Thoracic Society Guideline for pleural disease (Thorax 2023)."
+  }
+ },
+ {
+  "concept": "pleural-tpa-dnase",
+  "subject": "respiratory-medicine",
+  "topic": "pleural-disease",
+  "difficulty": 3,
+  "skill": "Use intrapleural therapy",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "British Thoracic Society Guideline for pleural disease (Thorax 2023)",
+    "url": "https://thorax.bmj.com/content/78/11/1143",
+    "region": "UK",
+    "version": "BTS 2023",
+    "section": "Recommendation",
+    "evidence": "10 mg TPA twice daily (10 mg two times per day)+5 mg DNase two times per day for 3 days"
+   }
+  ],
+  "en": {
+   "stem": "Chest drainage has stopped but a pleural collection remains in an infected effusion. Which intrapleural treatment is advised?",
+   "options": [
+    "DNase alone 5 mg once weekly until it clears",
+    "TPA 10 mg with DNase 5 mg, both twice daily for 3 days",
+    "Streptokinase alone once a day for two weeks",
+    "Talc slurry through the drain on the same day"
+   ],
+   "explanation": "Combined TPA and DNase is used; either agent alone and streptokinase are not advised. Based on medical recommendations: British Thoracic Society Guideline for pleural disease (Thorax 2023)."
+  },
+  "ru": {
+   "stem": "Дренаж перестал работать, а при инфицированном выпоте осталось скопление жидкости. Какая внутриплевральная терапия рекомендуется?",
+   "options": [
+    "Только ДНКаза 5 мг 1 раз в неделю до разрешения",
+    "TPA 10 мг и ДНКаза 5 мг, оба дважды в сутки 3 дня",
+    "Только стрептокиназа 1 раз в сутки две недели",
+    "Взвесь талька через дренаж в тот же день"
+   ],
+   "explanation": "Применяют комбинацию TPA и ДНКазы; по отдельности и стрептокиназу не рекомендуют. По клиническим рекомендациям: British Thoracic Society Guideline for pleural disease (Thorax 2023)."
+  }
+ },
+ {
+  "concept": "pleural-psp-conservative",
+  "subject": "respiratory-medicine",
+  "topic": "pleural-disease",
+  "difficulty": 2,
+  "skill": "Manage a primary pneumothorax",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "British Thoracic Society Guideline for pleural disease (Thorax 2023)",
+    "url": "https://thorax.bmj.com/content/78/11/1143",
+    "region": "UK",
+    "version": "BTS 2023",
+    "section": "Recommendation",
+    "evidence": "Conservative management can be considered for the treatment of minimally symptomatic"
+   }
+  ],
+  "en": {
+   "stem": "A fit 22-year-old has a primary spontaneous pneumothorax with almost no symptoms and stable observations. What is a suitable option?",
+   "options": [
+    "Conservative management, whatever its size",
+    "Intubation and positive-pressure ventilation",
+    "Talc pleurodesis through a large drain",
+    "Immediate thoracic surgery on admission"
+   ],
+   "explanation": "Minimally symptomatic primary pneumothorax can be managed conservatively regardless of size. Based on medical recommendations: British Thoracic Society Guideline for pleural disease (Thorax 2023)."
+  },
+  "ru": {
+   "stem": "У здорового мужчины 22 лет первичный спонтанный пневмоторакс почти без симптомов, показатели стабильны. Какая тактика допустима?",
+   "options": [
+    "Консервативное ведение независимо от размера",
+    "Интубация и вентиляция с положительным давлением",
+    "Плевродез тальком через дренаж большого диаметра",
+    "Немедленная торакальная операция при поступлении"
+   ],
+   "explanation": "Малосимптомный первичный пневмоторакс можно вести консервативно независимо от размера. По клиническим рекомендациям: British Thoracic Society Guideline for pleural disease (Thorax 2023)."
+  }
+ },
+ {
+  "concept": "pleural-cytology-volume",
+  "subject": "respiratory-medicine",
+  "topic": "pleural-disease",
+  "difficulty": 1,
+  "skill": "Send an adequate pleural sample",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "British Thoracic Society Guideline for pleural disease (Thorax 2023)",
+    "url": "https://thorax.bmj.com/content/78/11/1143",
+    "region": "UK",
+    "version": "BTS 2023",
+    "section": "Diagnosis",
+    "evidence": "25–50 mL of pleural fluid should be submitted for cytological analysis"
+   }
+  ],
+  "en": {
+   "stem": "Malignancy is suspected in a unilateral effusion. How much pleural fluid should go for cytology?",
+   "options": [
+    "500 mL to 1 L",
+    "Only a smear from the needle",
+    "1 to 2 mL",
+    "25 to 50 mL"
+   ],
+   "explanation": "25-50 mL should be submitted for cytological analysis. Based on medical recommendations: British Thoracic Society Guideline for pleural disease (Thorax 2023)."
+  },
+  "ru": {
+   "stem": "При одностороннем выпоте подозревают опухоль. Сколько плевральной жидкости отправить на цитологию?",
+   "options": [
+    "500 мл – 1 л",
+    "Только мазок с иглы",
+    "1–2 мл",
+    "25–50 мл"
+   ],
+   "explanation": "На цитологическое исследование направляют 25–50 мл. По клиническим рекомендациям: British Thoracic Society Guideline for pleural disease (Thorax 2023)."
+  }
+ }
+]

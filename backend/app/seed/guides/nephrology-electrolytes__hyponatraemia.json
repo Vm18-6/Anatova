@@ -1,0 +1,166 @@
+{
+ "subject": "nephrology-electrolytes",
+ "topic": "hyponatraemia",
+ "sources": {
+  "e": {
+   "title": "ESICM, ESE and ERBP: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014)",
+   "url": "https://www.european-renal-best-practice.org/sites/default/files/u33/short%20version%20hyponatraemia%20English%20FINAL.pdf",
+   "region": "Europe",
+   "version": "2014"
+  }
+ },
+ "evidence": [
+  {
+   "source": "e",
+   "quote": "defined as a serum sodium concentration < 135 mmol/L"
+  },
+  {
+   "source": "e",
+   "quote": "concentration between 130 and 135 mmol/L"
+  },
+  {
+   "source": "e",
+   "quote": "sodium concentration between 125 and 129 mmol/L"
+  },
+  {
+   "source": "e",
+   "quote": "sodium concentration < 125 mmol/L as measured"
+  },
+  {
+   "source": "e",
+   "quote": "documented to exist < 48 hours"
+  },
+  {
+   "source": "e",
+   "quote": "Hyponatraemia with a measured osmolality < 275 mOsm/kg always reflects"
+  },
+  {
+   "source": "e",
+   "quote": "If urine osmolality ≤ 100 mOsm/kg, we recommend accepting relative excess"
+  },
+  {
+   "source": "e",
+   "quote": "If urine sodium concentration ≤ 30 mmol/L, we suggest accepting low effec"
+  },
+  {
+   "source": "e",
+   "quote": "We recommend prompt intravenous infusion of 150 mL 3% hypertonic saline"
+  },
+  {
+   "source": "e",
+   "quote": "or equivalent over 20 minutes. (1D)"
+  },
+  {
+   "source": "e",
+   "quote": "until a target of 5 mmol/L increase in serum sodium concentration is"
+  },
+  {
+   "source": "e",
+   "quote": "total of 10 mmol/L during the first 24 hours and an additional 8 mmol/L"
+  },
+  {
+   "source": "e",
+   "quote": "reaches 130 mmol/L. (1D)"
+  },
+  {
+   "source": "e",
+   "quote": "aiming for an additional 1 mmol/L/h increase in serum sodium"
+  },
+  {
+   "source": "e",
+   "quote": "We suggest checking the serum sodium concentration after 6 and 12 hours"
+  },
+  {
+   "source": "e",
+   "quote": "we suggest restricting fluid intake"
+  },
+  {
+   "source": "e",
+   "quote": "0.25 to 0.50 g/kg/day of urea"
+  },
+  {
+   "source": "e",
+   "quote": "0.9 % saline or a balanced crystalloid solution at 0.5 to 1.0 mL/kg/h"
+  },
+  {
+   "source": "e",
+   "quote": "10 mL/kg body weight of electrolyte-free water"
+  }
+ ],
+ "en": {
+  "title": "Hyponatraemia",
+  "definition": [
+   "Serum sodium below 135 mmol/L."
+  ],
+  "classification": [
+   "By level: mild 130-135, moderate 125-129, profound below 125 mmol/L.",
+   "By time: acute (documented under 48 hours) or chronic. If unsure, treat as chronic.",
+   "By symptoms: moderately severe or severe. Symptoms decide how urgently to treat.",
+   "Then by cause: confirm hypotonicity, then urine osmolality, urine sodium and volume status."
+  ],
+  "causes": [
+   "Excess water intake.",
+   "Low effective circulating volume: losses, heart failure, cirrhosis.",
+   "Diuretics, especially thiazides; adrenal insufficiency.",
+   "Syndrome of inappropriate antidiuresis (drugs, lung and brain disease, tumours)."
+  ],
+  "mechanism": [
+   "Water moves into cells as plasma tonicity falls, causing brain oedema. After about 48 hours the brain adapts, so rapid correction can then cause osmotic demyelination."
+  ],
+  "diagnosis": [
+   "Measure glucose and correct sodium for hyperglycaemia; measured osmolality under 275 mOsm/kg confirms hypotonic hyponatraemia.",
+   "Urine osmolality 100 mOsm/kg or less: excess water intake.",
+   "If higher, urine sodium 30 mmol/L or less: low effective arterial volume; above 30: assess volume and diuretics, consider SIAD and adrenal insufficiency."
+  ],
+  "writing": [
+   "State: hyponatraemia, severity, acute or chronic, symptoms, tonicity and volume status, cause.",
+   "Example: Chronic profound hypotonic euvolaemic hyponatraemia with moderately severe symptoms, due to SIAD (drug related)."
+  ],
+  "treatment": [
+   "Severe symptoms: 150 mL of 3% saline over 20 minutes; check sodium and repeat until it has risen by 5 mmol/L or symptoms improve.",
+   "Limit the rise to 10 mmol/L in the first 24 hours and 8 mmol/L in each 24 hours after, until 130 mmol/L.",
+   "No improvement: continue 3% saline aiming for a further 1 mmol/L per hour and look for another cause.",
+   "SIAD: restrict fluid first; second line urea 0.25-0.50 g/kg a day, or a low-dose loop diuretic with oral salt.",
+   "Low volume: 0.9% saline or balanced crystalloid 0.5-1.0 mL/kg per hour.",
+   "Corrected too fast: stop active treatment and get expert advice; electrolyte-free water 10 mL/kg may be used to lower sodium again."
+  ]
+ },
+ "ru": {
+  "title": "Гипонатриемия",
+  "definition": [
+   "Натрий сыворотки ниже 135 ммоль/л."
+  ],
+  "classification": [
+   "По уровню: легкая 130-135, умеренная 125-129, глубокая ниже 125 ммоль/л.",
+   "По времени: острая (документировано менее 48 часов) или хроническая. При сомнении считать хронической.",
+   "По симптомам: умеренно тяжелые или тяжелые. Симптомы определяют срочность лечения.",
+   "Далее по причине: подтвердить гипотоничность, затем осмоляльность мочи, натрий мочи и волемический статус."
+  ],
+  "causes": [
+   "Избыточное потребление воды.",
+   "Снижение эффективного циркулирующего объема: потери, сердечная недостаточность, цирроз.",
+   "Диуретики, особенно тиазидные; надпочечниковая недостаточность.",
+   "Синдром неадекватной антидиурезной активности (СНАДГ) (лекарства, болезни легких и мозга, опухоли)."
+  ],
+  "mechanism": [
+   "При снижении тоничности плазмы вода переходит в клетки и вызывает отек мозга. Примерно через 48 часов мозг адаптируется, и быстрая коррекция может вызвать осмотическую демиелинизацию."
+  ],
+  "diagnosis": [
+   "Определить глюкозу и скорректировать натрий при гипергликемии; измеренная осмоляльность ниже 275 мОсм/кг подтверждает гипотоническую гипонатриемию.",
+   "Осмоляльность мочи 100 мОсм/кг или ниже: избыток воды.",
+   "Если выше: натрий мочи 30 ммоль/л или ниже — низкий эффективный артериальный объем; выше 30 — оценить объем и диуретики, думать о СНАДГ и надпочечниковой недостаточности."
+  ],
+  "writing": [
+   "Указать: гипонатриемия, тяжесть, острая или хроническая, симптомы, тоничность и волемия, причина.",
+   "Пример: Хроническая глубокая гипотоническая эуволемическая гипонатриемия с умеренно тяжелыми симптомами, СНАДГ лекарственного генеза."
+  ],
+  "treatment": [
+   "Тяжелые симптомы: 150 мл 3% NaCl за 20 минут; контролировать натрий и повторять до повышения на 5 ммоль/л или улучшения.",
+   "Прирост не более 10 ммоль/л за первые 24 часа и 8 ммоль/л за каждые следующие 24 часа до уровня 130 ммоль/л.",
+   "Нет улучшения: продолжить 3% NaCl с приростом еще 1 ммоль/л в час и искать другую причину.",
+   "СНАДГ: сначала ограничение жидкости; вторая линия — мочевина 0,25-0,50 г/кг в сутки или низкая доза петлевого диуретика с солью внутрь.",
+   "Гиповолемия: 0,9% NaCl или сбалансированный кристаллоид 0,5-1,0 мл/кг в час.",
+   "Слишком быстрая коррекция: прекратить активное лечение, консультация эксперта; для повторного снижения возможна свободная вода 10 мл/кг."
+  ]
+ }
+}

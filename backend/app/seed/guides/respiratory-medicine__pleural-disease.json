@@ -1,0 +1,138 @@
+{
+ "subject": "respiratory-medicine",
+ "topic": "pleural-disease",
+ "sources": {
+  "b": {
+   "title": "British Thoracic Society Guideline for pleural disease (Thorax 2023)",
+   "url": "https://thorax.bmj.com/content/78/11/1143",
+   "region": "UK",
+   "version": "BTS 2023"
+  }
+ },
+ "evidence": [
+  {
+   "source": "b",
+   "quote": "Conservative management can be considered for the treatment of minimally symptomatic"
+  },
+  {
+   "source": "b",
+   "quote": "needle aspiration or tube drainage should be considered for the initial treatment of primary spontaneous pneumothorax"
+  },
+  {
+   "source": "b",
+   "quote": "Image-guided thoracentesis should always be used to reduce the risk of complicatio"
+  },
+  {
+   "source": "b",
+   "quote": "25–50 mL of pleural fluid should be submitted for cytological analysis"
+  },
+  {
+   "source": "b",
+   "quote": "If pleural fluid pH ≤7.2 this implies a high risk of CPPE or pleural infection"
+  },
+  {
+   "source": "b",
+   "quote": "If pleural fluid pH is >7.2 and <7.4 this implies an intermediate risk"
+  },
+  {
+   "source": "b",
+   "quote": "if >900 IU/L intercostal drainage should be considered"
+  },
+  {
+   "source": "b",
+   "quote": "If pleural fluid pH ≥7.4 this implies a low risk of CPPE or pleural infection"
+  },
+  {
+   "source": "b",
+   "quote": "an initial pleural fluid glucose <3.3 mmol/L may be used as an indicator"
+  },
+  {
+   "source": "b",
+   "quote": "should be undertaken using a small bore chest tube (14F or smaller)"
+  },
+  {
+   "source": "b",
+   "quote": "10 mg TPA twice daily (10 mg two times per day)+5 mg DNase two times per day for 3 days"
+  },
+  {
+   "source": "b",
+   "quote": "Management of malignant pleural effusion (MPE) using talc pleurodesis"
+  },
+  {
+   "source": "b",
+   "quote": "Elective surgery should be considered for patients with a second ipsila"
+  }
+ ],
+ "en": {
+  "title": "Pleural disease: pneumothorax and effusion",
+  "definition": [
+   "Disease of the pleural space: air (pneumothorax) or fluid (effusion, including infection and malignancy)."
+  ],
+  "classification": [
+   "Pneumothorax: primary spontaneous (no known lung disease) or secondary; tension pneumothorax is an emergency.",
+   "Parapneumonic effusion: low, intermediate or high risk of complicated effusion by pleural pH; frank pus is empyema.",
+   "Effusion by cause: transudate or exudate (Light criteria); malignant."
+  ],
+  "causes": [
+   "Pneumothorax: rupture of subpleural blebs, or underlying disease such as COPD; trauma and procedures.",
+   "Transudate: heart failure, cirrhosis, kidney disease. Exudate: infection, cancer, pulmonary embolism, tuberculosis."
+  ],
+  "mechanism": [
+   "Air in the pleural space lets the lung collapse; under tension it compresses the heart and great veins. Fluid builds when formation exceeds removal."
+  ],
+  "diagnosis": [
+   "Chest radiograph and thoracic ultrasound; image-guide every aspiration.",
+   "Pleural fluid: pH, protein, LDH, glucose, cytology (25-50 mL if cancer suspected), microbiology in plain and blood culture bottles.",
+   "CT for unexplained effusion or suspected malignancy."
+  ],
+  "writing": [
+   "State: type, side, size, cause, complications (for example respiratory failure).",
+   "Example: Right-sided complicated parapneumonic effusion (pH 7.1) with community-acquired right lower lobe pneumonia."
+  ],
+  "treatment": [
+   "Minimally symptomatic primary pneumothorax: conservative care can be chosen whatever the size; otherwise ambulatory care, needle aspiration or a drain.",
+   "Tension pneumothorax: immediate decompression, then a chest drain.",
+   "Suspected pleural infection: antibiotics and drain if pH is 7.2 or lower; pH between 7.2 and 7.4 with LDH above 900 IU/L, drain should be considered; pH 7.4 or higher, no immediate drain.",
+   "If pH is not available at once, glucose below 3.3 mmol/L suggests infection. Use a small drain, 14F or smaller.",
+   "Residual collection: intrapleural TPA 10 mg with DNase 5 mg, both twice daily for 3 days, with consent because of bleeding risk; surgery if failing.",
+   "Malignant effusion: talc pleurodesis or an indwelling pleural catheter. Recurrent pneumothorax (second on the same side): consider elective surgery.",
+   "Antibiotic choice and doses follow local guidance; this summary does not give them."
+  ]
+ },
+ "ru": {
+  "title": "Заболевания плевры: пневмоторакс и выпот",
+  "definition": [
+   "Поражение плевральной полости: воздух (пневмоторакс) или жидкость (выпот, в том числе инфекционный и опухолевый)."
+  ],
+  "classification": [
+   "Пневмоторакс: первичный спонтанный (без известного заболевания легких) или вторичный; напряженный — неотложное состояние.",
+   "Парапневмонический выпот: низкий, промежуточный или высокий риск осложненного по pH; гной — эмпиема.",
+   "Выпот по составу: транссудат или экссудат (критерии Лайта); злокачественный."
+  ],
+  "causes": [
+   "Пневмоторакс: разрыв субплевральных булл или болезнь легких, например ХОБЛ; травма и процедуры.",
+   "Транссудат: сердечная недостаточность, цирроз, болезни почек. Экссудат: инфекция, опухоль, ТЭЛА, туберкулез."
+  ],
+  "mechanism": [
+   "Воздух в плевральной полости приводит к спадению легкого; при напряжении сдавливает сердце и крупные вены. Жидкость накапливается, когда образование превышает всасывание."
+  ],
+  "diagnosis": [
+   "Рентгенография и УЗИ плевры; любую пункцию делать под контролем визуализации.",
+   "Плевральная жидкость: pH, белок, ЛДГ, глюкоза, цитология (25-50 мл при подозрении на опухоль), посев в стерильный контейнер и флаконы для гемокультуры.",
+   "КТ при неясном выпоте или подозрении на опухоль."
+  ],
+  "writing": [
+   "Указать: вид, сторону, объем, причину, осложнения (например, дыхательную недостаточность).",
+   "Пример: Правосторонний осложненный парапневмонический выпот (pH 7,1) при внебольничной пневмонии нижней доли правого легкого."
+  ],
+  "treatment": [
+   "Малосимптомный первичный пневмоторакс: возможна консервативная тактика независимо от размера; иначе амбулаторное ведение, аспирация иглой или дренаж.",
+   "Напряженный пневмоторакс: немедленная декомпрессия, затем дренаж.",
+   "Подозрение на инфекцию плевры: антибиотики и дренаж при pH 7,2 и ниже; при pH между 7,2 и 7,4 и ЛДГ выше 900 МЕ/л рассмотреть дренаж; при pH 7,4 и выше дренаж сразу не нужен.",
+   "Если pH сразу не определить, глюкоза ниже 3,3 ммоль/л говорит в пользу инфекции. Дренаж малого диаметра, 14F и меньше.",
+   "Остаточное скопление: внутриплеврально TPA 10 мг и ДНКаза 5 мг, оба дважды в сутки 3 дня, с согласия из-за риска кровотечения; при неудаче хирургия.",
+   "Злокачественный выпот: тальковый плевродез или постоянный плевральный катетер. Повторный пневмоторакс (второй с той же стороны): плановая операция.",
+   "Выбор и дозы антибиотиков — по локальным рекомендациям; здесь не приведены."
+  ]
+ }
+}
