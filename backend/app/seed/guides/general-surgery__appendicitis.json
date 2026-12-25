@@ -1,0 +1,114 @@
+{
+ "subject": "general-surgery",
+ "topic": "appendicitis",
+ "sources": {
+  "a": {
+   "title": "Минздрав России: Острый аппендицит у взрослых. Клинические рекомендации 2023 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%B0%D0%BF%D0%BF%D0%B5%D0%BD%D0%B4%D0%B8%D1%86%D0%B8%D1%82-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2023/17774",
+   "region": "RU",
+   "version": "Минздрав России (2023)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "a",
+   "quote": "острое воспаление червеобразного отростка слепой кишки"
+  },
+  {
+   "source": "a",
+   "quote": "катаральный (простой, поверхностный); флегмонозный; эмпиема червеобразного отростка; гангренозный; вторичный"
+  },
+  {
+   "source": "a",
+   "quote": "Основной причиной развития острого аппендицита является нарушение пассажа содержимого из просвета червеобразного отростка"
+  },
+  {
+   "source": "a",
+   "quote": "жалоб на боль в правой подвздошной области"
+  },
+  {
+   "source": "a",
+   "quote": "при отрицательных данных УЗИ ОБП рекомендуется использование низкодозовой компьютерной томографии"
+  },
+  {
+   "source": "a",
+   "quote": "рекомендуется выполнение диагностической лапароскопии"
+  },
+  {
+   "source": "a",
+   "quote": "предоперационной антибиотикопрофилактики в интервале 60 минут до разреза кожи"
+  },
+  {
+   "source": "a",
+   "quote": "При неосложнённом ОА проведение послеоперационной антибактериальной терапии не рекомендуется"
+  },
+  {
+   "source": "a",
+   "quote": "рекомендуется выполнение аппендэктомии открытым доступом в точке Мак-Берни"
+  }
+ ],
+ "en": {
+  "title": "Acute appendicitis in adults",
+  "definition": [
+   "Acute inflammation of the vermiform appendix."
+  ],
+  "classification": [
+   "Catarrhal (simple), phlegmonous, empyema, gangrenous, secondary.",
+   "Complications: perforation, appendix mass, periappendiceal abscess, peritonitis, pylephlebitis, retroperitoneal phlegmon. Complicated or not decides treatment."
+  ],
+  "causes": [
+   "Obstruction of the lumen: faecolith, parasites, food, lymphoid hyperplasia, tumour."
+  ],
+  "mechanism": [
+   "Mucus builds up behind the obstruction, pressure rises, blood supply fails, bacteria invade the wall, and it may perforate."
+  ],
+  "diagnosis": [
+   "Right iliac fossa pain, tenderness and muscle guarding; raised white cells and CRP.",
+   "Ultrasound first; low-dose contrast CT if ultrasound is negative but suspicion remains; diagnostic laparoscopy if still unclear.",
+   "Alvarado score helps estimate probability."
+  ],
+  "writing": [
+   "State: acute appendicitis, form, complications.",
+   "Example: Acute gangrenous appendicitis with perforation. Local peritonitis."
+  ],
+  "treatment": [
+   "Appendicectomy, laparoscopic preferred; open (McBurney) if laparoscopy is not possible.",
+   "Antibiotic prophylaxis for all within 60 minutes before the skin incision (a penicillin with a beta-lactamase inhibitor).",
+   "No antibiotics after surgery in uncomplicated appendicitis; complicated disease continues therapy.",
+   "Appendix mass or abscess needs a tailored surgical plan.",
+   "Check the drug dose and allergies against the official label."
+  ]
+ },
+ "ru": {
+  "title": "Острый аппендицит у взрослых",
+  "definition": [
+   "Острое воспаление червеобразного отростка слепой кишки."
+  ],
+  "classification": [
+   "Катаральный (простой), флегмонозный, эмпиема отростка, гангренозный, вторичный.",
+   "Осложнения: перфорация, аппендикулярный инфильтрат, периаппендикулярный абсцесс, перитонит, пилефлебит, забрюшинная флегмона. От осложнений зависит лечение."
+  ],
+  "causes": [
+   "Обструкция просвета: копролит, гельминты, пищевые массы, лимфоидная гиперплазия, опухоль."
+  ],
+  "mechanism": [
+   "За препятствием накапливается слизь, растет давление, нарушается кровоснабжение, бактерии проникают в стенку, возможна перфорация."
+  ],
+  "diagnosis": [
+   "Боль в правой подвздошной области, болезненность и напряжение мышц; лейкоцитоз, повышение СРБ.",
+   "Сначала УЗИ; низкодозовая КТ с контрастом при отрицательном УЗИ и сохраняющемся подозрении; диагностическая лапароскопия, если неясно.",
+   "Шкала Альварадо помогает оценить вероятность."
+  ],
+  "writing": [
+   "Указать: острый аппендицит, форму, осложнения.",
+   "Пример: Острый гангренозный аппендицит с перфорацией. Местный перитонит."
+  ],
+  "treatment": [
+   "Аппендэктомия, предпочтительно лапароскопическая; открытая (Мак-Берни), если лапароскопия невозможна.",
+   "Антибиотикопрофилактика всем за 60 минут до разреза кожи (пенициллин с ингибитором бета-лактамаз).",
+   "При неосложненном аппендиците антибиотики после операции не нужны; при осложненном терапию продолжают.",
+   "Инфильтрат или абсцесс требуют индивидуальной хирургической тактики.",
+   "Дозу препарата и аллергии проверять по инструкции."
+  ]
+ }
+}

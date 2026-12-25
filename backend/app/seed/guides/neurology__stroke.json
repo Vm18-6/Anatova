@@ -1,0 +1,138 @@
+{
+ "subject": "neurology",
+ "topic": "stroke",
+ "sources": {
+  "s": {
+   "title": "Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B8%D1%88%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B8%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82-%D0%B8-%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-%D0%B8%D1%88%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%B0%D1%82%D0%B0%D0%BA%D0%B0-%D0%BA%D1%80-%D1%80%D1%84-2024/18327",
+   "region": "RU",
+   "version": "Минздрав России (2024)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "s",
+   "quote": "клинический синдром, вызванный фокальным инфарктом головного мозга"
+  },
+  {
+   "source": "s",
+   "quote": "транзиторный эпизод неврологической дисфункции вследствие фокальной ишемии головного мозга без формирования очага инфаркта"
+  },
+  {
+   "source": "s",
+   "quote": "выделяют пять патогенетических подтипов ишемического инсульта"
+  },
+  {
+   "source": "s",
+   "quote": "эмболия (пассаж эмболического материала из кардиальных, аортальных или артериальных источников в церебральные артерии)"
+  },
+  {
+   "source": "s",
+   "quote": "зона ишемической полутени (пенумбра, потенциально жизнеспособная ткань"
+  },
+  {
+   "source": "s",
+   "quote": "алтеплазой** (B01AD02) в первые 4,5 часа от начала заболевания"
+  },
+  {
+   "source": "s",
+   "quote": "в дозе 0,9 мг/кг массы тела (максимальная доза 90 мг, 10% дозы вводится внутривенно струйно в течение минуты в виде болюса, 90% внутривенно в виде инфузии)"
+  },
+  {
+   "source": "s",
+   "quote": "#тенектеплазы** (АТХ B01AD11) в дозе 0,25 мг/кг"
+  },
+  {
+   "source": "s",
+   "quote": "механической тромбэктомии в пределах периода от 6 до 24 часов от начала заболевания"
+  },
+  {
+   "source": "s",
+   "quote": "не выше 185/110 мм рт. ст. до начала в/в ТЛТ и не выше 180/105 мм рт. ст. во время в/в ТЛТ"
+  },
+  {
+   "source": "s",
+   "quote": "Пациентам со значительным повышением АД (> 220/120 мм рт. ст.), не имеющим показаний для реперфузионной терапии, рекомендуется снижение АД на 15 % в течение первых 24 ч"
+  },
+  {
+   "source": "s",
+   "quote": "в диапазоне от 7,8 до 9,9 ммоль/л"
+  },
+  {
+   "source": "s",
+   "quote": "(АСК** (B01AC06) в дозе 75–150 мг/сут, или клопидогрел** (B01AC04) 75 мг/сут"
+  },
+  {
+   "source": "s",
+   "quote": "аторвастатина** (C10AA05) в дозах 40–80 мг/сут"
+  }
+ ],
+ "en": {
+  "title": "Ischaemic stroke and TIA",
+  "definition": [
+   "Ischaemic stroke: a clinical syndrome caused by focal brain infarction.",
+   "TIA: a transient episode of neurological dysfunction from focal ischaemia without infarction."
+  ],
+  "classification": [
+   "SSS-TOAST subtypes: large-artery atherosclerotic, cardioembolic, small-vessel (lacunar), other determined cause, undetermined cause.",
+   "Severity is scored with the NIHSS."
+  ],
+  "causes": [
+   "Embolism from the heart, aorta or arteries (the leading mechanism), in-situ thrombosis, hypoperfusion.",
+   "Main risks: hypertension, atrial fibrillation, diabetes, high cholesterol, smoking."
+  ],
+  "mechanism": [
+   "Blocked or low flow creates a dead core surrounded by the penumbra, which can still be saved if flow returns quickly."
+  ],
+  "diagnosis": [
+   "Sudden focal deficit: note the time last known well, check glucose, score NIHSS.",
+   "Urgent CT or MRI to exclude haemorrhage; vessel imaging to find a large-artery occlusion.",
+   "Screen swallowing before anything by mouth."
+  ],
+  "writing": [
+   "State: ischaemic stroke, subtype, arterial territory and side, then the deficits, severity, and risk conditions.",
+   "Example: Ischaemic stroke, cardioembolic subtype, left middle cerebral artery territory. Right hemiparesis, aphasia. Atrial fibrillation."
+  ],
+  "treatment": [
+   "Thrombolysis within 4.5 hours of onset: alteplase 0.9 mg/kg (maximum 90 mg), 10% as a bolus, 90% by infusion; or tenecteplase 0.25 mg/kg as one bolus.",
+   "Mechanical thrombectomy for large-vessel occlusion; selected patients up to 6-24 hours using imaging criteria.",
+   "Blood pressure: at most 185/110 before thrombolysis and 180/105 during and after. Without reperfusion, lower only if above 220/120, by 15% in the first 24 hours.",
+   "Treat hyperglycaemia to about 7.8-9.9 mmol/L.",
+   "Secondary prevention in non-cardioembolic stroke: aspirin 75-150 mg a day or clopidogrel 75 mg; atorvastatin 40-80 mg."
+  ]
+ },
+ "ru": {
+  "title": "Ишемический инсульт и ТИА",
+  "definition": [
+   "Ишемический инсульт: клинический синдром, вызванный фокальным инфарктом головного мозга.",
+   "ТИА: транзиторный эпизод неврологической дисфункции из-за фокальной ишемии без инфаркта."
+  ],
+  "classification": [
+   "Подтипы SSS-TOAST: атеротромботический, кардиоэмболический, лакунарный, другой установленной причины, неуточненный.",
+   "Тяжесть оценивают по NIHSS."
+  ],
+  "causes": [
+   "Эмболия из сердца, аорты или артерий (ведущий механизм), тромбоз на месте, гипоперфузия.",
+   "Основные факторы риска: гипертензия, фибрилляция предсердий, диабет, гиперхолестеринемия, курение."
+  ],
+  "mechanism": [
+   "Окклюзия или низкий кровоток формируют ядро инфаркта, окруженное пенумброй, которую можно спасти при быстром восстановлении кровотока."
+  ],
+  "diagnosis": [
+   "Внезапный очаговый дефицит: время последнего нормального состояния, глюкоза, NIHSS.",
+   "Срочная КТ или МРТ для исключения кровоизлияния; визуализация сосудов для поиска окклюзии крупной артерии.",
+   "Скрининг глотания до любого приема внутрь."
+  ],
+  "writing": [
+   "Указать: ишемический инсульт, подтип, артериальный бассейн и сторону, синдромы, тяжесть, фоновые заболевания.",
+   "Пример: Ишемический инсульт, кардиоэмболический подтип, в бассейне левой средней мозговой артерии. Правосторонний гемипарез, афазия. Фибрилляция предсердий."
+  ],
+  "treatment": [
+   "Тромболизис в первые 4,5 часа: алтеплаза 0,9 мг/кг (максимум 90 мг), 10% болюсно, 90% инфузией; или тенектеплаза 0,25 мг/кг одним болюсом.",
+   "Механическая тромбэктомия при окклюзии крупной артерии; отдельным пациентам в период 6-24 часов по критериям визуализации.",
+   "АД: не выше 185/110 до тромболизиса и 180/105 во время и после. Без реперфузии снижать только выше 220/120, на 15% за первые 24 часа.",
+   "Гипергликемию корректировать примерно до 7,8-9,9 ммоль/л.",
+   "Вторичная профилактика при некардиоэмболическом инсульте: АСК 75-150 мг/сут или клопидогрел 75 мг; аторвастатин 40-80 мг."
+  ]
+ }
+}

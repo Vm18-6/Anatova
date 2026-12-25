@@ -1,0 +1,118 @@
+{
+ "subject": "gastroenterology",
+ "topic": "pancreatitis",
+ "sources": {
+  "p": {
+   "title": "Минздрав России: Острый панкреатит. Клинические рекомендации 2024 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%BF%D0%B0%D0%BD%D0%BA%D1%80%D0%B5%D0%B0%D1%82%D0%B8%D1%82-%D0%BA%D1%80-%D1%80%D1%84-2024/18529",
+   "region": "RU",
+   "version": "Минздрав России (2024)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "p",
+   "quote": "представляет собой асептическое воспаление демаркационного типа, в основе которого лежат некроз ацинарных клеток поджелудочной железы"
+  },
+  {
+   "source": "p",
+   "quote": "Острый алкогольно-алиментарный панкреатит – 55%"
+  },
+  {
+   "source": "p",
+   "quote": "Острый панкреатит лёгкой степени. Панкреонекроз при данной форме острого панкреатита не образуется"
+  },
+  {
+   "source": "p",
+   "quote": "транзиторной органной недостаточности (не более 48 часов)"
+  },
+  {
+   "source": "p",
+   "quote": "персистирующей органной недостаточности (более 48 часов)"
+  },
+  {
+   "source": "p",
+   "quote": "гиперамилаземия или гиперлипаземия, превышающая верхнюю границу нормы в три раза и более"
+  },
+  {
+   "source": "p",
+   "quote": "использовать шкалу SOFA"
+  },
+  {
+   "source": "p",
+   "quote": "антибактериальной профилактики при лечении пациентов с ОП не рекомендуется"
+  },
+  {
+   "source": "p",
+   "quote": "адекватное обезболивание, устранение гипергидратации"
+  }
+ ],
+ "en": {
+  "title": "Acute pancreatitis",
+  "definition": [
+   "Aseptic demarcating inflammation of the pancreas, based on necrosis of acinar cells and enzyme attack, with later spread of necrosis."
+  ],
+  "classification": [
+   "Mild: oedematous, no pancreatic necrosis, no organ failure.",
+   "Moderate: a local complication (fluid or necrotic collection, infiltrate, pseudocyst, walled-off necrosis) and/or organ failure lasting up to 48 hours.",
+   "Severe: infected necrosis and/or organ failure lasting more than 48 hours."
+  ],
+  "causes": [
+   "Alcohol and diet about 55%, gallstones (biliary) about 35%; trauma including after ERCP, drugs, autoimmune and vascular causes."
+  ],
+  "mechanism": [
+   "Early activation of pancreatic enzymes digests the gland; a systemic inflammatory response follows, and necrosis may become infected."
+  ],
+  "diagnosis": [
+   "Typical upper abdominal pain, often girdle-like, with vomiting.",
+   "Amylase or lipase at least 3 times the upper limit of normal.",
+   "Ultrasound and, when needed, CT. SOFA score for organ failure."
+  ],
+  "writing": [
+   "State: acute pancreatitis, cause, severity, local and systemic complications.",
+   "Example: Acute biliary pancreatitis, moderate severity. Acute peripancreatic fluid collection. Cholelithiasis."
+  ],
+  "treatment": [
+   "Admit; assess severity and organ function early and repeatedly.",
+   "Adequate pain relief and careful fluid therapy, avoiding overload.",
+   "No routine preventive antibiotics.",
+   "Mild and moderate disease: gentle oral diet once pain, nausea and vomiting settle.",
+   "Treat complications and biliary causes with a surgical team.",
+   "Exact fluid volumes and drug doses are not given here: check the full recommendation."
+  ]
+ },
+ "ru": {
+  "title": "Острый панкреатит",
+  "definition": [
+   "Асептическое воспаление поджелудочной железы демаркационного типа, в основе которого некроз ацинарных клеток и ферментная агрессия с расширяющимся некрозом."
+  ],
+  "classification": [
+   "Легкий: отечный, без панкреонекроза и органной недостаточности.",
+   "Средней степени: местное осложнение (жидкостное или некротическое скопление, инфильтрат, псевдокиста, отграниченный некроз) и/или органная недостаточность не более 48 часов.",
+   "Тяжелый: инфицированный панкреонекроз и/или органная недостаточность более 48 часов."
+  ],
+  "causes": [
+   "Алкогольно-алиментарный около 55%, билиарный около 35%; травма, в том числе после ЭРХПГ, лекарства, аутоиммунные и сосудистые причины."
+  ],
+  "mechanism": [
+   "Преждевременная активация ферментов повреждает железу; развивается системная воспалительная реакция, некроз может инфицироваться."
+  ],
+  "diagnosis": [
+   "Типичная боль в верхней части живота, часто опоясывающая, рвота.",
+   "Амилаза или липаза не менее чем в 3 раза выше верхней границы нормы.",
+   "УЗИ и при необходимости КТ. SOFA для оценки органной недостаточности."
+  ],
+  "writing": [
+   "Указать: острый панкреатит, причину, степень тяжести, местные и системные осложнения.",
+   "Пример: Острый билиарный панкреатит средней степени. Острое перипанкреатическое жидкостное скопление. Желчнокаменная болезнь."
+  ],
+  "treatment": [
+   "Госпитализация; ранняя и повторная оценка тяжести и функции органов.",
+   "Адекватное обезболивание и осторожная инфузия без перегрузки жидкостью.",
+   "Антибиотикопрофилактика не рекомендуется.",
+   "При легком и среднетяжелом течении щадящее питание после купирования боли, тошноты и рвоты.",
+   "Осложнения и билиарные причины лечат совместно с хирургами.",
+   "Объемы инфузии и дозы препаратов здесь не приведены: проверьте полный текст рекомендаций."
+  ]
+ }
+}

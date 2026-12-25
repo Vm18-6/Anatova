@@ -1,0 +1,412 @@
+[
+ {
+  "concept": "stroke-thrombolysis-window",
+  "subject": "neurology",
+  "topic": "stroke",
+  "difficulty": 1,
+  "skill": "Apply the thrombolysis window",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B8%D1%88%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B8%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82-%D0%B8-%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-%D0%B8%D1%88%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%B0%D1%82%D0%B0%D0%BA%D0%B0-%D0%BA%D1%80-%D1%80%D1%84-2024/18327",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Реперфузионная терапия",
+    "evidence": "алтеплазой** (B01AD02) в первые 4,5 часа от начала заболевания"
+   }
+  ],
+  "en": {
+   "stem": "A 66-year-old has sudden right-sided weakness and CT shows no haemorrhage. Within what time from onset is standard intravenous alteplase indicated?",
+   "options": [
+    "12 hours",
+    "4.5 hours",
+    "48 hours",
+    "24 hours"
+   ],
+   "explanation": "Intravenous alteplase is recommended within the first 4.5 hours from onset. Based on medical recommendations: Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У пациента 66 лет внезапная слабость в правых конечностях, на КТ кровоизлияния нет. В какие сроки показана стандартная внутривенная алтеплаза?",
+   "options": [
+    "Первые 12 часов",
+    "Первые 4,5 часа",
+    "Первые 48 часов",
+    "Первые 24 часа"
+   ],
+   "explanation": "Внутривенную алтеплазу рекомендуют в первые 4,5 часа от начала заболевания. По клиническим рекомендациям: Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "stroke-alteplase-dose",
+  "subject": "neurology",
+  "topic": "stroke",
+  "difficulty": 2,
+  "skill": "Dose alteplase",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B8%D1%88%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B8%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82-%D0%B8-%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-%D0%B8%D1%88%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%B0%D1%82%D0%B0%D0%BA%D0%B0-%D0%BA%D1%80-%D1%80%D1%84-2024/18327",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Реперфузионная терапия",
+    "evidence": "в дозе 0,9 мг/кг массы тела (максимальная доза 90 мг, 10% дозы вводится внутривенно струйно"
+   }
+  ],
+  "en": {
+   "stem": "A 120 kg man is eligible for alteplase for ischaemic stroke. What total dose should he receive?",
+   "options": [
+    "90 mg",
+    "100 mg",
+    "108 mg",
+    "50 mg"
+   ],
+   "explanation": "The dose is 0.9 mg/kg with a maximum of 90 mg; 10% as a bolus and the rest by infusion. Based on medical recommendations: Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Мужчине массой 120 кг с ишемическим инсультом показана алтеплаза. Какую суммарную дозу ввести?",
+   "options": [
+    "90 мг",
+    "100 мг",
+    "108 мг",
+    "50 мг"
+   ],
+   "explanation": "Доза 0,9 мг/кг, но не более 90 мг: 10% болюсно, остальное инфузией. По клиническим рекомендациям: Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "stroke-bp-before-lysis",
+  "subject": "neurology",
+  "topic": "stroke",
+  "difficulty": 2,
+  "skill": "Control pressure for thrombolysis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B8%D1%88%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B8%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82-%D0%B8-%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-%D0%B8%D1%88%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%B0%D1%82%D0%B0%D0%BA%D0%B0-%D0%BA%D1%80-%D1%80%D1%84-2024/18327",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Артериальное давление",
+    "evidence": "не выше 185/110 мм рт. ст. до начала в/в ТЛТ и не выше 180/105 мм рт. ст. во время в/в ТЛТ"
+   }
+  ],
+  "en": {
+   "stem": "Before starting intravenous thrombolysis for stroke, blood pressure must be no higher than which value?",
+   "options": [
+    "220/120 mmHg",
+    "200/130 mmHg",
+    "140/90 mmHg",
+    "185/110 mmHg"
+   ],
+   "explanation": "Pressure must be 185/110 or lower before thrombolysis and 180/105 or lower during it. Based on medical recommendations: Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "До начала внутривенного тромболизиса при инсульте АД должно быть не выше какого значения?",
+   "options": [
+    "220/120 мм рт. ст.",
+    "200/130 мм рт. ст.",
+    "140/90 мм рт. ст.",
+    "185/110 мм рт. ст."
+   ],
+   "explanation": "АД не выше 185/110 до тромболизиса и 180/105 во время него. По клиническим рекомендациям: Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "stroke-penumbra",
+  "subject": "neurology",
+  "topic": "stroke",
+  "difficulty": 2,
+  "skill": "Explain salvageable tissue",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B8%D1%88%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B8%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82-%D0%B8-%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-%D0%B8%D1%88%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%B0%D1%82%D0%B0%D0%BA%D0%B0-%D0%BA%D1%80-%D1%80%D1%84-2024/18327",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.2 Патогенез",
+    "evidence": "зона ишемической полутени (пенумбра, потенциально жизнеспособная ткань"
+   }
+  ],
+  "en": {
+   "stem": "In acute ischaemic stroke, which tissue is the target of reperfusion therapy?",
+   "options": [
+    "The contralateral hemisphere",
+    "The necrotic infarct core",
+    "The penumbra around the infarct core",
+    "The white matter of the opposite cerebral hemisphere"
+   ],
+   "explanation": "The penumbra is hypoperfused but potentially viable tissue around the core. Based on medical recommendations: Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какая ткань является мишенью реперфузионной терапии при остром ишемическом инсульте?",
+   "options": [
+    "Противоположное полушарие",
+    "Некротическое ядро инфаркта",
+    "Пенумбра вокруг ядра инфаркта",
+    "Белое вещество противоположного полушария мозга"
+   ],
+   "explanation": "Пенумбра это гипоперфузируемая, но потенциально жизнеспособная ткань вокруг ядра. По клиническим рекомендациям: Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "panc-enzyme-threshold",
+  "subject": "gastroenterology",
+  "topic": "pancreatitis",
+  "difficulty": 1,
+  "skill": "Diagnose by enzymes",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Острый панкреатит. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%BF%D0%B0%D0%BD%D0%BA%D1%80%D0%B5%D0%B0%D1%82%D0%B8%D1%82-%D0%BA%D1%80-%D1%80%D1%84-2024/18529",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "2.3 Лабораторная диагностика",
+    "evidence": "гиперамилаземия или гиперлипаземия, превышающая верхнюю границу нормы в три раза и более"
+   }
+  ],
+  "en": {
+   "stem": "Which lipase result supports acute pancreatitis in a patient with typical pain?",
+   "options": [
+    "Any value just above the upper limit of the normal range",
+    "At least 3 times the upper limit of normal",
+    "1.5 times the upper limit of normal",
+    "Below the lower limit of normal"
+   ],
+   "explanation": "Amylase or lipase at least three times the upper limit of normal supports the diagnosis. Based on medical recommendations: Минздрав России: Острый панкреатит. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какой уровень липазы подтверждает острый панкреатит при типичной боли?",
+   "options": [
+    "Любое значение чуть выше верхней границы нормы лаборатории",
+    "Выше верхней границы нормы в 3 раза и более",
+    "В 1,5 раза выше верхней границы",
+    "Ниже нижней границы нормы"
+   ],
+   "explanation": "Амилаза или липаза не менее чем в три раза выше верхней границы нормы. По клиническим рекомендациям: Минздрав России: Острый панкреатит. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "panc-moderate-organ-failure",
+  "subject": "gastroenterology",
+  "topic": "pancreatitis",
+  "difficulty": 2,
+  "skill": "Grade pancreatitis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Острый панкреатит. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%BF%D0%B0%D0%BD%D0%BA%D1%80%D0%B5%D0%B0%D1%82%D0%B8%D1%82-%D0%BA%D1%80-%D1%80%D1%84-2024/18529",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.5 Классификация",
+    "evidence": "транзиторной органной недостаточности (не более 48 часов)"
+   }
+  ],
+  "en": {
+   "stem": "A patient with acute pancreatitis has kidney failure that resolves within 36 hours and no infected necrosis. How severe is the disease?",
+   "options": [
+    "Moderate",
+    "Severe",
+    "Mild",
+    "Chronic"
+   ],
+   "explanation": "Transient organ failure of up to 48 hours makes it moderate; persistent failure makes it severe. Based on medical recommendations: Минздрав России: Острый панкреатит. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У пациента с острым панкреатитом почечная недостаточность разрешилась за 36 часов, инфицированного некроза нет. Какова степень тяжести?",
+   "options": [
+    "Средняя",
+    "Тяжелая",
+    "Легкая",
+    "Хронический панкреатит"
+   ],
+   "explanation": "Транзиторная органная недостаточность до 48 часов соответствует средней степени; персистирующая тяжелой. По клиническим рекомендациям: Минздрав России: Острый панкреатит. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "panc-no-prophylaxis",
+  "subject": "gastroenterology",
+  "topic": "pancreatitis",
+  "difficulty": 2,
+  "skill": "Avoid unnecessary antibiotics",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Острый панкреатит. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%BF%D0%B0%D0%BD%D0%BA%D1%80%D0%B5%D0%B0%D1%82%D0%B8%D1%82-%D0%BA%D1%80-%D1%80%D1%84-2024/18529",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3 Лечение",
+    "evidence": "антибактериальной профилактики при лечении пациентов с ОП не рекомендуется"
+   }
+  ],
+  "en": {
+   "stem": "A patient has mild acute pancreatitis without signs of infection. What is correct regarding antibiotics?",
+   "options": [
+    "Oral antibiotics are required for 14 days",
+    "Antibiotics are needed to lower amylase",
+    "A carbapenem should be started for every patient on admission",
+    "Routine prophylaxis is not recommended"
+   ],
+   "explanation": "Antibiotic prophylaxis has not been shown to change severity or mortality and is not recommended. Based on medical recommendations: Минздрав России: Острый панкреатит. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У пациента легкий острый панкреатит без признаков инфекции. Что верно об антибиотиках?",
+   "options": [
+    "Нужны таблетки антибиотика на 14 дней",
+    "Антибиотики нужны для снижения амилазы",
+    "Всем пациентам при поступлении нужно начать карбапенем",
+    "Рутинная профилактика не рекомендуется"
+   ],
+   "explanation": "Антибактериальная профилактика не меняет тяжесть и летальность и не рекомендуется. По клиническим рекомендациям: Минздрав России: Острый панкреатит. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "app-prophylaxis-timing",
+  "subject": "general-surgery",
+  "topic": "appendicitis",
+  "difficulty": 1,
+  "skill": "Time surgical prophylaxis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Острый аппендицит у взрослых. Клинические рекомендации 2023 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%B0%D0%BF%D0%BF%D0%B5%D0%BD%D0%B4%D0%B8%D1%86%D0%B8%D1%82-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2023/17774",
+    "region": "RU",
+    "version": "Минздрав России (2023)",
+    "section": "3 Лечение",
+    "evidence": "предоперационной антибиотикопрофилактики в интервале 60 минут до разреза кожи"
+   }
+  ],
+  "en": {
+   "stem": "When should prophylactic antibiotics be given for appendicectomy?",
+   "options": [
+    "Only once perforation of the appendix has been seen at surgery",
+    "24 hours after surgery",
+    "Within 60 minutes before skin incision",
+    "After wound closure"
+   ],
+   "explanation": "All patients receive prophylaxis within 60 minutes before the incision. Based on medical recommendations: Минздрав России: Острый аппендицит у взрослых. Клинические рекомендации 2023 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Когда вводят антибиотикопрофилактику при аппендэктомии?",
+   "options": [
+    "Только когда во время операции обнаружена перфорация",
+    "Через 24 часа после операции",
+    "За 60 минут до разреза кожи",
+    "После ушивания раны"
+   ],
+   "explanation": "Всем пациентам профилактику проводят в интервале 60 минут до разреза. По клиническим рекомендациям: Минздрав России: Острый аппендицит у взрослых. Клинические рекомендации 2023 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "app-no-postop-antibiotic",
+  "subject": "general-surgery",
+  "topic": "appendicitis",
+  "difficulty": 2,
+  "skill": "Stop antibiotics when not needed",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Острый аппендицит у взрослых. Клинические рекомендации 2023 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%B0%D0%BF%D0%BF%D0%B5%D0%BD%D0%B4%D0%B8%D1%86%D0%B8%D1%82-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2023/17774",
+    "region": "RU",
+    "version": "Минздрав России (2023)",
+    "section": "3 Лечение",
+    "evidence": "При неосложнённом ОА проведение послеоперационной антибактериальной терапии не рекомендуется"
+   }
+  ],
+  "en": {
+   "stem": "After appendicectomy for uncomplicated appendicitis, what antibiotic plan is appropriate?",
+   "options": [
+    "Seven days of intravenous therapy",
+    "No further antibiotics",
+    "Fourteen days of oral therapy",
+    "Continue antibiotics until the CRP has returned to normal"
+   ],
+   "explanation": "Postoperative antibiotics are not recommended for uncomplicated appendicitis. Based on medical recommendations: Минздрав России: Острый аппендицит у взрослых. Клинические рекомендации 2023 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какая антибактериальная тактика нужна после аппендэктомии по поводу неосложненного аппендицита?",
+   "options": [
+    "7 дней внутривенной терапии",
+    "Антибиотики после операции не нужны",
+    "14 дней приема внутрь",
+    "Продолжать антибиотики до полной нормализации уровня СРБ"
+   ],
+   "explanation": "При неосложненном остром аппендиците послеоперационная антибактериальная терапия не рекомендуется. По клиническим рекомендациям: Минздрав России: Острый аппендицит у взрослых. Клинические рекомендации 2023 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "app-ct-after-negative-us",
+  "subject": "general-surgery",
+  "topic": "appendicitis",
+  "difficulty": 2,
+  "skill": "Choose the next test",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Острый аппендицит у взрослых. Клинические рекомендации 2023 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%B0%D0%BF%D0%BF%D0%B5%D0%BD%D0%B4%D0%B8%D1%86%D0%B8%D1%82-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2023/17774",
+    "region": "RU",
+    "version": "Минздрав России (2023)",
+    "section": "2.4 Инструментальная диагностика",
+    "evidence": "при отрицательных данных УЗИ ОБП рекомендуется использование низкодозовой компьютерной томографии"
+   }
+  ],
+  "en": {
+   "stem": "A young adult is suspected to have appendicitis but ultrasound is negative. What is the next investigation?",
+   "options": [
+    "Low-dose contrast-enhanced abdominal CT",
+    "Barium enema",
+    "Colonoscopy",
+    "A plain abdominal radiograph with no further imaging"
+   ],
+   "explanation": "With negative ultrasound and continuing suspicion, low-dose CT with intravenous contrast is used. Based on medical recommendations: Минздрав России: Острый аппендицит у взрослых. Клинические рекомендации 2023 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У молодого пациента подозрение на аппендицит, УЗИ отрицательное. Какое следующее исследование?",
+   "options": [
+    "Низкодозовая КТ брюшной полости с контрастом",
+    "Ирригоскопия",
+    "Колоноскопия",
+    "Только обзорный снимок живота без дальнейшей визуализации"
+   ],
+   "explanation": "При отрицательном УЗИ и сохраняющемся подозрении выполняют низкодозовую КТ с внутривенным контрастом. По клиническим рекомендациям: Минздрав России: Острый аппендицит у взрослых. Клинические рекомендации 2023 (копия на MedElement)."
+  }
+ }
+]
