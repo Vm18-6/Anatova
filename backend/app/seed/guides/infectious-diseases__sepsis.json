@@ -1,16 +1,16 @@
 {
- "subject": "emergency-medicine",
- "topic": "adult-suspected-sepsis",
+ "subject": "infectious-diseases",
+ "topic": "sepsis",
  "sources": {
-  "sofa": {
-   "title": "The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3) (PubMed Central)",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/",
-   "region": "International",
-   "version": "Reference review"
-  },
   "sepsis": {
    "title": "Bacterial Sepsis - StatPearls (NCBI Bookshelf)",
    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537054/",
+   "region": "International",
+   "version": "Reference review"
+  },
+  "sofa": {
+   "title": "The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3) (PubMed Central)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/",
    "region": "International",
    "version": "Reference review"
   }

@@ -1,0 +1,125 @@
+[
+ {
+  "concept": "im-adrenaline",
+  "subject": "emergency-medicine",
+  "topic": "anaphylaxis",
+  "difficulty": 1,
+  "skill": "Give adrenaline in anaphylaxis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Anaphylaxis - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482124/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Epinephrine is given through intramuscular injection and at a dose of 0.3 to 0.5 mL of 1:1,000 concentration"
+   }
+  ],
+  "en": {
+   "stem": "An adult develops wheeze and hypotension minutes after an antibiotic. First drug and route?",
+   "options": [
+    "Antihistamine by mouth",
+    "Adrenaline intramuscularly",
+    "Hydrocortisone intravenously",
+    "Salbutamol inhaler alone"
+   ],
+   "explanation": "Intramuscular adrenaline is the first-line treatment. Based on medical recommendations: Anaphylaxis - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "У взрослого через минуты после антибиотика свистящее дыхание и гипотензия. Первый препарат и путь?",
+   "options": [
+    "Антигистаминный внутрь",
+    "Эпинефрин внутримышечно",
+    "Гидрокортизон внутривенно",
+    "Только ингалятор сальбутамола"
+   ],
+   "explanation": "Эпинефрин внутримышечно — первая линия. По клиническим рекомендациям: Anaphylaxis - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "hiv-confirm",
+  "subject": "infectious-diseases",
+  "topic": "hiv",
+  "difficulty": 2,
+  "skill": "Explain a reactive screen",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "HIV Testing and Screening - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482145/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "The current standard of care for diagnosing HIV in clinical settings is the serum-based HIV 4th-generation test"
+   }
+  ],
+  "en": {
+   "stem": "A fourth-generation HIV screen is reactive. What should the patient be told?",
+   "options": [
+    "The result needs confirmatory testing before a diagnosis",
+    "The test means nothing",
+    "Come back in a year",
+    "You definitely have HIV"
+   ],
+   "explanation": "Screening results are confirmed before diagnosis. Based on medical recommendations: HIV Testing and Screening - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Скрининг на ВИЧ четвертого поколения реактивен. Что сказать пациенту?",
+   "options": [
+    "Результат требует подтверждения, это еще не диагноз",
+    "Тест ничего не значит",
+    "Приходите через год",
+    "У вас точно ВИЧ"
+   ],
+   "explanation": "Диагноз ставят после подтверждения. По клиническим рекомендациям: HIV Testing and Screening - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "alteplase-dose",
+  "subject": "neurology",
+  "topic": "stroke",
+  "difficulty": 3,
+  "skill": "Dose alteplase",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Acute Stroke - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK535369/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "IV alteplase is recommended for patients with AIS at a dosage of 0.9 mg/kg, with the initial 10% given as a bolus over 1 minute (maximum dosage is 90 mg over 60 minutes)"
+   }
+  ],
+  "en": {
+   "stem": "What is the alteplase dose in eligible acute ischaemic stroke?",
+   "options": [
+    "100 mg by mouth",
+    "0.09 mg/kg daily for a week",
+    "9 mg/kg with no maximum",
+    "0.9 mg/kg, maximum 90 mg, part as a bolus"
+   ],
+   "explanation": "Ten percent is given as a bolus, the rest over an hour. Based on medical recommendations: Acute Stroke - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Доза алтеплазы при ишемическом инсульте у подходящего пациента?",
+   "options": [
+    "100 мг внутрь",
+    "0,09 мг/кг ежедневно неделю",
+    "9 мг/кг без максимума",
+    "0,9 мг/кг, максимум 90 мг, часть болюсом"
+   ],
+   "explanation": "10% болюсом, остальное за час. По клиническим рекомендациям: Acute Stroke - StatPearls (NCBI Bookshelf)."
+  }
+ }
+]
