@@ -1,0 +1,1111 @@
+[
+ {
+  "title": "Sudden weakness: can you reperfuse?",
+  "station_type": "emergency",
+  "specialty": "Neurology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A 66-year-old man developed right-sided weakness 90 minutes ago. Assess him and decide on acute treatment. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%B8%D1%88%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B8%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82-%D0%B8-%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-%D0%B8%D1%88%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%B0%D1%82%D0%B0%D0%BA%D0%B0-%D0%BA%D1%80-%D1%80%D1%84-2024/18327",
+     "section": "Reperfusion therapy"
+    }
+   ],
+   "opening": "His wife says: he could not lift his arm and his words came out wrong.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "time",
+     "keywords": [
+      "last known well"
+     ],
+     "reveal": "He was normal 90 minutes ago."
+    },
+    {
+     "id": "f2",
+     "topic": "vitals",
+     "keywords": [
+      "glucose",
+      "blood pressure"
+     ],
+     "reveal": "Glucose 6.1 mmol/L, BP 196/112."
+    },
+    {
+     "id": "f3",
+     "topic": "nihss",
+     "keywords": [
+      "nihss"
+     ],
+     "reveal": "NIHSS 12 with right weakness and aphasia."
+    },
+    {
+     "id": "f5",
+     "topic": "imaging",
+     "keywords": [
+      "ct",
+      "angiography"
+     ],
+     "reveal": "No haemorrhage; left middle cerebral artery occlusion."
+    },
+    {
+     "id": "f6",
+     "topic": "contra",
+     "keywords": [
+      "anticoagulant",
+      "surgery",
+      "bleeding"
+     ],
+     "reveal": "None of these."
+    },
+    {
+     "id": "f7",
+     "topic": "bp",
+     "keywords": [
+      "lower pressure"
+     ],
+     "reveal": "BP now 172/98."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "First minutes",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Establish the exact time he was last well.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Check capillary glucose and blood pressure.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Score the neurological deficit (NIHSS).",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Give aspirin before any brain imaging.",
+        "reply": "The doctor stops you: no imaging yet.",
+        "bad": true,
+        "why": "Haemorrhage has not been excluded."
+       }
+      ]
+     },
+     {
+      "title": "Imaging and safety",
+      "options": [
+       {
+        "id": "o5",
+        "text": "Request an immediate non-contrast CT and CT angiography.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Ask about anticoagulants, recent surgery, bleeding and previous stroke.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Lower blood pressure to 185/110 or less before thrombolysis.",
+        "fact": "f7"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Wait 6 hours to see whether he improves.",
+        "good": false,
+        "why": "Brain tissue is lost while you wait."
+       },
+       {
+        "id": "p1",
+        "text": "Give intravenous thrombolysis now, refer for thrombectomy and admit to the stroke unit.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Start a therapeutic heparin infusion straight away.",
+        "good": false,
+        "why": "Early full anticoagulation raises bleeding risk and does not replace reperfusion."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Fixes the onset time",
+    "critical": true,
+    "points": 3,
+    "topic": "time"
+   },
+   {
+    "id": "c2",
+    "domain": "safety",
+    "text": "Checks glucose and pressure",
+    "critical": true,
+    "points": 2,
+    "topic": "vitals"
+   },
+   {
+    "id": "c3",
+    "domain": "examination",
+    "text": "Quantifies the deficit",
+    "critical": false,
+    "points": 1,
+    "topic": "nihss"
+   },
+   {
+    "id": "c5",
+    "domain": "investigation",
+    "text": "Images brain and vessels",
+    "critical": true,
+    "points": 3,
+    "topic": "imaging"
+   },
+   {
+    "id": "c6",
+    "domain": "history",
+    "text": "Screens contraindications",
+    "critical": true,
+    "points": 2,
+    "topic": "contra"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Controls pressure before thrombolysis",
+    "critical": true,
+    "points": 2,
+    "topic": "bp"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Give intravenous thrombolysis now, refer for"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Not fixing the onset time",
+   "Antiplatelet before imaging"
+  ],
+  "model_approach": "Time last well, glucose, pressure. CT and CT angiography at once. Contraindications, pressure control. Thrombolysis and thrombectomy."
+ },
+ {
+  "title": "Upper abdominal pain after a feast",
+  "station_type": "history",
+  "specialty": "Gastroenterology",
+  "difficulty": 2,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A 50-year-old man has severe upper abdominal pain. Find the diagnosis, grade the risk and start a safe plan. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Острый панкреатит. Клинические рекомендации 2024 (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%BF%D0%B0%D0%BD%D0%BA%D1%80%D0%B5%D0%B0%D1%82%D0%B8%D1%82-%D0%BA%D1%80-%D1%80%D1%84-2024/18529",
+     "section": "Diagnosis and initial treatment"
+    }
+   ],
+   "opening": "The patient says: the pain goes right through to my back and I keep vomiting.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "pain",
+     "keywords": [
+      "onset",
+      "radiation"
+     ],
+     "reveal": "Girdle pain since a large meal with alcohol last night."
+    },
+    {
+     "id": "f2",
+     "topic": "cause",
+     "keywords": [
+      "alcohol",
+      "gallstones"
+     ],
+     "reveal": "Heavy drinking yesterday; no known gallstones."
+    },
+    {
+     "id": "f4",
+     "topic": "vitals",
+     "keywords": [
+      "vital signs",
+      "organ failure"
+     ],
+     "reveal": "Pulse 112, BP 112/70, RR 22, SpO2 94%, urine output low."
+    },
+    {
+     "id": "f5",
+     "topic": "enzyme",
+     "keywords": [
+      "lipase",
+      "amylase"
+     ],
+     "reveal": "Lipase six times the upper limit of normal."
+    },
+    {
+     "id": "f6",
+     "topic": "uss",
+     "keywords": [
+      "ultrasound"
+     ],
+     "reveal": "Oedematous pancreas, no stones."
+    },
+    {
+     "id": "f7",
+     "topic": "ecg",
+     "keywords": [
+      "ecg"
+     ],
+     "reveal": "Sinus tachycardia, no ischaemia."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "History",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask about onset, character and radiation of the pain.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask about alcohol and gallstones.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Give a large fluid volume quickly without any assessment.",
+        "reply": "The nurse asks for observations first.",
+        "bad": true,
+        "why": "Unmonitored fluid can cause overload."
+       }
+      ]
+     },
+     {
+      "title": "Examine and test",
+      "options": [
+       {
+        "id": "o4",
+        "text": "Take vital signs and oxygen saturation and look for organ failure.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Request serum amylase or lipase.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Request an abdominal ultrasound.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Record an ECG.",
+        "fact": "f7"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Send him home with oral painkillers.",
+        "good": false,
+        "why": "He has acute pancreatitis with early warning signs."
+       },
+       {
+        "id": "p1",
+        "text": "Admit, give pain relief and monitored fluids, reassess organ function often and do not give routine antibiotics.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Take him straight to theatre to remove the pancreas.",
+        "good": false,
+        "why": "Early surgery is not the treatment of acute pancreatitis without complications."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Explores the pain",
+    "critical": false,
+    "points": 2,
+    "topic": "pain"
+   },
+   {
+    "id": "c2",
+    "domain": "history",
+    "text": "Looks for the cause",
+    "critical": true,
+    "points": 2,
+    "topic": "cause"
+   },
+   {
+    "id": "c4",
+    "domain": "safety",
+    "text": "Looks for organ failure",
+    "critical": true,
+    "points": 3,
+    "topic": "vitals"
+   },
+   {
+    "id": "c5",
+    "domain": "investigation",
+    "text": "Confirms with enzymes",
+    "critical": true,
+    "points": 2,
+    "topic": "enzyme"
+   },
+   {
+    "id": "c6",
+    "domain": "investigation",
+    "text": "Images the biliary tree",
+    "critical": false,
+    "points": 1,
+    "topic": "uss"
+   },
+   {
+    "id": "c7",
+    "domain": "safety",
+    "text": "Excludes a cardiac mimic",
+    "critical": false,
+    "points": 1,
+    "topic": "ecg"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Admit, give pain relief and monitored"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Missing organ failure",
+   "Routine antibiotics"
+  ],
+  "model_approach": "Pain story and cause. Organ function. Lipase or amylase and ultrasound. Analgesia, monitored fluids, reassessment."
+ },
+ {
+  "title": "Febrile student with a rash",
+  "station_type": "emergency",
+  "specialty": "Infectious diseases",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A 20-year-old has fever, headache and a spreading rash. Act in the right order. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%BC%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D0%BE%D0%BA%D0%BE%D0%BA%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-%D0%BA%D1%80-%D1%80%D1%84-2025/19141",
+     "section": "Antibacterial therapy and intensive care"
+    }
+   ],
+   "opening": "The friend says: he was fine yesterday and now he barely answers.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "abc",
+     "keywords": [
+      "airway",
+      "circulation"
+     ],
+     "reveal": "RR 28, BP 82/48, pulse 136, cold limbs."
+    },
+    {
+     "id": "f2",
+     "topic": "rash",
+     "keywords": [
+      "rash",
+      "blanch"
+     ],
+     "reveal": "Haemorrhagic rash that does not blanch."
+    },
+    {
+     "id": "f3",
+     "topic": "neuro",
+     "keywords": [
+      "neck",
+      "consciousness"
+     ],
+     "reveal": "Neck stiffness, drowsy."
+    },
+    {
+     "id": "f5",
+     "topic": "culture",
+     "keywords": [
+      "blood culture",
+      "pcr"
+     ],
+     "reveal": "Samples taken."
+    },
+    {
+     "id": "f6",
+     "topic": "abx",
+     "keywords": [
+      "ceftriaxone",
+      "antibiotic"
+     ],
+     "reveal": "Antibiotic running within minutes."
+    },
+    {
+     "id": "f7",
+     "topic": "shock",
+     "keywords": [
+      "fluids",
+      "intensive care"
+     ],
+     "reveal": "Intensive care is on the way."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Check airway, breathing, circulation and capillary refill.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Expose the skin and check whether the rash blanches.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Check neck stiffness and level of consciousness.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Send him for a CT and wait for the report before any treatment.",
+        "reply": "He deteriorates while waiting.",
+        "bad": true,
+        "why": "Imaging must not delay antibiotics in shock."
+       }
+      ]
+     },
+     {
+      "title": "Act",
+      "options": [
+       {
+        "id": "o5",
+        "text": "Take blood cultures and PCR at once.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Give ceftriaxone 2 g intravenously now.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Start fluid resuscitation and call intensive care.",
+        "fact": "f7"
+       },
+       {
+        "id": "o8",
+        "text": "Do a lumbar puncture first, before anything else.",
+        "reply": "The senior stops you.",
+        "bad": true,
+        "why": "He is in shock; lumbar puncture is unsafe and delays treatment."
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Observe on a general ward overnight.",
+        "good": false,
+        "why": "Meningococcal shock can kill within hours."
+       },
+       {
+        "id": "p1",
+        "text": "Transfer to intensive care, continue antibiotics, isolate, notify public health and give contacts prophylaxis.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Discharge once the fever settles with oral antibiotics.",
+        "good": false,
+        "why": "Generalised meningococcal disease needs parenteral therapy in hospital."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "safety",
+    "text": "Recognises shock",
+    "critical": true,
+    "points": 3,
+    "topic": "abc"
+   },
+   {
+    "id": "c2",
+    "domain": "examination",
+    "text": "Identifies the haemorrhagic rash",
+    "critical": true,
+    "points": 2,
+    "topic": "rash"
+   },
+   {
+    "id": "c3",
+    "domain": "examination",
+    "text": "Looks for meningitis",
+    "critical": false,
+    "points": 2,
+    "topic": "neuro"
+   },
+   {
+    "id": "c5",
+    "domain": "investigation",
+    "text": "Takes cultures without delay",
+    "critical": false,
+    "points": 2,
+    "topic": "culture"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Gives antibiotics early",
+    "critical": true,
+    "points": 3,
+    "topic": "abx"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Treats shock and escalates",
+    "critical": true,
+    "points": 3,
+    "topic": "shock"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Transfer to intensive care, continue antibiotics"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Delaying antibiotics for tests",
+   "Forgetting contacts"
+  ],
+  "model_approach": "Recognise shock and the rash. Cultures, then immediate antibiotics. Intensive care. Protect contacts."
+ },
+ {
+  "title": "A seizure that will not stop",
+  "station_type": "emergency",
+  "specialty": "Neurology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "An adult is convulsing on the emergency floor. Run the first 30 minutes. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Эпилепсия и эпилептический статус у взрослых и детей. Клинические рекомендации 2022 (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D1%8D%D0%BF%D0%B8%D0%BB%D0%B5%D0%BF%D1%81%D0%B8%D1%8F-%D0%B8-%D1%8D%D0%BF%D0%B8%D0%BB%D0%B5%D0%BF%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%B8-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D0%BA%D0%BF-%D1%80%D1%84-2022/17262",
+     "section": "Status epilepticus"
+    }
+   ],
+   "opening": "The nurse says: it has been going on for seven minutes.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "airway",
+     "keywords": [
+      "airway",
+      "oxygen"
+     ],
+     "reveal": "Saturation rises to 95%."
+    },
+    {
+     "id": "f2",
+     "topic": "glucose",
+     "keywords": [
+      "glucose"
+     ],
+     "reveal": "6.0 mmol/L."
+    },
+    {
+     "id": "f3",
+     "topic": "benzo",
+     "keywords": [
+      "diazepam",
+      "benzodiazepine"
+     ],
+     "reveal": "Convulsions continue."
+    },
+    {
+     "id": "f5",
+     "topic": "second",
+     "keywords": [
+      "valproate"
+     ],
+     "reveal": "Movements slow and stop."
+    },
+    {
+     "id": "f6",
+     "topic": "trigger",
+     "keywords": [
+      "epilepsy",
+      "missed"
+     ],
+     "reveal": "He ran out of tablets."
+    },
+    {
+     "id": "f7",
+     "topic": "labs",
+     "keywords": [
+      "electrolytes",
+      "levels"
+     ],
+     "reveal": "Drug level undetectable; others normal."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Immediate",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Protect the airway, position safely and give oxygen.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Check capillary glucose.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Give diazepam 10 mg slowly IV.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Force an object between the teeth.",
+        "reply": "The nurse pulls your hand away.",
+        "bad": true,
+        "why": "This causes injury and blocks the airway."
+       }
+      ]
+     },
+     {
+      "title": "Still convulsing",
+      "options": [
+       {
+        "id": "o5",
+        "text": "Give IV valproate 20-30 mg/kg.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Ask about known epilepsy and missed medicine.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Send electrolytes, calcium, gases and drug levels.",
+        "fact": "f7"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Discharge as soon as the movements stop.",
+        "good": false,
+        "why": "Recurrence and complications are still possible."
+       },
+       {
+        "id": "p1",
+        "text": "Monitor in a high-dependency setting, restart regular treatment and escalate to anaesthesia if seizures return.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Give no further treatment or monitoring until a routine EEG next month.",
+        "good": false,
+        "why": "He needs observation and his medicine restarted now."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "safety",
+    "text": "Protects airway and breathing",
+    "critical": true,
+    "points": 3,
+    "topic": "airway"
+   },
+   {
+    "id": "c2",
+    "domain": "safety",
+    "text": "Excludes hypoglycaemia",
+    "critical": true,
+    "points": 2,
+    "topic": "glucose"
+   },
+   {
+    "id": "c3",
+    "domain": "management",
+    "text": "Gives a benzodiazepine first",
+    "critical": true,
+    "points": 3,
+    "topic": "benzo"
+   },
+   {
+    "id": "c5",
+    "domain": "management",
+    "text": "Escalates to a second-line drug",
+    "critical": true,
+    "points": 2,
+    "topic": "second"
+   },
+   {
+    "id": "c6",
+    "domain": "history",
+    "text": "Finds the trigger",
+    "critical": false,
+    "points": 2,
+    "topic": "trigger"
+   },
+   {
+    "id": "c7",
+    "domain": "investigation",
+    "text": "Looks for causes",
+    "critical": false,
+    "points": 2,
+    "topic": "labs"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Monitor in a high-dependency setting, restart"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Late benzodiazepine",
+   "Not checking glucose"
+  ],
+  "model_approach": "Airway, oxygen, glucose. Benzodiazepine. Second-line drug. Cause and monitoring."
+ },
+ {
+  "title": "Swollen abdomen, nothing passing",
+  "station_type": "history",
+  "specialty": "Surgery",
+  "difficulty": 2,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A 60-year-old has colicky pain and distension. Decide whether this needs surgery now. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Острая неопухолевая кишечная непроходимость. Клинические рекомендации 2024 (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D0%B0%D1%8F-%D0%BD%D0%B5%D0%BE%D0%BF%D1%83%D1%85%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%D1%8F-%D0%BA%D0%B8%D1%88%D0%B5%D1%87%D0%BD%D0%B0%D1%8F-%D0%BD%D0%B5%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C-%D0%BA%D0%BF-%D1%80%D1%84-2024/18380",
+     "section": "Diagnosis and treatment"
+    }
+   ],
+   "opening": "The patient says: I have not passed anything since yesterday and I keep being sick.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "surgery",
+     "keywords": [
+      "previous operations"
+     ],
+     "reveal": "A laparotomy ten years ago."
+    },
+    {
+     "id": "f2",
+     "topic": "pain",
+     "keywords": [
+      "pain",
+      "vomiting"
+     ],
+     "reveal": "Colicky pain, bile-stained vomit."
+    },
+    {
+     "id": "f4",
+     "topic": "hernia",
+     "keywords": [
+      "hernia",
+      "scar"
+     ],
+     "reveal": "Midline scar, no hernia."
+    },
+    {
+     "id": "f5",
+     "topic": "peritonitis",
+     "keywords": [
+      "peritonitis",
+      "vital signs"
+     ],
+     "reveal": "No guarding; pulse 98, temperature 36.8 C."
+    },
+    {
+     "id": "f6",
+     "topic": "labs",
+     "keywords": [
+      "lactate",
+      "electrolytes"
+     ],
+     "reveal": "Lactate 1.4, potassium 3.4."
+    },
+    {
+     "id": "f7",
+     "topic": "ct",
+     "keywords": [
+      "ct"
+     ],
+     "reveal": "Small-bowel obstruction with a transition point; bowel wall viable."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "History",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask about previous abdominal operations.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask whether the pain is colicky or constant and about vomiting.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Prescribe a strong laxative.",
+        "reply": "The nurse questions the order.",
+        "bad": true,
+        "why": "A laxative is dangerous in mechanical obstruction."
+       }
+      ]
+     },
+     {
+      "title": "Examine and test",
+      "options": [
+       {
+        "id": "o4",
+        "text": "Examine all hernia orifices and scars.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Look for peritonitis and check vital signs.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Check lactate, electrolytes and blood count.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Request CT of the abdomen.",
+        "fact": "f7"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Operate within minutes without any preparation.",
+        "good": false,
+        "why": "There are no signs of ischaemia or peritonitis."
+       },
+       {
+        "id": "p1",
+        "text": "Admit under surgery for fluids, nasogastric decompression, a contrast test and repeated review, operating if warning signs appear.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Discharge with antiemetics.",
+        "good": false,
+        "why": "Obstruction needs admission and monitoring."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Asks about previous surgery",
+    "critical": true,
+    "points": 2,
+    "topic": "surgery"
+   },
+   {
+    "id": "c2",
+    "domain": "history",
+    "text": "Characterises the symptoms",
+    "critical": false,
+    "points": 2,
+    "topic": "pain"
+   },
+   {
+    "id": "c4",
+    "domain": "examination",
+    "text": "Checks hernia orifices",
+    "critical": true,
+    "points": 2,
+    "topic": "hernia"
+   },
+   {
+    "id": "c5",
+    "domain": "safety",
+    "text": "Looks for peritonitis",
+    "critical": true,
+    "points": 2,
+    "topic": "peritonitis"
+   },
+   {
+    "id": "c6",
+    "domain": "investigation",
+    "text": "Checks for ischaemia and losses",
+    "critical": false,
+    "points": 2,
+    "topic": "labs"
+   },
+   {
+    "id": "c7",
+    "domain": "investigation",
+    "text": "Images with CT",
+    "critical": true,
+    "points": 2,
+    "topic": "ct"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Admit under surgery for fluids, nasogastric"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Missing a hernia",
+   "No plan for reassessment"
+  ],
+  "model_approach": "Previous surgery. Hernias and peritonitis. Labs and CT. Non-operative care with clear triggers for surgery."
+ }
+]

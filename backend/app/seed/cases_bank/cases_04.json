@@ -1,0 +1,1175 @@
+[
+ {
+  "title": "Always cold and always tired",
+  "specialty": "Endocrinology",
+  "subject": "endocrinology",
+  "difficulty": 1,
+  "data": {
+   "patient": {
+    "age": 34,
+    "sex": "female",
+    "occupation": "Teacher"
+   },
+   "presentation": {
+    "text": "A 34-year-old woman says she has been exhausted and cold for six months and has gained some weight.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "What else have you noticed?",
+      "answer": "Dry skin, constipation, hair falling out and heavier periods.",
+      "key": true,
+      "keywords": [
+       "skin",
+       "constipation",
+       "hair",
+       "period",
+       "else"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Any thyroid disease, surgery or radioiodine?",
+      "answer": "No surgery. My mother takes thyroid tablets.",
+      "key": true,
+      "keywords": [
+       "thyroid",
+       "surgery",
+       "family",
+       "radioiodine"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Any medicines?",
+      "answer": "None.",
+      "key": true,
+      "keywords": [
+       "medicine",
+       "drug",
+       "lithium",
+       "amiodarone"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Could you be pregnant or planning pregnancy?",
+      "answer": "We are trying for a baby.",
+      "key": true,
+      "keywords": [
+       "pregnan",
+       "baby"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "How is your mood?",
+      "answer": "Low and slow.",
+      "key": false,
+      "keywords": [
+       "mood",
+       "depress"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Pulse 56/min, blood pressure 124/84, temperature 36.1 C.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "General appearance and skin",
+      "finding": "Puffy face, dry cool skin, hoarse voice.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Neck",
+      "finding": "Small firm diffuse goitre, no nodules.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Reflexes",
+      "finding": "Slowly relaxing ankle reflexes.",
+      "key": false
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "TSH",
+      "result": "28 mIU/L (raised).",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Free T4",
+      "result": "Below the reference range.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Anti-TPO antibodies",
+      "result": "Strongly positive.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Pregnancy test",
+      "result": "Negative today.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i5",
+      "label": "Thyroid scintigraphy",
+      "result": "Not indicated.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Primary hypothyroidism",
+      "synonyms": [
+       "hypothyroidism",
+       "hashimoto",
+       "thyroiditis"
+      ],
+      "required": true,
+      "why": "High TSH with low free T4."
+     },
+     {
+      "name": "Anaemia",
+      "synonyms": [
+       "anaemia",
+       "anemia"
+      ],
+      "required": false,
+      "why": "Common cause of fatigue; check a blood count."
+     },
+     {
+      "name": "Depression",
+      "synonyms": [
+       "depression"
+      ],
+      "required": false,
+      "why": "Does not explain the goitre or TSH."
+     },
+     {
+      "name": "Secondary hypothyroidism",
+      "synonyms": [
+       "secondary",
+       "central",
+       "pituitary"
+      ],
+      "required": false,
+      "why": "TSH would be low or inappropriately normal."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "primary hypothyroidism due to autoimmune thyroiditis",
+     "overt primary hypothyroidism",
+     "hashimoto thyroiditis"
+    ],
+    "partial": [
+     "hypothyroidism",
+     "thyroiditis"
+    ],
+    "display": "Overt primary hypothyroidism due to chronic autoimmune thyroiditis",
+    "explanation": "Raised TSH, low free T4, positive anti-TPO and a diffuse goitre."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Start levothyroxine at about 1.6 micrograms/kg/day",
+      "keywords": [
+       [
+        "levothyroxine",
+        "thyroxine"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Take it fasting, apart from calcium and iron",
+      "keywords": [
+       [
+        "fasting",
+        "empty stomach",
+        "iron",
+        "calcium"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m3",
+      "text": "Recheck TSH after 6-8 weeks and titrate",
+      "keywords": [
+       [
+        "tsh",
+        "recheck",
+        "6 weeks",
+        "8 weeks"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Plan pregnancy: optimise TSH and raise the dose by 20-30% once pregnant",
+      "keywords": [
+       [
+        "pregnan"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     }
+    ]
+   },
+   "followup": {
+    "text": "After two months TSH is normal and her energy returns.",
+    "key_points": [
+     "TSH with free T4 makes the diagnosis.",
+     "Full weight-based dose is reasonable in a young adult without heart disease.",
+     "Raise the dose early in pregnancy."
+    ]
+   },
+   "teaching_points": [
+    "TSH with free T4 makes the diagnosis.",
+    "Full weight-based dose is reasonable in a young adult without heart disease.",
+    "Raise the dose early in pregnancy.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on hypothyroidism, 2024. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Put the symptoms together with the goitre."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "Fever and a rash that does not fade",
+  "specialty": "Infectious diseases",
+  "subject": "infectious-diseases",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 19,
+    "sex": "male",
+    "occupation": "Student living in a dormitory"
+   },
+   "presentation": {
+    "text": "A 19-year-old student has had fever, headache and vomiting since this morning. His friend noticed dark spots on his legs.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "How fast did this come on?",
+      "answer": "He was well last night.",
+      "key": true,
+      "keywords": [
+       "when",
+       "start",
+       "fast",
+       "onset"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Headache, neck stiffness or light sensitivity?",
+      "answer": "Severe headache, his neck hurts and light bothers him.",
+      "key": true,
+      "keywords": [
+       "headache",
+       "neck",
+       "light"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Anyone around him ill? Vaccinations?",
+      "answer": "He shares a room; no meningococcal vaccine.",
+      "key": true,
+      "keywords": [
+       "contact",
+       "room",
+       "vaccin"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Drug allergies?",
+      "answer": "None.",
+      "key": true,
+      "keywords": [
+       "allerg"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Recent travel?",
+      "answer": "None.",
+      "key": false,
+      "keywords": [
+       "travel"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Temperature 39.8 C, pulse 134/min, blood pressure 84/50, respiratory rate 28, SpO2 94%.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Skin",
+      "finding": "Irregular haemorrhagic rash on legs and trunk that does not blanch.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Neurology",
+      "finding": "Drowsy, neck stiffness.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Perfusion",
+      "finding": "Cold hands and feet, capillary refill 4 seconds.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Blood cultures and PCR, without delaying antibiotics",
+      "result": "Taken; PCR later shows Neisseria meningitidis.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Lactate",
+      "result": "5.2 mmol/L.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Blood count, coagulation, creatinine",
+      "result": "Leukocytosis, low platelets, prolonged clotting times.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Immediate lumbar puncture",
+      "result": "Deferred: shock and coagulopathy.",
+      "appropriate": false,
+      "key": false
+     },
+     {
+      "id": "i5",
+      "label": "CT sinuses",
+      "result": "Not useful.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Meningococcal septicaemia with meningitis",
+      "synonyms": [
+       "meningococ",
+       "meningitis",
+       "meningococcaemia"
+      ],
+      "required": true,
+      "why": "Fever, haemorrhagic rash, meningeal signs and shock."
+     },
+     {
+      "name": "Pneumococcal meningitis",
+      "synonyms": [
+       "pneumococ"
+      ],
+      "required": false,
+      "why": "Rash is less typical."
+     },
+     {
+      "name": "Immune thrombocytopenia",
+      "synonyms": [
+       "thrombocytopeni",
+       "itp"
+      ],
+      "required": false,
+      "why": "Would not explain fever and shock."
+     },
+     {
+      "name": "Viral infection",
+      "synonyms": [
+       "viral"
+      ],
+      "required": false,
+      "why": "Dangerous assumption with a non-blanching rash."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "generalised meningococcal infection with septic shock",
+     "meningococcal septicaemia and meningitis",
+     "meningococcaemia with septic shock"
+    ],
+    "partial": [
+     "meningococ",
+     "meningitis"
+    ],
+    "display": "Generalised meningococcal infection (meningococcaemia and meningitis), severe, with septic shock",
+    "explanation": "Acute fever, non-blanching rash, meningism and hypotension."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Give ceftriaxone 2 g IV immediately, within 1 hour, without waiting for tests",
+      "keywords": [
+       [
+        "ceftriaxone",
+        "cefotaxime",
+        "antibiotic"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Treat septic shock: fluids, vasopressors if needed, intensive care",
+      "keywords": [
+       [
+        "fluid",
+        "vasopressor",
+        "noradrenaline",
+        "intensive",
+        "icu"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Give dexamethasone with the first antibiotic dose",
+      "keywords": [
+       [
+        "dexamethasone",
+        "steroid"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m4",
+      "text": "Isolate and notify public health",
+      "keywords": [
+       [
+        "isolat",
+        "notify",
+        "public health"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Give close contacts chemoprophylaxis",
+      "keywords": [
+       [
+        "prophylaxis",
+        "ciprofloxacin",
+        "rifampicin",
+        "contacts"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     }
+    ]
+   },
+   "followup": {
+    "text": "Shock resolves in intensive care; roommates receive prophylaxis.",
+    "key_points": [
+     "A febrile patient with a non-blanching rash is an emergency.",
+     "Antibiotics come before lumbar puncture when the patient is unstable.",
+     "Protect contacts."
+    ]
+   },
+   "teaching_points": [
+    "A febrile patient with a non-blanching rash is an emergency.",
+    "Antibiotics come before lumbar puncture when the patient is unstable.",
+    "Protect contacts.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on meningococcal infection, 2025, and the WHO meningitis manual, 2025. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Name the organism, the form and the complication."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "No stool for two days",
+  "specialty": "Surgery",
+  "subject": "general-surgery",
+  "difficulty": 2,
+  "data": {
+   "patient": {
+    "age": 62,
+    "sex": "male",
+    "occupation": "Driver"
+   },
+   "presentation": {
+    "text": "A 62-year-old man has cramping abdominal pain, a swollen abdomen and repeated vomiting. He has passed no stool or gas for two days.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "Any previous abdominal surgery?",
+      "answer": "My appendix burst twenty years ago and they opened me up.",
+      "key": true,
+      "keywords": [
+       "surgery",
+       "operation",
+       "previous"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "What is the pain like now?",
+      "answer": "Comes in waves; not constant.",
+      "key": true,
+      "keywords": [
+       "pain",
+       "constant",
+       "wave"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Any hernia or lump in the groin?",
+      "answer": "No.",
+      "key": true,
+      "keywords": [
+       "hernia",
+       "lump"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Weight loss or blood in stool?",
+      "answer": "No.",
+      "key": true,
+      "keywords": [
+       "weight",
+       "blood"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Medicines such as opioids?",
+      "answer": "None.",
+      "key": false,
+      "keywords": [
+       "opioid",
+       "medicine"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Temperature 36.9 C, pulse 104/min, blood pressure 122/78.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Abdomen",
+      "finding": "Distended, high-pitched bowel sounds, old midline scar, no guarding or rebound.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Hernia orifices",
+      "finding": "No hernia.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Rectal examination",
+      "finding": "Empty rectum.",
+      "key": false
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Lactate, electrolytes, creatinine and blood count",
+      "result": "Lactate 1.6, potassium 3.3, creatinine slightly raised, white cells 10.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "CT abdomen with contrast",
+      "result": "Dilated small bowel with a transition point from an adhesion; wall enhances normally, no free fluid.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Water-soluble contrast follow-through",
+      "result": "Contrast reaches the colon at 12 hours.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Colonoscopy",
+      "result": "Not indicated.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Adhesive small-bowel obstruction",
+      "synonyms": [
+       "adhes",
+       "obstruction"
+      ],
+      "required": true,
+      "why": "Old laparotomy and a transition point."
+     },
+     {
+      "name": "Strangulated hernia",
+      "synonyms": [
+       "hernia",
+       "strangul"
+      ],
+      "required": true,
+      "why": "Must be excluded by examining all orifices."
+     },
+     {
+      "name": "Large-bowel tumour",
+      "synonyms": [
+       "tumour",
+       "tumor",
+       "cancer"
+      ],
+      "required": false,
+      "why": "CT shows small-bowel level."
+     },
+     {
+      "name": "Paralytic ileus",
+      "synonyms": [
+       "ileus"
+      ],
+      "required": false,
+      "why": "No mechanical transition point in ileus."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "adhesive small bowel obstruction",
+     "adhesive obstruction",
+     "small bowel obstruction due to adhesions"
+    ],
+    "partial": [
+     "obstruction"
+    ],
+    "display": "Acute adhesive small-bowel obstruction without signs of ischaemia",
+    "explanation": "Previous laparotomy, colicky pain, distension and a CT transition point with viable bowel."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Intravenous fluids and correct electrolytes",
+      "keywords": [
+       [
+        "fluid",
+        "potassium",
+        "electrolyte"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Nasogastric decompression and aspiration precautions",
+      "keywords": [
+       [
+        "nasogastric",
+        "ng tube",
+        "decompress"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Surgical team with repeated examination for ischaemia or peritonitis",
+      "keywords": [
+       [
+        "surg",
+        "reassess",
+        "repeat"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Water-soluble contrast test",
+      "keywords": [
+       [
+        "contrast"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Operate urgently if ischaemia, peritonitis or failure to resolve",
+      "keywords": [
+       [
+        "operat",
+        "laparotom",
+        "surgery if"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Contrast reaches the colon, he passes stool and eats on day three.",
+    "key_points": [
+     "Previous surgery points to adhesions.",
+     "Exclude strangulation before choosing non-operative care.",
+     "Contrast reaching the colon predicts resolution."
+    ]
+   },
+   "teaching_points": [
+    "Previous surgery points to adhesions.",
+    "Exclude strangulation before choosing non-operative care.",
+    "Contrast reaching the colon predicts resolution.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on non-tumour bowel obstruction, 2024. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "What did his old operation leave behind?"
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "Seizure that does not stop",
+  "specialty": "Neurology",
+  "subject": "neurology",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 27,
+    "sex": "male",
+    "occupation": "Courier"
+   },
+   "presentation": {
+    "text": "A 27-year-old man is brought in still convulsing. His sister says it started about ten minutes ago.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "Does he have epilepsy and what does he take?",
+      "answer": "Yes, he takes a daily tablet but ran out four days ago.",
+      "key": true,
+      "keywords": [
+       "epilepsy",
+       "medicine",
+       "tablet",
+       "dose"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "How long has this been going on?",
+      "answer": "About ten minutes without stopping.",
+      "key": true,
+      "keywords": [
+       "long",
+       "when",
+       "start"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Head injury, fever, alcohol or drugs?",
+      "answer": "No injury or fever; no alcohol or drugs that I know.",
+      "key": true,
+      "keywords": [
+       "injury",
+       "fever",
+       "alcohol",
+       "drug"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Diabetes?",
+      "answer": "No.",
+      "key": true,
+      "keywords": [
+       "diabet",
+       "sugar"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Allergies?",
+      "answer": "None known.",
+      "key": false,
+      "keywords": [
+       "allerg"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Airway and breathing",
+      "finding": "Noisy breathing, SpO2 88% on air.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Circulation",
+      "finding": "Pulse 128/min, blood pressure 148/90.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Neurology",
+      "finding": "Generalised tonic-clonic movements, unresponsive.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Temperature",
+      "finding": "37.4 C.",
+      "key": false
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Capillary glucose",
+      "result": "5.8 mmol/L.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Electrolytes, calcium, gases",
+      "result": "Mild lactic acidosis; sodium and calcium normal.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Antiseizure drug level",
+      "result": "Undetectable.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "CT head after the seizure is controlled",
+      "result": "Normal.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Convulsive status epilepticus",
+      "synonyms": [
+       "status",
+       "epilep"
+      ],
+      "required": true,
+      "why": "Continuous convulsion over 5 minutes."
+     },
+     {
+      "name": "Hypoglycaemia",
+      "synonyms": [
+       "hypoglyc"
+      ],
+      "required": false,
+      "why": "Excluded by glucose."
+     },
+     {
+      "name": "Intracranial infection or haemorrhage",
+      "synonyms": [
+       "meningitis",
+       "encephalitis",
+       "haemorrhage",
+       "hemorrhage"
+      ],
+      "required": false,
+      "why": "Consider if fever, injury or slow recovery."
+     },
+     {
+      "name": "Functional seizure",
+      "synonyms": [
+       "functional",
+       "psychogenic",
+       "dissociative"
+      ],
+      "required": false,
+      "why": "Low saturation and acidosis argue against it."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "convulsive status epilepticus due to missed antiseizure medicine",
+     "generalised convulsive status epilepticus",
+     "status epilepticus"
+    ],
+    "partial": [
+     "status",
+     "epilepsy"
+    ],
+    "display": "Generalised convulsive status epilepticus, caused by stopping antiseizure medicine",
+    "explanation": "A continuous tonic-clonic seizure for ten minutes in a man who ran out of tablets."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Protect the airway, give oxygen, check glucose",
+      "keywords": [
+       [
+        "airway",
+        "oxygen",
+        "glucose"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Benzodiazepine first: diazepam 10 mg IV",
+      "keywords": [
+       [
+        "diazepam",
+        "benzodiazepine",
+        "midazolam",
+        "lorazepam"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "If it continues, IV antiseizure drug such as valproate 20-30 mg/kg",
+      "keywords": [
+       [
+        "valproate",
+        "valproic",
+        "levetiracetam",
+        "second"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Refractory: anaesthetics in intensive care",
+      "keywords": [
+       [
+        "anaesth",
+        "anesth",
+        "intensive",
+        "icu",
+        "thiopental",
+        "propofol"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Restart his regular medicine and address why it stopped",
+      "keywords": [
+       [
+        "restart",
+        "adherence",
+        "regular"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "The seizure stops after diazepam and valproate; he wakes and restarts treatment.",
+    "key_points": [
+     "Treat by the clock.",
+     "Glucose and airway first.",
+     "Missed medicine is a common trigger."
+    ]
+   },
+   "teaching_points": [
+    "Treat by the clock.",
+    "Glucose and airway first.",
+    "Missed medicine is a common trigger.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on epilepsy and status epilepticus, 2022. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Name the emergency and its trigger."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ }
+]
