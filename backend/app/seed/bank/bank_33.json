@@ -1,0 +1,289 @@
+[
+ {
+  "concept": "gout-urate-target",
+  "subject": "rheumatology",
+  "topic": "gout-and-crystal-arthropathy",
+  "difficulty": 2,
+  "skill": "Set the urate target",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Идиопатическая подагра. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B8%D0%B4%D0%B8%D0%BE%D0%BF%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B0%D0%B3%D1%80%D0%B0-%D0%BA%D0%BF-%D1%80%D1%84-2025/18922",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "настоятельно рекомендуется достижение и поддержание целевого уровня МК < 360 мкмоль/л"
+   }
+  ],
+  "en": {
+   "stem": "What serum urate target is recommended for a patient with gout on urate-lowering therapy?",
+   "options": [
+    "No target if attacks stop",
+    "Below 360 micromol/L",
+    "Below 600 micromol/L",
+    "Below 480 micromol/L"
+   ],
+   "explanation": "The target is below 360 micromol/L (6 mg/dL). Based on medical recommendations: Минздрав России: Идиопатическая подагра. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какой целевой уровень мочевой кислоты рекомендован пациенту с подагрой на уратснижающей терапии?",
+   "options": [
+    "Цели нет, если нет приступов",
+    "Ниже 360 мкмоль/л",
+    "Ниже 600 мкмоль/л",
+    "Ниже 480 мкмоль/л"
+   ],
+   "explanation": "Целевой уровень — менее 360 мкмоль/л (6 мг/дл). По клиническим рекомендациям: Минздрав России: Идиопатическая подагра. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "gout-allopurinol-start",
+  "subject": "rheumatology",
+  "topic": "gout-and-crystal-arthropathy",
+  "difficulty": 2,
+  "skill": "Start allopurinol",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Идиопатическая подагра. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B8%D0%B4%D0%B8%D0%BE%D0%BF%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B0%D0%B3%D1%80%D0%B0-%D0%BA%D0%BF-%D1%80%D1%84-2025/18922",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "начинать терапию аллопуринолом** в стартовой дозе 100 мг в сутки с постепенным титрованием дозы по 100 мг каждые 2-4 недели"
+   }
+  ],
+  "en": {
+   "stem": "How should allopurinol be started in gout?",
+   "options": [
+    "100 mg daily, raised by 100 mg every 2-4 weeks",
+    "300 mg twice daily during the acute attack only",
+    "600 mg once, then stop when pain settles",
+    "900 mg daily from the first day of treatment"
+   ],
+   "explanation": "Start at 100 mg daily and titrate by 100 mg every 2-4 weeks to target. Based on medical recommendations: Минздрав России: Идиопатическая подагра. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Как начинать терапию аллопуринолом при подагре?",
+   "options": [
+    "100 мг в сутки с повышением по 100 мг каждые 2–4 недели",
+    "300 мг дважды в сутки только во время приступа",
+    "600 мг однократно и отменить после боли",
+    "900 мг в сутки с первого дня лечения"
+   ],
+   "explanation": "Старт 100 мг в сутки, титрование по 100 мг каждые 2–4 недели до цели. По клиническим рекомендациям: Минздрав России: Идиопатическая подагра. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "gout-prophylaxis",
+  "subject": "rheumatology",
+  "topic": "gout-and-crystal-arthropathy",
+  "difficulty": 3,
+  "skill": "Prevent flares on urate lowering",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Идиопатическая подагра. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B8%D0%B4%D0%B8%D0%BE%D0%BF%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B0%D0%B3%D1%80%D0%B0-%D0%BA%D0%BF-%D1%80%D1%84-2025/18922",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "профилактический прием низких доз колхицина (0,5-1,0 мг/сут) или НПВП или ГК в первые 6 месяцев"
+   }
+  ],
+  "en": {
+   "stem": "Urate-lowering therapy is being started. What reduces the risk of early flares?",
+   "options": [
+    "Stopping urate lowering at the first flare",
+    "Aspirin in high dose for two days",
+    "A high-purine diet during titration",
+    "Low-dose colchicine for the first 6 months"
+   ],
+   "explanation": "Low-dose colchicine, an NSAID or a glucocorticoid is recommended for the first 6 months. Based on medical recommendations: Минздрав России: Идиопатическая подагра. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Начинают уратснижающую терапию. Что снижает риск ранних обострений?",
+   "options": [
+    "Отмена уратснижающей терапии при первом приступе",
+    "Аспирин в высокой дозе в течение двух дней",
+    "Диета, богатая пуринами, на время титрования",
+    "Низкие дозы колхицина первые 6 месяцев"
+   ],
+   "explanation": "В первые 6 месяцев профилактически назначают низкие дозы колхицина, НПВП или ГК. По клиническим рекомендациям: Минздрав России: Идиопатическая подагра. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "gout-crystal",
+  "subject": "rheumatology",
+  "topic": "gout-and-crystal-arthropathy",
+  "difficulty": 1,
+  "skill": "Identify the crystal of gout",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Идиопатическая подагра. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B8%D0%B4%D0%B8%D0%BE%D0%BF%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B0%D0%B3%D1%80%D0%B0-%D0%BA%D0%BF-%D1%80%D1%84-2025/18922",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Definition",
+    "evidence": "Подагра — хроническое аутовоспалительное заболевание, развивающееся в связи с воспалением в местах отложения кристаллов моноурата натрия"
+   }
+  ],
+  "en": {
+   "stem": "Deposition of which crystal causes gout?",
+   "options": [
+    "Calcium pyrophosphate",
+    "Calcium oxalate",
+    "Monosodium urate",
+    "Hydroxyapatite"
+   ],
+   "explanation": "Gout is inflammation at sites of monosodium urate crystal deposition. Based on medical recommendations: Минздрав России: Идиопатическая подагра. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Отложение каких кристаллов вызывает подагру?",
+   "options": [
+    "Пирофосфата кальция",
+    "Оксалата кальция",
+    "Моноурата натрия",
+    "Гидроксиапатита"
+   ],
+   "explanation": "Подагра — воспаление в местах отложения кристаллов моноурата натрия. По клиническим рекомендациям: Минздрав России: Идиопатическая подагра. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "op-t-score",
+  "subject": "rheumatology",
+  "topic": "osteoporosis",
+  "difficulty": 1,
+  "skill": "Diagnose osteoporosis on densitometry",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Остеопороз. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D0%B5%D0%BE%D0%BF%D0%BE%D1%80%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2025/19116",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Diagnosis",
+    "evidence": "выявлен остеопороз по критериям ВОЗ (Т-критерий ≤-2,5)"
+   }
+  ],
+  "en": {
+   "stem": "Which DXA T-score meets the WHO criterion for osteoporosis?",
+   "options": [
+    "-1.0 or lower",
+    "-2.5 or lower",
+    "0.0 or lower",
+    "+1.0 or higher"
+   ],
+   "explanation": "A T-score of -2.5 or lower defines osteoporosis. Based on medical recommendations: Минздрав России: Остеопороз. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какой Т-критерий по DXA соответствует остеопорозу по ВОЗ?",
+   "options": [
+    "-1,0 и ниже",
+    "-2,5 и ниже",
+    "0,0 и ниже",
+    "+1,0 и выше"
+   ],
+   "explanation": "Остеопороз — Т-критерий -2,5 и ниже. По клиническим рекомендациям: Минздрав России: Остеопороз. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "op-denosumab",
+  "subject": "rheumatology",
+  "topic": "osteoporosis",
+  "difficulty": 2,
+  "skill": "Dose denosumab",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Остеопороз. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D0%B5%D0%BE%D0%BF%D0%BE%D1%80%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2025/19116",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "Деносумаб** 60 мг 1 раз в 6 месяцев рекомендуется для предупреждения патологических переломов"
+   }
+  ],
+  "en": {
+   "stem": "What is the standard denosumab regimen in osteoporosis?",
+   "options": [
+    "60 mg every 6 months",
+    "120 mg every day",
+    "5 mg once a month",
+    "60 mg every week"
+   ],
+   "explanation": "Denosumab is given as 60 mg every 6 months. Based on medical recommendations: Минздрав России: Остеопороз. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Каков стандартный режим деносумаба при остеопорозе?",
+   "options": [
+    "60 мг 1 раз в 6 месяцев",
+    "120 мг ежедневно",
+    "5 мг 1 раз в месяц",
+    "60 мг 1 раз в неделю"
+   ],
+   "explanation": "Деносумаб 60 мг 1 раз в 6 месяцев. По клиническим рекомендациям: Минздрав России: Остеопороз. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "op-calcium-vitd",
+  "subject": "rheumatology",
+  "topic": "osteoporosis",
+  "difficulty": 2,
+  "skill": "Supplement alongside treatment",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Остеопороз. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D0%B5%D0%BE%D0%BF%D0%BE%D1%80%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2025/19116",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "препаратами кальция (500–1000 мг в сутки) и колекальциферола** (минимум 800 МЕ в сутки)"
+   }
+  ],
+  "en": {
+   "stem": "Which supplementation accompanies anti-osteoporosis drug treatment?",
+   "options": [
+    "Potassium chloride with each drug dose",
+    "Vitamin A in a high daily dose",
+    "Iron tablets with folic acid every morning",
+    "Calcium with at least 800 IU of colecalciferol daily"
+   ],
+   "explanation": "Drugs are combined with calcium 500-1000 mg and at least 800 IU colecalciferol daily. Based on medical recommendations: Минздрав России: Остеопороз. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какими добавками сопровождают лекарственную терапию остеопороза?",
+   "options": [
+    "Хлорид калия с каждым приемом лекарства",
+    "Витамин A в высокой суточной дозе",
+    "Препараты железа с фолиевой кислотой по утрам",
+    "Кальций и не менее 800 МЕ колекальциферола в сутки"
+   ],
+   "explanation": "Кальций 500–1000 мг и колекальциферол не менее 800 МЕ в сутки. По клиническим рекомендациям: Минздрав России: Остеопороз. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ }
+]

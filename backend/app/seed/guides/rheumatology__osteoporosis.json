@@ -1,0 +1,104 @@
+{
+ "subject": "rheumatology",
+ "topic": "osteoporosis",
+ "sources": {
+  "o": {
+   "title": "Минздрав России: Остеопороз. Клинические рекомендации 2025 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D0%B5%D0%BE%D0%BF%D0%BE%D1%80%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2025/19116",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "o",
+   "quote": "Остеопороз – это метаболическое заболевание скелета, характеризующееся снижением костной массы, нарушением микроархитектоники"
+  },
+  {
+   "source": "o",
+   "quote": "Первичный остеопороз развивается как самостоятельное заболевание без выявленной другой причины"
+  },
+  {
+   "source": "o",
+   "quote": "выявлен остеопороз по критериям ВОЗ (Т-критерий ≤-2,5)"
+  },
+  {
+   "source": "o",
+   "quote": "алендроновую кислоту** 70 мг"
+  },
+  {
+   "source": "o",
+   "quote": "Золедроновую кислоту** в дозе 5 мг 1 раз в год"
+  },
+  {
+   "source": "o",
+   "quote": "Деносумаб** 60 мг 1 раз в 6 месяцев рекомендуется для предупреждения патологических переломов"
+  },
+  {
+   "source": "o",
+   "quote": "препаратами кальция (500–1000 мг в сутки) и колекальциферола** (минимум 800 МЕ в сутки)"
+  }
+ ],
+ "en": {
+  "title": "Osteoporosis",
+  "definition": [
+   "Metabolic skeletal disease with low bone mass and damaged microarchitecture, leading to fractures after minimal trauma."
+  ],
+  "classification": [
+   "Primary (postmenopausal, senile, idiopathic): most cases. Secondary: glucocorticoids, endocrine and other disease, immobility.",
+   "With or without a fragility fracture."
+  ],
+  "causes": [
+   "Oestrogen loss and ageing; glucocorticoids; hyperthyroidism, hyperparathyroidism, malabsorption, immobility; smoking, alcohol, low weight."
+  ],
+  "mechanism": [
+   "Bone resorption exceeds formation."
+  ],
+  "diagnosis": [
+   "A fragility fracture of the hip or spine, T-score of -2.5 or lower on DXA, or high FRAX fracture probability.",
+   "Exclude secondary causes: calcium, phosphate, vitamin D, PTH, kidney and thyroid function."
+  ],
+  "writing": [
+   "State: primary or secondary osteoporosis, type, fractures with sites, T-score.",
+   "Example: Postmenopausal osteoporosis with a fragility fracture of the L1 vertebra."
+  ],
+  "treatment": [
+   "Every regimen includes calcium 500-1000 mg a day and colecalciferol at least 800 IU a day.",
+   "Bisphosphonate: alendronate 70 mg (weekly), or zoledronic acid 5 mg intravenously 1 time a year.",
+   "Denosumab 60 mg every 6 months; do not stop it without a follow-on antiresorptive.",
+   "Very high risk: anabolic therapy (teriparatide) before an antiresorptive.",
+   "Fall prevention and exercise; reassess with DXA."
+  ]
+ },
+ "ru": {
+  "title": "Остеопороз",
+  "definition": [
+   "Метаболическое заболевание скелета со снижением костной массы и нарушением микроархитектоники, ведущее к переломам при минимальной травме."
+  ],
+  "classification": [
+   "Первичный (постменопаузальный, сенильный, идиопатический) — большинство случаев. Вторичный: глюкокортикоиды, эндокринные и другие болезни, обездвиженность.",
+   "С низкоэнергетическим переломом или без него."
+  ],
+  "causes": [
+   "Дефицит эстрогенов и возраст; глюкокортикоиды; гипертиреоз, гиперпаратиреоз, мальабсорбция, обездвиженность; курение, алкоголь, низкая масса тела."
+  ],
+  "mechanism": [
+   "Резорбция кости преобладает над формированием."
+  ],
+  "diagnosis": [
+   "Низкоэнергетический перелом бедра или позвонка, Т-критерий -2,5 и ниже по DXA или высокая вероятность перелома по FRAX.",
+   "Исключить вторичные причины: кальций, фосфор, витамин D, ПТГ, функция почек и щитовидной железы."
+  ],
+  "writing": [
+   "Указать: первичный или вторичный, тип, переломы с локализацией, Т-критерий.",
+   "Пример: Постменопаузальный остеопороз с низкоэнергетическим переломом позвонка L1."
+  ],
+  "treatment": [
+   "Любую схему сочетают с кальцием 500-1000 мг в сутки и колекальциферолом не менее 800 МЕ в сутки.",
+   "Бисфосфонат: алендронат 70 мг (1 раз в неделю) или золедроновая кислота 5 мг в/в 1 раз в год.",
+   "Деносумаб 60 мг каждые 6 месяцев; не отменять без последующего антирезорбтивного препарата.",
+   "Очень высокий риск: анаболическая терапия (терипаратид), затем антирезорбтивная.",
+   "Профилактика падений и физическая активность; контроль DXA."
+  ]
+ }
+}
