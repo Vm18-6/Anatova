@@ -1,0 +1,1447 @@
+[
+ {
+  "title": "Heaviness in the chest at rest",
+  "specialty": "Cardiology",
+  "subject": "cardiology",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 64,
+    "sex": "female",
+    "occupation": "Shop owner"
+   },
+   "presentation": {
+    "text": "A 64-year-old woman with diabetes has had chest heaviness at rest for forty minutes, with sweating.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "What does the pain feel like and where does it go?",
+      "answer": "A weight in the centre, going to the jaw.",
+      "key": true,
+      "keywords": [
+       "pain",
+       "feel",
+       "where",
+       "radiat"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "What were you doing when it started?",
+      "answer": "Sitting down.",
+      "key": true,
+      "keywords": [
+       "start",
+       "doing",
+       "rest",
+       "exert"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Heart risk factors?",
+      "answer": "Diabetes and high pressure; smoked until last year.",
+      "key": true,
+      "keywords": [
+       "risk",
+       "diabet",
+       "smok",
+       "pressure"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Any bleeding problems or ulcers?",
+      "answer": "None.",
+      "key": true,
+      "keywords": [
+       "bleed",
+       "ulcer"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Allergies?",
+      "answer": "None.",
+      "key": false,
+      "keywords": [
+       "allerg"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Pulse 96, blood pressure 138/84, SpO2 96%.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Chest and heart",
+      "finding": "No murmur, clear lungs.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Legs",
+      "finding": "No swelling.",
+      "key": false
+     },
+     {
+      "id": "e4",
+      "label": "Pulses in both arms",
+      "finding": "Equal.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "12-lead ECG within 10 minutes",
+      "result": "ST depression in V4 to V6.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Serial high-sensitivity troponin",
+      "result": "Rises well above the 99th percentile.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Blood count, creatinine, glucose, lipids",
+      "result": "Creatinine normal; glucose raised.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Exercise stress test now",
+      "result": "Dangerous during an acute event.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Non-ST-elevation myocardial infarction",
+      "synonyms": [
+       "nstemi",
+       "non-st",
+       "myocardial infarction"
+      ],
+      "required": true,
+      "why": "Ischaemic pain with rising troponin."
+     },
+     {
+      "name": "Unstable angina",
+      "synonyms": [
+       "unstable angina"
+      ],
+      "required": false,
+      "why": "Troponin rose, so it is infarction."
+     },
+     {
+      "name": "Aortic dissection",
+      "synonyms": [
+       "dissection"
+      ],
+      "required": true,
+      "why": "Ask and check pulses before antithrombotics."
+     },
+     {
+      "name": "Pulmonary embolism",
+      "synonyms": [
+       "embol"
+      ],
+      "required": false,
+      "why": "Less likely with this ECG."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "non-st-elevation myocardial infarction",
+     "nstemi",
+     "non st elevation myocardial infarction"
+    ],
+    "partial": [
+     "acute coronary syndrome",
+     "unstable angina"
+    ],
+    "display": "Acute coronary syndrome without ST elevation: myocardial infarction",
+    "explanation": "Ischaemic symptoms, ST depression and a dynamic troponin above the 99th percentile."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Give aspirin and a second antiplatelet such as ticagrelor",
+      "keywords": [
+       [
+        "aspirin",
+        "ticagrelor",
+        "antiplatelet"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Start an anticoagulant",
+      "keywords": [
+       [
+        "anticoag",
+        "fondaparinux",
+        "heparin",
+        "enoxaparin"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Early coronary angiography with cardiology",
+      "keywords": [
+       [
+        "angiograph",
+        "pci",
+        "cardiolog"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Monitor rhythm and treat pain",
+      "keywords": [
+       [
+        "monitor",
+        "pain",
+        "nitr"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "High-intensity statin and secondary prevention",
+      "keywords": [
+       [
+        "statin",
+        "prevention"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Angiography shows a tight artery that is stented.",
+    "key_points": [
+     "Troponin trend separates infarction from unstable angina.",
+     "Risk decides the timing of angiography.",
+     "Diabetes can blunt symptoms."
+    ]
+   },
+   "teaching_points": [
+    "Troponin trend separates infarction from unstable angina.",
+    "Risk decides the timing of angiography.",
+    "Diabetes can blunt symptoms.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on acute coronary syndrome without ST elevation. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Compare the two troponin values."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "A sleepy feverish child",
+  "specialty": "Paediatrics",
+  "subject": "pediatrics",
+  "difficulty": 4,
+  "data": {
+   "patient": {
+    "age": 3,
+    "sex": "male",
+    "occupation": "Child"
+   },
+   "presentation": {
+    "text": "A 3-year-old boy has had fever since yesterday and is now hard to wake, with cold hands.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "How long has he had fever and what else?",
+      "answer": "One day; vomited twice, then became drowsy.",
+      "key": true,
+      "keywords": [
+       "fever",
+       "how long",
+       "start",
+       "vomit"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Any rash?",
+      "answer": "A few spots appeared an hour ago.",
+      "key": true,
+      "keywords": [
+       "rash",
+       "spot"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Urine today?",
+      "answer": "Hardly any.",
+      "key": true,
+      "keywords": [
+       "urin",
+       "nappy",
+       "wet"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Immunisations?",
+      "answer": "Missed some.",
+      "key": true,
+      "keywords": [
+       "vaccin",
+       "immun"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Anyone else ill?",
+      "answer": "No.",
+      "key": false,
+      "keywords": [
+       "contact",
+       "else"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Pulse 180, respiratory rate 40, blood pressure low for age, temperature 39.5 C.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Perfusion",
+      "finding": "Capillary refill 4 seconds, mottled, cold.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Consciousness",
+      "finding": "Responds only to voice.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Skin",
+      "finding": "Non-blanching petechiae on the legs.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Blood culture, lactate, glucose, blood count, CRP",
+      "result": "Lactate 4 mmol/L; cultures sent.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Coagulation",
+      "result": "Mildly prolonged.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Lumbar puncture before antibiotics",
+      "result": "Unsafe in shock: delay it.",
+      "appropriate": false,
+      "key": false
+     },
+     {
+      "id": "i4",
+      "label": "Chest X-ray",
+      "result": "Clear.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Septic shock",
+      "synonyms": [
+       "septic shock",
+       "sepsis"
+      ],
+      "required": true,
+      "why": "Infection with shock signs."
+     },
+     {
+      "name": "Meningococcal infection",
+      "synonyms": [
+       "meningococc",
+       "meningitis"
+      ],
+      "required": true,
+      "why": "Non-blanching rash with shock."
+     },
+     {
+      "name": "Viral illness",
+      "synonyms": [
+       "viral"
+      ],
+      "required": false,
+      "why": "Does not explain shock."
+     },
+     {
+      "name": "Dehydration",
+      "synonyms": [
+       "dehydrat"
+      ],
+      "required": false,
+      "why": "Fever and petechiae point to sepsis."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "septic shock",
+     "meningococcal sepsis",
+     "meningococcal septicaemia",
+     "meningococcaemia"
+    ],
+    "partial": [
+     "sepsis",
+     "meningitis"
+    ],
+    "display": "Septic shock in a child, probably meningococcal",
+    "explanation": "Fever, poor perfusion, low pressure and a non-blanching rash."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Call senior help, give oxygen and get vascular or intraosseous access",
+      "keywords": [
+       [
+        "oxygen",
+        "access",
+        "intraosseous",
+        "help"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Give an intravenous antibiotic within the first hour",
+      "keywords": [
+       [
+        "antibiotic",
+        "ceftriaxone",
+        "cefotaxime"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Fluid boluses of 5-10 mL/kg, up to 40 mL/kg, reassessing for overload",
+      "keywords": [
+       [
+        "bolus",
+        "fluid"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Start adrenaline early if shock persists",
+      "keywords": [
+       [
+        "adrenaline",
+        "epinephrine"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Move to paediatric intensive care and notify public health",
+      "keywords": [
+       [
+        "intensive",
+        "picu",
+        "notify"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Perfusion improves over hours; cultures grow meningococcus.",
+    "key_points": [
+     "A non-blanching rash with fever is an emergency.",
+     "Small boluses with reassessment.",
+     "Do not delay antibiotics for tests."
+    ]
+   },
+   "teaching_points": [
+    "A non-blanching rash with fever is an emergency.",
+    "Small boluses with reassessment.",
+    "Do not delay antibiotics for tests.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on sepsis in children. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "What do the skin and perfusion tell you?"
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "Bleeding after a road crash",
+  "specialty": "Emergency medicine",
+  "subject": "emergency-medicine",
+  "difficulty": 4,
+  "data": {
+   "patient": {
+    "age": 29,
+    "sex": "male",
+    "occupation": "Courier"
+   },
+   "presentation": {
+    "text": "A 29-year-old motorcyclist arrives 40 minutes after a crash, pale and confused.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "What happened and when?",
+      "answer": "Hit a car 40 minutes ago.",
+      "key": true,
+      "keywords": [
+       "happen",
+       "when",
+       "mechanism"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Allergies and medicines?",
+      "answer": "None known.",
+      "key": true,
+      "keywords": [
+       "allerg",
+       "medic"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Where does it hurt?",
+      "answer": "Pelvis and left thigh.",
+      "key": true,
+      "keywords": [
+       "pain",
+       "hurt"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Last meal?",
+      "answer": "Two hours ago.",
+      "key": false,
+      "keywords": [
+       "meal",
+       "eat"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Blood group known?",
+      "answer": "No.",
+      "key": true,
+      "keywords": [
+       "blood group"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Airway and breathing",
+      "finding": "Airway clear, rate 28, breath sounds equal.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Circulation",
+      "finding": "Pulse 132, blood pressure 78/40.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Pelvis and thigh",
+      "finding": "Unstable pelvis, swollen deformed thigh.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Disability and exposure",
+      "finding": "GCS 14, temperature 35.2 C.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Group, crossmatch, blood count, coagulation, fibrinogen, calcium, lactate",
+      "result": "Haemoglobin 82 g/L, fibrinogen low, lactate 5.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "FAST ultrasound and pelvic X-ray",
+      "result": "Free fluid; open-book pelvic fracture.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Whole-body CT before any treatment",
+      "result": "Unsafe while unstable.",
+      "appropriate": false,
+      "key": false
+     },
+     {
+      "id": "i4",
+      "label": "Repeat calcium during transfusion",
+      "result": "Falls low.",
+      "appropriate": true,
+      "key": true
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Haemorrhagic shock from pelvic fracture",
+      "synonyms": [
+       "haemorrhag",
+       "hemorrhag",
+       "hypovol"
+      ],
+      "required": true,
+      "why": "Low pressure with pelvic instability."
+     },
+     {
+      "name": "Intra-abdominal bleeding",
+      "synonyms": [
+       "abdom",
+       "spleen",
+       "liver"
+      ],
+      "required": true,
+      "why": "Free fluid on FAST."
+     },
+     {
+      "name": "Tension pneumothorax",
+      "synonyms": [
+       "pneumothorax"
+      ],
+      "required": false,
+      "why": "Breath sounds equal."
+     },
+     {
+      "name": "Neurogenic shock",
+      "synonyms": [
+       "neurogenic",
+       "spinal"
+      ],
+      "required": false,
+      "why": "Tachycardia argues against."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "haemorrhagic shock",
+     "hemorrhagic shock",
+     "haemorrhagic shock due to pelvic fracture"
+    ],
+    "partial": [
+     "shock",
+     "pelvic fracture"
+    ],
+    "display": "Haemorrhagic shock from pelvic fracture and abdominal bleeding",
+    "explanation": "Hypotension, tachycardia, unstable pelvis and free fluid."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Apply a pelvic binder and splint the femur",
+      "keywords": [
+       [
+        "binder",
+        "splint"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Activate massive transfusion with red cells, plasma and platelets",
+      "keywords": [
+       [
+        "transfusion",
+        "blood",
+        "plasma",
+        "platelet"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Give tranexamic acid 1 g within 3 hours of injury",
+      "keywords": [
+       [
+        "tranexamic"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Replace calcium and warm the patient",
+      "keywords": [
+       [
+        "calcium",
+        "warm"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Urgent surgery or embolisation",
+      "keywords": [
+       [
+        "surg",
+        "theatre",
+        "emboli"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     }
+    ]
+   },
+   "followup": {
+    "text": "He goes to theatre and embolisation and recovers.",
+    "key_points": [
+     "Stop bleeding first.",
+     "Blood, not large volumes of saline.",
+     "Cold and low calcium worsen clotting."
+    ]
+   },
+   "teaching_points": [
+    "Stop bleeding first.",
+    "Blood, not large volumes of saline.",
+    "Cold and low calcium worsen clotting.",
+    "Based on medical recommendations: Ministry of Health of Kazakhstan clinical protocol on massive transfusion. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Which cavity is bleeding?"
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "Floaters and blurred sight",
+  "specialty": "Ophthalmology",
+  "subject": "ophthalmology",
+  "difficulty": 2,
+  "data": {
+   "patient": {
+    "age": 47,
+    "sex": "male",
+    "occupation": "Bus driver"
+   },
+   "presentation": {
+    "text": "A 47-year-old man with diabetes for fifteen years notices floaters and blurred vision in his right eye.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "How long and how sudden?",
+      "answer": "A week of blur; floaters since yesterday.",
+      "key": true,
+      "keywords": [
+       "how long",
+       "sudden",
+       "start"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Diabetes control?",
+      "answer": "Poor; I often miss insulin.",
+      "key": true,
+      "keywords": [
+       "sugar",
+       "diabet",
+       "control",
+       "insulin"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Last eye check?",
+      "answer": "Never.",
+      "key": true,
+      "keywords": [
+       "eye check",
+       "screen",
+       "before"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Pain or redness?",
+      "answer": "None.",
+      "key": true,
+      "keywords": [
+       "pain",
+       "red"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Blood pressure or kidneys?",
+      "answer": "Raised pressure.",
+      "key": true,
+      "keywords": [
+       "pressure",
+       "kidney"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Visual acuity",
+      "finding": "Right 6/24, left 6/9.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Pupils and pressure",
+      "finding": "Normal.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Dilated fundus",
+      "finding": "New vessels on the disc, haemorrhages and hard exudates near the macula.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Eyelids",
+      "finding": "Normal.",
+      "key": false
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Optical coherence tomography",
+      "result": "Macular oedema in the right eye.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "HbA1c, lipids, kidney function, urine albumin",
+      "result": "HbA1c 10.4%; albuminuria.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Blood pressure",
+      "result": "164/96.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "CT of the head",
+      "result": "Not indicated.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Proliferative diabetic retinopathy",
+      "synonyms": [
+       "proliferative"
+      ],
+      "required": true,
+      "why": "New vessels define it."
+     },
+     {
+      "name": "Diabetic macular oedema",
+      "synonyms": [
+       "macular oedema",
+       "macular edema"
+      ],
+      "required": true,
+      "why": "OCT confirms it."
+     },
+     {
+      "name": "Retinal detachment",
+      "synonyms": [
+       "detachment"
+      ],
+      "required": true,
+      "why": "Must be excluded with new floaters."
+     },
+     {
+      "name": "Cataract",
+      "synonyms": [
+       "cataract"
+      ],
+      "required": false,
+      "why": "Would not cause floaters."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "proliferative diabetic retinopathy with macular oedema",
+     "proliferative diabetic retinopathy",
+     "proliferative retinopathy"
+    ],
+    "partial": [
+     "diabetic retinopathy",
+     "macular oedema"
+    ],
+    "display": "Proliferative diabetic retinopathy with macular oedema, right eye",
+    "explanation": "New vessels on the disc with oedema on tomography."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Urgent referral to an ophthalmologist",
+      "keywords": [
+       [
+        "ophthalm",
+        "refer",
+        "urgent"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Anti-VEGF injections for macular oedema",
+      "keywords": [
+       [
+        "vegf",
+        "ranibizumab",
+        "aflibercept"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Panretinal laser photocoagulation",
+      "keywords": [
+       [
+        "laser",
+        "photocoagulation"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Improve glucose, blood pressure and lipids",
+      "keywords": [
+       [
+        "glucose",
+        "hba1c",
+        "pressure",
+        "lipid"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m5",
+      "text": "Advise on driving until vision is assessed",
+      "keywords": [
+       [
+        "driv"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Injections and laser stabilise the eye.",
+    "key_points": [
+     "Screen before symptoms.",
+     "New vessels are sight threatening.",
+     "Systemic control matters."
+    ]
+   },
+   "teaching_points": [
+    "Screen before symptoms.",
+    "New vessels are sight threatening.",
+    "Systemic control matters.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on diabetic retinopathy. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Which stage has new vessels?"
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "A faint while running",
+  "specialty": "Cardiology",
+  "subject": "cardiology",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 19,
+    "sex": "male",
+    "occupation": "Student"
+   },
+   "presentation": {
+    "text": "A 19-year-old man collapsed while running at football practice and came round within a minute.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "What happened just before?",
+      "answer": "I was sprinting, no warning.",
+      "key": true,
+      "keywords": [
+       "before",
+       "warning",
+       "during",
+       "exert"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Palpitations or chest pain?",
+      "answer": "My heart raced for a second.",
+      "key": true,
+      "keywords": [
+       "palpitation",
+       "chest",
+       "race"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Family history of sudden death?",
+      "answer": "An uncle died in his sleep at 30.",
+      "key": true,
+      "keywords": [
+       "family",
+       "sudden"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Any jerking or confusion afterwards?",
+      "answer": "No confusion.",
+      "key": true,
+      "keywords": [
+       "jerk",
+       "confus",
+       "seizure",
+       "tongue"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Drugs or energy drinks?",
+      "answer": "None.",
+      "key": false,
+      "keywords": [
+       "drug",
+       "drink"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs lying and standing",
+      "finding": "Normal, no postural drop.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Heart sounds",
+      "finding": "Systolic murmur louder on standing.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Neurology",
+      "finding": "Normal.",
+      "key": false
+     },
+     {
+      "id": "e4",
+      "label": "Injuries",
+      "finding": "Grazed elbow.",
+      "key": false
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "12-lead ECG",
+      "result": "Deep septal Q waves and large voltages.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Echocardiography",
+      "result": "Asymmetric septal hypertrophy.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Electrolytes and blood count",
+      "result": "Normal.",
+      "appropriate": false,
+      "key": false
+     },
+     {
+      "id": "i4",
+      "label": "CT head",
+      "result": "Not needed.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Cardiac syncope from hypertrophic cardiomyopathy",
+      "synonyms": [
+       "hypertrophic",
+       "cardiomyopathy",
+       "hcm"
+      ],
+      "required": true,
+      "why": "Exertional syncope, murmur and ECG."
+     },
+     {
+      "name": "Arrhythmia",
+      "synonyms": [
+       "arrhythm",
+       "tachycardia"
+      ],
+      "required": true,
+      "why": "The likely mechanism."
+     },
+     {
+      "name": "Reflex syncope",
+      "synonyms": [
+       "vasovagal",
+       "reflex"
+      ],
+      "required": false,
+      "why": "Not during sprinting without warning."
+     },
+     {
+      "name": "Epilepsy",
+      "synonyms": [
+       "epilep",
+       "seizure"
+      ],
+      "required": false,
+      "why": "Rapid recovery without confusion."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "hypertrophic cardiomyopathy",
+     "cardiac syncope due to hypertrophic cardiomyopathy",
+     "hcm"
+    ],
+    "partial": [
+     "cardiac syncope",
+     "arrhythmia"
+    ],
+    "display": "Cardiac syncope due to hypertrophic cardiomyopathy",
+    "explanation": "Exertional collapse, family history, murmur and abnormal ECG."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Admit and monitor rhythm",
+      "keywords": [
+       [
+        "admit",
+        "monitor"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Stop competitive sport until assessed",
+      "keywords": [
+       [
+        "sport",
+        "exercise",
+        "stop"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Refer to cardiology for risk of sudden death and defibrillator",
+      "keywords": [
+       [
+        "cardiolog",
+        "defibrillator",
+        "icd"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Screen first-degree relatives",
+      "keywords": [
+       [
+        "family",
+        "screen",
+        "relative"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m5",
+      "text": "Explain the condition and safety",
+      "keywords": [
+       [
+        "explain",
+        "counsel"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Risk assessment leads to a defibrillator; his sister is screened.",
+    "key_points": [
+     "Exertional syncope is cardiac until proven otherwise.",
+     "The ECG is essential.",
+     "Family matters."
+    ]
+   },
+   "teaching_points": [
+    "Exertional syncope is cardiac until proven otherwise.",
+    "The ECG is essential.",
+    "Family matters.",
+    "Based on medical recommendations: European Society of Cardiology syncope guideline, 2018. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Think of the young athlete."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ }
+]

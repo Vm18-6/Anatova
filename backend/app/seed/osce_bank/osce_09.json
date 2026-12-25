@@ -1,0 +1,1156 @@
+[
+ {
+  "title": "Crushing chest pain",
+  "station_type": "emergency",
+  "specialty": "Cardiology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A man of 60 has chest pain at rest. Assess and act. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Острый коронарный синдром без подъема сегмента ST электрокардиограммы. Клинические рекомендации (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%BA%D0%BE%D1%80%D0%BE%D0%BD%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D1%81%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC-%D0%B1%D0%B5%D0%B7-%D0%BF%D0%BE%D0%B4%D1%8A%D0%B5%D0%BC%D0%B0-%D1%81%D0%B5%D0%B3%D0%BC%D0%B5%D0%BD%D1%82%D0%B0-st-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BA%D0%B0%D1%80%D0%B4%D0%B8%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B-%D0%BA%D1%80-%D1%80%D1%84-2024/18264",
+     "section": "Diagnosis and treatment"
+    }
+   ],
+   "opening": "The patient says: it feels like a weight and it has not stopped.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "hx",
+     "keywords": [
+      "pain",
+      "risk"
+     ],
+     "reveal": "Central, to the left arm, 30 minutes; smoker."
+    },
+    {
+     "id": "f2",
+     "topic": "vitals",
+     "keywords": [
+      "pulse",
+      "pressure",
+      "saturation"
+     ],
+     "reveal": "Pulse 98, pressure 140/85, saturation 97%."
+    },
+    {
+     "id": "f3",
+     "topic": "ecg",
+     "keywords": [
+      "ECG"
+     ],
+     "reveal": "ST depression laterally."
+    },
+    {
+     "id": "f4",
+     "topic": "trop",
+     "keywords": [
+      "troponin"
+     ],
+     "reveal": "First raised, second much higher."
+    },
+    {
+     "id": "f6",
+     "topic": "asa",
+     "keywords": [
+      "aspirin",
+      "antiplatelet"
+     ],
+     "reveal": "Chewed; second drug and anticoagulant ordered."
+    },
+    {
+     "id": "f7",
+     "topic": "cath",
+     "keywords": [
+      "cardiology",
+      "angiography"
+     ],
+     "reveal": "Accepted to the catheter laboratory."
+    },
+    {
+     "id": "f8",
+     "topic": "explain",
+     "keywords": [
+      "explain"
+     ],
+     "reveal": "He understands."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Take a focused pain history and risk factors.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Check vital signs.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Record a 12-lead ECG within 10 minutes.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Send troponin and repeat it.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Give an antacid and send him home.",
+        "reply": "The pain worsens in the car park.",
+        "bad": true,
+        "why": "Acute coronary syndrome must be excluded."
+       }
+      ]
+     },
+     {
+      "title": "Act",
+      "options": [
+       {
+        "id": "o6",
+        "text": "Give aspirin and arrange further antithrombotic treatment.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Call cardiology for early angiography.",
+        "fact": "f7"
+       },
+       {
+        "id": "o8",
+        "text": "Explain what is happening.",
+        "fact": "f8"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Arrange an exercise test today.",
+        "good": false,
+        "why": "Unsafe during an event."
+       },
+       {
+        "id": "p1",
+        "text": "Treat as acute coronary syndrome without ST elevation: antithrombotics, monitoring and early angiography.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Give oxygen at high flow and nothing else.",
+        "good": false,
+        "why": "Oxygen is only for low saturation and does not treat clot."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Characterises the pain",
+    "critical": true,
+    "points": 2,
+    "topic": "hx"
+   },
+   {
+    "id": "c2",
+    "domain": "safety",
+    "text": "Takes vital signs",
+    "critical": true,
+    "points": 2,
+    "topic": "vitals"
+   },
+   {
+    "id": "c3",
+    "domain": "investigation",
+    "text": "Records an early ECG",
+    "critical": true,
+    "points": 3,
+    "topic": "ecg"
+   },
+   {
+    "id": "c4",
+    "domain": "investigation",
+    "text": "Measures serial troponin",
+    "critical": true,
+    "points": 2,
+    "topic": "trop"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Starts antithrombotic treatment",
+    "critical": true,
+    "points": 3,
+    "topic": "asa"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Arranges angiography",
+    "critical": true,
+    "points": 3,
+    "topic": "cath"
+   },
+   {
+    "id": "c8",
+    "domain": "communication",
+    "text": "Explains calmly",
+    "critical": false,
+    "points": 1,
+    "topic": "explain"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Treat as acute coronary syndrome without"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Delaying the ECG",
+   "Single troponin only"
+  ],
+  "model_approach": "ECG. Troponin. Antithrombotics. Angiography."
+ },
+ {
+  "title": "A child in shock",
+  "station_type": "emergency",
+  "specialty": "Paediatrics",
+  "difficulty": 4,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A feverish 4-year-old is drowsy with cold hands. Lead the first hour. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Сепсис у детей. Клинические рекомендации (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D1%81%D0%B5%D0%BF%D1%81%D0%B8%D1%81-%D1%83-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D0%BA%D0%BF-%D1%80%D1%84-2025/18989",
+     "section": "Diagnosis and treatment"
+    }
+   ],
+   "opening": "The parent says: she was fine yesterday.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "ab",
+     "keywords": [
+      "airway",
+      "oxygen"
+     ],
+     "reveal": "Airway clear; oxygen on."
+    },
+    {
+     "id": "f2",
+     "topic": "circ",
+     "keywords": [
+      "capillary",
+      "pulse",
+      "pressure"
+     ],
+     "reveal": "Refill 4 seconds, pulse 170, drowsy."
+    },
+    {
+     "id": "f3",
+     "topic": "labs",
+     "keywords": [
+      "access",
+      "culture",
+      "lactate",
+      "glucose"
+     ],
+     "reveal": "Access in; glucose normal, lactate 4."
+    },
+    {
+     "id": "f5",
+     "topic": "abx",
+     "keywords": [
+      "antibiotic"
+     ],
+     "reveal": "Given in the first hour."
+    },
+    {
+     "id": "f6",
+     "topic": "fluid",
+     "keywords": [
+      "bolus",
+      "reassess"
+     ],
+     "reveal": "Refill improves a little; lungs clear."
+    },
+    {
+     "id": "f7",
+     "topic": "picu",
+     "keywords": [
+      "intensive",
+      "adrenaline"
+     ],
+     "reveal": "Team on the way."
+    },
+    {
+     "id": "f8",
+     "topic": "parent",
+     "keywords": [
+      "parent",
+      "tell"
+     ],
+     "reveal": "The parent is grateful."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Assess airway and breathing and give oxygen.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Check capillary refill, pulse, pressure and consciousness.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Obtain access, cultures, lactate and glucose.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Wait for the blood results before treating.",
+        "reply": "Her pressure falls.",
+        "bad": true,
+        "why": "Delay increases mortality."
+       }
+      ]
+     },
+     {
+      "title": "Treat",
+      "options": [
+       {
+        "id": "o5",
+        "text": "Give an antibiotic now.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Give a 10 mL/kg bolus and reassess, watching for overload.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Call paediatric intensive care and prepare adrenaline.",
+        "fact": "f7"
+       },
+       {
+        "id": "o8",
+        "text": "Tell the parent what is happening.",
+        "fact": "f8"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Give 100 mL/kg at once and leave.",
+        "good": false,
+        "why": "Risk of fluid overload."
+       },
+       {
+        "id": "p1",
+        "text": "Treat as septic shock: antibiotic, small fluid boluses with reassessment and intensive care.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Give oral fluids and antipyretic.",
+        "good": false,
+        "why": "Shock needs intravenous treatment."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "safety",
+    "text": "Secures airway and oxygen",
+    "critical": true,
+    "points": 2,
+    "topic": "ab"
+   },
+   {
+    "id": "c2",
+    "domain": "examination",
+    "text": "Recognises shock",
+    "critical": true,
+    "points": 3,
+    "topic": "circ"
+   },
+   {
+    "id": "c3",
+    "domain": "investigation",
+    "text": "Takes key samples",
+    "critical": true,
+    "points": 2,
+    "topic": "labs"
+   },
+   {
+    "id": "c5",
+    "domain": "management",
+    "text": "Gives antibiotic early",
+    "critical": true,
+    "points": 3,
+    "topic": "abx"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Gives fluid with reassessment",
+    "critical": true,
+    "points": 3,
+    "topic": "fluid"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Escalates",
+    "critical": true,
+    "points": 2,
+    "topic": "picu"
+   },
+   {
+    "id": "c8",
+    "domain": "communication",
+    "text": "Informs the family",
+    "critical": false,
+    "points": 1,
+    "topic": "parent"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Treat as septic shock: antibiotic, small"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "No reassessment after bolus",
+   "Delaying antibiotics"
+  ],
+  "model_approach": "Recognise. Antibiotic. Fluid. Escalate."
+ },
+ {
+  "title": "Fainted at the gym",
+  "station_type": "history",
+  "specialty": "Cardiology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A young adult fainted during exercise. Take the history and decide on risk. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Руководство по диагностике и лечению пациентов с синкопе (European Society of Cardiology, март 2018) (summary on MedElement)",
+     "url": "https://diseases.medelement.com/material/%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B5-%D0%B8-%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8E-%D0%BF%D0%B0%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D1%81-%D1%81%D0%B8%D0%BD%D0%BA%D0%BE%D0%BF%D0%B5-2018/967362481522186162",
+     "section": "Diagnosis"
+    }
+   ],
+   "opening": "The patient says: I was lifting and then I was on the floor.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "event",
+     "keywords": [
+      "before",
+      "after"
+     ],
+     "reveal": "No warning; awake within a minute, not confused."
+    },
+    {
+     "id": "f2",
+     "topic": "exert",
+     "keywords": [
+      "exertion",
+      "palpitation",
+      "chest"
+     ],
+     "reveal": "During effort, with racing heart."
+    },
+    {
+     "id": "f3",
+     "topic": "family",
+     "keywords": [
+      "family",
+      "sudden"
+     ],
+     "reveal": "A cousin died suddenly at 25."
+    },
+    {
+     "id": "f4",
+     "topic": "meds",
+     "keywords": [
+      "medicine",
+      "drug",
+      "fluid"
+     ],
+     "reveal": "None."
+    },
+    {
+     "id": "f6",
+     "topic": "ecg",
+     "keywords": [
+      "ECG",
+      "heart"
+     ],
+     "reveal": "Abnormal ECG."
+    },
+    {
+     "id": "f7",
+     "topic": "explain",
+     "keywords": [
+      "cardiology",
+      "stop"
+     ],
+     "reveal": "He agrees."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "History",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask what happened before, during and after.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask about exertion, palpitations and chest pain.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Ask about family sudden death and heart disease.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Ask about medicines, drugs and fluids.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Tell him it was dehydration and he can carry on.",
+        "reply": "He collapses again next week.",
+        "bad": true,
+        "why": "Exertional syncope needs cardiac assessment."
+       }
+      ]
+     },
+     {
+      "title": "Decide",
+      "options": [
+       {
+        "id": "o6",
+        "text": "Record an ECG and examine the heart.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Explain that he needs urgent cardiology review and must stop exercise for now.",
+        "fact": "f7"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Discharge with advice to drink more water.",
+        "good": false,
+        "why": "Misses a lethal cause."
+       },
+       {
+        "id": "p1",
+        "text": "Treat as high-risk syncope: urgent cardiac assessment and no sport until cleared.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Order a routine brain scan only.",
+        "good": false,
+        "why": "The features point to the heart."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Reconstructs the event",
+    "critical": true,
+    "points": 3,
+    "topic": "event"
+   },
+   {
+    "id": "c2",
+    "domain": "safety",
+    "text": "Identifies high-risk features",
+    "critical": true,
+    "points": 3,
+    "topic": "exert"
+   },
+   {
+    "id": "c3",
+    "domain": "history",
+    "text": "Asks family history",
+    "critical": true,
+    "points": 3,
+    "topic": "family"
+   },
+   {
+    "id": "c4",
+    "domain": "history",
+    "text": "Screens other causes",
+    "critical": false,
+    "points": 1,
+    "topic": "meds"
+   },
+   {
+    "id": "c6",
+    "domain": "investigation",
+    "text": "Obtains ECG and examination",
+    "critical": true,
+    "points": 3,
+    "topic": "ecg"
+   },
+   {
+    "id": "c7",
+    "domain": "communication",
+    "text": "Explains restrictions",
+    "critical": true,
+    "points": 3,
+    "topic": "explain"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Treat as high-risk syncope: urgent cardiac"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Not asking about family history",
+   "Skipping the ECG"
+  ],
+  "model_approach": "Exertion. Family. ECG. Stop sport."
+ },
+ {
+  "title": "Calling the registrar",
+  "station_type": "counselling",
+  "specialty": "General medicine",
+  "difficulty": 2,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A ward patient is deteriorating at night. Telephone your senior using a structured handover. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Communication Training Tools in Medical Simulation - StatPearls (NCBI Bookshelf)",
+     "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK560868/",
+     "section": "Function"
+    }
+   ],
+   "opening": "The registrar says: yes, what is it?",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "s",
+     "keywords": [
+      "who",
+      "problem"
+     ],
+     "reveal": "Go on."
+    },
+    {
+     "id": "f2",
+     "topic": "b",
+     "keywords": [
+      "background"
+     ],
+     "reveal": "Admitted two days ago with pneumonia, noted."
+    },
+    {
+     "id": "f3",
+     "topic": "a",
+     "keywords": [
+      "vital",
+      "think"
+     ],
+     "reveal": "So you think she is septic."
+    },
+    {
+     "id": "f4",
+     "topic": "r",
+     "keywords": [
+      "need",
+      "when"
+     ],
+     "reveal": "I will come in ten minutes."
+    },
+    {
+     "id": "f6",
+     "topic": "loop",
+     "keywords": [
+      "repeat",
+      "meanwhile"
+     ],
+     "reveal": "Start antibiotics and fluids; yes, that is right."
+    },
+    {
+     "id": "f7",
+     "topic": "doc",
+     "keywords": [
+      "document"
+     ],
+     "reveal": "Noted in the record."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Structure",
+      "options": [
+       {
+        "id": "o1",
+        "text": "State who you are, the patient and the problem.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Give the relevant background.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Give vital signs and what you think is happening.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Say clearly what you need and by when.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Say the patient is a bit unwell and hang up.",
+        "reply": "The registrar goes back to sleep.",
+        "bad": true,
+        "why": "The listener cannot judge urgency."
+       }
+      ]
+     },
+     {
+      "title": "Close the loop",
+      "options": [
+       {
+        "id": "o6",
+        "text": "Repeat back the agreed plan and ask what to start meanwhile.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Document the call with the time.",
+        "fact": "f7"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Wait for the morning round.",
+        "good": false,
+        "why": "The patient is deteriorating now."
+       },
+       {
+        "id": "p1",
+        "text": "Give situation, background, assessment and recommendation, confirm the plan and record it.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Send a text message without details.",
+        "good": false,
+        "why": "Unstructured and unsafe."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "communication",
+    "text": "States situation",
+    "critical": true,
+    "points": 3,
+    "topic": "s"
+   },
+   {
+    "id": "c2",
+    "domain": "communication",
+    "text": "Gives background",
+    "critical": true,
+    "points": 2,
+    "topic": "b"
+   },
+   {
+    "id": "c3",
+    "domain": "communication",
+    "text": "Gives assessment",
+    "critical": true,
+    "points": 3,
+    "topic": "a"
+   },
+   {
+    "id": "c4",
+    "domain": "management",
+    "text": "Makes a clear request",
+    "critical": true,
+    "points": 3,
+    "topic": "r"
+   },
+   {
+    "id": "c6",
+    "domain": "safety",
+    "text": "Uses read-back",
+    "critical": true,
+    "points": 3,
+    "topic": "loop"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Documents",
+    "critical": false,
+    "points": 1,
+    "topic": "doc"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Give situation, background, assessment and recommendation"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "No clear request",
+   "No read-back"
+  ],
+  "model_approach": "Situation. Background. Assessment. Recommendation."
+ },
+ {
+  "title": "I do not want the operation",
+  "station_type": "counselling",
+  "specialty": "Ethics",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A patient refuses a recommended operation. Assess capacity and respond. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Competency and Capacity - StatPearls (NCBI Bookshelf)",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK532862/",
+     "section": "Relevant Definitions"
+    }
+   ],
+   "opening": "The patient says: I have decided, no surgery.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "info",
+     "keywords": [
+      "explain",
+      "options",
+      "risk"
+     ],
+     "reveal": "She listens and asks a question."
+    },
+    {
+     "id": "f2",
+     "topic": "under",
+     "keywords": [
+      "explain back",
+      "means"
+     ],
+     "reveal": "She repeats it accurately, including the risk of dying."
+    },
+    {
+     "id": "f3",
+     "topic": "why",
+     "keywords": [
+      "reason",
+      "values"
+     ],
+     "reveal": "She cares for a partner and fears a long recovery."
+    },
+    {
+     "id": "f4",
+     "topic": "rev",
+     "keywords": [
+      "delirium",
+      "pain"
+     ],
+     "reveal": "Alert, oriented, comfortable."
+    },
+    {
+     "id": "f6",
+     "topic": "respect",
+     "keywords": [
+      "respect",
+      "alternative"
+     ],
+     "reveal": "She thanks you and agrees to talk again."
+    },
+    {
+     "id": "f7",
+     "topic": "doc",
+     "keywords": [
+      "document"
+     ],
+     "reveal": "Recorded."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess capacity",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Explain the condition, options, benefits and risks in plain words.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask her to explain it back and what it means for her.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Ask about her reasons and values.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Check for delirium, pain or other reversible problems.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Tell her she must have it or find another hospital.",
+        "reply": "She becomes upset and stops talking.",
+        "bad": true,
+        "why": "Pressure invalidates consent."
+       }
+      ]
+     },
+     {
+      "title": "Respond",
+      "options": [
+       {
+        "id": "o6",
+        "text": "Respect the decision, offer alternatives and leave the door open.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Document the information, her capacity and decision.",
+        "fact": "f7"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Operate anyway once she is asleep.",
+        "good": false,
+        "why": "Unlawful and unethical."
+       },
+       {
+        "id": "p1",
+        "text": "Accept a capacitous refusal, offer other care and record the discussion.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Ask a relative to sign instead.",
+        "good": false,
+        "why": "Relatives cannot override a capacitous adult."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "communication",
+    "text": "Gives balanced information",
+    "critical": true,
+    "points": 3,
+    "topic": "info"
+   },
+   {
+    "id": "c2",
+    "domain": "history",
+    "text": "Tests understanding and appreciation",
+    "critical": true,
+    "points": 3,
+    "topic": "under"
+   },
+   {
+    "id": "c3",
+    "domain": "history",
+    "text": "Explores reasons",
+    "critical": true,
+    "points": 3,
+    "topic": "why"
+   },
+   {
+    "id": "c4",
+    "domain": "safety",
+    "text": "Excludes reversible impairment",
+    "critical": true,
+    "points": 2,
+    "topic": "rev"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Respects the choice",
+    "critical": true,
+    "points": 3,
+    "topic": "respect"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Documents fully",
+    "critical": true,
+    "points": 2,
+    "topic": "doc"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Accept a capacitous refusal, offer other"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Assuming refusal means no capacity",
+   "Coercion"
+  ],
+  "model_approach": "Inform. Check. Explore. Respect."
+ }
+]
