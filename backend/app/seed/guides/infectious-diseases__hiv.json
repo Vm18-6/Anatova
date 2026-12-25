@@ -1,0 +1,146 @@
+{
+ "subject": "infectious-diseases",
+ "topic": "hiv",
+ "sources": {
+  "r": {
+   "title": "Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B2%D0%B8%D1%87-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D0%BF-%D1%80%D1%84-2024/18103",
+   "region": "Russia",
+   "version": "КР РФ 2024"
+  },
+  "w": {
+   "title": "WHO consolidated HIV guidelines (2021), Annex 1: ARV dosages",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK572728/",
+   "region": "WHO",
+   "version": "2021"
+  }
+ },
+ "evidence": [
+  {
+   "source": "r",
+   "quote": "ВИЧ-инфекция – инфекционное антропонозное хроническое заболевание, вызываемое вирусом иммунодефицита человека"
+  },
+  {
+   "source": "r",
+   "quote": "путем связывания его гликопротеидов с молекулой CD4 и хемокиновыми рецепторами"
+  },
+  {
+   "source": "r",
+   "quote": "2. Стадия первичных проявлений."
+  },
+  {
+   "source": "r",
+   "quote": "выделяют фазы прогрессирования"
+  },
+  {
+   "source": "r",
+   "quote": "Количественное определение РНК ВИЧ-1 в плазме крови методом ПЦР"
+  },
+  {
+   "source": "r",
+   "quote": "При формулировке диагноза констатируют наличие ВИЧ инфекции, указывают стадию и фазу заболевания"
+  },
+  {
+   "source": "r",
+   "quote": "проводить АРТ всем пациентам с ВИЧ-инфекцией"
+  },
+  {
+   "source": "r",
+   "quote": "тенофовир** в сочетании с эмтрицитабином** в т.ч. в составе ФКД (TDF/FTC) плюс долутегравир**"
+  },
+  {
+   "source": "r",
+   "quote": "требуется увеличение дозы долутегравира** в дозе 50 мг 2 раза в день при совместном применении с рифампицином**"
+  },
+  {
+   "source": "r",
+   "quote": "при снижении клиренса креатинина до 30-49 мл/мин необходимо провести коррекцию дозы"
+  },
+  {
+   "source": "r",
+   "quote": "Профилактика (при уровне CD4 <200 кл/мкл) - #ко-тримоксазол [Сульфаметоксазол+Триметоприм]** 80/400 мг 1 раз в сутки ежедневно"
+  },
+  {
+   "source": "w",
+   "quote": "Tenofovir disoproxil fumarate (TDF) | 300 mg once daily"
+  },
+  {
+   "source": "w",
+   "quote": "Lamivudine (3TC) | 150 mg twice daily or 300 mg once daily"
+  },
+  {
+   "source": "w",
+   "quote": "Dolutegravir (DTG) | 50 mg once daily"
+  },
+  {
+   "source": "w",
+   "quote": "Emtricitabine (FTC) | 200 mg once daily"
+  }
+ ],
+ "en": {
+  "title": "HIV infection in adults",
+  "definition": [
+   "A chronic human infection caused by the human immunodeficiency virus that progressively damages the immune system and can lead to AIDS."
+  ],
+  "classification": [
+   "Russian clinical classification: 1 incubation; 2 primary manifestations (2A asymptomatic, 2B acute infection without and 2C with secondary disease); 3 subclinical; 4 secondary diseases (4A, 4B, 4C); 5 terminal.",
+   "In stage 4 state the phase: progression (without or despite therapy) or remission. The stage is set by the worst condition ever recorded and drives prophylaxis and follow-up."
+  ],
+  "causes": [
+   "Human immunodeficiency virus, a retrovirus.",
+   "Acquired through sex, blood and from mother to child."
+  ],
+  "mechanism": [
+   "The virus binds CD4 and chemokine receptors, transcribes its RNA into DNA and integrates it into the host genome. Progressive loss of CD4 cells leads to opportunistic infections and tumours."
+  ],
+  "diagnosis": [
+   "Screening antibody/antigen test, confirmed by immunoblot or nucleic acid detection.",
+   "At registration: CD4 and CD8 counts, quantitative HIV-1 RNA.",
+   "Look for tuberculosis, viral hepatitis B and C, syphilis and other opportunistic disease."
+  ],
+  "writing": [
+   "State: HIV infection, clinical stage, phase, the secondary disease that set the stage, then concomitant disease.",
+   "Example: HIV infection, stage 4B, progression phase without antiretroviral therapy. Oropharyngeal and oesophageal candidiasis."
+  ],
+  "treatment": [
+   "Offer antiretroviral therapy to everyone with HIV, at any CD4 count and viral load.",
+   "A preferred first-line regimen: tenofovir disoproxil fumarate 300 mg plus lamivudine 300 mg (or emtricitabine 200 mg) plus dolutegravir 50 mg, once daily (doses: WHO).",
+   "With rifampicin for tuberculosis: dolutegravir 50 mg 2 times a day.",
+   "Creatinine clearance 30-49 mL/min: tenofovir needs dose adjustment.",
+   "CD4 below 200 cells/µL: co-trimoxazole 80/400 mg (trimethoprim/sulfamethoxazole) once daily for prophylaxis."
+  ]
+ },
+ "ru": {
+  "title": "ВИЧ-инфекция у взрослых",
+  "definition": [
+   "Хроническое антропонозное инфекционное заболевание, вызываемое вирусом иммунодефицита человека, с прогрессирующим поражением иммунной системы и возможным развитием СПИДа."
+  ],
+  "classification": [
+   "Российская клиническая классификация: 1 инкубация; 2 первичные проявления (2А бессимптомная, 2Б острая инфекция без и 2В с вторичными заболеваниями); 3 субклиническая; 4 вторичные заболевания (4А, 4Б, 4В); 5 терминальная.",
+   "В стадии 4 указывают фазу: прогрессирование (без АРТ или на фоне АРТ) или ремиссия. Стадия определяется по самому тяжелому состоянию за все время и влияет на профилактику и наблюдение."
+  ],
+  "causes": [
+   "Вирус иммунодефицита человека, ретровирус.",
+   "Передача половым путем, через кровь и от матери ребенку."
+  ],
+  "mechanism": [
+   "Вирус связывается с молекулой CD4 и хемокиновыми рецепторами, переписывает РНК в ДНК и встраивает ее в геном клетки. Прогрессирующая потеря CD4-лимфоцитов ведет к оппортунистическим инфекциям и опухолям."
+  ],
+  "diagnosis": [
+   "Скрининговый тест на антитела/антиген с подтверждением иммунным блотом или выявлением нуклеиновых кислот.",
+   "При постановке на учет: CD4 и CD8, количественная РНК ВИЧ-1.",
+   "Исключить туберкулез, вирусные гепатиты В и С, сифилис и другие оппортунистические заболевания."
+  ],
+  "writing": [
+   "Указать: ВИЧ-инфекция, стадия, фаза, вторичное заболевание, определившее стадию, затем сопутствующие.",
+   "Пример: ВИЧ-инфекция, стадия 4Б, фаза прогрессирования в отсутствие АРТ. Кандидоз ротоглотки и пищевода."
+  ],
+  "treatment": [
+   "АРТ всем пациентам с ВИЧ-инфекцией независимо от числа CD4 и вирусной нагрузки.",
+   "Предпочтительная схема первого ряда: тенофовир 300 мг + ламивудин 300 мг (или эмтрицитабин 200 мг) + долутегравир 50 мг 1 раз в сутки (дозы: ВОЗ).",
+   "При лечении туберкулеза рифампицином: долутегравир 50 мг 2 раза в день.",
+   "Клиренс креатинина 30-49 мл/мин: нужна коррекция дозы тенофовира.",
+   "CD4 менее 200 кл/мкл: ко-тримоксазол 80/400 мг (триметоприм/сульфаметоксазол) 1 раз в сутки для профилактики."
+  ]
+ }
+}

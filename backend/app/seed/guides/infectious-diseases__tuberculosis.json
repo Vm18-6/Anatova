@@ -1,0 +1,168 @@
+{
+ "subject": "infectious-diseases",
+ "topic": "tuberculosis",
+ "sources": {
+  "r": {
+   "title": "Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%82%D1%83%D0%B1%D0%B5%D1%80%D0%BA%D1%83%D0%BB%D0%B5%D0%B7-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2025/19147",
+   "region": "Russia",
+   "version": "КР РФ 2025"
+  },
+  "w": {
+   "title": "WHO: Treatment of Tuberculosis Guidelines, 4th ed. (2010), essential first-line drugs",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK138747/",
+   "region": "WHO",
+   "version": "4th edition (2010)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "r",
+   "quote": "Туберкулез – это инфекционное заболевание, которое вызывается патогенными микобактериями"
+  },
+  {
+   "source": "r",
+   "quote": "основным механизмом передачи которой является аэрогенный"
+  },
+  {
+   "source": "r",
+   "quote": "инфильтративный туберкулез легких (характеризуется наличием воспалительных фокусов в легких более 1,0 см в диаметре"
+  },
+  {
+   "source": "r",
+   "quote": "а) с выделением микобактерий туберкулеза (МБТ+)"
+  },
+  {
+   "source": "r",
+   "quote": "молекулярно-биологические, микробиологические (культуральное) и микроскопические методы исследования в течение 2-3 последовательных дней"
+  },
+  {
+   "source": "r",
+   "quote": "выполнить рентгенографию легких в двух проекциях и/или компьютерную томографию органов грудной полости"
+  },
+  {
+   "source": "r",
+   "quote": "локализация, фаза, бактериовыделение (с указанием лекарственной чувствительности МБТ), осложнение (если имеется)"
+  },
+  {
+   "source": "r",
+   "quote": "Лечение ЛЧ туберкулеза может осуществляться по двум режимам (в течение 4 месяцев и 6 месяцев)"
+  },
+  {
+   "source": "r",
+   "quote": "в интенсивную фазу химиотерапии назначать комбинацию из 4 лекарственных препаратов первого ряда: изониазид**, рифампицин**, пиразинамид** и этамбутол**"
+  },
+  {
+   "source": "r",
+   "quote": "должен принять не менее 60 суточных доз (2 месяца) комбинации из 4 основных препаратов"
+  },
+  {
+   "source": "r",
+   "quote": "длительность фазы продолжения лечения – не менее 4 месяцев"
+  },
+  {
+   "source": "r",
+   "quote": "Монотерапия изониазидом** 6 или 9 месяцев ежедневно (6Н, 9Н)"
+  },
+  {
+   "source": "r",
+   "quote": "ежедневно (6Н, 9Н) [292, 193, 294] 5-10 мг/кг в день"
+  },
+  {
+   "source": "w",
+   "quote": "5 mg/kg (4–6 mg/kg) daily, maximum 300 mg"
+  },
+  {
+   "source": "w",
+   "quote": "10 mg/kg (8–12 mg/kg) daily or 3 times weekly, maximum 600 mg"
+  },
+  {
+   "source": "w",
+   "quote": "25 mg/kg (20–30 mg/kg) daily"
+  },
+  {
+   "source": "w",
+   "quote": "15 mg/kg (15–20 mg/kg) daily"
+  },
+  {
+   "source": "w",
+   "quote": "should additionally receive pyridoxine, 10 mg daily"
+  }
+ ],
+ "en": {
+  "title": "Pulmonary tuberculosis in adults",
+  "definition": [
+   "An infectious disease caused by pathogenic mycobacteria of the Mycobacterium tuberculosis complex; the lungs are the usual site."
+  ],
+  "classification": [
+   "Clinical form (Russian classification): for example focal (1-2 segments), infiltrative (foci over 1 cm), disseminated, fibrocavernous, caseous pneumonia.",
+   "Phase: infiltration, breakdown, dissemination; or resorption, induration, scarring, calcification.",
+   "Bacillary excretion: MBT+ or MBT-.",
+   "Drug susceptibility (susceptible, rifampicin-resistant, multidrug-resistant and beyond). This decides the regimen."
+  ],
+  "causes": [
+   "Infection with Mycobacterium tuberculosis complex, mainly airborne from a person with active disease.",
+   "Higher risk of disease with immune compromise, including HIV infection."
+  ],
+  "mechanism": [
+   "Inhaled bacilli provoke a specific delayed-type hypersensitivity reaction with granulomas. Disease follows primary infection or later reactivation and can cause caseation and cavities."
+  ],
+  "diagnosis": [
+   "Cough, fever, night sweats, weight loss, haemoptysis; history of contact.",
+   "Chest radiographs in two views and/or CT.",
+   "Sputum on 2-3 consecutive days: molecular test, culture and microscopy. Molecular tests do not prove the bacteria are alive.",
+   "Drug susceptibility testing of the isolate. Skin test or interferon-gamma release assay supports the diagnosis."
+  ],
+  "writing": [
+   "State: clinical form, site, phase, bacillary excretion with drug susceptibility, complications.",
+   "Example: Infiltrative tuberculosis of the upper lobe of the right lung, breakdown phase, MBT+, drug susceptible."
+  ],
+  "treatment": [
+   "Drug-susceptible disease, standard 6-month course: intensive phase at least 2 months (60 daily doses) with 4 drugs: isoniazid, rifampicin, pyrazinamide, ethambutol. Continuation phase at least 4 months with isoniazid and rifampicin (the Russian guideline asks for at least 3 first-line drugs in this phase, adding pyrazinamide or ethambutol).",
+   "Daily adult doses (WHO): isoniazid 5 mg/kg, maximum 300 mg; rifampicin 10 mg/kg, maximum 600 mg.",
+   "Pyrazinamide 25 mg/kg; ethambutol 15 mg/kg (WHO, daily).",
+   "Pyridoxine 10 mg daily for patients at risk of neuropathy.",
+   "A 4-month regimen with rifapentine and moxifloxacin exists for selected patients; a medical commission chooses it.",
+   "Latent infection, one option: isoniazid alone 5-10 mg/kg daily for 6 or 9 months, after active disease is excluded.",
+   "Resistant disease: specialist regimens chosen from susceptibility results. Monitor liver tests and vision."
+  ]
+ },
+ "ru": {
+  "title": "Туберкулез легких у взрослых",
+  "definition": [
+   "Инфекционное заболевание, вызываемое патогенными микобактериями комплекса Mycobacterium tuberculosis; чаще поражаются легкие."
+  ],
+  "classification": [
+   "Клиническая форма: например, очаговый (1-2 сегмента), инфильтративный (фокусы более 1 см), диссеминированный, фиброзно-кавернозный туберкулез, казеозная пневмония.",
+   "Фаза: инфильтрации, распада, обсеменения; или рассасывания, уплотнения, рубцевания, обызвествления.",
+   "Бактериовыделение: МБТ+ или МБТ-.",
+   "Лекарственная чувствительность (чувствительный, устойчивый к рифампицину, МЛУ и шире). Она определяет режим лечения."
+  ],
+  "causes": [
+   "Инфекция комплексом Mycobacterium tuberculosis, преимущественно аэрогенно от больного активной формой.",
+   "Риск выше при иммунодефиците, в том числе ВИЧ-инфекции."
+  ],
+  "mechanism": [
+   "Вдыхаемые микобактерии вызывают специфическую реакцию гиперчувствительности замедленного типа с образованием гранулем. Болезнь развивается после первичного заражения или реактивации; возможны казеоз и полости распада."
+  ],
+  "diagnosis": [
+   "Кашель, лихорадка, ночная потливость, похудание, кровохарканье; контакт с больным.",
+   "Рентгенография легких в двух проекциях и/или КТ.",
+   "Мокрота 2-3 дня подряд: молекулярно-генетический тест, посев и микроскопия. Молекулярный тест не подтверждает жизнеспособность микобактерий.",
+   "Определение лекарственной чувствительности. Кожная проба или тест на интерферон-гамма поддерживают диагноз."
+  ],
+  "writing": [
+   "Указать: клиническую форму, локализацию, фазу, бактериовыделение с лекарственной чувствительностью, осложнения.",
+   "Пример: Инфильтративный туберкулез верхней доли правого легкого, фаза распада, МБТ+, лекарственная чувствительность сохранена."
+  ],
+  "treatment": [
+   "Лекарственно-чувствительный туберкулез, стандартный 6-месячный курс: интенсивная фаза не менее 2 месяцев (60 суточных доз) из 4 препаратов: изониазид, рифампицин, пиразинамид, этамбутол. Фаза продолжения не менее 4 месяцев: по КР РФ не менее 3 препаратов (изониазид, рифампицин и пиразинамид или этамбутол); по ВОЗ изониазид и рифампицин.",
+   "Суточные дозы взрослым (ВОЗ): изониазид 5 мг/кг, максимум 300 мг; рифампицин 10 мг/кг, максимум 600 мг.",
+   "Пиразинамид 25 мг/кг; этамбутол 15 мг/кг (ВОЗ, ежедневно).",
+   "Пиридоксин 10 мг в сутки при риске нейропатии.",
+   "Есть 4-месячный режим с рифапентином и моксифлоксацином для отдельных пациентов; назначает врачебная комиссия.",
+   "Латентная инфекция, один из вариантов: изониазид 5-10 мг/кг в сутки 6 или 9 месяцев после исключения активного туберкулеза.",
+   "Устойчивый туберкулез: режимы у фтизиатра по результатам чувствительности. Контроль печеночных проб и зрения."
+  ]
+ }
+}

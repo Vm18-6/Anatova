@@ -1,0 +1,412 @@
+[
+ {
+  "concept": "tb-intensive-drugs",
+  "subject": "infectious-diseases",
+  "topic": "tuberculosis",
+  "difficulty": 1,
+  "skill": "Choose the intensive-phase regimen",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%82%D1%83%D0%B1%D0%B5%D1%80%D0%BA%D1%83%D0%BB%D0%B5%D0%B7-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2025/19147",
+    "region": "Russia",
+    "version": "КР РФ 2025",
+    "section": "Recommendation",
+    "evidence": "в интенсивную фазу химиотерапии назначать комбинацию из 4 лекарственных препаратов первого ряда: изониазид**, рифампицин**, пиразинамид** и этамбутол**"
+   }
+  ],
+  "en": {
+   "stem": "An adult has newly diagnosed drug-susceptible pulmonary tuberculosis. Which drugs form the standard intensive phase?",
+   "options": [
+    "Isoniazid and rifampicin without any other drug",
+    "Isoniazid, rifampicin, pyrazinamide and ethambutol",
+    "Amoxicillin, clarithromycin, rifampicin and ethambutol",
+    "Levofloxacin, amikacin, isoniazid and streptomycin"
+   ],
+   "explanation": "The intensive phase uses four first-line drugs: isoniazid, rifampicin, pyrazinamide and ethambutol. Based on medical recommendations: Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У взрослого впервые выявлен лекарственно-чувствительный туберкулез легких. Какие препараты входят в стандартную интенсивную фазу?",
+   "options": [
+    "Только изониазид и рифампицин без других препаратов",
+    "Изониазид, рифампицин, пиразинамид и этамбутол",
+    "Амоксициллин, кларитромицин, рифампицин и этамбутол",
+    "Левофлоксацин, амикацин, изониазид и стрептомицин"
+   ],
+   "explanation": "Интенсивная фаза: 4 препарата первого ряда (изониазид, рифампицин, пиразинамид, этамбутол). По клиническим рекомендациям: Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "tb-intensive-doses-count",
+  "subject": "infectious-diseases",
+  "topic": "tuberculosis",
+  "difficulty": 3,
+  "skill": "Judge when the intensive phase is complete",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%82%D1%83%D0%B1%D0%B5%D1%80%D0%BA%D1%83%D0%BB%D0%B5%D0%B7-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2025/19147",
+    "region": "Russia",
+    "version": "КР РФ 2025",
+    "section": "Recommendation",
+    "evidence": "должен принять не менее 60 суточных доз (2 месяца) комбинации из 4 основных препаратов"
+   }
+  ],
+  "en": {
+   "stem": "A new patient has missed several days during the intensive phase. What is the minimum number of daily four-drug doses to be taken in this phase?",
+   "options": [
+    "60 doses",
+    "14 doses",
+    "180 doses",
+    "30 doses"
+   ],
+   "explanation": "A newly diagnosed patient must take at least 60 daily doses of the four-drug combination. Based on medical recommendations: Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Впервые выявленный пациент пропустил несколько дней в интенсивной фазе. Сколько суточных доз комбинации из 4 препаратов он должен принять в этой фазе как минимум?",
+   "options": [
+    "60 доз",
+    "14 доз",
+    "180 доз",
+    "30 доз"
+   ],
+   "explanation": "Впервые выявленный пациент должен принять не менее 60 суточных доз. По клиническим рекомендациям: Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "tb-continuation-length",
+  "subject": "infectious-diseases",
+  "topic": "tuberculosis",
+  "difficulty": 2,
+  "skill": "Plan the continuation phase",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%82%D1%83%D0%B1%D0%B5%D1%80%D0%BA%D1%83%D0%BB%D0%B5%D0%B7-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2025/19147",
+    "region": "Russia",
+    "version": "КР РФ 2025",
+    "section": "Recommendation",
+    "evidence": "длительность фазы продолжения лечения – не менее 4 месяцев"
+   }
+  ],
+  "en": {
+   "stem": "In the standard 6-month regimen, how long is the continuation phase at minimum?",
+   "options": [
+    "12 months",
+    "1 month",
+    "2 weeks",
+    "4 months"
+   ],
+   "explanation": "The continuation phase lasts at least 4 months after at least 2 months of intensive therapy. Based on medical recommendations: Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какова минимальная длительность фазы продолжения в стандартном 6-месячном режиме?",
+   "options": [
+    "12 месяцев",
+    "1 месяц",
+    "2 недели",
+    "4 месяца"
+   ],
+   "explanation": "Фаза продолжения не менее 4 месяцев после интенсивной фазы не менее 2 месяцев. По клиническим рекомендациям: Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "tb-isoniazid-dose",
+  "subject": "infectious-diseases",
+  "topic": "tuberculosis",
+  "difficulty": 2,
+  "skill": "Dose isoniazid",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "WHO: Treatment of Tuberculosis Guidelines, 4th ed. (2010), essential first-line drugs",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK138747/",
+    "region": "WHO",
+    "version": "4th edition (2010)",
+    "section": "Isoniazid: administration and dosage",
+    "evidence": "5 mg/kg (4–6 mg/kg) daily, maximum 300 mg"
+   }
+  ],
+  "en": {
+   "stem": "What is the WHO daily dose of isoniazid for an adult with tuberculosis?",
+   "options": [
+    "50 mg/kg, maximum 3 g",
+    "25 mg/kg, maximum 2 g",
+    "5 mg/kg, maximum 300 mg",
+    "15 mg/kg, maximum 1.6 g"
+   ],
+   "explanation": "Daily isoniazid is 5 mg/kg (4-6), maximum 300 mg. Based on medical recommendations: WHO: Treatment of Tuberculosis Guidelines, 4th ed. (2010), essential first-line drugs."
+  },
+  "ru": {
+   "stem": "Какая суточная доза изониазида для взрослого с туберкулезом по рекомендациям ВОЗ?",
+   "options": [
+    "50 мг/кг, максимум 3 г",
+    "25 мг/кг, максимум 2 г",
+    "5 мг/кг, максимум 300 мг",
+    "15 мг/кг, максимум 1,6 г"
+   ],
+   "explanation": "Изониазид ежедневно 5 мг/кг (4-6), максимум 300 мг. По клиническим рекомендациям: WHO: Treatment of Tuberculosis Guidelines, 4th ed. (2010), essential first-line drugs."
+  }
+ },
+ {
+  "concept": "tb-rifampicin-dose",
+  "subject": "infectious-diseases",
+  "topic": "tuberculosis",
+  "difficulty": 2,
+  "skill": "Dose rifampicin",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "WHO: Treatment of Tuberculosis Guidelines, 4th ed. (2010), essential first-line drugs",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK138747/",
+    "region": "WHO",
+    "version": "4th edition (2010)",
+    "section": "Rifampicin: administration and dosage",
+    "evidence": "10 mg/kg (8–12 mg/kg) daily or 3 times weekly, maximum 600 mg"
+   }
+  ],
+  "en": {
+   "stem": "An adult weighing 70 kg starts daily tuberculosis treatment. Which rifampicin dose fits the WHO recommendation?",
+   "options": [
+    "150 mg once weekly",
+    "600 mg once daily",
+    "75 mg once daily",
+    "1500 mg twice daily"
+   ],
+   "explanation": "Rifampicin is 10 mg/kg daily with a maximum of 600 mg, so a 70 kg adult takes 600 mg. Based on medical recommendations: WHO: Treatment of Tuberculosis Guidelines, 4th ed. (2010), essential first-line drugs."
+  },
+  "ru": {
+   "stem": "Взрослый массой 70 кг начинает ежедневное лечение туберкулеза. Какая доза рифампицина соответствует рекомендации ВОЗ?",
+   "options": [
+    "150 мг 1 раз в неделю",
+    "600 мг 1 раз в сутки",
+    "75 мг 1 раз в сутки",
+    "1500 мг 2 раза в сутки"
+   ],
+   "explanation": "10 мг/кг, максимум 600 мг: для 70 кг это 600 мг. По клиническим рекомендациям: WHO: Treatment of Tuberculosis Guidelines, 4th ed. (2010), essential first-line drugs."
+  }
+ },
+ {
+  "concept": "tb-pyridoxine",
+  "subject": "infectious-diseases",
+  "topic": "tuberculosis",
+  "difficulty": 2,
+  "skill": "Prevent isoniazid neuropathy",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "WHO: Treatment of Tuberculosis Guidelines, 4th ed. (2010), essential first-line drugs",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK138747/",
+    "region": "WHO",
+    "version": "4th edition (2010)",
+    "section": "Isoniazid: precautions",
+    "evidence": "should additionally receive pyridoxine, 10 mg daily"
+   }
+  ],
+  "en": {
+   "stem": "A patient with diabetes starts isoniazid. Which addition lowers the risk of peripheral neuropathy?",
+   "options": [
+    "Pyridoxine (vitamin B6)",
+    "Folic acid (vitamin B9)",
+    "Ascorbic acid (vitamin C)",
+    "Phytomenadione (vitamin K)"
+   ],
+   "explanation": "Patients at risk, including those with diabetes, should also receive pyridoxine. Based on medical recommendations: WHO: Treatment of Tuberculosis Guidelines, 4th ed. (2010), essential first-line drugs."
+  },
+  "ru": {
+   "stem": "Пациент с сахарным диабетом начинает прием изониазида. Что добавить для снижения риска периферической нейропатии?",
+   "options": [
+    "Пиридоксин (витамин B6)",
+    "Фолиевую кислоту (витамин B9)",
+    "Аскорбиновую кислоту (витамин C)",
+    "Фитоменадион (витамин K)"
+   ],
+   "explanation": "Пациентам группы риска, включая диабет, дополнительно назначают пиридоксин. По клиническим рекомендациям: WHO: Treatment of Tuberculosis Guidelines, 4th ed. (2010), essential first-line drugs."
+  }
+ },
+ {
+  "concept": "tb-sputum-days",
+  "subject": "infectious-diseases",
+  "topic": "tuberculosis",
+  "difficulty": 2,
+  "skill": "Order bacteriological confirmation",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%82%D1%83%D0%B1%D0%B5%D1%80%D0%BA%D1%83%D0%BB%D0%B5%D0%B7-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2025/19147",
+    "region": "Russia",
+    "version": "КР РФ 2025",
+    "section": "Diagnosis",
+    "evidence": "молекулярно-биологические, микробиологические (культуральное) и микроскопические методы исследования в течение 2-3 последовательных дней"
+   }
+  ],
+  "en": {
+   "stem": "Pulmonary tuberculosis is suspected. How should sputum be investigated?",
+   "options": [
+    "Culture alone, started after two months of trial therapy",
+    "Microscopy of a single sample, repeated only after one year",
+    "Cytology of one sample with no test for mycobacteria",
+    "Molecular test, culture and microscopy on 2-3 consecutive days"
+   ],
+   "explanation": "Molecular, culture and microscopy methods are used over 2-3 consecutive days. Based on medical recommendations: Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Подозревается туберкулез легких. Как исследовать мокроту?",
+   "options": [
+    "Только посев после двух месяцев пробной терапии",
+    "Микроскопия одной пробы с повторением только через год",
+    "Цитология одной пробы без поиска микобактерий",
+    "Молекулярный тест, посев и микроскопия 2-3 дня подряд"
+   ],
+   "explanation": "Молекулярно-биологические, культуральные и микроскопические методы в течение 2-3 последовательных дней. По клиническим рекомендациям: Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "tb-transmission",
+  "subject": "infectious-diseases",
+  "topic": "tuberculosis",
+  "difficulty": 1,
+  "skill": "Identify the route of transmission",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%82%D1%83%D0%B1%D0%B5%D1%80%D0%BA%D1%83%D0%BB%D0%B5%D0%B7-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2025/19147",
+    "region": "Russia",
+    "version": "КР РФ 2025",
+    "section": "Pathogenesis",
+    "evidence": "основным механизмом передачи которой является аэрогенный"
+   }
+  ],
+  "en": {
+   "stem": "What is the main route by which tuberculosis spreads?",
+   "options": [
+    "Bites of blood-feeding insects",
+    "Faecal-oral, through contaminated water",
+    "Airborne, by inhaling infected droplets",
+    "Sexual contact with an infected partner"
+   ],
+   "explanation": "Transmission is mainly aerogenic. Based on medical recommendations: Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какой основной путь передачи туберкулеза?",
+   "options": [
+    "Трансмиссивный, при укусах кровососущих насекомых",
+    "Фекально-оральный, через загрязненную воду",
+    "Аэрогенный, при вдыхании инфицированных капель",
+    "Половой, при контакте с инфицированным партнером"
+   ],
+   "explanation": "Основной механизм передачи аэрогенный. По клиническим рекомендациям: Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "tb-infiltrative-form",
+  "subject": "infectious-diseases",
+  "topic": "tuberculosis",
+  "difficulty": 2,
+  "skill": "Classify pulmonary tuberculosis",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%82%D1%83%D0%B1%D0%B5%D1%80%D0%BA%D1%83%D0%BB%D0%B5%D0%B7-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2025/19147",
+    "region": "Russia",
+    "version": "КР РФ 2025",
+    "section": "Classification",
+    "evidence": "инфильтративный туберкулез легких (характеризуется наличием воспалительных фокусов в легких более 1,0 см в диаметре"
+   }
+  ],
+  "en": {
+   "stem": "Imaging shows exudative inflammatory foci larger than 1 cm with caseous necrosis in one lobe. Which clinical form is this?",
+   "options": [
+    "Latent tuberculosis infection",
+    "Infiltrative tuberculosis",
+    "Focal tuberculosis",
+    "Miliary sarcoidosis"
+   ],
+   "explanation": "Infiltrative tuberculosis has inflammatory foci over 1 cm; focal disease is limited to small foci. Based on medical recommendations: Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "На снимке воспалительные фокусы более 1 см преимущественно экссудативного характера с казеозным некрозом в одной доле. Какая это клиническая форма?",
+   "options": [
+    "Латентная туберкулезная инфекция",
+    "Инфильтративный туберкулез",
+    "Очаговый туберкулез",
+    "Милиарный саркоидоз"
+   ],
+   "explanation": "Инфильтративный туберкулез: фокусы более 1,0 см; очаговый представлен мелкими очагами. По клиническим рекомендациям: Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "tb-diagnosis-wording",
+  "subject": "infectious-diseases",
+  "topic": "tuberculosis",
+  "difficulty": 3,
+  "skill": "Write a tuberculosis diagnosis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%82%D1%83%D0%B1%D0%B5%D1%80%D0%BA%D1%83%D0%BB%D0%B5%D0%B7-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2025/19147",
+    "region": "Russia",
+    "version": "КР РФ 2025",
+    "section": "Diagnosis formulation",
+    "evidence": "локализация, фаза, бактериовыделение (с указанием лекарственной чувствительности МБТ), осложнение (если имеется)"
+   }
+  ],
+  "en": {
+   "stem": "Which wording of a tuberculosis diagnosis is complete?",
+   "options": [
+    "Infiltrative TB of the right upper lobe, breakdown phase, MBT+, drug susceptible",
+    "Tuberculosis of the lungs, probably active, treatment to be decided later",
+    "Right upper lobe shadow with cough and fever for several weeks",
+    "Positive skin test in an adult, needs antituberculosis drugs"
+   ],
+   "explanation": "State the clinical form, site, phase, bacillary excretion with drug susceptibility and complications. Based on medical recommendations: Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какая формулировка диагноза туберкулеза является полной?",
+   "options": [
+    "Инфильтративный туберкулез верхней доли правого легкого, фаза распада, МБТ+, чувствительность сохранена",
+    "Туберкулез легких, вероятно активный, лечение будет определено позже по результатам",
+    "Затемнение в верхней доле справа с кашлем и лихорадкой в течение нескольких недель",
+    "Положительная кожная проба у взрослого, нуждается в противотуберкулезных препаратах"
+   ],
+   "explanation": "Указывают клиническую форму, локализацию, фазу, бактериовыделение с чувствительностью и осложнения. По клиническим рекомендациям: Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ }
+]

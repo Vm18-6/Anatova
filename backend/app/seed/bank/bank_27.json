@@ -1,0 +1,289 @@
+[
+ {
+  "concept": "hiv-art-all",
+  "subject": "infectious-diseases",
+  "topic": "hiv",
+  "difficulty": 1,
+  "skill": "Start antiretroviral therapy",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B2%D0%B8%D1%87-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D0%BF-%D1%80%D1%84-2024/18103",
+    "region": "Russia",
+    "version": "КР РФ 2024",
+    "section": "Recommendation",
+    "evidence": "проводить АРТ всем пациентам с ВИЧ-инфекцией"
+   }
+  ],
+  "en": {
+   "stem": "A newly diagnosed adult with HIV feels well and has a CD4 count of 600 cells per microlitre. What is advised?",
+   "options": [
+    "Wait until the CD4 count falls below 200",
+    "Start antiretroviral therapy now",
+    "Treat only if an infection appears",
+    "Repeat the tests in a year without drugs"
+   ],
+   "explanation": "Antiretroviral therapy is recommended for everyone with HIV regardless of CD4 count and viral load. Based on medical recommendations: Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У взрослого впервые выявлена ВИЧ-инфекция, самочувствие хорошее, CD4 600 кл/мкл. Что рекомендуется?",
+   "options": [
+    "Ждать снижения CD4 менее 200",
+    "Начать АРТ сейчас",
+    "Лечить только при появлении инфекции",
+    "Повторить анализы через год без лечения"
+   ],
+   "explanation": "АРТ показана всем пациентам с ВИЧ-инфекцией независимо от CD4 и вирусной нагрузки. По клиническим рекомендациям: Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "hiv-first-line",
+  "subject": "infectious-diseases",
+  "topic": "hiv",
+  "difficulty": 2,
+  "skill": "Choose a first-line regimen",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B2%D0%B8%D1%87-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D0%BF-%D1%80%D1%84-2024/18103",
+    "region": "Russia",
+    "version": "КР РФ 2024",
+    "section": "Recommendation",
+    "evidence": "тенофовир** в сочетании с эмтрицитабином** в т.ч. в составе ФКД (TDF/FTC) плюс долутегравир**"
+   }
+  ],
+  "en": {
+   "stem": "Which combination is a preferred first-line antiretroviral regimen for an adult?",
+   "options": [
+    "Tenofovir, emtricitabine and dolutegravir",
+    "Zidovudine alone as a single drug",
+    "Aciclovir, lamivudine and rifampicin",
+    "Two integrase inhibitors and fluconazole"
+   ],
+   "explanation": "Tenofovir with emtricitabine or lamivudine plus dolutegravir is a preferred first-line regimen. Based on medical recommendations: Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какая комбинация является предпочтительной схемой АРТ первого ряда у взрослого?",
+   "options": [
+    "Тенофовир, эмтрицитабин и долутегравир",
+    "Монотерапия зидовудином без других АРВП",
+    "Ацикловир, ламивудин и рифампицин",
+    "Два ингибитора интегразы и флуконазол"
+   ],
+   "explanation": "Тенофовир с эмтрицитабином или ламивудином плюс долутегравир относятся к предпочтительным схемам. По клиническим рекомендациям: Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "hiv-dtg-rifampicin",
+  "subject": "infectious-diseases",
+  "topic": "hiv",
+  "difficulty": 3,
+  "skill": "Adjust dolutegravir with rifampicin",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B2%D0%B8%D1%87-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D0%BF-%D1%80%D1%84-2024/18103",
+    "region": "Russia",
+    "version": "КР РФ 2024",
+    "section": "Recommendation",
+    "evidence": "требуется увеличение дозы долутегравира** в дозе 50 мг 2 раза в день при совместном применении с рифампицином**"
+   }
+  ],
+  "en": {
+   "stem": "A patient on tenofovir, lamivudine and dolutegravir starts tuberculosis treatment containing rifampicin. What change is needed?",
+   "options": [
+    "Stop all antiretrovirals for six months",
+    "Keep the doses and add ritonavir alone",
+    "Halve the daily dolutegravir dose",
+    "Give dolutegravir 50 mg twice daily"
+   ],
+   "explanation": "Rifampicin requires the dolutegravir dose to be increased to 50 mg twice daily. Based on medical recommendations: Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Пациент получает тенофовир, ламивудин и долутегравир и начинает лечение туберкулеза с рифампицином. Что изменить?",
+   "options": [
+    "Отменить все АРВП на шесть месяцев",
+    "Оставить дозы и добавить только ритонавир",
+    "Уменьшить суточную дозу долутегравира вдвое",
+    "Долутегравир 50 мг 2 раза в день"
+   ],
+   "explanation": "При совместном применении с рифампицином дозу долутегравира увеличивают до 50 мг 2 раза в день. По клиническим рекомендациям: Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "hiv-cotrimoxazole",
+  "subject": "infectious-diseases",
+  "topic": "hiv",
+  "difficulty": 2,
+  "skill": "Give opportunistic infection prophylaxis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B2%D0%B8%D1%87-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D0%BF-%D1%80%D1%84-2024/18103",
+    "region": "Russia",
+    "version": "КР РФ 2024",
+    "section": "Recommendation",
+    "evidence": "Профилактика (при уровне CD4 <200 кл/мкл) - #ко-тримоксазол [Сульфаметоксазол+Триметоприм]** 80/400 мг 1 раз в сутки ежедневно"
+   }
+  ],
+  "en": {
+   "stem": "An adult with HIV has a CD4 count of 120 cells per microlitre and no current opportunistic infection. Which drug is used for primary prophylaxis?",
+   "options": [
+    "Amoxicillin",
+    "Valganciclovir",
+    "Co-trimoxazole",
+    "Oral vancomycin"
+   ],
+   "explanation": "With CD4 below 200, co-trimoxazole prophylaxis is recommended. Based on medical recommendations: Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У взрослого с ВИЧ CD4 120 кл/мкл, активных оппортунистических инфекций нет. Какой препарат применяют для первичной профилактики?",
+   "options": [
+    "Амоксициллин",
+    "Валганцикловир",
+    "Ко-тримоксазол",
+    "Ванкомицин внутрь"
+   ],
+   "explanation": "При CD4 менее 200 кл/мкл назначают профилактику ко-тримоксазолом. По клиническим рекомендациям: Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "hiv-target-cell",
+  "subject": "infectious-diseases",
+  "topic": "hiv",
+  "difficulty": 1,
+  "skill": "Explain HIV cell entry",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B2%D0%B8%D1%87-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D0%BF-%D1%80%D1%84-2024/18103",
+    "region": "Russia",
+    "version": "КР РФ 2024",
+    "section": "Pathogenesis",
+    "evidence": "путем связывания его гликопротеидов с молекулой CD4 и хемокиновыми рецепторами"
+   }
+  ],
+  "en": {
+   "stem": "To which molecule on target cells does HIV bind, together with chemokine receptors, to enter?",
+   "options": [
+    "CD19",
+    "CD4",
+    "CD56",
+    "CD8"
+   ],
+   "explanation": "HIV glycoproteins bind the CD4 molecule and chemokine receptors. Based on medical recommendations: Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "С какой молекулой клетки-мишени, наряду с хемокиновыми рецепторами, связывается ВИЧ для проникновения?",
+   "options": [
+    "CD19",
+    "CD4",
+    "CD56",
+    "CD8"
+   ],
+   "explanation": "Гликопротеиды ВИЧ связываются с молекулой CD4 и хемокиновыми рецепторами. По клиническим рекомендациям: Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "hiv-diagnosis-wording",
+  "subject": "infectious-diseases",
+  "topic": "hiv",
+  "difficulty": 3,
+  "skill": "Write an HIV diagnosis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B2%D0%B8%D1%87-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D0%BF-%D1%80%D1%84-2024/18103",
+    "region": "Russia",
+    "version": "КР РФ 2024",
+    "section": "Diagnosis formulation",
+    "evidence": "При формулировке диагноза констатируют наличие ВИЧ инфекции, указывают стадию и фазу заболевания"
+   }
+  ],
+  "en": {
+   "stem": "Which items must a clinical HIV diagnosis state besides the presence of infection?",
+   "options": [
+    "The clinical stage and the phase",
+    "The route of infection and partner name",
+    "The CD4 test laboratory and its price",
+    "The first symptom and date of admission"
+   ],
+   "explanation": "The diagnosis states HIV infection, its stage and phase, and the secondary disease that set the stage. Based on medical recommendations: Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Что, помимо наличия инфекции, обязательно указывают в клиническом диагнозе ВИЧ-инфекции?",
+   "options": [
+    "Стадию и фазу заболевания",
+    "Путь заражения и имя партнера",
+    "Лабораторию и стоимость анализа CD4",
+    "Первый симптом и дату поступления"
+   ],
+   "explanation": "Указывают стадию и фазу заболевания, а также вторичное заболевание, определившее стадию. По клиническим рекомендациям: Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "hiv-monitor-baseline",
+  "subject": "infectious-diseases",
+  "topic": "hiv",
+  "difficulty": 1,
+  "skill": "Order baseline HIV tests",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B2%D0%B8%D1%87-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D0%BF-%D1%80%D1%84-2024/18103",
+    "region": "Russia",
+    "version": "КР РФ 2024",
+    "section": "Diagnosis",
+    "evidence": "Количественное определение РНК ВИЧ-1 в плазме крови методом ПЦР"
+   }
+  ],
+  "en": {
+   "stem": "Which pair of tests shows the degree of immune damage and the level of viral replication at registration?",
+   "options": [
+    "Antinuclear antibodies and complement",
+    "Blood culture and serum procalcitonin",
+    "ESR and serum C-reactive protein",
+    "CD4 count and plasma HIV-1 RNA"
+   ],
+   "explanation": "CD4 count measures immunosuppression and plasma HIV-1 RNA measures viral load. Based on medical recommendations: Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какая пара исследований при постановке на учет показывает степень иммунодефицита и активность репликации вируса?",
+   "options": [
+    "Антинуклеарные антитела и комплемент",
+    "Посев крови и прокальцитонин сыворотки",
+    "СОЭ и С-реактивный белок сыворотки",
+    "CD4-лимфоциты и РНК ВИЧ-1 в плазме"
+   ],
+   "explanation": "CD4 отражает иммуносупрессию, РНК ВИЧ-1 отражает вирусную нагрузку. По клиническим рекомендациям: Минздрав России: ВИЧ-инфекция у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ }
+]
