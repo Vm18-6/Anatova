@@ -1,0 +1,207 @@
+[
+ {
+  "concept": "uti-cystitis-fosfomycin",
+  "subject": "urology",
+  "topic": "urinary-tract-infection",
+  "difficulty": 1,
+  "skill": "Choose first-line therapy for cystitis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Цистит у женщин. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%86%D0%B8%D1%81%D1%82%D0%B8%D1%82-%D1%83-%D0%B6%D0%B5%D0%BD%D1%89%D0%B8%D0%BD-%D0%BA%D1%80-%D1%80%D1%84-2024/18287",
+    "region": "Russia",
+    "version": "КР РФ 2024",
+    "section": "Recommendation",
+    "evidence": "назначение препарата первого выбора: фосфомицина** в дозе 3г однократно, курс лечения 1 день"
+   }
+  ],
+  "en": {
+   "stem": "A healthy 26-year-old woman has dysuria and frequency without fever. Which first-line antibiotic regimen is recommended?",
+   "options": [
+    "Meropenem 1 g three times daily",
+    "Fosfomycin 3 g as a single dose",
+    "Metronidazole 500 mg for a month",
+    "Amikacin 1 g daily for two weeks"
+   ],
+   "explanation": "Fosfomycin 3 g once is a first-choice treatment for acute uncomplicated cystitis. Based on medical recommendations: Минздрав России: Цистит у женщин. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У здоровой женщины 26 лет дизурия и учащенное мочеиспускание без лихорадки. Какой режим первой линии рекомендован?",
+   "options": [
+    "Меропенем 1 г три раза в сутки",
+    "Фосфомицин 3 г однократно",
+    "Метронидазол 500 мг в течение месяца",
+    "Амикацин 1 г в сутки две недели"
+   ],
+   "explanation": "Фосфомицин 3 г однократно — препарат первого выбора при остром неосложненном цистите. По клиническим рекомендациям: Минздрав России: Цистит у женщин. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "uti-pyelo-cipro",
+  "subject": "urology",
+  "topic": "urinary-tract-infection",
+  "difficulty": 2,
+  "skill": "Treat mild pyelonephritis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Острый пиелонефрит у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%BF%D0%B8%D0%B5%D0%BB%D0%BE%D0%BD%D0%B5%D1%84%D1%80%D0%B8%D1%82-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2024/18505",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "Ципрофлоксацин** 500 мг 2 р/сут 7–10"
+   }
+  ],
+  "en": {
+   "stem": "A woman has non-severe uncomplicated pyelonephritis and the organism is likely susceptible. Which oral course is listed?",
+   "options": [
+    "Ciprofloxacin 500 mg twice daily for 7-10 days",
+    "Fosfomycin 3 g once with no follow-up",
+    "Nitrofurantoin 50 mg at night for 2 days",
+    "Ciprofloxacin 500 mg once only"
+   ],
+   "explanation": "Ciprofloxacin 500 mg twice daily for 7-10 days is listed for non-severe pyelonephritis. Based on medical recommendations: Минздрав России: Острый пиелонефрит у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У женщины нетяжелый неосложненный пиелонефрит, возбудитель вероятно чувствителен. Какой пероральный курс указан в рекомендациях?",
+   "options": [
+    "Ципрофлоксацин 500 мг 2 раза в сутки 7–10 дней",
+    "Фосфомицин 3 г однократно без контроля",
+    "Нитрофурантоин 50 мг на ночь 2 дня",
+    "Ципрофлоксацин 500 мг один раз"
+   ],
+   "explanation": "При нетяжелом пиелонефрите: ципрофлоксацин 500 мг 2 раза в сутки 7–10 дней. По клиническим рекомендациям: Минздрав России: Острый пиелонефрит у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "uti-ecoli",
+  "subject": "urology",
+  "topic": "urinary-tract-infection",
+  "difficulty": 1,
+  "skill": "Name the usual uropathogen",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Острый пиелонефрит у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%BF%D0%B8%D0%B5%D0%BB%D0%BE%D0%BD%D0%B5%D1%84%D1%80%D0%B8%D1%82-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2024/18505",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Aetiology",
+    "evidence": "Escherichia coli (75 – 95%), Staphylococcus saprophyticus (5-10%)"
+   }
+  ],
+  "en": {
+   "stem": "Which organism causes most uncomplicated pyelonephritis?",
+   "options": [
+    "Streptococcus pneumoniae",
+    "Pseudomonas aeruginosa",
+    "Candida albicans",
+    "Escherichia coli"
+   ],
+   "explanation": "Escherichia coli accounts for 75-95 percent of uncomplicated cases. Based on medical recommendations: Минздрав России: Острый пиелонефрит у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какой возбудитель вызывает большинство случаев неосложненного пиелонефрита?",
+   "options": [
+    "Streptococcus pneumoniae",
+    "Pseudomonas aeruginosa",
+    "Candida albicans",
+    "Escherichia coli"
+   ],
+   "explanation": "На Escherichia coli приходится 75–95% неосложненных случаев. По клиническим рекомендациям: Минздрав России: Острый пиелонефрит у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "uti-complicated-definition",
+  "subject": "urology",
+  "topic": "urinary-tract-infection",
+  "difficulty": 2,
+  "skill": "Recognise complicated pyelonephritis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Острый пиелонефрит у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%BF%D0%B8%D0%B5%D0%BB%D0%BE%D0%BD%D0%B5%D1%84%D1%80%D0%B8%D1%82-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2024/18505",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Classification",
+    "evidence": "вторичный острый пиелонефрит (осложненный), возникающий на фоне заболеваний, нарушающих пассаж мочи"
+   }
+  ],
+  "en": {
+   "stem": "Which patient has complicated (secondary) pyelonephritis?",
+   "options": [
+    "Dysuria for one day without fever or flank pain",
+    "Fever and flank pain with a normal urinary tract",
+    "Fever and flank pain with an obstructing ureteric stone",
+    "Bacteria in the urine with no symptoms at all"
+   ],
+   "explanation": "Pyelonephritis on a background of impaired urine flow, such as stones or anomalies, is complicated. Based on medical recommendations: Минздрав России: Острый пиелонефрит у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У какого пациента пиелонефрит является осложненным (вторичным)?",
+   "options": [
+    "Дизурия один день без лихорадки и боли в пояснице",
+    "Лихорадка и боль в боку при нормальных мочевых путях",
+    "Лихорадка и боль в боку при камне, блокирующем мочеточник",
+    "Бактерии в моче при полном отсутствии симптомов"
+   ],
+   "explanation": "Пиелонефрит на фоне нарушения оттока мочи (камни, аномалии) является осложненным. По клиническим рекомендациям: Минздрав России: Острый пиелонефрит у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "uti-count-cystitis",
+  "subject": "urology",
+  "topic": "urinary-tract-infection",
+  "difficulty": 3,
+  "skill": "Interpret a urine culture",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Цистит у женщин. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%86%D0%B8%D1%81%D1%82%D0%B8%D1%82-%D1%83-%D0%B6%D0%B5%D0%BD%D1%89%D0%B8%D0%BD-%D0%BA%D1%80-%D1%80%D1%84-2024/18287",
+    "region": "Russia",
+    "version": "КР РФ 2024",
+    "section": "Diagnosis",
+    "evidence": "микробное число 102 - 103 КОЕ/мл может быть приемлемым, если выделена монокультура"
+   }
+  ],
+  "en": {
+   "stem": "A woman with typical cystitis symptoms grows a single organism at 1,000 CFU/mL. How should this be read?",
+   "options": [
+    "It excludes infection because it is below 100,000",
+    "It can be accepted as significant in this setting",
+    "It means the sample must be contaminated",
+    "It shows that pyelonephritis is certain"
+   ],
+   "explanation": "With typical symptoms, 100 to 1,000 CFU/mL of a single organism can be acceptable. Based on medical recommendations: Минздрав России: Цистит у женщин. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У женщины с типичными симптомами цистита в посеве монокультура 1000 КОЕ/мл. Как это расценить?",
+   "options": [
+    "Исключает инфекцию, так как меньше 100 000",
+    "Может считаться значимым при такой клинике",
+    "Означает, что проба обязательно загрязнена",
+    "Показывает, что это точно пиелонефрит"
+   ],
+   "explanation": "При типичных симптомах число 10^2–10^3 КОЕ/мл монокультуры может быть приемлемым. По клиническим рекомендациям: Минздрав России: Цистит у женщин. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ }
+]

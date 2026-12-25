@@ -1,0 +1,130 @@
+{
+ "subject": "urology",
+ "topic": "urinary-tract-infection",
+ "sources": {
+  "p": {
+   "title": "Минздрав России: Острый пиелонефрит у взрослых. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%BF%D0%B8%D0%B5%D0%BB%D0%BE%D0%BD%D0%B5%D1%84%D1%80%D0%B8%D1%82-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2024/18505",
+   "region": "Russia",
+   "version": "КР РФ"
+  },
+  "c": {
+   "title": "Минздрав России: Цистит у женщин. Клинические рекомендации 2024 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%86%D0%B8%D1%81%D1%82%D0%B8%D1%82-%D1%83-%D0%B6%D0%B5%D0%BD%D1%89%D0%B8%D0%BD-%D0%BA%D1%80-%D1%80%D1%84-2024/18287",
+   "region": "Russia",
+   "version": "КР РФ 2024"
+  }
+ },
+ "evidence": [
+  {
+   "source": "c",
+   "quote": "Цистит — это инфекционно-воспалительный процесс в стенке мочевого пузыря"
+  },
+  {
+   "source": "p",
+   "quote": "Острый пиелонефрит — это острый неспецифический инфекционно-воспалительный процесс"
+  },
+  {
+   "source": "p",
+   "quote": "вторичный острый пиелонефрит (осложненный), возникающий на фоне заболеваний, нарушающих пассаж мочи"
+  },
+  {
+   "source": "p",
+   "quote": "Escherichia coli (75 – 95%), Staphylococcus saprophyticus (5-10%)"
+  },
+  {
+   "source": "p",
+   "quote": "Бактериурию более 10×4 КОЕ/мл при остром пиелонефрите рекомендуется считать клинически значимой"
+  },
+  {
+   "source": "c",
+   "quote": "микробное число 102 - 103 КОЕ/мл может быть приемлемым, если выделена монокультура"
+  },
+  {
+   "source": "c",
+   "quote": "назначение препарата первого выбора: фосфомицина** в дозе 3г однократно, курс лечения 1 день"
+  },
+  {
+   "source": "c",
+   "quote": "назначение цефиксима в дозе 400мг в сутки в течение 5 дней"
+  },
+  {
+   "source": "c",
+   "quote": "назначение фуразидина или нитрофурантоина в дозах, соответствующих инструкции"
+  },
+  {
+   "source": "p",
+   "quote": "Ципрофлоксацин** 500 мг 2 р/сут 7–10"
+  },
+  {
+   "source": "p",
+   "quote": "Цефтриаксон** В/в, в/м 1–2 г 2 р/сут"
+  }
+ ],
+ "en": {
+  "title": "Urinary tract infection: cystitis and acute pyelonephritis",
+  "definition": [
+   "Cystitis: infectious inflammation of the bladder wall. Acute pyelonephritis: acute non-specific infection of the renal pelvis, calyces and parenchyma."
+  ],
+  "classification": [
+   "Level: lower (cystitis) or upper (pyelonephritis).",
+   "Uncomplicated (normal urinary tract) or complicated (obstruction, stones, anomalies, pregnancy and other factors). This decides the antibiotic and its length.",
+   "Course: acute or recurrent."
+  ],
+  "causes": [
+   "Escherichia coli causes most uncomplicated cases; Staphylococcus saprophyticus, Klebsiella and Proteus less often."
+  ],
+  "mechanism": [
+   "Usually ascending infection from the perineum; haematogenous spread is possible, and obstruction favours it."
+  ],
+  "diagnosis": [
+   "Cystitis: dysuria, frequency, urgency, suprapubic pain, no fever.",
+   "Pyelonephritis: fever, rigors, flank pain, nausea, often with bladder symptoms.",
+   "Urinalysis; urine culture for pyelonephritis, complicated or recurrent disease. Above 10^4 CFU/mL is significant in pyelonephritis; 10^2-10^3 of one organism can be enough in typical cystitis. Ultrasound to exclude obstruction."
+  ],
+  "writing": [
+   "State: acute or recurrent, cystitis or pyelonephritis, side, complicated or uncomplicated (with the factor), severity.",
+   "Example: Acute uncomplicated right-sided pyelonephritis."
+  ],
+  "treatment": [
+   "Acute uncomplicated cystitis in women: fosfomycin 3 g as a single dose. Alternatives: furazidin or nitrofurantoin at label doses.",
+   "Cefixime 400 mg a day for 5 days when first-line drugs cannot be used.",
+   "Non-severe uncomplicated pyelonephritis: ciprofloxacin 500 mg 2 times a day for 7-10 days, after checking local resistance and fluoroquinolone safety.",
+   "Severe or complicated: intravenous therapy, for example ceftriaxone 1-2 g 2 times a day, length and drug adjusted to culture.",
+   "Relieve obstruction urgently. Do not treat asymptomatic bacteriuria in most non-pregnant adults."
+  ]
+ },
+ "ru": {
+  "title": "Инфекция мочевых путей: цистит и острый пиелонефрит",
+  "definition": [
+   "Цистит: инфекционное воспаление стенки мочевого пузыря. Острый пиелонефрит: острое неспецифическое инфекционное воспаление чашечно-лоханочной системы и паренхимы почки."
+  ],
+  "classification": [
+   "Уровень: нижние (цистит) или верхние пути (пиелонефрит).",
+   "Неосложненный (без нарушений мочевых путей) или осложненный (обструкция, камни, аномалии, беременность и другое). Это определяет антибиотик и длительность.",
+   "Течение: острое или рецидивирующее."
+  ],
+  "causes": [
+   "Большинство неосложненных случаев вызывает Escherichia coli; реже Staphylococcus saprophyticus, Klebsiella, Proteus."
+  ],
+  "mechanism": [
+   "Обычно восходящая инфекция; возможен гематогенный путь, обструкция способствует ему."
+  ],
+  "diagnosis": [
+   "Цистит: дизурия, учащение, ургентность, боль над лоном, без лихорадки.",
+   "Пиелонефрит: лихорадка, озноб, боль в пояснице, тошнота, часто с дизурией.",
+   "Общий анализ мочи; посев при пиелонефрите, осложненной или рецидивирующей инфекции. При пиелонефрите значимо более 10^4 КОЕ/мл; при типичном цистите достаточно 10^2-10^3 монокультуры. УЗИ для исключения обструкции."
+  ],
+  "writing": [
+   "Указать: острый или рецидивирующий, цистит или пиелонефрит, сторону, осложненный или нет (с фактором), тяжесть.",
+   "Пример: Острый неосложненный правосторонний пиелонефрит."
+  ],
+  "treatment": [
+   "Острый неосложненный цистит у женщин: фосфомицин 3 г однократно. Альтернатива: фуразидин или нитрофурантоин по инструкции.",
+   "Цефиксим 400 мг в сутки 5 дней, если препараты первой линии невозможны.",
+   "Нетяжелый неосложненный пиелонефрит: ципрофлоксацин 500 мг 2 раза в сутки 7-10 дней с учетом местной резистентности и безопасности фторхинолонов.",
+   "Тяжелый или осложненный: внутривенно, например цефтриаксон 1-2 г 2 раза в сутки, с коррекцией препарата и сроков по посеву.",
+   "Обструкцию устранить срочно. Бессимптомную бактериурию у большинства небеременных взрослых не лечат."
+  ]
+ }
+}
