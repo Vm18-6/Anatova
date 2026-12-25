@@ -1,0 +1,205 @@
+[
+ {
+  "concept": "als-adrenaline-nonshockable",
+  "subject": "emergency-medicine",
+  "topic": "resuscitation",
+  "difficulty": 1,
+  "skill": "Time adrenaline in non-shockable arrest",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Resuscitation Council UK: Adult advanced life support Guidelines 2025",
+    "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+    "region": "UK",
+    "version": "RCUK 2025",
+    "section": "ALS",
+    "evidence": "Give adrenaline 1 mg as soon as possible for adult patients in cardiac arrest with a non-shockable rhythm."
+   }
+  ],
+  "en": {
+   "stem": "A man in cardiac arrest shows asystole on the monitor. When should the first 1 mg of adrenaline be given?",
+   "options": [
+    "Only after intubation",
+    "As soon as possible",
+    "After 10 minutes of CPR",
+    "After the third shock"
+   ],
+   "explanation": "In non-shockable rhythms adrenaline is given as soon as possible. Based on medical recommendations: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  },
+  "ru": {
+   "stem": "У мужчины с остановкой кровообращения на мониторе асистолия. Когда ввести первые 1 мг эпинефрина?",
+   "options": [
+    "Только после интубации",
+    "Как можно раньше",
+    "Через 10 минут СЛР",
+    "После третьего разряда"
+   ],
+   "explanation": "При нешоковых ритмах эпинефрин вводят как можно раньше. По клиническим рекомендациям: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  }
+ },
+ {
+  "concept": "als-adrenaline-shockable",
+  "subject": "emergency-medicine",
+  "topic": "resuscitation",
+  "difficulty": 2,
+  "skill": "Time adrenaline in shockable arrest",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Resuscitation Council UK: Adult advanced life support Guidelines 2025",
+    "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+    "region": "UK",
+    "version": "RCUK 2025",
+    "section": "ALS",
+    "evidence": "Give adrenaline 1 mg after the third shock for adult patients in cardiac arrest with a shockable rhythm."
+   }
+  ],
+  "en": {
+   "stem": "A woman has ventricular fibrillation. According to the advanced life support algorithm, when is the first dose of adrenaline due?",
+   "options": [
+    "After the third shock",
+    "Before the first shock",
+    "Immediately after the first shock",
+    "Only if she develops asystole"
+   ],
+   "explanation": "For shockable rhythms adrenaline 1 mg follows the third shock. Based on medical recommendations: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  },
+  "ru": {
+   "stem": "У женщины фибрилляция желудочков. Когда по алгоритму вводят первую дозу эпинефрина?",
+   "options": [
+    "После третьего разряда",
+    "До первого разряда",
+    "Сразу после первого разряда",
+    "Только при переходе в асистолию"
+   ],
+   "explanation": "При шоковых ритмах эпинефрин 1 мг вводят после третьего разряда. По клиническим рекомендациям: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  }
+ },
+ {
+  "concept": "als-amiodarone-first-dose",
+  "subject": "emergency-medicine",
+  "topic": "resuscitation",
+  "difficulty": 2,
+  "skill": "Dose amiodarone",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Resuscitation Council UK: Adult advanced life support Guidelines 2025",
+    "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+    "region": "UK",
+    "version": "RCUK 2025",
+    "section": "ALS",
+    "evidence": "Give amiodarone 300 mg IV for adult patients in cardiac arrest who are in VF/pVT after a total of three shocks have been given."
+   }
+  ],
+  "en": {
+   "stem": "Ventricular fibrillation persists after three shocks. Which antiarrhythmic dose is indicated?",
+   "options": [
+    "Atropine 3 mg IV",
+    "Adenosine 6 mg IV",
+    "Amiodarone 50 mg IV",
+    "Amiodarone 300 mg IV"
+   ],
+   "explanation": "Amiodarone 300 mg IV is given after three shocks, with 150 mg after five. Based on medical recommendations: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  },
+  "ru": {
+   "stem": "Фибрилляция желудочков сохраняется после трех разрядов. Какой антиаритмик и в какой дозе показан?",
+   "options": [
+    "Атропин 3 мг в/в",
+    "Аденозин 6 мг в/в",
+    "Амиодарон 50 мг в/в",
+    "Амиодарон 300 мг в/в"
+   ],
+   "explanation": "Амиодарон 300 мг в/в вводят после трех разрядов, еще 150 мг после пяти. По клиническим рекомендациям: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  }
+ },
+ {
+  "concept": "als-adrenaline-interval",
+  "subject": "emergency-medicine",
+  "topic": "resuscitation",
+  "difficulty": 1,
+  "skill": "Repeat adrenaline",
+  "exams": [],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Resuscitation Council UK: Adult advanced life support Guidelines 2025",
+    "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+    "region": "UK",
+    "version": "RCUK 2025",
+    "section": "ALS",
+    "evidence": "Repeat adrenaline 1 mg every 3-5 minutes whilst ALS continues."
+   }
+  ],
+  "en": {
+   "stem": "How often is adrenaline 1 mg repeated while advanced life support continues?",
+   "options": [
+    "Every 30 seconds",
+    "Once only",
+    "Every 3-5 minutes",
+    "Every 10-15 minutes"
+   ],
+   "explanation": "Adrenaline 1 mg is repeated every 3-5 minutes. Based on medical recommendations: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  },
+  "ru": {
+   "stem": "Как часто повторяют эпинефрин 1 мг во время расширенной реанимации?",
+   "options": [
+    "Каждые 30 секунд",
+    "Только однократно",
+    "Каждые 3-5 минут",
+    "Каждые 10-15 минут"
+   ],
+   "explanation": "Эпинефрин 1 мг повторяют каждые 3-5 минут. По клиническим рекомендациям: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  }
+ },
+ {
+  "concept": "als-capnography-tube",
+  "subject": "emergency-medicine",
+  "topic": "resuscitation",
+  "difficulty": 2,
+  "skill": "Confirm airway placement",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Resuscitation Council UK: Adult advanced life support Guidelines 2025",
+    "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+    "region": "UK",
+    "version": "RCUK 2025",
+    "section": "ALS",
+    "evidence": "Use waveform capnography to confirm correct tracheal tube placement during CPR."
+   }
+  ],
+  "en": {
+   "stem": "During CPR a patient is intubated. Which method is recommended to confirm correct tracheal tube placement?",
+   "options": [
+    "Chest X-ray before ventilating",
+    "Waveform capnography",
+    "Pulse oximetry",
+    "Misting of the tube alone"
+   ],
+   "explanation": "Waveform capnography confirms placement and monitors CPR quality. Based on medical recommendations: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  },
+  "ru": {
+   "stem": "Во время СЛР пациента интубировали. Какой метод рекомендован для подтверждения положения трубки?",
+   "options": [
+    "Рентгенография до начала вентиляции",
+    "Капнография с кривой",
+    "Пульсоксиметрия",
+    "Только запотевание трубки"
+   ],
+   "explanation": "Капнография подтверждает положение трубки и позволяет следить за качеством СЛР. По клиническим рекомендациям: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  }
+ }
+]

@@ -1,0 +1,140 @@
+{
+ "subject": "emergency-medicine",
+ "topic": "resuscitation",
+ "sources": {
+  "r": {
+   "title": "Resuscitation Council UK: Adult advanced life support Guidelines 2025",
+   "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+   "region": "UK",
+   "version": "RCUK 2025"
+  }
+ },
+ "evidence": [
+  {
+   "source": "r",
+   "quote": "High-quality chest compressions with minimal interruption and early defibrillation remain priorities."
+  },
+  {
+   "source": "r",
+   "quote": "Identify and treat reversible causes of cardiac arrest without delay."
+  },
+  {
+   "source": "r",
+   "quote": "Deliver shocks with minimal interruption to chest compressions and minimise the pre-shock and post-shock pause. This is achieved by continuing chest compressions during defibrillator charging, delivering defibrillation, aiming for an interruption in chest compressions of less than 5 s and then immediately resuming chest compressions."
+  },
+  {
+   "source": "r",
+   "quote": "Use single shocks followed by a 2-minute cycle of chest compressions."
+  },
+  {
+   "source": "r",
+   "quote": "For biphasic waveforms (rectilinear biphasic or truncated exponential biphasic, but not pulsed biphasic), defibrillation shock energy levels for the first shock should be at least 150 J."
+  },
+  {
+   "source": "r",
+   "quote": "Once a tracheal tube or an SGA has been inserted, ventilate the lungs at a rate of 10 min–1 and continue chest compressions without pausing during ventilations. With an SGA, if gas leakage results in inadequate ventilation, pause compressions for ventilation using a compression-ventilation ratio of 30:2."
+  },
+  {
+   "source": "r",
+   "quote": "Give adrenaline 1 mg as soon as possible for adult patients in cardiac arrest with a non-shockable rhythm."
+  },
+  {
+   "source": "r",
+   "quote": "Give adrenaline 1 mg after the third shock for adult patients in cardiac arrest with a shockable rhythm."
+  },
+  {
+   "source": "r",
+   "quote": "Repeat adrenaline 1 mg every 3-5 minutes whilst ALS continues."
+  },
+  {
+   "source": "r",
+   "quote": "Give amiodarone 300 mg IV for adult patients in cardiac arrest who are in VF/pVT after a total of three shocks have been given."
+  },
+  {
+   "source": "r",
+   "quote": "Give a further dose of amiodarone 150 mg IV for adult patients in cardiac arrest who are in VF/pVT after a total of five shocks have been given."
+  },
+  {
+   "source": "r",
+   "quote": "Lidocaine 100 mg IV may be used as an alternative if amiodarone is not available or a local decision has been made to use lidocaine instead of amiodarone. An additional bolus of lidocaine 50 mg can also be given after five defibrillation attempts."
+  },
+  {
+   "source": "r",
+   "quote": "Give fluids during CPR only if cardiac arrest is caused by hypovolaemia."
+  },
+  {
+   "source": "r",
+   "quote": "Use waveform capnography to confirm correct tracheal tube placement during CPR."
+  },
+  {
+   "source": "r",
+   "quote": "POCUS may help identify treatable causes of cardiac arrest, such as cardiac tamponade and tension pneumothorax."
+  }
+ ],
+ "en": {
+  "title": "Adult cardiac arrest: advanced life support",
+  "definition": [
+   "Cardiac arrest: the heart stops producing an effective circulation; the person is unresponsive and not breathing normally."
+  ],
+  "classification": [
+   "Shockable rhythms: ventricular fibrillation and pulseless ventricular tachycardia.",
+   "Non-shockable rhythms: asystole and pulseless electrical activity. The split decides the next step."
+  ],
+  "causes": [
+   "Coronary disease and primary arrhythmia are common.",
+   "Reversible causes: hypoxia, hypovolaemia, hypo/hyperkalaemia and other metabolic causes, hypothermia; thrombosis, tension pneumothorax, tamponade, toxins."
+  ],
+  "mechanism": [
+   "Loss of cardiac output stops oxygen delivery to brain and heart. Compressions give limited flow; early defibrillation can end a shockable rhythm."
+  ],
+  "diagnosis": [
+   "Unresponsive and abnormal breathing: call for help and start CPR. Read the rhythm on the monitor.",
+   "During CPR use waveform capnography and ultrasound (without long pauses) to look for reversible causes."
+  ],
+  "writing": [
+   "State cardiac arrest, initial rhythm, presumed cause, time and outcome.",
+   "Example: Cardiac arrest, ventricular fibrillation, due to acute anterior myocardial infarction. Return of spontaneous circulation after the third shock."
+  ],
+  "treatment": [
+   "High-quality compressions with minimal interruption; pause under 5 seconds for a shock.",
+   "Shockable: single shock (biphasic at least 150 J), then 2 minutes of CPR.",
+   "Adrenaline 1 mg: at once if non-shockable, after the third shock if shockable; repeat every 3-5 minutes.",
+   "Amiodarone 300 mg IV after 3 shocks and 150 mg after 5 shocks for VF/pulseless VT. Alternative: lidocaine 100 mg, then 50 mg.",
+   "With a tracheal tube or supraglottic airway: 10 breaths a minute with continuous compressions; capnography confirms tube placement.",
+   "Fluids only if the cause is hypovolaemia. Treat every reversible cause."
+  ]
+ },
+ "ru": {
+  "title": "Остановка кровообращения у взрослых: расширенная реанимация",
+  "definition": [
+   "Остановка кровообращения: сердце не обеспечивает эффективный кровоток; человек без сознания и не дышит нормально."
+  ],
+  "classification": [
+   "Ритмы, требующие разряда: фибрилляция желудочков и желудочковая тахикардия без пульса.",
+   "Ритмы без разряда: асистолия и электрическая активность без пульса. Это деление определяет следующий шаг."
+  ],
+  "causes": [
+   "Часто ишемическая болезнь сердца и первичные аритмии.",
+   "Обратимые причины: гипоксия, гиповолемия, гипо/гиперкалиемия и другие метаболические нарушения, гипотермия; тромбоз, напряженный пневмоторакс, тампонада, токсины."
+  ],
+  "mechanism": [
+   "Без сердечного выброса прекращается доставка кислорода мозгу и сердцу. Компрессии дают ограниченный кровоток; ранняя дефибрилляция может прервать шоковый ритм."
+  ],
+  "diagnosis": [
+   "Нет сознания и нормального дыхания: позвать помощь и начать СЛР. Оценить ритм на мониторе.",
+   "Во время СЛР капнография и УЗИ (без долгих пауз) помогают искать обратимые причины."
+  ],
+  "writing": [
+   "Указать остановку кровообращения, исходный ритм, предполагаемую причину, время и исход.",
+   "Пример: Остановка кровообращения по механизму фибрилляции желудочков на фоне острого переднего инфаркта миокарда. Восстановление кровообращения после третьего разряда."
+  ],
+  "treatment": [
+   "Качественные компрессии с минимальными перерывами; пауза для разряда менее 5 секунд.",
+   "Шоковый ритм: один разряд (бифазный не менее 150 Дж), затем 2 минуты СЛР.",
+   "Эпинефрин 1 мг: сразу при нешоковом ритме, после третьего разряда при шоковом; повторять каждые 3-5 минут.",
+   "Амиодарон 300 мг в/в после 3 разрядов и 150 мг после 5 при ФЖ/ЖТ без пульса. Альтернатива: лидокаин 100 мг, затем 50 мг.",
+   "При интубационной трубке или надгортанном воздуховоде: 10 вдохов в минуту при непрерывных компрессиях; положение трубки подтверждает капнография.",
+   "Инфузия только при гиповолемии. Лечить все обратимые причины."
+  ]
+ }
+}
