@@ -1,0 +1,248 @@
+[
+ {
+  "concept": "sepsis-definition",
+  "subject": "emergency-medicine",
+  "topic": "sepsis",
+  "difficulty": 1,
+  "skill": "Define sepsis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)",
+    "url": "https://sepsisforum.ru/upload/documents/CR%20Sepsis%2003062024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.1 Определение",
+    "evidence": "приводящая к остро возникающей органной дисфункции"
+   }
+  ],
+  "en": {
+   "stem": "Which feature turns an infection with a systemic inflammatory response into sepsis?",
+   "options": [
+    "Fever above 38 C",
+    "Acute organ dysfunction",
+    "A positive blood culture",
+    "A raised white cell count"
+   ],
+   "explanation": "Sepsis is defined by acute organ dysfunction caused by the response to infection. Based on medical recommendations: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  },
+  "ru": {
+   "stem": "Какой признак превращает инфекцию с системной воспалительной реакцией в сепсис?",
+   "options": [
+    "Лихорадка выше 38 С",
+    "Остро возникшая органная дисфункция",
+    "Положительный посев крови",
+    "Лейкоцитоз"
+   ],
+   "explanation": "Сепсис определяется остро возникающей органной дисфункцией из-за реакции на инфекцию. По клиническим рекомендациям: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  }
+ },
+ {
+  "concept": "sepsis-qsofa",
+  "subject": "emergency-medicine",
+  "topic": "sepsis",
+  "difficulty": 2,
+  "skill": "Screen with qSOFA",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)",
+    "url": "https://sepsisforum.ru/upload/documents/CR%20Sepsis%2003062024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Приложение Г.2 qSOFA",
+    "evidence": "ыхания ≥22 в минуту 2. Изменение сознания"
+   }
+  ],
+  "en": {
+   "stem": "A ward patient with a urinary infection is checked with qSOFA. Which set of findings scores the maximum?",
+   "options": [
+    "Respiratory rate 24, new confusion, systolic pressure 95",
+    "SpO2 92, glucose 12, CRP 150",
+    "Temperature 39, heart rate 120, white cells 18",
+    "Lactate 3, creatinine 160, platelets 90"
+   ],
+   "explanation": "qSOFA uses respiratory rate of 22 or more, altered consciousness and systolic pressure of 100 or lower. Based on medical recommendations: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  },
+  "ru": {
+   "stem": "Пациента отделения с мочевой инфекцией оценивают по qSOFA. Какой набор признаков дает максимальный балл?",
+   "options": [
+    "ЧДД 24, впервые спутанность, систолическое АД 95",
+    "SpO2 92, глюкоза 12, СРБ 150",
+    "Температура 39, ЧСС 120, лейкоциты 18",
+    "Лактат 3, креатинин 160, тромбоциты 90"
+   ],
+   "explanation": "qSOFA учитывает ЧДД 22 и более, изменение сознания и систолическое АД 100 и ниже. По клиническим рекомендациям: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  }
+ },
+ {
+  "concept": "sepsis-shock-criteria",
+  "subject": "emergency-medicine",
+  "topic": "sepsis",
+  "difficulty": 2,
+  "skill": "Recognise septic shock",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)",
+    "url": "https://sepsisforum.ru/upload/documents/CR%20Sepsis%2003062024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.1 Определение септического шока",
+    "evidence": "уровня лактата в артериальной крови более 2 ммоль/л"
+   }
+  ],
+  "en": {
+   "stem": "Which combination, despite adequate fluids, indicates septic shock?",
+   "options": [
+    "Heart rate above 90 and temperature above 38 C",
+    "White cells above 12 and a positive culture",
+    "Systolic pressure 115 mmHg and lactate 1 mmol/L",
+    "Vasopressor needed for mean pressure of 65 mmHg and lactate above 2 mmol/L"
+   ],
+   "explanation": "Septic shock: vasopressor to keep mean arterial pressure at least 65 mmHg with lactate above 2 mmol/L despite fluids. Based on medical recommendations: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  },
+  "ru": {
+   "stem": "Какое сочетание, несмотря на адекватную инфузию, указывает на септический шок?",
+   "options": [
+    "ЧСС выше 90 и температура выше 38 С",
+    "Лейкоциты выше 12 и положительный посев",
+    "Систолическое АД 115 и лактат 1 ммоль/л",
+    "Нужен вазопрессор для среднего АД 65 и лактат выше 2 ммоль/л"
+   ],
+   "explanation": "Септический шок: вазопрессор для среднего АД не ниже 65 мм рт. ст. и лактат выше 2 ммоль/л несмотря на инфузию. По клиническим рекомендациям: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  }
+ },
+ {
+  "concept": "sepsis-antibiotic-hour",
+  "subject": "emergency-medicine",
+  "topic": "sepsis",
+  "difficulty": 1,
+  "skill": "Time antimicrobials in shock",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)",
+    "url": "https://sepsisforum.ru/upload/documents/CR%20Sepsis%2003062024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.2 Антимикробная терапия",
+    "evidence": "предпочтительно в течение 1 часа после установления или предположения наличия сепсиса"
+   }
+  ],
+  "en": {
+   "stem": "A patient has suspected septic shock. When should antimicrobial therapy ideally be given?",
+   "options": [
+    "Within 24 hours",
+    "Within 6 hours",
+    "Within 1 hour",
+    "After culture results"
+   ],
+   "explanation": "In septic shock antimicrobials are given at once, preferably within 1 hour. Based on medical recommendations: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  },
+  "ru": {
+   "stem": "У пациента подозревается септический шок. Когда в идеале начать антимикробную терапию?",
+   "options": [
+    "В течение 24 часов",
+    "В течение 6 часов",
+    "В течение 1 часа",
+    "После результатов посева"
+   ],
+   "explanation": "При септическом шоке антимикробные препараты назначают неотложно, предпочтительно в течение 1 часа. По клиническим рекомендациям: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  }
+ },
+ {
+  "concept": "sepsis-fluid-type",
+  "subject": "emergency-medicine",
+  "topic": "sepsis",
+  "difficulty": 2,
+  "skill": "Choose resuscitation fluid",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)",
+    "url": "https://sepsisforum.ru/upload/documents/CR%20Sepsis%2003062024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.3 Инфузионная терапия",
+    "evidence": "отдавать приоритет сбалансированным растворам электролитов"
+   }
+  ],
+  "en": {
+   "stem": "Which fluid is preferred for initial volume therapy in sepsis?",
+   "options": [
+    "Hydroxyethyl starch",
+    "A balanced electrolyte solution",
+    "Gelatin solution",
+    "5% glucose"
+   ],
+   "explanation": "Balanced electrolyte solutions are preferred over 0.9% saline to avoid hyperchloraemic acidosis. Based on medical recommendations: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  },
+  "ru": {
+   "stem": "Какой раствор предпочтителен для начальной инфузионной терапии при сепсисе?",
+   "options": [
+    "Гидроксиэтилкрахмал",
+    "Сбалансированный электролитный раствор",
+    "Раствор желатина",
+    "5% глюкоза"
+   ],
+   "explanation": "Сбалансированные растворы предпочтительнее 0,9% NaCl, чтобы избежать гиперхлоремического ацидоза. По клиническим рекомендациям: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  }
+ },
+ {
+  "concept": "sepsis-hydrocortisone",
+  "subject": "emergency-medicine",
+  "topic": "sepsis",
+  "difficulty": 3,
+  "skill": "Add corticosteroid in shock",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)",
+    "url": "https://sepsisforum.ru/upload/documents/CR%20Sepsis%2003062024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.5 Глюкокортикостероиды",
+    "evidence": "#гидрокортизон** внутривенно в дозе 200 мг/сут. (по 50 мг каждые 6 ч или в виде непрерывной инфузии)"
+   }
+  ],
+  "en": {
+   "stem": "A patient in septic shock still needs a high dose of norepinephrine after fluids. Which adjunct is recommended?",
+   "options": [
+    "Hydrocortisone 200 mg a day",
+    "Dexamethasone 1 mg a day",
+    "Methylprednisolone 1 g pulses",
+    "No corticosteroid at any dose of vasopressor"
+   ],
+   "explanation": "With ongoing vasopressor need of 0.25 mcg/kg/min or more, hydrocortisone 200 mg a day is used. Based on medical recommendations: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  },
+  "ru": {
+   "stem": "У пациента с септическим шоком после инфузии сохраняется высокая потребность в норэпинефрине. Что добавить?",
+   "options": [
+    "Гидрокортизон 200 мг в сутки",
+    "Дексаметазон 1 мг в сутки",
+    "Пульсы метилпреднизолона по 1 г",
+    "Никаких ГКС при любой дозе вазопрессора"
+   ],
+   "explanation": "При потребности в вазопрессоре 0,25 мкг/кг/мин и выше применяют гидрокортизон 200 мг/сут. По клиническим рекомендациям: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  }
+ }
+]

@@ -1,0 +1,148 @@
+{
+ "subject": "emergency-medicine",
+ "topic": "sepsis",
+ "sources": {
+  "s": {
+   "title": "Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)",
+   "url": "https://sepsisforum.ru/upload/documents/CR%20Sepsis%2003062024.pdf",
+   "region": "RU",
+   "version": "Минздрав России (2024)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "s",
+   "quote": "приводящая к остро возникающей органной дисфункции"
+  },
+  {
+   "source": "s",
+   "quote": "Септический шок – наиболее тяжелый вариант течения сепсиса"
+  },
+  {
+   "source": "s",
+   "quote": "с увеличением значения по шкале SOFA на 2 и более баллов"
+  },
+  {
+   "source": "s",
+   "quote": "Систолическое артериальное давление ≤100 мм рт.ст."
+  },
+  {
+   "source": "s",
+   "quote": "ыхания ≥22 в минуту 2. Изменение сознания"
+  },
+  {
+   "source": "s",
+   "quote": "норэпинефрина** или эпинефрина** ≥ 0,25 мкг/кг/мин"
+  },
+  {
+   "source": "s",
+   "quote": "поддержания среднего артериального давления ≥ 65 мм рт. ст."
+  },
+  {
+   "source": "s",
+   "quote": "уровня лактата в артериальной крови более 2 ммоль/л"
+  },
+  {
+   "source": "s",
+   "quote": "предпочтительно в течение 1 часа после установления или предположения наличия сепсиса"
+  },
+  {
+   "source": "s",
+   "quote": "назначение антимикробной терапии в течение 3 часов после того"
+  },
+  {
+   "source": "s",
+   "quote": "в течение первых 3 часов после начала лечения рекомендуется вводить внутривенно не более 30 мл/кг раствора"
+  },
+  {
+   "source": "s",
+   "quote": "отдавать приоритет сбалансированным растворам электролитов"
+  },
+  {
+   "source": "s",
+   "quote": "инициация введения - через 4 ч после начала введения"
+  },
+  {
+   "source": "s",
+   "quote": "#гидрокортизон** внутривенно в дозе 200 мг/сут. (по 50 мг каждые 6 ч или в виде непрерывной инфузии)"
+  },
+  {
+   "source": "s",
+   "quote": "рекомендуется начинать инсулинотерапию при уровне глюкозы ≥ 10 ммоль/л"
+  },
+  {
+   "source": "s",
+   "quote": "санация очага инфекции с использованием различных оперативно-технических вариантов"
+  }
+ ],
+ "en": {
+  "title": "Sepsis and septic shock in adults",
+  "definition": [
+   "Sepsis: a systemic inflammatory reaction to infection that leads to acute organ dysfunction.",
+   "Septic shock: the most severe form, with circulatory, cellular and metabolic failure and a higher risk of death."
+  ],
+  "classification": [
+   "Sepsis versus septic shock. The older grading (sepsis, severe sepsis, shock) is obsolete.",
+   "Septic shock: needs a vasopressor to keep mean arterial pressure at least 65 mmHg, with lactate above 2 mmol/L despite adequate fluids."
+  ],
+  "causes": [
+   "Bacterial, viral or fungal infection: lungs, abdomen, urinary tract, soft tissue, devices and others.",
+   "Gram-negative and Gram-positive bacteria both common in intensive care."
+  ],
+  "mechanism": [
+   "A dysregulated whole-body response to infection damages tissues: vasodilatation, capillary leak, poor perfusion and organ failure."
+  ],
+  "diagnosis": [
+   "Infection plus a rise of 2 or more points in the SOFA score.",
+   "qSOFA screen (2 or more is a warning): respiratory rate 22 or more, altered consciousness, systolic pressure 100 mmHg or lower.",
+   "Lactate, blood cultures and samples from the source (without delaying antibiotics), imaging to find the focus."
+  ],
+  "writing": [
+   "State the source infection, then sepsis or septic shock, the organ dysfunctions, and comorbidity.",
+   "Example: Community-acquired pneumonia of the right lower lobe. Sepsis. Acute respiratory failure and acute kidney injury."
+  ],
+  "treatment": [
+   "Antimicrobials: preferably within 1 hour in septic shock; in suspected sepsis without shock, rapid work-up and treatment within 3 hours.",
+   "Fluids: in the first 3 hours no more than 30 ml/kg of electrolyte solution, preferring balanced solutions, then reassess.",
+   "Vasopressor (norepinephrine) to a mean arterial pressure of at least 65 mmHg.",
+   "Shock needing norepinephrine or epinephrine of 0.25 mcg/kg/min or more: hydrocortisone 200 mg a day (50 mg every 6 hours or infusion), started 4 hours after the vasopressor.",
+   "Source control: drain or remove the focus.",
+   "Start insulin when glucose is 10 mmol/L or higher."
+  ]
+ },
+ "ru": {
+  "title": "Сепсис и септический шок у взрослых",
+  "definition": [
+   "Сепсис: генерализованная воспалительная реакция на инфекцию, приводящая к остро возникающей органной дисфункции.",
+   "Септический шок: наиболее тяжелый вариант с циркуляторными, клеточными и метаболическими нарушениями и повышенным риском смерти."
+  ],
+  "classification": [
+   "Сепсис и септический шок. Прежнее деление (сепсис, тяжелый сепсис, шок) устарело.",
+   "Септический шок: нужен вазопрессор для поддержания среднего АД не ниже 65 мм рт. ст. при лактате выше 2 ммоль/л несмотря на инфузию."
+  ],
+  "causes": [
+   "Бактериальные, вирусные или грибковые инфекции: легкие, брюшная полость, мочевые пути, мягкие ткани, устройства и другие.",
+   "В реанимации часты и грамотрицательные, и грамположительные бактерии."
+  ],
+  "mechanism": [
+   "Нарушенная системная реакция на инфекцию повреждает ткани: вазодилатация, утечка из капилляров, гипоперфузия и органная недостаточность."
+  ],
+  "diagnosis": [
+   "Инфекция и рост по шкале SOFA на 2 балла и более.",
+   "Скрининг qSOFA (2 и более тревожный признак): ЧДД 22 и более, изменение сознания, систолическое АД 100 мм рт. ст. и ниже.",
+   "Лактат, посевы крови и материала из очага (не задерживая антибиотики), визуализация очага."
+  ],
+  "writing": [
+   "Указать инфекцию-источник, затем сепсис или септический шок, органные дисфункции и сопутствующие.",
+   "Пример: Внебольничная пневмония нижней доли правого легкого. Сепсис. Острая дыхательная недостаточность и острое повреждение почек."
+  ],
+  "treatment": [
+   "Антимикробная терапия: при септическом шоке предпочтительно в течение 1 часа; при сепсисе без шока быстрый диагностический поиск и лечение в течение 3 часов.",
+   "Инфузия: в первые 3 часа не более 30 мл/кг электролитного раствора, предпочтительно сбалансированного, затем переоценка.",
+   "Вазопрессор (норэпинефрин) до среднего АД не ниже 65 мм рт. ст.",
+   "Шок при дозе норэпинефрина или эпинефрина 0,25 мкг/кг/мин и выше: гидрокортизон 200 мг/сут (по 50 мг каждые 6 ч или инфузией), начинать через 4 часа после вазопрессора.",
+   "Санация очага: дренировать или удалить.",
+   "Инсулин при глюкозе 10 ммоль/л и выше."
+  ]
+ }
+}
