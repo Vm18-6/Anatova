@@ -63,6 +63,11 @@ EXAMS = [
         "config": {"question_count": 40, "minutes": 60, "format": "single-choice"},
     },
     {
+        "code": "russian-accreditation", "name": "Аккредитация: тренировочный вариант (Russian accreditation practice)", "category": "Russian accreditation", "region": "Russia",
+        "description": "Тренировка первого этапа: 80 вопросов за 60 минут, ориентир сдачи 70%. Это не официальный экзамен и не вопросы из базы Методического центра аккредитации. Practice for stage 1 (80 questions, 60 minutes, pass mark 70%); not the official exam or question bank.",
+        "config": {"question_count": 80, "minutes": 60, "format": "SBA"},
+    },
+    {
         "code": "medical-school", "name": "Medical school exams", "category": "Medical school", "region": "International",
         "description": "Mixed-subject formative and summative practice for preclinical and clinical years.",
         "config": {"question_count": 30, "minutes": 45, "format": "SBA"},

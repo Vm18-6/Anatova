@@ -1,0 +1,306 @@
+[
+ {
+  "concept": "stemi-ticagrelor-dose",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 2,
+  "skill": "Dose ticagrelor in STEMI",
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr157_5_OIM_SPST2024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.2.3 Антиагреганты",
+    "evidence": "Тикагрелор** (нагрузочная доза 180 мг, поддерживающая 90 мг 2 раза в сутки внутрь)"
+   }
+  ],
+  "en": {
+   "stem": "A patient with STEMI is to receive ticagrelor with aspirin. Which regimen is correct?",
+   "options": [
+    "180 mg loading, then 90 mg twice daily",
+    "90 mg loading, then 90 mg once daily",
+    "60 mg loading, then 10 mg once daily",
+    "600 mg loading, then 75 mg once daily"
+   ],
+   "explanation": "Ticagrelor is given as a 180 mg loading dose followed by 90 mg twice daily. Based on medical recommendations: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Пациенту с ИМпST назначают тикагрелор вместе с АСК. Какая схема верна?",
+   "options": [
+    "Нагрузочная 180 мг, затем 90 мг 2 раза в сутки",
+    "Нагрузочная 90 мг, затем 90 мг 1 раз в сутки",
+    "Нагрузочная 60 мг, затем 10 мг 1 раз в сутки",
+    "Нагрузочная 600 мг, затем 75 мг 1 раз в сутки"
+   ],
+   "explanation": "Тикагрелор: нагрузочная доза 180 мг, затем 90 мг 2 раза в сутки. По клиническим рекомендациям: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "stemi-clopidogrel-elderly-lysis",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 3,
+  "skill": "Adjust clopidogrel loading in the elderly given thrombolysis",
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr157_5_OIM_SPST2024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.2.3 Антиагреганты",
+    "evidence": "У пациентов в возрасте старше 75 лет лечение клопидогрелом следует проводить без использования нагрузочной дозы."
+   }
+  ],
+  "en": {
+   "stem": "An 80-year-old with STEMI receives thrombolysis. How should clopidogrel be started?",
+   "options": [
+    "A 300 mg loading dose",
+    "Delay clopidogrel for one month",
+    "75 mg daily without a loading dose",
+    "A 600 mg loading dose"
+   ],
+   "explanation": "Over 75 years, clopidogrel with thrombolysis is given without a loading dose. Based on medical recommendations: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Пациенту 80 лет с ИМпST проводят тромболизис. Как начать клопидогрел?",
+   "options": [
+    "Нагрузочная доза 300 мг",
+    "Отложить клопидогрел на месяц",
+    "75 мг в сутки без нагрузочной дозы",
+    "Нагрузочная доза 600 мг"
+   ],
+   "explanation": "Пациентам старше 75 лет клопидогрел при тромболизисе дают без нагрузочной дозы. По клиническим рекомендациям: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "stemi-thrombolysis-when-pci-late",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 2,
+  "skill": "Choose thrombolysis when primary PCI is delayed",
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr157_5_OIM_SPST2024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.2.1 Реперфузия",
+    "evidence": "прошло не более 12 часов от начала симптомов, рекомендуется максимально быстрое (в пределах 10 мин от постановки диагноза) начало"
+   }
+  ],
+  "en": {
+   "stem": "STEMI is diagnosed 2 hours after pain onset in a district hospital. Primary PCI cannot be performed for at least 3 hours. There are no contraindications. What should be done?",
+   "options": [
+    "Start thrombolysis within 10 minutes, then transfer",
+    "Give aspirin and observe overnight",
+    "Transfer for primary PCI without thrombolysis",
+    "Wait for troponin and then decide"
+   ],
+   "explanation": "If primary PCI is not possible within 120 minutes and symptoms began within 12 hours, thrombolysis is started as fast as possible. Based on medical recommendations: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "ИМпST диагностирован через 2 часа от начала боли в районной больнице. Первичное ЧКВ возможно не раньше чем через 3 часа. Противопоказаний нет. Что делать?",
+   "options": [
+    "Начать тромболизис в пределах 10 минут и перевести",
+    "Дать АСК и наблюдать до утра",
+    "Перевести на первичное ЧКВ без тромболизиса",
+    "Дождаться тропонина и решить"
+   ],
+   "explanation": "Если первичное ЧКВ невозможно в пределах 120 минут и давность до 12 часов, тромболизис начинают как можно быстрее. По клиническим рекомендациям: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "stemi-tenecteplase-weight",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 3,
+  "skill": "Dose tenecteplase by weight",
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr157_5_OIM_SPST2024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Таблица тромболитиков",
+    "evidence": "30 мг при массе тела <60 кг, 35 мг при массе тела от 60 до <70 кг, 40 мг при массе тела от 70 до <80 кг"
+   }
+  ],
+  "en": {
+   "stem": "A 75 kg man with STEMI is to receive tenecteplase. What single bolus dose is appropriate?",
+   "options": [
+    "100 mg",
+    "30 mg",
+    "50 mg",
+    "40 mg"
+   ],
+   "explanation": "For body weight 70 to under 80 kg the single bolus is 40 mg. Based on medical recommendations: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Мужчине массой 75 кг с ИМпST вводят тенектеплазу. Какая доза однократного болюса?",
+   "options": [
+    "100 мг",
+    "30 мг",
+    "50 мг",
+    "40 мг"
+   ],
+   "explanation": "При массе от 70 до менее 80 кг вводят 40 мг однократно. По клиническим рекомендациям: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "stemi-oxygen-threshold",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 1,
+  "skill": "Use oxygen only for hypoxaemia",
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr157_5_OIM_SPST2024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.2.2 Оксигенотерапия",
+    "evidence": "(SpO2) < 90% или парциальное давление кислорода в артериальной крови (PaO2) < 60 мм рт. cт.)"
+   }
+  ],
+  "en": {
+   "stem": "A patient with uncomplicated STEMI has an oxygen saturation of 96% on air. What about supplemental oxygen?",
+   "options": [
+    "It is not recommended",
+    "High-flow oxygen for all",
+    "Non-invasive ventilation",
+    "4 L per minute for 24 hours"
+   ],
+   "explanation": "Oxygen is given for hypoxaemia (SpO2 below 90%); routine oxygen at normal saturation gives no benefit and may harm. Based on medical recommendations: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У пациента с неосложненным ИМпST сатурация 96% на воздухе. Нужен ли кислород?",
+   "options": [
+    "Не рекомендуется",
+    "Высокопоточный кислород всем",
+    "Неинвазивная вентиляция",
+    "4 л в минуту в течение суток"
+   ],
+   "explanation": "Кислород назначают при гипоксемии (SpO2 ниже 90%); при нормальной сатурации он не помогает и может вредить. По клиническим рекомендациям: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "stemi-mi-type2",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 3,
+  "skill": "Distinguish type 2 myocardial infarction",
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr157_5_OIM_SPST2024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.5 Классификация",
+    "evidence": "Тип 2. ИМ, развившийся в результате ишемии, вызванной причинами, не связанными с тромботическими осложнениями коронарного атеросклероза."
+   }
+  ],
+  "en": {
+   "stem": "A patient with severe gastrointestinal bleeding and hypotension develops ischaemic ECG changes and a troponin rise. No coronary thrombosis is found. Which MI type is this?",
+   "options": [
+    "Type 4",
+    "Type 3",
+    "Type 1",
+    "Type 2"
+   ],
+   "explanation": "Type 2 MI results from ischaemia not caused by atherothrombosis, such as a supply-demand mismatch. Based on medical recommendations: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У пациента с тяжелым желудочно-кишечным кровотечением и гипотонией появились ишемические изменения на ЭКГ и рост тропонина. Тромбоза коронарных артерий нет. Какой это тип ИМ?",
+   "options": [
+    "4 тип",
+    "3 тип",
+    "1 тип",
+    "2 тип"
+   ],
+   "explanation": "ИМ 2 типа — ишемия, не связанная с атеротромбозом, например из-за несоответствия доставки и потребности кислорода. По клиническим рекомендациям: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "stemi-statin-intensity",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 2,
+  "skill": "Start high-intensity statin therapy",
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr157_5_OIM_SPST2024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.2 Липидснижающая терапия",
+    "evidence": "аторвастатина** в суточной дозе 40–80 мг или розувастатина в суточной дозе 20–40 мг"
+   }
+  ],
+  "en": {
+   "stem": "Which lipid-lowering choice is appropriate during admission for STEMI?",
+   "options": [
+    "Atorvastatin 40-80 mg daily",
+    "No therapy if cholesterol is normal",
+    "Atorvastatin 10 mg after three months",
+    "Fibrate monotherapy"
+   ],
+   "explanation": "A high-intensity statin, atorvastatin 40-80 mg or rosuvastatin 20-40 mg, is recommended. Based on medical recommendations: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Какая гиполипидемическая терапия уместна во время госпитализации по поводу ИМпST?",
+   "options": [
+    "Аторвастатин 40-80 мг в сутки",
+    "Не нужна при нормальном холестерине",
+    "Аторвастатин 10 мг через три месяца",
+    "Монотерапия фибратом"
+   ],
+   "explanation": "Рекомендуется высокоинтенсивная терапия статинами: аторвастатин 40-80 мг или розувастатин 20-40 мг. По клиническим рекомендациям: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "stemi-nitroglycerin-repeat",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 2,
+  "skill": "Relieve ischaemic pain safely",
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr157_5_OIM_SPST2024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.2 Обезболивание",
+    "evidence": "нитроглицерин** в дозе 0,4–0,5 мг в виде таблеток под язык или аэрозоля (спрея). Если симптомы не исчезают через 5 минут"
+   }
+  ],
+  "en": {
+   "stem": "A patient with STEMI and blood pressure of 135/80 mmHg still has pain 5 minutes after one sublingual nitroglycerin dose, which was well tolerated. What is reasonable?",
+   "options": [
+    "Repeat the dose and monitor pressure",
+    "Give no further nitrate for 24 hours",
+    "Replace it with an NSAID",
+    "Give ten times the dose at once"
+   ],
+   "explanation": "If pain persists after 5 minutes and the drug is well tolerated, it can be repeated with blood pressure monitoring. Based on medical recommendations: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У пациента с ИМпST и АД 135/80 мм рт. ст. боль сохраняется через 5 минут после одной дозы нитроглицерина под язык, переносимость хорошая. Что разумно?",
+   "options": [
+    "Повторить дозу под контролем АД",
+    "Не давать нитраты в течение суток",
+    "Заменить на НПВП",
+    "Дать сразу десятикратную дозу"
+   ],
+   "explanation": "Если боль сохраняется через 5 минут и препарат переносится хорошо, его можно повторить под контролем АД. По клиническим рекомендациям: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  }
+ }
+]

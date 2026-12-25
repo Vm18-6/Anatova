@@ -1,0 +1,168 @@
+{
+ "subject": "cardiology",
+ "topic": "arrhythmias",
+ "sources": {
+  "ru": {
+   "title": "Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025",
+   "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr382_2_fp2025.pdf",
+   "region": "RU",
+   "version": "Минздрав России (2025)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "ru",
+   "quote": "с хаотической электрической активностью предсердий с частотой 350–700 в минуту"
+  },
+  {
+   "source": "ru",
+   "quote": "возбуждением предсердий с частотой 250–350 в минуту"
+  },
+  {
+   "source": "ru",
+   "quote": "Пароксизмальная — самостоятельно купирующаяся, в большинстве случаев в течение 48 часов. Некоторые пароксизмы ФП/ТП могут продолжаться до 7 суток."
+  },
+  {
+   "source": "ru",
+   "quote": "Персистирующая — ФП, которая длится более 7 дней"
+  },
+  {
+   "source": "ru",
+   "quote": "Длительно персистирующая — длительный эпизод ФП/ТП более 1 года"
+  },
+  {
+   "source": "ru",
+   "quote": "апиксабана** (5 мг 2 раза в сутки), дабигатрана этексилата ** (150 мг 2 раза в сутки), ривароксабана** (20 мг 1 раз в сутки), эдоксабана (60 мг 1 раз в сутки)"
+  },
+  {
+   "source": "ru",
+   "quote": "клиренса креатинина 15–29 мл/мин, или при наличии у пациента 2-х или более из следующих критериев: возраста ≥80 лет, массы тела ≤60 кг или концентрации креатинина в крови ≥133 мкмоль/л;"
+  },
+  {
+   "source": "ru",
+   "quote": "апиксабан**: 2,5 мг 2 раза в сутки"
+  },
+  {
+   "source": "ru",
+   "quote": "дабигатрана этексилат**: 110 мг 2 раза в сутки у пациентов старше 80 лет"
+  },
+  {
+   "source": "ru",
+   "quote": "ривароксабан**: 15 мг 1 раз в сутки при значении клиренса креатинина 15- 49 мл/мин"
+  },
+  {
+   "source": "ru",
+   "quote": "МНО в целевом диапазоне 2,0–3,0"
+  },
+  {
+   "source": "ru",
+   "quote": "продолжительность эпизода нарушения ритма неизвестна, рекомендовано проводить антикоагулянтную терапию перед кардиоверсией не менее 3 недель."
+  },
+  {
+   "source": "ru",
+   "quote": "После проведения кардиоверсии рекомендовано продолжить антикоагулянтную терапию в течение как минимум 4-х недель."
+  },
+  {
+   "source": "ru",
+   "quote": "Метопролол** 5–15 мг в/в болюсно"
+  },
+  {
+   "source": "ru",
+   "quote": "Верапамил** 5–10 мг в/в в течение 5 мин"
+  },
+  {
+   "source": "ru",
+   "quote": "Амиодарон** 5 мг/кг в течение 15 мин"
+  },
+  {
+   "source": "ru",
+   "quote": "Дигоксин**1 0,125–0,25 мг 1 раз/сут"
+  },
+  {
+   "source": "ru",
+   "quote": "CHA2DS2-VASc ≥2 балла"
+  }
+ ],
+ "en": {
+  "title": "Atrial fibrillation and flutter",
+  "definition": [
+   "Atrial fibrillation: the commonest supraventricular tachyarrhythmia, with chaotic atrial activity at 350-700 per minute, no P waves and an irregular ventricular rhythm.",
+   "Atrial flutter: macro re-entry with atrial rate 250-350 per minute and saw-tooth flutter waves."
+  ],
+  "classification": [
+   "First diagnosed: any episode not diagnosed before.",
+   "Paroxysmal: stops by itself, usually within 48 hours, at most 7 days.",
+   "Persistent: longer than 7 days. Long-standing persistent: more than 1 year when rhythm control is chosen.",
+   "Permanent: patient and doctor agree not to restore sinus rhythm.",
+   "Flutter: typical (cavotricuspid isthmus) or atypical. Symptom burden is graded with the modified EHRA scale."
+  ],
+  "causes": [
+   "Hypertension, coronary disease, heart failure, valve disease and other structural heart disease.",
+   "Age, obesity, diabetes, kidney disease, sleep apnoea, alcohol, thyrotoxicosis and other extracardiac triggers."
+  ],
+  "mechanism": [
+   "It needs a trigger (often ectopic beats from the pulmonary veins) and a substrate (structural and electrical remodelling of the atria with fibrosis) that keeps it going.",
+   "Lost atrial contraction causes stasis, especially in the left atrial appendage, with thrombus and stroke; fast ventricular rates reduce output and can cause cardiomyopathy."
+  ],
+  "diagnosis": [
+   "ECG is required: absent P waves, irregular f waves, irregularly irregular R-R intervals. Holter or longer monitoring for paroxysms.",
+   "Echocardiography, thyroid function, electrolytes, kidney and liver function, blood count.",
+   "Assess stroke risk (CHA2DS2-VASc), bleeding risk and symptoms (EHRA)."
+  ],
+  "writing": [
+   "State the underlying disease, then the arrhythmia with its form (paroxysmal, persistent, permanent), EHRA class, stroke and bleeding scores, and complications.",
+   "Example: Hypertensive disease stage III. Atrial fibrillation, paroxysmal form, EHRA 2b. CHA2DS2-VASc 3, HAS-BLED 1."
+  ],
+  "treatment": [
+   "Anticoagulate by stroke risk (generally CHA2DS2-VASc 2 or more in men, 3 or more in women; consider one point lower). A direct oral anticoagulant is preferred to warfarin, except with a mechanical valve or moderate-severe mitral stenosis, where warfarin is used.",
+   "Full doses: apixaban 5 mg twice daily; dabigatran 150 mg twice daily; rivaroxaban 20 mg once daily; edoxaban 60 mg once daily.",
+   "Reduced apixaban 2.5 mg twice daily: creatinine clearance 15-29 ml/min, or 2 or more of age 80 or over, weight 60 kg or less, creatinine 133 µmol/L or more. Dabigatran 110 mg twice daily over 80 years. Rivaroxaban 15 mg daily with creatinine clearance 15-49.",
+   "Warfarin: INR 2.0-3.0.",
+   "Haemodynamic instability: immediate electrical cardioversion.",
+   "Cardioversion when the episode is long or of unknown duration: at least 3 weeks of anticoagulation first (or transoesophageal echo), and at least 4 weeks afterwards.",
+   "Rate control: beta-blocker, or verapamil or diltiazem if ejection fraction is preserved, with digoxin 0.125-0.25 mg daily as add-on. IV: metoprolol 5-15 mg; verapamil 5-10 mg over 5 minutes; amiodarone 5 mg/kg over 15 minutes.",
+   "Rhythm control: antiarrhythmic drugs or catheter ablation, chosen by symptoms and heart disease. Treat hypertension, weight, sleep apnoea and alcohol."
+  ]
+ },
+ "ru": {
+  "title": "Фибрилляция и трепетание предсердий",
+  "definition": [
+   "ФП — самая частая наджелудочковая тахиаритмия: хаотическая активность предсердий 350-700 в минуту, нет зубцов P, ритм желудочков неправильный.",
+   "ТП — macro re-entry с частотой предсердий 250-350 в минуту и пилообразными волнами."
+  ],
+  "classification": [
+   "Впервые диагностированная: любой ранее не диагностированный эпизод.",
+   "Пароксизмальная: купируется сама, обычно в течение 48 часов, максимум 7 суток.",
+   "Персистирующая: более 7 дней. Длительно персистирующая: более 1 года при выборе контроля ритма.",
+   "Постоянная: пациент и врач решили не восстанавливать синусовый ритм.",
+   "Трепетание: типичное (кавотрикуспидальный истмус) и атипичное. Выраженность симптомов — по модифицированной шкале EHRA."
+  ],
+  "causes": [
+   "АГ, ИБС, сердечная недостаточность, пороки и другие структурные болезни сердца.",
+   "Возраст, ожирение, диабет, болезни почек, апноэ сна, алкоголь, тиреотоксикоз и другие внесердечные триггеры."
+  ],
+  "mechanism": [
+   "Нужны триггер (часто эктопия из легочных вен) и субстрат (структурное и электрическое ремоделирование предсердий с фиброзом), поддерживающий аритмию.",
+   "Утрата сокращения предсердий ведет к стазу, особенно в ушке левого предсердия, тромбу и инсульту; высокая ЧСС снижает выброс и может вызвать кардиомиопатию."
+  ],
+  "diagnosis": [
+   "Обязательна ЭКГ: нет P, волны f, абсолютно нерегулярные интервалы R-R. Холтер или длительный мониторинг при пароксизмах.",
+   "ЭхоКГ, функция щитовидной железы, электролиты, функция почек и печени, общий анализ крови.",
+   "Оценить риск инсульта (CHA2DS2-VASc), кровотечения и симптомы (EHRA)."
+  ],
+  "writing": [
+   "Основное заболевание, затем аритмия с формой (пароксизмальная, персистирующая, постоянная), класс EHRA, баллы риска инсульта и кровотечения, осложнения.",
+   "Пример: Гипертоническая болезнь III стадии. Фибрилляция предсердий, пароксизмальная форма, EHRA 2b. CHA2DS2-VASc 3, HAS-BLED 1."
+  ],
+  "treatment": [
+   "Антикоагулянты по риску инсульта (как правило, CHA2DS2-VASc 2 и более у мужчин, 3 и более у женщин; на балл меньше — рассмотреть). ПОАК предпочтительнее варфарина, кроме механического клапана и умеренно-тяжелого митрального стеноза, где нужен варфарин.",
+   "Полные дозы: апиксабан 5 мг 2 раза в сутки; дабигатран 150 мг 2 раза; ривароксабан 20 мг 1 раз; эдоксабан 60 мг 1 раз в сутки.",
+   "Сниженная доза апиксабана 2,5 мг 2 раза: клиренс креатинина 15-29 мл/мин или 2 и более критерия: возраст 80 лет и старше, масса 60 кг и менее, креатинин 133 мкмоль/л и выше. Дабигатран 110 мг 2 раза старше 80 лет. Ривароксабан 15 мг при клиренсе 15-49.",
+   "Варфарин: МНО 2,0-3,0.",
+   "Гемодинамическая нестабильность: немедленная электрическая кардиоверсия.",
+   "Кардиоверсия при длительном или неизвестной давности эпизоде: не менее 3 недель антикоагуляции до нее (или чреспищеводная ЭхоКГ) и не менее 4 недель после.",
+   "Контроль ЧСС: бета-блокатор, при сохраненной ФВ верапамил или дилтиазем, дополнительно дигоксин 0,125-0,25 мг в сутки. В/в: метопролол 5-15 мг; верапамил 5-10 мг за 5 минут; амиодарон 5 мг/кг за 15 минут.",
+   "Контроль ритма: антиаритмики или катетерная аблация по симптомам и фону. Лечить АГ, ожирение, апноэ, ограничить алкоголь."
+  ]
+ }
+}

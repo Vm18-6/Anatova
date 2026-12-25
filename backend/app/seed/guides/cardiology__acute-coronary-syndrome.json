@@ -1,0 +1,170 @@
+{
+ "subject": "cardiology",
+ "topic": "acute-coronary-syndrome",
+ "sources": {
+  "ru": {
+   "title": "Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024",
+   "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr157_5_OIM_SPST2024.pdf",
+   "region": "RU",
+   "version": "Минздрав России (2024)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "ru",
+   "quote": "Острый коронарный синдром (ОКС) — термин, обозначающий любую группу клинических признаков или симптомов, позволяющих подозревать инфаркт миокарда (ИМ) или нестабильную стенокардию (НС)."
+  },
+  {
+   "source": "ru",
+   "quote": "наличием стойкого (длительностью более 20 минут) подъема сегмента ST"
+  },
+  {
+   "source": "ru",
+   "quote": "Тип 1. ИМ, развившийся вследствие разрыва или эрозии атеросклеротической АБ в КА"
+  },
+  {
+   "source": "ru",
+   "quote": "Тип 2. ИМ, развившийся в результате ишемии, вызванной причинами, не связанными с тромботическими осложнениями коронарного атеросклероза."
+  },
+  {
+   "source": "ru",
+   "quote": "первая доза #150–300 мг (разжевать и проглотить), со 2-х суток — по #75–100 мг 1 раз в сутки"
+  },
+  {
+   "source": "ru",
+   "quote": "Тикагрелор** (нагрузочная доза 180 мг, поддерживающая 90 мг 2 раза в сутки внутрь)"
+  },
+  {
+   "source": "ru",
+   "quote": "Прасугрел (нагрузочная доза 60 мг, ежедневная поддерживающая доза 10 мг внутрь)"
+  },
+  {
+   "source": "ru",
+   "quote": "Если выполняется ЧКВ, рекомендуется нагрузочная доза клопидогрела** 600 мг; в остальных случаях – нагрузочная доза 300 мг."
+  },
+  {
+   "source": "ru",
+   "quote": "клопидогрела** – 75 мг 1 раз в сутки внутрь сроком на 12 месяцев. У пациентов в возрасте старше 75 лет лечение клопидогрелом следует проводить без использования нагрузочной дозы."
+  },
+  {
+   "source": "ru",
+   "quote": "не превышает 120 минут"
+  },
+  {
+   "source": "ru",
+   "quote": "прошло не более 12 часов от начала симптомов, рекомендуется максимально быстрое (в пределах 10 мин от постановки диагноза) начало"
+  },
+  {
+   "source": "ru",
+   "quote": "Рекомендуемая общая доза не должна превышать 50 мг: 30 мг при массе тела <60 кг, 35 мг при массе тела от 60 до <70 кг, 40 мг при массе тела от 70 до <80 кг, 45 мг при массе тела от 80 до <90 кг, 50 мг при массе тела ≥90 кг."
+  },
+  {
+   "source": "ru",
+   "quote": "15 мг в/в струйно, 50 мг — в/в инфузия в течение первых 30 мин, с последующей инфузией 35 мг в течение 60 мин до достижения максимальной дозы 100 мг."
+  },
+  {
+   "source": "ru",
+   "quote": "У пациентов с массой тела менее 65 кг суммарную дозу корректируют с учетом массы тела"
+  },
+  {
+   "source": "ru",
+   "quote": "нитроглицерин** в дозе 0,4–0,5 мг в виде таблеток под язык или аэрозоля (спрея). Если симптомы не исчезают через 5 минут"
+  },
+  {
+   "source": "ru",
+   "quote": "(SpO2) < 90% или парциальное давление кислорода в артериальной крови (PaO2) < 60 мм рт. cт.)"
+  },
+  {
+   "source": "ru",
+   "quote": "аторвастатина** в суточной дозе 40–80 мг или розувастатина в суточной дозе 20–40 мг"
+  }
+ ],
+ "en": {
+  "title": "Acute coronary syndrome (focus on ST-elevation MI)",
+  "definition": [
+   "Acute coronary syndrome is the working diagnosis for symptoms or signs that suggest myocardial infarction or unstable angina; it is later replaced by the final diagnosis.",
+   "STEMI: ischaemic symptoms with persistent ST elevation (more than 20 minutes) in at least two contiguous leads, or new left bundle branch block."
+  ],
+  "classification": [
+   "At first contact: ACS with ST elevation versus without ST elevation (this decides urgent reperfusion).",
+   "Final: STEMI, NSTEMI, unstable angina.",
+   "MI type 1: plaque rupture or erosion with thrombosis. Type 2: supply-demand mismatch without coronary thrombosis. Type 3: sudden death from presumed MI. Types 4 and 5 relate to PCI and bypass surgery.",
+   "By site (anterior, inferior, lateral, right ventricle) and by timing: recurrent within 28 days versus repeat after 28 days."
+  ],
+  "causes": [
+   "Atherosclerotic plaque disruption with thrombus is the usual cause.",
+   "Rarer: coronary spasm, dissection, embolism; type 2 from anaemia, hypotension, tachyarrhythmia or hypoxia.",
+   "Risk factors: smoking, hypertension, dyslipidaemia, diabetes, age, male sex, family history, obesity."
+  ],
+  "mechanism": [
+   "A vulnerable plaque ruptures or erodes, platelets adhere and aggregate, and thrombin forms a clot.",
+   "Total occlusion causes transmural ischaemia (ST elevation); necrosis spreads from the subendocardium outwards, so time saved is muscle saved."
+  ],
+  "diagnosis": [
+   "12-lead ECG within 10 minutes of first contact; add right-sided leads in inferior MI and posterior leads when suspected.",
+   "High-sensitivity troponin with serial change. Do not wait for troponin to reperfuse a STEMI.",
+   "History, examination for heart failure and shock, echocardiography for wall motion and complications.",
+   "Exclude aortic dissection, pulmonary embolism, pericarditis."
+  ],
+  "writing": [
+   "State the underlying disease (ischaemic heart disease), the type of infarction (STEMI), wall involved, date, reperfusion done, then complications with Killip class.",
+   "Example: Ischaemic heart disease. Acute STEMI of the inferior wall of the left ventricle (date). Primary PCI with stent to the right coronary artery. Complication: acute heart failure, Killip II.",
+   "If reperfusion aborted the infarct: acute coronary thrombosis without development of MI (after thrombolysis and/or PCI)."
+  ],
+  "treatment": [
+   "Reperfusion first: primary PCI if a wire can cross the artery within 120 minutes of diagnosis. Otherwise, within 12 hours of onset and with no contraindication, start thrombolysis within 10 minutes of diagnosis, then transfer for angiography.",
+   "Aspirin: first dose 150-300 mg chewed, then 75-100 mg daily.",
+   "Plus one P2Y12 inhibitor for 12 months: ticagrelor 180 mg then 90 mg twice daily; or prasugrel 60 mg then 10 mg daily (with PCI; not after stroke or TIA); or clopidogrel 600 mg for PCI, otherwise 300 mg, then 75 mg daily.",
+   "With thrombolysis use clopidogrel 300 mg then 75 mg; over 75 years, no loading dose.",
+   "Tenecteplase single bolus by weight: below 60 kg 30 mg; 60 to under 70 kg 35 mg; 70 to under 80 kg 40 mg; 80 to under 90 kg 45 mg; 90 kg or more 50 mg.",
+   "Alteplase (accelerated): 15 mg bolus, 50 mg over 30 minutes, then 35 mg over 60 minutes (maximum 100 mg; lower by weight below 65 kg).",
+   "Anticoagulant in all (unfractionated heparin during PCI; enoxaparin or fondaparinux by protocol).",
+   "Pain: sublingual nitroglycerin 0.4-0.5 mg, repeat after 5 minutes if blood pressure allows; IV morphine if pain persists. Oxygen only if SpO2 is below 90%.",
+   "High-intensity statin early: atorvastatin 40-80 mg or rosuvastatin 20-40 mg daily. Add beta-blocker and ACE inhibitor when stable; cardiac rehabilitation."
+  ]
+ },
+ "ru": {
+  "title": "Острый коронарный синдром (акцент на ИМ с подъемом ST)",
+  "definition": [
+   "ОКС — рабочий диагноз при симптомах или признаках, позволяющих подозревать инфаркт миокарда или нестабильную стенокардию; затем он заменяется окончательным диагнозом.",
+   "ОКСпST: ишемические симптомы и стойкий (более 20 минут) подъем ST не менее чем в двух смежных отведениях или острая блокада левой ножки пучка Гиса."
+  ],
+  "classification": [
+   "При первом контакте: ОКС с подъемом ST или без подъема ST (от этого зависит срочная реперфузия).",
+   "Окончательно: ИМпST, ИМбпST, нестабильная стенокардия.",
+   "ИМ 1 типа: разрыв или эрозия бляшки с тромбозом. 2 типа: несоответствие доставки и потребности без коронарного тромбоза. 3 типа: внезапная смерть при вероятном ИМ. 4 и 5 типы связаны с ЧКВ и шунтированием.",
+   "По локализации (передний, нижний, боковой, правый желудочек) и по времени: рецидив до 28 суток, повторный после 28 суток."
+  ],
+  "causes": [
+   "Обычная причина — повреждение атеросклеротической бляшки с тромбозом.",
+   "Реже: спазм, диссекция, эмболия; 2 тип — анемия, гипотензия, тахиаритмия, гипоксия.",
+   "Факторы риска: курение, АГ, дислипидемия, диабет, возраст, мужской пол, наследственность, ожирение."
+  ],
+  "mechanism": [
+   "Уязвимая бляшка разрывается или эрозируется, тромбоциты адгезируют и агрегируют, тромбин формирует тромб.",
+   "Полная окклюзия вызывает трансмуральную ишемию (подъем ST); некроз распространяется от субэндокарда кнаружи, поэтому выигранное время — это спасенный миокард."
+  ],
+  "diagnosis": [
+   "ЭКГ в 12 отведениях в течение 10 минут от первого контакта; при нижнем ИМ правые отведения, при подозрении задние.",
+   "Высокочувствительный тропонин в динамике. При ИМпST реперфузию не откладывают до результата.",
+   "Анамнез, осмотр (СН, шок), ЭхоКГ (сократимость, осложнения).",
+   "Исключить расслоение аорты, ТЭЛА, перикардит."
+  ],
+  "writing": [
+   "Указать основное заболевание (ИБС), тип инфаркта (с подъемом ST), стенку, дату, проведенную реперфузию, затем осложнения с классом по Killip.",
+   "Пример: ИБС. Острый ИМ с подъемом ST нижней стенки левого желудочка (дата). Первичное ЧКВ со стентированием правой коронарной артерии. Осложнение: острая СН, Killip II.",
+   "Если реперфузия предотвратила инфаркт: острый коронарный тромбоз без развития ИМ (на фоне ТЛТ и/или ЧКВ)."
+  ],
+  "treatment": [
+   "Сначала реперфузия: первичное ЧКВ, если проводник пройдет артерию в пределах 120 минут от диагноза. Иначе при давности до 12 часов и без противопоказаний начать тромболизис в пределах 10 минут от диагноза и перевести на коронарографию.",
+   "АСК: первая доза 150-300 мг разжевать, далее 75-100 мг в сутки.",
+   "Плюс один ингибитор P2Y12 на 12 месяцев: тикагрелор 180 мг, затем 90 мг 2 раза в сутки; или прасугрел 60 мг, затем 10 мг в сутки (при ЧКВ; не после инсульта/ТИА); или клопидогрел 600 мг при ЧКВ, иначе 300 мг, затем 75 мг.",
+   "При тромболизисе клопидогрел 300 мг, затем 75 мг; старше 75 лет без нагрузочной дозы.",
+   "Тенектеплаза однократный болюс по массе: менее 60 кг 30 мг; 60 до менее 70 кг 35 мг; 70 до менее 80 кг 40 мг; 80 до менее 90 кг 45 мг; 90 кг и более 50 мг.",
+   "Алтеплаза (ускоренный режим): 15 мг болюс, 50 мг за 30 минут, затем 35 мг за 60 минут (максимум 100 мг; при массе менее 65 кг доза по массе).",
+   "Антикоагулянт всем (НФГ при ЧКВ; эноксапарин или фондапаринукс по схеме).",
+   "Боль: нитроглицерин 0,4-0,5 мг под язык, повторить через 5 минут при допустимом АД; при сохранении боли морфин в/в. Кислород только при SpO2 ниже 90%.",
+   "Ранний высокоинтенсивный статин: аторвастатин 40-80 мг или розувастатин 20-40 мг в сутки. Бета-блокатор и ИАПФ после стабилизации; кардиореабилитация."
+  ]
+ }
+}

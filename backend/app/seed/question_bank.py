@@ -61,6 +61,8 @@ def stage(connection, batch: str) -> int:
     taxonomy = {(r[0], r[1]): (r[2], r[3], r[4]) for r in connection.execute(
         select(subjects.c.slug, topics.c.slug, subjects.c.id, topics.c.id, subjects.c.name).join(topics, topics.c.subject_id == subjects.c.id))}
     exam = connection.execute(select(exams.c.id).where(exams.c.code == 'medical-school')).scalar_one_or_none()
+    accreditation = connection.execute(select(exams.c.id).where(exams.c.code == 'russian-accreditation')).scalar_one_or_none()
+    by_code = dict(connection.execute(select(exams.c.code, exams.c.id)).all())
     stamp = datetime.now(timezone.utc)
     added = 0
     for item in items:
@@ -80,7 +82,11 @@ def stage(connection, batch: str) -> int:
                 validation={'concept_id': item['concept'], 'editorial_batch': batch, 'competency': item['skill'],
                             'review_status': 'medical_review_required', 'checked': 'quote verified against source', 'llm_checked': False},
             ))
-            if exam:
-                connection.execute(links.insert().values(question_id=key, exam_id=exam))
+            targets = [exam, accreditation if lang == 'ru' else None]
+            if lang == 'en':
+                targets += [by_code.get(code) for code in item.get('exams', [])]
+            for target in targets:
+                if target:
+                    connection.execute(links.insert().values(question_id=key, exam_id=target))
             added += 1
     return added

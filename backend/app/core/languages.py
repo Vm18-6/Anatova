@@ -13,7 +13,7 @@ ACTIVE_LANGUAGE_PATTERN = "^(" + "|".join(map(re.escape, ACTIVE_LANGUAGES)) + ")
 ACUTE_CARE_EXAM = "acute-care-practice"
 ESCALATION_EXAM = "acute-care-escalation"
 LOCALE_EXCLUSIVE_EXAMS = frozenset({ACUTE_CARE_EXAM, ESCALATION_EXAM})
-EXAM_LANGUAGES = {"german-staatsexamen": "de"}
+EXAM_LANGUAGES = {"german-staatsexamen": "de", "russian-accreditation": "ru"}
 
 
 def active_language(value: str | None) -> str:

@@ -11,7 +11,7 @@ depends_on = None
 
 
 def upgrade() -> None:
-    logging.getLogger('alembic.runtime.migration').info('Question bank 01 rows added: %s', stage(op.get_bind(), 'bank_02'))
+    logging.getLogger('alembic.runtime.migration').info('Question bank 02 rows added: %s', stage(op.get_bind(), 'bank_02'))
 
 
 def downgrade() -> None:
