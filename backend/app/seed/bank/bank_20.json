@@ -1,0 +1,207 @@
+[
+ {
+  "concept": "cirr-portal-mechanism",
+  "subject": "gastroenterology",
+  "topic": "liver-disease",
+  "difficulty": 2,
+  "skill": "Explain portal hypertension",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%86%D0%B8%D1%80%D1%80%D0%BE%D0%B7-%D0%B8-%D1%84%D0%B8%D0%B1%D1%80%D0%BE%D0%B7-%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8-%D0%BA%D0%BF-%D1%80%D1%84-2025/18919",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "1.2 Патогенез",
+    "evidence": "увеличивается сопротивление току крови, поступающей по системе воротной вены, повышается давление в воротной вене"
+   }
+  ],
+  "en": {
+   "stem": "What is the main initial cause of portal hypertension in cirrhosis?",
+   "options": [
+    "Reduced cardiac output from alcoholic cardiomyopathy",
+    "Raised resistance to blood flow through the fibrotic liver",
+    "Thrombosis of every hepatic vein at its outflow",
+    "Higher plasma oncotic pressure from excess albumin"
+   ],
+   "explanation": "Fibrosis and contracted stellate cells raise intrahepatic resistance. Based on medical recommendations: Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какова главная исходная причина портальной гипертензии при циррозе?",
+   "options": [
+    "Снижение сердечного выброса при алкогольной кардиомиопатии",
+    "Повышение сопротивления кровотоку в фиброзированной печени",
+    "Тромбоз всех печеночных вен на уровне их впадения",
+    "Повышение онкотического давления из-за избытка альбумина"
+   ],
+   "explanation": "Фиброз и сокращенные звездчатые клетки повышают внутрипеченочное сопротивление. По клиническим рекомендациям: Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "cirr-albumin-paracentesis",
+  "subject": "gastroenterology",
+  "topic": "liver-disease",
+  "difficulty": 2,
+  "skill": "Replace albumin after paracentesis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%86%D0%B8%D1%80%D1%80%D0%BE%D0%B7-%D0%B8-%D1%84%D0%B8%D0%B1%D1%80%D0%BE%D0%B7-%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8-%D0%BA%D0%BF-%D1%80%D1%84-2025/18919",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "3 Лечение",
+    "evidence": "из расчета 8 г на литр удаленной асцитической жидкости, но не более 100 г в течение одной манипуляции"
+   }
+  ],
+  "en": {
+   "stem": "Eight litres of ascites are removed from a patient with resistant ascites. How much albumin does the recommendation advise?",
+   "options": [
+    "64 g",
+    "160 g",
+    "8 g",
+    "Albumin is not needed"
+   ],
+   "explanation": "The dose is 8 g per litre removed, up to 100 g per procedure. Based on medical recommendations: Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У пациента с резистентным асцитом удалено 8 литров жидкости. Сколько альбумина советует рекомендация?",
+   "options": [
+    "64 г",
+    "160 г",
+    "8 г",
+    "Альбумин не нужен"
+   ],
+   "explanation": "Доза 8 г на литр удаленной жидкости, не более 100 г за процедуру. По клиническим рекомендациям: Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "cirr-bleed-antibiotic",
+  "subject": "gastroenterology",
+  "topic": "liver-disease",
+  "difficulty": 2,
+  "skill": "Give prophylaxis in variceal bleeding",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%86%D0%B8%D1%80%D1%80%D0%BE%D0%B7-%D0%B8-%D1%84%D0%B8%D0%B1%D1%80%D0%BE%D0%B7-%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8-%D0%BA%D0%BF-%D1%80%D1%84-2025/18919",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "3 Лечение",
+    "evidence": "назначать цефтриаксон** в дозе 1 г/сут на протяжении 7 суток"
+   }
+  ],
+  "en": {
+   "stem": "A patient with cirrhosis has acute variceal bleeding without signs of infection. What about antibiotics?",
+   "options": [
+    "Give nothing until there is a fever",
+    "Give an antifungal drug only",
+    "Give oral vancomycin for a month",
+    "Give ceftriaxone 1 g daily for up to 7 days"
+   ],
+   "explanation": "Prophylaxis lowers infection and improves survival. Based on medical recommendations: Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У пациента с циррозом острое варикозное кровотечение без признаков инфекции. Что с антибиотиками?",
+   "options": [
+    "Ничего не назначать до появления лихорадки",
+    "Только противогрибковый препарат",
+    "Ванкомицин внутрь на месяц",
+    "Назначить цефтриаксон 1 г в сутки курсом 7 суток"
+   ],
+   "explanation": "Профилактика снижает частоту инфекций и улучшает выживаемость. По клиническим рекомендациям: Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "cirr-varices-primary",
+  "subject": "gastroenterology",
+  "topic": "liver-disease",
+  "difficulty": 2,
+  "skill": "Prevent variceal bleeding",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%86%D0%B8%D1%80%D1%80%D0%BE%D0%B7-%D0%B8-%D1%84%D0%B8%D0%B1%D1%80%D0%BE%D0%B7-%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8-%D0%BA%D0%BF-%D1%80%D1%84-2025/18919",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "3 Лечение",
+    "evidence": "начиная с суточной дозы 6,25 мг и постепенно повышая ее до 12,5 мг"
+   }
+  ],
+  "en": {
+   "stem": "A patient with cirrhosis and varices that have not bled needs primary prevention. Which is appropriate?",
+   "options": [
+    "Nifedipine 30 mg daily",
+    "Isosorbide mononitrate alone",
+    "Carvedilol starting at 6.25 mg daily",
+    "Aspirin 100 mg daily"
+   ],
+   "explanation": "A non-selective beta-blocker or carvedilol lowers portal pressure. Based on medical recommendations: Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Пациенту с циррозом и варикозом без кровотечений нужна первичная профилактика. Что уместно?",
+   "options": [
+    "Нифедипин 30 мг в сутки",
+    "Только изосорбида мононитрат",
+    "Карведилол, начиная с 6,25 мг в сутки",
+    "Аспирин 100 мг в сутки"
+   ],
+   "explanation": "Неселективный бета-блокатор или карведилол снижают портальное давление. По клиническим рекомендациям: Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "cirr-encephalopathy",
+  "subject": "gastroenterology",
+  "topic": "liver-disease",
+  "difficulty": 1,
+  "skill": "Treat encephalopathy",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%86%D0%B8%D1%80%D1%80%D0%BE%D0%B7-%D0%B8-%D1%84%D0%B8%D0%B1%D1%80%D0%BE%D0%B7-%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8-%D0%BA%D0%BF-%D1%80%D1%84-2025/18919",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "3 Лечение",
+    "evidence": "Рекомендовано применение лактулозы** в суточной дозе 30–60 мл"
+   }
+  ],
+  "en": {
+   "stem": "Which drug is used to lower ammonia production and absorption in hepatic encephalopathy?",
+   "options": [
+    "Diazepam",
+    "Lactulose",
+    "Loperamide",
+    "Omeprazole"
+   ],
+   "explanation": "Lactulose acidifies the colon and speeds transit; sedatives worsen encephalopathy. Based on medical recommendations: Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какой препарат уменьшает образование и всасывание аммиака при печеночной энцефалопатии?",
+   "options": [
+    "Диазепам",
+    "Лактулоза",
+    "Лоперамид",
+    "Омепразол"
+   ],
+   "explanation": "Лактулоза подкисляет содержимое толстой кишки и ускоряет пассаж; седативные ухудшают энцефалопатию. По клиническим рекомендациям: Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ }
+]

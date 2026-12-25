@@ -1,0 +1,128 @@
+{
+ "subject": "gastroenterology",
+ "topic": "liver-disease",
+ "sources": {
+  "c": {
+   "title": "Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%86%D0%B8%D1%80%D1%80%D0%BE%D0%B7-%D0%B8-%D1%84%D0%B8%D0%B1%D1%80%D0%BE%D0%B7-%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8-%D0%BA%D0%BF-%D1%80%D1%84-2025/18919",
+   "region": "RU",
+   "version": "Минздрав России (2025)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "c",
+   "quote": "это диффузный процесс, характеризующийся фиброзом и трансформацией нормальной структуры печени с образованием узлов"
+  },
+  {
+   "source": "c",
+   "quote": "Причинами развития ЦП являются вирусные гепатиты (В, С, D), алкоголь, метаболические нарушения"
+  },
+  {
+   "source": "c",
+   "quote": "увеличивается сопротивление току крови, поступающей по системе воротной вены, повышается давление в воротной вене"
+  },
+  {
+   "source": "c",
+   "quote": "Естественное течение ЦП включает две фазы, компенсации и декомпенсации."
+  },
+  {
+   "source": "c",
+   "quote": "увеличивать дозу спиронолактона** до максимальной дозы 400 мг перорально в день"
+  },
+  {
+   "source": "c",
+   "quote": "в нарастающих дозах (по 40 или 5 мг перорально соответственно)"
+  },
+  {
+   "source": "c",
+   "quote": "из расчета 8 г на литр удаленной асцитической жидкости, но не более 100 г в течение одной манипуляции"
+  },
+  {
+   "source": "c",
+   "quote": "начиная с суточной дозы 6,25 мг и постепенно повышая ее до 12,5 мг"
+  },
+  {
+   "source": "c",
+   "quote": "назначать цефтриаксон** в дозе 1 г/сут на протяжении 7 суток"
+  },
+  {
+   "source": "c",
+   "quote": "цефтриаксон** — в дозе 2 г однократно в день парентерально"
+  },
+  {
+   "source": "c",
+   "quote": "Рекомендовано применение лактулозы** в суточной дозе 30–60 мл"
+  },
+  {
+   "source": "c",
+   "quote": "терлипрессин** внутривенно болюсно в начальной дозе 0,5 мг"
+  }
+ ],
+ "en": {
+  "title": "Liver cirrhosis",
+  "definition": [
+   "A diffuse process of fibrosis and nodular remodelling that destroys normal liver architecture; the final stage of most chronic liver diseases."
+  ],
+  "classification": [
+   "Compensated and decompensated (ascites, variceal bleeding, encephalopathy, jaundice). This split drives prognosis and treatment.",
+   "Severity by Child-Turcotte-Pugh class A, B, C (and MELD score); state the cause."
+  ],
+  "causes": [
+   "Viral hepatitis B, C, D, alcohol, fatty liver disease, autoimmune and cholestatic disease, haemochromatosis, Wilson disease, alpha-1 antitrypsin deficiency and others."
+  ],
+  "mechanism": [
+   "Injury activates stellate cells and collagen deposition; resistance to portal flow rises, causing portal hypertension, collaterals and varices, ascites, and loss of liver function."
+  ],
+  "diagnosis": [
+   "Stigmata of liver disease, splenomegaly, ascites; low albumin and platelets, long prothrombin time, raised bilirubin.",
+   "Ultrasound and elastography; viral and metabolic tests for the cause; endoscopy for varices; diagnostic tap for new ascites."
+  ],
+  "writing": [
+   "State: cirrhosis, cause, Child-Pugh class, compensation, each complication with its grade.",
+   "Example: Liver cirrhosis due to hepatitis C, Child-Pugh B, decompensated: ascites grade 2, oesophageal varices."
+  ],
+  "treatment": [
+   "Treat the cause (antivirals, stop alcohol).",
+   "Ascites: spironolactone, raised stepwise to at most 400 mg a day; add furosemide 40 mg steps. After large paracentesis give albumin 8 g per litre removed, at most 100 g.",
+   "Varices: carvedilol from 6.25 mg a day up to 12.5 mg; endoscopic ligation if not tolerated.",
+   "Variceal bleeding: vasoactive drug, endoscopy, ceftriaxone 1 g a day for 7 days.",
+   "Spontaneous bacterial peritonitis: ceftriaxone 2 g once a day.",
+   "Encephalopathy: lactulose 30–60 mL a day.",
+   "Hepatorenal syndrome: terlipressin from 0.5 mg IV boluses with albumin. Assess for transplantation."
+  ]
+ },
+ "ru": {
+  "title": "Цирроз печени",
+  "definition": [
+   "Диффузный процесс с фиброзом и узловой перестройкой структуры печени; финальная стадия большинства хронических болезней печени."
+  ],
+  "classification": [
+   "Компенсированный и декомпенсированный (асцит, варикозное кровотечение, энцефалопатия, желтуха). Это деление определяет прогноз и лечение.",
+   "Тяжесть по Чайлд-Тюркотт-Пью A, B, C (и MELD); указывают этиологию."
+  ],
+  "causes": [
+   "Вирусные гепатиты В, С, D, алкоголь, жировая болезнь печени, аутоиммунные и холестатические болезни, гемохроматоз, болезнь Вильсона, дефицит альфа-1-антитрипсина и другие."
+  ],
+  "mechanism": [
+   "Повреждение активирует звездчатые клетки и отложение коллагена; растет сопротивление портальному кровотоку: портальная гипертензия, коллатерали и варикоз, асцит, утрата функции печени."
+  ],
+  "diagnosis": [
+   "Печеночные знаки, спленомегалия, асцит; низкие альбумин и тромбоциты, удлиненное протромбиновое время, повышенный билирубин.",
+   "УЗИ и эластография; вирусные и метаболические тесты; эндоскопия для поиска варикоза; диагностический парацентез при новом асците."
+  ],
+  "writing": [
+   "Указать: цирроз печени, этиологию, класс по Чайлд-Пью, компенсацию, осложнения со степенью.",
+   "Пример: Цирроз печени в исходе гепатита С, класс B по Чайлд-Пью, декомпенсация: асцит 2 степени, варикозные вены пищевода."
+  ],
+  "treatment": [
+   "Лечить причину (противовирусная терапия, отказ от алкоголя).",
+   "Асцит: спиронолактон с пошаговым повышением не более 400 мг в день; добавить фуросемид шагами по 40 мг. После большого парацентеза альбумин 8 г на литр, не более 100 г.",
+   "Варикоз: карведилол с 6,25 мг в сутки до 12,5 мг; при непереносимости эндоскопическое лигирование.",
+   "Варикозное кровотечение: вазоактивный препарат, эндоскопия, цефтриаксон 1 г/сут 7 суток.",
+   "Спонтанный бактериальный перитонит: цефтриаксон 2 г 1 раз в день.",
+   "Энцефалопатия: лактулоза 30–60 мл в сутки.",
+   "Гепаторенальный синдром: терлипрессин болюсно с 0,5 мг вместе с альбумином. Оценить показания к трансплантации."
+  ]
+ }
+}
