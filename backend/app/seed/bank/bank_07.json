@@ -146,7 +146,7 @@
     "Standing with support",
     "Sitting upright in a chair",
     "Supine with legs raised and head turned to the side",
-    "Prone with the head lowered"
+    "Prone with the head lowered below the trunk and both arms held at the sides"
    ],
    "explanation": "Lay the patient flat with legs raised; standing or sitting up can be fatal within seconds. Based on medical recommendations: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
   },
@@ -156,7 +156,7 @@
     "Стоя с поддержкой",
     "Сидя на стуле",
     "На спине с приподнятыми ногами и головой набок",
-    "На животе с опущенной головой"
+    "На животе с опущенной ниже туловища головой и руками вдоль тела"
    ],
    "explanation": "Пациента укладывают на спину с приподнятыми ногами; подъем или усаживание могут за секунды привести к смерти. По клиническим рекомендациям: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
   }
@@ -182,7 +182,7 @@
   "en": {
    "stem": "Which blood test, and when, best supports a diagnosis of anaphylaxis?",
    "options": [
-    "Serum tryptase 48 hours after onset",
+    "A single serum tryptase taken 48 hours or later after onset",
     "Serum tryptase 15 minutes to 3 hours after onset",
     "Total IgE one week after onset",
     "Eosinophil count within 5 minutes"
@@ -192,7 +192,7 @@
   "ru": {
    "stem": "Какой анализ крови и в какие сроки лучше подтверждает анафилаксию?",
    "options": [
-    "Триптаза сыворотки через 48 часов",
+    "Однократное определение триптазы через 48 часов и позже от начала",
     "Триптаза сыворотки через 15 минут - 3 часа от начала",
     "Общий IgE через неделю",
     "Число эозинофилов в первые 5 минут"

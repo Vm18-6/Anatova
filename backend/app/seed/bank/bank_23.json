@@ -681,7 +681,7 @@
     "Antibiotics every week",
     "Triple inhaled therapy including a corticosteroid",
     "Short-acting bronchodilator only",
-    "Long-term oral theophylline alone"
+    "Long-term oral theophylline alone without any inhaled therapy"
    ],
    "explanation": "High eosinophils predict benefit from adding an inhaled corticosteroid. Based on medical recommendations: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024 (копия на сайте-зеркале)."
   },
@@ -691,7 +691,7 @@
     "Антибиотики каждую неделю",
     "Тройная ингаляционная терапия с глюкокортикоидом",
     "Только короткодействующий бронхолитик",
-    "Только теофиллин внутрь длительно"
+    "Длительный прием теофиллина внутрь без ингаляционной терапии"
    ],
    "explanation": "Высокие эозинофилы предсказывают пользу от ингаляционного глюкокортикоида. По клиническим рекомендациям: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024 (копия на сайте-зеркале)."
   }
@@ -965,7 +965,7 @@
   "en": {
    "stem": "Which values show that ketoacidosis has resolved?",
    "options": [
-    "Potassium above 3.5 mmol/L alone",
+    "Potassium above 3.5 mmol/L alone, whatever the pH and bicarbonate",
     "Negative urine glucose alone",
     "Bicarbonate at least 18, venous pH at least 7.3, anion gap 12 or less",
     "Glucose normal while pH is 7.1"
@@ -975,7 +975,7 @@
   "ru": {
    "stem": "Какие значения говорят о разрешении кетоацидоза?",
    "options": [
-    "Только калий выше 3,5 ммоль/л",
+    "Только калий выше 3,5 ммоль/л независимо от рН и бикарбоната",
     "Только отсутствие глюкозы в моче",
     "Бикарбонат не менее 18, венозный рН не менее 7,3, анионная разница не более 12",
     "Нормальная глюкоза при рН 7,1"

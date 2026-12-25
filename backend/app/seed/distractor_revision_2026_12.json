@@ -1,0 +1,770 @@
+{
+ "htn-initial-combination": {
+  "batch": "bank_01",
+  "key": "C",
+  "en": [
+   "An ACE inhibitor together with an angiotensin receptor blocker",
+   "An ACE inhibitor combined with an angiotensin receptor blocker at full dose, as two separate pills"
+  ],
+  "ru": [
+   "Ингибитор АПФ вместе с блокатором рецепторов ангиотензина",
+   "Ингибитор АПФ вместе с блокатором рецепторов ангиотензина в полных дозах двумя отдельными таблетками"
+  ]
+ },
+ "u1-hf-neurohormonal": {
+  "batch": "bank_04",
+  "key": "A",
+  "en": [
+   "Suppression of aldosterone secretion by the adrenal cortex",
+   "Lasting suppression of aldosterone secretion together with reduced sympathetic nervous activity"
+  ],
+  "ru": [
+   "Подавление секреции альдостерона корой надпочечников",
+   "Стойкое подавление секреции альдостерона вместе со снижением активности симпатической системы"
+  ]
+ },
+ "ana-positioning": {
+  "batch": "bank_07",
+  "key": "D",
+  "en": [
+   "Prone with the head lowered",
+   "Prone with the head lowered below the trunk and both arms held at the sides"
+  ],
+  "ru": [
+   "На животе с опущенной головой",
+   "На животе с опущенной ниже туловища головой и руками вдоль тела"
+  ]
+ },
+ "ana-tryptase-window": {
+  "batch": "bank_07",
+  "key": "A",
+  "en": [
+   "Serum tryptase 48 hours after onset",
+   "A single serum tryptase taken 48 hours or later after onset"
+  ],
+  "ru": [
+   "Триптаза сыворотки через 48 часов",
+   "Однократное определение триптазы через 48 часов и позже от начала"
+  ]
+ },
+ "sepsis-shock-criteria": {
+  "batch": "bank_10",
+  "key": "C",
+  "en": [
+   "Systolic pressure 115 mmHg and lactate 1 mmol/L",
+   "Systolic pressure of 115 mmHg with a lactate of 1 mmol/L and no vasopressor"
+  ],
+  "ru": [
+   "Систолическое АД 115 и лактат 1 ммоль/л",
+   "Систолическое АД 115 мм рт. ст., лактат 1 ммоль/л, без вазопрессора"
+  ]
+ },
+ "sepsis-fluid-type": {
+  "batch": "bank_10",
+  "key": "A",
+  "en": [
+   "Hydroxyethyl starch",
+   "A hydroxyethyl starch colloid solution"
+  ],
+  "ru": [
+   "Гидроксиэтилкрахмал",
+   "Коллоидный раствор гидроксиэтилкрахмала"
+  ]
+ },
+ "obst-hernia-orifices": {
+  "batch": "bank_14",
+  "key": "B",
+  "en": [
+   "Measuring the ankle-brachial index",
+   "Measuring the ankle-brachial pressure index in both legs"
+  ],
+  "ru": [
+   "Измерение лодыжечно-плечевого индекса",
+   "Измерение лодыжечно-плечевого индекса на обеих ногах"
+  ]
+ },
+ "obst-contrast-24h": {
+  "batch": "bank_14",
+  "key": "A",
+  "en": [
+   "Obstruction has resolved",
+   "The obstruction has resolved and the patient can eat normally"
+  ],
+  "ru": [
+   "Непроходимость разрешилась",
+   "Непроходимость разрешилась, пациенту можно есть как обычно"
+  ]
+ },
+ "obst-conservative-bundle": {
+  "batch": "bank_14",
+  "key": "C",
+  "en": [
+   "Immediate laparotomy for every patient",
+   "Immediate laparotomy for every patient, whatever the signs"
+  ],
+  "ru": [
+   "Немедленная лапаротомия всем пациентам",
+   "Немедленная лапаротомия всем пациентам независимо от признаков"
+  ]
+ },
+ "epi-definition-two-seizures": {
+  "batch": "bank_15",
+  "key": "A",
+  "en": [
+   "Two faints on standing from a chair within the same hour of a hot day",
+   "Two faints on standing from a chair within the same hour"
+  ],
+  "ru": [
+   "Два обморока при вставании в течение часа",
+   "Два обморока при вставании со стула в течение одного часа"
+  ]
+ },
+ "epi-first-classification-step": {
+  "batch": "bank_15",
+  "key": "B",
+  "en": [
+   "Name the epilepsy syndrome first and then work back to the seizures",
+   "Name the epilepsy syndrome first and work back to the seizures"
+  ],
+  "ru": [
+   "Назвать эпилептический синдром",
+   "Сначала назвать эпилептический синдром, затем описывать приступы"
+  ]
+ },
+ "adr-crisis-first-dose": {
+  "batch": "bank_17",
+  "key": "B",
+  "en": [
+   "Levothyroxine 100 micrograms",
+   "Levothyroxine 100 micrograms by mouth and review later"
+  ],
+  "ru": [
+   "Левотироксин 100 мкг",
+   "Левотироксин 100 мкг внутрь и осмотр позже"
+  ]
+ },
+ "adr-maintenance-mineralocorticoid": {
+  "batch": "bank_17",
+  "key": "B",
+  "en": [
+   "A strict low-salt diet",
+   "Fludrocortisone together with a strict low-salt diet"
+  ],
+  "ru": [
+   "Строгая бессолевая диета",
+   "Флудрокортизон вместе со строгой бессолевой диетой"
+  ]
+ },
+ "mig-chronic-definition": {
+  "batch": "bank_17",
+  "key": "D",
+  "en": [
+   "Any attack lasting more than 24 hours",
+   "Any single attack of headache lasting more than 24 hours"
+  ],
+  "ru": [
+   "Любой приступ дольше 24 часов",
+   "Любой отдельный приступ головной боли дольше 24 часов"
+  ]
+ },
+ "hern-watchful-truss": {
+  "batch": "bank_18",
+  "key": "C",
+  "en": [
+   "Patients with a strangulated hernia",
+   "Patients who arrive with a painful strangulated hernia"
+  ],
+  "ru": [
+   "Пациентам с ущемленной грыжей",
+   "Пациентам с болезненной ущемленной грыжей"
+  ]
+ },
+ "as-severe-criteria": {
+  "batch": "bank_22",
+  "key": "D",
+  "en": [
+   "Velocity 2.2 m/s, mean gradient 12 mmHg, area 2 cm²",
+   "Velocity 2.2 m/s, mean gradient 12 mmHg, area about 2 cm²"
+  ],
+  "ru": [
+   "Скорость 2,2 м/с, градиент 12 мм рт. ст., площадь 2 см²",
+   "Скорость 2,2 м/с, средний градиент 12 мм рт. ст., площадь около 2 см²"
+  ]
+ },
+ "copd-triple-eosinophils": {
+  "batch": "bank_23",
+  "key": "D",
+  "en": [
+   "Long-term oral theophylline alone",
+   "Long-term oral theophylline alone without any inhaled therapy"
+  ],
+  "ru": [
+   "Только теофиллин внутрь длительно",
+   "Длительный прием теофиллина внутрь без ингаляционной терапии"
+  ]
+ },
+ "dka-resolution": {
+  "batch": "bank_23",
+  "key": "A",
+  "en": [
+   "Potassium above 3.5 mmol/L alone",
+   "Potassium above 3.5 mmol/L alone, whatever the pH and bicarbonate"
+  ],
+  "ru": [
+   "Только калий выше 3,5 ммоль/л",
+   "Только калий выше 3,5 ммоль/л независимо от рН и бикарбоната"
+  ]
+ },
+ "stroke-thrombectomy-late": {
+  "batch": "bank_24",
+  "key": "A",
+  "en": [
+   "It is reserved for patients whose stroke is caused by a haemorrhage",
+   "It is reserved for patients whose stroke is caused by a haemorrhage"
+  ],
+  "ru": [
+   "Только при геморрагическом инсульте",
+   "Ее применяют только у пациентов с геморрагическим инсультом"
+  ]
+ },
+ "epi-titration": {
+  "batch": "bank_24",
+  "key": "C",
+  "en": [
+   "Change to a different drug each week until one of them works",
+   "Change to a different drug each week until one of them works"
+  ],
+  "ru": [
+   "Менять препарат каждую неделю",
+   "Менять препарат каждую неделю, пока один из них не подействует"
+  ]
+ },
+ "pe-rivaroxaban": {
+  "batch": "bank_24",
+  "key": "D",
+  "en": [
+   "10 mg once daily from the first day with no initial higher-dose phase",
+   "10 mg once daily from the first day with no initial higher dose"
+  ],
+  "ru": [
+   "10 мг 1 раз в день с первого дня",
+   "10 мг 1 раз в день с первого дня без начальной высокой дозы"
+  ]
+ },
+ "hk-szc": {
+  "batch": "bank_24",
+  "key": "A",
+  "en": [
+   "Calcium resonium given by mouth or rectum as the first-line acute treatment",
+   "Calcium resonium by mouth as the first-line acute treatment"
+  ],
+  "ru": [
+   "Кальция полистиролсульфонат как первая линия",
+   "Кальция полистиролсульфонат внутрь как терапия первой линии"
+  ]
+ },
+ "adr-hydrocortisone-replacement": {
+  "batch": "bank_24",
+  "key": "A",
+  "en": [
+   "200 mg every day for life in a single dose taken in the evening",
+   "200 mg every day for life in a single evening dose"
+  ],
+  "ru": [
+   "200 мг ежедневно пожизненно",
+   "200 мг ежедневно пожизненно однократно вечером"
+  ]
+ },
+ "ida-iv-iron": {
+  "batch": "bank_24",
+  "key": "C",
+  "en": [
+   "Only in children under one year of age who refuse oral drops",
+   "Only in children under one year who refuse oral drops"
+  ],
+  "ru": [
+   "Только у детей до года",
+   "Только у детей до года, которые отказываются от капель внутрь"
+  ]
+ },
+ "hf-ivabradine-start": {
+  "batch": "bank_25",
+  "key": "D",
+  "en": [
+   "7.5 mg four times daily from day one",
+   "7.5 mg four times daily from the first day without review"
+  ],
+  "ru": [
+   "7,5 мг 4 раза в день с первого дня",
+   "7,5 мг 4 раза в день с первого дня без контроля"
+  ]
+ },
+ "cap-amoxiclav-dose": {
+  "batch": "bank_25",
+  "key": "D",
+  "en": [
+   "0.1 g every 24 hours",
+   "0.1 g once every 24 hours for the whole course"
+  ],
+  "ru": [
+   "0,1 г каждые 24 ч",
+   "0,1 г один раз в сутки на весь курс лечения"
+  ]
+ },
+ "dka-mechanism-insulin": {
+  "batch": "bank_25",
+  "key": "A",
+  "en": [
+   "A primary loss of bicarbonate through the kidneys",
+   "A primary loss of bicarbonate through the kidneys"
+  ],
+  "ru": [
+   "Первичная потеря бикарбоната почками",
+   "Первичная потеря бикарбоната через почки"
+  ]
+ },
+ "epi-status-definition": {
+  "batch": "bank_25",
+  "key": "A",
+  "en": [
+   "Fainting with a few jerks",
+   "A single faint followed by a few brief jerks"
+  ],
+  "ru": [
+   "Обморок с несколькими подергиваниями",
+   "Однократный обморок с несколькими короткими подергиваниями"
+  ]
+ },
+ "hypona-overcorrection": {
+  "batch": "bank_28",
+  "key": "B",
+  "en": [
+   "Add a vasopressin antagonist to the infusion",
+   "Add a vasopressin antagonist to the running infusion"
+  ],
+  "ru": [
+   "Добавить антагонист вазопрессина к инфузии",
+   "Добавить антагонист вазопрессина к текущей инфузии"
+  ]
+ },
+ "pe-aspirin": {
+  "batch": "bank_37",
+  "key": "C",
+  "en": [
+   "Furosemide daily from the second trimester",
+   "Furosemide every day from the second trimester to delivery"
+  ],
+  "ru": [
+   "Фуросемид ежедневно со второго триместра",
+   "Фуросемид ежедневно со второго триместра до родов"
+  ]
+ },
+ "kd-ivig": {
+  "batch": "bank_39",
+  "key": "A",
+  "en": [
+   "Paracetamol alone",
+   "Paracetamol alone until the fever settles"
+  ],
+  "ru": [
+   "Только парацетамол",
+   "Только парацетамол до нормализации температуры"
+  ]
+ },
+ "nj-first-day": {
+  "batch": "bank_39",
+  "key": "C",
+  "en": [
+   "Reassure: this is physiological",
+   "Reassure the parents that this is physiological"
+  ],
+  "ru": [
+   "Успокоить: это физиологично",
+   "Успокоить родителей: это физиологическая желтуха"
+  ]
+ },
+ "pd-pathology": {
+  "batch": "bank_40",
+  "key": "B",
+  "en": [
+   "Hippocampal pyramidal cells",
+   "Pyramidal cells of the hippocampus"
+  ],
+  "ru": [
+   "Пирамидных клеток гиппокампа",
+   "Пирамидных клеток гиппокампа"
+  ]
+ },
+ "ms-relapse-definition": {
+  "batch": "bank_41",
+  "key": "A",
+  "en": [
+   "Worsening only during a fever that resolves as it settles",
+   "Worsening only during a fever that resolves once the temperature settles"
+  ],
+  "ru": [
+   "Ухудшение только на фоне лихорадки, проходящее с ней",
+   "Ухудшение только на фоне лихорадки, проходящее после нормализации температуры"
+  ]
+ },
+ "ms-pulse": {
+  "batch": "bank_41",
+  "key": "B",
+  "en": [
+   "Plasma exchange before any steroid",
+   "Plasma exchange before any corticosteroid is tried"
+  ],
+  "ru": [
+   "Плазмаферез до назначения гормонов",
+   "Плазмаферез до первой попытки назначения глюкокортикоидов"
+  ]
+ },
+ "ors-osmolarity": {
+  "batch": "bank_42",
+  "key": "C",
+  "en": [
+   "Intravenous dextrose",
+   "Intravenous dextrose solution for every child"
+  ],
+  "ru": [
+   "Декстрозу внутривенно",
+   "Внутривенный раствор декстрозы каждому ребенку"
+  ]
+ },
+ "abruption-us": {
+  "batch": "bank_42",
+  "key": "B",
+  "en": [
+   "Repeat the scan next week",
+   "Abruption is excluded; repeat the scan next week"
+  ],
+  "ru": [
+   "Повторить УЗИ через неделю",
+   "Отслойка исключена, повторить УЗИ через неделю"
+  ]
+ },
+ "dementia-screen": {
+  "batch": "bank_43",
+  "key": "D",
+  "en": [
+   "Glasgow Coma Scale",
+   "Glasgow Coma Scale at the bedside"
+  ],
+  "ru": [
+   "Шкала комы Глазго",
+   "Шкала комы Глазго у постели пациента"
+  ]
+ },
+ "redeye-local": {
+  "batch": "bank_43",
+  "key": "D",
+  "en": [
+   "Routine optician visit next month",
+   "Routine optician visit in about a month"
+  ],
+  "ru": [
+   "Плановый визит в оптику через месяц",
+   "Плановый визит в салон оптики примерно через месяц"
+  ]
+ },
+ "ldl-very-high": {
+  "batch": "bank_45",
+  "key": "D",
+  "en": [
+   "No target if he feels well",
+   "No target is needed while he feels well"
+  ],
+  "ru": [
+   "Цель не нужна при хорошем самочувствии",
+   "Цель не нужна, пока он хорошо себя чувствует"
+  ]
+ },
+ "syncope-initial": {
+  "batch": "bank_45",
+  "key": "A",
+  "en": [
+   "Coronary angiography",
+   "Invasive coronary angiography"
+  ],
+  "ru": [
+   "Коронарография",
+   "Инвазивная коронарография"
+  ]
+ },
+ "paed-sepsis-bolus": {
+  "batch": "bank_45",
+  "key": "B",
+  "en": [
+   "5% dextrose as the bolus fluid without limit",
+   "5% dextrose as the bolus fluid with no volume limit"
+  ],
+  "ru": [
+   "Декстроза 5% без ограничения объема",
+   "Болюсы 5% декстрозы без какого-либо ограничения объема"
+  ]
+ },
+ "troponin-mi": {
+  "batch": "bank_45",
+  "key": "D",
+  "en": [
+   "Pericardial cyst",
+   "A benign cyst of the pericardium"
+  ],
+  "ru": [
+   "Киста перикарда",
+   "Доброкачественная киста перикарда"
+  ]
+ },
+ "paracentesis-albumin": {
+  "batch": "bank_46",
+  "key": "C",
+  "en": [
+   "Albumin only if he becomes febrile",
+   "Albumin only if he later becomes febrile or confused"
+  ],
+  "ru": [
+   "Только при лихорадке",
+   "Альбумин только если позже появятся лихорадка или спутанность"
+  ]
+ },
+ "neuropathy-screen": {
+  "batch": "bank_46",
+  "key": "B",
+  "en": [
+   "He needs no further foot checks",
+   "He needs no further foot checks or special footwear advice"
+  ],
+  "ru": [
+   "Дальнейшие осмотры стоп не нужны",
+   "Дальнейшие осмотры стоп и советы по обуви не нужны"
+  ]
+ },
+ "hot-joint": {
+  "batch": "bank_46",
+  "key": "B",
+  "en": [
+   "Inject a glucocorticoid at once",
+   "Inject a glucocorticoid into the joint at once, without aspiration"
+  ],
+  "ru": [
+   "Сразу ввести глюкокортикоид внутрисуставно",
+   "Сразу ввести глюкокортикоид в сустав без пункции и анализа"
+  ]
+ },
+ "nac-regimen": {
+  "batch": "bank_46",
+  "key": "B",
+  "en": [
+   "150 mg/kg every hour for a day",
+   "150 mg/kg every hour, repeated continuously for a whole day"
+  ],
+  "ru": [
+   "150 мг/кг каждый час в течение суток",
+   "150 мг/кг каждый час, непрерывно в течение целых суток"
+  ]
+ },
+ "suicide-ask": {
+  "batch": "bank_46",
+  "key": "D",
+  "en": [
+   "Prescribe a large supply of tablets",
+   "Prescribe a large supply of sleeping tablets and review later"
+  ],
+  "ru": [
+   "Выписать большой запас таблеток",
+   "Выписать большой запас снотворных таблеток и осмотреть позже"
+  ]
+ },
+ "capacity-unwise": {
+  "batch": "bank_47",
+  "key": "D",
+  "en": [
+   "Ask a relative to overrule her",
+   "Ask a relative to overrule her and sign the consent instead"
+  ],
+  "ru": [
+   "Попросить родственника отменить отказ",
+   "Попросить родственника отменить отказ и подписать согласие за нее"
+  ]
+ },
+ "renal-dose": {
+  "batch": "bank_47",
+  "key": "B",
+  "en": [
+   "No assessment of kidney function",
+   "The usual dose with no assessment of kidney function"
+  ],
+  "ru": [
+   "Функцию почек не оценивать",
+   "Обычная доза без какой-либо оценки функции почек"
+  ]
+ },
+ "falls-bp": {
+  "batch": "bank_47",
+  "key": "D",
+  "en": [
+   "Strict bed rest for a month",
+   "Strict bed rest at home for a month and no further tests"
+  ],
+  "ru": [
+   "Строгий постельный режим на месяц",
+   "Строгий постельный режим на месяц без дальнейших обследований"
+  ]
+ },
+ "trauma-haemorrhage": {
+  "batch": "bank_48",
+  "key": "B",
+  "en": [
+   "X-ray of the thigh",
+   "Send him for an X-ray of the thigh first"
+  ],
+  "ru": [
+   "Рентген бедра",
+   "Сначала отправить на рентген бедра"
+  ]
+ },
+ "nms-recognise": {
+  "batch": "bank_48",
+  "key": "A",
+  "en": [
+   "Tardive dyskinesia",
+   "Tardive dyskinesia"
+  ],
+  "ru": [
+   "Поздняя дискинезия",
+   "Поздняя дискинезия"
+  ]
+ },
+ "gbs-monitor": {
+  "batch": "bank_49",
+  "key": "A",
+  "en": [
+   "Visual acuity only",
+   "Visual acuity and colour vision only"
+  ],
+  "ru": [
+   "Только остроту зрения",
+   "Только остроту зрения и цветоощущение"
+  ]
+ },
+ "acei-angioedema": {
+  "batch": "bank_49",
+  "key": "D",
+  "en": [
+   "Continue and add an antihistamine",
+   "Continue the drug and add a daily antihistamine"
+  ],
+  "ru": [
+   "Продолжить и добавить антигистаминный",
+   "Продолжить препарат и добавить антигистаминное"
+  ]
+ },
+ "hiv-confirm": {
+  "batch": "bank_50",
+  "key": "D",
+  "en": [
+   "You definitely have HIV",
+   "You definitely have HIV and treatment starts today"
+  ],
+  "ru": [
+   "У вас точно ВИЧ",
+   "У вас точно ВИЧ, и лечение начинаем сегодня"
+  ]
+ },
+ "ssri-first-gad": {
+  "batch": "bank_51",
+  "key": "A",
+  "en": [
+   "First-generation antipsychotics",
+   "First-generation antipsychotic drugs"
+  ],
+  "ru": [
+   "Типичные антипсихотики",
+   "Антипсихотики первого поколения"
+  ]
+ },
+ "paed-fluid-overload": {
+  "batch": "bank_51",
+  "key": "B",
+  "en": [
+   "Double the bolus volume",
+   "Double the bolus volume and give it faster"
+  ],
+  "ru": [
+   "Удвоить объем болюса",
+   "Удвоить объем болюса и вводить его быстрее"
+  ]
+ },
+ "orthostatic-first": {
+  "batch": "bank_51",
+  "key": "A",
+  "en": [
+   "Start an anti-epileptic",
+   "Start a long-term anti-epileptic drug"
+  ],
+  "ru": [
+   "Назначить противоэпилептическое",
+   "Назначить длительный прием противоэпилептика"
+  ]
+ },
+ "open-disclosure": {
+  "batch": "bank_53",
+  "key": "A",
+  "en": [
+   "Tell only colleagues and never the patient",
+   "Tell only colleagues and never mention it to the patient"
+  ],
+  "ru": [
+   "Сказать только коллегам, но не пациенту",
+   "Рассказать только коллегам и никогда не упоминать пациенту"
+  ]
+ },
+ "sepsis3-organ-dysfunction": {
+  "batch": "bank_53",
+  "key": "C",
+  "en": [
+   "Any fever with a positive culture",
+   "Any fever with a positive culture, with or without organ injury"
+  ],
+  "ru": [
+   "Любая лихорадка с положительным посевом",
+   "Любая лихорадка с положительным посевом, есть поражение органов или нет"
+  ]
+ },
+ "units-in-full": {
+  "batch": "bank_53",
+  "key": "C",
+  "en": [
+   "10 IU scribbled after the drug",
+   "10 IU written quickly straight after the drug name"
+  ],
+  "ru": [
+   "10 ЕД неразборчиво после названия",
+   "10 ЕД, быстро приписанные сразу после названия"
+  ]
+ },
+ "randomisation-purpose": {
+  "batch": "bank_53",
+  "key": "C",
+  "en": [
+   "To remove the need for any follow-up",
+   "To remove the need for any follow-up of the participants"
+  ],
+  "ru": [
+   "Чтобы не наблюдать участников",
+   "Чтобы отпала необходимость наблюдать за участниками"
+  ]
+ },
+ "social-gradient": {
+  "batch": "bank_53",
+  "key": "C",
+  "en": [
+   "All groups have equal life expectancy",
+   "All social groups have an equal life expectancy"
+  ],
+  "ru": [
+   "Все группы живут одинаково долго",
+   "Все социальные группы живут одинаково долго"
+  ]
+ }
+}

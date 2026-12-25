@@ -106,7 +106,7 @@
    "options": [
     "Heart rate above 90 and temperature above 38 C",
     "White cells above 12 and a positive culture",
-    "Systolic pressure 115 mmHg and lactate 1 mmol/L",
+    "Systolic pressure of 115 mmHg with a lactate of 1 mmol/L and no vasopressor",
     "Vasopressor needed for mean pressure of 65 mmHg and lactate above 2 mmol/L"
    ],
    "explanation": "Septic shock: vasopressor to keep mean arterial pressure at least 65 mmHg with lactate above 2 mmol/L despite fluids. Based on medical recommendations: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
@@ -116,7 +116,7 @@
    "options": [
     "ЧСС выше 90 и температура выше 38 С",
     "Лейкоциты выше 12 и положительный посев",
-    "Систолическое АД 115 и лактат 1 ммоль/л",
+    "Систолическое АД 115 мм рт. ст., лактат 1 ммоль/л, без вазопрессора",
     "Нужен вазопрессор для среднего АД 65 и лактат выше 2 ммоль/л"
    ],
    "explanation": "Септический шок: вазопрессор для среднего АД не ниже 65 мм рт. ст. и лактат выше 2 ммоль/л несмотря на инфузию. По клиническим рекомендациям: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
@@ -186,7 +186,7 @@
   "en": {
    "stem": "Which fluid is preferred for initial volume therapy in sepsis?",
    "options": [
-    "Hydroxyethyl starch",
+    "A hydroxyethyl starch colloid solution",
     "A balanced electrolyte solution",
     "Gelatin solution",
     "5% glucose"
@@ -196,7 +196,7 @@
   "ru": {
    "stem": "Какой раствор предпочтителен для начальной инфузионной терапии при сепсисе?",
    "options": [
-    "Гидроксиэтилкрахмал",
+    "Коллоидный раствор гидроксиэтилкрахмала",
     "Сбалансированный электролитный раствор",
     "Раствор желатина",
     "5% глюкоза"

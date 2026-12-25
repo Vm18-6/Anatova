@@ -148,7 +148,7 @@
     "Below 3.0 mmol/L",
     "Below 4.9 mmol/L",
     "Below 1.4 mmol/L and at least a 50% reduction",
-    "No target if he feels well"
+    "No target is needed while he feels well"
    ],
    "explanation": "He is at very high risk. Based on medical recommendations: Минздрав России: Нарушения липидного обмена. Клинические рекомендации (копия на MedElement)."
   },
@@ -158,7 +158,7 @@
     "Ниже 3,0 ммоль/л",
     "Ниже 4,9 ммоль/л",
     "Ниже 1,4 ммоль/л и снижение не менее 50%",
-    "Цель не нужна при хорошем самочувствии"
+    "Цель не нужна, пока он хорошо себя чувствует"
    ],
    "explanation": "Это очень высокий риск. По клиническим рекомендациям: Минздрав России: Нарушения липидного обмена. Клинические рекомендации (копия на MedElement)."
   }
@@ -186,7 +186,7 @@
   "en": {
    "stem": "After history and examination, which test belongs in the first assessment of every patient with syncope?",
    "options": [
-    "Coronary angiography",
+    "Invasive coronary angiography",
     "12-lead ECG and standing blood pressure",
     "Electroencephalogram",
     "Brain MRI"
@@ -196,7 +196,7 @@
   "ru": {
    "stem": "Что входит в первичную оценку каждого пациента с синкопе помимо анамнеза и осмотра?",
    "options": [
-    "Коронарография",
+    "Инвазивная коронарография",
     "ЭКГ и измерение АД в положении стоя",
     "Электроэнцефалография",
     "МРТ головного мозга"
@@ -228,7 +228,7 @@
    "stem": "A child with septic shock needs fluid. Which first-hour strategy is recommended?",
    "options": [
     "Boluses of 5-10 mL/kg, up to 40 mL/kg, checking for overload",
-    "5% dextrose as the bolus fluid without limit",
+    "5% dextrose as the bolus fluid with no volume limit",
     "100 mL/kg at once",
     "No fluid until cultures return"
    ],
@@ -238,7 +238,7 @@
    "stem": "Ребенку с септическим шоком нужна инфузия. Какая тактика в первый час рекомендована?",
    "options": [
     "Болюсы 5-10 мл/кг, всего до 40 мл/кг, с контролем перегрузки",
-    "Декстроза 5% без ограничения объема",
+    "Болюсы 5% декстрозы без какого-либо ограничения объема",
     "100 мл/кг одномоментно",
     "Без жидкости до результатов посевов"
    ],
@@ -394,7 +394,7 @@
     "Myocardial infarction without ST elevation",
     "Unstable angina",
     "Stable angina",
-    "Pericardial cyst"
+    "A benign cyst of the pericardium"
    ],
    "explanation": "A dynamic troponin above the 99th percentile with ischaemia means infarction. Based on medical recommendations: Минздрав России: Острый коронарный синдром без подъема сегмента ST электрокардиограммы. Клинические рекомендации (копия на MedElement)."
   },
@@ -404,7 +404,7 @@
     "Инфаркт миокарда без подъема ST",
     "Нестабильная стенокардия",
     "Стабильная стенокардия",
-    "Киста перикарда"
+    "Доброкачественная киста перикарда"
    ],
    "explanation": "Динамика тропонина выше 99-го перцентиля с ишемией — инфаркт. По клиническим рекомендациям: Минздрав России: Острый коронарный синдром без подъема сегмента ST электрокардиограммы. Клинические рекомендации (копия на MedElement)."
   }

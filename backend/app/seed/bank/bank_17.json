@@ -105,7 +105,7 @@
    "stem": "A woman with Addison disease has vomiting, shock and confusion. What is the immediate treatment?",
    "options": [
     "Oral fludrocortisone alone",
-    "Levothyroxine 100 micrograms",
+    "Levothyroxine 100 micrograms by mouth and review later",
     "Wait for the cortisol result",
     "Hydrocortisone 100 mg parenterally with IV fluids"
    ],
@@ -115,7 +115,7 @@
    "stem": "У женщины с болезнью Аддисона рвота, шок и спутанность сознания. Какова немедленная помощь?",
    "options": [
     "Только флудрокортизон внутрь",
-    "Левотироксин 100 мкг",
+    "Левотироксин 100 мкг внутрь и осмотр позже",
     "Дождаться результата кортизола",
     "Гидрокортизон 100 мг парентерально и инфузия"
    ],
@@ -146,7 +146,7 @@
    "stem": "Besides hydrocortisone, what replacement does a patient with primary adrenal insufficiency need?",
    "options": [
     "Desmopressin",
-    "A strict low-salt diet",
+    "Fludrocortisone together with a strict low-salt diet",
     "Fludrocortisone, without salt restriction",
     "Spironolactone"
    ],
@@ -156,7 +156,7 @@
    "stem": "Что кроме гидрокортизона нужно пациенту с первичной надпочечниковой недостаточностью?",
    "options": [
     "Десмопрессин",
-    "Строгая бессолевая диета",
+    "Флудрокортизон вместе со строгой бессолевой диетой",
     "Флудрокортизон без ограничения соли",
     "Спиронолактон"
    ],
@@ -230,7 +230,7 @@
     "Headache on 15 or more days a month for over 3 months",
     "Aura with every attack",
     "Two attacks a month for one year",
-    "Any attack lasting more than 24 hours"
+    "Any single attack of headache lasting more than 24 hours"
    ],
    "explanation": "Chronic migraine means headache on at least 15 days a month for at least 3 months. Based on medical recommendations: Минздрав России: Мигрень у взрослых. Клинические рекомендации 2024 (копия на MedElement)."
   },
@@ -240,7 +240,7 @@
     "Головная боль 15 и более дней в месяц дольше 3 месяцев",
     "Аура при каждом приступе",
     "Два приступа в месяц в течение года",
-    "Любой приступ дольше 24 часов"
+    "Любой отдельный приступ головной боли дольше 24 часов"
    ],
    "explanation": "Хроническая мигрень: головная боль не менее 15 дней в месяц не менее 3 месяцев. По клиническим рекомендациям: Минздрав России: Мигрень у взрослых. Клинические рекомендации 2024 (копия на MedElement)."
   }

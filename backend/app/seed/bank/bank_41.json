@@ -22,7 +22,7 @@
   "en": {
    "stem": "Which event counts as a relapse of multiple sclerosis?",
    "options": [
-    "Worsening only during a fever that resolves as it settles",
+    "Worsening only during a fever that resolves once the temperature settles",
     "New neurological symptoms lasting more than 24 hours without fever or infection",
     "Tiredness after a long day",
     "Tingling lasting two minutes"
@@ -32,7 +32,7 @@
   "ru": {
    "stem": "Что считается обострением рассеянного склероза?",
    "options": [
-    "Ухудшение только на фоне лихорадки, проходящее с ней",
+    "Ухудшение только на фоне лихорадки, проходящее после нормализации температуры",
     "Новые неврологические симптомы более 24 часов без лихорадки и инфекции",
     "Усталость после долгого дня",
     "Парестезии в течение двух минут"
@@ -64,7 +64,7 @@
    "stem": "A patient with multiple sclerosis has a disabling relapse and no infection. What is first-line treatment?",
    "options": [
     "Intravenous methylprednisolone 1000 mg daily for 3-5 days",
-    "Plasma exchange before any steroid",
+    "Plasma exchange before any corticosteroid is tried",
     "Intravenous antibiotics",
     "Oral prednisolone 5 mg for a year"
    ],
@@ -74,7 +74,7 @@
    "stem": "У пациента с рассеянным склерозом инвалидизирующее обострение без инфекции. Терапия первой линии?",
    "options": [
     "Метилпреднизолон 1000 мг в/в ежедневно 3-5 дней",
-    "Плазмаферез до назначения гормонов",
+    "Плазмаферез до первой попытки назначения глюкокортикоидов",
     "Внутривенные антибиотики",
     "Преднизолон 5 мг внутрь в течение года"
    ],

@@ -24,7 +24,7 @@
    "options": [
     "Saline 7 litres instead",
     "About 8 g for each litre removed, within the maximum per procedure",
-    "Albumin only if he becomes febrile",
+    "Albumin only if he later becomes febrile or confused",
     "No replacement is ever needed"
    ],
    "explanation": "Albumin prevents circulatory dysfunction after large-volume paracentesis. Based on medical recommendations: Минздрав России: Цирроз и фиброз печени, Клинические рекомендации РФ 2025 (Россия). Клинические рекомендации (копия на MedElement)."
@@ -34,7 +34,7 @@
    "options": [
     "Вместо альбумина 7 л физраствора",
     "Около 8 г на каждый литр, не превышая максимум за манипуляцию",
-    "Только при лихорадке",
+    "Альбумин только если позже появятся лихорадка или спутанность",
     "Возмещение не требуется"
    ],
    "explanation": "Профилактика циркуляторной дисфункции после большого парацентеза. По клиническим рекомендациям: Минздрав России: Цирроз и фиброз печени, Клинические рекомендации РФ 2025 (Россия). Клинические рекомендации (копия на MedElement)."
@@ -105,7 +105,7 @@
    "stem": "A diabetic patient cannot feel a 10 g monofilament on the soles. What does this mean most for care?",
    "options": [
     "A normal ageing finding",
-    "He needs no further foot checks",
+    "He needs no further foot checks or special footwear advice",
     "It proves a spinal cord tumour",
     "High risk of foot ulcer, so structured foot care is needed"
    ],
@@ -115,7 +115,7 @@
    "stem": "Пациент с диабетом не чувствует монофиламент 10 г на подошвах. Что это значит для ведения?",
    "options": [
     "Норма для возраста",
-    "Дальнейшие осмотры стоп не нужны",
+    "Дальнейшие осмотры стоп и советы по обуви не нужны",
     "Доказывает опухоль спинного мозга",
     "Высокий риск язвы стопы, нужен структурированный уход"
    ],
@@ -146,7 +146,7 @@
    "stem": "A man of 60 has a hot swollen knee and fever. What should be done before starting antibiotics?",
    "options": [
     "Start allopurinol",
-    "Inject a glucocorticoid at once",
+    "Inject a glucocorticoid into the joint at once, without aspiration",
     "Aspirate the joint for Gram stain, culture and crystals",
     "Apply a cast"
    ],
@@ -156,7 +156,7 @@
    "stem": "У мужчины 60 лет горячий отечный коленный сустав и лихорадка. Что сделать до антибиотика?",
    "options": [
     "Начать аллопуринол",
-    "Сразу ввести глюкокортикоид внутрисуставно",
+    "Сразу ввести глюкокортикоид в сустав без пункции и анализа",
     "Пункция сустава: окраска по Граму, посев, кристаллы",
     "Наложить гипс"
    ],
@@ -228,7 +228,7 @@
    "stem": "A patient needs intravenous acetylcysteine for paracetamol liver injury. Which regimen matches the three-stage protocol?",
    "options": [
     "150 mg/kg, then 50 mg/kg over 4 hours, then 100 mg/kg over 16 hours",
-    "150 mg/kg every hour for a day",
+    "150 mg/kg every hour, repeated continuously for a whole day",
     "15 mg/kg once",
     "50 mg by mouth twice daily"
    ],
@@ -238,7 +238,7 @@
    "stem": "Пациенту с поражением печени парацетамолом нужен ацетилцистеин внутривенно. Какая трехэтапная схема верна?",
    "options": [
     "150 мг/кг, затем 50 мг/кг за 4 часа, затем 100 мг/кг за 16 часов",
-    "150 мг/кг каждый час в течение суток",
+    "150 мг/кг каждый час, непрерывно в течение целых суток",
     "15 мг/кг однократно",
     "50 мг внутрь 2 раза в день"
    ],
@@ -353,7 +353,7 @@
     "Avoid the word suicide",
     "Ask directly about suicidal thoughts, intent, plan and past attempts",
     "Reassure and book in three months",
-    "Prescribe a large supply of tablets"
+    "Prescribe a large supply of sleeping tablets and review later"
    ],
    "explanation": "Direct questions do not increase risk. Based on medical recommendations: Минздрав России: Депрессивный эпизод. Рекуррентное депрессивное расстройство, Клинические рекомендации РФ 2024 (Россия). Клинические рекомендации (копия на MedElement)."
   },
@@ -363,7 +363,7 @@
     "Не произносить слово «суицид»",
     "Прямо спросить о суицидальных мыслях, намерениях, плане и попытках",
     "Успокоить и назначить прием через 3 месяца",
-    "Выписать большой запас таблеток"
+    "Выписать большой запас снотворных таблеток и осмотреть позже"
    ],
    "explanation": "Прямой вопрос не повышает риск. По клиническим рекомендациям: Минздрав России: Депрессивный эпизод. Рекуррентное депрессивное расстройство, Клинические рекомендации РФ 2024 (Россия). Клинические рекомендации (копия на MedElement)."
   }

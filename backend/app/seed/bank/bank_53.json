@@ -22,7 +22,7 @@
   "en": {
    "stem": "A patient received a wrong dose and is currently well. What should the doctor do after checking safety?",
    "options": [
-    "Tell only colleagues and never the patient",
+    "Tell only colleagues and never mention it to the patient",
     "Tell the patient what happened, apologise and report it",
     "Alter the chart to remove the dose",
     "Say nothing because no harm is visible"
@@ -32,7 +32,7 @@
   "ru": {
    "stem": "Пациент получил неверную дозу и пока чувствует себя хорошо. Что делать врачу после оценки безопасности?",
    "options": [
-    "Сказать только коллегам, но не пациенту",
+    "Рассказать только коллегам и никогда не упоминать пациенту",
     "Сообщить пациенту, извиниться и зарегистрировать случай",
     "Исправить карту, убрав эту дозу",
     "Ничего не говорить, раз вреда не видно"
@@ -270,7 +270,7 @@
    "options": [
     "Infection treated with tablets",
     "A raised white cell count alone",
-    "Any fever with a positive culture",
+    "Any fever with a positive culture, with or without organ injury",
     "Life-threatening organ dysfunction from a dysregulated response to infection"
    ],
    "explanation": "Organ dysfunction is the key. Based on medical recommendations: The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3) (PubMed Central)."
@@ -280,7 +280,7 @@
    "options": [
     "Инфекция, леченная таблетками",
     "Только лейкоцитоз",
-    "Любая лихорадка с положительным посевом",
+    "Любая лихорадка с положительным посевом, есть поражение органов или нет",
     "Угрожающая жизни органная дисфункция из-за нарушенного ответа на инфекцию"
    ],
    "explanation": "Ключ — органная дисфункция. По клиническим рекомендациям: The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3) (PubMed Central)."
@@ -516,7 +516,7 @@
    "options": [
     "Ten, without a unit",
     "10 units, with the word units written in full",
-    "10 IU scribbled after the drug",
+    "10 IU written quickly straight after the drug name",
     "10 U"
    ],
    "explanation": "Abbreviations can be misread as extra zeros. Based on medical recommendations: Medical Error Reduction and Prevention - StatPearls (NCBI Bookshelf)."
@@ -526,7 +526,7 @@
    "options": [
     "Десять без единицы измерения",
     "10 единиц, слово «единиц» полностью",
-    "10 ЕД неразборчиво после названия",
+    "10 ЕД, быстро приписанные сразу после названия",
     "10 U"
    ],
    "explanation": "Сокращения читают как лишние нули. По клиническим рекомендациям: Medical Error Reduction and Prevention - StatPearls (NCBI Bookshelf)."
@@ -557,7 +557,7 @@
    "options": [
     "To balance known and unknown confounders between groups",
     "To guarantee the drug works",
-    "To remove the need for any follow-up",
+    "To remove the need for any follow-up of the participants",
     "To make the sample smaller"
    ],
    "explanation": "Randomisation reduces selection bias and confounding. Based on medical recommendations: Critical Appraisal - Evidence Based Practice (NCBI Bookshelf)."
@@ -567,7 +567,7 @@
    "options": [
     "Чтобы уравнять известные и неизвестные факторы между группами",
     "Чтобы гарантировать действие препарата",
-    "Чтобы не наблюдать участников",
+    "Чтобы отпала необходимость наблюдать за участниками",
     "Чтобы уменьшить выборку"
    ],
    "explanation": "Уменьшаются смещение отбора и конфаундинг. По клиническим рекомендациям: Critical Appraisal - Evidence Based Practice (NCBI Bookshelf)."
@@ -598,7 +598,7 @@
    "options": [
     "Only the poorest person is ever ill",
     "Income has no link with health",
-    "All groups have equal life expectancy",
+    "All social groups have an equal life expectancy",
     "Health improves step by step with social position"
    ],
    "explanation": "The gradient runs across the whole population. Based on medical recommendations: World Health Organization: Social determinants of health. Fact sheet."
@@ -608,7 +608,7 @@
    "options": [
     "Болеет только самый бедный человек",
     "Доход не связан со здоровьем",
-    "Все группы живут одинаково долго",
+    "Все социальные группы живут одинаково долго",
     "Здоровье ступенчато улучшается с социальным положением"
    ],
    "explanation": "Градиент охватывает все население. По клиническим рекомендациям: World Health Organization: Social determinants of health. Fact sheet."

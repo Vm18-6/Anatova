@@ -114,7 +114,7 @@
   "ru": {
    "stem": "Какое утверждение о механической тромбэктомии верно?",
    "options": [
-    "Только при геморрагическом инсульте",
+    "Ее применяют только у пациентов с геморрагическим инсультом",
     "Невозможна позже 4,5 часов",
     "Выполняется лишь через неделю",
     "Отобранные пациенты могут получить пользу через 6–24 часа"
@@ -526,7 +526,7 @@
    "options": [
     "Сразу максимальная доза",
     "Постепенно повышают до ремиссии или побочных эффектов",
-    "Менять препарат каждую неделю",
+    "Менять препарат каждую неделю, пока один из них не подействует",
     "Принимать только в день приступа"
    ],
    "explanation": "Постепенная титрация улучшает переносимость. По клиническим рекомендациям: Минздрав России: Эпилепсия и эпилептический статус у взрослых и детей. Клинические рекомендации 2022 (копия на MedElement)."
@@ -558,7 +558,7 @@
     "15 mg twice daily for 3 weeks, then 20 mg daily",
     "2.5 mg twice daily",
     "20 mg twice daily for a year",
-    "10 mg once daily from the first day with no initial higher-dose phase"
+    "10 mg once daily from the first day with no initial higher dose"
    ],
    "explanation": "The first three weeks use the higher twice-daily dose. Based on medical recommendations: Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)."
   },
@@ -568,7 +568,7 @@
     "15 мг 2 раза в день 3 недели, затем 20 мг 1 раз",
     "2,5 мг 2 раза в день",
     "20 мг 2 раза в день год",
-    "10 мг 1 раз в день с первого дня"
+    "10 мг 1 раз в день с первого дня без начальной высокой дозы"
    ],
    "explanation": "Первые три недели повышенная доза 2 раза в день. По клиническим рекомендациям: Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)."
   }
@@ -678,7 +678,7 @@
   "en": {
    "stem": "Which oral binder regimen is listed for severe hyperkalaemia in hospital?",
    "options": [
-    "Calcium resonium given by mouth or rectum as the first-line acute treatment",
+    "Calcium resonium by mouth as the first-line acute treatment",
     "Sodium zirconium cyclosilicate 10 g three times daily for up to 72 hours",
     "Sodium bicarbonate tablets for a month",
     "Oral potassium chloride"
@@ -688,7 +688,7 @@
   "ru": {
    "stem": "Какой режим энтерального связывающего средства указан при тяжелой гиперкалиемии в стационаре?",
    "options": [
-    "Кальция полистиролсульфонат как первая линия",
+    "Кальция полистиролсульфонат внутрь как терапия первой линии",
     "Натрия-циркония циклосиликат 10 г три раза в день до 72 часов",
     "Таблетки соды на месяц",
     "Калия хлорид внутрь"
@@ -760,7 +760,7 @@
   "en": {
    "stem": "What is the usual daily hydrocortisone replacement in primary adrenal insufficiency?",
    "options": [
-    "200 mg every day for life in a single dose taken in the evening",
+    "200 mg every day for life in a single evening dose",
     "2 mg once weekly",
     "100 mg at bedtime",
     "15-25 mg in divided doses, largest in the morning"
@@ -770,7 +770,7 @@
   "ru": {
    "stem": "Какая обычная суточная доза гидрокортизона для заместительной терапии?",
    "options": [
-    "200 мг ежедневно пожизненно",
+    "200 мг ежедневно пожизненно однократно вечером",
     "2 мг раз в неделю",
     "100 мг на ночь",
     "15–25 мг в несколько приемов, большая утром"
@@ -926,7 +926,7 @@
    "options": [
     "When ferritin is high",
     "Every mild case",
-    "Only in children under one year of age who refuse oral drops",
+    "Only in children under one year who refuse oral drops",
     "Severe anaemia, ongoing blood loss or failure of oral iron"
    ],
    "explanation": "Parenteral iron is for severe, ongoing or refractory cases. Based on medical recommendations: Минздрав России: Железодефицитная анемия. Клинические рекомендации 2024 (копия на MedElement)."
@@ -936,7 +936,7 @@
    "options": [
     "При высоком ферритине",
     "Любой легкий случай",
-    "Только у детей до года",
+    "Только у детей до года, которые отказываются от капель внутрь",
     "Тяжелая анемия, продолжающаяся кровопотеря или неэффективность таблеток"
    ],
    "explanation": "Парентеральное железо для тяжелых и рефрактерных случаев. По клиническим рекомендациям: Минздрав России: Железодефицитная анемия. Клинические рекомендации 2024 (копия на MedElement)."

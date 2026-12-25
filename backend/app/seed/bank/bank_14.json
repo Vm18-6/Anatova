@@ -105,7 +105,7 @@
    "stem": "Which examination step must not be missed in any patient with bowel obstruction?",
    "options": [
     "Testing the pupillary reflexes",
-    "Measuring the ankle-brachial index",
+    "Measuring the ankle-brachial pressure index in both legs",
     "Examining the thyroid gland",
     "Checking all hernia orifices and surgical scars"
    ],
@@ -115,7 +115,7 @@
    "stem": "Какой этап осмотра нельзя пропустить у пациента с кишечной непроходимостью?",
    "options": [
     "Проверка зрачковых рефлексов",
-    "Измерение лодыжечно-плечевого индекса",
+    "Измерение лодыжечно-плечевого индекса на обеих ногах",
     "Пальпация щитовидной железы",
     "Осмотр всех грыжевых ворот и послеоперационных рубцов"
    ],
@@ -145,7 +145,7 @@
   "en": {
    "stem": "In adhesive obstruction, water-soluble contrast has not reached the colon after 24 hours. What does this suggest?",
    "options": [
-    "Obstruction has resolved",
+    "The obstruction has resolved and the patient can eat normally",
     "Functional diarrhoea",
     "Complete obstruction unlikely to resolve without surgery",
     "A normal transit time"
@@ -155,7 +155,7 @@
   "ru": {
    "stem": "При спаечной непроходимости водорастворимый контраст через 24 часа не достиг толстой кишки. О чем это говорит?",
    "options": [
-    "Непроходимость разрешилась",
+    "Непроходимость разрешилась, пациенту можно есть как обычно",
     "Функциональная диарея",
     "Полная непроходимость, консервативное разрешение маловероятно",
     "Нормальное время транзита"
@@ -188,7 +188,7 @@
    "options": [
     "Oral laxatives and discharge home",
     "IV fluids, nasogastric decompression and aspiration prevention",
-    "Immediate laparotomy for every patient",
+    "Immediate laparotomy for every patient, whatever the signs",
     "A high-fibre diet"
    ],
    "explanation": "Non-operative treatment combines fluids, decompression and protection against aspiration, with repeated review. Based on medical recommendations: Минздрав России: Острая неопухолевая кишечная непроходимость. Клинические рекомендации 2024 (копия на MedElement)."
@@ -198,7 +198,7 @@
    "options": [
     "Слабительные внутрь и выписка домой",
     "Инфузия, назогастральная декомпрессия и профилактика аспирации",
-    "Немедленная лапаротомия всем пациентам",
+    "Немедленная лапаротомия всем пациентам независимо от признаков",
     "Диета с большим количеством клетчатки"
    ],
    "explanation": "Неоперативное лечение: инфузия, декомпрессия, профилактика аспирации и повторная оценка. По клиническим рекомендациям: Минздрав России: Острая неопухолевая кишечная непроходимость. Клинические рекомендации 2024 (копия на MedElement)."
