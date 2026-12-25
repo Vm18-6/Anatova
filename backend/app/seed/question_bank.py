@@ -90,3 +90,14 @@ def stage(connection, batch: str) -> int:
                     connection.execute(links.insert().values(question_id=key, exam_id=target))
             added += 1
     return added
+
+
+def refresh_sources(connection, batch: str) -> int:
+    """Rewrite the quoted evidence and explanation of an already published batch. Stems, options and keys stay."""
+    questions = Table('questions', MetaData(), autoload_with=connection)
+    changed = 0
+    for item in load(batch):
+        for lang in LANGS:
+            changed += connection.execute(questions.update().where(questions.c.id == stable_id(item['concept'], lang)).values(
+                references=item['references'], explanation=item[lang]['explanation'])).rowcount
+    return changed
