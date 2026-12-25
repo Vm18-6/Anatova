@@ -1,0 +1,168 @@
+{
+ "subject": "endocrinology",
+ "topic": "thyroid-disease",
+ "sources": {
+  "r": {
+   "title": "Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B3%D0%B8%D0%BF%D0%BE%D1%82%D0%B8%D1%80%D0%B5%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2024/18186",
+   "region": "RU",
+   "version": "Минздрав России (2024)"
+  },
+  "n": {
+   "title": "NICE NG145: Thyroid disease: assessment and management",
+   "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations",
+   "region": "UK",
+   "version": "NICE NG145"
+  }
+ },
+ "evidence": [
+  {
+   "source": "r",
+   "quote": "Гипотиреоз – дефицит тиреоидных гормонов в организме."
+  },
+  {
+   "source": "r",
+   "quote": "Первичный гипотиреоз по степени тяжести классифицируется на субклинический и манифестный (явный)"
+  },
+  {
+   "source": "r",
+   "quote": "Более 99% всех случаев гипотиреоза у взрослых приходится на первичный приобретенный гипотиреоз."
+  },
+  {
+   "source": "r",
+   "quote": "Наиболее часто гипотиреоз развивается вследствие хронического аутоиммунного тиреоидита"
+  },
+  {
+   "source": "r",
+   "quote": "снижение потребления клеткой кислорода, снижение интенсивности окислительного фосфорилирования и синтеза АТФ"
+  },
+  {
+   "source": "r",
+   "quote": "Диагноз явного (манифестного) гипотиреоза устанавливают при повышении уровня ТТГ и снижении свободного Т4 ниже референсного интервала"
+  },
+  {
+   "source": "r",
+   "quote": "Препаратом выбора для заместительной терапии является левотироксин натрия"
+  },
+  {
+   "source": "n",
+   "quote": "Consider starting levothyroxine at a dosage of 1.6 micrograms per kilogram of body weight per day (rounded to the nearest 25 micrograms) for adults under 65 with primary hypothyroidism and no history of cardiovascular disease."
+  },
+  {
+   "source": "n",
+   "quote": "Consider starting levothyroxine at a dosage of 25 to 50 micrograms per day with titration for adults aged 65 and over and adults with a history of cardiovascular disease."
+  },
+  {
+   "source": "r",
+   "quote": "контроль уровня ТТГ (исследование уровня тиреотропного гормона (ТТГ) в крови) через 6-8 недель"
+  },
+  {
+   "source": "r",
+   "quote": "после достижения нормального уровня ТТГ не реже, чем 1 раз в год"
+  },
+  {
+   "source": "r",
+   "quote": "принимать в утренние часы, натощак, не менее, чем за 30-40 минут, оптимально за 60 минут до еды"
+  },
+  {
+   "source": "r",
+   "quote": "рекомендуется соблюдать интервал около 4 часов"
+  },
+  {
+   "source": "r",
+   "quote": "при наступлении беременности необходимо увеличить дозу препарата на 20–30%"
+  },
+  {
+   "source": "r",
+   "quote": "повышении уровня ТТГ в крови более 10 мЕд/л"
+  },
+  {
+   "source": "r",
+   "quote": "а также в случае как минимум двукратного выявления уровня ТТГ между 4 – 10 мЕд/л; у лиц старше 55 лет и при наличии сердечно-сосудистых заболеваний"
+  },
+  {
+   "source": "r",
+   "quote": "доза 1,21-1,6 мкг/кг/сутки для пациентов моложе 60 лет; 1,0-1,2 мкг/кг/сутки для пациентов старше 60 лет"
+  },
+  {
+   "source": "r",
+   "quote": "заместительную терапию гипотиреоза рекомендуется начинать только после назначения глюкокортикоидов"
+  }
+ ],
+ "en": {
+  "title": "Hypothyroidism",
+  "definition": [
+   "Deficiency of thyroid hormones in the body. Primary hypothyroidism results from damage to the thyroid gland itself."
+  ],
+  "classification": [
+   "By level of the lesion: primary (thyroid), secondary (pituitary or hypothalamic, lack of TSH).",
+   "Primary by severity: subclinical (TSH raised, free T4 normal) and overt (TSH raised, free T4 low). This split drives the diagnosis and the decision to treat."
+  ],
+  "causes": [
+   "More than 99% of adult cases are primary and acquired.",
+   "Most often chronic autoimmune (Hashimoto) thyroiditis; also thyroidectomy, radioiodine therapy, thyroiditis, severe iodine deficiency and congenital anomalies.",
+   "Secondary: pituitary or hypothalamic tumours, injury, radiation, vascular or infiltrative disease."
+  ],
+  "mechanism": [
+   "Lack of thyroid hormone lowers cellular oxygen use, oxidative phosphorylation and ATP production, so every organ system slows."
+  ],
+  "diagnosis": [
+   "Fatigue, sleepiness, dry skin, hair loss, cold intolerance, constipation, slow speech, hoarseness, puffy face.",
+   "TSH and free T4. Overt: high TSH with low free T4. Subclinical: high TSH with normal free T4; repeat after 2 to 3 months with anti-TPO antibodies.",
+   "Secondary: low free T4 with low or inappropriately normal TSH, confirmed twice.",
+   "Thyroid ultrasound only for a palpable goitre or nodules."
+  ],
+  "writing": [
+   "State: level (primary or secondary), severity, cause, compensation on treatment.",
+   "Example: Primary hypothyroidism, overt, due to chronic autoimmune thyroiditis, newly diagnosed."
+  ],
+  "treatment": [
+   "Levothyroxine is the drug of choice for overt hypothyroidism.",
+   "Adults under 65 without cardiovascular disease: start around 1.6 micrograms/kg/day, rounded to 25 micrograms (NICE).",
+   "Aged 65 and over or with cardiovascular disease: start 25 to 50 micrograms/day and titrate (NICE).",
+   "Take tablets fasting in the morning, at least 30 to 40 minutes, ideally 60 minutes, before food; keep about 4 hours from calcium or iron.",
+   "Check TSH 6-8 weeks after a dose change, then at least 1 time a year.",
+   "Subclinical (Russian recommendation): treat if TSH is over 10 mIU/L, or repeatedly 4 to 10 mIU/L; above age 55 or with cardiovascular disease only if well tolerated.",
+   "Pregnancy: raise the dose by 20-30% as soon as pregnancy starts.",
+   "Secondary hypothyroidism: 1.21-1.6 micrograms/kg/day under 60, 1.0-1.2 over 60; dose by free T4. Exclude or treat adrenal insufficiency with glucocorticoids first."
+  ]
+ },
+ "ru": {
+  "title": "Гипотиреоз",
+  "definition": [
+   "Дефицит тиреоидных гормонов в организме. Первичный гипотиреоз обусловлен поражением самой щитовидной железы."
+  ],
+  "classification": [
+   "По уровню поражения: первичный (щитовидная железа), вторичный (гипоталамо-гипофизарный, дефицит ТТГ).",
+   "Первичный по степени тяжести: субклинический (ТТГ повышен, свТ4 в норме) и манифестный (ТТГ повышен, свТ4 снижен). От этого зависят диагноз и решение о лечении."
+  ],
+  "causes": [
+   "Более 99% случаев у взрослых: первичный приобретенный гипотиреоз.",
+   "Чаще всего хронический аутоиммунный тиреоидит; также операция на щитовидной железе, терапия радиойодом, тиреоидиты, тяжелый йодный дефицит, аномалии развития.",
+   "Вторичный: опухоли гипоталамо-гипофизарной области, травма, облучение, сосудистые и инфильтративные процессы."
+  ],
+  "mechanism": [
+   "Дефицит гормонов снижает потребление клеткой кислорода, окислительное фосфорилирование и синтез АТФ, поэтому страдают все органы."
+  ],
+  "diagnosis": [
+   "Утомляемость, сонливость, сухость кожи, выпадение волос, зябкость, запоры, замедленная речь, охриплость, отечность лица.",
+   "ТТГ и свТ4. Манифестный: ТТГ повышен, свТ4 снижен. Субклинический: ТТГ повышен, свТ4 в норме; повторить через 2–3 месяца вместе с АТ-ТПО.",
+   "Вторичный: низкий свТ4 при низком или неадекватно нормальном ТТГ, дважды.",
+   "УЗИ щитовидной железы только при пальпируемом зобе или узлах."
+  ],
+  "writing": [
+   "Указать: уровень поражения, степень тяжести, причину, компенсацию на лечении.",
+   "Пример: Первичный манифестный гипотиреоз в исходе хронического аутоиммунного тиреоидита, впервые выявленный."
+  ],
+  "treatment": [
+   "Препарат выбора при манифестном гипотиреозе: левотироксин натрия.",
+   "Взрослые до 65 лет без сердечно-сосудистых заболеваний: начать около 1,6 мкг/кг/сутки с округлением до 25 мкг (NICE).",
+   "65 лет и старше или сердечно-сосудистые заболевания: начать с 25–50 мкг/сутки и титровать (NICE).",
+   "Таблетки натощак утром, не менее чем за 30-40 минут, оптимально за 60 минут до еды; интервал около 4 часов с препаратами кальция и железа.",
+   "Контроль ТТГ через 6-8 недель после изменения дозы, далее не реже 1 раза в год.",
+   "Субклинический (российская рекомендация): лечить при ТТГ более 10 мЕд/л или повторно 4 – 10 мЕд/л; старше 55 лет и при сердечно-сосудистых заболеваниях только при хорошей переносимости.",
+   "Беременность: сразу увеличить дозу на 20–30%.",
+   "Вторичный гипотиреоз: 1,21-1,6 мкг/кг/сутки до 60 лет, 1,0-1,2 старше 60 лет; контроль по свТ4. Сначала исключить или лечить надпочечниковую недостаточность глюкокортикоидами."
+  ]
+ }
+}

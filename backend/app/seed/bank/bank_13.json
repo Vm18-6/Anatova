@@ -1,0 +1,574 @@
+[
+ {
+  "concept": "hypo-overt-labs",
+  "subject": "endocrinology",
+  "topic": "thyroid-disease",
+  "difficulty": 1,
+  "skill": "Recognise overt hypothyroidism",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B3%D0%B8%D0%BF%D0%BE%D1%82%D0%B8%D1%80%D0%B5%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2024/18186",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "2.3 Лабораторная диагностика",
+    "evidence": "Диагноз явного (манифестного) гипотиреоза устанавливают при повышении уровня ТТГ и снижении свободного Т4 ниже референсного интервала"
+   }
+  ],
+  "en": {
+   "stem": "A tired, cold-intolerant woman has a raised TSH and a low free T4. What is the diagnosis?",
+   "options": [
+    "Subclinical hypothyroidism",
+    "Overt primary hypothyroidism",
+    "Primary hyperthyroidism",
+    "Secondary hypothyroidism"
+   ],
+   "explanation": "Raised TSH with free T4 below the reference range defines overt primary hypothyroidism. Based on medical recommendations: Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У женщины с утомляемостью и зябкостью ТТГ повышен, свободный Т4 снижен. Какой диагноз?",
+   "options": [
+    "Субклинический гипотиреоз",
+    "Манифестный первичный гипотиреоз",
+    "Первичный гипертиреоз",
+    "Вторичный гипотиреоз"
+   ],
+   "explanation": "Повышенный ТТГ при свТ4 ниже референсного интервала означает манифестный первичный гипотиреоз. По клиническим рекомендациям: Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "hypo-commonest-cause",
+  "subject": "endocrinology",
+  "topic": "thyroid-disease",
+  "difficulty": 1,
+  "skill": "Identify the usual cause",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B3%D0%B8%D0%BF%D0%BE%D1%82%D0%B8%D1%80%D0%B5%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2024/18186",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.2 Этиология",
+    "evidence": "Наиболее часто гипотиреоз развивается вследствие хронического аутоиммунного тиреоидита"
+   }
+  ],
+  "en": {
+   "stem": "What is the most frequent cause of acquired primary hypothyroidism in adults named in the Russian recommendation?",
+   "options": [
+    "Chronic autoimmune thyroiditis",
+    "Congenital thyroid dysgenesis",
+    "A pituitary macroadenoma",
+    "Subacute granulomatous thyroiditis"
+   ],
+   "explanation": "Chronic autoimmune (Hashimoto) thyroiditis is the commonest cause, followed by iatrogenic causes. Based on medical recommendations: Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какая самая частая причина приобретенного первичного гипотиреоза у взрослых по российской рекомендации?",
+   "options": [
+    "Хронический аутоиммунный тиреоидит",
+    "Врожденная дисгенезия щитовидной железы",
+    "Макроаденома гипофиза",
+    "Подострый гранулематозный тиреоидит"
+   ],
+   "explanation": "Чаще всего это хронический аутоиммунный тиреоидит, затем ятрогенные причины. По клиническим рекомендациям: Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "hypo-start-dose-young",
+  "subject": "endocrinology",
+  "topic": "thyroid-disease",
+  "difficulty": 2,
+  "skill": "Calculate a starting dose",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "NICE NG145: Thyroid disease: assessment and management",
+    "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations",
+    "region": "UK",
+    "version": "NICE NG145",
+    "section": "Levothyroxine",
+    "evidence": "Consider starting levothyroxine at a dosage of 1.6 micrograms per kilogram of body weight per day (rounded to the nearest 25 micrograms) for adults under 65"
+   }
+  ],
+  "en": {
+   "stem": "A healthy 30-year-old weighing 63 kg has overt primary hypothyroidism and no heart disease. Which starting dose of levothyroxine fits NICE advice?",
+   "options": [
+    "25 micrograms daily",
+    "50 micrograms weekly",
+    "250 micrograms daily",
+    "100 micrograms daily"
+   ],
+   "explanation": "About 1.6 micrograms/kg/day, rounded to the nearest 25 micrograms: 63 kg gives about 100 micrograms. Based on medical recommendations: NICE NG145: Thyroid disease: assessment and management."
+  },
+  "ru": {
+   "stem": "Здоровый человек 30 лет массой 63 кг с манифестным первичным гипотиреозом без болезней сердца. Какая стартовая доза левотироксина соответствует рекомендации NICE?",
+   "options": [
+    "25 мкг в сутки",
+    "50 мкг в неделю",
+    "250 мкг в сутки",
+    "100 мкг в сутки"
+   ],
+   "explanation": "Около 1,6 мкг/кг/сутки с округлением до 25 мкг: при 63 кг это около 100 мкг. По клиническим рекомендациям: NICE NG145: Thyroid disease: assessment and management."
+  }
+ },
+ {
+  "concept": "hypo-start-dose-cardiac",
+  "subject": "endocrinology",
+  "topic": "thyroid-disease",
+  "difficulty": 2,
+  "skill": "Start cautiously in heart disease",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "NICE NG145: Thyroid disease: assessment and management",
+    "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations",
+    "region": "UK",
+    "version": "NICE NG145",
+    "section": "Levothyroxine",
+    "evidence": "Consider starting levothyroxine at a dosage of 25 to 50 micrograms per day with titration for adults aged 65 and over and adults with a history of cardiovascular disease."
+   }
+  ],
+  "en": {
+   "stem": "A 72-year-old with previous myocardial infarction is found to have overt hypothyroidism. How should levothyroxine be started?",
+   "options": [
+    "150 micrograms daily for one week",
+    "Withhold treatment permanently",
+    "25-50 micrograms daily, then titrate",
+    "1.6 micrograms/kg as a full dose at once"
+   ],
+   "explanation": "Older adults and those with cardiovascular disease start low and are titrated. Based on medical recommendations: NICE NG145: Thyroid disease: assessment and management."
+  },
+  "ru": {
+   "stem": "У пациента 72 лет после инфаркта миокарда выявлен манифестный гипотиреоз. Как начать левотироксин?",
+   "options": [
+    "150 мкг в сутки в течение недели",
+    "Не лечить ни при каких условиях",
+    "25–50 мкг в сутки с постепенной титрацией",
+    "Сразу полная доза 1,6 мкг/кг"
+   ],
+   "explanation": "Пожилым и пациентам с сердечно-сосудистыми заболеваниями начинают с малых доз и титруют. По клиническим рекомендациям: NICE NG145: Thyroid disease: assessment and management."
+  }
+ },
+ {
+  "concept": "hypo-tsh-recheck",
+  "subject": "endocrinology",
+  "topic": "thyroid-disease",
+  "difficulty": 2,
+  "skill": "Time the follow-up test",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B3%D0%B8%D0%BF%D0%BE%D1%82%D0%B8%D1%80%D0%B5%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2024/18186",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3 Лечение",
+    "evidence": "контроль уровня ТТГ (исследование уровня тиреотропного гормона (ТТГ) в крови) через 6-8 недель"
+   }
+  ],
+  "en": {
+   "stem": "A levothyroxine dose is changed. When should TSH be rechecked?",
+   "options": [
+    "After 12 months",
+    "After 6-8 weeks",
+    "After 1 week",
+    "After 3 days"
+   ],
+   "explanation": "TSH needs about 6-8 weeks to reflect the new dose. Based on medical recommendations: Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Дозу левотироксина изменили. Когда контролировать ТТГ?",
+   "options": [
+    "Через 12 месяцев",
+    "Через 6–8 недель",
+    "Через 1 неделю",
+    "Через 3 дня"
+   ],
+   "explanation": "ТТГ отражает новую дозу примерно через 6–8 недель. По клиническим рекомендациям: Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "hypo-pregnancy-dose",
+  "subject": "endocrinology",
+  "topic": "thyroid-disease",
+  "difficulty": 2,
+  "skill": "Adjust in pregnancy",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B3%D0%B8%D0%BF%D0%BE%D1%82%D0%B8%D1%80%D0%B5%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2024/18186",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3 Лечение",
+    "evidence": "при наступлении беременности необходимо увеличить дозу препарата на 20–30%"
+   }
+  ],
+  "en": {
+   "stem": "A woman treated with levothyroxine has a new positive pregnancy test. What should happen to her dose?",
+   "options": [
+    "Increase it by 20-30%",
+    "Stop it until delivery",
+    "Keep it unchanged until the third trimester",
+    "Halve it"
+   ],
+   "explanation": "Requirements rise early in pregnancy, so the dose is increased by 20-30% and TSH monitored. Based on medical recommendations: Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Женщина на левотироксине узнала о беременности. Что делать с дозой?",
+   "options": [
+    "Увеличить на 20–30%",
+    "Отменить до родов",
+    "Не менять до третьего триместра",
+    "Уменьшить вдвое"
+   ],
+   "explanation": "Потребность возрастает в начале беременности, дозу увеличивают на 20–30% и контролируют ТТГ. По клиническим рекомендациям: Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "hypo-secondary-adrenal",
+  "subject": "endocrinology",
+  "topic": "thyroid-disease",
+  "difficulty": 3,
+  "skill": "Order hormone replacement safely",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B3%D0%B8%D0%BF%D0%BE%D1%82%D0%B8%D1%80%D0%B5%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2024/18186",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3 Лечение",
+    "evidence": "заместительную терапию гипотиреоза рекомендуется начинать только после назначения глюкокортикоидов"
+   }
+  ],
+  "en": {
+   "stem": "A patient with a pituitary tumour has central hypothyroidism and possible adrenal insufficiency. What must come first?",
+   "options": [
+    "Liothyronine alone",
+    "Levothyroxine at full dose, then glucocorticoids",
+    "Radioiodine therapy",
+    "Glucocorticoid replacement, then levothyroxine"
+   ],
+   "explanation": "Giving thyroid hormone first can precipitate adrenal crisis. Based on medical recommendations: Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У пациента с опухолью гипофиза вторичный гипотиреоз и возможная надпочечниковая недостаточность. Что сделать сначала?",
+   "options": [
+    "Только лиотиронин",
+    "Полную дозу левотироксина, затем глюкокортикоиды",
+    "Терапию радиойодом",
+    "Назначить глюкокортикоиды, затем левотироксин"
+   ],
+   "explanation": "Тиреоидные гормоны до глюкокортикоидов могут вызвать надпочечниковый криз. По клиническим рекомендациям: Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "hypo-cell-mechanism",
+  "subject": "endocrinology",
+  "topic": "thyroid-disease",
+  "difficulty": 1,
+  "skill": "Explain the slowing of metabolism",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B3%D0%B8%D0%BF%D0%BE%D1%82%D0%B8%D1%80%D0%B5%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2024/18186",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.2 Патогенез",
+    "evidence": "снижение потребления клеткой кислорода, снижение интенсивности окислительного фосфорилирования и синтеза АТФ"
+   }
+  ],
+  "en": {
+   "stem": "What is the main cellular effect of thyroid hormone deficiency?",
+   "options": [
+    "Increased oxidative phosphorylation",
+    "Uncoupling that raises heat production",
+    "Reduced oxygen use and ATP synthesis",
+    "Greater sensitivity to catecholamines"
+   ],
+   "explanation": "Cells use less oxygen and make less ATP, which slows all organ systems. Based on medical recommendations: Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Каков основной клеточный эффект дефицита тиреоидных гормонов?",
+   "options": [
+    "Усиление окислительного фосфорилирования",
+    "Разобщение с ростом теплопродукции",
+    "Снижение потребления кислорода и синтеза АТФ",
+    "Повышение чувствительности к катехоламинам"
+   ],
+   "explanation": "Клетка потребляет меньше кислорода и синтезирует меньше АТФ, поэтому замедляются все системы. По клиническим рекомендациям: Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "mening-organism",
+  "subject": "infectious-diseases",
+  "topic": "meningitis",
+  "difficulty": 1,
+  "skill": "Identify the organism",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BC%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D0%BE%D0%BA%D0%BE%D0%BA%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-%D0%BA%D1%80-%D1%80%D1%84-2025/19141",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "1.2 Этиология",
+    "evidence": "грамотрицательный, неподвижный диплококк"
+   }
+  ],
+  "en": {
+   "stem": "CSF from a student with fever and a purpuric rash shows paired cocci inside neutrophils. Which description fits the likely organism?",
+   "options": [
+    "Gram-positive rod",
+    "Gram-negative diplococcus",
+    "Acid-fast bacillus",
+    "Gram-positive diplococcus"
+   ],
+   "explanation": "Neisseria meningitidis is a gram-negative, non-motile diplococcus. Based on medical recommendations: Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "В ликворе студента с лихорадкой и геморрагической сыпью видны парные кокки внутри нейтрофилов. Какое описание подходит возбудителю?",
+   "options": [
+    "Грамположительная палочка",
+    "Грамотрицательный диплококк",
+    "Кислотоустойчивая палочка",
+    "Грамположительный диплококк"
+   ],
+   "explanation": "Neisseria meningitidis это грамотрицательный неподвижный диплококк. По клиническим рекомендациям: Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "mening-earliest-csf",
+  "subject": "infectious-diseases",
+  "topic": "meningitis",
+  "difficulty": 3,
+  "skill": "Read early CSF changes",
+  "exams": [],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BC%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D0%BE%D0%BA%D0%BE%D0%BA%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-%D0%BA%D1%80-%D1%80%D1%84-2025/19141",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "2 Диагностика",
+    "evidence": "Самым ранним изменением СМЖ является повышение уровня лактата"
+   }
+  ],
+  "en": {
+   "stem": "According to the Russian recommendation, what is the earliest CSF change in meningococcal meningitis?",
+   "options": [
+    "A rise in lactate",
+    "A fall in chloride only",
+    "A rise in glucose",
+    "A lymphocytic cell count"
+   ],
+   "explanation": "Lactate rises within the first hours, before glucose falls. Based on medical recommendations: Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какое самое раннее изменение ликвора при менингококковом менингите по российской рекомендации?",
+   "options": [
+    "Повышение лактата",
+    "Только снижение хлоридов",
+    "Повышение глюкозы",
+    "Лимфоцитарный цитоз"
+   ],
+   "explanation": "Лактат повышается уже в первые часы, раньше снижения глюкозы. По клиническим рекомендациям: Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "mening-antibiotic-timing",
+  "subject": "infectious-diseases",
+  "topic": "meningitis",
+  "difficulty": 1,
+  "skill": "Give antibiotics without delay",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BC%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D0%BE%D0%BA%D0%BE%D0%BA%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-%D0%BA%D1%80-%D1%80%D1%84-2025/19141",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "3 Лечение",
+    "evidence": "не позднее 1 часа после поступления и постановки диагноза"
+   }
+  ],
+  "en": {
+   "stem": "A patient with suspected generalised meningococcal disease and shock arrives in hospital. By when should intravenous antibiotics start?",
+   "options": [
+    "Within 6 hours",
+    "After culture results",
+    "After the CT report, whenever it comes",
+    "Within 1 hour"
+   ],
+   "explanation": "Each hour of delay raises mortality; antibiotics start within 1 hour. Based on medical recommendations: Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Пациент с подозрением на генерализованную менингококковую инфекцию и шоком доставлен в стационар. Когда начать антибиотики внутривенно?",
+   "options": [
+    "В течение 6 часов",
+    "После результатов посева",
+    "После заключения КТ, когда бы оно ни пришло",
+    "Не позднее 1 часа"
+   ],
+   "explanation": "Каждый час задержки повышает летальность, антибиотик вводят в течение 1 часа. По клиническим рекомендациям: Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "mening-empiric-drug",
+  "subject": "infectious-diseases",
+  "topic": "meningitis",
+  "difficulty": 2,
+  "skill": "Choose empiric therapy",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "WHO practical manual on meningitis diagnosis, treatment and care (2025)",
+    "url": "https://iris.who.int/server/api/core/bitstreams/0bc42750-f512-4ef4-b8b0-93214d2d6921/content",
+    "region": "International",
+    "version": "WHO (2025)",
+    "section": "7.5 Initial treatment",
+    "evidence": "Ceftriaxone IV 2 g (50 mg/kg in children)"
+   }
+  ],
+  "en": {
+   "stem": "A 25-year-old with suspected acute bacterial meningitis has no risk factors for Listeria. Which empiric regimen fits WHO advice?",
+   "options": [
+    "Gentamicin alone",
+    "Aciclovir alone",
+    "Ceftriaxone 2 g IV every 12 hours",
+    "Oral amoxicillin 500 mg three times daily"
+   ],
+   "explanation": "A third-generation cephalosporin at full dose is first choice; corticosteroids are added. Based on medical recommendations: WHO practical manual on meningitis diagnosis, treatment and care (2025)."
+  },
+  "ru": {
+   "stem": "У пациента 25 лет подозрение на острый бактериальный менингит, факторов риска листериоза нет. Какая эмпирическая терапия соответствует ВОЗ?",
+   "options": [
+    "Только гентамицин",
+    "Только ацикловир",
+    "Цефтриаксон 2 г в/в каждые 12 часов",
+    "Амоксициллин 500 мг внутрь 3 раза в день"
+   ],
+   "explanation": "Первый выбор: цефалоспорин III поколения в полной дозе с кортикостероидом. По клиническим рекомендациям: WHO practical manual on meningitis diagnosis, treatment and care (2025)."
+  }
+ },
+ {
+  "concept": "mening-dexamethasone-dose",
+  "subject": "infectious-diseases",
+  "topic": "meningitis",
+  "difficulty": 2,
+  "skill": "Add corticosteroid",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "WHO practical manual on meningitis diagnosis, treatment and care (2025)",
+    "url": "https://iris.who.int/server/api/core/bitstreams/0bc42750-f512-4ef4-b8b0-93214d2d6921/content",
+    "region": "International",
+    "version": "WHO (2025)",
+    "section": "7.5.2 Adjunctive corticosteroids",
+    "evidence": "Suggested dosage of IV dexamethasone is 10 mg in adults and 0.15 mg/kg (maximum dosage 10 mg) in children, every 6 hours."
+   }
+  ],
+  "en": {
+   "stem": "Which adjunctive dexamethasone dose does WHO suggest for an adult with suspected bacterial meningitis outside an epidemic?",
+   "options": [
+    "0.5 mg orally once",
+    "10 mg IV every 6 hours",
+    "40 mg orally on alternate days",
+    "100 mg IV once weekly"
+   ],
+   "explanation": "Start with the first antibiotic dose; WHO suggests 10 mg every 6 hours in adults. Based on medical recommendations: WHO practical manual on meningitis diagnosis, treatment and care (2025)."
+  },
+  "ru": {
+   "stem": "Какую дозу дексаметазона предлагает ВОЗ взрослому с подозрением на бактериальный менингит вне эпидемии?",
+   "options": [
+    "0,5 мг внутрь однократно",
+    "10 мг в/в каждые 6 часов",
+    "40 мг внутрь через день",
+    "100 мг в/в раз в неделю"
+   ],
+   "explanation": "Начинают с первой дозой антибиотика; ВОЗ предлагает 10 мг каждые 6 часов взрослым. По клиническим рекомендациям: WHO practical manual on meningitis diagnosis, treatment and care (2025)."
+  }
+ },
+ {
+  "concept": "mening-contact-prophylaxis",
+  "subject": "infectious-diseases",
+  "topic": "meningitis",
+  "difficulty": 2,
+  "skill": "Protect close contacts",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BC%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D0%BE%D0%BA%D0%BE%D0%BA%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-%D0%BA%D1%80-%D1%80%D1%84-2025/19141",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "Профилактика",
+    "evidence": "ципрофлоксацин**- 500 мг внутрь однократно, рифампицин** - 600 мг внутрь через каждые 12 часов в течение 2-х дней"
+   }
+  ],
+  "en": {
+   "stem": "A healthy adult shares a room with a patient with confirmed meningococcal disease. Which prophylaxis is appropriate?",
+   "options": [
+    "Ciprofloxacin 500 mg by mouth once",
+    "No action unless a rash appears",
+    "Aciclovir 800 mg for one week",
+    "Metronidazole 500 mg for three days"
+   ],
+   "explanation": "Close contacts get chemoprophylaxis: a single 500 mg dose of ciprofloxacin, or rifampicin for 2 days. Based on medical recommendations: Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Здоровый взрослый живет в одной комнате с пациентом с подтвержденной менингококковой инфекцией. Какая профилактика уместна?",
+   "options": [
+    "Ципрофлоксацин 500 мг внутрь однократно",
+    "Ничего, пока не появится сыпь",
+    "Ацикловир 800 мг в течение недели",
+    "Метронидазол 500 мг в течение трех дней"
+   ],
+   "explanation": "Контактным проводят химиопрофилактику: ципрофлоксацин 500 мг однократно или рифампицин 2 дня. По клиническим рекомендациям: Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ }
+]

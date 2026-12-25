@@ -1,0 +1,134 @@
+{
+ "subject": "infectious-diseases",
+ "topic": "meningitis",
+ "sources": {
+  "r": {
+   "title": "Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BC%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D0%BE%D0%BA%D0%BE%D0%BA%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-%D0%BA%D1%80-%D1%80%D1%84-2025/19141",
+   "region": "RU",
+   "version": "Минздрав России (2025)"
+  },
+  "w": {
+   "title": "WHO practical manual on meningitis diagnosis, treatment and care (2025)",
+   "url": "https://iris.who.int/server/api/core/bitstreams/0bc42750-f512-4ef4-b8b0-93214d2d6921/content",
+   "region": "International",
+   "version": "WHO (2025)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "r",
+   "quote": "острая антропонозная инфекционная болезнь с воздушно-капельным путем передачи возбудителя (Neisseria meningitidis)"
+  },
+  {
+   "source": "r",
+   "quote": "По принятой в РФ классификации по В.И. Покровскому различают локализованную (МНФ) и генерализованные формы болезни"
+  },
+  {
+   "source": "r",
+   "quote": "грамотрицательный, неподвижный диплококк"
+  },
+  {
+   "source": "r",
+   "quote": "Самым ранним изменением СМЖ является повышение уровня лактата"
+  },
+  {
+   "source": "r",
+   "quote": "не позднее 1 часа после поступления и постановки диагноза"
+  },
+  {
+   "source": "r",
+   "quote": "цефалоспорины третьего поколения (J01DD) – цефтриаксон**, цефотаксим** в максимальных суточных дозах внутривенно в течение 7-10 дней"
+  },
+  {
+   "source": "r",
+   "quote": "дексаметазон** - 4 мг в/в до начала антибактериальной терапии или совместно с целью профилактики прогрессирования отека мозга"
+  },
+  {
+   "source": "r",
+   "quote": "ципрофлоксацин**- 500 мг внутрь однократно, рифампицин** - 600 мг внутрь через каждые 12 часов в течение 2-х дней"
+  },
+  {
+   "source": "w",
+   "quote": "Ceftriaxone IV 2 g (50 mg/kg in children)"
+  },
+  {
+   "source": "w",
+   "quote": "every 12 hours or one of the following"
+  },
+  {
+   "source": "w",
+   "quote": "Suggested dosage of IV dexamethasone is 10 mg in adults and 0.15 mg/kg (maximum dosage 10 mg) in children, every 6 hours."
+  }
+ ],
+ "en": {
+  "title": "Meningococcal infection and bacterial meningitis",
+  "definition": [
+   "Acute human-only infection with Neisseria meningitidis, spread by droplets, causing nasopharyngitis and, when it generalises, septicaemia and/or purulent meningitis."
+  ],
+  "classification": [
+   "Localised: carriage, acute nasopharyngitis.",
+   "Generalised: meningococcaemia, meningitis, combined (both); rare forms (pneumonia, arthritis, carditis and others).",
+   "Also by severity (mild, moderate, severe, fulminant), duration and complications. The form and complications decide urgency and the written diagnosis."
+  ],
+  "causes": [
+   "Neisseria meningitidis, a gram-negative diplococcus with several serogroups.",
+   "Much higher risk with deficiency of terminal complement components or properdin."
+  ],
+  "mechanism": [
+   "Nasopharyngeal colonisation, then bloodstream invasion; endotoxin drives shock and disseminated coagulation with haemorrhagic rash; crossing into the subarachnoid space causes purulent meningitis."
+  ],
+  "diagnosis": [
+   "Fever, headache, vomiting, neck stiffness; a haemorrhagic (non-blanching) rash suggests meningococcaemia.",
+   "Blood culture and PCR; lumbar puncture with CSF cells, protein, glucose, lactate, culture and PCR when safe. Raised CSF lactate is the earliest change.",
+   "Do not delay antibiotics for tests. Look for septic shock and brain oedema."
+  ],
+  "writing": [
+   "State: meningococcal infection, form, severity, how confirmed, complications.",
+   "Example: Meningococcal infection, generalised form (meningitis and meningococcaemia), severe, confirmed by PCR. Complication: septic shock."
+  ],
+  "treatment": [
+   "Emergency admission; intensive care for shock or brain oedema.",
+   "Start intravenous antibiotics no later than 1 hour after arrival and diagnosis.",
+   "Ceftriaxone 2 g IV every 12 hours (children 50 mg/kg) (WHO).",
+   "Russian recommendation: ceftriaxone or cefotaxime at maximum daily doses for 7-10 days.",
+   "Dexamethasone with or before the first antibiotic dose: WHO 10 mg IV every 6 hours in adults (0.15 mg/kg in children) for suspected bacterial meningitis; Russian recommendation 4 mg IV for meningitis with brain oedema.",
+   "Close contacts: ciprofloxacin 500 mg once, or rifampicin 600 mg every 12 hours for 2 days."
+  ]
+ },
+ "ru": {
+  "title": "Менингококковая инфекция и бактериальный менингит",
+  "definition": [
+   "Острая антропонозная инфекция, вызываемая Neisseria meningitidis, с воздушно-капельной передачей: назофарингит и при генерализации септицемия и/или гнойный менингит."
+  ],
+  "classification": [
+   "Локализованные формы: носительство, острый назофарингит.",
+   "Генерализованные: менингококкемия, менингит, сочетанная форма; редкие формы (пневмония, артрит, кардит и другие).",
+   "Также по тяжести (легкая, среднетяжелая, тяжелая, фульминантная), длительности и осложнениям. Форма и осложнения определяют срочность и формулировку диагноза."
+  ],
+  "causes": [
+   "Neisseria meningitidis, грамотрицательный диплококк с несколькими серогруппами.",
+   "Риск намного выше при дефиците терминальных компонентов комплемента или пропердина."
+  ],
+  "mechanism": [
+   "Колонизация носоглотки, затем бактериемия; эндотоксин вызывает шок и ДВС-синдром с геморрагической сыпью; проникновение в субарахноидальное пространство вызывает гнойный менингит."
+  ],
+  "diagnosis": [
+   "Лихорадка, головная боль, рвота, ригидность затылочных мышц; геморрагическая сыпь указывает на менингококкемию.",
+   "Посев и ПЦР крови; при отсутствии противопоказаний люмбальная пункция: цитоз, белок, глюкоза, лактат, посев и ПЦР ликвора. Рост лактата самый ранний признак.",
+   "Не задерживать антибиотики ради обследования. Оценить септический шок и отек мозга."
+  ],
+  "writing": [
+   "Указать: менингококковая инфекция, форма, тяжесть, подтверждение, осложнения.",
+   "Пример: Менингококковая инфекция, генерализованная форма (менингит и менингококкемия), тяжелое течение, подтверждена ПЦР. Осложнение: инфекционно-токсический шок."
+  ],
+  "treatment": [
+   "Экстренная госпитализация; ОРИТ при шоке или отеке мозга.",
+   "Внутривенные антибиотики не позднее 1 часа после поступления и постановки диагноза.",
+   "Цефтриаксон 2 г в/в каждые 12 часов (детям 50 мг/кг) (ВОЗ).",
+   "Российская рекомендация: цефтриаксон или цефотаксим в максимальных суточных дозах 7-10 дней.",
+   "Дексаметазон до или вместе с первой дозой антибиотика: ВОЗ 10 мг в/в каждые 6 часов взрослым (0,15 мг/кг детям) при подозрении на бактериальный менингит; российская рекомендация 4 мг в/в при менингите с отеком мозга.",
+   "Контактным лицам: ципрофлоксацин 500 мг однократно или рифампицин 600 мг каждые 12 часов 2 дня."
+  ]
+ }
+}
