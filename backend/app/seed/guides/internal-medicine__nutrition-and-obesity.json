@@ -1,0 +1,92 @@
+{
+ "subject": "internal-medicine",
+ "topic": "nutrition-and-obesity",
+ "sources": {
+  "o": {
+   "title": "Минздрав России: Ожирение у взрослых. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BE%D0%B6%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2024/18475",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "o",
+   "quote": "значение ИМТ ≥ 30 кг/м2"
+  },
+  {
+   "source": "o",
+   "quote": "окружность талии (ОТ) ≥94 см у мужчин и ≥80 см у женщин"
+  },
+  {
+   "source": "o",
+   "quote": "снижение массы тела на 5-10% за 3–6 месяцев терапии"
+  },
+  {
+   "source": "o",
+   "quote": "рекомендовано при ИМТ ≥ 30 кг/м2 или при ИМТ ≥27 кг/м2 при наличии факторов риска"
+  },
+  {
+   "source": "o",
+   "quote": "в дозе 120 мг 3 раза в сутки во время еды"
+  }
+ ],
+ "en": {
+  "title": "Nutrition and obesity",
+  "definition": [
+   "Excess body fat that harms health; body mass index 30 kg/m2 or more."
+  ],
+  "classification": [
+   "BMI grade and stage by complications. Stage decides intensity of treatment.",
+   "Abdominal obesity: waist 94 cm or more in men, 80 cm or more in women."
+  ],
+  "causes": [
+   "Energy imbalance with genetic and social factors; drugs; rarely endocrine disease."
+  ],
+  "mechanism": [
+   "Expanded and inflamed fat tissue causes insulin resistance and organ load."
+  ],
+  "diagnosis": [
+   "Weight, height, BMI, waist, blood pressure.",
+   "Glucose or HbA1c, lipids, liver tests, thyroid; ask about sleep apnoea."
+  ],
+  "writing": [
+   "State: obesity, grade or stage, complications.",
+   "Example: Obesity, BMI 34 kg/m2, abdominal type. Type 2 diabetes."
+  ],
+  "treatment": [
+   "Diet, activity and behavioural support; aim to lose 5-10% in 3-6 months and keep it off.",
+   "Drugs when BMI is 30 or more, or 27 or more with risk factors, for example orlistat 120 mg 3 times a day with meals.",
+   "Bariatric surgery for severe obesity after specialist assessment."
+  ]
+ },
+ "ru": {
+  "title": "Питание и ожирение",
+  "definition": [
+   "Избыток жировой ткани, вредящий здоровью; ИМТ 30 кг/м2 и более."
+  ],
+  "classification": [
+   "Степень по ИМТ и стадия по осложнениям. Стадия определяет интенсивность лечения.",
+   "Абдоминальное ожирение: талия 94 см и более у мужчин, 80 см и более у женщин."
+  ],
+  "causes": [
+   "Энергетический дисбаланс с генетическими и социальными факторами; лекарства; редко эндокринные болезни."
+  ],
+  "mechanism": [
+   "Увеличенная и воспаленная жировая ткань вызывает инсулинорезистентность и нагрузку на органы."
+  ],
+  "diagnosis": [
+   "Масса, рост, ИМТ, окружность талии, АД.",
+   "Глюкоза или HbA1c, липиды, печеночные пробы, щитовидная железа; спросить об апноэ сна."
+  ],
+  "writing": [
+   "Указать ожирение, степень или стадию, осложнения.",
+   "Пример: Ожирение, ИМТ 34 кг/м2, абдоминальный тип. Сахарный диабет 2 типа."
+  ],
+  "treatment": [
+   "Диета, активность, поведенческая поддержка; цель — снижение массы на 5-10% за 3-6 месяцев и удержание.",
+   "Лекарства при ИМТ от 30 или от 27 с факторами риска, например орлистат 120 мг 3 раза в сутки с едой.",
+   "Бариатрическая хирургия при тяжелом ожирении после оценки специалистов."
+  ]
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "subject": "psychiatry",
+ "topic": "delirium-and-dementia",
+ "sources": {
+  "c": {
+   "title": "Минздрав России: Когнитивные расстройства у лиц пожилого и старческого возраста. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BA%D0%BE%D0%B3%D0%BD%D0%B8%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B5-%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0-%D1%83-%D0%BB%D0%B8%D1%86-%D0%BF%D0%BE%D0%B6%D0%B8%D0%BB%D0%BE%D0%B3%D0%BE-%D0%B8-%D1%81%D1%82%D0%B0%D1%80%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE-%D0%B2%D0%BE%D0%B7%D1%80%D0%B0%D1%81%D1%82%D0%B0-%D0%BA%D1%80-%D1%80%D1%84-2024/18249",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "c",
+   "quote": "наблюдающееся более 6 месяцев"
+  },
+  {
+   "source": "c",
+   "quote": "шкала MMSE является недостаточно чувствительной для диагностики СКР, а более подходит МоСА-тест"
+  },
+  {
+   "source": "c",
+   "quote": "Донепезил назначают 1 раз в день, начиная с 5 мг, впоследствии при хорошей переносимости через 4–6 недель дозировка может быть увеличена до 10 мг/сут"
+  },
+  {
+   "source": "c",
+   "quote": "Мемантин** в средней суточной дозе 20 мг рекомендуется пациентам с умеренной и тяжелой деменцией при БА"
+  },
+  {
+   "source": "c",
+   "quote": "5 мг/сут с увеличением ее на 5 мг/сут еженедельно до достижения дозировки 20 мг/сут"
+  }
+ ],
+ "en": {
+  "title": "Dementia and delirium",
+  "definition": [
+   "Dementia: acquired cognitive decline that affects daily independence. Delirium: acute, fluctuating disturbance of attention and awareness."
+  ],
+  "classification": [
+   "Severity: mild cognitive impairment, then mild, moderate, severe dementia. Severity decides drugs and support.",
+   "Causes: Alzheimer, vascular, Lewy body, frontotemporal, mixed."
+  ],
+  "causes": [
+   "Neurodegeneration and vascular disease. Delirium: infection, drugs, pain, retention, metabolic upset, withdrawal."
+  ],
+  "mechanism": [
+   "Loss of neurons and cholinergic transmission; delirium is acute brain failure under physical stress."
+  ],
+  "diagnosis": [
+   "History from a relative; MoCA (more sensitive for mild impairment) or MMSE.",
+   "Exclude reversible causes: B12, thyroid, depression, drugs; brain imaging. Sudden change means look for delirium."
+  ],
+  "writing": [
+   "State: cause, stage, behavioural symptoms; delirium separately with its trigger.",
+   "Example: Alzheimer disease, moderate dementia. Delirium due to urinary infection."
+  ],
+  "treatment": [
+   "Donepezil 5 mg at night, up to 10 mg after 4-6 weeks; check heart rhythm.",
+   "Memantine for moderate to severe disease: start 5 mg a day, increase by 5 mg weekly to 20 mg.",
+   "Delirium: treat the cause, reorient, sleep, glasses and hearing aids; avoid benzodiazepines except withdrawal."
+  ]
+ },
+ "ru": {
+  "title": "Деменция и делирий",
+  "definition": [
+   "Деменция — приобретенное когнитивное снижение, нарушающее повседневную самостоятельность. Делирий — острое колеблющееся нарушение внимания и сознания."
+  ],
+  "classification": [
+   "Тяжесть: умеренные когнитивные расстройства, затем легкая, умеренная, тяжелая деменция. Тяжесть определяет терапию и помощь.",
+   "Причины: болезнь Альцгеймера, сосудистая, с тельцами Леви, лобно-височная, смешанная."
+  ],
+  "causes": [
+   "Нейродегенерация и сосудистые поражения. Делирий: инфекция, лекарства, боль, задержка мочи, метаболические нарушения, отмена."
+  ],
+  "mechanism": [
+   "Гибель нейронов и дефицит холинергической передачи; делирий — острая дисфункция мозга при соматическом стрессе."
+  ],
+  "diagnosis": [
+   "Сведения от родственника; МоСА (чувствительнее при легких нарушениях) или MMSE.",
+   "Исключить обратимые причины: B12, щитовидная железа, депрессия, лекарства; нейровизуализация. Резкое изменение — искать делирий."
+  ],
+  "writing": [
+   "Указать причину, стадию, поведенческие симптомы; делирий отдельно с причиной.",
+   "Пример: Болезнь Альцгеймера, умеренная деменция. Делирий на фоне инфекции мочевых путей."
+  ],
+  "treatment": [
+   "Донепезил 5 мг вечером, через 4-6 недель до 10 мг; контроль ритма сердца.",
+   "Мемантин при умеренной и тяжелой деменции: с 5 мг в сутки, увеличивая на 5 мг в неделю до 20 мг.",
+   "Делирий: лечить причину, ориентировать, сон, очки и слуховые аппараты; бензодиазепины избегать, кроме синдрома отмены."
+  ]
+ }
+}

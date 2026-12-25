@@ -1,0 +1,289 @@
+[
+ {
+  "concept": "melanoma-margin",
+  "subject": "dermatology",
+  "topic": "skin-cancer-and-suspicious-lesions",
+  "difficulty": 3,
+  "skill": "Choose the excision margin",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Меланома кожи и слизистых оболочек. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BC%D0%B5%D0%BB%D0%B0%D0%BD%D0%BE%D0%BC%D0%B0-%D0%BA%D0%BE%D0%B6%D0%B8-%D0%B8-%D1%81%D0%BB%D0%B8%D0%B7%D0%B8%D1%81%D1%82%D1%8B%D1%85-%D0%BE%D0%B1%D0%BE%D0%BB%D0%BE%D1%87%D0%B5%D0%BA-%D0%BA%D0%BF-%D1%80%D1%84-2025/18800",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "1 см при толщине опухоли по Бреслоу ≤2 мм"
+   }
+  ],
+  "en": {
+   "stem": "Excision biopsy shows melanoma with a Breslow thickness of 1.5 mm. Which wide excision margin is recommended?",
+   "options": [
+    "3 cm",
+    "1 cm",
+    "5 cm",
+    "0.2 cm"
+   ],
+   "explanation": "Margins: 0.5 cm in situ, 1 cm up to 2 mm, 2 cm above 2 mm. Based on medical recommendations: Минздрав России: Меланома кожи и слизистых оболочек. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "По данным эксцизионной биопсии: меланома толщиной по Бреслоу 1,5 мм. Какой отступ при широком иссечении рекомендуется?",
+   "options": [
+    "3 см",
+    "1 см",
+    "5 см",
+    "0,2 см"
+   ],
+   "explanation": "In situ 0,5 см, до 2 мм 1 см, более 2 мм 2 см. По клиническим рекомендациям: Минздрав России: Меланома кожи и слизистых оболочек. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "dementia-screen",
+  "subject": "psychiatry",
+  "topic": "delirium-and-dementia",
+  "difficulty": 2,
+  "skill": "Choose a screening test for mild impairment",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Когнитивные расстройства у лиц пожилого и старческого возраста. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BA%D0%BE%D0%B3%D0%BD%D0%B8%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B5-%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0-%D1%83-%D0%BB%D0%B8%D1%86-%D0%BF%D0%BE%D0%B6%D0%B8%D0%BB%D0%BE%D0%B3%D0%BE-%D0%B8-%D1%81%D1%82%D0%B0%D1%80%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE-%D0%B2%D0%BE%D0%B7%D1%80%D0%B0%D1%81%D1%82%D0%B0-%D0%BA%D1%80-%D1%80%D1%84-2024/18249",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "шкала MMSE является недостаточно чувствительной для диагностики СКР, а более подходит МоСА-тест"
+   }
+  ],
+  "en": {
+   "stem": "An older man complains of mild memory problems but manages daily life. Which brief test is more sensitive for mild impairment?",
+   "options": [
+    "Montreal Cognitive Assessment (MoCA)",
+    "CURB-65",
+    "Apgar score",
+    "Glasgow Coma Scale"
+   ],
+   "explanation": "MMSE is relatively insensitive to mild impairment; MoCA is preferred. Based on medical recommendations: Минздрав России: Когнитивные расстройства у лиц пожилого и старческого возраста. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Пожилой мужчина жалуется на легкие нарушения памяти, в быту самостоятелен. Какой краткий тест чувствительнее при легких нарушениях?",
+   "options": [
+    "Монреальская когнитивная шкала (МоСА)",
+    "CURB-65",
+    "Шкала Апгар",
+    "Шкала комы Глазго"
+   ],
+   "explanation": "MMSE недостаточно чувствительна при легких нарушениях. По клиническим рекомендациям: Минздрав России: Когнитивные расстройства у лиц пожилого и старческого возраста. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "depression-response",
+  "subject": "psychiatry",
+  "topic": "depression",
+  "difficulty": 2,
+  "skill": "Counsel about antidepressant onset",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Депрессивный эпизод. Рекуррентное депрессивное расстройство. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B5%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-%D1%8D%D0%BF%D0%B8%D0%B7%D0%BE%D0%B4-%D1%80%D0%B5%D0%BA%D1%83%D1%80%D1%80%D0%B5%D0%BD%D1%82%D0%BD%D0%BE%D0%B5-%D0%B4%D0%B5%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5-%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D1%80-%D1%80%D1%84-2024/18164",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "достижение полноценного эффекта наблюдается на 4–6-й или даже 8-й неделе"
+   }
+  ],
+  "en": {
+   "stem": "A patient started an SSRI 10 days ago and asks why she does not feel well yet. What is the accurate answer?",
+   "options": [
+    "Double the dose every two days",
+    "It should have worked fully within a day",
+    "It has failed and must be stopped",
+    "Full effect may take 4-6 weeks or more"
+   ],
+   "explanation": "The full effect can take 4-6 and sometimes 8 weeks. Based on medical recommendations: Минздрав России: Депрессивный эпизод. Рекуррентное депрессивное расстройство. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Пациентка 10 дней принимает СИОЗС и спрашивает, почему еще не стало хорошо. Правильный ответ?",
+   "options": [
+    "Удваивать дозу каждые два дня",
+    "Эффект должен быть полным уже через день",
+    "Препарат не действует, нужно отменить",
+    "Полный эффект может наступить через 4-6 недель и позже"
+   ],
+   "explanation": "Полный эффект — на 4-6, иногда 8 неделе. По клиническим рекомендациям: Минздрав России: Депрессивный эпизод. Рекуррентное депрессивное расстройство. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "meniere-duration",
+  "subject": "ent",
+  "topic": "vertigo-and-balance-disorders",
+  "difficulty": 3,
+  "skill": "Recognise Meniere disease",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав Республики Беларусь: Диагностика и лечение пациентов с нарушениями вестибулярной функции при болезнях внутреннего уха (взрослое население). Клинический протокол (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0-%D0%B8-%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D1%81-%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8-%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D0%B1%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D0%BE%D0%B9-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-%D0%BF%D1%80%D0%B8-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8F%D1%85-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B5%D0%B3%D0%BE-%D1%83%D1%85%D0%B0-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2025/19188",
+    "region": "Belarus",
+    "version": "КП",
+    "section": "Recommendation",
+    "evidence": "наличие минимум двух спонтанных эпизодов головокружения и более, каждый длительностью от 20 минут до 24 часов"
+   }
+  ],
+  "en": {
+   "stem": "Repeated attacks of vertigo lasting 2-3 hours come with one-sided tinnitus and fluctuating hearing loss. What is most likely?",
+   "options": [
+    "Benign paroxysmal positional vertigo",
+    "Orthostatic hypotension",
+    "Meniere disease",
+    "Vestibular neuritis"
+   ],
+   "explanation": "Meniere attacks last 20 minutes to 24 hours with fluctuating ear symptoms. Based on medical recommendations: Минздрав Республики Беларусь: Диагностика и лечение пациентов с нарушениями вестибулярной функции при болезнях внутреннего уха (взрослое население). Клинический протокол (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Повторные приступы головокружения по 2-3 часа с односторонним шумом в ухе и колеблющимся снижением слуха. Наиболее вероятно?",
+   "options": [
+    "ДППГ",
+    "Ортостатическая гипотензия",
+    "Болезнь Меньера",
+    "Вестибулярный нейронит"
+   ],
+   "explanation": "При болезни Меньера приступы от 20 минут до 24 часов с флуктуацией слуха. По клиническим рекомендациям: Минздрав Республики Беларусь: Диагностика и лечение пациентов с нарушениями вестибулярной функции при болезнях внутреннего уха (взрослое население). Клинический протокол (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "dvt-duration",
+  "subject": "hematology",
+  "topic": "venous-thrombosis",
+  "difficulty": 2,
+  "skill": "Set anticoagulation length",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Тромбоз глубоких вен конечностей. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%82%D1%80%D0%BE%D0%BC%D0%B1%D0%BE%D0%B7-%D0%B3%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%B8%D1%85-%D0%B2%D0%B5%D0%BD-%D0%BA%D0%BE%D0%BD%D0%B5%D1%87%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9-%D0%BA%D0%BF-%D1%80%D1%84-2025/19013",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "при тромбозе глубоких вен составляет, не менее 3-х месяцев"
+   }
+  ],
+  "en": {
+   "stem": "What is the minimum length of anticoagulation for a deep vein thrombosis?",
+   "options": [
+    "Lifelong for everyone",
+    "3 months",
+    "2 weeks",
+    "5 days"
+   ],
+   "explanation": "At least 3 months, longer according to recurrence and bleeding risk. Based on medical recommendations: Минздрав России: Тромбоз глубоких вен конечностей. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Минимальная длительность антикоагулянтной терапии при тромбозе глубоких вен?",
+   "options": [
+    "Пожизненно всем",
+    "3 месяца",
+    "2 недели",
+    "5 дней"
+   ],
+   "explanation": "Не менее 3 месяцев, далее индивидуально. По клиническим рекомендациям: Минздрав России: Тромбоз глубоких вен конечностей. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "redeye-local",
+  "subject": "ophthalmology",
+  "topic": "red-eye",
+  "difficulty": 2,
+  "skill": "Recognise a red eye needing urgent referral",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Конъюнктивиты. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BA%D0%BE%D0%BD%D1%8A%D1%8E%D0%BD%D0%BA%D1%82%D0%B8%D0%B2%D0%B8%D1%82%D1%8B-%D0%BA%D1%80-%D1%80%D1%84-2024/18183",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "Высокий риск поражения роговицы от язвы роговицы до гибели глаза"
+   }
+  ],
+  "en": {
+   "stem": "An adult has a red eye with profuse purulent discharge and marked lid swelling over one day. What is the priority?",
+   "options": [
+    "Same-day ophthalmology for possible gonococcal infection",
+    "Antihistamine drops only",
+    "Warm compresses for a week",
+    "Routine optician visit next month"
+   ],
+   "explanation": "Hyperacute purulent conjunctivitis can ulcerate the cornea and cost the eye. Based on medical recommendations: Минздрав России: Конъюнктивиты. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У взрослого за сутки красный глаз с обильным гнойным отделяемым и выраженным отеком век. Что важнее всего?",
+   "options": [
+    "Осмотр офтальмолога в тот же день: возможен гонококк",
+    "Только антигистаминные капли",
+    "Теплые компрессы неделю",
+    "Плановый визит в оптику через месяц"
+   ],
+   "explanation": "Гиперострый гнойный конъюнктивит может привести к язве роговицы и потере глаза. По клиническим рекомендациям: Минздрав России: Конъюнктивиты. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "obesity-bmi",
+  "subject": "internal-medicine",
+  "topic": "nutrition-and-obesity",
+  "difficulty": 1,
+  "skill": "Define obesity",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Ожирение у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D0%B6%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2024/18475",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "значение ИМТ ≥ 30 кг/м2"
+   }
+  ],
+  "en": {
+   "stem": "Which body mass index meets the definition of obesity in an adult?",
+   "options": [
+    "Above 45 kg/m2 only",
+    "25 kg/m2 exactly only",
+    "22 kg/m2 or more",
+    "30 kg/m2 or more"
+   ],
+   "explanation": "BMI 25-29.9 is overweight; 30 or more is obesity. Based on medical recommendations: Минздрав России: Ожирение у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какой ИМТ соответствует ожирению у взрослого?",
+   "options": [
+    "Только более 45 кг/м2",
+    "Только ровно 25 кг/м2",
+    "22 кг/м2 и более",
+    "30 кг/м2 и более"
+   ],
+   "explanation": "ИМТ 25-29,9 — избыточная масса, 30 и более — ожирение. По клиническим рекомендациям: Минздрав России: Ожирение у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ }
+]

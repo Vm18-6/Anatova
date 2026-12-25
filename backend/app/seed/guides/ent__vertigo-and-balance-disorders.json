@@ -1,0 +1,100 @@
+{
+ "subject": "ent",
+ "topic": "vertigo-and-balance-disorders",
+ "sources": {
+  "v": {
+   "title": "Минздрав Республики Беларусь: Диагностика и лечение пациентов с нарушениями вестибулярной функции при болезнях внутреннего уха (взрослое население). Клинический протокол (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0-%D0%B8-%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D1%81-%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8-%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D0%B1%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D0%BE%D0%B9-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-%D0%BF%D1%80%D0%B8-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8F%D1%85-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B5%D0%B3%D0%BE-%D1%83%D1%85%D0%B0-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2025/19188",
+   "region": "Belarus",
+   "version": "КП"
+  }
+ },
+ "evidence": [
+  {
+   "source": "v",
+   "quote": "эпизодическое позиционное головокружение (эпизодические позиционные вестибулярные нарушения)"
+  },
+  {
+   "source": "v",
+   "quote": "хроническое головокружение (хроническая неустойчивость"
+  },
+  {
+   "source": "v",
+   "quote": "при проведении пробы Дикса-Холлпайка"
+  },
+  {
+   "source": "v",
+   "quote": "выполнение терапевтического репозиционного маневра в зависимости от установленного пораженного полукружного канала"
+  },
+  {
+   "source": "v",
+   "quote": "наличие минимум двух спонтанных эпизодов головокружения и более, каждый длительностью от 20 минут до 24 часов"
+  },
+  {
+   "source": "v",
+   "quote": "бетагистина гидрохлорид (таблетки 8 мг, 16 мг, 24 мг) 24 мг 2 раза в сутки в течение 2–3 месяцев"
+  }
+ ],
+ "en": {
+  "title": "Vertigo and balance disorders",
+  "definition": [
+   "Vertigo is an illusion of movement; it differs from faintness and unsteadiness."
+  ],
+  "classification": [
+   "By pattern: acute, episodic positional, episodic spontaneous, chronic. The pattern points to the cause.",
+   "Peripheral (BPPV, Meniere, vestibular neuritis) or central."
+  ],
+  "causes": [
+   "BPPV, vestibular neuritis, Meniere disease, vestibular migraine, stroke."
+  ],
+  "mechanism": [
+   "BPPV: loose otoliths in a semicircular canal. Meniere: excess endolymph."
+  ],
+  "diagnosis": [
+   "Timing and triggers; nystagmus; Dix-Hallpike for positional vertigo.",
+   "Meniere: at least two spontaneous attacks of 20 minutes to 24 hours with fluctuating hearing symptoms.",
+   "Red flags for stroke: new headache, neurological signs, cannot stand, direction-changing nystagmus."
+  ],
+  "writing": [
+   "State: diagnosis, side, canal or phase.",
+   "Example: Benign paroxysmal positional vertigo, right posterior canal."
+  ],
+  "treatment": [
+   "BPPV: repositioning manoeuvre for the affected canal.",
+   "Meniere: betahistine 24 mg 2 times a day for 2-3 months; acute attacks need vestibular suppressants briefly.",
+   "Vestibular neuritis: short symptomatic treatment, then early vestibular exercises.",
+   "Suspected stroke: emergency imaging."
+  ]
+ },
+ "ru": {
+  "title": "Головокружение и нарушения равновесия",
+  "definition": [
+   "Головокружение — иллюзия движения; его отличают от предобморока и неустойчивости."
+  ],
+  "classification": [
+   "По картине: острое, эпизодическое позиционное, эпизодическое спонтанное, хроническое. Картина указывает на причину.",
+   "Периферическое (ДППГ, болезнь Меньера, нейронит) или центральное."
+  ],
+  "causes": [
+   "ДППГ, вестибулярный нейронит, болезнь Меньера, вестибулярная мигрень, инсульт."
+  ],
+  "mechanism": [
+   "ДППГ: свободные отолиты в полукружном канале. Меньер: избыток эндолимфы."
+  ],
+  "diagnosis": [
+   "Длительность и триггеры; нистагм; проба Дикса-Холлпайка при позиционном головокружении.",
+   "Болезнь Меньера: не менее двух спонтанных приступов от 20 минут до 24 часов с флуктуирующими слуховыми симптомами.",
+   "Признаки инсульта: новая головная боль, неврологические знаки, невозможность стоять, нистагм с меняющимся направлением."
+  ],
+  "writing": [
+   "Указать диагноз, сторону, канал или фазу.",
+   "Пример: Доброкачественное пароксизмальное позиционное головокружение, задний канал справа."
+  ],
+  "treatment": [
+   "ДППГ: репозиционный маневр для пораженного канала.",
+   "Болезнь Меньера: бетагистин 24 мг 2 раза в сутки 2-3 месяца; при приступе кратко вестибулярные супрессанты.",
+   "Нейронит: короткая симптоматическая терапия, затем ранняя вестибулярная гимнастика.",
+   "Подозрение на инсульт: экстренная визуализация."
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "subject": "dermatology",
+ "topic": "skin-cancer-and-suspicious-lesions",
+ "sources": {
+  "m": {
+   "title": "Минздрав России: Меланома кожи и слизистых оболочек. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BC%D0%B5%D0%BB%D0%B0%D0%BD%D0%BE%D0%BC%D0%B0-%D0%BA%D0%BE%D0%B6%D0%B8-%D0%B8-%D1%81%D0%BB%D0%B8%D0%B7%D0%B8%D1%81%D1%82%D1%8B%D1%85-%D0%BE%D0%B1%D0%BE%D0%BB%D0%BE%D1%87%D0%B5%D0%BA-%D0%BA%D0%BF-%D1%80%D1%84-2025/18800",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "m",
+   "quote": "асимметрия, неравномерность границы, изменчивость цвета, диаметр > 6 мм, эволюция"
+  },
+  {
+   "source": "m",
+   "quote": "Эксцизионная биопсия является рекомендуемым стандартом для установления диагноза меланомы кожи"
+  },
+  {
+   "source": "m",
+   "quote": "0,5 см для меланомы in situ"
+  },
+  {
+   "source": "m",
+   "quote": "1 см при толщине опухоли по Бреслоу ≤2 мм"
+  },
+  {
+   "source": "m",
+   "quote": "2 см при толщине опухоли >2 мм"
+  },
+  {
+   "source": "m",
+   "quote": "с небольшим (1-3 мм) захватом прилежащих здоровых тканей"
+  },
+  {
+   "source": "m",
+   "quote": "Молекулярно-генетическое исследование мутаций в гене BRAF обязательно"
+  }
+ ],
+ "en": {
+  "title": "Skin cancer and suspicious lesions: melanoma",
+  "definition": [
+   "A malignant tumour of melanocytes. Basal and squamous cell carcinomas are the other common skin cancers."
+  ],
+  "classification": [
+   "Clinical types: superficial spreading, nodular, lentigo maligna, acral.",
+   "Stage by TNM: Breslow thickness and ulceration, nodes, metastases. Thickness decides margins and staging tests."
+  ],
+  "causes": [
+   "Ultraviolet exposure and sunburn, fair skin, many or atypical naevi, family history."
+  ],
+  "mechanism": [
+   "UV damage and driver mutations such as BRAF let melanocytes proliferate and invade."
+  ],
+  "diagnosis": [
+   "ABCDE: asymmetry, border, colour, diameter over 6 mm, evolution; the lesion unlike the others. Nodular melanoma may break the rule.",
+   "Dermoscopy, then excision biopsy of the whole lesion with 1-3 mm margin."
+  ],
+  "writing": [
+   "State: melanoma, site, Breslow thickness, ulceration, TNM, stage.",
+   "Example: Melanoma of the skin of the back, Breslow 1.4 mm without ulceration, pT2aN0M0."
+  ],
+  "treatment": [
+   "Wide excision: 0.5 cm margin in situ, 1 cm for thickness up to 2 mm, 2 cm above 2 mm.",
+   "Sentinel node biopsy according to thickness.",
+   "Advanced disease: immunotherapy or targeted therapy by BRAF status.",
+   "Follow-up skin checks and sun protection."
+  ]
+ },
+ "ru": {
+  "title": "Рак кожи и подозрительные образования: меланома",
+  "definition": [
+   "Злокачественная опухоль из меланоцитов. Другие частые раки кожи — базальноклеточный и плоскоклеточный."
+  ],
+  "classification": [
+   "Клинические типы: поверхностно-распространяющаяся, узловая, лентиго-меланома, акральная.",
+   "Стадирование TNM: толщина по Бреслоу и изъязвление, узлы, метастазы. Толщина определяет отступы и обследование."
+  ],
+  "causes": [
+   "Ультрафиолет и ожоги, светлая кожа, множественные или атипичные невусы, семейный анамнез."
+  ],
+  "mechanism": [
+   "УФ-повреждение и драйверные мутации (BRAF) ведут к пролиферации и инвазии меланоцитов."
+  ],
+  "diagnosis": [
+   "ABCDE: асимметрия, граница, цвет, диаметр более 6 мм, эволюция; «гадкий утенок». Узловая меланома может не соответствовать правилу.",
+   "Дерматоскопия, затем эксцизионная биопсия всего образования с отступом 1-3 мм."
+  ],
+  "writing": [
+   "Указать меланому, локализацию, толщину по Бреслоу, изъязвление, TNM, стадию.",
+   "Пример: Меланома кожи спины, толщина по Бреслоу 1,4 мм без изъязвления, pT2aN0M0."
+  ],
+  "treatment": [
+   "Широкое иссечение: отступ 0,5 см при in situ, 1 см при толщине до 2 мм, 2 см при более 2 мм.",
+   "Биопсия сторожевого узла в зависимости от толщины.",
+   "Распространенный процесс: иммунотерапия или таргетная терапия по статусу BRAF.",
+   "Наблюдение кожи и защита от солнца."
+  ]
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "subject": "hematology",
+ "topic": "venous-thrombosis",
+ "sources": {
+  "v": {
+   "title": "Минздрав России: Тромбоз глубоких вен конечностей. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%82%D1%80%D0%BE%D0%BC%D0%B1%D0%BE%D0%B7-%D0%B3%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%B8%D1%85-%D0%B2%D0%B5%D0%BD-%D0%BA%D0%BE%D0%BD%D0%B5%D1%87%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9-%D0%BA%D0%BF-%D1%80%D1%84-2025/19013",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "v",
+   "quote": "наличие тромба в глубокой вене, который может вызвать ее окклюзию"
+  },
+  {
+   "source": "v",
+   "quote": "рекомендуется использовать шкалу Уэллса (Wells)"
+  },
+  {
+   "source": "v",
+   "quote": "определения концентрации Д-димера в крови"
+  },
+  {
+   "source": "v",
+   "quote": "при тромбозе глубоких вен составляет, не менее 3-х месяцев"
+  },
+  {
+   "source": "v",
+   "quote": "апиксабан** 2,5 мг 2 раза в сутки, ривароксабан** 10 мг 1 раз в сутки"
+  },
+  {
+   "source": "v",
+   "quote": "компрессионного трикотажа 2-3 класса"
+  }
+ ],
+ "en": {
+  "title": "Venous thrombosis: deep vein thrombosis",
+  "definition": [
+   "A thrombus in a deep vein that may occlude it; together with pulmonary embolism it forms venous thromboembolism."
+  ],
+  "classification": [
+   "Proximal or distal; provoked or unprovoked; acute or recurrent. These decide how long to anticoagulate."
+  ],
+  "causes": [
+   "Stasis, vessel injury and hypercoagulability: surgery, immobility, cancer, pregnancy, oestrogens, thrombophilia."
+  ],
+  "mechanism": [
+   "Clot forms in slow venous flow and can embolise to the lungs."
+  ],
+  "diagnosis": [
+   "Wells score for probability; D-dimer when probability is low; compression duplex ultrasound.",
+   "Breathlessness or chest pain: assess for pulmonary embolism."
+  ],
+  "writing": [
+   "State: vein, side, proximal or distal, provoking factor, complications.",
+   "Example: Acute deep vein thrombosis of the left femoral vein, provoked by surgery."
+  ],
+  "treatment": [
+   "Anticoagulate promptly, a direct oral anticoagulant for most; check kidney function, pregnancy and bleeding risk.",
+   "At least 3 months; longer if unprovoked or persistent risk.",
+   "Extended therapy may use reduced doses: apixaban 2.5 mg 2 times a day or rivaroxaban 10 mg once a day.",
+   "Compression stockings of class 2-3 and early walking."
+  ]
+ },
+ "ru": {
+  "title": "Венозный тромбоз: тромбоз глубоких вен",
+  "definition": [
+   "Тромб в глубокой вене, который может ее окклюдировать; вместе с ТЭЛА образует венозные тромбоэмболические осложнения."
+  ],
+  "classification": [
+   "Проксимальный или дистальный; спровоцированный или нет; острый или рецидивный. Это определяет длительность антикоагуляции."
+  ],
+  "causes": [
+   "Стаз, повреждение стенки и гиперкоагуляция: операция, иммобилизация, рак, беременность, эстрогены, тромбофилия."
+  ],
+  "mechanism": [
+   "Тромб образуется при замедленном кровотоке и может эмболизировать легочные артерии."
+  ],
+  "diagnosis": [
+   "Шкала Уэллса; Д-димер при низкой вероятности; компрессионное дуплексное УЗИ.",
+   "Одышка или боль в груди: исключить ТЭЛА."
+  ],
+  "writing": [
+   "Указать вену, сторону, уровень, провоцирующий фактор, осложнения.",
+   "Пример: Острый тромбоз глубоких вен левой бедренной вены, спровоцированный операцией."
+  ],
+  "treatment": [
+   "Быстро начать антикоагулянт, большинству прямой оральный; проверить функцию почек, беременность, риск кровотечения.",
+   "Не менее 3 месяцев; дольше при неспровоцированном или сохраняющемся риске.",
+   "При продленной терапии возможны сниженные дозы: апиксабан 2,5 мг 2 раза в сутки или ривароксабан 10 мг 1 раз в сутки.",
+   "Компрессионный трикотаж 2-3 класса и ранняя ходьба."
+  ]
+ }
+}

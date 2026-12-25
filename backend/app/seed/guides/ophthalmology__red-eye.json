@@ -1,0 +1,94 @@
+{
+ "subject": "ophthalmology",
+ "topic": "red-eye",
+ "sources": {
+  "c": {
+   "title": "Минздрав России: Конъюнктивиты. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BA%D0%BE%D0%BD%D1%8A%D1%8E%D0%BD%D0%BA%D1%82%D0%B8%D0%B2%D0%B8%D1%82%D1%8B-%D0%BA%D1%80-%D1%80%D1%84-2024/18183",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "c",
+   "quote": "в процесс вовлекается роговица"
+  },
+  {
+   "source": "c",
+   "quote": "Высокий риск поражения роговицы от язвы роговицы до гибели глаза"
+  },
+  {
+   "source": "c",
+   "quote": "местная антисептическая терапия рекомендуется в качестве этиотропной терапии для лечения инфекционного конъюнктивита"
+  },
+  {
+   "source": "c",
+   "quote": "моксифлоксацин** по 1 капле 3 раза в день. Курс лечения может продолжаться 5-10 дней"
+  },
+  {
+   "source": "c",
+   "quote": "соблюдение санитарно-гигиенического режима в целях профилактики конъюнктивита"
+  }
+ ],
+ "en": {
+  "title": "Red eye: conjunctivitis and danger signs",
+  "definition": [
+   "Conjunctivitis is inflammation of the conjunctiva; a red eye may also be keratitis, uveitis or acute glaucoma."
+  ],
+  "classification": [
+   "Viral, bacterial, chlamydial, gonococcal, allergic. The cause decides treatment.",
+   "Sight-threatening red eye: pain, reduced vision, photophobia, corneal opacity."
+  ],
+  "causes": [
+   "Adenovirus and herpes viruses, bacteria, allergens, irritants."
+  ],
+  "mechanism": [
+   "Dilated conjunctival vessels and discharge from infection or allergy."
+  ],
+  "diagnosis": [
+   "Check visual acuity first; look at discharge, lids, cornea (fluorescein), pupil and nodes.",
+   "Profuse purulent discharge suggests gonococcus: urgent."
+  ],
+  "writing": [
+   "State: type, cause, eye, acuteness.",
+   "Example: Acute bacterial conjunctivitis of the right eye."
+  ],
+  "treatment": [
+   "Hygiene, no shared towels, stop contact lenses.",
+   "Infective: local antiseptic; bacterial: antibiotic drops, for example moxifloxacin 1 drop 3 times a day for 5-10 days.",
+   "Allergic: avoid allergen, antihistamine drops.",
+   "Pain, poor vision, corneal lesion, gonococcal or neonatal disease: same-day ophthalmologist."
+  ]
+ },
+ "ru": {
+  "title": "Красный глаз: конъюнктивит и тревожные признаки",
+  "definition": [
+   "Конъюнктивит — воспаление конъюнктивы; «красный глаз» бывает также при кератите, увеите, остром приступе глаукомы."
+  ],
+  "classification": [
+   "Вирусный, бактериальный, хламидийный, гонококковый, аллергический. Причина определяет лечение.",
+   "Угрожающий зрению красный глаз: боль, снижение зрения, светобоязнь, помутнение роговицы."
+  ],
+  "causes": [
+   "Аденовирус и герпесвирусы, бактерии, аллергены, раздражители."
+  ],
+  "mechanism": [
+   "Расширение сосудов конъюнктивы и отделяемое при инфекции или аллергии."
+  ],
+  "diagnosis": [
+   "Сначала острота зрения; отделяемое, веки, роговица (флюоресцеин), зрачок, лимфоузлы.",
+   "Обильное гнойное отделяемое — подозрение на гонококк, срочно."
+  ],
+  "writing": [
+   "Указать тип, причину, глаз, остроту процесса.",
+   "Пример: Острый бактериальный конъюнктивит правого глаза."
+  ],
+  "treatment": [
+   "Гигиена, отдельные полотенца, отказ от линз.",
+   "Инфекционный: местный антисептик; бактериальный: капли антибиотика, например моксифлоксацин по 1 капле 3 раза в день 5-10 дней.",
+   "Аллергический: устранить аллерген, антигистаминные капли.",
+   "Боль, снижение зрения, поражение роговицы, гонококковый или неонатальный: офтальмолог в тот же день."
+  ]
+ }
+}

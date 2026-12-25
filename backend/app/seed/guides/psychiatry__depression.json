@@ -1,0 +1,96 @@
+{
+ "subject": "psychiatry",
+ "topic": "depression",
+ "sources": {
+  "d": {
+   "title": "Минздрав России: Депрессивный эпизод. Рекуррентное депрессивное расстройство. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B5%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-%D1%8D%D0%BF%D0%B8%D0%B7%D0%BE%D0%B4-%D1%80%D0%B5%D0%BA%D1%83%D1%80%D1%80%D0%B5%D0%BD%D1%82%D0%BD%D0%BE%D0%B5-%D0%B4%D0%B5%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5-%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D1%80-%D1%80%D1%84-2024/18164",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "d",
+   "quote": "идеи или действия, направленные на самоповреждение или суицид; нарушенный сон; сниженный аппетит"
+  },
+  {
+   "source": "d",
+   "quote": "длившийся не менее двух недель"
+  },
+  {
+   "source": "d",
+   "quote": "достижение полноценного эффекта наблюдается на 4–6-й или даже 8-й неделе"
+  },
+  {
+   "source": "d",
+   "quote": "они и другие антидепрессанты новых поколений являются препаратами первого выбора"
+  },
+  {
+   "source": "d",
+   "quote": "с психопатологическим обследованием и оценкой риска суицидального поведения"
+  }
+ ],
+ "en": {
+  "title": "Depression",
+  "definition": [
+   "Low mood, loss of interest and reduced energy, with changes in thinking, sleep and appetite, for at least two weeks."
+  ],
+  "classification": [
+   "Single episode or recurrent disorder; mild, moderate, severe, with or without psychotic symptoms. Severity decides psychotherapy, drugs or admission.",
+   "Exclude bipolar disorder by asking about past highs."
+  ],
+  "causes": [
+   "Genetic vulnerability, stress and loss, chronic illness, substances and some drugs."
+  ],
+  "mechanism": [
+   "Disturbed monoamine signalling, stress-hormone axis and neuroplasticity; not fully understood."
+  ],
+  "diagnosis": [
+   "Clinical interview against ICD-10 criteria; a rating scale helps follow progress.",
+   "Ask directly about suicide every time.",
+   "Check thyroid, blood count and drugs."
+  ],
+  "writing": [
+   "State: episode or recurrent disorder, severity, psychotic features.",
+   "Example: Recurrent depressive disorder, current episode moderate, without psychotic symptoms."
+  ],
+  "treatment": [
+   "Mild: psychotherapy, activity, sleep, follow-up.",
+   "Moderate or severe: an SSRI or another newer antidepressant first, plus psychotherapy.",
+   "Response may take 4-6 or even 8 weeks; continue for months after remission to prevent relapse.",
+   "Suicide risk or psychosis: urgent specialist care; electroconvulsive therapy when severe or resistant."
+  ]
+ },
+ "ru": {
+  "title": "Депрессия",
+  "definition": [
+   "Сниженное настроение, утрата интересов и энергии с изменениями мышления, сна и аппетита не менее двух недель."
+  ],
+  "classification": [
+   "Единичный эпизод или рекуррентное расстройство; легкий, умеренный, тяжелый, с психотическими симптомами или без. Тяжесть определяет психотерапию, лекарства или госпитализацию.",
+   "Исключить биполярное расстройство, спросив о прошлых подъемах."
+  ],
+  "causes": [
+   "Генетическая уязвимость, стресс и утраты, хронические болезни, ПАВ и некоторые лекарства."
+  ],
+  "mechanism": [
+   "Нарушения моноаминовой передачи, оси стресса и нейропластичности; изучено не полностью."
+  ],
+  "diagnosis": [
+   "Клиническое интервью по критериям МКБ-10; шкалы для динамики.",
+   "Каждый раз прямо спрашивать о суициде.",
+   "Проверить щитовидную железу, анализ крови, лекарства."
+  ],
+  "writing": [
+   "Указать эпизод или рекуррентное расстройство, тяжесть, психотические симптомы.",
+   "Пример: Рекуррентное депрессивное расстройство, текущий эпизод средней тяжести, без психотических симптомов."
+  ],
+  "treatment": [
+   "Легкая: психотерапия, активность, сон, наблюдение.",
+   "Умеренная и тяжелая: СИОЗС или другой антидепрессант нового поколения первой линией плюс психотерапия.",
+   "Эффект может наступить через 4-6 или даже 8 недель; после ремиссии лечение продолжают несколько месяцев.",
+   "Суицидальный риск или психоз: срочная помощь психиатра; ЭСТ при тяжелом или резистентном течении."
+  ]
+ }
+}
