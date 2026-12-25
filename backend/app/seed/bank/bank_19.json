@@ -25,7 +25,7 @@
     "Mast cell tryptase release",
     "Terminal complement components C5-C9",
     "CD18 leukocyte adhesion molecules",
-    "Neutrophil NADPH oxidase"
+    "The NADPH oxidase that drives the neutrophil respiratory burst"
    ],
    "explanation": "Without the terminal complement components the membrane attack complex cannot lyse Neisseria. Based on medical recommendations: Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)."
   },
@@ -35,7 +35,7 @@
     "Высвобождение триптазы тучными клетками",
     "Терминальные компоненты комплемента C5–C9",
     "Молекулы адгезии лейкоцитов CD18",
-    "НАДФН-оксидаза нейтрофилов"
+    "НАДФН-оксидаза, обеспечивающая дыхательный взрыв нейтрофилов"
    ],
    "explanation": "Без терминальных компонентов комплемента не формируется мембраноатакующий комплекс, лизирующий нейссерии. По клиническим рекомендациям: Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)."
   }
@@ -64,7 +64,7 @@
    "stem": "In a distended obstructed bowel loop, why does fluid leak into the lumen as pressure rises?",
    "options": [
     "Venous outflow is blocked while arterial inflow continues, raising capillary filtration",
-    "Arterial inflow stops first, so capillaries collapse",
+    "Arterial inflow stops first, so the capillary bed collapses and leaks its contents into the lumen",
     "Plasma oncotic pressure rises sharply",
     "Lymph flow increases and draws fluid into the lumen"
    ],
@@ -74,7 +74,7 @@
    "stem": "Почему при растяжении непроходимой кишки жидкость уходит в ее просвет по мере роста давления?",
    "options": [
     "Венозный отток перекрывается при сохраненном притоке, растет фильтрация из капилляров",
-    "Сначала прекращается артериальный приток и капилляры спадаются",
+    "Сначала прекращается артериальный приток, капиллярное русло спадается и отдает содержимое в просвет",
     "Резко растет онкотическое давление плазмы",
     "Усиливается лимфоток и затягивает жидкость в просвет"
    ],
@@ -105,7 +105,7 @@
    "stem": "A patient with fatigue and low cortisol has darkened palmar creases. Which change explains the pigmentation?",
    "options": [
     "Deposition of bilirubin in the skin",
-    "Low ACTH secretion by the pituitary",
+    "Suppressed ACTH secretion by a damaged anterior pituitary gland",
     "High aldosterone secretion",
     "High ACTH production from pro-opiomelanocortin"
    ],
@@ -115,7 +115,7 @@
    "stem": "У пациента с утомляемостью и низким кортизолом потемнели ладонные складки. Что объясняет пигментацию?",
    "options": [
     "Отложение билирубина в коже",
-    "Низкая секреция АКТГ гипофизом",
+    "Подавленная секреция АКТГ поврежденной передней долей гипофиза",
     "Избыток альдостерона",
     "Высокая продукция АКТГ из проопиомеланокортина"
    ],
@@ -148,7 +148,7 @@
     "Loss of intravascular volume",
     "Systemic vasodilation from histamine",
     "Acute right ventricular failure reducing left ventricular filling",
-    "Primary loss of left ventricular contractility"
+    "Primary loss of left ventricular contractility from a large anterior myocardial infarction"
    ],
    "explanation": "A sudden rise in pulmonary vascular resistance fails the right ventricle and starves the left ventricle. Based on medical recommendations: Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)."
   },
@@ -158,7 +158,7 @@
     "Потеря внутрисосудистого объема",
     "Системная вазодилатация из-за гистамина",
     "Острая правожелудочковая недостаточность со снижением наполнения левого желудочка",
-    "Первичное снижение сократимости левого желудочка"
+    "Первичное снижение сократимости левого желудочка из-за обширного переднего инфаркта миокарда"
    ],
    "explanation": "Резкий рост легочного сосудистого сопротивления приводит к отказу правого желудочка и недонаполнению левого. По клиническим рекомендациям: Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)."
   }
@@ -229,7 +229,7 @@
    "options": [
     "It drives potassium into cells by stimulating Na+/K+-ATPase",
     "It binds potassium in plasma",
-    "It blocks potassium absorption in the gut",
+    "It blocks the absorption of dietary potassium across the wall of the colon and ileum",
     "It increases glomerular filtration of potassium"
    ],
    "explanation": "Insulin activates the sodium-potassium pump; total body potassium is unchanged, so removal is still needed. Based on medical recommendations: UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)."
@@ -239,7 +239,7 @@
    "options": [
     "Переводит калий в клетки, стимулируя Na+/K+-АТФазу",
     "Связывает калий в плазме",
-    "Блокирует всасывание калия в кишечнике",
+    "Блокирует всасывание пищевого калия через стенку толстой и подвздошной кишки",
     "Увеличивает клубочковую фильтрацию калия"
    ],
    "explanation": "Инсулин активирует натрий-калиевый насос; общий запас калия не меняется, поэтому нужно выведение. По клиническим рекомендациям: UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)."
@@ -268,7 +268,7 @@
   "en": {
    "stem": "Which description best explains how status epilepticus arises?",
    "options": [
-    "Permanent loss of all excitatory synapses",
+    "Permanent loss of all excitatory synapses throughout both cerebral hemispheres",
     "Demyelination of peripheral nerves",
     "Block of neuromuscular transmission",
     "Failure of the mechanisms that normally terminate a seizure"
@@ -278,7 +278,7 @@
   "ru": {
    "stem": "Что лучше всего объясняет возникновение эпилептического статуса?",
    "options": [
-    "Стойкая утрата всех возбуждающих синапсов",
+    "Стойкая утрата всех возбуждающих синапсов в обоих полушариях головного мозга",
     "Демиелинизация периферических нервов",
     "Блокада нервно-мышечной передачи",
     "Отказ механизмов, прекращающих приступ"
@@ -309,7 +309,7 @@
   "en": {
    "stem": "A man treated for a pituitary tumour is tired and cold. Free T4 is low and TSH is 0.9 mIU/L (within range). What is the diagnosis?",
    "options": [
-    "Primary hypothyroidism",
+    "Primary hypothyroidism from autoimmune thyroiditis",
     "Thyroid hormone resistance",
     "Central (secondary) hypothyroidism",
     "Euthyroid state"
@@ -319,7 +319,7 @@
   "ru": {
    "stem": "Мужчина после лечения опухоли гипофиза жалуется на утомляемость и зябкость. СвТ4 снижен, ТТГ 0,9 мЕд/л (в норме). Диагноз?",
    "options": [
-    "Первичный гипотиреоз",
+    "Первичный гипотиреоз на фоне аутоиммунного тиреоидита",
     "Резистентность к тиреоидным гормонам",
     "Вторичный (центральный) гипотиреоз",
     "Эутиреоз"
