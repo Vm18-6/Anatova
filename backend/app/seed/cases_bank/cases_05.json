@@ -1,0 +1,1163 @@
+[
+ {
+  "title": "Breathless after surgery",
+  "specialty": "Respiratory medicine",
+  "subject": "respiratory-medicine",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 56,
+    "sex": "female",
+    "occupation": "Shop assistant"
+   },
+   "presentation": {
+    "text": "Ten days after a hip operation a 56-year-old woman becomes suddenly breathless and nearly faints.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "When did it start and what happened?",
+      "answer": "An hour ago, suddenly, while walking to the bathroom.",
+      "key": true,
+      "keywords": [
+       "when",
+       "start",
+       "sudden"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Chest pain or coughing blood?",
+      "answer": "Sharp pain when I breathe in; no blood.",
+      "key": true,
+      "keywords": [
+       "pain",
+       "blood",
+       "cough"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Leg swelling?",
+      "answer": "My left calf has been swollen for two days.",
+      "key": true,
+      "keywords": [
+       "leg",
+       "calf",
+       "swell"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Previous clots, cancer or hormones?",
+      "answer": "No.",
+      "key": true,
+      "keywords": [
+       "clot",
+       "cancer",
+       "hormone",
+       "previous"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Any bleeding problems or recent stroke?",
+      "answer": "No stroke; only the hip operation.",
+      "key": true,
+      "keywords": [
+       "bleed",
+       "stroke"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Pulse 126/min, blood pressure 82/54, respiratory rate 30, SpO2 86%.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Neck veins",
+      "finding": "Raised jugular venous pressure.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Legs",
+      "finding": "Left calf swollen and tender.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Lungs",
+      "finding": "Clear.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Bedside echocardiography",
+      "result": "Dilated, poorly contracting right ventricle.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "CT pulmonary angiography if it can be done safely",
+      "result": "Saddle embolus.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "ECG",
+      "result": "Sinus tachycardia, T inversion V1-V3.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Troponin",
+      "result": "Raised.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i5",
+      "label": "D-dimer",
+      "result": "Not useful here.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "High-risk pulmonary embolism",
+      "synonyms": [
+       "pulmonary embol",
+       "pe",
+       "thromboembol"
+      ],
+      "required": true,
+      "why": "Instability after surgery with right ventricular failure."
+     },
+     {
+      "name": "Acute coronary syndrome",
+      "synonyms": [
+       "coronary",
+       "infarction",
+       "acs"
+      ],
+      "required": true,
+      "why": "Must be considered; ECG and echo."
+     },
+     {
+      "name": "Tension pneumothorax",
+      "synonyms": [
+       "pneumothorax"
+      ],
+      "required": false,
+      "why": "Lungs are clear on both sides."
+     },
+     {
+      "name": "Sepsis",
+      "synonyms": [
+       "sepsis"
+      ],
+      "required": false,
+      "why": "No fever or source."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "high-risk pulmonary embolism",
+     "massive pulmonary embolism",
+     "acute pulmonary embolism"
+    ],
+    "partial": [
+     "pulmonary embol",
+     "thromboembol"
+    ],
+    "display": "High-risk acute pulmonary embolism from left leg deep vein thrombosis",
+    "explanation": "Sudden dyspnoea and shock after hip surgery with a swollen calf and a failing right ventricle."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Oxygen and circulatory support in intensive care",
+      "keywords": [
+       [
+        "oxygen",
+        "intensive",
+        "icu",
+        "noradrenaline",
+        "vasopressor"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Unfractionated heparin 80 units/kg, maximum 5000 units",
+      "keywords": [
+       [
+        "heparin"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Reperfusion: weigh thrombolysis against recent surgery; consider catheter or surgical embolectomy",
+      "keywords": [
+       [
+        "thrombolysis",
+        "alteplase",
+        "embolectomy",
+        "reperfusion",
+        "catheter"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Continue anticoagulation for at least 3 months",
+      "keywords": [
+       [
+        "anticoag",
+        "3 months",
+        "apixaban",
+        "rivaroxaban"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Because of the recent operation she has catheter-directed treatment and recovers on anticoagulation.",
+    "key_points": [
+     "Instability defines high risk.",
+     "Start heparin without waiting.",
+     "Recent surgery changes how you reperfuse."
+    ]
+   },
+   "teaching_points": [
+    "Instability defines high risk.",
+    "Start heparin without waiting.",
+    "Recent surgery changes how you reperfuse.",
+    "Based on medical recommendations: the Belarus Ministry of Health protocol on pulmonary embolism, 2026. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Think of the calf and the recent operation."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "Weak legs before dialysis",
+  "specialty": "Nephrology",
+  "subject": "nephrology-electrolytes",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 59,
+    "sex": "male",
+    "occupation": "Security guard"
+   },
+   "presentation": {
+    "text": "A 59-year-old man on haemodialysis missed a session and now feels weak with palpitations.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "When was your last dialysis?",
+      "answer": "Four days ago; I missed one.",
+      "key": true,
+      "keywords": [
+       "dialysis",
+       "last",
+       "missed"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "What have you been eating?",
+      "answer": "Lots of dried fruit and bananas.",
+      "key": true,
+      "keywords": [
+       "eat",
+       "diet",
+       "food"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Medicines?",
+      "answer": "An ACE inhibitor and ibuprofen for knee pain.",
+      "key": true,
+      "keywords": [
+       "medicine",
+       "drug",
+       "ibuprofen"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Chest pain or fainting?",
+      "answer": "No pain; I felt faint once.",
+      "key": true,
+      "keywords": [
+       "chest",
+       "faint",
+       "palpit"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Diabetes?",
+      "answer": "No.",
+      "key": false,
+      "keywords": [
+       "diabet"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Pulse 48/min, blood pressure 150/90, SpO2 97%.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Neurology",
+      "finding": "Symmetrical weakness of both legs.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Access",
+      "finding": "Fistula with a good thrill.",
+      "key": false
+     },
+     {
+      "id": "e4",
+      "label": "Chest",
+      "finding": "A few basal crackles.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "12-lead ECG",
+      "result": "Tall peaked T waves, flat P waves, QRS 140 ms.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Serum potassium",
+      "result": "7.4 mmol/L, not haemolysed.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Capillary glucose",
+      "result": "5.6 mmol/L.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Bicarbonate and creatinine",
+      "result": "Bicarbonate 17 mmol/L, creatinine 900 micromol/L.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i5",
+      "label": "CT head",
+      "result": "Not indicated.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Severe hyperkalaemia",
+      "synonyms": [
+       "hyperkal",
+       "potassium"
+      ],
+      "required": true,
+      "why": "Missed dialysis with ECG changes."
+     },
+     {
+      "name": "Acute coronary syndrome",
+      "synonyms": [
+       "coronary",
+       "infarction",
+       "acs"
+      ],
+      "required": false,
+      "why": "T waves and symptoms; check troponin if doubt."
+     },
+     {
+      "name": "Fluid overload",
+      "synonyms": [
+       "overload",
+       "oedema"
+      ],
+      "required": false,
+      "why": "Mild crackles."
+     },
+     {
+      "name": "Guillain-Barre syndrome",
+      "synonyms": [
+       "guillain"
+      ],
+      "required": false,
+      "why": "Would not cause these ECG changes."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "severe hyperkalaemia",
+     "hyperkalaemia",
+     "hyperkalemia"
+    ],
+    "partial": [
+     "hyperkal"
+    ],
+    "display": "Severe hyperkalaemia with ECG changes after missed dialysis, worsened by diet and drugs",
+    "explanation": "Potassium 7.4 mmol/L with peaked T waves and a wide QRS."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Cardiac monitor and intravenous calcium first",
+      "keywords": [
+       [
+        "calcium",
+        "monitor"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "10 units soluble insulin with 25 g glucose, then check glucose for 6 hours",
+      "keywords": [
+       [
+        "insulin"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Nebulised salbutamol 10-20 mg",
+      "keywords": [
+       [
+        "salbutamol"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m4",
+      "text": "Urgent haemodialysis",
+      "keywords": [
+       [
+        "dialysis"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m5",
+      "text": "Stop the ACE inhibitor and ibuprofen and give diet advice",
+      "keywords": [
+       [
+        "stop",
+        "diet",
+        "nsaid",
+        "ibuprofen",
+        "ace"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Potassium falls after treatment and dialysis; the ECG returns to normal.",
+    "key_points": [
+     "Treat the ECG first.",
+     "Shifting buys time; removal is needed.",
+     "Look for the trigger."
+    ]
+   },
+   "teaching_points": [
+    "Treat the ECG first.",
+    "Shifting buys time; removal is needed.",
+    "Look for the trigger.",
+    "Based on medical recommendations: the UK Kidney Association hyperkalaemia guideline, 2026. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Link the missed session with the ECG."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "Vomiting and collapse",
+  "specialty": "Endocrinology",
+  "subject": "endocrinology",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 29,
+    "sex": "female",
+    "occupation": "Designer"
+   },
+   "presentation": {
+    "text": "A 29-year-old woman collapses after two days of vomiting and fever. She has been tired and losing weight for months.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "Any long-term illness or medicines?",
+      "answer": "I have thyroid disease and take levothyroxine.",
+      "key": true,
+      "keywords": [
+       "illness",
+       "medicine",
+       "thyroid"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Weight, appetite, salt craving?",
+      "answer": "I lost 7 kg and keep wanting salty food.",
+      "key": true,
+      "keywords": [
+       "weight",
+       "salt",
+       "appetite"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Skin colour changes?",
+      "answer": "My friends say I look tanned in winter.",
+      "key": true,
+      "keywords": [
+       "skin",
+       "tan",
+       "colour",
+       "pigment"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Steroid tablets now or before?",
+      "answer": "Never.",
+      "key": true,
+      "keywords": [
+       "steroid",
+       "prednis"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Could you be pregnant?",
+      "answer": "No.",
+      "key": false,
+      "keywords": [
+       "pregnan"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Temperature 38.2 C, pulse 124/min, blood pressure 78/46.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Skin",
+      "finding": "Pigmented palmar creases and gums.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Abdomen",
+      "finding": "Diffuse mild tenderness, soft.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Consciousness",
+      "finding": "Confused.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Sodium and potassium",
+      "result": "Sodium 126, potassium 5.9 mmol/L.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Glucose",
+      "result": "3.2 mmol/L.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Cortisol and ACTH, taken before the first dose",
+      "result": "Cortisol 60 nmol/L; ACTH many times the upper limit.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Infection screen",
+      "result": "Viral illness likely.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i5",
+      "label": "Waiting for a stimulation test before treatment",
+      "result": "Unsafe.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Adrenal crisis",
+      "synonyms": [
+       "adrenal",
+       "addison"
+      ],
+      "required": true,
+      "why": "Shock, low sodium, high potassium, pigmentation."
+     },
+     {
+      "name": "Sepsis",
+      "synonyms": [
+       "sepsis",
+       "septic"
+      ],
+      "required": true,
+      "why": "Possible trigger or mimic."
+     },
+     {
+      "name": "Gastroenteritis",
+      "synonyms": [
+       "gastroenteritis"
+      ],
+      "required": false,
+      "why": "Does not explain pigmentation."
+     },
+     {
+      "name": "Diabetic ketoacidosis",
+      "synonyms": [
+       "ketoacidosis",
+       "dka"
+      ],
+      "required": false,
+      "why": "Glucose is low."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "adrenal crisis due to primary adrenal insufficiency",
+     "addisonian crisis",
+     "primary adrenal insufficiency"
+    ],
+    "partial": [
+     "adrenal",
+     "addison"
+    ],
+    "display": "Adrenal crisis on a background of autoimmune primary adrenal insufficiency",
+    "explanation": "Months of fatigue and pigmentation, then shock with hyponatraemia, hyperkalaemia and a very low cortisol."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Hydrocortisone 100 mg immediately, then 200 mg over the first day",
+      "keywords": [
+       [
+        "hydrocortisone"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Intravenous 0.9% sodium chloride",
+      "keywords": [
+       [
+        "saline",
+        "sodium chloride",
+        "fluid"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Correct glucose",
+      "keywords": [
+       [
+        "glucose",
+        "dextrose"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Treat the trigger",
+      "keywords": [
+       [
+        "infection",
+        "trigger"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Long-term hydrocortisone and fludrocortisone, sick-day rules and emergency card",
+      "keywords": [
+       [
+        "fludrocortisone",
+        "sick",
+        "card",
+        "education"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Blood pressure recovers within hours; she is discharged with replacement therapy and an emergency plan.",
+    "key_points": [
+     "Treat first, confirm after.",
+     "Autoimmune conditions cluster.",
+     "Teach sick-day rules."
+    ]
+   },
+   "teaching_points": [
+    "Treat first, confirm after.",
+    "Autoimmune conditions cluster.",
+    "Teach sick-day rules.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on primary adrenal insufficiency, 2025. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Think of another autoimmune gland."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "A painful lump in the groin",
+  "specialty": "Surgery",
+  "subject": "general-surgery",
+  "difficulty": 2,
+  "data": {
+   "patient": {
+    "age": 67,
+    "sex": "male",
+    "occupation": "Gardener"
+   },
+   "presentation": {
+    "text": "A 67-year-old man has sudden pain in a groin lump that used to go back on its own.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "How long has it been stuck?",
+      "answer": "About four hours.",
+      "key": true,
+      "keywords": [
+       "long",
+       "when",
+       "stuck"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Did it reduce before?",
+      "answer": "Yes, always when I lay down.",
+      "key": true,
+      "keywords": [
+       "before",
+       "reduce",
+       "back"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Vomiting, bloating, stool and gas?",
+      "answer": "I vomited twice; no gas since.",
+      "key": true,
+      "keywords": [
+       "vomit",
+       "gas",
+       "stool"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Heart or lung disease, anticoagulants?",
+      "answer": "Mild high blood pressure only.",
+      "key": true,
+      "keywords": [
+       "heart",
+       "lung",
+       "anticoag",
+       "medical"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Urinary trouble?",
+      "answer": "Weak stream for years.",
+      "key": false,
+      "keywords": [
+       "urin",
+       "prostate"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Temperature 37.4 C, pulse 102/min, blood pressure 134/82.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Groin",
+      "finding": "Tense, very tender, irreducible swelling into the scrotum; no cough impulse.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Abdomen",
+      "finding": "Distended, tinkling bowel sounds.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Testes",
+      "finding": "Normal and separate.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Blood count, electrolytes, lactate",
+      "result": "White cells 14, lactate 2.6.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Abdominal X-ray or CT",
+      "result": "Small-bowel obstruction with a loop in the right inguinal canal.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "ECG before anaesthesia",
+      "result": "Normal.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Elective outpatient ultrasound",
+      "result": "Wrong timing.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Strangulated inguinal hernia",
+      "synonyms": [
+       "hernia",
+       "strangul"
+      ],
+      "required": true,
+      "why": "Irreducible tender lump with obstruction."
+     },
+     {
+      "name": "Testicular torsion",
+      "synonyms": [
+       "torsion"
+      ],
+      "required": false,
+      "why": "Testis is normal."
+     },
+     {
+      "name": "Inguinal lymphadenitis",
+      "synonyms": [
+       "lymph"
+      ],
+      "required": false,
+      "why": "No obstruction with nodes."
+     },
+     {
+      "name": "Saphena varix",
+      "synonyms": [
+       "varix"
+      ],
+      "required": false,
+      "why": "Would be soft and compressible."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "strangulated right inguinal hernia with small bowel obstruction",
+     "strangulated inguinal hernia",
+     "incarcerated inguinal hernia"
+    ],
+    "partial": [
+     "hernia"
+    ],
+    "display": "Strangulated right inguinal hernia causing small-bowel obstruction",
+    "explanation": "A previously reducible hernia is now tense, tender and irreducible, with vomiting and dilated bowel."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Emergency surgery with assessment of bowel viability",
+      "keywords": [
+       [
+        "surg",
+        "operat"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Do not force the hernia back",
+      "keywords": [
+       [
+        "not reduce",
+        "no reduction",
+        "avoid reduction",
+        "not force"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Fluids, analgesia and nasogastric tube",
+      "keywords": [
+       [
+        "fluid",
+        "analgesi",
+        "nasogastric"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Antibiotic prophylaxis before incision",
+      "keywords": [
+       [
+        "antibiotic"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "No heavy lifting for 2-3 weeks afterwards",
+      "keywords": [
+       [
+        "lifting"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Viable bowel is returned and the hernia repaired; he goes home on day three.",
+    "key_points": [
+     "An irreducible painful hernia is an emergency.",
+     "Forced reduction can rupture bowel.",
+     "Examine the groin in every obstruction."
+    ]
+   },
+   "teaching_points": [
+    "An irreducible painful hernia is an emergency.",
+    "Forced reduction can rupture bowel.",
+    "Examine the groin in every obstruction.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on groin hernia, 2024. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Name the complication, not just the hernia."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ }
+]

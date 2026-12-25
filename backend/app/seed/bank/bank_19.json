@@ -1,0 +1,330 @@
+[
+ {
+  "concept": "mening-complement-defect",
+  "subject": "infectious-diseases",
+  "topic": "meningitis",
+  "difficulty": 3,
+  "skill": "Link immunity to infection",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BC%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D0%BE%D0%BA%D0%BE%D0%BA%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-%D0%BA%D1%80-%D1%80%D1%84-2025/19141",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "1.2 Патогенез",
+    "evidence": "у лиц с врожденным дефицитом терминальных компонентов комплемента (С5, С6, С7, С8)"
+   }
+  ],
+  "en": {
+   "stem": "A 17-year-old has his second episode of meningococcaemia. Deficiency of which system is most likely?",
+   "options": [
+    "Mast cell tryptase release",
+    "Terminal complement components C5-C9",
+    "CD18 leukocyte adhesion molecules",
+    "Neutrophil NADPH oxidase"
+   ],
+   "explanation": "Without the terminal complement components the membrane attack complex cannot lyse Neisseria. Based on medical recommendations: Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У подростка 17 лет второй эпизод менингококкемии. Дефицит какой системы наиболее вероятен?",
+   "options": [
+    "Высвобождение триптазы тучными клетками",
+    "Терминальные компоненты комплемента C5–C9",
+    "Молекулы адгезии лейкоцитов CD18",
+    "НАДФН-оксидаза нейтрофилов"
+   ],
+   "explanation": "Без терминальных компонентов комплемента не формируется мембраноатакующий комплекс, лизирующий нейссерии. По клиническим рекомендациям: Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "obst-venule-pressure",
+  "subject": "general-surgery",
+  "topic": "bowel-obstruction",
+  "difficulty": 3,
+  "skill": "Explain fluid loss in obstruction",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Острая неопухолевая кишечная непроходимость. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D0%B0%D1%8F-%D0%BD%D0%B5%D0%BE%D0%BF%D1%83%D1%85%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%D1%8F-%D0%BA%D0%B8%D1%88%D0%B5%D1%87%D0%BD%D0%B0%D1%8F-%D0%BD%D0%B5%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C-%D0%BA%D0%BF-%D1%80%D1%84-2024/18380",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.2 Патогенез",
+    "evidence": "При давлении более 50 мм рт. ст., происходит обструкция посткапиллярных венул"
+   }
+  ],
+  "en": {
+   "stem": "In a distended obstructed bowel loop, why does fluid leak into the lumen as pressure rises?",
+   "options": [
+    "Venous outflow is blocked while arterial inflow continues, raising capillary filtration",
+    "Arterial inflow stops first, so capillaries collapse",
+    "Plasma oncotic pressure rises sharply",
+    "Lymph flow increases and draws fluid into the lumen"
+   ],
+   "explanation": "High intraluminal pressure closes post-capillary venules, raising filtration and causing hypovolaemia. Based on medical recommendations: Минздрав России: Острая неопухолевая кишечная непроходимость. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Почему при растяжении непроходимой кишки жидкость уходит в ее просвет по мере роста давления?",
+   "options": [
+    "Венозный отток перекрывается при сохраненном притоке, растет фильтрация из капилляров",
+    "Сначала прекращается артериальный приток и капилляры спадаются",
+    "Резко растет онкотическое давление плазмы",
+    "Усиливается лимфоток и затягивает жидкость в просвет"
+   ],
+   "explanation": "Высокое внутрипросветное давление закрывает посткапиллярные венулы, фильтрация растет, возникает гиповолемия. По клиническим рекомендациям: Минздрав России: Острая неопухолевая кишечная непроходимость. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "adr-hyperpigmentation",
+  "subject": "endocrinology",
+  "topic": "adrenal-disease",
+  "difficulty": 2,
+  "skill": "Explain a sign by feedback",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BF%D0%B5%D1%80%D0%B2%D0%B8%D1%87%D0%BD%D0%B0%D1%8F-%D0%BD%D0%B0%D0%B4%D0%BF%D0%BE%D1%87%D0%B5%D1%87%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F-%D0%BD%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D0%BF-%D1%80%D1%84-2025/18620",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "2.3 Лабораторная диагностика",
+    "evidence": "2хкратном превышении верхнего референсного значения АКТГ"
+   }
+  ],
+  "en": {
+   "stem": "A patient with fatigue and low cortisol has darkened palmar creases. Which change explains the pigmentation?",
+   "options": [
+    "Deposition of bilirubin in the skin",
+    "Low ACTH secretion by the pituitary",
+    "High aldosterone secretion",
+    "High ACTH production from pro-opiomelanocortin"
+   ],
+   "explanation": "Loss of cortisol feedback raises POMC and ACTH, whose derivatives stimulate melanocytes; a raised ACTH is part of the diagnosis. Based on medical recommendations: Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У пациента с утомляемостью и низким кортизолом потемнели ладонные складки. Что объясняет пигментацию?",
+   "options": [
+    "Отложение билирубина в коже",
+    "Низкая секреция АКТГ гипофизом",
+    "Избыток альдостерона",
+    "Высокая продукция АКТГ из проопиомеланокортина"
+   ],
+   "explanation": "Без обратной связи кортизола растут ПОМК и АКТГ, производные которых стимулируют меланоциты; повышение АКТГ входит в критерии диагноза. По клиническим рекомендациям: Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "pe-shock-mechanism",
+  "subject": "respiratory-medicine",
+  "topic": "pulmonary-embolism",
+  "difficulty": 2,
+  "skill": "Explain obstructive shock",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0-%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0-%D1%82%D1%80%D0%BE%D0%BC%D0%B1%D0%BE%D1%8D%D0%BC%D0%B1%D0%BE%D0%BB%D0%B8%D0%B8-%D0%BB%D0%B5%D0%B3%D0%BE%D1%87%D0%BD%D0%BE%D0%B9-%D0%B0%D1%80%D1%82%D0%B5%D1%80%D0%B8%D0%B8-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2026/19323",
+    "region": "International",
+    "version": "Минздрав РБ (2026)",
+    "section": "3 Лечение",
+    "evidence": "пациентам с ТЭЛА высокого риска (кардиогенный шок, персистирующая артериальная гипотония"
+   }
+  ],
+  "en": {
+   "stem": "A woman with a saddle embolus is hypotensive with distended neck veins and clear lungs. What is the main cause of the low blood pressure?",
+   "options": [
+    "Loss of intravascular volume",
+    "Systemic vasodilation from histamine",
+    "Acute right ventricular failure reducing left ventricular filling",
+    "Primary loss of left ventricular contractility"
+   ],
+   "explanation": "A sudden rise in pulmonary vascular resistance fails the right ventricle and starves the left ventricle. Based on medical recommendations: Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У женщины с эмболом-наездником гипотензия, набухшие шейные вены и чистые легкие. Какова главная причина низкого давления?",
+   "options": [
+    "Потеря внутрисосудистого объема",
+    "Системная вазодилатация из-за гистамина",
+    "Острая правожелудочковая недостаточность со снижением наполнения левого желудочка",
+    "Первичное снижение сократимости левого желудочка"
+   ],
+   "explanation": "Резкий рост легочного сосудистого сопротивления приводит к отказу правого желудочка и недонаполнению левого. По клиническим рекомендациям: Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "hk-ecg-progression",
+  "subject": "nephrology-electrolytes",
+  "topic": "hyperkalaemia",
+  "difficulty": 2,
+  "skill": "Read the ECG",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)",
+    "url": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf",
+    "region": "UK",
+    "version": "UKKA (2026)",
+    "section": "Guideline 16.2a",
+    "evidence": "30 ml 10% Calcium Gluconate over"
+   }
+  ],
+  "en": {
+   "stem": "A patient with renal failure has tall narrow peaked T waves and a widening QRS. Which electrolyte disorder is most likely?",
+   "options": [
+    "Hypercalcaemia",
+    "Hyperkalaemia",
+    "Hypomagnesaemia",
+    "Hypokalaemia"
+   ],
+   "explanation": "Peaked T waves followed by QRS widening are typical of hyperkalaemia and call for immediate calcium. Based on medical recommendations: UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)."
+  },
+  "ru": {
+   "stem": "У пациента с почечной недостаточностью высокие узкие остроконечные T и расширяющийся QRS. Какое нарушение вероятнее?",
+   "options": [
+    "Гиперкальциемия",
+    "Гиперкалиемия",
+    "Гипомагниемия",
+    "Гипокалиемия"
+   ],
+   "explanation": "Остроконечные T с последующим расширением QRS типичны для гиперкалиемии; нужен немедленный кальций. По клиническим рекомендациям: UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)."
+  }
+ },
+ {
+  "concept": "hk-insulin-mechanism",
+  "subject": "nephrology-electrolytes",
+  "topic": "hyperkalaemia",
+  "difficulty": 2,
+  "skill": "Explain insulin in hyperkalaemia",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)",
+    "url": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf",
+    "region": "UK",
+    "version": "UKKA (2026)",
+    "section": "Guideline 16.3",
+    "evidence": "insulin-glucose (10 units soluble insulin in 25g glucose) by intravenous infusion is used"
+   }
+  ],
+  "en": {
+   "stem": "How does insulin lower serum potassium?",
+   "options": [
+    "It drives potassium into cells by stimulating Na+/K+-ATPase",
+    "It binds potassium in plasma",
+    "It blocks potassium absorption in the gut",
+    "It increases glomerular filtration of potassium"
+   ],
+   "explanation": "Insulin activates the sodium-potassium pump; total body potassium is unchanged, so removal is still needed. Based on medical recommendations: UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)."
+  },
+  "ru": {
+   "stem": "Как инсулин снижает калий сыворотки?",
+   "options": [
+    "Переводит калий в клетки, стимулируя Na+/K+-АТФазу",
+    "Связывает калий в плазме",
+    "Блокирует всасывание калия в кишечнике",
+    "Увеличивает клубочковую фильтрацию калия"
+   ],
+   "explanation": "Инсулин активирует натрий-калиевый насос; общий запас калия не меняется, поэтому нужно выведение. По клиническим рекомендациям: UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)."
+  }
+ },
+ {
+  "concept": "epi-status-mechanism",
+  "subject": "neurology",
+  "topic": "epilepsy",
+  "difficulty": 2,
+  "skill": "Explain status epilepticus",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Эпилепсия и эпилептический статус у взрослых и детей. Клинические рекомендации 2022 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%8D%D0%BF%D0%B8%D0%BB%D0%B5%D0%BF%D1%81%D0%B8%D1%8F-%D0%B8-%D1%8D%D0%BF%D0%B8%D0%BB%D0%B5%D0%BF%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%B8-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D0%BA%D0%BF-%D1%80%D1%84-2022/17262",
+    "region": "RU",
+    "version": "Минздрав России (2022)",
+    "section": "1.1 Определение",
+    "evidence": "Это результат отказа механизмов, ответственных за прекращение"
+   }
+  ],
+  "en": {
+   "stem": "Which description best explains how status epilepticus arises?",
+   "options": [
+    "Permanent loss of all excitatory synapses",
+    "Demyelination of peripheral nerves",
+    "Block of neuromuscular transmission",
+    "Failure of the mechanisms that normally terminate a seizure"
+   ],
+   "explanation": "Status reflects failed seizure termination or mechanisms that make seizures abnormally long. Based on medical recommendations: Минздрав России: Эпилепсия и эпилептический статус у взрослых и детей. Клинические рекомендации 2022 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Что лучше всего объясняет возникновение эпилептического статуса?",
+   "options": [
+    "Стойкая утрата всех возбуждающих синапсов",
+    "Демиелинизация периферических нервов",
+    "Блокада нервно-мышечной передачи",
+    "Отказ механизмов, прекращающих приступ"
+   ],
+   "explanation": "Статус отражает несостоятельность механизмов прекращения приступа или аномальное его удлинение. По клиническим рекомендациям: Минздрав России: Эпилепсия и эпилептический статус у взрослых и детей. Клинические рекомендации 2022 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "hypo-secondary-labs",
+  "subject": "endocrinology",
+  "topic": "thyroid-disease",
+  "difficulty": 2,
+  "skill": "Separate central from primary",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B3%D0%B8%D0%BF%D0%BE%D1%82%D0%B8%D1%80%D0%B5%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2024/18186",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "2.3 Лабораторная диагностика",
+    "evidence": "снижения уровня свТ4 в сыворотке крови ниже референсного диапазона в сочетании с неадекватно низким/низконормальным уровнем ТТГ"
+   }
+  ],
+  "en": {
+   "stem": "A man treated for a pituitary tumour is tired and cold. Free T4 is low and TSH is 0.9 mIU/L (within range). What is the diagnosis?",
+   "options": [
+    "Primary hypothyroidism",
+    "Thyroid hormone resistance",
+    "Central (secondary) hypothyroidism",
+    "Euthyroid state"
+   ],
+   "explanation": "A low free T4 with an inappropriately normal TSH indicates central hypothyroidism. Based on medical recommendations: Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Мужчина после лечения опухоли гипофиза жалуется на утомляемость и зябкость. СвТ4 снижен, ТТГ 0,9 мЕд/л (в норме). Диагноз?",
+   "options": [
+    "Первичный гипотиреоз",
+    "Резистентность к тиреоидным гормонам",
+    "Вторичный (центральный) гипотиреоз",
+    "Эутиреоз"
+   ],
+   "explanation": "Низкий свТ4 при неадекватно нормальном ТТГ означает вторичный гипотиреоз. По клиническим рекомендациям: Минздрав России / РАЭ: Гипотиреоз. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ }
+]
