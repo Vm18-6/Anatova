@@ -1,0 +1,658 @@
+[
+ {
+  "concept": "open-disclosure",
+  "subject": "ethics-patient-safety",
+  "topic": "adverse-events-and-medication-safety",
+  "difficulty": 2,
+  "skill": "Disclose a medication error",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Medical Error Reduction and Prevention - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK499956/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "the failure of a planned action to be completed as intended or the use of a wrong plan to achieve an aim"
+   }
+  ],
+  "en": {
+   "stem": "A patient received a wrong dose and is currently well. What should the doctor do after checking safety?",
+   "options": [
+    "Tell only colleagues and never the patient",
+    "Tell the patient what happened, apologise and report it",
+    "Alter the chart to remove the dose",
+    "Say nothing because no harm is visible"
+   ],
+   "explanation": "Open disclosure and reporting are required. Based on medical recommendations: Medical Error Reduction and Prevention - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Пациент получил неверную дозу и пока чувствует себя хорошо. Что делать врачу после оценки безопасности?",
+   "options": [
+    "Сказать только коллегам, но не пациенту",
+    "Сообщить пациенту, извиниться и зарегистрировать случай",
+    "Исправить карту, убрав эту дозу",
+    "Ничего не говорить, раз вреда не видно"
+   ],
+   "explanation": "Нужны открытое сообщение и регистрация. По клиническим рекомендациям: Medical Error Reduction and Prevention - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "minimum-necessary",
+  "subject": "ethics-patient-safety",
+  "topic": "confidentiality-and-health-records",
+  "difficulty": 2,
+  "skill": "Protect patient information",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Patient Confidentiality - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK519540/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Ensuring the security, privacy, and protection of patients"
+   }
+  ],
+  "en": {
+   "stem": "A relative phones asking for a diagnosis. The patient has given no permission. What is correct?",
+   "options": [
+    "Do not disclose; check the patient's wishes first",
+    "Confirm it if the caller sounds worried",
+    "Give the full diagnosis to be helpful",
+    "Send the whole record by messenger"
+   ],
+   "explanation": "Information is shared only with consent or lawful reason. Based on medical recommendations: Patient Confidentiality - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Родственник по телефону просит назвать диагноз. Пациент разрешения не давал. Что верно?",
+   "options": [
+    "Не раскрывать и сначала выяснить волю пациента",
+    "Подтвердить, если звонящий встревожен",
+    "Сообщить диагноз полностью, чтобы помочь",
+    "Отправить всю карту в мессенджере"
+   ],
+   "explanation": "Сведения передаются только с согласия или по закону. По клиническим рекомендациям: Patient Confidentiality - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "sdm-options",
+  "subject": "ethics-patient-safety",
+  "topic": "shared-decision-making",
+  "difficulty": 1,
+  "skill": "Practise shared decision making",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Shared decision making (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK572428/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "This guideline covers how to make shared decision making part of everyday care"
+   }
+  ],
+  "en": {
+   "stem": "Two treatments are reasonable for a patient. Which approach is shared decision making?",
+   "options": [
+    "Give a leaflet and leave the patient alone",
+    "Always choose the newest treatment",
+    "Choose the one the doctor prefers without discussion",
+    "Explain both, ask what matters to the patient and decide together"
+   ],
+   "explanation": "Evidence is combined with patient values. Based on medical recommendations: Shared decision making (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Пациенту подходят два метода лечения. Что является совместным принятием решения?",
+   "options": [
+    "Дать листовку и оставить пациента одного",
+    "Всегда выбирать самый новый метод",
+    "Выбрать то, что предпочитает врач, без обсуждения",
+    "Объяснить оба, узнать приоритеты пациента и решить вместе"
+   ],
+   "explanation": "Доказательства соединяются с ценностями пациента. По клиническим рекомендациям: Shared decision making (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "pregnancy-test-abdomen",
+  "subject": "gastroenterology",
+  "topic": "acute-abdomen",
+  "difficulty": 1,
+  "skill": "Include a pregnancy test",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Acute Abdomen - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK459328/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "incarcerated inguinal hernia and intussusception are the most common causes"
+   }
+  ],
+  "en": {
+   "stem": "A woman of 24 has sudden lower abdominal pain. Which test must not be missed?",
+   "options": [
+    "Thyroid antibodies",
+    "Allergy panel",
+    "Pregnancy test",
+    "Vitamin D level"
+   ],
+   "explanation": "Ectopic pregnancy is life threatening. Based on medical recommendations: Acute Abdomen - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "У женщины 24 лет внезапная боль внизу живота. Какой тест нельзя пропустить?",
+   "options": [
+    "Антитела к щитовидной железе",
+    "Аллергопанель",
+    "Тест на беременность",
+    "Уровень витамина D"
+   ],
+   "explanation": "Внематочная беременность угрожает жизни. По клиническим рекомендациям: Acute Abdomen - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "blasts-urgent",
+  "subject": "hematology",
+  "topic": "haematological-malignancy",
+  "difficulty": 2,
+  "skill": "Refer for blast cells",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Leukemia - StatPearls (NCBI Bookshelf)",
+    "url": "https://ncbi.nlm.nih.gov/books/NBK560490/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "AML is characterized by greater than 20% myeloid blasts"
+   }
+  ],
+  "en": {
+   "stem": "A blood film in a tired man with bruising shows many blast cells. What is appropriate?",
+   "options": [
+    "Iron tablets and review in a month",
+    "Urgent same-day haematology referral",
+    "Repeat the film next year",
+    "Antibiotics only"
+   ],
+   "explanation": "Blasts suggest acute leukaemia. Based on medical recommendations: Leukemia - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "У мужчины с усталостью и синяками в мазке много бластов. Что уместно?",
+   "options": [
+    "Препараты железа и осмотр через месяц",
+    "Срочно в тот же день к гематологу",
+    "Повторить мазок через год",
+    "Только антибиотики"
+   ],
+   "explanation": "Бласты указывают на острый лейкоз. По клиническим рекомендациям: Leukemia - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "catheter-removal",
+  "subject": "infectious-diseases",
+  "topic": "healthcare-associated-infections",
+  "difficulty": 1,
+  "skill": "Prevent catheter infection",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Nosocomial Infections - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK559312/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "HAIs are the most common adverse events in healthcare"
+   }
+  ],
+  "en": {
+   "stem": "Which measure most reduces catheter-associated urinary infection?",
+   "options": [
+    "Remove the catheter as soon as it is not needed",
+    "Keep it for convenience",
+    "Irrigate it with antiseptic hourly",
+    "Give prophylactic antibiotics to everyone"
+   ],
+   "explanation": "Duration of catheterisation is the main risk. Based on medical recommendations: Nosocomial Infections - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Какая мера сильнее всего снижает катетер-ассоциированную мочевую инфекцию?",
+   "options": [
+    "Удалить катетер, как только он не нужен",
+    "Оставить для удобства",
+    "Промывать антисептиком каждый час",
+    "Антибиотики всем профилактически"
+   ],
+   "explanation": "Длительность катетеризации — главный риск. По клиническим рекомендациям: Nosocomial Infections - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "sepsis3-organ-dysfunction",
+  "subject": "infectious-diseases",
+  "topic": "sepsis",
+  "difficulty": 1,
+  "skill": "Define sepsis",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3) (PubMed Central)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Sepsis should be defined as life-threatening organ dysfunction caused by a dysregulated host response to infection"
+   }
+  ],
+  "en": {
+   "stem": "Which description matches the definition of sepsis?",
+   "options": [
+    "Infection treated with tablets",
+    "A raised white cell count alone",
+    "Any fever with a positive culture",
+    "Life-threatening organ dysfunction from a dysregulated response to infection"
+   ],
+   "explanation": "Organ dysfunction is the key. Based on medical recommendations: The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3) (PubMed Central)."
+  },
+  "ru": {
+   "stem": "Какое описание соответствует определению сепсиса?",
+   "options": [
+    "Инфекция, леченная таблетками",
+    "Только лейкоцитоз",
+    "Любая лихорадка с положительным посевом",
+    "Угрожающая жизни органная дисфункция из-за нарушенного ответа на инфекцию"
+   ],
+   "explanation": "Ключ — органная дисфункция. По клиническим рекомендациям: The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3) (PubMed Central)."
+  }
+ },
+ {
+  "concept": "prescribing-cascade",
+  "subject": "internal-medicine",
+  "topic": "multimorbidity-and-polypharmacy",
+  "difficulty": 3,
+  "skill": "Spot a prescribing cascade",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Polypharmacy - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK532953/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Polypharmacy is a particular concern in older people"
+   }
+  ],
+  "en": {
+   "stem": "Ankle swelling from amlodipine is treated with a new diuretic in an older man. What is this an example of?",
+   "options": [
+    "Primary prevention",
+    "Therapeutic drug monitoring",
+    "A prescribing cascade",
+    "A placebo effect"
+   ],
+   "explanation": "A side effect is treated as a new disease. Based on medical recommendations: Polypharmacy - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Отек лодыжек от амлодипина у пожилого мужчины лечат новым диуретиком. Что это?",
+   "options": [
+    "Первичная профилактика",
+    "Лекарственный мониторинг",
+    "Каскад назначений",
+    "Эффект плацебо"
+   ],
+   "explanation": "Побочный эффект принят за новую болезнь. По клиническим рекомендациям: Polypharmacy - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "prevent-by-risk",
+  "subject": "internal-medicine",
+  "topic": "preventive-visits-and-screening",
+  "difficulty": 1,
+  "skill": "Choose preventive tests by risk",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Periodic preventive health visits: a more appropriate approach to delivering preventive services",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5685441/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "preventive visit with a primary care health professional"
+   }
+  ],
+  "en": {
+   "stem": "How should tests at a preventive visit be chosen?",
+   "options": [
+    "Every available test for everyone",
+    "By age, sex and risk according to recommendations",
+    "Only tests the patient saw advertised",
+    "No tests or advice ever"
+   ],
+   "explanation": "Targeted care avoids harm. Based on medical recommendations: Periodic preventive health visits: a more appropriate approach to delivering preventive services."
+  },
+  "ru": {
+   "stem": "Как выбирать обследования на профилактическом визите?",
+   "options": [
+    "Все доступные тесты всем",
+    "По возрасту, полу и риску согласно рекомендациям",
+    "Только увиденные пациентом в рекламе",
+    "Никаких тестов и советов"
+   ],
+   "explanation": "Прицельный подход уменьшает вред. По клиническим рекомендациям: Periodic preventive health visits: a more appropriate approach to delivering preventive services."
+  }
+ },
+ {
+  "concept": "nephrotic-syndrome",
+  "subject": "nephrology-electrolytes",
+  "topic": "glomerular-disease",
+  "difficulty": 2,
+  "skill": "Recognise nephrotic syndrome",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав Республики Беларусь: Диагностика и лечение пациентов с нефрологическими заболеваниями. Клинический протокол (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0-%D0%B8-%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D1%81-%D0%BD%D0%B5%D1%84%D1%80%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC%D0%B8-%D0%B7%D0%B0%D0%B1%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2025/18755",
+    "region": "Belarus",
+    "version": "КП",
+    "section": "Recommendation",
+    "evidence": "получения почечной ткани и последующего ее гистологического исследования"
+   }
+  ],
+  "en": {
+   "stem": "A man has heavy proteinuria, low serum albumin and oedema. Which syndrome is this?",
+   "options": [
+    "Nephrotic syndrome",
+    "Renal colic",
+    "Acute cystitis",
+    "Nephritic syndrome"
+   ],
+   "explanation": "The triad defines nephrotic syndrome. Based on medical recommendations: Минздрав Республики Беларусь: Диагностика и лечение пациентов с нефрологическими заболеваниями. Клинический протокол (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У мужчины массивная протеинурия, гипоальбуминемия и отеки. Какой это синдром?",
+   "options": [
+    "Нефротический синдром",
+    "Почечная колика",
+    "Острый цистит",
+    "Нефритический синдром"
+   ],
+   "explanation": "Триада определяет нефротический синдром. По клиническим рекомендациям: Минздрав Республики Беларусь: Диагностика и лечение пациентов с нефрологическими заболеваниями. Клинический протокол (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "cataract-treatment",
+  "subject": "ophthalmology",
+  "topic": "glaucoma-and-cataract",
+  "difficulty": 1,
+  "skill": "Treat symptomatic cataract",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Глаукома первичная открытоугольная , Клинические рекомендации РФ 2024 (Россия). Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B3%D0%BB%D0%B0%D1%83%D0%BA%D0%BE%D0%BC%D0%B0-%D0%BF%D0%B5%D1%80%D0%B2%D0%B8%D1%87%D0%BD%D0%B0%D1%8F-%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%BE%D1%83%D0%B3%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BA%D1%80-%D1%80%D1%84-2024/18146",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "Умеренно повышенное (b)"
+   }
+  ],
+  "en": {
+   "stem": "Cataract now stops an older woman reading and driving. What is the effective treatment?",
+   "options": [
+    "Antibiotic drops",
+    "Eye exercises",
+    "Pressure-lowering tablets",
+    "Lens removal with an implant"
+   ],
+   "explanation": "Only surgery removes the opacity. Based on medical recommendations: Минздрав России: Глаукома первичная открытоугольная , Клинические рекомендации РФ 2024 (Россия). Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Катаракта мешает пожилой женщине читать и водить. Эффективное лечение?",
+   "options": [
+    "Антибактериальные капли",
+    "Гимнастика для глаз",
+    "Таблетки для снижения давления",
+    "Удаление хрусталика с имплантацией ИОЛ"
+   ],
+   "explanation": "Помутнение устраняет только операция. По клиническим рекомендациям: Минздрав России: Глаукома первичная открытоугольная , Клинические рекомендации РФ 2024 (Россия). Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "betalactam-target",
+  "subject": "pharmacology",
+  "topic": "antibiotics",
+  "difficulty": 1,
+  "skill": "Know the beta-lactam target",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Beta-Lactam Antibiotics - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK545311/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "is the 3-carbon and 1-nitrogen ring (beta-lactam ring) that is highly reactive"
+   }
+  ],
+  "en": {
+   "stem": "What do beta-lactam antibiotics mainly block?",
+   "options": [
+    "Human mitochondria",
+    "Fungal DNA repair",
+    "Bacterial cell wall synthesis",
+    "Viral protein synthesis"
+   ],
+   "explanation": "They block peptidoglycan cross-linking. Based on medical recommendations: Beta-Lactam Antibiotics - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Что главным образом блокируют бета-лактамы?",
+   "options": [
+    "Митохондрии человека",
+    "Репарацию ДНК грибов",
+    "Синтез клеточной стенки бактерий",
+    "Синтез белка вирусов"
+   ],
+   "explanation": "Они блокируют сшивку пептидогликана. По клиническим рекомендациям: Beta-Lactam Antibiotics - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "units-in-full",
+  "subject": "pharmacology",
+  "topic": "prescribing-safety",
+  "difficulty": 1,
+  "skill": "Write a safe insulin order",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Medical Error Reduction and Prevention - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK499956/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "the failure of a planned action to be completed as intended or the use of a wrong plan to achieve an aim"
+   }
+  ],
+  "en": {
+   "stem": "Which way of writing an insulin dose is safest?",
+   "options": [
+    "Ten, without a unit",
+    "10 units, with the word units written in full",
+    "10 IU scribbled after the drug",
+    "10 U"
+   ],
+   "explanation": "Abbreviations can be misread as extra zeros. Based on medical recommendations: Medical Error Reduction and Prevention - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Как безопаснее всего записать дозу инсулина?",
+   "options": [
+    "Десять без единицы измерения",
+    "10 единиц, слово «единиц» полностью",
+    "10 ЕД неразборчиво после названия",
+    "10 U"
+   ],
+   "explanation": "Сокращения читают как лишние нули. По клиническим рекомендациям: Medical Error Reduction and Prevention - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "randomisation-purpose",
+  "subject": "public-health-biostats",
+  "topic": "critical-appraisal-and-evidence-grading",
+  "difficulty": 2,
+  "skill": "Explain randomisation",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Critical Appraisal - Evidence Based Practice (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK603121/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "The goal of researchers should be to create accurate and unbiased representations"
+   }
+  ],
+  "en": {
+   "stem": "Why are participants randomised in a trial?",
+   "options": [
+    "To balance known and unknown confounders between groups",
+    "To guarantee the drug works",
+    "To remove the need for any follow-up",
+    "To make the sample smaller"
+   ],
+   "explanation": "Randomisation reduces selection bias and confounding. Based on medical recommendations: Critical Appraisal - Evidence Based Practice (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Зачем участников исследования рандомизируют?",
+   "options": [
+    "Чтобы уравнять известные и неизвестные факторы между группами",
+    "Чтобы гарантировать действие препарата",
+    "Чтобы не наблюдать участников",
+    "Чтобы уменьшить выборку"
+   ],
+   "explanation": "Уменьшаются смещение отбора и конфаундинг. По клиническим рекомендациям: Critical Appraisal - Evidence Based Practice (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "social-gradient",
+  "subject": "public-health-biostats",
+  "topic": "health-inequalities",
+  "difficulty": 1,
+  "skill": "Understand the social gradient",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "World Health Organization: Social determinants of health. Fact sheet",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/social-determinants-of-health",
+    "region": "International",
+    "version": "WHO fact sheet",
+    "section": "Recommendation",
+    "evidence": "The social determinants of health are the conditions in which people are born, grow, work, live and age"
+   }
+  ],
+  "en": {
+   "stem": "What does a social gradient in health mean?",
+   "options": [
+    "Only the poorest person is ever ill",
+    "Income has no link with health",
+    "All groups have equal life expectancy",
+    "Health improves step by step with social position"
+   ],
+   "explanation": "The gradient runs across the whole population. Based on medical recommendations: World Health Organization: Social determinants of health. Fact sheet."
+  },
+  "ru": {
+   "stem": "Что означает социальный градиент здоровья?",
+   "options": [
+    "Болеет только самый бедный человек",
+    "Доход не связан со здоровьем",
+    "Все группы живут одинаково долго",
+    "Здоровье ступенчато улучшается с социальным положением"
+   ],
+   "explanation": "Градиент охватывает все население. По клиническим рекомендациям: World Health Organization: Social determinants of health. Fact sheet."
+  }
+ },
+ {
+  "concept": "lead-time-bias",
+  "subject": "public-health-biostats",
+  "topic": "screening-and-prevention-programmes",
+  "difficulty": 3,
+  "skill": "Recognise lead-time bias",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Health Screening - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK436014/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "A health screening test is a medical test or procedure performed on members of an asymptomatic population"
+   }
+  ],
+  "en": {
+   "stem": "Screening finds a cancer earlier and survival from diagnosis looks longer, but the age at death is unchanged. What explains this?",
+   "options": [
+    "Recall bias",
+    "Observer blinding",
+    "Lead-time bias",
+    "Publication bias"
+   ],
+   "explanation": "Earlier diagnosis adds apparent survival only. Based on medical recommendations: Health Screening - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Скрининг выявил рак раньше, выживаемость от диагноза выглядит больше, но возраст смерти не изменился. Что это?",
+   "options": [
+    "Смещение воспоминаний",
+    "Ослепление наблюдателя",
+    "Смещение из-за времени опережения",
+    "Публикационное смещение"
+   ],
+   "explanation": "Ранний диагноз удлиняет лишь кажущуюся выживаемость. По клиническим рекомендациям: Health Screening - StatPearls (NCBI Bookshelf)."
+  }
+ }
+]
