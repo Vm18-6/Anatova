@@ -1,0 +1,306 @@
+[
+ {
+  "concept": "hf-quadruple-therapy-sglt2",
+  "subject": "cardiology",
+  "topic": "heart-failure",
+  "difficulty": 2,
+  "skill": "Add an SGLT2 inhibitor in HFrEF",
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_HSN.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.1.2.4",
+    "evidence": "применяются в фиксированных дозировках – 10 мг в сутки."
+   }
+  ],
+  "en": {
+   "stem": "A man with heart failure and an ejection fraction of 30% takes a renin-angiotensin inhibitor, a beta-blocker and spironolactone. He does not have diabetes. Which drug should be added to improve outcomes?",
+   "options": [
+    "Dapagliflozin 10 mg once daily",
+    "Flecainide 100 mg twice daily",
+    "Ibuprofen 400 mg three times daily",
+    "Verapamil 80 mg three times daily"
+   ],
+   "explanation": "Dapagliflozin or empagliflozin at 10 mg daily is recommended in symptomatic HFrEF with or without diabetes. Based on medical recommendations: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Мужчина с ХСН и ФВ 30% получает блокатор РААС, бета-блокатор и спиронолактон. Диабета нет. Какой препарат добавить для улучшения прогноза?",
+   "options": [
+    "Дапаглифлозин 10 мг 1 раз в день",
+    "Флекаинид 100 мг 2 раза в день",
+    "Ибупрофен 400 мг 3 раза в день",
+    "Верапамил 80 мг 3 раза в день"
+   ],
+   "explanation": "Дапаглифлозин или эмпаглифлозин 10 мг в сутки рекомендованы при симптомной ХСНнФВ независимо от диабета. По клиническим рекомендациям: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "hf-arni-washout",
+  "subject": "cardiology",
+  "topic": "heart-failure",
+  "difficulty": 3,
+  "skill": "Switch safely from an ACE inhibitor to sacubitril/valsartan",
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_HSN.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.1.2.1",
+    "evidence": "Перевод на валсартан+сакубитрил** осуществляется не ранее чем через 36 часов после приема последней дозы иАПФ."
+   }
+  ],
+  "en": {
+   "stem": "A patient on enalapril is to be switched to sacubitril/valsartan. When can the first dose be given?",
+   "options": [
+    "Together with the next enalapril dose",
+    "Only after two weeks without any therapy",
+    "Six hours after the last enalapril dose",
+    "At least 36 hours after the last enalapril dose"
+   ],
+   "explanation": "At least 36 hours must pass after the last ACE inhibitor dose before sacubitril/valsartan is started. Based on medical recommendations: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Пациента на эналаприле переводят на сакубитрил/валсартан. Когда можно дать первую дозу?",
+   "options": [
+    "Вместе со следующей дозой эналаприла",
+    "Только после двух недель без терапии",
+    "Через 6 часов после последней дозы эналаприла",
+    "Не ранее чем через 36 часов после последней дозы эналаприла"
+   ],
+   "explanation": "До начала сакубитрил/валсартана должно пройти не менее 36 часов после последней дозы ИАПФ. По клиническим рекомендациям: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "hf-bisoprolol-start",
+  "subject": "cardiology",
+  "topic": "heart-failure",
+  "difficulty": 2,
+  "skill": "Start a beta-blocker at a low dose",
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_HSN.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Таблица 6",
+    "evidence": "Бисопролол** 1,25 мг 1 раз в день 10 мг 1 раз в день"
+   }
+  ],
+  "en": {
+   "stem": "You are starting bisoprolol in stable heart failure with reduced ejection fraction. Which starting dose and target are recommended?",
+   "options": [
+    "1.25 mg once daily, target 10 mg",
+    "10 mg once daily, target 20 mg",
+    "0.125 mg once daily, target 1 mg",
+    "5 mg twice daily, target 20 mg"
+   ],
+   "explanation": "Bisoprolol starts at 1.25 mg once daily and is up-titrated towards 10 mg. Based on medical recommendations: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Вы начинаете бисопролол при стабильной ХСН со сниженной ФВ. Какие стартовая и целевая дозы рекомендованы?",
+   "options": [
+    "1,25 мг 1 раз в день, цель 10 мг",
+    "10 мг 1 раз в день, цель 20 мг",
+    "0,125 мг 1 раз в день, цель 1 мг",
+    "5 мг 2 раза в день, цель 20 мг"
+   ],
+   "explanation": "Бисопролол начинают с 1,25 мг 1 раз в день и титруют до 10 мг. По клиническим рекомендациям: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "hf-ef-mildly-reduced",
+  "subject": "cardiology",
+  "topic": "heart-failure",
+  "difficulty": 2,
+  "skill": "Classify heart failure by ejection fraction",
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_HSN.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.4 Классификация",
+    "evidence": "значение ФВ ЛЖ при повторном измерении ≥40%"
+   }
+  ],
+  "en": {
+   "stem": "A patient with symptomatic heart failure has a left ventricular ejection fraction of 45%. How is this classified?",
+   "options": [
+    "Preserved ejection fraction",
+    "Pre-heart failure",
+    "Mildly reduced ejection fraction",
+    "Reduced ejection fraction"
+   ],
+   "explanation": "An ejection fraction of 41-49% is heart failure with mildly reduced ejection fraction. Based on medical recommendations: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У пациента с симптомной СН фракция выброса ЛЖ 45%. Как это классифицируют?",
+   "options": [
+    "ХСН с сохраненной ФВ",
+    "Предстадия сердечной недостаточности",
+    "ХСН с умеренно сниженной ФВ",
+    "ХСН со сниженной ФВ"
+   ],
+   "explanation": "ФВ 41–49% соответствует ХСН с умеренно сниженной фракцией выброса. По клиническим рекомендациям: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "hf-pre-stage",
+  "subject": "cardiology",
+  "topic": "heart-failure",
+  "difficulty": 2,
+  "skill": "Identify pre-heart failure",
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_HSN.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Стадии ХСН",
+    "evidence": "Предстадия сердечной недостаточности: отсутствие симптомов и признаков ХСН в настоящем и прошлом."
+   }
+  ],
+  "en": {
+   "stem": "A man has left ventricular hypertrophy and raised natriuretic peptide but has never had symptoms or signs of heart failure. Which stage is this?",
+   "options": [
+    "Acute decompensated heart failure",
+    "Pre-heart failure",
+    "Stage 1 heart failure",
+    "Stage 2 heart failure"
+   ],
+   "explanation": "Structural damage or raised peptides without current or past symptoms is pre-heart failure. Based on medical recommendations: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У мужчины гипертрофия ЛЖ и повышен натрийуретический пептид, но симптомов и признаков СН никогда не было. Какая это стадия?",
+   "options": [
+    "Острая декомпенсация СН",
+    "Предстадия сердечной недостаточности",
+    "ХСН 1 стадии",
+    "ХСН 2 стадии"
+   ],
+   "explanation": "Поражение сердца или повышение пептидов без симптомов сейчас и в прошлом — предстадия СН. По клиническим рекомендациям: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "hf-acute-ntprobnp-exclude",
+  "subject": "cardiology",
+  "topic": "heart-failure",
+  "difficulty": 3,
+  "skill": "Use NT-proBNP to exclude acute heart failure",
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_HSN.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "7.3 Острая СН",
+    "evidence": "для исключения диагноза ОДСН: BNP <100 пг/мл, NT-proBNP <300 пг/мл"
+   }
+  ],
+  "en": {
+   "stem": "A breathless patient in the emergency department has an NT-proBNP of 180 pg/ml. What does this suggest about acute decompensated heart failure?",
+   "options": [
+    "It shows cardiogenic shock",
+    "It makes the diagnosis unlikely",
+    "It has no diagnostic meaning",
+    "It confirms the diagnosis"
+   ],
+   "explanation": "In acute presentation, NT-proBNP below 300 pg/ml is used to exclude acute decompensated heart failure. Based on medical recommendations: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У пациента с одышкой в приемном отделении NT-proBNP 180 пг/мл. Что это означает в отношении острой декомпенсации СН?",
+   "options": [
+    "Есть кардиогенный шок",
+    "Диагноз маловероятен",
+    "Показатель не имеет значения",
+    "Диагноз подтвержден"
+   ],
+   "explanation": "При остром обращении NT-proBNP ниже 300 пг/мл используют для исключения ОДСН. По клиническим рекомендациям: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "hf-ivabradine-criteria",
+  "subject": "cardiology",
+  "topic": "heart-failure",
+  "difficulty": 3,
+  "skill": "Select patients for ivabradine",
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_HSN.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.1.2.7",
+    "evidence": "с симптомной ХСНнФВ при синусовом ритме и частотой сердечных сокращений (ЧСС) ≥70 в 1 мин."
+   }
+  ],
+  "en": {
+   "stem": "In which patient with symptomatic HFrEF on optimal beta-blocker therapy is ivabradine appropriate?",
+   "options": [
+    "Atrial fibrillation with a rate of 110 per minute",
+    "Complete heart block with a rate of 40 per minute",
+    "Sinus rhythm with a heart rate of 52 per minute",
+    "Sinus rhythm with a heart rate of 82 per minute"
+   ],
+   "explanation": "Ivabradine acts only in sinus rhythm and is used when the heart rate stays at 70 per minute or more. Based on medical recommendations: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Какому пациенту с симптомной ХСНнФВ на оптимальной дозе бета-блокатора показан ивабрадин?",
+   "options": [
+    "Фибрилляция предсердий, ЧСС 110 в минуту",
+    "Полная АВ-блокада, ЧСС 40 в минуту",
+    "Синусовый ритм, ЧСС 52 в минуту",
+    "Синусовый ритм, ЧСС 82 в минуту"
+   ],
+   "explanation": "Ивабрадин действует только при синусовом ритме и применяется при ЧСС 70 в минуту и выше. По клиническим рекомендациям: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "hf-main-causes",
+  "subject": "cardiology",
+  "topic": "heart-failure",
+  "difficulty": 1,
+  "skill": "Name the leading causes of heart failure",
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_HSN.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.1 Этиология",
+    "evidence": "основными причинами ХСН являются артериальная гипертензия (АГ) и ишемическая болезнь сердца (ИБС)"
+   }
+  ],
+  "en": {
+   "stem": "According to the Russian recommendation, which two conditions are the leading causes of chronic heart failure in Russia?",
+   "options": [
+    "Asthma and chronic bronchitis",
+    "Hypertension and coronary artery disease",
+    "Rheumatic fever and tuberculosis",
+    "Anaemia and hypothyroidism"
+   ],
+   "explanation": "Hypertension and coronary artery disease are the main causes and often coexist. Based on medical recommendations: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Какие два состояния по российским рекомендациям являются основными причинами ХСН в России?",
+   "options": [
+    "Бронхиальная астма и хронический бронхит",
+    "Артериальная гипертензия и ИБС",
+    "Ревматическая лихорадка и туберкулез",
+    "Анемия и гипотиреоз"
+   ],
+   "explanation": "Основные причины — АГ и ИБС, часто в сочетании. По клиническим рекомендациям: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  }
+ }
+]
