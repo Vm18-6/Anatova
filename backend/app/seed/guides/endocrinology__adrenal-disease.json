@@ -1,0 +1,114 @@
+{
+ "subject": "endocrinology",
+ "topic": "adrenal-disease",
+ "sources": {
+  "a": {
+   "title": "Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BF%D0%B5%D1%80%D0%B2%D0%B8%D1%87%D0%BD%D0%B0%D1%8F-%D0%BD%D0%B0%D0%B4%D0%BF%D0%BE%D1%87%D0%B5%D1%87%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F-%D0%BD%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D0%BF-%D1%80%D1%84-2025/18620",
+   "region": "RU",
+   "version": "Минздрав России (2025)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "a",
+   "quote": "По причине различают наследственную и приобретенную 1-НН"
+  },
+  {
+   "source": "a",
+   "quote": "Наиболее распространенная причина 1-НН – аутоиммунная (более 90 %)"
+  },
+  {
+   "source": "a",
+   "quote": "различают медикаментозную компенсацию, субкомпенсацию и декомпенсацию"
+  },
+  {
+   "source": "a",
+   "quote": "при снижении кортизола крови менее 140 нмоль/л"
+  },
+  {
+   "source": "a",
+   "quote": "если уровень кортизола крови утром более 500 нмоль/л"
+  },
+  {
+   "source": "a",
+   "quote": "гидрокортизон** (15-25 мг в сутки) или #кортизон (20-35 мг в сутки) перорально в два или три приема в сутки"
+  },
+  {
+   "source": "a",
+   "quote": "#флудрокортизон** (стартовая суточная доза 50-100 мкг), потребление соли не ограничивать"
+  },
+  {
+   "source": "a",
+   "quote": "парентерально ввести 100 мг гидрокортизона**, провести гидратацию, далее в первые сутки ввести 200 мг гидрокортизона**"
+  },
+  {
+   "source": "a",
+   "quote": "разделить на инъекции каждые 6 часов"
+  }
+ ],
+ "en": {
+  "title": "Primary adrenal insufficiency",
+  "definition": [
+   "Failure of the adrenal cortex itself, causing deficiency of glucocorticoids and mineralocorticoids."
+  ],
+  "classification": [
+   "Primary (adrenal), as opposed to secondary (pituitary) or tertiary (hypothalamic).",
+   "By cause: inherited or acquired. On treatment: compensated, subcompensated, decompensated (adrenal crisis)."
+  ],
+  "causes": [
+   "Autoimmune destruction is the commonest (over 90%), often with other autoimmune diseases.",
+   "Tuberculosis and other infections, bilateral adrenalectomy, metastases, inherited disorders."
+  ],
+  "mechanism": [
+   "Cortisol and aldosterone fall and ACTH rises: sodium and water loss, hyperkalaemia, hypotension, hypoglycaemia and hyperpigmentation."
+  ],
+  "diagnosis": [
+   "Weakness, weight loss, hyperpigmentation, low blood pressure, salt craving, nausea.",
+   "Morning cortisol below 140 nmol/L with ACTH more than twice the upper limit and raised renin supports the diagnosis; morning cortisol above 500 nmol/L excludes it.",
+   "Stimulation test when results are in between; 21-hydroxylase antibodies for the cause."
+  ],
+  "writing": [
+   "State: primary adrenal insufficiency, cause, state of compensation.",
+   "Example: Primary adrenal insufficiency of autoimmune origin, decompensation (adrenal crisis)."
+  ],
+  "treatment": [
+   "Hydrocortisone 15-25 mg a day in two or three doses, largest on waking.",
+   "Fludrocortisone 50-100 micrograms a day to start; do not restrict salt.",
+   "Crisis: hydrocortisone 100 mg parenterally at once, fluids, then 200 mg over the first day (infusion or every 6 hours). Do not wait for test results.",
+   "Increase the glucocorticoid dose during illness, surgery and labour; patient carries an emergency card and injection."
+  ]
+ },
+ "ru": {
+  "title": "Первичная надпочечниковая недостаточность",
+  "definition": [
+   "Недостаточность самой коры надпочечников с дефицитом глюкокортикоидов и минералокортикоидов."
+  ],
+  "classification": [
+   "Первичная (надпочечниковая) в отличие от вторичной (гипофизарной) и третичной (гипоталамической).",
+   "По причине: наследственная и приобретенная. На лечении: компенсация, субкомпенсация, декомпенсация (аддисонический криз)."
+  ],
+  "causes": [
+   "Чаще всего аутоиммунная деструкция (более 90%), часто вместе с другими аутоиммунными заболеваниями.",
+   "Туберкулез и другие инфекции, двусторонняя адреналэктомия, метастазы, наследственные формы."
+  ],
+  "mechanism": [
+   "Дефицит кортизола и альдостерона и рост АКТГ: потеря натрия и воды, гиперкалиемия, гипотония, гипогликемия, гиперпигментация."
+  ],
+  "diagnosis": [
+   "Слабость, потеря веса, гиперпигментация, низкое АД, тяга к соленому, тошнота.",
+   "Утренний кортизол менее 140 нмоль/л при АКТГ более чем вдвое выше нормы и повышенном ренине подтверждает диагноз; кортизол утром более 500 нмоль/л исключает.",
+   "При промежуточных значениях стимуляционный тест; антитела к 21-гидроксилазе для уточнения причины."
+  ],
+  "writing": [
+   "Указать: первичная надпочечниковая недостаточность, причина, состояние компенсации.",
+   "Пример: Первичная надпочечниковая недостаточность аутоиммунного генеза, декомпенсация (аддисонический криз)."
+  ],
+  "treatment": [
+   "Гидрокортизон 15-25 мг в сутки в два или три приема, большая доза после пробуждения.",
+   "Флудрокортизон, стартовая доза 50-100 мкг в сутки; соль не ограничивать.",
+   "Криз: сразу гидрокортизон 100 мг парентерально, инфузия, затем 200 мг в первые сутки (капельно или каждые 6 часов). Не ждать результатов анализов.",
+   "Увеличивать дозу при болезни, операции и родах; у пациента карта экстренной помощи и ампулы."
+  ]
+ }
+}
