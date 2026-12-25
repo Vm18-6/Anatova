@@ -1,0 +1,80 @@
+{
+ "subject": "emergency-medicine",
+ "topic": "adult-anaphylaxis",
+ "sources": {
+  "anaph": {
+   "title": "Anaphylaxis - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482124/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "anaph",
+   "quote": "It can be defined as a rapidly evolving, generalized, multi-system allergic reaction"
+  },
+  {
+   "source": "anaph",
+   "quote": "Epinephrine is given through intramuscular injection and at a dose of 0.3 to 0.5 mL of 1:1,000 concentration"
+  },
+  {
+   "source": "anaph",
+   "quote": "Treatment includes airway, decontamination, epinephrine 1:1000 0.3 to 0.5 mg IM, and a fluid bolus"
+  }
+ ],
+ "en": {
+  "title": "Anaphylaxis in adults",
+  "definition": [
+   "A rapidly evolving, generalised, multi-system allergic reaction."
+  ],
+  "classification": [
+   "Allergic (IgE or other immune) and non-immune; uniphasic or biphasic."
+  ],
+  "causes": [
+   "Foods, drugs (antibiotics, anti-inflammatories), insect stings, latex, contrast."
+  ],
+  "mechanism": [
+   "Mast cells and basophils release mediators: vasodilatation, leak, bronchospasm."
+  ],
+  "diagnosis": [
+   "Clinical diagnosis: sudden airway, breathing or circulation problem, often with skin signs. Tryptase supports but never delays treatment."
+  ],
+  "writing": [
+   "State: severity, probable trigger, treatment and response."
+  ],
+  "treatment": [
+   "Intramuscular adrenaline 0.3-0.5 mg of 1:1000 into the outer thigh at once; repeat if needed.",
+   "Call for help, remove trigger, lie flat with legs raised, oxygen, intravenous fluid bolus.",
+   "Antihistamines and steroids are secondary only.",
+   "Observe for recurrence; prescribe auto-injectors and refer to allergy."
+  ]
+ },
+ "ru": {
+  "title": "Анафилаксия у взрослых",
+  "definition": [
+   "Быстро развивающаяся генерализованная полисистемная аллергическая реакция."
+  ],
+  "classification": [
+   "Иммунная (IgE и другие) и неиммунная; однофазная или двухфазная."
+  ],
+  "causes": [
+   "Пища, лекарства (антибиотики, НПВП), укусы насекомых, латекс, контраст."
+  ],
+  "mechanism": [
+   "Тучные клетки и базофилы выделяют медиаторы: вазодилатация, отек, бронхоспазм."
+  ],
+  "diagnosis": [
+   "Диагноз клинический: внезапное нарушение дыхательных путей, дыхания или кровообращения, часто с кожными проявлениями. Триптаза не должна задерживать лечение."
+  ],
+  "writing": [
+   "Указать: тяжесть, вероятный триггер, лечение и эффект."
+  ],
+  "treatment": [
+   "Эпинефрин внутримышечно 0,3-0,5 мг (1:1000) в наружную поверхность бедра немедленно; повторить при необходимости.",
+   "Позвать помощь, убрать триггер, уложить с приподнятыми ногами, кислород, болюс жидкости.",
+   "Антигистаминные и глюкокортикоиды только вспомогательные.",
+   "Наблюдать; выписать автоинъектор и направить к аллергологу."
+  ]
+ }
+}

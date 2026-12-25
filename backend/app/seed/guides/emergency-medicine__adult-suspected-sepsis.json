@@ -1,0 +1,92 @@
+{
+ "subject": "emergency-medicine",
+ "topic": "adult-suspected-sepsis",
+ "sources": {
+  "sofa": {
+   "title": "The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3) (PubMed Central)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/",
+   "region": "International",
+   "version": "Reference review"
+  },
+  "sepsis": {
+   "title": "Bacterial Sepsis - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537054/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "sofa",
+   "quote": "Sepsis should be defined as life-threatening organ dysfunction caused by a dysregulated host response to infection"
+  },
+  {
+   "source": "sofa",
+   "quote": "vasopressor requirement to maintain a mean arterial pressure of 65 mm Hg or greater and serum lactate level greater than 2 mmol/L"
+  },
+  {
+   "source": "sepsis",
+   "quote": "Administer antimicrobial therapy immediately, ideally within 1 hour of recognition"
+  },
+  {
+   "source": "sepsis",
+   "quote": "suggest administering up to 30 mL/kg"
+  }
+ ],
+ "en": {
+  "title": "Suspected sepsis in adults",
+  "definition": [
+   "Life-threatening organ dysfunction caused by a dysregulated host response to infection."
+  ],
+  "classification": [
+   "Sepsis and septic shock (vasopressor needed to keep mean pressure at 65 mmHg with lactate above 2 mmol/L despite fluid)."
+  ],
+  "causes": [
+   "Pneumonia, urinary, abdominal, skin and line infections."
+  ],
+  "mechanism": [
+   "Inflammation, vasodilatation, leak and microthrombi reduce tissue oxygen use."
+  ],
+  "diagnosis": [
+   "Vital signs, mental state, lactate, cultures, SOFA score, source search."
+  ],
+  "writing": [
+   "State: sepsis or septic shock, source, organs affected.",
+   "Example: Septic shock from pneumonia with acute kidney injury."
+  ],
+  "treatment": [
+   "Cultures, then antibiotics within 1 hour when sepsis is likely.",
+   "Balanced fluid, up to 30 mL/kg, reassessing often.",
+   "Noradrenaline to a mean pressure of 65 mmHg; source control.",
+   "Review and narrow antibiotics daily."
+  ]
+ },
+ "ru": {
+  "title": "Подозрение на сепсис у взрослых",
+  "definition": [
+   "Угрожающая жизни органная дисфункция из-за нарушенного ответа организма на инфекцию."
+  ],
+  "classification": [
+   "Сепсис и септический шок (нужен вазопрессор для среднего АД 65 мм рт.ст. и лактат выше 2 ммоль/л несмотря на инфузию)."
+  ],
+  "causes": [
+   "Пневмония, мочевая, абдоминальная, кожная и катетерная инфекции."
+  ],
+  "mechanism": [
+   "Воспаление, вазодилатация, утечка и микротромбы нарушают доставку кислорода."
+  ],
+  "diagnosis": [
+   "Витальные показатели, сознание, лактат, посевы, SOFA, поиск очага."
+  ],
+  "writing": [
+   "Указать: сепсис или септический шок, очаг, пораженные органы.",
+   "Пример: Септический шок при пневмонии с острым повреждением почек."
+  ],
+  "treatment": [
+   "Посевы и антибиотик в течение 1 часа при вероятном сепсисе.",
+   "Сбалансированные растворы до 30 мл/кг с повторной оценкой.",
+   "Норэпинефрин до среднего АД 65 мм рт.ст.; санация очага.",
+   "Ежедневно пересматривать и сужать антибиотики."
+  ]
+ }
+}

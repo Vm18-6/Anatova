@@ -1,0 +1,76 @@
+{
+ "subject": "neurology",
+ "topic": "neuromuscular-disease",
+ "sources": {
+  "gbs": {
+   "title": "Guillain-Barre Syndrome - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532254/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "gbs",
+   "quote": "Respiratory insufficiency and cardiovascular compromise are the most critical complications"
+  },
+  {
+   "source": "gbs",
+   "quote": "Albuminocytologic dissociation, with elevated total protein but normal cell count, is the most typical CSF finding in GBS"
+  }
+ ],
+ "en": {
+  "title": "Neuromuscular disease: Guillain-Barre syndrome",
+  "definition": [
+   "Acute immune neuropathy with rapidly progressive weakness."
+  ],
+  "classification": [
+   "Demyelinating (AIDP), axonal forms, Miller Fisher variant.",
+   "Other neuromuscular disease: myasthenia, myopathy, motor neurone disease."
+  ],
+  "causes": [
+   "Often follows infection (for example Campylobacter)."
+  ],
+  "mechanism": [
+   "Antibodies and immune cells attack peripheral myelin or axons."
+  ],
+  "diagnosis": [
+   "Areflexia and ascending weakness; CSF protein raised with normal cells; nerve conduction studies."
+  ],
+  "writing": [
+   "State: syndrome, variant, severity, respiratory status."
+  ],
+  "treatment": [
+   "Monitor vital capacity and autonomic function; early intensive care if falling.",
+   "Intravenous immunoglobulin or plasma exchange; steroids do not help.",
+   "Thromboprophylaxis, pain relief, rehabilitation."
+  ]
+ },
+ "ru": {
+  "title": "Нервно-мышечные болезни: синдром Гийена-Барре",
+  "definition": [
+   "Острая иммунная невропатия с быстро нарастающей слабостью."
+  ],
+  "classification": [
+   "Демиелинизирующая форма, аксональные формы, вариант Миллера Фишера.",
+   "Другие: миастения, миопатии, болезнь мотонейрона."
+  ],
+  "causes": [
+   "Часто после инфекции (например Campylobacter)."
+  ],
+  "mechanism": [
+   "Антитела и иммунные клетки атакуют миелин или аксоны периферических нервов."
+  ],
+  "diagnosis": [
+   "Арефлексия и восходящая слабость; в ликворе повышен белок при нормальном цитозе; ЭНМГ."
+  ],
+  "writing": [
+   "Указать: синдром, вариант, тяжесть, дыхательный статус."
+  ],
+  "treatment": [
+   "Контролировать жизненную емкость легких и вегетативные функции; при снижении рано в реанимацию.",
+   "Внутривенный иммуноглобулин или плазмообмен; глюкокортикоиды не помогают.",
+   "Тромбопрофилактика, обезболивание, реабилитация."
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "subject": "nephrology-electrolytes",
+ "topic": "acid-base-disorders",
+ "sources": {
+  "acid": {
+   "title": "Biochemistry, Anion Gap - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539757/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "acid",
+   "quote": "A reduction in the anion gap is most commonly due to decreased albumin concentration"
+  },
+  {
+   "source": "acid",
+   "quote": "If it is chloride, one would have a normal anion gap metabolic acidosis because it is a measured anion"
+  }
+ ],
+ "en": {
+  "title": "Acid-base disorders",
+  "definition": [
+   "Disturbances of blood hydrogen ion concentration."
+  ],
+  "classification": [
+   "Metabolic or respiratory; acidosis or alkalosis; simple or mixed.",
+   "Metabolic acidosis: raised or normal anion gap."
+  ],
+  "causes": [
+   "Raised gap: ketoacidosis, lactate, kidney failure, toxins. Normal gap: diarrhoea, renal tubular acidosis, saline."
+  ],
+  "mechanism": [
+   "Added acid or lost bicarbonate lowers pH; lungs and kidneys compensate."
+  ],
+  "diagnosis": [
+   "Arterial gas: pH, carbon dioxide, bicarbonate; check expected compensation; anion gap = sodium minus chloride and bicarbonate, corrected for albumin."
+  ],
+  "writing": [
+   "State: primary disorder, gap, compensation, cause.",
+   "Example: Raised anion gap metabolic acidosis from diabetic ketoacidosis with appropriate respiratory compensation."
+  ],
+  "treatment": [
+   "Treat the cause: fluids and insulin, restore perfusion, antidote, dialysis.",
+   "Bicarbonate only in selected severe cases.",
+   "Ventilate for respiratory acidosis."
+  ]
+ },
+ "ru": {
+  "title": "Нарушения кислотно-основного состояния",
+  "definition": [
+   "Нарушения концентрации ионов водорода в крови."
+  ],
+  "classification": [
+   "Метаболические или дыхательные; ацидоз или алкалоз; простые или смешанные.",
+   "Метаболический ацидоз: с повышенной или нормальной анионной разницей."
+  ],
+  "causes": [
+   "Повышенная разница: кетоацидоз, лактат, почечная недостаточность, яды. Нормальная: диарея, почечный канальцевый ацидоз, физраствор."
+  ],
+  "mechanism": [
+   "Избыток кислоты или потеря бикарбоната снижают pH; легкие и почки компенсируют."
+  ],
+  "diagnosis": [
+   "Газы крови: pH, CO₂, бикарбонат; проверить ожидаемую компенсацию; анионная разница = натрий минус хлорид и бикарбонат с поправкой на альбумин."
+  ],
+  "writing": [
+   "Указать: первичное нарушение, разницу, компенсацию, причину.",
+   "Пример: Метаболический ацидоз с повышенной анионной разницей при кетоацидозе, адекватная дыхательная компенсация."
+  ],
+  "treatment": [
+   "Лечить причину: жидкость и инсулин, перфузия, антидот, диализ.",
+   "Бикарбонат только в отдельных тяжелых случаях.",
+   "При дыхательном ацидозе — вентиляция."
+  ]
+ }
+}

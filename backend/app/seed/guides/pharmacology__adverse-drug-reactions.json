@@ -1,0 +1,72 @@
+{
+ "subject": "pharmacology",
+ "topic": "adverse-drug-reactions",
+ "sources": {
+  "adr": {
+   "title": "Angiotensin-Converting Enzyme Inhibitors (ACEI) - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK431051/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "adr",
+   "quote": "It is also recommended that all patients should be treated with ACE inhibitors initially"
+  }
+ ],
+ "en": {
+  "title": "Adverse drug reactions",
+  "definition": [
+   "Harmful, unintended response to a medicine at usual doses. ACE inhibitor cough and angioedema are key examples."
+  ],
+  "classification": [
+   "Type A (predictable, dose related) and type B (idiosyncratic).",
+   "Severity: mild to life threatening."
+  ],
+  "causes": [
+   "Polypharmacy, old age, kidney disease, previous reaction."
+  ],
+  "mechanism": [
+   "ACE inhibitors raise bradykinin, causing dry cough and sometimes swelling of lips, tongue or larynx."
+  ],
+  "diagnosis": [
+   "Time course, dechallenge, other causes, airway assessment."
+  ],
+  "writing": [
+   "State: drug, reaction, timing, severity, likelihood."
+  ],
+  "treatment": [
+   "Cough: confirm other causes, switch to an angiotensin receptor blocker if needed.",
+   "Angioedema: secure the airway, stop the drug permanently and record the reaction.",
+   "Report suspected reactions to the national system."
+  ]
+ },
+ "ru": {
+  "title": "Нежелательные лекарственные реакции",
+  "definition": [
+   "Вредный непреднамеренный ответ на препарат в обычных дозах. Примеры — кашель и ангиоотек от ингибиторов АПФ."
+  ],
+  "classification": [
+   "Тип A (предсказуемые, дозозависимые) и тип B (идиосинкратические).",
+   "Тяжесть: от легких до угрожающих жизни."
+  ],
+  "causes": [
+   "Полипрагмазия, пожилой возраст, болезни почек, реакция в анамнезе."
+  ],
+  "mechanism": [
+   "Ингибиторы АПФ повышают брадикинин: сухой кашель и иногда отек губ, языка или гортани."
+  ],
+  "diagnosis": [
+   "Хронология, отмена, другие причины, оценка дыхательных путей."
+  ],
+  "writing": [
+   "Указать: препарат, реакцию, сроки, тяжесть, вероятность связи."
+  ],
+  "treatment": [
+   "Кашель: исключить другие причины, при необходимости заменить на блокатор рецепторов ангиотензина.",
+   "Ангиоотек: дыхательные пути, навсегда отменить и записать.",
+   "Сообщить в систему фармаконадзора."
+  ]
+ }
+}

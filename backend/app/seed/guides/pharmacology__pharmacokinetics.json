@@ -1,0 +1,74 @@
+{
+ "subject": "pharmacology",
+ "topic": "pharmacokinetics",
+ "sources": {
+  "pk": {
+   "title": "Loading Dose - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557418/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "pk",
+   "quote": "Pharmacokinetics is the relationship between an administered dose of a drug and its measured concentration within the body"
+  }
+ ],
+ "en": {
+  "title": "Pharmacokinetics and dosing",
+  "definition": [
+   "How the body handles a dose: the link between dose and drug concentration over time."
+  ],
+  "classification": [
+   "Absorption, distribution, metabolism, excretion.",
+   "Kinetics: first order (constant fraction) or zero order (constant amount).",
+   "Loading dose and maintenance dose."
+  ],
+  "causes": [
+   "Organ function, body size, age, protein binding, interactions, genetics."
+  ],
+  "mechanism": [
+   "Loading dose depends on volume of distribution; maintenance dose rate depends on clearance. Steady state is reached after several half-lives."
+  ],
+  "diagnosis": [
+   "Drug concentrations at the right time, renal and liver function, body weight."
+  ],
+  "writing": [
+   "State: drug, loading dose, maintenance dose, interval, target level."
+  ],
+  "treatment": [
+   "Loading dose = volume of distribution times target concentration divided by bioavailability.",
+   "Maintenance dose rate = clearance times target concentration divided by bioavailability.",
+   "In kidney impairment change the maintenance dose, usually not the loading dose."
+  ]
+ },
+ "ru": {
+  "title": "Фармакокинетика и дозирование",
+  "definition": [
+   "Как организм обращается с дозой: связь между дозой и концентрацией препарата во времени."
+  ],
+  "classification": [
+   "Всасывание, распределение, метаболизм, выведение.",
+   "Кинетика первого порядка (постоянная доля) или нулевого (постоянное количество).",
+   "Нагрузочная и поддерживающая дозы."
+  ],
+  "causes": [
+   "Функция органов, масса тела, возраст, связывание с белками, взаимодействия, генетика."
+  ],
+  "mechanism": [
+   "Нагрузочная доза зависит от объема распределения, поддерживающая — от клиренса. Равновесие достигается через несколько периодов полувыведения."
+  ],
+  "diagnosis": [
+   "Концентрация в нужное время, функция почек и печени, масса тела."
+  ],
+  "writing": [
+   "Указать: препарат, нагрузочную и поддерживающую дозы, интервал, целевую концентрацию."
+  ],
+  "treatment": [
+   "Нагрузочная доза = объем распределения × целевая концентрация / биодоступность.",
+   "Скорость поддерживающей дозы = клиренс × целевая концентрация / биодоступность.",
+   "При болезни почек меняют поддерживающую дозу, а не нагрузочную."
+  ]
+ }
+}

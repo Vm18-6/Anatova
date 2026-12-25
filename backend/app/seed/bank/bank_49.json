@@ -1,0 +1,330 @@
+[
+ {
+  "concept": "loading-volume",
+  "subject": "pharmacology",
+  "topic": "pharmacokinetics",
+  "difficulty": 2,
+  "skill": "Relate loading dose to volume",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Loading Dose - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK557418/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Pharmacokinetics is the relationship between an administered dose of a drug and its measured concentration within the body"
+   }
+  ],
+  "en": {
+   "stem": "Which parameter mainly determines the size of a loading dose?",
+   "options": [
+    "Urine colour",
+    "Volume of distribution",
+    "Dosing calendar",
+    "Clearance"
+   ],
+   "explanation": "Loading dose fills the volume of distribution. Based on medical recommendations: Loading Dose - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Какой параметр в основном определяет нагрузочную дозу?",
+   "options": [
+    "Цвет мочи",
+    "Объем распределения",
+    "Календарь приема",
+    "Клиренс"
+   ],
+   "explanation": "Нагрузочная доза заполняет объем распределения. По клиническим рекомендациям: Loading Dose - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "gap-diarrhoea",
+  "subject": "nephrology-electrolytes",
+  "topic": "acid-base-disorders",
+  "difficulty": 2,
+  "skill": "Identify a normal gap acidosis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Biochemistry, Anion Gap - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK539757/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "If it is chloride, one would have a normal anion gap metabolic acidosis because it is a measured anion"
+   }
+  ],
+  "en": {
+   "stem": "Severe diarrhoea causes acidosis with raised chloride. What is the anion gap?",
+   "options": [
+    "Normal",
+    "Cannot exist",
+    "Markedly raised",
+    "Always negative"
+   ],
+   "explanation": "Bicarbonate lost is replaced by chloride. Based on medical recommendations: Biochemistry, Anion Gap - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Тяжелая диарея вызвала ацидоз с повышенным хлоридом. Какая анионная разница?",
+   "options": [
+    "Нормальная",
+    "Не определяется в принципе",
+    "Резко повышенная",
+    "Всегда отрицательная"
+   ],
+   "explanation": "Потерянный бикарбонат замещается хлоридом. По клиническим рекомендациям: Biochemistry, Anion Gap - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "im-adrenaline",
+  "subject": "emergency-medicine",
+  "topic": "adult-anaphylaxis",
+  "difficulty": 1,
+  "skill": "Give adrenaline in anaphylaxis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Anaphylaxis - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482124/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Epinephrine is given through intramuscular injection and at a dose of 0.3 to 0.5 mL of 1:1,000 concentration"
+   }
+  ],
+  "en": {
+   "stem": "An adult develops wheeze and hypotension minutes after an antibiotic. First drug and route?",
+   "options": [
+    "Antihistamine by mouth",
+    "Salbutamol inhaler alone",
+    "Hydrocortisone intravenously",
+    "Adrenaline intramuscularly"
+   ],
+   "explanation": "Intramuscular adrenaline is the first-line treatment. Based on medical recommendations: Anaphylaxis - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "У взрослого через минуты после антибиотика свистящее дыхание и гипотензия. Первый препарат и путь?",
+   "options": [
+    "Антигистаминный внутрь",
+    "Только ингалятор сальбутамола",
+    "Гидрокортизон внутривенно",
+    "Эпинефрин внутримышечно"
+   ],
+   "explanation": "Эпинефрин внутримышечно — первая линия. По клиническим рекомендациям: Anaphylaxis - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "hiv-confirm",
+  "subject": "infectious-diseases",
+  "topic": "hiv-reactive-screen",
+  "difficulty": 2,
+  "skill": "Explain a reactive screen",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "HIV Testing and Screening - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482145/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "The current standard of care for diagnosing HIV in clinical settings is the serum-based HIV 4th-generation test"
+   }
+  ],
+  "en": {
+   "stem": "A fourth-generation HIV screen is reactive. What should the patient be told?",
+   "options": [
+    "The test means nothing",
+    "Come back in a year",
+    "The result needs confirmatory testing before a diagnosis",
+    "You definitely have HIV"
+   ],
+   "explanation": "Screening results are confirmed before diagnosis. Based on medical recommendations: HIV Testing and Screening - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Скрининг на ВИЧ четвертого поколения реактивен. Что сказать пациенту?",
+   "options": [
+    "Тест ничего не значит",
+    "Приходите через год",
+    "Результат требует подтверждения, это еще не диагноз",
+    "У вас точно ВИЧ"
+   ],
+   "explanation": "Диагноз ставят после подтверждения. По клиническим рекомендациям: HIV Testing and Screening - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "alteplase-dose",
+  "subject": "neurology",
+  "topic": "adult-ischaemic-stroke",
+  "difficulty": 3,
+  "skill": "Dose alteplase",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Acute Stroke - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK535369/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "IV alteplase is recommended for patients with AIS at a dosage of 0.9 mg/kg, with the initial 10% given as a bolus over 1 minute (maximum dosage is 90 mg over 60 minutes)"
+   }
+  ],
+  "en": {
+   "stem": "What is the alteplase dose in eligible acute ischaemic stroke?",
+   "options": [
+    "100 mg by mouth",
+    "0.9 mg/kg, maximum 90 mg, part as a bolus",
+    "0.09 mg/kg daily for a week",
+    "9 mg/kg with no maximum"
+   ],
+   "explanation": "Ten percent is given as a bolus, the rest over an hour. Based on medical recommendations: Acute Stroke - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Доза алтеплазы при ишемическом инсульте у подходящего пациента?",
+   "options": [
+    "100 мг внутрь",
+    "0,9 мг/кг, максимум 90 мг, часть болюсом",
+    "0,09 мг/кг ежедневно неделю",
+    "9 мг/кг без максимума"
+   ],
+   "explanation": "10% болюсом, остальное за час. По клиническим рекомендациям: Acute Stroke - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "dantrolene",
+  "subject": "general-surgery",
+  "topic": "perioperative-care",
+  "difficulty": 2,
+  "skill": "Treat malignant hyperthermia",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Malignant Hyperthermia - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK430828/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Dantrolene at 2.5 mg/kg must be administered intravenously immediately, up to a maximum of 10 mg/kg"
+   }
+  ],
+  "en": {
+   "stem": "During anaesthesia end-tidal carbon dioxide and temperature rise with muscle rigidity. Specific drug?",
+   "options": [
+    "Dantrolene",
+    "Suxamethonium",
+    "Neostigmine",
+    "Paracetamol"
+   ],
+   "explanation": "Stop triggers and give dantrolene. Based on medical recommendations: Malignant Hyperthermia - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Во время анестезии растут CO2 на выдохе и температура, ригидность мышц. Специфический препарат?",
+   "options": [
+    "Дантролен",
+    "Суксаметоний",
+    "Неостигмин",
+    "Парацетамол"
+   ],
+   "explanation": "Отменить триггеры и ввести дантролен. По клиническим рекомендациям: Malignant Hyperthermia - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "gbs-monitor",
+  "subject": "neurology",
+  "topic": "neuromuscular-disease",
+  "difficulty": 2,
+  "skill": "Monitor breathing in weakness",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Guillain-Barre Syndrome - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK532254/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Respiratory insufficiency and cardiovascular compromise are the most critical complications"
+   }
+  ],
+  "en": {
+   "stem": "A man has rapidly ascending weakness and absent reflexes. What must be monitored repeatedly?",
+   "options": [
+    "Visual acuity only",
+    "Weight monthly",
+    "Hearing only",
+    "Vital capacity and autonomic function"
+   ],
+   "explanation": "Respiratory failure can develop quickly. Based on medical recommendations: Guillain-Barre Syndrome - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Быстро восходящая слабость и арефлексия. Что контролировать многократно?",
+   "options": [
+    "Только остроту зрения",
+    "Вес раз в месяц",
+    "Только слух",
+    "Жизненную емкость легких и вегетативные функции"
+   ],
+   "explanation": "Дыхательная недостаточность развивается быстро. По клиническим рекомендациям: Guillain-Barre Syndrome - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "acei-angioedema",
+  "subject": "pharmacology",
+  "topic": "adverse-drug-reactions",
+  "difficulty": 2,
+  "skill": "Manage ACE inhibitor angioedema",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Angiotensin-Converting Enzyme Inhibitors (ACEI) - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK431051/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "It is also recommended that all patients should be treated with ACE inhibitors initially"
+   }
+  ],
+  "en": {
+   "stem": "A patient on an ACE inhibitor has tongue swelling. What is correct?",
+   "options": [
+    "Switch to another ACE inhibitor",
+    "Halve the dose",
+    "Secure the airway and stop the drug permanently",
+    "Continue and add an antihistamine"
+   ],
+   "explanation": "The reaction is a class effect. Based on medical recommendations: Angiotensin-Converting Enzyme Inhibitors (ACEI) - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "У пациента на ингибиторе АПФ отек языка. Что верно?",
+   "options": [
+    "Заменить на другой ингибитор АПФ",
+    "Уменьшить дозу вдвое",
+    "Обеспечить дыхательные пути и отменить препарат навсегда",
+    "Продолжить и добавить антигистаминный"
+   ],
+   "explanation": "Это эффект всего класса. По клиническим рекомендациям: Angiotensin-Converting Enzyme Inhibitors (ACEI) - StatPearls (NCBI Bookshelf)."
+  }
+ }
+]

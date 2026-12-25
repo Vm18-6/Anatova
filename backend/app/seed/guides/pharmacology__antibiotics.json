@@ -1,0 +1,72 @@
+{
+ "subject": "pharmacology",
+ "topic": "antibiotics",
+ "sources": {
+  "abx": {
+   "title": "Beta-Lactam Antibiotics - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545311/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "abx",
+   "quote": "is the 3-carbon and 1-nitrogen ring (beta-lactam ring) that is highly reactive"
+  }
+ ],
+ "en": {
+  "title": "Antibiotics",
+  "definition": [
+   "Drugs that kill bacteria or stop their growth. Beta-lactams are the largest group."
+  ],
+  "classification": [
+   "By target: cell wall (beta-lactams, glycopeptides), protein synthesis (macrolides, aminoglycosides, tetracyclines), DNA (fluoroquinolones), folate (co-trimoxazole).",
+   "Narrow or broad spectrum."
+  ],
+  "causes": [
+   "Used for proven or strongly suspected bacterial infection and for surgical prophylaxis."
+  ],
+  "mechanism": [
+   "Beta-lactams block cross-linking of peptidoglycan in the cell wall; resistance by beta-lactamases, altered binding proteins, pumps."
+  ],
+  "diagnosis": [
+   "Cultures before treatment, allergy history, kidney function, severity."
+  ],
+  "writing": [
+   "State: drug, indication, dose, route, start date, review date."
+  ],
+  "treatment": [
+   "Choose by likely organism, site and local resistance; narrow when results return.",
+   "Ask what happened in any reported penicillin allergy.",
+   "Review intravenous therapy daily and switch to oral when stable and absorbing."
+  ]
+ },
+ "ru": {
+  "title": "Антибиотики",
+  "definition": [
+   "Средства, убивающие бактерии или останавливающие их рост. Бета-лактамы — самая большая группа."
+  ],
+  "classification": [
+   "По мишени: клеточная стенка (бета-лактамы, гликопептиды), синтез белка (макролиды, аминогликозиды, тетрациклины), ДНК (фторхинолоны), фолаты (ко-тримоксазол).",
+   "Узкого и широкого спектра."
+  ],
+  "causes": [
+   "Доказанная или вероятная бактериальная инфекция и хирургическая профилактика."
+  ],
+  "mechanism": [
+   "Бета-лактамы блокируют сшивку пептидогликана; устойчивость: бета-лактамазы, измененные белки, помпы."
+  ],
+  "diagnosis": [
+   "Посевы до лечения, аллергоанамнез, функция почек, тяжесть."
+  ],
+  "writing": [
+   "Указать: препарат, показание, дозу, путь, дату начала и пересмотра."
+  ],
+  "treatment": [
+   "Выбор по вероятному возбудителю, очагу и локальной резистентности; сужать по результатам.",
+   "Уточнять, что было при «аллергии на пенициллин».",
+   "Ежедневно пересматривать внутривенную терапию и переходить внутрь при стабильности."
+  ]
+ }
+}

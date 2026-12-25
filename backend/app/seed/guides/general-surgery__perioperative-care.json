@@ -1,0 +1,78 @@
+{
+ "subject": "general-surgery",
+ "topic": "perioperative-care",
+ "sources": {
+  "periop": {
+   "title": "Malignant Hyperthermia - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK430828/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "periop",
+   "quote": "The gene encoding the ryanodine receptor RYR1 is the primary site of mutations linked to malignant hyperthermia"
+  },
+  {
+   "source": "periop",
+   "quote": "Dantrolene at 2.5 mg/kg must be administered intravenously immediately, up to a maximum of 10 mg/kg"
+  }
+ ],
+ "en": {
+  "title": "Perioperative care and malignant hyperthermia",
+  "definition": [
+   "Safe care before, during and after surgery; malignant hyperthermia is a key anaesthetic emergency."
+  ],
+  "classification": [
+   "Phases: preoperative assessment, intraoperative, postoperative.",
+   "Risk by ASA class."
+  ],
+  "causes": [
+   "Malignant hyperthermia: inherited susceptibility (mostly RYR1), triggered by volatile agents and suxamethonium."
+  ],
+  "mechanism": [
+   "Uncontrolled calcium release in muscle causes hypermetabolism."
+  ],
+  "diagnosis": [
+   "Rising end-tidal carbon dioxide, tachycardia, rigidity, then fever; potassium, gases, CK."
+  ],
+  "writing": [
+   "State: reaction, trigger, time, dantrolene dose."
+  ],
+  "treatment": [
+   "Stop triggers, call for help, hyperventilate with oxygen.",
+   "Dantrolene 2.5 mg/kg intravenously at once, repeated up to 10 mg/kg.",
+   "Cool, treat hyperkalaemia and arrhythmia, intensive care.",
+   "Counsel family and refer for testing."
+  ]
+ },
+ "ru": {
+  "title": "Периоперационная помощь и злокачественная гипертермия",
+  "definition": [
+   "Безопасная помощь до, во время и после операции; злокачественная гипертермия — ключевое анестезиологическое неотложное состояние."
+  ],
+  "classification": [
+   "Этапы: предоперационный, интраоперационный, послеоперационный.",
+   "Риск по ASA."
+  ],
+  "causes": [
+   "Наследственная предрасположенность (чаще RYR1), триггеры — ингаляционные анестетики и суксаметоний."
+  ],
+  "mechanism": [
+   "Неконтролируемый выход кальция в мышце вызывает гиперметаболизм."
+  ],
+  "diagnosis": [
+   "Рост CO₂ на выдохе, тахикардия, ригидность, затем лихорадка; калий, газы, КФК."
+  ],
+  "writing": [
+   "Указать: реакцию, триггер, время, дозу дантролена."
+  ],
+  "treatment": [
+   "Отменить триггеры, позвать помощь, гипервентиляция кислородом.",
+   "Дантролен 2,5 мг/кг внутривенно сразу, повторять до 10 мг/кг.",
+   "Охлаждение, лечение гиперкалиемии и аритмий, реанимация.",
+   "Консультировать семью и направить на тестирование."
+  ]
+ }
+}
