@@ -1,0 +1,154 @@
+{
+ "subject": "endocrinology",
+ "topic": "diabetes-mellitus",
+ "sources": {
+  "d": {
+   "title": "Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82-2-%D1%82%D0%B8%D0%BF%D0%B0-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2022/17220",
+   "region": "RU",
+   "version": "Минздрав России 290 (2022)"
+  },
+  "m": {
+   "title": "emc: Glucophage (metformin) Summary of Product Characteristics",
+   "url": "https://www.medicines.org.uk/emc/product/987/smpc",
+   "region": "UK",
+   "version": "emc SmPC"
+  }
+ },
+ "evidence": [
+  {
+   "source": "d",
+   "quote": "это группа метаболических (обменных) заболеваний, характеризующихся хронической гипергликемией"
+  },
+  {
+   "source": "d",
+   "quote": "нарушение углеводного обмена, вызванное преимущественной инсулинорезистентностью и относительной инсулиновой недостаточностью"
+  },
+  {
+   "source": "d",
+   "quote": "классификация Всемирной организации здравоохранения (ВОЗ) 1999 г. с дополнениями"
+  },
+  {
+   "source": "d",
+   "quote": "уровня HbA1c в крови ≥6,5% (≥48 ммоль/"
+  },
+  {
+   "source": "d",
+   "quote": "с уровнем глюкозы венозной плазмы натощак < 7,0 ммоль/л проводится ПГТТ"
+  },
+  {
+   "source": "d",
+   "quote": "жажда (до 3–5 л/сут)"
+  },
+  {
+   "source": "d",
+   "quote": "Понятие тяжести СД в формулировке диагноза исключено"
+  },
+  {
+   "source": "d",
+   "quote": "следует указать индивидуальный целевой уровень гликемического контроля"
+  },
+  {
+   "source": "d",
+   "quote": "адекватным является целевой уровень HbA1c менее 7,0%"
+  },
+  {
+   "source": "d",
+   "quote": "приоритетным препаратом для большинства пациентов является метформин"
+  },
+  {
+   "source": "d",
+   "quote": "исследование уровня HbA1c 1 раз в 3 месяца"
+  },
+  {
+   "source": "m",
+   "quote": "The usual starting dose is 500 mg or 850 mg metformin hydrochloride 2 or 3 times daily given during or after meals"
+  },
+  {
+   "source": "m",
+   "quote": "After 10 to 15 days the dose should be adjusted on the basis of blood glucose measurements"
+  },
+  {
+   "source": "m",
+   "quote": "The maximum recommended dose of metformin hydrochloride is 3 g daily, taken as 3 divided doses"
+  },
+  {
+   "source": "m",
+   "quote": "<30 - Metformin is contraindicated"
+  }
+ ],
+ "en": {
+  "title": "Type 2 diabetes mellitus",
+  "definition": [
+   "Diabetes: metabolic diseases with chronic hyperglycaemia from defects of insulin secretion, action or both.",
+   "Type 2: mainly insulin resistance with relative insulin deficiency, or mainly a secretion defect."
+  ],
+  "classification": [
+   "Russia uses the WHO 1999 classification with additions: type 1, type 2, other specific types, gestational diabetes.",
+   "Severity is no longer written; complications define how advanced the disease is."
+  ],
+  "causes": [
+   "Strong family and genetic predisposition with overweight, abdominal obesity, inactivity and increasing age.",
+   "Past gestational diabetes or prediabetes, hypertension and dyslipidaemia raise risk."
+  ],
+  "mechanism": [
+   "Insulin resistance in muscle, liver and fat plus failing beta-cell secretion.",
+   "Also reduced incretin effect, excess glucagon and increased renal glucose reabsorption."
+  ],
+  "diagnosis": [
+   "HbA1c 6.5% (48 mmol/mol) or higher, or glucose criteria (fasting venous plasma glucose, oral glucose tolerance test or random glucose with symptoms).",
+   "Fasting glucose below 7.0 mmol/L after transient hyperglycaemia: retest with tolerance test or HbA1c.",
+   "Symptoms: thirst, itching, polyuria, nocturia, weight loss, infections; many have none.",
+   "Look for complications: eyes, kidneys, nerves, heart and vessels, feet."
+  ],
+  "writing": [
+   "Write: diabetes type, then each complication with its stage, comorbidity, then the individual HbA1c target. Do not write \"mild\" or \"compensated\".",
+   "Example: Type 2 diabetes mellitus. Diabetic kidney disease C3a A2. Arterial hypertension. Target HbA1c below 7.0%."
+  ],
+  "treatment": [
+   "Lifestyle change, weight loss, activity and education for all.",
+   "HbA1c target below 7.0% for most; individualise by age, life expectancy, cardiovascular disease and hypoglycaemia risk.",
+   "Metformin is first choice: 500 mg or 850 mg 2-3 times daily with meals, adjust after 10-15 days, maximum 3 g a day in 3 doses. Contraindicated if eGFR below 30.",
+   "Established cardiovascular disease, heart failure or kidney disease: use an SGLT2 inhibitor or GLP-1 agonist with proven benefit, whatever the HbA1c.",
+   "Add or combine drugs when the target is not met; insulin when needed.",
+   "Check HbA1c every 3 months; treat pressure and lipids."
+  ]
+ },
+ "ru": {
+  "title": "Сахарный диабет 2 типа",
+  "definition": [
+   "Сахарный диабет: группа метаболических заболеваний с хронической гипергликемией из-за нарушения секреции инсулина, его действия или обоих факторов.",
+   "СД 2 типа: преимущественно инсулинорезистентность с относительной инсулиновой недостаточностью или преимущественно нарушение секреции."
+  ],
+  "classification": [
+   "В РФ используют классификацию ВОЗ 1999 г. с дополнениями: СД 1 типа, СД 2 типа, другие специфические типы, гестационный СД.",
+   "Тяжесть в диагнозе не указывают: ее определяют осложнения."
+  ],
+  "causes": [
+   "Генетическая и семейная предрасположенность, избыточная масса тела, абдоминальное ожирение, гиподинамия, возраст.",
+   "Гестационный диабет или предиабет в анамнезе, гипертензия и дислипидемия повышают риск."
+  ],
+  "mechanism": [
+   "Инсулинорезистентность мышц, печени и жировой ткани и снижение секреции бета-клеток.",
+   "Также ослабление инкретинового эффекта, избыток глюкагона и усиленная реабсорбция глюкозы в почках."
+  ],
+  "diagnosis": [
+   "HbA1c 6,5% (48 ммоль/моль) и выше или критерии по глюкозе (натощак, пероральный глюкозотолерантный тест, случайная глюкоза при симптомах).",
+   "При транзиторной гипергликемии и глюкозе натощак ниже 7,0 ммоль/л повторить ПГТТ или HbA1c.",
+   "Симптомы: жажда, зуд, полиурия, никтурия, похудение, инфекции; часто их нет.",
+   "Искать осложнения: глаза, почки, нервы, сердце и сосуды, стопы."
+  ],
+  "writing": [
+   "Указать тип диабета, осложнения со стадиями, сопутствующие, затем индивидуальный целевой HbA1c. Слова «легкий» или «компенсированный» не пишут.",
+   "Пример: Сахарный диабет 2 типа. Хроническая болезнь почек С3а А2. Артериальная гипертензия. Целевой HbA1c менее 7,0%."
+  ],
+  "treatment": [
+   "Всем: изменение образа жизни, снижение веса, активность, обучение.",
+   "Целевой HbA1c для большинства ниже 7,0%; индивидуально с учетом возраста, продолжительности жизни, сердечно-сосудистых болезней и риска гипогликемии.",
+   "Метформин первый выбор: 500 или 850 мг 2-3 раза в сутки во время еды, коррекция через 10-15 дней, максимум 3 г в сутки в 3 приема. При СКФ ниже 30 противопоказан.",
+   "При сердечно-сосудистых заболеваниях, сердечной недостаточности или болезни почек: иНГЛТ-2 или арГПП-1 с доказанной пользой независимо от HbA1c.",
+   "При недостижении цели добавить препараты; при необходимости инсулин.",
+   "HbA1c каждые 3 месяца; лечить давление и липиды."
+  ]
+ }
+}

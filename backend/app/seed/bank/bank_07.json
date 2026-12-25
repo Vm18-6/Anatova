@@ -1,0 +1,367 @@
+[
+ {
+  "concept": "ana-first-drug-route",
+  "subject": "emergency-medicine",
+  "topic": "anaphylaxis",
+  "difficulty": 1,
+  "skill": "Give adrenaline by the right route",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)",
+    "url": "https://buzoogsp2.gosuslugi.ru/netcat_files/8/9/4.pdf",
+    "region": "RU",
+    "version": "Минздрав России 263_2 (2025)",
+    "section": "3.1 Эпинефрин",
+    "evidence": "переднебоковую поверхность верхней трети бедра"
+   }
+  ],
+  "en": {
+   "stem": "Minutes after an antibiotic injection a man develops urticaria, wheeze and hypotension. What should be given first, and where?",
+   "options": [
+    "Subcutaneous adrenaline around the injection site",
+    "Intramuscular adrenaline into the outer upper thigh",
+    "Intravenous corticosteroid through a new cannula",
+    "Intravenous antihistamine into an arm vein"
+   ],
+   "explanation": "Intramuscular adrenaline into the anterolateral upper thigh is the immediate treatment; antihistamines and steroids come later. Based on medical recommendations: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  },
+  "ru": {
+   "stem": "Через несколько минут после инъекции антибиотика у мужчины крапивница, свистящие хрипы и гипотензия. Что вводят в первую очередь и куда?",
+   "options": [
+    "Эпинефрин подкожно вокруг места инъекции",
+    "Эпинефрин внутримышечно в переднебоковую поверхность бедра",
+    "Глюкокортикоид внутривенно через новый катетер",
+    "Антигистаминный препарат внутривенно в вену руки"
+   ],
+   "explanation": "Сразу вводят эпинефрин внутримышечно в переднебоковую поверхность верхней трети бедра; антигистаминные и ГКС позже. По клиническим рекомендациям: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  }
+ },
+ {
+  "concept": "ana-adult-max-dose",
+  "subject": "emergency-medicine",
+  "topic": "anaphylaxis",
+  "difficulty": 2,
+  "skill": "Dose adrenaline",
+  "exams": [],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)",
+    "url": "https://buzoogsp2.gosuslugi.ru/netcat_files/8/9/4.pdf",
+    "region": "RU",
+    "version": "Минздрав России 263_2 (2025)",
+    "section": "3.1 Эпинефрин",
+    "evidence": "из расчета 0,01 мг/кг, максимальная разовая доза для взрослого пациента составляет 0,5 мг"
+   }
+  ],
+  "en": {
+   "stem": "An 80 kg adult is in anaphylactic shock. What is the appropriate single intramuscular dose of adrenaline?",
+   "options": [
+    "0.5 mg",
+    "0.05 mg",
+    "5 mg",
+    "1 mg"
+   ],
+   "explanation": "The dose is 0.01 mg/kg with an adult maximum of 0.5 mg. Based on medical recommendations: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  },
+  "ru": {
+   "stem": "У взрослого массой 80 кг анафилактический шок. Какая разовая внутримышечная доза эпинефрина подходит?",
+   "options": [
+    "0,5 мг",
+    "0,05 мг",
+    "5 мг",
+    "1 мг"
+   ],
+   "explanation": "Доза 0,01 мг/кг, для взрослого не более 0,5 мг. По клиническим рекомендациям: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  }
+ },
+ {
+  "concept": "ana-repeat-interval",
+  "subject": "emergency-medicine",
+  "topic": "anaphylaxis",
+  "difficulty": 2,
+  "skill": "Time the second dose",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)",
+    "url": "https://buzoogsp2.gosuslugi.ru/netcat_files/8/9/4.pdf",
+    "region": "RU",
+    "version": "Минздрав России 263_2 (2025)",
+    "section": "3.1 Повторное введение",
+    "evidence": "не менее, чем через 5 минут, рекомендуется в/м ввести повторную дозу"
+   }
+  ],
+  "en": {
+   "stem": "Blood pressure has not improved after the first intramuscular dose of adrenaline in anaphylaxis. When can the dose be repeated?",
+   "options": [
+    "Only once intravenous access exists",
+    "After at least 30 minutes",
+    "Only after 1 hour",
+    "After at least 5 minutes"
+   ],
+   "explanation": "Without response, a second intramuscular dose is given at least 5 minutes after the first. Based on medical recommendations: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  },
+  "ru": {
+   "stem": "После первой внутримышечной дозы эпинефрина при анафилаксии давление не повысилось. Когда можно повторить дозу?",
+   "options": [
+    "Только после венозного доступа",
+    "Не менее чем через 30 минут",
+    "Только через 1 час",
+    "Не менее чем через 5 минут"
+   ],
+   "explanation": "При отсутствии ответа повторную дозу вводят не менее чем через 5 минут. По клиническим рекомендациям: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  }
+ },
+ {
+  "concept": "ana-positioning",
+  "subject": "emergency-medicine",
+  "topic": "anaphylaxis",
+  "difficulty": 2,
+  "skill": "Position the patient safely",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)",
+    "url": "https://buzoogsp2.gosuslugi.ru/netcat_files/8/9/4.pdf",
+    "region": "RU",
+    "version": "Минздрав России 263_2 (2025)",
+    "section": "3.1 Положение пациента",
+    "evidence": "уложить в положение на спине с приподнятыми нижними конечностями и повернутой на бок головой"
+   }
+  ],
+  "en": {
+   "stem": "A patient in anaphylactic shock without airway swelling wants to stand up. Which position is correct?",
+   "options": [
+    "Standing with support",
+    "Sitting upright in a chair",
+    "Supine with legs raised and head turned to the side",
+    "Prone with the head lowered"
+   ],
+   "explanation": "Lay the patient flat with legs raised; standing or sitting up can be fatal within seconds. Based on medical recommendations: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  },
+  "ru": {
+   "stem": "Пациент с анафилактическим шоком без отека дыхательных путей пытается встать. Какое положение правильное?",
+   "options": [
+    "Стоя с поддержкой",
+    "Сидя на стуле",
+    "На спине с приподнятыми ногами и головой набок",
+    "На животе с опущенной головой"
+   ],
+   "explanation": "Пациента укладывают на спину с приподнятыми ногами; подъем или усаживание могут за секунды привести к смерти. По клиническим рекомендациям: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  }
+ },
+ {
+  "concept": "ana-tryptase-window",
+  "subject": "emergency-medicine",
+  "topic": "anaphylaxis",
+  "difficulty": 3,
+  "skill": "Time the confirmatory test",
+  "exams": [],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)",
+    "url": "https://buzoogsp2.gosuslugi.ru/netcat_files/8/9/4.pdf",
+    "region": "RU",
+    "version": "Минздрав России 263_2 (2025)",
+    "section": "2.3 Лабораторная диагностика",
+    "evidence": "через 15 минут – 3 часа после возникновения первых симптомов"
+   }
+  ],
+  "en": {
+   "stem": "Which blood test, and when, best supports a diagnosis of anaphylaxis?",
+   "options": [
+    "Serum tryptase 48 hours after onset",
+    "Serum tryptase 15 minutes to 3 hours after onset",
+    "Total IgE one week after onset",
+    "Eosinophil count within 5 minutes"
+   ],
+   "explanation": "Tryptase is sampled 15 minutes to 3 hours after onset and again after recovery; a normal value does not exclude anaphylaxis. Based on medical recommendations: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  },
+  "ru": {
+   "stem": "Какой анализ крови и в какие сроки лучше подтверждает анафилаксию?",
+   "options": [
+    "Триптаза сыворотки через 48 часов",
+    "Триптаза сыворотки через 15 минут - 3 часа от начала",
+    "Общий IgE через неделю",
+    "Число эозинофилов в первые 5 минут"
+   ],
+   "explanation": "Триптазу берут через 15 минут - 3 часа и повторно после выздоровления; норма анафилаксию не исключает. По клиническим рекомендациям: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  }
+ },
+ {
+  "concept": "dm-hba1c-threshold",
+  "subject": "endocrinology",
+  "topic": "diabetes-mellitus",
+  "difficulty": 1,
+  "skill": "Diagnose diabetes by HbA1c",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82-2-%D1%82%D0%B8%D0%BF%D0%B0-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2022/17220",
+    "region": "RU",
+    "version": "Минздрав России 290 (2022)",
+    "section": "2.3 Лабораторная диагностика",
+    "evidence": "уровня HbA1c в крови ≥6,5% (≥48 ммоль/"
+   }
+  ],
+  "en": {
+   "stem": "Which HbA1c value meets the diagnostic threshold for diabetes mellitus?",
+   "options": [
+    "6.5% or higher",
+    "8.0% or higher",
+    "6.0% or higher",
+    "5.5% or higher"
+   ],
+   "explanation": "HbA1c of 6.5% (48 mmol/mol) or higher supports the diagnosis. Based on medical recommendations: Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какое значение HbA1c соответствует диагностическому порогу сахарного диабета?",
+   "options": [
+    "6,5% и выше",
+    "8,0% и выше",
+    "6,0% и выше",
+    "5,5% и выше"
+   ],
+   "explanation": "HbA1c 6,5% (48 ммоль/моль) и выше позволяет установить диагноз. По клиническим рекомендациям: Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "dm-target-general",
+  "subject": "endocrinology",
+  "topic": "diabetes-mellitus",
+  "difficulty": 2,
+  "skill": "Set a glycaemic target",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82-2-%D1%82%D0%B8%D0%BF%D0%B0-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2022/17220",
+    "region": "RU",
+    "version": "Минздрав России 290 (2022)",
+    "section": "3.1 Терапевтические цели",
+    "evidence": "адекватным является целевой уровень HbA1c менее 7,0%"
+   }
+  ],
+  "en": {
+   "stem": "For most adults with type 2 diabetes, which HbA1c target is appropriate?",
+   "options": [
+    "Below 10.0%",
+    "Below 5.0%",
+    "Below 9.0%",
+    "Below 7.0%"
+   ],
+   "explanation": "A target below 7.0% suits most patients and is individualised by age, comorbidity and hypoglycaemia risk. Based on medical recommendations: Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какой целевой уровень HbA1c подходит большинству взрослых с СД 2 типа?",
+   "options": [
+    "Менее 10,0%",
+    "Менее 5,0%",
+    "Менее 9,0%",
+    "Менее 7,0%"
+   ],
+   "explanation": "Большинству подходит цель менее 7,0% с учетом возраста, сопутствующих болезней и риска гипогликемии. По клиническим рекомендациям: Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "dm-first-line-drug",
+  "subject": "endocrinology",
+  "topic": "diabetes-mellitus",
+  "difficulty": 1,
+  "skill": "Choose initial therapy",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82-2-%D1%82%D0%B8%D0%BF%D0%B0-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2022/17220",
+    "region": "RU",
+    "version": "Минздрав России 290 (2022)",
+    "section": "3.2 Медикаментозная терапия",
+    "evidence": "приоритетным препаратом для большинства пациентов является метформин"
+   }
+  ],
+  "en": {
+   "stem": "A 52-year-old with newly diagnosed type 2 diabetes, no cardiovascular or kidney disease and normal renal function needs a drug. Which is first choice?",
+   "options": [
+    "Basal insulin",
+    "Glibenclamide",
+    "Metformin",
+    "Pioglitazone"
+   ],
+   "explanation": "Metformin is the priority drug for most patients without contraindications. Based on medical recommendations: Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Пациенту 52 лет с впервые выявленным СД 2 типа без сердечно-сосудистых и почечных болезней нужен препарат. Что назначают первым?",
+   "options": [
+    "Базальный инсулин",
+    "Глибенкламид",
+    "Метформин",
+    "Пиоглитазон"
+   ],
+   "explanation": "Метформин является приоритетным препаратом для большинства пациентов без противопоказаний. По клиническим рекомендациям: Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "dm-metformin-egfr",
+  "subject": "endocrinology",
+  "topic": "diabetes-mellitus",
+  "difficulty": 2,
+  "skill": "Apply a renal contraindication",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "emc: Glucophage (metformin) Summary of Product Characteristics",
+    "url": "https://www.medicines.org.uk/emc/product/987/smpc",
+    "region": "UK",
+    "version": "emc SmPC",
+    "section": "4.2 Posology: renal impairment",
+    "evidence": "<30 - Metformin is contraindicated"
+   }
+  ],
+  "en": {
+   "stem": "At which estimated GFR is metformin contraindicated?",
+   "options": [
+    "Below 60 mL/min",
+    "Below 30 mL/min",
+    "Below 75 mL/min",
+    "Below 90 mL/min"
+   ],
+   "explanation": "Metformin is contraindicated below 30 mL/min; lower doses apply in moderate impairment. Based on medical recommendations: emc: Glucophage (metformin) Summary of Product Characteristics."
+  },
+  "ru": {
+   "stem": "При какой расчетной СКФ метформин противопоказан?",
+   "options": [
+    "Ниже 60 мл/мин",
+    "Ниже 30 мл/мин",
+    "Ниже 75 мл/мин",
+    "Ниже 90 мл/мин"
+   ],
+   "explanation": "Метформин противопоказан при СКФ ниже 30 мл/мин; при умеренном снижении уменьшают дозу. По клиническим рекомендациям: emc: Glucophage (metformin) Summary of Product Characteristics."
+  }
+ }
+]
