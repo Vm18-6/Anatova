@@ -1,0 +1,86 @@
+{
+ "subject": "psychiatry",
+ "topic": "substance-use-and-withdrawal",
+ "sources": {
+  "a": {
+   "title": "Минздрав России: Психические и поведенческие расстройства, вызванные употреблением алкоголя. Синдром зависимости от алкоголя. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BF%D1%81%D0%B8%D1%85%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%B8-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0-%D0%B2%D1%8B%D0%B7%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D1%83%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC-%D0%B0%D0%BB%D0%BA%D0%BE%D0%B3%D0%BE%D0%BB%D1%8F-%D1%81%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC-%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D0%BE%D1%82-%D0%B0%D0%BB%D0%BA%D0%BE%D0%B3%D0%BE%D0%BB%D1%8F-%D0%BA%D1%80-%D1%80%D1%84-2024/18500",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "a",
+   "quote": "состояние отмены (абстинентный синдром), возникающее, когда прием алкоголя уменьшается или прекращается"
+  },
+  {
+   "source": "a",
+   "quote": "комплекс вегетативных, соматических, неврологических и психических нарушений"
+  },
+  {
+   "source": "a",
+   "quote": "Начальная доза налтрексона** для перорального приема составляет 25 мг в течение первых 4-5 дней, затем 50 мг в сутки"
+  },
+  {
+   "source": "a",
+   "quote": "Длительность приема препарата составляет не менее 3 месяцев"
+  }
+ ],
+ "en": {
+  "title": "Substance use and withdrawal: alcohol",
+  "definition": [
+   "Dependence: craving, loss of control, tolerance and withdrawal, continuing despite harm. Withdrawal appears when intake falls or stops."
+  ],
+  "classification": [
+   "Hazardous use, harmful use, dependence; withdrawal simple, with seizures, or with delirium. The stage decides setting of care."
+  ],
+  "causes": [
+   "Genetic, psychological and social factors."
+  ],
+  "mechanism": [
+   "Chronic alcohol enhances inhibitory and suppresses excitatory signalling; stopping causes rebound excitation."
+  ],
+  "diagnosis": [
+   "Ask about quantity and timing of last drink; AUDIT questionnaire.",
+   "Tremor, sweating, tachycardia, anxiety; seizures and delirium tremens are dangerous.",
+   "Liver tests, electrolytes, glucose; exclude head injury and infection."
+  ],
+  "writing": [
+   "State: substance, syndrome, current state, complications.",
+   "Example: Alcohol dependence, withdrawal state without complications."
+  ],
+  "treatment": [
+   "Withdrawal: a benzodiazepine guided by symptoms, thiamine before glucose, fluids and electrolytes; admit for seizures, delirium or serious illness.",
+   "Relapse prevention: psychotherapy and support; naltrexone 25 mg a day for 4-5 days, then 50 mg a day for at least 3 months (not with opioids; watch the liver)."
+  ]
+ },
+ "ru": {
+  "title": "Расстройства из-за употребления веществ и отмена: алкоголь",
+  "definition": [
+   "Зависимость: тяга, утрата контроля, толерантность и синдром отмены, употребление вопреки вреду. Отмена возникает при уменьшении или прекращении приема."
+  ],
+  "classification": [
+   "Опасное употребление, вредное употребление, зависимость; отмена неосложненная, с судорогами, с делирием. Стадия определяет место лечения."
+  ],
+  "causes": [
+   "Генетические, психологические и социальные факторы."
+  ],
+  "mechanism": [
+   "Хронический прием усиливает тормозную и подавляет возбуждающую передачу; отмена вызывает перевозбуждение."
+  ],
+  "diagnosis": [
+   "Количество и время последнего приема; опросник AUDIT.",
+   "Тремор, потливость, тахикардия, тревога; опасны судороги и делирий.",
+   "Печеночные пробы, электролиты, глюкоза; исключить травму головы и инфекцию."
+  ],
+  "writing": [
+   "Указать вещество, синдром, текущее состояние, осложнения.",
+   "Пример: Синдром зависимости от алкоголя, состояние отмены неосложненное."
+  ],
+  "treatment": [
+   "Отмена: бензодиазепин по выраженности симптомов, тиамин до глюкозы, жидкость и электролиты; госпитализация при судорогах, делирии, тяжелой соматике.",
+   "Профилактика рецидива: психотерапия и поддержка; налтрексон 25 мг в сутки 4-5 дней, затем 50 мг в сутки не менее 3 месяцев (не с опиоидами; контроль печени)."
+  ]
+ }
+}

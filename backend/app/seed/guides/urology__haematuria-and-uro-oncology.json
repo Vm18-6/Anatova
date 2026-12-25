@@ -1,0 +1,96 @@
+{
+ "subject": "urology",
+ "topic": "haematuria-and-uro-oncology",
+ "sources": {
+  "b": {
+   "title": "Минздрав России: Рак мочевого пузыря. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%80%D0%B0%D0%BA-%D0%BC%D0%BE%D1%87%D0%B5%D0%B2%D0%BE%D0%B3%D0%BE-%D0%BF%D1%83%D0%B7%D1%8B%D1%80%D1%8F-%D0%BA%D1%80-%D1%80%D1%84-2023/17782",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "b",
+   "quote": "Курение табака является наиболее значимым фактором риска для РМП"
+  },
+  {
+   "source": "b",
+   "quote": "Табачный дым содержит ароматические амины"
+  },
+  {
+   "source": "b",
+   "quote": "Уротелиальная карцинома in situ"
+  },
+  {
+   "source": "b",
+   "quote": "При цистоскопии часто выглядит как участок воспаления"
+  },
+  {
+   "source": "b",
+   "quote": "наличие лимфоваскулярной инвазии после ТУР"
+  }
+ ],
+ "en": {
+  "title": "Haematuria and urological cancer: bladder cancer",
+  "definition": [
+   "Blood in the urine, visible or microscopic. Painless visible haematuria in an adult is cancer until excluded. Most bladder cancer is urothelial."
+  ],
+  "classification": [
+   "Non-muscle-invasive or muscle-invasive (TNM), and low or high grade. Muscle invasion changes treatment completely.",
+   "Carcinoma in situ is flat, high grade and easy to miss."
+  ],
+  "causes": [
+   "Smoking is the main risk factor; aromatic amines. Other haematuria: infection, stones, prostate, kidney disease."
+  ],
+  "mechanism": [
+   "Carcinogens excreted in urine damage the urothelium."
+  ],
+  "diagnosis": [
+   "Repeat urinalysis, exclude infection; creatinine.",
+   "Cystoscopy and imaging of the upper tract (CT urography).",
+   "Transurethral resection gives histology and depth."
+  ],
+  "writing": [
+   "State: site, TNM, grade, histology, complications.",
+   "Example: Bladder cancer, urothelial, high grade, pT1N0M0."
+  ],
+  "treatment": [
+   "Non-muscle-invasive: transurethral resection, then intravesical chemotherapy or BCG by risk, with cystoscopic follow-up.",
+   "Muscle-invasive: neoadjuvant chemotherapy and radical cystectomy, or bladder-preserving chemoradiation.",
+   "Metastatic: systemic therapy.",
+   "Stop smoking."
+  ]
+ },
+ "ru": {
+  "title": "Гематурия и урологические опухоли: рак мочевого пузыря",
+  "definition": [
+   "Кровь в моче, видимая или микроскопическая. Безболевая макрогематурия у взрослого — опухоль, пока не доказано иное. Большинство опухолей пузыря уротелиальные."
+  ],
+  "classification": [
+   "Немышечно-инвазивный или мышечно-инвазивный (TNM), низкой или высокой степени злокачественности. Инвазия в мышцу полностью меняет лечение.",
+   "Карцинома in situ плоская, агрессивная и легко пропускается."
+  ],
+  "causes": [
+   "Главный фактор риска — курение; ароматические амины. Другие причины гематурии: инфекция, камни, простата, болезни почек."
+  ],
+  "mechanism": [
+   "Канцерогены, выделяемые с мочой, повреждают уротелий."
+  ],
+  "diagnosis": [
+   "Повторный анализ мочи, исключить инфекцию; креатинин.",
+   "Цистоскопия и визуализация верхних путей (КТ-урография).",
+   "ТУР дает гистологию и глубину инвазии."
+  ],
+  "writing": [
+   "Указать локализацию, TNM, степень злокачественности, гистологию, осложнения.",
+   "Пример: Рак мочевого пузыря, уротелиальный, высокой степени злокачественности, pT1N0M0."
+  ],
+  "treatment": [
+   "Немышечно-инвазивный: ТУР, затем внутрипузырная химиотерапия или БЦЖ по риску, цистоскопический контроль.",
+   "Мышечно-инвазивный: неоадъювантная химиотерапия и радикальная цистэктомия или органосохраняющее химиолучевое лечение.",
+   "Метастатический: системная терапия.",
+   "Отказ от курения."
+  ]
+ }
+}

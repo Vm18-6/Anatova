@@ -1,0 +1,90 @@
+{
+ "subject": "respiratory-medicine",
+ "topic": "interstitial-lung-disease",
+ "sources": {
+  "i": {
+   "title": "Минздрав России: Идиопатический легочный фиброз. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B8%D0%B4%D0%B8%D0%BE%D0%BF%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%BB%D0%B5%D0%B3%D0%BE%D1%87%D0%BD%D1%8B%D0%B9-%D1%84%D0%B8%D0%B1%D1%80%D0%BE%D0%B7-%D0%BA%D0%BF-%D1%80%D1%84-2021/16912",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "i",
+   "quote": "двухсторонней инспираторной крепитацией в базальных отделах легких"
+  },
+  {
+   "source": "i",
+   "quote": "распространенные двухсторонние ретикулярные изменения, признаки «сотового легкого»"
+  },
+  {
+   "source": "i",
+   "quote": "выявление паттерна обычной интерстициальной пневмонии (ОИП) при BPKT"
+  },
+  {
+   "source": "i",
+   "quote": "Для исключения ИЗЛ, связанных с СЗСТ"
+  }
+ ],
+ "en": {
+  "title": "Interstitial lung disease: idiopathic pulmonary fibrosis",
+  "definition": [
+   "A chronic progressive fibrosing interstitial pneumonia of unknown cause, mainly in older adults."
+  ],
+  "classification": [
+   "Interstitial lung diseases: idiopathic, connective tissue related, exposure related, sarcoidosis and others. The cause and HRCT pattern decide treatment.",
+   "IPF has the usual interstitial pneumonia pattern."
+  ],
+  "causes": [
+   "Unknown in IPF; smoking and ageing are risks. Exclude drugs, dusts, birds and autoimmune disease."
+  ],
+  "mechanism": [
+   "Repeated alveolar injury with abnormal repair leads to fibrosis and impaired gas transfer."
+  ],
+  "diagnosis": [
+   "Exertional breathlessness, dry cough, bibasal inspiratory crackles, finger clubbing.",
+   "High-resolution CT: basal, subpleural reticulation and honeycombing.",
+   "Spirometry (restriction), diffusion capacity, autoantibodies; multidisciplinary review."
+  ],
+  "writing": [
+   "State: diagnosis, pattern, severity, respiratory failure.",
+   "Example: Idiopathic pulmonary fibrosis. Respiratory failure grade 1."
+  ],
+  "treatment": [
+   "Antifibrotic therapy (nintedanib or pirfenidone) slows decline.",
+   "Oxygen for hypoxaemia, pulmonary rehabilitation, vaccination, stop smoking.",
+   "Early transplant referral in suitable patients; do not use steroids and immunosuppressants routinely in IPF."
+  ]
+ },
+ "ru": {
+  "title": "Интерстициальные болезни легких: идиопатический легочный фиброз",
+  "definition": [
+   "Хроническая прогрессирующая фиброзирующая интерстициальная пневмония неизвестной причины, в основном у пожилых."
+  ],
+  "classification": [
+   "ИЗЛ: идиопатические, при болезнях соединительной ткани, от экспозиций, саркоидоз и другие. Причина и паттерн на КТВР определяют лечение.",
+   "Для ИЛФ характерен паттерн обычной интерстициальной пневмонии."
+  ],
+  "causes": [
+   "При ИЛФ неизвестна; факторы риска — курение и возраст. Исключить лекарства, пыль, птиц, аутоиммунные болезни."
+  ],
+  "mechanism": [
+   "Повторное повреждение альвеол с нарушенной репарацией ведет к фиброзу и нарушению газообмена."
+  ],
+  "diagnosis": [
+   "Одышка при нагрузке, сухой кашель, базальная инспираторная крепитация, «барабанные палочки».",
+   "КТВР: базальные субплевральные ретикулярные изменения и «сотовое легкое».",
+   "Спирометрия (рестрикция), диффузионная способность, аутоантитела; мультидисциплинарный разбор."
+  ],
+  "writing": [
+   "Указать диагноз, паттерн, тяжесть, дыхательную недостаточность.",
+   "Пример: Идиопатический легочный фиброз. Дыхательная недостаточность 1 степени."
+  ],
+  "treatment": [
+   "Антифибротическая терапия (нинтеданиб или пирфенидон) замедляет прогрессирование.",
+   "Кислород при гипоксемии, реабилитация, вакцинация, отказ от курения.",
+   "Раннее направление на трансплантацию; гормоны и иммунодепрессанты при ИЛФ рутинно не применяют."
+  ]
+ }
+}

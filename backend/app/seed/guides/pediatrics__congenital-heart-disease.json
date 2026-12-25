@@ -1,0 +1,94 @@
+{
+ "subject": "pediatrics",
+ "topic": "congenital-heart-disease",
+ "sources": {
+  "v": {
+   "title": "Минздрав России: Дефект межжелудочковой перегородки. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B5%D1%84%D0%B5%D0%BA%D1%82-%D0%BC%D0%B5%D0%B6%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BE%D1%87%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%BA%D0%B8-%D0%BA%D0%BF-%D1%80%D1%84-2024/18294",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "v",
+   "quote": "характеризующийся наличием сообщения (отверстия) между правым и левым желудочками"
+  },
+  {
+   "source": "v",
+   "quote": "Перимембранозные ДМЖП"
+  },
+  {
+   "source": "v",
+   "quote": "дети с рестриктивным ДМЖП, как правило, асимптомные"
+  },
+  {
+   "source": "v",
+   "quote": "при развитии синдрома Эйзенменгера появляется различной степени выраженности цианоз"
+  },
+  {
+   "source": "v",
+   "quote": "Большие ДМЖП, не склонные к спонтанному закрытию"
+  }
+ ],
+ "en": {
+  "title": "Congenital heart disease: ventricular septal defect",
+  "definition": [
+   "A hole between the right and left ventricles; the commonest congenital heart defect."
+  ],
+  "classification": [
+   "Acyanotic (septal defects, patent duct, coarctation) or cyanotic (tetralogy, transposition).",
+   "VSD by site (perimembranous, muscular, outlet, inlet) and size: restrictive or non-restrictive. Size and pulmonary pressure decide closure."
+  ],
+  "causes": [
+   "Genetic syndromes, maternal illness, teratogens; often none found."
+  ],
+  "mechanism": [
+   "Left-to-right shunt overloads the lungs and left heart; long-standing high flow can raise pulmonary resistance and reverse the shunt (Eisenmenger)."
+  ],
+  "diagnosis": [
+   "Harsh holosystolic murmur at the lower left sternal edge; poor feeding, sweating, slow weight gain when large.",
+   "Pulse oximetry, ECG, chest film; echocardiography is diagnostic."
+  ],
+  "writing": [
+   "State: defect, site, size, shunt, pulmonary hypertension, heart failure.",
+   "Example: Perimembranous ventricular septal defect, large. Heart failure."
+  ],
+  "treatment": [
+   "Small restrictive defects: observe, many close.",
+   "Heart failure: diuretic, ACE inhibitor and nutrition while planning repair.",
+   "Large defects or pulmonary hypertension: surgical or device closure in time.",
+   "Established Eisenmenger syndrome: do not close; specialist care."
+  ]
+ },
+ "ru": {
+  "title": "Врожденные пороки сердца: дефект межжелудочковой перегородки",
+  "definition": [
+   "Сообщение между правым и левым желудочками; самый частый врожденный порок сердца."
+  ],
+  "classification": [
+   "Бледные (дефекты перегородок, ОАП, коарктация) и цианотические (тетрада, транспозиция).",
+   "ДМЖП по локализации (перимембранозный, мышечный, отточный, приточный) и размеру: рестриктивный или нет. Размер и давление в легочной артерии определяют закрытие."
+  ],
+  "causes": [
+   "Генетические синдромы, болезни матери, тератогены; часто причина не найдена."
+  ],
+  "mechanism": [
+   "Лево-правый сброс перегружает легкие и левые отделы; длительный избыточный кровоток повышает легочное сопротивление и меняет направление шунта (Эйзенменгер)."
+  ],
+  "diagnosis": [
+   "Грубый систолический шум у левого нижнего края грудины; при большом дефекте плохое кормление, потливость, отставание в массе.",
+   "Пульсоксиметрия, ЭКГ, рентген; диагноз подтверждает ЭхоКГ."
+  ],
+  "writing": [
+   "Указать порок, локализацию, размер, сброс, легочную гипертензию, сердечную недостаточность.",
+   "Пример: Перимембранозный ДМЖП, большой. Сердечная недостаточность."
+  ],
+  "treatment": [
+   "Малые рестриктивные дефекты: наблюдение, многие закрываются.",
+   "Сердечная недостаточность: диуретик, иАПФ и питание до коррекции.",
+   "Большие дефекты или легочная гипертензия: своевременное хирургическое или эндоваскулярное закрытие.",
+   "Сформированный синдром Эйзенменгера: не закрывать; специализированное наблюдение."
+  ]
+ }
+}
