@@ -1,0 +1,116 @@
+{
+ "subject": "general-surgery",
+ "topic": "gallbladder-and-biliary-surgery",
+ "sources": {
+  "h": {
+   "title": "Минздрав России: Холецистит. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%85%D0%BE%D0%BB%D0%B5%D1%86%D0%B8%D1%81%D1%82%D0%B8%D1%82-%D0%BA%D0%BF-%D1%80%D1%84-2024/18340",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "h",
+   "quote": "Холецистит – воспалительное поражение ЖП"
+  },
+  {
+   "source": "h",
+   "quote": "Острый холецистит – острое воспаление ЖП, сопровождающееся местной и системной воспалительной реакцией"
+  },
+  {
+   "source": "h",
+   "quote": "деструктивные формы: флегмонозный; гангренозный; перфоративный"
+  },
+  {
+   "source": "h",
+   "quote": "По тяжести (Tokyo guidelines 2013): Легкое течение (Grade I)"
+  },
+  {
+   "source": "h",
+   "quote": "К осложнениям ОХ относятся: перивезикальный инфильтрат, перивезикальный абсцесс, перфорация желчного пузыря, перитонит"
+  },
+  {
+   "source": "h",
+   "quote": "наиболее информативным из которых признан симптом Мерфи"
+  },
+  {
+   "source": "h",
+   "quote": "утолщение стенки более 3 мм с признаками ее отека"
+  },
+  {
+   "source": "h",
+   "quote": "рекомендуется выполнять в ранние сроки (до 72 часов) от начала заболевания"
+  },
+  {
+   "source": "h",
+   "quote": "в первые 72 часа от начала заболевания при отсутствии эффекта от начатого консервативного лечения"
+  }
+ ],
+ "en": {
+  "title": "Cholecystitis",
+  "definition": [
+   "Inflammation of the gallbladder. Acute cholecystitis is acute inflammation with a local and systemic inflammatory response or its threat."
+  ],
+  "classification": [
+   "Acute or chronic.",
+   "Calculous or acalculous.",
+   "Morphology: catarrhal or destructive (phlegmonous, gangrenous, perforated).",
+   "Severity (Tokyo): Grade I mild, II moderate, III severe with organ dysfunction. Severity decides the timing and type of treatment."
+  ],
+  "causes": [
+   "Usually a stone blocking the neck or cystic duct; acalculous disease occurs in critically ill patients."
+  ],
+  "mechanism": [
+   "Obstruction raises pressure, the wall becomes inflamed and ischaemic, and infection follows; necrosis and perforation can result."
+  ],
+  "diagnosis": [
+   "Right upper quadrant pain, fever, positive Murphy sign.",
+   "White cell count, CRP, liver tests and amylase.",
+   "Ultrasound: wall over 3 mm with oedema, enlarged gallbladder, stone in the neck, pericholecystic fluid, sonographic Murphy sign. CT for complications."
+  ],
+  "writing": [
+   "State: acute or chronic, calculous or not, morphological form if known, severity grade, complications.",
+   "Example: Acute calculous cholecystitis, Tokyo grade II, pericholecystic infiltrate."
+  ],
+  "treatment": [
+   "Admit: fasting, intravenous fluids, analgesia, antibiotics chosen by severity and local resistance (doses not given here).",
+   "Laparoscopic cholecystectomy early, within 72 hours of onset, when the patient is fit.",
+   "If unfit and conservative treatment fails within the first 72 hours: percutaneous cholecystostomy.",
+   "Peritonitis or perforation: emergency surgery."
+  ]
+ },
+ "ru": {
+  "title": "Холецистит",
+  "definition": [
+   "Воспалительное поражение желчного пузыря. Острый холецистит: острое воспаление с местной и системной воспалительной реакцией или ее угрозой."
+  ],
+  "classification": [
+   "Острый или хронический.",
+   "Калькулезный или бескаменный.",
+   "Морфология: катаральный или деструктивный (флегмонозный, гангренозный, перфоративный).",
+   "Тяжесть (Токио): Grade I легкий, II среднетяжелый, III тяжелый с органной дисфункцией. Тяжесть определяет сроки и вид лечения."
+  ],
+  "causes": [
+   "Обычно конкремент, блокирующий шейку или пузырный проток; бескаменный бывает у тяжелых больных."
+  ],
+  "mechanism": [
+   "Обструкция повышает давление, стенка воспаляется и ишемизируется, присоединяется инфекция; возможны некроз и перфорация."
+  ],
+  "diagnosis": [
+   "Боль в правом подреберье, лихорадка, положительный симптом Мерфи.",
+   "Лейкоциты, СРБ, печеночные пробы, амилаза.",
+   "УЗИ: стенка более 3 мм с отеком, увеличенный пузырь, конкремент в шейке, перивезикальная жидкость, ультразвуковой симптом Мерфи. КТ при осложнениях."
+  ],
+  "writing": [
+   "Указать: острый или хронический, калькулезный или нет, морфологическую форму, степень тяжести, осложнения.",
+   "Пример: Острый калькулезный холецистит, Grade II (Токио), перивезикальный инфильтрат."
+  ],
+  "treatment": [
+   "Госпитализация: голод, инфузия, обезболивание, антибиотики по тяжести и местной резистентности (дозы здесь не приведены).",
+   "Лапароскопическая холецистэктомия в ранние сроки, до 72 часов от начала, если позволяет состояние.",
+   "При высоком риске и неэффективности консервативного лечения в первые 72 часа: чрескожная холецистостомия.",
+   "Перитонит или перфорация: экстренная операция."
+  ]
+ }
+}

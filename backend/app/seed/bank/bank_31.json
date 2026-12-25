@@ -1,0 +1,166 @@
+[
+ {
+  "concept": "chole-timing",
+  "subject": "general-surgery",
+  "topic": "gallbladder-and-biliary-surgery",
+  "difficulty": 2,
+  "skill": "Time cholecystectomy",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Холецистит. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%85%D0%BE%D0%BB%D0%B5%D1%86%D0%B8%D1%81%D1%82%D0%B8%D1%82-%D0%BA%D0%BF-%D1%80%D1%84-2024/18340",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "рекомендуется выполнять в ранние сроки (до 72 часов) от начала заболевания"
+   }
+  ],
+  "en": {
+   "stem": "A fit patient has acute calculous cholecystitis that began yesterday. When should cholecystectomy be done?",
+   "options": [
+    "Only after three months of diet",
+    "Early, within 72 hours of onset",
+    "After one year without symptoms",
+    "Never, antibiotics are enough"
+   ],
+   "explanation": "Early cholecystectomy within 72 hours of onset is recommended. Based on medical recommendations: Минздрав России: Холецистит. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У соматически сохранного пациента острый калькулезный холецистит начался вчера. Когда выполнять холецистэктомию?",
+   "options": [
+    "Только после трех месяцев диеты",
+    "Рано, в пределах 72 часов от начала",
+    "Через год при отсутствии симптомов",
+    "Никогда, достаточно антибиотиков"
+   ],
+   "explanation": "Рекомендуется ранняя холецистэктомия — до 72 часов от начала заболевания. По клиническим рекомендациям: Минздрав России: Холецистит. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "chole-ultrasound-wall",
+  "subject": "general-surgery",
+  "topic": "gallbladder-and-biliary-surgery",
+  "difficulty": 2,
+  "skill": "Read gallbladder ultrasound",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Холецистит. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%85%D0%BE%D0%BB%D0%B5%D1%86%D0%B8%D1%81%D1%82%D0%B8%D1%82-%D0%BA%D0%BF-%D1%80%D1%84-2024/18340",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Diagnosis",
+    "evidence": "утолщение стенки более 3 мм с признаками ее отека"
+   }
+  ],
+  "en": {
+   "stem": "Which ultrasound finding supports acute cholecystitis?",
+   "options": [
+    "A wall thicker than 3 mm with oedema",
+    "A small polyp without any pain",
+    "A common bile duct of 3 mm",
+    "A thin wall with an empty lumen"
+   ],
+   "explanation": "Wall thickening over 3 mm with oedema is a typical sign. Based on medical recommendations: Минздрав России: Холецистит. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какой ультразвуковой признак поддерживает диагноз острого холецистита?",
+   "options": [
+    "Стенка толще 3 мм с признаками отека",
+    "Мелкий полип без какой-либо боли",
+    "Общий желчный проток шириной 3 мм",
+    "Тонкая стенка и пустой просвет пузыря"
+   ],
+   "explanation": "Утолщение стенки более 3 мм с отеком — характерный признак. По клиническим рекомендациям: Минздрав России: Холецистит. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "chole-murphy",
+  "subject": "general-surgery",
+  "topic": "gallbladder-and-biliary-surgery",
+  "difficulty": 1,
+  "skill": "Recognise Murphy sign",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Холецистит. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%85%D0%BE%D0%BB%D0%B5%D1%86%D0%B8%D1%81%D1%82%D0%B8%D1%82-%D0%BA%D0%BF-%D1%80%D1%84-2024/18340",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Clinical features",
+    "evidence": "наиболее информативным из которых признан симптом Мерфи"
+   }
+  ],
+  "en": {
+   "stem": "Which clinical sign is described as the most informative in acute cholecystitis?",
+   "options": [
+    "Rovsing sign",
+    "Chvostek sign",
+    "Kernig sign",
+    "Murphy sign"
+   ],
+   "explanation": "Murphy sign is the most informative of the clinical signs. Based on medical recommendations: Минздрав России: Холецистит. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какой клинический симптом назван наиболее информативным при остром холецистите?",
+   "options": [
+    "Симптом Ровзинга",
+    "Симптом Хвостека",
+    "Симптом Кернига",
+    "Симптом Мерфи"
+   ],
+   "explanation": "Наиболее информативен симптом Мерфи. По клиническим рекомендациям: Минздрав России: Холецистит. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "chole-cholecystostomy",
+  "subject": "general-surgery",
+  "topic": "gallbladder-and-biliary-surgery",
+  "difficulty": 3,
+  "skill": "Drain an unfit patient",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Холецистит. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%85%D0%BE%D0%BB%D0%B5%D1%86%D0%B8%D1%81%D1%82%D0%B8%D1%82-%D0%BA%D0%BF-%D1%80%D1%84-2024/18340",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "в первые 72 часа от начала заболевания при отсутствии эффекта от начатого консервативного лечения"
+   }
+  ],
+  "en": {
+   "stem": "A frail patient at very high operative risk has acute cholecystitis that does not respond to medical treatment. What is the alternative?",
+   "options": [
+    "Oral bile acid dissolution therapy",
+    "Discharge with analgesics only",
+    "Percutaneous ultrasound-guided cholecystostomy",
+    "Emergency liver transplantation"
+   ],
+   "explanation": "When conservative treatment fails in a high-risk patient, percutaneous cholecystostomy is used. Based on medical recommendations: Минздрав России: Холецистит. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У ослабленного пациента с очень высоким операционным риском консервативное лечение острого холецистита неэффективно. Какова альтернатива?",
+   "options": [
+    "Растворение камней желчными кислотами",
+    "Выписка с одними анальгетиками",
+    "Чрескожная холецистостомия под контролем УЗИ",
+    "Экстренная трансплантация печени"
+   ],
+   "explanation": "При неэффективности консервативного лечения у пациента высокого риска — чрескожная холецистостомия. По клиническим рекомендациям: Минздрав России: Холецистит. Клинические рекомендации (копия на MedElement)."
+  }
+ }
+]
