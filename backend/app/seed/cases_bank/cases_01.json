@@ -1,0 +1,1895 @@
+[
+ {
+  "title": "Three days of fever and cough in a man with diabetes",
+  "specialty": "Respiratory medicine",
+  "subject": "respiratory-medicine",
+  "difficulty": 2,
+  "data": {
+   "patient": {
+    "age": 67,
+    "sex": "male",
+    "occupation": "Retired driver"
+   },
+   "presentation": {
+    "text": "A 67-year-old man comes to clinic with three days of fever, productive cough and right-sided chest pain that is worse on inspiration.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "How did it start?",
+      "answer": "Suddenly three days ago with shivering and a temperature of 38.9.",
+      "key": true,
+      "keywords": [
+       "start",
+       "onset",
+       "when",
+       "fever"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "What is the cough like?",
+      "answer": "Rusty-yellow sputum.",
+      "key": true,
+      "keywords": [
+       "cough",
+       "sputum",
+       "phlegm"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Any breathlessness or confusion?",
+      "answer": "A bit breathless on stairs. My wife says I am not confused.",
+      "key": true,
+      "keywords": [
+       "breath",
+       "confus",
+       "dyspnoea"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "What illnesses do you have?",
+      "answer": "Type 2 diabetes for eight years.",
+      "key": true,
+      "keywords": [
+       "medical",
+       "history",
+       "diabetes",
+       "illness"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Any antibiotics recently, or allergies?",
+      "answer": "None in the last three months and no allergies.",
+      "key": true,
+      "keywords": [
+       "antibiotic",
+       "allerg",
+       "medicine"
+      ]
+     },
+     {
+      "id": "h6",
+      "question": "Do you smoke?",
+      "answer": "I stopped ten years ago.",
+      "key": false,
+      "keywords": [
+       "smok",
+       "tobacco"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Temperature 38.7 C, respiratory rate 24/min, heart rate 102/min, blood pressure 124/76 mmHg, SpO2 93% on air.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Chest",
+      "finding": "Dullness and fine crackles at the right base with bronchial breathing.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Mental state",
+      "finding": "Alert and fully orientated.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Heart",
+      "finding": "Regular tachycardia, no murmurs.",
+      "key": false
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Chest X-ray (two views)",
+      "result": "New consolidation in the right lower lobe.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Full blood count",
+      "result": "White cells 14.2 x10^9/L with 12% band forms.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "CRP and biochemistry",
+      "result": "CRP 140 mg/L; urea 6.1 mmol/L; creatinine normal; glucose 11 mmol/L.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "CT pulmonary angiogram",
+      "result": "Not needed on this story; no embolus.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Community-acquired pneumonia",
+      "synonyms": [
+       "pneumonia",
+       "cap",
+       "community acquired pneumonia"
+      ],
+      "required": true,
+      "why": "Fever, productive cough, focal signs and new infiltrate."
+     },
+     {
+      "name": "Pulmonary embolism",
+      "synonyms": [
+       "pulmonary embolism",
+       "pe"
+      ],
+      "required": false,
+      "why": "Pleuritic pain and breathlessness."
+     },
+     {
+      "name": "Lung cancer with post-obstructive infection",
+      "synonyms": [
+       "lung cancer",
+       "carcinoma",
+       "tumour"
+      ],
+      "required": false,
+      "why": "Former smoker; check that the shadow clears."
+     },
+     {
+      "name": "Tuberculosis",
+      "synonyms": [
+       "tuberculosis",
+       "tb"
+      ],
+      "required": false,
+      "why": "Consider if slow or unresponsive."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "community acquired pneumonia",
+     "right lower lobe pneumonia",
+     "right lower lobe community acquired pneumonia"
+    ],
+    "partial": [
+     "pneumonia",
+     "chest infection"
+    ],
+    "display": "Community-acquired pneumonia of the right lower lobe, non-severe, with type 2 diabetes",
+    "explanation": "New infiltrate with fever, sputum, crackles and leucocytosis. No severity criteria, but diabetes puts him in the comorbidity group."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Amoxicillin-clavulanate (comorbidity group), for example 0.875 g every 12 hours",
+      "keywords": [
+       [
+        "amoxicillin clav",
+        "co-amoxiclav",
+        "amoxiclav",
+        "augmentin",
+        "clavulan",
+        "fluoroquinolone",
+        "moxifloxacin",
+        "levofloxacin",
+        "cefpodoxime",
+        "cefditoren"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Start the antibiotic within 4 hours of diagnosis",
+      "keywords": [
+       [
+        "immediately",
+        "within 4",
+        "as soon",
+        "start now",
+        "urgent"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m3",
+      "text": "Assess severity with CURB-65 or CRB-65 and pulse oximetry to choose the place of care",
+      "keywords": [
+       [
+        "curb",
+        "crb",
+        "severity",
+        "oximetry"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Reassess at 48-72 hours",
+      "keywords": [
+       [
+        "reassess",
+        "review",
+        "48",
+        "72",
+        "follow up",
+        "follow-up"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m5",
+      "text": "Control glucose, fluids and fever; advise vaccination after recovery",
+      "keywords": [
+       [
+        "glucose",
+        "fluid",
+        "paracetamol",
+        "vaccin"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "At 72 hours his temperature is normal and he feels much better. He completes five days of treatment.",
+    "key_points": [
+     "Pneumonia is definite with a new infiltrate plus at least two clinical features.",
+     "Comorbidity changes the empirical antibiotic.",
+     "Reassess every patient at 48-72 hours."
+    ]
+   },
+   "teaching_points": [
+    "Pneumonia is definite with a new infiltrate plus at least two clinical features.",
+    "Comorbidity changes the empirical antibiotic.",
+    "Reassess every patient at 48-72 hours.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on community-acquired pneumonia in adults, 2024. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Which lobe, how severe, and where was it acquired?"
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "Wheeze that is not settling",
+  "specialty": "Respiratory medicine",
+  "subject": "respiratory-medicine",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 23,
+    "sex": "female",
+    "occupation": "Student"
+   },
+   "presentation": {
+    "text": "A 23-year-old woman arrives at the emergency department breathless and wheezy. Her blue inhaler has not helped since the morning.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "When did this start?",
+      "answer": "Two days ago after a cold, much worse since this morning.",
+      "key": true,
+      "keywords": [
+       "start",
+       "onset",
+       "when"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Do you have asthma and how is it treated?",
+      "answer": "Since childhood. I only use salbutamol; I stopped the preventer months ago.",
+      "key": true,
+      "keywords": [
+       "asthma",
+       "treatment",
+       "inhaler",
+       "preventer"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "How often have you used the reliever?",
+      "answer": "About ten times today.",
+      "key": true,
+      "keywords": [
+       "reliever",
+       "salbutamol",
+       "how often"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Ever admitted to intensive care or intubated?",
+      "answer": "Admitted once last year, not to intensive care.",
+      "key": true,
+      "keywords": [
+       "admission",
+       "icu",
+       "intensive",
+       "intubat"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Any triggers or allergies?",
+      "answer": "Cats and dust. No drug allergies.",
+      "key": false,
+      "keywords": [
+       "trigger",
+       "allerg"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Respiratory rate 28/min, heart rate 118/min, SpO2 91% on air, afebrile.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Speech and effort",
+      "finding": "Speaks in short phrases, using accessory muscles, sitting forward.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Chest",
+      "finding": "Widespread expiratory wheeze with reduced air entry at the bases.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Consciousness",
+      "finding": "Alert but anxious.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Peak expiratory flow",
+      "result": "40% of her best value.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Pulse oximetry monitoring",
+      "result": "91% on air, 95% on oxygen.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Arterial blood gas",
+      "result": "PaO2 66 mmHg, PaCO2 36 mmHg.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Chest X-ray",
+      "result": "Hyperinflation, no pneumothorax or consolidation.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i5",
+      "label": "CT chest",
+      "result": "Not indicated.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Asthma exacerbation",
+      "synonyms": [
+       "asthma",
+       "asthma exacerbation",
+       "acute asthma",
+       "asthma attack"
+      ],
+      "required": true,
+      "why": "Known asthma, viral trigger, wheeze and low peak flow."
+     },
+     {
+      "name": "Pneumothorax",
+      "synonyms": [
+       "pneumothorax"
+      ],
+      "required": true,
+      "why": "Must be excluded in sudden worsening."
+     },
+     {
+      "name": "Anaphylaxis",
+      "synonyms": [
+       "anaphylaxis",
+       "anaphylactic"
+      ],
+      "required": false,
+      "why": "Wheeze with allergen exposure."
+     },
+     {
+      "name": "Pneumonia",
+      "synonyms": [
+       "pneumonia",
+       "chest infection"
+      ],
+      "required": false,
+      "why": "Recent respiratory infection."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "severe asthma exacerbation",
+     "acute severe asthma",
+     "severe exacerbation of asthma"
+    ],
+    "partial": [
+     "asthma",
+     "asthma attack",
+     "asthma exacerbation",
+     "acute asthma"
+    ],
+    "display": "Severe exacerbation of bronchial asthma, with acute respiratory failure",
+    "explanation": "SpO2 91%, respiratory rate 28, phrases only and peak flow 40% of best. Stopping the inhaled corticosteroid is the key background."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Controlled oxygen with oximetry",
+      "keywords": [
+       [
+        "oxygen",
+        "o2"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Repeated inhaled salbutamol (400 mcg by inhaler with spacer, or nebulised), with ipratropium in severe attacks",
+      "keywords": [
+       [
+        "salbutamol",
+        "albuterol",
+        "nebul",
+        "saba",
+        "beta agonist"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Systemic corticosteroid: prednisolone 40-50 mg daily for 5-7 days",
+      "keywords": [
+       [
+        "prednisolone",
+        "prednisone",
+        "steroid",
+        "corticosteroid",
+        "hydrocortisone",
+        "methylprednisolone"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Repeat peak flow and SpO2 to judge response; call intensive care if SpO2 under 90% or deterioration",
+      "keywords": [
+       [
+        "repeat",
+        "monitor",
+        "peak flow",
+        "icu",
+        "intensive",
+        "reassess"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m5",
+      "text": "Restart an inhaled corticosteroid, check technique and give a written action plan",
+      "keywords": [
+       [
+        "inhaled cortico",
+        "ics",
+        "preventer",
+        "budesonide",
+        "action plan",
+        "technique"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "She improves over two hours, is observed, and goes home with a steroid course, budesonide-formoterol and a follow-up visit.",
+    "key_points": [
+     "A reliever alone is unsafe: every asthma step includes an inhaled corticosteroid.",
+     "A silent chest, SpO2 under 92% or peak flow under 33% mean life-threatening asthma.",
+     "Plan follow-up before discharge."
+    ]
+   },
+   "teaching_points": [
+    "A reliever alone is unsafe: every asthma step includes an inhaled corticosteroid.",
+    "A silent chest, SpO2 under 92% or peak flow under 33% mean life-threatening asthma.",
+    "Plan follow-up before discharge.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on bronchial asthma, 2024. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Grade the severity from SpO2, speech and peak flow."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "A smoker whose sputum has turned green",
+  "specialty": "Respiratory medicine",
+  "subject": "respiratory-medicine",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 64,
+    "sex": "male",
+    "occupation": "Former welder"
+   },
+   "presentation": {
+    "text": "A 64-year-old man with a long smoking history comes in with four days of worse breathlessness and thick green sputum.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "What has changed?",
+      "answer": "More breathless, more sputum and it is green.",
+      "key": true,
+      "keywords": [
+       "change",
+       "sputum",
+       "breath"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Usual breathing?",
+      "answer": "I have coughed every winter for years and stop for breath on one flight of stairs.",
+      "key": true,
+      "keywords": [
+       "usual",
+       "baseline",
+       "exercise"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Smoking?",
+      "answer": "Twenty a day for forty years, still smoking.",
+      "key": true,
+      "keywords": [
+       "smok"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Admissions or flare-ups this year?",
+      "answer": "Two flare-ups, one needing hospital.",
+      "key": true,
+      "keywords": [
+       "exacerbation",
+       "admission",
+       "flare"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Current inhalers?",
+      "answer": "Only salbutamol when needed.",
+      "key": true,
+      "keywords": [
+       "inhaler",
+       "medicine",
+       "treatment"
+      ]
+     },
+     {
+      "id": "h6",
+      "question": "Chest pain, leg swelling or blood?",
+      "answer": "None.",
+      "key": false,
+      "keywords": [
+       "pain",
+       "swelling",
+       "blood"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Respiratory rate 26/min, heart rate 104/min, SpO2 85% on air, temperature 37.4 C.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Chest",
+      "finding": "Barrel chest, diffuse wheeze, quiet breath sounds.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Heart and legs",
+      "finding": "JVP not raised, no oedema.",
+      "key": false
+     },
+     {
+      "id": "e4",
+      "label": "Consciousness",
+      "finding": "Alert.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Arterial blood gas",
+      "result": "PaO2 52 mmHg, PaCO2 49 mmHg, pH 7.37.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Chest X-ray",
+      "result": "Hyperinflation, no consolidation or pneumothorax.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "ECG",
+      "result": "Sinus tachycardia, P pulmonale.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Full blood count and CRP",
+      "result": "White cells 11 x10^9/L, eosinophils 340 cells/mcl, CRP 38 mg/L.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i5",
+      "label": "Spirometry today",
+      "result": "Not reliable during an exacerbation; old result FEV1/FVC 0.55, FEV1 42%.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "COPD exacerbation",
+      "synonyms": [
+       "copd",
+       "copd exacerbation",
+       "exacerbation of copd",
+       "chronic obstructive"
+      ],
+      "required": true,
+      "why": "Smoker with chronic symptoms and an acute increase."
+     },
+     {
+      "name": "Pneumonia",
+      "synonyms": [
+       "pneumonia"
+      ],
+      "required": true,
+      "why": "Must be excluded by X-ray."
+     },
+     {
+      "name": "Pulmonary embolism",
+      "synonyms": [
+       "pulmonary embolism",
+       "pe"
+      ],
+      "required": false,
+      "why": "Common mimic."
+     },
+     {
+      "name": "Heart failure",
+      "synonyms": [
+       "heart failure"
+      ],
+      "required": false,
+      "why": "Another cause of acute breathlessness."
+     },
+     {
+      "name": "Pneumothorax",
+      "synonyms": [
+       "pneumothorax"
+      ],
+      "required": false,
+      "why": "Risk in emphysema."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "infective exacerbation of copd",
+     "exacerbation of copd",
+     "copd exacerbation",
+     "acute exacerbation of copd"
+    ],
+    "partial": [
+     "copd",
+     "chronic obstructive pulmonary disease",
+     "chest infection"
+    ],
+    "display": "Infective exacerbation of COPD (GOLD III, high exacerbation risk, group E) with acute respiratory failure",
+    "explanation": "Known obstruction, purulent sputum and more dyspnoea, hypoxaemia, no consolidation."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Controlled oxygen to SpO2 88-92%, then repeat blood gas",
+      "keywords": [
+       [
+        "oxygen",
+        "o2",
+        "88"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Short-acting bronchodilators (salbutamol with ipratropium)",
+      "keywords": [
+       [
+        "salbutamol",
+        "albuterol",
+        "ipratropium",
+        "nebul",
+        "bronchodilator"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Prednisolone 30-40 mg daily for 5-7 days",
+      "keywords": [
+       [
+        "prednisolone",
+        "prednisone",
+        "steroid",
+        "corticosteroid"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Antibiotic because sputum is purulent with more dyspnoea",
+      "keywords": [
+       [
+        "antibiotic",
+        "amoxicillin",
+        "clav",
+        "azithromycin",
+        "doxycycline",
+        "fluoroquinolone"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m5",
+      "text": "Stop smoking, vaccinate and escalate maintenance inhalers (LAMA+LABA, ICS with high eosinophils)",
+      "keywords": [
+       [
+        "smok",
+        "vaccin",
+        "lama",
+        "laba",
+        "triple",
+        "tiotropium"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "He improves on day 3. He leaves on triple inhaled therapy with a smoking cessation plan.",
+    "key_points": [
+     "Titrate oxygen to 88-92% to avoid worsening hypercapnia.",
+     "Purulent sputum with more dyspnoea justifies an antibiotic.",
+     "Two exacerbations a year or one admission means high risk."
+    ]
+   },
+   "teaching_points": [
+    "Titrate oxygen to 88-92% to avoid worsening hypercapnia.",
+    "Purulent sputum with more dyspnoea justifies an antibiotic.",
+    "Two exacerbations a year or one admission means high risk.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on COPD, 2024. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Name the chronic disease, the acute event and the complication."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "Breathless every time he lies flat",
+  "specialty": "Cardiology",
+  "subject": "cardiology",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 70,
+    "sex": "male",
+    "occupation": "Retired"
+   },
+   "presentation": {
+    "text": "A 70-year-old man has had two weeks of increasing breathlessness. He now sleeps sitting in a chair.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "What brings the breathlessness on?",
+      "answer": "Walking across the room, and lying down.",
+      "key": true,
+      "keywords": [
+       "breath",
+       "lying",
+       "orthopn"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Any swelling or weight gain?",
+      "answer": "My ankles are swollen and I have gained 5 kg.",
+      "key": true,
+      "keywords": [
+       "swell",
+       "oedema",
+       "edema",
+       "weight"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Past heart problems?",
+      "answer": "A heart attack four years ago and high blood pressure.",
+      "key": true,
+      "keywords": [
+       "heart",
+       "history",
+       "medical",
+       "attack"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "What medicines do you take?",
+      "answer": "Aspirin, a statin and ibuprofen for my knees. I ran out of my other tablets.",
+      "key": true,
+      "keywords": [
+       "medicine",
+       "medication",
+       "drug",
+       "tablet"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Chest pain now?",
+      "answer": "No.",
+      "key": true,
+      "keywords": [
+       "pain"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Heart rate 96/min, blood pressure 132/84 mmHg, respiratory rate 24/min, SpO2 92% on air.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Neck and heart",
+      "finding": "Raised JVP, third heart sound, displaced apex.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Chest and legs",
+      "finding": "Bibasal crackles, pitting oedema to the knees.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "NT-proBNP",
+      "result": "4200 pg/ml.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Echocardiogram",
+      "result": "Dilated left ventricle, ejection fraction 30%, anterior hypokinesia.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "ECG",
+      "result": "Sinus rhythm, old anterior Q waves.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Potassium and creatinine",
+      "result": "K 4.3 mmol/L, eGFR 58.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i5",
+      "label": "Chest X-ray",
+      "result": "Cardiomegaly and pulmonary congestion.",
+      "appropriate": true,
+      "key": true
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Decompensated heart failure",
+      "synonyms": [
+       "heart failure",
+       "decompensated heart failure",
+       "hfref",
+       "cardiac failure"
+      ],
+      "required": true,
+      "why": "Orthopnoea, oedema, third sound and high natriuretic peptide."
+     },
+     {
+      "name": "Acute coronary syndrome",
+      "synonyms": [
+       "acute coronary syndrome",
+       "acs",
+       "myocardial infarction"
+      ],
+      "required": true,
+      "why": "A common trigger that must be excluded."
+     },
+     {
+      "name": "COPD or pneumonia",
+      "synonyms": [
+       "copd",
+       "pneumonia"
+      ],
+      "required": false,
+      "why": "Other causes of breathlessness."
+     },
+     {
+      "name": "Kidney disease with fluid overload",
+      "synonyms": [
+       "renal failure",
+       "kidney"
+      ],
+      "required": false,
+      "why": "Check renal function."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "decompensated heart failure with reduced ejection fraction",
+     "acute decompensated heart failure",
+     "heart failure with reduced ejection fraction",
+     "hfref"
+    ],
+    "partial": [
+     "heart failure",
+     "cardiac failure",
+     "congestive heart failure"
+    ],
+    "display": "Decompensated chronic heart failure with reduced ejection fraction (30%) after myocardial infarction",
+    "explanation": "Congestion with low ejection fraction. Stopped treatment and an anti-inflammatory drug are likely triggers."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Intravenous loop diuretic for congestion, with urine output and weight monitoring",
+      "keywords": [
+       [
+        "furosemide",
+        "torasemide",
+        "diuretic",
+        "frusemide"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Oxygen for low saturation and sit him up",
+      "keywords": [
+       [
+        "oxygen",
+        "sit",
+        "upright"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m3",
+      "text": "Start the four drug classes when stable: ARNI or ACE inhibitor, beta-blocker, mineralocorticoid antagonist and SGLT2 inhibitor",
+      "keywords": [
+       [
+        "sacubitril",
+        "arni",
+        "ace",
+        "enalapril",
+        "sglt2",
+        "dapagliflozin",
+        "empagliflozin",
+        "spironolactone",
+        "eplerenone",
+        "bisoprolol",
+        "beta"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Stop ibuprofen",
+      "keywords": [
+       [
+        "ibuprofen",
+        "nsaid",
+        "anti-inflammatory"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m5",
+      "text": "Monitor potassium and kidney function; arrange heart failure follow-up",
+      "keywords": [
+       [
+        "potassium",
+        "creatinine",
+        "renal",
+        "follow"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "He loses 6 kg over five days and goes home on all four drug classes.",
+    "key_points": [
+     "Anti-inflammatory drugs worsen heart failure.",
+     "Reduced ejection fraction calls for all four drug classes.",
+     "Look for the trigger of every decompensation."
+    ]
+   },
+   "teaching_points": [
+    "Anti-inflammatory drugs worsen heart failure.",
+    "Reduced ejection fraction calls for all four drug classes.",
+    "Look for the trigger of every decompensation.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on chronic heart failure, 2024. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Is this new or known disease, and what is the ejection fraction?"
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "Sudden irregular palpitations",
+  "specialty": "Cardiology",
+  "subject": "cardiology",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 72,
+    "sex": "female",
+    "occupation": "Retired teacher"
+   },
+   "presentation": {
+    "text": "A 72-year-old woman has had a racing, irregular heartbeat since yesterday evening.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "When exactly did it start?",
+      "answer": "About 18 hours ago while watching television.",
+      "key": true,
+      "keywords": [
+       "start",
+       "onset",
+       "when",
+       "long"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Fainting, chest pain or breathlessness?",
+      "answer": "A little breathless, no pain and no fainting.",
+      "key": true,
+      "keywords": [
+       "faint",
+       "syncope",
+       "pain",
+       "breath"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Has it happened before?",
+      "answer": "Never.",
+      "key": true,
+      "keywords": [
+       "before",
+       "previous"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Medical conditions?",
+      "answer": "Hypertension and diabetes. No stroke.",
+      "key": true,
+      "keywords": [
+       "medical",
+       "history",
+       "hypertension",
+       "diabetes",
+       "stroke"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Any bleeding problems or blood thinners?",
+      "answer": "No bleeding and no blood thinners.",
+      "key": true,
+      "keywords": [
+       "bleed",
+       "anticoag",
+       "blood thin"
+      ]
+     },
+     {
+      "id": "h6",
+      "question": "Thyroid symptoms or alcohol?",
+      "answer": "No.",
+      "key": false,
+      "keywords": [
+       "thyroid",
+       "alcohol"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Irregularly irregular pulse 138/min, blood pressure 128/78 mmHg, SpO2 96%.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Heart",
+      "finding": "Variable first heart sound, no murmurs.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Signs of failure",
+      "finding": "No crackles or oedema.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "12-lead ECG",
+      "result": "No P waves, irregular narrow complexes at 140/min.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Thyroid function",
+      "result": "Normal.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Kidney function and electrolytes",
+      "result": "Normal; potassium 4.1.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Echocardiogram",
+      "result": "Ejection fraction 60%, mildly enlarged left atrium, no valve disease.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i5",
+      "label": "Troponin",
+      "result": "Not raised.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Atrial fibrillation",
+      "synonyms": [
+       "atrial fibrillation",
+       "af",
+       "afib"
+      ],
+      "required": true,
+      "why": "Irregularly irregular rhythm with no P waves."
+     },
+     {
+      "name": "Atrial flutter with variable block",
+      "synonyms": [
+       "atrial flutter",
+       "flutter"
+      ],
+      "required": false,
+      "why": "Check for saw-tooth waves."
+     },
+     {
+      "name": "Hyperthyroidism",
+      "synonyms": [
+       "thyrotoxicosis",
+       "hyperthyroid"
+      ],
+      "required": false,
+      "why": "Reversible trigger."
+     },
+     {
+      "name": "Acute coronary syndrome",
+      "synonyms": [
+       "acs",
+       "acute coronary syndrome"
+      ],
+      "required": false,
+      "why": "Can present with new arrhythmia."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "paroxysmal atrial fibrillation",
+     "new onset atrial fibrillation",
+     "atrial fibrillation with rapid ventricular response",
+     "first diagnosed atrial fibrillation"
+    ],
+    "partial": [
+     "atrial fibrillation",
+     "af"
+    ],
+    "display": "First diagnosed atrial fibrillation with rapid ventricular response, haemodynamically stable",
+    "explanation": "ECG confirms it. Stroke risk is high: age 65-74, female sex, hypertension and diabetes."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Assess stability: emergency cardioversion only if unstable",
+      "keywords": [
+       [
+        "stab",
+        "haemodynamic",
+        "cardioversion if"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m2",
+      "text": "Rate control with a beta-blocker (or diltiazem or verapamil with preserved ejection fraction)",
+      "keywords": [
+       [
+        "beta",
+        "metoprolol",
+        "bisoprolol",
+        "rate control",
+        "verapamil",
+        "diltiazem"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Stroke risk score and oral anticoagulant, preferably a direct anticoagulant",
+      "keywords": [
+       [
+        "anticoag",
+        "apixaban",
+        "rivaroxaban",
+        "dabigatran",
+        "edoxaban",
+        "cha2ds2",
+        "noac",
+        "doac"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Assess bleeding risk and correct what can be corrected",
+      "keywords": [
+       [
+        "bleed",
+        "has-bled",
+        "orbit"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Decide on rhythm control, and treat blood pressure and other risk factors",
+      "keywords": [
+       [
+        "rhythm",
+        "cardiovert",
+        "amiodarone",
+        "propafenone",
+        "ablation",
+        "blood pressure"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Rate settles, she returns to sinus rhythm the same day and continues anticoagulation.",
+    "key_points": [
+     "Stroke prevention depends on risk, not on whether the rhythm returns to normal.",
+     "Unstable patients need immediate electrical cardioversion.",
+     "Look for reversible triggers."
+    ]
+   },
+   "teaching_points": [
+    "Stroke prevention depends on risk, not on whether the rhythm returns to normal.",
+    "Unstable patients need immediate electrical cardioversion.",
+    "Look for reversible triggers.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on atrial fibrillation and flutter, 2025. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "What rhythm, how long, and is she stable?"
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "High readings at a routine check",
+  "specialty": "Cardiology",
+  "subject": "cardiology",
+  "difficulty": 2,
+  "data": {
+   "patient": {
+    "age": 49,
+    "sex": "male",
+    "occupation": "Office manager"
+   },
+   "presentation": {
+    "text": "A 49-year-old man is referred after a workplace check showed a blood pressure of 168/102 mmHg. He feels well.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "Any headache, vision change, chest pain or weakness?",
+      "answer": "Occasional headache, nothing else.",
+      "key": true,
+      "keywords": [
+       "headache",
+       "vision",
+       "chest",
+       "weak"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Family history?",
+      "answer": "My mother had a stroke at 60.",
+      "key": true,
+      "keywords": [
+       "family"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Smoking, alcohol, salt and exercise?",
+      "answer": "I smoke, drink at weekends, eat a lot of salty food and do not exercise.",
+      "key": true,
+      "keywords": [
+       "smok",
+       "alcohol",
+       "salt",
+       "exercise",
+       "diet"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Medicines, including painkillers and decongestants?",
+      "answer": "None.",
+      "key": true,
+      "keywords": [
+       "medicine",
+       "medication",
+       "drug"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Snoring or daytime sleepiness?",
+      "answer": "No.",
+      "key": false,
+      "keywords": [
+       "snor",
+       "sleep"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Repeated blood pressure",
+      "finding": "166/100 and 164/102 mmHg, similar in both arms.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Body measurements",
+      "finding": "BMI 31, waist 106 cm.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Heart, pulses and fundi",
+      "finding": "Normal pulses, no bruits; arteriolar narrowing in the fundi.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Home or ambulatory blood pressure monitoring",
+      "result": "Home average 158/98 mmHg.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Urinalysis and albumin",
+      "result": "Albumin-to-creatinine ratio mildly raised.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Creatinine, potassium, glucose and lipids",
+      "result": "Creatinine and potassium normal; LDL 4.1 mmol/L; glucose 5.6.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "ECG",
+      "result": "Meets voltage criteria for left ventricular hypertrophy.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i5",
+      "label": "CT of the adrenals",
+      "result": "Not indicated without clues.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Essential hypertension",
+      "synonyms": [
+       "hypertension",
+       "essential hypertension",
+       "primary hypertension",
+       "high blood pressure"
+      ],
+      "required": true,
+      "why": "Persistent raised readings with risk factors."
+     },
+     {
+      "name": "Secondary hypertension",
+      "synonyms": [
+       "secondary hypertension",
+       "renal artery",
+       "aldosteron",
+       "pheochromocytoma"
+      ],
+      "required": true,
+      "why": "Consider when there are clues."
+     },
+     {
+      "name": "White-coat hypertension",
+      "synonyms": [
+       "white coat",
+       "white-coat"
+      ],
+      "required": false,
+      "why": "Excluded by home readings."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "grade 2 hypertension",
+     "stage 2 hypertension",
+     "essential hypertension grade 2",
+     "hypertension grade 2"
+    ],
+    "partial": [
+     "hypertension",
+     "essential hypertension",
+     "high blood pressure"
+    ],
+    "display": "Hypertensive disease stage II, grade 2 hypertension, with organ damage (left ventricular hypertrophy), high cardiovascular risk",
+    "explanation": "Clinic and home readings are raised, with hypertrophy and albuminuria but no established cardiovascular disease."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Lifestyle change: stop smoking, less salt, weight, exercise, less alcohol",
+      "keywords": [
+       [
+        "salt",
+        "smok",
+        "exercise",
+        "weight",
+        "lifestyle",
+        "diet"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Start a two-drug combination, preferably in one pill: ACE inhibitor or ARB with a calcium antagonist or diuretic",
+      "keywords": [
+       [
+        "combination",
+        "perindopril",
+        "enalapril",
+        "losartan",
+        "valsartan",
+        "amlodipine",
+        "indapamide",
+        "ace",
+        "arb"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Set a target, below 130/80 mmHg if tolerated",
+      "keywords": [
+       [
+        "130",
+        "target"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     },
+     {
+      "id": "m4",
+      "text": "Treat lipids and overall cardiovascular risk",
+      "keywords": [
+       [
+        "statin",
+        "lipid",
+        "cholesterol",
+        "risk"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Review within a few weeks with home readings",
+      "keywords": [
+       [
+        "review",
+        "follow",
+        "home"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "After two months his home average is 128/78 mmHg.",
+    "key_points": [
+     "Confirm with out-of-office readings.",
+     "Most patients start on two drugs.",
+     "The written diagnosis includes stage, grade, organ damage and risk."
+    ]
+   },
+   "teaching_points": [
+    "Confirm with out-of-office readings.",
+    "Most patients start on two drugs.",
+    "The written diagnosis includes stage, grade, organ damage and risk.",
+    "Based on medical recommendations: Russian recommendations on arterial hypertension in adults, 2024. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Grade by pressure, stage by organ damage."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ }
+]
