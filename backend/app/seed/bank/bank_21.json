@@ -22,7 +22,7 @@
   "en": {
    "stem": "A pregnant woman has haemoglobin 64 g/L from iron deficiency. How severe is the anaemia on the Russian scale?",
    "options": [
-    "Within the normal range",
+    "Within the normal range for the third trimester of pregnancy",
     "Severe",
     "Mild",
     "Moderate"
@@ -66,7 +66,7 @@
     "Upper and lower gastrointestinal endoscopy",
     "Repeat the blood count in one year",
     "Bone marrow biopsy as the first test",
-    "Iron tablets alone with no further tests"
+    "Start iron tablets alone and arrange no further investigations"
    ],
    "explanation": "In men and postmenopausal women the gut must be examined for a source of loss. Based on medical recommendations: Минздрав России: Железодефицитная анемия. Клинические рекомендации 2024 (копия на MedElement)."
   },
@@ -76,7 +76,7 @@
     "Эндоскопия верхних и нижних отделов ЖКТ",
     "Повторить анализ крови через год",
     "Сначала трепанобиопсия костного мозга",
-    "Только таблетки железа без обследования"
+    "Назначить только таблетки железа и не проводить никакого обследования"
    ],
    "explanation": "У мужчин и женщин в постменопаузе нужно искать источник кровопотери в ЖКТ. По клиническим рекомендациям: Минздрав России: Железодефицитная анемия. Клинические рекомендации 2024 (копия на MedElement)."
   }
@@ -105,7 +105,7 @@
    "stem": "How should oral iron usually be started for iron deficiency anaemia according to the BSG?",
    "options": [
     "Two tablets three times a day",
-    "Weekly injection for every patient",
+    "A weekly intramuscular iron injection for every single patient",
     "One tablet once a month",
     "One tablet once a day"
    ],
@@ -115,7 +115,7 @@
    "stem": "Как обычно начинают пероральное железо при железодефицитной анемии по рекомендациям BSG?",
    "options": [
     "По две таблетки три раза в день",
-    "Еженедельные инъекции всем пациентам",
+    "Еженедельные внутримышечные инъекции железа всем без исключения пациентам",
     "По одной таблетке раз в месяц",
     "По одной таблетке один раз в день"
    ],
@@ -229,7 +229,7 @@
    "options": [
     "Continuous mucosal inflammation that always involves the rectum",
     "Transmural inflammation with fistulas",
-    "Skip lesions throughout the small intestine",
+    "Patchy skip lesions with normal mucosa between them throughout the small intestine",
     "Granulomas in the terminal ileum"
    ],
    "explanation": "Ulcerative colitis starts in the rectum and spreads proximally in the mucosa. Based on medical recommendations: Минздрав России: Язвенный колит. Клинические рекомендации 2024 (копия на MedElement)."
@@ -239,7 +239,7 @@
    "options": [
     "Непрерывное воспаление слизистой с обязательным поражением прямой кишки",
     "Трансмуральное воспаление со свищами",
-    "Прерывистые очаги по всей тонкой кишке",
+    "Прерывистые очаги по всей тонкой кишке с участками нормальной слизистой между ними",
     "Гранулемы в терминальном отделе подвздошной кишки"
    ],
    "explanation": "Язвенный колит начинается в прямой кишке и распространяется проксимально по слизистой. По клиническим рекомендациям: Минздрав России: Язвенный колит. Клинические рекомендации 2024 (копия на MedElement)."
@@ -309,7 +309,7 @@
   "en": {
    "stem": "A patient has a fulminant attack of ulcerative colitis with fever and hypoalbuminaemia. What is the first drug treatment?",
    "options": [
-    "Azathioprine as the only therapy",
+    "Azathioprine by mouth as the only therapy while waiting for it to work",
     "Oral mesalazine alone",
     "Intravenous corticosteroid equivalent to prednisolone 2 mg/kg",
     "Loperamide and discharge"
@@ -319,7 +319,7 @@
   "ru": {
    "stem": "У пациента сверхтяжелая атака язвенного колита с лихорадкой и гипоальбуминемией. Какое лечение начать первым?",
    "options": [
-    "Только азатиоприн",
+    "Только азатиоприн внутрь с ожиданием эффекта в течение нескольких недель",
     "Только месалазин внутрь",
     "Внутривенные ГКС, эквивалентно преднизолону 2 мг/кг",
     "Лоперамид и выписка"

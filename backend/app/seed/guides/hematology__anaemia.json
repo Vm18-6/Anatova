@@ -1,0 +1,130 @@
+{
+ "subject": "hematology",
+ "topic": "anaemia",
+ "sources": {
+  "a": {
+   "title": "Минздрав России: Железодефицитная анемия. Клинические рекомендации 2024 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D0%BE%D0%B4%D0%B5%D1%84%D0%B8%D1%86%D0%B8%D1%82%D0%BD%D0%B0%D1%8F-%D0%B0%D0%BD%D0%B5%D0%BC%D0%B8%D1%8F-%D0%BA%D1%80-%D1%80%D1%84-2024/18265",
+   "region": "RU",
+   "version": "Минздрав России (2024)"
+  },
+  "b": {
+   "title": "British Society of Gastroenterology: guidelines for the management of iron deficiency anaemia in adults (2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/",
+   "region": "UK",
+   "version": "BSG (2021)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "a",
+   "quote": "выделяют анемии, связанные с кровопотерей, нарушением всасывания, повышенной потребностью"
+  },
+  {
+   "source": "a",
+   "quote": "Основными причинами развития ЖДА у женщин в репродуктивном возрасте служат обильные менструальные кровотечения, беременность"
+  },
+  {
+   "source": "a",
+   "quote": "90-110 г/л – легкая; 90-70 г/л – средняя"
+  },
+  {
+   "source": "a",
+   "quote": "менее 70 г/л – тяжелая"
+  },
+  {
+   "source": "a",
+   "quote": "всем пациентам с впервые установленным диагнозом ЖДА мужского пола, а также женщинам в постменопаузе"
+  },
+  {
+   "source": "a",
+   "quote": "пациентам с ЖДА легкой или средней степени тяжести назначение пероральных препаратов двухвалентного железа"
+  },
+  {
+   "source": "a",
+   "quote": "парентеральных препаратов трехвалентного железа с тяжелой ЖДА (концентрация гемоглобина менее 70 г/л)"
+  },
+  {
+   "source": "b",
+   "quote": "the initial treatment of IDA should be with one tablet per day of ferrous sulphate, fumarate or gluconate. If not tolerated, a reduced dose of one tablet every other day"
+  },
+  {
+   "source": "b",
+   "quote": "treatment should be continued for a period of around 3 months after normalisation of the Hb level"
+  },
+  {
+   "source": "b",
+   "quote": "SF levels of less than 30 µg/L are generally indicative of low body iron stores"
+  },
+  {
+   "source": "b",
+   "quote": "Ferrous sulfate Tablet 200 mg 65 mg"
+  }
+ ],
+ "en": {
+  "title": "Iron deficiency anaemia",
+  "definition": [
+   "Low haemoglobin caused by a shortage of iron from reduced intake or absorption, increased demand or loss."
+  ],
+  "classification": [
+   "By mechanism: blood loss, malabsorption, increased demand, poor intake.",
+   "By severity (Russian recommendation): mild 90-110 g/L, moderate 70-90 g/L, severe under 70 g/L. Anaemia is microcytic and hypochromic."
+  ],
+  "causes": [
+   "Women of reproductive age: heavy menstrual bleeding, pregnancy, childbirth, lactation.",
+   "Men and postmenopausal women: gastrointestinal blood loss until proven otherwise; coeliac disease, gastrectomy."
+  ],
+  "mechanism": [
+   "Iron stores fall first (latent deficiency), then haem synthesis fails, producing small pale red cells and reduced oxygen carriage."
+  ],
+  "diagnosis": [
+   "Fatigue, breathlessness, pallor, brittle nails and hair, pica.",
+   "Blood count, ferritin (under 30 micrograms/L indicates low stores), transferrin saturation.",
+   "Find the cause: endoscopy of upper and lower gut in men and postmenopausal women; coeliac test; urinalysis."
+  ],
+  "writing": [
+   "State: iron deficiency anaemia, severity with haemoglobin, cause.",
+   "Example: Chronic posthaemorrhagic iron deficiency anaemia, moderate (Hb 82 g/L), due to heavy menstrual bleeding."
+  ],
+  "treatment": [
+   "Treat the cause.",
+   "One tablet a day of ferrous sulphate, fumarate or gluconate, for example ferrous sulfate 200 mg (65 mg iron); every other day if not tolerated (BSG).",
+   "Continue about 3 months after haemoglobin is normal.",
+   "Intravenous ferric iron if severe (under 70 g/L), still losing blood, intolerant or not responding.",
+   "Transfusion only for significant symptoms or instability."
+  ]
+ },
+ "ru": {
+  "title": "Железодефицитная анемия",
+  "definition": [
+   "Снижение гемоглобина из-за дефицита железа при недостаточном поступлении или всасывании, повышенной потребности или потерях."
+  ],
+  "classification": [
+   "По механизму: кровопотеря, нарушение всасывания, повышенная потребность, алиментарная.",
+   "По тяжести: легкая 90-110 г/л, средняя 70-90 г/л, тяжелая менее 70 г/л. Анемия микроцитарная гипохромная."
+  ],
+  "causes": [
+   "Женщины репродуктивного возраста: обильные менструации, беременность, роды, лактация.",
+   "Мужчины и женщины в постменопаузе: в первую очередь кровопотеря из ЖКТ; целиакия, резекция желудка."
+  ],
+  "mechanism": [
+   "Сначала истощаются запасы (латентный дефицит), затем нарушается синтез гема: мелкие бледные эритроциты и снижение переноса кислорода."
+  ],
+  "diagnosis": [
+   "Утомляемость, одышка, бледность, ломкие ногти и волосы, извращение вкуса.",
+   "Общий анализ крови, ферритин (менее 30 мкг/л означает низкие запасы), насыщение трансферрина.",
+   "Поиск причины: эндоскопия верхних и нижних отделов ЖКТ у мужчин и женщин в постменопаузе; тест на целиакию; анализ мочи."
+  ],
+  "writing": [
+   "Указать: железодефицитная анемия, степень с уровнем гемоглобина, причину.",
+   "Пример: Хроническая постгеморрагическая железодефицитная анемия средней степени (Hb 82 г/л) на фоне обильных менструаций."
+  ],
+  "treatment": [
+   "Устранить причину.",
+   "Одна таблетка в день сульфата, фумарата или глюконата железа, например сульфат железа 200 мг (65 мг железа); при непереносимости через день (BSG).",
+   "Продолжать около 3 месяцев после нормализации гемоглобина.",
+   "Парентеральное трехвалентное железо при тяжелой анемии (менее 70 г/л), продолжающейся кровопотере, непереносимости или неэффективности.",
+   "Переливание только при выраженных симптомах или нестабильности."
+  ]
+ }
+}
