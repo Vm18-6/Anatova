@@ -1,0 +1,229 @@
+[
+ {
+  "title": "Diabetic ketoacidosis: resuscitate in the right order",
+  "station_type": "emergency",
+  "specialty": "Endocrinology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A 20-year-old with type 1 diabetes is vomiting, drowsy and breathing deeply. Assess and start treatment. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)",
+     "url": "https://endoinfo.ru/upload/iblock/f46/vim4elq45pp3r07l8ooep550qiknatul/ALG_CD_20250503_250513_073615.pdf",
+     "section": "Diabetic ketoacidosis: diagnosis and treatment"
+    }
+   ],
+   "opening": "The patient says: I have been so thirsty and my stomach hurts.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "ketones",
+     "keywords": [
+      "glucose",
+      "ketones"
+     ],
+     "reveal": "Glucose 27 mmol/L, urine ketones +++."
+    },
+    {
+     "id": "f2",
+     "topic": "gas",
+     "keywords": [
+      "blood gas",
+      "potassium"
+     ],
+     "reveal": "pH 7.08, bicarbonate 9 mmol/L, potassium 3.1 mmol/L."
+    },
+    {
+     "id": "f3",
+     "topic": "trigger",
+     "keywords": [
+      "missed insulin",
+      "infection"
+     ],
+     "reveal": "Two missed doses and three days of fever and cough."
+    },
+    {
+     "id": "f4",
+     "topic": "fluid",
+     "keywords": [
+      "sodium chloride",
+      "fluids"
+     ],
+     "reveal": "Blood pressure improves."
+    },
+    {
+     "id": "f5",
+     "topic": "kplus",
+     "keywords": [
+      "replace potassium"
+     ],
+     "reveal": "Potassium rises to 3.6 mmol/L."
+    },
+    {
+     "id": "f6",
+     "topic": "insulin",
+     "keywords": [
+      "insulin infusion"
+     ],
+     "reveal": "Glucose falls by 3 mmol/L each hour."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Check capillary glucose and ketones.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Obtain venous or arterial gases and electrolytes including potassium.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Ask about missed insulin, infection and other triggers.",
+        "fact": "f3"
+       }
+      ]
+     },
+     {
+      "title": "Treat",
+      "options": [
+       {
+        "id": "o4",
+        "text": "Start 0.9% sodium chloride, 1-1.5 L in the first hour.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Replace potassium before starting insulin.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Then start intravenous insulin at about 0.1 units/kg/hour with hourly glucose.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Give an insulin bolus at once, before knowing the potassium.",
+        "reply": "The nurse asks for the potassium first.",
+        "bad": true,
+        "why": "Insulin lowers potassium and can cause a dangerous arrhythmia."
+       },
+       {
+        "id": "o8",
+        "text": "Give sodium bicarbonate routinely.",
+        "reply": "The pH does not meet the threshold.",
+        "bad": true,
+        "why": "Bicarbonate is only considered at pH 7.0 or lower."
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Discharge once vomiting stops.",
+        "good": false,
+        "why": "Ketoacidosis has not resolved."
+       },
+       {
+        "id": "p1",
+        "text": "Admit to intensive care, monitor glucose hourly and potassium repeatedly, treat the infection and add glucose when it reaches 13 mmol/L.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Stop insulin when glucose reaches 13 mmol/L.",
+        "good": false,
+        "why": "Insulin must continue; add glucose instead."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "investigation",
+    "text": "Measures glucose and ketones",
+    "critical": true,
+    "points": 2,
+    "topic": "ketones"
+   },
+   {
+    "id": "c2",
+    "domain": "safety",
+    "text": "Checks acid-base state and potassium",
+    "critical": true,
+    "points": 3,
+    "topic": "gas"
+   },
+   {
+    "id": "c3",
+    "domain": "history",
+    "text": "Finds the trigger",
+    "critical": false,
+    "points": 2,
+    "topic": "trigger"
+   },
+   {
+    "id": "c4",
+    "domain": "management",
+    "text": "Starts fluid resuscitation",
+    "critical": true,
+    "points": 2,
+    "topic": "fluid"
+   },
+   {
+    "id": "c5",
+    "domain": "management",
+    "text": "Corrects potassium before insulin",
+    "critical": true,
+    "points": 3,
+    "topic": "kplus"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Starts low-dose insulin with monitoring",
+    "critical": true,
+    "points": 2,
+    "topic": "insulin"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Admit to intensive care, monitor glucose"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Insulin before potassium",
+   "Stopping insulin when glucose falls"
+  ],
+  "model_approach": "Glucose, ketones, gases, potassium. Fluids, potassium, then insulin. Find and treat the trigger."
+ }
+]

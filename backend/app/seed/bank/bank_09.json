@@ -1,0 +1,324 @@
+[
+ {
+  "concept": "dka-first-fluid",
+  "subject": "endocrinology",
+  "topic": "diabetic-ketoacidosis",
+  "difficulty": 1,
+  "skill": "Start fluid resuscitation",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)",
+    "url": "https://endoinfo.ru/upload/iblock/f46/vim4elq45pp3r07l8ooep550qiknatul/ALG_CD_20250503_250513_073615.pdf",
+    "region": "RU",
+    "version": "12-й выпуск (2025)",
+    "section": "8.1 Регидратация",
+    "evidence": "1-1.5 л, или 15 – 20 мл/кг массы тела"
+   }
+  ],
+  "en": {
+   "stem": "A 22-year-old with type 1 diabetes arrives dehydrated with diabetic ketoacidosis and normal serum sodium. Which fluid and rate are appropriate for the first hour?",
+   "options": [
+    "0.9% sodium chloride, 100 ml",
+    "0.9% sodium chloride, 1-1.5 L",
+    "5% glucose, 250 ml",
+    "Hypertonic 3% sodium chloride, 1 L"
+   ],
+   "explanation": "The first hour needs 0.9% sodium chloride 1-1.5 L, or 15-20 ml/kg. Based on medical recommendations: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  },
+  "ru": {
+   "stem": "Молодой человек 22 лет с СД 1 типа поступил с дегидратацией и кетоацидозом, натрий в норме. Какой раствор и с какой скоростью ввести в первый час?",
+   "options": [
+    "0,9% NaCl 100 мл",
+    "0,9% NaCl 1-1,5 л",
+    "5% глюкоза 250 мл",
+    "3% гипертонический NaCl 1 л"
+   ],
+   "explanation": "В первый час вводят 0,9% NaCl 1-1,5 л, или 15-20 мл/кг. По клиническим рекомендациям: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  }
+ },
+ {
+  "concept": "dka-potassium-before-insulin",
+  "subject": "endocrinology",
+  "topic": "diabetic-ketoacidosis",
+  "difficulty": 3,
+  "skill": "Protect against hypokalaemia",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)",
+    "url": "https://endoinfo.ru/upload/iblock/f46/vim4elq45pp3r07l8ooep550qiknatul/ALG_CD_20250503_250513_073615.pdf",
+    "region": "RU",
+    "version": "12-й выпуск (2025)",
+    "section": "8.1 Инсулинотерапия и калий",
+    "evidence": "При уровне К+ < 3,3 ммоль/л вначале проводят коррекцию уровня К+"
+   }
+  ],
+  "en": {
+   "stem": "A patient with diabetic ketoacidosis has a serum potassium of 2.9 mmol/L. Fluids are running. What should happen next?",
+   "options": [
+    "Replace potassium before starting insulin",
+    "Withhold both potassium and insulin until glucose falls",
+    "Give sodium bicarbonate first",
+    "Start an insulin bolus immediately"
+   ],
+   "explanation": "Insulin drives potassium into cells; below 3.3 mmol/L potassium is corrected first. Based on medical recommendations: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  },
+  "ru": {
+   "stem": "У пациента с диабетическим кетоацидозом калий 2,9 ммоль/л, инфузия уже идет. Что делать дальше?",
+   "options": [
+    "Восполнить калий до начала инсулина",
+    "Не вводить ни калий, ни инсулин до снижения глюкозы",
+    "Сначала ввести бикарбонат натрия",
+    "Сразу ввести болюс инсулина"
+   ],
+   "explanation": "Инсулин переводит калий в клетки; при калии ниже 3,3 ммоль/л сначала корригируют калий. По клиническим рекомендациям: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  }
+ },
+ {
+  "concept": "dka-insulin-rate",
+  "subject": "endocrinology",
+  "topic": "diabetic-ketoacidosis",
+  "difficulty": 2,
+  "skill": "Dose intravenous insulin",
+  "exams": [],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)",
+    "url": "https://endoinfo.ru/upload/iblock/f46/vim4elq45pp3r07l8ooep550qiknatul/ALG_CD_20250503_250513_073615.pdf",
+    "region": "RU",
+    "version": "12-й выпуск (2025)",
+    "section": "8.1 Инсулинотерапия",
+    "evidence": "В последующие часы: ИКД (ИУКД, ИСБД) по 0,1 ЕД/кг/ч"
+   }
+  ],
+  "en": {
+   "stem": "After the initial step, what is the usual continuous intravenous insulin rate in adult diabetic ketoacidosis?",
+   "options": [
+    "1 unit/kg/hour",
+    "0.01 units/kg/hour",
+    "0.5 units/kg/hour",
+    "0.1 units/kg/hour"
+   ],
+   "explanation": "Low-dose insulin at 0.1 units/kg/hour is standard. Based on medical recommendations: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  },
+  "ru": {
+   "stem": "Какова обычная скорость непрерывного внутривенного введения инсулина у взрослого с кетоацидозом после начального этапа?",
+   "options": [
+    "1 ЕД/кг/ч",
+    "0,01 ЕД/кг/ч",
+    "0,5 ЕД/кг/ч",
+    "0,1 ЕД/кг/ч"
+   ],
+   "explanation": "Стандартом является режим малых доз: 0,1 ЕД/кг/ч. По клиническим рекомендациям: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  }
+ },
+ {
+  "concept": "dka-add-glucose",
+  "subject": "endocrinology",
+  "topic": "diabetic-ketoacidosis",
+  "difficulty": 2,
+  "skill": "Keep insulin running safely",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)",
+    "url": "https://endoinfo.ru/upload/iblock/f46/vim4elq45pp3r07l8ooep550qiknatul/ALG_CD_20250503_250513_073615.pdf",
+    "region": "RU",
+    "version": "12-й выпуск (2025)",
+    "section": "8.1 Регидратация",
+    "evidence": "При уровне ГП ≤ 13 ммоль/л: 5–10 % раствор глюкозы"
+   }
+  ],
+  "en": {
+   "stem": "During treatment of ketoacidosis the glucose has fallen to 12 mmol/L but acidosis persists. What is the correct step?",
+   "options": [
+    "Stop all intravenous fluids",
+    "Double the insulin rate",
+    "Add 5-10% glucose and continue insulin",
+    "Stop insulin until glucose rises"
+   ],
+   "explanation": "At 13 mmol/L or lower, glucose is added so that insulin can continue to clear ketones. Based on medical recommendations: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  },
+  "ru": {
+   "stem": "На фоне лечения кетоацидоза глюкоза снизилась до 12 ммоль/л, ацидоз сохраняется. Что делать?",
+   "options": [
+    "Прекратить все инфузии",
+    "Удвоить скорость инсулина",
+    "Добавить 5-10% глюкозу и продолжать инсулин",
+    "Отменить инсулин до повышения глюкозы"
+   ],
+   "explanation": "При глюкозе 13 ммоль/л и ниже добавляют глюкозу, чтобы продолжать инсулин и устранять кетоз. По клиническим рекомендациям: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  }
+ },
+ {
+  "concept": "dka-glucose-fall-rate",
+  "subject": "endocrinology",
+  "topic": "diabetic-ketoacidosis",
+  "difficulty": 2,
+  "skill": "Avoid too fast correction",
+  "exams": [],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)",
+    "url": "https://endoinfo.ru/upload/iblock/f46/vim4elq45pp3r07l8ooep550qiknatul/ALG_CD_20250503_250513_073615.pdf",
+    "region": "RU",
+    "version": "12-й выпуск (2025)",
+    "section": "8.1 Инсулинотерапия",
+    "evidence": "оптимально 3 ммоль/л/ч и не более 4 ммоль/л/ч"
+   }
+  ],
+  "en": {
+   "stem": "Why is the fall in plasma glucose during ketoacidosis treatment limited to about 4 mmol/L per hour?",
+   "options": [
+    "Faster falls cause hyperkalaemia",
+    "Faster falls risk an osmotic shift and cerebral oedema",
+    "Faster falls cause hypernatraemic renal stones",
+    "Faster falls stop ketone clearance permanently"
+   ],
+   "explanation": "A rapid fall creates an osmotic gradient between compartments, with a risk of cerebral oedema. Based on medical recommendations: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  },
+  "ru": {
+   "stem": "Почему при лечении кетоацидоза глюкозу не снижают быстрее, чем примерно на 4 ммоль/л в час?",
+   "options": [
+    "Из-за риска гиперкалиемии",
+    "Из-за риска осмотического градиента и отека мозга",
+    "Из-за риска камней в почках",
+    "Потому что кетоны тогда перестают выводиться навсегда"
+   ],
+   "explanation": "Быстрое снижение создает обратный осмотический градиент и угрожает отеком мозга. По клиническим рекомендациям: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  }
+ },
+ {
+  "concept": "dka-bicarbonate-threshold",
+  "subject": "endocrinology",
+  "topic": "diabetic-ketoacidosis",
+  "difficulty": 3,
+  "skill": "Limit bicarbonate use",
+  "exams": [],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)",
+    "url": "https://endoinfo.ru/upload/iblock/f46/vim4elq45pp3r07l8ooep550qiknatul/ALG_CD_20250503_250513_073615.pdf",
+    "region": "RU",
+    "version": "12-й выпуск (2025)",
+    "section": "8.1 Коррекция ацидоза",
+    "evidence": "показания к введению бикарбоната натрия: рН артериальной крови ≤ 7,0"
+   }
+  ],
+  "en": {
+   "stem": "At which arterial pH may sodium bicarbonate be considered in diabetic ketoacidosis?",
+   "options": [
+    "7.0 or lower",
+    "Any pH with ketonuria",
+    "7.2 or lower",
+    "7.3 or lower"
+   ],
+   "explanation": "Bicarbonate is reserved for arterial pH 7.0 or lower, and never without blood gas measurement. Based on medical recommendations: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  },
+  "ru": {
+   "stem": "При каком артериальном рН при кетоацидозе допускают введение бикарбоната натрия?",
+   "options": [
+    "7,0 и ниже",
+    "При любом рН с кетонурией",
+    "7,2 и ниже",
+    "7,3 и ниже"
+   ],
+   "explanation": "Бикарбонат вводят только при рН 7,0 и ниже и никогда без определения рН. По клиническим рекомендациям: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  }
+ },
+ {
+  "concept": "dka-severity-ph",
+  "subject": "endocrinology",
+  "topic": "diabetic-ketoacidosis",
+  "difficulty": 2,
+  "skill": "Grade ketoacidosis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)",
+    "url": "https://endoinfo.ru/upload/iblock/f46/vim4elq45pp3r07l8ooep550qiknatul/ALG_CD_20250503_250513_073615.pdf",
+    "region": "RU",
+    "version": "12-й выпуск (2025)",
+    "section": "8.1 Классификация ДКА по степени тяжести",
+    "evidence": "7.25 - 7.3 7.0 - 7.24 < 7.0"
+   }
+  ],
+  "en": {
+   "stem": "A patient with diabetic ketoacidosis has an arterial pH of 7.12. How severe is it by pH?",
+   "options": [
+    "Mild",
+    "Resolved",
+    "Severe",
+    "Moderate"
+   ],
+   "explanation": "pH 7.0-7.24 is moderate; below 7.0 is severe. Based on medical recommendations: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  },
+  "ru": {
+   "stem": "У пациента с кетоацидозом артериальный рН 7,12. Какова степень тяжести по рН?",
+   "options": [
+    "Легкая",
+    "Кетоацидоз разрешен",
+    "Тяжелая",
+    "Умеренная"
+   ],
+   "explanation": "рН 7,0-7,24 соответствует умеренной степени; ниже 7,0 тяжелой. По клиническим рекомендациям: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  }
+ },
+ {
+  "concept": "dm-initial-dual-therapy",
+  "subject": "endocrinology",
+  "topic": "diabetes-mellitus",
+  "difficulty": 3,
+  "skill": "Choose initial intensity",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)",
+    "url": "https://endoinfo.ru/upload/iblock/f46/vim4elq45pp3r07l8ooep550qiknatul/ALG_CD_20250503_250513_073615.pdf",
+    "region": "RU",
+    "version": "12-й выпуск (2025)",
+    "section": "6.1 Начало терапии СД 2 типа",
+    "evidence": "уровень на 1.0-2.5%, то следует рассмотреть в качестве стартовой терапии комбинацию"
+   }
+  ],
+  "en": {
+   "stem": "A newly diagnosed patient with type 2 diabetes has an HbA1c of 8.8% and an individual target of 7.0%, without metabolic decompensation. Which starting strategy fits Russian diabetes standards?",
+   "options": [
+    "One drug and no review for a year",
+    "Immediate insulin as the only option",
+    "Two glucose-lowering drugs together",
+    "Diet alone for one year"
+   ],
+   "explanation": "When HbA1c is 1.0-2.5% above target, dual initial therapy should be considered. Based on medical recommendations: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  },
+  "ru": {
+   "stem": "У пациента с впервые выявленным СД 2 типа HbA1c 8,8%, индивидуальная цель 7,0%, декомпенсации нет. Какой старт соответствует Алгоритмам РАЭ?",
+   "options": [
+    "Один препарат без контроля в течение года",
+    "Только немедленный инсулин",
+    "Комбинация двух сахароснижающих препаратов",
+    "Только диета в течение года"
+   ],
+   "explanation": "Если HbA1c выше цели на 1,0-2,5%, рассматривают стартовую комбинацию двух препаратов. По клиническим рекомендациям: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  }
+ }
+]

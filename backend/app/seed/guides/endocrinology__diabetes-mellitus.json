@@ -13,6 +13,12 @@
    "url": "https://www.medicines.org.uk/emc/product/987/smpc",
    "region": "UK",
    "version": "emc SmPC"
+  },
+  "g": {
+   "title": "РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)",
+   "url": "https://endoinfo.ru/upload/iblock/f46/vim4elq45pp3r07l8ooep550qiknatul/ALG_CD_20250503_250513_073615.pdf",
+   "region": "RU",
+   "version": "12-й выпуск (2025)"
   }
  },
  "evidence": [
@@ -75,6 +81,18 @@
   {
    "source": "m",
    "quote": "<30 - Metformin is contraindicated"
+  },
+  {
+   "source": "g",
+   "quote": "превышает индивидуальный целевой уровень менее чем на 1.0 %, то лечение"
+  },
+  {
+   "source": "g",
+   "quote": "уровень на 1.0-2.5%, то следует рассмотреть в качестве стартовой терапии комбинацию"
+  },
+  {
+   "source": "g",
+   "quote": "уровень более чем на 2.5%, то данная ситуация часто характеризуется наличием"
   }
  ],
  "en": {
@@ -110,7 +128,8 @@
    "HbA1c target below 7.0% for most; individualise by age, life expectancy, cardiovascular disease and hypoglycaemia risk.",
    "Metformin is first choice: 500 mg or 850 mg 2-3 times daily with meals, adjust after 10-15 days, maximum 3 g a day in 3 doses. Contraindicated if eGFR below 30.",
    "Established cardiovascular disease, heart failure or kidney disease: use an SGLT2 inhibitor or GLP-1 agonist with proven benefit, whatever the HbA1c.",
-   "Add or combine drugs when the target is not met; insulin when needed.",
+   "Starting therapy (current Russian diabetes standards): HbA1c less than 1.0% above target, one drug; 1.0-2.5% above, two drugs; more than 2.5% above, usually insulin or a multi-drug combination.",
+   "Intensify when the target is not met.",
    "Check HbA1c every 3 months; treat pressure and lipids."
   ]
  },
@@ -147,7 +166,8 @@
    "Целевой HbA1c для большинства ниже 7,0%; индивидуально с учетом возраста, продолжительности жизни, сердечно-сосудистых болезней и риска гипогликемии.",
    "Метформин первый выбор: 500 или 850 мг 2-3 раза в сутки во время еды, коррекция через 10-15 дней, максимум 3 г в сутки в 3 приема. При СКФ ниже 30 противопоказан.",
    "При сердечно-сосудистых заболеваниях, сердечной недостаточности или болезни почек: иНГЛТ-2 или арГПП-1 с доказанной пользой независимо от HbA1c.",
-   "При недостижении цели добавить препараты; при необходимости инсулин.",
+   "Старт (действующие алгоритмы РАЭ): HbA1c выше цели менее чем на 1,0% - один препарат; на 1,0-2,5% - два препарата; более чем на 2,5% - обычно инсулин или комбинация нескольких препаратов.",
+   "При недостижении цели усиливать терапию.",
    "HbA1c каждые 3 месяца; лечить давление и липиды."
   ]
  }

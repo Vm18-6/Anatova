@@ -1,0 +1,303 @@
+[
+ {
+  "title": "Collapse minutes after an injection",
+  "specialty": "Emergency medicine",
+  "subject": "emergency-medicine",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 34,
+    "sex": "female",
+    "occupation": "Shop assistant"
+   },
+   "presentation": {
+    "text": "A 34-year-old woman feels faint and breathless five minutes after an antibiotic injection in a treatment room.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "What was just given?",
+      "answer": "An injection of ceftriaxone a few minutes ago.",
+      "key": true,
+      "keywords": [
+       "given",
+       "injection",
+       "drug",
+       "antibiotic"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "What do you feel now?",
+      "answer": "Itching all over, my throat is tight and I feel I will pass out.",
+      "key": true,
+      "keywords": [
+       "feel",
+       "symptom",
+       "throat",
+       "itch"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Any allergies before?",
+      "answer": "I had a rash with penicillin as a child.",
+      "key": true,
+      "keywords": [
+       "allerg",
+       "before",
+       "penicillin"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Asthma or heart disease?",
+      "answer": "Mild asthma.",
+      "key": false,
+      "keywords": [
+       "asthma",
+       "heart",
+       "medical"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Blood pressure 70/40 mmHg, heart rate 130/min, respiratory rate 28/min, SpO2 90%.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Skin and airway",
+      "finding": "Widespread urticaria, lip swelling, hoarse voice.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Chest",
+      "finding": "Diffuse wheeze.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Consciousness",
+      "finding": "Drowsy.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Continuous monitoring of pressure, ECG and saturation",
+      "result": "Hypotension and tachycardia persist until treatment.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Serum tryptase (15 minutes to 3 hours)",
+      "result": "Sample taken; result later. Treatment does not wait.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Skin allergy testing now",
+      "result": "Contraindicated during the acute reaction.",
+      "appropriate": false,
+      "key": false
+     },
+     {
+      "id": "i4",
+      "label": "Chest CT",
+      "result": "Not indicated.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Anaphylactic shock",
+      "synonyms": [
+       "anaphylaxis",
+       "anaphylactic shock"
+      ],
+      "required": true,
+      "why": "Acute onset after a drug with skin, airway and circulatory involvement."
+     },
+     {
+      "name": "Vasovagal faint",
+      "synonyms": [
+       "vasovagal",
+       "faint",
+       "syncope"
+      ],
+      "required": false,
+      "why": "Has bradycardia and no urticaria or wheeze."
+     },
+     {
+      "name": "Acute asthma",
+      "synonyms": [
+       "asthma"
+      ],
+      "required": false,
+      "why": "Does not explain hypotension and urticaria."
+     },
+     {
+      "name": "Septic or cardiogenic shock",
+      "synonyms": [
+       "septic shock",
+       "cardiogenic"
+      ],
+      "required": false,
+      "why": "Other causes of shock."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "anaphylactic shock",
+     "anaphylaxis",
+     "anaphylactic shock grade 2",
+     "grade 2 anaphylactic shock"
+    ],
+    "partial": [
+     "allergic reaction",
+     "shock"
+    ],
+    "display": "Anaphylactic shock, grade 2, due to ceftriaxone injection",
+    "explanation": "Sudden skin, airway and circulatory failure after a drug."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Stop the drug and call for resuscitation help",
+      "keywords": [
+       [
+        "stop",
+        "call",
+        "help"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m2",
+      "text": "Intramuscular adrenaline 0.5 mg into the outer thigh at once, repeat after 5 minutes if no response",
+      "keywords": [
+       [
+        "adrenaline",
+        "epinephrine"
+       ]
+      ],
+      "points": 4,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Lay her flat with legs raised (sit up only if choking)",
+      "keywords": [
+       [
+        "flat",
+        "supine",
+        "legs"
+       ]
+      ],
+      "points": 1,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Oxygen and rapid intravenous 0.9% sodium chloride",
+      "keywords": [
+       [
+        "oxygen",
+        "saline",
+        "fluid",
+        "sodium chloride"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m5",
+      "text": "After stabilisation: corticosteroid and antihistamine, salbutamol for wheeze",
+      "keywords": [
+       [
+        "steroid",
+        "methylprednisolone",
+        "hydrocortisone",
+        "antihistamine",
+        "salbutamol"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m6",
+      "text": "Admit for at least 12-24 hours, record the allergy and refer to an allergist",
+      "keywords": [
+       [
+        "admit",
+        "observe",
+        "allerg",
+        "record"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "She recovers after a second dose of adrenaline and fluids, is observed for a day and is given written advice about the drug.",
+    "key_points": [
+     "Adrenaline first; antihistamines and steroids never replace it.",
+     "Never sit or stand a shocked patient up.",
+     "Record the trigger clearly."
+    ]
+   },
+   "teaching_points": [
+    "Adrenaline first; antihistamines and steroids never replace it.",
+    "Never sit or stand a shocked patient up.",
+    "Record the trigger clearly.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on anaphylactic shock, 2025. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Which organs are involved and how fast did it start?"
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ }
+]

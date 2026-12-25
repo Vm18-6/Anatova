@@ -1,0 +1,160 @@
+{
+ "subject": "endocrinology",
+ "topic": "diabetic-ketoacidosis",
+ "sources": {
+  "g": {
+   "title": "РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)",
+   "url": "https://endoinfo.ru/upload/iblock/f46/vim4elq45pp3r07l8ooep550qiknatul/ALG_CD_20250503_250513_073615.pdf",
+   "region": "RU",
+   "version": "12-й выпуск (2025)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "g",
+   "quote": "требующая экстренной госпитализации острая декомпенсация СД"
+  },
+  {
+   "source": "g",
+   "quote": "гипергликемией (уровень глюкозы плазмы > 11,1 ммоль/л"
+  },
+  {
+   "source": "g",
+   "quote": "рН < 7,3 или уровень бикарбоната < 18 ммоль/л"
+  },
+  {
+   "source": "g",
+   "quote": "абсолютная или выраженная относительная инсулиновая недостаточность"
+  },
+  {
+   "source": "g",
+   "quote": "7.25 - 7.3 7.0 - 7.24 < 7.0"
+  },
+  {
+   "source": "g",
+   "quote": "15 – 18 10 – < 15 < 10"
+  },
+  {
+   "source": "g",
+   "quote": "0,9 % раствор NaCl в/в капельно со скоростью 1 л/ч"
+  },
+  {
+   "source": "g",
+   "quote": "1-1.5 л, или 15 – 20 мл/кг массы тела"
+  },
+  {
+   "source": "g",
+   "quote": "0,1 - 0,15 ЕД/кг реальной массы тела в/в"
+  },
+  {
+   "source": "g",
+   "quote": "В последующие часы: ИКД (ИУКД, ИСБД) по 0,1 ЕД/кг/ч"
+  },
+  {
+   "source": "g",
+   "quote": "оптимально 3 ммоль/л/ч и не более 4 ммоль/л/ч"
+  },
+  {
+   "source": "g",
+   "quote": "При уровне ГП ≤ 13 ммоль/л: 5–10 % раствор глюкозы"
+  },
+  {
+   "source": "g",
+   "quote": "При уровне К+ < 3,3 ммоль/л вначале проводят коррекцию уровня К+"
+  },
+  {
+   "source": "g",
+   "quote": "3 – 3,9 2 г в час 4 – 4,9 1,5 г в час 5 – 5,5 1 г в час > 5,5 Препараты калия не вводить"
+  },
+  {
+   "source": "g",
+   "quote": "показания к введению бикарбоната натрия: рН артериальной крови ≤ 7,0"
+  },
+  {
+   "source": "g",
+   "quote": "Критерии разрешения ДКА: уровень ГП < 11 ммоль/л"
+  },
+  {
+   "source": "g",
+   "quote": "бикарбонат ≥ 18 ммоль/л, венозный рН ≥ 7,3, анионная разница ≤ 12"
+  }
+ ],
+ "en": {
+  "title": "Diabetic ketoacidosis",
+  "definition": [
+   "An emergency acute decompensation of diabetes: hyperglycaemia (plasma glucose above 11.1 mmol/L, or any level if diabetes is known), ketosis and metabolic acidosis (pH below 7.3 or bicarbonate below 18 mmol/L).",
+   "Glucose can be near normal, for example on SGLT2 inhibitors (euglycaemic ketoacidosis)."
+  ],
+  "classification": [
+   "Mild: arterial pH 7.25-7.3, bicarbonate 15-18.",
+   "Moderate: pH 7.0-7.24, bicarbonate 10 to under 15.",
+   "Severe: pH below 7.0, bicarbonate below 10, often stupor or coma."
+  ],
+  "causes": [
+   "Infection and other acute illness, surgery, trauma.",
+   "Missed or stopped insulin, injection or device faults.",
+   "New diabetes, especially type 1; steroids, some antipsychotics, SGLT2 inhibitors; pregnancy."
+  ],
+  "mechanism": [
+   "Absolute or marked relative lack of insulin: liver makes glucose and ketones, fat breaks down.",
+   "Osmotic diuresis causes dehydration and loss of electrolytes; ketones cause acidosis."
+  ],
+  "diagnosis": [
+   "Glucose, ketones, venous or arterial gases, electrolytes (potassium first), creatinine, ECG.",
+   "Look for the trigger. Abdominal pain can mimic an acute abdomen."
+  ],
+  "writing": [
+   "State diabetes type, then ketoacidosis with its severity, the trigger and complications.",
+   "Example: Type 1 diabetes mellitus. Diabetic ketoacidosis, severe, triggered by pneumonia."
+  ],
+  "treatment": [
+   "0.9% sodium chloride 1-1.5 L (15-20 ml/kg) in the first hour, then adjusted to volume status.",
+   "Potassium below 3.3 mmol/L: correct potassium before insulin.",
+   "Insulin: 0.1-0.15 units/kg intravenous bolus, then 0.1 units/kg/hour.",
+   "Aim for glucose to fall about 3 and no more than 4 mmol/L per hour.",
+   "Glucose 13 mmol/L or lower: add 5-10% glucose and continue insulin.",
+   "Potassium chloride per hour by level: 3-3.9: 2 g; 4-4.9: 1.5 g; 5-5.5: 1 g; above 5.5: none.",
+   "Bicarbonate only if arterial pH is 7.0 or lower.",
+   "Resolved: glucose below 11 mmol/L plus 2 of: bicarbonate 18 or higher, venous pH 7.3 or higher, anion gap 12 or lower."
+  ]
+ },
+ "ru": {
+  "title": "Диабетический кетоацидоз",
+  "definition": [
+   "Требующая экстренной госпитализации острая декомпенсация диабета: гипергликемия (глюкоза плазмы выше 11,1 ммоль/л или любая при известном диабете), кетоз и метаболический ацидоз (рН ниже 7,3 или бикарбонат ниже 18 ммоль/л).",
+   "Гликемия может быть почти нормальной, например на иНГЛТ-2 (эугликемический кетоацидоз)."
+  ],
+  "classification": [
+   "Легкая: артериальный рН 7,25-7,3, бикарбонат 15-18.",
+   "Умеренная: рН 7,0-7,24, бикарбонат 10 - менее 15.",
+   "Тяжелая: рН ниже 7,0, бикарбонат ниже 10, часто сопор или кома."
+  ],
+  "causes": [
+   "Инфекции и другие острые заболевания, операции, травмы.",
+   "Пропуск или отмена инсулина, ошибки техники, неисправность устройств.",
+   "Манифестация диабета, особенно 1 типа; стероиды, некоторые антипсихотики, иНГЛТ-2; беременность."
+  ],
+  "mechanism": [
+   "Абсолютная или выраженная относительная нехватка инсулина: печень вырабатывает глюкозу и кетоны, распадается жир.",
+   "Осмотический диурез вызывает дегидратацию и потерю электролитов; кетоны вызывают ацидоз."
+  ],
+  "diagnosis": [
+   "Глюкоза, кетоны, газы крови, электролиты (в первую очередь калий), креатинин, ЭКГ.",
+   "Найти провоцирующий фактор. Боль в животе может имитировать «острый живот»."
+  ],
+  "writing": [
+   "Тип диабета, затем кетоацидоз со степенью тяжести, провоцирующий фактор и осложнения.",
+   "Пример: Сахарный диабет 1 типа. Диабетический кетоацидоз тяжелой степени на фоне пневмонии."
+  ],
+  "treatment": [
+   "0,9% NaCl 1-1,5 л (15-20 мл/кг) в первый час, далее по волемическому статусу.",
+   "Калий ниже 3,3 ммоль/л: сначала коррекция калия, потом инсулин.",
+   "Инсулин: 0,1-0,15 ЕД/кг в/в болюсно, затем 0,1 ЕД/кг/ч.",
+   "Снижать гликемию оптимально на 3 и не более 4 ммоль/л в час.",
+   "При глюкозе 13 ммоль/л и ниже: добавить 5-10% глюкозу, инсулин продолжать.",
+   "KCl в час по уровню калия: 3-3,9: 2 г; 4-4,9: 1,5 г; 5-5,5: 1 г; выше 5,5: не вводить.",
+   "Бикарбонат только при артериальном рН 7,0 и ниже.",
+   "Разрешение: глюкоза ниже 11 ммоль/л и 2 из 3: бикарбонат 18 и выше, венозный рН 7,3 и выше, анионная разница 12 и ниже."
+  ]
+ }
+}
