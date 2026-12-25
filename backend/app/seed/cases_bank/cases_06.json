@@ -1,0 +1,1200 @@
+[
+ {
+  "title": "A cough that will not go",
+  "specialty": "Infectious diseases",
+  "subject": "infectious-diseases",
+  "difficulty": 2,
+  "data": {
+   "patient": {
+    "age": 34,
+    "sex": "male",
+    "occupation": "Construction worker"
+   },
+   "presentation": {
+    "text": "A 34-year-old man has coughed for six weeks and has lost weight.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "What is the cough like?",
+      "answer": "Productive; yesterday there was a streak of blood.",
+      "key": true,
+      "keywords": [
+       "cough",
+       "sputum",
+       "blood"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Fever, sweats, weight?",
+      "answer": "Evening fever, drenching night sweats, 6 kg lost.",
+      "key": true,
+      "keywords": [
+       "fever",
+       "sweat",
+       "weight"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Contact with tuberculosis?",
+      "answer": "A man in our shared housing was treated for it.",
+      "key": true,
+      "keywords": [
+       "contact",
+       "tubercul",
+       "living",
+       "house"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "HIV test and immune problems?",
+      "answer": "Never tested.",
+      "key": true,
+      "keywords": [
+       "hiv",
+       "immune",
+       "test"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Smoking or alcohol?",
+      "answer": "Ten cigarettes a day, beer at weekends.",
+      "key": false,
+      "keywords": [
+       "smok",
+       "alcohol",
+       "drink"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Temperature 37.8 C, pulse 96/min, respiratory rate 18, SpO2 96%.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Chest",
+      "finding": "Crackles over the right upper zone.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Lymph nodes",
+      "finding": "Not enlarged.",
+      "key": false
+     },
+     {
+      "id": "e4",
+      "label": "Body mass index",
+      "finding": "18.4.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Chest radiograph in two views",
+      "result": "Infiltrate with a cavity in the right upper lobe.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Sputum molecular test, microscopy and culture on 2-3 days",
+      "result": "M. tuberculosis DNA detected, rifampicin resistance not detected; smear positive.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "HIV test",
+      "result": "Negative.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Liver tests, creatinine and visual check before treatment",
+      "result": "Normal.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i5",
+      "label": "Tumour markers",
+      "result": "Not helpful.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Infiltrative pulmonary tuberculosis",
+      "synonyms": [
+       "tubercul",
+       "tb"
+      ],
+      "required": true,
+      "why": "Weeks of cough, sweats, weight loss, contact and an upper-lobe cavity."
+     },
+     {
+      "name": "Community-acquired pneumonia",
+      "synonyms": [
+       "pneumonia"
+      ],
+      "required": true,
+      "why": "Would usually be more acute."
+     },
+     {
+      "name": "Lung cancer",
+      "synonyms": [
+       "cancer",
+       "carcinoma",
+       "tumour"
+      ],
+      "required": false,
+      "why": "Young, with a clear contact."
+     },
+     {
+      "name": "Pulmonary infarction",
+      "synonyms": [
+       "embol",
+       "infarct"
+      ],
+      "required": false,
+      "why": "No acute pleuritic onset."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "infiltrative tuberculosis of the right upper lobe",
+     "pulmonary tuberculosis",
+     "active tuberculosis"
+    ],
+    "partial": [
+     "tubercul"
+    ],
+    "display": "Infiltrative tuberculosis of the right upper lobe, breakdown phase, bacillary excretion positive, rifampicin susceptible",
+    "explanation": "Molecular test positive with a cavitating upper-lobe infiltrate."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Airborne isolation and referral to the TB service; notify",
+      "keywords": [
+       [
+        "isolat",
+        "mask",
+        "refer",
+        "notif"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Intensive phase: isoniazid, rifampicin, pyrazinamide, ethambutol for at least 2 months",
+      "keywords": [
+       [
+        "isoniazid",
+        "rifampicin",
+        "pyrazinamide",
+        "ethambutol",
+        "4 drugs",
+        "hrze"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Continuation phase of at least 4 months",
+      "keywords": [
+       [
+        "continuation",
+        "4 months",
+        "6 months"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Pyridoxine if at risk of neuropathy; monitor liver tests and vision",
+      "keywords": [
+       [
+        "pyridoxine",
+        "liver",
+        "vision",
+        "monitor"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Trace and test contacts",
+      "keywords": [
+       [
+        "contact"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     }
+    ]
+   },
+   "followup": {
+    "text": "Sputum becomes negative during the intensive phase and he completes six months of treatment.",
+    "key_points": [
+     "Isolate on suspicion.",
+     "Never treat with a single drug.",
+     "Test every patient for HIV."
+    ]
+   },
+   "teaching_points": [
+    "Isolate on suspicion.",
+    "Never treat with a single drug.",
+    "Test every patient for HIV.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on tuberculosis in adults, 2025, and WHO drug doses. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Ask who he lives with."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "Bloody diarrhoea ten times a day",
+  "specialty": "Gastroenterology",
+  "subject": "gastroenterology",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 27,
+    "sex": "female",
+    "occupation": "Student"
+   },
+   "presentation": {
+    "text": "A 27-year-old woman with known colitis has bloody stools ten times a day and feels exhausted.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "How many stools, with blood?",
+      "answer": "About ten a day for four days, mostly blood and mucus.",
+      "key": true,
+      "keywords": [
+       "stool",
+       "how many",
+       "blood"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Fever, pain, fainting?",
+      "answer": "Fever last night and cramping pain.",
+      "key": true,
+      "keywords": [
+       "fever",
+       "pain",
+       "faint"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Current treatment?",
+      "answer": "I stopped mesalazine three months ago.",
+      "key": true,
+      "keywords": [
+       "treatment",
+       "medicine",
+       "mesalazine",
+       "drug"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Recent antibiotics or travel?",
+      "answer": "Amoxicillin a month ago for a sore throat.",
+      "key": true,
+      "keywords": [
+       "antibiotic",
+       "travel"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Joint, eye or skin problems?",
+      "answer": "My knee aches.",
+      "key": false,
+      "keywords": [
+       "joint",
+       "eye",
+       "skin"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Temperature 38.1 C, pulse 112/min, blood pressure 104/66.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Abdomen",
+      "finding": "Tender left side, not rigid.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Mucosa",
+      "finding": "Pale and dry.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Knee",
+      "finding": "Mild effusion.",
+      "key": false
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Blood count, CRP, albumin, electrolytes",
+      "result": "Haemoglobin 96 g/L, CRP 68 mg/L, albumin 29 g/L, potassium 3.2.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Stool culture and C. difficile test",
+      "result": "Negative.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Abdominal radiograph",
+      "result": "Colon not dilated.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Limited sigmoidoscopy with biopsy, without full preparation",
+      "result": "Continuous friable ulcerated mucosa.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i5",
+      "label": "Full colonoscopy after bowel preparation today",
+      "result": "Risky in an acute severe attack.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Acute severe ulcerative colitis",
+      "synonyms": [
+       "ulcerative colitis",
+       "colitis"
+      ],
+      "required": true,
+      "why": "Frequent bloody stools with fever and tachycardia."
+     },
+     {
+      "name": "Clostridioides difficile infection",
+      "synonyms": [
+       "difficile",
+       "c. diff"
+      ],
+      "required": true,
+      "why": "Must be excluded after antibiotics."
+     },
+     {
+      "name": "Infective dysentery",
+      "synonyms": [
+       "infect",
+       "dysentery",
+       "shigell"
+      ],
+      "required": false,
+      "why": "Cultures negative."
+     },
+     {
+      "name": "Crohn disease",
+      "synonyms": [
+       "crohn"
+      ],
+      "required": false,
+      "why": "Disease is continuous from the rectum."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "acute severe attack of ulcerative colitis",
+     "severe ulcerative colitis flare",
+     "ulcerative colitis"
+    ],
+    "partial": [
+     "colitis"
+    ],
+    "display": "Ulcerative colitis, acute severe attack after stopping maintenance therapy",
+    "explanation": "Truelove-Witts features of severity and continuous inflammation; infection excluded."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Admit, with surgical colleagues informed",
+      "keywords": [
+       [
+        "admit",
+        "hospital",
+        "surg"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Intravenous glucocorticoid equivalent to prednisolone 2 mg/kg daily",
+      "keywords": [
+       [
+        "steroid",
+        "prednis",
+        "glucocortic",
+        "methylpred"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Correct fluids and potassium; give thromboprophylaxis",
+      "keywords": [
+       [
+        "fluid",
+        "potassium",
+        "heparin",
+        "thrombo"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "If no response, biological rescue therapy or colectomy",
+      "keywords": [
+       [
+        "infliximab",
+        "biolog",
+        "colectomy",
+        "ciclosporin"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Plan maintenance therapy and adherence",
+      "keywords": [
+       [
+        "maintenance",
+        "azathioprine",
+        "mesalazine",
+        "adheren"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "She improves on intravenous steroids and leaves with a maintenance plan.",
+    "key_points": [
+     "Exclude infection, do not delay steroids.",
+     "Judge the response early.",
+     "Stopping maintenance invites relapse."
+    ]
+   },
+   "teaching_points": [
+    "Exclude infection, do not delay steroids.",
+    "Judge the response early.",
+    "Stopping maintenance invites relapse.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on ulcerative colitis. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Count the stools and check the pulse."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "Fainting on the stairs",
+  "specialty": "Cardiology",
+  "subject": "cardiology",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 78,
+    "sex": "male",
+    "occupation": "Retired teacher"
+   },
+   "presentation": {
+    "text": "A 78-year-old man fainted while climbing stairs. For months he has been stopping for breath.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "What were you doing when you fainted?",
+      "answer": "Climbing to the third floor.",
+      "key": true,
+      "keywords": [
+       "doing",
+       "faint",
+       "exert"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Chest pain or breathlessness?",
+      "answer": "Tightness on exertion and more breathless each month.",
+      "key": true,
+      "keywords": [
+       "chest",
+       "pain",
+       "breath"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Palpitations, biting the tongue, confusion?",
+      "answer": "None; I woke within seconds.",
+      "key": true,
+      "keywords": [
+       "palpit",
+       "tongue",
+       "confus",
+       "seizure"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Heart history?",
+      "answer": "A doctor once mentioned a murmur.",
+      "key": true,
+      "keywords": [
+       "history",
+       "murmur",
+       "heart"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Medicines?",
+      "answer": "Amlodipine.",
+      "key": false,
+      "keywords": [
+       "medicine",
+       "drug"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Pulse 76/min regular, blood pressure 118/92, no postural drop.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Heart sounds",
+      "finding": "Harsh ejection systolic murmur at the right upper sternal border radiating to the neck; soft second sound.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Carotid pulse",
+      "finding": "Small and slow-rising.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Lungs and legs",
+      "finding": "Basal crackles, mild ankle oedema.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Echocardiography",
+      "result": "Calcified aortic valve, peak velocity 4.6 m/s, mean gradient 52 mmHg, area 0.7 cm2, LVEF 55%.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "12-lead ECG",
+      "result": "Left ventricular hypertrophy.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "NT-proBNP",
+      "result": "Raised.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Coronary assessment before intervention",
+      "result": "No significant stenosis.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i5",
+      "label": "Exercise stress test now",
+      "result": "Contraindicated with symptoms.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Severe symptomatic aortic stenosis",
+      "synonyms": [
+       "aortic stenosis",
+       "stenosis"
+      ],
+      "required": true,
+      "why": "Syncope, angina and breathlessness with a typical murmur."
+     },
+     {
+      "name": "Arrhythmic syncope",
+      "synonyms": [
+       "arrhythm",
+       "block"
+      ],
+      "required": false,
+      "why": "Must still be excluded with monitoring."
+     },
+     {
+      "name": "Hypertrophic cardiomyopathy",
+      "synonyms": [
+       "hypertrophic",
+       "hcm"
+      ],
+      "required": false,
+      "why": "Echocardiography separates it."
+     },
+     {
+      "name": "Orthostatic hypotension",
+      "synonyms": [
+       "orthostat",
+       "postural"
+      ],
+      "required": false,
+      "why": "No postural drop."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "severe symptomatic aortic stenosis",
+     "severe aortic stenosis",
+     "aortic stenosis"
+    ],
+    "partial": [
+     "aortic"
+    ],
+    "display": "Severe symptomatic degenerative (calcific) aortic stenosis with preserved ejection fraction",
+    "explanation": "High velocity and gradient, small valve area and all three classic symptoms."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Refer to the heart team for valve replacement (surgical or transcatheter)",
+      "keywords": [
+       [
+        "replacement",
+        "tavi",
+        "tavr",
+        "surg",
+        "heart team"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Do not rely on medicines alone; drugs do not remove the obstruction",
+      "keywords": [
+       [
+        "not medic",
+        "definitive",
+        "medical therapy alone"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     },
+     {
+      "id": "m3",
+      "text": "Use diuretics and vasodilators cautiously",
+      "keywords": [
+       [
+        "cautious",
+        "diuretic",
+        "careful"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m4",
+      "text": "Avoid strenuous exertion until treated",
+      "keywords": [
+       [
+        "exertion",
+        "exercise",
+        "avoid"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "He has transcatheter valve implantation and climbs the stairs without stopping.",
+    "key_points": [
+     "Symptoms change the prognosis.",
+     "The murmur of the elderly deserves an echo.",
+     "Only valve replacement treats it."
+    ]
+   },
+   "teaching_points": [
+    "Symptoms change the prognosis.",
+    "The murmur of the elderly deserves an echo.",
+    "Only valve replacement treats it.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on aortic stenosis, 2025. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Listen over the neck."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "Always tired and chewing ice",
+  "specialty": "Haematology",
+  "subject": "hematology",
+  "difficulty": 2,
+  "data": {
+   "patient": {
+    "age": 38,
+    "sex": "female",
+    "occupation": "Accountant"
+   },
+   "presentation": {
+    "text": "A 38-year-old woman has been tired for months, is short of breath on stairs and has started chewing ice.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "Are your periods heavy?",
+      "answer": "Yes, eight days with clots for the last year.",
+      "key": true,
+      "keywords": [
+       "period",
+       "menstru",
+       "heavy"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Black stools, stomach pain, painkillers?",
+      "answer": "No black stools; ibuprofen during periods.",
+      "key": true,
+      "keywords": [
+       "stool",
+       "stomach",
+       "ibuprofen",
+       "painkiller",
+       "nsaid"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Diet?",
+      "answer": "I rarely eat meat.",
+      "key": true,
+      "keywords": [
+       "diet",
+       "eat",
+       "meat"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Pregnancies and bowel symptoms?",
+      "answer": "Two children; bowels are normal.",
+      "key": true,
+      "keywords": [
+       "pregnan",
+       "bowel",
+       "children"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Hair and nails?",
+      "answer": "Hair falls out and nails split.",
+      "key": false,
+      "keywords": [
+       "hair",
+       "nail"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "General",
+      "finding": "Pale, angular cheilitis, brittle flat nails.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Vital signs",
+      "finding": "Pulse 92/min, blood pressure 112/70.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Heart",
+      "finding": "Soft flow murmur.",
+      "key": false
+     },
+     {
+      "id": "e4",
+      "label": "Abdomen",
+      "finding": "Soft, non-tender.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Full blood count",
+      "result": "Haemoglobin 88 g/L, MCV 70 fL, MCH 22 pg, platelets 430.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Ferritin and transferrin saturation",
+      "result": "Ferritin 5 micrograms/L, saturation 7%.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Gynaecological assessment with pelvic ultrasound",
+      "result": "Submucosal fibroid.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Coeliac serology",
+      "result": "Negative.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i5",
+      "label": "Bone marrow biopsy",
+      "result": "Not needed.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Iron deficiency anaemia",
+      "synonyms": [
+       "iron",
+       "deficien",
+       "ida"
+      ],
+      "required": true,
+      "why": "Microcytosis, very low ferritin and heavy periods."
+     },
+     {
+      "name": "Thalassaemia trait",
+      "synonyms": [
+       "thalass"
+      ],
+      "required": false,
+      "why": "Ferritin would not be low."
+     },
+     {
+      "name": "Anaemia of chronic disease",
+      "synonyms": [
+       "chronic disease",
+       "inflammat"
+      ],
+      "required": false,
+      "why": "Ferritin would be normal or high."
+     },
+     {
+      "name": "B12 or folate deficiency",
+      "synonyms": [
+       "b12",
+       "folate",
+       "megalobl"
+      ],
+      "required": false,
+      "why": "Cells would be large."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "iron deficiency anaemia due to heavy menstrual bleeding",
+     "iron deficiency anaemia",
+     "iron deficiency anemia"
+    ],
+    "partial": [
+     "iron"
+    ],
+    "display": "Iron deficiency anaemia of moderate severity from chronic blood loss (fibroid with heavy menstrual bleeding)",
+    "explanation": "Low MCV and ferritin with a clear source of loss."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Oral iron preparation at a full treatment dose",
+      "keywords": [
+       [
+        "oral iron",
+        "ferrous",
+        "iron tablet",
+        "iron supplement"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Treat the source: gynaecology for the fibroid and bleeding",
+      "keywords": [
+       [
+        "gynaec",
+        "fibroid",
+        "bleeding",
+        "source",
+        "cause"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Recheck haemoglobin after about four weeks",
+      "keywords": [
+       [
+        "recheck",
+        "repeat",
+        "follow",
+        "haemoglobin"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m4",
+      "text": "Continue iron after haemoglobin normalises to refill stores",
+      "keywords": [
+       [
+        "continue",
+        "ferritin",
+        "stores",
+        "months"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m5",
+      "text": "Transfusion is not needed while stable",
+      "keywords": [
+       [
+        "transfus"
+       ]
+      ],
+      "points": 0,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Haemoglobin recovers over two months and ferritin over several more.",
+    "key_points": [
+     "Anaemia is a sign; find the cause.",
+     "Ferritin is the key test.",
+     "Refill the stores before stopping."
+    ]
+   },
+   "teaching_points": [
+    "Anaemia is a sign; find the cause.",
+    "Ferritin is the key test.",
+    "Refill the stores before stopping.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on iron deficiency anaemia. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Ask about her periods."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ }
+]
