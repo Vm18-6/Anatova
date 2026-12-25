@@ -1,0 +1,952 @@
+[
+ {
+  "concept": "htn-grade1-definition",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 1,
+  "skill": "Grade clinic blood pressure",
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_AG.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Таблица П2/А3",
+    "evidence": "АГ 1-й степени 140–159 и/или 90–99 АГ 2-й степени 160–179 и/или 100–109"
+   }
+  ],
+  "en": {
+   "stem": "A 48-year-old untreated man has repeated clinic blood pressure readings averaging 152/94 mmHg. According to the Russian adult hypertension recommendation, how is this pressure classified?",
+   "options": [
+    "Grade 1 hypertension",
+    "High-normal blood pressure",
+    "Grade 2 hypertension",
+    "Grade 3 hypertension"
+   ],
+   "explanation": "Grade 1 covers systolic 140-159 and/or diastolic 90-99 mmHg. Based on medical recommendations: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У нелеченого мужчины 48 лет среднее офисное АД при повторных измерениях 152/94 мм рт. ст. Как его классифицировать по российским рекомендациям?",
+   "options": [
+    "АГ 1-й степени",
+    "Высокое нормальное АД",
+    "АГ 2-й степени",
+    "АГ 3-й степени"
+   ],
+   "explanation": "1-я степень: САД 140–159 и/или ДАД 90–99 мм рт. ст. По клиническим рекомендациям: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "htn-higher-category-rule",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 2,
+  "skill": "Grade discordant systolic and diastolic values",
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_AG.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.5 Классификация",
+    "evidence": "Если значения САД и ДАД попадают в разные категории, то степень АГ оценивается по более высокой категории."
+   }
+  ],
+  "en": {
+   "stem": "An untreated woman has a mean clinic pressure of 148/104 mmHg. Systolic and diastolic values fall into different grades. Which grade should be recorded?",
+   "options": [
+    "Isolated diastolic hypertension",
+    "Grade 3, adding the two categories",
+    "Grade 1, using the systolic value",
+    "Grade 2, using the higher category"
+   ],
+   "explanation": "When systolic and diastolic values fall into different categories, the higher category applies: diastolic 104 is grade 2. Based on medical recommendations: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У нелеченой женщины среднее офисное АД 148/104 мм рт. ст. САД и ДАД попадают в разные категории. Какую степень АГ следует указать?",
+   "options": [
+    "Изолированную диастолическую АГ",
+    "3-ю степень, суммируя категории",
+    "1-ю степень, по значению САД",
+    "2-ю степень, по более высокой категории"
+   ],
+   "explanation": "При разных категориях степень определяют по более высокой: ДАД 104 соответствует 2-й степени. По клиническим рекомендациям: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "htn-stage-independent-of-pressure",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 3,
+  "skill": "Separate stage from grade",
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_AG.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.5 Классификация",
+    "evidence": "Стадия АГ не зависит от уровня АД."
+   }
+  ],
+  "en": {
+   "stem": "A patient with long-standing hypertension now has a normal clinic pressure on treatment but has left ventricular hypertrophy and no established cardiovascular disease. Which statement about the disease stage is correct?",
+   "options": [
+    "The stage reflects organ damage, not the current pressure",
+    "The stage is read directly from the current grade",
+    "A stage can be assigned only in untreated patients",
+    "The stage returns to zero once pressure is normal"
+   ],
+   "explanation": "The stage is set by target-organ damage and associated disease and does not depend on the pressure level. Organ damage without established disease is stage II. Based on medical recommendations: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У пациента с давней АГ на фоне лечения нормальное офисное АД, но есть гипертрофия ЛЖ без установленных сердечно-сосудистых заболеваний. Какое утверждение о стадии верно?",
+   "options": [
+    "Стадия отражает поражение органов, а не текущее АД",
+    "Стадию берут напрямую из текущей степени АГ",
+    "Стадию можно определить только без лечения",
+    "При нормализации АД стадия снимается"
+   ],
+   "explanation": "Стадия определяется поражением органов-мишеней и ассоциированными заболеваниями и не зависит от уровня АД. Поражение органов без установленных заболеваний соответствует II стадии. По клиническим рекомендациям: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "htn-diagnosis-wording-treated",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 3,
+  "skill": "Write a formal diagnosis on treatment",
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_AG.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "2.2 Принципы формулировки диагноза",
+    "evidence": "Если пациент принимает антигипертензивную терапию, то в диагнозе не указывается степень АГ, а указывается наличие контроля АД (достигнуто/не достигнуто целевое АД)"
+   }
+  ],
+  "en": {
+   "stem": "You are writing the diagnosis for a patient with hypertensive disease who already takes antihypertensive drugs. What replaces the grade of hypertension in the diagnostic formula?",
+   "options": [
+    "The grade measured today on treatment",
+    "The number of antihypertensive drugs taken",
+    "Whether the target blood pressure has been reached",
+    "The highest pressure ever recorded"
+   ],
+   "explanation": "For treated patients the grade is not stated; the diagnosis records whether the target pressure is reached, together with stage and risk. Based on medical recommendations: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Вы формулируете диагноз пациенту с гипертонической болезнью, уже получающему антигипертензивную терапию. Что указывают вместо степени АГ?",
+   "options": [
+    "Степень по измерению сегодня на фоне лечения",
+    "Количество принимаемых препаратов",
+    "Достигнут ли целевой уровень АД",
+    "Максимальное когда-либо зарегистрированное АД"
+   ],
+   "explanation": "На фоне терапии степень АГ не указывают; пишут, достигнуто ли целевое АД, а также стадию и риск. По клиническим рекомендациям: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "htn-salt-target",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 1,
+  "skill": "Advise dietary salt restriction",
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_AG.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Немедикаментозное лечение",
+    "evidence": "ограничение употребления соли до <5 г в сутки"
+   }
+  ],
+  "en": {
+   "stem": "Which daily salt intake should be advised to an adult with hypertension, according to the Russian recommendation?",
+   "options": [
+    "Less than 15 g per day",
+    "Less than 5 g per day",
+    "Less than 9 g per day",
+    "Less than 12 g per day"
+   ],
+   "explanation": "Salt restriction to below 5 g a day is recommended for all patients with hypertension. Based on medical recommendations: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Какое суточное потребление соли следует рекомендовать взрослому с АГ по российским рекомендациям?",
+   "options": [
+    "Менее 15 г в сутки",
+    "Менее 5 г в сутки",
+    "Менее 9 г в сутки",
+    "Менее 12 г в сутки"
+   ],
+   "explanation": "Всем пациентам с АГ рекомендуется ограничить соль до менее 5 г в сутки. По клиническим рекомендациям: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "htn-initial-combination",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 2,
+  "skill": "Choose initial drug therapy",
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_AG.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3 Лечение, стартовая терапия",
+    "evidence": "в качестве стартовой терапии рекомендована комбинация АГП, предпочтительно фиксированная"
+   }
+  ],
+  "en": {
+   "stem": "A 55-year-old non-frail woman with grade 2 hypertension and several risk factors needs drug treatment. Which initial strategy does the Russian recommendation prefer?",
+   "options": [
+    "A single drug at maximum dose before any second drug",
+    "An alpha-blocker alone as first-line therapy",
+    "An ACE inhibitor together with an angiotensin receptor blocker",
+    "A renin-angiotensin blocker plus a calcium-channel blocker or diuretic, ideally in one pill"
+   ],
+   "explanation": "Initial combination therapy, preferably a single pill, is recommended for most patients; the preferred pairs contain a RAAS blocker with a calcium-channel blocker or diuretic. Based on medical recommendations: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Женщине 55 лет без старческой астении с АГ 2-й степени и несколькими факторами риска нужна медикаментозная терапия. Какую стартовую тактику предпочитают российские рекомендации?",
+   "options": [
+    "Один препарат в максимальной дозе до добавления второго",
+    "Альфа-адреноблокатор в качестве монотерапии",
+    "Ингибитор АПФ вместе с блокатором рецепторов ангиотензина",
+    "Блокатор РААС плюс антагонист кальция или диуретик, лучше в одной таблетке"
+   ],
+   "explanation": "Большинству пациентов рекомендуется стартовая комбинация, предпочтительно фиксированная: блокатор РААС с антагонистом кальция или диуретиком. По клиническим рекомендациям: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "htn-monotherapy-exception",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 3,
+  "skill": "Recognise when monotherapy is appropriate",
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_AG.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3 Лечение, стартовая терапия",
+    "evidence": "(кроме пациентов низкого риска с АД<150/90 мм рт. ст., пациентов ≥80 лет, пациентов с синдромом старческой астении)"
+   }
+  ],
+  "en": {
+   "stem": "In which patient does the Russian recommendation leave room for starting with a single antihypertensive drug instead of a combination?",
+   "options": [
+    "An 84-year-old frail man",
+    "A 45-year-old with diabetes and albuminuria",
+    "A 50-year-old with pressure of 172/104 mmHg",
+    "A 60-year-old with pressure of 165/100 mmHg"
+   ],
+   "explanation": "The exceptions to initial combination therapy are low-risk patients below 150/90 mmHg, people aged 80 or over and patients with frailty. Based on medical recommendations: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Какому пациенту российские рекомендации допускают начать с монотерапии вместо комбинации?",
+   "options": [
+    "Мужчине 84 лет со старческой астенией",
+    "Пациенту 45 лет с диабетом и альбуминурией",
+    "Пациенту 50 лет с АД 172/104 мм рт. ст.",
+    "Пациенту 60 лет с АД 165/100 мм рт. ст."
+   ],
+   "explanation": "Исключения: пациенты низкого риска с АД ниже 150/90, возраст 80 лет и старше и старческая астения. По клиническим рекомендациям: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "htn-target-65-79",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 2,
+  "skill": "Set a blood pressure target in older adults",
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_AG.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.2 Целевые уровни АД",
+    "evidence": "Пациентам 65-79 лет без старческой астении, получающим антигипертензивную терапию, вне зависимости от уровня СС риска и наличия ССЗ рекомендуется снижать САД первично до целевых значений <140 мм рт. ст."
+   }
+  ],
+  "en": {
+   "stem": "A fit 72-year-old man starts antihypertensive therapy. What is the first systolic target under the Russian recommendation?",
+   "options": [
+    "Below 110 mmHg from the first visit",
+    "No target; treat only symptoms",
+    "Below 160 mmHg, with no further reduction",
+    "Below 140 mmHg, then lower if well tolerated"
+   ],
+   "explanation": "At 65-79 years without frailty, systolic pressure is first lowered below 140 mmHg and then below 130 mmHg if tolerated. Based on medical recommendations: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Крепкий мужчина 72 лет начинает антигипертензивную терапию. Какой первичный целевой уровень САД по российским рекомендациям?",
+   "options": [
+    "Ниже 110 мм рт. ст. с первого визита",
+    "Целевого уровня нет, лечат только симптомы",
+    "Ниже 160 мм рт. ст. без дальнейшего снижения",
+    "Ниже 140 мм рт. ст., затем ниже при переносимости"
+   ],
+   "explanation": "В 65–79 лет без астении САД сначала снижают ниже 140, затем ниже 130 мм рт. ст. при хорошей переносимости. По клиническим рекомендациям: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "htn-masked-phenotype",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 2,
+  "skill": "Recognise masked hypertension",
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_AG.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.5 Классификация, фенотипы",
+    "evidence": "форма гипертонии, особенностью которой являются нормальные показатели офисного АД (<140/90 мм рт. ст.) и повышенные — по данным суточного мониторирования АД"
+   }
+  ],
+  "en": {
+   "stem": "Clinic readings are 132/84 mmHg, but ambulatory monitoring shows persistently raised values. Which phenotype is this?",
+   "options": [
+    "Masked hypertension",
+    "Isolated systolic hypertension",
+    "Resistant hypertension",
+    "White-coat hypertension"
+   ],
+   "explanation": "Normal office pressure with raised out-of-office values defines masked (isolated ambulatory) hypertension. Based on medical recommendations: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Офисное АД 132/84 мм рт. ст., но суточное мониторирование показывает стойко повышенные значения. Какой это фенотип?",
+   "options": [
+    "Маскированная АГ",
+    "Изолированная систолическая АГ",
+    "Резистентная АГ",
+    "Гипертония белого халата"
+   ],
+   "explanation": "Нормальное офисное АД при повышенном вне клиники — маскированная (изолированная амбулаторная) АГ. По клиническим рекомендациям: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "htn-home-threshold",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 2,
+  "skill": "Apply home monitoring thresholds",
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_AG.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Таблица П12/А3",
+    "evidence": "Среднее при домашних измерениях ≥135 и/или ≥85"
+   }
+  ],
+  "en": {
+   "stem": "From which average home blood pressure is hypertension defined?",
+   "options": [
+    "140/90 mmHg or higher",
+    "120/70 mmHg or higher",
+    "135/85 mmHg or higher",
+    "150/95 mmHg or higher"
+   ],
+   "explanation": "Home readings averaging 135/85 mmHg or more define hypertension; the office threshold is 140/90. Based on medical recommendations: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "С какого среднего уровня АД при домашних измерениях диагностируют АГ?",
+   "options": [
+    "140/90 мм рт. ст. и выше",
+    "120/70 мм рт. ст. и выше",
+    "135/85 мм рт. ст. и выше",
+    "150/95 мм рт. ст. и выше"
+   ],
+   "explanation": "Среднее домашнее АД 135/85 мм рт. ст. и выше соответствует АГ; офисный порог — 140/90. По клиническим рекомендациям: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "htn-secondary-clue-cushing",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 3,
+  "skill": "Recognise signs of a secondary cause",
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_AG.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Таблица П6/А3",
+    "evidence": "Признаки синдрома Кушинга (сочетание 2 или более симптомов)"
+   }
+  ],
+  "en": {
+   "stem": "A woman with new hypertension has central obesity, proximal muscle weakness, wide purple striae and new diabetes. Which secondary cause should be investigated?",
+   "options": [
+    "Coarctation of the aorta",
+    "Renal artery stenosis",
+    "Cushing syndrome",
+    "Obstructive sleep apnoea"
+   ],
+   "explanation": "This combination of central obesity, proximal weakness, broad striae and new diabetes points to Cushing syndrome. Based on medical recommendations: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У женщины с впервые выявленной АГ центральное ожирение, слабость проксимальных мышц, широкие багровые стрии и новый сахарный диабет. Какую вторичную причину нужно искать?",
+   "options": [
+    "Коарктацию аорты",
+    "Стеноз почечной артерии",
+    "Синдром Кушинга",
+    "Обструктивное апноэ сна"
+   ],
+   "explanation": "Сочетание центрального ожирения, проксимальной слабости, широких стрий и нового диабета указывает на синдром Кушинга. По клиническим рекомендациям: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "acs-stemi-pci-window",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 2,
+  "skill": "Choose primary PCI within the time window",
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "NICE NG185: Acute coronary syndromes",
+    "url": "https://www.nice.org.uk/guidance/ng185/chapter/recommendations",
+    "region": "UK",
+    "version": "NG185",
+    "section": "1.1.6",
+    "evidence": "presentation is within 12 hours of onset of symptoms and"
+   }
+  ],
+  "en": {
+   "stem": "A man presents 3 hours after the onset of STEMI. Primary PCI can be delivered within 120 minutes of the time fibrinolysis could have been given. Which reperfusion strategy is preferred?",
+   "options": [
+    "Delayed angiography after several days",
+    "Fibrinolysis, then discharge",
+    "Aspirin alone with serial troponin",
+    "Coronary angiography with primary PCI"
+   ],
+   "explanation": "Primary PCI is preferred when presentation is within 12 hours and PCI can be delivered within 120 minutes of when fibrinolysis could have been given. Based on medical recommendations: NICE NG185: Acute coronary syndromes."
+  },
+  "ru": {
+   "stem": "Мужчина поступил через 3 часа от начала ИМ с подъемом ST. Первичное ЧКВ можно выполнить в пределах 120 минут от момента, когда мог быть начат тромболизис. Какая реперфузия предпочтительна?",
+   "options": [
+    "Отсроченная коронарография через несколько дней",
+    "Тромболизис и выписка",
+    "Только аспирин и повторные тропонины",
+    "Коронарография с первичным ЧКВ"
+   ],
+   "explanation": "Первичное ЧКВ предпочтительно при обращении в пределах 12 часов и возможности выполнить его в течение 120 минут от возможного начала тромболизиса. По клиническим рекомендациям: NICE NG185: Acute coronary syndromes."
+  }
+ },
+ {
+  "concept": "acs-stemi-aspirin-load",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 1,
+  "skill": "Give the aspirin loading dose",
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "NICE NG185: Acute coronary syndromes",
+    "url": "https://www.nice.org.uk/guidance/ng185/chapter/recommendations",
+    "region": "UK",
+    "version": "NG185",
+    "section": "1.1.4",
+    "evidence": "Offer people with acute STEMI a single loading dose of 300 mg aspirin as soon as possible unless there is clear evidence that they are allergic to it."
+   }
+  ],
+  "en": {
+   "stem": "A woman with acute STEMI has no aspirin allergy. What is the appropriate immediate aspirin dose?",
+   "options": [
+    "A single 300 mg loading dose",
+    "A 75 mg dose the next morning",
+    "A single 1500 mg dose",
+    "No aspirin until angiography"
+   ],
+   "explanation": "A single 300 mg loading dose is given as soon as possible unless there is clear evidence of allergy. Based on medical recommendations: NICE NG185: Acute coronary syndromes."
+  },
+  "ru": {
+   "stem": "У женщины с острым ИМ с подъемом ST нет аллергии на аспирин. Какую дозу аспирина дать немедленно?",
+   "options": [
+    "Нагрузочную дозу 300 мг однократно",
+    "75 мг на следующее утро",
+    "1500 мг однократно",
+    "Не давать аспирин до коронарографии"
+   ],
+   "explanation": "Однократная нагрузочная доза 300 мг дается как можно раньше, если нет явных данных об аллергии. По клиническим рекомендациям: NICE NG185: Acute coronary syndromes."
+  }
+ },
+ {
+  "concept": "acs-stemi-anticoagulated-clopidogrel",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 3,
+  "skill": "Select the P2Y12 inhibitor in anticoagulated patients",
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "NICE NG185: Acute coronary syndromes",
+    "url": "https://www.nice.org.uk/guidance/ng185/chapter/recommendations",
+    "region": "UK",
+    "version": "NG185",
+    "section": "1.1.11",
+    "evidence": "clopidogrel, as part of dual antiplatelet therapy with aspirin, if they are already taking an oral anticoagulant."
+   }
+  ],
+  "en": {
+   "stem": "A patient on an oral anticoagulant for atrial fibrillation has a STEMI and is going for primary PCI. In the NICE pathway, which P2Y12 inhibitor accompanies aspirin?",
+   "options": [
+    "No P2Y12 inhibitor at all",
+    "Prasugrel",
+    "Ticlopidine",
+    "Clopidogrel"
+   ],
+   "explanation": "For people already on an oral anticoagulant, clopidogrel is chosen because anticoagulation plus prasugrel carries a high bleeding risk. Based on medical recommendations: NICE NG185: Acute coronary syndromes."
+  },
+  "ru": {
+   "stem": "У пациента, принимающего пероральный антикоагулянт по поводу фибрилляции предсердий, ИМ с подъемом ST, планируется первичное ЧКВ. Какой ингибитор P2Y12 добавляют к аспирину по NICE?",
+   "options": [
+    "Ингибитор P2Y12 не нужен",
+    "Прасугрел",
+    "Тиклопидин",
+    "Клопидогрел"
+   ],
+   "explanation": "Пациентам на пероральных антикоагулянтах выбирают клопидогрел из-за высокого риска кровотечения при сочетании с прасугрелом. По клиническим рекомендациям: NICE NG185: Acute coronary syndromes."
+  }
+ },
+ {
+  "concept": "acs-stemi-shock-culprit-only",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 4,
+  "skill": "Plan revascularisation in cardiogenic shock",
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "NICE NG185: Acute coronary syndromes",
+    "url": "https://www.nice.org.uk/guidance/ng185/chapter/recommendations",
+    "region": "UK",
+    "version": "NG185",
+    "section": "1.1.17",
+    "evidence": "Consider culprit vessel only revascularisation with PCI rather than complete revascularisation during the index procedure for people with acute STEMI and multivessel coronary artery disease with cardiogenic shock."
+   }
+  ],
+  "en": {
+   "stem": "A patient with STEMI and cardiogenic shock is found to have multivessel disease during primary PCI. What should be considered during this procedure?",
+   "options": [
+    "Immediate PCI to every stenosed vessel",
+    "Treating the culprit vessel only",
+    "Stopping without opening any vessel",
+    "Fibrinolysis into the non-culprit arteries"
+   ],
+   "explanation": "In cardiogenic shock, culprit-only revascularisation during the index procedure is considered rather than complete revascularisation. Based on medical recommendations: NICE NG185: Acute coronary syndromes."
+  },
+  "ru": {
+   "stem": "У пациента с ИМ с подъемом ST и кардиогенным шоком при первичном ЧКВ выявлено многососудистое поражение. Что следует рассмотреть во время этой процедуры?",
+   "options": [
+    "Немедленное ЧКВ всех стенозированных артерий",
+    "Вмешательство только на инфаркт-связанной артерии",
+    "Завершить без восстановления кровотока",
+    "Тромболизис в неинфаркт-связанные артерии"
+   ],
+   "explanation": "При кардиогенном шоке рассматривают вмешательство только на инфаркт-связанной артерии, а не полную реваскуляризацию за одну процедуру. По клиническим рекомендациям: NICE NG185: Acute coronary syndromes."
+  }
+ },
+ {
+  "concept": "acs-stemi-complete-revasc",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 3,
+  "skill": "Offer complete revascularisation",
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "NICE NG185: Acute coronary syndromes",
+    "url": "https://www.nice.org.uk/guidance/ng185/chapter/recommendations",
+    "region": "UK",
+    "version": "NG185",
+    "section": "1.1.16",
+    "evidence": "Offer complete revascularisation with PCI for people with acute STEMI and multivessel coronary artery disease without cardiogenic shock."
+   }
+  ],
+  "en": {
+   "stem": "A haemodynamically stable patient with STEMI has significant multivessel disease. Which plan does NICE advise?",
+   "options": [
+    "Coronary surgery within one hour for all such patients",
+    "Complete revascularisation, considered during the same admission",
+    "Medical therapy instead of any PCI",
+    "Treatment of the culprit artery only, permanently"
+   ],
+   "explanation": "Without cardiogenic shock, complete revascularisation is offered, ideally considered during the index admission. Based on medical recommendations: NICE NG185: Acute coronary syndromes."
+  },
+  "ru": {
+   "stem": "У гемодинамически стабильного пациента с ИМ с подъемом ST значимое многососудистое поражение. Какой план советует NICE?",
+   "options": [
+    "Коронарное шунтирование в течение часа всем таким пациентам",
+    "Полная реваскуляризация, желательно в ту же госпитализацию",
+    "Медикаментозная терапия вместо любого ЧКВ",
+    "Только инфаркт-связанная артерия, окончательно"
+   ],
+   "explanation": "Без кардиогенного шока предлагают полную реваскуляризацию, по возможности в текущую госпитализацию. По клиническим рекомендациям: NICE NG185: Acute coronary syndromes."
+  }
+ },
+ {
+  "concept": "acs-stemi-late-ongoing-ischaemia",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 3,
+  "skill": "Manage late presentation with ongoing ischaemia",
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "NICE NG185: Acute coronary syndromes",
+    "url": "https://www.nice.org.uk/guidance/ng185/chapter/recommendations",
+    "region": "UK",
+    "version": "NG185",
+    "section": "1.1.8",
+    "evidence": "Consider coronary angiography, with follow‑on primary PCI if indicated, for people with acute STEMI presenting more than 12 hours after the onset of symptoms if there is evidence of continuing myocardial ischaemia."
+   }
+  ],
+  "en": {
+   "stem": "A patient presents 16 hours after symptom onset with STEMI and continuing ischaemic pain with dynamic ECG changes. What is appropriate?",
+   "options": [
+    "Refuse invasive treatment because 12 hours have passed",
+    "Give fibrinolysis regardless of bleeding risk",
+    "Arrange an outpatient stress test",
+    "Consider angiography with PCI if indicated"
+   ],
+   "explanation": "Beyond 12 hours, angiography is still considered when there is evidence of continuing ischaemia. Based on medical recommendations: NICE NG185: Acute coronary syndromes."
+  },
+  "ru": {
+   "stem": "Пациент обратился через 16 часов от начала симптомов с ИМ с подъемом ST, ишемическая боль и динамика на ЭКГ сохраняются. Что уместно?",
+   "options": [
+    "Отказать в инвазивном лечении, так как прошло 12 часов",
+    "Провести тромболизис независимо от риска кровотечения",
+    "Назначить амбулаторный нагрузочный тест",
+    "Рассмотреть коронарографию и ЧКВ по показаниям"
+   ],
+   "explanation": "Позже 12 часов коронарографию все равно рассматривают при признаках продолжающейся ишемии. По клиническим рекомендациям: NICE NG185: Acute coronary syndromes."
+  }
+ },
+ {
+  "concept": "htn-nice-abpm-confirm",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 2,
+  "skill": "Confirm a clinic diagnosis",
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "NICE NG136: Hypertension in adults",
+    "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+    "region": "UK",
+    "version": "NICE NG136",
+    "section": "1.2.3",
+    "evidence": "If clinic blood pressure is between 140/90 mmHg and 180/120 mmHg, offer ambulatory blood pressure monitoring (ABPM) to confirm the diagnosis of hypertension."
+   }
+  ],
+  "en": {
+   "stem": "A 45-year-old has a clinic blood pressure of 158/96 mmHg with no symptoms. What does NICE advise to confirm the diagnosis?",
+   "options": [
+    "Start two drugs immediately without confirmation",
+    "Repeat the measurement in five years",
+    "Ambulatory blood pressure monitoring",
+    "Renal angiography as the first test"
+   ],
+   "explanation": "With clinic pressure between 140/90 and 180/120 mmHg, ambulatory monitoring is offered to confirm hypertension. Based on medical recommendations: NICE NG136: Hypertension in adults."
+  },
+  "ru": {
+   "stem": "У пациента 45 лет без жалоб офисное АД 158/96 мм рт. ст. Что советует NICE для подтверждения диагноза?",
+   "options": [
+    "Сразу начать два препарата без подтверждения",
+    "Повторить измерение через пять лет",
+    "Суточное мониторирование АД",
+    "Ангиографию почечных артерий первым шагом"
+   ],
+   "explanation": "При офисном АД от 140/90 до 180/120 мм рт. ст. предлагают суточное мониторирование. По клиническим рекомендациям: NICE NG136: Hypertension in adults."
+  }
+ },
+ {
+  "concept": "htn-nice-postural-measure",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 2,
+  "skill": "Measure for postural hypotension",
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "NICE NG136: Hypertension in adults",
+    "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+    "region": "UK",
+    "version": "NICE NG136",
+    "section": "1.1.5",
+    "evidence": "measure blood pressure again after the person has been standing for at least 1 minute."
+   }
+  ],
+  "en": {
+   "stem": "A treated hypertensive patient reports dizziness and falls on standing. After a lying measurement, when should blood pressure be measured again?",
+   "options": [
+    "After 30 minutes of walking",
+    "Only the following week",
+    "After at least 1 minute of standing",
+    "Immediately while still sitting down"
+   ],
+   "explanation": "For postural symptoms, pressure is measured lying and again after at least one minute standing. Based on medical recommendations: NICE NG136: Hypertension in adults."
+  },
+  "ru": {
+   "stem": "Пациент на антигипертензивной терапии жалуется на головокружение и падения при вставании. После измерения лежа когда измерить АД повторно?",
+   "options": [
+    "Через 30 минут ходьбы",
+    "Только через неделю",
+    "Не менее чем через 1 минуту стояния",
+    "Сразу в положении сидя"
+   ],
+   "explanation": "При ортостатических жалобах АД измеряют лежа и повторно не менее чем через минуту стояния. По клиническим рекомендациям: NICE NG136: Hypertension in adults."
+  }
+ },
+ {
+  "concept": "htn-nice-interarm",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 3,
+  "skill": "Handle an inter-arm difference",
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "NICE NG136: Hypertension in adults",
+    "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+    "region": "UK",
+    "version": "NICE NG136",
+    "section": "1.2.1",
+    "evidence": "If the difference in readings between arms remains more than 15 mmHg on the second measurement, measure subsequent blood pressures in the arm with the higher reading."
+   }
+  ],
+  "en": {
+   "stem": "Blood pressure differs between the arms by 22 mmHg on two occasions. Which arm should be used for later measurements?",
+   "options": [
+    "The dominant arm in every case",
+    "The arm with the higher reading",
+    "The arm with the lower reading",
+    "Alternate arms at each visit"
+   ],
+   "explanation": "When the difference stays above 15 mmHg, later measurements use the arm with the higher reading. Based on medical recommendations: NICE NG136: Hypertension in adults."
+  },
+  "ru": {
+   "stem": "Разница АД между руками дважды составила 22 мм рт. ст. На какой руке измерять АД в дальнейшем?",
+   "options": [
+    "Всегда на ведущей руке",
+    "На руке с более высокими значениями",
+    "На руке с более низкими значениями",
+    "Поочередно при каждом визите"
+   ],
+   "explanation": "Если разница сохраняется более 15 мм рт. ст., далее измеряют на руке с большими значениями. По клиническим рекомендациям: NICE NG136: Hypertension in adults."
+  }
+ },
+ {
+  "concept": "htn-nice-hbpm-days",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 3,
+  "skill": "Run home monitoring correctly",
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "NICE NG136: Hypertension in adults",
+    "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+    "region": "UK",
+    "version": "NICE NG136",
+    "section": "1.2.7",
+    "evidence": "Discard the measurements taken on the first day and use the average value of all the remaining measurements to confirm a diagnosis of hypertension."
+   }
+  ],
+  "en": {
+   "stem": "A patient brings a week of home blood pressure readings for diagnosis. How should the average be calculated?",
+   "options": [
+    "Use only the single highest reading",
+    "Use only the readings from day one",
+    "Average the three lowest readings",
+    "Discard day one and average the rest"
+   ],
+   "explanation": "First-day readings are discarded and all remaining readings are averaged. Based on medical recommendations: NICE NG136: Hypertension in adults."
+  },
+  "ru": {
+   "stem": "Пациент принес недельный дневник домашнего АД для постановки диагноза. Как рассчитать среднее?",
+   "options": [
+    "Взять только самое высокое значение",
+    "Использовать только первый день",
+    "Усреднить три самых низких значения",
+    "Исключить первый день и усреднить остальное"
+   ],
+   "explanation": "Измерения первого дня исключают, остальные усредняют. По клиническим рекомендациям: NICE NG136: Hypertension in adults."
+  }
+ },
+ {
+  "concept": "af-ecg-confirm",
+  "subject": "cardiology",
+  "topic": "arrhythmias",
+  "difficulty": 1,
+  "skill": "Confirm atrial fibrillation",
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "NICE NG196: Atrial fibrillation",
+    "url": "https://www.nice.org.uk/guidance/ng196/chapter/Recommendations",
+    "region": "UK",
+    "version": "NG196",
+    "section": "1.1.2",
+    "evidence": "to make a diagnosis of atrial fibrillation if an irregular pulse is detected"
+   }
+  ],
+  "en": {
+   "stem": "An irregular pulse is found in a breathless 70-year-old. Which test is used to diagnose atrial fibrillation?",
+   "options": [
+    "Carotid ultrasound",
+    "A 12-lead ECG",
+    "Serum troponin alone",
+    "Chest radiography"
+   ],
+   "explanation": "A 12-lead ECG is performed to diagnose atrial fibrillation when an irregular pulse is detected. Based on medical recommendations: NICE NG196: Atrial fibrillation."
+  },
+  "ru": {
+   "stem": "У пациента 70 лет с одышкой обнаружен неритмичный пульс. Каким исследованием диагностируют фибрилляцию предсердий?",
+   "options": [
+    "УЗИ сонных артерий",
+    "ЭКГ в 12 отведениях",
+    "Только тропонином крови",
+    "Рентгенографией грудной клетки"
+   ],
+   "explanation": "При неритмичном пульсе диагноз подтверждают ЭКГ в 12 отведениях. По клиническим рекомендациям: NICE NG196: Atrial fibrillation."
+  }
+ },
+ {
+  "concept": "af-paroxysmal-24h",
+  "subject": "cardiology",
+  "topic": "arrhythmias",
+  "difficulty": 2,
+  "skill": "Detect paroxysmal atrial fibrillation",
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "NICE NG196: Atrial fibrillation",
+    "url": "https://www.nice.org.uk/guidance/ng196/chapter/Recommendations",
+    "region": "UK",
+    "version": "NG196",
+    "section": "1.1.3",
+    "evidence": "use a 24‑hour ambulatory ECG monitor if asymptomatic episodes are suspected or symptomatic episodes are less than 24 hours apart"
+   }
+  ],
+  "en": {
+   "stem": "A patient has palpitations several times a day, but the resting 12-lead ECG is normal. Which investigation is most suitable?",
+   "options": [
+    "Exercise echocardiography first",
+    "Coronary angiography",
+    "24-hour ambulatory ECG monitoring",
+    "Repeat resting ECG in one year"
+   ],
+   "explanation": "When episodes are less than 24 hours apart, a 24-hour ambulatory monitor is used. Based on medical recommendations: NICE NG196: Atrial fibrillation."
+  },
+  "ru": {
+   "stem": "У пациента приступы сердцебиения несколько раз в день, но ЭКГ покоя в норме. Какое исследование наиболее подходит?",
+   "options": [
+    "Сначала стресс-эхокардиография",
+    "Коронарография",
+    "Суточное мониторирование ЭКГ",
+    "Повторная ЭКГ покоя через год"
+   ],
+   "explanation": "Если эпизоды повторяются чаще чем раз в 24 часа, используют суточный монитор. По клиническим рекомендациям: NICE NG196: Atrial fibrillation."
+  }
+ },
+ {
+  "concept": "af-bleeding-orbit",
+  "subject": "cardiology",
+  "topic": "arrhythmias",
+  "difficulty": 3,
+  "skill": "Assess bleeding risk before anticoagulation",
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "NICE NG196: Atrial fibrillation",
+    "url": "https://www.nice.org.uk/guidance/ng196/chapter/Recommendations",
+    "region": "UK",
+    "version": "NG196",
+    "section": "1.2.2",
+    "evidence": "Use the ORBIT bleeding risk score because evidence shows that it has a higher accuracy in predicting absolute bleeding risk than other bleeding risk tools."
+   }
+  ],
+  "en": {
+   "stem": "Before starting anticoagulation for atrial fibrillation, which bleeding risk score does NICE prefer?",
+   "options": [
+    "ORBIT",
+    "CHA2DS2-VASc",
+    "CURB-65",
+    "Wells"
+   ],
+   "explanation": "NICE prefers ORBIT for bleeding risk; CHA2DS2-VASc estimates stroke risk. Based on medical recommendations: NICE NG196: Atrial fibrillation."
+  },
+  "ru": {
+   "stem": "Перед началом антикоагулянтной терапии при фибрилляции предсердий какую шкалу риска кровотечения предпочитает NICE?",
+   "options": [
+    "ORBIT",
+    "CHA2DS2-VASc",
+    "CURB-65",
+    "Wells"
+   ],
+   "explanation": "Для риска кровотечения NICE предпочитает ORBIT; CHA2DS2-VASc оценивает риск инсульта. По клиническим рекомендациям: NICE NG196: Atrial fibrillation."
+  }
+ },
+ {
+  "concept": "af-stroke-score",
+  "subject": "cardiology",
+  "topic": "arrhythmias",
+  "difficulty": 2,
+  "skill": "Assess stroke risk in atrial fibrillation",
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "NICE NG196: Atrial fibrillation",
+    "url": "https://www.nice.org.uk/guidance/ng196/chapter/Recommendations",
+    "region": "UK",
+    "version": "NG196",
+    "section": "1.2.1",
+    "evidence": "Use the CHA2DS2-VASc stroke risk score to assess stroke risk"
+   }
+  ],
+  "en": {
+   "stem": "A patient with paroxysmal atrial fibrillation has no symptoms today. How should stroke risk be assessed?",
+   "options": [
+    "It is unnecessary in paroxysmal AF",
+    "With the Glasgow-Blatchford score",
+    "With the ORBIT score",
+    "With the CHA2DS2-VASc score"
+   ],
+   "explanation": "Stroke risk is assessed with CHA2DS2-VASc in paroxysmal, persistent and permanent atrial fibrillation alike. Based on medical recommendations: NICE NG196: Atrial fibrillation."
+  },
+  "ru": {
+   "stem": "У пациента с пароксизмальной фибрилляцией предсердий сегодня нет симптомов. Как оценить риск инсульта?",
+   "options": [
+    "При пароксизмальной форме оценка не нужна",
+    "По шкале Глазго-Блэтчфорда",
+    "По шкале ORBIT",
+    "По шкале CHA2DS2-VASc"
+   ],
+   "explanation": "Риск инсульта оценивают по CHA2DS2-VASc при пароксизмальной, персистирующей и постоянной формах. По клиническим рекомендациям: NICE NG196: Atrial fibrillation."
+  }
+ }
+]
