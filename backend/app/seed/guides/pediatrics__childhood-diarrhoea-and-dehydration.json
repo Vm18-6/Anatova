@@ -7,6 +7,12 @@
    "url": "https://diseases.medelement.com/disease/%D0%B2%D0%B8%D1%80%D1%83%D1%81%D0%BD%D1%8B%D0%B5-%D0%BA%D0%B8%D1%88%D0%B5%D1%87%D0%BD%D1%8B%D0%B5-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D1%83-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D0%BA%D0%BF-%D1%80%D1%84-2025/18806",
    "region": "Russia",
    "version": "КР РФ"
+  },
+  "z": {
+   "title": "WHO e-Library: Zinc supplementation in the management of diarrhoea",
+   "url": "https://www.who.int/tools/elena/interventions/zinc-diarrhoea",
+   "region": "International",
+   "version": "web page read 25 Dec 2026"
   }
  },
  "evidence": [
@@ -33,6 +39,10 @@
   {
    "source": "g",
    "quote": "противодиарейных микроорганизмов (пробиотиков) с доказанной эффективностью"
+  },
+  {
+   "source": "z",
+   "quote": "children with 20 mg per day of zinc supplementation for 10-14 days (10 mg per day for infants under the age of six mont"
   }
  ],
  "en": {
@@ -63,7 +73,8 @@
    "Oral rehydration with a reduced-osmolarity solution (210-260 mOsm/L), small frequent amounts, until dehydration resolves; keep feeding.",
    "Intravenous fluid if oral rehydration fails; shock needs immediate boluses.",
    "Adjuncts: diosmectite and proven probiotics at age-appropriate doses.",
-   "No routine antibiotics for viral disease."
+   "No routine antibiotics for viral disease.",
+   "Zinc for children with diarrhoea (WHO): 20 mg a day for 10-14 days; 10 mg a day for infants under six months."
   ]
  },
  "ru": {
@@ -94,7 +105,8 @@
    "Пероральная регидратация раствором сниженной осмолярности (210-260 мосмоль/л) малыми порциями до устранения обезвоживания; кормление продолжать.",
    "Инфузия при неэффективности пероральной регидратации; при шоке — немедленные болюсы.",
    "Дополнительно: смектит и пробиотики с доказанной эффективностью в возрастных дозах.",
-   "Антибиотики при вирусной диарее не назначают."
+   "Антибиотики при вирусной диарее не назначают.",
+   "Цинк детям при диарее (ВОЗ): 20 мг в сутки 10-14 дней; младенцам до шести месяцев 10 мг в сутки."
   ]
  }
 }
