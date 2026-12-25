@@ -1,0 +1,100 @@
+{
+ "subject": "cardiology",
+ "topic": "valvular-heart-disease",
+ "sources": {
+  "s": {
+   "title": "Минздрав России: Аортальный стеноз. Клинические рекомендации 2025 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B0%D0%BE%D1%80%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D1%81%D1%82%D0%B5%D0%BD%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2025/19085",
+   "region": "RU",
+   "version": "Минздрав России (2025)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "s",
+   "quote": "ускорение кровотока на АК более 2,0 м/с"
+  },
+  {
+   "source": "s",
+   "quote": "целесообразно выделять следующие фенотипы тяжелого АС"
+  },
+  {
+   "source": "s",
+   "quote": "средний градиент более 40 мм рт. ст., скорость на АК более 4 м/с и площадь АК менее 1 см²"
+  },
+  {
+   "source": "s",
+   "quote": "асимптомным пациентам с тяжелым АС и систолической дисфункцией ЛЖ (ФВ ЛЖ менее 50%)"
+  },
+  {
+   "source": "s",
+   "quote": "менее 75 лет или STS-PROM/EuroSCORE II менее 4%"
+  },
+  {
+   "source": "s",
+   "quote": "Рекомендуется рассмотреть возможность КБАВ как паллиативной операции"
+  }
+ ],
+ "en": {
+  "title": "Aortic stenosis (valvular heart disease)",
+  "definition": [
+   "Narrowing of the aortic valve that obstructs left ventricular outflow; flow velocity over the valve above 2.0 m/s."
+  ],
+  "classification": [
+   "Mild, moderate, severe on echocardiography. Severe high-gradient: velocity over 4 m/s, mean gradient over 40 mmHg, area under 1 cm².",
+   "Low-flow low-gradient and paradoxical phenotypes. Symptomatic or asymptomatic. Severity plus symptoms decide intervention."
+  ],
+  "causes": [
+   "Degenerative calcification (commonest in older people), bicuspid valve, rheumatic disease."
+  ],
+  "mechanism": [
+   "Outflow obstruction causes pressure overload and concentric hypertrophy, then diastolic and systolic failure; coronary reserve falls."
+  ],
+  "diagnosis": [
+   "Exertional dyspnoea, angina, syncope.",
+   "Crescendo-decrescendo ejection systolic murmur to the carotids, slow rising pulse, soft second sound.",
+   "Echocardiography; dobutamine study or CT calcium score if unclear."
+  ],
+  "writing": [
+   "State: cause, severity, phenotype, symptoms, ventricular function, heart failure class.",
+   "Example: Degenerative severe high-gradient aortic stenosis, symptomatic; LVEF 55%; CHF NYHA II."
+  ],
+  "treatment": [
+   "No drug stops progression; treat blood pressure and heart failure carefully.",
+   "Valve replacement for symptomatic severe stenosis, and for asymptomatic severe stenosis with LVEF under 50%.",
+   "Surgery favoured in younger low-risk patients (under 75, or STS/EuroSCORE II under 4%); transcatheter implantation for others.",
+   "Balloon valvuloplasty only as palliation or a bridge."
+  ]
+ },
+ "ru": {
+  "title": "Аортальный стеноз (клапанные пороки)",
+  "definition": [
+   "Сужение аортального клапана с обструкцией выхода из левого желудочка; скорость кровотока на клапане более 2,0 м/с."
+  ],
+  "classification": [
+   "Легкий, умеренный, тяжелый по ЭхоКГ. Тяжелый высокоградиентный: скорость более 4 м/с, средний градиент более 40 мм рт. ст., площадь менее 1 см².",
+   "Низкопотоковые и низкоградиентные фенотипы. Симптомный или асимптомный. Тяжесть и симптомы определяют вмешательство."
+  ],
+  "causes": [
+   "Дегенеративный кальциноз (чаще у пожилых), двустворчатый клапан, ревматизм."
+  ],
+  "mechanism": [
+   "Обструкция вызывает перегрузку давлением и концентрическую гипертрофию, затем диастолическую и систолическую недостаточность; падает коронарный резерв."
+  ],
+  "diagnosis": [
+   "Одышка при нагрузке, стенокардия, синкопе.",
+   "Систолический шум крещендо-декрещендо с проведением на сонные артерии, малый медленный пульс, ослабление II тона.",
+   "ЭхоКГ; проба с добутамином или КТ-кальциевый индекс при неясности."
+  ],
+  "writing": [
+   "Указать: этиологию, степень, фенотип, симптомы, функцию желудочка, класс сердечной недостаточности.",
+   "Пример: Дегенеративный тяжелый высокоградиентный аортальный стеноз, симптомный; ФВ ЛЖ 55%; ХСН II ФК."
+  ],
+  "treatment": [
+   "Лекарства не останавливают прогрессирование; осторожно лечить гипертензию и сердечную недостаточность.",
+   "Протезирование клапана при симптомном тяжелом стенозе и при асимптомном тяжелом с ФВ ЛЖ менее 50%.",
+   "Хирургия предпочтительна у более молодых с низким риском (менее 75 лет или STS/EuroSCORE II менее 4%); остальным транскатетерная имплантация.",
+   "Баллонная вальвулопластика только паллиативно или как мост."
+  ]
+ }
+}

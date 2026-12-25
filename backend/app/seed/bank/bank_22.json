@@ -1,0 +1,248 @@
+[
+ {
+  "concept": "aki-creatinine-48h",
+  "subject": "nephrology-electrolytes",
+  "topic": "acute-kidney-injury",
+  "difficulty": 1,
+  "skill": "Detect acute kidney injury",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "NICE NG148: Acute kidney injury: prevention, detection and management (updated 2024)",
+    "url": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
+    "region": "UK",
+    "version": "NICE NG148 (2024)",
+    "section": "1.3 Detecting",
+    "evidence": "a rise in serum creatinine of 26 micromol/litre or greater within 48 hours"
+   }
+  ],
+  "en": {
+   "stem": "Which change defines acute kidney injury in a hospital patient?",
+   "options": [
+    "Urea slightly raised after a protein meal",
+    "Creatinine up 26 micromol/L or more within 48 hours",
+    "Creatinine up 2 micromol/L over one year",
+    "Urine output of 2 mL/kg/hour"
+   ],
+   "explanation": "A rise of at least 26 micromol/L within 48 hours meets the definition. Based on medical recommendations: NICE NG148: Acute kidney injury: prevention, detection and management (updated 2024)."
+  },
+  "ru": {
+   "stem": "Какое изменение соответствует острому повреждению почек у пациента в стационаре?",
+   "options": [
+    "Небольшое повышение мочевины после белковой пищи",
+    "Рост креатинина на 26 мкмоль/л и более за 48 часов",
+    "Рост креатинина на 2 мкмоль/л за год",
+    "Диурез 2 мл/кг/час"
+   ],
+   "explanation": "Рост не менее чем на 26 мкмоль/л за 48 часов соответствует определению. По клиническим рекомендациям: NICE NG148: Acute kidney injury: prevention, detection and management (updated 2024)."
+  }
+ },
+ {
+  "concept": "aki-oliguria",
+  "subject": "nephrology-electrolytes",
+  "topic": "acute-kidney-injury",
+  "difficulty": 2,
+  "skill": "Use urine output",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "NICE NG148: Acute kidney injury: prevention, detection and management (updated 2024)",
+    "url": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
+    "region": "UK",
+    "version": "NICE NG148 (2024)",
+    "section": "1.3 Detecting",
+    "evidence": "a fall in urine output to less than 0.5 ml/kg/hour for more than 6 hours in adults"
+   }
+  ],
+  "en": {
+   "stem": "A 70 kg adult passes about 20 mL of urine each hour for eight hours. What does this indicate?",
+   "options": [
+    "Acute kidney injury by urine output criteria",
+    "Nothing until creatinine changes",
+    "Normal urine output",
+    "Diabetes insipidus"
+   ],
+   "explanation": "Under 0.5 mL/kg/hour (35 mL here) for over 6 hours meets the criterion. Based on medical recommendations: NICE NG148: Acute kidney injury: prevention, detection and management (updated 2024)."
+  },
+  "ru": {
+   "stem": "Взрослый 70 кг выделяет около 20 мл мочи в час в течение восьми часов. О чем это говорит?",
+   "options": [
+    "Острое повреждение почек по критерию диуреза",
+    "Ни о чем, пока не изменится креатинин",
+    "Нормальный диурез",
+    "Несахарный диабет"
+   ],
+   "explanation": "Менее 0,5 мл/кг/час (здесь 35 мл) дольше 6 часов отвечает критерию. По клиническим рекомендациям: NICE NG148: Acute kidney injury: prevention, detection and management (updated 2024)."
+  }
+ },
+ {
+  "concept": "aki-dipstick",
+  "subject": "nephrology-electrolytes",
+  "topic": "acute-kidney-injury",
+  "difficulty": 2,
+  "skill": "Look for intrinsic disease",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "NICE NG148: Acute kidney injury: prevention, detection and management (updated 2024)",
+    "url": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
+    "region": "UK",
+    "version": "NICE NG148 (2024)",
+    "section": "1.4 Identifying the cause",
+    "evidence": "Perform urine dipstick testing for blood, protein, leucocytes, nitrites and glucose"
+   }
+  ],
+  "en": {
+   "stem": "A man with unexplained acute kidney injury has haematuria and proteinuria on dipstick without infection. What should be considered?",
+   "options": [
+    "Benign prostatic enlargement only",
+    "Simple dehydration only",
+    "No further action",
+    "Acute nephritis with referral to nephrology"
+   ],
+   "explanation": "Blood and protein without infection or trauma suggest glomerulonephritis. Based on medical recommendations: NICE NG148: Acute kidney injury: prevention, detection and management (updated 2024)."
+  },
+  "ru": {
+   "stem": "У мужчины с необъяснимым острым повреждением почек в моче кровь и белок без инфекции. О чем нужно подумать?",
+   "options": [
+    "Только гиперплазия простаты",
+    "Только обезвоживание",
+    "Ничего не предпринимать",
+    "Острый нефрит и направление к нефрологу"
+   ],
+   "explanation": "Кровь и белок без инфекции и травмы говорят о гломерулонефрите. По клиническим рекомендациям: NICE NG148: Acute kidney injury: prevention, detection and management (updated 2024)."
+  }
+ },
+ {
+  "concept": "as-severe-criteria",
+  "subject": "cardiology",
+  "topic": "valvular-heart-disease",
+  "difficulty": 2,
+  "skill": "Recognise severe stenosis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Аортальный стеноз. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B0%D0%BE%D1%80%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D1%81%D1%82%D0%B5%D0%BD%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2025/19085",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "3 Лечение",
+    "evidence": "средний градиент более 40 мм рт. ст., скорость на АК более 4 м/с и площадь АК менее 1 см²"
+   }
+  ],
+  "en": {
+   "stem": "Which echocardiographic set indicates severe high-gradient aortic stenosis?",
+   "options": [
+    "Velocity 1.5 m/s with a normal valve area",
+    "Area 3 cm² with a mean gradient of 5 mmHg",
+    "Velocity over 4 m/s, mean gradient over 40 mmHg, area under 1 cm²",
+    "Velocity 2.2 m/s, mean gradient 12 mmHg, area 2 cm²"
+   ],
+   "explanation": "These three values define severe high-gradient disease. Based on medical recommendations: Минздрав России: Аортальный стеноз. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какие данные ЭхоКГ соответствуют тяжелому высокоградиентному аортальному стенозу?",
+   "options": [
+    "Скорость 1,5 м/с при нормальной площади",
+    "Площадь 3 см² при градиенте 5 мм рт. ст.",
+    "Скорость более 4 м/с, средний градиент более 40 мм рт. ст., площадь менее 1 см²",
+    "Скорость 2,2 м/с, градиент 12 мм рт. ст., площадь 2 см²"
+   ],
+   "explanation": "Эти три значения определяют тяжелый высокоградиентный стеноз. По клиническим рекомендациям: Минздрав России: Аортальный стеноз. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "as-asymptomatic-ef",
+  "subject": "cardiology",
+  "topic": "valvular-heart-disease",
+  "difficulty": 3,
+  "skill": "Intervene without symptoms",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Аортальный стеноз. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B0%D0%BE%D1%80%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D1%81%D1%82%D0%B5%D0%BD%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2025/19085",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "3 Лечение",
+    "evidence": "асимптомным пациентам с тяжелым АС и систолической дисфункцией ЛЖ (ФВ ЛЖ менее 50%)"
+   }
+  ],
+  "en": {
+   "stem": "An asymptomatic man has severe aortic stenosis and an ejection fraction of 45% without another cause. What is advised?",
+   "options": [
+    "Yearly follow-up only",
+    "Aortic valve replacement",
+    "Vasodilator therapy instead of surgery",
+    "Balloon valvuloplasty as definitive care"
+   ],
+   "explanation": "Systolic dysfunction below 50% is an indication even without symptoms. Based on medical recommendations: Минздрав России: Аортальный стеноз. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У мужчины без симптомов тяжелый аортальный стеноз и ФВ 45% без другой причины. Что рекомендуется?",
+   "options": [
+    "Только ежегодное наблюдение",
+    "Протезирование аортального клапана",
+    "Вазодилататоры вместо операции",
+    "Баллонная вальвулопластика как окончательное лечение"
+   ],
+   "explanation": "Систолическая дисфункция менее 50% является показанием даже без симптомов. По клиническим рекомендациям: Минздрав России: Аортальный стеноз. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "as-hypertrophy",
+  "subject": "cardiology",
+  "topic": "valvular-heart-disease",
+  "difficulty": 1,
+  "skill": "Explain the ventricle response",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Аортальный стеноз. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B0%D0%BE%D1%80%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D1%81%D1%82%D0%B5%D0%BD%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2025/19085",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "1.1 Определение",
+    "evidence": "ускорение кровотока на АК более 2,0 м/с"
+   }
+  ],
+  "en": {
+   "stem": "How does the left ventricle first adapt to aortic stenosis?",
+   "options": [
+    "Concentric hypertrophy from pressure overload",
+    "Eccentric dilation from volume overload",
+    "Right ventricular dilation",
+    "Atrophy from reduced work"
+   ],
+   "explanation": "Chronic pressure load thickens the wall, keeping wall stress normal at first. Based on medical recommendations: Минздрав России: Аортальный стеноз. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Как левый желудочек сначала приспосабливается к аортальному стенозу?",
+   "options": [
+    "Концентрическая гипертрофия из-за перегрузки давлением",
+    "Эксцентрическая дилатация из-за перегрузки объемом",
+    "Дилатация правого желудочка",
+    "Атрофия из-за снижения работы"
+   ],
+   "explanation": "Хроническая нагрузка давлением утолщает стенку, сначала поддерживая нормальное напряжение. По клиническим рекомендациям: Минздрав России: Аортальный стеноз. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ }
+]
