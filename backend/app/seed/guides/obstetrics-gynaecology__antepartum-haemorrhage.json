@@ -1,0 +1,104 @@
+{
+ "subject": "obstetrics-gynaecology",
+ "topic": "antepartum-haemorrhage",
+ "sources": {
+  "a": {
+   "title": "Минздрав России: Преждевременная отслойка плаценты. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BF%D1%80%D0%B5%D0%B6%D0%B4%D0%B5%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%BE%D1%82%D1%81%D0%BB%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D0%BB%D0%B0%D1%86%D0%B5%D0%BD%D1%82%D1%8B-%D0%BA%D1%80-%D1%80%D1%84-2024/18261",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "a",
+   "quote": "Единой классификации преждевременной отслойки нормально расположенной плаценты не существует"
+  },
+  {
+   "source": "a",
+   "quote": "болезненность матки при смешении и пальпации"
+  },
+  {
+   "source": "a",
+   "quote": "УЗИ не является чувствительным методом выявления ПОНРП (24-57%"
+  },
+  {
+   "source": "a",
+   "quote": "исследование системы гемостаза (с определением уровня фибриногена)"
+  },
+  {
+   "source": "a",
+   "quote": "проведение УЗИ плода не должно удлинять время до начала операции"
+  },
+  {
+   "source": "a",
+   "quote": "родоразрешения путем операции кесарева сечения в экстренном порядке при подтвержденной прогрессирующей ПОНРП"
+  },
+  {
+   "source": "a",
+   "quote": "проведение амниотомии. Проведение стимуляции родовой деятельности противопоказано"
+  }
+ ],
+ "en": {
+  "title": "Antepartum haemorrhage: placental abruption and differentials",
+  "definition": [
+   "Bleeding from the genital tract in pregnancy before birth. Abruption is premature separation of a normally sited placenta."
+  ],
+  "classification": [
+   "Causes: abruption, placenta praevia, vasa praevia, uterine rupture, local lesions.",
+   "Abruption: mild, moderate, severe; revealed or concealed. Severity and fetal state decide delivery."
+  ],
+  "causes": [
+   "Hypertension and pre-eclampsia, trauma, smoking, cocaine, previous abruption."
+  ],
+  "mechanism": [
+   "Bleeding behind the placenta separates it, cutting oxygen to the fetus and consuming clotting factors."
+  ],
+  "diagnosis": [
+   "Clinical: pain, tender hard uterus, bleeding (may be hidden), fetal distress.",
+   "Cardiotocography, blood count, coagulation with fibrinogen; ultrasound misses many abruptions.",
+   "No digital examination until placenta praevia is excluded."
+  ],
+  "writing": [
+   "State: gestation, cause, severity, blood loss, fetal state.",
+   "Example: Pregnancy 34 weeks. Placental abruption, moderate. Fetal distress."
+  ],
+  "treatment": [
+   "Call the team, two large cannulae, blood and clotting products, watch for coagulopathy.",
+   "Emergency caesarean section for progressing abruption, significant bleeding or shock; do not let ultrasound delay it.",
+   "In labour with a stable mother and fetus: amniotomy and close monitoring; do not augment contractions.",
+   "Rh-negative women need anti-D."
+  ]
+ },
+ "ru": {
+  "title": "Дородовое кровотечение: отслойка плаценты и дифференциальный диагноз",
+  "definition": [
+   "Кровотечение из половых путей во время беременности до родов. ПОНРП — преждевременная отслойка нормально расположенной плаценты."
+  ],
+  "classification": [
+   "Причины: отслойка, предлежание плаценты, предлежание сосудов, разрыв матки, местные изменения.",
+   "Отслойка: легкая, средняя, тяжелая; с наружным или скрытым кровотечением. Тяжесть и состояние плода определяют родоразрешение."
+  ],
+  "causes": [
+   "Гипертензия и преэклампсия, травма, курение, кокаин, отслойка в анамнезе."
+  ],
+  "mechanism": [
+   "Ретроплацентарная гематома отделяет плаценту, прекращая снабжение плода и расходуя факторы свертывания."
+  ],
+  "diagnosis": [
+   "Клиника: боль, болезненная напряженная матка, кровотечение (может быть скрытым), дистресс плода.",
+   "КТГ, общий анализ крови, гемостаз с фибриногеном; УЗИ часто не выявляет отслойку.",
+   "Не проводить пальцевое исследование, пока не исключено предлежание."
+  ],
+  "writing": [
+   "Указать срок, причину, тяжесть, кровопотерю, состояние плода.",
+   "Пример: Беременность 34 недели. ПОНРП средней степени. Дистресс плода."
+  ],
+  "treatment": [
+   "Вызвать команду, два венозных доступа, компоненты крови, следить за коагулопатией.",
+   "Экстренное кесарево сечение при прогрессирующей отслойке, выраженном кровотечении или шоке; УЗИ не должно задерживать.",
+   "В родах при стабильных матери и плоде: амниотомия и мониторинг; родостимуляция противопоказана.",
+   "Резус-отрицательным — анти-D иммуноглобулин."
+  ]
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "subject": "ent",
+ "topic": "upper-airway-emergencies",
+ "sources": {
+  "c": {
+   "title": "Минздрав России: Острый обструктивный ларингит [круп], эпиглоттит, постинтубационный отек гортани. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%BE%D0%B1%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-%D0%BB%D0%B0%D1%80%D0%B8%D0%BD%D0%B3%D0%B8%D1%82-%D0%BA%D1%80%D1%83%D0%BF-%D1%8D%D0%BF%D0%B8%D0%B3%D0%BB%D0%BE%D1%82%D1%82%D0%B8%D1%82-%D0%BF%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D1%82%D1%83%D0%B1%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BE%D1%82%D0%B5%D0%BA-%D0%B3%D0%BE%D1%80%D1%82%D0%B0%D0%BD%D0%B8-%D0%BA%D1%80-%D1%80%D1%84-2024/18517",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "c",
+   "quote": "воспаление гортани и тканей подскладочного пространства с сужением просвета гортани"
+  },
+  {
+   "source": "c",
+   "quote": "это остро возникшее бактериальное воспаление надгортанника и окружающих тканей"
+  },
+  {
+   "source": "c",
+   "quote": "в покое стридор отсутствует и нарастает только при беспокойстве ребенка"
+  },
+  {
+   "source": "c",
+   "quote": "Дексаметазон** 0,15-0,6 мг/кг вводится внутримышечно (или внутривенно) всем пациентам вне зависимости от степени стеноза"
+  },
+  {
+   "source": "c",
+   "quote": "На одну ингаляцию используют 5 мл раствора 1:1000"
+  },
+  {
+   "source": "c",
+   "quote": "наиболее оправданной считается доза 75 мг/кг/сут"
+  }
+ ],
+ "en": {
+  "title": "Upper airway emergencies: croup and epiglottitis",
+  "definition": [
+   "Croup: inflammation of the larynx and subglottis that narrows the airway. Epiglottitis: acute bacterial inflammation of the epiglottis, which can close the airway quickly."
+  ],
+  "classification": [
+   "Croup by laryngeal stenosis grade: 1 stridor only when upset, 2 stridor at rest, 3 and 4 respiratory failure. The grade decides treatment.",
+   "Separate croup (barking cough) from epiglottitis (toxic, drooling, tripod posture, no barking cough)."
+  ],
+  "causes": [
+   "Croup: respiratory viruses, mainly parainfluenza. Epiglottitis: bacteria, classically Haemophilus influenzae type b."
+  ],
+  "mechanism": [
+   "Mucosal oedema in a narrow child airway raises resistance sharply."
+  ],
+  "diagnosis": [
+   "Clinical. Watch stridor, recession, saturation and level of consciousness.",
+   "Do not examine the throat with a spatula or upset a child with suspected epiglottitis."
+  ],
+  "writing": [
+   "State: diagnosis, grade of stenosis, cause if known.",
+   "Example: Acute obstructive laryngitis (croup), grade 2 laryngeal stenosis."
+  ],
+  "treatment": [
+   "Croup: keep the child calm; dexamethasone 0.15-0.6 mg/kg for every grade.",
+   "Grade two or more: nebulised adrenaline, 5 mL of 1:1000, then observe.",
+   "Epiglottitis: call anaesthesia and ENT at once, secure the airway, then ceftriaxone (about 75 mg/kg a day in children)."
+  ]
+ },
+ "ru": {
+  "title": "Неотложные состояния верхних дыхательных путей: круп и эпиглоттит",
+  "definition": [
+   "Круп — воспаление гортани и подскладочного пространства с сужением просвета. Эпиглоттит — острое бактериальное воспаление надгортанника, способное быстро перекрыть дыхательные пути."
+  ],
+  "classification": [
+   "Круп по степени стеноза гортани: 1 — стридор только при беспокойстве, 2 — стридор в покое, 3 и 4 — дыхательная недостаточность. Степень определяет лечение.",
+   "Отличать круп (лающий кашель) от эпиглоттита (токсичный вид, слюнотечение, поза «треножника», без лающего кашля)."
+  ],
+  "causes": [
+   "Круп: респираторные вирусы, чаще парагрипп. Эпиглоттит: бактерии, классически гемофильная палочка типа b."
+  ],
+  "mechanism": [
+   "Отек слизистой в узких дыхательных путях ребенка резко увеличивает сопротивление."
+  ],
+  "diagnosis": [
+   "Клинически. Следить за стридором, втяжениями, сатурацией и сознанием.",
+   "При подозрении на эпиглоттит не осматривать глотку шпателем и не беспокоить ребенка."
+  ],
+  "writing": [
+   "Указать диагноз, степень стеноза, причину.",
+   "Пример: Острый обструктивный ларингит (круп), стеноз гортани 2 степени."
+  ],
+  "treatment": [
+   "Круп: успокоить ребенка; дексаметазон 0,15-0,6 мг/кг при любой степени.",
+   "Со второй степени: ингаляция эпинефрина 5 мл раствора 1:1000 и наблюдение.",
+   "Эпиглоттит: немедленно анестезиолог и ЛОР, обеспечить проходимость дыхательных путей, затем цефтриаксон (у детей около 75 мг/кг в сутки)."
+  ]
+ }
+}

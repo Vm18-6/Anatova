@@ -1,0 +1,98 @@
+{
+ "subject": "orthopaedics",
+ "topic": "back-pain-and-red-flags",
+ "sources": {
+  "b": {
+   "title": "Минздрав России: Скелетно-мышечные (неспецифические) боли в нижней части спины. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%81%D0%BA%D0%B5%D0%BB%D0%B5%D1%82%D0%BD%D0%BE-%D0%BC%D1%8B%D1%88%D0%B5%D1%87%D0%BD%D1%8B%D0%B5-%D0%BD%D0%B5%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%B1%D0%BE%D0%BB%D0%B8-%D0%B2-%D0%BD%D0%B8%D0%B6%D0%BD%D0%B5%D0%B9-%D1%87%D0%B0%D1%81%D1%82%D0%B8-%D1%81%D0%BF%D0%B8%D0%BD%D1%8B-%D0%BA%D1%80-%D1%80%D1%84-2023/17785",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "b",
+   "quote": "боль, которая локализуется между двенадцатой парой ребер и ягодичными складками"
+  },
+  {
+   "source": "b",
+   "quote": "Подострая От 4 до 12 недель"
+  },
+  {
+   "source": "b",
+   "quote": "не имеют симптомов опасности («красных флажков»), не улучшает прогноз"
+  },
+  {
+   "source": "b",
+   "quote": "продолжительность постельного режима не должна превышать 1-2 дней"
+  },
+  {
+   "source": "b",
+   "quote": "избегать постельного режима"
+  },
+  {
+   "source": "b",
+   "quote": "Нестероидные противовоспалительные и противоревматические препараты (НПВП)"
+  }
+ ],
+ "en": {
+  "title": "Low back pain and red flags",
+  "definition": [
+   "Pain between the twelfth ribs and the gluteal folds."
+  ],
+  "classification": [
+   "Non-specific (most), radicular, or specific serious cause.",
+   "By duration: acute up to 4 weeks, subacute 4-12 weeks, chronic 12 weeks or more. This decides management."
+  ],
+  "causes": [
+   "Muscles, joints and discs; rarely fracture, cancer, infection, cauda equina or inflammatory disease."
+  ],
+  "mechanism": [
+   "Mechanical nociception; fear and inactivity help it become chronic."
+  ],
+  "diagnosis": [
+   "History and neurological examination for red flags: trauma, cancer history, weight loss, fever, saddle anaesthesia, bladder change, progressive weakness.",
+   "No routine imaging without red flags."
+  ],
+  "writing": [
+   "State: type, duration, side, radicular signs, red flags absent or present.",
+   "Example: Acute non-specific musculoskeletal low back pain, no red flags."
+  ],
+  "treatment": [
+   "Explain the good outlook and keep active; bed rest only for severe pain and not more than 1-2 days.",
+   "An NSAID in the lowest effective dose for the shortest time, after checking stomach, kidney and heart risk.",
+   "Chronic pain: exercise therapy and psychological approaches.",
+   "Red flags: urgent imaging and referral; cauda equina is an emergency."
+  ]
+ },
+ "ru": {
+  "title": "Боль в нижней части спины и «красные флаги»",
+  "definition": [
+   "Боль между двенадцатой парой ребер и ягодичными складками."
+  ],
+  "classification": [
+   "Неспецифическая (большинство), корешковая или специфическая серьезная причина.",
+   "По длительности: острая до 4 недель, подострая 4-12, хроническая 12 недель и более. Это определяет тактику."
+  ],
+  "causes": [
+   "Мышцы, суставы и диски; редко перелом, опухоль, инфекция, синдром конского хвоста, воспалительное заболевание."
+  ],
+  "mechanism": [
+   "Механическая ноцицепция; страх и неактивность способствуют хронизации."
+  ],
+  "diagnosis": [
+   "Анамнез и неврологический осмотр на «красные флаги»: травма, опухоль в анамнезе, потеря веса, лихорадка, седловидная анестезия, нарушение мочеиспускания, нарастающая слабость.",
+   "Без «красных флагов» рутинная визуализация не нужна."
+  ],
+  "writing": [
+   "Указать тип, длительность, сторону, корешковые признаки, наличие «красных флагов».",
+   "Пример: Острая неспецифическая скелетно-мышечная боль в нижней части спины, без «красных флагов»."
+  ],
+  "treatment": [
+   "Объяснить благоприятный прогноз и сохранять активность; постельный режим только при сильной боли и не более 1-2 дней.",
+   "НПВП в минимальной эффективной дозе коротким курсом с учетом риска для желудка, почек и сердца.",
+   "Хроническая боль: лечебная физкультура и психологические методы.",
+   "«Красные флаги»: срочная визуализация и направление; конский хвост — неотложное состояние."
+  ]
+ }
+}

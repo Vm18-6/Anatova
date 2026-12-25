@@ -1,0 +1,100 @@
+{
+ "subject": "hematology",
+ "topic": "haemostasis",
+ "sources": {
+  "h": {
+   "title": "Минздрав России: Гемофилия. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B3%D0%B5%D0%BC%D0%BE%D1%84%D0%B8%D0%BB%D0%B8%D1%8F-%D0%BA%D0%BF-%D1%80%D1%84-2023/17647",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "h",
+   "quote": "сцепленное с Х-хромосомой врожденное нарушение плазменного гемостаза"
+  },
+  {
+   "source": "h",
+   "quote": "характерно изолированное увеличение АЧТВ"
+  },
+  {
+   "source": "h",
+   "quote": "при введении 1 МЕ/кг массы тела пациента активность FVIII повышается, в среднем на 2%"
+  },
+  {
+   "source": "h",
+   "quote": "для пациентов 6 лет и старше 25-40 МЕ/кг 1 раз в 2 дня или 3 раза в неделю"
+  },
+  {
+   "source": "h",
+   "quote": "фактора свертывания крови IX** в дозе 25-40 МЕ/кг 1 раз в 3 дня или 2 раза в неделю"
+  },
+  {
+   "source": "h",
+   "quote": "Следует избегать внутримышечных инъекций и пункции артерий"
+  },
+  {
+   "source": "h",
+   "quote": "особенно ацетилсалициловую кислоту** и другие НПВП"
+  }
+ ],
+ "en": {
+  "title": "Haemostasis disorders: haemophilia",
+  "definition": [
+   "An X-linked inherited disorder of plasma coagulation due to deficiency of factor VIII (haemophilia A) or IX (haemophilia B)."
+  ],
+  "classification": [
+   "Type A or B. Severity by factor activity: severe below 1%, moderate 1-5%, mild above 5%. Severity decides prophylaxis; inhibitor status changes treatment.",
+   "Platelet-type bleeding (petechiae, mucosal) points elsewhere."
+  ],
+  "causes": [
+   "Variants of the F8 or F9 gene, inherited or new."
+  ],
+  "mechanism": [
+   "Too little factor VIII or IX means poor thrombin generation and delayed, deep bleeding into joints and muscles."
+  ],
+  "diagnosis": [
+   "Isolated prolonged APTT; measure factor VIII and IX activity and look for inhibitors."
+  ],
+  "writing": [
+   "State: haemophilia type, severity, inhibitor status, joint damage.",
+   "Example: Haemophilia A, severe, without inhibitor. Haemophilic arthropathy of the right knee."
+  ],
+  "treatment": [
+   "Regular factor prophylaxis in severe disease: factor VIII 25-40 IU/kg every 2 days or 3 times a week (age 6 and over); factor IX 25-40 IU/kg every 3 days or twice a week.",
+   "On demand for bleeds: 1 IU/kg of factor VIII raises activity by about 2%.",
+   "Emicizumab is an option in haemophilia A.",
+   "Avoid intramuscular injections, arterial punctures, aspirin and most NSAIDs."
+  ]
+ },
+ "ru": {
+  "title": "Нарушения гемостаза: гемофилия",
+  "definition": [
+   "Сцепленное с Х-хромосомой врожденное нарушение плазменного гемостаза из-за дефицита фактора VIII (гемофилия А) или IX (гемофилия В)."
+  ],
+  "classification": [
+   "Тип А или В. Тяжесть по активности фактора: тяжелая менее 1%, среднетяжелая 1-5%, легкая более 5%. Тяжесть определяет профилактику; наличие ингибитора меняет лечение.",
+   "Тромбоцитарный тип кровоточивости (петехии, слизистые) говорит о другой причине."
+  ],
+  "causes": [
+   "Варианты гена F8 или F9, наследственные или новые."
+  ],
+  "mechanism": [
+   "Дефицит фактора VIII или IX нарушает образование тромбина: отсроченные глубокие кровоизлияния в суставы и мышцы."
+  ],
+  "diagnosis": [
+   "Изолированное удлинение АЧТВ; активность факторов VIII и IX, поиск ингибитора."
+  ],
+  "writing": [
+   "Указать тип гемофилии, тяжесть, ингибитор, поражение суставов.",
+   "Пример: Гемофилия А, тяжелая форма, без ингибитора. Гемофилическая артропатия правого коленного сустава."
+  ],
+  "treatment": [
+   "Постоянная профилактика при тяжелой форме: фактор VIII 25-40 МЕ/кг 1 раз в 2 дня или 3 раза в неделю (с 6 лет); фактор IX 25-40 МЕ/кг 1 раз в 3 дня или 2 раза в неделю.",
+   "При кровотечении: 1 МЕ/кг фактора VIII повышает активность примерно на 2%.",
+   "При гемофилии А возможен эмицизумаб.",
+   "Избегать внутримышечных инъекций, пункции артерий, аспирина и большинства НПВП."
+  ]
+ }
+}

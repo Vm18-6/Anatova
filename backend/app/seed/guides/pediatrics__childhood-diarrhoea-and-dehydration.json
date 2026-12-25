@@ -1,0 +1,100 @@
+{
+ "subject": "pediatrics",
+ "topic": "childhood-diarrhoea-and-dehydration",
+ "sources": {
+  "g": {
+   "title": "Минздрав России: Вирусные кишечные инфекции (гастроэнтериты) у детей. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B2%D0%B8%D1%80%D1%83%D1%81%D0%BD%D1%8B%D0%B5-%D0%BA%D0%B8%D1%88%D0%B5%D1%87%D0%BD%D1%8B%D0%B5-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D1%83-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D0%BA%D0%BF-%D1%80%D1%84-2025/18806",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "g",
+   "quote": "часто развивается дегидратация (изотоническая или гипертоническая)"
+  },
+  {
+   "source": "g",
+   "quote": "0 баллов – дегидратация отсутствует; от 1 до 4 баллов – легкая дегидратация, 5-8 баллов"
+  },
+  {
+   "source": "g",
+   "quote": "растворов со сниженной осмолярностью (210-260 мосмолъ/л)"
+  },
+  {
+   "source": "g",
+   "quote": "проведение инфузионной терапии (при неэффективности оральной регидратации)"
+  },
+  {
+   "source": "g",
+   "quote": "смектита диоктаэдрического** в возрастных дозировках"
+  },
+  {
+   "source": "g",
+   "quote": "противодиарейных микроорганизмов (пробиотиков) с доказанной эффективностью"
+  }
+ ],
+ "en": {
+  "title": "Childhood diarrhoea and dehydration",
+  "definition": [
+   "Acute diarrhoea, often with vomiting, most commonly viral gastroenteritis; dehydration is the main danger."
+  ],
+  "classification": [
+   "Clinical Dehydration Scale: 0 none, 1-4 mild, 5-8 moderate to severe. The degree of dehydration decides the route of fluids.",
+   "Watery or bloody diarrhoea; viral or bacterial."
+  ],
+  "causes": [
+   "Rotavirus, norovirus, adenovirus, astrovirus; bacteria and parasites less often."
+  ],
+  "mechanism": [
+   "Damaged enterocytes lose absorption, causing water and salt loss."
+  ],
+  "diagnosis": [
+   "Weight, general appearance, eyes, mouth, tears, skin turgor, urine output.",
+   "Electrolytes in significant dehydration; stool tests when it changes care.",
+   "Red flags: blood in stool, bilious vomiting, drowsiness, shock."
+  ],
+  "writing": [
+   "State: acute gastroenteritis, cause if known, degree of dehydration, severity.",
+   "Example: Acute rotavirus gastroenteritis, moderate severity. Moderate dehydration."
+  ],
+  "treatment": [
+   "Oral rehydration with a reduced-osmolarity solution (210-260 mOsm/L), small frequent amounts, until dehydration resolves; keep feeding.",
+   "Intravenous fluid if oral rehydration fails; shock needs immediate boluses.",
+   "Adjuncts: diosmectite and proven probiotics at age-appropriate doses.",
+   "No routine antibiotics for viral disease."
+  ]
+ },
+ "ru": {
+  "title": "Диарея и обезвоживание у детей",
+  "definition": [
+   "Острая диарея, часто с рвотой, чаще вирусный гастроэнтерит; главная опасность — обезвоживание."
+  ],
+  "classification": [
+   "Шкала дегидратации CDS: 0 нет, 1-4 легкая, 5-8 средняя и тяжелая. Степень обезвоживания определяет путь регидратации.",
+   "Водянистая или с кровью; вирусная или бактериальная."
+  ],
+  "causes": [
+   "Ротавирус, норовирус, аденовирус, астровирус; реже бактерии и паразиты."
+  ],
+  "mechanism": [
+   "Повреждение энтероцитов нарушает всасывание: потеря воды и солей."
+  ],
+  "diagnosis": [
+   "Масса тела, общий вид, глаза, слизистые, слезы, тургор кожи, диурез.",
+   "Электролиты при значимом обезвоживании; анализы кала, если меняют тактику.",
+   "Тревожные признаки: кровь в стуле, рвота желчью, сонливость, шок."
+  ],
+  "writing": [
+   "Указать острый гастроэнтерит, этиологию, степень дегидратации, тяжесть.",
+   "Пример: Острый ротавирусный гастроэнтерит, средней тяжести. Дегидратация средней степени."
+  ],
+  "treatment": [
+   "Пероральная регидратация раствором сниженной осмолярности (210-260 мосмоль/л) малыми порциями до устранения обезвоживания; кормление продолжать.",
+   "Инфузия при неэффективности пероральной регидратации; при шоке — немедленные болюсы.",
+   "Дополнительно: смектит и пробиотики с доказанной эффективностью в возрастных дозах.",
+   "Антибиотики при вирусной диарее не назначают."
+  ]
+ }
+}

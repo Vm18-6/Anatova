@@ -1,0 +1,289 @@
+[
+ {
+  "concept": "croup-steroid",
+  "subject": "ent",
+  "topic": "upper-airway-emergencies",
+  "difficulty": 1,
+  "skill": "Treat croup",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Острый обструктивный ларингит [круп], эпиглоттит, постинтубационный отек гортани. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%BE%D0%B1%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-%D0%BB%D0%B0%D1%80%D0%B8%D0%BD%D0%B3%D0%B8%D1%82-%D0%BA%D1%80%D1%83%D0%BF-%D1%8D%D0%BF%D0%B8%D0%B3%D0%BB%D0%BE%D1%82%D1%82%D0%B8%D1%82-%D0%BF%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D1%82%D1%83%D0%B1%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BE%D1%82%D0%B5%D0%BA-%D0%B3%D0%BE%D1%80%D1%82%D0%B0%D0%BD%D0%B8-%D0%BA%D1%80-%D1%80%D1%84-2024/18517",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "Дексаметазон** 0,15-0,6 мг/кг вводится внутримышечно (или внутривенно) всем пациентам вне зависимости от степени стеноза"
+   }
+  ],
+  "en": {
+   "stem": "A 2-year-old has a barking cough and stridor when upset after a cold. Which drug treatment is indicated at any grade?",
+   "options": [
+    "Antihistamine",
+    "Dexamethasone",
+    "Amoxicillin",
+    "Codeine"
+   ],
+   "explanation": "A glucocorticoid reduces laryngeal oedema at every grade of croup. Based on medical recommendations: Минздрав России: Острый обструктивный ларингит [круп], эпиглоттит, постинтубационный отек гортани. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У ребенка 2 лет после простуды лающий кашель и стридор при беспокойстве. Какой препарат показан при любой степени?",
+   "options": [
+    "Антигистаминный препарат",
+    "Дексаметазон",
+    "Амоксициллин",
+    "Кодеин"
+   ],
+   "explanation": "Глюкокортикоид уменьшает отек гортани при любой степени крупа. По клиническим рекомендациям: Минздрав России: Острый обструктивный ларингит [круп], эпиглоттит, постинтубационный отек гортани. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "backpain-imaging",
+  "subject": "orthopaedics",
+  "topic": "back-pain-and-red-flags",
+  "difficulty": 2,
+  "skill": "Avoid unnecessary imaging",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Скелетно-мышечные (неспецифические) боли в нижней части спины. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%81%D0%BA%D0%B5%D0%BB%D0%B5%D1%82%D0%BD%D0%BE-%D0%BC%D1%8B%D1%88%D0%B5%D1%87%D0%BD%D1%8B%D0%B5-%D0%BD%D0%B5%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%B1%D0%BE%D0%BB%D0%B8-%D0%B2-%D0%BD%D0%B8%D0%B6%D0%BD%D0%B5%D0%B9-%D1%87%D0%B0%D1%81%D1%82%D0%B8-%D1%81%D0%BF%D0%B8%D0%BD%D1%8B-%D0%BA%D1%80-%D1%80%D1%84-2023/17785",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "не имеют симптомов опасности («красных флажков»), не улучшает прогноз"
+   }
+  ],
+  "en": {
+   "stem": "A 35-year-old has had low back pain for 5 days with a normal neurological examination and no red flags. What about imaging?",
+   "options": [
+    "Not needed",
+    "Bone scan",
+    "Urgent MRI today",
+    "CT of the spine"
+   ],
+   "explanation": "Without red flags, imaging does not improve outcomes. Based on medical recommendations: Минздрав России: Скелетно-мышечные (неспецифические) боли в нижней части спины. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У мужчины 35 лет боль в пояснице 5 дней, неврологический статус нормальный, «красных флагов» нет. Нужна ли визуализация?",
+   "options": [
+    "Не нужна",
+    "Сцинтиграфия костей",
+    "Срочная МРТ сегодня",
+    "КТ позвоночника"
+   ],
+   "explanation": "Без «красных флагов» визуализация не улучшает прогноз. По клиническим рекомендациям: Минздрав России: Скелетно-мышечные (неспецифические) боли в нижней части спины. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "biliary-cholecystectomy-window",
+  "subject": "gastroenterology",
+  "topic": "biliary-disease",
+  "difficulty": 2,
+  "skill": "Time cholecystectomy",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Желчнокаменная болезнь. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B6%D0%B5%D0%BB%D1%87%D0%BD%D0%BE%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C-%D0%BA%D1%80-%D1%80%D1%84-2024/18469",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "раннюю холецистэктомию (в первые 72 часа от начала заболевания), предпочтительно – лапароскопическим доступом"
+   }
+  ],
+  "en": {
+   "stem": "A fit woman has acute calculous cholecystitis that began yesterday. When should cholecystectomy preferably be done?",
+   "options": [
+    "Only after six months",
+    "Only if perforation occurs",
+    "Never",
+    "Within 72 hours of onset"
+   ],
+   "explanation": "Early laparoscopic cholecystectomy within 72 hours is preferred. Based on medical recommendations: Минздрав России: Желчнокаменная болезнь. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У соматически здоровой женщины острый калькулезный холецистит со вчерашнего дня. Когда предпочтительна холецистэктомия?",
+   "options": [
+    "Только через полгода",
+    "Только при перфорации",
+    "Никогда",
+    "В первые 72 часа от начала"
+   ],
+   "explanation": "Ранняя лапароскопическая холецистэктомия в первые 72 часа. По клиническим рекомендациям: Минздрав России: Желчнокаменная болезнь. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "haemophilia-aptt",
+  "subject": "hematology",
+  "topic": "haemostasis",
+  "difficulty": 2,
+  "skill": "Interpret coagulation tests",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Гемофилия. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B3%D0%B5%D0%BC%D0%BE%D1%84%D0%B8%D0%BB%D0%B8%D1%8F-%D0%BA%D0%BF-%D1%80%D1%84-2023/17647",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "характерно изолированное увеличение АЧТВ"
+   }
+  ],
+  "en": {
+   "stem": "A boy bleeds into his knee after a minor knock. APTT is prolonged, prothrombin time and platelets are normal. What is most likely?",
+   "options": [
+    "Warfarin effect",
+    "Immune thrombocytopenia",
+    "Haemophilia",
+    "Vitamin K deficiency"
+   ],
+   "explanation": "Isolated prolonged APTT with joint bleeding suggests haemophilia. Based on medical recommendations: Минздрав России: Гемофилия. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У мальчика после легкого ушиба кровоизлияние в колено. АЧТВ удлинено, протромбиновое время и тромбоциты в норме. Наиболее вероятно?",
+   "options": [
+    "Действие варфарина",
+    "Иммунная тромбоцитопения",
+    "Гемофилия",
+    "Дефицит витамина K"
+   ],
+   "explanation": "Изолированное удлинение АЧТВ и гемартроз — гемофилия. По клиническим рекомендациям: Минздрав России: Гемофилия. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "dka-first",
+  "subject": "pediatrics",
+  "topic": "diabetes-in-children",
+  "difficulty": 3,
+  "skill": "Start treatment of ketoacidosis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Сахарный диабет 1 типа у детей. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82-1-%D1%82%D0%B8%D0%BF%D0%B0-%D1%83-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D0%BA%D0%BF-%D1%80%D1%84-2025/18747",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "болюсное введение 10-20 мл/кг раствора натрия хлорида** 0,9% в течение 30-60 минут"
+   }
+  ],
+  "en": {
+   "stem": "A conscious child with diabetic ketoacidosis is dehydrated. What is started first?",
+   "options": [
+    "5% dextrose alone",
+    "0.9% sodium chloride 10-20 mL/kg",
+    "Sodium bicarbonate",
+    "An intravenous insulin bolus"
+   ],
+   "explanation": "Fluid restores circulation before the insulin infusion. Based on medical recommendations: Минздрав России: Сахарный диабет 1 типа у детей. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У ребенка в сознании диабетический кетоацидоз с дегидратацией. С чего начинают?",
+   "options": [
+    "Только 5% декстроза",
+    "0,9% натрия хлорид 10-20 мл/кг",
+    "Натрия гидрокарбонат",
+    "Болюс инсулина внутривенно"
+   ],
+   "explanation": "Сначала восстанавливают кровообращение жидкостью, затем инфузия инсулина. По клиническим рекомендациям: Минздрав России: Сахарный диабет 1 типа у детей. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "ors-osmolarity",
+  "subject": "pediatrics",
+  "topic": "childhood-diarrhoea-and-dehydration",
+  "difficulty": 1,
+  "skill": "Choose a rehydration solution",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Вирусные кишечные инфекции (гастроэнтериты) у детей. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B2%D0%B8%D1%80%D1%83%D1%81%D0%BD%D1%8B%D0%B5-%D0%BA%D0%B8%D1%88%D0%B5%D1%87%D0%BD%D1%8B%D0%B5-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D1%83-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D0%BA%D0%BF-%D1%80%D1%84-2025/18806",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "растворов со сниженной осмолярностью (210-260 мосмолъ/л)"
+   }
+  ],
+  "en": {
+   "stem": "Which fluid is best for a child with mild dehydration from viral gastroenteritis who can drink?",
+   "options": [
+    "Reduced-osmolarity oral rehydration solution",
+    "Sweet fizzy drinks",
+    "Intravenous dextrose",
+    "Plain water only"
+   ],
+   "explanation": "Reduced-osmolarity solution replaces salt and water safely. Based on medical recommendations: Минздрав России: Вирусные кишечные инфекции (гастроэнтериты) у детей. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Что лучше всего давать ребенку с легким обезвоживанием при вирусном гастроэнтерите, который может пить?",
+   "options": [
+    "Раствор для пероральной регидратации сниженной осмолярности",
+    "Сладкие газированные напитки",
+    "Декстрозу внутривенно",
+    "Только чистую воду"
+   ],
+   "explanation": "Раствор сниженной осмолярности восполняет соли и воду. По клиническим рекомендациям: Минздрав России: Вирусные кишечные инфекции (гастроэнтериты) у детей. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "abruption-us",
+  "subject": "obstetrics-gynaecology",
+  "topic": "antepartum-haemorrhage",
+  "difficulty": 3,
+  "skill": "Do not rely on ultrasound in abruption",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Преждевременная отслойка плаценты. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BF%D1%80%D0%B5%D0%B6%D0%B4%D0%B5%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%BE%D1%82%D1%81%D0%BB%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D0%BB%D0%B0%D1%86%D0%B5%D0%BD%D1%82%D1%8B-%D0%BA%D1%80-%D1%80%D1%84-2024/18261",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "УЗИ не является чувствительным методом выявления ПОНРП (24-57%"
+   }
+  ],
+  "en": {
+   "stem": "A woman at 35 weeks has sudden abdominal pain, a tender hard uterus and fetal bradycardia. Ultrasound shows no clot. What follows?",
+   "options": [
+    "Abruption is excluded",
+    "Repeat the scan next week",
+    "Discharge with analgesia",
+    "Abruption is still likely; prepare for urgent delivery"
+   ],
+   "explanation": "Ultrasound misses many abruptions; the clinical picture decides. Based on medical recommendations: Минздрав России: Преждевременная отслойка плаценты. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "В 35 недель внезапная боль в животе, напряженная болезненная матка, брадикардия плода. УЗИ гематомы не видит. Что дальше?",
+   "options": [
+    "Отслойка исключена",
+    "Повторить УЗИ через неделю",
+    "Выписать с обезболиванием",
+    "Отслойка вероятна, готовить экстренное родоразрешение"
+   ],
+   "explanation": "УЗИ часто не выявляет отслойку; решает клиника. По клиническим рекомендациям: Минздрав России: Преждевременная отслойка плаценты. Клинические рекомендации (копия на MedElement)."
+  }
+ }
+]

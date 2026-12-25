@@ -1,0 +1,92 @@
+{
+ "subject": "nephrology-electrolytes",
+ "topic": "glomerular-disease",
+ "sources": {
+  "n": {
+   "title": "Минздрав Республики Беларусь: Диагностика и лечение пациентов с нефрологическими заболеваниями. Клинический протокол (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0-%D0%B8-%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D1%81-%D0%BD%D0%B5%D1%84%D1%80%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC%D0%B8-%D0%B7%D0%B0%D0%B1%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2025/18755",
+   "region": "Belarus",
+   "version": "КП"
+  }
+ },
+ "evidence": [
+  {
+   "source": "n",
+   "quote": "получения почечной ткани и последующего ее гистологического исследования"
+  },
+  {
+   "source": "n",
+   "quote": "ингибиторов ангиотензинпревращающего фермента (далее – иАПФ) или блокаторов рецепторов ангиотензина"
+  },
+  {
+   "source": "n",
+   "quote": "протеинурия >3,5 г в сутки (белок/креатинин >3500 мг/г)"
+  },
+  {
+   "source": "n",
+   "quote": "не должно превышать 140/90 мм рт. ст."
+  },
+  {
+   "source": "n",
+   "quote": "преднизолон (таблетки 5 мг) внутрь 1 мг/кг, но не более 75 мг в сутки"
+  }
+ ],
+ "en": {
+  "title": "Glomerular disease",
+  "definition": [
+   "Diseases damaging the glomeruli, presenting with proteinuria, haematuria, hypertension, oedema or loss of kidney function."
+  ],
+  "classification": [
+   "Syndromes: nephrotic (protein over 3.5 g a day, low albumin, oedema), nephritic (haematuria, hypertension, reduced function), rapidly progressive, chronic.",
+   "Histology (minimal change, membranous, IgA and others) and primary or secondary cause decide treatment."
+  ],
+  "causes": [
+   "Immune disease, infections, diabetes, lupus, vasculitis, drugs, cancer."
+  ],
+  "mechanism": [
+   "Immune or metabolic injury of the filtration barrier leaks protein and blood and lowers filtration."
+  ],
+  "diagnosis": [
+   "Urinalysis, protein quantification, creatinine, albumin, immunology.",
+   "Kidney biopsy gives the diagnosis; blood pressure must be controlled (not above 140/90) before it."
+  ],
+  "writing": [
+   "State: clinical syndrome, histology, cause, activity, kidney function (CKD stage).",
+   "Example: Nephrotic syndrome. Primary membranous nephropathy. CKD G2A3."
+  ],
+  "treatment": [
+   "ACE inhibitor or angiotensin receptor blocker for proteinuria; diuretic for oedema; blood pressure control.",
+   "Immunosuppression by histology, for example prednisolone 1 mg/kg (no more than 75 mg a day) under a nephrologist.",
+   "Rapidly progressive disease is an emergency: urgent referral, pulse steroids."
+  ]
+ },
+ "ru": {
+  "title": "Гломерулярные болезни",
+  "definition": [
+   "Болезни с поражением клубочков: протеинурия, гематурия, гипертензия, отеки или снижение функции почек."
+  ],
+  "classification": [
+   "Синдромы: нефротический (белок более 3,5 г в сутки, гипоальбуминемия, отеки), нефритический (гематурия, гипертензия, снижение функции), быстропрогрессирующий, хронический.",
+   "Морфология (минимальные изменения, мембранозная, IgA и др.) и первичная или вторичная причина определяют лечение."
+  ],
+  "causes": [
+   "Иммунные болезни, инфекции, диабет, волчанка, васкулиты, лекарства, опухоли."
+  ],
+  "mechanism": [
+   "Иммунное или метаболическое повреждение фильтрационного барьера: потеря белка и крови, снижение фильтрации."
+  ],
+  "diagnosis": [
+   "Анализ мочи, суточная протеинурия, креатинин, альбумин, иммунология.",
+   "Диагноз устанавливает биопсия почки; перед ней АД не выше 140/90."
+  ],
+  "writing": [
+   "Указать синдром, морфологию, причину, активность, функцию почек (стадию ХБП).",
+   "Пример: Нефротический синдром. Первичная мембранозная нефропатия. ХБП С2А3."
+  ],
+  "treatment": [
+   "иАПФ или БРА при протеинурии; диуретик при отеках; контроль АД.",
+   "Иммуносупрессия по морфологии, например преднизолон 1 мг/кг (не более 75 мг в сутки) под контролем нефролога.",
+   "Быстропрогрессирующее течение — неотложное: срочное направление, пульс-терапия."
+  ]
+ }
+}

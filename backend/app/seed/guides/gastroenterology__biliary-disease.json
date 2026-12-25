@@ -1,0 +1,88 @@
+{
+ "subject": "gastroenterology",
+ "topic": "biliary-disease",
+ "sources": {
+  "g": {
+   "title": "Минздрав России: Желчнокаменная болезнь. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B6%D0%B5%D0%BB%D1%87%D0%BD%D0%BE%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C-%D0%BA%D1%80-%D1%80%D1%84-2024/18469",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "g",
+   "quote": "желчная колика развивается через 1-1,5 ч после употребления жирной, жареной пищи"
+  },
+  {
+   "source": "g",
+   "quote": "рекомендуется проведение МРХПГ или эндоУЗИ панкреато-билиарной зоны"
+  },
+  {
+   "source": "g",
+   "quote": "раннюю холецистэктомию (в первые 72 часа от начала заболевания), предпочтительно – лапароскопическим доступом"
+  },
+  {
+   "source": "g",
+   "quote": "выполнение холецистэктомии с целью профилактики рецидивного холедохолитиаза"
+  }
+ ],
+ "en": {
+  "title": "Biliary disease: gallstones",
+  "definition": [
+   "Stones in the gallbladder or bile ducts, with or without symptoms."
+  ],
+  "classification": [
+   "Silent stones, biliary colic, acute calculous cholecystitis, common bile duct stones, cholangitis. The clinical form decides treatment."
+  ],
+  "causes": [
+   "Cholesterol supersaturation and poor gallbladder emptying: female sex, age, obesity, rapid weight loss, pregnancy; pigment stones with haemolysis."
+  ],
+  "mechanism": [
+   "A stone blocking the cystic duct causes colic then inflammation; in the bile duct it causes jaundice, cholangitis or pancreatitis."
+  ],
+  "diagnosis": [
+   "Ultrasound first; liver tests and lipase.",
+   "Suspected duct stone: MR cholangiopancreatography or endoscopic ultrasound."
+  ],
+  "writing": [
+   "State: cholelithiasis, form, complications.",
+   "Example: Gallstone disease. Acute calculous cholecystitis. Choledocholithiasis with obstructive jaundice."
+  ],
+  "treatment": [
+   "No symptoms: usually observation.",
+   "Colic: analgesia and elective laparoscopic cholecystectomy.",
+   "Acute cholecystitis: early laparoscopic cholecystectomy, within 72 hours of onset.",
+   "Duct stones: endoscopic removal, then cholecystectomy to prevent recurrence; cholangitis needs antibiotics and urgent drainage."
+  ]
+ },
+ "ru": {
+  "title": "Билиарная патология: желчнокаменная болезнь",
+  "definition": [
+   "Камни в желчном пузыре или протоках, с симптомами или без."
+  ],
+  "classification": [
+   "Бессимптомное камненосительство, желчная колика, острый калькулезный холецистит, холедохолитиаз, холангит. Форма определяет лечение."
+  ],
+  "causes": [
+   "Перенасыщение желчи холестерином и застой: женский пол, возраст, ожирение, быстрое похудение, беременность; пигментные камни при гемолизе."
+  ],
+  "mechanism": [
+   "Камень в пузырном протоке вызывает колику и воспаление; в холедохе — желтуху, холангит или панкреатит."
+  ],
+  "diagnosis": [
+   "Сначала УЗИ; печеночные пробы и липаза.",
+   "Подозрение на камень протока: МРХПГ или эндоУЗИ."
+  ],
+  "writing": [
+   "Указать ЖКБ, форму, осложнения.",
+   "Пример: ЖКБ. Острый калькулезный холецистит. Холедохолитиаз, механическая желтуха."
+  ],
+  "treatment": [
+   "Без симптомов: обычно наблюдение.",
+   "Колика: обезболивание и плановая лапароскопическая холецистэктомия.",
+   "Острый холецистит: ранняя лапароскопическая холецистэктомия в первые 72 часа.",
+   "Камни протока: эндоскопическое удаление, затем холецистэктомия; холангит требует антибиотиков и срочного дренирования."
+  ]
+ }
+}

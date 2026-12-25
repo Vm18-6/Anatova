@@ -1,0 +1,100 @@
+{
+ "subject": "pediatrics",
+ "topic": "diabetes-in-children",
+ "sources": {
+  "d": {
+   "title": "Минздрав России: Сахарный диабет 1 типа у детей. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82-1-%D1%82%D0%B8%D0%BF%D0%B0-%D1%83-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D0%BA%D0%BF-%D1%80%D1%84-2025/18747",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "d",
+   "quote": "заболевание, возникающее в результате аутоиммунной деструкции инсулинпродуцирующих β-клеток поджелудочной железы"
+  },
+  {
+   "source": "d",
+   "quote": "≥11,1 ммоль/л (случайное определение)"
+  },
+  {
+   "source": "d",
+   "quote": "натощак ≥7,0 ммоль/л"
+  },
+  {
+   "source": "d",
+   "quote": "HbA1c на уровне <7,0%"
+  },
+  {
+   "source": "d",
+   "quote": "болюсное введение 10-20 мл/кг раствора натрия хлорида** 0,9% в течение 30-60 минут"
+  },
+  {
+   "source": "d",
+   "quote": "в дозе 0,05-0,1 ЕД/кг/час у пациентов с ДКА"
+  },
+  {
+   "source": "d",
+   "quote": "При гликемии менее 17 ммоль/л или при снижении гликемии более чем на 5 ммоль/л в час"
+  }
+ ],
+ "en": {
+  "title": "Diabetes in children (type 1) and ketoacidosis",
+  "definition": [
+   "Diabetes caused by autoimmune destruction of pancreatic beta cells with absolute insulin deficiency."
+  ],
+  "classification": [
+   "Type 1 (immune or idiopathic), type 2, monogenic and other. Stages of type 1: antibodies with normal glucose, then dysglycaemia, then symptoms.",
+   "Note presence of ketoacidosis."
+  ],
+  "causes": [
+   "Genetic susceptibility (HLA) with unknown environmental triggers."
+  ],
+  "mechanism": [
+   "No insulin: hyperglycaemia, osmotic diuresis, lipolysis and ketosis."
+  ],
+  "diagnosis": [
+   "Symptoms with random plasma glucose 11.1 mmol/L or more, or fasting 7.0 or more; check ketones and blood gases; antibodies."
+  ],
+  "writing": [
+   "State: type, HbA1c target, acute state, complications.",
+   "Example: Type 1 diabetes, newly diagnosed. Diabetic ketoacidosis, moderate."
+  ],
+  "treatment": [
+   "Lifelong basal-bolus insulin or pump, glucose monitoring, carbohydrate counting, education; target HbA1c below 7.0%.",
+   "Ketoacidosis: 0.9% sodium chloride 10-20 mL/kg over 30-60 minutes first.",
+   "Then insulin infusion 0.05-0.1 units/kg/hour; add glucose when glycaemia is below 17 mmol/L or falling by more than 5 mmol/L an hour; replace potassium.",
+   "Watch for cerebral oedema: headache, drowsiness, slow pulse."
+  ]
+ },
+ "ru": {
+  "title": "Диабет у детей (1 типа) и кетоацидоз",
+  "definition": [
+   "Диабет вследствие аутоиммунной деструкции β-клеток с абсолютной инсулиновой недостаточностью."
+  ],
+  "classification": [
+   "1 типа (иммунный или идиопатический), 2 типа, моногенные и другие. Стадии СД1: антитела при нормогликемии, дисгликемия, клинические проявления.",
+   "Отмечать наличие кетоацидоза."
+  ],
+  "causes": [
+   "Генетическая предрасположенность (HLA) и неустановленные факторы среды."
+  ],
+  "mechanism": [
+   "Нет инсулина: гипергликемия, осмотический диурез, липолиз и кетоз."
+  ],
+  "diagnosis": [
+   "Симптомы и глюкоза плазмы случайно 11,1 ммоль/л и выше или натощак 7,0 и выше; кетоны, газы крови; антитела."
+  ],
+  "writing": [
+   "Указать тип, цель HbA1c, острое состояние, осложнения.",
+   "Пример: Сахарный диабет 1 типа, впервые выявленный. Диабетический кетоацидоз средней тяжести."
+  ],
+  "treatment": [
+   "Пожизненно базис-болюсная инсулинотерапия или помпа, контроль гликемии, хлебные единицы, обучение; цель HbA1c менее 7,0%.",
+   "Кетоацидоз: сначала 0,9% натрия хлорид 10-20 мл/кг за 30-60 минут.",
+   "Затем инфузия инсулина 0,05-0,1 ЕД/кг/час; декстрозу добавлять при гликемии менее 17 ммоль/л или снижении более чем на 5 ммоль/л в час; восполнять калий.",
+   "Следить за отеком мозга: головная боль, сонливость, брадикардия."
+  ]
+ }
+}
