@@ -1,0 +1,1730 @@
+[
+ {
+  "title": "Fever ten days after chemotherapy",
+  "specialty": "Haematology",
+  "subject": "hematology",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 52,
+    "sex": "female",
+    "occupation": "Accountant"
+   },
+   "presentation": {
+    "text": "A 52-year-old woman had chemotherapy for breast cancer ten days ago. This evening her temperature is 38.6 C and she feels shivery.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "When was the last chemotherapy and which drugs?",
+      "answer": "Ten days ago, doxorubicin and cyclophosphamide.",
+      "key": true,
+      "keywords": [
+       "chemo",
+       "drug",
+       "when"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Any cough, urinary symptoms, diarrhoea or sore mouth?",
+      "answer": "A sore mouth only.",
+      "key": true,
+      "keywords": [
+       "cough",
+       "urin",
+       "diarr",
+       "mouth"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Is there a central line or port?",
+      "answer": "Yes, a port in the chest.",
+      "key": true,
+      "keywords": [
+       "line",
+       "port",
+       "catheter"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Drug allergies?",
+      "answer": "None.",
+      "key": true,
+      "keywords": [
+       "allerg"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Recent travel?",
+      "answer": "None.",
+      "key": false,
+      "keywords": [
+       "travel"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Temperature 38.6 C, pulse 112, blood pressure 108/66, SpO2 97%.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Port site",
+      "finding": "Mild redness.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Mouth and skin",
+      "finding": "Mouth ulcers, no rash.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Digital rectal examination",
+      "finding": "Avoided in neutropenia.",
+      "key": false
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Full blood count with differential",
+      "result": "Neutrophils 0.2 x10^9/L.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Blood cultures from the port and a vein",
+      "result": "Sent before antibiotics.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Lactate, kidney and liver tests",
+      "result": "Lactate 1.8 mmol/L.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Wait for culture results before treating",
+      "result": "Never: treat at once.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Febrile neutropenia",
+      "synonyms": [
+       "neutropenic fever",
+       "febrile neutropenia"
+      ],
+      "required": true,
+      "why": "Fever with neutrophils below 0.5."
+     },
+     {
+      "name": "Central line infection",
+      "synonyms": [
+       "line",
+       "catheter",
+       "port"
+      ],
+      "required": true,
+      "why": "Red port site."
+     },
+     {
+      "name": "Drug fever",
+      "synonyms": [
+       "drug fever"
+      ],
+      "required": false,
+      "why": "Only after infection is excluded."
+     },
+     {
+      "name": "Transfusion reaction",
+      "synonyms": [
+       "transfusion"
+      ],
+      "required": false,
+      "why": "No transfusion given."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "febrile neutropenia",
+     "neutropenic fever",
+     "neutropenic sepsis"
+    ],
+    "partial": [
+     "neutropenia",
+     "sepsis"
+    ],
+    "display": "Febrile neutropenia after chemotherapy, high risk, possible port infection",
+    "explanation": "Temperature 38.6 C with neutrophils 0.2 x10^9/L ten days after chemotherapy."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Give intravenous broad-spectrum antibiotic such as piperacillin with tazobactam within 1 hour",
+      "keywords": [
+       [
+        "piperacillin",
+        "antibiotic",
+        "tazobactam"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Take cultures first without delaying treatment",
+      "keywords": [
+       [
+        "culture"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Admit and monitor vital signs and urine output",
+      "keywords": [
+       [
+        "admit",
+        "monitor"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Cover resistant skin organisms if the line looks infected",
+      "keywords": [
+       [
+        "vancomycin",
+        "line",
+        "port"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Discuss growth factor and next cycle dosing with oncology",
+      "keywords": [
+       [
+        "filgrastim",
+        "growth factor",
+        "oncolog"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Fever settles in two days and the neutrophil count recovers.",
+    "key_points": [
+     "Fever in neutropenia is an emergency.",
+     "Antibiotic within the hour.",
+     "Local signs can be faint."
+    ]
+   },
+   "teaching_points": [
+    "Fever in neutropenia is an emergency.",
+    "Antibiotic within the hour.",
+    "Local signs can be faint.",
+    "Based on medical recommendations: Ministry of Health of Kazakhstan clinical protocol on febrile neutropenia. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Look at the neutrophil count."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "A handful of tablets last night",
+  "specialty": "Emergency medicine",
+  "subject": "emergency-medicine",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 21,
+    "sex": "female",
+    "occupation": "Student"
+   },
+   "presentation": {
+    "text": "A 21-year-old woman says she swallowed many paracetamol tablets about ten hours ago after an argument. She has nausea.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "Exact time, amount and whether taken at once?",
+      "answer": "Ten hours ago, about 30 tablets of 500 mg, all together.",
+      "key": true,
+      "keywords": [
+       "time",
+       "how many",
+       "amount",
+       "when"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Any other substances or alcohol?",
+      "answer": "No other tablets; a little wine.",
+      "key": true,
+      "keywords": [
+       "other",
+       "alcohol",
+       "drug"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Liver disease or regular medicines?",
+      "answer": "None.",
+      "key": true,
+      "keywords": [
+       "liver",
+       "medic"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Are you still thinking of harming yourself?",
+      "answer": "I do not know.",
+      "key": true,
+      "keywords": [
+       "harm",
+       "suicid",
+       "intent",
+       "again"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Last menstrual period?",
+      "answer": "Two weeks ago.",
+      "key": false,
+      "keywords": [
+       "pregnan",
+       "period"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs and consciousness",
+      "finding": "Stable and alert.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Body weight",
+      "finding": "60 kg.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Abdomen",
+      "finding": "Mild right upper quadrant tenderness.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Pupils",
+      "finding": "Normal.",
+      "key": false
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Paracetamol level",
+      "result": "Above the treatment line for the time since ingestion.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "ALT, INR, creatinine, glucose, blood gas",
+      "result": "ALT 90, INR 1.2, creatinine normal.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Pregnancy test",
+      "result": "Negative.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Liver biopsy",
+      "result": "Not needed.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Paracetamol overdose with early liver injury",
+      "synonyms": [
+       "paracetamol",
+       "acetaminophen"
+      ],
+      "required": true,
+      "why": "Clear history and raised ALT."
+     },
+     {
+      "name": "Acute viral hepatitis",
+      "synonyms": [
+       "viral",
+       "hepatitis a",
+       "hepatitis b"
+      ],
+      "required": false,
+      "why": "Possible but does not fit the timing."
+     },
+     {
+      "name": "Gastritis",
+      "synonyms": [
+       "gastritis"
+      ],
+      "required": false,
+      "why": "Does not explain the history."
+     },
+     {
+      "name": "Mixed overdose",
+      "synonyms": [
+       "mixed",
+       "other drug"
+      ],
+      "required": true,
+      "why": "Always check."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "paracetamol overdose",
+     "acetaminophen overdose",
+     "paracetamol poisoning"
+    ],
+    "partial": [
+     "overdose",
+     "poisoning"
+    ],
+    "display": "Deliberate paracetamol overdose with early liver injury",
+    "explanation": "Ingestion ten hours ago with a level above the treatment line."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Start intravenous acetylcysteine 150 mg/kg, then 50 mg/kg over 4 hours, then 100 mg/kg over 16 hours",
+      "keywords": [
+       [
+        "acetylcysteine",
+        "nac"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Repeat liver tests, INR and creatinine",
+      "keywords": [
+       [
+        "repeat",
+        "inr",
+        "monitor"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Observe for suicide risk and arrange psychiatric assessment",
+      "keywords": [
+       [
+        "psychiatr",
+        "suicide",
+        "observ"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Discuss with a liver unit if INR rises or confusion appears",
+      "keywords": [
+       [
+        "liver unit",
+        "transplant",
+        "hepatolog"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Activated charcoal is unlikely to help this late",
+      "keywords": [
+       [
+        "charcoal"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Liver tests peak on day two and recover; she accepts follow-up.",
+    "key_points": [
+     "Time of ingestion drives the decision.",
+     "Acetylcysteine works best early.",
+     "Every deliberate overdose needs psychiatric care."
+    ]
+   },
+   "teaching_points": [
+    "Time of ingestion drives the decision.",
+    "Acetylcysteine works best early.",
+    "Every deliberate overdose needs psychiatric care.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on drug-induced liver injury, 2025. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Think of the antidote and the timing."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "A toe that woke him at night",
+  "specialty": "Orthopaedics",
+  "subject": "orthopaedics",
+  "difficulty": 2,
+  "data": {
+   "patient": {
+    "age": 48,
+    "sex": "male",
+    "occupation": "Chef"
+   },
+   "presentation": {
+    "text": "A 48-year-old man woke with severe pain, redness and swelling at the base of his right big toe.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "How fast did it come on?",
+      "answer": "Within a few hours overnight.",
+      "key": true,
+      "keywords": [
+       "fast",
+       "sudden",
+       "start",
+       "onset"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Similar attacks before?",
+      "answer": "Once, last year.",
+      "key": true,
+      "keywords": [
+       "before",
+       "previous",
+       "attack"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Medicines?",
+      "answer": "Hydrochlorothiazide for blood pressure.",
+      "key": true,
+      "keywords": [
+       "medic",
+       "diuretic",
+       "tablet"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Alcohol and diet?",
+      "answer": "Beer most evenings, much meat.",
+      "key": true,
+      "keywords": [
+       "alcohol",
+       "beer",
+       "diet"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Kidney stones or kidney disease?",
+      "answer": "No.",
+      "key": true,
+      "keywords": [
+       "kidney",
+       "stone"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Temperature 37.4 C.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Joint",
+      "finding": "First metatarsophalangeal joint hot, red, very tender.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Skin and ears",
+      "finding": "No tophi, no wound.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Chest",
+      "finding": "Clear.",
+      "key": false
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Joint aspiration with crystal examination and culture",
+      "result": "Needle-shaped negatively birefringent crystals; no organisms.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Serum urate, creatinine",
+      "result": "Urate 520 micromol/L; creatinine normal.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "CRP and blood count",
+      "result": "CRP 40.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "MRI of the foot",
+      "result": "Not needed.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Acute gout",
+      "synonyms": [
+       "gout"
+      ],
+      "required": true,
+      "why": "Sudden first toe arthritis with urate crystals."
+     },
+     {
+      "name": "Septic arthritis",
+      "synonyms": [
+       "septic"
+      ],
+      "required": true,
+      "why": "Must be excluded by aspiration."
+     },
+     {
+      "name": "Pseudogout",
+      "synonyms": [
+       "pseudogout",
+       "calcium pyrophosphate",
+       "cppd"
+      ],
+      "required": false,
+      "why": "Other crystal type."
+     },
+     {
+      "name": "Fracture",
+      "synonyms": [
+       "fracture"
+      ],
+      "required": false,
+      "why": "No trauma."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "acute gout",
+     "gout",
+     "gouty arthritis"
+    ],
+    "partial": [
+     "crystal arthritis"
+    ],
+    "display": "Gout, acute flare of the right first metatarsophalangeal joint",
+    "explanation": "Crystals in the joint fluid with a typical story."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Treat the flare with colchicine 1 mg then 0.5 mg after an hour, or an NSAID or glucocorticoid",
+      "keywords": [
+       [
+        "colchicine",
+        "nsaid",
+        "anti-inflammatory",
+        "steroid",
+        "prednisolone"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Rest and cool the joint",
+      "keywords": [
+       [
+        "rest",
+        "ice",
+        "cool"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m3",
+      "text": "Review the thiazide diuretic",
+      "keywords": [
+       [
+        "thiazide",
+        "diuretic",
+        "hydrochlorothiazide"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Plan allopurinol from 100 mg a day, titrated to urate below 360 micromol/L",
+      "keywords": [
+       [
+        "allopurinol",
+        "urate lowering"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m5",
+      "text": "Advise on alcohol, weight and diet",
+      "keywords": [
+       [
+        "alcohol",
+        "diet",
+        "weight"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Pain settles in three days; urate reaches target after three months.",
+    "key_points": [
+     "Aspirate when in doubt.",
+     "Treat the flare early.",
+     "Lower urate to target long term."
+    ]
+   },
+   "teaching_points": [
+    "Aspirate when in doubt.",
+    "Treat the flare early.",
+    "Lower urate to target long term.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on idiopathic gout, 2025. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Crystals confirm it."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "One eye went dark",
+  "specialty": "Ophthalmology",
+  "subject": "ophthalmology",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 71,
+    "sex": "male",
+    "occupation": "Retired driver"
+   },
+   "presentation": {
+    "text": "A 71-year-old man suddenly lost vision in his left eye an hour ago, without pain.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "Was it sudden and painless?",
+      "answer": "Yes, like a light going out.",
+      "key": true,
+      "keywords": [
+       "sudden",
+       "pain"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Any headache, scalp tenderness or jaw pain on chewing?",
+      "answer": "No.",
+      "key": true,
+      "keywords": [
+       "headache",
+       "jaw",
+       "scalp",
+       "chew"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Any weakness or speech trouble?",
+      "answer": "No.",
+      "key": true,
+      "keywords": [
+       "weak",
+       "speech",
+       "numb"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Blood pressure, diabetes, heart rhythm?",
+      "answer": "High pressure and an irregular pulse.",
+      "key": true,
+      "keywords": [
+       "pressure",
+       "diabet",
+       "heart",
+       "rhythm"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Flashes or a curtain?",
+      "answer": "No.",
+      "key": true,
+      "keywords": [
+       "flash",
+       "curtain",
+       "float"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Visual acuity and pupils",
+      "finding": "Hand movements only; relative afferent pupillary defect.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Fundus",
+      "finding": "Pale retina with a cherry-red spot.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Pulse and blood pressure",
+      "finding": "Irregularly irregular, 168/94.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Neurological examination",
+      "finding": "No limb weakness.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "ESR and CRP",
+      "result": "Normal.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "ECG",
+      "result": "Atrial fibrillation.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Carotid imaging and brain imaging",
+      "result": "Tight left carotid plaque.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Refraction test",
+      "result": "Not useful now.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Central retinal artery occlusion",
+      "synonyms": [
+       "retinal artery occlusion",
+       "crao"
+      ],
+      "required": true,
+      "why": "Painless loss with cherry-red spot."
+     },
+     {
+      "name": "Giant cell arteritis",
+      "synonyms": [
+       "giant cell",
+       "temporal arteritis"
+      ],
+      "required": true,
+      "why": "Must be excluded over 50."
+     },
+     {
+      "name": "Retinal detachment",
+      "synonyms": [
+       "detachment"
+      ],
+      "required": false,
+      "why": "No flashes or curtain."
+     },
+     {
+      "name": "Retinal vein occlusion",
+      "synonyms": [
+       "vein occlusion"
+      ],
+      "required": false,
+      "why": "Fundus would show haemorrhages."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "central retinal artery occlusion",
+     "retinal artery occlusion",
+     "crao"
+    ],
+    "partial": [
+     "artery occlusion"
+    ],
+    "display": "Central retinal artery occlusion of the left eye, atrial fibrillation",
+    "explanation": "Sudden painless loss with a pale retina and cherry-red spot."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Send immediately to emergency ophthalmology and a stroke service",
+      "keywords": [
+       [
+        "stroke",
+        "emergency",
+        "ophthalm",
+        "neurolog"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Exclude giant cell arteritis and give steroid at once if suspected",
+      "keywords": [
+       [
+        "giant cell",
+        "steroid",
+        "esr"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Start stroke prevention for atrial fibrillation after brain imaging",
+      "keywords": [
+       [
+        "anticoag",
+        "prevention"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Refer for carotid assessment",
+      "keywords": [
+       [
+        "carotid",
+        "vascular"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Explain the guarded outlook for vision",
+      "keywords": [
+       [
+        "explain",
+        "outlook",
+        "prognos"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Vision stays poor; anticoagulation and carotid surgery are arranged.",
+    "key_points": [
+     "Treat it as a stroke.",
+     "Exclude arteritis.",
+     "Find the embolic source."
+    ]
+   },
+   "teaching_points": [
+    "Treat it as a stroke.",
+    "Exclude arteritis.",
+    "Find the embolic source.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on retinal artery occlusion. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Think of the retina as brain tissue."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "A tight swollen belly",
+  "specialty": "Gastroenterology",
+  "subject": "gastroenterology",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "occupation": "Electrician"
+   },
+   "presentation": {
+    "text": "A 55-year-old man with a swollen abdomen says it has grown over three weeks and breathing is harder.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "Alcohol use?",
+      "answer": "Heavy for twenty years.",
+      "key": true,
+      "keywords": [
+       "alcohol",
+       "drink"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Hepatitis or liver disease?",
+      "answer": "Told of hepatitis C, never treated.",
+      "key": true,
+      "keywords": [
+       "hepatitis",
+       "liver"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Fever or abdominal pain?",
+      "answer": "Mild fever and soreness.",
+      "key": true,
+      "keywords": [
+       "fever",
+       "pain"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Black stools or vomiting blood?",
+      "answer": "No.",
+      "key": true,
+      "keywords": [
+       "stool",
+       "vomit",
+       "blood"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Confusion or sleep change?",
+      "answer": "He sleeps in the day.",
+      "key": true,
+      "keywords": [
+       "confus",
+       "sleep"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Temperature 37.9 C, blood pressure 102/64.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Abdomen",
+      "finding": "Tense ascites with diffuse mild tenderness.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Skin",
+      "finding": "Jaundice and spider naevi.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Flapping tremor",
+      "finding": "Present, mild.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Diagnostic ascitic tap with cell count and culture",
+      "result": "Neutrophils 600 per microlitre.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Liver tests, albumin, INR, creatinine, sodium",
+      "result": "Albumin 26 g/L, INR 1.7.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Ultrasound with portal vein flow",
+      "result": "Nodular liver, portal vein open.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Liver biopsy today",
+      "result": "Not needed.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Decompensated cirrhosis with ascites",
+      "synonyms": [
+       "cirrhosis",
+       "ascites"
+      ],
+      "required": true,
+      "why": "Signs of portal hypertension and liver failure."
+     },
+     {
+      "name": "Spontaneous bacterial peritonitis",
+      "synonyms": [
+       "peritonitis",
+       "sbp"
+      ],
+      "required": true,
+      "why": "Neutrophils above 250 in the fluid."
+     },
+     {
+      "name": "Hepatic encephalopathy",
+      "synonyms": [
+       "encephalopathy"
+      ],
+      "required": true,
+      "why": "Sleep change and flap."
+     },
+     {
+      "name": "Heart failure ascites",
+      "synonyms": [
+       "heart failure"
+      ],
+      "required": false,
+      "why": "No cardiac signs."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "decompensated cirrhosis with spontaneous bacterial peritonitis",
+     "spontaneous bacterial peritonitis",
+     "sbp"
+    ],
+    "partial": [
+     "cirrhosis",
+     "ascites"
+    ],
+    "display": "Decompensated cirrhosis (hepatitis C and alcohol) with spontaneous bacterial peritonitis and early encephalopathy",
+    "explanation": "Ascitic neutrophils confirm infection in a cirrhotic patient."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Start antibiotic such as a third-generation cephalosporin after the tap",
+      "keywords": [
+       [
+        "antibiotic",
+        "cefotaxime",
+        "ceftriaxone",
+        "cephalosporin"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Give albumin to protect the kidneys",
+      "keywords": [
+       [
+        "albumin"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Give lactulose for encephalopathy",
+      "keywords": [
+       [
+        "lactulose"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Treat ascites with salt restriction and diuretics once infection is controlled",
+      "keywords": [
+       [
+        "spironolactone",
+        "diuretic",
+        "salt"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Plan alcohol abstinence, hepatitis C treatment and transplant assessment",
+      "keywords": [
+       [
+        "alcohol",
+        "antiviral",
+        "transplant"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Fever settles; he starts antivirals and joins the transplant list.",
+    "key_points": [
+     "Tap every new or worsening ascites.",
+     "Infection may be quiet.",
+     "Think of transplant after decompensation."
+    ]
+   },
+   "teaching_points": [
+    "Tap every new or worsening ascites.",
+    "Infection may be quiet.",
+    "Think of transplant after decompensation.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on cirrhosis and liver fibrosis, 2025. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "What must be done to the fluid?"
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "Blisters after a new tablet",
+  "specialty": "Dermatology",
+  "subject": "dermatology",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 38,
+    "sex": "female",
+    "occupation": "Florist"
+   },
+   "presentation": {
+    "text": "A 38-year-old woman has fever, painful skin and sore eyes and mouth. A new medicine was started two weeks ago.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "Which new medicines and when?",
+      "answer": "Allopurinol two weeks ago.",
+      "key": true,
+      "keywords": [
+       "medic",
+       "drug",
+       "tablet",
+       "new"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Which surfaces are sore?",
+      "answer": "Mouth, eyes and genitals.",
+      "key": true,
+      "keywords": [
+       "mouth",
+       "eye",
+       "genital"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Skin painful or only itchy?",
+      "answer": "Painful.",
+      "key": true,
+      "keywords": [
+       "pain",
+       "itch"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Previous drug reactions?",
+      "answer": "None.",
+      "key": true,
+      "keywords": [
+       "allerg",
+       "reaction",
+       "before"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Sun exposure?",
+      "answer": "No.",
+      "key": false,
+      "keywords": [
+       "sun"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Temperature 38.8 C, pulse 110.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Skin",
+      "finding": "Dusky macules and blisters; detachment about 8 percent.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Nikolsky sign",
+      "finding": "Positive.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Mucosa",
+      "finding": "Erosions of lips and conjunctivae.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Blood count, electrolytes, urea, glucose, bicarbonate",
+      "result": "Mildly raised urea.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Skin biopsy",
+      "result": "Full-thickness epidermal necrosis.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Skin and blood cultures if febrile",
+      "result": "Negative.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Patch testing now",
+      "result": "Not during the acute illness.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Stevens-Johnson syndrome",
+      "synonyms": [
+       "stevens",
+       "sjs"
+      ],
+      "required": true,
+      "why": "Mucosae plus detachment under 10 percent."
+     },
+     {
+      "name": "Toxic epidermal necrolysis",
+      "synonyms": [
+       "ten",
+       "necrolysis"
+      ],
+      "required": true,
+      "why": "Over 30 percent would define it; watch progression."
+     },
+     {
+      "name": "Erythema multiforme",
+      "synonyms": [
+       "multiforme"
+      ],
+      "required": false,
+      "why": "Targets without widespread necrosis."
+     },
+     {
+      "name": "Staphylococcal scalded skin",
+      "synonyms": [
+       "scalded"
+      ],
+      "required": false,
+      "why": "Spares mucosae, mainly children."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "stevens-johnson syndrome",
+     "stevens johnson syndrome",
+     "sjs"
+    ],
+    "partial": [
+     "drug reaction"
+    ],
+    "display": "Stevens-Johnson syndrome, probably caused by allopurinol",
+    "explanation": "Mucosal erosions with detachment below 10 percent after a new drug."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Stop allopurinol immediately",
+      "keywords": [
+       [
+        "stop",
+        "withdraw",
+        "allopurinol"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Admit to intensive care or a burns unit for fluids, warmth and wound care",
+      "keywords": [
+       [
+        "intensive",
+        "burn",
+        "fluid",
+        "admit"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Urgent eye assessment and lubrication",
+      "keywords": [
+       [
+        "ophthalm",
+        "eye"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Watch for infection and avoid unnecessary drugs",
+      "keywords": [
+       [
+        "infection",
+        "monitor"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Record the allergy and never give it again",
+      "keywords": [
+       [
+        "allergy",
+        "record",
+        "never"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     }
+    ]
+   },
+   "followup": {
+    "text": "Skin heals over three weeks; eye follow-up continues.",
+    "key_points": [
+     "Stop the drug first.",
+     "Care is like burn care.",
+     "Eyes need early attention."
+    ]
+   },
+   "teaching_points": [
+    "Stop the drug first.",
+    "Care is like burn care.",
+    "Eyes need early attention.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on Stevens-Johnson syndrome. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Think of drugs and mucosae."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ }
+]

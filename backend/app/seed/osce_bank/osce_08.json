@@ -1,0 +1,1393 @@
+[
+ {
+  "title": "Fever after chemotherapy: the first hour",
+  "station_type": "emergency",
+  "specialty": "Haematology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A woman ten days after chemotherapy has a temperature of 38.6 C. Assess and act. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав Республики Казахстан: Фебрильная нейтропения. Клинический протокол (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D1%84%D0%B5%D0%B1%D1%80%D0%B8%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BD%D0%B5%D0%B9%D1%82%D1%80%D0%BE%D0%BF%D0%B5%D0%BD%D0%B8%D1%8F/14495",
+     "section": "Diagnosis and treatment"
+    }
+   ],
+   "opening": "The patient says: I feel shivery and weak.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "hx",
+     "keywords": [
+      "chemotherapy",
+      "line"
+     ],
+     "reveal": "Ten days ago; she has a port."
+    },
+    {
+     "id": "f2",
+     "topic": "vitals",
+     "keywords": [
+      "temperature",
+      "pulse",
+      "pressure"
+     ],
+     "reveal": "38.6 C, pulse 112, blood pressure 108/66."
+    },
+    {
+     "id": "f3",
+     "topic": "cultures",
+     "keywords": [
+      "count",
+      "culture"
+     ],
+     "reveal": "Neutrophils 0.2; cultures taken."
+    },
+    {
+     "id": "f5",
+     "topic": "abx",
+     "keywords": [
+      "antibiotic",
+      "piperacillin"
+     ],
+     "reveal": "Running within the hour."
+    },
+    {
+     "id": "f6",
+     "topic": "admit",
+     "keywords": [
+      "admit",
+      "monitor"
+     ],
+     "reveal": "She is on the ward with observations."
+    },
+    {
+     "id": "f7",
+     "topic": "explain",
+     "keywords": [
+      "explain",
+      "urgent"
+     ],
+     "reveal": "She understands and agrees."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask about the date and type of chemotherapy and any line.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Check vital signs.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Order a blood count and blood cultures from line and vein.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Give paracetamol and review tomorrow.",
+        "reply": "By morning she is hypotensive.",
+        "bad": true,
+        "why": "Delay in neutropenic sepsis can kill."
+       }
+      ]
+     },
+     {
+      "title": "Treat",
+      "options": [
+       {
+        "id": "o5",
+        "text": "Start intravenous piperacillin with tazobactam at once.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Admit, monitor and reassess often.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Explain why this is urgent.",
+        "fact": "f7"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Wait for culture results before any antibiotic.",
+        "good": false,
+        "why": "Waiting is dangerous."
+       },
+       {
+        "id": "p1",
+        "text": "Treat as febrile neutropenia: antibiotic within the hour, admit and monitor.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Send home on oral antibiotics without a blood count.",
+        "good": false,
+        "why": "Risk must be assessed first."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Asks timing and lines",
+    "critical": true,
+    "points": 2,
+    "topic": "hx"
+   },
+   {
+    "id": "c2",
+    "domain": "safety",
+    "text": "Takes vital signs",
+    "critical": true,
+    "points": 2,
+    "topic": "vitals"
+   },
+   {
+    "id": "c3",
+    "domain": "investigation",
+    "text": "Cultures before antibiotic",
+    "critical": true,
+    "points": 3,
+    "topic": "cultures"
+   },
+   {
+    "id": "c5",
+    "domain": "management",
+    "text": "Gives antibiotic within one hour",
+    "critical": true,
+    "points": 3,
+    "topic": "abx"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Monitors closely",
+    "critical": true,
+    "points": 2,
+    "topic": "admit"
+   },
+   {
+    "id": "c7",
+    "domain": "communication",
+    "text": "Explains plainly",
+    "critical": false,
+    "points": 1,
+    "topic": "explain"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Treat as febrile neutropenia: antibiotic within"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Waiting for results",
+   "Rectal examination in neutropenia"
+  ],
+  "model_approach": "Count. Cultures. Antibiotic. Monitor."
+ },
+ {
+  "title": "I cannot see a way forward",
+  "station_type": "history",
+  "specialty": "Psychiatry",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A man with low mood says life is not worth living. Assess his risk and plan. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Депрессивный эпизод. Рекуррентное депрессивное расстройство, Клинические рекомендации РФ 2024 (Россия). Клинические рекомендации (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B5%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-%D1%8D%D0%BF%D0%B8%D0%B7%D0%BE%D0%B4-%D1%80%D0%B5%D0%BA%D1%83%D1%80%D1%80%D0%B5%D0%BD%D1%82%D0%BD%D0%BE%D0%B5-%D0%B4%D0%B5%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5-%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D1%80-%D1%80%D1%84-2024/18164",
+     "section": "Diagnosis"
+    }
+   ],
+   "opening": "The patient says: I have been thinking everyone would be better off without me.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "ideation",
+     "keywords": [
+      "suicid",
+      "thinking"
+     ],
+     "reveal": "Yes, most days this week."
+    },
+    {
+     "id": "f2",
+     "topic": "plan",
+     "keywords": [
+      "plan",
+      "means"
+     ],
+     "reveal": "He has thought about tablets kept at home."
+    },
+    {
+     "id": "f3",
+     "topic": "past",
+     "keywords": [
+      "past",
+      "attempt",
+      "before"
+     ],
+     "reveal": "One overdose four years ago."
+    },
+    {
+     "id": "f4",
+     "topic": "factors",
+     "keywords": [
+      "alcohol",
+      "support",
+      "loss"
+     ],
+     "reveal": "Drinking more since losing his job; a sister lives nearby."
+    },
+    {
+     "id": "f6",
+     "topic": "refer",
+     "keywords": [
+      "psychiatr",
+      "same day"
+     ],
+     "reveal": "Psychiatry is coming."
+    },
+    {
+     "id": "f7",
+     "topic": "means",
+     "keywords": [
+      "remove",
+      "sister",
+      "family"
+     ],
+     "reveal": "He agrees."
+    },
+    {
+     "id": "f8",
+     "topic": "empathy",
+     "keywords": [
+      "listen",
+      "help"
+     ],
+     "reveal": "He says thank you."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask directly whether he is thinking of suicide.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask about a plan and access to means.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Ask about past attempts.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Ask about alcohol, losses and support.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Change the subject so as not to plant ideas.",
+        "reply": "He stops talking.",
+        "bad": true,
+        "why": "Asking does not increase risk."
+       }
+      ]
+     },
+     {
+      "title": "Plan",
+      "options": [
+       {
+        "id": "o6",
+        "text": "Arrange same-day psychiatric assessment and do not leave him alone.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Agree to remove access to tablets and involve his sister.",
+        "fact": "f7"
+       },
+       {
+        "id": "o8",
+        "text": "Listen without judgement and say help is available.",
+        "fact": "f8"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Prescribe an antidepressant and see him in a month.",
+        "good": false,
+        "why": "Too slow for high risk."
+       },
+       {
+        "id": "p1",
+        "text": "Treat as high acute risk: same-day psychiatry, no time alone, remove means.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Ask him to promise not to act and send him home.",
+        "good": false,
+        "why": "A promise is not a safety plan."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Asks directly",
+    "critical": true,
+    "points": 3,
+    "topic": "ideation"
+   },
+   {
+    "id": "c2",
+    "domain": "safety",
+    "text": "Asks plan and means",
+    "critical": true,
+    "points": 3,
+    "topic": "plan"
+   },
+   {
+    "id": "c3",
+    "domain": "history",
+    "text": "Asks past attempts",
+    "critical": true,
+    "points": 2,
+    "topic": "past"
+   },
+   {
+    "id": "c4",
+    "domain": "history",
+    "text": "Weighs risk and protective factors",
+    "critical": true,
+    "points": 2,
+    "topic": "factors"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Secures immediate safety",
+    "critical": true,
+    "points": 3,
+    "topic": "refer"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Reduces access to means",
+    "critical": true,
+    "points": 3,
+    "topic": "means"
+   },
+   {
+    "id": "c8",
+    "domain": "communication",
+    "text": "Shows empathy",
+    "critical": true,
+    "points": 2,
+    "topic": "empathy"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Treat as high acute risk: same-day"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Avoiding the question",
+   "Relying on a no-suicide promise"
+  ],
+  "model_approach": "Ask. Plan. Means. Today."
+ },
+ {
+  "title": "Sudden loss of sight",
+  "station_type": "emergency",
+  "specialty": "Ophthalmology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "An older man suddenly lost vision in one eye. Assess and act. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Ретинальные артериальные окклюзии. Клинические рекомендации (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D1%80%D0%B5%D1%82%D0%B8%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%B0%D1%80%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BE%D0%BA%D0%BA%D0%BB%D1%8E%D0%B7%D0%B8%D0%B8-%D0%BA%D1%80-%D1%80%D1%84-2025/19121",
+     "section": "Diagnosis and treatment"
+    }
+   ],
+   "opening": "The patient says: it went dark an hour ago and it does not hurt.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "hx",
+     "keywords": [
+      "onset",
+      "pain",
+      "jaw",
+      "flash"
+     ],
+     "reveal": "Sudden, painless, no flashes, no jaw pain."
+    },
+    {
+     "id": "f2",
+     "topic": "va",
+     "keywords": [
+      "acuity",
+      "pupil"
+     ],
+     "reveal": "Hand movements; relative afferent defect."
+    },
+    {
+     "id": "f3",
+     "topic": "fundus",
+     "keywords": [
+      "fundus",
+      "retina"
+     ],
+     "reveal": "Pale retina with a cherry-red spot."
+    },
+    {
+     "id": "f4",
+     "topic": "work",
+     "keywords": [
+      "pulse",
+      "ESR",
+      "CRP"
+     ],
+     "reveal": "Irregular pulse; ESR and CRP normal."
+    },
+    {
+     "id": "f6",
+     "topic": "refer",
+     "keywords": [
+      "stroke",
+      "emergency"
+     ],
+     "reveal": "The stroke team accepts him."
+    },
+    {
+     "id": "f7",
+     "topic": "explain",
+     "keywords": [
+      "explain",
+      "stroke"
+     ],
+     "reveal": "He understands the urgency."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask about onset, pain, flashes and jaw pain.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Check visual acuity and pupils.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Examine the fundus.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Feel the pulse and check ESR and CRP.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Order new glasses.",
+        "reply": "His sight does not return.",
+        "bad": true,
+        "why": "Sudden visual loss is an emergency."
+       }
+      ]
+     },
+     {
+      "title": "Act",
+      "options": [
+       {
+        "id": "o6",
+        "text": "Send to emergency ophthalmology and the stroke team.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Explain that this is like a stroke in the eye.",
+        "fact": "f7"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Book a routine clinic next month.",
+        "good": false,
+        "why": "Stroke risk is highest early."
+       },
+       {
+        "id": "p1",
+        "text": "Treat as retinal artery occlusion and refer at once for stroke work-up.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Massage the eye and send him home.",
+        "good": false,
+        "why": "This does not replace emergency assessment."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Characterises the loss",
+    "critical": true,
+    "points": 2,
+    "topic": "hx"
+   },
+   {
+    "id": "c2",
+    "domain": "examination",
+    "text": "Tests vision and pupils",
+    "critical": true,
+    "points": 3,
+    "topic": "va"
+   },
+   {
+    "id": "c3",
+    "domain": "examination",
+    "text": "Examines the fundus",
+    "critical": true,
+    "points": 3,
+    "topic": "fundus"
+   },
+   {
+    "id": "c4",
+    "domain": "investigation",
+    "text": "Looks for embolus and arteritis",
+    "critical": true,
+    "points": 2,
+    "topic": "work"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Treats as stroke warning",
+    "critical": true,
+    "points": 3,
+    "topic": "refer"
+   },
+   {
+    "id": "c7",
+    "domain": "communication",
+    "text": "Explains plainly",
+    "critical": true,
+    "points": 2,
+    "topic": "explain"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Treat as retinal artery occlusion and"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Missing giant cell arteritis",
+   "Treating it as only an eye problem"
+  ],
+  "model_approach": "Painless. Fundus. Stroke team."
+ },
+ {
+  "title": "Choosing contraception",
+  "station_type": "counselling",
+  "specialty": "Obstetrics and gynaecology",
+  "difficulty": 2,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A woman of 36 asks for the combined pill. Check safety and advise. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав Республики Казахстан: Планирование семьи и современные методы контрацепции. Клинический протокол (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D0%B5%D0%BC%D1%8C%D0%B8-%D0%B8-%D1%81%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D1%86%D0%B5%D0%BF%D1%86%D0%B8%D0%B8-%D0%BA%D0%BF-%D1%80%D0%BA-2023/17714",
+     "section": "Diagnosis and treatment"
+    }
+   ],
+   "opening": "The patient says: my friend takes the pill and I would like the same.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "smoke",
+     "keywords": [
+      "smok"
+     ],
+     "reveal": "Fifteen cigarettes a day."
+    },
+    {
+     "id": "f2",
+     "topic": "contra",
+     "keywords": [
+      "migraine",
+      "clot",
+      "cancer"
+     ],
+     "reveal": "No aura, no clots, no cancer."
+    },
+    {
+     "id": "f3",
+     "topic": "bp",
+     "keywords": [
+      "pressure"
+     ],
+     "reveal": "128/82."
+    },
+    {
+     "id": "f4",
+     "topic": "preg",
+     "keywords": [
+      "pregnan",
+      "plan"
+     ],
+     "reveal": "Period a week ago; no children planned for some years."
+    },
+    {
+     "id": "f6",
+     "topic": "options",
+     "keywords": [
+      "intrauterine",
+      "implant",
+      "progestogen"
+     ],
+     "reveal": "She asks about the device."
+    },
+    {
+     "id": "f7",
+     "topic": "condom",
+     "keywords": [
+      "condom",
+      "smoking"
+     ],
+     "reveal": "She accepts stop-smoking help."
+    },
+    {
+     "id": "f8",
+     "topic": "choose",
+     "keywords": [
+      "choose",
+      "understand"
+     ],
+     "reveal": "She chooses an implant."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Check safety",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask about smoking.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask about migraine with aura, clots and breast cancer.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Measure blood pressure.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Ask about possible pregnancy and plans.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Prescribe the combined pill without questions.",
+        "reply": "She leaves with a risky prescription.",
+        "bad": true,
+        "why": "Smoking over 35 is a contraindication."
+       }
+      ]
+     },
+     {
+      "title": "Advise",
+      "options": [
+       {
+        "id": "o6",
+        "text": "Explain that estrogen is unsafe for smokers over 35 and offer an intrauterine device, implant or progestogen-only pill.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Advise condoms against infections and help to stop smoking.",
+        "fact": "f7"
+       },
+       {
+        "id": "o8",
+        "text": "Check understanding and let her choose.",
+        "fact": "f8"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Give the combined pill and review in a year.",
+        "good": false,
+        "why": "Risk of thrombosis and stroke."
+       },
+       {
+        "id": "p1",
+        "text": "Avoid estrogen, offer progestogen-only or intrauterine options and support stopping smoking.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Refuse any contraception until she stops smoking.",
+        "good": false,
+        "why": "Safe methods exist now."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "safety",
+    "text": "Asks about smoking",
+    "critical": true,
+    "points": 3,
+    "topic": "smoke"
+   },
+   {
+    "id": "c2",
+    "domain": "history",
+    "text": "Screens contraindications",
+    "critical": true,
+    "points": 3,
+    "topic": "contra"
+   },
+   {
+    "id": "c3",
+    "domain": "examination",
+    "text": "Measures blood pressure",
+    "critical": true,
+    "points": 2,
+    "topic": "bp"
+   },
+   {
+    "id": "c4",
+    "domain": "history",
+    "text": "Excludes pregnancy",
+    "critical": false,
+    "points": 2,
+    "topic": "preg"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Offers safe alternatives",
+    "critical": true,
+    "points": 3,
+    "topic": "options"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Adds protection and smoking advice",
+    "critical": false,
+    "points": 2,
+    "topic": "condom"
+   },
+   {
+    "id": "c8",
+    "domain": "communication",
+    "text": "Shares the decision",
+    "critical": true,
+    "points": 2,
+    "topic": "choose"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Avoid estrogen, offer progestogen-only or intrauterine"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Not asking about smoking",
+   "Not offering alternatives"
+  ],
+  "model_approach": "Smoking. Pressure. Alternatives. Choice."
+ },
+ {
+  "title": "A painful red knee",
+  "station_type": "physical",
+  "specialty": "Orthopaedics",
+  "difficulty": 2,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A man has a hot swollen knee since last night. Assess and plan. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Идиопатическая подагра , Клинические рекомендации РФ 2025 (Россия). Клинические рекомендации (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%B8%D0%B4%D0%B8%D0%BE%D0%BF%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B0%D0%B3%D1%80%D0%B0-%D0%BA%D0%BF-%D1%80%D1%84-2025/18922",
+     "section": "Diagnosis and treatment"
+    }
+   ],
+   "opening": "The patient says: I cannot put weight on it.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "hx",
+     "keywords": [
+      "previous",
+      "injury",
+      "medic"
+     ],
+     "reveal": "A toe attack last year; takes a diuretic."
+    },
+    {
+     "id": "f2",
+     "topic": "temp",
+     "keywords": [
+      "temperature",
+      "wound"
+     ],
+     "reveal": "37.6 C, no wound."
+    },
+    {
+     "id": "f3",
+     "topic": "tap",
+     "keywords": [
+      "aspirat",
+      "crystal",
+      "culture"
+     ],
+     "reveal": "Urate crystals; no organisms."
+    },
+    {
+     "id": "f5",
+     "topic": "treat",
+     "keywords": [
+      "colchicine",
+      "anti-inflammatory",
+      "kidney"
+     ],
+     "reveal": "Kidney function normal; treatment started."
+    },
+    {
+     "id": "f6",
+     "topic": "urate",
+     "keywords": [
+      "urate",
+      "allopurinol",
+      "diuretic"
+     ],
+     "reveal": "Follow-up booked."
+    },
+    {
+     "id": "f7",
+     "topic": "explain",
+     "keywords": [
+      "explain",
+      "alcohol",
+      "diet"
+     ],
+     "reveal": "He understands."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask about previous attacks, injury and medicines.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Check temperature and look for a skin wound.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Aspirate the joint for crystals, Gram stain and culture.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Start allopurinol only and discharge.",
+        "reply": "The knee becomes more painful.",
+        "bad": true,
+        "why": "The flare and possible infection are not addressed."
+       }
+      ]
+     },
+     {
+      "title": "Plan",
+      "options": [
+       {
+        "id": "o5",
+        "text": "Treat with colchicine or an anti-inflammatory after checking kidneys.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Plan urate-lowering therapy and review the diuretic.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Explain gout and lifestyle advice.",
+        "fact": "f7"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Treat as sprain with a bandage.",
+        "good": false,
+        "why": "Misses arthritis."
+       },
+       {
+        "id": "p1",
+        "text": "Treat the gout flare after excluding infection and plan urate lowering.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Give a joint steroid injection before aspiration.",
+        "good": false,
+        "why": "Infection must be excluded first."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Asks relevant history",
+    "critical": true,
+    "points": 2,
+    "topic": "hx"
+   },
+   {
+    "id": "c2",
+    "domain": "examination",
+    "text": "Looks for infection",
+    "critical": true,
+    "points": 2,
+    "topic": "temp"
+   },
+   {
+    "id": "c3",
+    "domain": "investigation",
+    "text": "Aspirates the joint",
+    "critical": true,
+    "points": 3,
+    "topic": "tap"
+   },
+   {
+    "id": "c5",
+    "domain": "management",
+    "text": "Treats the flare safely",
+    "critical": true,
+    "points": 3,
+    "topic": "treat"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Plans long-term care",
+    "critical": true,
+    "points": 2,
+    "topic": "urate"
+   },
+   {
+    "id": "c7",
+    "domain": "communication",
+    "text": "Explains the condition",
+    "critical": false,
+    "points": 2,
+    "topic": "explain"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Treat the gout flare after excluding"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Not aspirating",
+   "Ignoring the diuretic"
+  ],
+  "model_approach": "Aspirate. Flare. Long term."
+ },
+ {
+  "title": "Worry that will not stop",
+  "station_type": "history",
+  "specialty": "Psychiatry",
+  "difficulty": 2,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A young woman reports months of constant worry and poor sleep. Take the history and plan. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Генерализованное тревожное расстройство. Клинические рекомендации (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D0%B8%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5-%D1%82%D1%80%D0%B5%D0%B2%D0%BE%D0%B6%D0%BD%D0%BE%D0%B5-%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D1%80-%D1%80%D1%84-2024/18189",
+     "section": "Diagnosis"
+    }
+   ],
+   "opening": "The patient says: I worry about everything and my shoulders ache.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "dur",
+     "keywords": [
+      "how long",
+      "control"
+     ],
+     "reveal": "Eight months, most days, hard to stop."
+    },
+    {
+     "id": "f2",
+     "topic": "sym",
+     "keywords": [
+      "restless",
+      "sleep",
+      "tension"
+     ],
+     "reveal": "Tense, tired, poor sleep."
+    },
+    {
+     "id": "f3",
+     "topic": "risk",
+     "keywords": [
+      "mood",
+      "suicid"
+     ],
+     "reveal": "Sometimes low; no suicidal thoughts."
+    },
+    {
+     "id": "f4",
+     "topic": "cause",
+     "keywords": [
+      "caffeine",
+      "alcohol",
+      "thyroid"
+     ],
+     "reveal": "Five coffees a day; no weight change."
+    },
+    {
+     "id": "f6",
+     "topic": "tsh",
+     "keywords": [
+      "thyroid",
+      "explain"
+     ],
+     "reveal": "Thyroid test normal; she feels relieved."
+    },
+    {
+     "id": "f7",
+     "topic": "treat",
+     "keywords": [
+      "cognitive",
+      "therapy",
+      "SSRI"
+     ],
+     "reveal": "She agrees and a review is booked."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "History",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask how long and how hard to control the worry is.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask about restlessness, tiredness, concentration, tension and sleep.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Ask about low mood and suicidal thoughts.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Ask about caffeine, drugs, alcohol and thyroid symptoms.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Prescribe long-term benzodiazepines at once.",
+        "reply": "She asks for more each month.",
+        "bad": true,
+        "why": "Dependence risk."
+       }
+      ]
+     },
+     {
+      "title": "Plan",
+      "options": [
+       {
+        "id": "o6",
+        "text": "Check thyroid function and explain generalised anxiety.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Offer cognitive behavioural therapy and an antidepressant such as an SSRI, with review.",
+        "fact": "f7"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Reassure that everyone worries and discharge.",
+        "good": false,
+        "why": "Ignores a treatable disorder."
+       },
+       {
+        "id": "p1",
+        "text": "Treat as generalised anxiety disorder with therapy, an SSRI if wanted and planned review.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Give a benzodiazepine for the next year.",
+        "good": false,
+        "why": "Not suitable long term."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Establishes duration",
+    "critical": true,
+    "points": 3,
+    "topic": "dur"
+   },
+   {
+    "id": "c2",
+    "domain": "history",
+    "text": "Asks associated symptoms",
+    "critical": true,
+    "points": 2,
+    "topic": "sym"
+   },
+   {
+    "id": "c3",
+    "domain": "safety",
+    "text": "Screens depression and risk",
+    "critical": true,
+    "points": 3,
+    "topic": "risk"
+   },
+   {
+    "id": "c4",
+    "domain": "history",
+    "text": "Excludes other causes",
+    "critical": false,
+    "points": 2,
+    "topic": "cause"
+   },
+   {
+    "id": "c6",
+    "domain": "investigation",
+    "text": "Excludes thyroid disease and explains",
+    "critical": true,
+    "points": 2,
+    "topic": "tsh"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Offers first-line treatment",
+    "critical": true,
+    "points": 3,
+    "topic": "treat"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Treat as generalised anxiety disorder with"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "No risk question",
+   "Starting long-term benzodiazepines"
+  ],
+  "model_approach": "Duration. Risk. Causes. Treatment."
+ }
+]
