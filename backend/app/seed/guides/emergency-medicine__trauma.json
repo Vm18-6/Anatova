@@ -1,0 +1,80 @@
+{
+ "subject": "emergency-medicine",
+ "topic": "trauma",
+ "sources": {
+  "trauma": {
+   "title": "Trauma Primary Survey - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK430800/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "trauma",
+   "quote": "these are the areas targeted during the primary survey"
+  },
+  {
+   "source": "trauma",
+   "quote": "necessary in order to listen to breath sounds bilaterally"
+  }
+ ],
+ "en": {
+  "title": "Major trauma",
+  "definition": [
+   "Physical injury that threatens life or limb."
+  ],
+  "classification": [
+   "Blunt or penetrating; single system or polytrauma.",
+   "Primary survey ABCDE, then secondary survey."
+  ],
+  "causes": [
+   "Road traffic, falls, assault, blasts, burns."
+  ],
+  "mechanism": [
+   "Haemorrhage, airway loss, chest injury and brain injury kill early; cold, acidosis and coagulopathy worsen bleeding."
+  ],
+  "diagnosis": [
+   "ABCDE with spine protection, vital signs, FAST ultrasound, chest and pelvis imaging, whole-body CT if stable."
+  ],
+  "writing": [
+   "State: mechanism, injuries, physiology, treatment given.",
+   "Example: Motorcycle collision, left haemothorax and open femur fracture, haemodynamically unstable."
+  ],
+  "treatment": [
+   "Stop catastrophic bleeding first (pressure, tourniquet, pelvic binder).",
+   "Secure airway, decompress tension pneumothorax, give blood rather than large volumes of crystalloid, tranexamic acid early.",
+   "Keep warm; damage-control surgery or embolisation for ongoing bleeding.",
+   "Repeat the primary survey after any change."
+  ]
+ },
+ "ru": {
+  "title": "Тяжелая травма",
+  "definition": [
+   "Повреждение, угрожающее жизни или конечности."
+  ],
+  "classification": [
+   "Тупая или проникающая; изолированная или политравма.",
+   "Первичный осмотр ABCDE, затем вторичный."
+  ],
+  "causes": [
+   "ДТП, падения, насилие, взрывы, ожоги."
+  ],
+  "mechanism": [
+   "Кровотечение, потеря дыхательных путей, травма груди и мозга убивают рано; гипотермия, ацидоз и коагулопатия усиливают кровотечение."
+  ],
+  "diagnosis": [
+   "ABCDE с защитой позвоночника, витальные показатели, УЗИ FAST, снимки груди и таза, КТ всего тела при стабильности."
+  ],
+  "writing": [
+   "Указать: механизм, повреждения, физиологию, проведенное лечение.",
+   "Пример: ДТП на мотоцикле, левосторонний гемоторакс и открытый перелом бедра, нестабильная гемодинамика."
+  ],
+  "treatment": [
+   "Сначала остановить катастрофическое кровотечение (давление, жгут, тазовый бандаж).",
+   "Дыхательные пути, декомпрессия напряженного пневмоторакса, кровь вместо больших объемов кристаллоидов, рано транексамовая кислота.",
+   "Согревать; хирургия контроля повреждений или эмболизация.",
+   "Повторять первичный осмотр после любого изменения."
+  ]
+ }
+}

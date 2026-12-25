@@ -1,0 +1,78 @@
+{
+ "subject": "anaesthesia-critical-care",
+ "topic": "organ-support-in-intensive-care",
+ "sources": {
+  "organ": {
+   "title": "Multiple organ dysfunction syndrome: molecular mechanisms and therapeutic strategies",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13365620/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "organ",
+   "quote": "the most common cause of death in trauma patients"
+  },
+  {
+   "source": "organ",
+   "quote": "postcardiac arrest syndrome (PCAS) is the most typical manifestation of systemic IRI"
+  }
+ ],
+ "en": {
+  "title": "Organ support in intensive care",
+  "definition": [
+   "Temporary replacement or support of failing organs while the cause is treated."
+  ],
+  "classification": [
+   "Respiratory (oxygen, ventilation, ECMO), circulatory (vasopressors, inotropes, mechanical support), renal replacement, liver, nutrition.",
+   "Multiple organ dysfunction: two or more organ systems."
+  ],
+  "causes": [
+   "Sepsis, trauma, pancreatitis, cardiac arrest, major surgery."
+  ],
+  "mechanism": [
+   "Inflammation, microcirculatory failure and ischaemia-reperfusion injure organs in sequence."
+  ],
+  "diagnosis": [
+   "SOFA score, blood gases, lactate, urine output, creatinine, bilirubin, platelets, consciousness."
+  ],
+  "writing": [
+   "State: failing organs, severity score, support and settings, goals and ceiling of treatment."
+  ],
+  "treatment": [
+   "Treat the cause early; give each support for a clear target.",
+   "Lung-protective ventilation, restore perfusion, renal replacement for refractory acidosis, potassium or overload.",
+   "Prevent thrombosis, stress ulcer, pressure injury and infection.",
+   "Review goals daily with the family."
+  ]
+ },
+ "ru": {
+  "title": "Органная поддержка в интенсивной терапии",
+  "definition": [
+   "Временная замена или поддержка функции органов на время лечения причины."
+  ],
+  "classification": [
+   "Дыхательная (кислород, ИВЛ, ЭКМО), циркуляторная (вазопрессоры, инотропы, механическая), заместительная почечная, печеночная, питание.",
+   "Полиорганная дисфункция: две системы и более."
+  ],
+  "causes": [
+   "Сепсис, травма, панкреатит, остановка сердца, большие операции."
+  ],
+  "mechanism": [
+   "Воспаление, нарушения микроциркуляции и ишемия-реперфузия повреждают органы последовательно."
+  ],
+  "diagnosis": [
+   "Шкала SOFA, газы крови, лактат, диурез, креатинин, билирубин, тромбоциты, сознание."
+  ],
+  "writing": [
+   "Указать: отказавшие органы, балл тяжести, поддержку и параметры, цели и ограничения лечения."
+  ],
+  "treatment": [
+   "Рано лечить причину; каждая поддержка с ясной целью.",
+   "Протективная ИВЛ, восстановление перфузии, заместительная терапия почек при рефрактерном ацидозе, гиперкалиемии или перегрузке.",
+   "Профилактика тромбозов, стресс-язв, пролежней и инфекций.",
+   "Ежедневно пересматривать цели с семьей."
+  ]
+ }
+}

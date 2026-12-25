@@ -1,0 +1,74 @@
+{
+ "subject": "rheumatology",
+ "topic": "vasculitis",
+ "sources": {
+  "vascul": {
+   "title": "Vasculitis - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545186/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "vascul",
+   "quote": "Diseases in which vasculitis is a primary process are called primary systemic vasculitides"
+  }
+ ],
+ "en": {
+  "title": "Vasculitis",
+  "definition": [
+   "Inflammation of blood vessel walls."
+  ],
+  "classification": [
+   "Primary or secondary.",
+   "By vessel size: large (giant cell, Takayasu), medium (polyarteritis nodosa, Kawasaki), small (ANCA-associated, IgA, cryoglobulinaemic)."
+  ],
+  "causes": [
+   "Autoimmunity, infection (hepatitis B and C), drugs, cancer."
+  ],
+  "mechanism": [
+   "Immune complexes, ANCA-activated neutrophils or T cells damage the wall, causing ischaemia, bleeding or aneurysm."
+  ],
+  "diagnosis": [
+   "ESR, CRP, urine for blood and protein, creatinine, ANCA, complement, imaging of large vessels, biopsy."
+  ],
+  "writing": [
+   "State: type, organs, activity, severity.",
+   "Example: ANCA-associated vasculitis with kidney involvement, active, organ threatening."
+  ],
+  "treatment": [
+   "Organ-threatening disease: corticosteroids plus rituximab or cyclophosphamide.",
+   "Suspected giant cell arteritis: high-dose corticosteroid at once, before biopsy.",
+   "Maintenance therapy, infection prophylaxis and bone protection."
+  ]
+ },
+ "ru": {
+  "title": "Васкулиты",
+  "definition": [
+   "Воспаление стенок кровеносных сосудов."
+  ],
+  "classification": [
+   "Первичные и вторичные.",
+   "По калибру: крупные (гигантоклеточный, Такаясу), средние (узелковый полиартериит, Кавасаки), мелкие (АНЦА-ассоциированные, IgA, криоглобулинемический)."
+  ],
+  "causes": [
+   "Аутоиммунитет, инфекции (гепатиты B и C), лекарства, опухоли."
+  ],
+  "mechanism": [
+   "Иммунные комплексы, активированные АНЦА нейтрофилы или Т-клетки повреждают стенку: ишемия, кровоизлияния, аневризмы."
+  ],
+  "diagnosis": [
+   "СОЭ, СРБ, анализ мочи, креатинин, АНЦА, комплемент, визуализация крупных сосудов, биопсия."
+  ],
+  "writing": [
+   "Указать: тип, органы, активность, тяжесть.",
+   "Пример: АНЦА-ассоциированный васкулит с поражением почек, активный, угрожающий органам."
+  ],
+  "treatment": [
+   "При угрозе органу: глюкокортикоиды с ритуксимабом или циклофосфамидом.",
+   "Подозрение на гигантоклеточный артериит: высокая доза глюкокортикоида сразу, до биопсии.",
+   "Поддерживающая терапия, профилактика инфекций и остеопороза."
+  ]
+ }
+}

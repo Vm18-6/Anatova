@@ -1,0 +1,78 @@
+{
+ "subject": "internal-medicine",
+ "topic": "common-outpatient-presentations",
+ "sources": {
+  "outpt": {
+   "title": "Low Back Pain: Evaluation and Management - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538173/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "outpt",
+   "quote": "Acute back pain, defined as back pain lasting less than 6 weeks"
+  },
+  {
+   "source": "outpt",
+   "quote": "Cauda equina syndrome is the most critical indication and constitutes a surgical emergency"
+  }
+ ],
+ "en": {
+  "title": "Common outpatient presentations",
+  "definition": [
+   "Frequent complaints such as back pain, headache, cough, fatigue and dizziness. Low back pain is a model example."
+  ],
+  "classification": [
+   "Back pain by duration: acute, subacute, chronic.",
+   "By cause: non-specific, radicular, serious specific disease."
+  ],
+  "causes": [
+   "Mostly mechanical strain or degeneration; rarely fracture, infection, cancer or cauda equina."
+  ],
+  "mechanism": [
+   "Muscle, joint and disc structures generate pain; nerve root compression gives leg pain."
+  ],
+  "diagnosis": [
+   "Screen for red flags; neurological examination; imaging only with red flags or persistence."
+  ],
+  "writing": [
+   "State: complaint, duration, red flags, likely cause.",
+   "Example: Acute non-specific low back pain without red flags."
+  ],
+  "treatment": [
+   "Reassure, keep active, short course of an anti-inflammatory if safe, physiotherapy.",
+   "New urinary retention, saddle anaesthesia or bilateral leg weakness: emergency surgical referral.",
+   "Safety-net and review."
+  ]
+ },
+ "ru": {
+  "title": "Частые амбулаторные жалобы",
+  "definition": [
+   "Боль в спине, головная боль, кашель, усталость, головокружение. Боль в пояснице — показательный пример."
+  ],
+  "classification": [
+   "Боль в спине по длительности: острая, подострая, хроническая.",
+   "По причине: неспецифическая, корешковая, серьезное заболевание."
+  ],
+  "causes": [
+   "Чаще мышечная или дегенеративная; редко перелом, инфекция, опухоль, синдром конского хвоста."
+  ],
+  "mechanism": [
+   "Боль исходит из мышц, суставов и дисков; сдавление корешка дает боль в ноге."
+  ],
+  "diagnosis": [
+   "Поиск «красных флагов», неврологический осмотр; визуализация при флагах или сохранении боли."
+  ],
+  "writing": [
+   "Указать: жалобу, длительность, «красные флаги», вероятную причину.",
+   "Пример: Острая неспецифическая боль в пояснице без «красных флагов»."
+  ],
+  "treatment": [
+   "Успокоить, сохранять активность, короткий курс противовоспалительного при безопасности, физиотерапия.",
+   "Задержка мочи, седловидная анестезия или слабость обеих ног: экстренно к хирургу.",
+   "Инструкции тревоги и повторный осмотр."
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "subject": "oncology",
+ "topic": "common-solid-tumours",
+ "sources": {
+  "solid": {
+   "title": "Colon Cancer - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470380/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "solid",
+   "quote": "Surgery is the mainstay of curative treatment, with chemotherapy being a necessary adjunct"
+  },
+  {
+   "source": "solid",
+   "quote": "The most important prognostic indicator is the pathological stage"
+  }
+ ],
+ "en": {
+  "title": "Common solid tumours",
+  "definition": [
+   "Cancers of organs, such as lung, breast, colorectum and prostate. Colon cancer is a model example."
+  ],
+  "classification": [
+   "By histology and TNM stage; grade and molecular markers."
+  ],
+  "causes": [
+   "Colon: age, adenomas, inflammatory bowel disease, Lynch syndrome, red and processed meat, smoking, alcohol, obesity."
+  ],
+  "mechanism": [
+   "Accumulating mutations turn adenoma into carcinoma, which invades and spreads to nodes, liver and lungs."
+  ],
+  "diagnosis": [
+   "Colonoscopy with biopsy, CT staging, CEA, mismatch repair testing."
+  ],
+  "writing": [
+   "State: site, histology, TNM, markers.",
+   "Example: Adenocarcinoma of the sigmoid colon, T3 N1 M0."
+  ],
+  "treatment": [
+   "Surgery is the main curative treatment; adjuvant chemotherapy for node-positive disease.",
+   "Metastatic disease: systemic therapy, selected resection, palliative care.",
+   "Decide in a multidisciplinary team."
+  ]
+ },
+ "ru": {
+  "title": "Частые солидные опухоли",
+  "definition": [
+   "Рак органов: легкого, молочной железы, толстой кишки, простаты. Рак ободочной кишки — показательный пример."
+  ],
+  "classification": [
+   "По гистологии и стадии TNM; степень дифференцировки и молекулярные маркеры."
+  ],
+  "causes": [
+   "Толстая кишка: возраст, аденомы, воспалительные болезни кишечника, синдром Линча, красное и переработанное мясо, курение, алкоголь, ожирение."
+  ],
+  "mechanism": [
+   "Накопление мутаций превращает аденому в карциному с инвазией и метастазами в узлы, печень и легкие."
+  ],
+  "diagnosis": [
+   "Колоноскопия с биопсией, КТ для стадирования, РЭА, тест системы репарации."
+  ],
+  "writing": [
+   "Указать: локализацию, гистологию, TNM, маркеры.",
+   "Пример: Аденокарцинома сигмовидной кишки, T3 N1 M0."
+  ],
+  "treatment": [
+   "Операция — основной радикальный метод; адъювантная химиотерапия при пораженных узлах.",
+   "При метастазах системная терапия, отдельные резекции, паллиативная помощь.",
+   "Решения принимает консилиум."
+  ]
+ }
+}

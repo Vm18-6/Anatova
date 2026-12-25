@@ -1,0 +1,74 @@
+{
+ "subject": "internal-medicine",
+ "topic": "preventive-visits-and-screening",
+ "sources": {
+  "prevent": {
+   "title": "Periodic preventive health visits: a more appropriate approach to delivering preventive services",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5685441/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "prevent",
+   "quote": "preventive visit with a primary care health professional"
+  },
+  {
+   "source": "prevent",
+   "quote": "The role of the physical examination in preventive care was de-emphasized in favour of activities such as risk factor assessment"
+  }
+ ],
+ "en": {
+  "title": "Preventive visits and screening",
+  "definition": [
+   "Planned care for people without complaints to prevent disease or find it early."
+  ],
+  "classification": [
+   "Counselling, immunisation, screening, preventive medicines."
+  ],
+  "causes": [
+   "Smoking, inactivity, diet, alcohol, high blood pressure, lipids, glucose."
+  ],
+  "mechanism": [
+   "Acting on risk factors and early disease changes the course before symptoms."
+  ],
+  "diagnosis": [
+   "Offer tests by age, sex and risk according to national recommendations, not an indiscriminate panel."
+  ],
+  "writing": [
+   "Record: risks, services offered, accepted or declined, next due date."
+  ],
+  "treatment": [
+   "Blood pressure, tobacco and alcohol advice, vaccines, cancer screening at the recommended ages, cardiovascular risk assessment.",
+   "Avoid tests without proven benefit.",
+   "Use opportunistic visits too."
+  ]
+ },
+ "ru": {
+  "title": "Профилактические визиты и скрининг",
+  "definition": [
+   "Плановая помощь людям без жалоб для предупреждения или раннего выявления болезней."
+  ],
+  "classification": [
+   "Консультирование, иммунизация, скрининг, профилактические лекарства."
+  ],
+  "causes": [
+   "Курение, гиподинамия, питание, алкоголь, высокое АД, липиды, глюкоза."
+  ],
+  "mechanism": [
+   "Действие на факторы риска и раннюю болезнь меняет течение до симптомов."
+  ],
+  "diagnosis": [
+   "Тесты по возрасту, полу и риску согласно национальным рекомендациям, а не «все подряд»."
+  ],
+  "writing": [
+   "Записывать: риски, предложенные услуги, согласие или отказ, следующий срок."
+  ],
+  "treatment": [
+   "АД, отказ от табака и алкоголя, вакцины, онкоскрининг по возрасту, оценка сердечно-сосудистого риска.",
+   "Не назначать тесты без доказанной пользы.",
+   "Использовать и случайные визиты."
+  ]
+ }
+}

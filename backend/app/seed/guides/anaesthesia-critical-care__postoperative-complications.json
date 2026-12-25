@@ -1,0 +1,80 @@
+{
+ "subject": "anaesthesia-critical-care",
+ "topic": "postoperative-complications",
+ "sources": {
+  "postop": {
+   "title": "Postoperative Fever - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482299/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "postop",
+   "quote": "highlights the role of the interprofessional team in its management"
+  },
+  {
+   "source": "postop",
+   "quote": "a systematic approach, proves useful in narrowing down the differential diagnosis"
+  }
+ ],
+ "en": {
+  "title": "Postoperative complications",
+  "definition": [
+   "Any deviation from the expected recovery after surgery."
+  ],
+  "classification": [
+   "By time: immediate, early, late.",
+   "By system: respiratory, cardiovascular, wound, urinary, thrombotic.",
+   "Severity by Clavien-Dindo grades I to V."
+  ],
+  "causes": [
+   "Patient frailty and comorbidity, emergency or long surgery, blood loss, immobility."
+  ],
+  "mechanism": [
+   "The stress response, pain, anaesthetic effects, immobility and contamination predispose to atelectasis, infection, thrombosis and ileus."
+  ],
+  "diagnosis": [
+   "Early warning score, examination of wound, chest, calves, lines and catheter; targeted blood tests, cultures and imaging."
+  ],
+  "writing": [
+   "State: day after surgery, operation, complication, grade.",
+   "Example: Day five after colectomy, anastomotic leak."
+  ],
+  "treatment": [
+   "Early fever is often inflammatory; later fever suggests pneumonia, urinary, wound, line, leak or venous thrombosis.",
+   "Resuscitate, find and treat the source, involve the surgeon early.",
+   "Prevent with early mobilisation, analgesia, breathing exercises, thromboprophylaxis and prompt catheter removal."
+  ]
+ },
+ "ru": {
+  "title": "Послеоперационные осложнения",
+  "definition": [
+   "Любое отклонение от ожидаемого восстановления после операции."
+  ],
+  "classification": [
+   "По времени: немедленные, ранние, поздние.",
+   "По системам: дыхательные, сердечно-сосудистые, раневые, мочевые, тромботические.",
+   "Тяжесть по Clavien-Dindo I–V."
+  ],
+  "causes": [
+   "Хрупкость и сопутствующие болезни, экстренная или длительная операция, кровопотеря, обездвиженность."
+  ],
+  "mechanism": [
+   "Стресс-ответ, боль, анестезия, неподвижность и контаминация способствуют ателектазу, инфекции, тромбозу и парезу."
+  ],
+  "diagnosis": [
+   "Шкала раннего оповещения, осмотр раны, легких, голеней, катетеров; анализы, посевы и визуализация по показаниям."
+  ],
+  "writing": [
+   "Указать: день после операции, операцию, осложнение, степень.",
+   "Пример: Пятые сутки после колэктомии, несостоятельность анастомоза."
+  ],
+  "treatment": [
+   "Ранняя лихорадка часто воспалительная; поздняя — пневмония, мочевая, раневая, катетерная инфекция, несостоятельность или тромбоз.",
+   "Стабилизировать, найти и устранить источник, рано привлечь хирурга.",
+   "Профилактика: ранняя активизация, обезболивание, дыхательные упражнения, тромбопрофилактика, раннее удаление катетера."
+  ]
+ }
+}

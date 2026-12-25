@@ -1,0 +1,78 @@
+{
+ "subject": "pediatrics",
+ "topic": "childhood-immunisation",
+ "sources": {
+  "immun": {
+   "title": "Understanding and Application of CDC Immunization Guidelines - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK567723/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "immun",
+   "quote": "Twelve months is the minimum age for the first dose, and a 4-week minimum interval"
+  },
+  {
+   "source": "immun",
+   "quote": "The menACWY-CRM vaccine is a 4-dose series at 2, 4, 6, and 12"
+  }
+ ],
+ "en": {
+  "title": "Childhood immunisation",
+  "definition": [
+   "Giving vaccines on a schedule to protect the child and the community."
+  ],
+  "classification": [
+   "Live attenuated, inactivated, subunit, conjugate, toxoid, mRNA and vector vaccines.",
+   "Routine and catch-up schedules."
+  ],
+  "causes": [
+   "Missed vaccines come from hesitancy, false contraindications and access problems."
+  ],
+  "mechanism": [
+   "Vaccines create immune memory without the disease; conjugation lets infants respond to polysaccharides."
+  ],
+  "diagnosis": [
+   "Check age, previous doses, allergy, immune status before each visit."
+  ],
+  "writing": [
+   "Record: vaccine, dose number, batch, site, date, reaction."
+  ],
+  "treatment": [
+   "Follow the current national schedule, respecting minimum ages and intervals.",
+   "Mild illness is not a reason to delay.",
+   "Anaphylaxis to a component is a contraindication; live vaccines are avoided in severe immunosuppression.",
+   "Do not restart an interrupted series."
+  ]
+ },
+ "ru": {
+  "title": "Детская иммунизация",
+  "definition": [
+   "Введение вакцин по календарю для защиты ребенка и общества."
+  ],
+  "classification": [
+   "Живые ослабленные, инактивированные, субъединичные, конъюгированные, анатоксины, мРНК и векторные.",
+   "Плановый и догоняющий календарь."
+  ],
+  "causes": [
+   "Пропуски из-за сомнений, ложных противопоказаний и недоступности."
+  ],
+  "mechanism": [
+   "Вакцины создают иммунную память без болезни; конъюгация позволяет младенцам отвечать на полисахариды."
+  ],
+  "diagnosis": [
+   "Перед визитом проверить возраст, прошлые дозы, аллергию, иммунный статус."
+  ],
+  "writing": [
+   "Записать: вакцину, номер дозы, серию, место, дату, реакцию."
+  ],
+  "treatment": [
+   "Следовать действующему национальному календарю с минимальными возрастами и интервалами.",
+   "Легкая болезнь не повод откладывать.",
+   "Анафилаксия на компонент — противопоказание; живые вакцины нельзя при тяжелой иммуносупрессии.",
+   "Прерванный курс не начинают заново."
+  ]
+ }
+}

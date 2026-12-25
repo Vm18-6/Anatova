@@ -1,0 +1,74 @@
+{
+ "subject": "anaesthesia-critical-care",
+ "topic": "analgesia-and-sedation",
+ "sources": {
+  "sedation": {
+   "title": "Sedation Vacation in the ICU - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513327/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "sedation",
+   "quote": "Mechanically ventilated patients often experience pain from endotracheal tubes, suctioning, indwelling catheters"
+  }
+ ],
+ "en": {
+  "title": "Analgesia and sedation",
+  "definition": [
+   "Relief of pain and anxiety and reduction of awareness to a planned depth."
+  ],
+  "classification": [
+   "Sedation depth: minimal, moderate, deep, general anaesthesia.",
+   "Analgesia: simple drugs, opioids, regional techniques; multimodal."
+  ],
+  "causes": [
+   "Surgery, procedures, mechanical ventilation, trauma."
+  ],
+  "mechanism": [
+   "Opioids act on opioid receptors; propofol and benzodiazepines enhance GABA; dexmedetomidine is an alpha-2 agonist."
+  ],
+  "diagnosis": [
+   "Score pain and sedation regularly and screen for delirium."
+  ],
+  "writing": [
+   "State: drugs, target depth, scores, adverse effects, daily plan."
+  ],
+  "treatment": [
+   "Treat pain first, then sedate as lightly as is safe.",
+   "Prefer propofol or dexmedetomidine over long benzodiazepine infusions.",
+   "Daily sedation interruption or light-sedation protocol with a breathing trial.",
+   "Watch for hypotension, respiratory depression and propofol infusion syndrome."
+  ]
+ },
+ "ru": {
+  "title": "Обезболивание и седация",
+  "definition": [
+   "Устранение боли и тревоги и снижение уровня сознания до запланированной глубины."
+  ],
+  "classification": [
+   "Глубина седации: минимальная, умеренная, глубокая, общая анестезия.",
+   "Обезболивание: неопиоидные средства, опиоиды, регионарные методы; мультимодальный подход."
+  ],
+  "causes": [
+   "Операции, процедуры, ИВЛ, травма."
+  ],
+  "mechanism": [
+   "Опиоиды действуют на опиоидные рецепторы; пропофол и бензодиазепины усиливают ГАМК; дексмедетомидин — альфа-2 агонист."
+  ],
+  "diagnosis": [
+   "Регулярно оценивать боль и седацию по шкалам, скрининг делирия."
+  ],
+  "writing": [
+   "Указать: препараты, целевую глубину, баллы, побочные эффекты, план на день."
+  ],
+  "treatment": [
+   "Сначала боль, затем минимально достаточная седация.",
+   "Пропофол или дексмедетомидин предпочтительнее длительных инфузий бензодиазепинов.",
+   "Ежедневное прерывание седации или протокол легкой седации с пробой самостоятельного дыхания.",
+   "Следить за гипотензией, угнетением дыхания и синдромом инфузии пропофола."
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "subject": "ophthalmology",
+ "topic": "eye-trauma",
+ "sources": {
+  "eye": {
+   "title": "Globe Rupture (NCBI Bookshelf)",
+   "url": "https://ncbi.nlm.nih.gov/books/NBK551637/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "eye",
+   "quote": "Globe rupture is the common term used to describe all potential types of open globe injuries"
+  }
+ ],
+ "en": {
+  "title": "Eye trauma",
+  "definition": [
+   "Injury to the eye or its surroundings."
+  ],
+  "classification": [
+   "Closed globe (contusion, lamellar laceration) or open globe (rupture, penetrating, perforating).",
+   "Chemical burns, foreign body, hyphaema, orbital fracture."
+  ],
+  "causes": [
+   "Sport, work, assault, falls, grinding or hammering, chemicals."
+  ],
+  "mechanism": [
+   "Blunt force raises pressure and bursts the wall; sharp objects cut it; alkali keeps penetrating."
+  ],
+  "diagnosis": [
+   "Vision first, pupils, gentle inspection; no pressure on a possibly open eye; CT for foreign body."
+  ],
+  "writing": [
+   "State: eye, mechanism, time, vision, open or closed."
+  ],
+  "treatment": [
+   "Chemical injury: irrigate at once and keep irrigating until the pH is normal.",
+   "Suspected open globe: rigid shield, no pressure or drops, antiemetic, analgesia, tetanus cover, antibiotic, nil by mouth, urgent ophthalmology."
+  ]
+ },
+ "ru": {
+  "title": "Травма глаза",
+  "definition": [
+   "Повреждение глаза или окружающих структур."
+  ],
+  "classification": [
+   "Закрытая (контузия, непроникающая рана) или открытая (разрыв, проникающая, сквозная).",
+   "Химический ожог, инородное тело, гифема, перелом орбиты."
+  ],
+  "causes": [
+   "Спорт, производство, насилие, падения, шлифовка и удары молотком, химикаты."
+  ],
+  "mechanism": [
+   "Тупой удар повышает давление и разрывает оболочку; острые предметы режут; щелочь проникает вглубь."
+  ],
+  "diagnosis": [
+   "Сначала острота зрения, зрачки, осторожный осмотр; не давить на возможно открытый глаз; КТ при инородном теле."
+  ],
+  "writing": [
+   "Указать: глаз, механизм, время, зрение, открытая или закрытая."
+  ],
+  "treatment": [
+   "Химический ожог: немедленно промывать до нормализации pH.",
+   "Подозрение на открытую травму: жесткий щиток, без давления и капель, противорвотное, обезболивание, столбняк, антибиотик, не кормить, срочно офтальмолог."
+  ]
+ }
+}

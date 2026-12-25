@@ -1,0 +1,78 @@
+{
+ "subject": "respiratory-medicine",
+ "topic": "chronic-respiratory-follow-up",
+ "sources": {
+  "copd": {
+   "title": "Chronic Obstructive Pulmonary Disease (COPD) - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK559281/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "copd",
+   "quote": "Early identification, risk-factor modification, and individualized pharmacologic and nonpharmacologic therapy are the cornerstones of treatment"
+  },
+  {
+   "source": "copd",
+   "quote": "permanent enlargement and destruction of airspaces distal to the terminal bronchiole"
+  }
+ ],
+ "en": {
+  "title": "Chronic respiratory follow-up",
+  "definition": [
+   "Planned review of long-term lung disease such as COPD and asthma."
+  ],
+  "classification": [
+   "COPD: chronic bronchitis and emphysema; groups by symptoms and exacerbations; spirometry grades."
+  ],
+  "causes": [
+   "Smoking, air pollution, occupational dust, alpha-1 antitrypsin deficiency."
+  ],
+  "mechanism": [
+   "Airway inflammation and destroyed alveoli limit expiratory flow and gas exchange."
+  ],
+  "diagnosis": [
+   "Spirometry, symptom score, exacerbation history, inhaler technique, oxygen saturation."
+  ],
+  "writing": [
+   "State: disease, severity, exacerbations, treatment.",
+   "Example: COPD with frequent exacerbations, long-acting bronchodilator pair."
+  ],
+  "treatment": [
+   "Stop smoking, vaccinate, pulmonary rehabilitation.",
+   "Long-acting bronchodilators; add inhaled corticosteroid for frequent exacerbations with high eosinophils.",
+   "Long-term oxygen for severe resting hypoxaemia.",
+   "Check inhaler technique at every visit and agree an action plan."
+  ]
+ },
+ "ru": {
+  "title": "Наблюдение при хронических болезнях легких",
+  "definition": [
+   "Плановый контроль длительных болезней легких, например ХОБЛ и астмы."
+  ],
+  "classification": [
+   "ХОБЛ: хронический бронхит и эмфизема; группы по симптомам и обострениям; степени по спирометрии."
+  ],
+  "causes": [
+   "Курение, загрязнение воздуха, производственная пыль, дефицит альфа-1-антитрипсина."
+  ],
+  "mechanism": [
+   "Воспаление дыхательных путей и разрушение альвеол ограничивают выдох и газообмен."
+  ],
+  "diagnosis": [
+   "Спирометрия, шкала симптомов, обострения, техника ингаляции, сатурация."
+  ],
+  "writing": [
+   "Указать: болезнь, тяжесть, обострения, лечение.",
+   "Пример: ХОБЛ с частыми обострениями, двойная бронходилатация."
+  ],
+  "treatment": [
+   "Отказ от курения, вакцинация, легочная реабилитация.",
+   "Длительные бронходилататоры; ингаляционный глюкокортикоид при частых обострениях и эозинофилии.",
+   "Длительная кислородотерапия при тяжелой гипоксемии покоя.",
+   "Проверять технику ингаляции и согласовать план действий."
+  ]
+ }
+}

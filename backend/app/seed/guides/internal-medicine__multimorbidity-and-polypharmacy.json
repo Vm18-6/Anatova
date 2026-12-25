@@ -1,0 +1,76 @@
+{
+ "subject": "internal-medicine",
+ "topic": "multimorbidity-and-polypharmacy",
+ "sources": {
+  "multi": {
+   "title": "Polypharmacy - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532953/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "multi",
+   "quote": "Polypharmacy is a particular concern in older people"
+  },
+  {
+   "source": "multi",
+   "quote": "Management of polypharmacy is a challenge for all healthcare providers"
+  }
+ ],
+ "en": {
+  "title": "Multimorbidity and polypharmacy",
+  "definition": [
+   "Two or more long-term conditions; use of many medicines, commonly five or more."
+  ],
+  "classification": [
+   "Appropriate or problematic polypharmacy.",
+   "Interactions: drug-drug, drug-disease."
+  ],
+  "causes": [
+   "Ageing, single-disease guidelines added together, several prescribers, prescribing cascades."
+  ],
+  "mechanism": [
+   "Each added drug raises the chance of adverse effects and interactions; ageing kidneys and liver reduce clearance."
+  ],
+  "diagnosis": [
+   "Full medicine review, adherence, kidney function, falls, cognition, patient priorities; tools such as Beers or STOPP/START."
+  ],
+  "writing": [
+   "State: conditions, medicines, problems, priorities."
+  ],
+  "treatment": [
+   "Deprescribe drugs without a current indication or with more harm than benefit, one at a time with monitoring.",
+   "Simplify the regimen and agree goals with the patient.",
+   "Name one coordinator of care."
+  ]
+ },
+ "ru": {
+  "title": "Мультиморбидность и полипрагмазия",
+  "definition": [
+   "Два и более хронических заболевания; прием многих лекарств, обычно пяти и более."
+  ],
+  "classification": [
+   "Оправданная и проблемная полипрагмазия.",
+   "Взаимодействия лекарство-лекарство и лекарство-болезнь."
+  ],
+  "causes": [
+   "Возраст, суммирование рекомендаций по отдельным болезням, несколько назначающих врачей, каскады назначений."
+  ],
+  "mechanism": [
+   "Каждый новый препарат повышает риск побочных эффектов; с возрастом снижается клиренс почек и печени."
+  ],
+  "diagnosis": [
+   "Полный пересмотр лекарств, приверженность, почки, падения, когнитивные функции, приоритеты пациента; критерии Бирса, STOPP/START."
+  ],
+  "writing": [
+   "Указать: заболевания, лекарства, проблемы, приоритеты."
+  ],
+  "treatment": [
+   "Отменять препараты без показания или с преобладанием вреда, по одному с контролем.",
+   "Упростить схему и согласовать цели.",
+   "Назначить одного координатора помощи."
+  ]
+ }
+}

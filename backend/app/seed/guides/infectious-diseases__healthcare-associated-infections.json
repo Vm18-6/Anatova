@@ -1,0 +1,72 @@
+{
+ "subject": "infectious-diseases",
+ "topic": "healthcare-associated-infections",
+ "sources": {
+  "hai": {
+   "title": "Nosocomial Infections - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK559312/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "hai",
+   "quote": "HAIs are the most common adverse events in healthcare"
+  }
+ ],
+ "en": {
+  "title": "Healthcare-associated infections",
+  "definition": [
+   "Infections acquired during care that were not present or incubating on admission, usually appearing after two days."
+  ],
+  "classification": [
+   "Catheter urinary infection, central line bloodstream infection, ventilator pneumonia, surgical site infection, C. difficile."
+  ],
+  "causes": [
+   "Devices, surgery, antibiotics, immunosuppression, poor hand hygiene, crowding."
+  ],
+  "mechanism": [
+   "Devices and broken barriers let flora colonise and form biofilm, often with resistant strains."
+  ],
+  "diagnosis": [
+   "Look for new fever or deterioration, examine every line and wound, culture before antibiotics, test stool when diarrhoeal."
+  ],
+  "writing": [
+   "State: type, device, organism, resistance.",
+   "Example: Central line bloodstream infection with MRSA."
+  ],
+  "treatment": [
+   "Remove or replace the infected device.",
+   "Empirical cover by local resistance, then narrow.",
+   "Prevention: hand hygiene, care bundles, isolation, removing devices early, surveillance."
+  ]
+ },
+ "ru": {
+  "title": "Инфекции, связанные с оказанием медицинской помощи",
+  "definition": [
+   "Инфекции, приобретенные при оказании помощи, отсутствовавшие при поступлении, обычно после двух суток."
+  ],
+  "classification": [
+   "Катетер-ассоциированная мочевая инфекция, инфекция кровотока от центрального катетера, вентиляционная пневмония, раневая инфекция, C. difficile."
+  ],
+  "causes": [
+   "Устройства, операции, антибиотики, иммуносупрессия, плохая гигиена рук, скученность."
+  ],
+  "mechanism": [
+   "Устройства и поврежденные барьеры позволяют флоре колонизировать и образовывать биопленку, часто устойчивую."
+  ],
+  "diagnosis": [
+   "Новая лихорадка или ухудшение, осмотр всех катетеров и ран, посевы до антибиотика, анализ кала при диарее."
+  ],
+  "writing": [
+   "Указать: тип, устройство, возбудителя, устойчивость.",
+   "Пример: Катетер-ассоциированная инфекция кровотока, MRSA."
+  ],
+  "treatment": [
+   "Удалить или заменить инфицированное устройство.",
+   "Эмпирическая терапия по локальной резистентности, затем сузить.",
+   "Профилактика: гигиена рук, пакеты мер, изоляция, раннее удаление устройств, надзор."
+  ]
+ }
+}

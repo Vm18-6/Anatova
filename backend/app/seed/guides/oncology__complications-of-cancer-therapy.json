@@ -1,0 +1,78 @@
+{
+ "subject": "oncology",
+ "topic": "complications-of-cancer-therapy",
+ "sources": {
+  "chemo": {
+   "title": "Cancer Chemotherapy - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK564367/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "chemo",
+   "quote": "The toxicity of cytotoxic drugs is most significant during the S phase"
+  },
+  {
+   "source": "chemo",
+   "quote": "Neoadjuvant therapy is a treatment given before the primary treatment"
+  }
+ ],
+ "en": {
+  "title": "Complications of cancer therapy",
+  "definition": [
+   "Harm caused by chemotherapy, radiotherapy, targeted or immune therapy."
+  ],
+  "classification": [
+   "Acute or late.",
+   "Marrow suppression, mucositis, nausea, organ toxicity, extravasation; immune-related adverse events."
+  ],
+  "causes": [
+   "Cumulative dose, organ function, combinations, age."
+  ],
+  "mechanism": [
+   "Cytotoxics hit dividing cells; checkpoint inhibitors unleash immunity against normal tissue."
+  ],
+  "diagnosis": [
+   "Blood count, kidney and liver function, symptoms graded on a standard scale, heart function when relevant."
+  ],
+  "writing": [
+   "State: regimen, day of cycle, toxicity and grade."
+  ],
+  "treatment": [
+   "Fever with neutropenia: antibiotics within the hour.",
+   "Preventive antiemetics, hydration, mouth care.",
+   "Immune colitis, pneumonitis or hepatitis: hold the drug and give corticosteroids.",
+   "Stop the infusion for extravasation."
+  ]
+ },
+ "ru": {
+  "title": "Осложнения противоопухолевого лечения",
+  "definition": [
+   "Вред от химиотерапии, лучевой, таргетной или иммунной терапии."
+  ],
+  "classification": [
+   "Ранние и поздние.",
+   "Миелосупрессия, мукозит, тошнота, органная токсичность, экстравазация; иммуноопосредованные явления."
+  ],
+  "causes": [
+   "Суммарная доза, функция органов, комбинации, возраст."
+  ],
+  "mechanism": [
+   "Цитостатики поражают делящиеся клетки; ингибиторы контрольных точек активируют иммунитет против своих тканей."
+  ],
+  "diagnosis": [
+   "ОАК, функция почек и печени, оценка токсичности по шкале, функция сердца по показаниям."
+  ],
+  "writing": [
+   "Указать: схему, день цикла, токсичность и степень."
+  ],
+  "treatment": [
+   "Фебрильная нейтропения: антибиотик в течение часа.",
+   "Профилактика рвоты, гидратация, уход за полостью рта.",
+   "Иммунный колит, пневмонит, гепатит: отменить препарат и дать глюкокортикоиды.",
+   "При экстравазации прекратить инфузию."
+  ]
+ }
+}

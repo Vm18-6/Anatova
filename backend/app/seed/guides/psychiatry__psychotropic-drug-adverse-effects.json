@@ -1,0 +1,76 @@
+{
+ "subject": "psychiatry",
+ "topic": "psychotropic-drug-adverse-effects",
+ "sources": {
+  "nms": {
+   "title": "Neuroleptic Malignant Syndrome - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482282/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "nms",
+   "quote": "Abrupt withdrawal of dopaminergic agents is a less common but important cause of NMS"
+  },
+  {
+   "source": "nms",
+   "quote": "the age of first exposure to neuroleptic medications rather than an age-related risk"
+  }
+ ],
+ "en": {
+  "title": "Psychotropic drug adverse effects",
+  "definition": [
+   "Unwanted effects of antipsychotics, antidepressants, mood stabilisers and sedatives."
+  ],
+  "classification": [
+   "Extrapyramidal (dystonia, akathisia, parkinsonism, tardive dyskinesia), metabolic, QT prolongation, neuroleptic malignant syndrome, serotonin toxicity, lithium toxicity."
+  ],
+  "causes": [
+   "High dose, rapid increase, combinations, dehydration, interactions; stopping dopaminergic drugs."
+  ],
+  "mechanism": [
+   "Dopamine blockade causes movement disorders and NMS; serotonin excess causes clonus and hyperreflexia."
+  ],
+  "diagnosis": [
+   "NMS: fever, rigidity, altered consciousness, autonomic instability, raised CK. Monitor weight, glucose, lipids, ECG, lithium level."
+  ],
+  "writing": [
+   "State: drug, effect, severity, timing."
+  ],
+  "treatment": [
+   "NMS: stop the antipsychotic, cool, fluids, intensive care; dantrolene or bromocriptine in severe cases.",
+   "Serotonin toxicity: stop, benzodiazepines, cyproheptadine.",
+   "Acute dystonia: anticholinergic.",
+   "Never stop lithium or antidepressants without a plan unless toxic."
+  ]
+ },
+ "ru": {
+  "title": "Побочные эффекты психотропных средств",
+  "definition": [
+   "Нежелательные эффекты антипсихотиков, антидепрессантов, нормотимиков и седативных."
+  ],
+  "classification": [
+   "Экстрапирамидные (дистония, акатизия, паркинсонизм, поздняя дискинезия), метаболические, удлинение QT, злокачественный нейролептический синдром, серотониновая токсичность, интоксикация литием."
+  ],
+  "causes": [
+   "Высокая доза, быстрое наращивание, комбинации, обезвоживание, взаимодействия; отмена дофаминергических средств."
+  ],
+  "mechanism": [
+   "Блокада дофамина вызывает двигательные расстройства и ЗНС; избыток серотонина — клонус и гиперрефлексию."
+  ],
+  "diagnosis": [
+   "ЗНС: лихорадка, ригидность, нарушение сознания, вегетативная нестабильность, рост КФК. Мониторинг веса, глюкозы, липидов, ЭКГ, уровня лития."
+  ],
+  "writing": [
+   "Указать: препарат, эффект, тяжесть, сроки."
+  ],
+  "treatment": [
+   "ЗНС: отменить антипсихотик, охлаждение, инфузия, реанимация; дантролен или бромокриптин при тяжести.",
+   "Серотониновая токсичность: отмена, бензодиазепины, ципрогептадин.",
+   "Острая дистония: антихолинергик.",
+   "Не отменять литий и антидепрессанты без плана, если нет токсичности."
+  ]
+ }
+}

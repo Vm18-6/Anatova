@@ -1,0 +1,80 @@
+{
+ "subject": "oncology",
+ "topic": "oncological-emergencies",
+ "sources": {
+  "oncemerg": {
+   "title": "Superior Vena Cava Syndrome - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK441981/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "oncemerg",
+   "quote": "Extrinsic compression and obstruction of the SVC by a mass in the mediastinum is the most common cause"
+  },
+  {
+   "source": "oncemerg",
+   "quote": "the majority of SVC syndromes are the result of mediastinal malignancies"
+  }
+ ],
+ "en": {
+  "title": "Oncological emergencies",
+  "definition": [
+   "Cancer-related problems that threaten life or function within hours or days."
+  ],
+  "classification": [
+   "Structural: spinal cord compression, superior vena cava obstruction, raised intracranial pressure.",
+   "Metabolic: hypercalcaemia, tumour lysis, hyponatraemia.",
+   "Treatment related: febrile neutropenia."
+  ],
+  "causes": [
+   "Lung cancer, lymphoma, breast, prostate, myeloma."
+  ],
+  "mechanism": [
+   "Compression, obstruction, metabolite release or marrow suppression."
+  ],
+  "diagnosis": [
+   "Examination, calcium, kidney function, potassium, phosphate, urate, blood count; urgent MRI of the whole spine or CT chest."
+  ],
+  "writing": [
+   "State: emergency, underlying cancer, severity, time of onset."
+  ],
+  "treatment": [
+   "Cord compression: dexamethasone and urgent surgery or radiotherapy.",
+   "Superior vena cava obstruction: elevate the head, biopsy, stent if severe.",
+   "Hypercalcaemia: saline and bisphosphonate.",
+   "Tumour lysis: hydration and rasburicase or allopurinol."
+  ]
+ },
+ "ru": {
+  "title": "Неотложные состояния в онкологии",
+  "definition": [
+   "Связанные с опухолью проблемы, угрожающие жизни или функции за часы и дни."
+  ],
+  "classification": [
+   "Структурные: компрессия спинного мозга, синдром верхней полой вены, внутричерепная гипертензия.",
+   "Метаболические: гиперкальциемия, лизис опухоли, гипонатриемия.",
+   "От лечения: фебрильная нейтропения."
+  ],
+  "causes": [
+   "Рак легкого, лимфома, рак молочной железы, простаты, миелома."
+  ],
+  "mechanism": [
+   "Сдавление, обструкция, выброс метаболитов или угнетение костного мозга."
+  ],
+  "diagnosis": [
+   "Осмотр, кальций, почки, калий, фосфат, мочевая кислота, ОАК; срочно МРТ всего позвоночника или КТ груди."
+  ],
+  "writing": [
+   "Указать: состояние, опухоль, тяжесть, время начала."
+  ],
+  "treatment": [
+   "Компрессия спинного мозга: дексаметазон и срочно операция или облучение.",
+   "Синдром верхней полой вены: возвышенное положение, биопсия, стент при тяжести.",
+   "Гиперкальциемия: физраствор и бисфосфонат.",
+   "Лизис опухоли: гидратация и расбуриказа или аллопуринол."
+  ]
+ }
+}

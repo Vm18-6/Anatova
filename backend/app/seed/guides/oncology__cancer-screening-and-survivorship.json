@@ -1,0 +1,78 @@
+{
+ "subject": "oncology",
+ "topic": "cancer-screening-and-survivorship",
+ "sources": {
+  "survivor": {
+   "title": "Long-Term Follow-up Care for Childhood, Adolescent, and Young Adult Cancer Survivors (PubMed Central)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9014377/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "survivor",
+   "quote": "The survivorship care plan is a living document that is meant to be reviewed by survivors and their health care providers at least yearly"
+  },
+  {
+   "source": "survivor",
+   "quote": "for providing risk-based, long-term follow-up care"
+  }
+ ],
+ "en": {
+  "title": "Cancer screening and survivorship",
+  "definition": [
+   "Screening finds cancer or precancer early; survivorship is care after diagnosis and treatment."
+  ],
+  "classification": [
+   "Screening: population or high-risk.",
+   "Survivorship: surveillance for recurrence, late effects, second cancers, psychosocial needs."
+  ],
+  "causes": [
+   "Late effects depend on the chemotherapy, radiation and surgery received and on age."
+  ],
+  "mechanism": [
+   "Treatment can injure heart, lungs, endocrine organs and marrow years later."
+  ],
+  "diagnosis": [
+   "Follow a plan listing diagnosis, treatments, risks and the tests due."
+  ],
+  "writing": [
+   "State: cancer, stage, treatment, years since, late effects, plan."
+  ],
+  "treatment": [
+   "Keep a written survivorship care plan and review it at least yearly.",
+   "Risk-based tests (for example heart function after anthracyclines).",
+   "Lifestyle, vaccines, fertility and mental health support.",
+   "Continue routine screening."
+  ]
+ },
+ "ru": {
+  "title": "Онкоскрининг и наблюдение после рака",
+  "definition": [
+   "Скрининг выявляет рак или предрак рано; наблюдение — помощь после диагноза и лечения."
+  ],
+  "classification": [
+   "Скрининг: популяционный или в группах риска.",
+   "Наблюдение: рецидив, поздние эффекты, вторые опухоли, психосоциальные нужды."
+  ],
+  "causes": [
+   "Поздние эффекты зависят от химиотерапии, облучения, операции и возраста."
+  ],
+  "mechanism": [
+   "Лечение может повредить сердце, легкие, эндокринные органы и костный мозг спустя годы."
+  ],
+  "diagnosis": [
+   "План с диагнозом, лечением, рисками и сроками обследований."
+  ],
+  "writing": [
+   "Указать: опухоль, стадию, лечение, срок, поздние эффекты, план."
+  ],
+  "treatment": [
+   "Письменный план наблюдения, пересмотр не реже раза в год.",
+   "Обследования по риску (например функция сердца после антрациклинов).",
+   "Образ жизни, вакцины, фертильность, психическое здоровье.",
+   "Продолжать обычный скрининг."
+  ]
+ }
+}

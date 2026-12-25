@@ -1,0 +1,76 @@
+{
+ "subject": "infectious-diseases",
+ "topic": "antimicrobial-stewardship",
+ "sources": {
+  "stew": {
+   "title": "Antimicrobial Stewardship - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK572068/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "stew",
+   "quote": "timely D e-escalation to pathogen-directed therapy"
+  },
+  {
+   "source": "stew",
+   "quote": "there is a tendency for prolonged broad-spectrum antibiotic therapy"
+  }
+ ],
+ "en": {
+  "title": "Antimicrobial stewardship",
+  "definition": [
+   "Organised work to use antimicrobials only when needed and in the best way."
+  ],
+  "classification": [
+   "Strategies: prospective audit with feedback, pre-authorisation, local guidelines, IV to oral switch."
+  ],
+  "causes": [
+   "Unnecessary, too broad, too long or wrongly dosed therapy."
+  ],
+  "mechanism": [
+   "Antibiotic exposure selects resistant organisms and disturbs the microbiome, leading to C. difficile."
+  ],
+  "diagnosis": [
+   "Culture before the first dose when this does not delay urgent treatment; review results and response after a couple of days."
+  ],
+  "writing": [
+   "Record: indication, drug, dose, route, start and review or stop date."
+  ],
+  "treatment": [
+   "Right drug, dose, route and duration, with timely de-escalation.",
+   "Stop when infection is unlikely.",
+   "Switch to oral when stable.",
+   "Audit prescribing and feed back."
+  ]
+ },
+ "ru": {
+  "title": "Рациональная антимикробная терапия",
+  "definition": [
+   "Организованная работа по применению антимикробных средств только по показаниям и наилучшим образом."
+  ],
+  "classification": [
+   "Стратегии: проспективный аудит с обратной связью, предварительное одобрение, локальные протоколы, переход на прием внутрь."
+  ],
+  "causes": [
+   "Ненужная, слишком широкая, долгая или неверно дозированная терапия."
+  ],
+  "mechanism": [
+   "Антибиотики отбирают устойчивые штаммы и нарушают микробиоту, вызывая C. difficile."
+  ],
+  "diagnosis": [
+   "Посев до первой дозы, если это не задерживает срочное лечение; пересмотр через пару дней."
+  ],
+  "writing": [
+   "Записывать: показание, препарат, дозу, путь, дату начала и пересмотра или отмены."
+  ],
+  "treatment": [
+   "Правильные препарат, доза, путь и длительность, своевременная деэскалация.",
+   "Отменять, когда инфекция маловероятна.",
+   "Переходить на прием внутрь при стабильности.",
+   "Аудит назначений с обратной связью."
+  ]
+ }
+}

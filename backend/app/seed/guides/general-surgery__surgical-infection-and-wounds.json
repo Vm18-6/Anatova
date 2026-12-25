@@ -1,0 +1,76 @@
+{
+ "subject": "general-surgery",
+ "topic": "surgical-infection-and-wounds",
+ "sources": {
+  "wound": {
+   "title": "Postoperative Wound Infections - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK560533/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "wound",
+   "quote": "often defined as exceeding more than 105 microorganisms per gram of tissue"
+  }
+ ],
+ "en": {
+  "title": "Surgical infection and wounds",
+  "definition": [
+   "Infection of the incision, deeper tissue or organ space after an operation."
+  ],
+  "classification": [
+   "Superficial incisional, deep incisional, organ or space.",
+   "Wounds: clean, clean-contaminated, contaminated, dirty."
+  ],
+  "causes": [
+   "Contamination, diabetes, smoking, obesity, immunosuppression, long surgery, hypothermia."
+  ],
+  "mechanism": [
+   "Bacteria from skin or bowel overwhelm local defence, more easily around foreign material and dead tissue."
+  ],
+  "diagnosis": [
+   "Redness, warmth, pain, swelling, discharge, fever; swab or fluid culture; imaging for collections."
+  ],
+  "writing": [
+   "State: operation, depth, organism, sepsis.",
+   "Example: Deep incisional surgical site infection after laparotomy."
+  ],
+  "treatment": [
+   "Open and drain, debride dead tissue, send cultures.",
+   "Antibiotics for cellulitis or systemic signs, then narrow by culture.",
+   "Prevent with timely antibiotic prophylaxis before incision, clipping rather than shaving, warmth and glucose control.",
+   "Necrotising infection is a surgical emergency."
+  ]
+ },
+ "ru": {
+  "title": "Хирургическая инфекция и раны",
+  "definition": [
+   "Инфекция разреза, глубоких тканей или полости после операции."
+  ],
+  "classification": [
+   "Поверхностная, глубокая, инфекция органа или полости.",
+   "Раны: чистые, условно чистые, контаминированные, грязные."
+  ],
+  "causes": [
+   "Контаминация, диабет, курение, ожирение, иммуносупрессия, долгая операция, гипотермия."
+  ],
+  "mechanism": [
+   "Бактерии кожи или кишки преодолевают защиту, особенно у инородных тел и некротических тканей."
+  ],
+  "diagnosis": [
+   "Краснота, жар, боль, отек, отделяемое, лихорадка; посев; визуализация скоплений."
+  ],
+  "writing": [
+   "Указать: операцию, глубину, возбудителя, сепсис.",
+   "Пример: Глубокая инфекция области разреза после лапаротомии."
+  ],
+  "treatment": [
+   "Раскрыть и дренировать, удалить некроз, взять посев.",
+   "Антибиотики при целлюлите или системных признаках, затем по посеву.",
+   "Профилактика: антибиотик до разреза, стрижка вместо бритья, согревание, контроль глюкозы.",
+   "Некротизирующая инфекция — экстренная операция."
+  ]
+ }
+}

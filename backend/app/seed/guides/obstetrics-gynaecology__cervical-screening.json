@@ -1,0 +1,82 @@
+{
+ "subject": "obstetrics-gynaecology",
+ "topic": "cervical-screening",
+ "sources": {
+  "cervix": {
+   "title": "Cervical Cancer - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK431093/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "cervix",
+   "quote": "Primary prevention and screening are the most effective modalities for decreasing the healthcare burden"
+  },
+  {
+   "source": "cervix",
+   "quote": "it is preventable, and the global incidence can be reduced through targeted education, screening, and intervention"
+  }
+ ],
+ "en": {
+  "title": "Cervical screening",
+  "definition": [
+   "Testing women without symptoms to find HPV infection and precancer before cancer develops."
+  ],
+  "classification": [
+   "Tests: HPV test, cytology, co-testing.",
+   "Cytology (Bethesda): ASC-US, LSIL, ASC-H, HSIL, AGC.",
+   "Histology: CIN 1 to 3."
+  ],
+  "causes": [
+   "Persistent high-risk HPV (types 16 and 18 above all), smoking, immunosuppression."
+  ],
+  "mechanism": [
+   "HPV oncoproteins disable tumour suppressors in the transformation zone; progression takes years."
+  ],
+  "diagnosis": [
+   "HPV test or smear; colposcopy and biopsy for abnormal results."
+  ],
+  "writing": [
+   "State: test, result, HPV status, next step.",
+   "Example: HSIL on cytology, HPV positive, for colposcopy."
+  ],
+  "treatment": [
+   "Vaccinate against HPV before exposure.",
+   "Screen at the national ages and intervals.",
+   "Treat high-grade precancer by excision.",
+   "Bleeding after intercourse needs examination, not just screening."
+  ]
+ },
+ "ru": {
+  "title": "Скрининг рака шейки матки",
+  "definition": [
+   "Обследование женщин без симптомов для выявления ВПЧ и предрака."
+  ],
+  "classification": [
+   "Тесты: ВПЧ-тест, цитология, ко-тестирование.",
+   "Цитология (Bethesda): ASC-US, LSIL, ASC-H, HSIL, AGC.",
+   "Гистология: CIN 1–3."
+  ],
+  "causes": [
+   "Персистирующий ВПЧ высокого риска (особенно 16 и 18 типы), курение, иммуносупрессия."
+  ],
+  "mechanism": [
+   "Онкобелки ВПЧ выключают супрессоры опухоли в зоне трансформации; прогрессия занимает годы."
+  ],
+  "diagnosis": [
+   "ВПЧ-тест или мазок; кольпоскопия и биопсия при отклонениях."
+  ],
+  "writing": [
+   "Указать: тест, результат, ВПЧ-статус, следующий шаг.",
+   "Пример: HSIL, ВПЧ положительный, направлена на кольпоскопию."
+  ],
+  "treatment": [
+   "Вакцинация против ВПЧ до инфицирования.",
+   "Скрининг в национальные сроки и интервалы.",
+   "Предрак высокой степени удаляют.",
+   "Контактные кровянистые выделения требуют осмотра, а не только скрининга."
+  ]
+ }
+}

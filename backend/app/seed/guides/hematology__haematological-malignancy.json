@@ -1,0 +1,76 @@
+{
+ "subject": "hematology",
+ "topic": "haematological-malignancy",
+ "sources": {
+  "haem": {
+   "title": "Leukemia - StatPearls (NCBI Bookshelf)",
+   "url": "https://ncbi.nlm.nih.gov/books/NBK560490/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "haem",
+   "quote": "AML is characterized by greater than 20% myeloid blasts"
+  },
+  {
+   "source": "haem",
+   "quote": "It is the most common leukemia in the pediatric population"
+  }
+ ],
+ "en": {
+  "title": "Haematological malignancy",
+  "definition": [
+   "Cancer of blood-forming cells and lymphoid tissue."
+  ],
+  "classification": [
+   "Leukaemias (acute or chronic, myeloid or lymphoid), lymphomas (Hodgkin, non-Hodgkin), myeloma, myeloproliferative and myelodysplastic neoplasms."
+  ],
+  "causes": [
+   "Radiation, previous chemotherapy, some genetic syndromes and viruses; often unknown."
+  ],
+  "mechanism": [
+   "A mutated clone expands, crowds out normal marrow and may invade organs."
+  ],
+  "diagnosis": [
+   "Blood count and film, marrow aspirate and trephine, immunophenotyping, cytogenetics, molecular tests; lymph node biopsy and PET-CT for lymphoma."
+  ],
+  "writing": [
+   "State: disease, subtype, stage or risk group, key mutations.",
+   "Example: Acute myeloid leukaemia, adverse risk."
+  ],
+  "treatment": [
+   "Urgent referral for blasts, unexplained cytopenias or persistent nodes.",
+   "Treatment by subtype: chemotherapy, targeted drugs, immunotherapy, stem cell transplant.",
+   "Support: transfusion, infection management, tumour lysis prevention."
+  ]
+ },
+ "ru": {
+  "title": "Гемобластозы и лимфомы",
+  "definition": [
+   "Злокачественные опухоли кроветворной и лимфоидной ткани."
+  ],
+  "classification": [
+   "Лейкозы (острые или хронические, миелоидные или лимфоидные), лимфомы (Ходжкина и неходжкинские), миелома, миелопролиферативные и миелодиспластические новообразования."
+  ],
+  "causes": [
+   "Радиация, предшествующая химиотерапия, некоторые синдромы и вирусы; часто причина неизвестна."
+  ],
+  "mechanism": [
+   "Мутантный клон растет, вытесняет нормальный костный мозг и может инфильтрировать органы."
+  ],
+  "diagnosis": [
+   "ОАК и мазок, аспират и трепанобиопсия, иммунофенотип, цитогенетика, молекулярные тесты; биопсия узла и ПЭТ-КТ при лимфоме."
+  ],
+  "writing": [
+   "Указать: болезнь, подтип, стадию или группу риска, мутации.",
+   "Пример: Острый миелоидный лейкоз, неблагоприятный риск."
+  ],
+  "treatment": [
+   "Срочное направление при бластах, необъяснимых цитопениях, стойком увеличении узлов.",
+   "Лечение по подтипу: химиотерапия, таргетные и иммунные препараты, трансплантация стволовых клеток.",
+   "Поддержка: трансфузии, инфекции, профилактика лизиса опухоли."
+  ]
+ }
+}

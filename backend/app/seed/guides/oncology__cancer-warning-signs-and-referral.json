@@ -1,0 +1,72 @@
+{
+ "subject": "oncology",
+ "topic": "cancer-warning-signs-and-referral",
+ "sources": {
+  "warning": {
+   "title": "Suspected cancer: recognition and referral (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK555330/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "warning",
+   "quote": "there is a maximum waiting period for non-urgent referrals"
+  },
+  {
+   "source": "warning",
+   "quote": "particularly sensitivity, specificity and positive and negative predictive values"
+  }
+ ],
+ "en": {
+  "title": "Cancer warning signs and referral",
+  "definition": [
+   "Symptoms and findings that should trigger urgent assessment for cancer."
+  ],
+  "classification": [
+   "Alarm features by site: lump, bleeding, weight loss, persistent cough or hoarseness, dysphagia, change in bowel habit, changing mole."
+  ],
+  "causes": [
+   "Risk rises with age, smoking, alcohol, family history."
+  ],
+  "mechanism": [
+   "Tumours bleed, obstruct, compress or cause systemic effects."
+  ],
+  "diagnosis": [
+   "Targeted history and examination, blood count, iron studies, stool test, imaging or endoscopy by symptom."
+  ],
+  "writing": [
+   "State: symptom, duration, findings, suspected site, referral urgency."
+  ],
+  "treatment": [
+   "Refer on a suspected-cancer pathway for unexplained haemoptysis, progressive dysphagia, painless haematuria, a suspicious breast lump or iron deficiency anaemia in older adults.",
+   "Tell the patient why, and safety-net if tests are negative."
+  ]
+ },
+ "ru": {
+  "title": "Настораживающие признаки рака и направление",
+  "definition": [
+   "Симптомы и находки, требующие срочного исключения опухоли."
+  ],
+  "classification": [
+   "По локализации: уплотнение, кровотечение, похудение, стойкий кашель или осиплость, дисфагия, изменение стула, меняющаяся родинка."
+  ],
+  "causes": [
+   "Риск растет с возрастом, при курении, алкоголе, семейном анамнезе."
+  ],
+  "mechanism": [
+   "Опухоли кровоточат, обтурируют, сдавливают или вызывают системные эффекты."
+  ],
+  "diagnosis": [
+   "Прицельный анамнез и осмотр, ОАК, обмен железа, анализ кала, визуализация или эндоскопия по симптому."
+  ],
+  "writing": [
+   "Указать: симптом, длительность, находки, предполагаемую локализацию, срочность."
+  ],
+  "treatment": [
+   "Срочное направление при необъяснимом кровохарканье, нарастающей дисфагии, безболевой гематурии, подозрительном узле молочной железы, железодефицитной анемии у пожилых.",
+   "Объяснить причину и дать инструкции при отрицательных тестах."
+  ]
+ }
+}

@@ -1,0 +1,535 @@
+[
+ {
+  "concept": "capnography-confirm",
+  "subject": "anaesthesia-critical-care",
+  "topic": "airway-and-ventilation",
+  "difficulty": 1,
+  "skill": "Confirm tracheal intubation",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Airway Management - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK470403/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Video-assisted laryngoscopy is a newer tool in airway management that enhances visualization of the airway"
+   }
+  ],
+  "en": {
+   "stem": "Which finding most reliably confirms that a tube is in the trachea?",
+   "options": [
+    "A single saturation reading",
+    "Sustained waveform capnography",
+    "Chest movement alone",
+    "Misting on the inside of the tube during each breath"
+   ],
+   "explanation": "A sustained carbon dioxide trace confirms ventilation of the lungs. Based on medical recommendations: Airway Management - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Что надежнее всего подтверждает положение трубки в трахее?",
+   "options": [
+    "Однократная сатурация",
+    "Устойчивая кривая капнографии",
+    "Только движение грудной клетки",
+    "Запотевание внутренней стенки трубки при каждом вдохе"
+   ],
+   "explanation": "Устойчивая кривая CO2 подтверждает вентиляцию легких. По клиническим рекомендациям: Airway Management - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "analgesia-first",
+  "subject": "anaesthesia-critical-care",
+  "topic": "analgesia-and-sedation",
+  "difficulty": 2,
+  "skill": "Treat pain before sedating",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Sedation Vacation in the ICU - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK513327/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Mechanically ventilated patients often experience pain from endotracheal tubes, suctioning, indwelling catheters"
+   }
+  ],
+  "en": {
+   "stem": "A ventilated patient becomes agitated after suctioning. What should be addressed first?",
+   "options": [
+    "Pain, then the lightest safe sedation",
+    "Deep sedation combined with a neuromuscular blocking drug at once",
+    "Nothing",
+    "Physical restraint only"
+   ],
+   "explanation": "Analgesia-first care reduces sedative needs. Based on medical recommendations: Sedation Vacation in the ICU - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Пациент на ИВЛ возбужден после санации. Что сделать в первую очередь?",
+   "options": [
+    "Обезболить, затем минимально достаточная седация",
+    "Немедленная глубокая седация в сочетании с миорелаксантом",
+    "Ничего",
+    "Только фиксация"
+   ],
+   "explanation": "Подход «сначала обезболивание» снижает потребность в седации. По клиническим рекомендациям: Sedation Vacation in the ICU - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "trauma-haemorrhage",
+  "subject": "emergency-medicine",
+  "topic": "trauma",
+  "difficulty": 2,
+  "skill": "Prioritise catastrophic bleeding",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Trauma Primary Survey - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK430800/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "these are the areas targeted during the primary survey"
+   }
+  ],
+  "en": {
+   "stem": "A trauma patient has pulsatile bleeding from the thigh. What comes first?",
+   "options": [
+    "Full history",
+    "X-ray of the thigh",
+    "Tetanus booster",
+    "Control the bleeding with pressure or a tourniquet"
+   ],
+   "explanation": "Catastrophic haemorrhage is treated before anything else. Based on medical recommendations: Trauma Primary Survey - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "У пострадавшего пульсирующее кровотечение из бедра. Что сделать первым?",
+   "options": [
+    "Полный анамнез",
+    "Рентген бедра",
+    "Прививка от столбняка",
+    "Остановить кровотечение давлением или жгутом"
+   ],
+   "explanation": "Катастрофическое кровотечение останавливают в первую очередь. По клиническим рекомендациям: Trauma Primary Survey - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "wound-open",
+  "subject": "general-surgery",
+  "topic": "surgical-infection-and-wounds",
+  "difficulty": 2,
+  "skill": "Manage a collection in a wound",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Postoperative Wound Infections - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK560533/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "often defined as exceeding more than 105 microorganisms per gram of tissue"
+   }
+  ],
+  "en": {
+   "stem": "Five days after laparotomy the wound is red, hot and fluctuant with fever. Key step?",
+   "options": [
+    "Apply a tighter dressing",
+    "Wait two weeks",
+    "Open and drain, and send a culture",
+    "Antipyretic only"
+   ],
+   "explanation": "A collection needs drainage. Based on medical recommendations: Postoperative Wound Infections - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "На пятые сутки после лапаротомии рана красная, горячая, флюктуирует, лихорадка. Главное действие?",
+   "options": [
+    "Наложить тугую повязку",
+    "Ждать две недели",
+    "Раскрыть, дренировать и взять посев",
+    "Только жаропонижающее"
+   ],
+   "explanation": "Скопление гноя требует дренирования. По клиническим рекомендациям: Postoperative Wound Infections - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "deescalate",
+  "subject": "infectious-diseases",
+  "topic": "antimicrobial-stewardship",
+  "difficulty": 1,
+  "skill": "De-escalate after culture",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Antimicrobial Stewardship - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK572068/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "timely D e-escalation to pathogen-directed therapy"
+   }
+  ],
+  "en": {
+   "stem": "Cultures show an organism sensitive to a narrow agent while a broad antibiotic is running. What should be done?",
+   "options": [
+    "Stop all care",
+    "Switch to the narrow agent",
+    "Add a second broad-spectrum agent to the current one",
+    "Continue unchanged for a month"
+   ],
+   "explanation": "De-escalation limits resistance. Based on medical recommendations: Antimicrobial Stewardship - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Посев выявил возбудителя, чувствительного к узкому препарату, а идет широкий антибиотик. Что делать?",
+   "options": [
+    "Прекратить лечение",
+    "Перейти на узкий препарат",
+    "Добавить второй антибиотик широкого спектра",
+    "Продолжать месяц без изменений"
+   ],
+   "explanation": "Деэскалация сдерживает устойчивость. По клиническим рекомендациям: Antimicrobial Stewardship - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "cauda-equina",
+  "subject": "internal-medicine",
+  "topic": "common-outpatient-presentations",
+  "difficulty": 2,
+  "skill": "Spot cauda equina",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Low Back Pain: Evaluation and Management - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538173/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Cauda equina syndrome is the most critical indication and constitutes a surgical emergency"
+   }
+  ],
+  "en": {
+   "stem": "A man with back pain now has urinary retention and saddle numbness. Action?",
+   "options": [
+    "Emergency surgical referral and urgent imaging",
+    "Refer for outpatient physiotherapy and review in one month",
+    "Bed rest at home",
+    "Routine X-ray next week"
+   ],
+   "explanation": "This suggests cauda equina syndrome. Based on medical recommendations: Low Back Pain: Evaluation and Management - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "У мужчины с болью в спине задержка мочи и онемение промежности. Действие?",
+   "options": [
+    "Экстренно к хирургу и срочная визуализация",
+    "Направить на амбулаторную физиотерапию и осмотреть через месяц",
+    "Постельный режим дома",
+    "Плановый рентген через неделю"
+   ],
+   "explanation": "Это признаки синдрома конского хвоста. По клиническим рекомендациям: Low Back Pain: Evaluation and Management - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "open-globe",
+  "subject": "ophthalmology",
+  "topic": "eye-trauma",
+  "difficulty": 2,
+  "skill": "Protect a suspected open globe",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Globe Rupture (NCBI Bookshelf)",
+    "url": "https://ncbi.nlm.nih.gov/books/NBK551637/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Globe rupture is the common term used to describe all potential types of open globe injuries"
+   }
+  ],
+  "en": {
+   "stem": "After metal fragments hit the eye, the pupil is teardrop shaped. What is correct?",
+   "options": [
+    "Put in antibiotic ointment, then review again tomorrow",
+    "Press the eye to check tension",
+    "Apply a tight patch",
+    "Rigid shield, no pressure, urgent ophthalmology"
+   ],
+   "explanation": "A peaked pupil suggests an open globe. Based on medical recommendations: Globe Rupture (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "После попадания металлического осколка зрачок каплевидный. Что верно?",
+   "options": [
+    "Заложить мазь с антибиотиком и осмотреть завтра",
+    "Пальпировать глаз",
+    "Тугая повязка",
+    "Жесткий щиток, не давить, срочно офтальмолог"
+   ],
+   "explanation": "Каплевидный зрачок указывает на открытую травму. По клиническим рекомендациям: Globe Rupture (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "nms-recognise",
+  "subject": "psychiatry",
+  "topic": "psychotropic-drug-adverse-effects",
+  "difficulty": 3,
+  "skill": "Recognise neuroleptic malignant syndrome",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Neuroleptic Malignant Syndrome - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482282/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Abrupt withdrawal of dopaminergic agents is a less common but important cause of NMS"
+   }
+  ],
+  "en": {
+   "stem": "A patient started on haloperidol has fever, rigidity, confusion and a high CK. Diagnosis?",
+   "options": [
+    "Tardive dyskinesia",
+    "Acute dystonia",
+    "Neuroleptic malignant syndrome",
+    "Akathisia"
+   ],
+   "explanation": "Stop the antipsychotic and give intensive supportive care. Based on medical recommendations: Neuroleptic Malignant Syndrome - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "После начала галоперидола лихорадка, ригидность, спутанность, высокая КФК. Диагноз?",
+   "options": [
+    "Поздняя дискинезия",
+    "Острая дистония",
+    "Злокачественный нейролептический синдром",
+    "Акатизия"
+   ],
+   "explanation": "Отменить антипсихотик и проводить интенсивную поддержку. По клиническим рекомендациям: Neuroleptic Malignant Syndrome - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "type2-rf",
+  "subject": "respiratory-medicine",
+  "topic": "respiratory-failure",
+  "difficulty": 2,
+  "skill": "Classify respiratory failure",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Acute Respiratory Distress Syndrome - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK436002/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "characterized by bilateral lung infiltrates and severe progressive hypoxemia"
+   }
+  ],
+  "en": {
+   "stem": "Blood gas shows low oxygen and high carbon dioxide with acidosis. Which type?",
+   "options": [
+    "Type one only",
+    "Type two (hypercapnic)",
+    "Metabolic alkalosis",
+    "Normal gas"
+   ],
+   "explanation": "High carbon dioxide defines type two. Based on medical recommendations: Acute Respiratory Distress Syndrome - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "В газах крови гипоксемия, гиперкапния и ацидоз. Какой тип?",
+   "options": [
+    "Только первый",
+    "Второй (гиперкапнический)",
+    "Метаболический алкалоз",
+    "Норма"
+   ],
+   "explanation": "Гиперкапния определяет второй тип. По клиническим рекомендациям: Acute Respiratory Distress Syndrome - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "infant-bruise",
+  "subject": "pediatrics",
+  "topic": "safeguarding-and-child-protection",
+  "difficulty": 2,
+  "skill": "Act on a safeguarding concern",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Child Abuse and Neglect - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK459146/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Neglect is the most common and lethal form of maltreatment"
+   }
+  ],
+  "en": {
+   "stem": "A baby of two months who cannot roll has facial bruises and a vague story. Action?",
+   "options": [
+    "Make the child safe and escalate to safeguarding today",
+    "Ask the parents to watch the bruises at home and return if worse",
+    "Reassure and discharge",
+    "Note it and review in six months"
+   ],
+   "explanation": "Bruising in a non-mobile infant is a red flag. Based on medical recommendations: Child Abuse and Neglect - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "У младенца двух месяцев, не переворачивающегося, синяки на лице и неясный рассказ. Действие?",
+   "options": [
+    "Обеспечить безопасность и сегодня сообщить в службу защиты",
+    "Попросить родителей наблюдать дома и прийти при ухудшении",
+    "Успокоить и выписать",
+    "Записать и осмотреть через полгода"
+   ],
+   "explanation": "Синяки у неподвижного младенца — тревожный признак. По клиническим рекомендациям: Child Abuse and Neglect - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "svc-sign",
+  "subject": "oncology",
+  "topic": "oncological-emergencies",
+  "difficulty": 2,
+  "skill": "Recognise superior vena cava obstruction",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Superior Vena Cava Syndrome - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK441981/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "the majority of SVC syndromes are the result of mediastinal malignancies"
+   }
+  ],
+  "en": {
+   "stem": "A smoker has face and arm swelling with distended chest veins. Likely emergency?",
+   "options": [
+    "Hypothyroidism",
+    "Extensive deep vein thrombosis of one lower limb",
+    "Nephrotic syndrome only",
+    "Superior vena cava obstruction"
+   ],
+   "explanation": "A mediastinal tumour is the usual cause. Based on medical recommendations: Superior Vena Cava Syndrome - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "У курильщика отек лица и рук, расширенные вены груди. Вероятное неотложное состояние?",
+   "options": [
+    "Гипотиреоз",
+    "Распространенный тромбоз глубоких вен одной ноги",
+    "Только нефротический синдром",
+    "Синдром верхней полой вены"
+   ],
+   "explanation": "Чаще причина — опухоль средостения. По клиническим рекомендациям: Superior Vena Cava Syndrome - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "gca-steroid",
+  "subject": "rheumatology",
+  "topic": "vasculitis",
+  "difficulty": 3,
+  "skill": "Protect vision in giant cell arteritis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Vasculitis - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK545186/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Diseases in which vasculitis is a primary process are called primary systemic vasculitides"
+   }
+  ],
+  "en": {
+   "stem": "A woman of 75 has new temporal headache, jaw pain and blurred vision. What should happen?",
+   "options": [
+    "Paracetamol and review",
+    "Arrange a temporal artery biopsy and wait for the result before any treatment",
+    "High-dose corticosteroid immediately, then biopsy",
+    "Antibiotics"
+   ],
+   "explanation": "Delay risks blindness. Based on medical recommendations: Vasculitis - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Женщина 75 лет: новая боль в виске, боль в челюсти, затуманивание зрения. Что делать?",
+   "options": [
+    "Парацетамол и наблюдение",
+    "Назначить биопсию и ждать ее результата до начала любого лечения",
+    "Сразу высокая доза глюкокортикоида, затем биопсия",
+    "Антибиотики"
+   ],
+   "explanation": "Промедление грозит слепотой. По клиническим рекомендациям: Vasculitis - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "skill-loss",
+  "subject": "pediatrics",
+  "topic": "developmental-milestones",
+  "difficulty": 1,
+  "skill": "Refer developmental regression",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Developmental Milestones - StatPearls (NCBI Bookshelf)",
+    "url": "https://ncbi.nlm.nih.gov/books/NBK557518/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Some of the tools used are the Denver Developmental Screening Test, Ages, and Stages Questionnaires"
+   }
+  ],
+  "en": {
+   "stem": "A toddler stops using words he had. What is appropriate?",
+   "options": [
+    "Wait until school age",
+    "Refer promptly for assessment",
+    "Treat with antibiotics",
+    "Stop all screening"
+   ],
+   "explanation": "Loss of skills is a red flag at any age. Based on medical recommendations: Developmental Milestones - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Ребенок перестал говорить слова, которые знал. Что правильно?",
+   "options": [
+    "Ждать школьного возраста",
+    "Срочно направить на обследование",
+    "Назначить антибиотики",
+    "Прекратить скрининг"
+   ],
+   "explanation": "Утрата навыков — тревожный признак в любом возрасте. По клиническим рекомендациям: Developmental Milestones - StatPearls (NCBI Bookshelf)."
+  }
+ }
+]

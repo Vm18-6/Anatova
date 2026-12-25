@@ -1,0 +1,80 @@
+{
+ "subject": "respiratory-medicine",
+ "topic": "respiratory-failure",
+ "sources": {
+  "rf": {
+   "title": "Acute Respiratory Distress Syndrome - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK436002/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "rf",
+   "quote": "characterized by bilateral lung infiltrates and severe progressive hypoxemia"
+  },
+  {
+   "source": "rf",
+   "quote": "ARDS is defined by acute onset, bilateral lung infiltrates"
+  }
+ ],
+ "en": {
+  "title": "Respiratory failure",
+  "definition": [
+   "The lungs cannot keep oxygen or carbon dioxide at safe levels."
+  ],
+  "classification": [
+   "Type one: low oxygen with normal or low carbon dioxide. Type two: high carbon dioxide with low oxygen.",
+   "Acute, chronic, acute on chronic. ARDS is a severe inflammatory form."
+  ],
+  "causes": [
+   "Pneumonia, oedema, embolism, asthma, COPD, sedatives, neuromuscular disease, sepsis."
+  ],
+  "mechanism": [
+   "Ventilation-perfusion mismatch, shunt, diffusion limit or hypoventilation."
+  ],
+  "diagnosis": [
+   "Arterial blood gas, saturation, respiratory rate, chest imaging, ECG, echocardiography."
+  ],
+  "writing": [
+   "State: type, acuity, cause, support.",
+   "Example: Acute type two respiratory failure from COPD exacerbation, on non-invasive ventilation."
+  ],
+  "treatment": [
+   "Titrate oxygen to a target; lower targets in carbon dioxide retainers.",
+   "Non-invasive ventilation for acidotic hypercapnia and cardiogenic oedema.",
+   "ARDS: low tidal volume ventilation, plateau pressure limit, PEEP, prone position.",
+   "Treat the cause."
+  ]
+ },
+ "ru": {
+  "title": "Дыхательная недостаточность",
+  "definition": [
+   "Легкие не поддерживают безопасные уровни кислорода или углекислого газа."
+  ],
+  "classification": [
+   "Первый тип: гипоксемия без гиперкапнии. Второй тип: гиперкапния с гипоксемией.",
+   "Острая, хроническая, острая на фоне хронической. ОРДС — тяжелая воспалительная форма."
+  ],
+  "causes": [
+   "Пневмония, отек легких, эмболия, астма, ХОБЛ, седативные, нервно-мышечные болезни, сепсис."
+  ],
+  "mechanism": [
+   "Нарушение вентиляционно-перфузионных отношений, шунт, диффузии или гиповентиляция."
+  ],
+  "diagnosis": [
+   "Газы артериальной крови, сатурация, частота дыхания, снимок груди, ЭКГ, эхокардиография."
+  ],
+  "writing": [
+   "Указать: тип, остроту, причину, поддержку.",
+   "Пример: Острая дыхательная недостаточность второго типа при обострении ХОБЛ, на неинвазивной вентиляции."
+  ],
+  "treatment": [
+   "Титровать кислород до цели; при задержке углекислоты цель ниже.",
+   "Неинвазивная вентиляция при гиперкапнии с ацидозом и кардиогенном отеке.",
+   "ОРДС: малые объемы, ограничение давления плато, PEEP, положение на животе.",
+   "Лечить причину."
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "subject": "gastroenterology",
+ "topic": "acute-abdomen",
+ "sources": {
+  "abdomen": {
+   "title": "Acute Abdomen - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459328/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "abdomen",
+   "quote": "incarcerated inguinal hernia and intussusception are the most common causes"
+  },
+  {
+   "source": "abdomen",
+   "quote": "Stretch is the primary stimulus involved in visceral pain perception"
+  }
+ ],
+ "en": {
+  "title": "Acute abdomen",
+  "definition": [
+   "Sudden severe abdominal pain that may need urgent intervention."
+  ],
+  "classification": [
+   "By mechanism: inflammation, perforation, obstruction, ischaemia, haemorrhage.",
+   "Surgical and medical causes."
+  ],
+  "causes": [
+   "Appendicitis, cholecystitis, pancreatitis, perforated ulcer, obstruction, ectopic pregnancy, aneurysm, diabetic ketoacidosis, infarction."
+  ],
+  "mechanism": [
+   "Stretch and ischaemia give visceral pain; peritoneal irritation gives sharp localised pain and guarding."
+  ],
+  "diagnosis": [
+   "History, vital signs, examination, pregnancy test, blood count, lipase, lactate, urine, ECG; ultrasound or CT."
+  ],
+  "writing": [
+   "State: site, likely cause, peritonism, sepsis or shock.",
+   "Example: Acute abdomen with generalised peritonitis, probable perforation."
+  ],
+  "treatment": [
+   "Resuscitate, give analgesia early, keep nil by mouth.",
+   "Antibiotics for suspected perforation or sepsis.",
+   "Urgent surgical review for peritonitis, ischaemia or shock.",
+   "Reassess often if the diagnosis is unclear."
+  ]
+ },
+ "ru": {
+  "title": "Острый живот",
+  "definition": [
+   "Внезапная сильная боль в животе, которая может требовать срочного вмешательства."
+  ],
+  "classification": [
+   "По механизму: воспаление, перфорация, непроходимость, ишемия, кровотечение.",
+   "Хирургические и терапевтические причины."
+  ],
+  "causes": [
+   "Аппендицит, холецистит, панкреатит, прободная язва, непроходимость, внематочная беременность, аневризма, кетоацидоз, инфаркт."
+  ],
+  "mechanism": [
+   "Растяжение и ишемия дают висцеральную боль; раздражение брюшины — острую локальную боль и напряжение."
+  ],
+  "diagnosis": [
+   "Анамнез, витальные показатели, осмотр, тест на беременность, ОАК, липаза, лактат, моча, ЭКГ; УЗИ или КТ."
+  ],
+  "writing": [
+   "Указать: локализацию, вероятную причину, перитонит, сепсис или шок.",
+   "Пример: Острый живот с разлитым перитонитом, вероятная перфорация."
+  ],
+  "treatment": [
+   "Стабилизация, раннее обезболивание, не кормить и не поить.",
+   "Антибиотики при перфорации или сепсисе.",
+   "Срочный хирург при перитоните, ишемии или шоке.",
+   "Повторные осмотры при неясном диагнозе."
+  ]
+ }
+}

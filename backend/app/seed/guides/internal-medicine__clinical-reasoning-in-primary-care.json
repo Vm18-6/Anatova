@@ -1,0 +1,72 @@
+{
+ "subject": "internal-medicine",
+ "topic": "clinical-reasoning-in-primary-care",
+ "sources": {
+  "reason": {
+   "title": "The Diagnostic Process - Improving Diagnosis in Health Care (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK338593/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "reason",
+   "quote": "the diagnostic process is a complex, patient-centered, collaborative activity that involves information gathering and clinical reasoning"
+  }
+ ],
+ "en": {
+  "title": "Clinical reasoning in primary care",
+  "definition": [
+   "How a clinician turns information into a working diagnosis and a plan."
+  ],
+  "classification": [
+   "Intuitive pattern recognition and deliberate analytical reasoning."
+  ],
+  "causes": [
+   "Errors: anchoring, premature closure, availability bias, missing follow-up of results."
+  ],
+  "mechanism": [
+   "Information gathering, interpretation and a working diagnosis are repeated as new facts arrive."
+  ],
+  "diagnosis": [
+   "History, examination, focused tests chosen by pre-test probability, time as a test."
+  ],
+  "writing": [
+   "State: problem, leading diagnosis, dangerous alternatives, plan and safety net."
+  ],
+  "treatment": [
+   "Ask what must not be missed.",
+   "Test only when the result would change management.",
+   "Explain uncertainty, give safety-net advice and a follow-up time.",
+   "Revisit the diagnosis if the course does not fit."
+  ]
+ },
+ "ru": {
+  "title": "Клиническое мышление в первичном звене",
+  "definition": [
+   "Как врач превращает информацию в рабочий диагноз и план."
+  ],
+  "classification": [
+   "Интуитивное распознавание картины и сознательный аналитический разбор."
+  ],
+  "causes": [
+   "Ошибки: якорение, преждевременное закрытие диагноза, доступность примеров, пропущенные результаты."
+  ],
+  "mechanism": [
+   "Сбор и интерпретация информации и рабочий диагноз повторяются по мере новых данных."
+  ],
+  "diagnosis": [
+   "Анамнез, осмотр, прицельные тесты по претестовой вероятности, наблюдение во времени."
+  ],
+  "writing": [
+   "Указать: проблему, ведущий диагноз, опасные альтернативы, план и страховку."
+  ],
+  "treatment": [
+   "Спросить, что нельзя пропустить.",
+   "Обследовать, только если результат изменит тактику.",
+   "Объяснить неопределенность, дать инструкции тревоги и срок повторного визита.",
+   "Пересмотреть диагноз, если течение не соответствует."
+  ]
+ }
+}

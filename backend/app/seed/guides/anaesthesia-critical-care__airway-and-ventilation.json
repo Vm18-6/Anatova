@@ -1,0 +1,78 @@
+{
+ "subject": "anaesthesia-critical-care",
+ "topic": "airway-and-ventilation",
+ "sources": {
+  "airway": {
+   "title": "Airway Management - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470403/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "airway",
+   "quote": "Video-assisted laryngoscopy is a newer tool in airway management that enhances visualization of the airway"
+  },
+  {
+   "source": "airway",
+   "quote": "A cricothyrotomy or needle cricothyrotomy is an emergent option in adults"
+  }
+ ],
+ "en": {
+  "title": "Airway and ventilation",
+  "definition": [
+   "Keeping the airway open and supporting gas exchange."
+  ],
+  "classification": [
+   "Devices: basic manoeuvres and adjuncts, bag-mask, supraglottic airway, tracheal tube, front-of-neck access.",
+   "Ventilation: non-invasive or invasive; volume or pressure controlled."
+  ],
+  "causes": [
+   "Reduced consciousness, obstruction, respiratory failure, anaesthesia, aspiration risk."
+  ],
+  "mechanism": [
+   "Loss of airway tone or obstruction stops oxygen delivery within minutes; positive pressure ventilation replaces the work of breathing."
+  ],
+  "diagnosis": [
+   "Assess for difficult airway before starting; confirm tube position with waveform capnography; follow saturation and blood gases."
+  ],
+  "writing": [
+   "State: indication, device and size, attempts, confirmation, ventilator settings."
+  ],
+  "treatment": [
+   "Position and pre-oxygenate, have suction, backup plan and help ready.",
+   "Use video laryngoscopy where available; limit attempts and oxygenate between them.",
+   "Cannot intubate, cannot oxygenate: emergency front-of-neck access.",
+   "Ventilate with low tidal volumes and watch plateau pressure."
+  ]
+ },
+ "ru": {
+  "title": "Дыхательные пути и вентиляция",
+  "definition": [
+   "Поддержание проходимости дыхательных путей и газообмена."
+  ],
+  "classification": [
+   "Средства: приемы и воздуховоды, мешок-маска, надгортанное устройство, интубационная трубка, крикотиреотомия.",
+   "Вентиляция: неинвазивная или инвазивная; по объему или по давлению."
+  ],
+  "causes": [
+   "Угнетение сознания, обструкция, дыхательная недостаточность, анестезия, риск аспирации."
+  ],
+  "mechanism": [
+   "Потеря тонуса или обструкция прекращает доставку кислорода за минуты; вентиляция с положительным давлением заменяет работу дыхания."
+  ],
+  "diagnosis": [
+   "Оценить риск трудных дыхательных путей; подтвердить положение трубки капнографией; контролировать сатурацию и газы крови."
+  ],
+  "writing": [
+   "Указать: показание, устройство и размер, попытки, подтверждение, параметры вентиляции."
+  ],
+  "treatment": [
+   "Положение и преоксигенация, отсос, запасной план и помощь.",
+   "По возможности видеоларингоскопия; ограничить число попыток, оксигенировать между ними.",
+   "«Не интубировать, не вентилировать»: экстренный доступ на шее.",
+   "Малые дыхательные объемы и контроль давления плато."
+  ]
+ }
+}

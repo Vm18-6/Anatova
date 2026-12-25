@@ -1,0 +1,80 @@
+{
+ "subject": "endocrinology",
+ "topic": "long-term-diabetes-care",
+ "sources": {
+  "dmlong": {
+   "title": "Type 2 Diabetes - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513253/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "dmlong",
+   "quote": "Type 2 diabetes is a heterogeneous disease"
+  },
+  {
+   "source": "dmlong",
+   "quote": "Insulin resistance is a key feature of type 2 diabetes"
+  }
+ ],
+ "en": {
+  "title": "Long-term diabetes care",
+  "definition": [
+   "Planned follow-up to control glucose and cardiovascular risk and to find complications early."
+  ],
+  "classification": [
+   "Microvascular: retinopathy, kidney disease, neuropathy.",
+   "Macrovascular: coronary, cerebrovascular, peripheral arterial disease."
+  ],
+  "causes": [
+   "Duration and level of hyperglycaemia, blood pressure, lipids, smoking, obesity."
+  ],
+  "mechanism": [
+   "Chronic hyperglycaemia damages small and large vessels and nerves."
+  ],
+  "diagnosis": [
+   "HbA1c regularly, blood pressure, lipids, urine albumin-creatinine ratio, eGFR, retinal screening, foot examination."
+  ],
+  "writing": [
+   "State: type, HbA1c and individual target, complications, plan.",
+   "Example: Type 2 diabetes with albuminuria and background retinopathy."
+  ],
+  "treatment": [
+   "Lifestyle and education, individual glycated haemoglobin target.",
+   "Metformin when appropriate; add an SGLT2 inhibitor or incretin-based agonist for heart or kidney disease.",
+   "Statin, blood pressure control, ACE inhibitor or ARB for albuminuria.",
+   "Vaccinations, foot care, review hypoglycaemia and wellbeing."
+  ]
+ },
+ "ru": {
+  "title": "Длительное наблюдение при диабете",
+  "definition": [
+   "Плановое наблюдение для контроля глюкозы и сердечно-сосудистого риска и раннего выявления осложнений."
+  ],
+  "classification": [
+   "Микрососудистые: ретинопатия, болезнь почек, нейропатия.",
+   "Макрососудистые: коронарная, цереброваскулярная, периферическая артериальная болезнь."
+  ],
+  "causes": [
+   "Длительность и уровень гипергликемии, АД, липиды, курение, ожирение."
+  ],
+  "mechanism": [
+   "Хроническая гипергликемия повреждает мелкие и крупные сосуды и нервы."
+  ],
+  "diagnosis": [
+   "Регулярно HbA1c, АД, липиды, альбумин/креатинин мочи, СКФ, осмотр глазного дна и стоп."
+  ],
+  "writing": [
+   "Указать: тип, HbA1c и индивидуальную цель, осложнения, план.",
+   "Пример: Сахарный диабет 2 типа с альбуминурией и непролиферативной ретинопатией."
+  ],
+  "treatment": [
+   "Образ жизни и обучение, индивидуальная цель гликированного гемоглобина.",
+   "Метформин при отсутствии противопоказаний; при болезни сердца или почек добавить ингибитор SGLT2 или агонист рецепторов инкретинов.",
+   "Статин, контроль АД, иАПФ или БРА при альбуминурии.",
+   "Вакцинация, уход за стопами, обсуждение гипогликемий и самочувствия."
+  ]
+ }
+}
