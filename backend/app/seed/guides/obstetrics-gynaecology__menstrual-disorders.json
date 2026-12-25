@@ -1,0 +1,98 @@
+{
+ "subject": "obstetrics-gynaecology",
+ "topic": "menstrual-disorders",
+ "sources": {
+  "a": {
+   "title": "Минздрав России: Аномальные маточные кровотечения. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B0%D0%BD%D0%BE%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D1%82%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BA%D1%80%D0%BE%D0%B2%D0%BE%D1%82%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BA%D1%80-%D1%80%D1%84-2024/18194",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "a",
+   "quote": "чрезмерные по длительности (более 8 дней), объему кровопотери (более 80 мл), частоте (менее 24 дней или более 38 дней)"
+  },
+  {
+   "source": "a",
+   "quote": "Классификация FIGO (PALM-COEIN)"
+  },
+  {
+   "source": "a",
+   "quote": "левоноргестрела в форме внутриматочной терапевтической системы 52 мг"
+  },
+  {
+   "source": "a",
+   "quote": "транексамовой кислоты** в дозе 25 мг/кг (максимальная разовая доза 1 г) 2-3 раза в сутки в течение 4 дней"
+  },
+  {
+   "source": "a",
+   "quote": "именно ферритин является основным тестом для выявления железодефицита"
+  },
+  {
+   "source": "a",
+   "quote": "УЗИ органов малого таза комплексное (трансвагинальное и трансабдоминальное)"
+  }
+ ],
+ "en": {
+  "title": "Menstrual disorders: abnormal uterine bleeding",
+  "definition": [
+   "Bleeding excessive in duration (over 8 days), volume (over 80 mL), frequency (cycle under 24 or over 38 days) or irregularity."
+  ],
+  "classification": [
+   "FIGO PALM-COEIN: polyp, adenomyosis, leiomyoma, malignancy; coagulopathy, ovulatory, endometrial, iatrogenic, not classified. The cause sets treatment.",
+   "Acute or chronic."
+  ],
+  "causes": [
+   "Structural lesions, ovulatory dysfunction, bleeding disorders, anticoagulants and hormones."
+  ],
+  "mechanism": [
+   "Depends on cause: unopposed oestrogen with anovulation, altered haemostasis, or a lesion that enlarges or breaks the endometrium."
+  ],
+  "diagnosis": [
+   "Pregnancy test first; blood count and ferritin; thyroid and coagulation when suggested.",
+   "Transvaginal and abdominal pelvic ultrasound; hysteroscopy and biopsy if endometrial disease is possible."
+  ],
+  "writing": [
+   "State: abnormal uterine bleeding, pattern, PALM-COEIN letter, anaemia.",
+   "Example: Heavy menstrual bleeding (AUB-L, submucous leiomyoma). Iron-deficiency anaemia."
+  ],
+  "treatment": [
+   "Unstable: resuscitate and control bleeding in hospital.",
+   "Levonorgestrel 52 mg intrauterine system is the most effective medical option for heavy bleeding in adults.",
+   "Tranexamic acid for acute bleeding; in adolescents 25 mg/kg (at most 1 g) 2-3 times a day for 4 days.",
+   "Treat iron deficiency; hormonal therapy or surgery according to cause."
+  ]
+ },
+ "ru": {
+  "title": "Нарушения менструального цикла: аномальные маточные кровотечения",
+  "definition": [
+   "Кровотечения, чрезмерные по длительности (более 8 дней), объему (более 80 мл), частоте (цикл менее 24 или более 38 дней) или нерегулярные."
+  ],
+  "classification": [
+   "FIGO PALM-COEIN: полип, аденомиоз, лейомиома, малигнизация; коагулопатия, овуляторная, эндометриальная, ятрогенная, неклассифицированная. Причина определяет лечение.",
+   "Острое или хроническое."
+  ],
+  "causes": [
+   "Структурные поражения, овуляторная дисфункция, нарушения гемостаза, антикоагулянты и гормоны."
+  ],
+  "mechanism": [
+   "Зависит от причины: эстрогены без прогестерона при ановуляции, нарушение гемостаза или очаг, увеличивающий и повреждающий эндометрий."
+  ],
+  "diagnosis": [
+   "Сначала тест на беременность; общий анализ крови и ферритин; щитовидная железа и гемостаз по показаниям.",
+   "УЗИ малого таза трансвагинально и трансабдоминально; гистероскопия и биопсия при подозрении на патологию эндометрия."
+  ],
+  "writing": [
+   "Указать: АМК, характер, букву PALM-COEIN, анемию.",
+   "Пример: Обильное менструальное кровотечение (АМК-L, субмукозная лейомиома). Железодефицитная анемия."
+  ],
+  "treatment": [
+   "При нестабильности: реанимация и остановка кровотечения в стационаре.",
+   "ЛНГ-ВМС 52 мг — самый эффективный медикаментозный метод при обильных кровотечениях у взрослых.",
+   "Транексамовая кислота при остром кровотечении; подросткам 25 мг/кг (не более 1 г) 2-3 раза в сутки 4 дня.",
+   "Лечить дефицит железа; гормоны или операция по причине."
+  ]
+ }
+}

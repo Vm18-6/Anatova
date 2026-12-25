@@ -1,0 +1,92 @@
+{
+ "subject": "neurology",
+ "topic": "demyelinating-disease",
+ "sources": {
+  "m": {
+   "title": "Минздрав России: Рассеянный склероз. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%80%D0%B0%D1%81%D1%81%D0%B5%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9-%D1%81%D0%BA%D0%BB%D0%B5%D1%80%D0%BE%D0%B7-%D0%BA%D0%BF-%D1%80%D1%84-2025/18802",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "m",
+   "quote": "хроническое демиелинизирующее заболевание, в основе которого лежит комплекс аутоиммунно-воспалительных и нейродегенеративных процессов"
+  },
+  {
+   "source": "m",
+   "quote": "с острым или чаще подострым началом, длительностью свыше 24 часов"
+  },
+  {
+   "source": "m",
+   "quote": "критериев МакДональда (редакция 2017 года)"
+  },
+  {
+   "source": "m",
+   "quote": "исследование олигоклональных иммуноглобулинов класса G"
+  },
+  {
+   "source": "m",
+   "quote": "метилпреднизолон** для внутривенного применения в режиме пульс-терапии в дозе 1000 мг в течение 3-5 дней (максимально – 7)"
+  }
+ ],
+ "en": {
+  "title": "Demyelinating disease: multiple sclerosis",
+  "definition": [
+   "A chronic demyelinating disease of the central nervous system with autoimmune inflammation and neurodegeneration."
+  ],
+  "classification": [
+   "Course: relapsing-remitting, secondary progressive, primary progressive; also clinically isolated syndrome. Course and activity decide disease-modifying therapy."
+  ],
+  "causes": [
+   "Genetic susceptibility with environmental factors: Epstein-Barr virus, low vitamin D, smoking."
+  ],
+  "mechanism": [
+   "Autoreactive lymphocytes attack myelin, forming plaques; axons are lost over time."
+  ],
+  "diagnosis": [
+   "Relapse: new or worse symptoms lasting over 24 hours without fever or infection.",
+   "McDonald 2017 criteria: dissemination in space and time on MRI; oligoclonal bands in cerebrospinal fluid.",
+   "Exclude mimics."
+  ],
+  "writing": [
+   "State: multiple sclerosis, course, phase (relapse or remission), activity, disability score.",
+   "Example: Multiple sclerosis, relapsing-remitting course, relapse, EDSS 3.0."
+  ],
+  "treatment": [
+   "Relapse: exclude infection, then methylprednisolone 1000 mg intravenously daily for 3-5 days (up to 7).",
+   "Disease-modifying therapy started early by a neurologist, chosen by activity and course.",
+   "Symptom care: spasticity, fatigue, bladder; rehabilitation."
+  ]
+ },
+ "ru": {
+  "title": "Демиелинизирующие заболевания: рассеянный склероз",
+  "definition": [
+   "Хроническое демиелинизирующее заболевание ЦНС с аутоиммунным воспалением и нейродегенерацией."
+  ],
+  "classification": [
+   "Течение: ремиттирующее, вторично-прогрессирующее, первично-прогрессирующее; отдельно клинически изолированный синдром. Течение и активность определяют выбор ПИТРС."
+  ],
+  "causes": [
+   "Генетическая предрасположенность и факторы среды: вирус Эпштейна-Барр, дефицит витамина D, курение."
+  ],
+  "mechanism": [
+   "Аутореактивные лимфоциты атакуют миелин с образованием бляшек; со временем гибнут аксоны."
+  ],
+  "diagnosis": [
+   "Обострение: новые или усилившиеся симптомы более 24 часов без лихорадки и инфекции.",
+   "Критерии МакДональда 2017: диссеминация в пространстве и времени по МРТ; олигоклональные полосы в ликворе.",
+   "Исключить имитаторы."
+  ],
+  "writing": [
+   "Указать: рассеянный склероз, тип течения, фазу, активность, EDSS.",
+   "Пример: Рассеянный склероз, ремиттирующее течение, обострение, EDSS 3,0."
+  ],
+  "treatment": [
+   "Обострение: исключить инфекцию, затем метилпреднизолон 1000 мг в/в ежедневно 3-5 дней (максимально 7).",
+   "ПИТРС начинает рано невролог с учетом активности и течения.",
+   "Симптоматическая помощь: спастичность, утомляемость, мочеиспускание; реабилитация."
+  ]
+ }
+}

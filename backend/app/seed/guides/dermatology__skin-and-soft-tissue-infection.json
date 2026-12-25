@@ -1,0 +1,96 @@
+{
+ "subject": "dermatology",
+ "topic": "skin-and-soft-tissue-infection",
+ "sources": {
+  "p": {
+   "title": "Минздрав России: Пиодермии. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BF%D0%B8%D0%BE%D0%B4%D0%B5%D1%80%D0%BC%D0%B8%D0%B8-%D0%BA%D1%80-%D1%80%D1%84-2025/19148",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "p",
+   "quote": "наиболее частыми из которых являются стафилококки и стрептококки"
+  },
+  {
+   "source": "p",
+   "quote": "заболевания кожи (фолликулит, импетиго, фурункул) и подлежащих тканей"
+  },
+  {
+   "source": "p",
+   "quote": "#мупироцин 2% мазь для наружного применения на область высыпаний 2–3 раза в сутки в течение 7–"
+  },
+  {
+   "source": "p",
+   "quote": "взрослым и детям в возрасте старше 12 лет – 960 мг 2 раза в сутки. Курс лечения – 5–14 дней"
+  },
+  {
+   "source": "p",
+   "quote": "по 1 таблетке (500 + 125 мг) 2 раза в сутки. Курс лечения 7–10 дней"
+  },
+  {
+   "source": "p",
+   "quote": "раствор для местного и наружного применения наносить на область высыпаний 2–3 раза в сутки в течение 5–10 дней"
+  }
+ ],
+ "en": {
+  "title": "Skin and soft tissue infection",
+  "definition": [
+   "Bacterial infection of skin and underlying tissue, mostly by staphylococci and streptococci."
+  ],
+  "classification": [
+   "By depth: superficial (folliculitis, impetigo) or deep (furuncle, carbuncle, erysipelas, cellulitis, abscess, necrotising fasciitis). Depth and systemic signs decide antibiotics and surgery.",
+   "Purulent or non-purulent."
+  ],
+  "causes": [
+   "Staphylococcus aureus (including MRSA), Streptococcus pyogenes; skin breaks, diabetes, obesity, poor circulation."
+  ],
+  "mechanism": [
+   "Bacteria enter through follicles or breaks and release toxins and enzymes."
+  ],
+  "diagnosis": [
+   "Clinical; swab or aspirate for culture when severe, recurrent or failing treatment.",
+   "Red flags for necrotising infection: pain out of proportion, rapid spread, bullae, shock."
+  ],
+  "writing": [
+   "State: type, site, severity, complications, risk factors.",
+   "Example: Furuncle of the neck, moderate. Type 2 diabetes."
+  ],
+  "treatment": [
+   "Limited superficial disease: antiseptic 2-3 times a day for 5-10 days and mupirocin 2% ointment 2-3 times a day for 7 days or more.",
+   "Systemic antibiotic for deep or widespread disease: amoxicillin with clavulanate 500/125 mg twice a day for 7-10 days, or co-trimoxazole 960 mg twice a day for 5-14 days (not alone when streptococcus is likely).",
+   "Drain abscesses; suspected necrotising infection needs urgent surgery and intravenous antibiotics."
+  ]
+ },
+ "ru": {
+  "title": "Инфекции кожи и мягких тканей",
+  "definition": [
+   "Бактериальная инфекция кожи и подлежащих тканей, чаще стафилококковая и стрептококковая."
+  ],
+  "classification": [
+   "По глубине: поверхностные (фолликулит, импетиго) и глубокие (фурункул, карбункул, рожа, целлюлит, абсцесс, некротизирующий фасциит). Глубина и системные признаки определяют антибиотики и операцию.",
+   "Гнойные и негнойные."
+  ],
+  "causes": [
+   "Золотистый стафилококк (включая MRSA), пиогенный стрептококк; повреждения кожи, диабет, ожирение, нарушения кровообращения."
+  ],
+  "mechanism": [
+   "Бактерии проникают через фолликулы или повреждения и выделяют токсины и ферменты."
+  ],
+  "diagnosis": [
+   "Клинически; посев при тяжелом, рецидивирующем течении или неэффективности лечения.",
+   "Признаки некротизирующей инфекции: боль, несоразмерная виду, быстрое распространение, пузыри, шок."
+  ],
+  "writing": [
+   "Указать форму, локализацию, тяжесть, осложнения, факторы риска.",
+   "Пример: Фурункул шеи, средней тяжести. Сахарный диабет 2 типа."
+  ],
+  "treatment": [
+   "Ограниченное поверхностное поражение: антисептик 2-3 раза в сутки 5-10 дней и мупироцин 2% мазь 2-3 раза в сутки не менее 7 дней.",
+   "Системный антибиотик при глубоком или распространенном процессе: амоксициллин/клавуланат 500/125 мг 2 раза в сутки 7-10 дней или ко-тримоксазол 960 мг 2 раза в сутки 5-14 дней (не в монотерапии при вероятном стрептококке).",
+   "Абсцесс дренируют; подозрение на некротизирующую инфекцию — срочная операция и в/в антибиотики."
+  ]
+ }
+}

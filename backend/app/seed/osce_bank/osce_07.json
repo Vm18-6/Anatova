@@ -1,0 +1,692 @@
+[
+ {
+  "title": "Sudden pain in the scrotum",
+  "station_type": "emergency",
+  "specialty": "Urology",
+  "difficulty": 2,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A teenage boy has sudden scrotal pain. Assess him and act. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Острые заболевания и травмы органов мошонки и полового члена у детей. Клинические рекомендации (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B5-%D0%B7%D0%B0%D0%B1%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D1%82%D1%80%D0%B0%D0%B2%D0%BC%D1%8B-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%BE%D0%B2-%D0%BC%D0%BE%D1%88%D0%BE%D0%BD%D0%BA%D0%B8-%D0%B8-%D0%BF%D0%BE%D0%BB%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-%D1%87%D0%BB%D0%B5%D0%BD%D0%B0-%D1%83-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D0%BA%D1%80-%D1%80%D1%84-2025/19156",
+     "section": "Diagnosis and treatment"
+    }
+   ],
+   "opening": "The patient says: it started two hours ago and I have been sick.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "time",
+     "keywords": [
+      "onset",
+      "time"
+     ],
+     "reveal": "Two hours ago; once before it settled."
+    },
+    {
+     "id": "f2",
+     "topic": "exam",
+     "keywords": [
+      "cremasteric",
+      "position"
+     ],
+     "reveal": "High, horizontal testis; reflex absent."
+    },
+    {
+     "id": "f3",
+     "topic": "other",
+     "keywords": [
+      "urinary",
+      "fever",
+      "injury"
+     ],
+     "reveal": "None."
+    },
+    {
+     "id": "f5",
+     "topic": "surg",
+     "keywords": [
+      "surgeon",
+      "urologist"
+     ],
+     "reveal": "Theatre is being prepared."
+    },
+    {
+     "id": "f6",
+     "topic": "fast",
+     "keywords": [
+      "fasting",
+      "pain relief"
+     ],
+     "reveal": "Done."
+    },
+    {
+     "id": "f7",
+     "topic": "consent",
+     "keywords": [
+      "consent",
+      "explain"
+     ],
+     "reveal": "He and his mother agree."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask the exact time of onset and earlier episodes.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Examine testis position and the cremasteric reflex.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Ask about urinary symptoms, fever and injury.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Book a routine ultrasound for next week.",
+        "reply": "The pain becomes unbearable.",
+        "bad": true,
+        "why": "Torsion destroys the testis within hours."
+       }
+      ]
+     },
+     {
+      "title": "Act",
+      "options": [
+       {
+        "id": "o5",
+        "text": "Call the surgeon urgently.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Keep him fasting and give pain relief.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Explain exploration and fixation of both testes, and take consent.",
+        "fact": "f7"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Give antibiotics for epididymitis and review in two days.",
+        "good": false,
+        "why": "The findings point to torsion and delay loses the testis."
+       },
+       {
+        "id": "p1",
+        "text": "Treat as testicular torsion and send for urgent surgical exploration without waiting for imaging.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Observe overnight with ice.",
+        "good": false,
+        "why": "Observation wastes the salvage window."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Times the onset",
+    "critical": true,
+    "points": 3,
+    "topic": "time"
+   },
+   {
+    "id": "c2",
+    "domain": "examination",
+    "text": "Examines for torsion",
+    "critical": true,
+    "points": 3,
+    "topic": "exam"
+   },
+   {
+    "id": "c3",
+    "domain": "history",
+    "text": "Screens differentials",
+    "critical": false,
+    "points": 1,
+    "topic": "other"
+   },
+   {
+    "id": "c5",
+    "domain": "management",
+    "text": "Refers immediately",
+    "critical": true,
+    "points": 3,
+    "topic": "surg"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Prepares for theatre",
+    "critical": true,
+    "points": 2,
+    "topic": "fast"
+   },
+   {
+    "id": "c7",
+    "domain": "communication",
+    "text": "Explains and consents",
+    "critical": true,
+    "points": 2,
+    "topic": "consent"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Treat as testicular torsion and send"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Waiting for ultrasound",
+   "Forgetting the reflex"
+  ],
+  "model_approach": "Time. Reflex. Surgeon. Consent."
+ },
+ {
+  "title": "Six days of fever",
+  "station_type": "history",
+  "specialty": "Paediatrics",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A parent brings a young child with persistent fever. Take the history, examine and plan. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Слизисто-кожный лимфонодулярный синдром [Кавасаки] (синдром/болезнь Кавасаки) у детей. Клинические рекомендации (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D1%81%D0%BB%D0%B8%D0%B7%D0%B8%D1%81%D1%82%D0%BE-%D0%BA%D0%BE%D0%B6%D0%BD%D1%8B%D0%B9-%D0%BB%D0%B8%D0%BC%D1%84%D0%BE%D0%BD%D0%BE%D0%B4%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9-%D1%81%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC-%D0%BA%D0%B0%D0%B2%D0%B0%D1%81%D0%B0%D0%BA%D0%B8-%D1%81%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C-%D0%BA%D0%B0%D0%B2%D0%B0%D1%81%D0%B0%D0%BA%D0%B8-%D1%83-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D0%B8-%D1%80%D1%84/15970",
+     "section": "Diagnosis"
+    }
+   ],
+   "opening": "The parent says: she has had a high fever for six days and antibiotics did nothing.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "mucosa",
+     "keywords": [
+      "eyes",
+      "lips",
+      "tongue"
+     ],
+     "reveal": "Red eyes, cracked lips, red tongue."
+    },
+    {
+     "id": "f2",
+     "topic": "skin",
+     "keywords": [
+      "rash",
+      "hands",
+      "feet"
+     ],
+     "reveal": "Rash and swollen palms."
+    },
+    {
+     "id": "f3",
+     "topic": "node",
+     "keywords": [
+      "lymph",
+      "neck"
+     ],
+     "reveal": "A 2 cm node."
+    },
+    {
+     "id": "f4",
+     "topic": "vitals",
+     "keywords": [
+      "temperature",
+      "pulse"
+     ],
+     "reveal": "39.4 C, pulse 150, refill 2 seconds."
+    },
+    {
+     "id": "f6",
+     "topic": "echo",
+     "keywords": [
+      "echocardiography",
+      "CRP"
+     ],
+     "reveal": "Mild coronary dilatation; CRP 110."
+    },
+    {
+     "id": "f7",
+     "topic": "ivig",
+     "keywords": [
+      "immunoglobulin",
+      "aspirin"
+     ],
+     "reveal": "Started on the ward."
+    },
+    {
+     "id": "f8",
+     "topic": "explain",
+     "keywords": [
+      "explain",
+      "follow"
+     ],
+     "reveal": "The parent understands."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "History and examination",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask about eyes, lips and tongue.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask about rash and hand or foot changes.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Feel for neck lymph nodes.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Take temperature, pulse and capillary refill.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Change to a second antibiotic and send home.",
+        "reply": "The parent returns two days later, worried.",
+        "bad": true,
+        "why": "Persistent fever with these features needs admission."
+       }
+      ]
+     },
+     {
+      "title": "Plan",
+      "options": [
+       {
+        "id": "o6",
+        "text": "Order echocardiography and inflammatory markers.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Give intravenous immunoglobulin 2 g/kg with aspirin.",
+        "fact": "f7"
+       },
+       {
+        "id": "o8",
+        "text": "Explain the illness and the need for heart follow-up.",
+        "fact": "f8"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Treat as viral illness with paracetamol only.",
+        "good": false,
+        "why": "Untreated disease damages coronary arteries."
+       },
+       {
+        "id": "p1",
+        "text": "Admit as Kawasaki disease, give immunoglobulin and aspirin, and arrange repeat echocardiography.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Start long-term high-dose steroids alone.",
+        "good": false,
+        "why": "Immunoglobulin is first line."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Asks mucosal features",
+    "critical": true,
+    "points": 3,
+    "topic": "mucosa"
+   },
+   {
+    "id": "c2",
+    "domain": "history",
+    "text": "Asks skin features",
+    "critical": true,
+    "points": 2,
+    "topic": "skin"
+   },
+   {
+    "id": "c3",
+    "domain": "examination",
+    "text": "Examines the neck",
+    "critical": false,
+    "points": 1,
+    "topic": "node"
+   },
+   {
+    "id": "c4",
+    "domain": "safety",
+    "text": "Takes vital signs",
+    "critical": true,
+    "points": 2,
+    "topic": "vitals"
+   },
+   {
+    "id": "c6",
+    "domain": "investigation",
+    "text": "Checks the coronaries",
+    "critical": true,
+    "points": 3,
+    "topic": "echo"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Starts immunoglobulin",
+    "critical": true,
+    "points": 3,
+    "topic": "ivig"
+   },
+   {
+    "id": "c8",
+    "domain": "communication",
+    "text": "Explains follow-up",
+    "critical": true,
+    "points": 2,
+    "topic": "explain"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Admit as Kawasaki disease, give immunoglobulin"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Missing the duration of fever",
+   "No echocardiography"
+  ],
+  "model_approach": "Features. Echo. Immunoglobulin. Follow-up."
+ },
+ {
+  "title": "Jaundice on the first day",
+  "station_type": "counselling",
+  "specialty": "Paediatrics",
+  "difficulty": 2,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A newborn of 18 hours looks yellow. Assess and explain the plan to the mother. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Неонатальная желтуха. Клинические рекомендации (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%BD%D0%B5%D0%BE%D0%BD%D0%B0%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B6%D0%B5%D0%BB%D1%82%D1%83%D1%85%D0%B0-%D0%BA%D0%BF-%D1%80%D1%84-2025/18751",
+     "section": "Diagnosis and treatment"
+    }
+   ],
+   "opening": "The mother says: is this normal? My friend said all babies go yellow.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "hx",
+     "keywords": [
+      "blood group",
+      "sibling"
+     ],
+     "reveal": "Mother is O, baby A; sibling needed phototherapy."
+    },
+    {
+     "id": "f2",
+     "topic": "feed",
+     "keywords": [
+      "feeding",
+      "alert"
+     ],
+     "reveal": "Feeding fairly; alert."
+    },
+    {
+     "id": "f3",
+     "topic": "bili",
+     "keywords": [
+      "bilirubin",
+      "Coombs"
+     ],
+     "reveal": "Bilirubin high for age; Coombs positive."
+    },
+    {
+     "id": "f5",
+     "topic": "photo",
+     "keywords": [
+      "phototherapy"
+     ],
+     "reveal": "Lights on."
+    },
+    {
+     "id": "f6",
+     "topic": "explain",
+     "keywords": [
+      "explain",
+      "lights"
+     ],
+     "reveal": "She asks good questions and agrees."
+    },
+    {
+     "id": "f7",
+     "topic": "repeat",
+     "keywords": [
+      "repeat",
+      "feeding"
+     ],
+     "reveal": "Plan written."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask about pregnancy, blood groups and older siblings.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask about feeding, stools and alertness.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Order serum total and direct bilirubin, Coombs test and blood count now.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Reassure her and discharge.",
+        "reply": "The baby becomes sleepy.",
+        "bad": true,
+        "why": "Jaundice in the first 24 hours is pathological."
+       }
+      ]
+     },
+     {
+      "title": "Treat and explain",
+      "options": [
+       {
+        "id": "o5",
+        "text": "Start phototherapy with eye protection.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Explain why early jaundice differs and what the lights do.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Repeat bilirubin within hours and encourage frequent feeding.",
+        "fact": "f7"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Stop breastfeeding and wait two days.",
+        "good": false,
+        "why": "Delay risks brain injury."
+       },
+       {
+        "id": "p1",
+        "text": "Treat as haemolytic jaundice with phototherapy, repeat bilirubin closely and be ready for exchange transfusion.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Put the baby in sunlight at home.",
+        "good": false,
+        "why": "Sunlight is not a safe treatment."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Looks for haemolysis",
+    "critical": true,
+    "points": 2,
+    "topic": "hx"
+   },
+   {
+    "id": "c2",
+    "domain": "safety",
+    "text": "Checks the baby wellbeing",
+    "critical": true,
+    "points": 2,
+    "topic": "feed"
+   },
+   {
+    "id": "c3",
+    "domain": "investigation",
+    "text": "Orders urgent tests",
+    "critical": true,
+    "points": 3,
+    "topic": "bili"
+   },
+   {
+    "id": "c5",
+    "domain": "management",
+    "text": "Starts phototherapy",
+    "critical": true,
+    "points": 3,
+    "topic": "photo"
+   },
+   {
+    "id": "c6",
+    "domain": "communication",
+    "text": "Explains plainly",
+    "critical": true,
+    "points": 2,
+    "topic": "explain"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Monitors and supports feeding",
+    "critical": true,
+    "points": 2,
+    "topic": "repeat"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Treat as haemolytic jaundice with phototherapy"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Calling it physiological",
+   "No repeat bilirubin"
+  ],
+  "model_approach": "Timing. Tests. Phototherapy. Explain."
+ }
+]
