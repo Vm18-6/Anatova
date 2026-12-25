@@ -1,0 +1,1196 @@
+[
+ {
+  "title": "Faint with lower abdominal pain",
+  "specialty": "Obstetrics and gynaecology",
+  "subject": "obstetrics-gynaecology",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 27,
+    "sex": "female",
+    "occupation": "Waitress"
+   },
+   "presentation": {
+    "text": "A 27-year-old woman has sudden right lower abdominal pain and nearly faints at work.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "When was your last period?",
+      "answer": "Seven weeks ago; there has been a little dark bleeding for two days.",
+      "key": true,
+      "keywords": [
+       "period",
+       "menstru",
+       "bleed"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Could you be pregnant?",
+      "answer": "Possibly; we are not using contraception reliably.",
+      "key": true,
+      "keywords": [
+       "pregnan",
+       "contracept"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Where is the pain, any shoulder pain?",
+      "answer": "Right side low down, and now my shoulder tip aches.",
+      "key": true,
+      "keywords": [
+       "pain",
+       "shoulder"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Past pelvic infection, surgery or ectopic?",
+      "answer": "I was treated for chlamydia three years ago.",
+      "key": true,
+      "keywords": [
+       "infection",
+       "surgery",
+       "ectopic",
+       "pelvic"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Vomiting or diarrhoea?",
+      "answer": "A little nausea, no diarrhoea.",
+      "key": false,
+      "keywords": [
+       "vomit",
+       "diarr"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Pulse 122/min, blood pressure 86/54, respiratory rate 24, temperature 36.7 C.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Abdomen",
+      "finding": "Tender in the right iliac fossa with guarding and rebound.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "General",
+      "finding": "Pale and sweaty.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Pelvic examination",
+      "finding": "Gentle: cervical motion tenderness, small amount of dark blood.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Urine or serum hCG",
+      "result": "Positive; serum hCG 2,300 IU/L.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Bedside and transvaginal ultrasound",
+      "result": "Empty uterus, right adnexal mass, free fluid.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Blood count, group and Rh, crossmatch",
+      "result": "Haemoglobin 92 g/L; group O Rh negative.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "CT of abdomen first",
+      "result": "Delays treatment and irradiates a possible pregnancy.",
+      "appropriate": false,
+      "key": false
+     },
+     {
+      "id": "i5",
+      "label": "Repeat hCG in 48 hours before acting",
+      "result": "Unsafe in an unstable patient.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Ruptured ectopic pregnancy",
+      "synonyms": [
+       "ectopic",
+       "tubal"
+      ],
+      "required": true,
+      "why": "Pregnant, pain, shock and free fluid with an empty uterus."
+     },
+     {
+      "name": "Acute appendicitis",
+      "synonyms": [
+       "appendic"
+      ],
+      "required": true,
+      "why": "Right-sided pain, but hCG and shock point elsewhere."
+     },
+     {
+      "name": "Ovarian torsion or cyst rupture",
+      "synonyms": [
+       "torsion",
+       "cyst"
+      ],
+      "required": false,
+      "why": "Possible, but the uterus is empty with high hCG."
+     },
+     {
+      "name": "Miscarriage",
+      "synonyms": [
+       "miscarriage",
+       "abortion"
+      ],
+      "required": false,
+      "why": "Would not explain the adnexal mass."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "disrupted right tubal ectopic pregnancy with haemorrhagic shock",
+     "ruptured ectopic pregnancy",
+     "ectopic pregnancy"
+    ],
+    "partial": [
+     "ectopic"
+    ],
+    "display": "Disrupted right tubal pregnancy with haemoperitoneum and haemorrhagic shock",
+    "explanation": "Positive hCG, empty uterus, adnexal mass and free fluid with hypotension."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Two large cannulae, resuscitate and call senior gynaecology and anaesthesia",
+      "keywords": [
+       [
+        "cannula",
+        "fluid",
+        "resusc",
+        "senior"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Immediate surgery, usually laparoscopic salpingectomy",
+      "keywords": [
+       [
+        "surg",
+        "laparoscop",
+        "salping",
+        "theatre"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "No methotrexate in an unstable patient",
+      "keywords": [
+       [
+        "no methotrexate",
+        "methotrexate is contra",
+        "not methotrexate"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m4",
+      "text": "Anti-D immunoglobulin as she is Rh negative",
+      "keywords": [
+       [
+        "anti-d",
+        "antirhesus",
+        "immunoglobulin"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m5",
+      "text": "Counsel and plan follow-up and contraception",
+      "keywords": [
+       [
+        "counsel",
+        "follow",
+        "contracept"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "A ruptured right tube is removed laparoscopically; she recovers and receives anti-D.",
+    "key_points": [
+     "Every woman of reproductive age with pain needs a pregnancy test.",
+     "Shock means surgery, not waiting.",
+     "Remember anti-D."
+    ]
+   },
+   "teaching_points": [
+    "Every woman of reproductive age with pain needs a pregnancy test.",
+    "Shock means surgery, not waiting.",
+    "Remember anti-D.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on ectopic pregnancy, 2024. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Ask for the date of the last period."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "A wheezy baby",
+  "specialty": "Paediatrics",
+  "subject": "pediatrics",
+  "difficulty": 2,
+  "data": {
+   "patient": {
+    "age": 1,
+    "sex": "male",
+    "occupation": "Infant, 11 months"
+   },
+   "presentation": {
+    "text": "An 11-month-old boy has had a runny nose for three days and is now breathing fast and feeding poorly.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "How did it start?",
+      "answer": "A cold, then cough and fast breathing since last night.",
+      "key": true,
+      "keywords": [
+       "start",
+       "cough",
+       "cold",
+       "onset"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Feeding and wet nappies?",
+      "answer": "Half his usual feeds; fewer wet nappies.",
+      "key": true,
+      "keywords": [
+       "feed",
+       "napp",
+       "drink",
+       "urine"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Pauses in breathing or blue spells?",
+      "answer": "None seen.",
+      "key": true,
+      "keywords": [
+       "apnoea",
+       "pause",
+       "blue"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Born early or heart or lung disease?",
+      "answer": "Born at term, healthy.",
+      "key": true,
+      "keywords": [
+       "born",
+       "premature",
+       "heart",
+       "lung"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Anyone ill at home?",
+      "answer": "His sister has a cold.",
+      "key": false,
+      "keywords": [
+       "contact",
+       "sister",
+       "home"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Temperature 37.8 C, pulse 160/min, respiratory rate 62, SpO2 91%.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Chest",
+      "finding": "Recession, fine crackles and wheeze on both sides.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Hydration",
+      "finding": "Slightly dry mouth, capillary refill 2 seconds.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Ears and throat",
+      "finding": "Clear nasal discharge.",
+      "key": false
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Pulse oximetry monitoring",
+      "result": "SpO2 91% on air.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Rapid RSV test",
+      "result": "Positive.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Chest radiograph",
+      "result": "Not needed unless pneumonia is suspected.",
+      "appropriate": false,
+      "key": false
+     },
+     {
+      "id": "i4",
+      "label": "Blood cultures and CRP routinely",
+      "result": "Not needed in a well-perfused infant with typical features.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Acute bronchiolitis",
+      "synonyms": [
+       "bronchiolitis"
+      ],
+      "required": true,
+      "why": "Age under 2, coryza then tachypnoea, crackles and wheeze."
+     },
+     {
+      "name": "Pneumonia",
+      "synonyms": [
+       "pneumonia"
+      ],
+      "required": true,
+      "why": "No high persistent fever or focal signs."
+     },
+     {
+      "name": "Foreign body aspiration",
+      "synonyms": [
+       "foreign",
+       "aspiration"
+      ],
+      "required": false,
+      "why": "No sudden onset."
+     },
+     {
+      "name": "Heart failure",
+      "synonyms": [
+       "heart failure",
+       "cardiac"
+      ],
+      "required": false,
+      "why": "No murmur or liver enlargement."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "acute rsv bronchiolitis",
+     "acute bronchiolitis",
+     "bronchiolitis"
+    ],
+    "partial": [
+     "bronchiolitis"
+    ],
+    "display": "Acute bronchiolitis (RSV) with respiratory failure",
+    "explanation": "Typical course in an infant with positive RSV."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Admit and give oxygen to keep saturation up",
+      "keywords": [
+       [
+        "admit",
+        "oxygen"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Maintain hydration: feeds by mouth, tube or intravenous fluid if needed",
+      "keywords": [
+       [
+        "hydrat",
+        "fluid",
+        "feed",
+        "nasogastric"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Gentle nasal clearing and observation for apnoea and exhaustion",
+      "keywords": [
+       [
+        "nose",
+        "nasal",
+        "monitor",
+        "observ"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "No routine antibiotics or glucocorticoids",
+      "keywords": [
+       [
+        "no antibiotic",
+        "not antibiotic",
+        "no steroid",
+        "avoid"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Give parents return advice",
+      "keywords": [
+       [
+        "advice",
+        "parent",
+        "return"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Oxygen is stopped after two days and feeding returns to normal.",
+    "key_points": [
+     "Supportive care is the treatment.",
+     "Antibiotics do not treat a virus.",
+     "Watch feeding and breathing effort."
+    ]
+   },
+   "teaching_points": [
+    "Supportive care is the treatment.",
+    "Antibiotics do not treat a virus.",
+    "Watch feeding and breathing effort.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on acute bronchiolitis in children, 2024. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Think of the age and the cold before the wheeze."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "A hot swollen big toe",
+  "specialty": "Rheumatology",
+  "subject": "rheumatology",
+  "difficulty": 2,
+  "data": {
+   "patient": {
+    "age": 52,
+    "sex": "male",
+    "occupation": "Lorry driver"
+   },
+   "presentation": {
+    "text": "A 52-year-old man woke at night with severe pain and swelling of his right big toe.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "How fast did it come on?",
+      "answer": "Within hours; even the sheet hurts.",
+      "key": true,
+      "keywords": [
+       "onset",
+       "fast",
+       "start",
+       "night"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Previous attacks?",
+      "answer": "Two similar ones that settled in a week.",
+      "key": true,
+      "keywords": [
+       "before",
+       "previous",
+       "attack"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Medicines?",
+      "answer": "A thiazide tablet for blood pressure.",
+      "key": true,
+      "keywords": [
+       "medicine",
+       "drug",
+       "diuretic"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Alcohol and diet?",
+      "answer": "Beer most evenings and a lot of red meat.",
+      "key": true,
+      "keywords": [
+       "alcohol",
+       "beer",
+       "diet"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Kidney disease or stones?",
+      "answer": "I was told my kidneys are a bit weak.",
+      "key": true,
+      "keywords": [
+       "kidney",
+       "stone",
+       "renal"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Temperature 37.5 C, blood pressure 148/92, pulse 88.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Foot",
+      "finding": "Red, hot, swollen and very tender first metatarsophalangeal joint.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Ears and elbows",
+      "finding": "A small firm white nodule on the ear.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Skin",
+      "finding": "No wound or cellulitis.",
+      "key": false
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Joint or tophus aspiration with crystal microscopy",
+      "result": "Needle-shaped monosodium urate crystals; no organisms.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Serum urate",
+      "result": "520 micromol/L.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Creatinine and eGFR",
+      "result": "eGFR 55.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "CRP and blood count",
+      "result": "CRP 34, white cells 10.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i5",
+      "label": "MRI of the foot",
+      "result": "Not needed.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Gout",
+      "synonyms": [
+       "gout"
+      ],
+      "required": true,
+      "why": "Abrupt first MTP arthritis, previous attacks, tophus and crystals."
+     },
+     {
+      "name": "Septic arthritis",
+      "synonyms": [
+       "septic",
+       "infect"
+      ],
+      "required": true,
+      "why": "Must be excluded; no organisms."
+     },
+     {
+      "name": "Calcium pyrophosphate disease",
+      "synonyms": [
+       "pyrophosphate",
+       "pseudogout"
+      ],
+      "required": false,
+      "why": "Different crystals and joints."
+     },
+     {
+      "name": "Cellulitis",
+      "synonyms": [
+       "cellulitis"
+      ],
+      "required": false,
+      "why": "The joint itself is involved."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "gout with acute arthritis and tophi",
+     "acute gout",
+     "gout"
+    ],
+    "partial": [
+     "gout"
+    ],
+    "display": "Gout, intermittent course, acute attack, tophaceous form",
+    "explanation": "Urate crystals and tophus with hyperuricaemia."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Treat the attack early: low-dose colchicine, NSAID or prednisolone, choosing with the kidneys in mind",
+      "keywords": [
+       [
+        "colchicine",
+        "nsaid",
+        "prednisolone",
+        "steroid"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Start urate-lowering therapy: allopurinol 100 mg with stepwise titration",
+      "keywords": [
+       [
+        "allopurinol",
+        "urate lowering"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Target serum urate below 360 micromol/L",
+      "keywords": [
+       [
+        "360",
+        "target"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Flare prophylaxis for 6 months",
+      "keywords": [
+       [
+        "prophylaxis",
+        "6 months"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Review the thiazide, alcohol and diet",
+      "keywords": [
+       [
+        "thiazide",
+        "diuretic",
+        "alcohol",
+        "diet",
+        "lifestyle"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "The attack settles in three days; urate reaches target after four months.",
+    "key_points": [
+     "Crystals prove the diagnosis.",
+     "Treat to a urate target.",
+     "Review the drugs that raise urate."
+    ]
+   },
+   "teaching_points": [
+    "Crystals prove the diagnosis.",
+    "Treat to a urate target.",
+    "Review the drugs that raise urate.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on gout, 2025. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Look at the ear."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "Loin pain with fever",
+  "specialty": "Urology",
+  "subject": "urology",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 44,
+    "sex": "female",
+    "occupation": "Cook"
+   },
+   "presentation": {
+    "text": "A 44-year-old woman has severe left loin pain in waves, with shivering and fever since this morning.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "Describe the pain.",
+      "answer": "Waves from the left loin to the groin; no position helps.",
+      "key": true,
+      "keywords": [
+       "pain",
+       "where",
+       "radiat"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Fever or burning urine?",
+      "answer": "Shivering, and it burns when I pass urine.",
+      "key": true,
+      "keywords": [
+       "fever",
+       "urine",
+       "burn",
+       "dysuria"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Previous stones?",
+      "answer": "One stone five years ago.",
+      "key": true,
+      "keywords": [
+       "stone",
+       "before",
+       "previous"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Pregnancy possible?",
+      "answer": "No, my period was last week.",
+      "key": true,
+      "keywords": [
+       "pregnan",
+       "period"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Fluid intake?",
+      "answer": "Very little at work in the hot kitchen.",
+      "key": false,
+      "keywords": [
+       "fluid",
+       "drink",
+       "water"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Temperature 38.9 C, pulse 118/min, blood pressure 98/60.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Loin",
+      "finding": "Marked left renal angle tenderness.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Abdomen",
+      "finding": "Soft, no guarding.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "General",
+      "finding": "Looks unwell and flushed.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Urinalysis and urine culture",
+      "result": "Pyuria, nitrites, blood; culture sent.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Blood count, CRP, creatinine, lactate, blood cultures",
+      "result": "White cells 17, CRP 180, creatinine 130, lactate 2.4.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Pregnancy test",
+      "result": "Negative.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Non-contrast CT",
+      "result": "8 mm stone in the upper left ureter with hydronephrosis.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i5",
+      "label": "Outpatient lithotripsy next month",
+      "result": "Wrong while infected and obstructed.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Obstructed infected kidney from a ureteric stone",
+      "synonyms": [
+       "stone",
+       "obstruct",
+       "pyelonephritis",
+       "urolithiasis"
+      ],
+      "required": true,
+      "why": "Fever, colic and hydronephrosis."
+     },
+     {
+      "name": "Acute pyelonephritis without obstruction",
+      "synonyms": [
+       "pyelonephritis"
+      ],
+      "required": true,
+      "why": "Imaging shows obstruction."
+     },
+     {
+      "name": "Appendicitis",
+      "synonyms": [
+       "appendic"
+      ],
+      "required": false,
+      "why": "Wrong side and pattern."
+     },
+     {
+      "name": "Ectopic pregnancy",
+      "synonyms": [
+       "ectopic"
+      ],
+      "required": false,
+      "why": "Pregnancy test negative."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "obstructive pyelonephritis due to left ureteric stone",
+     "infected obstructed kidney",
+     "ureteric stone with pyelonephritis"
+    ],
+    "partial": [
+     "stone",
+     "obstruct"
+    ],
+    "display": "Urinary stone disease: 8 mm left upper ureteric stone with obstruction and acute pyelonephritis, early sepsis",
+    "explanation": "Stone with hydronephrosis plus fever and raised inflammatory markers."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Sepsis care: cultures, intravenous antibiotics and fluids",
+      "keywords": [
+       [
+        "antibiotic",
+        "fluid",
+        "sepsis",
+        "culture"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Urgent drainage by ureteric stent or catheter, or nephrostomy",
+      "keywords": [
+       [
+        "drain",
+        "stent",
+        "nephrostomy",
+        "catheter",
+        "urolog"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Analgesia",
+      "keywords": [
+       [
+        "analgesi",
+        "pain relief"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     },
+     {
+      "id": "m4",
+      "text": "Remove the stone later, after infection clears",
+      "keywords": [
+       [
+        "later",
+        "after infection",
+        "lithotripsy",
+        "ureteroscopy"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Prevent recurrence: fluids to 2.5 litres of urine a day and stone analysis",
+      "keywords": [
+       [
+        "fluid intake",
+        "2.5",
+        "analysis",
+        "prevent"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "A nephrostomy drains pus; fever settles and the stone is removed two weeks later.",
+    "key_points": [
+     "Fever with a stone is an emergency.",
+     "Drain first, treat the stone later.",
+     "Check pregnancy before imaging."
+    ]
+   },
+   "teaching_points": [
+    "Fever with a stone is an emergency.",
+    "Drain first, treat the stone later.",
+    "Check pregnancy before imaging.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on urinary stone disease, 2024. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Note the temperature."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ }
+]
