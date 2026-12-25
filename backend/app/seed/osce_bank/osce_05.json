@@ -1,0 +1,1022 @@
+[
+ {
+  "title": "A six-week cough: take the history and plan",
+  "station_type": "history",
+  "specialty": "Infectious diseases",
+  "difficulty": 2,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A man has had a cough for six weeks. Take a focused history, choose the tests and plan safely. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Туберкулез у взрослых. Клинические рекомендации (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D1%82%D1%83%D0%B1%D0%B5%D1%80%D0%BA%D1%83%D0%BB%D0%B5%D0%B7-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2025/19147",
+     "section": "Diagnosis"
+    }
+   ],
+   "opening": "The patient says: I keep coughing and my clothes are loose now.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "sputum",
+     "keywords": [
+      "sputum",
+      "blood"
+     ],
+     "reveal": "Productive cough with a streak of blood."
+    },
+    {
+     "id": "f2",
+     "topic": "b",
+     "keywords": [
+      "night sweats",
+      "weight"
+     ],
+     "reveal": "Evening fever, night sweats, 6 kg lost."
+    },
+    {
+     "id": "f3",
+     "topic": "contact",
+     "keywords": [
+      "contact",
+      "living"
+     ],
+     "reveal": "A housemate was treated for tuberculosis."
+    },
+    {
+     "id": "f4",
+     "topic": "hiv",
+     "keywords": [
+      "HIV",
+      "immune"
+     ],
+     "reveal": "Never tested for HIV."
+    },
+    {
+     "id": "f6",
+     "topic": "mask",
+     "keywords": [
+      "mask",
+      "isolation"
+     ],
+     "reveal": "He is moved to a side room."
+    },
+    {
+     "id": "f7",
+     "topic": "xray",
+     "keywords": [
+      "radiograph",
+      "CT"
+     ],
+     "reveal": "Right upper-lobe infiltrate with a cavity."
+    },
+    {
+     "id": "f8",
+     "topic": "micro",
+     "keywords": [
+      "molecular",
+      "culture"
+     ],
+     "reveal": "MTB DNA detected, rifampicin resistance not detected."
+    },
+    {
+     "id": "f9",
+     "topic": "hivtest",
+     "keywords": [
+      "HIV test"
+     ],
+     "reveal": "Negative."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "History",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask about sputum and coughing up blood.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask about fever, night sweats and weight loss.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Ask about contact with tuberculosis and living conditions.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Ask about HIV status and immune problems.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Prescribe a cough syrup and finish the history.",
+        "reply": "The cough continues.",
+        "bad": true,
+        "why": "Six weeks of cough with haemoptysis needs investigation."
+       }
+      ]
+     },
+     {
+      "title": "Protect and test",
+      "options": [
+       {
+        "id": "o6",
+        "text": "Offer a mask and arrange airborne isolation.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Request chest radiographs in two views or CT.",
+        "fact": "f7"
+       },
+       {
+        "id": "o8",
+        "text": "Send sputum for molecular test, microscopy and culture with susceptibility.",
+        "fact": "f8"
+       },
+       {
+        "id": "o9",
+        "text": "Offer an HIV test.",
+        "fact": "f9"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Give a fluoroquinolone for a week and review.",
+        "good": false,
+        "why": "A single quinolone can mask tuberculosis and breed resistance."
+       },
+       {
+        "id": "p1",
+        "text": "Refer to the tuberculosis service, keep him isolated, start four-drug treatment there and trace contacts.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Start isoniazid alone today and repeat the X-ray later.",
+        "good": false,
+        "why": "One drug in active disease causes resistance."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Asks about sputum and haemoptysis",
+    "critical": true,
+    "points": 2,
+    "topic": "sputum"
+   },
+   {
+    "id": "c2",
+    "domain": "history",
+    "text": "Asks constitutional symptoms",
+    "critical": false,
+    "points": 2,
+    "topic": "b"
+   },
+   {
+    "id": "c3",
+    "domain": "history",
+    "text": "Asks about contact",
+    "critical": true,
+    "points": 2,
+    "topic": "contact"
+   },
+   {
+    "id": "c4",
+    "domain": "history",
+    "text": "Asks about HIV",
+    "critical": false,
+    "points": 2,
+    "topic": "hiv"
+   },
+   {
+    "id": "c6",
+    "domain": "safety",
+    "text": "Protects others",
+    "critical": true,
+    "points": 3,
+    "topic": "mask"
+   },
+   {
+    "id": "c7",
+    "domain": "investigation",
+    "text": "Orders chest imaging",
+    "critical": true,
+    "points": 2,
+    "topic": "xray"
+   },
+   {
+    "id": "c8",
+    "domain": "investigation",
+    "text": "Confirms bacteriologically",
+    "critical": true,
+    "points": 3,
+    "topic": "micro"
+   },
+   {
+    "id": "c9",
+    "domain": "investigation",
+    "text": "Tests for HIV",
+    "critical": false,
+    "points": 1,
+    "topic": "hivtest"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Refer to the tuberculosis service, keep"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Treating as ordinary pneumonia",
+   "Forgetting contacts"
+  ],
+  "model_approach": "Red flags. Contact. Isolate. Bacteriology before treatment."
+ },
+ {
+  "title": "Ten bloody stools a day",
+  "station_type": "emergency",
+  "specialty": "Gastroenterology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A woman with ulcerative colitis has a severe attack. Assess and manage her. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Язвенный колит. Клинические рекомендации 2024 (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D1%8F%D0%B7%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%BB%D0%B8%D1%82-%D0%BA%D0%BF-%D1%80%D1%84-2024/18016",
+     "section": "Acute severe colitis"
+    }
+   ],
+   "opening": "The patient says: I have been to the toilet ten times since yesterday, mostly blood.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "vitals",
+     "keywords": [
+      "pulse",
+      "temperature"
+     ],
+     "reveal": "Pulse 112, BP 104/66, temperature 38.1 C."
+    },
+    {
+     "id": "f2",
+     "topic": "hx",
+     "keywords": [
+      "frequency",
+      "antibiotic"
+     ],
+     "reveal": "Ten a day; stopped mesalazine; recent amoxicillin."
+    },
+    {
+     "id": "f3",
+     "topic": "abdo",
+     "keywords": [
+      "abdomen"
+     ],
+     "reveal": "Tender left side, not rigid."
+    },
+    {
+     "id": "f4",
+     "topic": "bloods",
+     "keywords": [
+      "CRP",
+      "albumin"
+     ],
+     "reveal": "Haemoglobin 96, CRP 68, albumin 29, K 3.2."
+    },
+    {
+     "id": "f5",
+     "topic": "stool",
+     "keywords": [
+      "stool",
+      "difficile"
+     ],
+     "reveal": "Negative."
+    },
+    {
+     "id": "f7",
+     "topic": "ivgcs",
+     "keywords": [
+      "intravenous steroid",
+      "glucocorticoid"
+     ],
+     "reveal": "Started."
+    },
+    {
+     "id": "f8",
+     "topic": "fluid",
+     "keywords": [
+      "fluid",
+      "potassium"
+     ],
+     "reveal": "Potassium corrected."
+    },
+    {
+     "id": "f9",
+     "topic": "surg",
+     "keywords": [
+      "surgeon",
+      "surgical"
+     ],
+     "reveal": "The surgeon will review daily."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Check pulse, blood pressure and temperature.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask about stool frequency, blood, treatment stopped and recent antibiotics.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Examine the abdomen.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Request blood count, CRP, albumin and electrolytes.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Send stool for infection including Clostridioides difficile.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Book a colonoscopy with full bowel preparation today.",
+        "reply": "The nurse queries the order.",
+        "bad": true,
+        "why": "Full preparation is avoided in an acute severe attack."
+       }
+      ]
+     },
+     {
+      "title": "Treat",
+      "options": [
+       {
+        "id": "o7",
+        "text": "Start intravenous glucocorticoid, equivalent to prednisolone 2 mg/kg a day.",
+        "fact": "f7"
+       },
+       {
+        "id": "o8",
+        "text": "Replace fluid and potassium.",
+        "fact": "f8"
+       },
+       {
+        "id": "o9",
+        "text": "Involve a colorectal surgeon early.",
+        "fact": "f9"
+       },
+       {
+        "id": "o10",
+        "text": "Give loperamide to stop the diarrhoea.",
+        "reply": "Her abdomen distends.",
+        "bad": true,
+        "why": "Antimotility drugs risk toxic megacolon."
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Send home on oral mesalazine and review in two weeks.",
+        "good": false,
+        "why": "A severe attack needs admission and intravenous treatment."
+       },
+       {
+        "id": "p1",
+        "text": "Admit, give intravenous steroids, review response daily and escalate to biological therapy or colectomy if it fails.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Wait for the biopsy report before any treatment.",
+        "good": false,
+        "why": "Delay worsens the attack."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "safety",
+    "text": "Grades physiological severity",
+    "critical": true,
+    "points": 3,
+    "topic": "vitals"
+   },
+   {
+    "id": "c2",
+    "domain": "history",
+    "text": "Takes a focused history",
+    "critical": false,
+    "points": 2,
+    "topic": "hx"
+   },
+   {
+    "id": "c3",
+    "domain": "examination",
+    "text": "Examines the abdomen",
+    "critical": false,
+    "points": 2,
+    "topic": "abdo"
+   },
+   {
+    "id": "c4",
+    "domain": "investigation",
+    "text": "Orders severity bloods",
+    "critical": false,
+    "points": 2,
+    "topic": "bloods"
+   },
+   {
+    "id": "c5",
+    "domain": "investigation",
+    "text": "Excludes infection",
+    "critical": true,
+    "points": 2,
+    "topic": "stool"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Gives IV steroids",
+    "critical": true,
+    "points": 3,
+    "topic": "ivgcs"
+   },
+   {
+    "id": "c8",
+    "domain": "management",
+    "text": "Corrects fluid and electrolytes",
+    "critical": false,
+    "points": 2,
+    "topic": "fluid"
+   },
+   {
+    "id": "c9",
+    "domain": "management",
+    "text": "Involves surgery",
+    "critical": true,
+    "points": 2,
+    "topic": "surg"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Admit, give intravenous steroids, review response"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Full colonoscopy in a severe attack",
+   "Delayed steroids"
+  ],
+  "model_approach": "Grade severity. Exclude infection. IV steroid. Early surgical input."
+ },
+ {
+  "title": "Fainting on exertion",
+  "station_type": "emergency",
+  "specialty": "Cardiology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "An older man fainted climbing stairs. Assess him and decide what comes next. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Аортальный стеноз. Клинические рекомендации 2025 (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%B0%D0%BE%D1%80%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D1%81%D1%82%D0%B5%D0%BD%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2025/19085",
+     "section": "Diagnosis"
+    }
+   ],
+   "opening": "The patient says: I was halfway up the stairs and everything went black.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "sx",
+     "keywords": [
+      "chest pain",
+      "exertion"
+     ],
+     "reveal": "Angina and breathlessness for months."
+    },
+    {
+     "id": "f2",
+     "topic": "meds",
+     "keywords": [
+      "medicines",
+      "history"
+     ],
+     "reveal": "Amlodipine; an old murmur."
+    },
+    {
+     "id": "f3",
+     "topic": "ausc",
+     "keywords": [
+      "auscultate",
+      "murmur"
+     ],
+     "reveal": "Ejection systolic murmur radiating to the carotids, soft second sound."
+    },
+    {
+     "id": "f4",
+     "topic": "bp",
+     "keywords": [
+      "blood pressure"
+     ],
+     "reveal": "No postural drop."
+    },
+    {
+     "id": "f6",
+     "topic": "ecg",
+     "keywords": [
+      "ECG"
+     ],
+     "reveal": "Left ventricular hypertrophy, sinus rhythm."
+    },
+    {
+     "id": "f7",
+     "topic": "echo",
+     "keywords": [
+      "echocardiography"
+     ],
+     "reveal": "Peak velocity 4.6 m/s, mean gradient 52 mmHg, area 0.7 cm2, LVEF 55%."
+    },
+    {
+     "id": "f8",
+     "topic": "team",
+     "keywords": [
+      "heart team",
+      "replacement"
+     ],
+     "reveal": "The heart team will assess for TAVI or surgery."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask about chest pain, breathlessness and fainting on exertion.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask about medicines and heart history.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Auscultate the heart and listen over the neck.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Check lying and standing blood pressure.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Arrange a maximal exercise test this afternoon.",
+        "reply": "The cardiologist stops the request.",
+        "bad": true,
+        "why": "Exercise testing is dangerous in symptomatic aortic stenosis."
+       }
+      ]
+     },
+     {
+      "title": "Investigate",
+      "options": [
+       {
+        "id": "o6",
+        "text": "Record an ECG.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Request echocardiography.",
+        "fact": "f7"
+       },
+       {
+        "id": "o8",
+        "text": "Refer to the heart team for valve replacement.",
+        "fact": "f8"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Start a vasodilator and review in a year.",
+        "good": false,
+        "why": "Symptomatic severe stenosis needs intervention, not watchful waiting."
+       },
+       {
+        "id": "p1",
+        "text": "Explain severe symptomatic aortic stenosis, refer promptly for valve replacement and advise no strenuous exertion meanwhile.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Reassure him that fainting is normal at his age.",
+        "good": false,
+        "why": "This misses a dangerous valve lesion."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Asks the classic symptoms",
+    "critical": true,
+    "points": 3,
+    "topic": "sx"
+   },
+   {
+    "id": "c2",
+    "domain": "history",
+    "text": "Takes drug and cardiac history",
+    "critical": false,
+    "points": 1,
+    "topic": "meds"
+   },
+   {
+    "id": "c3",
+    "domain": "examination",
+    "text": "Finds the murmur",
+    "critical": true,
+    "points": 3,
+    "topic": "ausc"
+   },
+   {
+    "id": "c4",
+    "domain": "safety",
+    "text": "Checks haemodynamics",
+    "critical": false,
+    "points": 2,
+    "topic": "bp"
+   },
+   {
+    "id": "c6",
+    "domain": "investigation",
+    "text": "Records an ECG",
+    "critical": true,
+    "points": 2,
+    "topic": "ecg"
+   },
+   {
+    "id": "c7",
+    "domain": "investigation",
+    "text": "Orders echocardiography",
+    "critical": true,
+    "points": 3,
+    "topic": "echo"
+   },
+   {
+    "id": "c8",
+    "domain": "management",
+    "text": "Refers for definitive treatment",
+    "critical": true,
+    "points": 3,
+    "topic": "team"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Explain severe symptomatic aortic stenosis, refer"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Exercise testing when symptomatic",
+   "Treating with drugs alone"
+  ],
+  "model_approach": "Symptoms. Murmur. Echo numbers. Heart team."
+ },
+ {
+  "title": "Explaining iron treatment",
+  "station_type": "counselling",
+  "specialty": "Haematology",
+  "difficulty": 1,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A woman has iron deficiency anaemia. Explain the diagnosis, find the cause and agree a plan. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Железодефицитная анемия. Клинические рекомендации 2024 (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D0%BE%D0%B4%D0%B5%D1%84%D0%B8%D1%86%D0%B8%D1%82%D0%BD%D0%B0%D1%8F-%D0%B0%D0%BD%D0%B5%D0%BC%D0%B8%D1%8F-%D0%BA%D1%80-%D1%80%D1%84-2024/18265",
+     "section": "Treatment"
+    }
+   ],
+   "opening": "The patient says: what does low iron mean, and will tablets fix it?",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "periods",
+     "keywords": [
+      "periods",
+      "menstrual"
+     ],
+     "reveal": "Heavy, eight days with clots."
+    },
+    {
+     "id": "f2",
+     "topic": "gi",
+     "keywords": [
+      "stool",
+      "painkiller"
+     ],
+     "reveal": "No black stools; ibuprofen during periods."
+    },
+    {
+     "id": "f3",
+     "topic": "diet",
+     "keywords": [
+      "diet"
+     ],
+     "reveal": "Rarely eats meat."
+    },
+    {
+     "id": "f4",
+     "topic": "explain",
+     "keywords": [
+      "stores",
+      "cause"
+     ],
+     "reveal": "I understand: find why, and refill."
+    },
+    {
+     "id": "f5",
+     "topic": "oral",
+     "keywords": [
+      "oral iron",
+      "side effects"
+     ],
+     "reveal": "She agrees to tell you if she cannot tolerate it."
+    },
+    {
+     "id": "f6",
+     "topic": "followup",
+     "keywords": [
+      "repeat blood count",
+      "continue"
+     ],
+     "reveal": "She books the test."
+    },
+    {
+     "id": "f7",
+     "topic": "gyn",
+     "keywords": [
+      "gynaecology"
+     ],
+     "reveal": "Referral accepted."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Find the cause",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask about heavy periods.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask about black stools, stomach pain and painkillers.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Ask about diet.",
+        "fact": "f3"
+       }
+      ]
+     },
+     {
+      "title": "Explain and plan",
+      "options": [
+       {
+        "id": "o4",
+        "text": "Explain that iron stores are used up and the cause must be treated.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Prescribe oral iron and explain stomach upset and dark stools.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Arrange a repeat blood count after about four weeks and continue iron to refill stores.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Refer to gynaecology for the heavy bleeding.",
+        "fact": "f7"
+       },
+       {
+        "id": "o8",
+        "text": "Arrange a blood transfusion today because the number is low.",
+        "reply": "She asks why that is necessary.",
+        "bad": true,
+        "why": "She is stable; transfusion is not needed."
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Stop iron as soon as she feels better.",
+        "good": false,
+        "why": "Stores stay empty and anaemia returns."
+       },
+       {
+        "id": "p1",
+        "text": "Treat with oral iron, address the bleeding, recheck the blood count and keep taking iron after it normalises.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Give vitamin B12 injections instead of iron.",
+        "good": false,
+        "why": "The deficiency is iron, not B12."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Looks for blood loss",
+    "critical": true,
+    "points": 3,
+    "topic": "periods"
+   },
+   {
+    "id": "c2",
+    "domain": "history",
+    "text": "Screens for gut loss",
+    "critical": true,
+    "points": 2,
+    "topic": "gi"
+   },
+   {
+    "id": "c3",
+    "domain": "history",
+    "text": "Asks about intake",
+    "critical": false,
+    "points": 1,
+    "topic": "diet"
+   },
+   {
+    "id": "c4",
+    "domain": "communication",
+    "text": "Explains in plain words",
+    "critical": true,
+    "points": 2,
+    "topic": "explain"
+   },
+   {
+    "id": "c5",
+    "domain": "management",
+    "text": "Prescribes oral iron with side effects",
+    "critical": true,
+    "points": 3,
+    "topic": "oral"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Plans follow-up and duration",
+    "critical": true,
+    "points": 2,
+    "topic": "followup"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Addresses the source",
+    "critical": true,
+    "points": 2,
+    "topic": "gyn"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Treat with oral iron, address the"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Ignoring the bleeding source",
+   "Stopping iron too early"
+  ],
+  "model_approach": "Cause. Plain explanation. Side effects. Follow-up."
+ }
+]
