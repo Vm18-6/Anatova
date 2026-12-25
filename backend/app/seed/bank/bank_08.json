@@ -1,0 +1,207 @@
+[
+ {
+  "concept": "u1-ana-ige-mast",
+  "subject": "emergency-medicine",
+  "topic": "anaphylaxis",
+  "difficulty": 2,
+  "skill": "Identify the hypersensitivity mechanism",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)",
+    "url": "https://buzoogsp2.gosuslugi.ru/netcat_files/8/9/4.pdf",
+    "region": "RU",
+    "version": "Минздрав России 263_2 (2025)",
+    "section": "1.2 Этиология и патогенез",
+    "evidence": "с участием иммуноглобулинов E, фиксированных на поверхности мембран базофилов и тучных клеток"
+   }
+  ],
+  "en": {
+   "stem": "A 19-year-old develops wheeze, flushing and hypotension minutes after eating peanuts. Which mechanism is responsible?",
+   "options": [
+    "Sensitised T lymphocytes release cytokines after two days",
+    "IgG antibodies against cell surface antigens activate complement",
+    "IgE on mast cells and basophils triggers degranulation",
+    "Immune complexes deposit in small vessel walls"
+   ],
+   "explanation": "Anaphylaxis is usually an immediate (type I) reaction: IgE bound to mast cells and basophils releases mediators. Based on medical recommendations: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  },
+  "ru": {
+   "stem": "У юноши 19 лет через несколько минут после арахиса появились свистящие хрипы, гиперемия и гипотензия. Какой механизм за это отвечает?",
+   "options": [
+    "Сенсибилизированные T-лимфоциты выделяют цитокины через двое суток",
+    "IgG против антигенов клеточной поверхности активируют комплемент",
+    "IgE на тучных клетках и базофилах вызывает дегрануляцию",
+    "Иммунные комплексы откладываются в стенках мелких сосудов"
+   ],
+   "explanation": "Анафилаксия обычно реакция немедленного (I) типа: IgE на тучных клетках и базофилах вызывает выброс медиаторов. По клиническим рекомендациям: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  }
+ },
+ {
+  "concept": "u1-dm-sglt2-site",
+  "subject": "endocrinology",
+  "topic": "diabetes-mellitus",
+  "difficulty": 2,
+  "skill": "Relate renal glucose handling to therapy",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82-2-%D1%82%D0%B8%D0%BF%D0%B0-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2022/17220",
+    "region": "RU",
+    "version": "Минздрав России 290 (2022)",
+    "section": "1.2 Этиология и патогенез",
+    "evidence": "Повышенная реабсорбция глюкозы в почках"
+   }
+  ],
+  "en": {
+   "stem": "In type 2 diabetes the kidney reabsorbs more glucose than it should, which worsens hyperglycaemia. Which transporter is mainly responsible and is a drug target?",
+   "options": [
+    "GLUT4 glucose transporter",
+    "Sodium-potassium-chloride cotransporter",
+    "Thiazide-sensitive sodium-chloride cotransporter",
+    "Sodium-glucose cotransporter 2"
+   ],
+   "explanation": "Increased activity of SGLT2 raises renal glucose reabsorption; SGLT2 inhibitors block it. Based on medical recommendations: Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "При СД 2 типа почки реабсорбируют избыток глюкозы, усиливая гипергликемию. Какой транспортер в основном отвечает за это и служит мишенью лекарств?",
+   "options": [
+    "Транспортер глюкозы GLUT4",
+    "Натрий-калий-хлорный котранспортер",
+    "Тиазид-чувствительный натрий-хлорный котранспортер",
+    "Натрий-глюкозный котранспортер 2 типа"
+   ],
+   "explanation": "Повышенная активность НГЛТ-2 увеличивает реабсорбцию глюкозы; ингибиторы НГЛТ-2 блокируют этот механизм. По клиническим рекомендациям: Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "u1-dm-incretin",
+  "subject": "endocrinology",
+  "topic": "diabetes-mellitus",
+  "difficulty": 2,
+  "skill": "Explain the incretin defect",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82-2-%D1%82%D0%B8%D0%BF%D0%B0-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2022/17220",
+    "region": "RU",
+    "version": "Минздрав России 290 (2022)",
+    "section": "1.2 Этиология и патогенез",
+    "evidence": "Сниженный инкретиновый эффект"
+   }
+  ],
+  "en": {
+   "stem": "In a patient with type 2 diabetes, oral glucose produces a much weaker extra insulin response than expected. Reduced action of which hormones explains this?",
+   "options": [
+    "Gut incretins such as GLP-1 and GIP",
+    "Thyroid T3 and T4",
+    "Pancreatic somatostatin and pancreatic polypeptide",
+    "Adrenal cortisol and adrenaline"
+   ],
+   "explanation": "A weaker incretin effect (GLP-1 and GIP) is one of the defects in type 2 diabetes. Based on medical recommendations: Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У пациента с СД 2 типа после глюкозы внутрь дополнительный выброс инсулина намного слабее ожидаемого. Снижение действия каких гормонов это объясняет?",
+   "options": [
+    "Инкретинов кишечника, таких как ГПП-1 и ГИП",
+    "Тиреоидных гормонов T3 и T4",
+    "Соматостатина и панкреатического полипептида",
+    "Кортизола и адреналина надпочечников"
+   ],
+   "explanation": "Ослабление инкретинового эффекта (ГПП-1 и ГИП) является одним из дефектов при СД 2 типа. По клиническим рекомендациям: Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "u1-copd-elastic-recoil",
+  "subject": "respiratory-medicine",
+  "topic": "asthma-and-copd",
+  "difficulty": 2,
+  "skill": "Link emphysema to airflow limitation",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024 (копия на сайте-зеркале)",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/603-hronicheskaya-obstruktivnaya-bolezn-legkih",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.2 Этиология и патогенез",
+    "evidence": "Потеря эластичной тяги легких вследствие альвеолярной деструкции"
+   }
+  ],
+  "en": {
+   "stem": "A long-term smoker has emphysema. Why is expiratory airflow limited even without mucus or bronchospasm?",
+   "options": [
+    "Weak inspiratory muscles prevent full expansion",
+    "Alveolar destruction reduces elastic recoil and support of small airways",
+    "Increased surfactant stiffens the lungs and limits filling",
+    "Thickened alveolar membranes reduce the diffusion of oxygen only"
+   ],
+   "explanation": "Destroyed alveoli lose elastic recoil and no longer hold small airways open: an irreversible part of the obstruction. Based on medical recommendations: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  },
+  "ru": {
+   "stem": "У многолетнего курильщика эмфизема. Почему выдох ограничен даже без слизи и бронхоспазма?",
+   "options": [
+    "Слабость дыхательных мышц не дает легким расправиться",
+    "Разрушение альвеол снижает эластическую тягу и поддержку мелких бронхов",
+    "Избыток сурфактанта делает легкие жесткими и мешает вдоху",
+    "Утолщение альвеолярных мембран нарушает только диффузию кислорода"
+   ],
+   "explanation": "При разрушении альвеол теряется эластическая тяга и поддержка мелких дыхательных путей: это необратимый компонент обструкции. По клиническим рекомендациям: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  }
+ },
+ {
+  "concept": "u1-asthma-t2-inflammation",
+  "subject": "respiratory-medicine",
+  "topic": "asthma-and-copd",
+  "difficulty": 3,
+  "skill": "Recognise the inflammatory phenotype",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Бронхиальная астма. Клинические рекомендации 2024 (копия на сайте-зеркале)",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/359-bronhialnaya-astma",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.2 Этиология и патогенез",
+    "evidence": "лежит преимущественно T2-эозинофильное воспаление"
+   }
+  ],
+  "en": {
+   "stem": "A 30-year-old has asthma with nasal polyps and attacks after taking aspirin. Which airway inflammation pattern predominates?",
+   "options": [
+    "Fibrinoid necrosis of pulmonary arterioles",
+    "Caseating granulomatous inflammation",
+    "Type 2 eosinophilic inflammation",
+    "Neutrophilic inflammation from bacterial infection"
+   ],
+   "explanation": "Allergic, late-onset eosinophilic and aspirin-exacerbated disease are mainly type 2 eosinophilic inflammation. Based on medical recommendations: Минздрав России: Бронхиальная астма. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  },
+  "ru": {
+   "stem": "У пациента 30 лет астма с полипами носа и приступами после аспирина. Какой тип воспаления преобладает?",
+   "options": [
+    "Фибриноидный некроз легочных артериол",
+    "Казеозное гранулематозное воспаление",
+    "T2-эозинофильное воспаление",
+    "Нейтрофильное воспаление при бактериальной инфекции"
+   ],
+   "explanation": "Аллергическая, поздняя эозинофильная и аспирин-индуцированная астма связаны преимущественно с T2-эозинофильным воспалением. По клиническим рекомендациям: Минздрав России: Бронхиальная астма. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  }
+ }
+]
