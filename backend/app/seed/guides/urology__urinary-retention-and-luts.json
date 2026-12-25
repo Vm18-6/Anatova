@@ -1,0 +1,124 @@
+{
+ "subject": "urology",
+ "topic": "urinary-retention-and-luts",
+ "sources": {
+  "b": {
+   "title": "Минздрав России: Доброкачественная гиперплазия предстательной железы. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B4%D0%BE%D0%B1%D1%80%D0%BE%D0%BA%D0%B0%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B3%D0%B8%D0%BF%D0%B5%D1%80%D0%BF%D0%BB%D0%B0%D0%B7%D0%B8%D1%8F-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D1%8B-%D0%BA%D1%80-%D1%80%D1%84-2024/18083",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "b",
+   "quote": "полиэтиологическое заболевание, возникающее вследствие разрастания периуретральной железистой зоны предстательной железы"
+  },
+  {
+   "source": "b",
+   "quote": "Международная шкала простатических симптомов IPSS состоит из восьми вопросов"
+  },
+  {
+   "source": "b",
+   "quote": "легкая степень (1–7 баллов)"
+  },
+  {
+   "source": "b",
+   "quote": "тяжелая степень (20–35 баллов)"
+  },
+  {
+   "source": "b",
+   "quote": "выполнять трансректальное пальцевое исследование (ПРИ)"
+  },
+  {
+   "source": "b",
+   "quote": "Тамсулозин** в дозе 0,4 мг/сут"
+  },
+  {
+   "source": "b",
+   "quote": "Алфузозин** назначается в дозе 10 мг/сут"
+  },
+  {
+   "source": "b",
+   "quote": "Финастерид** (ингибирует тестостерон-5-альфы-редуктазу первого типа) назначается в дозе 5 мг/сут"
+  },
+  {
+   "source": "b",
+   "quote": "увеличенным объемом простаты (>40 см³)"
+  },
+  {
+   "source": "b",
+   "quote": "длительность терапии должна быть не менее 12 мес"
+  },
+  {
+   "source": "b",
+   "quote": "Показания к оперативному лечению ДГПЖ"
+  },
+  {
+   "source": "b",
+   "quote": "рецидивирующая задержка мочеиспускания"
+  }
+ ],
+ "en": {
+  "title": "Benign prostatic hyperplasia: LUTS and urinary retention",
+  "definition": [
+   "Growth of the periurethral glandular zone of the prostate that obstructs the lower urinary tract and disturbs voiding."
+  ],
+  "classification": [
+   "Symptoms: storage, voiding and post-micturition.",
+   "Severity by IPSS: mild 1-7, moderate 8-19, severe 20-35. Severity, prostate volume, residual urine and complications decide treatment.",
+   "Retention: acute (painful) or chronic."
+  ],
+  "causes": [
+   "Ageing and androgens (dihydrotestosterone); retention can be provoked by drugs, constipation, infection or surgery."
+  ],
+  "mechanism": [
+   "A static component (bulk of the gland) plus a dynamic component (smooth muscle tone) obstruct outflow; the bladder hypertrophies and may later fail."
+  ],
+  "diagnosis": [
+   "History with IPSS and a bladder diary, digital rectal examination.",
+   "Urinalysis, creatinine, PSA, ultrasound with residual volume, uroflowmetry."
+  ],
+  "writing": [
+   "State: benign prostatic hyperplasia, volume, IPSS, obstruction, complications.",
+   "Example: Benign prostatic hyperplasia, volume 55 mL, IPSS 18. Acute urinary retention."
+  ],
+  "treatment": [
+   "Acute retention: catheterise at once, start an alpha-blocker, then trial without catheter.",
+   "Alpha-blocker: tamsulosin 0.4 mg a day or alfuzosin 10 mg a day.",
+   "Prostate over 40 mL: add finasteride 5 mg a day, for at least 12 months.",
+   "Surgery for recurrent retention, bladder stones, recurrent haematuria, hydronephrosis or failed drugs."
+  ]
+ },
+ "ru": {
+  "title": "Доброкачественная гиперплазия простаты: СНМП и задержка мочи",
+  "definition": [
+   "Разрастание периуретральной железистой зоны предстательной железы, приводящее к обструкции нижних мочевых путей и нарушению мочеиспускания."
+  ],
+  "classification": [
+   "Симптомы: накопления, опорожнения, после мочеиспускания.",
+   "Тяжесть по IPSS: легкая 1-7, умеренная 8-19, тяжелая 20-35. Тяжесть, объем простаты, остаточная моча и осложнения определяют лечение.",
+   "Задержка мочи: острая (болезненная) или хроническая."
+  ],
+  "causes": [
+   "Возраст и андрогены (дигидротестостерон); задержку провоцируют лекарства, запор, инфекция, операция."
+  ],
+  "mechanism": [
+   "Статический компонент (объем железы) и динамический (тонус гладких мышц) затрудняют отток; мочевой пузырь гипертрофируется и может декомпенсироваться."
+  ],
+  "diagnosis": [
+   "Анамнез с IPSS и дневником мочеиспускания, пальцевое ректальное исследование.",
+   "Анализ мочи, креатинин, ПСА, УЗИ с остаточной мочой, урофлоуметрия."
+  ],
+  "writing": [
+   "Указать: ДГПЖ, объем, IPSS, обструкцию, осложнения.",
+   "Пример: Доброкачественная гиперплазия предстательной железы, объем 55 мл, IPSS 18. Острая задержка мочи."
+  ],
+  "treatment": [
+   "Острая задержка: немедленная катетеризация, альфа-адреноблокатор, затем попытка удаления катетера.",
+   "Альфа-блокатор: тамсулозин 0,4 мг в сутки или алфузозин 10 мг в сутки.",
+   "Объем простаты более 40 мл: добавить финастерид 5 мг в сутки, не менее 12 месяцев.",
+   "Операция при рецидивирующей задержке, камнях пузыря, макрогематурии, гидронефрозе или неэффективности лекарств."
+  ]
+ }
+}

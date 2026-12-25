@@ -1,0 +1,1431 @@
+[
+ {
+  "title": "Headache at 34 weeks",
+  "station_type": "emergency",
+  "specialty": "Obstetrics and gynaecology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A pregnant woman at 34 weeks has a headache. Assess her and make her safe. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Преэклампсия. Эклампсия. Отеки, протеинурия и гипертензивные расстройства во время беременности, в р. Клинические рекомендации (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%BF%D1%80%D0%B5%D1%8D%D0%BA%D0%BB%D0%B0%D0%BC%D0%BF%D1%81%D0%B8%D1%8F-%D1%8D%D0%BA%D0%BB%D0%B0%D0%BC%D0%BF%D1%81%D0%B8%D1%8F-%D0%BE%D1%82%D0%B5%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D1%82%D0%B5%D0%B8%D0%BD%D1%83%D1%80%D0%B8%D1%8F-%D0%B8-%D0%B3%D0%B8%D0%BF%D0%B5%D1%80%D1%82%D0%B5%D0%BD%D0%B7%D0%B8%D0%B2%D0%BD%D1%8B%D0%B5-%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0-%D0%B2%D0%BE-%D0%B2%D1%80%D0%B5%D0%BC%D1%8F-%D0%B1%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B2-%D1%80%D0%BE%D0%B4%D0%B0%D1%85-%D0%B8-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D1%80%D0%BE%D0%B4%D0%BE%D0%B2%D0%BE%D0%BC-%D0%BF%D0%B5%D1%80%D0%B8%D0%BE%D0%B4%D0%B5-%D0%BA%D1%80-%D1%80%D1%84-2024/18178",
+     "section": "Diagnosis and treatment"
+    }
+   ],
+   "opening": "The patient says: my head is pounding and I see flashing lights.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "bp",
+     "keywords": [
+      "blood pressure"
+     ],
+     "reveal": "172/114 mmHg, confirmed."
+    },
+    {
+     "id": "f2",
+     "topic": "sx",
+     "keywords": [
+      "visual",
+      "epigastric",
+      "movements"
+     ],
+     "reveal": "Flashing lights, pain under the ribs, baby moving."
+    },
+    {
+     "id": "f3",
+     "topic": "urine",
+     "keywords": [
+      "protein"
+     ],
+     "reveal": "Protein 3+."
+    },
+    {
+     "id": "f4",
+     "topic": "bloods",
+     "keywords": [
+      "platelets",
+      "liver enzymes"
+     ],
+     "reveal": "Platelets 110, ALT 90, creatinine 85."
+    },
+    {
+     "id": "f6",
+     "topic": "mg",
+     "keywords": [
+      "magnesium"
+     ],
+     "reveal": "Infusion running."
+    },
+    {
+     "id": "f7",
+     "topic": "antihtn",
+     "keywords": [
+      "antihypertensive",
+      "nifedipine"
+     ],
+     "reveal": "Blood pressure falls to 150/98."
+    },
+    {
+     "id": "f8",
+     "topic": "team",
+     "keywords": [
+      "senior",
+      "neonatal"
+     ],
+     "reveal": "Team attending."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Measure blood pressure and repeat it.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask about visual symptoms, epigastric pain and fetal movements.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Test urine for protein.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Request blood count with platelets, liver enzymes, creatinine and coagulation.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Give paracetamol and send her home.",
+        "reply": "She says the headache is getting worse.",
+        "bad": true,
+        "why": "A severe headache with hypertension in late pregnancy is an emergency."
+       }
+      ]
+     },
+     {
+      "title": "Treat",
+      "options": [
+       {
+        "id": "o6",
+        "text": "Start magnesium sulfate 4 g intravenously over 10 minutes, then 1 g an hour.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Lower blood pressure, for example with nifedipine 10 mg immediate release.",
+        "fact": "f7"
+       },
+       {
+        "id": "o8",
+        "text": "Call the senior obstetrician, anaesthetist and neonatal team.",
+        "fact": "f8"
+       },
+       {
+        "id": "o9",
+        "text": "Give an ACE inhibitor.",
+        "reply": "The pharmacist refuses to dispense it.",
+        "bad": true,
+        "why": "ACE inhibitors are contraindicated in pregnancy."
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Discharge with home blood pressure checks.",
+        "good": false,
+        "why": "Severe pre-eclampsia cannot be managed at home."
+       },
+       {
+        "id": "p1",
+        "text": "Admit, give magnesium, control blood pressure, monitor mother and fetus and plan delivery with the senior team.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Wait for 40 weeks before considering delivery.",
+        "good": false,
+        "why": "Delay risks eclampsia and abruption."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "safety",
+    "text": "Measures blood pressure",
+    "critical": true,
+    "points": 3,
+    "topic": "bp"
+   },
+   {
+    "id": "c2",
+    "domain": "history",
+    "text": "Asks warning symptoms",
+    "critical": true,
+    "points": 2,
+    "topic": "sx"
+   },
+   {
+    "id": "c3",
+    "domain": "investigation",
+    "text": "Checks proteinuria",
+    "critical": true,
+    "points": 2,
+    "topic": "urine"
+   },
+   {
+    "id": "c4",
+    "domain": "investigation",
+    "text": "Screens for HELLP",
+    "critical": false,
+    "points": 2,
+    "topic": "bloods"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Gives magnesium sulfate",
+    "critical": true,
+    "points": 3,
+    "topic": "mg"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Treats severe hypertension",
+    "critical": true,
+    "points": 3,
+    "topic": "antihtn"
+   },
+   {
+    "id": "c8",
+    "domain": "communication",
+    "text": "Escalates early",
+    "critical": true,
+    "points": 2,
+    "topic": "team"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Admit, give magnesium, control blood pressure"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Missing warning symptoms",
+   "No magnesium sulfate"
+  ],
+  "model_approach": "Recognise severity. Magnesium. Pressure. Plan birth."
+ },
+ {
+  "title": "Heavy bleeding after birth",
+  "station_type": "emergency",
+  "specialty": "Obstetrics and gynaecology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "You are called 20 minutes after a vaginal birth because the woman is bleeding heavily. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Послеродовое кровотечение. Клинические рекомендации (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D1%80%D0%BE%D0%B4%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BA%D1%80%D0%BE%D0%B2%D0%BE%D1%82%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D1%84-2025/18936",
+     "section": "Treatment"
+    }
+   ],
+   "opening": "The midwife says: the pad is soaked again and she feels faint.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "help",
+     "keywords": [
+      "help",
+      "vital signs"
+     ],
+     "reveal": "Loss 900 mL, pulse 118, BP 94/60."
+    },
+    {
+     "id": "f2",
+     "topic": "uterus",
+     "keywords": [
+      "massage",
+      "uterus"
+     ],
+     "reveal": "The uterus is soft and boggy."
+    },
+    {
+     "id": "f3",
+     "topic": "access",
+     "keywords": [
+      "cannula",
+      "crossmatch"
+     ],
+     "reveal": "Access in, samples sent."
+    },
+    {
+     "id": "f4",
+     "topic": "tract",
+     "keywords": [
+      "placenta",
+      "genital tract"
+     ],
+     "reveal": "Placenta complete, no tear."
+    },
+    {
+     "id": "f6",
+     "topic": "oxy",
+     "keywords": [
+      "oxytocin",
+      "bladder"
+     ],
+     "reveal": "Tone improves a little."
+    },
+    {
+     "id": "f7",
+     "topic": "txa",
+     "keywords": [
+      "tranexamic"
+     ],
+     "reveal": "Given."
+    },
+    {
+     "id": "f8",
+     "topic": "balloon",
+     "keywords": [
+      "balloon",
+      "uterotonic"
+     ],
+     "reveal": "Bleeding stops after tamponade."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "First actions",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Call for help and measure the blood loss and vital signs.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Feel the uterus and massage it.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Insert two wide cannulae, take bloods and crossmatch, give warm fluids.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Check the placenta and genital tract.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Wait 30 minutes to see if it settles.",
+        "reply": "She becomes drowsy.",
+        "bad": true,
+        "why": "Loss can become massive within minutes."
+       }
+      ]
+     },
+     {
+      "title": "Treat",
+      "options": [
+       {
+        "id": "o6",
+        "text": "Give oxytocin and empty the bladder.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Give tranexamic acid 15 mg/kg over 10 minutes.",
+        "fact": "f7"
+       },
+       {
+        "id": "o8",
+        "text": "If still bleeding, give a further uterotonic and prepare balloon tamponade.",
+        "fact": "f8"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Give only intravenous fluid and observe.",
+        "good": false,
+        "why": "The cause of bleeding is untreated."
+       },
+       {
+        "id": "p1",
+        "text": "Treat uterine atony with massage, uterotonics and tranexamic acid, replace blood and escalate to balloon or surgery.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Give magnesium sulfate to relax the uterus.",
+        "good": false,
+        "why": "Relaxing the uterus worsens atony."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "safety",
+    "text": "Calls for help and measures",
+    "critical": true,
+    "points": 3,
+    "topic": "help"
+   },
+   {
+    "id": "c2",
+    "domain": "examination",
+    "text": "Identifies atony",
+    "critical": true,
+    "points": 3,
+    "topic": "uterus"
+   },
+   {
+    "id": "c3",
+    "domain": "management",
+    "text": "Secures access",
+    "critical": true,
+    "points": 2,
+    "topic": "access"
+   },
+   {
+    "id": "c4",
+    "domain": "examination",
+    "text": "Excludes tissue and trauma",
+    "critical": false,
+    "points": 2,
+    "topic": "tract"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Gives uterotonic",
+    "critical": true,
+    "points": 3,
+    "topic": "oxy"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Gives tranexamic acid",
+    "critical": true,
+    "points": 3,
+    "topic": "txa"
+   },
+   {
+    "id": "c8",
+    "domain": "management",
+    "text": "Escalates step by step",
+    "critical": false,
+    "points": 2,
+    "topic": "balloon"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Treat uterine atony with massage, uterotonics"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Underestimating loss",
+   "Not checking the four causes"
+  ],
+  "model_approach": "Call help. Find the cause. Uterotonics and tranexamic acid. Escalate."
+ },
+ {
+  "title": "Vomiting blood",
+  "station_type": "emergency",
+  "specialty": "Gastroenterology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A man arrives vomiting blood. Stabilise him and plan treatment. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Язвенная болезнь у взрослых. Клинические рекомендации (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D1%8F%D0%B7%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2024/18516",
+     "section": "Diagnosis and treatment"
+    }
+   ],
+   "opening": "The patient says: I vomited blood twice and my stool is black.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "abc",
+     "keywords": [
+      "airway",
+      "pulse"
+     ],
+     "reveal": "Pulse 120, BP 90/58."
+    },
+    {
+     "id": "f2",
+     "topic": "hx",
+     "keywords": [
+      "painkiller",
+      "liver disease"
+     ],
+     "reveal": "Takes diclofenac daily; no liver disease."
+    },
+    {
+     "id": "f3",
+     "topic": "access",
+     "keywords": [
+      "cannula",
+      "crossmatch"
+     ],
+     "reveal": "Haemoglobin 74."
+    },
+    {
+     "id": "f5",
+     "topic": "egd",
+     "keywords": [
+      "endoscopy"
+     ],
+     "reveal": "Duodenal ulcer with a visible vessel."
+    },
+    {
+     "id": "f6",
+     "topic": "ppi",
+     "keywords": [
+      "omeprazole",
+      "proton pump"
+     ],
+     "reveal": "Infusion running."
+    },
+    {
+     "id": "f7",
+     "topic": "hp",
+     "keywords": [
+      "stop",
+      "Helicobacter"
+     ],
+     "reveal": "H. pylori positive."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Stabilise",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Check airway, pulse and blood pressure.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask about painkillers, anticoagulants, liver disease and past ulcer.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Insert two wide cannulae, send blood count and crossmatch, start fluids.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Send him for an outpatient endoscopy next week.",
+        "reply": "He collapses.",
+        "bad": true,
+        "why": "An unstable bleed needs urgent endoscopy."
+       }
+      ]
+     },
+     {
+      "title": "Treat",
+      "options": [
+       {
+        "id": "o5",
+        "text": "Arrange urgent endoscopy once resuscitation starts.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Give omeprazole 80 mg bolus then 8 mg an hour.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Stop diclofenac and test for Helicobacter pylori.",
+        "fact": "f7"
+       },
+       {
+        "id": "o8",
+        "text": "Give aspirin for his back pain.",
+        "reply": "The nurse stops you.",
+        "bad": true,
+        "why": "Aspirin worsens ulcer bleeding."
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Give an antacid and discharge.",
+        "good": false,
+        "why": "A major bleed needs admission and endoscopy."
+       },
+       {
+        "id": "p1",
+        "text": "Resuscitate, perform urgent endoscopic haemostasis, infuse high-dose proton pump inhibitor, then eradicate H. pylori.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Operate immediately without endoscopy.",
+        "good": false,
+        "why": "Endoscopy is first-line treatment."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "safety",
+    "text": "Assesses shock",
+    "critical": true,
+    "points": 3,
+    "topic": "abc"
+   },
+   {
+    "id": "c2",
+    "domain": "history",
+    "text": "Looks for the cause",
+    "critical": true,
+    "points": 2,
+    "topic": "hx"
+   },
+   {
+    "id": "c3",
+    "domain": "management",
+    "text": "Resuscitates",
+    "critical": true,
+    "points": 3,
+    "topic": "access"
+   },
+   {
+    "id": "c5",
+    "domain": "investigation",
+    "text": "Arranges urgent endoscopy",
+    "critical": true,
+    "points": 3,
+    "topic": "egd"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Gives high-dose PPI",
+    "critical": true,
+    "points": 2,
+    "topic": "ppi"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Removes causes",
+    "critical": true,
+    "points": 2,
+    "topic": "hp"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Resuscitate, perform urgent endoscopic haemostasis, infuse"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Delayed resuscitation",
+   "Missing NSAID use"
+  ],
+  "model_approach": "Resuscitate. Endoscopy. PPI. Remove the cause."
+ },
+ {
+  "title": "A man who cannot pass urine",
+  "station_type": "emergency",
+  "specialty": "Urology",
+  "difficulty": 2,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "An older man has not passed urine for 12 hours. Assess and relieve him. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Доброкачественная гиперплазия предстательной железы. Клинические рекомендации (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%B4%D0%BE%D0%B1%D1%80%D0%BE%D0%BA%D0%B0%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B3%D0%B8%D0%BF%D0%B5%D1%80%D0%BF%D0%BB%D0%B0%D0%B7%D0%B8%D1%8F-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D1%8B-%D0%BA%D1%80-%D1%80%D1%84-2024/18083",
+     "section": "Diagnosis and treatment"
+    }
+   ],
+   "opening": "The patient says: I am bursting and nothing comes out.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "hx",
+     "keywords": [
+      "symptoms",
+      "medicines"
+     ],
+     "reveal": "Weak stream for a year; took a cold remedy yesterday."
+    },
+    {
+     "id": "f2",
+     "topic": "abdo",
+     "keywords": [
+      "palpate",
+      "abdomen"
+     ],
+     "reveal": "Tense bladder up to the navel."
+    },
+    {
+     "id": "f3",
+     "topic": "neuro",
+     "keywords": [
+      "saddle",
+      "weakness"
+     ],
+     "reveal": "None."
+    },
+    {
+     "id": "f5",
+     "topic": "cath",
+     "keywords": [
+      "catheter"
+     ],
+     "reveal": "900 mL drained; pain relieved."
+    },
+    {
+     "id": "f6",
+     "topic": "labs",
+     "keywords": [
+      "urinalysis",
+      "creatinine"
+     ],
+     "reveal": "No infection; creatinine normal."
+    },
+    {
+     "id": "f7",
+     "topic": "alpha",
+     "keywords": [
+      "alpha-blocker",
+      "tamsulosin"
+     ],
+     "reveal": "Started."
+    },
+    {
+     "id": "f8",
+     "topic": "twoc",
+     "keywords": [
+      "trial without catheter",
+      "follow"
+     ],
+     "reveal": "Clinic booked."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask about previous urinary symptoms and new medicines.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Palpate and percuss the lower abdomen.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Ask about back pain, leg weakness and saddle numbness.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Ask him to drink two litres of water and wait.",
+        "reply": "He is in severe pain.",
+        "bad": true,
+        "why": "Fluid load worsens retention."
+       }
+      ]
+     },
+     {
+      "title": "Treat",
+      "options": [
+       {
+        "id": "o5",
+        "text": "Insert a urethral catheter and record the volume drained.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Check urinalysis and creatinine.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Start an alpha-blocker such as tamsulosin 0.4 mg.",
+        "fact": "f7"
+       },
+       {
+        "id": "o8",
+        "text": "Plan a trial without catheter and urology follow-up with prostate assessment.",
+        "fact": "f8"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Give a diuretic to make urine flow.",
+        "good": false,
+        "why": "A diuretic fills an obstructed bladder further."
+       },
+       {
+        "id": "p1",
+        "text": "Catheterise now, start an alpha-blocker, arrange a trial without catheter and assess the prostate.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Book prostate surgery for today without assessment.",
+        "good": false,
+        "why": "Surgery is not the first step in a first episode."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Finds background and trigger",
+    "critical": true,
+    "points": 2,
+    "topic": "hx"
+   },
+   {
+    "id": "c2",
+    "domain": "examination",
+    "text": "Confirms retention",
+    "critical": true,
+    "points": 3,
+    "topic": "abdo"
+   },
+   {
+    "id": "c3",
+    "domain": "safety",
+    "text": "Screens for cord compression",
+    "critical": true,
+    "points": 2,
+    "topic": "neuro"
+   },
+   {
+    "id": "c5",
+    "domain": "management",
+    "text": "Relieves retention",
+    "critical": true,
+    "points": 3,
+    "topic": "cath"
+   },
+   {
+    "id": "c6",
+    "domain": "investigation",
+    "text": "Checks kidneys and infection",
+    "critical": true,
+    "points": 2,
+    "topic": "labs"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Starts alpha-blocker",
+    "critical": true,
+    "points": 2,
+    "topic": "alpha"
+   },
+   {
+    "id": "c8",
+    "domain": "management",
+    "text": "Plans follow-up",
+    "critical": true,
+    "points": 2,
+    "topic": "twoc"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Catheterise now, start an alpha-blocker, arrange"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Delaying catheterisation",
+   "Not recording drained volume"
+  ],
+  "model_approach": "Relieve. Screen neurology. Alpha-blocker. Follow-up."
+ },
+ {
+  "title": "A painful ear: history and plan",
+  "station_type": "history",
+  "specialty": "Otorhinolaryngology",
+  "difficulty": 1,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "An adult has ear pain after a cold. Take a history, examine and plan. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Отит средний острый. Клинические рекомендации (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%BE%D1%82%D0%B8%D1%82-%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9-%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%BA%D1%80-%D1%80%D1%84-2024/18276",
+     "section": "Diagnosis and treatment"
+    }
+   ],
+   "opening": "The patient says: my right ear has been throbbing since last night.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "hx",
+     "keywords": [
+      "hearing",
+      "discharge"
+     ],
+     "reveal": "Cold last week; muffled hearing; no discharge."
+    },
+    {
+     "id": "f2",
+     "topic": "allergy",
+     "keywords": [
+      "allergies",
+      "antibiotics"
+     ],
+     "reveal": "No allergy, none recently."
+    },
+    {
+     "id": "f3",
+     "topic": "oto",
+     "keywords": [
+      "otoscopy"
+     ],
+     "reveal": "Right drum red and bulging, intact."
+    },
+    {
+     "id": "f4",
+     "topic": "mast",
+     "keywords": [
+      "mastoid",
+      "behind",
+      "facial"
+     ],
+     "reveal": "No swelling; face symmetrical."
+    },
+    {
+     "id": "f6",
+     "topic": "analg",
+     "keywords": [
+      "pain relief",
+      "analgesic"
+     ],
+     "reveal": "Accepted."
+    },
+    {
+     "id": "f7",
+     "topic": "abx",
+     "keywords": [
+      "amoxicillin"
+     ],
+     "reveal": "Prescription written."
+    },
+    {
+     "id": "f8",
+     "topic": "review",
+     "keywords": [
+      "review",
+      "warning"
+     ],
+     "reveal": "He will return if swelling or weakness appears."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask about onset, hearing loss, discharge and recent cold.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask about allergies and recent antibiotics.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Perform otoscopy of both ears.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Check behind the ear and the facial nerve.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Syringe the ear to see better.",
+        "reply": "He cries out in pain.",
+        "bad": true,
+        "why": "Irrigation is harmful in acute inflammation."
+       }
+      ]
+     },
+     {
+      "title": "Plan",
+      "options": [
+       {
+        "id": "o6",
+        "text": "Give pain relief.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Prescribe amoxicillin 500 to 1000 mg three times a day.",
+        "fact": "f7"
+       },
+       {
+        "id": "o8",
+        "text": "Arrange review in 48 to 72 hours and explain warning signs.",
+        "fact": "f8"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Prescribe antifungal drops.",
+        "good": false,
+        "why": "The findings point to bacterial middle-ear infection."
+       },
+       {
+        "id": "p1",
+        "text": "Treat pain, give amoxicillin for purulent otitis media, and review at 48 to 72 hours with clear return advice.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Refer for mastoid surgery today.",
+        "good": false,
+        "why": "There are no signs of mastoiditis."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Takes ear history",
+    "critical": true,
+    "points": 2,
+    "topic": "hx"
+   },
+   {
+    "id": "c2",
+    "domain": "safety",
+    "text": "Checks allergy",
+    "critical": true,
+    "points": 2,
+    "topic": "allergy"
+   },
+   {
+    "id": "c3",
+    "domain": "examination",
+    "text": "Performs otoscopy",
+    "critical": true,
+    "points": 3,
+    "topic": "oto"
+   },
+   {
+    "id": "c4",
+    "domain": "safety",
+    "text": "Excludes complications",
+    "critical": true,
+    "points": 2,
+    "topic": "mast"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Treats pain",
+    "critical": true,
+    "points": 2,
+    "topic": "analg"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Chooses first-line antibiotic",
+    "critical": true,
+    "points": 3,
+    "topic": "abx"
+   },
+   {
+    "id": "c8",
+    "domain": "communication",
+    "text": "Safety-nets",
+    "critical": true,
+    "points": 2,
+    "topic": "review"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Treat pain, give amoxicillin for purulent"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Skipping the allergy question",
+   "No follow-up"
+  ],
+  "model_approach": "History. Otoscopy. Complications. Review."
+ },
+ {
+  "title": "My son hears voices",
+  "station_type": "history",
+  "specialty": "Psychiatry",
+  "difficulty": 2,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A young man is brought by family because he talks to people who are not there. Take a history and assess risk. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Шизофрения у взрослых. Клинические рекомендации (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D1%88%D0%B8%D0%B7%D0%BE%D1%84%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2024/18263",
+     "section": "Diagnosis"
+    }
+   ],
+   "opening": "The patient says: the neighbours are talking about me through the walls.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "psych",
+     "keywords": [
+      "hear",
+      "voices",
+      "believe"
+     ],
+     "reveal": "Two voices comment on him; he thinks he is being watched."
+    },
+    {
+     "id": "f2",
+     "topic": "time",
+     "keywords": [
+      "how long",
+      "withdraw"
+     ],
+     "reveal": "Three months; he stopped studying and washing."
+    },
+    {
+     "id": "f3",
+     "topic": "drugs",
+     "keywords": [
+      "cannabis",
+      "substances"
+     ],
+     "reveal": "Occasional cannabis."
+    },
+    {
+     "id": "f4",
+     "topic": "risk",
+     "keywords": [
+      "suicide",
+      "harm"
+     ],
+     "reveal": "He sometimes thinks life is not worth it; no plan."
+    },
+    {
+     "id": "f6",
+     "topic": "organic",
+     "keywords": [
+      "examination",
+      "blood tests"
+     ],
+     "reveal": "Unremarkable."
+    },
+    {
+     "id": "f7",
+     "topic": "refer",
+     "keywords": [
+      "psychiatric",
+      "family"
+     ],
+     "reveal": "The family agrees."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "History",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask gently what he hears and believes.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask how long this has been going on and about withdrawal.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Ask about cannabis, stimulants and other substances.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Ask about suicidal thoughts and thoughts of harming others.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Tell him the voices are not real and he must stop.",
+        "reply": "He stops talking.",
+        "bad": true,
+        "why": "Arguing damages trust and yields no history."
+       }
+      ]
+     },
+     {
+      "title": "Exclude and plan",
+      "options": [
+       {
+        "id": "o6",
+        "text": "Examine and order blood tests to exclude organic causes.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Explain your concern and arrange urgent psychiatric assessment with the family.",
+        "fact": "f7"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Start a benzodiazepine only and review in six months.",
+        "good": false,
+        "why": "A first psychotic episode needs prompt specialist care."
+       },
+       {
+        "id": "p1",
+        "text": "Ensure safety and arrange urgent specialist assessment for a first psychotic episode, involving the family.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Force admission without assessing risk.",
+        "good": false,
+        "why": "Restrictive steps need assessment and legal grounds."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Explores hallucinations and delusions",
+    "critical": true,
+    "points": 3,
+    "topic": "psych"
+   },
+   {
+    "id": "c2",
+    "domain": "history",
+    "text": "Establishes duration and negative symptoms",
+    "critical": true,
+    "points": 2,
+    "topic": "time"
+   },
+   {
+    "id": "c3",
+    "domain": "history",
+    "text": "Screens substances",
+    "critical": true,
+    "points": 2,
+    "topic": "drugs"
+   },
+   {
+    "id": "c4",
+    "domain": "safety",
+    "text": "Assesses risk",
+    "critical": true,
+    "points": 3,
+    "topic": "risk"
+   },
+   {
+    "id": "c6",
+    "domain": "investigation",
+    "text": "Excludes organic causes",
+    "critical": true,
+    "points": 2,
+    "topic": "organic"
+   },
+   {
+    "id": "c7",
+    "domain": "communication",
+    "text": "Refers with support",
+    "critical": true,
+    "points": 3,
+    "topic": "refer"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Ensure safety and arrange urgent specialist"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "No risk assessment",
+   "Ignoring substance use"
+  ],
+  "model_approach": "Listen. Duration. Substances. Risk."
+ }
+]

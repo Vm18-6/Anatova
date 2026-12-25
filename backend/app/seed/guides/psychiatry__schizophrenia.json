@@ -1,0 +1,112 @@
+{
+ "subject": "psychiatry",
+ "topic": "schizophrenia",
+ "sources": {
+  "s": {
+   "title": "Минздрав России: Шизофрения у взрослых. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%88%D0%B8%D0%B7%D0%BE%D1%84%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2024/18263",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "s",
+   "quote": "психическое расстройство, характеризующееся сочетанием продуктивной"
+  },
+  {
+   "source": "s",
+   "quote": "негативной (апатия, абулия, алогия"
+  },
+  {
+   "source": "s",
+   "quote": "F20.0 – параноидная шизофрения."
+  },
+  {
+   "source": "s",
+   "quote": "длительностью не менее одного месяца"
+  },
+  {
+   "source": "s",
+   "quote": "отсутствии эффекта двух адекватных курсов антипсихотической фармакотерапии длительностью 4-6 недель, клозапин"
+  },
+  {
+   "source": "s",
+   "quote": "целевая дозировка клозапина в диапазоне 100-600 мг/сут"
+  },
+  {
+   "source": "s",
+   "quote": "Оланзапин** 5-20 Шизофрения"
+  },
+  {
+   "source": "s",
+   "quote": "Арипипразол 10-30 Шизофрения"
+  },
+  {
+   "source": "s",
+   "quote": "Амисульприд 50-1200 Шизофрения"
+  }
+ ],
+ "en": {
+  "title": "Schizophrenia",
+  "definition": [
+   "A mental disorder combining positive symptoms (hallucinations, delusions, catatonia) with negative symptoms (apathy, avolition, alogia, emotional withdrawal)."
+  ],
+  "classification": [
+   "ICD-10 forms: paranoid (F20.0), hebephrenic, catatonic, undifferentiated, residual, simple.",
+   "By course: first episode, episodic, continuous; and by remission. Form and course are part of the diagnosis."
+  ],
+  "causes": [
+   "Polygenic and multifactorial: genetic vulnerability plus environmental and social factors, including cannabis use and early adversity."
+  ],
+  "mechanism": [
+   "Dopamine excess in the mesolimbic pathway and deficit in the mesocortical pathway, with glutamate dysfunction and neuroinflammation."
+  ],
+  "diagnosis": [
+   "Clinical interview: core symptoms for most of at least one month.",
+   "Exclude substances, organic brain disease and mood disorder; assess suicide and violence risk.",
+   "Baseline blood count, glucose, lipids, weight, ECG."
+  ],
+  "writing": [
+   "State: form, course, current phase or remission.",
+   "Example: Paranoid schizophrenia, episodic course, acute psychotic episode (F20.0)."
+  ],
+  "treatment": [
+   "Antipsychotic monotherapy at the lowest effective dose, chosen with the patient: for example olanzapine 5-20 mg a day or aripiprazole 10-30 mg a day.",
+   "Resistance (two adequate trials of 4-6 weeks fail): clozapine, target 100-600 mg a day, with blood count monitoring.",
+   "Long-acting injections when adherence is a problem; psychoeducation and psychosocial rehabilitation.",
+   "Watch for neuroleptic malignant syndrome, extrapyramidal and metabolic effects."
+  ]
+ },
+ "ru": {
+  "title": "Шизофрения",
+  "definition": [
+   "Психическое расстройство с сочетанием продуктивной симптоматики (галлюцинации, бред, кататония) и негативной (апатия, абулия, алогия, эмоциональная отгороженность)."
+  ],
+  "classification": [
+   "Формы по МКБ-10: параноидная (F20.0), гебефреническая, кататоническая, недифференцированная, резидуальная, простая.",
+   "По течению: первый эпизод, эпизодическое, непрерывное; по ремиссии. Форма и течение входят в диагноз."
+  ],
+  "causes": [
+   "Полигенно-мультифакторное: генетическая уязвимость и средовые, социальные факторы, в том числе употребление каннабиса."
+  ],
+  "mechanism": [
+   "Избыток дофамина в мезолимбическом пути и дефицит в мезокортикальном, дисфункция глутаматергической передачи и нейровоспаление."
+  ],
+  "diagnosis": [
+   "Клиническое интервью: основные симптомы большую часть времени не менее одного месяца.",
+   "Исключить ПАВ, органическое поражение мозга и расстройство настроения; оценить риск суицида и агрессии.",
+   "Исходно: анализ крови, глюкоза, липиды, масса тела, ЭКГ."
+  ],
+  "writing": [
+   "Указать: форму, тип течения, текущую фазу или ремиссию.",
+   "Пример: Параноидная шизофрения, эпизодическое течение, острый психотический эпизод (F20.0)."
+  ],
+  "treatment": [
+   "Монотерапия антипсихотиком в минимальной эффективной дозе с учетом мнения пациента: например, оланзапин 5-20 мг в сутки или арипипразол 10-30 мг в сутки.",
+   "Резистентность (два адекватных курса по 4-6 недель неэффективны): клозапин, целевая доза 100-600 мг в сутки, с контролем анализа крови.",
+   "Пролонгированные инъекционные формы при низкой приверженности; психообразование и психосоциальная реабилитация.",
+   "Следить за злокачественным нейролептическим синдромом, экстрапирамидными и метаболическими эффектами."
+  ]
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "subject": "gastroenterology",
+ "topic": "gastrointestinal-bleeding",
+ "sources": {
+  "u": {
+   "title": "Минздрав России: Язвенная болезнь у взрослых. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%8F%D0%B7%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2024/18516",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "u",
+   "quote": "ЭГДС необходимо выполнить в течение 2 часов от момента госп"
+  },
+  {
+   "source": "u",
+   "quote": "фикация источника язвенного кровотечения по классификации J.F. Forrest (1974)"
+  },
+  {
+   "source": "u",
+   "quote": "F1a – продолжающееся струйное аррозивное кровотечение"
+  },
+  {
+   "source": "u",
+   "quote": "F1b – продолжающееся кровотечение, в виде диффузного просачивания"
+  },
+  {
+   "source": "u",
+   "quote": "F2a – в дне язвы определяется обнажённый"
+  },
+  {
+   "source": "u",
+   "quote": "F2b – в дне язвы определяется фиксированный тромб-сгусток"
+  },
+  {
+   "source": "u",
+   "quote": "F3 – на момент эндоскопического осмотра кровотечение из язвы остановилось"
+  },
+  {
+   "source": "u",
+   "quote": "в дозировке 80 мг болюсно и затем непрерывно по 8 мг в час в течение 72 часов"
+  },
+  {
+   "source": "u",
+   "quote": "кларитромицин** (500 мг 2 раза в сутки) и амоксициллин** (1000 мг 2 раза в сутки)"
+  },
+  {
+   "source": "u",
+   "quote": "на 14 дней стандартной тройной терапии"
+  },
+  {
+   "source": "u",
+   "quote": "через 4-6 недель после окончания эрадикационной терапии"
+  }
+ ],
+ "en": {
+  "title": "Upper gastrointestinal bleeding from peptic ulcer",
+  "definition": [
+   "Bleeding from a gastric or duodenal ulcer, presenting with haematemesis, coffee-ground vomit, melaena or haemodynamic collapse."
+  ],
+  "classification": [
+   "Forrest (endoscopic): 1a spurting, 1b oozing, 2a visible vessel, 2b adherent clot, 2c flat pigmented spots, 3 clean base. The class predicts rebleeding and decides endoscopic therapy.",
+   "Also grade the severity of blood loss."
+  ],
+  "causes": [
+   "Helicobacter pylori, NSAIDs and aspirin, antithrombotic drugs, severe physiological stress.",
+   "Other upper GI sources: varices, Mallory-Weiss tear, tumour."
+  ],
+  "mechanism": [
+   "Acid and pepsin erode through the ulcer base into a vessel; a low gastric pH also destabilises clot."
+  ],
+  "diagnosis": [
+   "Pulse, pressure, rectal examination; blood count, urea, coagulation, group and crossmatch.",
+   "Endoscopy within 2 hours of admission under the Russian guideline; international practice allows up to 24 hours in stable patients."
+  ],
+  "writing": [
+   "State: ulcer site and size, bleeding with Forrest class, blood loss severity, cause.",
+   "Example: Duodenal ulcer, 1 cm, complicated by bleeding (Forrest 2a), moderate blood loss, H. pylori positive."
+  ],
+  "treatment": [
+   "Resuscitate first: airway, large cannulae, fluids and blood.",
+   "Endoscopic haemostasis for Forrest 1a, 1b and 2a (consider for 2b).",
+   "Proton pump inhibitor: omeprazole or esomeprazole 80 mg bolus then 8 mg an hour for 72 hours, then by mouth.",
+   "If H. pylori positive: 14 days of a proton pump inhibitor twice a day with clarithromycin 500 mg twice a day and amoxicillin 1000 mg twice a day (where effective); confirm eradication 4-6 weeks later.",
+   "Failed haemostasis: repeat endoscopy, embolisation or surgery."
+  ]
+ },
+ "ru": {
+  "title": "Язвенное желудочно-кишечное кровотечение",
+  "definition": [
+   "Кровотечение из язвы желудка или двенадцатиперстной кишки: рвота кровью или «кофейной гущей», мелена, коллапс."
+  ],
+  "classification": [
+   "Эндоскопически по Forrest: 1a струйное, 1b диффузное, 2a видимый сосуд, 2b фиксированный сгусток, 2c плоские пятна, 3 чистое дно. Класс предсказывает рецидив и определяет эндогемостаз.",
+   "Оценить также тяжесть кровопотери."
+  ],
+  "causes": [
+   "Helicobacter pylori, НПВП и аспирин, антитромботические препараты, тяжелый стресс.",
+   "Другие источники: варикозные вены, синдром Маллори-Вейса, опухоль."
+  ],
+  "mechanism": [
+   "Кислота и пепсин разрушают дно язвы до сосуда; низкий pH желудка также мешает удержанию тромба."
+  ],
+  "diagnosis": [
+   "Пульс, АД, пальцевое ректальное исследование; анализ крови, мочевина, коагулограмма, группа крови.",
+   "По российской рекомендации ЭГДС в течение 2 часов от госпитализации; в международной практике у стабильных допускают до 24 часов."
+  ],
+  "writing": [
+   "Указать локализацию и размер язвы, кровотечение с классом по Forrest, тяжесть кровопотери, причину.",
+   "Пример: Язва двенадцатиперстной кишки 1 см, осложненная кровотечением (Forrest 2a), кровопотеря средней степени, H. pylori положителен."
+  ],
+  "treatment": [
+   "Сначала реанимация: дыхательные пути, венозные катетеры большого диаметра, растворы и кровь.",
+   "Эндоскопический гемостаз при Forrest 1a, 1b, 2a (рассмотреть при 2b).",
+   "ИПП: омепразол или эзомепразол 80 мг болюсно, затем 8 мг в час 72 часа, далее внутрь.",
+   "При H. pylori: 14 дней ИПП 2 раза в сутки с кларитромицином 500 мг 2 раза и амоксициллином 1000 мг 2 раза в сутки (где схема эффективна); контроль эрадикации через 4-6 недель.",
+   "При неудаче гемостаза: повторная эндоскопия, эмболизация или операция."
+  ]
+ }
+}

@@ -1,0 +1,371 @@
+[
+ {
+  "concept": "ad-scorad",
+  "subject": "dermatology",
+  "topic": "eczema-and-contact-dermatitis",
+  "difficulty": 2,
+  "skill": "Grade atopic dermatitis severity",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Атопический дерматит. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B0%D1%82%D0%BE%D0%BF%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B4%D0%B5%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D1%82-%D0%BA%D1%80-%D1%80%D1%84-2024/18203",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "Легкая степень тяжести атопического дерматита соответствует значению SCORAD <25; средняя степень тяжести соответствует значению SCORAD от 25 до 50; тяжелая степень тяжести соответствует значению SCORAD >50"
+   }
+  ],
+  "en": {
+   "stem": "A patient with atopic dermatitis has a SCORAD of 62. How is severity classified?",
+   "options": [
+    "Mild",
+    "Severe",
+    "Moderate",
+    "Remission"
+   ],
+   "explanation": "SCORAD below 25 is mild, 25-50 moderate, above 50 severe. Based on medical recommendations: Минздрав России: Атопический дерматит. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У пациента с атопическим дерматитом SCORAD 62. Как классифицировать тяжесть?",
+   "options": [
+    "Легкая",
+    "Тяжелая",
+    "Средняя",
+    "Ремиссия"
+   ],
+   "explanation": "SCORAD менее 25 — легкая, 25-50 — средняя, более 50 — тяжелая. По клиническим рекомендациям: Минздрав России: Атопический дерматит. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "ad-pimecrolimus",
+  "subject": "dermatology",
+  "topic": "eczema-and-contact-dermatitis",
+  "difficulty": 2,
+  "skill": "Choose steroid-sparing therapy for delicate skin",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Атопический дерматит. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B0%D1%82%D0%BE%D0%BF%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B4%D0%B5%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D1%82-%D0%BA%D1%80-%D1%80%D1%84-2024/18203",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "пимекролимус** 1% крем для наружного применения 2 раза в сутки взрослым и детям старше 3 месяцев"
+   }
+  ],
+  "en": {
+   "stem": "A 2-year-old has mild atopic dermatitis of the face and the parents want a non-steroid option. Which preparation is suitable?",
+   "options": [
+    "Pimecrolimus 1% cream",
+    "Tacrolimus 0.1% ointment",
+    "Very potent steroid ointment under occlusion",
+    "Oral ciclosporin"
+   ],
+   "explanation": "Pimecrolimus 1% is licensed from 3 months for mild to moderate disease; tacrolimus 0.1% is not used under 16. Based on medical recommendations: Минздрав России: Атопический дерматит. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У ребенка 2 лет легкий атопический дерматит лица, родители хотят нестероидное средство. Что подходит?",
+   "options": [
+    "Крем пимекролимус 1%",
+    "Мазь такролимус 0,1%",
+    "Сверхсильный стероид под окклюзию",
+    "Циклоспорин внутрь"
+   ],
+   "explanation": "Пимекролимус 1% разрешен с 3 месяцев; такролимус 0,1% не применяют до 16 лет. По клиническим рекомендациям: Минздрав России: Атопический дерматит. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "bph-ipss",
+  "subject": "urology",
+  "topic": "urinary-retention-and-luts",
+  "difficulty": 2,
+  "skill": "Interpret a symptom score",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Доброкачественная гиперплазия предстательной железы. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B4%D0%BE%D0%B1%D1%80%D0%BE%D0%BA%D0%B0%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B3%D0%B8%D0%BF%D0%B5%D1%80%D0%BF%D0%BB%D0%B0%D0%B7%D0%B8%D1%8F-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D1%8B-%D0%BA%D1%80-%D1%80%D1%84-2024/18083",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "тяжелая степень (20–35 баллов)"
+   }
+  ],
+  "en": {
+   "stem": "A 68-year-old man has an IPSS of 24. How severe are his lower urinary tract symptoms?",
+   "options": [
+    "Within the normal range",
+    "Moderate",
+    "Mild",
+    "Severe"
+   ],
+   "explanation": "IPSS 1-7 is mild, 8-19 moderate, 20-35 severe. Based on medical recommendations: Минздрав России: Доброкачественная гиперплазия предстательной железы. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У мужчины 68 лет IPSS 24 балла. Какова тяжесть симптомов?",
+   "options": [
+    "Норма",
+    "Умеренная",
+    "Легкая",
+    "Тяжелая"
+   ],
+   "explanation": "IPSS 1-7 — легкая, 8-19 — умеренная, 20-35 — тяжелая. По клиническим рекомендациям: Минздрав России: Доброкачественная гиперплазия предстательной железы. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "bph-finasteride",
+  "subject": "urology",
+  "topic": "urinary-retention-and-luts",
+  "difficulty": 3,
+  "skill": "Add a 5-alpha-reductase inhibitor",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Доброкачественная гиперплазия предстательной железы. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B4%D0%BE%D0%B1%D1%80%D0%BE%D0%BA%D0%B0%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B3%D0%B8%D0%BF%D0%B5%D1%80%D0%BF%D0%BB%D0%B0%D0%B7%D0%B8%D1%8F-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D1%8B-%D0%BA%D1%80-%D1%80%D1%84-2024/18083",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "увеличенным объемом простаты (>40 см³)"
+   }
+  ],
+  "en": {
+   "stem": "A man with moderate symptoms from benign prostatic hyperplasia already takes tamsulosin. His prostate is 60 mL. What should be added to lower the risk of progression?",
+   "options": [
+    "A loop diuretic at night",
+    "A long-term antibiotic",
+    "Finasteride 5 mg daily",
+    "A second alpha-blocker"
+   ],
+   "explanation": "With a prostate above 40 mL, a 5-alpha-reductase inhibitor reduces progression and retention. Based on medical recommendations: Минздрав России: Доброкачественная гиперплазия предстательной железы. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Мужчина с ДГПЖ и умеренными симптомами получает тамсулозин. Объем простаты 60 мл. Что добавить для снижения риска прогрессии?",
+   "options": [
+    "Петлевой диуретик на ночь",
+    "Длительный антибиотик",
+    "Финастерид 5 мг в сутки",
+    "Второй альфа-блокатор"
+   ],
+   "explanation": "При объеме более 40 мл ингибитор 5-альфа-редуктазы снижает риск прогрессии и задержки мочи. По клиническим рекомендациям: Минздрав России: Доброкачественная гиперплазия предстательной железы. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "sz-duration",
+  "subject": "psychiatry",
+  "topic": "schizophrenia",
+  "difficulty": 2,
+  "skill": "Apply the ICD-10 duration criterion",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Шизофрения у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%88%D0%B8%D0%B7%D0%BE%D1%84%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2024/18263",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "длительностью не менее одного месяца"
+   }
+  ],
+  "en": {
+   "stem": "Under ICD-10, how long must the core psychotic symptoms be present for a diagnosis of schizophrenia?",
+   "options": [
+    "At least two years",
+    "At least one month",
+    "At least one week",
+    "At least one day"
+   ],
+   "explanation": "ICD-10 requires symptoms for most of at least one month. Based on medical recommendations: Минздрав России: Шизофрения у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Сколько по МКБ-10 должны сохраняться основные психотические симптомы для диагноза шизофрении?",
+   "options": [
+    "Не менее двух лет",
+    "Не менее одного месяца",
+    "Не менее одной недели",
+    "Не менее одного дня"
+   ],
+   "explanation": "МКБ-10 требует симптомов большую часть времени не менее месяца. По клиническим рекомендациям: Минздрав России: Шизофрения у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "sz-resistance",
+  "subject": "psychiatry",
+  "topic": "schizophrenia",
+  "difficulty": 2,
+  "skill": "Manage treatment-resistant schizophrenia",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Шизофрения у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%88%D0%B8%D0%B7%D0%BE%D1%84%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2024/18263",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "отсутствии эффекта двух адекватных курсов антипсихотической фармакотерапии длительностью 4-6 недель, клозапин"
+   }
+  ],
+  "en": {
+   "stem": "Two adequate antipsychotic trials of 6 weeks each have failed in a man with schizophrenia. Which drug is indicated next?",
+   "options": [
+    "Clozapine",
+    "Diazepam alone",
+    "Fluoxetine alone",
+    "A third antipsychotic at a sub-therapeutic dose"
+   ],
+   "explanation": "Failure of two adequate trials defines resistance; clozapine is first line, with blood count monitoring. Based on medical recommendations: Минздрав России: Шизофрения у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У мужчины с шизофренией неэффективны два адекватных курса антипсихотиков по 6 недель. Какой препарат показан далее?",
+   "options": [
+    "Клозапин",
+    "Только диазепам",
+    "Только флуоксетин",
+    "Третий антипсихотик в субтерапевтической дозе"
+   ],
+   "explanation": "Это терапевтическая резистентность; клозапин — первая линия с контролем крови. По клиническим рекомендациям: Минздрав России: Шизофрения у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "ugib-forrest",
+  "subject": "gastroenterology",
+  "topic": "gastrointestinal-bleeding",
+  "difficulty": 2,
+  "skill": "Classify an ulcer by Forrest",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Язвенная болезнь у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%8F%D0%B7%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2024/18516",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "F2a – в дне язвы определяется обнажённый"
+   }
+  ],
+  "en": {
+   "stem": "Endoscopy shows a duodenal ulcer with a non-bleeding visible vessel. What is the Forrest class?",
+   "options": [
+    "3",
+    "2c",
+    "1a",
+    "2a"
+   ],
+   "explanation": "A visible vessel without active bleeding is Forrest 2a, a high-risk stigma. Based on medical recommendations: Минздрав России: Язвенная болезнь у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "При эндоскопии: язва двенадцатиперстной кишки с видимым тромбированным сосудом без активного кровотечения. Класс по Forrest?",
+   "options": [
+    "3",
+    "2c",
+    "1a",
+    "2a"
+   ],
+   "explanation": "Видимый сосуд без кровотечения — Forrest 2a, высокий риск рецидива. По клиническим рекомендациям: Минздрав России: Язвенная болезнь у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "ugib-ppi",
+  "subject": "gastroenterology",
+  "topic": "gastrointestinal-bleeding",
+  "difficulty": 2,
+  "skill": "Dose intravenous PPI after haemostasis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Язвенная болезнь у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%8F%D0%B7%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2024/18516",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "в дозировке 80 мг болюсно и затем непрерывно по 8 мг в час в течение 72 часов"
+   }
+  ],
+  "en": {
+   "stem": "After endoscopic haemostasis of a bleeding ulcer, which proton pump inhibitor regimen is recommended?",
+   "options": [
+    "An 8 mg bolus with no infusion",
+    "40 mg by mouth weekly",
+    "80 mg bolus, then 8 mg an hour for 72 hours",
+    "20 mg by mouth once"
+   ],
+   "explanation": "High-dose omeprazole or esomeprazole lowers rebleeding and mortality. Based on medical recommendations: Минздрав России: Язвенная болезнь у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "После эндоскопического гемостаза при язвенном кровотечении какая схема ИПП рекомендуется?",
+   "options": [
+    "8 мг болюсно без инфузии",
+    "40 мг внутрь раз в неделю",
+    "80 мг болюсно, затем 8 мг в час 72 часа",
+    "20 мг внутрь однократно"
+   ],
+   "explanation": "Высокие дозы омепразола или эзомепразола снижают рецидивы и летальность. По клиническим рекомендациям: Минздрав России: Язвенная болезнь у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "ugib-eradication-check",
+  "subject": "gastroenterology",
+  "topic": "gastrointestinal-bleeding",
+  "difficulty": 2,
+  "skill": "Time the test of cure",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Язвенная болезнь у взрослых. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%8F%D0%B7%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2024/18516",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "через 4-6 недель после окончания эрадикационной терапии"
+   }
+  ],
+  "en": {
+   "stem": "When should Helicobacter pylori eradication be checked after treatment ends?",
+   "options": [
+    "The next day",
+    "After 4-6 weeks",
+    "Never if symptoms have gone",
+    "During the course"
+   ],
+   "explanation": "A urea breath test or stool antigen 4-6 weeks after therapy confirms eradication. Based on medical recommendations: Минздрав России: Язвенная болезнь у взрослых. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Когда проверять эрадикацию Helicobacter pylori после окончания лечения?",
+   "options": [
+    "На следующий день",
+    "Через 4-6 недель",
+    "Не нужно, если симптомы прошли",
+    "Во время курса"
+   ],
+   "explanation": "Дыхательный тест или антиген в кале через 4-6 недель. По клиническим рекомендациям: Минздрав России: Язвенная болезнь у взрослых. Клинические рекомендации (копия на MedElement)."
+  }
+ }
+]

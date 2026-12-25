@@ -1,0 +1,98 @@
+{
+ "subject": "dermatology",
+ "topic": "eczema-and-contact-dermatitis",
+ "sources": {
+  "a": {
+   "title": "Минздрав России: Атопический дерматит. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B0%D1%82%D0%BE%D0%BF%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B4%D0%B5%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D1%82-%D0%BA%D1%80-%D1%80%D1%84-2024/18203",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "a",
+   "quote": "Атопический дерматит – мультифакторное генетически детерминированное воспалительное заболевание кожи, характеризующееся зудом, хроническим рецидивирующим течением"
+  },
+  {
+   "source": "a",
+   "quote": "наличие мутации гена филаггрина в нарушении функции эпидермального барьера"
+  },
+  {
+   "source": "a",
+   "quote": "Легкая степень тяжести атопического дерматита соответствует значению SCORAD <25; средняя степень тяжести соответствует значению SCORAD от 25 до 50; тяжелая степень тяжести соответствует значению SCORAD >50"
+  },
+  {
+   "source": "a",
+   "quote": "мометазон** крем 0,1%, мазь 0,1% тонким слоем наносят на пораженные участки кожи 1 раз в сутки в течение 2–4 недель"
+  },
+  {
+   "source": "a",
+   "quote": "пимекролимус** 1% крем для наружного применения 2 раза в сутки взрослым и детям старше 3 месяцев"
+  },
+  {
+   "source": "a",
+   "quote": "Применение 0,1% мази такролимус** противопоказано детям до 16 лет"
+  }
+ ],
+ "en": {
+  "title": "Atopic dermatitis (atopic eczema)",
+  "definition": [
+   "A multifactorial, genetically determined inflammatory skin disease with itch, a chronic relapsing course and age-dependent distribution."
+  ],
+  "classification": [
+   "Severity by SCORAD: mild below 25, moderate 25 to 50, severe above 50. Severity sets the treatment step.",
+   "By age: infant (face, extensor surfaces), childhood and adult (flexures, lichenification)."
+  ],
+  "causes": [
+   "Barrier defect (filaggrin mutation), immune dysregulation, family history of atopy; triggers include irritants, allergens, infection and stress."
+  ],
+  "mechanism": [
+   "A leaky epidermal barrier lets allergens and irritants in; inflammation and scratching damage the barrier further."
+  ],
+  "diagnosis": [
+   "Clinical: Hanifin and Rajka criteria (3 major and 3 minor).",
+   "Differentials: contact and seborrhoeic dermatitis, scabies, psoriasis, cutaneous T-cell lymphoma."
+  ],
+  "writing": [
+   "State: atopic dermatitis, age form, extent, severity, complications.",
+   "Example: Atopic dermatitis, adult form, widespread, moderate (SCORAD 38), flare."
+  ],
+  "treatment": [
+   "Emollients every day for every severity, and avoidance of triggers.",
+   "Flares: topical corticosteroid, for example mometasone 0.1% once a day for 2-4 weeks, matched to site and age.",
+   "Steroid-sparing: pimecrolimus 1% cream twice a day (from 3 months, mild to moderate); tacrolimus ointment for moderate to severe disease (0.1% not under 16).",
+   "Severe disease: phototherapy or systemic therapy such as dupilumab under a specialist."
+  ]
+ },
+ "ru": {
+  "title": "Атопический дерматит",
+  "definition": [
+   "Мультифакторное генетически детерминированное воспалительное заболевание кожи с зудом, хроническим рецидивирующим течением и возрастными особенностями локализации."
+  ],
+  "classification": [
+   "Тяжесть по SCORAD: легкая менее 25, средняя 25-50, тяжелая более 50. Тяжесть определяет ступень лечения.",
+   "По возрасту: младенческая (лицо, разгибательные поверхности), детская и взрослая (сгибы, лихенификация)."
+  ],
+  "causes": [
+   "Дефект барьера (мутация филаггрина), иммунные нарушения, семейная атопия; триггеры: раздражители, аллергены, инфекция, стресс."
+  ],
+  "mechanism": [
+   "Проницаемый эпидермальный барьер пропускает аллергены и раздражители; воспаление и расчесы повреждают его еще сильнее."
+  ],
+  "diagnosis": [
+   "Клинически: критерии Hanifin и Rajka (3 основных и 3 дополнительных).",
+   "Дифференциальный диагноз: контактный и себорейный дерматит, чесотка, псориаз, Т-клеточная лимфома кожи."
+  ],
+  "writing": [
+   "Указать: атопический дерматит, возрастную форму, распространенность, тяжесть, осложнения.",
+   "Пример: Атопический дерматит, взрослая форма, распространенный, средней тяжести (SCORAD 38), обострение."
+  ],
+  "treatment": [
+   "Эмоленты ежедневно при любой тяжести и устранение триггеров.",
+   "Обострение: топический глюкокортикоид, например мометазон 0,1% 1 раз в сутки 2-4 недели с учетом локализации и возраста.",
+   "Стероидсберегающие: пимекролимус 1% крем 2 раза в сутки (с 3 месяцев, легкое и среднетяжелое течение); такролимус при среднетяжелом и тяжелом (0,1% не применять до 16 лет).",
+   "Тяжелое течение: фототерапия или системная терапия (например, дупилумаб) у специалиста."
+  ]
+ }
+}
