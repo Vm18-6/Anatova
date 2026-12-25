@@ -1,0 +1,90 @@
+{
+ "subject": "ophthalmology",
+ "topic": "diabetic-eye-disease",
+ "sources": {
+  "s": {
+   "title": "Минздрав России: Сахарный диабет: диабетическая ретинопатия, диабетический макулярный отек. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D1%80%D0%B5%D1%82%D0%B8%D0%BD%D0%BE%D0%BF%D0%B0%D1%82%D0%B8%D1%8F-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%BC%D0%B0%D0%BA%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9-%D0%BE%D1%82%D0%B5%D0%BA-%D0%BA%D1%80-%D1%80%D1%84-2023/17561",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "s",
+   "quote": "специфичное позднее нейромикрососудистое осложнение сахарного диабета"
+  },
+  {
+   "source": "s",
+   "quote": "1. непролиферативная ДР; 2. препролиферативная ДР; 3. пролиферативная ДР"
+  },
+  {
+   "source": "s",
+   "quote": "панретинальной лазерной коагуляции"
+  },
+  {
+   "source": "s",
+   "quote": "препаратов ранибизумаб"
+  }
+ ],
+ "en": {
+  "title": "Diabetic eye disease",
+  "definition": [
+   "A late microvascular complication of diabetes affecting the retina, often silent until vision is lost."
+  ],
+  "classification": [
+   "Non-proliferative, preproliferative, proliferative retinopathy; with or without macular oedema.",
+   "The stage and macula decide treatment."
+  ],
+  "causes": [
+   "Long duration of diabetes, high glucose, hypertension, dyslipidaemia, pregnancy, kidney disease."
+  ],
+  "mechanism": [
+   "Capillary damage leads to leakage and ischaemia; VEGF drives new fragile vessels."
+  ],
+  "diagnosis": [
+   "Dilated fundus examination or retinal photography, visual acuity, optical coherence tomography for oedema.",
+   "Screen regularly even without symptoms."
+  ],
+  "writing": [
+   "State: stage, macular oedema, eye.",
+   "Example: Proliferative diabetic retinopathy with macular oedema, both eyes."
+  ],
+  "treatment": [
+   "Control glucose, blood pressure and lipids.",
+   "Panretinal laser for proliferative disease.",
+   "Intravitreal anti-VEGF (for example ranibizumab) for macular oedema and proliferation.",
+   "Vitrectomy for non-clearing haemorrhage or traction detachment."
+  ]
+ },
+ "ru": {
+  "title": "Диабетическая болезнь глаз",
+  "definition": [
+   "Позднее микрососудистое осложнение диабета с поражением сетчатки, долго бессимптомное."
+  ],
+  "classification": [
+   "Непролиферативная, препролиферативная, пролиферативная ретинопатия; с макулярным отеком или без.",
+   "Стадия и состояние макулы определяют лечение."
+  ],
+  "causes": [
+   "Длительный диабет, гипергликемия, гипертония, дислипидемия, беременность, болезнь почек."
+  ],
+  "mechanism": [
+   "Повреждение капилляров ведет к утечке и ишемии; VEGF стимулирует ломкие новые сосуды."
+  ],
+  "diagnosis": [
+   "Осмотр глазного дна с мидриазом или фоторегистрация, острота зрения, ОКТ при отеке.",
+   "Регулярный скрининг даже без жалоб."
+  ],
+  "writing": [
+   "Указать стадию, макулярный отек, глаз.",
+   "Пример: Пролиферативная диабетическая ретинопатия с макулярным отеком обоих глаз."
+  ],
+  "treatment": [
+   "Контроль гликемии, АД и липидов.",
+   "Панретинальная лазеркоагуляция при пролиферативной стадии.",
+   "Интравитреально анти-VEGF (например, ранибизумаб) при макулярном отеке и пролиферации.",
+   "Витрэктомия при нерассасывающемся гемофтальме и тракционной отслойке."
+  ]
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "subject": "emergency-medicine",
+ "topic": "acute-chest-pain-and-dyspnoea",
+ "sources": {
+  "s": {
+   "title": "Минздрав России: Острый коронарный синдром без подъема сегмента ST электрокардиограммы. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%BA%D0%BE%D1%80%D0%BE%D0%BD%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D1%81%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC-%D0%B1%D0%B5%D0%B7-%D0%BF%D0%BE%D0%B4%D1%8A%D0%B5%D0%BC%D0%B0-%D1%81%D0%B5%D0%B3%D0%BC%D0%B5%D0%BD%D1%82%D0%B0-st-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BA%D0%B0%D1%80%D0%B4%D0%B8%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B-%D0%BA%D1%80-%D1%80%D1%84-2024/18264",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "s",
+   "quote": "как минимум однократно превысить 99-й перцентиль верхней референсной границы"
+  },
+  {
+   "source": "s",
+   "quote": "исследование динамики уровня сердечного тропонина"
+  },
+  {
+   "source": "s",
+   "quote": "нагрузочная доза 180 мг внутрь, поддерживающая 90 мг внутрь 2 раза в сутки"
+  },
+  {
+   "source": "s",
+   "quote": "сумма баллов по шкале GRACE 1.0 >140"
+  }
+ ],
+ "en": {
+  "title": "Acute chest pain and breathlessness",
+  "definition": [
+   "Sudden chest pain or dyspnoea where a life-threatening cause must be excluded first."
+  ],
+  "classification": [
+   "Acute coronary syndrome (with or without ST elevation), aortic dissection, pulmonary embolism, tension pneumothorax, then benign causes.",
+   "ECG divides coronary syndromes and decides reperfusion."
+  ],
+  "causes": [
+   "Coronary plaque rupture, embolism, dissection, pneumothorax, pneumonia, heart failure."
+  ],
+  "mechanism": [
+   "Ischaemia, obstruction of pulmonary flow or lung collapse cause pain and hypoxaemia."
+  ],
+  "diagnosis": [
+   "ABCDE, vital signs, 12-lead ECG within 10 minutes.",
+   "Serial troponin: a rise or fall with a value above the 99th percentile and ischaemia means infarction.",
+   "Chest film, ultrasound and D-dimer as the picture suggests."
+  ],
+  "writing": [
+   "State: syndrome, then cause once proven.",
+   "Example: Acute coronary syndrome without ST elevation, high risk."
+  ],
+  "treatment": [
+   "Treat instability first; oxygen only if saturation is low.",
+   "NSTE-ACS: aspirin plus a platelet ADP-receptor blocker (ticagrelor 180 mg then 90 mg 2 times a day) and an anticoagulant.",
+   "Invasive angiography urgently if unstable; early if GRACE is above 140.",
+   "ST elevation: immediate reperfusion."
+  ]
+ },
+ "ru": {
+  "title": "Острая боль в груди и одышка",
+  "definition": [
+   "Внезапная боль в груди или одышка, при которой сначала исключают угрожающие жизни причины."
+  ],
+  "classification": [
+   "Острый коронарный синдром (с подъемом ST и без), расслоение аорты, ТЭЛА, напряженный пневмоторакс, затем доброкачественные причины.",
+   "ЭКГ разделяет ОКС и определяет реперфузию."
+  ],
+  "causes": [
+   "Разрыв бляшки, эмболия, расслоение, пневмоторакс, пневмония, сердечная недостаточность."
+  ],
+  "mechanism": [
+   "Ишемия, обструкция легочного кровотока или коллапс легкого вызывают боль и гипоксемию."
+  ],
+  "diagnosis": [
+   "ABCDE, витальные признаки, ЭКГ в 12 отведениях в первые 10 минут.",
+   "Тропонин в динамике: изменение со значением выше 99-го перцентиля и ишемией — инфаркт.",
+   "Рентген, УЗИ, Д-димер по ситуации."
+  ],
+  "writing": [
+   "Указать синдром, затем доказанную причину.",
+   "Пример: Острый коронарный синдром без подъема ST, высокий риск."
+  ],
+  "treatment": [
+   "Сначала устранить нестабильность; кислород только при низкой сатурации.",
+   "ОКСбпST: аспирин и блокатор АДФ-рецепторов тромбоцитов (тикагрелор 180 мг, затем 90 мг 2 раза в сутки), антикоагулянт.",
+   "Коронарография неотложно при нестабильности; рано при GRACE выше 140.",
+   "Подъем ST: немедленная реперфузия."
+  ]
+ }
+}

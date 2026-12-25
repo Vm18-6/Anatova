@@ -1,0 +1,92 @@
+{
+ "subject": "ophthalmology",
+ "topic": "acute-loss-of-vision",
+ "sources": {
+  "s": {
+   "title": "Минздрав России: Ретинальные артериальные окклюзии. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%80%D0%B5%D1%82%D0%B8%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%B0%D1%80%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BE%D0%BA%D0%BA%D0%BB%D1%8E%D0%B7%D0%B8%D0%B8-%D0%BA%D1%80-%D1%80%D1%84-2025/19121",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "s",
+   "quote": "на внезапное безболезненное монокулярное снижение зрения"
+  },
+  {
+   "source": "s",
+   "quote": "наличия относительного афферентного"
+  },
+  {
+   "source": "s",
+   "quote": "симптом вишневого пятна"
+  },
+  {
+   "source": "s",
+   "quote": "Необходимо учитывать, что распространённость сопутствующего РАО ишемического инсульта"
+  }
+ ],
+ "en": {
+  "title": "Acute loss of vision",
+  "definition": [
+   "Sudden reduction of sight in one or both eyes; an emergency until proven otherwise."
+  ],
+  "classification": [
+   "Painless: retinal artery or vein occlusion, retinal detachment, vitreous haemorrhage, optic neuropathy, stroke.",
+   "Painful: acute angle-closure glaucoma, keratitis, optic neuritis."
+  ],
+  "causes": [
+   "Embolism, giant cell arteritis, diabetes, high myopia, demyelination."
+  ],
+  "mechanism": [
+   "Central retinal artery occlusion is a stroke of the eye: the retina dies quickly without flow."
+  ],
+  "diagnosis": [
+   "Acuity, pupils (relative afferent defect), fields, pressure, fundus.",
+   "Artery occlusion: sudden painless monocular loss, cherry-red spot, narrowed arteries.",
+   "ESR and CRP over age 50."
+  ],
+  "writing": [
+   "State: cause, eye, time of onset.",
+   "Example: Central retinal artery occlusion of the right eye, 2 hours from onset."
+  ],
+  "treatment": [
+   "Immediate ophthalmology.",
+   "Retinal artery occlusion: treat as a stroke warning, urgent neurology referral and vascular work-up.",
+   "Suspected giant cell arteritis: high-dose steroid at once.",
+   "Detachment: urgent surgery."
+  ]
+ },
+ "ru": {
+  "title": "Острая потеря зрения",
+  "definition": [
+   "Внезапное снижение зрения одного или обоих глаз; неотложное состояние, пока не доказано иное."
+  ],
+  "classification": [
+   "Безболезненная: окклюзия артерии или вены сетчатки, отслойка, гемофтальм, оптическая нейропатия, инсульт.",
+   "Болезненная: острый приступ закрытоугольной глаукомы, кератит, неврит."
+  ],
+  "causes": [
+   "Эмболия, гигантоклеточный артериит, диабет, высокая миопия, демиелинизация."
+  ],
+  "mechanism": [
+   "Окклюзия центральной артерии сетчатки — инсульт глаза: без кровотока сетчатка быстро гибнет."
+  ],
+  "diagnosis": [
+   "Острота зрения, зрачки (афферентный дефект), поля, давление, глазное дно.",
+   "Окклюзия артерии: внезапная безболезненная монокулярная потеря, «вишневое пятно», суженные артерии.",
+   "СОЭ и СРБ старше 50 лет."
+  ],
+  "writing": [
+   "Указать причину, глаз, время начала.",
+   "Пример: Окклюзия центральной артерии сетчатки правого глаза, 2 часа от начала."
+  ],
+  "treatment": [
+   "Немедленно офтальмолог.",
+   "Окклюзия артерии сетчатки: расценивать как угрозу инсульта, срочно невролог и сосудистое обследование.",
+   "Подозрение на гигантоклеточный артериит: сразу высокие дозы глюкокортикоидов.",
+   "Отслойка: срочная операция."
+  ]
+ }
+}

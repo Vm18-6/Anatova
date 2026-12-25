@@ -1,0 +1,92 @@
+{
+ "subject": "cardiology",
+ "topic": "cardiovascular-prevention",
+ "sources": {
+  "s": {
+   "title": "Минздрав России: Нарушения липидного обмена. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BB%D0%B8%D0%BF%D0%B8%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BE%D0%B1%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BA%D0%BF-%D1%80%D1%84-2023/17560",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "s",
+   "quote": "использовать шкалу SCORE2 для стран с высоким сердечно-сосудистым риском"
+  },
+  {
+   "source": "s",
+   "quote": "пациентов очень высокого риска рекомендовано достижение целевого уровня"
+  },
+  {
+   "source": "s",
+   "quote": "целевого уровня ХС ЛНП <1,4 ммоль/л и снижение по меньшей мере на 50% от исходного"
+  },
+  {
+   "source": "s",
+   "quote": "целевой уровень ХС ЛНП <2,6 ммоль/л"
+  },
+  {
+   "source": "s",
+   "quote": "целевой уровень ХС ЛНП <3,0 ммоль/л"
+  }
+ ],
+ "en": {
+  "title": "Cardiovascular prevention",
+  "definition": [
+   "Reducing the risk of heart attack and stroke before (primary) or after (secondary) disease appears."
+  ],
+  "classification": [
+   "Low, moderate, high and very high risk.",
+   "The risk group sets the LDL target. Known vascular disease, diabetes with damage or kidney disease raise the group without scoring."
+  ],
+  "causes": [
+   "Raised LDL, hypertension, smoking, diabetes, obesity, inactivity, age, family history."
+  ],
+  "mechanism": [
+   "LDL particles enter the arterial wall and, with inflammation, build atherosclerotic plaque."
+  ],
+  "diagnosis": [
+   "Lipid profile, blood pressure, glucose, kidney function, smoking.",
+   "SCORE2 estimates 10-year risk in people without known disease."
+  ],
+  "writing": [
+   "State: risk category, risk factors, lipid disorder.",
+   "Example: Hypercholesterolaemia. Very high cardiovascular risk."
+  ],
+  "treatment": [
+   "Stop smoking, healthy diet, activity, weight, blood pressure control.",
+   "Statin first (atorvastatin or rosuvastatin), then ezetimibe and further agents.",
+   "LDL targets: very high risk below 1.4 mmol/L and at least 50% reduction; moderate below 2.6; low below 3.0."
+  ]
+ },
+ "ru": {
+  "title": "Сердечно-сосудистая профилактика",
+  "definition": [
+   "Снижение риска инфаркта и инсульта до (первичная) и после (вторичная) появления болезни."
+  ],
+  "classification": [
+   "Низкий, умеренный, высокий и очень высокий риск.",
+   "Категория задает целевой ХС ЛНП. Установленная болезнь сосудов, диабет с поражением органов и ХБП повышают категорию без расчета."
+  ],
+  "causes": [
+   "Высокий ХС ЛНП, гипертония, курение, диабет, ожирение, гиподинамия, возраст, наследственность."
+  ],
+  "mechanism": [
+   "Частицы ЛНП проникают в стенку артерии и вместе с воспалением формируют бляшку."
+  ],
+  "diagnosis": [
+   "Липидограмма, АД, глюкоза, функция почек, курение.",
+   "SCORE2 оценивает 10-летний риск у лиц без установленной болезни."
+  ],
+  "writing": [
+   "Указать категорию риска, факторы, нарушение липидов.",
+   "Пример: Гиперхолестеринемия. Очень высокий сердечно-сосудистый риск."
+  ],
+  "treatment": [
+   "Отказ от курения, питание, активность, вес, контроль АД.",
+   "Сначала статин (аторвастатин или розувастатин), затем эзетимиб и другие средства.",
+   "Цели ХС ЛНП: очень высокий риск ниже 1,4 ммоль/л и снижение не менее 50%; умеренный ниже 2,6; низкий ниже 3,0."
+  ]
+ }
+}

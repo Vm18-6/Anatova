@@ -1,0 +1,96 @@
+{
+ "subject": "pediatrics",
+ "topic": "paediatric-fever-and-sepsis",
+ "sources": {
+  "s": {
+   "title": "Минздрав России: Сепсис у детей. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%81%D0%B5%D0%BF%D1%81%D0%B8%D1%81-%D1%83-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D0%BA%D0%BF-%D1%80%D1%84-2025/18989",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "s",
+   "quote": "подтвержденная или предполагаемая инфекция с развитием угрожающей жизни полиорганной дисфункцией"
+  },
+  {
+   "source": "s",
+   "quote": "по шкале Phoenix Sepsis Score ≥ 2 баллов"
+  },
+  {
+   "source": "s",
+   "quote": "в объёме не более 40 мл/кг – 5-10 мл/кг на один болюс"
+  },
+  {
+   "source": "s",
+   "quote": "эпинефрина** (0,05 – 0,1 мкг/кг/мин)"
+  },
+  {
+   "source": "s",
+   "quote": "Применение допамина** у детей с септическим шоком не рекомендуется"
+  }
+ ],
+ "en": {
+  "title": "Paediatric fever and sepsis",
+  "definition": [
+   "Sepsis: suspected or proven infection with life-threatening organ dysfunction."
+  ],
+  "classification": [
+   "Fever without source, serious bacterial infection, sepsis, septic shock.",
+   "Phoenix Sepsis Score 2 or more marks sepsis; cardiovascular dysfunction marks shock."
+  ],
+  "causes": [
+   "Bacteria, viruses, fungi; young infants and immunosuppressed children are at highest risk."
+  ],
+  "mechanism": [
+   "Dysregulated host response causes capillary leak, poor perfusion and organ failure."
+  ],
+  "diagnosis": [
+   "Vital signs, capillary refill, consciousness, rash, urine output.",
+   "Cultures before antibiotics without delaying them; lactate, glucose, blood count, CRP.",
+   "Any fever in a baby under 3 months is urgent."
+  ],
+  "writing": [
+   "State: sepsis or septic shock, focus, organism, organ failure.",
+   "Example: Septic shock, pneumonia focus, with acute respiratory failure."
+  ],
+  "treatment": [
+   "Airway and oxygen, vascular access, antibiotic within the first hour in shock.",
+   "Fluid in boluses of 5-10 mL/kg, no more than 40 mL/kg in the first hour, stop if overload appears.",
+   "Early adrenaline 0.05-0.1 mcg/kg/min if shock persists; dopamine is not advised.",
+   "Intensive care."
+  ]
+ },
+ "ru": {
+  "title": "Лихорадка и сепсис у детей",
+  "definition": [
+   "Сепсис — подтвержденная или предполагаемая инфекция с угрожающей жизни органной дисфункцией."
+  ],
+  "classification": [
+   "Лихорадка без очага, тяжелая бактериальная инфекция, сепсис, септический шок.",
+   "Phoenix Sepsis Score 2 и более — сепсис; сердечно-сосудистая дисфункция — шок."
+  ],
+  "causes": [
+   "Бактерии, вирусы, грибы; наибольший риск у младенцев и детей с иммуносупрессией."
+  ],
+  "mechanism": [
+   "Нарушенный ответ организма вызывает капиллярную утечку, гипоперфузию и органную недостаточность."
+  ],
+  "diagnosis": [
+   "Витальные признаки, время наполнения капилляров, сознание, сыпь, диурез.",
+   "Посевы до антибиотика без задержки; лактат, глюкоза, анализ крови, СРБ.",
+   "Любая лихорадка у ребенка младше 3 месяцев — срочно."
+  ],
+  "writing": [
+   "Указать сепсис или септический шок, очаг, возбудителя, органную недостаточность.",
+   "Пример: Септический шок, очаг — пневмония, острая дыхательная недостаточность."
+  ],
+  "treatment": [
+   "Дыхательные пути и кислород, доступ, антибиотик в первый час при шоке.",
+   "Болюсы по 5-10 мл/кг, не более 40 мл/кг за первый час, прекратить при перегрузке.",
+   "При сохраняющемся шоке раннее эпинефрин 0,05-0,1 мкг/кг/мин; допамин не рекомендуется.",
+   "Реанимация."
+  ]
+ }
+}

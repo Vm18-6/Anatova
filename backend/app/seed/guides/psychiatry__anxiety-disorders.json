@@ -1,0 +1,90 @@
+{
+ "subject": "psychiatry",
+ "topic": "anxiety-disorders",
+ "sources": {
+  "s": {
+   "title": "Минздрав России: Генерализованное тревожное расстройство. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D0%B8%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5-%D1%82%D1%80%D0%B5%D0%B2%D0%BE%D0%B6%D0%BD%D0%BE%D0%B5-%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D1%80-%D1%80%D1%84-2024/18189",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "s",
+   "quote": "Длительность тревожного состояния составляет как минимум 6 месяцев"
+  },
+  {
+   "source": "s",
+   "quote": "захватывает различные стороны жизни пациента"
+  },
+  {
+   "source": "s",
+   "quote": "эсциталопрам 10-20 мг/сут, #сертралин** 50-200 мг/сут"
+  },
+  {
+   "source": "s",
+   "quote": "пароксетин** 20-40 мг/сут"
+  }
+ ],
+ "en": {
+  "title": "Anxiety disorders: generalised anxiety",
+  "definition": [
+   "Excessive, poorly controllable worry and tension across many areas of life for at least 6 months, with physical symptoms."
+  ],
+  "classification": [
+   "Generalised anxiety, panic disorder, phobias, social anxiety.",
+   "The pattern of triggers and timing separates them and guides therapy."
+  ],
+  "causes": [
+   "Genetic vulnerability, stress, temperament; mimics include thyrotoxicosis, stimulants and arrhythmia."
+  ],
+  "mechanism": [
+   "Overactive threat circuits with altered serotonin, noradrenaline and GABA signalling."
+  ],
+  "diagnosis": [
+   "Clinical interview; duration and impairment; screening scale such as GAD-7.",
+   "Check thyroid, ECG when indicated, substances, depression and suicide risk."
+  ],
+  "writing": [
+   "State: the disorder, severity, comorbidity.",
+   "Example: Generalised anxiety disorder, moderate. Mild depressive episode."
+  ],
+  "treatment": [
+   "Cognitive behavioural therapy.",
+   "First-line drugs: an SSRI, for example escitalopram 10-20 mg a day or sertraline 50-200 mg a day; paroxetine 20-40 mg a day.",
+   "Start low, review in weeks, continue after remission.",
+   "Benzodiazepines only briefly because of dependence."
+  ]
+ },
+ "ru": {
+  "title": "Тревожные расстройства: генерализованная тревога",
+  "definition": [
+   "Чрезмерная плохо контролируемая тревога и напряжение по разным поводам не менее 6 месяцев с соматическими симптомами."
+  ],
+  "classification": [
+   "Генерализованное тревожное, паническое расстройство, фобии, социальная тревога.",
+   "Характер триггеров и длительность различают их и определяют терапию."
+  ],
+  "causes": [
+   "Генетическая уязвимость, стресс, темперамент; имитируют тиреотоксикоз, стимуляторы, аритмии."
+  ],
+  "mechanism": [
+   "Гиперактивность систем угрозы, нарушения передачи серотонина, норадреналина и ГАМК."
+  ],
+  "diagnosis": [
+   "Клиническое интервью; длительность и нарушение функционирования; шкала GAD-7.",
+   "Щитовидная железа, ЭКГ по показаниям, вещества, депрессия и суицидальный риск."
+  ],
+  "writing": [
+   "Указать расстройство, тяжесть, коморбидность.",
+   "Пример: Генерализованное тревожное расстройство, средней тяжести. Легкий депрессивный эпизод."
+  ],
+  "treatment": [
+   "Когнитивно-поведенческая терапия.",
+   "Препараты первой линии: СИОЗС, например эсциталопрам 10-20 мг/сут или сертралин 50-200 мг/сут; пароксетин 20-40 мг/сут.",
+   "Начинать с малых доз, оценивать через недели, продолжать после ремиссии.",
+   "Бензодиазепины только коротко из-за зависимости."
+  ]
+ }
+}

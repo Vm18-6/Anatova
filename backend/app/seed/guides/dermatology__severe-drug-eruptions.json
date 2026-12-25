@@ -1,0 +1,94 @@
+{
+ "subject": "dermatology",
+ "topic": "severe-drug-eruptions",
+ "sources": {
+  "s": {
+   "title": "Минздрав России: Синдром Стивенса-Джонсона. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%81%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC-%D1%81%D1%82%D0%B8%D0%B2%D0%B5%D0%BD%D1%81%D0%B0-%D0%B4%D0%B6%D0%BE%D0%BD%D1%81%D0%BE%D0%BD%D0%B0-%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D0%B8-%D1%80%D1%84/15258",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "s",
+   "quote": "синдром Стивенса-Джонсона (ССД) – менее 10% поверхности тела"
+  },
+  {
+   "source": "s",
+   "quote": "более 30% поверхности тела"
+  },
+  {
+   "source": "s",
+   "quote": "положительный симптом Никольского"
+  },
+  {
+   "source": "s",
+   "quote": "Немедленная отмена приема препарата"
+  },
+  {
+   "source": "s",
+   "quote": "преднизолон (В) 90–150 мг в сутки"
+  }
+ ],
+ "en": {
+  "title": "Severe drug eruptions: SJS and TEN",
+  "definition": [
+   "Acute drug-induced epidermal necrosis with skin detachment and mucosal erosions."
+  ],
+  "classification": [
+   "By detached area: Stevens-Johnson syndrome below 10%, overlap 10-30%, toxic epidermal necrolysis above 30%.",
+   "Also DRESS and acute generalised pustulosis."
+  ],
+  "causes": [
+   "Allopurinol, antiepileptics, sulfonamides, some antibiotics and NSAIDs."
+  ],
+  "mechanism": [
+   "T-cell mediated keratinocyte death."
+  ],
+  "diagnosis": [
+   "Fever, skin pain, targets or blisters, mucosal involvement, positive Nikolsky sign.",
+   "Full drug timeline; skin biopsy; SCORTEN for prognosis."
+  ],
+  "writing": [
+   "State: syndrome, area, culprit drug, severity.",
+   "Example: Toxic epidermal necrolysis, 40% of skin, due to allopurinol."
+  ],
+  "treatment": [
+   "Stop the suspected drug at once.",
+   "Admit to intensive care or a burns unit: fluids, warmth, wound and eye care, infection watch.",
+   "Immunomodulation is debated; the older Russian guideline gives prednisolone 90-150 mg a day, specialist decision.",
+   "Record the allergy and never re-challenge."
+  ]
+ },
+ "ru": {
+  "title": "Тяжелые лекарственные дерматозы: ССД и ТЭН",
+  "definition": [
+   "Острый лекарственный некроз эпидермиса с отслойкой кожи и эрозиями слизистых."
+  ],
+  "classification": [
+   "По площади отслойки: синдром Стивенса-Джонсона менее 10%, промежуточная форма 10-30%, ТЭН более 30%.",
+   "Также DRESS и острый генерализованный пустулез."
+  ],
+  "causes": [
+   "Аллопуринол, противоэпилептические, сульфаниламиды, некоторые антибиотики и НПВП."
+  ],
+  "mechanism": [
+   "Опосредованная Т-клетками гибель кератиноцитов."
+  ],
+  "diagnosis": [
+   "Лихорадка, болезненность кожи, мишени или пузыри, слизистые, симптом Никольского.",
+   "Хронология всех лекарств; биопсия; SCORTEN для прогноза."
+  ],
+  "writing": [
+   "Указать синдром, площадь, препарат, тяжесть.",
+   "Пример: Токсический эпидермальный некролиз, 40% кожи, на аллопуринол."
+  ],
+  "treatment": [
+   "Немедленно отменить подозреваемый препарат.",
+   "Реанимация или ожоговый центр: жидкость, тепло, уход за ранами и глазами, контроль инфекции.",
+   "Иммуномодуляция спорна; старая российская рекомендация: преднизолон 90-150 мг в сутки, решает специалист.",
+   "Зафиксировать аллергию, повторно не назначать."
+  ]
+ }
+}

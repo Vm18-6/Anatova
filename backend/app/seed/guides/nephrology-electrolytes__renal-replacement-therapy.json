@@ -1,0 +1,86 @@
+{
+ "subject": "nephrology-electrolytes",
+ "topic": "renal-replacement-therapy",
+ "sources": {
+  "s": {
+   "title": "Минздрав Республики Беларусь: Программный гемодиализ пациентов при хронической болезни почек 5 стадии (взрослое население). Клинический протокол (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D1%8B%D0%B9-%D0%B3%D0%B5%D0%BC%D0%BE%D0%B4%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7-%D0%BF%D0%B0%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D0%BF%D1%80%D0%B8-%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%B8-%D0%BF%D0%BE%D1%87%D0%B5%D0%BA-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2021/17359",
+   "region": "Belarus",
+   "version": "КП"
+  }
+ },
+ "evidence": [
+  {
+   "source": "s",
+   "quote": "замещение утраченной функции почек экстракорпоральными или интракорпоральными"
+  },
+  {
+   "source": "s",
+   "quote": "С 5 – СКФ <15 мл/мин/1,73 м2"
+  },
+  {
+   "source": "s",
+   "quote": "при проведении ПГД в режиме 3 раза в неделю минимальная доза Kt/V одного сеанса должна составлять не менее 1,2"
+  },
+  {
+   "source": "s",
+   "quote": "Абсолютными противопоказаниями к проведению хронического гемодиализа являются"
+  }
+ ],
+ "en": {
+  "title": "Renal replacement therapy",
+  "definition": [
+   "Dialysis or transplantation that replaces lost kidney function."
+  ],
+  "classification": [
+   "Haemodialysis, haemofiltration, peritoneal dialysis, transplantation.",
+   "Chronic (CKD stage 5, eGFR below 15) or acute (for acute kidney injury)."
+  ],
+  "causes": [
+   "Diabetes, hypertension, glomerular disease, polycystic kidneys."
+  ],
+  "mechanism": [
+   "Diffusion and ultrafiltration across a dialyser or the peritoneum remove solutes and water."
+  ],
+  "diagnosis": [
+   "Start on symptoms and complications, not eGFR alone: uraemia, refractory hyperkalaemia, acidosis, fluid overload, pericarditis."
+  ],
+  "writing": [
+   "State: CKD stage, modality, access, complications.",
+   "Example: CKD G5 on maintenance haemodialysis via a left forearm fistula."
+  ],
+  "treatment": [
+   "Plan early: education, vascular access, transplant work-up.",
+   "Haemodialysis usually 3 times a week with a single-session Kt/V of at least 1.2.",
+   "Manage anaemia, bone mineral disorder, blood pressure and nutrition."
+  ]
+ },
+ "ru": {
+  "title": "Заместительная почечная терапия",
+  "definition": [
+   "Диализ или трансплантация, замещающие утраченную функцию почек."
+  ],
+  "classification": [
+   "Гемодиализ, гемофильтрация, перитонеальный диализ, трансплантация.",
+   "Хроническая (ХБП С5, СКФ менее 15) или острая (при остром повреждении почек)."
+  ],
+  "causes": [
+   "Диабет, гипертония, гломерулярные болезни, поликистоз."
+  ],
+  "mechanism": [
+   "Диффузия и ультрафильтрация через диализатор или брюшину удаляют вещества и воду."
+  ],
+  "diagnosis": [
+   "Начинают по симптомам и осложнениям, а не только по СКФ: уремия, рефрактерная гиперкалиемия, ацидоз, перегрузка жидкостью, перикардит."
+  ],
+  "writing": [
+   "Указать стадию ХБП, метод, доступ, осложнения.",
+   "Пример: ХБП С5, программный гемодиализ через фистулу левого предплечья."
+  ],
+  "treatment": [
+   "Планировать заранее: обучение, сосудистый доступ, подготовка к трансплантации.",
+   "Гемодиализ обычно 3 раза в неделю, Kt/V сеанса не менее 1,2.",
+   "Лечить анемию, минерально-костные нарушения, АД и питание."
+  ]
+ }
+}

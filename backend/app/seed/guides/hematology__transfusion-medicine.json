@@ -1,0 +1,96 @@
+{
+ "subject": "hematology",
+ "topic": "transfusion-medicine",
+ "sources": {
+  "s": {
+   "title": "Минздрав Республики Казахстан: Острые массивные трансфузии. Клинический протокол (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B5-%D0%BC%D0%B0%D1%81%D1%81%D0%B8%D0%B2%D0%BD%D1%8B%D0%B5-%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D1%83%D0%B7%D0%B8%D0%B8-%D0%BA%D0%BF-%D1%80%D0%BA-2024/18566",
+   "region": "Kazakhstan",
+   "version": "КП"
+  }
+ },
+ "evidence": [
+  {
+   "source": "s",
+   "quote": "определение группы крови по системе АВО с целью исключения неадекватной иногруппной трансфузии"
+  },
+  {
+   "source": "s",
+   "quote": "транексамовой кислоты в дозе 1 грамм взрослым и детям старше 10 лет, до 10 лет в дозе 10 мг/кг"
+  },
+  {
+   "source": "s",
+   "quote": "в течение 3 ч после травмы"
+  },
+  {
+   "source": "s",
+   "quote": "кальций хлорид 10% из расчета 0,15 мл/кг"
+  },
+  {
+   "source": "s",
+   "quote": "При тромбоцитопении менее 50*109/л"
+  }
+ ],
+ "en": {
+  "title": "Transfusion medicine and massive haemorrhage",
+  "definition": [
+   "Replacing blood components safely; massive haemorrhage needs a protocol."
+  ],
+  "classification": [
+   "Red cells, plasma, platelets, cryoprecipitate: each for a specific deficit.",
+   "Reactions: acute haemolytic, febrile, allergic, TACO, TRALI."
+  ],
+  "causes": [
+   "Trauma, obstetric and surgical bleeding, gastrointestinal bleeding, marrow failure."
+  ],
+  "mechanism": [
+   "Massive loss dilutes and consumes clotting factors; cold, acidosis and low calcium worsen bleeding."
+  ],
+  "diagnosis": [
+   "ABO and Rh group, crossmatch, blood count, coagulation, fibrinogen, calcium, lactate.",
+   "Two-person identity check before every unit."
+  ],
+  "writing": [
+   "State: component, indication, group, any reaction.",
+   "Example: Massive haemorrhage after trauma, transfusion protocol activated."
+  ],
+  "treatment": [
+   "Stop the bleeding and activate the massive transfusion protocol.",
+   "Tranexamic acid 1 g (10 mg/kg under 10 years) within 3 hours of trauma.",
+   "Give red cells, plasma and platelets in balance; platelets when below 50 thousand per microlitre.",
+   "Replace calcium: calcium chloride 10% 0.15 mL/kg; keep warm.",
+   "Suspected reaction: stop the transfusion, keep the line, assess and report."
+  ]
+ },
+ "ru": {
+  "title": "Трансфузиология и массивная кровопотеря",
+  "definition": [
+   "Безопасное восполнение компонентов крови; массивная кровопотеря требует протокола."
+  ],
+  "classification": [
+   "Эритроциты, плазма, тромбоциты, криопреципитат — под конкретный дефицит.",
+   "Реакции: острый гемолиз, фебрильная, аллергическая, перегрузка объемом, TRALI."
+  ],
+  "causes": [
+   "Травма, акушерские и хирургические кровотечения, желудочно-кишечные, недостаточность костного мозга."
+  ],
+  "mechanism": [
+   "Массивная потеря разводит и расходует факторы свертывания; гипотермия, ацидоз и гипокальциемия усиливают кровотечение."
+  ],
+  "diagnosis": [
+   "Группа АВО и резус, совместимость, анализ крови, коагулограмма, фибриноген, кальций, лактат.",
+   "Перед каждой дозой двойная идентификация."
+  ],
+  "writing": [
+   "Указать: компонент, показание, группу, реакции.",
+   "Пример: Массивная кровопотеря после травмы, активирован трансфузионный протокол."
+  ],
+  "treatment": [
+   "Остановить кровотечение и активировать протокол массивной трансфузии.",
+   "Транексамовая кислота 1 грамм (до 10 лет 10 мг/кг) в течение 3 часов после травмы.",
+   "Эритроциты, плазма и тромбоциты сбалансированно; тромбоциты при менее 50 тыс. в мкл.",
+   "Кальция хлорид 10% 0,15 мл/кг; согревать.",
+   "При реакции: остановить трансфузию, сохранить доступ, оценить и сообщить."
+  ]
+ }
+}

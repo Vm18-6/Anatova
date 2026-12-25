@@ -1,0 +1,412 @@
+[
+ {
+  "concept": "fn-definition",
+  "subject": "hematology",
+  "topic": "neutropenia",
+  "difficulty": 2,
+  "skill": "Recognise febrile neutropenia",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав Республики Казахстан: Фебрильная нейтропения. Клинический протокол (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%84%D0%B5%D0%B1%D1%80%D0%B8%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BD%D0%B5%D0%B9%D1%82%D1%80%D0%BE%D0%BF%D0%B5%D0%BD%D0%B8%D1%8F/14495",
+    "region": "Kazakhstan",
+    "version": "КП",
+    "section": "Recommendation",
+    "evidence": "повышение температуры тела более 38 С продолжительностью более 1 часа у пациентов с абсолютным числом нейтрофилов менее 0,5х109/л"
+   }
+  ],
+  "en": {
+   "stem": "Ten days after chemotherapy a woman has a temperature of 38.4 C lasting over an hour and neutrophils of 0.3 x10^9/L. What is this?",
+   "options": [
+    "A normal effect to watch at home for a week",
+    "Febrile neutropenia needing immediate antibiotics",
+    "A transfusion reaction",
+    "Simple dehydration"
+   ],
+   "explanation": "Fever with neutrophils below 0.5 x10^9/L is an emergency. Based on medical recommendations: Минздрав Республики Казахстан: Фебрильная нейтропения. Клинический протокол (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Через 10 дней после химиотерапии температура 38,4 С более часа, нейтрофилы 0,3х10^9/л. Что это?",
+   "options": [
+    "Обычный эффект, наблюдать дома неделю",
+    "Фебрильная нейтропения: немедленно антибиотик",
+    "Трансфузионная реакция",
+    "Простое обезвоживание"
+   ],
+   "explanation": "Лихорадка при нейтрофилах менее 0,5х10^9/л — неотложное состояние. По клиническим рекомендациям: Минздрав Республики Казахстан: Фебрильная нейтропения. Клинический протокол (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "txa-trauma-window",
+  "subject": "hematology",
+  "topic": "transfusion-medicine",
+  "difficulty": 2,
+  "skill": "Time tranexamic acid in trauma",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав Республики Казахстан: Острые массивные трансфузии. Клинический протокол (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B5-%D0%BC%D0%B0%D1%81%D1%81%D0%B8%D0%B2%D0%BD%D1%8B%D0%B5-%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D1%83%D0%B7%D0%B8%D0%B8-%D0%BA%D0%BF-%D1%80%D0%BA-2024/18566",
+    "region": "Kazakhstan",
+    "version": "КП",
+    "section": "Recommendation",
+    "evidence": "в течение 3 ч после травмы"
+   }
+  ],
+  "en": {
+   "stem": "Within what time after injury should tranexamic acid be given to a bleeding trauma patient?",
+   "options": [
+    "3 hours",
+    "24 hours",
+    "72 hours",
+    "12 hours"
+   ],
+   "explanation": "It should be given as early as possible and within 3 hours. Based on medical recommendations: Минздрав Республики Казахстан: Острые массивные трансфузии. Клинический протокол (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "В течение какого времени после травмы следует ввести транексамовую кислоту пациенту с кровотечением?",
+   "options": [
+    "3 часа",
+    "24 часа",
+    "72 часа",
+    "12 часов"
+   ],
+   "explanation": "Как можно раньше и не позднее 3 часов. По клиническим рекомендациям: Минздрав Республики Казахстан: Острые массивные трансфузии. Клинический протокол (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "gad-duration",
+  "subject": "psychiatry",
+  "topic": "anxiety-disorders",
+  "difficulty": 1,
+  "skill": "Apply the duration criterion for generalised anxiety",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Генерализованное тревожное расстройство. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D0%B8%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5-%D1%82%D1%80%D0%B5%D0%B2%D0%BE%D0%B6%D0%BD%D0%BE%D0%B5-%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D1%80-%D1%80%D1%84-2024/18189",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "Длительность тревожного состояния составляет как минимум 6 месяцев"
+   }
+  ],
+  "en": {
+   "stem": "How long must excessive worry last to meet criteria for generalised anxiety disorder?",
+   "options": [
+    "At least 5 years",
+    "At least 3 days",
+    "At least 2 weeks",
+    "At least 6 months"
+   ],
+   "explanation": "The worry lasts at least 6 months and is hard to control. Based on medical recommendations: Минздрав России: Генерализованное тревожное расстройство. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Сколько должна длиться чрезмерная тревога для диагноза генерализованного тревожного расстройства?",
+   "options": [
+    "Не менее 5 лет",
+    "Не менее 3 дней",
+    "Не менее 2 недель",
+    "Не менее 6 месяцев"
+   ],
+   "explanation": "Тревога не менее 6 месяцев и плохо поддается контролю. По клиническим рекомендациям: Минздрав России: Генерализованное тревожное расстройство. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "ldl-very-high",
+  "subject": "cardiology",
+  "topic": "cardiovascular-prevention",
+  "difficulty": 2,
+  "skill": "Set the LDL target in very high risk",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Нарушения липидного обмена. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BB%D0%B8%D0%BF%D0%B8%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BE%D0%B1%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BA%D0%BF-%D1%80%D1%84-2023/17560",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "целевого уровня ХС ЛНП <1,4 ммоль/л и снижение по меньшей мере на 50% от исходного"
+   }
+  ],
+  "en": {
+   "stem": "A man had a myocardial infarction last year. What LDL cholesterol target applies?",
+   "options": [
+    "Below 3.0 mmol/L",
+    "Below 4.9 mmol/L",
+    "Below 1.4 mmol/L and at least a 50% reduction",
+    "No target if he feels well"
+   ],
+   "explanation": "He is at very high risk. Based on medical recommendations: Минздрав России: Нарушения липидного обмена. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Мужчина в прошлом году перенес инфаркт миокарда. Какой целевой уровень ХС ЛНП?",
+   "options": [
+    "Ниже 3,0 ммоль/л",
+    "Ниже 4,9 ммоль/л",
+    "Ниже 1,4 ммоль/л и снижение не менее 50%",
+    "Цель не нужна при хорошем самочувствии"
+   ],
+   "explanation": "Это очень высокий риск. По клиническим рекомендациям: Минздрав России: Нарушения липидного обмена. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "syncope-initial",
+  "subject": "cardiology",
+  "topic": "syncope",
+  "difficulty": 1,
+  "skill": "Choose first assessment of syncope",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Руководство по диагностике и лечению пациентов с синкопе (European Society of Cardiology, март 2018) (summary on MedElement)",
+    "url": "https://diseases.medelement.com/material/%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B5-%D0%B8-%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8E-%D0%BF%D0%B0%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D1%81-%D1%81%D0%B8%D0%BD%D0%BA%D0%BE%D0%BF%D0%B5-2018/967362481522186162",
+    "region": "Europe",
+    "version": "guideline",
+    "section": "Recommendation",
+    "evidence": "включая измерение АД в положении стоя) и стандартную ЭКГ"
+   }
+  ],
+  "en": {
+   "stem": "After history and examination, which test belongs in the first assessment of every patient with syncope?",
+   "options": [
+    "Coronary angiography",
+    "12-lead ECG and standing blood pressure",
+    "Electroencephalogram",
+    "Brain MRI"
+   ],
+   "explanation": "History, examination with standing pressure and ECG form the initial assessment. Based on medical recommendations: Руководство по диагностике и лечению пациентов с синкопе (European Society of Cardiology, март 2018) (summary on MedElement)."
+  },
+  "ru": {
+   "stem": "Что входит в первичную оценку каждого пациента с синкопе помимо анамнеза и осмотра?",
+   "options": [
+    "Коронарография",
+    "ЭКГ и измерение АД в положении стоя",
+    "Электроэнцефалография",
+    "МРТ головного мозга"
+   ],
+   "explanation": "Анамнез, осмотр с АД стоя и ЭКГ. По клиническим рекомендациям: Руководство по диагностике и лечению пациентов с синкопе (European Society of Cardiology, март 2018) (summary on MedElement)."
+  }
+ },
+ {
+  "concept": "paed-sepsis-bolus",
+  "subject": "pediatrics",
+  "topic": "paediatric-fever-and-sepsis",
+  "difficulty": 3,
+  "skill": "Give fluid in paediatric septic shock",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Сепсис у детей. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%81%D0%B5%D0%BF%D1%81%D0%B8%D1%81-%D1%83-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D0%BA%D0%BF-%D1%80%D1%84-2025/18989",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "в объёме не более 40 мл/кг – 5-10 мл/кг на один болюс"
+   }
+  ],
+  "en": {
+   "stem": "A child with septic shock needs fluid. Which first-hour strategy is recommended?",
+   "options": [
+    "Boluses of 5-10 mL/kg, up to 40 mL/kg, checking for overload",
+    "5% dextrose as the bolus fluid without limit",
+    "100 mL/kg at once",
+    "No fluid until cultures return"
+   ],
+   "explanation": "Give repeated small boluses and reassess. Based on medical recommendations: Минздрав России: Сепсис у детей. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Ребенку с септическим шоком нужна инфузия. Какая тактика в первый час рекомендована?",
+   "options": [
+    "Болюсы 5-10 мл/кг, всего до 40 мл/кг, с контролем перегрузки",
+    "Декстроза 5% без ограничения объема",
+    "100 мл/кг одномоментно",
+    "Без жидкости до результатов посевов"
+   ],
+   "explanation": "Повторные небольшие болюсы с переоценкой. По клиническим рекомендациям: Минздрав России: Сепсис у детей. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "crao-sign",
+  "subject": "ophthalmology",
+  "topic": "acute-loss-of-vision",
+  "difficulty": 2,
+  "skill": "Recognise retinal artery occlusion",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Ретинальные артериальные окклюзии. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%80%D0%B5%D1%82%D0%B8%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%B0%D1%80%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BE%D0%BA%D0%BA%D0%BB%D1%8E%D0%B7%D0%B8%D0%B8-%D0%BA%D1%80-%D1%80%D1%84-2025/19121",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "симптом вишневого пятна"
+   }
+  ],
+  "en": {
+   "stem": "A man of 70 loses vision in one eye suddenly and painlessly. The retina is pale with a cherry-red spot. What is the diagnosis?",
+   "options": [
+    "Acute angle-closure glaucoma",
+    "Cataract",
+    "Conjunctivitis",
+    "Central retinal artery occlusion"
+   ],
+   "explanation": "Treat it as a stroke warning. Based on medical recommendations: Минздрав России: Ретинальные артериальные окклюзии. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Мужчина 70 лет внезапно и безболезненно потерял зрение на один глаз. Сетчатка бледная, «вишневое пятно». Диагноз?",
+   "options": [
+    "Острый приступ закрытоугольной глаукомы",
+    "Катаракта",
+    "Конъюнктивит",
+    "Окклюзия центральной артерии сетчатки"
+   ],
+   "explanation": "Расценивается как угроза инсульта. По клиническим рекомендациям: Минздрав России: Ретинальные артериальные окклюзии. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "dialysis-ktv",
+  "subject": "nephrology-electrolytes",
+  "topic": "renal-replacement-therapy",
+  "difficulty": 3,
+  "skill": "Judge dialysis adequacy",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав Республики Беларусь: Программный гемодиализ пациентов при хронической болезни почек 5 стадии (взрослое население). Клинический протокол (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D1%8B%D0%B9-%D0%B3%D0%B5%D0%BC%D0%BE%D0%B4%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7-%D0%BF%D0%B0%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D0%BF%D1%80%D0%B8-%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%B8-%D0%BF%D0%BE%D1%87%D0%B5%D0%BA-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2021/17359",
+    "region": "Belarus",
+    "version": "КП",
+    "section": "Recommendation",
+    "evidence": "при проведении ПГД в режиме 3 раза в неделю минимальная доза Kt/V одного сеанса должна составлять не менее 1,2"
+   }
+  ],
+  "en": {
+   "stem": "With haemodialysis three times a week, what is the minimum single-session Kt/V?",
+   "options": [
+    "6.0",
+    "0.6",
+    "1.2",
+    "0.3"
+   ],
+   "explanation": "A single-session Kt/V of at least 1.2 is the target. Based on medical recommendations: Минздрав Республики Беларусь: Программный гемодиализ пациентов при хронической болезни почек 5 стадии (взрослое население). Клинический протокол (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "При гемодиализе 3 раза в неделю какой минимальный Kt/V одного сеанса?",
+   "options": [
+    "6,0",
+    "0,6",
+    "1,2",
+    "0,3"
+   ],
+   "explanation": "Не менее 1,2. По клиническим рекомендациям: Минздрав Республики Беларусь: Программный гемодиализ пациентов при хронической болезни почек 5 стадии (взрослое население). Клинический протокол (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "ten-area",
+  "subject": "dermatology",
+  "topic": "severe-drug-eruptions",
+  "difficulty": 2,
+  "skill": "Classify epidermal necrolysis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Синдром Стивенса-Джонсона. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%81%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC-%D1%81%D1%82%D0%B8%D0%B2%D0%B5%D0%BD%D1%81%D0%B0-%D0%B4%D0%B6%D0%BE%D0%BD%D1%81%D0%BE%D0%BD%D0%B0-%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D0%B8-%D1%80%D1%84/15258",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "более 30% поверхности тела"
+   }
+  ],
+  "en": {
+   "stem": "A drug reaction causes detachment of 45% of the skin with mucosal erosions. How is it classified?",
+   "options": [
+    "Simple urticaria",
+    "Toxic epidermal necrolysis",
+    "Stevens-Johnson syndrome",
+    "Contact dermatitis"
+   ],
+   "explanation": "Over 30% detachment is toxic epidermal necrolysis. Based on medical recommendations: Минздрав России: Синдром Стивенса-Джонсона. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Лекарственная реакция: отслойка 45% кожи и эрозии слизистых. Как классифицировать?",
+   "options": [
+    "Крапивница",
+    "Токсический эпидермальный некролиз",
+    "Синдром Стивенса-Джонсона",
+    "Контактный дерматит"
+   ],
+   "explanation": "Более 30% — ТЭН. По клиническим рекомендациям: Минздрав России: Синдром Стивенса-Джонсона. Клинические рекомендации (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "troponin-mi",
+  "subject": "emergency-medicine",
+  "topic": "acute-chest-pain-and-dyspnoea",
+  "difficulty": 2,
+  "skill": "Interpret serial troponin",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Острый коронарный синдром без подъема сегмента ST электрокардиограммы. Клинические рекомендации (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%BA%D0%BE%D1%80%D0%BE%D0%BD%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D1%81%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC-%D0%B1%D0%B5%D0%B7-%D0%BF%D0%BE%D0%B4%D1%8A%D0%B5%D0%BC%D0%B0-%D1%81%D0%B5%D0%B3%D0%BC%D0%B5%D0%BD%D1%82%D0%B0-st-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BA%D0%B0%D1%80%D0%B4%D0%B8%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B-%D0%BA%D1%80-%D1%80%D1%84-2024/18264",
+    "region": "Russia",
+    "version": "КР РФ",
+    "section": "Recommendation",
+    "evidence": "как минимум однократно превысить 99-й перцентиль верхней референсной границы"
+   }
+  ],
+  "en": {
+   "stem": "A patient has chest pain with no ST elevation. Troponin rises from normal to well above the 99th percentile. What does this indicate with the ischaemic symptoms?",
+   "options": [
+    "Myocardial infarction without ST elevation",
+    "Unstable angina",
+    "Stable angina",
+    "Pericardial cyst"
+   ],
+   "explanation": "A dynamic troponin above the 99th percentile with ischaemia means infarction. Based on medical recommendations: Минздрав России: Острый коронарный синдром без подъема сегмента ST электрокардиограммы. Клинические рекомендации (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Боль в груди без подъема ST. Тропонин вырос от нормы значительно выше 99-го перцентиля. Что это означает при признаках ишемии?",
+   "options": [
+    "Инфаркт миокарда без подъема ST",
+    "Нестабильная стенокардия",
+    "Стабильная стенокардия",
+    "Киста перикарда"
+   ],
+   "explanation": "Динамика тропонина выше 99-го перцентиля с ишемией — инфаркт. По клиническим рекомендациям: Минздрав России: Острый коронарный синдром без подъема сегмента ST электрокардиограммы. Клинические рекомендации (копия на MedElement)."
+  }
+ }
+]

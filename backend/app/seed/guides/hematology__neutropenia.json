@@ -1,0 +1,88 @@
+{
+ "subject": "hematology",
+ "topic": "neutropenia",
+ "sources": {
+  "s": {
+   "title": "Минздрав Республики Казахстан: Фебрильная нейтропения. Клинический протокол (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%84%D0%B5%D0%B1%D1%80%D0%B8%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BD%D0%B5%D0%B9%D1%82%D1%80%D0%BE%D0%BF%D0%B5%D0%BD%D0%B8%D1%8F/14495",
+   "region": "Kazakhstan",
+   "version": "КП"
+  }
+ },
+ "evidence": [
+  {
+   "source": "s",
+   "quote": "повышение температуры тела более 38 С продолжительностью более 1 часа у пациентов с абсолютным числом нейтрофилов менее 0,5х109/л"
+  },
+  {
+   "source": "s",
+   "quote": "Посев крови в 2 флакона (аэробы, анаэробы) из двух вен"
+  },
+  {
+   "source": "s",
+   "quote": "Пиперациллин/тазобактам (уровень доказательности А)"
+  },
+  {
+   "source": "s",
+   "quote": "Цефепим необходимо избегать в отделениях с высокой частотой выявления ESBL"
+  }
+ ],
+ "en": {
+  "title": "Neutropenia and febrile neutropenia",
+  "definition": [
+   "A low neutrophil count. Febrile neutropenia: temperature over 38 C for more than 1 hour with neutrophils below 0.5 x10^9/L, or expected to fall below it within 48 hours."
+  ],
+  "classification": [
+   "Mild, moderate, severe neutropenia; severe is below 0.5 x10^9/L.",
+   "Febrile neutropenia is split into low and high risk, which decides inpatient or outpatient care."
+  ],
+  "causes": [
+   "Chemotherapy, drugs (carbimazole, clozapine), marrow disease, viral infection, autoimmune causes."
+  ],
+  "mechanism": [
+   "Too few neutrophils let bacteria and fungi invade with few local signs."
+  ],
+  "diagnosis": [
+   "Full blood count with differential.",
+   "Before antibiotics: two sets of blood cultures (peripheral and catheter), urine culture, lactate. Fever may be the only sign."
+  ],
+  "writing": [
+   "State: febrile neutropenia, grade, cause, risk group, focus.",
+   "Example: Febrile neutropenia after chemotherapy, high risk, no clinical focus."
+  ],
+  "treatment": [
+   "This is an emergency: intravenous broad-spectrum antibiotic within 1 hour.",
+   "First choice usually piperacillin with tazobactam; escalate to a carbapenem if unstable or resistant organisms.",
+   "Add antifungal cover if fever persists; consider colony-stimulating factor in selected patients."
+  ]
+ },
+ "ru": {
+  "title": "Нейтропения и фебрильная нейтропения",
+  "definition": [
+   "Снижение числа нейтрофилов. Фебрильная нейтропения: температура более 38 С дольше 1 часа при нейтрофилах менее 0,5х10^9/л или ожидаемом снижении в течение 48 часов."
+  ],
+  "classification": [
+   "Легкая, умеренная, тяжелая нейтропения; тяжелая — менее 0,5х10^9/л.",
+   "Фебрильная нейтропения делится на низкий и высокий риск, что определяет место лечения."
+  ],
+  "causes": [
+   "Химиотерапия, лекарства (карбимазол, клозапин), болезни костного мозга, вирусы, аутоиммунные причины."
+  ],
+  "mechanism": [
+   "При дефиците нейтрофилов бактерии и грибы инвазируют почти без местных признаков."
+  ],
+  "diagnosis": [
+   "Общий анализ крови с формулой.",
+   "До антибиотика: две пары посевов крови (вена и катетер), посев мочи, лактат. Лихорадка может быть единственным признаком."
+  ],
+  "writing": [
+   "Указать: фебрильную нейтропению, степень, причину, группу риска, очаг.",
+   "Пример: Фебрильная нейтропения после химиотерапии, высокий риск, без очага."
+  ],
+  "treatment": [
+   "Неотложное состояние: антибиотик широкого спектра внутривенно в течение 1 часа.",
+   "Обычно первый выбор — пиперациллин/тазобактам; при нестабильности или резистентности карбапенем.",
+   "При сохраняющейся лихорадке противогрибковая терапия; колониестимулирующий фактор по показаниям."
+  ]
+ }
+}
