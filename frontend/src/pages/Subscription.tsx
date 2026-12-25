@@ -114,7 +114,7 @@ export default function Subscription() {
               {p.price && <div><span className="price">{p.price}</span> <span className="muted">{t('sub.perMonth')}</span></div>}
               {!p.price && p.plan !== 'FREE' && <div className="small muted">{t('sub.priceAsk')}</div>}
               <p className="muted small">{t(`plan.${p.plan}.tagline` as Key)}</p>
-              <ul className="small">{HIGHLIGHTS[p.plan].filter((h) => chatEnabled() || (h !== 'feature.chat' && h !== 'feature.chat_history')).map((h) => <li key={h}>{t(h)}</li>)}</ul>
+              <ul className="small">{HIGHLIGHTS[p.plan].filter((h) => chatEnabled() || (h !== 'feature.chat' && h !== 'feature.chat_history' && h !== 'hl.voicePers')).map((h) => <li key={h}>{t(h)}</li>)}</ul>
               <div style={{ marginTop: 'auto' }}>
                 {pending.some((req) => req.plan === p.plan) ? <button className="btn" disabled>{t('sub.manualPending')}</button>
                   : renew ? <button className="btn primary" disabled={busy !== null} onClick={() => openManual(p.plan)}>{t('sub.manualRenewCta')}</button>
@@ -134,7 +134,7 @@ export default function Subscription() {
           <div className="col" style={{ gap: '.7rem' }}>{Object.entries(data.current.quotas).filter(([k]) => chatEnabled() || k !== 'chat').map(([k, q]) => <div key={k}><div className="row between small"><span>{t(`quota.${k}` as Key)}</span><Badge>{q.used}/{q.limit ?? '∞'}</Badge></div>{q.limit ? <Bar value={q.used / q.limit} tone={q.used / q.limit > 0.85 ? 'bad' : ''} /> : null}</div>)}</div>
         </div>
         <div className="card"><h3>{t('nav.subscription')}</h3>
-          <ul className="checklist small">{data.plans.find((p) => p.plan === 'PREMIUM')?.features.filter((f) => chatEnabled() || (f.key !== 'chat' && f.key !== 'chat_history')).map((f) => { const on = data.current.features.includes(f.key); return <li key={f.key}><span style={{ color: on ? 'var(--ok)' : 'var(--muted)' }}><Icon name={on ? 'check' : 'lock'} size={15} /></span>{t(`feature.${f.key}` as Key)}</li> })}</ul>
+          <ul className="checklist small">{data.plans.find((p) => p.plan === 'PREMIUM')?.features.filter((f) => chatEnabled() || (f.key !== 'chat' && f.key !== 'chat_history' && f.key !== 'voice')).map((f) => { const on = data.current.features.includes(f.key); return <li key={f.key}><span style={{ color: on ? 'var(--ok)' : 'var(--muted)' }}><Icon name={on ? 'check' : 'lock'} size={15} /></span>{t(`feature.${f.key}` as Key)}</li> })}</ul>
           {data.planned_features.length > 0 && <><h4 className="mt">{t('sub.planned')}</h4><div className="row">{data.planned_features.map((f) => <Badge key={f}>{t(`feature.${f}` as Key)}</Badge>)}</div></>}
         </div>
       </div>
@@ -158,6 +158,7 @@ export default function Subscription() {
                 </fieldset>
               )}
               <label className="field">{t('sub.manualMessage')}<textarea className="input" rows={3} maxLength={500} value={manualMsg} onChange={(e) => setManualMsg(e.target.value)} /></label>
+              <p className="tiny muted" style={{ margin: 0 }}><a href="/terms" target="_blank" rel="noopener">{t('legal.terms')}</a> · <a href="/privacy" target="_blank" rel="noopener">{t('legal.privacy')}</a></p>
               <p className="tiny muted">{t('sub.manualNote')}</p>
               <div className="row end"><button className="btn" onClick={closeManual}>{t('common.cancel')}</button>
                 <button className="btn primary" disabled={manualBusy || !manualChannel} onClick={() => void submitManual()}>{manualBusy ? t('common.loading') : t('sub.manualSend')}</button></div>

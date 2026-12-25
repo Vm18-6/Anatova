@@ -16,7 +16,7 @@ from starlette.middleware.base import BaseHTTPMiddleware
 
 from app.api import public_glossary
 from app.services import runtime_settings
-from app.api import admin, admin_community, admin_content, admin_fsp, admin_growth, admin_settings, auth, billing, cases, challenge, chat, daily, drugs, feedback, flashcards, fsp, groups, lessons, mcq, notebook, ops, osce, profile, provenance, referrals, reports, research, sources, studyplan, telegram
+from app.api import admin, admin_community, admin_content, admin_fsp, admin_growth, admin_settings, auth, billing, cases, challenge, chat, daily, drugs, feedback, flashcards, fsp, groups, guides, lessons, mcq, notebook, ops, osce, profile, provenance, referrals, reports, research, sources, studyplan, telegram
 from app.core.config import ROOT_DIR, settings
 from app.core.observability import BodySizeLimitMiddleware, RequestContextMiddleware, configure_logging
 from app.core.ratelimit import RateLimitMiddleware
@@ -32,7 +32,7 @@ logger = logging.getLogger("anatova")
 # The first path segment of every page the web app knows (frontend/src/App.tsx; tests/test_site_files.py keeps the two lists in step).
 SPA_ROOTS = {
     "", "login", "register", "preview", "forgot-password", "reset-password", "verify-email", "privacy", "terms", "welcome", "dashboard", "tutor", "search", "research", "conversations",
-    "subjects", "mcq", "exams", "cases", "osce", "fsp", "challenge", "notebook", "daily", "groups", "invite", "editor", "flashcards", "plan", "progress", "feedback", "lessons", "drugs", "profile", "settings", "subscription", "admin",
+    "subjects", "mcq", "exams", "cases", "osce", "fsp", "challenge", "notebook", "daily", "groups", "invite", "editor", "flashcards", "plan", "progress", "feedback", "lessons", "guides", "drugs", "profile", "settings", "subscription", "admin",
 }
 NL = chr(10)
 PUBLIC_PAGES = ("/", "/preview", "/login", "/register", "/privacy", "/terms")
@@ -211,7 +211,7 @@ def create_app() -> FastAPI:
         app.add_middleware(TrustedHostMiddleware, allowed_hosts=[h.strip() for h in settings.ALLOWED_HOSTS.split(",") if h.strip()])
     app.add_middleware(BodySizeLimitMiddleware)
     app.add_middleware(RequestContextMiddleware)  # outermost: every request gets an id, an access-log line and metrics
-    for r in (ops.router, auth.router, profile.router, chat.router, research.router, sources.router, provenance.router, billing.router, mcq.router, cases.router, osce.router, fsp.router, challenge.router, notebook.router, daily.router, groups.router, referrals.router, telegram.router, reports.router, reports.editor_router, flashcards.router, studyplan.router, drugs.router, lessons.router, feedback.router, feedback.roadmap_router, admin.router, admin_fsp.router, admin_growth.router, admin_settings.router, admin_content.router, admin_community.router):
+    for r in (ops.router, auth.router, profile.router, chat.router, research.router, sources.router, provenance.router, billing.router, mcq.router, cases.router, osce.router, fsp.router, challenge.router, notebook.router, daily.router, groups.router, referrals.router, telegram.router, reports.router, reports.editor_router, flashcards.router, studyplan.router, drugs.router, lessons.router, guides.router, feedback.router, feedback.roadmap_router, admin.router, admin_fsp.router, admin_growth.router, admin_settings.router, admin_content.router, admin_community.router):
         app.include_router(r, prefix=settings.API_PREFIX)
 
     app.include_router(public_glossary.router)  # /glossary: public pages that search engines can read (before the single-page-app fallback)

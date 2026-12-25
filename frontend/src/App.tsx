@@ -37,6 +37,7 @@ const StudyPlan = lazy(() => import('./pages/StudyPlan'))
 const Progress = lazy(() => import('./pages/Progress'))
 const Drugs = lazy(() => import('./pages/Drugs'))
 const Lessons = lazy(() => import('./pages/Lessons'))
+const Guide = lazy(() => import('./pages/Guide'))
 const Feedback = lazy(() => import('./pages/Feedback'))
 const Account = lazy(() => import('./pages/Account'))
 const Welcome = lazy(() => import('./pages/Welcome'))
@@ -108,6 +109,7 @@ export default function App() {
           <Route path="/plan" element={G('study_plan', 'PRO', 'nav.plan', <StudyPlan />)} />
           <Route path="/progress" element={G('progress', 'PRO', 'nav.progress', <Progress />)} />
           <Route path="/feedback" element={<Feedback />} />
+          <Route path="/guides/:subject/:topic" element={<Guide />} />
           <Route path="/lessons" element={<Lessons />} />
           <Route path="/lessons/:slug" element={<Lessons />} />
           <Route path="/drugs" element={G('sources', 'PRO', 'nav.drugs', <Drugs />)} />
