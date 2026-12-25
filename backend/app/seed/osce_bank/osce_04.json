@@ -1,0 +1,701 @@
+[
+ {
+  "title": "Sudden breathlessness after an operation",
+  "station_type": "emergency",
+  "specialty": "Respiratory medicine",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A woman becomes breathless ten days after hip surgery. Assess her and act. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0-%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0-%D1%82%D1%80%D0%BE%D0%BC%D0%B1%D0%BE%D1%8D%D0%BC%D0%B1%D0%BE%D0%BB%D0%B8%D0%B8-%D0%BB%D0%B5%D0%B3%D0%BE%D1%87%D0%BD%D0%BE%D0%B9-%D0%B0%D1%80%D1%82%D0%B5%D1%80%D0%B8%D0%B8-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2026/19323",
+     "section": "Diagnosis and emergency care"
+    }
+   ],
+   "opening": "The patient says: I suddenly cannot breathe and I feel faint.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "vitals",
+     "keywords": [
+      "saturation",
+      "blood pressure"
+     ],
+     "reveal": "SpO2 86%, pulse 126, BP 82/54."
+    },
+    {
+     "id": "f2",
+     "topic": "legs",
+     "keywords": [
+      "legs",
+      "calf"
+     ],
+     "reveal": "Left calf swollen and tender."
+    },
+    {
+     "id": "f3",
+     "topic": "history",
+     "keywords": [
+      "chest pain",
+      "surgery"
+     ],
+     "reveal": "Pleuritic pain; hip operation ten days ago."
+    },
+    {
+     "id": "f5",
+     "topic": "echo",
+     "keywords": [
+      "echocardiogram"
+     ],
+     "reveal": "Dilated, failing right ventricle."
+    },
+    {
+     "id": "f6",
+     "topic": "oxygen",
+     "keywords": [
+      "oxygen"
+     ],
+     "reveal": "SpO2 93%."
+    },
+    {
+     "id": "f7",
+     "topic": "heparin",
+     "keywords": [
+      "heparin"
+     ],
+     "reveal": "Bolus given."
+    },
+    {
+     "id": "f8",
+     "topic": "reperf",
+     "keywords": [
+      "reperfusion",
+      "thrombolysis"
+     ],
+     "reveal": "The team plans catheter-directed treatment."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Check airway, saturation, pulse and blood pressure.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Examine the legs for deep vein thrombosis.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Ask about chest pain, haemoptysis, previous clots and recent surgery.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Send her to walk to the radiology department alone.",
+        "reply": "She nearly collapses.",
+        "bad": true,
+        "why": "An unstable patient must not be moved unsupported."
+       }
+      ]
+     },
+     {
+      "title": "Test and treat",
+      "options": [
+       {
+        "id": "o5",
+        "text": "Request a bedside echocardiogram.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Give oxygen.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Start unfractionated heparin 80 units/kg, maximum 5000 units.",
+        "fact": "f7"
+       },
+       {
+        "id": "o8",
+        "text": "Discuss urgent reperfusion with the senior team, weighing the recent surgery.",
+        "fact": "f8"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Wait for a routine scan tomorrow.",
+        "good": false,
+        "why": "High-risk embolism can kill within hours."
+       },
+       {
+        "id": "p1",
+        "text": "Move to intensive care, continue anticoagulation, carry out the agreed reperfusion and watch for bleeding.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Give aspirin and discharge when the pain settles.",
+        "good": false,
+        "why": "Aspirin is not treatment for pulmonary embolism."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "safety",
+    "text": "Recognises instability",
+    "critical": true,
+    "points": 3,
+    "topic": "vitals"
+   },
+   {
+    "id": "c2",
+    "domain": "examination",
+    "text": "Looks for the source",
+    "critical": false,
+    "points": 2,
+    "topic": "legs"
+   },
+   {
+    "id": "c3",
+    "domain": "history",
+    "text": "Takes a focused history",
+    "critical": false,
+    "points": 2,
+    "topic": "history"
+   },
+   {
+    "id": "c5",
+    "domain": "investigation",
+    "text": "Uses echo in the unstable patient",
+    "critical": true,
+    "points": 2,
+    "topic": "echo"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Gives oxygen",
+    "critical": false,
+    "points": 2,
+    "topic": "oxygen"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Anticoagulates at once",
+    "critical": true,
+    "points": 3,
+    "topic": "heparin"
+   },
+   {
+    "id": "c8",
+    "domain": "management",
+    "text": "Plans reperfusion",
+    "critical": true,
+    "points": 3,
+    "topic": "reperf"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Move to intensive care, continue anticoagulation"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Waiting for D-dimer",
+   "Forgetting recent surgery"
+  ],
+  "model_approach": "Recognise shock. Echo. Heparin. Reperfusion decision."
+ },
+ {
+  "title": "Weak and slow: act on the potassium",
+  "station_type": "emergency",
+  "specialty": "Nephrology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A dialysis patient who missed a session is weak. Manage him. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)",
+     "url": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf",
+     "section": "Hospital management"
+    }
+   ],
+   "opening": "The patient says: my legs feel heavy and my heart is odd.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "ecg",
+     "keywords": [
+      "ecg"
+     ],
+     "reveal": "Peaked T waves, wide QRS."
+    },
+    {
+     "id": "f2",
+     "topic": "k",
+     "keywords": [
+      "potassium"
+     ],
+     "reveal": "Potassium 7.4 mmol/L."
+    },
+    {
+     "id": "f4",
+     "topic": "calcium",
+     "keywords": [
+      "calcium"
+     ],
+     "reveal": "QRS narrows."
+    },
+    {
+     "id": "f5",
+     "topic": "insulin",
+     "keywords": [
+      "insulin"
+     ],
+     "reveal": "Potassium starts to fall."
+    },
+    {
+     "id": "f6",
+     "topic": "salb",
+     "keywords": [
+      "salbutamol"
+     ],
+     "reveal": "Given."
+    },
+    {
+     "id": "f7",
+     "topic": "glc",
+     "keywords": [
+      "glucose monitoring"
+     ],
+     "reveal": "Glucose stays above 4 mmol/L."
+    },
+    {
+     "id": "f8",
+     "topic": "dialysis",
+     "keywords": [
+      "dialysis"
+     ],
+     "reveal": "Dialysis arranged."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "First",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Attach a cardiac monitor and record a 12-lead ECG.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Send an urgent potassium and check it is not haemolysed.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Wait for a repeat result before doing anything despite the ECG.",
+        "reply": "The QRS widens further.",
+        "bad": true,
+        "why": "ECG changes need treatment at once."
+       }
+      ]
+     },
+     {
+      "title": "Treat",
+      "options": [
+       {
+        "id": "o4",
+        "text": "Give intravenous calcium.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Give 10 units soluble insulin with 25 g glucose.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Add nebulised salbutamol.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Check capillary glucose repeatedly for 6 hours.",
+        "fact": "f7"
+       },
+       {
+        "id": "o8",
+        "text": "Call nephrology for urgent dialysis.",
+        "fact": "f8"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Send home after the insulin with a diet sheet.",
+        "good": false,
+        "why": "Potassium will rise again without removal."
+       },
+       {
+        "id": "p1",
+        "text": "Keep him monitored, dialyse urgently, recheck potassium and review medicines and diet.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Give a potassium binder only and recheck next week.",
+        "good": false,
+        "why": "This is an emergency with ECG changes."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "safety",
+    "text": "Records the ECG immediately",
+    "critical": true,
+    "points": 3,
+    "topic": "ecg"
+   },
+   {
+    "id": "c2",
+    "domain": "investigation",
+    "text": "Confirms potassium",
+    "critical": true,
+    "points": 2,
+    "topic": "k"
+   },
+   {
+    "id": "c4",
+    "domain": "management",
+    "text": "Protects the heart first",
+    "critical": true,
+    "points": 3,
+    "topic": "calcium"
+   },
+   {
+    "id": "c5",
+    "domain": "management",
+    "text": "Shifts potassium",
+    "critical": true,
+    "points": 3,
+    "topic": "insulin"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Adds salbutamol",
+    "critical": false,
+    "points": 1,
+    "topic": "salb"
+   },
+   {
+    "id": "c7",
+    "domain": "safety",
+    "text": "Monitors glucose",
+    "critical": true,
+    "points": 2,
+    "topic": "glc"
+   },
+   {
+    "id": "c8",
+    "domain": "management",
+    "text": "Arranges removal",
+    "critical": true,
+    "points": 3,
+    "topic": "dialysis"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Keep him monitored, dialyse urgently, recheck"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Insulin without glucose",
+   "No glucose monitoring"
+  ],
+  "model_approach": "ECG. Calcium. Shift. Remove and prevent."
+ },
+ {
+  "title": "Collapse with pigmented skin",
+  "station_type": "emergency",
+  "specialty": "Endocrinology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A young woman is hypotensive after vomiting. Find the cause and treat. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)",
+     "url": "https://diseases.medelement.com/disease/%D0%BF%D0%B5%D1%80%D0%B2%D0%B8%D1%87%D0%BD%D0%B0%D1%8F-%D0%BD%D0%B0%D0%B4%D0%BF%D0%BE%D1%87%D0%B5%D1%87%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F-%D0%BD%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D0%BF-%D1%80%D1%84-2025/18620",
+     "section": "Adrenal crisis"
+    }
+   ],
+   "opening": "Her partner says: she has been tired for months and now she is confused.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "vitals",
+     "keywords": [
+      "blood pressure",
+      "glucose"
+     ],
+     "reveal": "BP 78/46, pulse 124, glucose 3.2."
+    },
+    {
+     "id": "f2",
+     "topic": "history",
+     "keywords": [
+      "weight loss",
+      "steroid"
+     ],
+     "reveal": "Thyroid disease, weight loss, salt craving."
+    },
+    {
+     "id": "f3",
+     "topic": "skin",
+     "keywords": [
+      "skin",
+      "pigment"
+     ],
+     "reveal": "Pigmented creases and gums."
+    },
+    {
+     "id": "f4",
+     "topic": "bloods",
+     "keywords": [
+      "cortisol",
+      "sodium"
+     ],
+     "reveal": "Sodium 126, potassium 5.9; samples sent."
+    },
+    {
+     "id": "f5",
+     "topic": "hc",
+     "keywords": [
+      "hydrocortisone"
+     ],
+     "reveal": "Given."
+    },
+    {
+     "id": "f6",
+     "topic": "fluid",
+     "keywords": [
+      "sodium chloride",
+      "fluid"
+     ],
+     "reveal": "BP improves."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Check blood pressure, pulse, temperature and capillary glucose.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask about autoimmune disease, weight loss, salt craving and steroid use.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Look at the skin and mouth.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Take cortisol, ACTH and electrolytes before the first dose, without delay.",
+        "fact": "f4"
+       }
+      ]
+     },
+     {
+      "title": "Treat",
+      "options": [
+       {
+        "id": "o5",
+        "text": "Give hydrocortisone 100 mg now.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Give intravenous 0.9% sodium chloride with glucose.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Wait for a stimulation test before any steroid.",
+        "reply": "She becomes harder to rouse.",
+        "bad": true,
+        "why": "Delay in adrenal crisis can be fatal."
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Discharge when blood pressure improves.",
+        "good": false,
+        "why": "The crisis will recur without replacement."
+       },
+       {
+        "id": "p1",
+        "text": "Admit, continue hydrocortisone 200 mg over the first day, treat the trigger and teach sick-day rules before discharge.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Start levothyroxine at a higher dose and review in a month.",
+        "good": false,
+        "why": "Thyroid hormone without steroid worsens the crisis."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "safety",
+    "text": "Recognises shock and low glucose",
+    "critical": true,
+    "points": 3,
+    "topic": "vitals"
+   },
+   {
+    "id": "c2",
+    "domain": "history",
+    "text": "Finds clues",
+    "critical": false,
+    "points": 2,
+    "topic": "history"
+   },
+   {
+    "id": "c3",
+    "domain": "examination",
+    "text": "Spots hyperpigmentation",
+    "critical": false,
+    "points": 2,
+    "topic": "skin"
+   },
+   {
+    "id": "c4",
+    "domain": "investigation",
+    "text": "Samples without delaying treatment",
+    "critical": true,
+    "points": 2,
+    "topic": "bloods"
+   },
+   {
+    "id": "c5",
+    "domain": "management",
+    "text": "Gives hydrocortisone at once",
+    "critical": true,
+    "points": 3,
+    "topic": "hc"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Resuscitates",
+    "critical": true,
+    "points": 2,
+    "topic": "fluid"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Admit, continue hydrocortisone 200 mg over"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Delaying hydrocortisone",
+   "Missing hypoglycaemia"
+  ],
+  "model_approach": "Shock and glucose. Clues. Samples then steroid. Fluids and follow-up."
+ }
+]
