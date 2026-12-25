@@ -22,7 +22,7 @@
   "en": {
    "stem": "Which change defines acute kidney injury in a hospital patient?",
    "options": [
-    "Urea slightly raised after a protein meal",
+    "A slightly raised urea measured a few hours after a large protein meal",
     "Creatinine up 26 micromol/L or more within 48 hours",
     "Creatinine up 2 micromol/L over one year",
     "Urine output of 2 mL/kg/hour"
@@ -32,7 +32,7 @@
   "ru": {
    "stem": "Какое изменение соответствует острому повреждению почек у пациента в стационаре?",
    "options": [
-    "Небольшое повышение мочевины после белковой пищи",
+    "Небольшое повышение мочевины через несколько часов после обильной белковой пищи",
     "Рост креатинина на 26 мкмоль/л и более за 48 часов",
     "Рост креатинина на 2 мкмоль/л за год",
     "Диурез 2 мл/кг/час"
@@ -65,7 +65,7 @@
    "options": [
     "Acute kidney injury by urine output criteria",
     "Nothing until creatinine changes",
-    "Normal urine output",
+    "A urine output within the normal range for an adult of this body weight",
     "Diabetes insipidus"
    ],
    "explanation": "Under 0.5 mL/kg/hour (35 mL here) for over 6 hours meets the criterion. Based on medical recommendations: NICE NG148: Acute kidney injury: prevention, detection and management (updated 2024)."
@@ -75,7 +75,7 @@
    "options": [
     "Острое повреждение почек по критерию диуреза",
     "Ни о чем, пока не изменится креатинин",
-    "Нормальный диурез",
+    "Диурез в пределах нормы для взрослого человека с такой массой тела",
     "Несахарный диабет"
    ],
    "explanation": "Менее 0,5 мл/кг/час (здесь 35 мл) дольше 6 часов отвечает критерию. По клиническим рекомендациям: NICE NG148: Acute kidney injury: prevention, detection and management (updated 2024)."
@@ -105,7 +105,7 @@
    "stem": "A man with unexplained acute kidney injury has haematuria and proteinuria on dipstick without infection. What should be considered?",
    "options": [
     "Benign prostatic enlargement only",
-    "Simple dehydration only",
+    "Simple dehydration that needs nothing more than oral fluids at home",
     "No further action",
     "Acute nephritis with referral to nephrology"
    ],
@@ -115,7 +115,7 @@
    "stem": "У мужчины с необъяснимым острым повреждением почек в моче кровь и белок без инфекции. О чем нужно подумать?",
    "options": [
     "Только гиперплазия простаты",
-    "Только обезвоживание",
+    "Простое обезвоживание, при котором достаточно приема жидкости дома",
     "Ничего не предпринимать",
     "Острый нефрит и направление к нефрологу"
    ],
@@ -228,7 +228,7 @@
    "stem": "How does the left ventricle first adapt to aortic stenosis?",
    "options": [
     "Concentric hypertrophy from pressure overload",
-    "Eccentric dilation from volume overload",
+    "Eccentric dilation of the chamber caused by a chronic volume overload",
     "Right ventricular dilation",
     "Atrophy from reduced work"
    ],
@@ -238,7 +238,7 @@
    "stem": "Как левый желудочек сначала приспосабливается к аортальному стенозу?",
    "options": [
     "Концентрическая гипертрофия из-за перегрузки давлением",
-    "Эксцентрическая дилатация из-за перегрузки объемом",
+    "Эксцентрическая дилатация камеры вследствие хронической перегрузки объемом",
     "Дилатация правого желудочка",
     "Атрофия из-за снижения работы"
    ],

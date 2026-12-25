@@ -1,0 +1,116 @@
+{
+ "subject": "nephrology-electrolytes",
+ "topic": "acute-kidney-injury",
+ "sources": {
+  "n": {
+   "title": "NICE NG148: Acute kidney injury: prevention, detection and management (updated 2024)",
+   "url": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
+   "region": "UK",
+   "version": "NICE NG148 (2024)"
+  },
+  "b": {
+   "title": "Минздрав Республики Беларусь: клинический протокол по острому почечному повреждению у взрослых (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B5-%D0%BF%D0%BE%D1%87%D0%B5%D1%87%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D0%B2%D1%80%D0%B5%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2021/17358",
+   "region": "International",
+   "version": "Минздрав РБ (2020-2021)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "n",
+   "quote": "a rise in serum creatinine of 26 micromol/litre or greater within 48 hours"
+  },
+  {
+   "source": "n",
+   "quote": "a 50% or greater rise in serum creatinine known or presumed to have occurred within the past 7 days"
+  },
+  {
+   "source": "n",
+   "quote": "a fall in urine output to less than 0.5 ml/kg/hour for more than 6 hours in adults"
+  },
+  {
+   "source": "n",
+   "quote": "Perform urine dipstick testing for blood, protein, leucocytes, nitrites and glucose"
+  },
+  {
+   "source": "n",
+   "quote": "Do not routinely offer ultrasound of the urinary tract when the cause of the acute kidney injury has been identified."
+  },
+  {
+   "source": "b",
+   "quote": "Диагноз или обоснованное предположение о наличии ОПП служат основанием для госпитализации"
+  },
+  {
+   "source": "b",
+   "quote": "Показанием для начала диализотерапии пациенту с ОПП является установление основных показателей третьей стадии ОПП"
+  }
+ ],
+ "en": {
+  "title": "Acute kidney injury",
+  "definition": [
+   "Sudden loss of kidney function: creatinine up by 26 micromol/L or more within 48 hours, or up 50% or more within 7 days, or urine output under 0.5 mL/kg/hour for more than 6 hours."
+  ],
+  "classification": [
+   "By cause: prerenal (low perfusion), intrinsic renal (tubular necrosis, nephritis), postrenal (obstruction). This decides management.",
+   "By KDIGO stage 1 to 3 from creatinine rise and urine output."
+  ],
+  "causes": [
+   "Hypovolaemia, sepsis, heart failure; nephrotoxins (NSAIDs, contrast, aminoglycosides); glomerulonephritis; urinary obstruction."
+  ],
+  "mechanism": [
+   "Reduced perfusion or direct tubular and glomerular injury or back pressure lowers filtration, so urea, creatinine, potassium, acid and fluid accumulate."
+  ],
+  "diagnosis": [
+   "Compare creatinine with baseline; measure urine output.",
+   "Urine dipstick in all; haematuria with proteinuria suggests nephritis.",
+   "Ultrasound when the cause is unclear or obstruction or infection is suspected.",
+   "Potassium, bicarbonate, fluid status, drug review."
+  ],
+  "writing": [
+   "State: AKI, stage, type, cause, complications.",
+   "Example: Acute kidney injury stage 2, prerenal, due to gastroenteritis and NSAID use; hyperkalaemia."
+  ],
+  "treatment": [
+   "Admit; treat the cause (fluids for hypovolaemia, antibiotics for sepsis, relieve obstruction).",
+   "Stop nephrotoxic drugs and adjust doses.",
+   "Monitor creatinine, potassium, fluid balance and urine output daily.",
+   "Treat hyperkalaemia, acidosis and overload.",
+   "Dialysis for refractory hyperkalaemia, acidosis, overload or uraemia, or third-stage criteria.",
+   "Drug doses depend on the cause and are not listed here."
+  ]
+ },
+ "ru": {
+  "title": "Острое повреждение почек",
+  "definition": [
+   "Быстрое снижение функции почек: рост креатинина на 26 мкмоль/л и более за 48 часов, или на 50% и более за 7 дней, или диурез менее 0,5 мл/кг/час более 6 часов."
+  ],
+  "classification": [
+   "По причине: преренальное (гипоперфузия), ренальное (канальцевый некроз, нефрит), постренальное (обструкция). Это определяет тактику.",
+   "По стадиям KDIGO 1–3 по креатинину и диурезу."
+  ],
+  "causes": [
+   "Гиповолемия, сепсис, сердечная недостаточность; нефротоксины (НПВП, контраст, аминогликозиды); гломерулонефрит; обструкция мочевых путей."
+  ],
+  "mechanism": [
+   "Гипоперфузия, прямое повреждение канальцев и клубочков или обратное давление снижают фильтрацию: накапливаются мочевина, креатинин, калий, кислоты и жидкость."
+  ],
+  "diagnosis": [
+   "Сравнить креатинин с исходным; измерять диурез.",
+   "Тест-полоска мочи всем; гематурия с протеинурией говорит о нефрите.",
+   "УЗИ при неясной причине, подозрении на обструкцию или инфекцию.",
+   "Калий, бикарбонат, волемический статус, пересмотр лекарств."
+  ],
+  "writing": [
+   "Указать: ОПП, стадию, тип, причину, осложнения.",
+   "Пример: Острое повреждение почек, 2 стадия, преренальное, на фоне гастроэнтерита и приема НПВП; гиперкалиемия."
+  ],
+  "treatment": [
+   "Госпитализация; лечить причину (инфузия при гиповолемии, антибиотики при сепсисе, устранение обструкции).",
+   "Отменить нефротоксичные препараты и скорректировать дозы.",
+   "Ежедневно контролировать креатинин, калий, баланс жидкости и диурез.",
+   "Лечить гиперкалиемию, ацидоз и перегрузку.",
+   "Диализ при рефрактерной гиперкалиемии, ацидозе, перегрузке, уремии или признаках третьей стадии.",
+   "Дозы зависят от причины и здесь не приводятся."
+  ]
+ }
+}
