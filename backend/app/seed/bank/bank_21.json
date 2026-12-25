@@ -1,0 +1,330 @@
+[
+ {
+  "concept": "ida-severe-threshold",
+  "subject": "hematology",
+  "topic": "anaemia",
+  "difficulty": 1,
+  "skill": "Grade anaemia",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Железодефицитная анемия. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D0%BE%D0%B4%D0%B5%D1%84%D0%B8%D1%86%D0%B8%D1%82%D0%BD%D0%B0%D1%8F-%D0%B0%D0%BD%D0%B5%D0%BC%D0%B8%D1%8F-%D0%BA%D1%80-%D1%80%D1%84-2024/18265",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.5 Классификация",
+    "evidence": "менее 70 г/л – тяжелая"
+   }
+  ],
+  "en": {
+   "stem": "A pregnant woman has haemoglobin 64 g/L from iron deficiency. How severe is the anaemia on the Russian scale?",
+   "options": [
+    "Within the normal range",
+    "Severe",
+    "Mild",
+    "Moderate"
+   ],
+   "explanation": "Haemoglobin below 70 g/L is severe. Based on medical recommendations: Минздрав России: Железодефицитная анемия. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У беременной гемоглобин 64 г/л на фоне дефицита железа. Какова степень анемии?",
+   "options": [
+    "Норма",
+    "Тяжелая",
+    "Легкая",
+    "Средняя"
+   ],
+   "explanation": "Гемоглобин менее 70 г/л соответствует тяжелой степени. По клиническим рекомендациям: Минздрав России: Железодефицитная анемия. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "ida-man-investigation",
+  "subject": "hematology",
+  "topic": "anaemia",
+  "difficulty": 2,
+  "skill": "Look for the source",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Железодефицитная анемия. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D0%BE%D0%B4%D0%B5%D1%84%D0%B8%D1%86%D0%B8%D1%82%D0%BD%D0%B0%D1%8F-%D0%B0%D0%BD%D0%B5%D0%BC%D0%B8%D1%8F-%D0%BA%D1%80-%D1%80%D1%84-2024/18265",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "2.4 Инструментальная диагностика",
+    "evidence": "всем пациентам с впервые установленным диагнозом ЖДА мужского пола, а также женщинам в постменопаузе"
+   }
+  ],
+  "en": {
+   "stem": "A 61-year-old man is found to have iron deficiency anaemia without obvious bleeding. What is the most important next step?",
+   "options": [
+    "Upper and lower gastrointestinal endoscopy",
+    "Repeat the blood count in one year",
+    "Bone marrow biopsy as the first test",
+    "Iron tablets alone with no further tests"
+   ],
+   "explanation": "In men and postmenopausal women the gut must be examined for a source of loss. Based on medical recommendations: Минздрав России: Железодефицитная анемия. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У мужчины 61 года выявлена железодефицитная анемия без явного кровотечения. Что важнее всего сделать дальше?",
+   "options": [
+    "Эндоскопия верхних и нижних отделов ЖКТ",
+    "Повторить анализ крови через год",
+    "Сначала трепанобиопсия костного мозга",
+    "Только таблетки железа без обследования"
+   ],
+   "explanation": "У мужчин и женщин в постменопаузе нужно искать источник кровопотери в ЖКТ. По клиническим рекомендациям: Минздрав России: Железодефицитная анемия. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "ida-oral-regimen",
+  "subject": "hematology",
+  "topic": "anaemia",
+  "difficulty": 2,
+  "skill": "Prescribe oral iron",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "British Society of Gastroenterology: guidelines for the management of iron deficiency anaemia in adults (2021)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/",
+    "region": "UK",
+    "version": "BSG (2021)",
+    "section": "Recommendation 18",
+    "evidence": "the initial treatment of IDA should be with one tablet per day of ferrous sulphate, fumarate or gluconate"
+   }
+  ],
+  "en": {
+   "stem": "How should oral iron usually be started for iron deficiency anaemia according to the BSG?",
+   "options": [
+    "Two tablets three times a day",
+    "Weekly injection for every patient",
+    "One tablet once a month",
+    "One tablet once a day"
+   ],
+   "explanation": "One tablet daily is the initial dose; alternate days if not tolerated. Based on medical recommendations: British Society of Gastroenterology: guidelines for the management of iron deficiency anaemia in adults (2021)."
+  },
+  "ru": {
+   "stem": "Как обычно начинают пероральное железо при железодефицитной анемии по рекомендациям BSG?",
+   "options": [
+    "По две таблетки три раза в день",
+    "Еженедельные инъекции всем пациентам",
+    "По одной таблетке раз в месяц",
+    "По одной таблетке один раз в день"
+   ],
+   "explanation": "Начальная доза одна таблетка в день; при непереносимости через день. По клиническим рекомендациям: British Society of Gastroenterology: guidelines for the management of iron deficiency anaemia in adults (2021)."
+  }
+ },
+ {
+  "concept": "ida-duration",
+  "subject": "hematology",
+  "topic": "anaemia",
+  "difficulty": 2,
+  "skill": "Replenish stores",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "British Society of Gastroenterology: guidelines for the management of iron deficiency anaemia in adults (2021)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/",
+    "region": "UK",
+    "version": "BSG (2021)",
+    "section": "Recommendation 20",
+    "evidence": "treatment should be continued for a period of around 3 months after normalisation of the Hb level"
+   }
+  ],
+  "en": {
+   "stem": "Haemoglobin has returned to normal on oral iron. How much longer should treatment continue?",
+   "options": [
+    "For life in every patient",
+    "One week",
+    "About 3 months",
+    "Stop the same day"
+   ],
+   "explanation": "Further treatment refills marrow iron stores. Based on medical recommendations: British Society of Gastroenterology: guidelines for the management of iron deficiency anaemia in adults (2021)."
+  },
+  "ru": {
+   "stem": "Гемоглобин нормализовался на препаратах железа. Сколько еще продолжать лечение?",
+   "options": [
+    "Пожизненно всем пациентам",
+    "Одну неделю",
+    "Около 3 месяцев",
+    "Отменить в тот же день"
+   ],
+   "explanation": "Продолжение лечения восполняет запасы железа. По клиническим рекомендациям: British Society of Gastroenterology: guidelines for the management of iron deficiency anaemia in adults (2021)."
+  }
+ },
+ {
+  "concept": "ida-ferritin",
+  "subject": "hematology",
+  "topic": "anaemia",
+  "difficulty": 1,
+  "skill": "Read ferritin",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "British Society of Gastroenterology: guidelines for the management of iron deficiency anaemia in adults (2021)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/",
+    "region": "UK",
+    "version": "BSG (2021)",
+    "section": "Investigation",
+    "evidence": "SF levels of less than 30 µg/L are generally indicative of low body iron stores"
+   }
+  ],
+  "en": {
+   "stem": "Which test result best shows depleted iron stores?",
+   "options": [
+    "Raised mean cell volume",
+    "Serum ferritin below 30 micrograms/L",
+    "High serum ferritin",
+    "Raised vitamin B12"
+   ],
+   "explanation": "Low ferritin reflects low stores; inflammation can falsely raise it. Based on medical recommendations: British Society of Gastroenterology: guidelines for the management of iron deficiency anaemia in adults (2021)."
+  },
+  "ru": {
+   "stem": "Какой результат лучше всего говорит об истощении запасов железа?",
+   "options": [
+    "Увеличенный средний объем эритроцита",
+    "Ферритин сыворотки менее 30 мкг/л",
+    "Высокий ферритин сыворотки",
+    "Повышенный витамин B12"
+   ],
+   "explanation": "Низкий ферритин отражает низкие запасы; воспаление может ложно его повышать. По клиническим рекомендациям: British Society of Gastroenterology: guidelines for the management of iron deficiency anaemia in adults (2021)."
+  }
+ },
+ {
+  "concept": "uc-rectum",
+  "subject": "gastroenterology",
+  "topic": "inflammatory-bowel-disease",
+  "difficulty": 1,
+  "skill": "Recognise the pattern",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Язвенный колит. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%8F%D0%B7%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%BB%D0%B8%D1%82-%D0%BA%D0%BF-%D1%80%D1%84-2024/18016",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.1 Определение",
+    "evidence": "в процесс обязательно вовлекается прямая кишка"
+   }
+  ],
+  "en": {
+   "stem": "Which feature is typical of ulcerative colitis rather than Crohn disease?",
+   "options": [
+    "Continuous mucosal inflammation that always involves the rectum",
+    "Transmural inflammation with fistulas",
+    "Skip lesions throughout the small intestine",
+    "Granulomas in the terminal ileum"
+   ],
+   "explanation": "Ulcerative colitis starts in the rectum and spreads proximally in the mucosa. Based on medical recommendations: Минздрав России: Язвенный колит. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какой признак характерен для язвенного колита, а не для болезни Крона?",
+   "options": [
+    "Непрерывное воспаление слизистой с обязательным поражением прямой кишки",
+    "Трансмуральное воспаление со свищами",
+    "Прерывистые очаги по всей тонкой кишке",
+    "Гранулемы в терминальном отделе подвздошной кишки"
+   ],
+   "explanation": "Язвенный колит начинается в прямой кишке и распространяется проксимально по слизистой. По клиническим рекомендациям: Минздрав России: Язвенный колит. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "uc-proctitis-maintenance",
+  "subject": "gastroenterology",
+  "topic": "inflammatory-bowel-disease",
+  "difficulty": 2,
+  "skill": "Maintain remission",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Язвенный колит. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%8F%D0%B7%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%BB%D0%B8%D1%82-%D0%BA%D0%BF-%D1%80%D1%84-2024/18016",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.1 Консервативное лечение",
+    "evidence": "ректальное введение #месалазина** (свечи или ректальная пена) 1 г 3 раза в неделю"
+   }
+  ],
+  "en": {
+   "stem": "A patient with ulcerative proctitis is in remission. Which maintenance fits the recommendation?",
+   "options": [
+    "No therapy under any circumstances",
+    "Oral prednisolone 40 mg daily long term",
+    "Daily broad-spectrum antibiotics",
+    "Rectal mesalazine 1 g three times a week"
+   ],
+   "explanation": "Topical mesalazine maintains remission; steroids are not for maintenance. Based on medical recommendations: Минздрав России: Язвенный колит. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У пациента с язвенным проктитом достигнута ремиссия. Какая поддерживающая терапия соответствует рекомендации?",
+   "options": [
+    "Никакой терапии ни при каких условиях",
+    "Преднизолон 40 мг в сутки длительно",
+    "Ежедневные антибиотики широкого спектра",
+    "Ректальный месалазин 1 г три раза в неделю"
+   ],
+   "explanation": "Местный месалазин поддерживает ремиссию; гормоны для поддержания не применяют. По клиническим рекомендациям: Минздрав России: Язвенный колит. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "uc-severe-steroid",
+  "subject": "gastroenterology",
+  "topic": "inflammatory-bowel-disease",
+  "difficulty": 3,
+  "skill": "Treat a very severe attack",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Язвенный колит. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%8F%D0%B7%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%BB%D0%B8%D1%82-%D0%BA%D0%BF-%D1%80%D1%84-2024/18016",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.1 Консервативное лечение",
+    "evidence": "назначение в/в ГКС в дозе, эквивалентной преднизолону** 2 мг/кг массы тела"
+   }
+  ],
+  "en": {
+   "stem": "A patient has a fulminant attack of ulcerative colitis with fever and hypoalbuminaemia. What is the first drug treatment?",
+   "options": [
+    "Azathioprine as the only therapy",
+    "Oral mesalazine alone",
+    "Intravenous corticosteroid equivalent to prednisolone 2 mg/kg",
+    "Loperamide and discharge"
+   ],
+   "explanation": "A very severe attack needs intravenous steroids in hospital with surgical review. Based on medical recommendations: Минздрав России: Язвенный колит. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У пациента сверхтяжелая атака язвенного колита с лихорадкой и гипоальбуминемией. Какое лечение начать первым?",
+   "options": [
+    "Только азатиоприн",
+    "Только месалазин внутрь",
+    "Внутривенные ГКС, эквивалентно преднизолону 2 мг/кг",
+    "Лоперамид и выписка"
+   ],
+   "explanation": "Сверхтяжелая атака требует внутривенных гормонов в стационаре с участием хирурга. По клиническим рекомендациям: Минздрав России: Язвенный колит. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ }
+]
