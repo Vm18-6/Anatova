@@ -1,0 +1,106 @@
+{
+ "subject": "ent",
+ "topic": "rhinosinusitis-and-epistaxis",
+ "sources": {
+  "s": {
+   "title": "Минздрав России: Острый синусит. Клинические рекомендации 2024 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D1%81%D0%B8%D0%BD%D1%83%D1%81%D0%B8%D1%82-%D0%BA%D1%80-%D1%80%D1%84-2024/18274",
+   "region": "Russia",
+   "version": "КР РФ 2024"
+  }
+ },
+ "evidence": [
+  {
+   "source": "s",
+   "quote": "острое воспаление слизистой оболочки полости носа и околоносовых пазух (ОНП) длительностью <12 недель, сопровождающееся двумя или более симптомами"
+  },
+  {
+   "source": "s",
+   "quote": "По этиологическому фактору:"
+  },
+  {
+   "source": "s",
+   "quote": "верхнечелюстной синусит (гайморит) – воспаление слизистой оболочки верхнечелюстной пазухи"
+  },
+  {
+   "source": "s",
+   "quote": "Антибактериальная терапия показана при среднетяжелой, тяжелой форме острого синусита"
+  },
+  {
+   "source": "s",
+   "quote": "При легкой форме антибиотики рекомендуются только в случаях рецидивирующего ОС и клинической симптоматике ≥ 5-7 дней"
+  },
+  {
+   "source": "s",
+   "quote": "500/125 мг 3 раза в сутки или 875/125 мг 2 раза в сутки"
+  },
+  {
+   "source": "s",
+   "quote": "назальных форм противоконгестивных средств – альфа-адреномиметиков"
+  }
+ ],
+ "en": {
+  "title": "Acute rhinosinusitis",
+  "definition": [
+   "Acute inflammation of the nasal and paranasal sinus mucosa lasting under 12 weeks, with two or more typical symptoms."
+  ],
+  "classification": [
+   "Cause: viral (most), bacterial, traumatic, fungal, mixed.",
+   "Sinus: maxillary, frontal, ethmoid, sphenoid, pansinusitis.",
+   "Severity: mild, moderate, severe. Severity decides antibiotics."
+  ],
+  "causes": [
+   "Usually a respiratory virus; bacterial superinfection with pneumococcus or Haemophilus; dental disease and anatomical obstruction."
+  ],
+  "mechanism": [
+   "Mucosal swelling blocks the sinus ostia, mucus stagnates and bacteria can multiply."
+  ],
+  "diagnosis": [
+   "Nasal blockage or discharge, facial pain or pressure, reduced smell; endoscopic or rhinoscopic signs.",
+   "Clinical diagnosis; imaging only for complications, severe or unclear cases.",
+   "Red flags: eye swelling or visual change, severe headache, neck stiffness."
+  ],
+  "writing": [
+   "State: acute, sinus and side, cause if known, severity, complications.",
+   "Example: Acute right maxillary sinusitis, bacterial, moderate."
+  ],
+  "treatment": [
+   "Saline irrigation and a short course of topical decongestant; pain relief.",
+   "Antibiotics for moderate and severe disease; in mild disease only for recurrent sinusitis with symptoms for 5-7 days or more, and in high-risk patients.",
+   "Amoxicillin is first choice; amoxicillin with clavulanate 500/125 mg 3 times a day or 875/125 mg 2 times a day when beta-lactamase producers are likely.",
+   "Orbital or intracranial complications: urgent ENT admission."
+  ]
+ },
+ "ru": {
+  "title": "Острый риносинусит",
+  "definition": [
+   "Острое воспаление слизистой полости носа и околоносовых пазух длительностью менее 12 недель с двумя или более типичными симптомами."
+  ],
+  "classification": [
+   "Этиология: вирусный (чаще всего), бактериальный, травматический, грибковый, смешанный.",
+   "Пазуха: верхнечелюстной, фронтальный, этмоидальный, сфеноидальный, пансинусит.",
+   "Тяжесть: легкая, средняя, тяжелая. Тяжесть определяет назначение антибиотиков."
+  ],
+  "causes": [
+   "Обычно респираторный вирус; бактериальная суперинфекция (пневмококк, гемофильная палочка); одонтогенные причины и анатомическая обструкция."
+  ],
+  "mechanism": [
+   "Отек слизистой блокирует соустья пазух, слизь застаивается, возможно размножение бактерий."
+  ],
+  "diagnosis": [
+   "Заложенность или отделяемое из носа, боль или давление в области лица, снижение обоняния; риноскопические или эндоскопические признаки.",
+   "Диагноз клинический; визуализация при осложнениях, тяжелом или неясном течении.",
+   "Тревожные признаки: отек глаза или нарушение зрения, сильная головная боль, ригидность затылка."
+  ],
+  "writing": [
+   "Указать: острый, пазуху и сторону, этиологию, тяжесть, осложнения.",
+   "Пример: Острый правосторонний верхнечелюстной синусит, бактериальный, средней тяжести."
+  ],
+  "treatment": [
+   "Промывание солевыми растворами, короткий курс местного деконгестанта, обезболивание.",
+   "Антибиотики при среднетяжелом и тяжелом течении; при легком только при рецидивирующем синусите с симптомами 5-7 дней и более и в группах риска.",
+   "Амоксициллин — препарат выбора; амоксициллин с клавулановой кислотой 500/125 мг 3 раза в сутки или 875/125 мг 2 раза в сутки при вероятных продуцентах бета-лактамаз.",
+   "Орбитальные или внутричерепные осложнения: срочная госпитализация к оториноларингологу."
+  ]
+ }
+}
