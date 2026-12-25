@@ -26,11 +26,16 @@ const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '
 const ratingTone = (r: string) => (r.includes('pass') || r === 'Pass' ? 'ok' : r === 'Borderline' ? 'warn' : 'bad') as 'ok' | 'warn' | 'bad'
 
 const OSCE_TYPES = ['history', 'examination', 'counseling', 'emergency', 'communication', 'diagnosis', 'management']
+const OSCE_ALIASES: Record<string, string> = { counselling: 'counseling', physical: 'examination' }
+function stationType(t: (key: Key) => string, raw: string) {
+  const k = OSCE_ALIASES[raw] ?? raw
+  return OSCE_TYPES.includes(k) ? t(`osce.type.${k}` as Key) : raw
+}
 
 function List({ onOpen }: { onOpen: (id: string) => void }) {
   const t = useT()
   const tr = useTr()
-  const typeName = (k: string) => (OSCE_TYPES.includes(k) ? t(`osce.type.${k}` as Key) : k)
+  const typeName = (k: string) => stationType(t, k)
   const [err, setErr] = useState('')
   const [busy, setBusy] = useState('')
   const { data, loading } = useAsync(() => api.get<{ items: Station[] }>('/osce/stations'), [])
@@ -53,7 +58,7 @@ function List({ onOpen }: { onOpen: (id: string) => void }) {
 function Run({ id, onExit, onOpen }: { id: string; onExit: () => void; onOpen: (id: string) => void }) {
   const t = useT()
   const tr = useTr()
-  const typeName = (k: string) => (OSCE_TYPES.includes(k) ? t(`osce.type.${k}` as Key) : k)
+  const typeName = (k: string) => stationType(t, k)
   const { lang } = useUi()
   const [a, setA] = useState<Attempt | null>(null)
   const [text, setText] = useState('')
