@@ -1,0 +1,76 @@
+{
+ "subject": "ethics-patient-safety",
+ "topic": "confidentiality-and-health-records",
+ "sources": {
+  "conf": {
+   "title": "Patient Confidentiality - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519540/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "conf",
+   "quote": "Ensuring the security, privacy, and protection of patients"
+  },
+  {
+   "source": "conf",
+   "quote": "protected health information (PHI) that can identify a patient"
+  }
+ ],
+ "en": {
+  "title": "Confidentiality and health records",
+  "definition": [
+   "The duty to protect information a patient gives in care, and to keep accurate, secure records."
+  ],
+  "classification": [
+   "Identifiable, pseudonymised and anonymised data.",
+   "Disclosure with consent, required by law, or justified to prevent serious harm."
+  ],
+  "causes": [
+   "Breaches come from open talk, shared passwords, unattended screens, messaging apps and needless access."
+  ],
+  "mechanism": [
+   "Trust lets patients disclose; a breach harms the patient and discourages care."
+  ],
+  "diagnosis": [
+   "Check: who is asking, why, legal basis, consent, the minimum needed."
+  ],
+  "writing": [
+   "Records: dated, timed, signed, factual, legible; correct by addendum, never by erasing."
+  ],
+  "treatment": [
+   "Share the minimum necessary with those involved in care.",
+   "Remove identifiers before teaching or research.",
+   "Report breaches promptly. Know the local law (for example HIPAA in the US, the Federal Law on health protection in Russia)."
+  ]
+ },
+ "ru": {
+  "title": "Конфиденциальность и медицинская документация",
+  "definition": [
+   "Обязанность защищать сведения пациента и вести точную и защищенную документацию."
+  ],
+  "classification": [
+   "Идентифицируемые, псевдонимизированные и обезличенные данные.",
+   "Раскрытие с согласия, по требованию закона или для предотвращения серьезного вреда."
+  ],
+  "causes": [
+   "Нарушения: разговоры при посторонних, общие пароли, открытые экраны, мессенджеры, любопытный доступ."
+  ],
+  "mechanism": [
+   "Доверие позволяет пациенту говорить открыто; нарушение вредит и отталкивает от помощи."
+  ],
+  "diagnosis": [
+   "Проверить: кто спрашивает, зачем, правовое основание, согласие, минимальный объем."
+  ],
+  "writing": [
+   "Записи: дата, время, подпись, факты; исправления дописыванием, без уничтожения."
+  ],
+  "treatment": [
+   "Передавать только необходимое участникам лечения.",
+   "Убирать идентификаторы для обучения и науки.",
+   "Сообщать об утечках. Знать местный закон (например, закон об охране здоровья о врачебной тайне)."
+  ]
+ }
+}

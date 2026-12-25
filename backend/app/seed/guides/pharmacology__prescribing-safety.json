@@ -1,0 +1,68 @@
+{
+ "subject": "pharmacology",
+ "topic": "prescribing-safety",
+ "sources": {
+  "adr": {
+   "title": "Medical Error Reduction and Prevention - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499956/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "adr",
+   "quote": "the failure of a planned action to be completed as intended or the use of a wrong plan to achieve an aim"
+  }
+ ],
+ "en": {
+  "title": "Prescribing safety",
+  "definition": [
+   "Choosing and writing a medicine so that benefit outweighs harm and the order cannot be misread."
+  ],
+  "classification": [
+   "Errors of choice, dose, route, frequency, duration, omission and monitoring."
+  ],
+  "causes": [
+   "No allergy or kidney check, interactions, polypharmacy, unclear abbreviations, look-alike names."
+  ],
+  "mechanism": [
+   "An error early in the chain passes to the patient unless a check stops it."
+  ],
+  "diagnosis": [
+   "Reconcile medicines on every admission, transfer and discharge; check allergy, pregnancy, kidney and liver function, weight."
+  ],
+  "writing": [
+   "A complete order: patient, drug (generic name), dose, unit written in full, route, frequency, indication, duration, date and signature."
+  ],
+  "treatment": [
+   "Start only with a clear indication, review regularly, stop what no longer helps, and tell the patient what to watch for.",
+   "Double check high-risk drugs: insulin, anticoagulants, opioids, potassium."
+  ]
+ },
+ "ru": {
+  "title": "Безопасность назначения лекарств",
+  "definition": [
+   "Выбор и запись препарата так, чтобы польза превышала вред и назначение нельзя было прочесть неверно."
+  ],
+  "classification": [
+   "Ошибки выбора, дозы, пути, кратности, длительности, пропуска и мониторинга."
+  ],
+  "causes": [
+   "Не проверены аллергия и почки, взаимодействия, полипрагмазия, неясные сокращения, похожие названия."
+  ],
+  "mechanism": [
+   "Ранняя ошибка дойдет до пациента, если ее не остановит проверка."
+  ],
+  "diagnosis": [
+   "Сверка лекарств при поступлении, переводе и выписке; аллергия, беременность, функция почек и печени, масса тела."
+  ],
+  "writing": [
+   "Полное назначение: пациент, МНН, доза, единица полностью, путь, кратность, показание, длительность, дата и подпись."
+  ],
+  "treatment": [
+   "Назначать по четкому показанию, регулярно пересматривать, отменять бесполезное, объяснить, за чем следить.",
+   "Двойной контроль: инсулин, антикоагулянты, опиоиды, калий."
+  ]
+ }
+}

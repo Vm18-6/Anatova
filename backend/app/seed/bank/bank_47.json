@@ -1,0 +1,412 @@
+[
+ {
+  "concept": "sensitivity-rule-out",
+  "subject": "public-health-biostats",
+  "topic": "diagnostic-test-performance",
+  "difficulty": 2,
+  "skill": "Use sensitivity to rule out",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Diagnostic Testing Accuracy: Sensitivity, Specificity, Predictive Values and Likelihood Ratios - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK557491/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Sensitivity and specificity are essential indicators of test accuracy"
+   }
+  ],
+  "en": {
+   "stem": "A clinician wants a first test that will rarely miss the disease. Which property matters most?",
+   "options": [
+    "Low reproducibility",
+    "High sensitivity",
+    "High cost",
+    "High specificity"
+   ],
+   "explanation": "A negative result from a very sensitive test helps rule the disease out. Based on medical recommendations: Diagnostic Testing Accuracy: Sensitivity, Specificity, Predictive Values and Likelihood Ratios - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Врачу нужен первичный тест, который редко пропускает болезнь. Что важнее всего?",
+   "options": [
+    "Низкая воспроизводимость",
+    "Высокая чувствительность",
+    "Высокая стоимость",
+    "Высокая специфичность"
+   ],
+   "explanation": "Отрицательный результат высокочувствительного теста помогает исключить болезнь. По клиническим рекомендациям: Diagnostic Testing Accuracy: Sensitivity, Specificity, Predictive Values and Likelihood Ratios - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "nnt-calc",
+  "subject": "public-health-biostats",
+  "topic": "risk-effect-sizes-and-confidence-intervals",
+  "difficulty": 2,
+  "skill": "Calculate number needed to treat",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Relative Risk - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK430824/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "The relative risk does not provide any information about the absolute risk"
+   }
+  ],
+  "en": {
+   "stem": "Stroke risk is 8% on placebo and 6% on a drug. What is the number needed to treat?",
+   "options": [
+    "50",
+    "2",
+    "500",
+    "25"
+   ],
+   "explanation": "Absolute risk reduction is 2%, so 1 / 0.02 = 50. Based on medical recommendations: Relative Risk - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Риск инсульта 8% на плацебо и 6% на препарате. Чему равно NNT?",
+   "options": [
+    "50",
+    "2",
+    "500",
+    "25"
+   ],
+   "explanation": "Снижение абсолютного риска 2%, 1 / 0,02 = 50. По клиническим рекомендациям: Relative Risk - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "case-control-choice",
+  "subject": "public-health-biostats",
+  "topic": "epidemiology-and-study-design",
+  "difficulty": 2,
+  "skill": "Choose a study design",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Epidemiology of Study Design - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK470342/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Study designs are broadly classified as experimental or observational"
+   }
+  ],
+  "en": {
+   "stem": "Researchers want to find possible causes of a very rare cancer quickly. Which design fits best?",
+   "options": [
+    "Single case report",
+    "Randomised controlled trial",
+    "Prospective cohort study of the general population",
+    "Case-control study"
+   ],
+   "explanation": "Case-control studies start from the rare outcome. Based on medical recommendations: Epidemiology of Study Design - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Нужно быстро найти возможные причины очень редкой опухоли. Какой дизайн подходит?",
+   "options": [
+    "Описание одного случая",
+    "Рандомизированное исследование",
+    "Проспективная когорта населения",
+    "Исследование случай-контроль"
+   ],
+   "explanation": "Случай-контроль начинается с редкого исхода. По клиническим рекомендациям: Epidemiology of Study Design - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "capacity-unwise",
+  "subject": "ethics-patient-safety",
+  "topic": "consent-and-capacity",
+  "difficulty": 2,
+  "skill": "Respect a capacitous refusal",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Competency and Capacity - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK532862/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Capacity is defined as \"a functional dete"
+   }
+  ],
+  "en": {
+   "stem": "An adult understands, weighs and clearly explains why she refuses a blood test that her doctor advises. What should the doctor do?",
+   "options": [
+    "Declare her incompetent",
+    "Take the blood anyway",
+    "Respect the refusal, make sure she is informed and document it",
+    "Ask a relative to overrule her"
+   ],
+   "explanation": "A decision the doctor dislikes is not proof of incapacity. Based on medical recommendations: Competency and Capacity - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Взрослая пациентка понимает, взвешивает и ясно объясняет отказ от рекомендованного анализа крови. Что делать врачу?",
+   "options": [
+    "Признать ее недееспособной",
+    "Все равно взять кровь",
+    "Принять отказ, убедиться в информированности и записать",
+    "Попросить родственника отменить отказ"
+   ],
+   "explanation": "Несогласие с врачом не доказывает неспособность решать. По клиническим рекомендациям: Competency and Capacity - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "sbar-r",
+  "subject": "ethics-patient-safety",
+  "topic": "handover-and-clinical-communication",
+  "difficulty": 1,
+  "skill": "Structure an escalation call",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Communication Training Tools in Medical Simulation - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK560868/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "poor communication has shown to result in patient harm"
+   }
+  ],
+  "en": {
+   "stem": "In an SBAR call, what belongs under R?",
+   "options": [
+    "The patient date of birth",
+    "What you want the other person to do and when",
+    "The reason the hospital was built",
+    "The family history"
+   ],
+   "explanation": "R is the recommendation or request. Based on medical recommendations: Communication Training Tools in Medical Simulation - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Что относится к букве R в звонке по SBAR?",
+   "options": [
+    "Дата рождения пациента",
+    "Что вы просите сделать и когда",
+    "История больницы",
+    "Семейный анамнез"
+   ],
+   "explanation": "R — рекомендация, просьба. По клиническим рекомендациям: Communication Training Tools in Medical Simulation - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "cyp-statin",
+  "subject": "pharmacology",
+  "topic": "drug-interactions",
+  "difficulty": 2,
+  "skill": "Predict an enzyme inhibition interaction",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Cytochrome P450 - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK557698/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Because drugs can either influence CYP activity or be influenced by it, unintended interactions may arise"
+   }
+  ],
+  "en": {
+   "stem": "A patient on simvastatin is started on clarithromycin and develops muscle pain. What is the likely mechanism?",
+   "options": [
+    "CYP3A4 inhibition raising simvastatin levels",
+    "Enzyme induction lowering simvastatin",
+    "Reduced absorption by chelation",
+    "Additive sedation"
+   ],
+   "explanation": "Clarithromycin is a strong CYP3A4 inhibitor. Based on medical recommendations: Cytochrome P450 - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Пациент на симвастатине начал кларитромицин, появилась боль в мышцах. Вероятный механизм?",
+   "options": [
+    "Ингибирование CYP3A4 с ростом уровня симвастатина",
+    "Индукция ферментов и снижение уровня",
+    "Снижение всасывания из-за хелатов",
+    "Суммация седации"
+   ],
+   "explanation": "Кларитромицин — сильный ингибитор CYP3A4. По клиническим рекомендациям: Cytochrome P450 - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "renal-dose",
+  "subject": "pharmacology",
+  "topic": "dose-adjustment-and-monitoring",
+  "difficulty": 2,
+  "skill": "Adjust a renally cleared drug",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Renal Failure Drug Dose Adjustments - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK560512/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Drug doses should be altered based on the predicted reduction in the clearance of the drug"
+   }
+  ],
+  "en": {
+   "stem": "A renally cleared drug is prescribed to a patient with severe kidney impairment. What is usually needed for maintenance dosing?",
+   "options": [
+    "A higher dose",
+    "No assessment of kidney function",
+    "A shorter interval",
+    "A lower dose or longer interval, with monitoring"
+   ],
+   "explanation": "Reduced clearance leads to accumulation. Based on medical recommendations: Renal Failure Drug Dose Adjustments - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Препарат с почечным выведением назначают при тяжелой почечной недостаточности. Что обычно нужно для поддерживающей дозы?",
+   "options": [
+    "Большая доза",
+    "Функцию почек не оценивать",
+    "Меньший интервал",
+    "Меньшая доза или больший интервал с мониторингом"
+   ],
+   "explanation": "Сниженный клиренс ведет к накоплению. По клиническим рекомендациям: Renal Failure Drug Dose Adjustments - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "beta2-effect",
+  "subject": "pharmacology",
+  "topic": "autonomic-pharmacology",
+  "difficulty": 1,
+  "skill": "Link receptor to effect",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Adrenergic Drugs - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK534230/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Adrenergic drugs are a broad class of medications that bind to adrenergic receptors"
+   }
+  ],
+  "en": {
+   "stem": "Which receptor does salbutamol mainly stimulate to relieve bronchospasm?",
+   "options": [
+    "Muscarinic M3",
+    "Alpha-1",
+    "Beta-2",
+    "Nicotinic"
+   ],
+   "explanation": "Beta-2 stimulation relaxes bronchial smooth muscle. Based on medical recommendations: Adrenergic Drugs - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Какой рецептор в основном стимулирует сальбутамол, снимая бронхоспазм?",
+   "options": [
+    "Мускариновый M3",
+    "Альфа-1",
+    "Бета-2",
+    "Никотиновый"
+   ],
+   "explanation": "Стимуляция бета-2 расслабляет гладкие мышцы бронхов. По клиническим рекомендациям: Adrenergic Drugs - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "falls-bp",
+  "subject": "internal-medicine",
+  "topic": "geriatric-syndromes-and-falls",
+  "difficulty": 2,
+  "skill": "Assess an older person after a fall",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Falls and Fall Prevention in Older Adults - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK560761/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "a fall as an event that results in a person coming to rest on the ground or other lower-level unintentionally"
+   }
+  ],
+  "en": {
+   "stem": "A woman of 82 fell twice after standing up. She takes a sleeping tablet and two antihypertensives. What bedside check is most useful first?",
+   "options": [
+    "Tumour markers",
+    "Lying and standing blood pressure with a medicine review",
+    "Skull X-ray in all cases",
+    "Strict bed rest for a month"
+   ],
+   "explanation": "Postural hypotension and sedatives are reversible causes. Based on medical recommendations: Falls and Fall Prevention in Older Adults - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Женщина 82 лет дважды упала после вставания, принимает снотворное и два гипотензивных. Что проверить у постели в первую очередь?",
+   "options": [
+    "Онкомаркеры",
+    "АД лежа и стоя и пересмотр лекарств",
+    "Всем рентген черепа",
+    "Строгий постельный режим на месяц"
+   ],
+   "explanation": "Ортостатическая гипотензия и седативные — обратимые причины. По клиническим рекомендациям: Falls and Fall Prevention in Older Adults - StatPearls (NCBI Bookshelf)."
+  }
+ },
+ {
+  "concept": "opioid-laxative",
+  "subject": "internal-medicine",
+  "topic": "palliative-and-end-of-life-care",
+  "difficulty": 1,
+  "skill": "Anticipate opioid adverse effects",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "End-of-Life Evaluation and Management of Pain - StatPearls (NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK568753/",
+    "region": "International",
+    "version": "Reference review",
+    "section": "Recommendation",
+    "evidence": "Pain and discomfort at the end of life are frequently under-recognized and undertreated"
+   }
+  ],
+  "en": {
+   "stem": "Regular oral morphine is started for cancer pain. What should usually be prescribed with it?",
+   "options": [
+    "A laxative",
+    "An antidiarrhoeal",
+    "An antibiotic",
+    "A diuretic"
+   ],
+   "explanation": "Constipation is expected and does not wear off. Based on medical recommendations: End-of-Life Evaluation and Management of Pain - StatPearls (NCBI Bookshelf)."
+  },
+  "ru": {
+   "stem": "Начат регулярный прием морфина при раковой боли. Что обычно назначают вместе с ним?",
+   "options": [
+    "Слабительное",
+    "Противодиарейное",
+    "Антибиотик",
+    "Диуретик"
+   ],
+   "explanation": "Запор ожидаем и не проходит со временем. По клиническим рекомендациям: End-of-Life Evaluation and Management of Pain - StatPearls (NCBI Bookshelf)."
+  }
+ }
+]

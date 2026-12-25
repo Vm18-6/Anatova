@@ -1,0 +1,78 @@
+{
+ "subject": "public-health-biostats",
+ "topic": "risk-effect-sizes-and-confidence-intervals",
+ "sources": {
+  "risk": {
+   "title": "Relative Risk - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK430824/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "risk",
+   "quote": "Relative risk is a ratio of the probability of an event occurring in the exposed group"
+  },
+  {
+   "source": "risk",
+   "quote": "The relative risk does not provide any information about the absolute risk"
+  }
+ ],
+ "en": {
+  "title": "Risk, effect sizes and confidence intervals",
+  "definition": [
+   "Measures that say how large an effect is and how precise the estimate is."
+  ],
+  "classification": [
+   "Absolute: risk, absolute risk reduction, number needed to treat or harm.",
+   "Relative: relative risk, odds ratio, hazard ratio.",
+   "Precision: confidence interval, p value."
+  ],
+  "causes": [
+   "Precision depends on sample size and number of events."
+  ],
+  "mechanism": [
+   "A relative measure hides the baseline risk: the same relative risk can mean a large or a trivial absolute benefit."
+  ],
+  "diagnosis": [
+   "Relative risk = risk in exposed / risk in unexposed. Absolute risk reduction = control risk minus treatment risk; number needed to treat = 1 / absolute risk reduction."
+  ],
+  "writing": [
+   "Report the absolute and relative effect with its confidence interval.",
+   "Example: Risk ratio 0.75 (95% CI 0.60 to 0.94)."
+  ],
+  "treatment": [
+   "A ratio interval that includes one, or a difference interval that includes zero, means no statistically clear effect.",
+   "Judge clinical importance, not only the p value."
+  ]
+ },
+ "ru": {
+  "title": "Риск, размеры эффекта и доверительные интервалы",
+  "definition": [
+   "Показатели величины эффекта и точности его оценки."
+  ],
+  "classification": [
+   "Абсолютные: риск, снижение абсолютного риска, число нуждающихся в лечении или во вреде.",
+   "Относительные: относительный риск, отношение шансов, отношение рисков по времени.",
+   "Точность: доверительный интервал, p."
+  ],
+  "causes": [
+   "Точность зависит от объема выборки и числа событий."
+  ],
+  "mechanism": [
+   "Относительный показатель скрывает исходный риск: один и тот же относительный риск может означать большую или ничтожную пользу."
+  ],
+  "diagnosis": [
+   "Относительный риск = риск у подвергшихся / у неподвергшихся. Снижение абсолютного риска = риск в контроле минус риск при лечении; NNT = 1 / снижение."
+  ],
+  "writing": [
+   "Приводить абсолютный и относительный эффект с доверительным интервалом.",
+   "Пример: Отношение рисков 0,75 (95% ДИ 0,60–0,94)."
+  ],
+  "treatment": [
+   "Интервал отношения, включающий единицу, или разности, включающий ноль, не подтверждает эффект.",
+   "Оценивать клиническую значимость, а не только p."
+  ]
+ }
+}

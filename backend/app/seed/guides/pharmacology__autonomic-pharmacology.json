@@ -1,0 +1,76 @@
+{
+ "subject": "pharmacology",
+ "topic": "autonomic-pharmacology",
+ "sources": {
+  "ans": {
+   "title": "Adrenergic Drugs - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534230/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "ans",
+   "quote": "Adrenergic drugs are a broad class of medications that bind to adrenergic receptors"
+  },
+  {
+   "source": "ans",
+   "quote": "alpha-1, alpha-2, beta-1, beta-2, beta-3"
+  }
+ ],
+ "en": {
+  "title": "Autonomic pharmacology",
+  "definition": [
+   "Drugs that act on the sympathetic and parasympathetic nervous systems."
+  ],
+  "classification": [
+   "Adrenergic agonists and antagonists by receptor: alpha-1, alpha-2, beta-1, beta-2, beta-3.",
+   "Cholinergic: muscarinic and nicotinic agonists, anticholinesterases, antimuscarinics."
+  ],
+  "causes": [
+   "Used in shock, anaphylaxis, asthma, heart disease, glaucoma, prostate and bladder disease, anaesthesia."
+  ],
+  "mechanism": [
+   "Alpha-1 vasoconstriction; alpha-2 reduces sympathetic outflow; beta-1 raises heart rate and force; beta-2 bronchodilates; beta-3 relaxes bladder. Muscarinic effects: secretion, bronchoconstriction, slow heart, miosis."
+  ],
+  "diagnosis": [
+   "Recognise toxidromes: anticholinergic (dry, hot, confused, dilated pupils) and cholinergic (secretions, bradycardia, small pupils)."
+  ],
+  "writing": [
+   "State: drug, receptor, intended effect, expected adverse effect.",
+   "Example: Salbutamol, beta-2 agonist, bronchodilation, tremor and tachycardia."
+  ],
+  "treatment": [
+   "Match receptor to need: adrenaline for anaphylaxis, noradrenaline for septic shock, atropine for symptomatic bradycardia.",
+   "Avoid non-selective beta-blockers in asthma and antimuscarinics in angle-closure glaucoma or retention."
+  ]
+ },
+ "ru": {
+  "title": "Фармакология вегетативной нервной системы",
+  "definition": [
+   "Препараты, действующие на симпатическую и парасимпатическую системы."
+  ],
+  "classification": [
+   "Адренергические агонисты и антагонисты по рецепторам: альфа-1, альфа-2, бета-1, бета-2, бета-3.",
+   "Холинергические: мускариновые и никотиновые, антихолинэстеразные, антимускариновые."
+  ],
+  "causes": [
+   "Применяются при шоке, анафилаксии, астме, болезнях сердца, глаукоме, болезнях простаты и мочевого пузыря, в анестезии."
+  ],
+  "mechanism": [
+   "Альфа-1 — вазоконстрикция; альфа-2 снижает симпатический тонус; бета-1 усиливает работу сердца; бета-2 расширяет бронхи; бета-3 расслабляет мочевой пузырь. Мускариновые эффекты: секреция, бронхоспазм, брадикардия, миоз."
+  ],
+  "diagnosis": [
+   "Распознать токсидромы: антихолинергический (сухость, жар, спутанность, мидриаз) и холинергический (гиперсекреция, брадикардия, миоз)."
+  ],
+  "writing": [
+   "Указать: препарат, рецептор, нужный и побочный эффект.",
+   "Пример: Сальбутамол, бета-2 агонист, бронходилатация, тремор и тахикардия."
+  ],
+  "treatment": [
+   "Подбирать рецептор под задачу: эпинефрин при анафилаксии, норэпинефрин при септическом шоке, атропин при брадикардии с симптомами.",
+   "Избегать неселективных бета-блокаторов при астме и антимускариновых при закрытоугольной глаукоме и задержке мочи."
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "subject": "public-health-biostats",
+ "topic": "critical-appraisal-and-evidence-grading",
+ "sources": {
+  "grade": {
+   "title": "Critical Appraisal - Evidence Based Practice (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK603121/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "grade",
+   "quote": "The goal of researchers should be to create accurate and unbiased representations"
+  },
+  {
+   "source": "grade",
+   "quote": "Research studies also vary in quality of implementation"
+  }
+ ],
+ "en": {
+  "title": "Critical appraisal and evidence grading",
+  "definition": [
+   "A systematic check of whether a study is valid, what it found and whether it applies to the patient."
+  ],
+  "classification": [
+   "Evidence levels by design: systematic reviews and trials above cohort and case-control studies, then case series and opinion.",
+   "GRADE certainty: high, moderate, low, very low."
+  ],
+  "causes": [
+   "Certainty falls with bias, inconsistency, indirectness, imprecision and publication bias."
+  ],
+  "mechanism": [
+   "Flaws in selection, measurement or analysis move the result away from the truth."
+  ],
+  "diagnosis": [
+   "Ask: was the question clear; were groups comparable and blinded; was follow-up complete; how large and precise is the effect; does it apply here."
+  ],
+  "writing": [
+   "State: question (PICO), design, main bias, effect with interval, certainty, applicability.",
+   "Example: Open-label trial, small sample, low certainty."
+  ],
+  "treatment": [
+   "Minor flaws do not automatically disqualify a study; weigh them.",
+   "Base decisions on the best evidence together with clinical judgement and patient values."
+  ]
+ },
+ "ru": {
+  "title": "Критическая оценка и уровни доказательности",
+  "definition": [
+   "Систематическая проверка достоверности исследования, его результатов и применимости к пациенту."
+  ],
+  "classification": [
+   "Уровни по дизайну: обзоры и РКИ выше когортных и случай-контроль, затем серии случаев и мнение.",
+   "Уверенность по GRADE: высокая, умеренная, низкая, очень низкая."
+  ],
+  "causes": [
+   "Уверенность снижают смещения, несогласованность, косвенность, неточность и публикационное смещение."
+  ],
+  "mechanism": [
+   "Ошибки отбора, измерения или анализа уводят результат от истины."
+  ],
+  "diagnosis": [
+   "Спросить: ясен ли вопрос; сопоставимы и ослеплены ли группы; полно ли наблюдение; велик и точен ли эффект; применим ли он."
+  ],
+  "writing": [
+   "Указать: вопрос (PICO), дизайн, главное смещение, эффект с интервалом, уверенность, применимость.",
+   "Пример: Открытое малое исследование, низкая уверенность."
+  ],
+  "treatment": [
+   "Мелкие недостатки не отменяют исследование автоматически; их взвешивают.",
+   "Решения принимают по лучшим доказательствам с учетом клинического суждения и ценностей пациента."
+  ]
+ }
+}

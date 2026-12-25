@@ -1,0 +1,72 @@
+{
+ "subject": "public-health-biostats",
+ "topic": "screening-and-prevention-programmes",
+ "sources": {
+  "screen": {
+   "title": "Health Screening - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK436014/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "screen",
+   "quote": "A health screening test is a medical test or procedure performed on members of an asymptomatic population"
+  }
+ ],
+ "en": {
+  "title": "Screening and prevention programmes",
+  "definition": [
+   "Screening tests people without symptoms to estimate their risk of a disease so that action can be taken early."
+  ],
+  "classification": [
+   "Prevention: primary (stop disease), secondary (detect early), tertiary (limit harm), quaternary (avoid overtreatment).",
+   "Screening: population, targeted or opportunistic."
+  ],
+  "causes": [
+   "Worthwhile when the disease is important, has a detectable early phase, an acceptable test and an effective treatment."
+  ],
+  "mechanism": [
+   "Early detection moves treatment to a stage where it works better. Lead-time, length-time and overdiagnosis bias can make screening look better than it is."
+  ],
+  "diagnosis": [
+   "Judge a programme by mortality from randomised trials, test accuracy, harms, cost and coverage."
+  ],
+  "writing": [
+   "State: programme, target group, test, interval, follow-up of positives.",
+   "Example: Colorectal screening of average-risk adults by stool test with colonoscopy if positive."
+  ],
+  "treatment": [
+   "Invite the target group, explain benefits and harms, confirm every positive result with a diagnostic test, and audit quality.",
+   "Do not screen when results would not change care."
+  ]
+ },
+ "ru": {
+  "title": "Программы скрининга и профилактики",
+  "definition": [
+   "Скрининг — обследование людей без симптомов для оценки риска болезни и раннего вмешательства."
+  ],
+  "classification": [
+   "Профилактика: первичная, вторичная, третичная, четвертичная (защита от избыточной помощи).",
+   "Скрининг: популяционный, целевой, оппортунистический."
+  ],
+  "causes": [
+   "Оправдан, когда болезнь значима, есть ранняя выявляемая фаза, приемлемый тест и эффективное лечение."
+  ],
+  "mechanism": [
+   "Раннее выявление переносит лечение на более эффективную стадию. Смещения по времени опережения, длительности и гипердиагностика преувеличивают пользу."
+  ],
+  "diagnosis": [
+   "Программу оценивают по смертности в рандомизированных исследованиях, точности теста, вреду, стоимости и охвату."
+  ],
+  "writing": [
+   "Указать: программу, группу, тест, интервал, тактику при положительном результате.",
+   "Пример: Скрининг колоректального рака по анализу кала с колоноскопией при положительном результате."
+  ],
+  "treatment": [
+   "Приглашать целевую группу, объяснять пользу и вред, подтверждать положительный результат диагностическим тестом, проводить аудит качества.",
+   "Не проводить скрининг, если результат не изменит тактику."
+  ]
+ }
+}

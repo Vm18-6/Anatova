@@ -1,0 +1,72 @@
+{
+ "subject": "ethics-patient-safety",
+ "topic": "handover-and-clinical-communication",
+ "sources": {
+  "sbar": {
+   "title": "Communication Training Tools in Medical Simulation - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK560868/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "sbar",
+   "quote": "The critical importance of effective communication in achieving positive patient outcomes"
+  },
+  {
+   "source": "sbar",
+   "quote": "poor communication has shown to result in patient harm"
+  }
+ ],
+ "en": {
+  "title": "Handover and clinical communication",
+  "definition": [
+   "Transfer of information and responsibility for a patient between clinicians."
+  ],
+  "classification": [
+   "Shift handover, referral, transfer, discharge, escalation call.",
+   "Tools: SBAR (situation, background, assessment, recommendation), I-PASS, closed-loop communication."
+  ],
+  "causes": [
+   "Failures: interruptions, hierarchy, assumptions, missing results and unclear ownership."
+  ],
+  "mechanism": [
+   "A fixed structure reduces omissions and makes the request explicit."
+  ],
+  "diagnosis": [
+   "Check what the receiver heard with read-back."
+  ],
+  "writing": [
+   "SBAR example: S: rising oxygen need. B: day 2 of pneumonia. A: I think he is deteriorating. R: please review now."
+  ],
+  "treatment": [
+   "Hand over in a quiet place, sickest patients first, name who does each task, and escalate again if the response is inadequate."
+  ]
+ },
+ "ru": {
+  "title": "Передача пациента и клиническая коммуникация",
+  "definition": [
+   "Передача информации и ответственности за пациента между врачами."
+  ],
+  "classification": [
+   "Сменная передача, направление, перевод, выписка, срочный вызов.",
+   "Инструменты: SBAR (ситуация, анамнез, оценка, рекомендация), I-PASS, замкнутый цикл."
+  ],
+  "causes": [
+   "Сбои: прерывания, иерархия, допущения, потерянные результаты, неясная ответственность."
+  ],
+  "mechanism": [
+   "Единая структура уменьшает пропуски и делает просьбу явной."
+  ],
+  "diagnosis": [
+   "Проверить услышанное повторением."
+  ],
+  "writing": [
+   "Пример SBAR: С: растет потребность в кислороде. B: второй день пневмонии. A: считаю, что ухудшается. R: прошу осмотреть сейчас."
+  ],
+  "treatment": [
+   "Передавать в тихом месте, сначала самых тяжелых, назначать ответственного за каждую задачу и повторно эскалировать при недостаточном ответе."
+  ]
+ }
+}

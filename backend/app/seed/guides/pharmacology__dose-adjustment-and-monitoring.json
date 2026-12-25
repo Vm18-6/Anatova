@@ -1,0 +1,76 @@
+{
+ "subject": "pharmacology",
+ "topic": "dose-adjustment-and-monitoring",
+ "sources": {
+  "tdm": {
+   "title": "Renal Failure Drug Dose Adjustments - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK560512/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "tdm",
+   "quote": "Drug doses should be altered based on the predicted reduction in the clearance of the drug"
+  },
+  {
+   "source": "tdm",
+   "quote": "Accurate estimation of renal function is crucial for determining appropriate doses"
+  }
+ ],
+ "en": {
+  "title": "Dose adjustment and monitoring",
+  "definition": [
+   "Changing dose or interval to keep drug exposure safe and effective, checked by clinical response or drug levels."
+  ],
+  "classification": [
+   "Adjustment for kidney disease, liver disease, age, weight, pregnancy.",
+   "Monitoring of effect (INR, blood pressure) or of concentration (aminoglycosides, vancomycin, digoxin, lithium)."
+  ],
+  "causes": [
+   "Reduced clearance, altered volume, interactions and narrow therapeutic index."
+  ],
+  "mechanism": [
+   "When clearance falls, half-life lengthens and the drug accumulates."
+  ],
+  "diagnosis": [
+   "Estimate creatinine clearance or eGFR; weigh the patient; time samples at steady state."
+  ],
+  "writing": [
+   "State: drug, dose, interval, kidney function, last dose time, level.",
+   "Example: Vancomycin trough high, interval extended."
+  ],
+  "treatment": [
+   "Keep the loading dose when a rapid effect is needed; reduce the maintenance dose or lengthen the interval.",
+   "Recheck as kidney function changes; stop nephrotoxic drugs where possible."
+  ]
+ },
+ "ru": {
+  "title": "Коррекция дозы и лекарственный мониторинг",
+  "definition": [
+   "Изменение дозы или интервала для безопасной и эффективной экспозиции с контролем эффекта или концентрации."
+  ],
+  "classification": [
+   "Коррекция при болезнях почек, печени, по возрасту, массе, беременности.",
+   "Мониторинг эффекта (МНО, АД) или концентрации (аминогликозиды, ванкомицин, дигоксин, литий)."
+  ],
+  "causes": [
+   "Сниженный клиренс, измененный объем распределения, взаимодействия, узкий терапевтический диапазон."
+  ],
+  "mechanism": [
+   "При снижении клиренса период полувыведения растет и препарат накапливается."
+  ],
+  "diagnosis": [
+   "Оценить клиренс креатинина или СКФ, взвесить пациента, брать пробы в равновесном состоянии."
+  ],
+  "writing": [
+   "Указать: препарат, дозу, интервал, функцию почек, время последней дозы, уровень.",
+   "Пример: Остаточная концентрация ванкомицина высока, интервал увеличен."
+  ],
+  "treatment": [
+   "Нагрузочную дозу сохраняют, когда нужен быстрый эффект; уменьшают поддерживающую или удлиняют интервал.",
+   "Повторно оценивать функцию почек; по возможности отменить нефротоксичные средства."
+  ]
+ }
+}

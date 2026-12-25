@@ -1,0 +1,78 @@
+{
+ "subject": "ethics-patient-safety",
+ "topic": "adverse-events-and-medication-safety",
+ "sources": {
+  "adr": {
+   "title": "Medical Error Reduction and Prevention - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499956/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "adr",
+   "quote": "the failure of a planned action to be completed as intended or the use of a wrong plan to achieve an aim"
+  },
+  {
+   "source": "adr",
+   "quote": "Medical errors have more recently been recognized as a serious public health problem"
+  }
+ ],
+ "en": {
+  "title": "Adverse events and medication safety",
+  "definition": [
+   "A medical error is a failed planned action or a wrong plan; an adverse event is harm caused by care."
+  ],
+  "classification": [
+   "Near miss, no-harm event, adverse event, never event.",
+   "Errors of prescribing, transcribing, dispensing, administration and monitoring."
+  ],
+  "causes": [
+   "Look-alike names, unclear orders, allergy not checked, high workload, poor handover."
+  ],
+  "mechanism": [
+   "Harm occurs when gaps in several system defences line up."
+  ],
+  "diagnosis": [
+   "Incident reports, chart review, trigger tools, root cause analysis."
+  ],
+  "writing": [
+   "Report: what happened, when, harm, immediate actions, contributing factors, without blame language."
+  ],
+  "treatment": [
+   "Make the patient safe first.",
+   "Tell the patient openly what happened and apologise.",
+   "Report and analyse the system.",
+   "Prevent with reconciliation, electronic checks, double checks for high-risk drugs."
+  ]
+ },
+ "ru": {
+  "title": "Нежелательные события и безопасность лекарств",
+  "definition": [
+   "Медицинская ошибка — невыполненное действие или неверный план; нежелательное событие — вред от помощи."
+  ],
+  "classification": [
+   "Предотвращенная ошибка, событие без вреда, нежелательное событие, недопустимое событие.",
+   "Ошибки назначения, переписывания, отпуска, введения и контроля."
+  ],
+  "causes": [
+   "Похожие названия, неясные назначения, непроверенная аллергия, перегрузка, плохая передача смены."
+  ],
+  "mechanism": [
+   "Вред возникает, когда совпадают бреши нескольких защитных барьеров."
+  ],
+  "diagnosis": [
+   "Сообщения об инцидентах, аудит карт, триггеры, анализ коренных причин."
+  ],
+  "writing": [
+   "Отчет: что и когда произошло, вред, принятые меры, способствующие факторы, без обвинений."
+  ],
+  "treatment": [
+   "Сначала обезопасить пациента.",
+   "Открыто рассказать о случившемся и извиниться.",
+   "Сообщить и разобрать систему.",
+   "Профилактика: сверка лекарств, электронные проверки, двойной контроль препаратов высокого риска."
+  ]
+ }
+}

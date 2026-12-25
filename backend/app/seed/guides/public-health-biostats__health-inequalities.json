@@ -1,0 +1,74 @@
+{
+ "subject": "public-health-biostats",
+ "topic": "health-inequalities",
+ "sources": {
+  "ineq": {
+   "title": "World Health Organization: Social determinants of health. Fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/social-determinants-of-health",
+   "region": "International",
+   "version": "WHO fact sheet"
+  }
+ },
+ "evidence": [
+  {
+   "source": "ineq",
+   "quote": "The social determinants of health are the conditions in which people are born, grow, work, live and age"
+  },
+  {
+   "source": "ineq",
+   "quote": "Health follows a social gradient"
+  }
+ ],
+ "en": {
+  "title": "Health inequalities",
+  "definition": [
+   "Systematic, avoidable differences in health between social groups."
+  ],
+  "classification": [
+   "By income, education, occupation, place, sex, ethnicity, disability.",
+   "A gradient runs across the whole population, not only the poorest."
+  ],
+  "causes": [
+   "Social determinants: housing, education, work, food, environment, access to care, discrimination."
+  ],
+  "mechanism": [
+   "Deprivation raises exposure to risk and lowers access to and use of care."
+  ],
+  "diagnosis": [
+   "Compare outcomes and access across groups using routine data; take a social history."
+  ],
+  "writing": [
+   "State: the gap, the groups compared, the measure and likely determinants.",
+   "Example: Life expectancy lower in the most deprived fifth of districts."
+  ],
+  "treatment": [
+   "Offer support in proportion to need, remove barriers to access, use interpreters, work with social services and public policy."
+  ]
+ },
+ "ru": {
+  "title": "Неравенство в здоровье",
+  "definition": [
+   "Систематические устранимые различия в здоровье между социальными группами."
+  ],
+  "classification": [
+   "По доходу, образованию, профессии, месту жительства, полу, этничности, инвалидности.",
+   "Градиент охватывает все население, а не только беднейших."
+  ],
+  "causes": [
+   "Социальные детерминанты: жилье, образование, труд, питание, среда, доступ к помощи, дискриминация."
+  ],
+  "mechanism": [
+   "Неблагополучие повышает воздействие рисков и снижает доступ к помощи."
+  ],
+  "diagnosis": [
+   "Сравнивать исходы и доступ между группами по рутинным данным; собирать социальный анамнез."
+  ],
+  "writing": [
+   "Указать: разрыв, группы, показатель и вероятные детерминанты.",
+   "Пример: Ожидаемая продолжительность жизни ниже в самых неблагополучных районах."
+  ],
+  "treatment": [
+   "Помощь соразмерно потребности, устранение барьеров, переводчики, взаимодействие с социальными службами и государственной политикой."
+  ]
+ }
+}

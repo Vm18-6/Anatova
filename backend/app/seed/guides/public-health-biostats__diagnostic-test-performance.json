@@ -1,0 +1,74 @@
+{
+ "subject": "public-health-biostats",
+ "topic": "diagnostic-test-performance",
+ "sources": {
+  "sens": {
+   "title": "Diagnostic Testing Accuracy: Sensitivity, Specificity, Predictive Values and Likelihood Ratios - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557491/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "sens",
+   "quote": "Sensitivity is the proportion of true positive"
+  },
+  {
+   "source": "sens",
+   "quote": "Sensitivity and specificity are essential indicators of test accuracy"
+  }
+ ],
+ "en": {
+  "title": "Diagnostic test performance",
+  "definition": [
+   "How well a test separates people with a disease from those without it."
+  ],
+  "classification": [
+   "Sensitivity, specificity, positive and negative predictive value, positive and negative likelihood ratio, ROC curve."
+  ],
+  "causes": [
+   "Results vary with the cut-off, disease spectrum, reference standard and prevalence."
+  ],
+  "mechanism": [
+   "Raising sensitivity by moving the cut-off usually lowers specificity. Predictive values change with prevalence."
+  ],
+  "diagnosis": [
+   "Build a 2x2 table against a reference standard: sensitivity = TP/(TP+FN), specificity = TN/(TN+FP), PPV = TP/(TP+FP), NPV = TN/(TN+FN)."
+  ],
+  "writing": [
+   "State: test, cut-off, reference standard, sensitivity, specificity and the pre-test probability.",
+   "Example: Negative high-sensitivity test lowers a low pre-test probability enough to stop."
+  ],
+  "treatment": [
+   "Use a highly sensitive test to rule out and a highly specific test to confirm.",
+   "Combine pre-test odds with the likelihood ratio to get post-test odds."
+  ]
+ },
+ "ru": {
+  "title": "Характеристики диагностических тестов",
+  "definition": [
+   "Насколько хорошо тест отличает больных от здоровых."
+  ],
+  "classification": [
+   "Чувствительность, специфичность, прогностическая ценность положительного и отрицательного результата, отношения правдоподобия, ROC-кривая."
+  ],
+  "causes": [
+   "Показатели зависят от порога, спектра болезни, эталонного метода и распространенности."
+  ],
+  "mechanism": [
+   "Повышение чувствительности смещением порога обычно снижает специфичность. Прогностическая ценность меняется с распространенностью."
+  ],
+  "diagnosis": [
+   "Таблица 2х2 против эталона: чувствительность = ИП/(ИП+ЛО), специфичность = ИО/(ИО+ЛП), PPV = ИП/(ИП+ЛП), NPV = ИО/(ИО+ЛО)."
+  ],
+  "writing": [
+   "Указать: тест, порог, эталон, чувствительность, специфичность, претестовую вероятность.",
+   "Пример: Отрицательный высокочувствительный тест при низкой претестовой вероятности позволяет остановиться."
+  ],
+  "treatment": [
+   "Высокочувствительный тест — для исключения, высокоспецифичный — для подтверждения.",
+   "Претестовые шансы умножают на отношение правдоподобия."
+  ]
+ }
+}

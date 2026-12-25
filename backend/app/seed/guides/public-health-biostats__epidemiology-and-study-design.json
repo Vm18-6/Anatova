@@ -1,0 +1,76 @@
+{
+ "subject": "public-health-biostats",
+ "topic": "epidemiology-and-study-design",
+ "sources": {
+  "study": {
+   "title": "Epidemiology of Study Design - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK470342/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "study",
+   "quote": "Study designs are broadly classified as experimental or observational"
+  },
+  {
+   "source": "study",
+   "quote": "In an experimental study, researchers assign patients to intervention and control or comparison groups"
+  }
+ ],
+ "en": {
+  "title": "Epidemiology and study design",
+  "definition": [
+   "Epidemiology measures the relationship between an exposure and an outcome in populations."
+  ],
+  "classification": [
+   "Observational: case report, case series, cross-sectional, case-control, cohort.",
+   "Experimental: randomised controlled trial. Quasi-experimental: intervention without randomisation.",
+   "Secondary: systematic review, meta-analysis."
+  ],
+  "causes": [
+   "The design follows the question: frequency, cause, prognosis, diagnosis or treatment effect."
+  ],
+  "mechanism": [
+   "Randomisation balances known and unknown confounders; observation is open to selection bias, information bias and confounding."
+  ],
+  "diagnosis": [
+   "Identify who was sampled, what was assigned, the direction in time and the outcome measured."
+  ],
+  "writing": [
+   "State: design, population, exposure, comparison, outcome, time.",
+   "Example: Retrospective cohort of smokers and non-smokers followed for stroke."
+  ],
+  "treatment": [
+   "Prevalence: cross-sectional. Rare disease: case-control (odds ratio). Rare exposure and incidence: cohort (relative risk). Treatment effect: randomised trial analysed by intention to treat."
+  ]
+ },
+ "ru": {
+  "title": "Эпидемиология и дизайн исследований",
+  "definition": [
+   "Эпидемиология измеряет связь между воздействием и исходом в популяциях."
+  ],
+  "classification": [
+   "Наблюдательные: случай, серия случаев, поперечное, случай-контроль, когортное.",
+   "Экспериментальные: рандомизированное контролируемое. Квазиэксперимент.",
+   "Вторичные: систематический обзор, метаанализ."
+  ],
+  "causes": [
+   "Дизайн определяется вопросом: частота, причина, прогноз, диагностика или эффект лечения."
+  ],
+  "mechanism": [
+   "Рандомизация уравнивает известные и неизвестные вмешивающиеся факторы; наблюдение подвержено смещениям отбора, информации и конфаундингу."
+  ],
+  "diagnosis": [
+   "Определить выборку, что назначалось, направление во времени и исход."
+  ],
+  "writing": [
+   "Указать: дизайн, популяцию, воздействие, сравнение, исход, время.",
+   "Пример: Ретроспективная когорта курящих и некурящих с исходом инсульт."
+  ],
+  "treatment": [
+   "Распространенность: поперечное. Редкая болезнь: случай-контроль (отношение шансов). Редкое воздействие и заболеваемость: когортное (относительный риск). Эффект лечения: РКИ с анализом по намерению лечить."
+  ]
+ }
+}

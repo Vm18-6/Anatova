@@ -1,0 +1,74 @@
+{
+ "subject": "pharmacology",
+ "topic": "drug-interactions",
+ "sources": {
+  "ddi": {
+   "title": "Cytochrome P450 - StatPearls (NCBI Bookshelf)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557698/",
+   "region": "International",
+   "version": "Reference review"
+  }
+ },
+ "evidence": [
+  {
+   "source": "ddi",
+   "quote": "A relatively small subset of CYP isoforms accounts for the majority of drug-processing activity"
+  },
+  {
+   "source": "ddi",
+   "quote": "Because drugs can either influence CYP activity or be influenced by it, unintended interactions may arise"
+  }
+ ],
+ "en": {
+  "title": "Drug interactions",
+  "definition": [
+   "One drug, food or disease changes the effect of another drug."
+  ],
+  "classification": [
+   "Pharmacokinetic (absorption, distribution, metabolism, excretion) and pharmacodynamic (additive, synergistic, antagonistic)."
+  ],
+  "causes": [
+   "Enzyme inducers: rifampicin, carbamazepine, phenytoin, St John wort. Inhibitors: clarithromycin, azole antifungals, ritonavir, amiodarone, grapefruit juice."
+  ],
+  "mechanism": [
+   "CYP inhibition raises levels quickly; induction lowers them over days to weeks. Prodrugs behave the opposite way."
+  ],
+  "diagnosis": [
+   "Full drug history including over-the-counter and herbal products; drug levels, INR, ECG (QT) when relevant."
+  ],
+  "writing": [
+   "State: the two drugs, mechanism, effect and action.",
+   "Example: Clarithromycin inhibits CYP3A4 and raises simvastatin levels; pause the statin."
+  ],
+  "treatment": [
+   "Choose a non-interacting alternative, adjust the dose, separate timing for chelation, or monitor closely.",
+   "Highest care with narrow therapeutic index drugs: warfarin, digoxin, ciclosporin."
+  ]
+ },
+ "ru": {
+  "title": "Лекарственные взаимодействия",
+  "definition": [
+   "Лекарство, пища или болезнь изменяет действие другого лекарства."
+  ],
+  "classification": [
+   "Фармакокинетические (всасывание, распределение, метаболизм, выведение) и фармакодинамические (суммация, синергизм, антагонизм)."
+  ],
+  "causes": [
+   "Индукторы: рифампицин, карбамазепин, фенитоин, зверобой. Ингибиторы: кларитромицин, азолы, ритонавир, амиодарон, грейпфрутовый сок."
+  ],
+  "mechanism": [
+   "Ингибирование CYP быстро повышает концентрацию; индукция снижает ее за дни и недели. Пролекарства ведут себя наоборот."
+  ],
+  "diagnosis": [
+   "Полный лекарственный анамнез, включая безрецептурные и растительные средства; концентрации, МНО, ЭКГ (QT)."
+  ],
+  "writing": [
+   "Указать: два препарата, механизм, эффект и действие.",
+   "Пример: Кларитромицин ингибирует CYP3A4 и повышает уровень симвастатина; приостановить статин."
+  ],
+  "treatment": [
+   "Выбрать препарат без взаимодействия, изменить дозу, развести по времени или усилить контроль.",
+   "Особая осторожность с узким терапевтическим диапазоном: варфарин, дигоксин, циклоспорин."
+  ]
+ }
+}
