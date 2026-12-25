@@ -1,0 +1,122 @@
+{
+ "subject": "neurology",
+ "topic": "headache",
+ "sources": {
+  "m": {
+   "title": "Минздрав России: Мигрень у взрослых. Клинические рекомендации 2024 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BC%D0%B8%D0%B3%D1%80%D0%B5%D0%BD%D1%8C-%D0%BA%D1%80-%D1%80%D1%84-2024/18269",
+   "region": "RU",
+   "version": "Минздрав России (2024)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "m",
+   "quote": "первичная форма головной боли (ГБ), проявляющаяся приступами пульсирующей односторонней ГБ, продолжительностью 4 - 72 часа"
+  },
+  {
+   "source": "m",
+   "quote": "выделяют две основные формы М: мигрень без ауры (МбА), наиболее частая – до 80% случаев и мигрень с аурой (МА) – до 20% случаев"
+  },
+  {
+   "source": "m",
+   "quote": "ГБ (мигренеподобная ГБ и/или ГБ по типу головной боли напряжения) ≥ 15 дней в месяц на протяжении ≥ 3 месяцев"
+  },
+  {
+   "source": "m",
+   "quote": "прием одного или более селективных агонистов серотониновых 5HT1-рецепторов (триптанов) ≥ 10 дней в месяц"
+  },
+  {
+   "source": "m",
+   "quote": "прием парацетамола ** ≥ 15 дней в месяц"
+  },
+  {
+   "source": "m",
+   "quote": "препарат выбора ацетилсалициловая кислота** 1000 мг"
+  },
+  {
+   "source": "m",
+   "quote": "препарат выбора ибупрофен** 400 мг"
+  },
+  {
+   "source": "m",
+   "quote": "препарат выбора парацетамол** 1000 мг"
+  },
+  {
+   "source": "m",
+   "quote": "пропранолол** 80 - 160 мг/сут"
+  },
+  {
+   "source": "m",
+   "quote": "топирамат** 100 - 200 мг/сут"
+  },
+  {
+   "source": "m",
+   "quote": "с титрованием дозы от 25 мг до рекомендованной дозы 100 мг"
+  }
+ ],
+ "en": {
+  "title": "Migraine",
+  "definition": [
+   "A primary headache with attacks of pulsating, often one-sided pain lasting 4-72 hours, with light and sound sensitivity, nausea and/or vomiting."
+  ],
+  "classification": [
+   "Without aura (up to 80%) and with aura (up to 20%).",
+   "Episodic or chronic: headache on 15 or more days a month for at least 3 months.",
+   "Also complications of migraine. The type decides treatment."
+  ],
+  "causes": [
+   "Inherited predisposition; triggers such as stress, sleep change, hunger, alcohol, menstruation."
+  ],
+  "mechanism": [
+   "Activation of the trigeminovascular system with release of vasoactive peptides (CGRP) and central sensitisation."
+  ],
+  "diagnosis": [
+   "Clinical, by ICHD-3 criteria from history and a headache diary.",
+   "No imaging for a typical history with normal examination; investigate red flags (sudden onset, new after 50, focal signs, fever).",
+   "Ask how many days a month painkillers are taken (medication-overuse headache)."
+  ],
+  "writing": [
+   "State: migraine with or without aura, episodic or chronic, frequency, medication overuse.",
+   "Example: Migraine without aura, episodic, 4 headache days a month."
+  ],
+  "treatment": [
+   "Acute: aspirin 1000 mg, ibuprofen 400 mg or paracetamol 1000 mg; a triptan for moderate or severe attacks.",
+   "Limit triptans to under 10 days a month and paracetamol to under 15 days a month.",
+   "Prevention when attacks are frequent or disabling: propranolol 80-160 mg a day, or topiramate 100-200 mg a day, started at 25 mg and titrated.",
+   "Topiramate and valproate are unsafe in pregnancy (general safety warning)."
+  ]
+ },
+ "ru": {
+  "title": "Мигрень",
+  "definition": [
+   "Первичная головная боль с приступами пульсирующей, часто односторонней боли длительностью 4 - 72 часа, с фото- и фонофобией, тошнотой и/или рвотой."
+  ],
+  "classification": [
+   "Без ауры (до 80%) и с аурой (до 20%).",
+   "Эпизодическая или хроническая: головная боль 15 и более дней в месяц не менее 3 месяцев.",
+   "Также осложнения мигрени. Тип определяет лечение."
+  ],
+  "causes": [
+   "Наследственная предрасположенность; триггеры: стресс, изменение сна, голод, алкоголь, менструация."
+  ],
+  "mechanism": [
+   "Активация тригемино-васкулярной системы с выбросом вазоактивных пептидов (CGRP) и центральная сенситизация."
+  ],
+  "diagnosis": [
+   "Клинический, по критериям МКГБ-3 на основе анамнеза и дневника головной боли.",
+   "Нейровизуализация не нужна при типичной картине и нормальном статусе; обследовать при красных флагах (внезапное начало, впервые после 50 лет, очаговые симптомы, лихорадка).",
+   "Уточнить число дней приема обезболивающих (лекарственно-индуцированная головная боль)."
+  ],
+  "writing": [
+   "Указать: мигрень с аурой или без, эпизодическая или хроническая, частота, злоупотребление препаратами.",
+   "Пример: Мигрень без ауры, эпизодическая, 4 дня головной боли в месяц."
+  ],
+  "treatment": [
+   "Купирование: ацетилсалициловая кислота 1000 мг, ибупрофен 400 мг или парацетамол 1000 мг; при средних и тяжелых приступах триптан.",
+   "Триптаны менее 10 дней в месяц, парацетамол менее 15 дней в месяц.",
+   "Профилактика при частых или инвалидизирующих приступах: пропранолол 80 - 160 мг/сут или топирамат 100 - 200 мг/сут, начиная с 25 мг с титрованием.",
+   "Топирамат и вальпроаты небезопасны при беременности (общее предупреждение)."
+  ]
+ }
+}

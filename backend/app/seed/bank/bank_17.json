@@ -1,0 +1,330 @@
+[
+ {
+  "concept": "adr-commonest-cause",
+  "subject": "endocrinology",
+  "topic": "adrenal-disease",
+  "difficulty": 1,
+  "skill": "Identify the usual cause",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BF%D0%B5%D1%80%D0%B2%D0%B8%D1%87%D0%BD%D0%B0%D1%8F-%D0%BD%D0%B0%D0%B4%D0%BF%D0%BE%D1%87%D0%B5%D1%87%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F-%D0%BD%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D0%BF-%D1%80%D1%84-2025/18620",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "1.2 Этиология",
+    "evidence": "Наиболее распространенная причина 1-НН – аутоиммунная (более 90 %)"
+   }
+  ],
+  "en": {
+   "stem": "What is the most common cause of primary adrenal insufficiency in adults?",
+   "options": [
+    "Metastatic cancer",
+    "Autoimmune destruction",
+    "Tuberculosis",
+    "Bilateral adrenal haemorrhage"
+   ],
+   "explanation": "Autoimmune disease accounts for more than 90% of cases. Based on medical recommendations: Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какова самая частая причина первичной надпочечниковой недостаточности у взрослых?",
+   "options": [
+    "Метастазы опухоли",
+    "Аутоиммунная деструкция",
+    "Туберкулез",
+    "Двустороннее кровоизлияние"
+   ],
+   "explanation": "Аутоиммунный процесс составляет более 90% случаев. По клиническим рекомендациям: Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "adr-cortisol-threshold",
+  "subject": "endocrinology",
+  "topic": "adrenal-disease",
+  "difficulty": 2,
+  "skill": "Interpret morning cortisol",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BF%D0%B5%D1%80%D0%B2%D0%B8%D1%87%D0%BD%D0%B0%D1%8F-%D0%BD%D0%B0%D0%B4%D0%BF%D0%BE%D1%87%D0%B5%D1%87%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F-%D0%BD%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D0%BF-%D1%80%D1%84-2025/18620",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "2.3 Лабораторная диагностика",
+    "evidence": "если уровень кортизола крови утром более 500 нмоль/л"
+   }
+  ],
+  "en": {
+   "stem": "Which morning serum cortisol makes adrenal insufficiency very unlikely?",
+   "options": [
+    "Above 500 nmol/L",
+    "Exactly 150 nmol/L",
+    "Below 140 nmol/L",
+    "Below 50 nmol/L"
+   ],
+   "explanation": "A morning cortisol above 500 nmol/L excludes the diagnosis; below 140 nmol/L supports it. Based on medical recommendations: Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какой уровень утреннего кортизола позволяет исключить надпочечниковую недостаточность?",
+   "options": [
+    "Более 500 нмоль/л",
+    "Ровно 150 нмоль/л",
+    "Менее 140 нмоль/л",
+    "Менее 50 нмоль/л"
+   ],
+   "explanation": "Кортизол утром более 500 нмоль/л исключает диагноз, менее 140 нмоль/л подтверждает. По клиническим рекомендациям: Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "adr-crisis-first-dose",
+  "subject": "endocrinology",
+  "topic": "adrenal-disease",
+  "difficulty": 1,
+  "skill": "Treat adrenal crisis at once",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BF%D0%B5%D1%80%D0%B2%D0%B8%D1%87%D0%BD%D0%B0%D1%8F-%D0%BD%D0%B0%D0%B4%D0%BF%D0%BE%D1%87%D0%B5%D1%87%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F-%D0%BD%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D0%BF-%D1%80%D1%84-2025/18620",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "3 Лечение",
+    "evidence": "парентерально ввести 100 мг гидрокортизона**, провести гидратацию"
+   }
+  ],
+  "en": {
+   "stem": "A woman with Addison disease has vomiting, shock and confusion. What is the immediate treatment?",
+   "options": [
+    "Oral fludrocortisone alone",
+    "Levothyroxine 100 micrograms",
+    "Wait for the cortisol result",
+    "Hydrocortisone 100 mg parenterally with IV fluids"
+   ],
+   "explanation": "Adrenal crisis is treated immediately with 100 mg hydrocortisone and rehydration. Based on medical recommendations: Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У женщины с болезнью Аддисона рвота, шок и спутанность сознания. Какова немедленная помощь?",
+   "options": [
+    "Только флудрокортизон внутрь",
+    "Левотироксин 100 мкг",
+    "Дождаться результата кортизола",
+    "Гидрокортизон 100 мг парентерально и инфузия"
+   ],
+   "explanation": "Криз лечат немедленно: 100 мг гидрокортизона и гидратация. По клиническим рекомендациям: Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "adr-maintenance-mineralocorticoid",
+  "subject": "endocrinology",
+  "topic": "adrenal-disease",
+  "difficulty": 2,
+  "skill": "Replace mineralocorticoid",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BF%D0%B5%D1%80%D0%B2%D0%B8%D1%87%D0%BD%D0%B0%D1%8F-%D0%BD%D0%B0%D0%B4%D0%BF%D0%BE%D1%87%D0%B5%D1%87%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F-%D0%BD%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D0%BF-%D1%80%D1%84-2025/18620",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "3 Лечение",
+    "evidence": "#флудрокортизон** (стартовая суточная доза 50-100 мкг), потребление соли не ограничивать"
+   }
+  ],
+  "en": {
+   "stem": "Besides hydrocortisone, what replacement does a patient with primary adrenal insufficiency need?",
+   "options": [
+    "Desmopressin",
+    "A strict low-salt diet",
+    "Fludrocortisone, without salt restriction",
+    "Spironolactone"
+   ],
+   "explanation": "Primary disease also removes aldosterone, so fludrocortisone is required. Based on medical recommendations: Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Что кроме гидрокортизона нужно пациенту с первичной надпочечниковой недостаточностью?",
+   "options": [
+    "Десмопрессин",
+    "Строгая бессолевая диета",
+    "Флудрокортизон без ограничения соли",
+    "Спиронолактон"
+   ],
+   "explanation": "При первичной форме нет и альдостерона, поэтому нужен флудрокортизон. По клиническим рекомендациям: Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "mig-duration",
+  "subject": "neurology",
+  "topic": "headache",
+  "difficulty": 1,
+  "skill": "Recognise migraine",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Мигрень у взрослых. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BC%D0%B8%D0%B3%D1%80%D0%B5%D0%BD%D1%8C-%D0%BA%D1%80-%D1%80%D1%84-2024/18269",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.1 Определение",
+    "evidence": "приступами пульсирующей односторонней ГБ, продолжительностью 4 - 72 часа"
+   }
+  ],
+  "en": {
+   "stem": "A 24-year-old has recurrent one-sided throbbing headaches with nausea and light sensitivity. What duration of an untreated attack fits migraine?",
+   "options": [
+    "15 to 180 minutes",
+    "4 to 72 hours",
+    "Continuous for several months",
+    "5 to 60 seconds"
+   ],
+   "explanation": "Migraine attacks last 4-72 hours; very short and 15-180 minute attacks suggest other headaches. Based on medical recommendations: Минздрав России: Мигрень у взрослых. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У пациентки 24 лет повторяющаяся односторонняя пульсирующая головная боль с тошнотой и светобоязнью. Какая длительность нелеченого приступа характерна для мигрени?",
+   "options": [
+    "От 15 до 180 минут",
+    "От 4 до 72 часов",
+    "Непрерывно несколько месяцев",
+    "От 5 до 60 секунд"
+   ],
+   "explanation": "Приступ мигрени длится 4–72 часа; более короткие говорят о других головных болях. По клиническим рекомендациям: Минздрав России: Мигрень у взрослых. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "mig-chronic-definition",
+  "subject": "neurology",
+  "topic": "headache",
+  "difficulty": 2,
+  "skill": "Define chronic migraine",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Мигрень у взрослых. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BC%D0%B8%D0%B3%D1%80%D0%B5%D0%BD%D1%8C-%D0%BA%D1%80-%D1%80%D1%84-2024/18269",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.5 Классификация",
+    "evidence": "≥ 15 дней в месяц на протяжении ≥ 3 месяцев"
+   }
+  ],
+  "en": {
+   "stem": "When is migraine classified as chronic?",
+   "options": [
+    "Headache on 15 or more days a month for over 3 months",
+    "Aura with every attack",
+    "Two attacks a month for one year",
+    "Any attack lasting more than 24 hours"
+   ],
+   "explanation": "Chronic migraine means headache on at least 15 days a month for at least 3 months. Based on medical recommendations: Минздрав России: Мигрень у взрослых. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Когда мигрень считается хронической?",
+   "options": [
+    "Головная боль 15 и более дней в месяц дольше 3 месяцев",
+    "Аура при каждом приступе",
+    "Два приступа в месяц в течение года",
+    "Любой приступ дольше 24 часов"
+   ],
+   "explanation": "Хроническая мигрень: головная боль не менее 15 дней в месяц не менее 3 месяцев. По клиническим рекомендациям: Минздрав России: Мигрень у взрослых. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "mig-triptan-overuse",
+  "subject": "neurology",
+  "topic": "headache",
+  "difficulty": 3,
+  "skill": "Detect medication overuse",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Мигрень у взрослых. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BC%D0%B8%D0%B3%D1%80%D0%B5%D0%BD%D1%8C-%D0%BA%D1%80-%D1%80%D1%84-2024/18269",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "2 Диагностика",
+    "evidence": "(триптанов) ≥ 10 дней в месяц"
+   }
+  ],
+  "en": {
+   "stem": "Headaches have become almost daily in a man who takes a triptan on 12 days each month. What is the likely explanation?",
+   "options": [
+    "Cluster headache",
+    "Giant cell arteritis",
+    "Idiopathic intracranial hypertension",
+    "Medication-overuse headache"
+   ],
+   "explanation": "Triptan use on 10 or more days a month can cause medication-overuse headache. Based on medical recommendations: Минздрав России: Мигрень у взрослых. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Головная боль стала почти ежедневной у мужчины, принимающего триптан 12 дней в месяц. Что вероятнее всего?",
+   "options": [
+    "Кластерная головная боль",
+    "Гигантоклеточный артериит",
+    "Идиопатическая внутричерепная гипертензия",
+    "Лекарственно-индуцированная головная боль"
+   ],
+   "explanation": "Прием триптанов 10 и более дней в месяц может вызывать лекарственно-индуцированную головную боль. По клиническим рекомендациям: Минздрав России: Мигрень у взрослых. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "mig-prevention-drug",
+  "subject": "neurology",
+  "topic": "headache",
+  "difficulty": 2,
+  "skill": "Choose prevention",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Мигрень у взрослых. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BC%D0%B8%D0%B3%D1%80%D0%B5%D0%BD%D1%8C-%D0%BA%D1%80-%D1%80%D1%84-2024/18269",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3 Лечение",
+    "evidence": "пропранолол** 80 - 160 мг/сут"
+   }
+  ],
+  "en": {
+   "stem": "A patient with frequent migraine and no asthma wants prevention. Which is a first-line option?",
+   "options": [
+    "Daily ibuprofen 400 mg",
+    "Weekly ergotamine",
+    "Propranolol 80-160 mg daily",
+    "Nightly sumatriptan"
+   ],
+   "explanation": "Propranolol is a first-line preventive; regular painkillers cause overuse headache. Based on medical recommendations: Минздрав России: Мигрень у взрослых. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Пациент с частой мигренью без астмы хочет профилактику. Что является препаратом первого выбора?",
+   "options": [
+    "Ежедневно ибупрофен 400 мг",
+    "Эрготамин раз в неделю",
+    "Пропранолол 80–160 мг в сутки",
+    "Суматриптан на ночь каждый день"
+   ],
+   "explanation": "Пропранолол средство первого выбора; регулярные анальгетики вызывают абузусную боль. По клиническим рекомендациям: Минздрав России: Мигрень у взрослых. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ }
+]
