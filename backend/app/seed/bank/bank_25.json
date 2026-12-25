@@ -1,0 +1,1519 @@
+[
+ {
+  "concept": "htn-salt-dose-bc-amlodipine",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 2,
+  "skill": "Dose a calcium channel blocker",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "BC Guidelines (Canada): Hypertension, Appendix D, Commonly Used Antihypertensive Drugs (2020)",
+    "url": "https://www2.gov.bc.ca/assets/gov/health/practitioner-pro/bc-guidelines/htn-appendix-d.pdf",
+    "region": "International",
+    "version": "BC Guidelines (2020)",
+    "section": "Recommendation",
+    "evidence": "Initial: 5 mg once daily\nUsual: 5 to 10 mg once daily\nMaximum: 10 mg per day"
+   }
+  ],
+  "en": {
+   "stem": "What is the usual maximum daily dose of amlodipine for hypertension?",
+   "options": [
+    "80 mg",
+    "10 mg",
+    "100 mg",
+    "2.5 mg"
+   ],
+   "explanation": "Amlodipine is started at 5 mg, with a maximum of 10 mg a day. Based on medical recommendations: BC Guidelines (Canada): Hypertension, Appendix D, Commonly Used Antihypertensive Drugs (2020)."
+  },
+  "ru": {
+   "stem": "Какая обычная максимальная суточная доза амлодипина при гипертензии?",
+   "options": [
+    "80 мг",
+    "10 мг",
+    "100 мг",
+    "2,5 мг"
+   ],
+   "explanation": "Начальная доза 5 мг, максимальная 10 мг в сутки. По клиническим рекомендациям: BC Guidelines (Canada): Hypertension, Appendix D, Commonly Used Antihypertensive Drugs (2020)."
+  }
+ },
+ {
+  "concept": "htn-valsartan-max",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 2,
+  "skill": "Dose an angiotensin receptor blocker",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "BC Guidelines (Canada): Hypertension, Appendix D, Commonly Used Antihypertensive Drugs (2020)",
+    "url": "https://www2.gov.bc.ca/assets/gov/health/practitioner-pro/bc-guidelines/htn-appendix-d.pdf",
+    "region": "International",
+    "version": "BC Guidelines (2020)",
+    "section": "Recommendation",
+    "evidence": "Initial: 80 mg once daily\nUsual: 80 to 320 mg once daily\nMaximum: 320 mg per day"
+   }
+  ],
+  "en": {
+   "stem": "A patient takes valsartan for hypertension. What is the maximum daily dose listed?",
+   "options": [
+    "320 mg",
+    "1000 mg",
+    "20 mg",
+    "40 mg"
+   ],
+   "explanation": "Valsartan usual dose is 80 to 320 mg once daily. Based on medical recommendations: BC Guidelines (Canada): Hypertension, Appendix D, Commonly Used Antihypertensive Drugs (2020)."
+  },
+  "ru": {
+   "stem": "Пациент принимает валсартан при гипертензии. Какая максимальная суточная доза указана?",
+   "options": [
+    "320 мг",
+    "1000 мг",
+    "20 мг",
+    "40 мг"
+   ],
+   "explanation": "Обычная доза валсартана 80–320 мг 1 раз в сутки. По клиническим рекомендациям: BC Guidelines (Canada): Hypertension, Appendix D, Commonly Used Antihypertensive Drugs (2020)."
+  }
+ },
+ {
+  "concept": "htn-mra-resistant-dose",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 3,
+  "skill": "Add a fourth drug",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_AG.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "низкие суточные дозы АМКР (25–50 мг)"
+   }
+  ],
+  "en": {
+   "stem": "Which dose range of a mineralocorticoid antagonist is described as low-dose add-on therapy?",
+   "options": [
+    "200-400 mg daily",
+    "100-150 mg twice daily",
+    "1-2 mg daily",
+    "25-50 mg daily"
+   ],
+   "explanation": "Low daily doses of 25-50 mg are used. Based on medical recommendations: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Какой диапазон доз антагониста минералокортикоидных рецепторов считается низкой добавочной терапией?",
+   "options": [
+    "200–400 мг в сутки",
+    "100–150 мг 2 раза в сутки",
+    "1–2 мг в сутки",
+    "25–50 мг в сутки"
+   ],
+   "explanation": "Используют низкие суточные дозы 25–50 мг. По клиническим рекомендациям: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "hf-carvedilol-start",
+  "subject": "cardiology",
+  "topic": "heart-failure",
+  "difficulty": 2,
+  "skill": "Start a beta-blocker",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_HSN.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "Карведилол** 3,125 мг 2 раза в день 25-50 мг 2 раза в день"
+   }
+  ],
+  "en": {
+   "stem": "What is the starting dose of carvedilol in chronic heart failure?",
+   "options": [
+    "50 mg once daily",
+    "25 mg twice daily",
+    "3.125 mg twice daily",
+    "100 mg twice daily"
+   ],
+   "explanation": "Start low at 3.125 mg twice daily and titrate. Based on medical recommendations: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Какая стартовая доза карведилола при ХСН?",
+   "options": [
+    "50 мг 1 раз в день",
+    "25 мг 2 раза в день",
+    "3,125 мг 2 раза в день",
+    "100 мг 2 раза в день"
+   ],
+   "explanation": "Начинают с 3,125 мг 2 раза в день и титруют. По клиническим рекомендациям: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "hf-enalapril-start",
+  "subject": "cardiology",
+  "topic": "heart-failure",
+  "difficulty": 2,
+  "skill": "Start an ACE inhibitor",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_HSN.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "Эналаприл** 2,5 мг 1-2 раза в день! 10-20 мг 2 раза в день"
+   }
+  ],
+  "en": {
+   "stem": "Which starting dose of enalapril is used in heart failure?",
+   "options": [
+    "80 mg twice daily",
+    "2.5 mg once or twice daily",
+    "40 mg once daily",
+    "20 mg four times daily"
+   ],
+   "explanation": "Enalapril starts at 2.5 mg and is titrated to 10-20 mg twice daily. Based on medical recommendations: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Какая стартовая доза эналаприла при ХСН?",
+   "options": [
+    "80 мг 2 раза в день",
+    "2,5 мг 1–2 раза в день",
+    "40 мг 1 раз в день",
+    "20 мг 4 раза в день"
+   ],
+   "explanation": "Старт 2,5 мг, титрование до 10–20 мг 2 раза в день. По клиническим рекомендациям: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "hf-ivabradine-start",
+  "subject": "cardiology",
+  "topic": "heart-failure",
+  "difficulty": 3,
+  "skill": "Dose ivabradine",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_HSN.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "Рекомендуемая начальная доза ивабрадина** составляет 5 мг 2 раза в день, с последующим увеличением через 2 недели до 7,5 мг 2 раза в день."
+   }
+  ],
+  "en": {
+   "stem": "How is ivabradine started in eligible heart failure patients?",
+   "options": [
+    "5 mg twice daily, increased to 7.5 mg after 2 weeks",
+    "1 mg weekly",
+    "25 mg once daily",
+    "7.5 mg four times daily from day one"
+   ],
+   "explanation": "Start 5 mg twice daily and increase after two weeks. Based on medical recommendations: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Как начинают ивабрадин у подходящих пациентов с ХСН?",
+   "options": [
+    "5 мг 2 раза в день, через 2 недели 7,5 мг",
+    "1 мг раз в неделю",
+    "25 мг 1 раз в день",
+    "7,5 мг 4 раза в день с первого дня"
+   ],
+   "explanation": "Начинают с 5 мг 2 раза в день, повышают через 2 недели. По клиническим рекомендациям: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "af-flutter-rate",
+  "subject": "cardiology",
+  "topic": "arrhythmias",
+  "difficulty": 2,
+  "skill": "Distinguish flutter",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr382_2_fp2025.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "Recommendation",
+    "evidence": "возбуждением предсердий с частотой 250–350 в минуту"
+   }
+  ],
+  "en": {
+   "stem": "Which atrial rate is typical of atrial flutter?",
+   "options": [
+    "100-120 per minute",
+    "600-800 per minute",
+    "40-60 per minute",
+    "250-350 per minute"
+   ],
+   "explanation": "Flutter is an organised atrial rhythm at 250-350 per minute; fibrillation is faster and chaotic. Based on medical recommendations: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  },
+  "ru": {
+   "stem": "Какая частота возбуждения предсердий характерна для трепетания?",
+   "options": [
+    "100–120 в минуту",
+    "600–800 в минуту",
+    "40–60 в минуту",
+    "250–350 в минуту"
+   ],
+   "explanation": "Трепетание это организованный ритм 250–350 в минуту; фибрилляция хаотична. По клиническим рекомендациям: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  }
+ },
+ {
+  "concept": "af-dabigatran-elderly",
+  "subject": "cardiology",
+  "topic": "arrhythmias",
+  "difficulty": 3,
+  "skill": "Reduce a dose with age",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr382_2_fp2025.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "Recommendation",
+    "evidence": "дабигатрана этексилат**: 110 мг 2 раза в сутки у пациентов старше 80 лет"
+   }
+  ],
+  "en": {
+   "stem": "An 83-year-old with atrial fibrillation is prescribed dabigatran. Which dose is recommended?",
+   "options": [
+    "300 mg once daily",
+    "75 mg once daily",
+    "110 mg twice daily",
+    "150 mg twice daily"
+   ],
+   "explanation": "Above age 80 the dose is 110 mg twice daily. Based on medical recommendations: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  },
+  "ru": {
+   "stem": "Пациенту 83 лет с ФП назначают дабигатран. Какая доза рекомендована?",
+   "options": [
+    "300 мг 1 раз в сутки",
+    "75 мг 1 раз в сутки",
+    "110 мг 2 раза в сутки",
+    "150 мг 2 раза в сутки"
+   ],
+   "explanation": "Старше 80 лет доза 110 мг 2 раза в сутки. По клиническим рекомендациям: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  }
+ },
+ {
+  "concept": "cap-amoxiclav-dose",
+  "subject": "respiratory-medicine",
+  "topic": "pneumonia",
+  "difficulty": 2,
+  "skill": "Dose amoxicillin-clavulanate",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/654-vnebolnichnaya-pnevmoniya-u-vzroslyh",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "0,5 г внутрь каждые 8 ч или 0,875 г внутрь каждые 12 ч"
+   }
+  ],
+  "en": {
+   "stem": "Which oral amoxicillin-clavulanate amoxicillin dose is listed for adults with pneumonia?",
+   "options": [
+    "5 g once daily",
+    "0.875 g every 12 hours or 0.5 g every 8 hours",
+    "2 g every 2 hours",
+    "0.1 g every 24 hours"
+   ],
+   "explanation": "Both regimens are listed. Based on medical recommendations: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  },
+  "ru": {
+   "stem": "Какая пероральная доза амоксициллина в составе амоксициллина+клавуланата указана при пневмонии?",
+   "options": [
+    "5 г 1 раз в сутки",
+    "0,875 г каждые 12 ч или 0,5 г каждые 8 ч",
+    "2 г каждые 2 часа",
+    "0,1 г каждые 24 ч"
+   ],
+   "explanation": "Оба режима указаны. По клиническим рекомендациям: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  }
+ },
+ {
+  "concept": "cap-oxygen-general",
+  "subject": "respiratory-medicine",
+  "topic": "pneumonia",
+  "difficulty": 1,
+  "skill": "Target oxygen saturation",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/654-vnebolnichnaya-pnevmoniya-u-vzroslyh",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "поддерживать целевые значения SрO2 92-96%"
+   }
+  ],
+  "en": {
+   "stem": "A patient with pneumonia and no chronic lung disease needs oxygen. What saturation is targeted?",
+   "options": [
+    "92-96%",
+    "80-84%",
+    "70-75%",
+    "Exactly 100%"
+   ],
+   "explanation": "The general target is 92-96%. Based on medical recommendations: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  },
+  "ru": {
+   "stem": "Пациенту с пневмонией без хронических болезней легких нужен кислород. Какая целевая сатурация?",
+   "options": [
+    "92–96%",
+    "80–84%",
+    "70–75%",
+    "Ровно 100%"
+   ],
+   "explanation": "Общая цель 92–96%. По клиническим рекомендациям: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  }
+ },
+ {
+  "concept": "cap-review-time",
+  "subject": "respiratory-medicine",
+  "topic": "pneumonia",
+  "difficulty": 1,
+  "skill": "Review treatment",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/654-vnebolnichnaya-pnevmoniya-u-vzroslyh",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "через 48-72 ч после начала лечения рекомендуется оценка эффективности и безопасности"
+   }
+  ],
+  "en": {
+   "stem": "When should the effect of initial antibiotic therapy for pneumonia be assessed?",
+   "options": [
+    "Only at discharge",
+    "After 2 hours",
+    "After 2 weeks",
+    "After 48-72 hours"
+   ],
+   "explanation": "Response is assessed at 48-72 hours. Based on medical recommendations: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  },
+  "ru": {
+   "stem": "Когда оценивают эффект стартовой антибиотикотерапии пневмонии?",
+   "options": [
+    "Только при выписке",
+    "Через 2 часа",
+    "Через 2 недели",
+    "Через 48–72 часа"
+   ],
+   "explanation": "Оценка через 48–72 часа. По клиническим рекомендациям: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  }
+ },
+ {
+  "concept": "asthma-airflow-reversibility-definition",
+  "subject": "respiratory-medicine",
+  "topic": "asthma-and-copd",
+  "difficulty": 1,
+  "skill": "Define asthma",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Бронхиальная астма. Клинические рекомендации 2024 (копия на сайте-зеркале)",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/359-bronhialnaya-astma",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "является гетерогенным заболеванием, характеризующимся хроническим воспалением дыхательных путей"
+   }
+  ],
+  "en": {
+   "stem": "What is the basic pathological feature of asthma?",
+   "options": [
+    "Pulmonary arterial thrombosis",
+    "Pleural fibrosis",
+    "Chronic airway inflammation",
+    "Irreversible alveolar destruction"
+   ],
+   "explanation": "Asthma is a heterogeneous disease with chronic airway inflammation. Based on medical recommendations: Минздрав России: Бронхиальная астма. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  },
+  "ru": {
+   "stem": "Что является основой патологии при бронхиальной астме?",
+   "options": [
+    "Тромбоз легочной артерии",
+    "Фиброз плевры",
+    "Хроническое воспаление дыхательных путей",
+    "Необратимое разрушение альвеол"
+   ],
+   "explanation": "Астма гетерогенное заболевание с хроническим воспалением дыхательных путей. По клиническим рекомендациям: Минздрав России: Бронхиальная астма. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  }
+ },
+ {
+  "concept": "copd-smoking",
+  "subject": "respiratory-medicine",
+  "topic": "asthma-and-copd",
+  "difficulty": 1,
+  "skill": "Name the main cause",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024 (копия на сайте-зеркале)",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/603-hronicheskaya-obstruktivnaya-bolezn-legkih",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "Курение остается основной причиной ХОБЛ"
+   }
+  ],
+  "en": {
+   "stem": "What remains the main cause of COPD?",
+   "options": [
+    "Long-standing allergy to house dust mite",
+    "Tobacco smoking",
+    "Viral myocarditis",
+    "Gastro-oesophageal reflux"
+   ],
+   "explanation": "Smoking is the leading cause. Based on medical recommendations: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  },
+  "ru": {
+   "stem": "Что остается основной причиной ХОБЛ?",
+   "options": [
+    "Аллергия на клеща домашней пыли",
+    "Курение",
+    "Вирусный миокардит",
+    "Гастроэзофагеальный рефлюкс"
+   ],
+   "explanation": "Курение основная причина. По клиническим рекомендациям: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  }
+ },
+ {
+  "concept": "ana-position",
+  "subject": "emergency-medicine",
+  "topic": "anaphylaxis",
+  "difficulty": 1,
+  "skill": "Give the injection correctly",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)",
+    "url": "https://buzoogsp2.gosuslugi.ru/netcat_files/8/9/4.pdf",
+    "region": "RU",
+    "version": "Минздрав России 263_2 (2025)",
+    "section": "Recommendation",
+    "evidence": "переднебоковую поверхность верхней трети бедра"
+   }
+  ],
+  "en": {
+   "stem": "Where is intramuscular adrenaline injected in anaphylaxis?",
+   "options": [
+    "Anterolateral thigh",
+    "Abdominal wall fat",
+    "Buttock",
+    "Forearm skin"
+   ],
+   "explanation": "The anterolateral upper thigh gives fast absorption. Based on medical recommendations: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  },
+  "ru": {
+   "stem": "Куда вводят эпинефрин внутримышечно при анафилаксии?",
+   "options": [
+    "Переднебоковая поверхность бедра",
+    "Подкожная клетчатка живота",
+    "Ягодица",
+    "Кожа предплечья"
+   ],
+   "explanation": "Переднебоковая поверхность верхней трети бедра обеспечивает быстрое всасывание. По клиническим рекомендациям: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  }
+ },
+ {
+  "concept": "ana-steroid-second-line",
+  "subject": "emergency-medicine",
+  "topic": "anaphylaxis",
+  "difficulty": 2,
+  "skill": "Use adjuncts after adrenaline",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)",
+    "url": "https://buzoogsp2.gosuslugi.ru/netcat_files/8/9/4.pdf",
+    "region": "RU",
+    "version": "Минздрав России 263_2 (2025)",
+    "section": "Recommendation",
+    "evidence": "внутривенно #метилпреднизолон** 50-100 мг или #гидрокортизон** 200 мг"
+   }
+  ],
+  "en": {
+   "stem": "Which statement about corticosteroids in anaphylaxis is correct?",
+   "options": [
+    "They are held back until a week after the reaction",
+    "They are the first injection",
+    "They replace adrenaline",
+    "They are adjuncts given after adrenaline"
+   ],
+   "explanation": "Adrenaline comes first; steroids such as methylprednisolone are additional. Based on medical recommendations: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  },
+  "ru": {
+   "stem": "Какое утверждение о глюкокортикоидах при анафилаксии верно?",
+   "options": [
+    "Их вводят только через неделю",
+    "Это первая инъекция",
+    "Они заменяют эпинефрин",
+    "Это дополнение после эпинефрина"
+   ],
+   "explanation": "Сначала эпинефрин; метилпреднизолон дополнительно. По клиническим рекомендациям: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  }
+ },
+ {
+  "concept": "dm-symptom-thirst",
+  "subject": "endocrinology",
+  "topic": "diabetes-mellitus",
+  "difficulty": 1,
+  "skill": "Recognise hyperglycaemia",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82-2-%D1%82%D0%B8%D0%BF%D0%B0-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2022/17220",
+    "region": "RU",
+    "version": "Минздрав России 290 (2022)",
+    "section": "Recommendation",
+    "evidence": "жажда (до 3–5 л/сут)"
+   }
+  ],
+  "en": {
+   "stem": "Which symptom is typical of marked hyperglycaemia?",
+   "options": [
+    "Night sweats with cough",
+    "Unilateral leg swelling",
+    "Thirst with drinking 3-5 litres a day",
+    "Weight gain with cold intolerance"
+   ],
+   "explanation": "Osmotic diuresis causes thirst and polyuria. Based on medical recommendations: Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какой симптом типичен для выраженной гипергликемии?",
+   "options": [
+    "Ночные поты и кашель",
+    "Отек одной ноги",
+    "Жажда, потребление 3–5 л в сутки",
+    "Прибавка веса и зябкость"
+   ],
+   "explanation": "Осмотический диурез вызывает жажду и полиурию. По клиническим рекомендациям: Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "dm-hba1c-target",
+  "subject": "endocrinology",
+  "topic": "diabetes-mellitus",
+  "difficulty": 2,
+  "skill": "Set an individual target",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82-2-%D1%82%D0%B8%D0%BF%D0%B0-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2022/17220",
+    "region": "RU",
+    "version": "Минздрав России 290 (2022)",
+    "section": "Recommendation",
+    "evidence": "адекватным является целевой уровень HbA1c менее 7,0%"
+   }
+  ],
+  "en": {
+   "stem": "For many adults with type 2 diabetes, what HbA1c target is considered adequate?",
+   "options": [
+    "Below 12.0%",
+    "Below 7.0%",
+    "Below 10.0%",
+    "Below 4.0%"
+   ],
+   "explanation": "Below 7.0% is adequate for many, individualised by risk. Based on medical recommendations: Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какой целевой HbA1c считается адекватным для многих взрослых с СД 2 типа?",
+   "options": [
+    "Менее 12,0%",
+    "Менее 7,0%",
+    "Менее 10,0%",
+    "Менее 4,0%"
+   ],
+   "explanation": "Менее 7,0% для многих, с индивидуализацией. По клиническим рекомендациям: Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "dka-potassium-hold",
+  "subject": "endocrinology",
+  "topic": "diabetic-ketoacidosis",
+  "difficulty": 3,
+  "skill": "Replace potassium safely",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)",
+    "url": "https://endoinfo.ru/upload/iblock/f46/vim4elq45pp3r07l8ooep550qiknatul/ALG_CD_20250503_250513_073615.pdf",
+    "region": "RU",
+    "version": "12-й выпуск (2025)",
+    "section": "Recommendation",
+    "evidence": "3 – 3,9 2 г в час 4 – 4,9 1,5 г в час 5 – 5,5 1 г в час > 5,5 Препараты калия не вводить"
+   }
+  ],
+  "en": {
+   "stem": "In ketoacidosis, at which serum potassium are potassium infusions withheld?",
+   "options": [
+    "Above 5.5 mmol/L",
+    "Above 3.0 mmol/L",
+    "Above 4.0 mmol/L",
+    "Below 3.0 mmol/L"
+   ],
+   "explanation": "Above 5.5 mmol/L potassium is not given; levels are rechecked. Based on medical recommendations: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  },
+  "ru": {
+   "stem": "При кетоацидозе при каком калии сыворотки препараты калия не вводят?",
+   "options": [
+    "Выше 5,5 ммоль/л",
+    "Выше 3,0 ммоль/л",
+    "Выше 4,0 ммоль/л",
+    "Ниже 3,0 ммоль/л"
+   ],
+   "explanation": "При калии выше 5,5 ммоль/л калий не вводят и контролируют. По клиническим рекомендациям: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  }
+ },
+ {
+  "concept": "dka-mechanism-insulin",
+  "subject": "endocrinology",
+  "topic": "diabetic-ketoacidosis",
+  "difficulty": 1,
+  "skill": "Explain ketoacidosis",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)",
+    "url": "https://endoinfo.ru/upload/iblock/f46/vim4elq45pp3r07l8ooep550qiknatul/ALG_CD_20250503_250513_073615.pdf",
+    "region": "RU",
+    "version": "12-й выпуск (2025)",
+    "section": "Recommendation",
+    "evidence": "абсолютная или выраженная относительная инсулиновая недостаточность"
+   }
+  ],
+  "en": {
+   "stem": "What is the essential defect that leads to diabetic ketoacidosis?",
+   "options": [
+    "A primary loss of bicarbonate through the kidneys",
+    "Excess insulin secretion",
+    "Lack of glucagon",
+    "Absolute or marked relative insulin deficiency"
+   ],
+   "explanation": "Without insulin, lipolysis and ketogenesis run unchecked. Based on medical recommendations: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  },
+  "ru": {
+   "stem": "Какой основной дефект приводит к диабетическому кетоацидозу?",
+   "options": [
+    "Первичная потеря бикарбоната почками",
+    "Избыточная секреция инсулина",
+    "Недостаток глюкагона",
+    "Абсолютная или выраженная относительная инсулиновая недостаточность"
+   ],
+   "explanation": "Без инсулина растут липолиз и кетогенез. По клиническим рекомендациям: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  }
+ },
+ {
+  "concept": "sepsis-lactate-shock",
+  "subject": "emergency-medicine",
+  "topic": "sepsis",
+  "difficulty": 2,
+  "skill": "Use lactate",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)",
+    "url": "https://sepsisforum.ru/upload/documents/CR%20Sepsis%2003062024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "уровня лактата в артериальной крови более 2 ммоль/л"
+   }
+  ],
+  "en": {
+   "stem": "Besides needing vasopressors, which lactate value is part of the septic shock criteria?",
+   "options": [
+    "Exactly 0.5 mmol/L",
+    "Above 20 mmol/L only",
+    "Above 2 mmol/L",
+    "Below 1 mmol/L"
+   ],
+   "explanation": "Lactate over 2 mmol/L despite fluids marks shock. Based on medical recommendations: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  },
+  "ru": {
+   "stem": "Помимо потребности в вазопрессорах какой лактат входит в критерии септического шока?",
+   "options": [
+    "Ровно 0,5 ммоль/л",
+    "Только более 20 ммоль/л",
+    "Более 2 ммоль/л",
+    "Менее 1 ммоль/л"
+   ],
+   "explanation": "Лактат более 2 ммоль/л входит в критерии шока. По клиническим рекомендациям: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  }
+ },
+ {
+  "concept": "sepsis-fluid-volume",
+  "subject": "emergency-medicine",
+  "topic": "sepsis",
+  "difficulty": 2,
+  "skill": "Limit initial fluid",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)",
+    "url": "https://sepsisforum.ru/upload/documents/CR%20Sepsis%2003062024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "в течение первых 3 часов после начала лечения рекомендуется вводить внутривенно не более 30 мл/кг раствора"
+   }
+  ],
+  "en": {
+   "stem": "How much intravenous fluid does the recommendation advise at most in the first 3 hours of sepsis care?",
+   "options": [
+    "3 mL/kg",
+    "30 mL/kg",
+    "No fluid at all",
+    "300 mL/kg"
+   ],
+   "explanation": "Not more than 30 mL/kg in the first 3 hours, with reassessment. Based on medical recommendations: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  },
+  "ru": {
+   "stem": "Какой объем инфузии рекомендация советует не превышать в первые 3 часа лечения сепсиса?",
+   "options": [
+    "3 мл/кг",
+    "30 мл/кг",
+    "Жидкость не вводить",
+    "300 мл/кг"
+   ],
+   "explanation": "Не более 30 мл/кг в первые 3 часа с повторной оценкой. По клиническим рекомендациям: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  }
+ },
+ {
+  "concept": "als-hypovolaemia-fluids",
+  "subject": "emergency-medicine",
+  "topic": "resuscitation",
+  "difficulty": 2,
+  "skill": "Give fluid selectively",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Resuscitation Council UK: Adult advanced life support Guidelines 2025",
+    "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+    "region": "UK",
+    "version": "RCUK 2025",
+    "section": "Recommendation",
+    "evidence": "Give fluids during CPR only if cardiac arrest is caused by hypovolaemia."
+   }
+  ],
+  "en": {
+   "stem": "When are intravenous fluids indicated during CPR?",
+   "options": [
+    "When arrest is caused by hypovolaemia",
+    "Only after spontaneous circulation has been regained and then lost twice",
+    "Never, under any circumstances",
+    "In every cardiac arrest at high volume"
+   ],
+   "explanation": "Routine fluid is not given; hypovolaemia is the indication. Based on medical recommendations: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  },
+  "ru": {
+   "stem": "Когда показана инфузия во время СЛР?",
+   "options": [
+    "Когда остановка вызвана гиповолемией",
+    "Только после двух потерь кровообращения",
+    "Никогда и ни при каких условиях",
+    "При любой остановке в большом объеме"
+   ],
+   "explanation": "Рутинно жидкость не вводят; показание гиповолемия. По клиническим рекомендациям: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  }
+ },
+ {
+  "concept": "als-capnography-use",
+  "subject": "emergency-medicine",
+  "topic": "resuscitation",
+  "difficulty": 1,
+  "skill": "Confirm tube position",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Resuscitation Council UK: Adult advanced life support Guidelines 2025",
+    "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+    "region": "UK",
+    "version": "RCUK 2025",
+    "section": "Recommendation",
+    "evidence": "Use waveform capnography to confirm correct tracheal tube placement during CPR."
+   }
+  ],
+  "en": {
+   "stem": "Which method is recommended to confirm tracheal tube placement during CPR?",
+   "options": [
+    "Pulse oximetry alone",
+    "A chest X-ray taken before any ventilation is given",
+    "Looking at skin colour",
+    "Waveform capnography"
+   ],
+   "explanation": "Waveform capnography confirms and monitors tube position. Based on medical recommendations: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  },
+  "ru": {
+   "stem": "Какой метод рекомендуют для подтверждения положения интубационной трубки при СЛР?",
+   "options": [
+    "Только пульсоксиметрия",
+    "Рентгенография до начала вентиляции",
+    "Оценка цвета кожи",
+    "Волновая капнография"
+   ],
+   "explanation": "Капнография подтверждает и контролирует положение трубки. По клиническим рекомендациям: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  }
+ },
+ {
+  "concept": "als-adrenaline-shockable-timing",
+  "subject": "emergency-medicine",
+  "topic": "resuscitation",
+  "difficulty": 2,
+  "skill": "Time the first adrenaline",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Resuscitation Council UK: Adult advanced life support Guidelines 2025",
+    "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+    "region": "UK",
+    "version": "RCUK 2025",
+    "section": "Recommendation",
+    "evidence": "Give adrenaline 1 mg after the third shock for adult patients in cardiac arrest with a shockable rhythm."
+   }
+  ],
+  "en": {
+   "stem": "In shockable cardiac arrest, when is the first adrenaline given?",
+   "options": [
+    "Before the first shock",
+    "Only after return of circulation",
+    "After the third shock",
+    "After the tenth shock"
+   ],
+   "explanation": "Adrenaline 1 mg follows the third shock in VF or pulseless VT. Based on medical recommendations: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  },
+  "ru": {
+   "stem": "При дефибриллируемом ритме когда вводят первый адреналин?",
+   "options": [
+    "До первого разряда",
+    "Только после восстановления кровообращения",
+    "После третьего разряда",
+    "После десятого разряда"
+   ],
+   "explanation": "Адреналин 1 мг после третьего разряда при ФЖ/ЖТ без пульса. По клиническим рекомендациям: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  }
+ },
+ {
+  "concept": "aki-ultrasound-not-routine",
+  "subject": "nephrology-electrolytes",
+  "topic": "acute-kidney-injury",
+  "difficulty": 2,
+  "skill": "Image selectively",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "NICE NG148: Acute kidney injury: prevention, detection and management (updated 2024)",
+    "url": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
+    "region": "UK",
+    "version": "NICE NG148 (2024)",
+    "section": "Recommendation",
+    "evidence": "Do not routinely offer ultrasound of the urinary tract when the cause of the acute kidney injury has been identified."
+   }
+  ],
+  "en": {
+   "stem": "The cause of acute kidney injury is clearly gastroenteritis with dehydration. What about renal tract ultrasound?",
+   "options": [
+    "It replaces daily monitoring of serum creatinine",
+    "It is not routinely needed",
+    "It is required daily",
+    "It must be done within one hour"
+   ],
+   "explanation": "Ultrasound is not routine when the cause is identified. Based on medical recommendations: NICE NG148: Acute kidney injury: prevention, detection and management (updated 2024)."
+  },
+  "ru": {
+   "stem": "Причина острого повреждения почек очевидна: гастроэнтерит с обезвоживанием. Нужно ли УЗИ мочевых путей?",
+   "options": [
+    "Заменяет контроль креатинина",
+    "Рутинно не требуется",
+    "Нужно ежедневно",
+    "Обязательно в течение часа"
+   ],
+   "explanation": "При установленной причине УЗИ рутинно не нужно. По клиническим рекомендациям: NICE NG148: Acute kidney injury: prevention, detection and management (updated 2024)."
+  }
+ },
+ {
+  "concept": "aki-dialysis-stage",
+  "subject": "nephrology-electrolytes",
+  "topic": "acute-kidney-injury",
+  "difficulty": 2,
+  "skill": "Refer for dialysis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав Республики Беларусь: клинический протокол по острому почечному повреждению у взрослых (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B5-%D0%BF%D0%BE%D1%87%D0%B5%D1%87%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D0%B2%D1%80%D0%B5%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2021/17358",
+    "region": "International",
+    "version": "Минздрав РБ (2020-2021)",
+    "section": "Recommendation",
+    "evidence": "Показанием для начала диализотерапии пациенту с ОПП является установление основных показателей третьей стадии ОПП"
+   }
+  ],
+  "en": {
+   "stem": "According to the Belarus protocol, which finding indicates starting dialysis in acute kidney injury?",
+   "options": [
+    "Criteria of the third stage",
+    "Stage 1 with good urine output",
+    "Any rise in urea",
+    "Proteinuria alone"
+   ],
+   "explanation": "Stage 3 criteria are the indication. Based on medical recommendations: Минздрав Республики Беларусь: клинический протокол по острому почечному повреждению у взрослых (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "По белорусскому протоколу что является показанием к началу диализа при ОПП?",
+   "options": [
+    "Признаки третьей стадии",
+    "Первая стадия при хорошем диурезе",
+    "Любой рост мочевины",
+    "Только протеинурия"
+   ],
+   "explanation": "Показание: критерии третьей стадии. По клиническим рекомендациям: Минздрав Республики Беларусь: клинический протокол по острому почечному повреждению у взрослых (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "as-tavi-selection",
+  "subject": "cardiology",
+  "topic": "valvular-heart-disease",
+  "difficulty": 3,
+  "skill": "Choose surgery or catheter",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Аортальный стеноз. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B0%D0%BE%D1%80%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D1%81%D1%82%D0%B5%D0%BD%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2025/19085",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "Recommendation",
+    "evidence": "менее 75 лет или STS-PROM/EuroSCORE II менее 4%"
+   }
+  ],
+  "en": {
+   "stem": "For which patient is surgical aortic valve replacement generally favoured over transcatheter implantation?",
+   "options": [
+    "A patient who is too unwell for any anaesthetic",
+    "A patient with very high surgical risk",
+    "An 88-year-old who is frail",
+    "A 62-year-old with low surgical risk"
+   ],
+   "explanation": "Younger low-risk patients (under 75 or low risk score) are offered surgery. Based on medical recommendations: Минздрав России: Аортальный стеноз. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какому пациенту обычно предпочтительнее хирургическое протезирование, а не транскатетерное?",
+   "options": [
+    "Не переносит наркоз",
+    "Очень высокий хирургический риск",
+    "88 лет, выраженная астения",
+    "62 года, низкий хирургический риск"
+   ],
+   "explanation": "Более молодым с низким риском предлагают операцию. По клиническим рекомендациям: Минздрав России: Аортальный стеноз. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "as-balloon",
+  "subject": "cardiology",
+  "topic": "valvular-heart-disease",
+  "difficulty": 2,
+  "skill": "Use valvuloplasty correctly",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Аортальный стеноз. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B0%D0%BE%D1%80%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D1%81%D1%82%D0%B5%D0%BD%D0%BE%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2025/19085",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "Recommendation",
+    "evidence": "Рекомендуется рассмотреть возможность КБАВ как паллиативной операции"
+   }
+  ],
+  "en": {
+   "stem": "What is the role of balloon aortic valvuloplasty in adults?",
+   "options": [
+    "First choice for mild stenosis",
+    "A definitive lifelong cure for young adults",
+    "Palliation when replacement cannot be done",
+    "Prevention of calcification"
+   ],
+   "explanation": "It is palliative or a bridge. Based on medical recommendations: Минздрав России: Аортальный стеноз. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какова роль баллонной аортальной вальвулопластики у взрослых?",
+   "options": [
+    "Первый выбор при легком стенозе",
+    "Окончательное излечение у молодых",
+    "Паллиатив, когда протезирование невозможно",
+    "Профилактика кальциноза"
+   ],
+   "explanation": "Это паллиативная мера или мост. По клиническим рекомендациям: Минздрав России: Аортальный стеноз. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "stroke-bp-no-reperfusion",
+  "subject": "neurology",
+  "topic": "stroke",
+  "difficulty": 3,
+  "skill": "Leave pressure when not reperfusing",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B8%D1%88%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B8%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82-%D0%B8-%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-%D0%B8%D1%88%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%B0%D1%82%D0%B0%D0%BA%D0%B0-%D0%BA%D1%80-%D1%80%D1%84-2024/18327",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "Пациентам со значительным повышением АД (> 220/120 мм рт. ст.), не имеющим показаний для реперфузионной терапии, рекомендуется снижение АД на 15 % в течение первых 24 ч"
+   }
+  ],
+  "en": {
+   "stem": "A patient with ischaemic stroke is not eligible for reperfusion. Above which pressure is lowering clearly considered?",
+   "options": [
+    "140/90 mmHg",
+    "220/120 mmHg",
+    "150/85 mmHg",
+    "130/80 mmHg"
+   ],
+   "explanation": "Permissive hypertension applies; very high pressure above 220/120 is treated. Based on medical recommendations: Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Пациенту с ишемическим инсультом реперфузия не показана. Выше какого АД рассматривают его снижение?",
+   "options": [
+    "140/90 мм рт. ст.",
+    "220/120 мм рт. ст.",
+    "150/85 мм рт. ст.",
+    "130/80 мм рт. ст."
+   ],
+   "explanation": "Допускается гипертензия; лечат АД выше 220/120. По клиническим рекомендациям: Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "stroke-statin",
+  "subject": "neurology",
+  "topic": "stroke",
+  "difficulty": 1,
+  "skill": "Start a statin",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B8%D1%88%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B8%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82-%D0%B8-%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-%D0%B8%D1%88%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%B0%D1%82%D0%B0%D0%BA%D0%B0-%D0%BA%D1%80-%D1%80%D1%84-2024/18327",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "аторвастатина** (C10AA05) в дозах 40–80 мг/сут"
+   }
+  ],
+  "en": {
+   "stem": "Which statin dose fits secondary prevention after atherothrombotic ischaemic stroke?",
+   "options": [
+    "Atorvastatin 40-80 mg daily",
+    "No statin after stroke",
+    "Cholestyramine only",
+    "Atorvastatin 1 mg monthly"
+   ],
+   "explanation": "High-intensity statin therapy is used. Based on medical recommendations: Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какая доза статина подходит для вторичной профилактики после атеротромботического инсульта?",
+   "options": [
+    "Аторвастатин 40–80 мг в сутки",
+    "Статины после инсульта не нужны",
+    "Только холестирамин",
+    "Аторвастатин 1 мг в месяц"
+   ],
+   "explanation": "Применяют высокоинтенсивную терапию статинами. По клиническим рекомендациям: Минздрав России: Ишемический инсульт и транзиторная ишемическая атака. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "app-low-dose-ct",
+  "subject": "general-surgery",
+  "topic": "appendicitis",
+  "difficulty": 2,
+  "skill": "Choose imaging",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Острый аппендицит у взрослых. Клинические рекомендации 2023 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%B0%D0%BF%D0%BF%D0%B5%D0%BD%D0%B4%D0%B8%D1%86%D0%B8%D1%82-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2023/17774",
+    "region": "RU",
+    "version": "Минздрав России (2023)",
+    "section": "Recommendation",
+    "evidence": "при отрицательных данных УЗИ ОБП рекомендуется использование низкодозовой компьютерной томографии"
+   }
+  ],
+  "en": {
+   "stem": "Ultrasound is negative but suspicion of appendicitis persists in an adult. Which imaging is advised?",
+   "options": [
+    "Plain skull X-ray",
+    "Repeat full blood count only",
+    "Barium meal",
+    "Low-dose CT"
+   ],
+   "explanation": "Low-dose CT improves accuracy with less radiation. Based on medical recommendations: Минздрав России: Острый аппендицит у взрослых. Клинические рекомендации 2023 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "УЗИ отрицательно, но подозрение на аппендицит у взрослого сохраняется. Что рекомендуется?",
+   "options": [
+    "Рентген черепа",
+    "Только повторный анализ крови",
+    "Рентгеноскопия желудка с барием",
+    "Низкодозовая КТ"
+   ],
+   "explanation": "Низкодозовая КТ повышает точность при меньшей лучевой нагрузке. По клиническим рекомендациям: Минздрав России: Острый аппендицит у взрослых. Клинические рекомендации 2023 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "pancreatitis-mild-necrosis",
+  "subject": "gastroenterology",
+  "topic": "pancreatitis",
+  "difficulty": 1,
+  "skill": "Grade mild disease",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Острый панкреатит. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%BF%D0%B0%D0%BD%D0%BA%D1%80%D0%B5%D0%B0%D1%82%D0%B8%D1%82-%D0%BA%D1%80-%D1%80%D1%84-2024/18529",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "Острый панкреатит лёгкой степени. Панкреонекроз при данной форме острого панкреатита не образуется"
+   }
+  ],
+  "en": {
+   "stem": "Which statement describes mild acute pancreatitis?",
+   "options": [
+    "A pancreatic abscess is required",
+    "Organ failure lasts over 48 hours",
+    "No pancreatic necrosis develops",
+    "Infected necrosis is present"
+   ],
+   "explanation": "Mild disease is oedematous without necrosis or organ failure. Based on medical recommendations: Минздрав России: Острый панкреатит. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Что характеризует острый панкреатит легкой степени?",
+   "options": [
+    "Обязателен абсцесс",
+    "Органная недостаточность более 48 часов",
+    "Панкреонекроз не образуется",
+    "Есть инфицированный некроз"
+   ],
+   "explanation": "Легкая степень: отек без некроза и органной недостаточности. По клиническим рекомендациям: Минздрав России: Острый панкреатит. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "mening-localised-form",
+  "subject": "infectious-diseases",
+  "topic": "meningitis",
+  "difficulty": 1,
+  "skill": "Classify meningococcal disease",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BC%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D0%BE%D0%BA%D0%BE%D0%BA%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-%D0%BA%D1%80-%D1%80%D1%84-2025/19141",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "Recommendation",
+    "evidence": "По принятой в РФ классификации по В.И. Покровскому различают локализованную (МНФ) и генерализованные формы болезни"
+   }
+  ],
+  "en": {
+   "stem": "Which is a localised form of meningococcal infection?",
+   "options": [
+    "Combined meningitis and septicaemia",
+    "Nasopharyngitis",
+    "Meningococcaemia",
+    "Meningitis"
+   ],
+   "explanation": "Carriage and nasopharyngitis are localised; the others are generalised. Based on medical recommendations: Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какая форма менингококковой инфекции является локализованной?",
+   "options": [
+    "Сочетание менингита и менингококкемии",
+    "Назофарингит",
+    "Менингококкемия",
+    "Менингит"
+   ],
+   "explanation": "Носительство и назофарингит локализованные; остальные генерализованные. По клиническим рекомендациям: Минздрав России: Менингококковая инфекция. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "cirr-phases",
+  "subject": "gastroenterology",
+  "topic": "liver-disease",
+  "difficulty": 1,
+  "skill": "Stage cirrhosis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%86%D0%B8%D1%80%D1%80%D0%BE%D0%B7-%D0%B8-%D1%84%D0%B8%D0%B1%D1%80%D0%BE%D0%B7-%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8-%D0%BA%D0%BF-%D1%80%D1%84-2025/18919",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "Recommendation",
+    "evidence": "Естественное течение ЦП включает две фазы, компенсации и декомпенсации."
+   }
+  ],
+  "en": {
+   "stem": "Which event marks the move from compensated to decompensated cirrhosis?",
+   "options": [
+    "New ascites",
+    "Mild raised ALT",
+    "Positive hepatitis B surface antibody",
+    "A normal ultrasound"
+   ],
+   "explanation": "Ascites, bleeding, encephalopathy or jaundice mean decompensation. Based on medical recommendations: Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какое событие означает переход от компенсированного цирроза к декомпенсированному?",
+   "options": [
+    "Появление асцита",
+    "Небольшое повышение АЛТ",
+    "Антитела к HBs-антигену",
+    "Нормальное УЗИ"
+   ],
+   "explanation": "Асцит, кровотечение, энцефалопатия или желтуха означают декомпенсацию. По клиническим рекомендациям: Минздрав России: Цирроз и фиброз печени. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "adr-primary-cause-type",
+  "subject": "endocrinology",
+  "topic": "adrenal-disease",
+  "difficulty": 1,
+  "skill": "Classify adrenal insufficiency",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%BF%D0%B5%D1%80%D0%B2%D0%B8%D1%87%D0%BD%D0%B0%D1%8F-%D0%BD%D0%B0%D0%B4%D0%BF%D0%BE%D1%87%D0%B5%D1%87%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F-%D0%BD%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D0%BF-%D1%80%D1%84-2025/18620",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "Recommendation",
+    "evidence": "По причине различают наследственную и приобретенную 1-НН"
+   }
+  ],
+  "en": {
+   "stem": "Primary adrenal insufficiency results from disease of which structure?",
+   "options": [
+    "Adrenal medulla",
+    "Anterior pituitary",
+    "Hypothalamus",
+    "Adrenal cortex"
+   ],
+   "explanation": "Primary means the cortex itself fails. Based on medical recommendations: Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Первичная надпочечниковая недостаточность обусловлена поражением чего?",
+   "options": [
+    "Мозгового слоя надпочечников",
+    "Передней доли гипофиза",
+    "Гипоталамуса",
+    "Коры надпочечников"
+   ],
+   "explanation": "Первичная означает поражение самой коры. По клиническим рекомендациям: Минздрав России: Первичная надпочечниковая недостаточность у взрослых. Клинические рекомендации 2025 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "uc-course-acute",
+  "subject": "gastroenterology",
+  "topic": "inflammatory-bowel-disease",
+  "difficulty": 1,
+  "skill": "Classify the course",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Язвенный колит. Клинические рекомендации 2024 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%8F%D0%B7%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%BB%D0%B8%D1%82-%D0%BA%D0%BF-%D1%80%D1%84-2024/18016",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "Острое течение (менее 6 месяцев от дебюта заболевания)"
+   }
+  ],
+  "en": {
+   "stem": "Ulcerative colitis started four months ago. How is the course classified?",
+   "options": [
+    "Permanent remission",
+    "Chronic relapsing course",
+    "Acute course",
+    "Chronic continuous course"
+   ],
+   "explanation": "Acute course means less than 6 months from onset. Based on medical recommendations: Минздрав России: Язвенный колит. Клинические рекомендации 2024 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Язвенный колит начался четыре месяца назад. Как классифицируется течение?",
+   "options": [
+    "Стойкая ремиссия",
+    "Хроническое рецидивирующее",
+    "Острое течение",
+    "Хроническое непрерывное"
+   ],
+   "explanation": "Острое течение: менее 6 месяцев от дебюта. По клиническим рекомендациям: Минздрав России: Язвенный колит. Клинические рекомендации 2024 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "epi-status-definition",
+  "subject": "neurology",
+  "topic": "epilepsy",
+  "difficulty": 1,
+  "skill": "Define status epilepticus",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Эпилепсия и эпилептический статус у взрослых и детей. Клинические рекомендации 2022 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%8D%D0%BF%D0%B8%D0%BB%D0%B5%D0%BF%D1%81%D0%B8%D1%8F-%D0%B8-%D1%8D%D0%BF%D0%B8%D0%BB%D0%B5%D0%BF%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%B8-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D0%BA%D0%BF-%D1%80%D1%84-2022/17262",
+    "region": "RU",
+    "version": "Минздрав России (2022)",
+    "section": "Recommendation",
+    "evidence": "Эпилептический статус – состояние пролонгированного приступа или повторяющихся приступов, в интервалах между которыми состояние больного не возвращается к исходному"
+   }
+  ],
+  "en": {
+   "stem": "Which situation meets the definition of status epilepticus?",
+   "options": [
+    "Fainting with a few jerks",
+    "Repeated seizures without recovery between them",
+    "A single brief absence",
+    "Two seizures a year apart"
+   ],
+   "explanation": "A prolonged seizure or repeated seizures without return to baseline define status. Based on medical recommendations: Минздрав России: Эпилепсия и эпилептический статус у взрослых и детей. Клинические рекомендации 2022 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Какая ситуация соответствует определению эпилептического статуса?",
+   "options": [
+    "Обморок с несколькими подергиваниями",
+    "Повторные приступы без восстановления между ними",
+    "Один короткий абсанс",
+    "Два приступа с разницей в год"
+   ],
+   "explanation": "Пролонгированный приступ или серия без возвращения к исходному состоянию. По клиническим рекомендациям: Минздрав России: Эпилепсия и эпилептический статус у взрослых и детей. Клинические рекомендации 2022 (копия на MedElement)."
+  }
+ }
+]
