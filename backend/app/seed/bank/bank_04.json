@@ -1,0 +1,371 @@
+[
+ {
+  "concept": "u1-hf-neurohormonal",
+  "subject": "cardiology",
+  "topic": "heart-failure",
+  "difficulty": 3,
+  "skill": "Explain neurohormonal remodelling",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_HSN.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.1 Этиология и патогенез",
+    "evidence": "Эти нейрогуморальные факторы не только вызывают периферическую вазоконстрикцию, задержку натрия и жидкости"
+   }
+  ],
+  "en": {
+   "stem": "A 64-year-old man with a prior anterior myocardial infarction has progressive exertional dyspnoea. His ejection fraction is 30% and the left ventricle is dilated and spherical. Which process most directly drives further remodelling?",
+   "options": [
+    "Suppression of aldosterone secretion by the adrenal cortex",
+    "Increased parasympathetic tone to the ventricles",
+    "Reduced vasopressin release from the posterior pituitary",
+    "Sustained activation of the renin-angiotensin-aldosterone and sympathetic systems"
+   ],
+   "explanation": "Falling output activates the sympathetic system and renin-angiotensin-aldosterone, causing vasoconstriction, sodium retention and direct myocardial fibrosis and apoptosis. Based on medical recommendations: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У мужчины 64 лет после переднего инфаркта нарастает одышка при нагрузке. ФВ 30%, левый желудочек расширен и приобрел сферическую форму. Какой процесс прежде всего поддерживает дальнейшее ремоделирование?",
+   "options": [
+    "Подавление секреции альдостерона корой надпочечников",
+    "Повышение парасимпатического тонуса желудочков",
+    "Снижение выброса вазопрессина задней долей гипофиза",
+    "Стойкая активация РААС и симпатической нервной системы"
+   ],
+   "explanation": "Снижение выброса активирует симпатоадреналовую систему и РААС: вазоконстрикция, задержка натрия, фиброз и апоптоз миокарда. По клиническим рекомендациям: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "u1-af-substrate",
+  "subject": "cardiology",
+  "topic": "arrhythmias",
+  "difficulty": 2,
+  "skill": "Relate flutter to re-entry",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr382_2_fp2025.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "1.1 Определение",
+    "evidence": "(«волны трепетания» с отсутствием изолинии на ЭКГ) вследствие процесса macro re-entry"
+   }
+  ],
+  "en": {
+   "stem": "A 58-year-old man has palpitations. His ECG shows regular saw-tooth waves at about 300 per minute with 2:1 conduction to the ventricles. What is the underlying electrophysiological mechanism?",
+   "options": [
+    "Multiple chaotic wavelets with no organised circuit",
+    "Early afterdepolarisations from a long QT interval",
+    "Enhanced automaticity of the Purkinje fibres",
+    "A macro re-entrant circuit around an anatomical obstacle"
+   ],
+   "explanation": "Atrial flutter is due to macro re-entry around an anatomical or functional obstacle, usually involving the tricuspid annulus. Based on medical recommendations: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  },
+  "ru": {
+   "stem": "У мужчины 58 лет сердцебиение. На ЭКГ регулярные пилообразные волны около 300 в минуту с проведением на желудочки 2:1. Какой электрофизиологический механизм лежит в основе?",
+   "options": [
+    "Множественные хаотичные волны без организованного контура",
+    "Ранние постдеполяризации при удлиненном QT",
+    "Усиленный автоматизм волокон Пуркинье",
+    "Macro re-entry вокруг анатомического препятствия"
+   ],
+   "explanation": "Трепетание предсердий обусловлено macro re-entry вокруг препятствия, обычно с участием трикуспидального клапана. По клиническим рекомендациям: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  }
+ },
+ {
+  "concept": "u1-mi-type1-mechanism",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 2,
+  "skill": "Identify the mechanism of type 1 infarction",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr157_5_OIM_SPST2024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.5 Классификация типов ИМ",
+    "evidence": "Тип 1. ИМ, развившийся вследствие разрыва или эрозии атеросклеротической АБ в КА"
+   }
+  ],
+  "en": {
+   "stem": "A 61-year-old smoker dies suddenly after two hours of crushing chest pain. Autopsy shows an occlusive clot in the left anterior descending artery. Which event most likely started the occlusion?",
+   "options": [
+    "Compression of the artery by the pericardium",
+    "Rupture or erosion of an atherosclerotic plaque",
+    "Gradual concentric narrowing until flow stopped",
+    "Granulomatous inflammation of the arterial wall"
+   ],
+   "explanation": "Type 1 myocardial infarction is atherothrombotic: plaque rupture or erosion followed by intracoronary thrombus. Based on medical recommendations: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Курильщик 61 года внезапно умер после двух часов давящей боли в груди. На вскрытии окклюзирующий тромб в передней нисходящей артерии. Что вероятнее всего запустило окклюзию?",
+   "options": [
+    "Сдавление артерии перикардом",
+    "Разрыв или эрозия атеросклеротической бляшки",
+    "Постепенное концентрическое сужение до остановки кровотока",
+    "Гранулематозное воспаление стенки артерии"
+   ],
+   "explanation": "ИМ 1 типа — атеротромботический: разрыв или эрозия бляшки с образованием внутрикоронарного тромба. По клиническим рекомендациям: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "u1-htn-raas",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 2,
+  "skill": "Explain mechanisms of essential hypertension",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_AG.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "1.2 Патогенез",
+    "evidence": "активация ренин-ангиотензин-альдостероновой системы (РААС)"
+   }
+  ],
+  "en": {
+   "stem": "A 45-year-old man with obesity has newly diagnosed primary hypertension. Which pair of mechanisms is central to its development?",
+   "options": [
+    "Increased nitric oxide and prostacyclin production",
+    "Reduced renal sodium reabsorption and hypovolaemia",
+    "Loss of sympathetic tone and aldosterone deficiency",
+    "Sympathetic and renin-angiotensin-aldosterone activation"
+   ],
+   "explanation": "Key links are sympathetic overactivity and renin-angiotensin-aldosterone activation, with more renal sodium reabsorption and endothelial dysfunction. Based on medical recommendations: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "У мужчины 45 лет с ожирением впервые диагностирована первичная АГ. Какая пара механизмов является ключевой в ее развитии?",
+   "options": [
+    "Повышенная выработка оксида азота и простациклина",
+    "Снижение реабсорбции натрия и гиповолемия",
+    "Утрата симпатического тонуса и дефицит альдостерона",
+    "Активация симпатоадреналовой системы и РААС"
+   ],
+   "explanation": "Ключевые звенья — гиперактивность симпатической системы и РААС, усиление реабсорбции натрия и дисфункция эндотелия. По клиническим рекомендациям: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "u2-hf-next-drug",
+  "subject": "cardiology",
+  "topic": "heart-failure",
+  "difficulty": 3,
+  "skill": "Complete guideline-directed therapy",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_HSN.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.1.2.3 Антагонисты альдостерона",
+    "evidence": "Антагонисты альдостерона рекомендуются всем пациентам с симптомной ХСНнФВ"
+   }
+  ],
+  "en": {
+   "stem": "A 59-year-old woman with heart failure (ejection fraction 32%) remains breathless on exertion despite sacubitril/valsartan, bisoprolol and dapagliflozin. Potassium is 4.2 mmol/L and eGFR 68. What is the best next step?",
+   "options": [
+    "Add diltiazem",
+    "Add an angiotensin receptor blocker",
+    "Stop bisoprolol",
+    "Add spironolactone"
+   ],
+   "explanation": "A mineralocorticoid antagonist is recommended for all symptomatic HFrEF patients without contraindications. Based on medical recommendations: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Женщина 59 лет с ХСН (ФВ 32%) сохраняет одышку при нагрузке на фоне сакубитрил/валсартана, бисопролола и дапаглифлозина. Калий 4,2 ммоль/л, СКФ 68. Что делать дальше?",
+   "options": [
+    "Добавить дилтиазем",
+    "Добавить блокатор рецепторов ангиотензина",
+    "Отменить бисопролол",
+    "Добавить спиронолактон"
+   ],
+   "explanation": "Антагонист альдостерона рекомендован всем пациентам с симптомной ХСНнФВ без противопоказаний. По клиническим рекомендациям: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "u2-af-unstable",
+  "subject": "cardiology",
+  "topic": "arrhythmias",
+  "difficulty": 2,
+  "skill": "Manage unstable atrial fibrillation",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr382_2_fp2025.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "3.1.2.2 Восстановление синусового ритма",
+    "evidence": "Экстренная наружная электрическая кардиоверсия рекомендована при ФП, сопровождающейся острыми нарушениями гемодинамики"
+   }
+  ],
+  "en": {
+   "stem": "A 72-year-old woman has new atrial fibrillation at 160 per minute, blood pressure 74/40 mmHg, confusion and pulmonary oedema. What is the most appropriate immediate management?",
+   "options": [
+    "Oral flecainide as a single dose",
+    "Warfarin for three weeks before any action",
+    "Oral bisoprolol and review tomorrow",
+    "Synchronised electrical cardioversion"
+   ],
+   "explanation": "Haemodynamic instability calls for immediate electrical cardioversion; anticoagulation is started alongside without delaying it. Based on medical recommendations: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  },
+  "ru": {
+   "stem": "У женщины 72 лет впервые возникшая ФП с ЧСС 160, АД 74/40 мм рт. ст., спутанность сознания и отек легких. Что сделать немедленно?",
+   "options": [
+    "Однократно флекаинид внутрь",
+    "Варфарин 3 недели до любых действий",
+    "Бисопролол внутрь и осмотр завтра",
+    "Синхронизированную электрическую кардиоверсию"
+   ],
+   "explanation": "При нестабильной гемодинамике проводят немедленную электрическую кардиоверсию, антикоагулянт начинают параллельно, не задерживая ее. По клиническим рекомендациям: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  }
+ },
+ {
+  "concept": "u2-af-cardioversion-unknown-duration",
+  "subject": "cardiology",
+  "topic": "arrhythmias",
+  "difficulty": 3,
+  "skill": "Anticoagulate before elective cardioversion",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr382_2_fp2025.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "3.1.1 Антикоагулянтная терапия перед кардиоверсией",
+    "evidence": "продолжительность эпизода нарушения ритма неизвестна, рекомендовано проводить антикоагулянтную терапию перед кардиоверсией не менее 3 недель."
+   }
+  ],
+  "en": {
+   "stem": "A stable 66-year-old man is found to have atrial fibrillation of unknown duration. Rhythm control is planned and transoesophageal echocardiography is not available. What comes first?",
+   "options": [
+    "Immediate electrical cardioversion",
+    "Catheter ablation the same day",
+    "Aspirin for 24 hours, then cardioversion",
+    "At least 3 weeks of anticoagulation"
+   ],
+   "explanation": "With unknown duration, at least 3 weeks of anticoagulation precede cardioversion, and at least 4 weeks follow it. Based on medical recommendations: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  },
+  "ru": {
+   "stem": "У стабильного мужчины 66 лет выявлена ФП неизвестной давности. Планируется контроль ритма, чреспищеводная ЭхоКГ недоступна. Что сделать сначала?",
+   "options": [
+    "Немедленную электрическую кардиоверсию",
+    "Катетерную аблацию в тот же день",
+    "АСК в течение суток, затем кардиоверсию",
+    "Антикоагулянтную терапию не менее 3 недель"
+   ],
+   "explanation": "При неизвестной давности до кардиоверсии нужно не менее 3 недель антикоагуляции и не менее 4 недель после. По клиническим рекомендациям: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  }
+ },
+ {
+  "concept": "u2-af-apixaban-reduction",
+  "subject": "cardiology",
+  "topic": "arrhythmias",
+  "difficulty": 3,
+  "skill": "Apply apixaban dose-reduction criteria",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr382_2_fp2025.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "3.1.1 Дозы ПОАК",
+    "evidence": "2 раза в сутки у пациентов с ХБП и величиной клиренса креатинина 15–29 мл/мин, или при наличии у пациента 2-х или более из следующих критериев: возраста ≥80 лет, массы тела ≤60 кг или концентрации креатинина в крови ≥133 мкмоль/л;"
+   }
+  ],
+  "en": {
+   "stem": "An 83-year-old woman weighing 54 kg with atrial fibrillation and creatinine 90 µmol/L (clearance 38 ml/min) needs apixaban. Which dose is appropriate?",
+   "options": [
+    "5 mg twice daily",
+    "10 mg twice daily",
+    "2.5 mg twice daily",
+    "No anticoagulant because of age"
+   ],
+   "explanation": "Two of age 80 or over, weight 60 kg or less and creatinine 133 µmol/L or more call for 2.5 mg twice daily; she meets two. Based on medical recommendations: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  },
+  "ru": {
+   "stem": "Женщине 83 лет массой 54 кг с ФП и креатинином 90 мкмоль/л (клиренс 38 мл/мин) нужен апиксабан. Какая доза уместна?",
+   "options": [
+    "5 мг 2 раза в сутки",
+    "10 мг 2 раза в сутки",
+    "2,5 мг 2 раза в сутки",
+    "Антикоагулянт не нужен из-за возраста"
+   ],
+   "explanation": "При двух из критериев (80 лет и старше, масса 60 кг и менее, креатинин 133 мкмоль/л и выше) назначают 2,5 мг 2 раза в сутки; здесь их два. По клиническим рекомендациям: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  }
+ },
+ {
+  "concept": "u2-mi-reperfusion-transfer",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 3,
+  "skill": "Choose reperfusion by expected delay",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr157_5_OIM_SPST2024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "3.2.1 Реперфузия",
+    "evidence": "не превышает 120 минут"
+   }
+  ],
+  "en": {
+   "stem": "A 55-year-old man with 1 hour of chest pain and anterior ST elevation arrives at a hospital without a catheter laboratory. A PCI centre can cross the lesion 80 minutes after diagnosis. What is the best reperfusion plan?",
+   "options": [
+    "Thrombolysis and keep him locally",
+    "Elective angiography next week",
+    "Immediate transfer for primary PCI",
+    "Heparin only and repeat ECG in 6 hours"
+   ],
+   "explanation": "If wire crossing is expected within 120 minutes of diagnosis, primary PCI is preferred over thrombolysis. Based on medical recommendations: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Мужчина 55 лет с болью в груди 1 час и передним подъемом ST поступил в больницу без рентгеноперационной. В центре ЧКВ проводник пройдет артерию через 80 минут после диагноза. Какой план реперфузии лучший?",
+   "options": [
+    "Тромболизис и оставить на месте",
+    "Плановая коронарография через неделю",
+    "Немедленный перевод на первичное ЧКВ",
+    "Только гепарин и ЭКГ через 6 часов"
+   ],
+   "explanation": "Если прохождение проводника ожидается в пределах 120 минут от диагноза, предпочтительно первичное ЧКВ. По клиническим рекомендациям: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  }
+ }
+]
