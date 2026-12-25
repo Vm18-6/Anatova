@@ -1,0 +1,1225 @@
+[
+ {
+  "title": "Fever and cough: decide how sick and where to treat",
+  "station_type": "history",
+  "specialty": "Respiratory medicine",
+  "difficulty": 2,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A 58-year-old woman has fever and cough. Assess her, confirm the likely diagnosis and choose a safe plan. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)",
+     "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/654-vnebolnichnaya-pnevmoniya-u-vzroslyh",
+     "section": "Diagnostic criteria and empirical therapy"
+    }
+   ],
+   "opening": "The patient says: I have had a fever and a bad cough for two days.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "story",
+     "keywords": [
+      "onset",
+      "sputum"
+     ],
+     "reveal": "Sudden fever to 38.8 C, yellow sputum, mild breathlessness."
+    },
+    {
+     "id": "f2",
+     "topic": "background",
+     "keywords": [
+      "allergy",
+      "antibiotic"
+     ],
+     "reveal": "No chronic illness, no recent antibiotics, no allergies."
+    },
+    {
+     "id": "f4",
+     "topic": "vitals",
+     "keywords": [
+      "vital signs",
+      "saturation"
+     ],
+     "reveal": "RR 20, BP 122/78, alert, SpO2 96%, temperature 38.4 C."
+    },
+    {
+     "id": "f5",
+     "topic": "chest",
+     "keywords": [
+      "auscultate",
+      "chest"
+     ],
+     "reveal": "Crackles and dullness at the left base."
+    },
+    {
+     "id": "f6",
+     "topic": "xray",
+     "keywords": [
+      "chest x-ray",
+      "radiograph"
+     ],
+     "reveal": "New left lower lobe infiltrate."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Take the history",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask about onset, sputum, breathlessness and chest pain.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask about chronic illness, recent antibiotics and allergies.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Prescribe an antibiotic before asking about allergies.",
+        "reply": "The patient asks what you are prescribing.",
+        "bad": true,
+        "why": "Allergy and recent antibiotic use change the choice of drug."
+       }
+      ]
+     },
+     {
+      "title": "Examine and test",
+      "options": [
+       {
+        "id": "o4",
+        "text": "Measure respiratory rate, blood pressure, mental state and oxygen saturation.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Listen to the chest.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Request a chest X-ray in two views.",
+        "fact": "f6"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Treat at home with no antibiotic and review only if she returns.",
+        "good": false,
+        "why": "Bacterial pneumonia needs an early antibiotic and a planned review."
+       },
+       {
+        "id": "p1",
+        "text": "Treat at home with amoxicillin, give safety-net advice and reassess at 48-72 hours.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Admit to intensive care for intravenous combination therapy.",
+        "good": false,
+        "why": "She has no severity features."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Explores the presenting symptoms",
+    "critical": false,
+    "points": 2,
+    "topic": "story"
+   },
+   {
+    "id": "c2",
+    "domain": "history",
+    "text": "Checks comorbidity, recent antibiotics and allergy",
+    "critical": true,
+    "points": 2,
+    "topic": "background"
+   },
+   {
+    "id": "c4",
+    "domain": "safety",
+    "text": "Assesses severity",
+    "critical": true,
+    "points": 2,
+    "topic": "vitals"
+   },
+   {
+    "id": "c5",
+    "domain": "examination",
+    "text": "Examines the chest",
+    "critical": false,
+    "points": 2,
+    "topic": "chest"
+   },
+   {
+    "id": "c6",
+    "domain": "investigation",
+    "text": "Confirms with imaging",
+    "critical": true,
+    "points": 2,
+    "topic": "xray"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Treat at home with amoxicillin, give"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Skipping pulse oximetry",
+   "Not arranging reassessment"
+  ],
+  "model_approach": "History including allergy and recent antibiotics. Severity: breathing, pressure, mental state, saturation. Imaging confirms the diagnosis. Amoxicillin if no comorbidity; reassess at 48-72 hours."
+ },
+ {
+  "title": "Acute asthma: grade and treat",
+  "station_type": "emergency",
+  "specialty": "Respiratory medicine",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A 30-year-old man with asthma is acutely breathless. Grade the attack and start treatment. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Бронхиальная астма. Клинические рекомендации 2024 (копия на сайте-зеркале)",
+     "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/359-bronhialnaya-astma",
+     "section": "Assessment and treatment of exacerbations"
+    }
+   ],
+   "opening": "The patient manages a few words: I cannot... get my breath.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "vitals",
+     "keywords": [
+      "saturation",
+      "vital signs"
+     ],
+     "reveal": "SpO2 89%, RR 30, HR 124."
+    },
+    {
+     "id": "f2",
+     "topic": "pef",
+     "keywords": [
+      "peak flow"
+     ],
+     "reveal": "Peak flow 35% of best."
+    },
+    {
+     "id": "f3",
+     "topic": "chest",
+     "keywords": [
+      "auscultate",
+      "alert"
+     ],
+     "reveal": "Quiet wheeze, accessory muscles, alert."
+    },
+    {
+     "id": "f5",
+     "topic": "oxygen",
+     "keywords": [
+      "oxygen"
+     ],
+     "reveal": "SpO2 rises to 94%."
+    },
+    {
+     "id": "f6",
+     "topic": "saba",
+     "keywords": [
+      "salbutamol"
+     ],
+     "reveal": "Breathing eases slightly."
+    },
+    {
+     "id": "f7",
+     "topic": "steroid",
+     "keywords": [
+      "prednisolone",
+      "corticosteroid"
+     ],
+     "reveal": "Prednisolone 40-50 mg is given."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess immediately",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Measure oxygen saturation, respiratory rate and heart rate.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Measure peak expiratory flow and compare with his best.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Listen to the chest and watch effort and alertness.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Send him for spirometry before any treatment.",
+        "reply": "The patient cannot perform the test.",
+        "bad": true,
+        "why": "Treatment must not wait for lung function testing."
+       }
+      ]
+     },
+     {
+      "title": "Treat",
+      "options": [
+       {
+        "id": "o5",
+        "text": "Give controlled oxygen.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Give repeated inhaled salbutamol.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Give a systemic corticosteroid.",
+        "fact": "f7"
+       },
+       {
+        "id": "o8",
+        "text": "Give a sedative to calm him.",
+        "reply": "The nurse questions the order.",
+        "bad": true,
+        "why": "Sedation can suppress breathing in acute asthma."
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Discharge after the first nebuliser because wheeze is quieter.",
+        "good": false,
+        "why": "A quieter chest can mean less air movement."
+       },
+       {
+        "id": "p1",
+        "text": "Call the intensive care doctor because saturation was under 90%, continue treatment and reassess closely.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Stop treatment and observe without monitoring.",
+        "good": false,
+        "why": "He needs continued treatment and monitoring."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "safety",
+    "text": "Measures saturation and vital signs",
+    "critical": true,
+    "points": 2,
+    "topic": "vitals"
+   },
+   {
+    "id": "c2",
+    "domain": "examination",
+    "text": "Grades the attack with peak flow",
+    "critical": false,
+    "points": 2,
+    "topic": "pef"
+   },
+   {
+    "id": "c3",
+    "domain": "examination",
+    "text": "Looks for silent chest and exhaustion",
+    "critical": true,
+    "points": 2,
+    "topic": "chest"
+   },
+   {
+    "id": "c5",
+    "domain": "management",
+    "text": "Gives oxygen",
+    "critical": true,
+    "points": 2,
+    "topic": "oxygen"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Gives repeated short-acting bronchodilator",
+    "critical": true,
+    "points": 2,
+    "topic": "saba"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Gives systemic corticosteroid",
+    "critical": true,
+    "points": 2,
+    "topic": "steroid"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Call the intensive care doctor because"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Reading a quiet chest as improvement",
+   "Delaying steroids"
+  ],
+  "model_approach": "Saturation, breathing, heart rate and peak flow first. Oxygen, repeated bronchodilator, systemic steroid. Intensive care review if SpO2 under 90%."
+ },
+ {
+  "title": "COPD exacerbation: oxygen with care",
+  "station_type": "emergency",
+  "specialty": "Respiratory medicine",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A 68-year-old man with COPD is more breathless than usual. Assess and manage the exacerbation. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024 (копия на сайте-зеркале)",
+     "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/603-hronicheskaya-obstruktivnaya-bolezn-legkih",
+     "section": "Treatment of exacerbations and oxygen therapy"
+    }
+   ],
+   "opening": "The patient says: My chest is much worse and my phlegm has changed.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "sputum",
+     "keywords": [
+      "sputum",
+      "phlegm"
+     ],
+     "reveal": "More sputum, now green, and more breathless for three days."
+    },
+    {
+     "id": "f2",
+     "topic": "gas",
+     "keywords": [
+      "saturation",
+      "blood gas"
+     ],
+     "reveal": "SpO2 84%, PaO2 50 mmHg, PaCO2 52 mmHg."
+    },
+    {
+     "id": "f3",
+     "topic": "mimics",
+     "keywords": [
+      "x-ray",
+      "ecg"
+     ],
+     "reveal": "No consolidation or pneumothorax; no acute ECG change."
+    },
+    {
+     "id": "f4",
+     "topic": "oxygen",
+     "keywords": [
+      "controlled oxygen"
+     ],
+     "reveal": "SpO2 90%."
+    },
+    {
+     "id": "f6",
+     "topic": "bronch",
+     "keywords": [
+      "salbutamol",
+      "ipratropium"
+     ],
+     "reveal": "Wheeze improves."
+    },
+    {
+     "id": "f7",
+     "topic": "drugs",
+     "keywords": [
+      "prednisolone",
+      "antibiotic"
+     ],
+     "reveal": "Treatment started."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask how breathlessness, sputum volume and colour have changed.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Measure saturation and obtain an arterial blood gas.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Request a chest X-ray and ECG to exclude other causes.",
+        "fact": "f3"
+       }
+      ]
+     },
+     {
+      "title": "Treat",
+      "options": [
+       {
+        "id": "o4",
+        "text": "Give controlled oxygen aiming for SpO2 88-92%.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Give high-flow oxygen aiming for 100%.",
+        "reply": "The patient becomes drowsier.",
+        "bad": true,
+        "why": "High oxygen levels can worsen carbon dioxide retention."
+       },
+       {
+        "id": "o6",
+        "text": "Give short-acting inhaled bronchodilators.",
+        "fact": "f6"
+       },
+       {
+        "id": "o7",
+        "text": "Give prednisolone and an antibiotic.",
+        "fact": "f7"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Send home on the usual reliever only.",
+        "good": false,
+        "why": "He is hypoxaemic with an exacerbation."
+       },
+       {
+        "id": "p1",
+        "text": "Repeat the blood gas, monitor, and consider non-invasive ventilation if acidosis or distress persists.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Stop oxygen because carbon dioxide is raised.",
+        "good": false,
+        "why": "Controlled oxygen is still needed."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Identifies features that call for an antibiotic",
+    "critical": false,
+    "points": 2,
+    "topic": "sputum"
+   },
+   {
+    "id": "c2",
+    "domain": "safety",
+    "text": "Checks gas exchange",
+    "critical": true,
+    "points": 2,
+    "topic": "gas"
+   },
+   {
+    "id": "c3",
+    "domain": "investigation",
+    "text": "Excludes important mimics",
+    "critical": false,
+    "points": 2,
+    "topic": "mimics"
+   },
+   {
+    "id": "c4",
+    "domain": "management",
+    "text": "Titrates oxygen to 88-92%",
+    "critical": true,
+    "points": 3,
+    "topic": "oxygen"
+   },
+   {
+    "id": "c6",
+    "domain": "management",
+    "text": "Gives bronchodilators",
+    "critical": true,
+    "points": 2,
+    "topic": "bronch"
+   },
+   {
+    "id": "c7",
+    "domain": "management",
+    "text": "Gives steroid and antibiotic",
+    "critical": false,
+    "points": 2,
+    "topic": "drugs"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Repeat the blood gas, monitor, and"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Uncontrolled oxygen",
+   "No repeat blood gas"
+  ],
+  "model_approach": "Controlled oxygen 88-92% with repeat gases. Bronchodilator, prednisolone 30-40 mg for 5-7 days, antibiotic for purulent sputum. Plan smoking cessation and maintenance therapy."
+ },
+ {
+  "title": "New atrial fibrillation: stability and stroke prevention",
+  "station_type": "history",
+  "specialty": "Cardiology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A 76-year-old woman has palpitations. Confirm the rhythm, assess stability and plan treatment. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025",
+     "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr382_2_fp2025.pdf",
+     "section": "Diagnosis, stroke prevention and rate control"
+    }
+   ],
+   "opening": "The patient says: My heart has been racing and jumping since last night.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "stability",
+     "keywords": [
+      "faint",
+      "blood pressure"
+     ],
+     "reveal": "No syncope or chest pain; BP 130/80."
+    },
+    {
+     "id": "f2",
+     "topic": "ecg",
+     "keywords": [
+      "ecg"
+     ],
+     "reveal": "Irregularly irregular narrow-complex tachycardia at 132/min without P waves."
+    },
+    {
+     "id": "f3",
+     "topic": "stroke",
+     "keywords": [
+      "stroke",
+      "hypertension"
+     ],
+     "reveal": "Hypertension; no stroke or heart failure."
+    },
+    {
+     "id": "f4",
+     "topic": "bleed",
+     "keywords": [
+      "bleeding",
+      "kidney"
+     ],
+     "reveal": "No bleeding history; eGFR 62, haemoglobin normal."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Assess stability",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask about fainting, chest pain and breathlessness, and check blood pressure.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Record a 12-lead ECG.",
+        "fact": "f2"
+       }
+      ]
+     },
+     {
+      "title": "Weigh risks",
+      "options": [
+       {
+        "id": "o3",
+        "text": "Ask about stroke, hypertension, diabetes and heart failure.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Ask about bleeding and check kidney function and blood count.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Assume the stroke risk is low because she feels well.",
+        "reply": "The patient asks whether she could have a stroke.",
+        "bad": true,
+        "why": "Stroke risk depends on age and conditions, not on symptoms."
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Give aspirin alone for stroke prevention.",
+        "good": false,
+        "why": "Aspirin is not adequate stroke prevention in atrial fibrillation."
+       },
+       {
+        "id": "p1",
+        "text": "Start rate control and an oral anticoagulant after explaining benefits and bleeding risk, with early follow-up.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Cardiovert now without anticoagulation although she is stable and onset is uncertain.",
+        "good": false,
+        "why": "Stable patients need anticoagulation planning before cardioversion."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "safety",
+    "text": "Screens for instability",
+    "critical": true,
+    "points": 2,
+    "topic": "stability"
+   },
+   {
+    "id": "c2",
+    "domain": "investigation",
+    "text": "Confirms the rhythm on ECG",
+    "critical": true,
+    "points": 2,
+    "topic": "ecg"
+   },
+   {
+    "id": "c3",
+    "domain": "history",
+    "text": "Assesses stroke risk",
+    "critical": true,
+    "points": 2,
+    "topic": "stroke"
+   },
+   {
+    "id": "c4",
+    "domain": "investigation",
+    "text": "Assesses bleeding risk and renal function",
+    "critical": false,
+    "points": 2,
+    "topic": "bleed"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Start rate control and an oral"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "No stroke risk assessment",
+   "Cardioversion without anticoagulation plan"
+  ],
+  "model_approach": "Stability first, ECG, stroke and bleeding risk. Rate control and anticoagulation; rhythm strategy by symptoms."
+ },
+ {
+  "title": "Heart failure review: find the trigger",
+  "station_type": "history",
+  "specialty": "Cardiology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A 66-year-old man with known heart failure is worse this week. Take a focused history, assess congestion and plan. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024",
+     "url": "https://old.scardio.ru/content/Guidelines/2024_HSN.pdf",
+     "section": "Diagnosis and drug therapy of chronic heart failure"
+    }
+   ],
+   "opening": "The patient says: I cannot lie flat any more and my shoes are tight.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "congestion",
+     "keywords": [
+      "orthopnoea",
+      "weight"
+     ],
+     "reveal": "Three pillows, 4 kg weight gain, ankle swelling."
+    },
+    {
+     "id": "f2",
+     "topic": "triggers",
+     "keywords": [
+      "medicines",
+      "adherence"
+     ],
+     "reveal": "Stopped the diuretic and started an anti-inflammatory painkiller."
+    },
+    {
+     "id": "f3",
+     "topic": "acute",
+     "keywords": [
+      "chest pain",
+      "palpitations"
+     ],
+     "reveal": "None."
+    },
+    {
+     "id": "f4",
+     "topic": "signs",
+     "keywords": [
+      "jvp",
+      "crackles"
+     ],
+     "reveal": "SpO2 93%, BP 118/74, raised JVP, basal crackles."
+    },
+    {
+     "id": "f5",
+     "topic": "labs",
+     "keywords": [
+      "potassium",
+      "ecg"
+     ],
+     "reveal": "K 4.6, eGFR 55, sinus rhythm."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "History",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask about breathlessness lying down, weight and swelling.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask which medicines he takes, including painkillers, and whether any were missed.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Ask about chest pain and palpitations.",
+        "fact": "f3"
+       }
+      ]
+     },
+     {
+      "title": "Examine and test",
+      "options": [
+       {
+        "id": "o4",
+        "text": "Check saturation, blood pressure, neck veins and lung bases.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Request potassium, creatinine and an ECG.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Increase the anti-inflammatory painkiller for comfort.",
+        "reply": "He says the swelling started after those tablets.",
+        "bad": true,
+        "why": "These drugs cause fluid retention and worsen heart failure."
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Reassure and review in six months.",
+        "good": false,
+        "why": "He is decompensating now."
+       },
+       {
+        "id": "p1",
+        "text": "Stop the anti-inflammatory, restart diuretic treatment, review the four core drug classes and recheck weight and bloods soon.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Stop all heart failure drugs.",
+        "good": false,
+        "why": "Core therapy improves survival and should be continued when safe."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Elicits congestion symptoms",
+    "critical": false,
+    "points": 2,
+    "topic": "congestion"
+   },
+   {
+    "id": "c2",
+    "domain": "history",
+    "text": "Finds non-adherence and harmful drugs",
+    "critical": true,
+    "points": 2,
+    "topic": "triggers"
+   },
+   {
+    "id": "c3",
+    "domain": "safety",
+    "text": "Screens for acute coronary syndrome and arrhythmia",
+    "critical": true,
+    "points": 2,
+    "topic": "acute"
+   },
+   {
+    "id": "c4",
+    "domain": "examination",
+    "text": "Examines for congestion",
+    "critical": false,
+    "points": 2,
+    "topic": "signs"
+   },
+   {
+    "id": "c5",
+    "domain": "investigation",
+    "text": "Checks electrolytes, renal function and rhythm",
+    "critical": true,
+    "points": 2,
+    "topic": "labs"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Stop the anti-inflammatory, restart diuretic treatment"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Missing the painkiller history",
+   "No plan for blood tests"
+  ],
+  "model_approach": "Congestion, trigger, dangerous causes. Diuretic for congestion; optimise the four drug classes."
+ },
+ {
+  "title": "Blood pressure visit: confirm before labelling",
+  "station_type": "history",
+  "specialty": "Cardiology",
+  "difficulty": 2,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "A 45-year-old woman had two high readings at a pharmacy. Confirm the diagnosis and plan. This is a study simulation written with AI help from the named recommendation, without physician review.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "references": [
+    {
+     "title": "Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024",
+     "url": "https://old.scardio.ru/content/Guidelines/2024_AG.pdf",
+     "section": "Measurement, classification and initial therapy"
+    }
+   ],
+   "opening": "The patient says: The pharmacist told me my pressure is high. I feel fine.",
+   "default_reply": "The examiner has no further findings for that action.",
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "risk",
+     "keywords": [
+      "family history",
+      "smoking"
+     ],
+     "reveal": "Father had a stroke; smokes; salty diet."
+    },
+    {
+     "id": "f2",
+     "topic": "secondary",
+     "keywords": [
+      "secondary",
+      "drugs"
+     ],
+     "reveal": "No relevant drugs or secondary clues."
+    },
+    {
+     "id": "f3",
+     "topic": "office",
+     "keywords": [
+      "repeat blood pressure"
+     ],
+     "reveal": "162/101 and 160/100 mmHg."
+    },
+    {
+     "id": "f4",
+     "topic": "home",
+     "keywords": [
+      "home monitoring",
+      "abpm"
+     ],
+     "reveal": "Home average 154/96 mmHg."
+    },
+    {
+     "id": "f5",
+     "topic": "organ",
+     "keywords": [
+      "albumin",
+      "ecg"
+     ],
+     "reveal": "Mild albuminuria; other results acceptable."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "History",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask about family history, smoking, salt, alcohol and exercise.",
+        "fact": "f1"
+       },
+       {
+        "id": "o2",
+        "text": "Ask about drugs that raise pressure and clues to secondary causes.",
+        "fact": "f2"
+       }
+      ]
+     },
+     {
+      "title": "Measure and test",
+      "options": [
+       {
+        "id": "o3",
+        "text": "Repeat the blood pressure correctly after rest, in both arms.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Arrange home or ambulatory monitoring.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Check urine albumin, creatinine, glucose, lipids and ECG.",
+        "fact": "f5"
+       },
+       {
+        "id": "o6",
+        "text": "Diagnose from the pharmacy readings alone.",
+        "reply": "She asks whether one more check would be wise.",
+        "bad": true,
+        "why": "The diagnosis needs properly taken and confirmed readings."
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safe plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p2",
+        "text": "Advise lifestyle change only and recheck in a year.",
+        "good": false,
+        "why": "Grade 2 pressure with organ damage needs drug treatment now."
+       },
+       {
+        "id": "p1",
+        "text": "Explain grade 2 hypertension with organ damage, start lifestyle change and a two-drug combination, and review with home readings.",
+        "good": true
+       },
+       {
+        "id": "p3",
+        "text": "Send to emergency care for immediate intravenous therapy.",
+        "good": false,
+        "why": "There is no hypertensive emergency."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Assesses risk factors",
+    "critical": false,
+    "points": 2,
+    "topic": "risk"
+   },
+   {
+    "id": "c2",
+    "domain": "history",
+    "text": "Looks for secondary causes",
+    "critical": false,
+    "points": 2,
+    "topic": "secondary"
+   },
+   {
+    "id": "c3",
+    "domain": "examination",
+    "text": "Measures correctly",
+    "critical": true,
+    "points": 2,
+    "topic": "office"
+   },
+   {
+    "id": "c4",
+    "domain": "investigation",
+    "text": "Confirms with out-of-office readings",
+    "critical": true,
+    "points": 2,
+    "topic": "home"
+   },
+   {
+    "id": "c5",
+    "domain": "investigation",
+    "text": "Looks for organ damage",
+    "critical": true,
+    "points": 2,
+    "topic": "organ"
+   },
+   {
+    "id": "c99",
+    "domain": "management",
+    "text": "Chooses a safe plan and hands it over",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Explain grade 2 hypertension with organ"
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "No out-of-office confirmation",
+   "No organ damage check"
+  ],
+  "model_approach": "Correct measurement and confirmation. Organ damage and risk. Two-drug combination and lifestyle."
+ }
+]
