@@ -1,0 +1,102 @@
+{
+ "subject": "neurology",
+ "topic": "movement-disorders",
+ "sources": {
+  "p": {
+   "title": "Минздрав России: Болезнь Паркинсона. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C-%D0%BF%D0%B0%D1%80%D0%BA%D0%B8%D0%BD%D1%81%D0%BE%D0%BD%D0%B0-%D0%BA%D1%80-%D1%80%D1%84-2021/17094",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "p",
+   "quote": "сочетанием гипокинезии с мышечной ригидностью, тремором покоя и постуральной неустойчивостью"
+  },
+  {
+   "source": "p",
+   "quote": "мультисистемное нейродегенеративное заболевание, при котором развиваются моторные и немоторные нарушения"
+  },
+  {
+   "source": "p",
+   "quote": "снижение численности дофаминергических нейронов в компактной части черной субстанции"
+  },
+  {
+   "source": "p",
+   "quote": "Моторные симптомы развиваются сначала на одной стороне туловища"
+  },
+  {
+   "source": "p",
+   "quote": "однозначное возвращение к нормальному или почти нормальному образу жизни после инициации терапии"
+  },
+  {
+   "source": "p",
+   "quote": "#прамипексолу** (0,125 мг - 1,5 мг 3 раза в день)"
+  },
+  {
+   "source": "p",
+   "quote": "назначать дофаминергические средства пациентам с симптомами паркинсонизма, которые ограничивают повседневную активность"
+  }
+ ],
+ "en": {
+  "title": "Movement disorders: Parkinson disease",
+  "definition": [
+   "A neurodegenerative disease with motor and non-motor features. Parkinsonism is slowness with rigidity, rest tremor or postural instability."
+  ],
+  "classification": [
+   "Form: tremor-dominant, akinetic-rigid, mixed. Stage by Hoehn and Yahr; presence of fluctuations and dyskinesia.",
+   "Separate drug-induced, vascular and atypical parkinsonism."
+  ],
+  "causes": [
+   "Mostly unknown; age, genes and environment. Antipsychotics and antiemetics can mimic it."
+  ],
+  "mechanism": [
+   "Loss of dopaminergic neurons in the substantia nigra pars compacta with alpha-synuclein deposits."
+  ],
+  "diagnosis": [
+   "Clinical: bradykinesia with tremor or rigidity, asymmetric onset, clear levodopa response; look for exclusion features.",
+   "Review drugs; image the brain if atypical."
+  ],
+  "writing": [
+   "State: Parkinson disease, form, stage, complications.",
+   "Example: Parkinson disease, mixed form, Hoehn and Yahr stage 2, without fluctuations."
+  ],
+  "treatment": [
+   "Start dopaminergic therapy when symptoms limit daily life.",
+   "Levodopa with carbidopa or benserazide is the most effective, especially in older people.",
+   "Dopamine agonist such as pramipexole 0.125-1.5 mg 3 times a day; watch for impulse-control disorders, sleepiness and hallucinations.",
+   "MAO-B inhibitor in early or add-on therapy; physiotherapy and speech therapy; never stop dopaminergic drugs abruptly."
+  ]
+ },
+ "ru": {
+  "title": "Двигательные расстройства: болезнь Паркинсона",
+  "definition": [
+   "Нейродегенеративное заболевание с моторными и немоторными нарушениями. Паркинсонизм — гипокинезия с ригидностью, тремором покоя или постуральной неустойчивостью."
+  ],
+  "classification": [
+   "Форма: дрожательная, акинетико-ригидная, смешанная. Стадия по Хен и Яру; наличие флуктуаций и дискинезий.",
+   "Отличать лекарственный, сосудистый и атипичный паркинсонизм."
+  ],
+  "causes": [
+   "Чаще неизвестна; возраст, гены, среда. Антипсихотики и противорвотные могут имитировать болезнь."
+  ],
+  "mechanism": [
+   "Гибель дофаминергических нейронов компактной части черной субстанции, отложения альфа-синуклеина."
+  ],
+  "diagnosis": [
+   "Клинически: брадикинезия с тремором или ригидностью, асимметричное начало, отчетливый ответ на леводопу; искать критерии исключения.",
+   "Пересмотреть лекарства; нейровизуализация при атипичной картине."
+  ],
+  "writing": [
+   "Указать болезнь Паркинсона, форму, стадию, осложнения.",
+   "Пример: Болезнь Паркинсона, смешанная форма, 2 стадия по Хен и Яру, без флуктуаций."
+  ],
+  "treatment": [
+   "Дофаминергическую терапию начинать, когда симптомы ограничивают повседневную жизнь.",
+   "Леводопа с карбидопой или бенсеразидом наиболее эффективна, особенно у пожилых.",
+   "Агонист дофаминовых рецепторов, например прамипексол 0,125-1,5 мг 3 раза в день; следить за импульсивным поведением, сонливостью, галлюцинациями.",
+   "Ингибитор МАО-B на ранней стадии или дополнительно; лечебная физкультура и логопед; не отменять дофаминергические препараты резко."
+  ]
+ }
+}

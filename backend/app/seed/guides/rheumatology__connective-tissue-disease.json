@@ -1,0 +1,110 @@
+{
+ "subject": "rheumatology",
+ "topic": "connective-tissue-disease",
+ "sources": {
+  "l": {
+   "title": "Минздрав России: Системная красная волчанка. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D0%B0%D1%8F-%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F-%D0%B2%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%BA%D0%B0-%D0%BA%D0%BF-%D1%80%D1%84-2025/19055",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "l",
+   "quote": "системное аутоиммунное ревматическое заболевание неизвестной этиологии, характеризующееся гиперпродукцией органонеспецифических аутоантител"
+  },
+  {
+   "source": "l",
+   "quote": "значении суммы баллов дополнительных критериев 10 или более, при обязательном наличии позитивного (≥1/80)"
+  },
+  {
+   "source": "l",
+   "quote": "средняя степень активности (5-10 баллов)"
+  },
+  {
+   "source": "l",
+   "quote": "гидроксихлорохина** (ГХ**) в дозе ≤5 мг/кг массы тела (200-400 мг/сут.)"
+  },
+  {
+   "source": "l",
+   "quote": "преднизолон** ≤7,5 мг/сут"
+  },
+  {
+   "source": "l",
+   "quote": "преднизолон** более 7,5-30 мг/сут.) в течение 4 недель"
+  },
+  {
+   "source": "l",
+   "quote": "преднизолон** 0,5-1 мг/кг веса"
+  },
+  {
+   "source": "l",
+   "quote": "метилпреднизолоном** по 15-20 мг/кг массы тела (500-1000 мг) внутривенно капельно в течение 30 мин. на протяжении 3-х дней"
+  },
+  {
+   "source": "l",
+   "quote": "микофенолата мофетил** используют в дозе 1–2 г/сут. или азатиоприн** 2–3 мг/кг массы тела в сутки в течение 12 месяцев и более"
+  }
+ ],
+ "en": {
+  "title": "Connective tissue disease: systemic lupus erythematosus",
+  "definition": [
+   "A systemic autoimmune disease of unknown cause with many autoantibodies and immune damage to multiple organs."
+  ],
+  "classification": [
+   "Activity by SLEDAI-2K: remission 0, low 1-4, moderate 5-10, high above 10. Activity and organ involvement set treatment.",
+   "Other connective tissue diseases: systemic sclerosis, Sjogren, inflammatory myopathy, mixed disease."
+  ],
+  "causes": [
+   "Genetic predisposition, hormones, ultraviolet light, infections, drugs."
+  ],
+  "mechanism": [
+   "Loss of self-tolerance, autoantibodies and immune complexes, type I interferon activation."
+  ],
+  "diagnosis": [
+   "ANA (at least 1:80) plus weighted criteria: EULAR/ACR 2019 score of 10 or more, or SLICC 2012.",
+   "Anti-dsDNA, anti-Sm, antiphospholipid antibodies, C3/C4, urinalysis, blood count, creatinine."
+  ],
+  "writing": [
+   "State: SLE, course, activity, organs involved, damage, antiphospholipid status.",
+   "Example: Systemic lupus erythematosus, moderate activity (SLEDAI-2K 8), skin and joint involvement."
+  ],
+  "treatment": [
+   "Hydroxychloroquine for all without contraindication, up to 5 mg/kg (200-400 mg a day), with eye checks; sun protection.",
+   "Prednisolone by activity: up to 7.5 mg a day (low), 7.5-30 mg for 4 weeks then taper (moderate), 0.5-1 mg/kg (high), with an immunosuppressant.",
+   "Severe organ disease: methylprednisolone 15-20 mg/kg (500-1000 mg) intravenously for 3 days.",
+   "Maintenance: mycophenolate 1-2 g a day or azathioprine 2-3 mg/kg a day for 12 months or more."
+  ]
+ },
+ "ru": {
+  "title": "Болезни соединительной ткани: системная красная волчанка",
+  "definition": [
+   "Системное аутоиммунное заболевание неизвестной этиологии с гиперпродукцией аутоантител и иммунным поражением многих органов."
+  ],
+  "classification": [
+   "Активность по SLEDAI-2K: ремиссия 0, низкая 1-4, средняя 5-10, высокая более 10. Активность и пораженные органы определяют лечение.",
+   "Другие болезни соединительной ткани: системная склеродермия, болезнь Шегрена, миопатии, смешанное заболевание."
+  ],
+  "causes": [
+   "Генетическая предрасположенность, гормоны, ультрафиолет, инфекции, лекарства."
+  ],
+  "mechanism": [
+   "Утрата толерантности, аутоантитела и иммунные комплексы, активация интерферона I типа."
+  ],
+  "diagnosis": [
+   "АНФ (не менее 1:80) и взвешенные критерии: EULAR/ACR 2019 10 баллов и более или SLICC 2012.",
+   "Антитела к дсДНК, Sm, антифосфолипидные, C3/C4, анализ мочи, крови, креатинин."
+  ],
+  "writing": [
+   "Указать СКВ, течение, активность, пораженные органы, повреждения, антифосфолипидный статус.",
+   "Пример: Системная красная волчанка, средняя активность (SLEDAI-2K 8), поражение кожи и суставов."
+  ],
+  "treatment": [
+   "Гидроксихлорохин всем без противопоказаний, до 5 мг/кг (200-400 мг в сутки), с контролем глаз; защита от солнца.",
+   "Преднизолон по активности: до 7,5 мг в сутки (низкая), 7,5-30 мг 4 недели с постепенным снижением (средняя), 0,5-1 мг/кг (высокая) с иммунодепрессантом.",
+   "Тяжелое поражение органов: метилпреднизолон 15-20 мг/кг (500-1000 мг) в/в 3 дня.",
+   "Поддержание: микофенолата мофетил 1-2 г в сутки или азатиоприн 2-3 мг/кг в сутки 12 месяцев и более."
+  ]
+ }
+}

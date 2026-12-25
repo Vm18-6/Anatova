@@ -1,0 +1,1442 @@
+[
+ {
+  "title": "Headache in late pregnancy",
+  "specialty": "Obstetrics and gynaecology",
+  "subject": "obstetrics-gynaecology",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 32,
+    "sex": "female",
+    "occupation": "Teacher"
+   },
+   "presentation": {
+    "text": "A 32-year-old woman at 35 weeks of her first pregnancy has had a headache since morning and her hands are swollen.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "Any vision changes or pain under the ribs?",
+      "answer": "Flashing lights and pain under the right ribs.",
+      "key": true,
+      "keywords": [
+       "vision",
+       "sight",
+       "pain",
+       "rib",
+       "epigastr"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Is the baby moving?",
+      "answer": "Yes, though a bit less today.",
+      "key": true,
+      "keywords": [
+       "baby",
+       "movement",
+       "moving"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Blood pressure before pregnancy?",
+      "answer": "Always normal.",
+      "key": true,
+      "keywords": [
+       "pressure",
+       "before",
+       "history"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Any bleeding or contractions?",
+      "answer": "No.",
+      "key": true,
+      "keywords": [
+       "bleed",
+       "contraction",
+       "fluid"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Any seizures?",
+      "answer": "None.",
+      "key": false,
+      "keywords": [
+       "seizure",
+       "fit"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Blood pressure 168/112, repeated 166/110; pulse 92.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Abdomen",
+      "finding": "Right upper quadrant tenderness; fundus small for dates.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Neurology",
+      "finding": "Brisk reflexes with clonus.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Oedema",
+      "finding": "Hands and face.",
+      "key": false
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Urine protein",
+      "result": "3+.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Blood count, liver enzymes, creatinine, coagulation",
+      "result": "Platelets 95, ALT 120, creatinine 90.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Cardiotocography and fetal ultrasound",
+      "result": "Heart trace reassuring; growth restriction.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "CT head first",
+      "result": "Not needed without focal signs; do not delay treatment.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Severe pre-eclampsia",
+      "synonyms": [
+       "pre-eclampsia",
+       "preeclampsia"
+      ],
+      "required": true,
+      "why": "New severe hypertension with proteinuria after 20 weeks."
+     },
+     {
+      "name": "HELLP syndrome",
+      "synonyms": [
+       "hellp"
+      ],
+      "required": true,
+      "why": "Low platelets and raised ALT: check haemolysis."
+     },
+     {
+      "name": "Chronic hypertension",
+      "synonyms": [
+       "chronic hypertension"
+      ],
+      "required": false,
+      "why": "Pressure was normal before."
+     },
+     {
+      "name": "Migraine",
+      "synonyms": [
+       "migraine"
+      ],
+      "required": false,
+      "why": "Does not explain the findings."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "severe pre-eclampsia",
+     "severe preeclampsia",
+     "pre-eclampsia",
+     "preeclampsia"
+    ],
+    "partial": [
+     "eclampsia",
+     "hellp"
+    ],
+    "display": "Severe pre-eclampsia at 35 weeks with features of HELLP syndrome and fetal growth restriction",
+    "explanation": "Severe hypertension, proteinuria, low platelets, raised liver enzymes and symptoms."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Admit and give magnesium sulfate 4 g intravenously then 1 g an hour",
+      "keywords": [
+       [
+        "magnesium"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Lower blood pressure with nifedipine or methyldopa",
+      "keywords": [
+       [
+        "nifedipine",
+        "methyldopa",
+        "antihypertensive",
+        "blood pressure"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Plan delivery once stabilised, with senior obstetric, anaesthetic and neonatal teams",
+      "keywords": [
+       [
+        "deliver",
+        "caesarean",
+        "birth",
+        "senior"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Monitor platelets, liver, kidneys, urine output and the fetus",
+      "keywords": [
+       [
+        "monitor",
+        "platelet",
+        "urine output"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Counsel about aspirin in a future pregnancy",
+      "keywords": [
+       [
+        "aspirin",
+        "future",
+        "counsel"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "She is delivered after stabilisation; blood pressure settles over two weeks.",
+    "key_points": [
+     "Severe features mean admission.",
+     "Magnesium prevents eclampsia.",
+     "Delivery is the definitive treatment."
+    ]
+   },
+   "teaching_points": [
+    "Severe features mean admission.",
+    "Magnesium prevents eclampsia.",
+    "Delivery is the definitive treatment.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on pre-eclampsia and eclampsia. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Think of pregnancy after 20 weeks with high pressure."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "Black stools and collapse",
+  "specialty": "Gastroenterology",
+  "subject": "gastroenterology",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 63,
+    "sex": "male",
+    "occupation": "Security guard"
+   },
+   "presentation": {
+    "text": "A 63-year-old man has passed black stools for a day and fainted in the bathroom.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "Any vomiting of blood?",
+      "answer": "Once, looked like coffee grounds.",
+      "key": true,
+      "keywords": [
+       "vomit",
+       "blood",
+       "coffee"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Painkillers or blood thinners?",
+      "answer": "Ibuprofen daily for knee pain and low-dose aspirin.",
+      "key": true,
+      "keywords": [
+       "painkiller",
+       "nsaid",
+       "ibuprofen",
+       "aspirin",
+       "thinner",
+       "medicine"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Past ulcer or liver disease?",
+      "answer": "An ulcer ten years ago; no liver disease.",
+      "key": true,
+      "keywords": [
+       "ulcer",
+       "liver",
+       "before"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Alcohol?",
+      "answer": "A little at weekends.",
+      "key": false,
+      "keywords": [
+       "alcohol",
+       "drink"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Chest pain or breathlessness?",
+      "answer": "A little breathless; no chest pain.",
+      "key": true,
+      "keywords": [
+       "chest",
+       "breath"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Pulse 118, blood pressure 92/56, SpO2 95%.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "General",
+      "finding": "Pale and cold hands.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Abdomen",
+      "finding": "Mild epigastric tenderness, no rigidity.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Rectal examination",
+      "finding": "Melaena.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Blood count, urea, coagulation, group and crossmatch",
+      "result": "Haemoglobin 72 g/L; urea raised.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Urgent upper endoscopy",
+      "result": "Gastric ulcer with a visible vessel, Forrest 2a.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "ECG",
+      "result": "Sinus tachycardia.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i4",
+      "label": "Barium meal",
+      "result": "Not used in acute bleeding.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Bleeding peptic ulcer",
+      "synonyms": [
+       "ulcer"
+      ],
+      "required": true,
+      "why": "NSAID, aspirin and past ulcer with melaena."
+     },
+     {
+      "name": "Variceal bleeding",
+      "synonyms": [
+       "varic"
+      ],
+      "required": true,
+      "why": "Must be considered; no liver disease."
+     },
+     {
+      "name": "Gastric cancer",
+      "synonyms": [
+       "cancer",
+       "tumour",
+       "malignan"
+      ],
+      "required": false,
+      "why": "Biopsy and re-look if suspicious."
+     },
+     {
+      "name": "Lower GI bleeding",
+      "synonyms": [
+       "lower",
+       "colon"
+      ],
+      "required": false,
+      "why": "Coffee-ground vomit points higher."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "bleeding gastric ulcer",
+     "bleeding peptic ulcer",
+     "upper gastrointestinal bleeding from gastric ulcer",
+     "peptic ulcer bleeding"
+    ],
+    "partial": [
+     "ulcer",
+     "bleed"
+    ],
+    "display": "Gastric ulcer complicated by bleeding (Forrest 2a), NSAID and aspirin associated, severe blood loss",
+    "explanation": "Visible vessel at endoscopy with haemodynamic instability."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Resuscitate: two large cannulae, fluids and red cell transfusion",
+      "keywords": [
+       [
+        "cannula",
+        "fluid",
+        "transfus",
+        "resusc"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Endoscopic haemostasis",
+      "keywords": [
+       [
+        "endoscop",
+        "haemostasis",
+        "hemostasis",
+        "clip"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Intravenous omeprazole 80 mg then 8 mg an hour",
+      "keywords": [
+       [
+        "omeprazole",
+        "proton pump",
+        "ppi",
+        "pantoprazole",
+        "esomeprazole"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Stop NSAID, review aspirin, test and treat Helicobacter pylori",
+      "keywords": [
+       [
+        "stop",
+        "nsaid",
+        "aspirin",
+        "helicobacter"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Repeat endoscopy to confirm healing of a gastric ulcer",
+      "keywords": [
+       [
+        "repeat",
+        "follow",
+        "biopsy"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Bleeding stops after clipping; he completes eradication therapy.",
+    "key_points": [
+     "Resuscitate before anything.",
+     "Forrest class guides treatment.",
+     "Remove the cause."
+    ]
+   },
+   "teaching_points": [
+    "Resuscitate before anything.",
+    "Forrest class guides treatment.",
+    "Remove the cause.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on peptic ulcer disease. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Ask what he takes for pain."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "Night-time testicular pain",
+  "specialty": "Urology",
+  "subject": "urology",
+  "difficulty": 2,
+  "data": {
+   "patient": {
+    "age": 15,
+    "sex": "male",
+    "occupation": "School pupil"
+   },
+   "presentation": {
+    "text": "A 15-year-old boy woke two hours ago with severe pain in his left testis and has vomited.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "When exactly did it start?",
+      "answer": "Suddenly, two hours ago.",
+      "key": true,
+      "keywords": [
+       "when",
+       "start",
+       "sudden",
+       "hours"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Any earlier similar attacks?",
+      "answer": "Once, it settled on its own.",
+      "key": true,
+      "keywords": [
+       "before",
+       "previous",
+       "similar"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Burning urine or discharge?",
+      "answer": "No.",
+      "key": true,
+      "keywords": [
+       "urine",
+       "burn",
+       "discharge"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Any injury?",
+      "answer": "None.",
+      "key": false,
+      "keywords": [
+       "injury",
+       "trauma"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Fever?",
+      "answer": "No.",
+      "key": true,
+      "keywords": [
+       "fever"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Scrotum",
+      "finding": "Left testis high, horizontal and very tender.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Cremasteric reflex",
+      "finding": "Absent on the left.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Vital signs",
+      "finding": "Temperature 36.8 C, pulse 104.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Abdomen and groin",
+      "finding": "No hernia.",
+      "key": false
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Urinalysis",
+      "result": "Normal.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Doppler ultrasound, only if immediately available",
+      "result": "Reduced flow; whirlpool sign.",
+      "appropriate": false,
+      "key": false
+     },
+     {
+      "id": "i3",
+      "label": "Wait for blood results before referral",
+      "result": "Wrong: time is testis.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Testicular torsion",
+      "synonyms": [
+       "torsion"
+      ],
+      "required": true,
+      "why": "Sudden pain, high testis, absent reflex."
+     },
+     {
+      "name": "Epididymo-orchitis",
+      "synonyms": [
+       "epididym",
+       "orchitis"
+      ],
+      "required": true,
+      "why": "Usually gradual with fever or urinary signs."
+     },
+     {
+      "name": "Torsion of the testicular appendage",
+      "synonyms": [
+       "appendage",
+       "hydatid"
+      ],
+      "required": false,
+      "why": "Milder, local tenderness."
+     },
+     {
+      "name": "Incarcerated hernia",
+      "synonyms": [
+       "hernia"
+      ],
+      "required": false,
+      "why": "No groin swelling."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "left testicular torsion",
+     "testicular torsion",
+     "torsion of the testis"
+    ],
+    "partial": [
+     "torsion"
+    ],
+    "display": "Torsion of the left spermatic cord, 2 hours from onset",
+    "explanation": "Sudden pain with vomiting, high horizontal testis and absent cremasteric reflex."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Immediate urological or paediatric surgical referral for exploration",
+      "keywords": [
+       [
+        "urolog",
+        "surg",
+        "theatre",
+        "explor"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Manual detorsion while theatre is arranged, without delaying it",
+      "keywords": [
+       [
+        "detorsion",
+        "untwist"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     },
+     {
+      "id": "m3",
+      "text": "Fix the affected and opposite testis",
+      "keywords": [
+       [
+        "orchidopexy",
+        "orchiopexy",
+        "fixation",
+        "fix"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Analgesia and keep fasting",
+      "keywords": [
+       [
+        "analgesi",
+        "pain relief",
+        "fast"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Explain to the boy and parents, with consent",
+      "keywords": [
+       [
+        "consent",
+        "explain",
+        "parent"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "The testis is viable after untwisting and both sides are fixed.",
+    "key_points": [
+     "Do not wait for imaging.",
+     "Six hours is the best window.",
+     "Fix both sides."
+    ]
+   },
+   "teaching_points": [
+    "Do not wait for imaging.",
+    "Six hours is the best window.",
+    "Fix both sides.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on acute scrotal disease in children, 2025. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Think of what cannot wait."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "Fever that will not stop",
+  "specialty": "Paediatrics",
+  "subject": "pediatrics",
+  "difficulty": 3,
+  "data": {
+   "patient": {
+    "age": 3,
+    "sex": "female",
+    "occupation": "Child"
+   },
+   "presentation": {
+    "text": "A 3-year-old girl has had a high fever for six days despite an antibiotic.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "Red eyes or changes to lips and tongue?",
+      "answer": "Red eyes without discharge; cracked lips and a red tongue.",
+      "key": true,
+      "keywords": [
+       "eye",
+       "lip",
+       "tongue",
+       "mouth"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Rash or swollen hands and feet?",
+      "answer": "A rash on the body and swollen red palms.",
+      "key": true,
+      "keywords": [
+       "rash",
+       "hand",
+       "feet"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Neck lumps?",
+      "answer": "One swelling on the left side.",
+      "key": true,
+      "keywords": [
+       "neck",
+       "lymph",
+       "node"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Contacts or vaccination?",
+      "answer": "Vaccinated; nobody ill.",
+      "key": false,
+      "keywords": [
+       "contact",
+       "vaccin"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Behaviour?",
+      "answer": "Very irritable.",
+      "key": true,
+      "keywords": [
+       "irritab",
+       "behav",
+       "drink"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Temperature 39.4 C, pulse 150.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Eyes and mouth",
+      "finding": "Bilateral non-purulent conjunctivitis, strawberry tongue.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Skin and extremities",
+      "finding": "Polymorphous rash, oedema of hands.",
+      "key": true
+     },
+     {
+      "id": "e4",
+      "label": "Neck",
+      "finding": "Single 2 cm lymph node.",
+      "key": true
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "CRP, blood count, liver tests",
+      "result": "CRP 110, white cells 17, ALT raised.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "Echocardiography",
+      "result": "Mild dilatation of the left coronary artery.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Urinalysis",
+      "result": "Sterile pyuria.",
+      "appropriate": false,
+      "key": false
+     },
+     {
+      "id": "i4",
+      "label": "Lymph node biopsy",
+      "result": "Not needed.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Kawasaki disease",
+      "synonyms": [
+       "kawasaki"
+      ],
+      "required": true,
+      "why": "Fever over 5 days with the principal features."
+     },
+     {
+      "name": "Scarlet fever",
+      "synonyms": [
+       "scarlet"
+      ],
+      "required": true,
+      "why": "Would respond to antibiotic; no conjunctivitis."
+     },
+     {
+      "name": "Measles",
+      "synonyms": [
+       "measles"
+      ],
+      "required": false,
+      "why": "Vaccinated, no cough or Koplik spots."
+     },
+     {
+      "name": "Drug reaction",
+      "synonyms": [
+       "drug",
+       "stevens"
+      ],
+      "required": false,
+      "why": "Fever preceded the antibiotic."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "kawasaki disease",
+     "kawasaki syndrome"
+    ],
+    "partial": [
+     "kawasaki"
+    ],
+    "display": "Kawasaki disease, complete form, acute phase, with coronary artery dilatation",
+    "explanation": "Six days of fever with all five features and coronary dilatation."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Intravenous immunoglobulin 2 g/kg as soon as possible",
+      "keywords": [
+       [
+        "immunoglobulin",
+        "ivig"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Aspirin in the acute phase, then low dose",
+      "keywords": [
+       [
+        "aspirin",
+        "acetylsalicyl"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Repeat echocardiography and cardiology follow-up",
+      "keywords": [
+       [
+        "echo",
+        "cardiolog",
+        "follow"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Watch for treatment resistance",
+      "keywords": [
+       [
+        "resist",
+        "monitor",
+        "fever"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Postpone live vaccines after immunoglobulin",
+      "keywords": [
+       [
+        "vaccin"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Fever stops within a day; the coronary artery returns to normal at eight weeks.",
+    "key_points": [
+     "Think of it after five days of fever.",
+     "Immunoglobulin early protects the heart.",
+     "Follow the coronaries."
+    ]
+   },
+   "teaching_points": [
+    "Think of it after five days of fever.",
+    "Immunoglobulin early protects the heart.",
+    "Follow the coronaries.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on Kawasaki disease. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Why does a fever ignore antibiotics?"
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ },
+ {
+  "title": "A sweet result at the antenatal visit",
+  "specialty": "Obstetrics and gynaecology",
+  "subject": "obstetrics-gynaecology",
+  "difficulty": 1,
+  "data": {
+   "patient": {
+    "age": 34,
+    "sex": "female",
+    "occupation": "Sales manager"
+   },
+   "presentation": {
+    "text": "A 34-year-old woman at 11 weeks comes for booking blood tests; her fasting glucose is raised.",
+    "prompt": "What is your approach? What would you ask, examine and order first?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "Diabetes before pregnancy?",
+      "answer": "Never told I had it.",
+      "key": true,
+      "keywords": [
+       "diabetes",
+       "before"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Previous pregnancies?",
+      "answer": "One, a baby of 4.3 kg.",
+      "key": true,
+      "keywords": [
+       "pregnan",
+       "baby",
+       "weight"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Family history?",
+      "answer": "My mother has type 2 diabetes.",
+      "key": true,
+      "keywords": [
+       "family",
+       "mother"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Thirst or weight loss?",
+      "answer": "No.",
+      "key": true,
+      "keywords": [
+       "thirst",
+       "weight loss",
+       "urin"
+      ]
+     },
+     {
+      "id": "h5",
+      "question": "Diet and activity?",
+      "answer": "Sweet drinks daily, little exercise.",
+      "key": false,
+      "keywords": [
+       "diet",
+       "exercise",
+       "activity"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Blood pressure 118/74.",
+      "key": true
+     },
+     {
+      "id": "e2",
+      "label": "Body mass index",
+      "finding": "31 kg/m2.",
+      "key": true
+     },
+     {
+      "id": "e3",
+      "label": "Abdomen",
+      "finding": "Uterus just palpable.",
+      "key": false
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Repeat fasting venous plasma glucose",
+      "result": "5.5 mmol/L.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i2",
+      "label": "HbA1c",
+      "result": "5.6%.",
+      "appropriate": true,
+      "key": true
+     },
+     {
+      "id": "i3",
+      "label": "Ketones and urine",
+      "result": "Negative.",
+      "appropriate": false,
+      "key": false
+     },
+     {
+      "id": "i4",
+      "label": "Glucose tolerance test now",
+      "result": "Not needed: the diagnosis is already made.",
+      "appropriate": false,
+      "key": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Gestational diabetes",
+      "synonyms": [
+       "gestational diabetes",
+       "gdm"
+      ],
+      "required": true,
+      "why": "Fasting glucose 5.1 to below 7.0."
+     },
+     {
+      "name": "Overt diabetes",
+      "synonyms": [
+       "overt",
+       "type 2",
+       "manifest"
+      ],
+      "required": true,
+      "why": "Excluded: below 7.0 and HbA1c below 6.5%."
+     },
+     {
+      "name": "Normal pregnancy",
+      "synonyms": [
+       "normal"
+      ],
+      "required": false,
+      "why": "Value is above the threshold."
+     },
+     {
+      "name": "Type 1 diabetes",
+      "synonyms": [
+       "type 1"
+      ],
+      "required": false,
+      "why": "No symptoms or ketones."
+     }
+    ]
+   },
+   "diagnosis": {
+    "accepted": [
+     "gestational diabetes mellitus",
+     "gestational diabetes",
+     "gdm"
+    ],
+    "partial": [
+     "diabetes"
+    ],
+    "display": "Pregnancy 11 weeks. Gestational diabetes; obesity",
+    "explanation": "Fasting glucose 5.5 mmol/L with HbA1c below the overt-diabetes threshold."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Diet and physical activity counselling",
+      "keywords": [
+       [
+        "diet",
+        "nutrition",
+        "exercise",
+        "activity"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Home glucose monitoring",
+      "keywords": [
+       [
+        "monitor",
+        "glucometer",
+        "self"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Insulin if targets are not met within 1-2 weeks",
+      "keywords": [
+       [
+        "insulin"
+       ]
+      ],
+      "points": 2,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Watch fetal growth by ultrasound",
+      "keywords": [
+       [
+        "ultrasound",
+        "growth",
+        "fetal"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     },
+     {
+      "id": "m5",
+      "text": "Retest glucose 4-12 weeks after birth",
+      "keywords": [
+       [
+        "after birth",
+        "postpartum",
+        "retest",
+        "4-12"
+       ]
+      ],
+      "points": 1,
+      "critical": false
+     }
+    ]
+   },
+   "followup": {
+    "text": "Targets are met on diet; the baby weighs 3.6 kg.",
+    "key_points": [
+     "A fasting value alone can diagnose it.",
+     "Monitor at home.",
+     "Retest after birth."
+    ]
+   },
+   "teaching_points": [
+    "A fasting value alone can diagnose it.",
+    "Monitor at home.",
+    "Retest after birth.",
+    "Based on medical recommendations: Ministry of Health of Russia recommendations on gestational diabetes, 2024. Written with AI help; a physician has not reviewed this case."
+   ],
+   "hints": {
+    "history": [
+     "Cover onset, associated symptoms, past illness, medicines and allergies."
+    ],
+    "examination": [
+     "Start with vital signs and the system the story points to."
+    ],
+    "investigations": [
+     "Which tests change what you do today?"
+    ],
+    "differential": [
+     "Name the dangerous causes as well as the likely one."
+    ],
+    "diagnosis": [
+     "Compare the number with pregnancy thresholds."
+    ],
+    "management": [
+     "Think: immediate safety, specific treatment, review and prevention."
+    ]
+   }
+  }
+ }
+]

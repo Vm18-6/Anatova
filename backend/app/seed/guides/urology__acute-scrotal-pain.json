@@ -1,0 +1,98 @@
+{
+ "subject": "urology",
+ "topic": "acute-scrotal-pain",
+ "sources": {
+  "s": {
+   "title": "Минздрав России: Острые заболевания и травмы органов мошонки и полового члена у детей. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B5-%D0%B7%D0%B0%D0%B1%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D1%82%D1%80%D0%B0%D0%B2%D0%BC%D1%8B-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%BE%D0%B2-%D0%BC%D0%BE%D1%88%D0%BE%D0%BD%D0%BA%D0%B8-%D0%B8-%D0%BF%D0%BE%D0%BB%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-%D1%87%D0%BB%D0%B5%D0%BD%D0%B0-%D1%83-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D0%BA%D1%80-%D1%80%D1%84-2025/19156",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "s",
+   "quote": "Исчезновение кремастерного рефлекса должно наводить на мысль о перекруте канатика"
+  },
+  {
+   "source": "s",
+   "quote": "ожидание УЗИ не должно затягивать время деторсии"
+  },
+  {
+   "source": "s",
+   "quote": "Мануальную деторсию выполняют при сроках заболевания до 6 часов во всех случаях"
+  },
+  {
+   "source": "s",
+   "quote": "в сроки до 24 часов (при высокой вероятности неполного перекрута)"
+  },
+  {
+   "source": "s",
+   "quote": "орхопексией контрлатерального яичка"
+  },
+  {
+   "source": "s",
+   "quote": "Назначено консервативное лечение (НПВС) при неосложненном перекруте гидатиды"
+  }
+ ],
+ "en": {
+  "title": "Acute scrotal pain: testicular torsion and its mimics",
+  "definition": [
+   "Sudden scrotal pain. Testicular torsion, twisting of the spermatic cord, is the diagnosis that must not be missed."
+  ],
+  "classification": [
+   "Testicular torsion, torsion of a testicular appendage, epididymo-orchitis, trauma, incarcerated hernia.",
+   "Torsion: complete or incomplete, intravaginal or extravaginal. Time from onset decides salvage."
+  ],
+  "causes": [
+   "Abnormal fixation of the testis with a sharp cremasteric contraction; trauma, activity or sleep."
+  ],
+  "mechanism": [
+   "Twisting obstructs venous then arterial flow, leading to ischaemia and necrosis within hours."
+  ],
+  "diagnosis": [
+   "Sudden pain, vomiting, high horizontal testis, absent cremasteric reflex.",
+   "Doppler ultrasound may help but must not delay treatment when the diagnosis is clinically clear."
+  ],
+  "writing": [
+   "State: diagnosis, side, duration, viability.",
+   "Example: Torsion of the right spermatic cord, 4 hours from onset."
+  ],
+  "treatment": [
+   "Torsion is a surgical emergency: immediate urology or paediatric surgery referral.",
+   "Manual detorsion up to 6 hours (up to 24 hours if torsion is likely incomplete and there is no oedema), followed by surgery.",
+   "At surgery: fix a viable testis and the other side; remove a necrotic testis.",
+   "Uncomplicated torsion of an appendage: anti-inflammatory drugs and observation."
+  ]
+ },
+ "ru": {
+  "title": "Острая боль в мошонке: перекрут яичка и дифференциальный диагноз",
+  "definition": [
+   "Внезапная боль в мошонке. Перекрут яичка (семенного канатика) — диагноз, который нельзя пропустить."
+  ],
+  "classification": [
+   "Перекрут яичка, перекрут гидатиды, эпидидимоорхит, травма, ущемленная грыжа.",
+   "Перекрут: полный или неполный, интра- или экстравагинальный. Срок от начала определяет спасение яичка."
+  ],
+  "causes": [
+   "Аномалия фиксации яичка при резком сокращении кремастерной мышцы; травма, активность, сон."
+  ],
+  "mechanism": [
+   "Перекрут нарушает венозный, затем артериальный кровоток, ведя к ишемии и некрозу за часы."
+  ],
+  "diagnosis": [
+   "Внезапная боль, рвота, подтянутое горизонтально расположенное яичко, отсутствие кремастерного рефлекса.",
+   "УЗДГ может помочь, но не должна задерживать лечение при ясной клинике."
+  ],
+  "writing": [
+   "Указать диагноз, сторону, срок, жизнеспособность.",
+   "Пример: Перекрут правого семенного канатика, 4 часа от начала."
+  ],
+  "treatment": [
+   "Перекрут — хирургическая неотложность: немедленно уролог или детский хирург.",
+   "Мануальная деторсия в сроки до 6 часов (до 24 часов при вероятном неполном перекруте без отека), затем операция.",
+   "На операции: фиксация жизнеспособного и противоположного яичка; некротизированное удаляют.",
+   "Неосложненный перекрут гидатиды: НПВС и наблюдение."
+  ]
+ }
+}
