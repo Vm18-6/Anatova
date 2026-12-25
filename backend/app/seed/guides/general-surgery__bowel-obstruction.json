@@ -1,0 +1,136 @@
+{
+ "subject": "general-surgery",
+ "topic": "bowel-obstruction",
+ "sources": {
+  "o": {
+   "title": "Минздрав России: Острая неопухолевая кишечная непроходимость. Клинические рекомендации 2024 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D0%B0%D1%8F-%D0%BD%D0%B5%D0%BE%D0%BF%D1%83%D1%85%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%D1%8F-%D0%BA%D0%B8%D1%88%D0%B5%D1%87%D0%BD%D0%B0%D1%8F-%D0%BD%D0%B5%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C-%D0%BA%D0%BF-%D1%80%D1%84-2024/18380",
+   "region": "RU",
+   "version": "Минздрав России (2024)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "o",
+   "quote": "Кишечная непроходимость – функциональная или механическая обструкция"
+  },
+  {
+   "source": "o",
+   "quote": "классификация форм КН по этиологическому принципу (спаечная, обтурация желчным камнем и др.) и наличию кишечной ишемии"
+  },
+  {
+   "source": "o",
+   "quote": "Среди причин механической тонкокишечной непроходимости спаечная КН составляет 49 – 73%, ущемленная грыжа 2 – 15%"
+  },
+  {
+   "source": "o",
+   "quote": "рекомендовано исследование всех возможных грыжевых ворот и послеоперационных рубцов"
+  },
+  {
+   "source": "o",
+   "quote": "рекомендовано экстренное оперативное лечение без дополнительного инструментального обследования"
+  },
+  {
+   "source": "o",
+   "quote": "рекомендована проба с водорастворимым контрастным препаратом"
+  },
+  {
+   "source": "o",
+   "quote": "непоступление контрастного препарата (КП)"
+  },
+  {
+   "source": "o",
+   "quote": "в толстую кишку через 24 часа после приема указывает на полную КН"
+  },
+  {
+   "source": "o",
+   "quote": "рекомендована инфузионная терапия, декомпрессия кишечника с помощью назогастрального (или интестинального) зонда и профилактика аспирации"
+  },
+  {
+   "source": "o",
+   "quote": "рекомендуется оперативное лечение - энтеротомия и удаление конкремента"
+  },
+  {
+   "source": "o",
+   "quote": "максимально раннее начало антибактериальной терапии"
+  },
+  {
+   "source": "o",
+   "quote": "рекомендовано эндоскопическая деторсия заворота"
+  },
+  {
+   "source": "o",
+   "quote": "Суточный сброс по назогастральному зонду менее 500 мл"
+  }
+ ],
+ "en": {
+  "title": "Non-tumour bowel obstruction",
+  "definition": [
+   "Functional or mechanical obstruction of the small or large bowel."
+  ],
+  "classification": [
+   "Functional (paralytic ileus) or mechanical; small or large bowel; partial or complete.",
+   "By cause (adhesive, gallstone, hernia, volvulus and others).",
+   "By ischaemia, including strangulation: none, reversible, irreversible. This is the key split: ischaemia or peritonitis means emergency surgery."
+  ],
+  "causes": [
+   "Mechanical small-bowel obstruction: adhesions 49-73%, incarcerated hernia 2-15%, tumours, Crohn disease, and less often intussusception, volvulus, bezoar or gallstone."
+  ],
+  "mechanism": [
+   "Gas and fluid distend the bowel above the block; fluid is lost into the lumen causing hypovolaemia; rising pressure obstructs lymph, venous and then arterial flow, leading to ischaemia and perforation."
+  ],
+  "diagnosis": [
+   "Cramping pain, distension, vomiting, no passage of stool or gas.",
+   "Examine every hernia orifice and surgical scar.",
+   "Look for strangulation and peritonitis: fever, leukocytosis, high lactate, acidosis.",
+   "X-ray shows dilated loops and fluid levels but can mislead; CT is the most informative (cause, transition point, strangulation)."
+  ],
+  "writing": [
+   "State: acute, mechanical or functional, level, completeness, cause, ischaemia, complications.",
+   "Example: Acute adhesive small-bowel obstruction, complete, without signs of bowel ischaemia."
+  ],
+  "treatment": [
+   "Ischaemia (strangulation) or peritonitis: emergency surgery without waiting for more imaging.",
+   "Otherwise non-operative treatment: IV fluids, nasogastric (or intestinal) decompression, prevention of aspiration, repeated reassessment.",
+   "Water-soluble contrast test for small-bowel obstruction: contrast not in the colon after 24 hours indicates complete obstruction.",
+   "Gallstone obstruction: enterotomy and stone removal. Sigmoid volvulus without ischaemia: endoscopic detorsion first.",
+   "Irreversible ischaemia, perforation or sepsis: start antibiotics as early as possible. Antibiotic doses are not given in this recommendation.",
+   "Stop tube decompression when daily output is under 500 mL."
+  ]
+ },
+ "ru": {
+  "title": "Острая неопухолевая кишечная непроходимость",
+  "definition": [
+   "Функциональная или механическая обструкция тонкой или толстой кишки."
+  ],
+  "classification": [
+   "Функциональная (паралитический илеус) или механическая; тонко- или толстокишечная; неполная или полная.",
+   "По этиологии (спаечная, обтурация желчным камнем, грыжа, заворот и др.).",
+   "По ишемии, в том числе странгуляционной: нет, обратимая, необратимая. Это ключевое деление: ишемия или перитонит означают экстренную операцию."
+  ],
+  "causes": [
+   "Механическая тонкокишечная непроходимость: спайки 49-73%, ущемленная грыжа 2-15%, опухоли, болезнь Крона, реже инвагинация, заворот, безоар, желчный камень."
+  ],
+  "mechanism": [
+   "Газ и жидкость растягивают кишку выше препятствия; потери жидкости в просвет ведут к гиповолемии; рост давления нарушает лимфатический, венозный, затем артериальный кровоток, возникают ишемия и перфорация."
+  ],
+  "diagnosis": [
+   "Схваткообразная боль, вздутие, рвота, задержка стула и газов.",
+   "Осмотреть все грыжевые ворота и послеоперационные рубцы.",
+   "Искать странгуляцию и перитонит: лихорадка, лейкоцитоз, высокий лактат, ацидоз.",
+   "Рентгенография: дилатация и уровни жидкости, но может вводить в заблуждение; КТ наиболее информативна (причина, точка перехода, странгуляция)."
+  ],
+  "writing": [
+   "Указать: острая, механическая или функциональная, уровень, полнота, причина, ишемия, осложнения.",
+   "Пример: Острая спаечная тонкокишечная непроходимость, полная, без признаков ишемии кишки."
+  ],
+  "treatment": [
+   "Ишемия (странгуляция) или перитонит: экстренная операция без дополнительного обследования.",
+   "Иначе неоперативное лечение: инфузия, назогастральная (или интестинальная) декомпрессия, профилактика аспирации, повторная оценка.",
+   "Проба с водорастворимым контрастом при тонкокишечной непроходимости: нет контраста в толстой кишке через 24 часа означает полную непроходимость.",
+   "Желчнокаменная непроходимость: энтеротомия и удаление камня. Заворот сигмовидной кишки без ишемии: сначала эндоскопическая деторсия.",
+   "Необратимая ишемия, перфорация или сепсис: максимально раннее начало антибиотиков. Дозы антибиотиков в этой рекомендации не приведены.",
+   "Декомпрессию прекращают при суточном сбросе менее 500 мл."
+  ]
+ }
+}
