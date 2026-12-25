@@ -1,0 +1,108 @@
+{
+ "subject": "ent",
+ "topic": "otitis-and-hearing-loss",
+ "sources": {
+  "o": {
+   "title": "Минздрав России: Отит средний острый. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BE%D1%82%D0%B8%D1%82-%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9-%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%BA%D1%80-%D1%80%D1%84-2024/18276",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "o",
+   "quote": "воспалительный процесс, охватывающий все три отдела среднего уха: барабанную полость, клетки сосцевидного отростка, слуховую трубу"
+  },
+  {
+   "source": "o",
+   "quote": "Доперфоративная стадия гнойного воспаления."
+  },
+  {
+   "source": "o",
+   "quote": "выбухание барабанной перепонки"
+  },
+  {
+   "source": "o",
+   "quote": "500-1000 мг 3 раза в сутки"
+  },
+  {
+   "source": "o",
+   "quote": "80-90 мг/кг/сутки у детей"
+  },
+  {
+   "source": "o",
+   "quote": "500/125 мг 3 раза в сутки или 875/125 мг 2"
+  },
+  {
+   "source": "o",
+   "quote": "использовать лидокаин+феназон в лекарственной форме ушные капли"
+  },
+  {
+   "source": "o",
+   "quote": "через 48-72 часа после начала проведения системной антибактериальной терапии"
+  }
+ ],
+ "en": {
+  "title": "Acute otitis media",
+  "definition": [
+   "Inflammation of all three parts of the middle ear (tympanic cavity, mastoid cells, auditory tube) with one or more typical symptoms."
+  ],
+  "classification": [
+   "Stages: acute eustachitis, catarrhal, pre-perforative purulent, post-perforative purulent, reparative.",
+   "Mild or severe. Stage and severity decide antibiotics and paracentesis."
+  ],
+  "causes": [
+   "Usually follows a respiratory viral infection; pneumococcus and Haemophilus influenzae are the main bacteria."
+  ],
+  "mechanism": [
+   "Auditory tube dysfunction traps fluid in the middle ear, where viruses and bacteria cause inflammation."
+  ],
+  "diagnosis": [
+   "Ear pain, hearing loss, fever; in infants irritability, poor feeding, ear pulling.",
+   "Otoscopy: bulging, red, poorly mobile drum, or new discharge.",
+   "Red flags: swelling behind the ear, facial weakness, meningism."
+  ],
+  "writing": [
+   "State: acute otitis media, side, stage, severity, complications.",
+   "Example: Acute right-sided otitis media, pre-perforative purulent stage."
+  ],
+  "treatment": [
+   "Pain relief; lidocaine with phenazone ear drops only when the drum is intact.",
+   "Antibiotic when indicated: amoxicillin 500-1000 mg 3 times a day in adults; high dose 80-90 mg/kg a day in children when resistance is likely.",
+   "Amoxicillin with clavulanate 500/125 mg 3 times a day or 875/125 mg 2 times a day if first choice fails or risk factors exist.",
+   "Review at 48-72 hours; no improvement means change of drug or paracentesis. Complications need urgent admission."
+  ]
+ },
+ "ru": {
+  "title": "Острый средний отит",
+  "definition": [
+   "Воспаление всех трех отделов среднего уха (барабанной полости, клеток сосцевидного отростка, слуховой трубы) с одним или несколькими характерными симптомами."
+  ],
+  "classification": [
+   "Стадии: острый евстахиит, катаральная, доперфоративная гнойная, постперфоративная гнойная, репаративная.",
+   "Легкое или тяжелое течение. Стадия и тяжесть определяют антибиотики и парацентез."
+  ],
+  "causes": [
+   "Обычно после респираторной вирусной инфекции; основные бактерии — пневмококк и гемофильная палочка."
+  ],
+  "mechanism": [
+   "Дисфункция слуховой трубы задерживает жидкость в среднем ухе, где вирусы и бактерии вызывают воспаление."
+  ],
+  "diagnosis": [
+   "Боль в ухе, снижение слуха, лихорадка; у младенцев беспокойство, отказ от еды, теребление уха.",
+   "Отоскопия: выбухающая гиперемированная малоподвижная перепонка или появившееся отделяемое.",
+   "Тревожные признаки: отек за ухом, слабость мимических мышц, менингеальные знаки."
+  ],
+  "writing": [
+   "Указать: острый средний отит, сторону, стадию, тяжесть, осложнения.",
+   "Пример: Острый правосторонний средний отит, доперфоративная гнойная стадия."
+  ],
+  "treatment": [
+   "Обезболивание; ушные капли с лидокаином и феназоном только при целой перепонке.",
+   "Антибиотик по показаниям: амоксициллин 500-1000 мг 3 раза в сутки у взрослых; высокая доза 80-90 мг/кг в сутки у детей при вероятной резистентности.",
+   "Амоксициллин/клавуланат 500/125 мг 3 раза или 875/125 мг 2 раза в сутки при неэффективности или факторах риска.",
+   "Оценка через 48-72 часа; без улучшения смена препарата или парацентез. Осложнения — срочная госпитализация."
+  ]
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "subject": "obstetrics-gynaecology",
+ "topic": "postpartum-haemorrhage",
+ "sources": {
+  "h": {
+   "title": "Минздрав России: Послеродовое кровотечение. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D1%80%D0%BE%D0%B4%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BA%D1%80%D0%BE%D0%B2%D0%BE%D1%82%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D1%84-2025/18936",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "h",
+   "quote": "превышающая или равная 500 мл при естественных родах и 1000 мл и более при оперативном родоразрешении"
+  },
+  {
+   "source": "h",
+   "quote": "раннее послеродовое кровотечение – кровотечение, возникшее в течение 24 часов после родов"
+  },
+  {
+   "source": "h",
+   "quote": "кровотечение, возникшее позже 24 часов после родов в течение 6 недель"
+  },
+  {
+   "source": "h",
+   "quote": "Окситоцин** вводят внутримышечно в боковую поверхность бедра в дозе 2 мл (10 ЕД)"
+  },
+  {
+   "source": "h",
+   "quote": "При кровопотере до 1000 мл вводят 15 мг/кг (в среднем 1000 мг) транексамовой кислоты** внутривенно в течение 10 минут"
+  },
+  {
+   "source": "h",
+   "quote": "Повторное введение возможно через 8 часов"
+  },
+  {
+   "source": "h",
+   "quote": "рекомендовано введение #мизопростола** 800 мкг"
+  },
+  {
+   "source": "h",
+   "quote": "баллонную тампонаду матки (установка внутриматочного баллона) и наложение гемостатических компрессионных швов"
+  }
+ ],
+ "en": {
+  "title": "Postpartum haemorrhage",
+  "definition": [
+   "Blood loss of 500 mL or more after vaginal birth or 1000 mL or more after caesarean section, or any loss causing instability, within 42 days of birth."
+  ],
+  "classification": [
+   "Early: within 24 hours. Late: after 24 hours, up to 6 weeks.",
+   "By cause, the four Ts: tone, tissue, trauma, thrombin. The cause decides treatment."
+  ],
+  "causes": [
+   "Uterine atony (commonest), retained placenta or membranes, genital tract trauma, coagulopathy."
+  ],
+  "mechanism": [
+   "The uterus fails to contract on the placental site, or vessels and clotting are disrupted, so blood loss is rapid."
+  ],
+  "diagnosis": [
+   "Measure blood loss; watch pulse, pressure and uterine tone.",
+   "Examine the uterus, placenta and genital tract.",
+   "Blood count, coagulation and fibrinogen, group and crossmatch."
+  ],
+  "writing": [
+   "State: early or late postpartum haemorrhage, cause, estimated loss, shock.",
+   "Example: Early postpartum haemorrhage due to uterine atony, blood loss 1200 mL."
+  ],
+  "treatment": [
+   "Prevention at every birth: oxytocin 10 units intramuscularly after delivery of the baby.",
+   "Call for help, two cannulae, warm balanced crystalloid, empty the bladder, massage the uterus, give uterotonics.",
+   "Tranexamic acid 15 mg/kg (about 1000 mg) intravenously over 10 minutes; a repeat is possible after 8 hours.",
+   "If oxytocin fails: misoprostol 800 micrograms.",
+   "Refractory: uterine balloon with compression sutures, then vascular ligation or hysterectomy; replace blood components early."
+  ]
+ },
+ "ru": {
+  "title": "Послеродовое кровотечение",
+  "definition": [
+   "Кровопотеря 500 мл и более при естественных родах или 1000 мл и более при кесаревом сечении, либо любая, ведущая к нестабильности, в течение 42 дней после родов."
+  ],
+  "classification": [
+   "Раннее: в первые 24 часа. Позднее: после 24 часов, до 6 недель.",
+   "По причине («4 Т»): тонус, ткань, травма, тромбин. Причина определяет лечение."
+  ],
+  "causes": [
+   "Атония матки (чаще всего), остатки плаценты и оболочек, травма родовых путей, коагулопатия."
+  ],
+  "mechanism": [
+   "Матка не сокращается в области плацентарной площадки либо нарушены сосуды и свертывание, поэтому кровопотеря быстрая."
+  ],
+  "diagnosis": [
+   "Измерять кровопотерю; контролировать пульс, АД и тонус матки.",
+   "Осмотреть матку, послед и родовые пути.",
+   "Общий анализ крови, коагулограмма и фибриноген, группа крови и совместимость."
+  ],
+  "writing": [
+   "Указать: раннее или позднее кровотечение, причину, объем кровопотери, шок.",
+   "Пример: Раннее послеродовое кровотечение вследствие атонии матки, кровопотеря 1200 мл."
+  ],
+  "treatment": [
+   "Профилактика при каждых родах: окситоцин 10 ЕД в/м после рождения ребенка.",
+   "Позвать помощь, два венозных доступа, теплые сбалансированные растворы, опорожнить мочевой пузырь, массаж матки, утеротоники.",
+   "Транексамовая кислота 15 мг/кг (около 1000 мг) в/в за 10 минут; повтор возможен через 8 часов.",
+   "При неэффективности окситоцина: мизопростол 800 мкг.",
+   "При рефрактерном кровотечении: баллонная тампонада с компрессионными швами, затем перевязка сосудов или гистерэктомия; ранняя трансфузия компонентов."
+  ]
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "subject": "ent",
+ "topic": "sore-throat-and-deep-neck-infection",
+ "sources": {
+  "t": {
+   "title": "Минздрав России: Острый тонзиллит и фарингит. Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D1%82%D0%BE%D0%BD%D0%B7%D0%B8%D0%BB%D0%BB%D0%B8%D1%82-%D0%B8-%D1%84%D0%B0%D1%80%D0%B8%D0%BD%D0%B3%D0%B8%D1%82-%D0%BA%D1%80-%D1%80%D1%84-2024/18281",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "t",
+   "quote": "J03.0 – Стрептококковый тонзиллит"
+  },
+  {
+   "source": "t",
+   "quote": "По этиологии: стрептококковый, нестрептококковый (или вирусный)"
+  },
+  {
+   "source": "t",
+   "quote": "использование шкал Центора, МакАйзека или FeverPAIN"
+  },
+  {
+   "source": "t",
+   "quote": "500 мг х 2-3 раза в сутки у взрослых и 50 мг/кг/сут в 2 приема, но не более 1000 мг в сутки, внутрь у детей, в течение 10 дней"
+  },
+  {
+   "source": "t",
+   "quote": "взрослым и детям 12 лет и старше 300 мг 2 раза в сутки"
+  },
+  {
+   "source": "t",
+   "quote": "200-400 мг у взрослых и 7,5 мг/кг у детей"
+  },
+  {
+   "source": "t",
+   "quote": "500-1000 мг у взрослых и 10-15 мг/"
+  }
+ ],
+ "en": {
+  "title": "Sore throat: acute tonsillitis and pharyngitis",
+  "definition": [
+   "Acute inflammation of the palatine tonsils and/or the pharyngeal mucosa."
+  ],
+  "classification": [
+   "Streptococcal (group A) or non-streptococcal/viral. This single distinction decides antibiotics.",
+   "Site: tonsillitis, pharyngitis, both."
+  ],
+  "causes": [
+   "Mostly respiratory viruses; group A streptococcus in a minority; rarely diphtheria, gonococcus, anaerobes, Epstein-Barr virus."
+  ],
+  "mechanism": [
+   "Infection of pharyngeal lymphoid tissue; streptococcal disease can lead to suppurative and immune complications."
+  ],
+  "diagnosis": [
+   "Score with Centor, McIsaac or FeverPAIN; a score alone does not prove streptococcus.",
+   "Rapid antigen test or culture to confirm.",
+   "Red flags: drooling, trismus, muffled voice, neck swelling, stridor."
+  ],
+  "writing": [
+   "State: acute tonsillitis or pharyngitis, cause if proven, severity, complications.",
+   "Example: Acute streptococcal tonsillitis (positive rapid test), moderate."
+  ],
+  "treatment": [
+   "Antibiotics essentially only for group A streptococcus: amoxicillin 500 mg 2-3 times a day in adults (children 50 mg/kg a day in 2 doses, not above 1000 mg) for 10 days.",
+   "Penicillin allergy: a macrolide or clindamycin 300 mg 2 times a day (age 12 and over) as appropriate.",
+   "Pain and fever: ibuprofen 200-400 mg in adults (7.5 mg/kg in children) or paracetamol 500-1000 mg in adults (10-15 mg/kg in children).",
+   "Peritonsillar or deep neck abscess or airway signs: urgent admission and drainage."
+  ]
+ },
+ "ru": {
+  "title": "Боль в горле: острый тонзиллит и фарингит",
+  "definition": [
+   "Острое воспаление небных миндалин и/или слизистой глотки."
+  ],
+  "classification": [
+   "Стрептококковый (группы А) или нестрептококковый (вирусный). Это различие определяет назначение антибиотиков.",
+   "Локализация: тонзиллит, фарингит, тонзиллофарингит."
+  ],
+  "causes": [
+   "Чаще респираторные вирусы; у меньшинства стрептококк группы А; редко дифтерия, гонококк, анаэробы, вирус Эпштейна-Барр."
+  ],
+  "mechanism": [
+   "Инфекция лимфоидной ткани глотки; стрептококковая может давать гнойные и иммунные осложнения."
+  ],
+  "diagnosis": [
+   "Оценка по шкалам Центора, МакАйзека или FeverPAIN; шкала сама не доказывает стрептококк.",
+   "Экспресс-тест на антиген или посев для подтверждения.",
+   "Тревожные признаки: слюнотечение, тризм, гнусавый голос, отек шеи, стридор."
+  ],
+  "writing": [
+   "Указать: острый тонзиллит или фарингит, этиологию при подтверждении, тяжесть, осложнения.",
+   "Пример: Острый стрептококковый тонзиллит (положительный экспресс-тест), средней тяжести."
+  ],
+  "treatment": [
+   "Антибиотики по сути только при стрептококке группы А: амоксициллин 500 мг 2-3 раза в сутки у взрослых (детям 50 мг/кг в сутки в 2 приема, не более 1000 мг) 10 дней.",
+   "При аллергии на пенициллины: макролид или клиндамицин 300 мг 2 раза в сутки (с 12 лет).",
+   "Боль и лихорадка: ибупрофен 200-400 мг взрослым (7,5 мг/кг детям) или парацетамол 500-1000 мг взрослым (10-15 мг/кг детям).",
+   "Паратонзиллярный или глубокий абсцесс шеи, признаки нарушения дыхания: срочная госпитализация и дренирование."
+  ]
+ }
+}
