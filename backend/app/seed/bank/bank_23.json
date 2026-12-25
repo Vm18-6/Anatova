@@ -1,0 +1,1232 @@
+[
+ {
+  "concept": "hf-sacubitril-start",
+  "subject": "cardiology",
+  "topic": "heart-failure",
+  "difficulty": 3,
+  "skill": "Dose sacubitril-valsartan",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_HSN.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "Рекомендуется стартовая доза при стабильной ХСН валсартана+сакубитрила** 49/51 мг 2 раза в день, целевая доза – 97/103 мг 2 раза в день."
+   }
+  ],
+  "en": {
+   "stem": "A stable patient with heart failure and reduced ejection fraction is switched to sacubitril-valsartan. What starting dose is recommended?",
+   "options": [
+    "10 mg once daily",
+    "49/51 mg twice daily",
+    "97/103 mg once daily",
+    "320 mg twice daily"
+   ],
+   "explanation": "The starting dose is 49/51 mg twice daily with a target of 97/103 mg twice daily. Based on medical recommendations: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Стабильного пациента с ХСН и низкой ФВ переводят на валсартан+сакубитрил. Какая стартовая доза рекомендована?",
+   "options": [
+    "10 мг 1 раз в день",
+    "49/51 мг 2 раза в день",
+    "97/103 мг 1 раз в день",
+    "320 мг 2 раза в день"
+   ],
+   "explanation": "Стартовая доза 49/51 мг 2 раза в день, целевая 97/103 мг 2 раза в день. По клиническим рекомендациям: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "hf-sglt2-dose",
+  "subject": "cardiology",
+  "topic": "heart-failure",
+  "difficulty": 1,
+  "skill": "Dose an SGLT2 inhibitor",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_HSN.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "препараты дапаглифлозин** и эмпаглифлозин** применяются в фиксированных дозировках – 10 мг в сутки."
+   }
+  ],
+  "en": {
+   "stem": "What daily dose of dapagliflozin or empagliflozin is used in chronic heart failure?",
+   "options": [
+    "A fixed 10 mg",
+    "50 mg three times daily",
+    "2.5 mg twice daily",
+    "Titrated up to 100 mg"
+   ],
+   "explanation": "Both are given at a fixed 10 mg a day without titration. Based on medical recommendations: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Какая суточная доза дапаглифлозина или эмпаглифлозина применяется при ХСН?",
+   "options": [
+    "Фиксированная 10 мг",
+    "50 мг 3 раза в день",
+    "2,5 мг 2 раза в день",
+    "Титрование до 100 мг"
+   ],
+   "explanation": "Оба препарата назначают в фиксированной дозе 10 мг в сутки. По клиническим рекомендациям: Минздрав России / РКО: Хроническая сердечная недостаточность. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "acs-prasugrel-dose",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 2,
+  "skill": "Load a P2Y12 inhibitor",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr157_5_OIM_SPST2024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "Прасугрел (нагрузочная доза 60 мг, ежедневная поддерживающая доза 10 мг внутрь)"
+   }
+  ],
+  "en": {
+   "stem": "Which prasugrel regimen is used in acute coronary syndrome?",
+   "options": [
+    "180 mg load, then 90 mg twice daily",
+    "300 mg load, then 100 mg daily",
+    "600 mg load, then 75 mg daily",
+    "60 mg load, then 10 mg daily"
+   ],
+   "explanation": "Prasugrel is loaded with 60 mg and continued at 10 mg daily. Based on medical recommendations: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Какой режим прасугрела применяют при остром коронарном синдроме?",
+   "options": [
+    "180 мг нагрузочно, затем 90 мг 2 раза в сутки",
+    "300 мг нагрузочно, затем 100 мг в сутки",
+    "600 мг нагрузочно, затем 75 мг в сутки",
+    "60 мг нагрузочно, затем 10 мг в сутки"
+   ],
+   "explanation": "Прасугрел: 60 мг нагрузочная доза, далее 10 мг в сутки. По клиническим рекомендациям: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "acs-clopidogrel-pci-load",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 2,
+  "skill": "Load clopidogrel for PCI",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr157_5_OIM_SPST2024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "Если выполняется ЧКВ, рекомендуется нагрузочная доза клопидогрела** 600 мг; в остальных случаях – нагрузочная доза 300 мг."
+   }
+  ],
+  "en": {
+   "stem": "A patient with acute coronary syndrome is going to PCI and will receive clopidogrel. What loading dose is recommended?",
+   "options": [
+    "150 mg",
+    "1200 mg",
+    "600 mg",
+    "75 mg"
+   ],
+   "explanation": "With PCI the loading dose is 600 mg; otherwise 300 mg. Based on medical recommendations: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Пациенту с ОКС планируют ЧКВ и назначают клопидогрел. Какая нагрузочная доза рекомендована?",
+   "options": [
+    "150 мг",
+    "1200 мг",
+    "600 мг",
+    "75 мг"
+   ],
+   "explanation": "При ЧКВ нагрузочная доза 600 мг, в остальных случаях 300 мг. По клиническим рекомендациям: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "acs-statin-dose",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 1,
+  "skill": "Start high-intensity statin",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr157_5_OIM_SPST2024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "аторвастатина** в суточной дозе 40–80 мг или розувастатина в суточной дозе 20–40 мг"
+   }
+  ],
+  "en": {
+   "stem": "Which statin prescription is appropriate early after acute coronary syndrome?",
+   "options": [
+    "Atorvastatin 5 mg weekly",
+    "Atorvastatin 40-80 mg daily",
+    "No statin if cholesterol looks normal",
+    "Fenofibrate instead of a statin"
+   ],
+   "explanation": "High-intensity therapy is atorvastatin 40-80 mg or rosuvastatin 20-40 mg. Based on medical recommendations: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Какое назначение статина уместно в ранние сроки после ОКС?",
+   "options": [
+    "Аторвастатин 5 мг раз в неделю",
+    "Аторвастатин 40–80 мг в сутки",
+    "Без статина при нормальном холестерине",
+    "Фенофибрат вместо статина"
+   ],
+   "explanation": "Высокоинтенсивная терапия: аторвастатин 40–80 мг или розувастатин 20–40 мг. По клиническим рекомендациям: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "acs-type1-mechanism",
+  "subject": "cardiology",
+  "topic": "acute-coronary-syndrome",
+  "difficulty": 1,
+  "skill": "Classify myocardial infarction",
+  "exams": [
+   "usmle-step1"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr157_5_OIM_SPST2024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "Тип 1. ИМ, развившийся вследствие разрыва или эрозии атеросклеротической АБ в КА"
+   }
+  ],
+  "en": {
+   "stem": "Myocardial infarction caused by rupture or erosion of a coronary plaque is which type?",
+   "options": [
+    "Type 1",
+    "Type 4a",
+    "Type 2",
+    "Type 3"
+   ],
+   "explanation": "Type 1 follows plaque rupture or erosion with thrombosis. Based on medical recommendations: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Инфаркт миокарда вследствие разрыва или эрозии коронарной бляшки это какой тип?",
+   "options": [
+    "Тип 1",
+    "Тип 4а",
+    "Тип 2",
+    "Тип 3"
+   ],
+   "explanation": "Тип 1 связан с разрывом или эрозией бляшки и тромбозом. По клиническим рекомендациям: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "af-persistent-definition",
+  "subject": "cardiology",
+  "topic": "arrhythmias",
+  "difficulty": 1,
+  "skill": "Classify atrial fibrillation",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr382_2_fp2025.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "Recommendation",
+    "evidence": "Персистирующая — ФП, которая длится более 7 дней"
+   }
+  ],
+  "en": {
+   "stem": "Atrial fibrillation has lasted 3 weeks and has not stopped. How is it classified?",
+   "options": [
+    "Paroxysmal",
+    "First-degree",
+    "Permanent by definition",
+    "Persistent"
+   ],
+   "explanation": "Persistent atrial fibrillation lasts longer than 7 days. Based on medical recommendations: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  },
+  "ru": {
+   "stem": "Фибрилляция предсердий длится 3 недели и не прекращается. Как она классифицируется?",
+   "options": [
+    "Пароксизмальная",
+    "Первой степени",
+    "Постоянная по определению",
+    "Персистирующая"
+   ],
+   "explanation": "Персистирующая ФП длится более 7 дней. По клиническим рекомендациям: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  }
+ },
+ {
+  "concept": "af-inr-target",
+  "subject": "cardiology",
+  "topic": "arrhythmias",
+  "difficulty": 1,
+  "skill": "Monitor warfarin",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr382_2_fp2025.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "Recommendation",
+    "evidence": "МНО в целевом диапазоне 2,0–3,0"
+   }
+  ],
+  "en": {
+   "stem": "A patient with atrial fibrillation takes warfarin. What INR range is targeted?",
+   "options": [
+    "3.5-4.5",
+    "5.0-6.0",
+    "2.0-3.0",
+    "1.0-1.5"
+   ],
+   "explanation": "The target INR is 2.0 to 3.0. Based on medical recommendations: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  },
+  "ru": {
+   "stem": "Пациент с ФП принимает варфарин. Какой целевой диапазон МНО?",
+   "options": [
+    "3,5–4,5",
+    "5,0–6,0",
+    "2,0–3,0",
+    "1,0–1,5"
+   ],
+   "explanation": "Целевое МНО 2,0–3,0. По клиническим рекомендациям: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  }
+ },
+ {
+  "concept": "af-post-cardioversion",
+  "subject": "cardiology",
+  "topic": "arrhythmias",
+  "difficulty": 2,
+  "skill": "Anticoagulate after cardioversion",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr382_2_fp2025.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "Recommendation",
+    "evidence": "После проведения кардиоверсии рекомендовано продолжить антикоагулянтную терапию в течение как минимум 4-х недель."
+   }
+  ],
+  "en": {
+   "stem": "After successful cardioversion of atrial fibrillation, how long at least should anticoagulation continue?",
+   "options": [
+    "24 hours",
+    "4 weeks",
+    "3 days",
+    "It can stop immediately"
+   ],
+   "explanation": "Anticoagulation continues for at least 4 weeks, then according to stroke risk. Based on medical recommendations: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  },
+  "ru": {
+   "stem": "После успешной кардиоверсии ФП сколько как минимум продолжать антикоагулянты?",
+   "options": [
+    "24 часа",
+    "4 недели",
+    "3 дня",
+    "Можно отменить сразу"
+   ],
+   "explanation": "Антикоагулянты продолжают не менее 4 недель, далее по риску инсульта. По клиническим рекомендациям: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  }
+ },
+ {
+  "concept": "af-rivaroxaban-renal",
+  "subject": "cardiology",
+  "topic": "arrhythmias",
+  "difficulty": 3,
+  "skill": "Adjust a DOAC for kidney function",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025",
+    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr382_2_fp2025.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2025)",
+    "section": "Recommendation",
+    "evidence": "ривароксабан**: 15 мг 1 раз в сутки при значении клиренса креатинина 15- 49 мл/мин"
+   }
+  ],
+  "en": {
+   "stem": "A patient with atrial fibrillation has creatinine clearance 35 mL/min. Which rivaroxaban dose is recommended?",
+   "options": [
+    "15 mg once daily",
+    "5 mg twice daily",
+    "20 mg twice daily",
+    "30 mg once daily"
+   ],
+   "explanation": "With clearance 15-49 mL/min the dose is 15 mg once daily. Based on medical recommendations: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  },
+  "ru": {
+   "stem": "У пациента с ФП клиренс креатинина 35 мл/мин. Какая доза ривароксабана рекомендована?",
+   "options": [
+    "15 мг 1 раз в сутки",
+    "5 мг 2 раза в сутки",
+    "20 мг 2 раза в сутки",
+    "30 мг 1 раз в сутки"
+   ],
+   "explanation": "При клиренсе 15–49 мл/мин доза 15 мг 1 раз в сутки. По клиническим рекомендациям: Минздрав России / РКО: Фибрилляция и трепетание предсердий. Клинические рекомендации 2025."
+  }
+ },
+ {
+  "concept": "htn-target-general",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 2,
+  "skill": "Set a blood pressure target",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_AG.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "При этом целевой уровень АД составляет 120-130/70-79 мм рт. ст."
+   }
+  ],
+  "en": {
+   "stem": "Which office blood pressure range does the Russian recommendation give as the target?",
+   "options": [
+    "150-160/90-99 mmHg",
+    "90-100/50-59 mmHg",
+    "140-150/95-100 mmHg",
+    "120-130/70-79 mmHg"
+   ],
+   "explanation": "The stated target range is 120-130 over 70-79 mmHg. Based on medical recommendations: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Какой диапазон офисного АД российская рекомендация указывает как целевой?",
+   "options": [
+    "150–160/90–99 мм рт. ст.",
+    "90–100/50–59 мм рт. ст.",
+    "140–150/95–100 мм рт. ст.",
+    "120–130/70–79 мм рт. ст."
+   ],
+   "explanation": "Целевой уровень 120–130/70–79 мм рт. ст. По клиническим рекомендациям: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "htn-grade2-range",
+  "subject": "cardiology",
+  "topic": "hypertension",
+  "difficulty": 1,
+  "skill": "Grade blood pressure",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024",
+    "url": "https://old.scardio.ru/content/Guidelines/2024_AG.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "Оптимальное <120 и <80 Нормальное 120–129 и/или 80–84 Высокое нормальное 130–139 и/или 85–89 АГ 1-й степени 140–159 и/или 90–99 АГ 2-й степени 160–179 и/или 100–109"
+   }
+  ],
+  "en": {
+   "stem": "Office blood pressure is repeatedly 168/104 mmHg in an untreated adult. What grade is this?",
+   "options": [
+    "Grade 1",
+    "Grade 3",
+    "Grade 2",
+    "High normal"
+   ],
+   "explanation": "Grade 2 is 160-179 and/or 100-109 mmHg. Based on medical recommendations: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  },
+  "ru": {
+   "stem": "Офисное АД у нелеченого взрослого повторно 168/104 мм рт. ст. Какая это степень?",
+   "options": [
+    "АГ 1-й степени",
+    "АГ 3-й степени",
+    "АГ 2-й степени",
+    "Высокое нормальное"
+   ],
+   "explanation": "2-я степень: 160–179 и/или 100–109 мм рт. ст. По клиническим рекомендациям: Минздрав России / РКО: Артериальная гипертензия у взрослых. Клинические рекомендации 2024."
+  }
+ },
+ {
+  "concept": "cap-atypical-macrolide-dose",
+  "subject": "respiratory-medicine",
+  "topic": "pneumonia",
+  "difficulty": 1,
+  "skill": "Dose azithromycin",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/654-vnebolnichnaya-pnevmoniya-u-vzroslyh",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "Азитромицин*** 0,5 г внутрь каждые 24 ч"
+   }
+  ],
+  "en": {
+   "stem": "Which adult azithromycin dose is listed for community-acquired pneumonia?",
+   "options": [
+    "50 mg once a week",
+    "0.5 g once every 24 hours",
+    "0.5 g every 4 hours",
+    "2 g every 6 hours"
+   ],
+   "explanation": "Azithromycin is given as 0.5 g every 24 hours. Based on medical recommendations: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  },
+  "ru": {
+   "stem": "Какая доза азитромицина указана взрослым при внебольничной пневмонии?",
+   "options": [
+    "50 мг раз в неделю",
+    "0,5 г каждые 24 часа",
+    "0,5 г каждые 4 часа",
+    "2 г каждые 6 часов"
+   ],
+   "explanation": "Азитромицин 0,5 г каждые 24 часа. По клиническим рекомендациям: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  }
+ },
+ {
+  "concept": "cap-duration",
+  "subject": "respiratory-medicine",
+  "topic": "pneumonia",
+  "difficulty": 2,
+  "skill": "Limit antibiotic duration",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/654-vnebolnichnaya-pnevmoniya-u-vzroslyh",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "длительность ее применения в большинстве случаев не превышает 5-7 дней"
+   }
+  ],
+  "en": {
+   "stem": "A patient with community-acquired pneumonia improves quickly. How long does treatment usually not exceed?",
+   "options": [
+    "5-7 days",
+    "24 hours",
+    "Until the X-ray is completely normal",
+    "21-28 days"
+   ],
+   "explanation": "In most cases treatment does not exceed 5-7 days. Based on medical recommendations: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  },
+  "ru": {
+   "stem": "Пациент с внебольничной пневмонией быстро улучшается. Какую длительность лечения обычно не превышают?",
+   "options": [
+    "5–7 дней",
+    "24 часа",
+    "До полной нормализации рентгенограммы",
+    "21–28 дней"
+   ],
+   "explanation": "В большинстве случаев не более 5–7 дней. По клиническим рекомендациям: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  }
+ },
+ {
+  "concept": "cap-oseltamivir",
+  "subject": "respiratory-medicine",
+  "topic": "pneumonia",
+  "difficulty": 2,
+  "skill": "Treat influenza",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/654-vnebolnichnaya-pnevmoniya-u-vzroslyh",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "Осельтамивир** 75 мг внутрь каждые 12 ч"
+   }
+  ],
+  "en": {
+   "stem": "Which oseltamivir regimen is used for adults with pneumonia and suspected influenza?",
+   "options": [
+    "300 mg every 4 hours",
+    "75 mg once a week",
+    "5 mg once daily",
+    "75 mg every 12 hours"
+   ],
+   "explanation": "Oseltamivir is 75 mg every 12 hours. Based on medical recommendations: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  },
+  "ru": {
+   "stem": "Какой режим осельтамивира применяют взрослым с пневмонией при подозрении на грипп?",
+   "options": [
+    "300 мг каждые 4 часа",
+    "75 мг раз в неделю",
+    "5 мг 1 раз в день",
+    "75 мг каждые 12 часов"
+   ],
+   "explanation": "Осельтамивир 75 мг каждые 12 часов. По клиническим рекомендациям: Минздрав России / РРО и МАКМАХ: Внебольничная пневмония у взрослых. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  }
+ },
+ {
+  "concept": "copd-spo2-definition",
+  "subject": "respiratory-medicine",
+  "topic": "asthma-and-copd",
+  "difficulty": 1,
+  "skill": "Grade COPD airflow limitation",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024 (копия на сайте-зеркале)",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/603-hronicheskaya-obstruktivnaya-bolezn-legkih",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "I Легкая <0,7 ОФВ1 ≥80% II Среднетяжелая <0,7 50%≤ОФВ1 <80% III Тяжелая <0,7 30%≤ОФВ1 <50% IV Крайне тяжелая <0,7 ОФВ1 <30%"
+   }
+  ],
+  "en": {
+   "stem": "A patient with COPD has FEV1/FVC below 0.7 and FEV1 25% predicted. What GOLD grade is this?",
+   "options": [
+    "III, severe",
+    "I, mild",
+    "IV, very severe",
+    "II, moderate"
+   ],
+   "explanation": "FEV1 below 30% predicted is grade IV. Based on medical recommendations: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  },
+  "ru": {
+   "stem": "У пациента с ХОБЛ ОФВ1/ФЖЕЛ ниже 0,7, ОФВ1 25% от должного. Какая это стадия?",
+   "options": [
+    "III, тяжелая",
+    "I, легкая",
+    "IV, крайне тяжелая",
+    "II, среднетяжелая"
+   ],
+   "explanation": "ОФВ1 менее 30% соответствует IV стадии. По клиническим рекомендациям: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  }
+ },
+ {
+  "concept": "copd-triple-eosinophils",
+  "subject": "respiratory-medicine",
+  "topic": "asthma-and-copd",
+  "difficulty": 3,
+  "skill": "Escalate COPD therapy",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024 (копия на сайте-зеркале)",
+    "url": "https://xn--80aafla1ahtef3a7eg.xn--p1ai/cr/603-hronicheskaya-obstruktivnaya-bolezn-legkih",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "эозинофилов в периферической крови >300 клеток/мкл рекомендуется трехкомпонентная терапия"
+   }
+  ],
+  "en": {
+   "stem": "A patient with COPD has frequent exacerbations and blood eosinophils above 300 cells/microlitre. Which therapy is favoured?",
+   "options": [
+    "Antibiotics every week",
+    "Triple inhaled therapy including a corticosteroid",
+    "Short-acting bronchodilator only",
+    "Long-term oral theophylline alone"
+   ],
+   "explanation": "High eosinophils predict benefit from adding an inhaled corticosteroid. Based on medical recommendations: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  },
+  "ru": {
+   "stem": "У пациента с ХОБЛ частые обострения и эозинофилы более 300 клеток/мкл. Какая терапия предпочтительна?",
+   "options": [
+    "Антибиотики каждую неделю",
+    "Тройная ингаляционная терапия с глюкокортикоидом",
+    "Только короткодействующий бронхолитик",
+    "Только теофиллин внутрь длительно"
+   ],
+   "explanation": "Высокие эозинофилы предсказывают пользу от ингаляционного глюкокортикоида. По клиническим рекомендациям: Минздрав России: Хроническая обструктивная болезнь легких. Клинические рекомендации 2024 (копия на сайте-зеркале)."
+  }
+ },
+ {
+  "concept": "ana-child-dose",
+  "subject": "emergency-medicine",
+  "topic": "anaphylaxis",
+  "difficulty": 2,
+  "skill": "Dose adrenaline for a child",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)",
+    "url": "https://buzoogsp2.gosuslugi.ru/netcat_files/8/9/4.pdf",
+    "region": "RU",
+    "version": "Минздрав России 263_2 (2025)",
+    "section": "Recommendation",
+    "evidence": "для ребенка – 6-12 лет – 0,3 мг, до 6 лет – 0,15 мг"
+   }
+  ],
+  "en": {
+   "stem": "Which fixed intramuscular adrenaline dose is listed for a child aged 6 to 12 years?",
+   "options": [
+    "0.3 mg",
+    "0.05 mg",
+    "3 mg",
+    "1 mg"
+   ],
+   "explanation": "Ages 6-12 receive 0.3 mg; under 6 receive 0.15 mg. Based on medical recommendations: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  },
+  "ru": {
+   "stem": "Какая фиксированная доза эпинефрина внутримышечно указана ребенку 6–12 лет?",
+   "options": [
+    "0,3 мг",
+    "0,05 мг",
+    "3 мг",
+    "1 мг"
+   ],
+   "explanation": "6–12 лет: 0,3 мг, до 6 лет: 0,15 мг. По клиническим рекомендациям: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  }
+ },
+ {
+  "concept": "ana-fluid-hypotension",
+  "subject": "emergency-medicine",
+  "topic": "anaphylaxis",
+  "difficulty": 2,
+  "skill": "Give fluid in anaphylaxis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)",
+    "url": "https://buzoogsp2.gosuslugi.ru/netcat_files/8/9/4.pdf",
+    "region": "RU",
+    "version": "Минздрав России 263_2 (2025)",
+    "section": "Recommendation",
+    "evidence": "500-1000 мл для пациента с нормотензией, 1000-2000 мл для пациента с артериальной гипотензией"
+   }
+  ],
+  "en": {
+   "stem": "An adult with anaphylaxis is hypotensive after adrenaline. What fluid volume is recommended?",
+   "options": [
+    "No fluids at all",
+    "100 mL of albumin over a day",
+    "50 mL of 5% glucose",
+    "1000-2000 mL of 0.9% sodium chloride"
+   ],
+   "explanation": "Hypotensive adults get 1000-2000 mL of isotonic saline. Based on medical recommendations: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  },
+  "ru": {
+   "stem": "У взрослого с анафилаксией сохраняется гипотензия после эпинефрина. Какой объем жидкости рекомендован?",
+   "options": [
+    "Жидкости не вводить",
+    "100 мл альбумина за сутки",
+    "50 мл 5% глюкозы",
+    "1000–2000 мл 0,9% натрия хлорида"
+   ],
+   "explanation": "При гипотензии взрослым 1000–2000 мл изотонического раствора. По клиническим рекомендациям: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  }
+ },
+ {
+  "concept": "ana-observation",
+  "subject": "emergency-medicine",
+  "topic": "anaphylaxis",
+  "difficulty": 1,
+  "skill": "Observe after anaphylaxis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)",
+    "url": "https://buzoogsp2.gosuslugi.ru/netcat_files/8/9/4.pdf",
+    "region": "RU",
+    "version": "Минздрав России 263_2 (2025)",
+    "section": "Recommendation",
+    "evidence": "показана госпитализация на срок не менее 12-24 часов"
+   }
+  ],
+  "en": {
+   "stem": "Symptoms of anaphylaxis have resolved after treatment. What is the minimum appropriate disposition?",
+   "options": [
+    "Review by phone next week",
+    "Discharge as soon as the rash fades",
+    "Admission for at least 12-24 hours",
+    "Discharge after 10 minutes"
+   ],
+   "explanation": "Hospital observation is needed because symptoms can return. Based on medical recommendations: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  },
+  "ru": {
+   "stem": "Симптомы анафилаксии купированы. Какая тактика минимально уместна?",
+   "options": [
+    "Звонок на следующей неделе",
+    "Выписка как только побледнеет сыпь",
+    "Госпитализация не менее чем на 12–24 часа",
+    "Выписка через 10 минут"
+   ],
+   "explanation": "Нужно наблюдение в стационаре, так как симптомы могут вернуться. По клиническим рекомендациям: Минздрав России / РААКИ и ФАР: Анафилактический шок. Клинические рекомендации 2025 (копия на сайте больницы)."
+  }
+ },
+ {
+  "concept": "dm-hba1c-monitoring",
+  "subject": "endocrinology",
+  "topic": "diabetes-mellitus",
+  "difficulty": 1,
+  "skill": "Monitor glycaemic control",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82-2-%D1%82%D0%B8%D0%BF%D0%B0-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2022/17220",
+    "region": "RU",
+    "version": "Минздрав России 290 (2022)",
+    "section": "Recommendation",
+    "evidence": "исследование уровня HbA1c 1 раз в 3 месяца"
+   }
+  ],
+  "en": {
+   "stem": "How often is HbA1c usually measured in diabetes follow-up?",
+   "options": [
+    "Once every 5 years",
+    "Every 3 months",
+    "Every day",
+    "Only at diagnosis"
+   ],
+   "explanation": "HbA1c reflects about three months of glycaemia. Based on medical recommendations: Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Как часто обычно определяют HbA1c при наблюдении за диабетом?",
+   "options": [
+    "Раз в 5 лет",
+    "1 раз в 3 месяца",
+    "Ежедневно",
+    "Только при постановке диагноза"
+   ],
+   "explanation": "HbA1c отражает гликемию примерно за три месяца. По клиническим рекомендациям: Минздрав России / РАЭ: Сахарный диабет 2 типа у взрослых. Клинические рекомендации 2022 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "dm-metformin-max",
+  "subject": "endocrinology",
+  "topic": "diabetes-mellitus",
+  "difficulty": 1,
+  "skill": "Limit metformin dose",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "emc: Glucophage (metformin) Summary of Product Characteristics",
+    "url": "https://www.medicines.org.uk/emc/product/987/smpc",
+    "region": "UK",
+    "version": "emc SmPC",
+    "section": "Recommendation",
+    "evidence": "The maximum recommended dose of metformin hydrochloride is 3 g daily, taken as 3 divided doses"
+   }
+  ],
+  "en": {
+   "stem": "What is the maximum recommended daily dose of metformin?",
+   "options": [
+    "3 g in divided doses",
+    "10 g in divided doses",
+    "850 mg once",
+    "500 mg once"
+   ],
+   "explanation": "The maximum is 3 g a day, in 3 divided doses. Based on medical recommendations: emc: Glucophage (metformin) Summary of Product Characteristics."
+  },
+  "ru": {
+   "stem": "Какая максимальная рекомендуемая суточная доза метформина?",
+   "options": [
+    "3 г в несколько приемов",
+    "10 г в несколько приемов",
+    "850 мг однократно",
+    "500 мг однократно"
+   ],
+   "explanation": "Не более 3 г в сутки в 3 приема. По клиническим рекомендациям: emc: Glucophage (metformin) Summary of Product Characteristics."
+  }
+ },
+ {
+  "concept": "dka-definition-ph",
+  "subject": "endocrinology",
+  "topic": "diabetic-ketoacidosis",
+  "difficulty": 1,
+  "skill": "Define ketoacidosis",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)",
+    "url": "https://endoinfo.ru/upload/iblock/f46/vim4elq45pp3r07l8ooep550qiknatul/ALG_CD_20250503_250513_073615.pdf",
+    "region": "RU",
+    "version": "12-й выпуск (2025)",
+    "section": "Recommendation",
+    "evidence": "рН < 7,3 или уровень бикарбоната < 18 ммоль/л"
+   }
+  ],
+  "en": {
+   "stem": "Which blood gas result supports diabetic ketoacidosis?",
+   "options": [
+    "pH 7.40 with bicarbonate 24 mmol/L",
+    "pH 7.50 with low carbon dioxide",
+    "pH 7.45 with bicarbonate 28 mmol/L",
+    "pH below 7.3 or bicarbonate below 18 mmol/L"
+   ],
+   "explanation": "Acidosis is defined by pH under 7.3 or bicarbonate under 18. Based on medical recommendations: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  },
+  "ru": {
+   "stem": "Какой результат газов крови подтверждает диабетический кетоацидоз?",
+   "options": [
+    "рН 7,40 и бикарбонат 24 ммоль/л",
+    "рН 7,50 при низком углекислом газе",
+    "рН 7,45 и бикарбонат 28 ммоль/л",
+    "рН ниже 7,3 или бикарбонат ниже 18 ммоль/л"
+   ],
+   "explanation": "Ацидоз: рН менее 7,3 или бикарбонат менее 18. По клиническим рекомендациям: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  }
+ },
+ {
+  "concept": "dka-resolution",
+  "subject": "endocrinology",
+  "topic": "diabetic-ketoacidosis",
+  "difficulty": 3,
+  "skill": "Confirm resolution",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)",
+    "url": "https://endoinfo.ru/upload/iblock/f46/vim4elq45pp3r07l8ooep550qiknatul/ALG_CD_20250503_250513_073615.pdf",
+    "region": "RU",
+    "version": "12-й выпуск (2025)",
+    "section": "Recommendation",
+    "evidence": "бикарбонат ≥ 18 ммоль/л, венозный рН ≥ 7,3, анионная разница ≤ 12"
+   }
+  ],
+  "en": {
+   "stem": "Which values show that ketoacidosis has resolved?",
+   "options": [
+    "Potassium above 3.5 mmol/L alone",
+    "Negative urine glucose alone",
+    "Bicarbonate at least 18, venous pH at least 7.3, anion gap 12 or less",
+    "Glucose normal while pH is 7.1"
+   ],
+   "explanation": "Resolution is judged on acid-base values, not glucose alone. Based on medical recommendations: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  },
+  "ru": {
+   "stem": "Какие значения говорят о разрешении кетоацидоза?",
+   "options": [
+    "Только калий выше 3,5 ммоль/л",
+    "Только отсутствие глюкозы в моче",
+    "Бикарбонат не менее 18, венозный рН не менее 7,3, анионная разница не более 12",
+    "Нормальная глюкоза при рН 7,1"
+   ],
+   "explanation": "Разрешение оценивают по кислотно-основным показателям, а не только по глюкозе. По клиническим рекомендациям: РАЭ / НМИЦ эндокринологии: Алгоритмы специализированной медицинской помощи больным сахарным диабетом, 12-й выпуск (2025)."
+  }
+ },
+ {
+  "concept": "sepsis-vasopressor-map",
+  "subject": "emergency-medicine",
+  "topic": "sepsis",
+  "difficulty": 1,
+  "skill": "Set a pressure target",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)",
+    "url": "https://sepsisforum.ru/upload/documents/CR%20Sepsis%2003062024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "поддержания среднего артериального давления ≥ 65 мм рт. ст."
+   }
+  ],
+  "en": {
+   "stem": "In septic shock, what mean arterial pressure is the initial target?",
+   "options": [
+    "At least 130 mmHg",
+    "At least 65 mmHg",
+    "At least 110 mmHg",
+    "At least 40 mmHg"
+   ],
+   "explanation": "Vasopressors are titrated to a mean pressure of 65 mmHg or more. Based on medical recommendations: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  },
+  "ru": {
+   "stem": "Какое среднее АД является начальной целью при септическом шоке?",
+   "options": [
+    "Не менее 130 мм рт. ст.",
+    "Не менее 65 мм рт. ст.",
+    "Не менее 110 мм рт. ст.",
+    "Не менее 40 мм рт. ст."
+   ],
+   "explanation": "Вазопрессоры титруют до среднего АД 65 мм рт. ст. и выше. По клиническим рекомендациям: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  }
+ },
+ {
+  "concept": "sepsis-glucose-threshold",
+  "subject": "emergency-medicine",
+  "topic": "sepsis",
+  "difficulty": 2,
+  "skill": "Control glucose",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)",
+    "url": "https://sepsisforum.ru/upload/documents/CR%20Sepsis%2003062024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "рекомендуется начинать инсулинотерапию при уровне глюкозы ≥ 10 ммоль/л"
+   }
+  ],
+  "en": {
+   "stem": "At which glucose level is insulin started in sepsis?",
+   "options": [
+    "10 mmol/L or higher",
+    "5 mmol/L or higher",
+    "Any level above 4 mmol/L",
+    "20 mmol/L or higher"
+   ],
+   "explanation": "Insulin starts at 10 mmol/L or above to avoid hypoglycaemia. Based on medical recommendations: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  },
+  "ru": {
+   "stem": "С какого уровня глюкозы начинают инсулин при сепсисе?",
+   "options": [
+    "10 ммоль/л и выше",
+    "5 ммоль/л и выше",
+    "Любой уровень выше 4 ммоль/л",
+    "20 ммоль/л и выше"
+   ],
+   "explanation": "Инсулин начинают при 10 ммоль/л и выше, избегая гипогликемии. По клиническим рекомендациям: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  }
+ },
+ {
+  "concept": "sepsis-source-control",
+  "subject": "emergency-medicine",
+  "topic": "sepsis",
+  "difficulty": 1,
+  "skill": "Control the source",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)",
+    "url": "https://sepsisforum.ru/upload/documents/CR%20Sepsis%2003062024.pdf",
+    "region": "RU",
+    "version": "Минздрав России (2024)",
+    "section": "Recommendation",
+    "evidence": "санация очага инфекции с использованием различных оперативно-технических вариантов"
+   }
+  ],
+  "en": {
+   "stem": "A septic patient has a large intra-abdominal abscess. Besides antibiotics, what is essential?",
+   "options": [
+    "Waiting for the fever to settle",
+    "High-dose vitamins",
+    "A second antifungal",
+    "Drainage or other source control"
+   ],
+   "explanation": "The focus of infection must be drained or removed. Based on medical recommendations: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  },
+  "ru": {
+   "stem": "У пациента с сепсисом крупный внутрибрюшной абсцесс. Что необходимо помимо антибиотиков?",
+   "options": [
+    "Дождаться снижения температуры",
+    "Высокие дозы витаминов",
+    "Второй противогрибковый препарат",
+    "Дренирование или иная санация очага"
+   ],
+   "explanation": "Очаг инфекции нужно дренировать или удалить. По клиническим рекомендациям: Минздрав России: Сепсис (у взрослых). Клинические рекомендации 2024 (копия на sepsisforum.ru)."
+  }
+ },
+ {
+  "concept": "als-second-amiodarone",
+  "subject": "emergency-medicine",
+  "topic": "resuscitation",
+  "difficulty": 2,
+  "skill": "Repeat amiodarone",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Resuscitation Council UK: Adult advanced life support Guidelines 2025",
+    "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+    "region": "UK",
+    "version": "RCUK 2025",
+    "section": "Recommendation",
+    "evidence": "Give a further dose of amiodarone 150 mg IV for adult patients in cardiac arrest who are in VF/pVT after a total of five shocks have been given."
+   }
+  ],
+  "en": {
+   "stem": "Ventricular fibrillation persists after five shocks. What further antiarrhythmic dose is given?",
+   "options": [
+    "Atropine 3 mg IV",
+    "Amiodarone 600 mg IV",
+    "Amiodarone 150 mg IV",
+    "Adenosine 12 mg IV"
+   ],
+   "explanation": "A further 150 mg follows the fifth shock. Based on medical recommendations: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  },
+  "ru": {
+   "stem": "Фибрилляция желудочков сохраняется после пяти разрядов. Какую дополнительную дозу антиаритмика вводят?",
+   "options": [
+    "Атропин 3 мг в/в",
+    "Амиодарон 600 мг в/в",
+    "Амиодарон 150 мг в/в",
+    "Аденозин 12 мг в/в"
+   ],
+   "explanation": "После пятого разряда вводят еще 150 мг. По клиническим рекомендациям: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  }
+ },
+ {
+  "concept": "als-ventilation-rate",
+  "subject": "emergency-medicine",
+  "topic": "resuscitation",
+  "difficulty": 1,
+  "skill": "Ventilate during CPR",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Resuscitation Council UK: Adult advanced life support Guidelines 2025",
+    "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+    "region": "UK",
+    "version": "RCUK 2025",
+    "section": "Recommendation",
+    "evidence": "Once a tracheal tube or an SGA has been inserted, ventilate the lungs at a rate of 10 min–1 and continue chest compressions without pausing during ventilations. With an SGA, if gas leakage results in inadequate ventilation, pause compressions for ventilation using a compression-ventilation ratio of 30:2."
+   }
+  ],
+  "en": {
+   "stem": "After a tracheal tube is placed during CPR, what ventilation rate is used?",
+   "options": [
+    "30 breaths per minute",
+    "10 breaths per minute",
+    "50 breaths per minute",
+    "4 breaths per minute"
+   ],
+   "explanation": "Ventilate at 10 per minute without pausing compressions. Based on medical recommendations: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  },
+  "ru": {
+   "stem": "Интубация во время СЛР выполнена. С какой частотой вентилировать?",
+   "options": [
+    "30 вдохов в минуту",
+    "10 вдохов в минуту",
+    "50 вдохов в минуту",
+    "4 вдоха в минуту"
+   ],
+   "explanation": "Вентиляция 10 раз в минуту без пауз в компрессиях. По клиническим рекомендациям: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  }
+ },
+ {
+  "concept": "als-single-shock",
+  "subject": "emergency-medicine",
+  "topic": "resuscitation",
+  "difficulty": 1,
+  "skill": "Sequence defibrillation",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Resuscitation Council UK: Adult advanced life support Guidelines 2025",
+    "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+    "region": "UK",
+    "version": "RCUK 2025",
+    "section": "Recommendation",
+    "evidence": "Use single shocks followed by a 2-minute cycle of chest compressions."
+   }
+  ],
+  "en": {
+   "stem": "What should happen immediately after a single defibrillation shock?",
+   "options": [
+    "Resume chest compressions for 2 minutes",
+    "Stop and record a 12-lead ECG",
+    "Check the pulse for one minute",
+    "Give two more shocks in a row"
+   ],
+   "explanation": "Single shocks are followed at once by 2 minutes of compressions. Based on medical recommendations: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  },
+  "ru": {
+   "stem": "Что делать сразу после одиночного разряда дефибриллятора?",
+   "options": [
+    "Возобновить компрессии на 2 минуты",
+    "Остановиться и снять ЭКГ в 12 отведениях",
+    "Минуту проверять пульс",
+    "Нанести еще два разряда подряд"
+   ],
+   "explanation": "После одиночного разряда сразу 2 минуты компрессий. По клиническим рекомендациям: Resuscitation Council UK: Adult advanced life support Guidelines 2025."
+  }
+ }
+]
