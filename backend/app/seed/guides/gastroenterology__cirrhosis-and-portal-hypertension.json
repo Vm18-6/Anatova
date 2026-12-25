@@ -1,0 +1,96 @@
+{
+ "subject": "gastroenterology",
+ "topic": "cirrhosis-and-portal-hypertension",
+ "sources": {
+  "cirr": {
+   "title": "Минздрав России: Цирроз и фиброз печени, Клинические рекомендации РФ 2025 (Россия). Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%86%D0%B8%D1%80%D1%80%D0%BE%D0%B7-%D0%B8-%D1%84%D0%B8%D0%B1%D1%80%D0%BE%D0%B7-%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8-%D0%BA%D0%BF-%D1%80%D1%84-2025/18919",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "cirr",
+   "quote": "Причинами развития ЦП являются вирусные гепатиты (В, С, D), алкоголь"
+  },
+  {
+   "source": "cirr",
+   "quote": "максимальные дозировки: спиронолактон 400 мг/сут, фуросемид** 160 мг/сут"
+  },
+  {
+   "source": "cirr",
+   "quote": "из расчета 8 г на каждый удаленный литр (но не более 100 г на 1 манипуляцию)"
+  },
+  {
+   "source": "cirr",
+   "quote": "назначать цефтриаксон** в дозе 1 г/сут на протяжении 7 суток"
+  },
+  {
+   "source": "cirr",
+   "quote": "в объеме более 5 л асцитической жидкости"
+  }
+ ],
+ "en": {
+  "title": "Cirrhosis and portal hypertension",
+  "definition": [
+   "Diffuse liver fibrosis with regenerative nodules, leading to portal hypertension and liver failure."
+  ],
+  "classification": [
+   "Compensated and decompensated (ascites, variceal bleeding, encephalopathy, jaundice).",
+   "Severity by Child-Pugh class A, B, C and the MELD score."
+  ],
+  "causes": [
+   "Viral hepatitis B, C, D; alcohol; fatty liver disease; haemochromatosis; Wilson disease; autoimmune and biliary disease."
+  ],
+  "mechanism": [
+   "Fibrosis raises resistance to portal flow; vasodilatation and sodium retention cause ascites; shunts cause varices and encephalopathy."
+  ],
+  "diagnosis": [
+   "Liver tests, albumin, INR, platelets; ultrasound and elastography.",
+   "Endoscopy for varices; diagnostic tap of new ascites."
+  ],
+  "writing": [
+   "State: cirrhosis, cause, Child-Pugh class, complications.",
+   "Example: Cirrhosis due to hepatitis C, Child-Pugh B, moderate ascites, grade 2 oesophageal varices."
+  ],
+  "treatment": [
+   "Treat the cause (antivirals, stop alcohol); vaccinate and screen for liver cancer.",
+   "Ascites: salt restriction and spironolactone with furosemide, up to 400 mg and 160 mg a day.",
+   "Large-volume paracentesis over 5 L: albumin 8 g per litre removed, no more than 100 g per procedure.",
+   "Variceal bleeding: vasoactive drug, endoscopic ligation, ceftriaxone 1 g daily for 7 days.",
+   "Non-selective beta-blocker to prevent bleeding; lactulose for encephalopathy; refer for transplant."
+  ]
+ },
+ "ru": {
+  "title": "Цирроз печени и портальная гипертензия",
+  "definition": [
+   "Диффузный фиброз печени с узлами регенерации, ведущий к портальной гипертензии и печеночной недостаточности."
+  ],
+  "classification": [
+   "Компенсированный и декомпенсированный (асцит, варикозное кровотечение, энцефалопатия, желтуха).",
+   "Тяжесть по Чайлд-Пью (A, B, C) и шкале MELD."
+  ],
+  "causes": [
+   "Вирусные гепатиты B, C, D; алкоголь; жировая болезнь печени; гемохроматоз; болезнь Вильсона; аутоиммунные и билиарные болезни."
+  ],
+  "mechanism": [
+   "Фиброз повышает сопротивление портальному кровотоку; вазодилатация и задержка натрия ведут к асциту; шунты — к варикозу и энцефалопатии."
+  ],
+  "diagnosis": [
+   "Печеночные пробы, альбумин, МНО, тромбоциты; УЗИ и эластография.",
+   "Эндоскопия для варикоза; диагностическая пункция при впервые выявленном асците."
+  ],
+  "writing": [
+   "Указать: цирроз, этиологию, класс по Чайлд-Пью, осложнения.",
+   "Пример: Цирроз печени вирусной (HCV) этиологии, класс B, умеренный асцит, варикоз пищевода 2 степени."
+  ],
+  "treatment": [
+   "Лечить причину (противовирусные, отказ от алкоголя); вакцинация и скрининг рака печени.",
+   "Асцит: ограничение соли, спиронолактон и фуросемид, до 400 мг и 160 мг в сутки.",
+   "Парацентез более 5 л: альбумин 8 г на литр, не более 100 г за манипуляцию.",
+   "Варикозное кровотечение: вазоактивный препарат, эндоскопическое лигирование, цефтриаксон 1 г в сутки 7 дней.",
+   "Неселективный бета-блокатор для профилактики; лактулоза при энцефалопатии; направление на трансплантацию."
+  ]
+ }
+}

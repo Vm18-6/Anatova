@@ -1,0 +1,86 @@
+{
+ "subject": "obstetrics-gynaecology",
+ "topic": "antenatal-care-and-labour",
+ "sources": {
+  "antenatal": {
+   "title": "Минздрав России: Нормальная беременность, Клинические рекомендации РФ 2023 (Россия). Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BD%D0%BE%D1%80%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B1%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%BA%D0%BF-%D1%80%D1%84-2023/17856",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "antenatal",
+   "quote": "Нормальная беременность – одноплодная беременность плодом без генетической патологии или пороков развития"
+  },
+  {
+   "source": "antenatal",
+   "quote": "длящаяся 370-416 недель"
+  },
+  {
+   "source": "antenatal",
+   "quote": "калия йодида**) в дозе 200 мкг в день"
+  }
+ ],
+ "en": {
+  "title": "Antenatal care and labour",
+  "definition": [
+   "Normal pregnancy: a single healthy fetus, 37+0 to 41+6 weeks, without obstetric complications."
+  ],
+  "classification": [
+   "Trimesters; low-risk or high-risk care.",
+   "Labour stages: first (latent and active), second (birth), third (placenta)."
+  ],
+  "causes": [
+   "Risk factors: age, previous caesarean or pre-eclampsia, diabetes, hypertension, obesity, multiple pregnancy."
+  ],
+  "mechanism": [
+   "Plasma volume and cardiac output rise; insulin resistance and a prothrombotic state develop."
+  ],
+  "diagnosis": [
+   "Booking: history, blood pressure, BMI, blood group and antibodies, blood count, glucose, HIV, syphilis, hepatitis, urine culture.",
+   "Scans at first and second trimester; glucose tolerance test; partogram in labour."
+  ],
+  "writing": [
+   "State: gestational age, parity, presentation, risks.",
+   "Example: Pregnancy 32 weeks, second birth, cephalic presentation, previous caesarean."
+  ],
+  "treatment": [
+   "Folic acid before conception and in early pregnancy; potassium iodide 200 micrograms a day.",
+   "Anti-D for RhD-negative women; recommended vaccines; low-dose aspirin if high pre-eclampsia risk.",
+   "Active management of the third stage with oxytocin.",
+   "Red flags: bleeding, severe headache, visual symptoms, reduced movements."
+  ]
+ },
+ "ru": {
+  "title": "Антенатальное наблюдение и роды",
+  "definition": [
+   "Нормальная беременность: один здоровый плод, 37+0 – 41+6 недель, без акушерских осложнений."
+  ],
+  "classification": [
+   "Триместры; наблюдение низкого или высокого риска.",
+   "Периоды родов: первый (латентная и активная фазы), второй (изгнание), третий (последовый)."
+  ],
+  "causes": [
+   "Факторы риска: возраст, кесарево или преэклампсия в анамнезе, диабет, гипертензия, ожирение, многоплодие."
+  ],
+  "mechanism": [
+   "Растут объем плазмы и сердечный выброс; инсулинорезистентность и гиперкоагуляция."
+  ],
+  "diagnosis": [
+   "Первый визит: анамнез, АД, ИМТ, группа крови и антитела, ОАК, глюкоза, ВИЧ, сифилис, гепатиты, посев мочи.",
+   "Скрининговые УЗИ; глюкозотолерантный тест; партограмма в родах."
+  ],
+  "writing": [
+   "Указать: срок, паритет, предлежание, риски.",
+   "Пример: Беременность 32 недели, вторые роды, головное предлежание, рубец на матке."
+  ],
+  "treatment": [
+   "Фолиевая кислота до зачатия и в начале беременности; калия йодид 200 мкг в день.",
+   "Анти-D при резус-отрицательной крови; рекомендованные вакцины; аспирин в низкой дозе при высоком риске преэклампсии.",
+   "Активное ведение третьего периода с окситоцином.",
+   "Тревожные признаки: кровотечение, сильная головная боль, нарушения зрения, ослабление шевелений."
+  ]
+ }
+}

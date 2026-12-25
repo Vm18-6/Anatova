@@ -1,0 +1,84 @@
+{
+ "subject": "psychiatry",
+ "topic": "eating-disorders",
+ "sources": {
+  "ed": {
+   "title": "Минздрав России: Оказание медицинской помощи пациентам с расстройствами приема пищи (взрослое и детское население), Клинические протоколы 2022 (Беларусь). Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B9-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-%D0%BF%D0%B0%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%B0%D0%BC-%D1%81-%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0%D0%BC%D0%B8-%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%B0-%D0%BF%D0%B8%D1%89%D0%B8-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%B8-%D0%B4%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2022/17674",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "ed",
+   "quote": "Классификация расстройств приема пищи включает следующие расстройства"
+  },
+  {
+   "source": "ed",
+   "quote": "например, индекс массы тела (далее – ИМТ) ≤ 17,5 кг/м2"
+  },
+  {
+   "source": "ed",
+   "quote": "сверхценные идеи в отношении формы или массы тела"
+  }
+ ],
+ "en": {
+  "title": "Eating disorders",
+  "definition": [
+   "Disturbed eating with over-evaluation of weight or shape that harms health or functioning."
+  ],
+  "classification": [
+   "Anorexia nervosa, bulimia nervosa, binge eating disorder, atypical disorders."
+  ],
+  "causes": [
+   "Genetic vulnerability, perfectionism, dieting, social pressure, trauma."
+  ],
+  "mechanism": [
+   "Starvation slows the heart, lowers temperature and hormones; purging causes low potassium."
+  ],
+  "diagnosis": [
+   "Anorexia: low body weight (for example BMI 17.5 or less), fear of weight gain.",
+   "Weight, BMI, pulse, blood pressure, temperature, electrolytes, phosphate, magnesium, ECG."
+  ],
+  "writing": [
+   "State: disorder, severity, BMI, medical risk.",
+   "Example: Anorexia nervosa, restricting type, BMI 14, bradycardia."
+  ],
+  "treatment": [
+   "Team care: psychiatrist, physician, dietitian; eating-disorder focused psychotherapy (family-based in adolescents).",
+   "Refeeding: start cautiously and watch phosphate, potassium, magnesium; give thiamine.",
+   "Fluoxetine may help bulimia; drugs do not replace therapy for anorexia.",
+   "Admit for unstable vital signs, severe electrolyte disturbance or suicide risk."
+  ]
+ },
+ "ru": {
+  "title": "Расстройства приема пищи",
+  "definition": [
+   "Нарушение пищевого поведения со сверхценной значимостью массы или формы тела, вредящее здоровью или функционированию."
+  ],
+  "classification": [
+   "Нервная анорексия, нервная булимия, переедание, атипичные расстройства."
+  ],
+  "causes": [
+   "Генетическая предрасположенность, перфекционизм, диеты, социальное давление, травма."
+  ],
+  "mechanism": [
+   "Голодание замедляет пульс, снижает температуру и гормоны; очистительное поведение вызывает гипокалиемию."
+  ],
+  "diagnosis": [
+   "Анорексия: низкая масса тела (например ИМТ 17,5 и ниже), страх прибавки веса.",
+   "Вес, ИМТ, пульс, АД, температура, электролиты, фосфат, магний, ЭКГ."
+  ],
+  "writing": [
+   "Указать: расстройство, тяжесть, ИМТ, соматический риск.",
+   "Пример: Нервная анорексия, ограничительный тип, ИМТ 14, брадикардия."
+  ],
+  "treatment": [
+   "Командный подход: психиатр, терапевт, диетолог; специализированная психотерапия (семейная у подростков).",
+   "Возобновление питания осторожно с контролем фосфата, калия, магния; тиамин.",
+   "Флуоксетин может помочь при булимии; лекарства не заменяют терапию при анорексии.",
+   "Госпитализация при нестабильности, тяжелых электролитных нарушениях или суицидальном риске."
+  ]
+ }
+}

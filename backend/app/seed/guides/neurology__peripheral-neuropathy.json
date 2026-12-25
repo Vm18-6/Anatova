@@ -1,0 +1,90 @@
+{
+ "subject": "neurology",
+ "topic": "peripheral-neuropathy",
+ "sources": {
+  "dn": {
+   "title": "Минздрав России: Токсические и метаболические поражения нервной системы , Клинические рекомендации РФ 2025 (Россия). Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%82%D0%BE%D0%BA%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%B8-%D0%BC%D0%B5%D1%82%D0%B0%D0%B1%D0%BE%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%BF%D0%BE%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BD%D0%B5%D1%80%D0%B2%D0%BD%D0%BE%D0%B9-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B-%D0%BA%D1%80-%D1%80%D1%84-2025/19111",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "dn",
+   "quote": "Диабетическая полинейропатия (полиневропатия) – комплекс клинических и субклинических синдромов"
+  },
+  {
+   "source": "dn",
+   "quote": "нарушение вибрационной чувствительности и проприоцепции"
+  },
+  {
+   "source": "dn",
+   "quote": "Лечение можно начинать сразу с дозы 900 мг/сут. (по 300 мг 3 раза в сутки)"
+  },
+  {
+   "source": "dn",
+   "quote": "до максимальной – 3600 мг/сут"
+  }
+ ],
+ "en": {
+  "title": "Peripheral neuropathy",
+  "definition": [
+   "Damage to peripheral nerves; diabetic distal symmetrical polyneuropathy is the leading example."
+  ],
+  "classification": [
+   "By pattern: length-dependent polyneuropathy, mononeuropathy, multiple mononeuropathy, radiculopathy.",
+   "By fibre: sensory, motor, autonomic; axonal or demyelinating."
+  ],
+  "causes": [
+   "Diabetes, alcohol, B12 deficiency, hypothyroidism, renal failure, drugs, toxins, immune disease, inherited."
+  ],
+  "mechanism": [
+   "Metabolic or toxic injury starts in the longest axons, giving a stocking-glove pattern."
+  ],
+  "diagnosis": [
+   "Vibration, pinprick, 10 g monofilament, ankle reflexes.",
+   "Glucose/HbA1c, B12, TSH, creatinine; nerve conduction studies if atypical, asymmetric or motor."
+  ],
+  "writing": [
+   "State: cause, pattern, fibres, pain, foot risk.",
+   "Example: Type 2 diabetes, distal symmetrical sensory polyneuropathy, painful form, loss of protective sensation."
+  ],
+  "treatment": [
+   "Treat the cause: glucose control, stop toxins, correct cobalamin deficiency; daily foot care.",
+   "Neuropathic pain: gabapentinoid or duloxetine or tricyclic.",
+   "Gabapentin can start at 900 mg a day (300 mg three times), maximum 3600 mg a day; reduce in renal disease.",
+   "Urgent referral for rapidly progressive weakness."
+  ]
+ },
+ "ru": {
+  "title": "Периферическая невропатия",
+  "definition": [
+   "Поражение периферических нервов; основной пример — диабетическая дистальная симметричная полинейропатия."
+  ],
+  "classification": [
+   "По распределению: полинейропатия, мононейропатия, множественная мононейропатия, радикулопатия.",
+   "По волокнам: сенсорная, моторная, автономная; аксональная или демиелинизирующая."
+  ],
+  "causes": [
+   "Диабет, алкоголь, дефицит B12, гипотиреоз, почечная недостаточность, лекарства, токсины, иммунные и наследственные болезни."
+  ],
+  "mechanism": [
+   "Метаболическое или токсическое повреждение начинается в самых длинных аксонах — тип «носки-перчатки»."
+  ],
+  "diagnosis": [
+   "Вибрационная, болевая чувствительность, монофиламент 10 г, ахилловы рефлексы.",
+   "Глюкоза/HbA1c, B12, ТТГ, креатинин; ЭНМГ при атипичной, асимметричной или моторной форме."
+  ],
+  "writing": [
+   "Указать: причину, распределение, волокна, боль, риск стопы.",
+   "Пример: Сахарный диабет 2 типа, дистальная симметричная сенсорная полинейропатия, болевая форма."
+  ],
+  "treatment": [
+   "Лечить причину: контроль глюкозы, отмена токсинов, восполнение кобаламина; ежедневный уход за стопами.",
+   "Нейропатическая боль: габапентиноид, дулоксетин или трициклический антидепрессант.",
+   "Габапентин можно начать с 900 мг/сут (300 мг 3 раза), максимум 3600 мг/сут; снижать при болезни почек.",
+   "Срочное направление при быстро нарастающей слабости."
+  ]
+ }
+}

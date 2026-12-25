@@ -1,0 +1,98 @@
+{
+ "subject": "emergency-medicine",
+ "topic": "toxicology",
+ "sources": {
+  "dili": {
+   "title": "Минздрав России: Лекарственные поражения печени (ЛПП) у взрослых , Клинические рекомендации РФ 2025 (Россия). Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8-%D0%BB%D0%BF%D0%BF-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2025/19068",
+   "region": "Russia",
+   "version": "КР РФ"
+  },
+  "tox": {
+   "title": "Минздрав России: Острые отравления неопиоидными анальгезирующими, жаропонижающими и противоревматическими средствами , Клинические рекомендации РФ 2024 (Россия). Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B5-%D0%BE%D1%82%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BD%D0%B5%D0%BE%D0%BF%D0%B8%D0%BE%D0%B8%D0%B4%D0%BD%D1%8B%D0%BC%D0%B8-%D0%B0%D0%BD%D0%B0%D0%BB%D1%8C%D0%B3%D0%B5%D0%B7%D0%B8%D1%80%D1%83%D1%8E%D1%89%D0%B8%D0%BC%D0%B8-%D0%B6%D0%B0%D1%80%D0%BE%D0%BF%D0%BE%D0%BD%D0%B8%D0%B6%D0%B0%D1%8E%D1%89%D0%B8%D0%BC%D0%B8-%D0%B8-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BE%D1%80%D0%B5%D0%B2%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC%D0%B8-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B0%D0%BC%D0%B8-%D0%BA%D1%80-%D1%80%D1%84-2024/18497",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "dili",
+   "quote": "назначение ацетилцистеина** парентерально 150 мг/кг в течение 15 мин., далее"
+  },
+  {
+   "source": "dili",
+   "quote": "50 мг/кг в течение 4 ч и затем 100 мг/кг в течение 16 ч"
+  },
+  {
+   "source": "dili",
+   "quote": "В первые 4 ч после интоксикации парацетамолом** может быть использован кишечный адсорбент"
+  },
+  {
+   "source": "tox",
+   "quote": "отравления парацетамолом** и салициловой кислотой"
+  }
+ ],
+ "en": {
+  "title": "Toxicology: poisoning and paracetamol overdose",
+  "definition": [
+   "Harm from a dose of a substance; paracetamol and salicylates are common examples."
+  ],
+  "classification": [
+   "By intent: accidental, deliberate, iatrogenic.",
+   "By toxidrome: opioid, sedative, anticholinergic, cholinergic, sympathomimetic."
+  ],
+  "causes": [
+   "Self-harm in adults, accidental ingestion in children, dosing errors."
+  ],
+  "mechanism": [
+   "Paracetamol: the reactive metabolite NAPQI exhausts glutathione and kills liver cells."
+  ],
+  "diagnosis": [
+   "Time, drug and amount; ABCDE, glucose, ECG.",
+   "Paracetamol level from 4 hours on the treatment nomogram, liver tests, INR, creatinine, blood gas."
+  ],
+  "writing": [
+   "State: substance, intent, time, severity, organ injury.",
+   "Example: Deliberate paracetamol overdose 6 hours ago, above the treatment line."
+  ],
+  "treatment": [
+   "Airway, breathing, circulation first; specific antidote (naloxone for opioids).",
+   "Activated charcoal within the first 4 hours if the airway is safe.",
+   "Paracetamol: acetylcysteine 150 mg/kg over 15 minutes, then 50 mg/kg over 4 hours, then 100 mg/kg over 16 hours.",
+   "Liver failure: discuss transplant early.",
+   "Every deliberate overdose needs psychiatric assessment."
+  ]
+ },
+ "ru": {
+  "title": "Токсикология: отравления и передозировка парацетамола",
+  "definition": [
+   "Вред от дозы вещества; частые примеры — парацетамол и салицилаты."
+  ],
+  "classification": [
+   "По умыслу: случайное, преднамеренное, ятрогенное.",
+   "По токсидрому: опиоидный, седативный, антихолинергический, холинергический, симпатомиметический."
+  ],
+  "causes": [
+   "Самоповреждение у взрослых, случайный прием у детей, ошибки дозирования."
+  ],
+  "mechanism": [
+   "Парацетамол: активный метаболит NAPQI истощает глутатион и губит гепатоциты."
+  ],
+  "diagnosis": [
+   "Время, вещество и доза; ABCDE, глюкоза, ЭКГ.",
+   "Уровень парацетамола с 4 часа по номограмме, печеночные пробы, МНО, креатинин, газы крови."
+  ],
+  "writing": [
+   "Указать: вещество, умысел, время, тяжесть, поражение органов.",
+   "Пример: Преднамеренная передозировка парацетамола 6 часов назад, выше линии лечения."
+  ],
+  "treatment": [
+   "Сначала дыхательные пути, дыхание, кровообращение; специфический антидот (налоксон при опиоидах).",
+   "Активированный уголь в первые 4 часа при защищенных дыхательных путях.",
+   "Парацетамол: ацетилцистеин 150 мг/кг за 15 минут, затем 50 мг/кг за 4 часа и 100 мг/кг за 16 часов.",
+   "При печеночной недостаточности рано обсудить трансплантацию.",
+   "После преднамеренной передозировки осмотр психиатра."
+  ]
+ }
+}

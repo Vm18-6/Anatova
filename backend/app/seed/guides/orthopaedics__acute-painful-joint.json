@@ -1,0 +1,94 @@
+{
+ "subject": "orthopaedics",
+ "topic": "acute-painful-joint",
+ "sources": {
+  "gout": {
+   "title": "Минздрав России: Идиопатическая подагра , Клинические рекомендации РФ 2025 (Россия). Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B8%D0%B4%D0%B8%D0%BE%D0%BF%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B0%D0%B3%D1%80%D0%B0-%D0%BA%D0%BF-%D1%80%D1%84-2025/18922",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "gout",
+   "quote": "назначать колхицин, НПВП или ГК"
+  },
+  {
+   "source": "gout",
+   "quote": "1 мг в начале обострения, затем 0,5 мг через час и в последующие дни по 0,5 мг 2-3 раза в день"
+  },
+  {
+   "source": "gout",
+   "quote": "в течение первых 12 часов после обострения"
+  },
+  {
+   "source": "gout",
+   "quote": "Аллопуринол** следует начинать с низкой дозы (100 мг/сут)"
+  },
+  {
+   "source": "gout",
+   "quote": "> 6,0 мг/дл (> 360 мкмоль/л)"
+  }
+ ],
+ "en": {
+  "title": "Acute painful swollen joint: gout and septic arthritis",
+  "definition": [
+   "A hot swollen joint is septic until proven otherwise; gout is crystal arthritis from monosodium urate."
+  ],
+  "classification": [
+   "Infective, crystal (gout, pseudogout), traumatic (haemarthrosis), inflammatory flare.",
+   "Gout: asymptomatic hyperuricaemia, acute flare, intercritical, chronic tophaceous."
+  ],
+  "causes": [
+   "Hyperuricaemia from kidney disease, diuretics, alcohol, obesity; bacteria from blood or penetration."
+  ],
+  "mechanism": [
+   "Urate crystals above about 360 micromol/L trigger inflammasome inflammation."
+  ],
+  "diagnosis": [
+   "Joint aspiration before antibiotics: Gram stain, culture, cell count, crystals.",
+   "Blood cultures, CRP, urate (may be normal in a flare), X-ray."
+  ],
+  "writing": [
+   "State: joint, cause, phase.",
+   "Example: Gout, acute flare of the right first metatarsophalangeal joint."
+  ],
+  "treatment": [
+   "Septic arthritis: aspirate, then intravenous antibiotics and joint washout urgently.",
+   "Gout flare: colchicine, NSAID or glucocorticoid, ideally within 12 hours.",
+   "Colchicine 1 mg, then 0.5 mg after an hour, then 0.5 mg 2-3 times a day.",
+   "Long term: allopurinol from 100 mg a day, titrated to urate below 360 micromol/L."
+  ]
+ },
+ "ru": {
+  "title": "Острый болезненный сустав: подагра и септический артрит",
+  "definition": [
+   "Горячий отечный сустав считается септическим, пока не доказано обратное; подагра — артрит из-за кристаллов моноурата натрия."
+  ],
+  "classification": [
+   "Инфекционный, кристаллический (подагра, пирофосфатный), травматический (гемартроз), обострение воспалительного.",
+   "Подагра: бессимптомная гиперурикемия, приступ, межприступный период, хроническая тофусная."
+  ],
+  "causes": [
+   "Гиперурикемия при болезни почек, диуретиках, алкоголе, ожирении; бактерии из крови или при ранении."
+  ],
+  "mechanism": [
+   "Кристаллы уратов при уровне выше примерно 360 мкмоль/л запускают воспаление."
+  ],
+  "diagnosis": [
+   "Пункция сустава до антибиотика: окраска по Граму, посев, цитоз, кристаллы.",
+   "Посевы крови, СРБ, мочевая кислота (в приступе может быть нормальной), рентген."
+  ],
+  "writing": [
+   "Указать: сустав, причину, фазу.",
+   "Пример: Подагра, острый артрит I плюснефалангового сустава справа."
+  ],
+  "treatment": [
+   "Септический артрит: пункция, затем срочно внутривенные антибиотики и санация сустава.",
+   "Приступ подагры: колхицин, НПВП или глюкокортикоид, лучше в первые 12 часов.",
+   "Колхицин 1 мг, через час 0,5 мг, далее 0,5 мг 2-3 раза в день.",
+   "Длительно: аллопуринол с 100 мг/сут, титровать до мочевой кислоты ниже 360 мкмоль/л."
+  ]
+ }
+}

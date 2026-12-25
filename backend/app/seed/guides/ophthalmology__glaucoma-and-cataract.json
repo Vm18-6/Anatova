@@ -1,0 +1,86 @@
+{
+ "subject": "ophthalmology",
+ "topic": "glaucoma-and-cataract",
+ "sources": {
+  "glauc": {
+   "title": "Минздрав России: Глаукома первичная открытоугольная , Клинические рекомендации РФ 2024 (Россия). Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B3%D0%BB%D0%B0%D1%83%D0%BA%D0%BE%D0%BC%D0%B0-%D0%BF%D0%B5%D1%80%D0%B2%D0%B8%D1%87%D0%BD%D0%B0%D1%8F-%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%BE%D1%83%D0%B3%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BA%D1%80-%D1%80%D1%84-2024/18146",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "glauc",
+   "quote": "Умеренно повышенное (b)"
+  },
+  {
+   "source": "glauc",
+   "quote": "По степени выраженности патологического процесса ПОУГ подразделяют на"
+  },
+  {
+   "source": "glauc",
+   "quote": "Классификационная схема стадий глаукомы"
+  }
+ ],
+ "en": {
+  "title": "Glaucoma and cataract",
+  "definition": [
+   "Glaucoma: progressive optic neuropathy with field loss, often with raised eye pressure. Cataract: clouding of the lens."
+  ],
+  "classification": [
+   "Glaucoma: open-angle or angle-closure; stages initial, advanced, far advanced, terminal.",
+   "Cataract: nuclear, cortical, subcapsular; age-related, traumatic, metabolic, congenital."
+  ],
+  "causes": [
+   "Age, family history, high eye pressure, myopia, steroids, diabetes, trauma, UV light."
+  ],
+  "mechanism": [
+   "Glaucoma: ganglion cell loss from pressure and poor perfusion. Cataract: lens protein aggregation."
+  ],
+  "diagnosis": [
+   "Glaucoma: tonometry, gonioscopy, optic disc and OCT, visual fields.",
+   "Cataract: visual acuity and slit lamp; red reflex dulled."
+  ],
+  "writing": [
+   "State: eye, type, stage, pressure level.",
+   "Example: Primary open-angle glaucoma, advanced stage, moderately raised pressure, right eye."
+  ],
+  "treatment": [
+   "Glaucoma: lower pressure to an individual target. Prostaglandin analogue drops first; add beta-blocker, carbonic anhydrase inhibitor or alpha agonist; laser or filtration surgery if inadequate.",
+   "Avoid timolol in asthma or heart block.",
+   "Cataract: phacoemulsification with lens implant when it limits daily life.",
+   "Acute angle closure is an emergency."
+  ]
+ },
+ "ru": {
+  "title": "Глаукома и катаракта",
+  "definition": [
+   "Глаукома: прогрессирующая оптическая нейропатия с выпадением полей зрения, часто при повышенном ВГД. Катаракта: помутнение хрусталика."
+  ],
+  "classification": [
+   "Глаукома: открытоугольная и закрытоугольная; стадии начальная, развитая, далеко зашедшая, терминальная.",
+   "Катаракта: ядерная, кортикальная, субкапсулярная; возрастная, травматическая, метаболическая, врожденная."
+  ],
+  "causes": [
+   "Возраст, наследственность, высокое ВГД, миопия, стероиды, диабет, травма, УФ-излучение."
+  ],
+  "mechanism": [
+   "Глаукома: гибель ганглиозных клеток из-за давления и плохой перфузии. Катаракта: агрегация белков хрусталика."
+  ],
+  "diagnosis": [
+   "Глаукома: тонометрия, гониоскопия, диск и ОКТ, периметрия.",
+   "Катаракта: острота зрения и щелевая лампа; ослабленный красный рефлекс."
+  ],
+  "writing": [
+   "Указать: глаз, форму, стадию, уровень ВГД.",
+   "Пример: Первичная открытоугольная развитая глаукома с умеренно повышенным ВГД правого глаза."
+  ],
+  "treatment": [
+   "Глаукома: снижать ВГД до индивидуального целевого. Сначала аналог простагландина; добавить бета-блокатор, ингибитор карбоангидразы или альфа-агонист; при недостаточности лазер или фильтрующая операция.",
+   "Тимолол противопоказан при астме и блокадах.",
+   "Катаракта: факоэмульсификация с ИОЛ, когда мешает жизни.",
+   "Острый приступ закрытоугольной глаукомы — неотложное состояние."
+  ]
+ }
+}

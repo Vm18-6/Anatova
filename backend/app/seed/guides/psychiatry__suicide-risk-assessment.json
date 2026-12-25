@@ -1,0 +1,86 @@
+{
+ "subject": "psychiatry",
+ "topic": "suicide-risk-assessment",
+ "sources": {
+  "suicide": {
+   "title": "Минздрав России: Депрессивный эпизод. Рекуррентное депрессивное расстройство, Клинические рекомендации РФ 2024 (Россия). Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B5%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-%D1%8D%D0%BF%D0%B8%D0%B7%D0%BE%D0%B4-%D1%80%D0%B5%D0%BA%D1%83%D1%80%D1%80%D0%B5%D0%BD%D1%82%D0%BD%D0%BE%D0%B5-%D0%B4%D0%B5%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5-%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D1%80-%D1%80%D1%84-2024/18164",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "suicide",
+   "quote": "наличие суицидальных мыслей, намерений, планов и поведения; наличие суицидальных попыток в прошлом"
+  },
+  {
+   "source": "suicide",
+   "quote": "доступ к средствам самоубийства"
+  },
+  {
+   "source": "suicide",
+   "quote": "до 15% депрессивных больных совершают суициды"
+  }
+ ],
+ "en": {
+  "title": "Suicide risk assessment",
+  "definition": [
+   "A structured judgement of current danger of self-harm and what would lower it."
+  ],
+  "classification": [
+   "Passive death wish, active ideation, intent, plan, preparation, attempt.",
+   "Acute versus chronic risk."
+  ],
+  "causes": [
+   "Depression and other mental illness, past attempts, substance use, loss, pain, isolation, access to means."
+  ],
+  "mechanism": [
+   "Long-term vulnerability plus acute stressors, hopelessness and access to means."
+  ],
+  "diagnosis": [
+   "Ask directly about thoughts, intent, plan and past attempts.",
+   "Check access to means, intoxication, psychosis, support and protective factors. Scores do not replace the interview."
+  ],
+  "writing": [
+   "State: ideation, intent, plan, history, risk and protective factors, plan of care.",
+   "Example: Active ideation with a plan and a past attempt; high acute risk."
+  ],
+  "treatment": [
+   "Asking does not increase risk.",
+   "High acute risk: constant observation, urgent psychiatry, admission.",
+   "Remove access to means, write a safety plan, involve family, arrange early follow-up.",
+   "Treat the underlying disorder; up to 15% of people with depression die by suicide in the cited guidance."
+  ]
+ },
+ "ru": {
+  "title": "Оценка суицидального риска",
+  "definition": [
+   "Структурированная оценка текущей опасности самоповреждения и того, что ее снижает."
+  ],
+  "classification": [
+   "Пассивные мысли о смерти, активные мысли, намерение, план, приготовления, попытка.",
+   "Острый и хронический риск."
+  ],
+  "causes": [
+   "Депрессия и другие расстройства, прошлые попытки, вещества, утрата, боль, изоляция, доступ к средствам."
+  ],
+  "mechanism": [
+   "Долгосрочная уязвимость плюс острые стрессоры, безнадежность и доступ к средствам."
+  ],
+  "diagnosis": [
+   "Прямо спросить о мыслях, намерениях, планах и прошлых попытках.",
+   "Оценить доступ к средствам, опьянение, психоз, поддержку и защитные факторы. Шкалы не заменяют беседу."
+  ],
+  "writing": [
+   "Указать: мысли, намерения, план, анамнез, факторы риска и защиты, тактику.",
+   "Пример: Активные суицидальные мысли с планом, попытка в анамнезе; высокий острый риск."
+  ],
+  "treatment": [
+   "Вопрос о суициде не повышает риск.",
+   "Высокий острый риск: постоянное наблюдение, срочно психиатр, госпитализация.",
+   "Убрать средства, составить план безопасности, привлечь семью, ранний повторный прием.",
+   "Лечить основное расстройство; по приведенным в рекомендациях данным до 15% больных депрессией совершают суицид."
+  ]
+ }
+}

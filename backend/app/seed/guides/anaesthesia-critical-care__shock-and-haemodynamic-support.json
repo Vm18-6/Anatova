@@ -1,0 +1,92 @@
+{
+ "subject": "anaesthesia-critical-care",
+ "topic": "shock-and-haemodynamic-support",
+ "sources": {
+  "shock": {
+   "title": "Минздрав России: Интенсивная терапия критических для жизни состояний (взрослое население), Клинические протоколы 2023 (Беларусь). Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B8%D0%BD%D1%82%D0%B5%D0%BD%D1%81%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D1%82%D0%B5%D1%80%D0%B0%D0%BF%D0%B8%D1%8F-%D0%BA%D1%80%D0%B8%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85-%D0%B4%D0%BB%D1%8F-%D0%B6%D0%B8%D0%B7%D0%BD%D0%B8-%D1%81%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%B8%D0%B9-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2023/17708",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "shock",
+   "quote": "Норэпинефрин (раствор для инъекций внутривенно 1 мг/мл"
+  },
+  {
+   "source": "shock",
+   "quote": "Титруется в дозе 0,05–3,0 мкг/кг/мин (целевое среднее АД >65 мм рт.ст."
+  },
+  {
+   "source": "shock",
+   "quote": "предпочтительны инфузия сбалансированных кристаллоид"
+  },
+  {
+   "source": "shock",
+   "quote": "гиповолемический (характеризуется сниженной преднагрузкой"
+  },
+  {
+   "source": "shock",
+   "quote": "доза 0,03–0,3 мкг/кг/мин"
+  }
+ ],
+ "en": {
+  "title": "Shock and haemodynamic support",
+  "definition": [
+   "Restoring perfusion with fluids, vasopressors and inotropes guided by monitoring."
+  ],
+  "classification": [
+   "By mechanism: hypovolaemic, distributive, cardiogenic, obstructive.",
+   "By drug: vasopressor (norepinephrine, vasopressin), inotrope (dobutamine), mixed (adrenaline)."
+  ],
+  "causes": [
+   "Sepsis, bleeding, heart failure, anaphylaxis, neurological injury, anaesthetic drugs."
+  ],
+  "mechanism": [
+   "Arterial pressure depends on cardiac output and vascular resistance; each drug acts on one or both."
+  ],
+  "diagnosis": [
+   "Invasive arterial pressure, lactate, urine output, echocardiography, fluid responsiveness."
+  ],
+  "writing": [
+   "State: shock type, support given and dose.",
+   "Example: Septic shock, mean pressure 68 mmHg on norepinephrine."
+  ],
+  "treatment": [
+   "Fluids first if preload-responsive, preferably balanced crystalloids.",
+   "Norepinephrine first line, 0.05-3.0 micrograms/kg/min.",
+   "Adrenaline 0.03-0.3 micrograms/kg/min when added pressure and output are needed.",
+   "Dobutamine for low output; reassess often and wean."
+  ]
+ },
+ "ru": {
+  "title": "Шок и гемодинамическая поддержка",
+  "definition": [
+   "Восстановление перфузии жидкостями, вазопрессорами и инотропами под контролем мониторинга."
+  ],
+  "classification": [
+   "По механизму: гиповолемический, дистрибутивный, кардиогенный, обструктивный.",
+   "По препарату: вазопрессор (норэпинефрин, вазопрессин), инотроп (добутамин), смешанный (эпинефрин)."
+  ],
+  "causes": [
+   "Сепсис, кровотечение, сердечная недостаточность, анафилаксия, неврологическая травма, анестетики."
+  ],
+  "mechanism": [
+   "АД зависит от сердечного выброса и сосудистого сопротивления; препараты действуют на одно или оба."
+  ],
+  "diagnosis": [
+   "Инвазивное АД, лактат, диурез, эхокардиография, оценка ответа на инфузию."
+  ],
+  "writing": [
+   "Указать: тип шока, поддержку и дозу.",
+   "Пример: Септический шок, среднее АД 68 мм рт.ст. на норэпинефрине."
+  ],
+  "treatment": [
+   "Сначала жидкости при ответе на преднагрузку, предпочтительно сбалансированные кристаллоиды.",
+   "Норэпинефрин — первая линия, 0,05-3,0 мкг/кг/мин.",
+   "Эпинефрин 0,03-0,3 мкг/кг/мин, когда нужны давление и выброс.",
+   "Добутамин при низком выбросе; частая переоценка и постепенная отмена."
+  ]
+ }
+}

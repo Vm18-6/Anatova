@@ -1,0 +1,86 @@
+{
+ "subject": "endocrinology",
+ "topic": "pituitary-disease",
+ "sources": {
+  "pitu": {
+   "title": "Минздрав России: Гиперпролактинемия, Клинические рекомендации РФ 2013-2017 (Россия). Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B3%D0%B8%D0%BF%D0%B5%D1%80%D0%BF%D1%80%D0%BE%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D0%BD%D0%B5%D0%BC%D0%B8%D1%8F-%D0%BA%D1%80-%D1%80%D1%84-2016/16719",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "pitu",
+   "quote": "Гиперпролактинемия – стойкое избыточное содержание пролактина в сыворотке крови"
+  },
+  {
+   "source": "pitu",
+   "quote": "микропролактиномы (до 10 мм) и макропролактиномы (более 10 мм)"
+  },
+  {
+   "source": "pitu",
+   "quote": "Начальная дозировка составляет 0,25-0,5 мг в неделю"
+  }
+ ],
+ "en": {
+  "title": "Pituitary disease: hyperprolactinaemia and prolactinoma",
+  "definition": [
+   "Persistently raised serum prolactin; prolactinoma is the commonest pituitary secreting tumour."
+  ],
+  "classification": [
+   "Microprolactinoma (up to 10 mm) and macroprolactinoma (over 10 mm).",
+   "Other pituitary disease: acromegaly, Cushing disease, non-functioning adenoma, hypopituitarism."
+  ],
+  "causes": [
+   "Prolactinoma, drugs (antipsychotics, metoclopramide), hypothyroidism, renal failure, stalk compression, pregnancy."
+  ],
+  "mechanism": [
+   "Excess prolactin suppresses gonadotropin release; a large tumour presses on the optic chiasm."
+  ],
+  "diagnosis": [
+   "Repeat prolactin, pregnancy test, TSH, kidney function, check macroprolactin.",
+   "Pituitary MRI; visual fields for large tumours."
+  ],
+  "writing": [
+   "State: tumour size, hormonal activity, pressure effects.",
+   "Example: Macroprolactinoma with bitemporal field loss and hypogonadism."
+  ],
+  "treatment": [
+   "Dopamine agonist first, even for large tumours.",
+   "Cabergoline starting 0.25-0.5 mg a week, increased until prolactin is normal; bromocriptine is an alternative.",
+   "Surgery for intolerance, resistance or apoplexy; radiotherapy rarely.",
+   "Treat other causes (change drug, replace thyroxine)."
+  ]
+ },
+ "ru": {
+  "title": "Заболевания гипофиза: гиперпролактинемия и пролактинома",
+  "definition": [
+   "Стойкое повышение пролактина в крови; пролактинома — самая частая гормонально-активная опухоль гипофиза."
+  ],
+  "classification": [
+   "Микропролактинома (до 10 мм) и макропролактинома (более 10 мм).",
+   "Другие болезни гипофиза: акромегалия, болезнь Кушинга, гормонально-неактивная аденома, гипопитуитаризм."
+  ],
+  "causes": [
+   "Пролактинома, лекарства (антипсихотики, метоклопрамид), гипотиреоз, почечная недостаточность, сдавление ножки, беременность."
+  ],
+  "mechanism": [
+   "Избыток пролактина подавляет гонадотропины; крупная опухоль сдавливает хиазму."
+  ],
+  "diagnosis": [
+   "Повторный пролактин, тест на беременность, ТТГ, функция почек, макропролактин.",
+   "МРТ гипофиза; поля зрения при крупной опухоли."
+  ],
+  "writing": [
+   "Указать: размер, гормональную активность, масс-эффект.",
+   "Пример: Макропролактинома с битемпоральной гемианопсией и гипогонадизмом."
+  ],
+  "treatment": [
+   "Первая линия — агонист дофамина, даже при крупной опухоли.",
+   "Каберголин, начальная доза 0,25-0,5 мг в неделю с увеличением до нормализации пролактина; альтернатива — бромокриптин.",
+   "Операция при непереносимости, резистентности или апоплексии; лучевая терапия редко.",
+   "Устранить другие причины (замена препарата, тироксин)."
+  ]
+ }
+}

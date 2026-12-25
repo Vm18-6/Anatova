@@ -1,0 +1,92 @@
+{
+ "subject": "orthopaedics",
+ "topic": "fractures-and-dislocations",
+ "sources": {
+  "fract": {
+   "title": "Минздрав России: Перелом дистального конца лучевой кости, Клинические рекомендации РФ 2021 (Россия). Клинические рекомендации (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BF%D0%B5%D1%80%D0%B5%D0%BB%D0%BE%D0%BC-%D0%B4%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BA%D0%BE%D0%BD%D1%86%D0%B0-%D0%BB%D1%83%D1%87%D0%B5%D0%B2%D0%BE%D0%B9-%D0%BA%D0%BE%D1%81%D1%82%D0%B8-%D0%BA%D1%80-%D1%80%D1%84-2021/17088",
+   "region": "Russia",
+   "version": "КР РФ"
+  }
+ },
+ "evidence": [
+  {
+   "source": "fract",
+   "quote": "перелом нижней трети лучевой кости с наиболее частым повреждением дистального метаэпифиза"
+  },
+  {
+   "source": "fract",
+   "quote": "выполнение рентгенографии лучезапястного сустава в прямой и боковой проекциях"
+  },
+  {
+   "source": "fract",
+   "quote": "сроком на 4–5 недель"
+  },
+  {
+   "source": "fract",
+   "quote": "переломы без смещения (тип А по классификац"
+  }
+ ],
+ "en": {
+  "title": "Fractures and dislocations",
+  "definition": [
+   "Fracture: a break in bone. Dislocation: complete loss of joint surface contact. The distal radius fracture is a common example."
+  ],
+  "classification": [
+   "Closed or open; transverse, oblique, spiral, comminuted; displaced or undisplaced.",
+   "AO type A (extra-articular), B (partial), C (complete articular)."
+  ],
+  "causes": [
+   "Falls, road injury, sport, osteoporosis, pathological bone."
+  ],
+  "mechanism": [
+   "Force exceeds bone strength; healing passes through haematoma, callus and remodelling."
+  ],
+  "diagnosis": [
+   "Look for deformity, wounds, pulses and nerves before and after manipulation.",
+   "X-ray in two views including the joint; CT for joint involvement."
+  ],
+  "writing": [
+   "State: open or closed, bone and part, pattern, displacement, neurovascular status.",
+   "Example: Closed displaced fracture of the left distal radius, no neurovascular deficit."
+  ],
+  "treatment": [
+   "Analgesia, splint, reduce dislocations urgently.",
+   "Undisplaced distal radius: splint from the palm crease to mid forearm.",
+   "After closed reduction, immobilise for 4-5 weeks; operate on unstable or intra-articular fractures.",
+   "Open fracture: antibiotic, tetanus cover, urgent debridement.",
+   "Older adults: assess bone health."
+  ]
+ },
+ "ru": {
+  "title": "Переломы и вывихи",
+  "definition": [
+   "Перелом — нарушение целостности кости. Вывих — полная потеря контакта суставных поверхностей. Частый пример — перелом дистального конца лучевой кости."
+  ],
+  "classification": [
+   "Закрытый или открытый; поперечный, косой, спиральный, оскольчатый; со смещением и без.",
+   "По AO: A (внесуставной), B (неполный внутрисуставной), C (полный внутрисуставной)."
+  ],
+  "causes": [
+   "Падения, ДТП, спорт, остеопороз, патологическая кость."
+  ],
+  "mechanism": [
+   "Сила превышает прочность кости; заживление: гематома, мозоль, ремоделирование."
+  ],
+  "diagnosis": [
+   "Оценить деформацию, раны, пульс и нервы до и после манипуляции.",
+   "Рентген в двух проекциях с суставом; КТ при внутрисуставном переломе."
+  ],
+  "writing": [
+   "Указать: открытый или закрытый, кость и отдел, характер, смещение, нейрососудистый статус.",
+   "Пример: Закрытый перелом дистального конца левой лучевой кости со смещением, без нейрососудистых нарушений."
+  ],
+  "treatment": [
+   "Обезболивание, шина, вывихи вправлять срочно.",
+   "Без смещения: лонгета от ладонной складки до средней трети предплечья.",
+   "После закрытой репозиции иммобилизация 4-5 недель; операция при нестабильных и внутрисуставных.",
+   "Открытый перелом: антибиотик, профилактика столбняка, срочная хирургическая обработка.",
+   "У пожилых оценить остеопороз."
+  ]
+ }
+}
