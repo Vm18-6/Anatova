@@ -1,0 +1,134 @@
+{
+ "subject": "respiratory-medicine",
+ "topic": "pulmonary-embolism",
+ "sources": {
+  "p": {
+   "title": "Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0-%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0-%D1%82%D1%80%D0%BE%D0%BC%D0%B1%D0%BE%D1%8D%D0%BC%D0%B1%D0%BE%D0%BB%D0%B8%D0%B8-%D0%BB%D0%B5%D0%B3%D0%BE%D1%87%D0%BD%D0%BE%D0%B9-%D0%B0%D1%80%D1%82%D0%B5%D1%80%D0%B8%D0%B8-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2026/19323",
+   "region": "International",
+   "version": "Минздрав РБ (2026)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "p",
+   "quote": "окклюзия ствола или ветвей легочной артерии"
+  },
+  {
+   "source": "p",
+   "quote": "Классификация ТЭЛА по стратификации риска ранней смерти"
+  },
+  {
+   "source": "p",
+   "quote": "по обновленному варианту Женевской шкалы"
+  },
+  {
+   "source": "p",
+   "quote": "у пациентов старше 50 лет допустимый уровень определяется по формуле: возраст х 10 мкг/л"
+  },
+  {
+   "source": "p",
+   "quote": "болюсное внутривенное введение нефракционированного гепарина"
+  },
+  {
+   "source": "p",
+   "quote": "дозированного по весу пациента (80 ЕД/кг), но не более 5 000 ЕД"
+  },
+  {
+   "source": "p",
+   "quote": "по стандартной схеме 100 мг в течение 2 часов внутривенно или по ускоренной схеме: 0,6 мг/кг в течение 15 минут (максимальная доза 50 мг)"
+  },
+  {
+   "source": "p",
+   "quote": "со скоростью 18 ЕД/кг/час под контролем АЧТВ"
+  },
+  {
+   "source": "p",
+   "quote": "по 10 мг 2 раза в день внутрь в течение 7 дней, далее по 5 мг 2 раза в день внутрь"
+  },
+  {
+   "source": "p",
+   "quote": "по 15 мг 2 раза в день внутрь 3 недели, далее по 20 мг 1 раз в день внутрь"
+  },
+  {
+   "source": "p",
+   "quote": "в дозе 1 мг/кг 2 раза в сутки подкожно (каждые 12 часов"
+  },
+  {
+   "source": "p",
+   "quote": "после первого случая ТЭЛА, возникшего вследствие большого преходящего фактора риска (далее – ФР) составляет 3 месяца"
+  },
+  {
+   "source": "p",
+   "quote": "При тяжелом ожирении (индекс массы тела > 40 кг/м2), тяжелом нарушении функции почек (СКФ < 30 мл/мин) назначается НФГ"
+  }
+ ],
+ "en": {
+  "title": "Pulmonary embolism",
+  "definition": [
+   "Occlusion of the pulmonary artery or its branches by thrombus formed in the systemic veins or right heart."
+  ],
+  "classification": [
+   "By 30-day death risk: high, intermediate-high, intermediate-low, low.",
+   "High risk means haemodynamic instability (cardiogenic shock, persistent hypotension, cardiac arrest). This split decides reperfusion."
+  ],
+  "causes": [
+   "Deep vein thrombosis: surgery, trauma, immobility, cancer, pregnancy, oestrogens, previous thromboembolism, thrombophilia."
+  ],
+  "mechanism": [
+   "Obstruction and vasoconstriction raise pulmonary vascular resistance; the right ventricle dilates and fails, cardiac output falls; ventilation-perfusion mismatch causes hypoxaemia."
+  ],
+  "diagnosis": [
+   "Sudden dyspnoea, chest pain, syncope, haemoptysis.",
+   "Pre-test probability by the revised Geneva score.",
+   "D-dimer when probability is not high; above age 50 the cut-off is age x 10 micrograms/L.",
+   "CT pulmonary angiography; echocardiography for right ventricular function, urgently if unstable; troponin."
+  ],
+  "writing": [
+   "State: PE, how confirmed or probability, level of arteries involved, risk class, date, cause and complications.",
+   "Example: PE (date). Intermediate clinical probability (Geneva). Low risk (PESI class II)."
+  ],
+  "treatment": [
+   "Start unfractionated heparin at once when unstable or likely to need reperfusion: 80 units/kg IV bolus, not more than 5 000 units.",
+   "High risk: thrombolysis with alteplase 100 mg over 2 hours, or 0.6 mg/kg over 15 minutes (maximum 50 mg).",
+   "Then heparin 18 units/kg/hour adjusted by APTT.",
+   "Stable: apixaban 10 mg 2 times a day for 7 days then 5 mg 2 times a day; or rivaroxaban 15 mg 2 times a day for 3 weeks then 20 mg 1 time a day; or enoxaparin 1 mg/kg 2 times a day.",
+   "Severe kidney failure (GFR under 30) or BMI over 40: the protocol uses unfractionated heparin.",
+   "At least 3 months after a first PE with a major transient risk factor; longer in other cases."
+  ]
+ },
+ "ru": {
+  "title": "Тромбоэмболия легочной артерии",
+  "definition": [
+   "Окклюзия ствола или ветвей легочной артерии фрагментами тромба из вен большого круга или правых отделов сердца."
+  ],
+  "classification": [
+   "По риску смерти в 30 суток: высокий, промежуточно-высокий, промежуточно-низкий, низкий.",
+   "Высокий риск: гемодинамическая нестабильность (кардиогенный шок, стойкая гипотензия, остановка сердца). Это деление решает вопрос о реперфузии."
+  ],
+  "causes": [
+   "Тромбоз глубоких вен: операции, травмы, иммобилизация, рак, беременность, эстрогены, перенесенная тромбоэмболия, тромбофилия."
+  ],
+  "mechanism": [
+   "Обструкция и вазоконстрикция повышают легочное сосудистое сопротивление; правый желудочек расширяется и отказывает, выброс падает; нарушение вентиляционно-перфузионных отношений вызывает гипоксемию."
+  ],
+  "diagnosis": [
+   "Внезапная одышка, боль в груди, обморок, кровохарканье.",
+   "Предтестовая вероятность по обновленной Женевской шкале.",
+   "D-димер при невысокой вероятности; старше 50 лет порог: возраст х 10 мкг/л.",
+   "КТ-ангиография легочных артерий; ЭхоКГ (функция правого желудочка), срочно при нестабильности; тропонин."
+  ],
+  "writing": [
+   "Указать: ТЭЛА, подтверждение или вероятность, уровень поражения, класс риска, дату, причину и осложнения.",
+   "Пример: ТЭЛА (дата). Клиническая вероятность промежуточная (по Женевской шкале). Риск низкий (PESI класс II)."
+  ],
+  "treatment": [
+   "Нестабильным и возможным кандидатам на реперфузию сразу нефракционированный гепарин 80 ЕД/кг в/в болюсно, не более 5 000 ЕД.",
+   "Высокий риск: тромболизис, альтеплаза 100 мг за 2 часа или 0,6 мг/кг за 15 минут (не более 50 мг).",
+   "Затем гепарин 18 ЕД/кг/час под контролем АЧТВ.",
+   "Стабильным: апиксабан 10 мг 2 раза в день 7 дней, далее 5 мг 2 раза; или ривароксабан 15 мг 2 раза в день 3 недели, далее 20 мг 1 раз; или эноксапарин 1 мг/кг 2 раза в сутки.",
+   "СКФ менее 30 или ИМТ более 40: протокол назначает нефракционированный гепарин.",
+   "Не менее 3 месяцев после первой ТЭЛА на фоне большого преходящего фактора риска; в остальных случаях дольше."
+  ]
+ }
+}

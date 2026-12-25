@@ -1,0 +1,122 @@
+{
+ "subject": "nephrology-electrolytes",
+ "topic": "hyperkalaemia",
+ "sources": {
+  "k": {
+   "title": "UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)",
+   "url": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf",
+   "region": "UK",
+   "version": "UKKA (2026)"
+  }
+ },
+ "evidence": [
+  {
+   "source": "k",
+   "quote": "mild (5.5-5.9 mmol/l), moderate (6.0-6.4 mmol/l) or severe (≥ 6.5 mmol/l)"
+  },
+  {
+   "source": "k",
+   "quote": "non-dietary causes of hyperkalaemia"
+  },
+  {
+   "source": "k",
+   "quote": "10ml 10% Calcium Chloride over 5"
+  },
+  {
+   "source": "k",
+   "quote": "30 ml 10% Calcium Gluconate over"
+  },
+  {
+   "source": "k",
+   "quote": "insulin-glucose (10 units soluble insulin in 25g glucose) by intravenous infusion is used"
+  },
+  {
+   "source": "k",
+   "quote": "nebulised salbutamol 10-20 mg is used as adjuvant therapy for severe"
+  },
+  {
+   "source": "k",
+   "quote": "Give SZC 10g tds for up to 72hrs"
+  },
+  {
+   "source": "k",
+   "quote": "thereafter hourly for a minimum"
+  },
+  {
+   "source": "k",
+   "quote": "we now recommend blood glucose monitoring should be performed"
+  },
+  {
+   "source": "k",
+   "quote": "of 6 hours (180, 240, 300, 360 minutes)"
+  },
+  {
+   "source": "k",
+   "quote": "We suggest 10% glucose infusion be initiated if the blood glucose is < 7.0 mmol/l"
+  }
+ ],
+ "en": {
+  "title": "Hyperkalaemia",
+  "definition": [
+   "Raised serum potassium; the UK Kidney Association grades it from 5.5 mmol/L upwards."
+  ],
+  "classification": [
+   "Mild 5.5-5.9, moderate 6.0-6.4, severe 6.5 mmol/L or more.",
+   "Acute or persistent (chronic). Severity plus ECG changes decides the urgency."
+  ],
+  "causes": [
+   "Acute or chronic kidney disease, drugs (RAAS inhibitors, potassium-sparing diuretics, NSAIDs, trimethoprim), acidosis, poorly controlled diabetes, tissue breakdown, constipation, high intake. Exclude a haemolysed sample."
+  ],
+  "mechanism": [
+   "Reduced renal excretion or a shift of potassium out of cells lowers the resting membrane potential and slows cardiac conduction, leading to arrhythmia and arrest."
+  ],
+  "diagnosis": [
+   "Repeat the potassium (laboratory and blood gas), without delaying treatment if the ECG is abnormal.",
+   "12-lead ECG: peaked T waves, flat P, wide QRS, sine wave; a normal ECG does not exclude danger.",
+   "Kidney function, glucose, bicarbonate, medicines review."
+  ],
+  "writing": [
+   "State: hyperkalaemia, severity with value, ECG changes, cause.",
+   "Example: Severe hyperkalaemia (K+ 6.9 mmol/L) with wide QRS, due to acute kidney injury and spironolactone."
+  ],
+  "treatment": [
+   "Protect the heart when the ECG is abnormal: 10 mL of 10% calcium chloride over 5 minutes, or 30 mL of 10% calcium gluconate over 10 minutes.",
+   "Shift potassium: 10 units soluble insulin with 25 g glucose IV; watch glucose for 6 hours (add 10% glucose if it is under 7.0 mmol/L).",
+   "Severe: add nebulised salbutamol 10-20 mg.",
+   "Remove potassium: sodium zirconium cyclosilicate 10 g three times a day for up to 72 hours; dialysis if refractory.",
+   "Stop causative drugs, treat the cause and recheck potassium repeatedly."
+  ]
+ },
+ "ru": {
+  "title": "Гиперкалиемия",
+  "definition": [
+   "Повышение калия сыворотки; Британская почечная ассоциация ведет градацию от 5,5 ммоль/л."
+  ],
+  "classification": [
+   "Легкая 5,5-5,9, средняя 6,0-6,4, тяжелая 6,5 ммоль/л и выше.",
+   "Острая или стойкая (хроническая). Тяжесть и изменения ЭКГ определяют срочность."
+  ],
+  "causes": [
+   "Острое или хроническое повреждение почек, лекарства (блокаторы РААС, калийсберегающие диуретики, НПВП, триметоприм), ацидоз, неконтролируемый диабет, распад тканей, запор, избыточное поступление. Исключить гемолиз пробы."
+  ],
+  "mechanism": [
+   "Снижение почечной экскреции или выход калия из клеток снижает потенциал покоя и замедляет проведение в сердце: аритмии и остановка."
+  ],
+  "diagnosis": [
+   "Повторить калий (лаборатория и газы крови), не откладывая лечение при изменениях ЭКГ.",
+   "ЭКГ в 12 отведениях: высокие остроконечные T, уплощение P, широкий QRS, синусоида; нормальная ЭКГ не исключает опасность.",
+   "Функция почек, глюкоза, бикарбонат, пересмотр лекарств."
+  ],
+  "writing": [
+   "Указать: гиперкалиемия, степень и значение, изменения ЭКГ, причину.",
+   "Пример: Тяжелая гиперкалиемия (K+ 6,9 ммоль/л) с расширением QRS на фоне острого повреждения почек и приема спиронолактона."
+  ],
+  "treatment": [
+   "Защита сердца при изменениях ЭКГ: 10 мл 10% хлорида кальция за 5 минут или 30 мл 10% глюконата кальция за 10 минут.",
+   "Перевод калия в клетки: 10 ЕД растворимого инсулина с 25 г глюкозы в/в; контроль глюкозы 6 часов (добавить 10% глюкозу, если она ниже 7,0 ммоль/л).",
+   "При тяжелой: небулайзер сальбутамола 10-20 мг.",
+   "Выведение калия: натрия-циркония циклосиликат 10 г три раза в день до 72 часов; диализ при рефрактерности.",
+   "Отменить провоцирующие препараты, лечить причину, повторно контролировать калий."
+  ]
+ }
+}

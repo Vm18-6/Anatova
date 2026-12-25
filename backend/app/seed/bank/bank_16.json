@@ -1,0 +1,330 @@
+[
+ {
+  "concept": "pe-ddimer-age",
+  "subject": "respiratory-medicine",
+  "topic": "pulmonary-embolism",
+  "difficulty": 2,
+  "skill": "Adjust D-dimer for age",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0-%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0-%D1%82%D1%80%D0%BE%D0%BC%D0%B1%D0%BE%D1%8D%D0%BC%D0%B1%D0%BE%D0%BB%D0%B8%D0%B8-%D0%BB%D0%B5%D0%B3%D0%BE%D1%87%D0%BD%D0%BE%D0%B9-%D0%B0%D1%80%D1%82%D0%B5%D1%80%D0%B8%D0%B8-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2026/19323",
+    "region": "International",
+    "version": "Минздрав РБ (2026)",
+    "section": "Диагностика",
+    "evidence": "у пациентов старше 50 лет допустимый уровень определяется по формуле: возраст х 10 мкг/л"
+   }
+  ],
+  "en": {
+   "stem": "A 72-year-old has a non-high probability of pulmonary embolism. Which D-dimer cut-off applies?",
+   "options": [
+    "72 micrograms/L",
+    "720 micrograms/L",
+    "1000 micrograms/L",
+    "500 micrograms/L"
+   ],
+   "explanation": "Above age 50 the cut-off is age multiplied by 10 micrograms/L. Based on medical recommendations: Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У пациента 72 лет невысокая вероятность ТЭЛА. Какой порог D-димера применить?",
+   "options": [
+    "72 мкг/л",
+    "720 мкг/л",
+    "1000 мкг/л",
+    "500 мкг/л"
+   ],
+   "explanation": "Старше 50 лет порог равен возрасту, умноженному на 10 мкг/л. По клиническим рекомендациям: Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "pe-heparin-bolus",
+  "subject": "respiratory-medicine",
+  "topic": "pulmonary-embolism",
+  "difficulty": 2,
+  "skill": "Dose initial heparin",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0-%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0-%D1%82%D1%80%D0%BE%D0%BC%D0%B1%D0%BE%D1%8D%D0%BC%D0%B1%D0%BE%D0%BB%D0%B8%D0%B8-%D0%BB%D0%B5%D0%B3%D0%BE%D1%87%D0%BD%D0%BE%D0%B9-%D0%B0%D1%80%D1%82%D0%B5%D1%80%D0%B8%D0%B8-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2026/19323",
+    "region": "International",
+    "version": "Минздрав РБ (2026)",
+    "section": "3 Лечение",
+    "evidence": "дозированного по весу пациента (80 ЕД/кг), но не более 5 000 ЕД"
+   }
+  ],
+  "en": {
+   "stem": "A 90 kg woman with suspected high-risk pulmonary embolism needs an unfractionated heparin bolus. Which dose follows the protocol?",
+   "options": [
+    "5 000 units",
+    "10 000 units",
+    "900 units",
+    "7 200 units"
+   ],
+   "explanation": "The bolus is 80 units/kg but no more than 5 000 units. Based on medical recommendations: Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Женщине массой 90 кг с подозрением на ТЭЛА высокого риска нужен болюс нефракционированного гепарина. Какая доза по протоколу?",
+   "options": [
+    "5 000 ЕД",
+    "10 000 ЕД",
+    "900 ЕД",
+    "7 200 ЕД"
+   ],
+   "explanation": "Болюс 80 ЕД/кг, но не более 5 000 ЕД. По клиническим рекомендациям: Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "pe-thrombolysis-indication",
+  "subject": "respiratory-medicine",
+  "topic": "pulmonary-embolism",
+  "difficulty": 1,
+  "skill": "Select reperfusion",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0-%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0-%D1%82%D1%80%D0%BE%D0%BC%D0%B1%D0%BE%D1%8D%D0%BC%D0%B1%D0%BE%D0%BB%D0%B8%D0%B8-%D0%BB%D0%B5%D0%B3%D0%BE%D1%87%D0%BD%D0%BE%D0%B9-%D0%B0%D1%80%D1%82%D0%B5%D1%80%D0%B8%D0%B8-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2026/19323",
+    "region": "International",
+    "version": "Минздрав РБ (2026)",
+    "section": "3 Лечение",
+    "evidence": "пациентам с ТЭЛА высокого риска (кардиогенный шок, персистирующая артериальная гипотония, остановка сердечной деятельности) показано проведение тромболитической терапии"
+   }
+  ],
+  "en": {
+   "stem": "Which patient with confirmed pulmonary embolism has a clear indication for thrombolysis?",
+   "options": [
+    "Incidental subsegmental clot on a staging scan",
+    "Pleuritic pain with normal observations",
+    "Stable patient with a small segmental clot",
+    "Persistent hypotension with cardiogenic shock"
+   ],
+   "explanation": "High-risk disease with haemodynamic instability needs thrombolysis. Based on medical recommendations: Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "У какого пациента с подтвержденной ТЭЛА есть прямое показание к тромболизису?",
+   "options": [
+    "Случайный субсегментарный тромб на контрольной КТ",
+    "Плевральная боль при нормальных показателях",
+    "Стабильный пациент с мелким сегментарным тромбом",
+    "Стойкая гипотензия с кардиогенным шоком"
+   ],
+   "explanation": "ТЭЛА высокого риска с гемодинамической нестабильностью требует тромболизиса. По клиническим рекомендациям: Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "pe-apixaban-loading",
+  "subject": "respiratory-medicine",
+  "topic": "pulmonary-embolism",
+  "difficulty": 2,
+  "skill": "Start a direct oral anticoagulant",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)",
+    "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0-%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0-%D1%82%D1%80%D0%BE%D0%BC%D0%B1%D0%BE%D1%8D%D0%BC%D0%B1%D0%BE%D0%BB%D0%B8%D0%B8-%D0%BB%D0%B5%D0%B3%D0%BE%D1%87%D0%BD%D0%BE%D0%B9-%D0%B0%D1%80%D1%82%D0%B5%D1%80%D0%B8%D0%B8-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2026/19323",
+    "region": "International",
+    "version": "Минздрав РБ (2026)",
+    "section": "3 Лечение",
+    "evidence": "по 10 мг 2 раза в день внутрь в течение 7 дней, далее по 5 мг 2 раза в день внутрь"
+   }
+  ],
+  "en": {
+   "stem": "A stable patient with pulmonary embolism starts apixaban. Which regimen is correct?",
+   "options": [
+    "2.5 mg once daily from the first day",
+    "5 mg once daily for 3 weeks",
+    "10 mg twice daily for 7 days, then 5 mg twice daily",
+    "20 mg once daily for 7 days, then 10 mg daily"
+   ],
+   "explanation": "Apixaban starts with a 7-day higher dose. Based on medical recommendations: Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)."
+  },
+  "ru": {
+   "stem": "Стабильному пациенту с ТЭЛА назначают апиксабан. Какой режим верен?",
+   "options": [
+    "2,5 мг 1 раз в день с первого дня",
+    "5 мг 1 раз в день 3 недели",
+    "10 мг 2 раза в день 7 дней, затем 5 мг 2 раза в день",
+    "20 мг 1 раз в день 7 дней, затем 10 мг"
+   ],
+   "explanation": "Апиксабан начинают с повышенной дозы на 7 дней. По клиническим рекомендациям: Минздрав Республики Беларусь: клинический протокол по тромбоэмболии легочной артерии у взрослых, 2026 (копия на MedElement)."
+  }
+ },
+ {
+  "concept": "hk-severity-grade",
+  "subject": "nephrology-electrolytes",
+  "topic": "hyperkalaemia",
+  "difficulty": 1,
+  "skill": "Grade hyperkalaemia",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "B",
+  "references": [
+   {
+    "title": "UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)",
+    "url": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf",
+    "region": "UK",
+    "version": "UKKA (2026)",
+    "section": "Introduction",
+    "evidence": "mild (5.5-5.9 mmol/l), moderate (6.0-6.4 mmol/l) or severe (≥ 6.5 mmol/l)"
+   }
+  ],
+  "en": {
+   "stem": "A serum potassium of 6.2 mmol/L is classed by the UK Kidney Association as which grade?",
+   "options": [
+    "Severe",
+    "Moderate",
+    "Normal",
+    "Mild"
+   ],
+   "explanation": "Mild is 5.5-5.9, moderate 6.0-6.4 and severe 6.5 mmol/L or more. Based on medical recommendations: UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)."
+  },
+  "ru": {
+   "stem": "Калий сыворотки 6,2 ммоль/л по классификации Британской почечной ассоциации это какая степень?",
+   "options": [
+    "Тяжелая",
+    "Средняя",
+    "Норма",
+    "Легкая"
+   ],
+   "explanation": "Легкая 5,5-5,9, средняя 6,0-6,4, тяжелая 6,5 ммоль/л и выше. По клиническим рекомендациям: UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)."
+  }
+ },
+ {
+  "concept": "hk-calcium-first",
+  "subject": "nephrology-electrolytes",
+  "topic": "hyperkalaemia",
+  "difficulty": 2,
+  "skill": "Protect the myocardium first",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "A",
+  "references": [
+   {
+    "title": "UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)",
+    "url": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf",
+    "region": "UK",
+    "version": "UKKA (2026)",
+    "section": "Guideline 16.2a",
+    "evidence": "30 ml 10% Calcium Gluconate over"
+   }
+  ],
+  "en": {
+   "stem": "A dialysis patient has potassium 7.1 mmol/L and a wide QRS complex. What should be given first?",
+   "options": [
+    "Intravenous calcium",
+    "Intravenous sodium chloride",
+    "Oral potassium binder",
+    "Nebulised salbutamol alone"
+   ],
+   "explanation": "Calcium stabilises the cardiac membrane within minutes; shifting and removal follow. Based on medical recommendations: UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)."
+  },
+  "ru": {
+   "stem": "У пациента на диализе калий 7,1 ммоль/л и широкий комплекс QRS. Что ввести в первую очередь?",
+   "options": [
+    "Кальций внутривенно",
+    "Натрия хлорид внутривенно",
+    "Калийсвязывающий препарат внутрь",
+    "Только сальбутамол через небулайзер"
+   ],
+   "explanation": "Кальций за минуты стабилизирует мембрану кардиомиоцитов; затем перевод калия в клетки и выведение. По клиническим рекомендациям: UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)."
+  }
+ },
+ {
+  "concept": "hk-insulin-glucose",
+  "subject": "nephrology-electrolytes",
+  "topic": "hyperkalaemia",
+  "difficulty": 2,
+  "skill": "Shift potassium into cells",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "D",
+  "references": [
+   {
+    "title": "UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)",
+    "url": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf",
+    "region": "UK",
+    "version": "UKKA (2026)",
+    "section": "Guideline 16.3",
+    "evidence": "insulin-glucose (10 units soluble insulin in 25g glucose) by intravenous infusion is used"
+   }
+  ],
+  "en": {
+   "stem": "Which insulin-glucose dose is recommended for severe hyperkalaemia?",
+   "options": [
+    "50 units soluble insulin with 5 g glucose",
+    "10 units long-acting insulin subcutaneously",
+    "1 unit/kg insulin without glucose",
+    "10 units soluble insulin with 25 g glucose IV"
+   ],
+   "explanation": "Ten units of soluble insulin with 25 g of glucose shifts potassium into cells; monitor glucose afterwards. Based on medical recommendations: UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)."
+  },
+  "ru": {
+   "stem": "Какая доза инсулина с глюкозой рекомендована при тяжелой гиперкалиемии?",
+   "options": [
+    "50 ЕД растворимого инсулина с 5 г глюкозы",
+    "10 ЕД инсулина длительного действия подкожно",
+    "1 ЕД/кг инсулина без глюкозы",
+    "10 ЕД растворимого инсулина с 25 г глюкозы в/в"
+   ],
+   "explanation": "10 ЕД инсулина с 25 г глюкозы переводят калий в клетки; затем контролируют гликемию. По клиническим рекомендациям: UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)."
+  }
+ },
+ {
+  "concept": "hk-salbutamol-adjunct",
+  "subject": "nephrology-electrolytes",
+  "topic": "hyperkalaemia",
+  "difficulty": 2,
+  "skill": "Add an adjunct",
+  "exams": [
+   "usmle-step2ck"
+  ],
+  "correct_key": "C",
+  "references": [
+   {
+    "title": "UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)",
+    "url": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf",
+    "region": "UK",
+    "version": "UKKA (2026)",
+    "section": "Guideline 16.4.1",
+    "evidence": "nebulised salbutamol 10-20 mg is used as adjuvant therapy for severe"
+   }
+  ],
+  "en": {
+   "stem": "Which adjunct further shifts potassium in severe hyperkalaemia?",
+   "options": [
+    "Oral furosemide 1 mg",
+    "Inhaled budesonide 200 micrograms",
+    "Nebulised salbutamol 10-20 mg",
+    "Intramuscular adrenaline 0.5 mg"
+   ],
+   "explanation": "High-dose nebulised salbutamol adds to the effect of insulin-glucose. Based on medical recommendations: UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)."
+  },
+  "ru": {
+   "stem": "Какое средство дополнительно переводит калий в клетки при тяжелой гиперкалиемии?",
+   "options": [
+    "Фуросемид 1 мг внутрь",
+    "Будесонид 200 мкг ингаляционно",
+    "Сальбутамол 10–20 мг через небулайзер",
+    "Адреналин 0,5 мг внутримышечно"
+   ],
+   "explanation": "Высокая доза сальбутамола усиливает эффект инсулина с глюкозой. По клиническим рекомендациям: UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026)."
+  }
+ }
+]
