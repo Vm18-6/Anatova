@@ -1,0 +1,116 @@
+{
+ "subject": "pediatrics",
+ "topic": "bronchiolitis-and-croup",
+ "sources": {
+  "b": {
+   "title": "Минздрав России: Острый бронхиолит у детей. Клинические рекомендации 2024 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D0%B1%D1%80%D0%BE%D0%BD%D1%85%D0%B8%D0%BE%D0%BB%D0%B8%D1%82-%D1%83-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D0%BA%D1%80-%D1%80%D1%84-2024/18518",
+   "region": "Russia",
+   "version": "КР РФ 2024"
+  }
+ },
+ "evidence": [
+  {
+   "source": "b",
+   "quote": "воспалительное заболевание нижних дыхательных путей с преимущественным поражением мелких бронхов и бронхиол и развивается у детей в возрасте до 2 лет"
+  },
+  {
+   "source": "b",
+   "quote": "на респираторно-синцитиальную (РС) вирусную инфекцию (60-70%)"
+  },
+  {
+   "source": "b",
+   "quote": "тахипноэ 50-70 в минуту, мелкопузырчатые хрипы и/или крепитация в легких с обеих сторон"
+  },
+  {
+   "source": "b",
+   "quote": "Острый бронхиолит (РС-вирусный). Дыхательная недостаточность II степени."
+  },
+  {
+   "source": "b",
+   "quote": "SрО2 < 90%. Кислородотерапия улучшает состояние"
+  },
+  {
+   "source": "b",
+   "quote": "обеспечить ребенку с бронхиолитом адекватную гидратацию. Основной путь – пероральный"
+  },
+  {
+   "source": "b",
+   "quote": "Антибиотики при остром бронхиолите не рекомендованы"
+  },
+  {
+   "source": "b",
+   "quote": "Не рекомендуется рутинно использовать глюкокортикоиды"
+  },
+  {
+   "source": "b",
+   "quote": "в разовой дозе – 15 мг/кг массы тела ребенка"
+  },
+  {
+   "source": "b",
+   "quote": "Инъекции проводятся ежемесячно вне зависимости от сезона – 5 инъекций"
+  }
+ ],
+ "en": {
+  "title": "Acute bronchiolitis in children",
+  "definition": [
+   "Inflammation of the lower airways, mainly small bronchi and bronchioles, in children under 2 years."
+  ],
+  "classification": [
+   "By cause: RSV, human metapneumovirus, other, unspecified.",
+   "By respiratory failure degree. Severity decides admission and oxygen."
+  ],
+  "causes": [
+   "Respiratory syncytial virus in most cases; rhinovirus and others.",
+   "Higher risk: prematurity, bronchopulmonary dysplasia, congenital heart disease, young age."
+  ],
+  "mechanism": [
+   "Viral injury causes oedema, mucus and cell debris that obstruct bronchioles, with air trapping."
+  ],
+  "diagnosis": [
+   "Coryza followed by tachypnoea (50-70 a minute), fine crackles and wheeze on both sides.",
+   "Clinical diagnosis; pulse oximetry. Chest radiograph only if pneumonia or another cause is suspected."
+  ],
+  "writing": [
+   "State: acute bronchiolitis, virus if proven, degree of respiratory failure.",
+   "Example: Acute bronchiolitis (RSV). Respiratory failure grade II."
+  ],
+  "treatment": [
+   "Oxygen when saturation is low (below 90% marks significant hypoxaemia).",
+   "Keep hydrated: oral first; nasogastric or intravenous if needed. Clear the nose gently.",
+   "Do not use antibiotics without bacterial infection, or glucocorticoids routinely.",
+   "Prevention in high-risk infants: palivizumab 15 mg/kg intramuscularly monthly, 5 injections."
+  ]
+ },
+ "ru": {
+  "title": "Острый бронхиолит у детей",
+  "definition": [
+   "Воспаление нижних дыхательных путей с преимущественным поражением мелких бронхов и бронхиол у детей до 2 лет."
+  ],
+  "classification": [
+   "По этиологии: РС-вирусный, метапневмовирусный, другой, неуточненный.",
+   "По степени дыхательной недостаточности. Тяжесть определяет госпитализацию и кислород."
+  ],
+  "causes": [
+   "В большинстве случаев респираторно-синцитиальный вирус; риновирус и другие.",
+   "Высокий риск: недоношенность, бронхолегочная дисплазия, врожденные пороки сердца, ранний возраст."
+  ],
+  "mechanism": [
+   "Вирусное повреждение вызывает отек, скопление слизи и клеточного детрита с обструкцией бронхиол и воздушными ловушками."
+  ],
+  "diagnosis": [
+   "Насморк, затем тахипноэ (50-70 в минуту), мелкопузырчатые хрипы и свистящее дыхание с обеих сторон.",
+   "Диагноз клинический; пульсоксиметрия. Рентгенография только при подозрении на пневмонию или другую причину."
+  ],
+  "writing": [
+   "Указать: острый бронхиолит, возбудитель при подтверждении, степень дыхательной недостаточности.",
+   "Пример: Острый бронхиолит (РС-вирусный). Дыхательная недостаточность II степени."
+  ],
+  "treatment": [
+   "Кислород при низкой сатурации (ниже 90% — значимая гипоксемия).",
+   "Адекватная гидратация: внутрь, при невозможности через зонд или внутривенно. Бережный туалет носа.",
+   "Антибиотики без бактериальной инфекции и рутинные глюкокортикоиды не назначать.",
+   "Профилактика у детей высокого риска: паливизумаб 15 мг/кг в/м ежемесячно, 5 инъекций."
+  ]
+ }
+}

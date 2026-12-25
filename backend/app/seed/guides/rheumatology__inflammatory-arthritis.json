@@ -1,0 +1,116 @@
+{
+ "subject": "rheumatology",
+ "topic": "inflammatory-arthritis",
+ "sources": {
+  "r": {
+   "title": "Минздрав России: Ревматоидный артрит. Клинические рекомендации 2024 (копия на MedElement)",
+   "url": "https://diseases.medelement.com/disease/%D1%80%D0%B5%D0%B2%D0%BC%D0%B0%D1%82%D0%BE%D0%B8%D0%B4%D0%BD%D1%8B%D0%B9-%D0%B0%D1%80%D1%82%D1%80%D0%B8%D1%82-%D0%BA%D1%80-%D1%80%D1%84-2024/18506",
+   "region": "Russia",
+   "version": "КР РФ 2024"
+  }
+ },
+ "evidence": [
+  {
+   "source": "r",
+   "quote": "Ревматоидный артрит (РА) – иммуновоспалительное (аутоиммунное) ревматическое заболевание, характеризующееся прогрессирующей деструкцией суставов"
+  },
+  {
+   "source": "r",
+   "quote": "Ревматоидный артрит серопозитивный Ревматоидный артрит серонегативный"
+  },
+  {
+   "source": "r",
+   "quote": "Один из характерных признаков воспаления синовиальной оболочки суставов при РА — утренняя скованность"
+  },
+  {
+   "source": "r",
+   "quote": "положительные результаты определения IgM РФ и АЦЦП в сыворотке крови входят в число классификационных критериев РА"
+  },
+  {
+   "source": "r",
+   "quote": "рекомендуется достигать ремиссии или низкой активности"
+  },
+  {
+   "source": "r",
+   "quote": "начинать с дозы 10–15 мг/нед с быстрым увеличением дозы (по 2,5–5 мг каждые 2–4 нед) до 25 мг/нед"
+  },
+  {
+   "source": "r",
+   "quote": "обязателен прием фолиевой кислоты** не менее 5 мг в неделю"
+  },
+  {
+   "source": "r",
+   "quote": "Лефлуномид** (20 мг/день)"
+  },
+  {
+   "source": "r",
+   "quote": "назначают при высокой активности болезни в низких дозах (не более 7,5 мг в день)"
+  }
+ ],
+ "en": {
+  "title": "Rheumatoid arthritis",
+  "definition": [
+   "Autoimmune inflammatory rheumatic disease with progressive joint destruction and involvement of internal organs."
+  ],
+  "classification": [
+   "Seropositive or seronegative (rheumatoid factor and anti-CCP).",
+   "Activity by DAS28: remission, low, moderate, high. Radiographic stage and extra-articular features.",
+   "Activity and prognostic factors decide the intensity of treatment."
+  ],
+  "causes": [
+   "Interaction of genetic susceptibility and environmental factors such as smoking."
+  ],
+  "mechanism": [
+   "Autoimmune synovitis forms pannus that erodes cartilage and bone."
+  ],
+  "diagnosis": [
+   "Symmetrical arthritis of small joints with morning stiffness.",
+   "Rheumatoid factor, anti-CCP, ESR, CRP; radiographs, ultrasound or MRI; 2010 ACR/EULAR criteria.",
+   "Before treatment: blood count, liver and kidney tests, hepatitis, tuberculosis screening."
+  ],
+  "writing": [
+   "State: rheumatoid arthritis, serostatus, stage, activity, radiographic stage, extra-articular features, functional class, complications.",
+   "Example: Rheumatoid arthritis, seropositive, early stage, high activity (DAS28 5.4), non-erosive."
+  ],
+  "treatment": [
+   "Start a disease-modifying drug at diagnosis; aim for remission or low activity.",
+   "Methotrexate first: 10-15 mg a week, increased by 2.5-5 mg every 2-4 weeks up to 25 mg a week, with folic acid at least 5 mg a week.",
+   "If methotrexate is not tolerated: leflunomide 20 mg a day; sulfasalazine is another option.",
+   "Glucocorticoids as a bridge in high activity: low dose, not above 7.5 mg a day of prednisolone, then taper.",
+   "Target not reached: add a biological agent or a JAK inhibitor."
+  ]
+ },
+ "ru": {
+  "title": "Ревматоидный артрит",
+  "definition": [
+   "Аутоиммунное воспалительное ревматическое заболевание с прогрессирующей деструкцией суставов и поражением внутренних органов."
+  ],
+  "classification": [
+   "Серопозитивный или серонегативный (РФ и АЦЦП).",
+   "Активность по DAS28: ремиссия, низкая, умеренная, высокая. Рентгенологическая стадия и внесуставные проявления.",
+   "Активность и факторы прогноза определяют интенсивность лечения."
+  ],
+  "causes": [
+   "Взаимодействие генетической предрасположенности и факторов среды, например курения."
+  ],
+  "mechanism": [
+   "Аутоиммунный синовит формирует паннус, разрушающий хрящ и кость."
+  ],
+  "diagnosis": [
+   "Симметричный артрит мелких суставов с утренней скованностью.",
+   "РФ, АЦЦП, СОЭ, СРБ; рентгенография, УЗИ или МРТ; критерии ACR/EULAR 2010.",
+   "Перед лечением: общий анализ крови, функция печени и почек, гепатиты, скрининг туберкулеза."
+  ],
+  "writing": [
+   "Указать: ревматоидный артрит, серопозитивность, стадию, активность, рентгенологическую стадию, внесуставные проявления, функциональный класс, осложнения.",
+   "Пример: Ревматоидный артрит серопозитивный, ранняя стадия, высокая активность (DAS28 5,4), неэрозивный."
+  ],
+  "treatment": [
+   "Базисный препарат с момента диагноза; цель — ремиссия или низкая активность.",
+   "Метотрексат первым: 10-15 мг в неделю, увеличивать на 2,5-5 мг каждые 2-4 недели до 25 мг в неделю, с фолиевой кислотой не менее 5 мг в неделю.",
+   "При непереносимости метотрексата: лефлуномид 20 мг в день; другой вариант — сульфасалазин.",
+   "ГК как «мост» при высокой активности: не более 7,5 мг преднизолона в день с последующим снижением.",
+   "Цель не достигнута: добавить генно-инженерный препарат или ингибитор JAK."
+  ]
+ }
+}
