@@ -24,6 +24,12 @@ const TEXT = {
     back: 'Назад к предметам',
     note: 'Учебный конспект, составленный с помощью ИИ по перечисленным источникам. Врач его не проверял. Не используйте для назначений: сверяйте каждую дозу с действующей клинической рекомендацией и инструкцией к препарату.',
   },
+  ar: {
+    definition: 'التعريف', classification: 'الأنواع والتصنيف', key: 'مفتاح التشخيص', causes: 'الأسباب', mechanism: 'آلية المرض',
+    diagnosis: 'طريقة التشخيص', writing: 'كيفية صياغة التشخيص', treatment: 'العلاج والجرعات', sources: 'المصادر', basis: 'استناداً إلى التوصيات الطبية', excerpts: 'مقتطفات من المصادر (بلغتها الأصلية)',
+    back: 'العودة إلى المواد',
+    note: 'ملخص دراسي كُتب بمساعدة الذكاء الاصطناعي اعتماداً على المصادر المذكورة أدناه، وتُرجم إلى العربية آلياً بالذكاء الاصطناعي. لم يراجعه طبيب ولا مترجم طبي. لا تستخدمه لوصف الأدوية: تحقّق من كل جرعة وفق الإرشادات الرسمية الحالية ونشرة الدواء.',
+  },
 }
 const ORDER = ['definition', 'classification', 'causes', 'mechanism', 'diagnosis', 'writing', 'treatment'] as const
 
@@ -31,13 +37,15 @@ const ORDER = ['definition', 'classification', 'causes', 'mechanism', 'diagnosis
 export default function Guide() {
   const { subject = '', topic = '' } = useParams()
   const { lang } = useUi()
-  const l = lang === 'ru' ? 'ru' : 'en'
-  const t = TEXT[l]
+  const l = lang === 'ru' || lang === 'ar' ? lang : 'en'
   const { data, loading, error } = useAsync(() => api.get<GuideData>(`/guides/${encodeURIComponent(subject)}/${encodeURIComponent(topic)}`, { lang: l }), [subject, topic, l])
   if (loading) return <Loading />
   if (error || !data) return <Alert tone="error">{error}</Alert>
+  // Arabic exists guide by guide: the headings follow the language the server actually returned.
+  const shown = data.language === 'ru' || data.language === 'ar' ? data.language : 'en'
+  const t = TEXT[shown]
   return (
-    <div dir="ltr">
+    <div dir={shown === 'ar' ? 'rtl' : 'ltr'} lang={shown}>
       <PageHeader title={data.title} actions={<Link className="btn" to="/subjects">{t.back}</Link>} />
       <p className="card mb"><strong>{t.basis}:</strong> {Object.values(data.sources).map((s) => s.title).join(' · ')}</p>
       <div className="mb"><Alert tone="warn">{t.note}</Alert></div>

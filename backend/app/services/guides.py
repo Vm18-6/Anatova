@@ -1,6 +1,6 @@
 """Structured topic guides: definition, classification, causes, mechanism, diagnosis, how to write the diagnosis, treatment.
 
-One JSON file per topic in app/seed/guides, written in English and Russian. Each guide names its sources and keeps verbatim excerpts
+One JSON file per topic in app/seed/guides, written in English and Russian, with an Arabic version added topic by topic (AI-translated). Each guide names its sources and keeps verbatim excerpts
 from them; `check` enforces the structure and that every number in the treatment section also occurs in one of those excerpts, so a
 dose cannot ship without a quoted source line behind it. None of this replaces review by a physician, and the page says so.
 """
@@ -14,6 +14,7 @@ from pathlib import Path
 GUIDE_DIR = Path(__file__).resolve().parents[1] / "seed" / "guides"
 SECTIONS = ("definition", "classification", "causes", "mechanism", "diagnosis", "writing", "treatment")
 LANGS = ("en", "ru")
+EXTRA_LANGS = ("ar",)  # optional per guide; English is shown where a guide has none
 _NUMBER = re.compile(r"\d+(?:[.,]\d+)?")
 
 
@@ -37,7 +38,7 @@ def check(guide: dict) -> list[str]:
     quoted: set[str] = set()
     for e in evidence:
         quoted |= _numbers(e.get("quote", ""))
-    for lang in LANGS:
+    for lang in LANGS + tuple(x for x in EXTRA_LANGS if x in guide):
         body = guide.get(lang) or {}
         if not body.get("title"):
             bad.append(f"{lang}: title missing")
@@ -64,5 +65,5 @@ def view(subject: str, topic: str, lang: str) -> dict | None:
     g = load_all().get((subject, topic))
     if not g:
         return None
-    lang = lang if lang in LANGS else "en"
+    lang = lang if lang in LANGS or (lang in EXTRA_LANGS and lang in g) else "en"
     return {"subject": subject, "topic": topic, "language": lang, **g[lang], "sources": g["sources"], "evidence": g["evidence"]}

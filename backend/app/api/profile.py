@@ -102,6 +102,7 @@ def subjects(lang: str | None = None, db: Session = Depends(get_db), user: User 
     from app.services.guides import load_all as load_guides
 
     guide_keys = load_guides()
+    ar_keys = {k for k, g in guide_keys.items() if "ar" in g}
     out = []
     for s in db.scalars(select(Subject).order_by(Subject.sort_order, Subject.name)):
         tr = (s.translations or {}).get(selected, {})
@@ -110,7 +111,7 @@ def subjects(lang: str | None = None, db: Session = Depends(get_db), user: User 
                 "id": s.id, "slug": s.slug, "name": tr.get("name", s.name), "name_en": s.name, "description": tr.get("description", s.description), "icon": s.icon,
                 "question_count": counts.get(s.id, 0), "guidance": guidance_for(s.slug),
                 "topics": [{"id": t.id, "name": t.name, "name_ru": TOPIC_RU.get(s.slug, {}).get(t.name), "slug": t.slug,
-                            "specialty": t.specialty, "question_count": topic_counts.get(t.id, 0), "lesson_slug": lesson_slugs.get((s.slug, t.slug)), "has_guide": (s.slug, t.slug) in guide_keys} for t in topics_by_subject.get(s.id, [])],
+                            "specialty": t.specialty, "question_count": topic_counts.get(t.id, 0), "lesson_slug": lesson_slugs.get((s.slug, t.slug)), "has_guide": (s.slug, t.slug) in guide_keys, "has_guide_ar": (s.slug, t.slug) in ar_keys} for t in topics_by_subject.get(s.id, [])],
             }
         )
     return {"items": out}
