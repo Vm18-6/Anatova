@@ -7,6 +7,12 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482299/",
    "region": "International",
    "version": "Reference review"
+  },
+  "vte": {
+   "title": "StatPearls: Deep Venous Thrombosis Prophylaxis",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534865/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -17,6 +23,10 @@
   {
    "source": "postop",
    "quote": "a systematic approach, proves useful in narrowing down the differential diagnosis"
+  },
+  {
+   "source": "vte",
+   "quote": "Enoxaparin, 40 mg subcutaneously once daily, or dalteparin, 5000 units subcutaneously once daily - Unfractionated heparin: 5000 units subcutaneously every 8 to 12 hours"
   }
  ],
  "en": {
@@ -45,7 +55,9 @@
   "treatment": [
    "Early fever is often inflammatory; later fever suggests pneumonia, urinary, wound, line, leak or venous thrombosis.",
    "Resuscitate, find and treat the source, involve the surgeon early.",
-   "Prevent with early mobilisation, analgesia, breathing exercises, thromboprophylaxis and prompt catheter removal."
+   "Prevent with early mobilisation, analgesia, breathing exercises, thromboprophylaxis and prompt catheter removal.",
+   "Thromboprophylaxis doses: enoxaparin 40 mg SC once daily or dalteparin 5000 units once daily; unfractionated heparin 5000 units SC every 8–12 hours. Adjust for kidney function, weight and bleeding risk.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -74,7 +86,9 @@
   "treatment": [
    "Ранняя лихорадка часто воспалительная; поздняя — пневмония, мочевая, раневая, катетерная инфекция, несостоятельность или тромбоз.",
    "Стабилизировать, найти и устранить источник, рано привлечь хирурга.",
-   "Профилактика: ранняя активизация, обезболивание, дыхательные упражнения, тромбопрофилактика, раннее удаление катетера."
+   "Профилактика: ранняя активизация, обезболивание, дыхательные упражнения, тромбопрофилактика, раннее удаление катетера.",
+   "Дозы тромбопрофилактики: эноксапарин 40 мг п/к ежедневно или далтепарин 5000 ЕД ежедневно; нефракционированный гепарин 5000 ЕД п/к каждые 8–12 часов. Учитывайте функцию почек, массу тела и риск кровотечения.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

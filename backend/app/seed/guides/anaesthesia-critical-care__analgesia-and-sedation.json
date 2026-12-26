@@ -7,12 +7,26 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK513327/",
    "region": "International",
    "version": "Reference review"
+  },
+  "dex": {
+   "title": "StatPearls: Dexmedetomidine",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513303/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
   {
    "source": "sedation",
    "quote": "Mechanically ventilated patients often experience pain from endotracheal tubes, suctioning, indwelling catheters"
+  },
+  {
+   "source": "dex",
+   "quote": "For ICU sedation, the typical dosage range is 0.2 to 0.7 mcg/kg per hour. However, the dose can increase to 1.5 mcg/kg per hour to achieve the desired sedation level"
+  },
+  {
+   "source": "dex",
+   "quote": "loading dose of 0.5 to 1.0 mcg/kg"
   }
  ],
  "en": {
@@ -40,7 +54,9 @@
    "Treat pain first, then sedate as lightly as is safe.",
    "Prefer propofol or dexmedetomidine over long benzodiazepine infusions.",
    "Daily sedation interruption or light-sedation protocol with a breathing trial.",
-   "Watch for hypotension, respiratory depression and propofol infusion syndrome."
+   "Watch for hypotension, respiratory depression and propofol infusion syndrome.",
+   "Dexmedetomidine for ICU sedation: 0.2–0.7 micrograms/kg per hour, up to 1.5 if needed; the 0.5–1.0 microgram/kg loading dose is usually avoided in unstable patients.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -68,7 +84,9 @@
    "Сначала боль, затем минимально достаточная седация.",
    "Пропофол или дексмедетомидин предпочтительнее длительных инфузий бензодиазепинов.",
    "Ежедневное прерывание седации или протокол легкой седации с пробой самостоятельного дыхания.",
-   "Следить за гипотензией, угнетением дыхания и синдромом инфузии пропофола."
+   "Следить за гипотензией, угнетением дыхания и синдромом инфузии пропофола.",
+   "Дексмедетомидин для седации в ОРИТ: 0,2–0,7 мкг/кг в час, при необходимости до 1,5; нагрузочную дозу 0,5–1,0 мкг/кг у нестабильных больных обычно не вводят.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

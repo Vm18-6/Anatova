@@ -7,6 +7,18 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK534230/",
    "region": "International",
    "version": "Reference review"
+  },
+  "atr": {
+   "title": "StatPearls: Atropine",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470551/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
+  },
+  "ana": {
+   "title": "StatPearls: Anaphylaxis",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482124/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -17,6 +29,14 @@
   {
    "source": "ans",
    "quote": "alpha-1, alpha-2, beta-1, beta-2, beta-3"
+  },
+  {
+   "source": "atr",
+   "quote": "Organophosphate or muscarinic poisoning: 2 to 3 mg every 20 to 30 minutes (may require doses up to 20 mg, titrate to effect for secretion control) - Bradycardia: 1 mg every 3 to 5 minutes (3 mg max)"
+  },
+  {
+   "source": "ana",
+   "quote": "0.3 to 0.5 mL of 1:1,000 concentration of epinephrine. Pediatric dosing is 0.01 mg/kg or 0.15 mg intramuscularly"
   }
  ],
  "en": {
@@ -43,7 +63,10 @@
   ],
   "treatment": [
    "Match receptor to need: adrenaline for anaphylaxis, noradrenaline for septic shock, atropine for symptomatic bradycardia.",
-   "Avoid non-selective beta-blockers in asthma and antimuscarinics in angle-closure glaucoma or retention."
+   "Avoid non-selective beta-blockers in asthma and antimuscarinics in angle-closure glaucoma or retention.",
+   "Atropine: symptomatic bradycardia 1 mg IV every 3–5 minutes (maximum 3 mg); organophosphate poisoning 2–3 mg every 20–30 minutes, titrated to secretions, sometimes up to 20 mg.",
+   "Adrenaline for anaphylaxis, intramuscular: adults 0.3–0.5 mL of 1:1,000; children 0.01 mg/kg.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -70,7 +93,10 @@
   ],
   "treatment": [
    "Подбирать рецептор под задачу: эпинефрин при анафилаксии, норэпинефрин при септическом шоке, атропин при брадикардии с симптомами.",
-   "Избегать неселективных бета-блокаторов при астме и антимускариновых при закрытоугольной глаукоме и задержке мочи."
+   "Избегать неселективных бета-блокаторов при астме и антимускариновых при закрытоугольной глаукоме и задержке мочи.",
+   "Атропин: симптомная брадикардия 1 мг в/в каждые 3–5 минут (максимум 3 мг); отравление ФОС 2–3 мг каждые 20–30 минут по секреции, иногда до 20 мг.",
+   "Адреналин при анафилаксии в/м: взрослым 0,3–0,5 мл раствора 1 мг/мл; детям 0,01 мг/кг.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

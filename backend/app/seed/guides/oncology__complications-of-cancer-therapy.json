@@ -7,6 +7,18 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK564367/",
    "region": "International",
    "version": "Reference review"
+  },
+  "tls": {
+   "title": "StatPearls: Tumor Lysis Syndrome",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK518985/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
+  },
+  "hcm": {
+   "title": "StatPearls: Malignancy-Related Hypercalcemia",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482423/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -17,6 +29,18 @@
   {
    "source": "chemo",
    "quote": "Neoadjuvant therapy is a treatment given before the primary treatment"
+  },
+  {
+   "source": "tls",
+   "quote": "Allopurinol is generally administered at a dosage of 100 mg/m² every 8 hours for adults, with a maximum daily dose of 800 mg"
+  },
+  {
+   "source": "hcm",
+   "quote": "Calcitonin should be administered at a dose of 4 IU/kg"
+  },
+  {
+   "source": "hcm",
+   "quote": "zoledronic acid (4 mg IV over 15-30 minutes) or pamidronate (60-90 mg IV over 2 hours)"
   }
  ],
  "en": {
@@ -44,7 +68,10 @@
    "Fever with neutropenia: antibiotics within the hour.",
    "Preventive antiemetics, hydration, mouth care.",
    "Immune colitis, pneumonitis or hepatitis: hold the drug and give corticosteroids.",
-   "Stop the infusion for extravasation."
+   "Stop the infusion for extravasation.",
+   "Tumour lysis prevention: hydration plus allopurinol 100 mg/m² every 8 hours in adults (maximum 800 mg a day, adjust for kidneys).",
+   "Hypercalcaemia of malignancy: saline, calcitonin 4 IU/kg, and zoledronic acid 4 mg IV over 15–30 minutes (or pamidronate 60–90 mg over 2 hours).",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -72,7 +99,10 @@
    "Фебрильная нейтропения: антибиотик в течение часа.",
    "Профилактика рвоты, гидратация, уход за полостью рта.",
    "Иммунный колит, пневмонит, гепатит: отменить препарат и дать глюкокортикоиды.",
-   "При экстравазации прекратить инфузию."
+   "При экстравазации прекратить инфузию.",
+   "Профилактика синдрома лизиса опухоли: гидратация и аллопуринол 100 мг/м² каждые 8 часов у взрослых (не более 800 мг в сутки, с учётом функции почек).",
+   "Гиперкальциемия при злокачественной опухоли: физраствор, кальцитонин 4 МЕ/кг и золедроновая кислота 4 мг в/в за 15–30 минут (или памидронат 60–90 мг за 2 часа).",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

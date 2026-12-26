@@ -7,6 +7,12 @@
    "url": "https://diseases.medelement.com/disease/%D1%85%D0%BE%D0%BB%D0%B5%D1%86%D0%B8%D1%81%D1%82%D0%B8%D1%82-%D0%BA%D0%BF-%D1%80%D1%84-2024/18340",
    "region": "Russia",
    "version": "КР РФ"
+  },
+  "who": {
+   "title": "WHO: The AWaRe (Access, Watch, Reserve) antibiotic book, 2022",
+   "url": "https://iris.who.int/server/api/core/bitstreams/61517f8b-3a34-413c-ae36-67a059ebe485/content",
+   "region": "International",
+   "version": "World Health Organization (2022)"
   }
  },
  "evidence": [
@@ -45,6 +51,26 @@
   {
    "source": "h",
    "quote": "в первые 72 часа от начала заболевания при отсутствии эффекта от начатого консервативного лечения"
+  },
+  {
+   "source": "who",
+   "quote": "Amoxicillin+clavulanic acid 1 g+200 mg q8h IV"
+  },
+  {
+   "source": "who",
+   "quote": "875 mg+125 mg q8h ORAL"
+  },
+  {
+   "source": "who",
+   "quote": "Ceftriaxone 2 g q24h IV"
+  },
+  {
+   "source": "who",
+   "quote": "Metronidazole 500 mg q8h IV/ORA"
+  },
+  {
+   "source": "who",
+   "quote": "5 days is adequate in most cases with"
   }
  ],
  "en": {
@@ -74,10 +100,13 @@
    "Example: Acute calculous cholecystitis, Tokyo grade II, pericholecystic infiltrate."
   ],
   "treatment": [
-   "Admit: fasting, intravenous fluids, analgesia, antibiotics chosen by severity and local resistance (doses not given here).",
+   "Admit: fasting, intravenous fluids, analgesia, antibiotics chosen by severity and local resistance.",
    "Laparoscopic cholecystectomy early, within 72 hours of onset, when the patient is fit.",
    "If unfit and conservative treatment fails within the first 72 hours: percutaneous cholecystostomy.",
-   "Peritonitis or perforation: emergency surgery."
+   "Peritonitis or perforation: emergency surgery.",
+   "WHO AWaRe adult doses, mild acute cholecystitis or cholangitis: amoxicillin+clavulanic acid 1 g+200 mg IV every 8 hours, or 875 mg+125 mg by mouth every 8 hours.",
+   "Severe disease: ceftriaxone 2 g IV every 24 hours plus metronidazole 500 mg every 8 hours. In complicated cholecystitis with good source control, 5 days is usually enough.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -110,7 +139,10 @@
    "Госпитализация: голод, инфузия, обезболивание, антибиотики по тяжести и местной резистентности (дозы здесь не приведены).",
    "Лапароскопическая холецистэктомия в ранние сроки, до 72 часов от начала, если позволяет состояние.",
    "При высоком риске и неэффективности консервативного лечения в первые 72 часа: чрескожная холецистостомия.",
-   "Перитонит или перфорация: экстренная операция."
+   "Перитонит или перфорация: экстренная операция.",
+   "Дозы ВОЗ AWaRe для взрослых, лёгкий острый холецистит или холангит: амоксициллин+клавулановая кислота 1 г+200 мг в/в каждые 8 часов или 875 мг+125 мг внутрь каждые 8 часов.",
+   "Тяжёлое течение: цефтриаксон 2 г в/в каждые 24 часа плюс метронидазол 500 мг каждые 8 часов. При осложнённом холецистите и хорошем контроле источника обычно достаточно 5 дней.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

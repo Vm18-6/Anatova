@@ -7,6 +7,18 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482282/",
    "region": "International",
    "version": "Reference review"
+  },
+  "ss": {
+   "title": "StatPearls: Serotonin Syndrome",
+   "url": "https://ncbi.nlm.nih.gov/books/NBK482377/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
+  },
+  "dys": {
+   "title": "StatPearls: Dystonic Reactions",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK531466/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -17,6 +29,18 @@
   {
    "source": "nms",
    "quote": "the age of first exposure to neuroleptic medications rather than an age-related risk"
+  },
+  {
+   "source": "ss",
+   "quote": "The initial dose recommended is 12 mg, with 2 mg administered every 2 hours until adequate clinical response"
+  },
+  {
+   "source": "dys",
+   "quote": "Typical dosing for diphenhydramine is 50 mg intravenous (IV) in adults and 1 mg/kg up to 50 mg IV in pediatric patients"
+  },
+  {
+   "source": "dys",
+   "quote": "Typical dosing of benztropine is a single IV dose of 1 to 2 mg"
   }
  ],
  "en": {
@@ -43,7 +67,10 @@
    "NMS: stop the antipsychotic, cool, fluids, intensive care; dantrolene or bromocriptine in severe cases.",
    "Serotonin toxicity: stop, benzodiazepines, cyproheptadine.",
    "Acute dystonia: anticholinergic.",
-   "Never stop lithium or antidepressants without a plan unless toxic."
+   "Never stop lithium or antidepressants without a plan unless toxic.",
+   "Serotonin toxicity: cyproheptadine 12 mg to start (by mouth or nasogastric tube), then 2 mg every 2 hours until response.",
+   "Acute dystonia in adults: benztropine 1–2 mg IV, or diphenhydramine 50 mg IV (children 1 mg/kg, maximum 50 mg).",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -70,7 +97,10 @@
    "ЗНС: отменить антипсихотик, охлаждение, инфузия, реанимация; дантролен или бромокриптин при тяжести.",
    "Серотониновая токсичность: отмена, бензодиазепины, ципрогептадин.",
    "Острая дистония: антихолинергик.",
-   "Не отменять литий и антидепрессанты без плана, если нет токсичности."
+   "Не отменять литий и антидепрессанты без плана, если нет токсичности.",
+   "Серотониновая токсичность: ципрогептадин 12 мг в начале (внутрь или через зонд), затем по 2 мг каждые 2 часа до эффекта.",
+   "Острая дистония у взрослых: бензтропин 1–2 мг в/в или дифенгидрамин 50 мг в/в (детям 1 мг/кг, не более 50 мг).",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

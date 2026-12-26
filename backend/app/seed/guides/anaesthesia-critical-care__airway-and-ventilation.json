@@ -7,6 +7,12 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK470403/",
    "region": "International",
    "version": "Reference review"
+  },
+  "rsi": {
+   "title": "StatPearls: Intubation Endotracheal Tube Medications",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK459276/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -17,6 +23,18 @@
   {
    "source": "airway",
    "quote": "A cricothyrotomy or needle cricothyrotomy is an emergent option in adults"
+  },
+  {
+   "source": "rsi",
+   "quote": "Etomidate should be administered intravenously at 0.15 mg/kg to 0.3 mg/kg"
+  },
+  {
+   "source": "rsi",
+   "quote": "Ketamine should be given in a dose of 2 mg/kg intravenously"
+  },
+  {
+   "source": "rsi",
+   "quote": "Succinylcholine is given in a 1.5 mg/kg dose, whereas rocuronium is given in a 1 mg/kg dose"
   }
  ],
  "en": {
@@ -44,7 +62,9 @@
    "Position and pre-oxygenate, have suction, backup plan and help ready.",
    "Use video laryngoscopy where available; limit attempts and oxygenate between them.",
    "Cannot intubate, cannot oxygenate: emergency front-of-neck access.",
-   "Ventilate with low tidal volumes and watch plateau pressure."
+   "Ventilate with low tidal volumes and watch plateau pressure.",
+   "Rapid sequence induction, adult IV doses: etomidate 0.15–0.3 mg/kg or ketamine 2 mg/kg, then succinylcholine 1.5 mg/kg or rocuronium 1 mg/kg.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -72,7 +92,9 @@
    "Положение и преоксигенация, отсос, запасной план и помощь.",
    "По возможности видеоларингоскопия; ограничить число попыток, оксигенировать между ними.",
    "«Не интубировать, не вентилировать»: экстренный доступ на шее.",
-   "Малые дыхательные объемы и контроль давления плато."
+   "Малые дыхательные объемы и контроль давления плато.",
+   "Быстрая последовательная индукция, в/в дозы взрослым: этомидат 0,15–0,3 мг/кг или кетамин 2 мг/кг, затем суксаметоний 1,5 мг/кг или рокуроний 1 мг/кг.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

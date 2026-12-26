@@ -7,6 +7,12 @@
    "url": "https://diseases.medelement.com/disease/%D0%BA%D0%BE%D0%BD%D1%8A%D1%8E%D0%BD%D0%BA%D1%82%D0%B8%D0%B2%D0%B8%D1%82%D1%8B-%D0%BA%D1%80-%D1%80%D1%84-2024/18183",
    "region": "Russia",
    "version": "КР РФ"
+  },
+  "who": {
+   "title": "WHO: The AWaRe (Access, Watch, Reserve) antibiotic book, 2022",
+   "url": "https://iris.who.int/server/api/core/bitstreams/61517f8b-3a34-413c-ae36-67a059ebe485/content",
+   "region": "International",
+   "version": "World Health Organization (2022)"
   }
  },
  "evidence": [
@@ -33,6 +39,10 @@
   {
    "source": "c",
    "quote": "олопатадин 0,1%; 0,2%, дозе и длительности его приема: по 1 капле 2 раз/сут с интервалом 8 час. Курс лечения – 14-45 дней"
+  },
+  {
+   "source": "who",
+   "quote": "Bacterial conjunctivitis Gentamicin (eye drops): 0.3%, 1 drop 5 days (children and adults) in the affected eye every 6 hours OR Ofloxacin (eye drops): 0.3%, 1 drop in the affected eye every 6 hours OR Tetracycline (eye ointment): 1%, 1 cm in the affected eye every 6 hours"
   }
  ],
  "en": {
@@ -63,7 +73,9 @@
    "Infective: local antiseptic; bacterial: antibiotic drops, for example moxifloxacin 1 drop 3 times a day for 5-10 days.",
    "Allergic: avoid allergen, antihistamine drops.",
    "Pain, poor vision, corneal lesion, gonococcal or neonatal disease: same-day ophthalmologist.",
-   "Allergic example: olopatadine 0.1% or 0.2%, 1 drop twice a day, 8 hours apart, for 14-45 days."
+   "Allergic example: olopatadine 0.1% or 0.2%, 1 drop twice a day, 8 hours apart, for 14-45 days.",
+   "Bacterial conjunctivitis alternatives (WHO AWaRe, 5 days): gentamicin 0.3% or ofloxacin 0.3% drops, 1 drop every 6 hours, or tetracycline 1% ointment, 1 cm every 6 hours.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -94,7 +106,9 @@
    "Инфекционный: местный антисептик; бактериальный: капли антибиотика, например моксифлоксацин по 1 капле 3 раза в день 5-10 дней.",
    "Аллергический: устранить аллерген, антигистаминные капли.",
    "Боль, снижение зрения, поражение роговицы, гонококковый или неонатальный: офтальмолог в тот же день.",
-   "Пример при аллергическом: олопатадин 0,1% или 0,2% по 1 капле 2 раза в сутки с интервалом 8 часов, 14-45 дней."
+   "Пример при аллергическом: олопатадин 0,1% или 0,2% по 1 капле 2 раза в сутки с интервалом 8 часов, 14-45 дней.",
+   "Альтернативы при бактериальном конъюнктивите (ВОЗ AWaRe, 5 дней): капли гентамицина 0,3% или офлоксацина 0,3% по 1 капле каждые 6 часов либо тетрациклиновая мазь 1% по 1 см каждые 6 часов.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }
