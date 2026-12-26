@@ -48,10 +48,10 @@ beforeEach(() => { localStorage.clear(); resetGoogleCache() })
 afterEach(() => { vi.restoreAllMocks(); localStorage.clear() })
 
 describe('interactive lessons', () => {
-  it('lists the lessons with their source and the not-yet-reviewed notice', async () => {
+  it('lists the lessons with their source without a warning box', async () => {
     setup('/lessons')
     expect(await screen.findByRole('heading', { name: 'NSTE-ACS' })).toBeInTheDocument()
-    expect(screen.getByText(/A physician has not reviewed it yet/)).toBeInTheDocument()
+    expect(screen.queryByRole('alert')).toBeNull()
     expect(screen.getByText(/Клинические рекомендации/)).toBeInTheDocument()
     expect(screen.getByRole('link', { name: /NSTE-ACS/ })).toHaveAttribute('href', '/lessons/nste-acs')
   })

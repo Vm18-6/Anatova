@@ -54,8 +54,8 @@ export default function Preview() {
           </section>}
           {answered && (user || cfg?.registration_enabled) && <div className="row"><Link className="btn primary" to={user ? '/dashboard' : '/register'}>{t(user ? 'landing.open' : 'preview.register')}</Link></div>}
         </section>
-        <StudySafetyNotice />
         {LEGAL_PUBLIC && <p className="center small"><LegalLinks /></p>}
+        <StudySafetyNotice />
       </main>
     </>
   )

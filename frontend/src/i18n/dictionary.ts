@@ -40,7 +40,7 @@ const baseEn = {
   'mcq.title': 'MCQ practice', 'mcq.mode': 'Mode', 'mcq.practice': 'Practice', 'mcq.exam': 'Exam', 'mcq.timed': 'Timed', 'mcq.review': 'Review mistakes', 'mcq.adaptive': 'Adaptive', 'mcq.count': 'Number of questions',
   'mcq.subject': 'Subject', 'mcq.topic': 'Topic', 'mcq.startSession': 'Start session', 'mcq.correct': 'Correct', 'mcq.incorrect': 'Incorrect', 'mcq.explanation': 'Explanation', 'mcq.confirm': 'Confirm answer',
   'mcq.results': 'Results', 'mcq.generate': 'Generate AI questions', 'mcq.topicPrompt': 'Topic to generate questions about', 'mcq.timeLeft': 'Time left', 'mcq.finishExam': 'Finish exam', 'mcq.answered': 'Answered',
-  'mcq.status.validated': 'AI-validated (visible to you only)', 'mcq.status.pending_review': 'Awaiting review (visible to you only)', 'mcq.history': 'Recent sessions',
+  'mcq.status.validated': 'Checked (visible to you only)', 'mcq.status.pending_review': 'Awaiting review (visible to you only)', 'mcq.history': 'Recent sessions',
   'exams.title': 'Exam preparation', 'exams.startBlock': 'Start timed block', 'exams.questions': '{n} questions', 'exams.minutes': '{n} minutes',
   'cases.title': 'Clinical cases', 'cases.start': 'Start case', 'cases.stage': 'Stage', 'cases.ask': 'Ask the patient', 'cases.examine': 'Examine', 'cases.order': 'Order investigations', 'cases.differential': 'Differential diagnosis',
   'cases.diagnosis': 'Diagnosis', 'cases.management': 'Management', 'cases.followup': 'Follow-up', 'cases.tutor': 'AI tutor', 'cases.advance': 'Continue to next stage', 'cases.finish': 'Finish case', 'cases.teaching': 'Teaching points',

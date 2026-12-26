@@ -46,8 +46,8 @@ export default function Landing() {
             </div>
           ))}
         </div>}
-        <StudySafetyNotice />
         <p className="center small"><a href={lang === 'ru' ? '/glossary?lang=ru' : '/glossary'}>{t('landing.glossary')}</a>{LEGAL_PUBLIC && <> · <LegalLinks /></>}</p>
+        <StudySafetyNotice />
       </div>
     </>
   )

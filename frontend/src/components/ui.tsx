@@ -65,14 +65,7 @@ export function ThemeSwitch() {
   return <button className="btn icon ghost" aria-label={t('a11y.themeTo', { mode: nextName })} title={nextName} onClick={() => setTheme(next)}><Icon name={theme === 'dark' ? 'sun' : 'moon'} /></button>
 }
 
-/** Honest notice on screens that show study material, which is machine-translated for learners who use another interface language. */
-export function ContentNote() {
-  const { lang, t } = useUi()
-  if (lang === 'en') return null
-  return <p className="tiny muted" role="note" style={{ margin: '0 0 .6rem' }}>{t('content.autoTranslated')}</p>
-}
-
-/** Visible on study screens independently of the language and translation notes. */
+/** A quiet line at the very bottom of study screens. */
 export function StudySafetyNotice() {
   const { lang, t } = useUi()
   return <div className="study-safety" role="note"><p>{t('study.safety')}</p>{lang === 'ar' && <p>{t('study.arabicUi')}</p>}</div>

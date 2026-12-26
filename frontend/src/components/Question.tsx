@@ -13,7 +13,7 @@ export function QuestionCard({ q, selected, onSelect, feedback, locked, index, t
   return (
     <div className="card">
       <div className="row between mb">
-        <div className="row">{index !== undefined && <Badge tone="brand">{index + 1} / {total}</Badge>}<Badge>{t('common.difficulty')} {q.difficulty}/5</Badge>{q.origin === 'ai' && <Badge tone="blue">AI</Badge>}</div>
+        <div className="row">{index !== undefined && <Badge tone="brand">{index + 1} / {total}</Badge>}<Badge>{t('common.difficulty')} {q.difficulty}/5</Badge></div>
         {q.status && q.status !== 'approved' && <Badge tone="warn">{t(`mcq.status.${q.status}` as 'mcq.status.validated')}</Badge>}
       </div>
       <p className="q-stem" dir="auto">{q.stem}</p>

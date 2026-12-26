@@ -130,9 +130,9 @@ describe('UI components', () => {
     expect(screen.getByRole('radio', { name: /Beta/ }).className).toContain('wrong')
     expect(screen.getByRole('radio', { name: /Alpha/ })).toBeDisabled()
   })
-  it('AI-generated questions are labelled and their review status is disclosed', () => {
+  it('unapproved generated questions disclose that only their author sees them', () => {
     render(<UiProvider><QuestionCard q={{ ...q, origin: 'ai', status: 'validated' }} selected={null} onSelect={() => undefined} /></UiProvider>)
-    expect(screen.getByText('AI')).toBeInTheDocument()
+    expect(screen.queryByText('AI')).toBeNull()
     expect(screen.getByText(/visible to you only/)).toBeInTheDocument()
   })
   it('Bar clamps values and exposes progressbar semantics', () => {

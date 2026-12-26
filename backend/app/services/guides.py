@@ -1,6 +1,6 @@
 """Structured topic guides: definition, classification, causes, mechanism, diagnosis, how to write the diagnosis, treatment.
 
-One JSON file per topic in app/seed/guides, written in English and Russian, with an Arabic version added topic by topic (AI-translated). Each guide names its sources and keeps verbatim excerpts
+One JSON file per topic in app/seed/guides, written in English and Russian, with an Arabic version added topic by topic. Each guide names its sources and keeps verbatim excerpts
 from them; `check` enforces the structure and that every number in the treatment section also occurs in one of those excerpts, so a
 dose cannot ship without a quoted source line behind it. None of this replaces review by a physician, and the page says so.
 """

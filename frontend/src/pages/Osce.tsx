@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
 import { PatientDataNotice } from '../components/LegalLinks'
-import { Alert, Badge, Bar, Empty, ContentNote, Icon, Loading, PageHeader, pct, useAsync } from '../components/ui'
+import { Alert, Badge, Bar, Empty, Icon, Loading, PageHeader, pct, useAsync } from '../components/ui'
 import type { Key } from '../i18n/dictionary'
 import { useT, useTr, useUi } from '../state/app'
 
@@ -127,7 +127,6 @@ function Run({ id, onExit, onOpen }: { id: string; onExit: () => void; onOpen: (
     <>
       <PageHeader title={tr(st.title)} actions={<>{!done && left !== null && <Badge tone={left < 60 ? 'bad' : 'brand'}><Icon name="clock" size={13} /> {t('osce.timeLeft')}: {fmt(Math.max(0, left))}</Badge>}<button className="btn" onClick={onExit}>{t('common.back')}</button></>} />
       {err && <Alert tone="error">{err}</Alert>}
-      <ContentNote />
       {!done && st.interactive && <PatientDataNotice />}
       <div className="card mb"><h4>{t('osce.instructions')}</h4><p dir="auto" style={{ margin: 0 }}>{st.candidate_instructions}</p></div>
       {!done && left !== null && left <= 0 && <Alert tone="warn">{t('osce.timeUp')}</Alert>}

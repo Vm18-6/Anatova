@@ -73,7 +73,7 @@ export default function Layout() {
           <LangSwitch /><ThemeSwitch />
           <button className="btn sm" onClick={async () => { await logout(); nav('/') }}><Icon name="logout" size={16} /> <span className="hide-sm">{t('auth.logout')}</span></button>
         </header>
-        <main className="content" id="main" key={lang}>  {/* a language change reloads the page content, so study material is fetched again in the new language */}<VerifyBanner />{!/^\/(admin|editor)(\/|$)/.test(loc.pathname) && <StudySafetyNotice />}<Outlet /></main>
+        <main className="content" id="main" key={lang}>  {/* a language change reloads the page content, so study material is fetched again in the new language */}<VerifyBanner /><Outlet />{!/^\/(admin|editor)(\/|$)/.test(loc.pathname) && <StudySafetyNotice />}</main>
       </div>
     </div>
   )

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
-import { Alert, Badge, Bar, ContentNote, Icon, Loading, PageHeader, useAsync } from '../components/ui'
+import { Alert, Badge, Bar, Icon, Loading, PageHeader, useAsync } from '../components/ui'
 import { safeHref } from '../lib/safeUrl'
 import { useAuth, useT, useTr, useUi } from '../state/app'
 
@@ -121,7 +121,7 @@ function CheckBox({ slug, check, claims, source, sources, verdict, onVerdict }: 
 function LessonTranslationNote({ curated }: { curated: boolean }) {
   const { lang, t } = useUi()
   if (lang === 'en') return null
-  return curated ? <p className="tiny muted" role="note">{t('lesson.curatedTranslation')}</p> : <ContentNote />
+  return curated ? <p className="tiny muted" role="note">{t('lesson.curatedTranslation')}</p> : null
 }
 
 function LessonView() {
@@ -152,7 +152,6 @@ function LessonView() {
   return (
     <>
       <PageHeader title={lesson.title} sub={lesson.summary} actions={<button className="btn" onClick={() => nav('/lessons')}>{t('common.back')}</button>} />
-      <Alert tone="warn">{t('lesson.notice')}</Alert>
       <LessonTranslationNote curated={lesson.curated_languages?.includes(lang) ?? false} />
       <LessonSourceList lesson={lesson} />
       <div className="row between"><span className="small muted">{done ? t('lesson.finish') : t('lesson.stepOf', { n: i + 1, total: lesson.steps.length })}</span><span className="small muted">{t('lesson.score', { a: right, b: total })}</span></div>
@@ -196,7 +195,7 @@ function List() {
   return (
     <>
       <PageHeader actions={comingSoon && <Badge tone="brand">{t('lesson.comingSoon')}</Badge>} title={t('lesson.title')} sub={t('lesson.sub')} />
-      {!!data?.items.length && <><Alert tone="warn">{t('lesson.notice')}</Alert><LessonTranslationNote curated={data.items.every((l) => l.curated_languages?.includes(lang))} /></>}
+      {!!data?.items.length && <><LessonTranslationNote curated={data.items.every((l) => l.curated_languages?.includes(lang))} /></>}
       {error && <Alert tone="error">{error}</Alert>}
       {comingSoon && (
         <section className="card col mt">

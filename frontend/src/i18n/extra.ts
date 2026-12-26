@@ -13,7 +13,7 @@ const T = {
   'conv.rename': ['Rename', 'إعادة تسمية', 'Переименовать', 'Umbenennen'],
   'conv.bookmarks': ['Bookmarks', 'الإشارات المرجعية', 'Закладки', 'Lesezeichen'],
   'conv.archived': ['Archived', 'المؤرشفة', 'Архив', 'Archiviert'],
-  'mcq.status.validated': ['AI-validated (visible to you only)', 'تم التحقق منه بالذكاء الاصطناعي (يظهر لك فقط)', 'Проверено ИИ (видно только вам)', 'KI-geprüft (nur für Sie sichtbar)'],
+  'mcq.status.validated': ['Checked (visible to you only)', 'تم التحقق منه (يظهر لك فقط)', 'Проверено (видно только вам)', 'Geprüft (nur für Sie sichtbar)'],
   'mcq.status.pending_review': ['Awaiting review (visible to you only)', 'بانتظار المراجعة (يظهر لك فقط)', 'Ожидает проверки (видно только вам)', 'Wartet auf Prüfung (nur für Sie sichtbar)'],
   'style.balanced': ['Balanced', 'متوازن', 'Сбалансированный', 'Ausgewogen'],
   'style.visual': ['Visual (tables, lists)', 'بصري (جداول وقوائم)', 'Наглядный (таблицы, списки)', 'Visuell (Tabellen, Listen)'],
@@ -38,7 +38,6 @@ const T = {
   'a11y.range': ['Period', 'الفترة', 'Период', 'Zeitraum'],
   'common.done': ['done', 'تم', 'готово', 'erledigt'],
   'common.commaSeparated': ['Comma-separated', 'مفصولة بفواصل', 'Через запятую', 'Durch Kommas getrennt'],
-  'content.autoTranslated': ['This study material is translated automatically and may contain mistakes: check important details against an authoritative source.', 'هذه المادة الدراسية مترجمة آلياً وقد تحتوي على أخطاء: تحقّق من التفاصيل المهمة في مصدر موثوق.', 'Этот учебный материал переведён автоматически и может содержать ошибки: проверяйте важные детали по авторитетным источникам.', 'Dieses Lernmaterial wurde automatisch übersetzt und kann Fehler enthalten: Prüfen Sie wichtige Angaben in einer maßgeblichen Quelle.'],
 
   // ---- dashboard, quotas
   'dash.chart': ['Questions per day', 'الأسئلة يومياً', 'Вопросов в день', 'Fragen pro Tag'],
@@ -52,7 +51,7 @@ const T = {
   'chat.overviewPrompt': ['Give me a high-yield overview of {topic}', 'أعطني نظرة عامة مركّزة عن {topic}', 'Дай мне краткий обзор по теме «{topic}» с акцентом на главное', 'Gib mir einen prägnanten Überblick über {topic} mit den wichtigsten Punkten'],
 
   // ---- practice / exams
-  'mcq.genNote': ['Generated questions are grounded in retrieved sources, checked by a second AI pass and visible only to you until an editor approves them.', 'الأسئلة المولَّدة مبنية على مصادر مسترجعة ومراجَعة بمرحلة ذكاء اصطناعي ثانية، ولا يراها غيرك حتى يعتمدها محرر.', 'Сгенерированные вопросы опираются на найденные источники, проверяются вторым проходом ИИ и видны только вам, пока их не одобрит редактор.', 'Generierte Fragen stützen sich auf abgerufene Quellen, werden in einem zweiten KI-Durchgang geprüft und sind nur für Sie sichtbar, bis ein Redakteur sie freigibt.'],
+  'mcq.genNote': ['Generated questions are grounded in retrieved sources, checked and visible only to you until an editor approves them.', 'الأسئلة المولَّدة مبنية على مصادر مسترجعة ومراجَعة، ولا يراها غيرك حتى يعتمدها محرر.', 'Сгенерированные вопросы опираются на найденные источники, проходят проверку и видны только вам, пока их не одобрит редактор.', 'Generierte Fragen stützen sich auf abgerufene Quellen, werden geprüft und sind nur für Sie sichtbar, bis ein Redakteur sie freigibt.'],
   'mcq.oneQuestion': ['1 question', 'سؤال واحد', 'Вопросов: 1', 'Fragen: 1'],
   'mcq.nQuestions': ['{n} questions', '{n} سؤال', 'Вопросов: {n}', 'Fragen: {n}'],
   'mcq.questionN': ['Question {n}', 'السؤال {n}', 'Вопрос {n}', 'Frage {n}'],
@@ -181,8 +180,8 @@ const T = {
   'feature.advanced_ai': ['Advanced AI (strongest reasoning model)', 'ذكاء اصطناعي متقدم (أقوى نموذج استدلال)', 'Продвинутый ИИ (самая сильная модель рассуждений)', 'Erweiterte KI (stärkstes Reasoning-Modell)'],
   'feature.mcq': ['Adaptive MCQs & review', 'أسئلة اختيار متعدد تكيفية ومراجعة', 'Адаптивные тесты и повторение', 'Adaptive MCQs & Wiederholung'],
   'feature.mcq_generate': ['AI-assisted practice questions', 'أسئلة تدريبية بمساعدة الذكاء الاصطناعي', 'Учебные вопросы с помощью ИИ', 'KI-gestützte Übungsfragen'],
-  'study.safety': ['For study only, not for treating patients. Some material was written with AI help and has not been reviewed by a physician. Check clinical facts and doses against current sources.', 'للدراسة فقط، وليس لعلاج المرضى. بعض المحتوى أُعِدّ بمساعدة الذكاء الاصطناعي ولم يراجعه طبيب. تحقّق من المعلومات والجرعات بالرجوع إلى المصادر الحديثة.', 'Только для учёбы, не для лечения пациентов. Часть материалов создана с помощью ИИ и не проверена врачом. Сверяйте клинические сведения и дозы с актуальными источниками.', 'Nur zum Lernen, nicht zur Behandlung. Einige Inhalte wurden mit KI erstellt und nicht ärztlich geprüft. Prüfe klinische Angaben und Dosierungen anhand aktueller Quellen.'],
-  'study.arabicUi': ['The interface is available in Arabic; most study content is in English or Russian. Anything you see in Arabic was translated automatically, may contain mistakes and was not reviewed by a physician.', 'الواجهة متاحة بالعربية، لكن معظم المواد الدراسية بالإنجليزية أو الروسية. ما يظهر من المواد بالعربية مترجم آلياً وقد يحتوي على أخطاء ولم يراجعه طبيب.', 'Интерфейс доступен на арабском; большинство учебных материалов на английском или русском. Материалы на арабском переведены автоматически, могут содержать ошибки и не проверены врачом.', 'Die Oberfläche ist auf Arabisch verfügbar; die meisten Lerninhalte sind auf Englisch oder Russisch. Arabische Lerninhalte wurden automatisch übersetzt, können Fehler enthalten und wurden nicht ärztlich geprüft.'],
+  'study.safety': ['For study only, not for treating patients. Content is AI-generated or machine-translated, based on medical guidelines, and not reviewed by a physician.', 'للدراسة فقط، وليس لعلاج المرضى. المحتوى مُعدّ بالذكاء الاصطناعي أو مترجم آلياً، ومبني على التوصيات الطبية، ولم يراجعه طبيب.', 'Только для учёбы, не для лечения пациентов. Материалы созданы ИИ или переведены автоматически на основе медицинских рекомендаций и не проверены врачом.', 'Nur zum Lernen, nicht zur Behandlung. Die Inhalte sind KI-erstellt oder maschinell übersetzt, beruhen auf medizinischen Leitlinien und wurden nicht ärztlich geprüft.'],
+  'study.arabicUi': ['The interface is available in Arabic; some study content is only in English or Russian.', 'الواجهة متاحة بالعربية، وبعض المواد الدراسية متاحة بالإنجليزية أو الروسية فقط.', 'Интерфейс доступен на арабском; часть учебных материалов есть только на английском или русском.', 'Die Oberfläche ist auf Arabisch verfügbar; manche Lerninhalte gibt es nur auf Englisch oder Russisch.'],
   'feature.cases': ['Interactive clinical cases', 'حالات سريرية تفاعلية', 'Интерактивные клинические случаи', 'Interaktive klinische Fälle'],
   'feature.osce': ['OSCE preparation & AI patient', 'التحضير لـ OSCE ومريض بالذكاء الاصطناعي', 'Подготовка к OSCE и ИИ-пациент', 'OSCE-Vorbereitung & KI-Patient'],
   'feature.flashcards': ['Flashcards with spaced repetition', 'بطاقات تعليمية بالتكرار المتباعد', 'Карточки с интервальным повторением', 'Karteikarten mit Spaced Repetition'],
@@ -557,12 +556,6 @@ const T = {
     'Es gibt noch keine Lektion. Eine Lektion wird erst veröffentlicht, wenn jede Aussage darin an einen Satz einer offiziellen Empfehlung gebunden und geprüft ist.',
   ],
   'lesson.curatedTranslation': ['This translation was checked against the lesson text.', '', 'Перевод сверен с текстом урока.', ''],
-  'lesson.notice': [
-    'Written with AI help and checked by a program against the official text (every quoted sentence and every number). A physician has not reviewed it yet: for study only, not for treating patients.',
-    'كُتب بمساعدة الذكاء الاصطناعي وتحقق منه برنامج مقابل النص الرسمي (كل جملة مقتبسة وكل رقم). لم يراجعه طبيب بعد: للدراسة فقط، وليس لعلاج المرضى.',
-    'Написано с помощью ИИ и проверено программой по официальному тексту (каждая цитата и каждое число). Врач его пока не проверял: только для учёбы, не для лечения пациентов.',
-    'Mit KI-Hilfe geschrieben und von einem Programm am offiziellen Text geprüft (jedes Zitat und jede Zahl). Eine Ärztin oder ein Arzt hat es noch nicht geprüft: nur zum Lernen, nicht zur Behandlung von Patienten.',
-  ],
   'lesson.sources': ['Guideline sources:', 'مصادر الإرشادات:', 'Источники рекомендаций:', 'Leitlinienquellen:'],
   'lesson.basedOn': ['Based on:', 'مبني على:', 'На основе:', 'Grundlage:'],
   'lesson.minutes': ['{n} min', '{n} دقيقة', '{n} мин', '{n} Min.'],

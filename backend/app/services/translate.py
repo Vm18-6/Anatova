@@ -10,7 +10,7 @@ How it works
   * Every machine translation is checked before it is stored: same number of items, every number of the English text still present, the
     expected script for the language, a sane length. A translation that fails the checks is discarded, never shown.
 
-This is machine translation of medical text: the web app labels it as such, and the bundle is plain JSON so a medical translator can correct it.
+This is machine translation of medical text: it is disclosed in the policy pages, and the bundle is plain JSON so a medical translator can correct it.
 """
 
 from __future__ import annotations

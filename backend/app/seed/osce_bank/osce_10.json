@@ -6,7 +6,7 @@
   "difficulty": 3,
   "duration_min": 8,
   "language": "en",
-  "candidate_instructions": "Your patient is about to go home with a new medicine list. The prescriber has verified that one medicine replaces an older one. Check whether the patient can safely act on the new plan. Study simulation written with AI help from the named source. A physician has not reviewed it.",
+  "candidate_instructions": "Your patient is about to go home with a new medicine list. The prescriber has verified that one medicine replaces an older one. Check whether the patient can safely act on the new plan. Study simulation based on the named source. A physician has not reviewed it.",
   "patient_state": {
    "mode": "examiner",
    "written_response": false,
@@ -207,7 +207,7 @@
   "difficulty": 3,
   "duration_min": 8,
   "language": "en",
-  "candidate_instructions": "An early pregnancy service has seen a patient with a positive pregnancy test and light spotting. Transvaginal ultrasound has not identified the pregnancy location. She is currently stable. Explain the follow-up and safety net. Study simulation written with AI help from the named source. A physician has not reviewed it.",
+  "candidate_instructions": "An early pregnancy service has seen a patient with a positive pregnancy test and light spotting. Transvaginal ultrasound has not identified the pregnancy location. She is currently stable. Explain the follow-up and safety net. Study simulation based on the named source. A physician has not reviewed it.",
   "patient_state": {
    "mode": "examiner",
    "written_response": false,
