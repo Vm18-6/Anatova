@@ -17,58 +17,80 @@
   {
    "source": "sens",
    "quote": "Sensitivity and specificity are essential indicators of test accuracy"
+  },
+  {
+   "source": "sens",
+   "quote": "Sensitivity is the proportion of true positive tests out of all patients with a condition"
+  },
+  {
+   "source": "sens",
+   "quote": "Specificity is the percentage of true negatives out of all subjects who do not have a disease or condition"
+  },
+  {
+   "source": "sens",
+   "quote": "Disease prevalence in a population affects PPV and NPV"
   }
  ],
  "en": {
   "title": "Diagnostic test performance",
   "definition": [
-   "How well a test separates people with a disease from those without it."
+   "How well a test separates people with a condition from people without it."
   ],
   "classification": [
-   "Sensitivity, specificity, positive and negative predictive value, positive and negative likelihood ratio, ROC curve."
+   "Sensitivity = TP/(TP+FN)",
+   "Specificity = TN/(TN+FP)",
+   "PPV = TP/(TP+FP)",
+   "NPV = TN/(TN+FN)",
+   "LR+ = sensitivity/(1 − specificity)",
+   "LR− = (1 − sensitivity)/specificity."
   ],
   "causes": [
-   "Results vary with the cut-off, disease spectrum, reference standard and prevalence."
+   "Performance changes with the threshold chosen, the spectrum of patients studied and the reference standard."
   ],
   "mechanism": [
-   "Raising sensitivity by moving the cut-off usually lowers specificity. Predictive values change with prevalence."
+   "Moving the cut-off trades sensitivity for specificity (the ROC curve). Prevalence changes PPV and NPV but not sensitivity and specificity in the same population spectrum."
   ],
   "diagnosis": [
-   "Build a 2x2 table against a reference standard: sensitivity = TP/(TP+FN), specificity = TN/(TN+FP), PPV = TP/(TP+FP), NPV = TN/(TN+FN)."
+   "Build a 2x2 table against the reference standard. A highly sensitive negative test helps rule out (SnNout); a highly specific positive test helps rule in (SpPin)."
   ],
   "writing": [
-   "State: test, cut-off, reference standard, sensitivity, specificity and the pre-test probability.",
-   "Example: Negative high-sensitivity test lowers a low pre-test probability enough to stop."
+   "Report the values with confidence intervals, the threshold, the population and the prevalence."
   ],
   "treatment": [
-   "Use a highly sensitive test to rule out and a highly specific test to confirm.",
-   "Combine pre-test odds with the likelihood ratio to get post-test odds."
+   "Estimate pre-test probability first.",
+   "Convert to odds, multiply by the likelihood ratio, convert back.",
+   "Do not order a test whose result will not change management."
   ]
  },
  "ru": {
   "title": "Характеристики диагностических тестов",
   "definition": [
-   "Насколько хорошо тест отличает больных от здоровых."
+   "Насколько тест отличает людей с болезнью от людей без неё."
   ],
   "classification": [
-   "Чувствительность, специфичность, прогностическая ценность положительного и отрицательного результата, отношения правдоподобия, ROC-кривая."
+   "Чувствительность = ИП/(ИП+ЛО)",
+   "Специфичность = ИО/(ИО+ЛП)",
+   "ПЦПР = ИП/(ИП+ЛП)",
+   "ПЦОР = ИО/(ИО+ЛО)",
+   "ОП+ = чувствительность/(1 − специфичность)",
+   "ОП− = (1 − чувствительность)/специфичность."
   ],
   "causes": [
-   "Показатели зависят от порога, спектра болезни, эталонного метода и распространенности."
+   "Показатели зависят от порога, спектра обследованных и эталонного метода."
   ],
   "mechanism": [
-   "Повышение чувствительности смещением порога обычно снижает специфичность. Прогностическая ценность меняется с распространенностью."
+   "Сдвиг порога меняет чувствительность в обмен на специфичность (ROC-кривая). Распространённость меняет прогностические ценности, но не чувствительность и специфичность при том же спектре больных."
   ],
   "diagnosis": [
-   "Таблица 2х2 против эталона: чувствительность = ИП/(ИП+ЛО), специфичность = ИО/(ИО+ЛП), PPV = ИП/(ИП+ЛП), NPV = ИО/(ИО+ЛО)."
+   "Построить таблицу 2x2 относительно эталона. Отрицательный результат высокочувствительного теста помогает исключить болезнь, положительный высокоспецифичного — подтвердить."
   ],
   "writing": [
-   "Указать: тест, порог, эталон, чувствительность, специфичность, претестовую вероятность.",
-   "Пример: Отрицательный высокочувствительный тест при низкой претестовой вероятности позволяет остановиться."
+   "Приводить значения с доверительными интервалами, порог, популяцию и распространённость."
   ],
   "treatment": [
-   "Высокочувствительный тест — для исключения, высокоспецифичный — для подтверждения.",
-   "Претестовые шансы умножают на отношение правдоподобия."
+   "Сначала оценить предтестовую вероятность.",
+   "Перевести в шансы, умножить на отношение правдоподобия, вернуть в вероятность.",
+   "Не назначать тест, результат которого не изменит тактику."
   ]
  }
 }

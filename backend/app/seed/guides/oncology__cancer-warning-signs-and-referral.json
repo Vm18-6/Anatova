@@ -17,56 +17,70 @@
   {
    "source": "warning",
    "quote": "particularly sensitivity, specificity and positive and negative predictive values"
+  },
+  {
+   "source": "warning",
+   "quote": "Consider a suspected cancer pathway referral for non-Hodgkin"
+  },
+  {
+   "source": "warning",
+   "quote": "Refer women using a suspected cancer pathway referral for endometrial cancer if they are aged 55 and over with post-menopausal bleeding"
   }
  ],
  "en": {
   "title": "Cancer warning signs and referral",
   "definition": [
-   "Symptoms and findings that should trigger urgent assessment for cancer."
+   "Symptoms and signs that raise the chance of cancer enough to justify urgent investigation or referral. (NICE suspected cancer guidance)"
   ],
   "classification": [
-   "Alarm features by site: lump, bleeding, weight loss, persistent cough or hoarseness, dysphagia, change in bowel habit, changing mole."
+   "By route: urgent suspected-cancer referral",
+   "urgent direct-access test",
+   "routine review with safety-netting."
   ],
   "causes": [
-   "Risk rises with age, smoking, alcohol, family history."
+   "Examples: unexplained weight loss, a new lump or lymph nodes, dysphagia, post-menopausal bleeding, blood in stool or urine, persistent cough or hoarseness."
   ],
   "mechanism": [
-   "Tumours bleed, obstruct, compress or cause systemic effects."
+   "The predictive value of a symptom rises with age, smoking, persistence and combinations of symptoms."
   ],
   "diagnosis": [
-   "Targeted history and examination, blood count, iron studies, stool test, imaging or endoscopy by symptom."
+   "History and examination, then targeted tests. NICE examples: at 55 and over, post-menopausal bleeding (more than 12 months after periods stopped) warrants a suspected cancer referral for endometrial cancer; unexplained lymphadenopathy or splenomegaly in adults warrants considering one for lymphoma; dysphagia warrants one for oesophageal cancer."
   ],
   "writing": [
-   "State: symptom, duration, findings, suspected site, referral urgency."
+   "Write the symptom, duration, findings, which referral criterion is met, date referred and what the patient was told."
   ],
   "treatment": [
-   "Refer on a suspected-cancer pathway for unexplained haemoptysis, progressive dysphagia, painless haematuria, a suspicious breast lump or iron deficiency anaemia in older adults.",
-   "Tell the patient why, and safety-net if tests are negative."
+   "Refer on the suspected cancer pathway when criteria are met.",
+   "Safety-net: say what to watch for and when to return.",
+   "Re-examine persistent symptoms even after a normal test."
   ]
  },
  "ru": {
   "title": "Настораживающие признаки рака и направление",
   "definition": [
-   "Симптомы и находки, требующие срочного исключения опухоли."
+   "Симптомы и признаки, при которых вероятность рака достаточно высока для срочного обследования или направления. (руководство NICE)"
   ],
   "classification": [
-   "По локализации: уплотнение, кровотечение, похудение, стойкий кашель или осиплость, дисфагия, изменение стула, меняющаяся родинка."
+   "По маршруту: срочное направление при подозрении на рак",
+   "срочное исследование по прямому доступу",
+   "плановое наблюдение с инструкциями."
   ],
   "causes": [
-   "Риск растет с возрастом, при курении, алкоголе, семейном анамнезе."
+   "Примеры: необъяснимое похудение, новое уплотнение или лимфоузлы, дисфагия, кровотечение в постменопаузе, кровь в стуле или моче, стойкий кашель или охриплость."
   ],
   "mechanism": [
-   "Опухоли кровоточат, обтурируют, сдавливают или вызывают системные эффекты."
+   "Прогностическое значение симптома растёт с возрастом, курением, длительностью и сочетанием симптомов."
   ],
   "diagnosis": [
-   "Прицельный анамнез и осмотр, ОАК, обмен железа, анализ кала, визуализация или эндоскопия по симптому."
+   "Анамнез и осмотр, затем прицельные тесты. Примеры NICE: с 55 лет кровотечение в постменопаузе (более 12 месяцев после прекращения менструаций) — направление по подозрению на рак эндометрия; необъяснимая лимфаденопатия или спленомегалия у взрослых — рассмотреть направление по поводу лимфомы; дисфагия — по поводу рака пищевода."
   ],
   "writing": [
-   "Указать: симптом, длительность, находки, предполагаемую локализацию, срочность."
+   "Записать симптом, длительность, находки, какой критерий выполнен, дату направления и что сказано пациенту."
   ],
   "treatment": [
-   "Срочное направление при необъяснимом кровохарканье, нарастающей дисфагии, безболевой гематурии, подозрительном узле молочной железы, железодефицитной анемии у пожилых.",
-   "Объяснить причину и дать инструкции при отрицательных тестах."
+   "Направлять по пути «подозрение на рак» при выполнении критериев.",
+   "Объяснить, за чем следить и когда вернуться.",
+   "Повторно осматривать при стойких симптомах даже после нормального теста."
   ]
  }
 }

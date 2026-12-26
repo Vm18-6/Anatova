@@ -17,62 +17,74 @@
   {
    "source": "risk",
    "quote": "The relative risk does not provide any information about the absolute risk"
+  },
+  {
+   "source": "risk",
+   "quote": "The relative risk does not provide any information about the absolute risk of the event occurring"
   }
  ],
  "en": {
   "title": "Risk, effect sizes and confidence intervals",
   "definition": [
-   "Measures that say how large an effect is and how precise the estimate is."
+   "Measures of how strongly an exposure or treatment is linked with an outcome and how certain that estimate is."
   ],
   "classification": [
-   "Absolute: risk, absolute risk reduction, number needed to treat or harm.",
-   "Relative: relative risk, odds ratio, hazard ratio.",
-   "Precision: confidence interval, p value."
+   "Absolute risk",
+   "Absolute risk reduction (ARR)",
+   "Relative risk (RR)",
+   "Relative risk reduction",
+   "Odds ratio (OR)",
+   "Hazard ratio",
+   "Number needed to treat or harm."
   ],
   "causes": [
-   "Precision depends on sample size and number of events."
+   "Misreading happens when relative figures are given without baseline risk or when odds ratios are read as risk ratios for common outcomes."
   ],
   "mechanism": [
-   "A relative measure hides the baseline risk: the same relative risk can mean a large or a trivial absolute benefit."
+   "RR = risk in exposed / risk in unexposed; ARR = difference in risks; NNT = 1/ARR. A 95% confidence interval shows the range of effects compatible with the data."
   ],
   "diagnosis": [
-   "Relative risk = risk in exposed / risk in unexposed. Absolute risk reduction = control risk minus treatment risk; number needed to treat = 1 / absolute risk reduction."
+   "Check the baseline risk, the time frame and whether the interval crosses no effect (1 for ratios, 0 for differences)."
   ],
   "writing": [
-   "Report the absolute and relative effect with its confidence interval.",
-   "Example: Risk ratio 0.75 (95% CI 0.60 to 0.94)."
+   "Write: effect measure, value, 95% confidence interval, absolute risks in each group and the follow-up time."
   ],
   "treatment": [
-   "A ratio interval that includes one, or a difference interval that includes zero, means no statistically clear effect.",
-   "Judge clinical importance, not only the p value."
+   "Present absolute as well as relative effects to patients.",
+   "A wide interval means imprecision, not proof of no effect.",
+   "Statistical significance is not clinical importance."
   ]
  },
  "ru": {
   "title": "Риск, размеры эффекта и доверительные интервалы",
   "definition": [
-   "Показатели величины эффекта и точности его оценки."
+   "Показатели силы связи воздействия или лечения с исходом и точности этой оценки."
   ],
   "classification": [
-   "Абсолютные: риск, снижение абсолютного риска, число нуждающихся в лечении или во вреде.",
-   "Относительные: относительный риск, отношение шансов, отношение рисков по времени.",
-   "Точность: доверительный интервал, p."
+   "Абсолютный риск",
+   "Снижение абсолютного риска",
+   "Относительный риск (ОР)",
+   "Снижение относительного риска",
+   "Отношение шансов",
+   "Отношение угроз",
+   "Число больных, которых нужно лечить."
   ],
   "causes": [
-   "Точность зависит от объема выборки и числа событий."
+   "Ошибки: относительные цифры без исходного риска; отношение шансов читают как отношение рисков при частых исходах."
   ],
   "mechanism": [
-   "Относительный показатель скрывает исходный риск: один и тот же относительный риск может означать большую или ничтожную пользу."
+   "ОР = риск при воздействии / риск без него; снижение абсолютного риска = разность рисков; NNT = 1/САР. 95% доверительный интервал показывает диапазон эффектов, совместимых с данными."
   ],
   "diagnosis": [
-   "Относительный риск = риск у подвергшихся / у неподвергшихся. Снижение абсолютного риска = риск в контроле минус риск при лечении; NNT = 1 / снижение."
+   "Проверить исходный риск, срок наблюдения и пересекает ли интервал отсутствие эффекта (1 для отношений, 0 для разностей)."
   ],
   "writing": [
-   "Приводить абсолютный и относительный эффект с доверительным интервалом.",
-   "Пример: Отношение рисков 0,75 (95% ДИ 0,60–0,94)."
+   "Записать: показатель, значение, 95% ДИ, абсолютные риски в группах и срок наблюдения."
   ],
   "treatment": [
-   "Интервал отношения, включающий единицу, или разности, включающий ноль, не подтверждает эффект.",
-   "Оценивать клиническую значимость, а не только p."
+   "Пациентам называть и абсолютный эффект.",
+   "Широкий интервал означает неточность, а не доказательство отсутствия эффекта.",
+   "Статистическая значимость не равна клинической."
   ]
  }
 }

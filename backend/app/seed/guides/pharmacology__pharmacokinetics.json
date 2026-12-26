@@ -13,62 +13,70 @@
   {
    "source": "pk",
    "quote": "Pharmacokinetics is the relationship between an administered dose of a drug and its measured concentration within the body"
+  },
+  {
+   "source": "pk",
+   "quote": "how it moves within the body through absorption, bioavailability, distribution, metabolism, and excretion"
+  },
+  {
+   "source": "pk",
+   "quote": "Loading doses are challenging to calculate"
   }
  ],
  "en": {
   "title": "Pharmacokinetics and dosing",
   "definition": [
-   "How the body handles a dose: the link between dose and drug concentration over time."
+   "What the body does to a drug: absorption, distribution, metabolism and excretion."
   ],
   "classification": [
-   "Absorption, distribution, metabolism, excretion.",
-   "Kinetics: first order (constant fraction) or zero order (constant amount).",
-   "Loading dose and maintenance dose."
+   "First-order elimination (a constant fraction per unit time)",
+   "Zero-order (a constant amount; for example ethanol, high-dose phenytoin).",
+   "Key parameters: bioavailability, volume of distribution, clearance, half-life."
   ],
   "causes": [
-   "Organ function, body size, age, protein binding, interactions, genetics."
+   "Kinetics change with age, kidney and liver function, body size, pregnancy and interacting drugs."
   ],
   "mechanism": [
-   "Loading dose depends on volume of distribution; maintenance dose rate depends on clearance. Steady state is reached after several half-lives."
+   "Half-life = 0.693 × Vd / clearance. Steady state is reached after about 4–5 half-lives. Loading dose = target concentration × Vd / bioavailability; maintenance rate = target concentration × clearance / bioavailability."
   ],
   "diagnosis": [
-   "Drug concentrations at the right time, renal and liver function, body weight."
+   "Use the patient's weight and kidney function; measure levels for narrow therapeutic index drugs at the right time after a dose."
   ],
   "writing": [
-   "State: drug, loading dose, maintenance dose, interval, target level."
+   "Record dose, time given, time sampled, level and kidney function."
   ],
   "treatment": [
-   "Loading dose = volume of distribution times target concentration divided by bioavailability.",
-   "Maintenance dose rate = clearance times target concentration divided by bioavailability.",
-   "In kidney impairment change the maintenance dose, usually not the loading dose."
+   "A large volume of distribution or long half-life may need a loading dose.",
+   "Low clearance calls for a lower maintenance dose or longer interval.",
+   "Recheck after any change."
   ]
  },
  "ru": {
   "title": "Фармакокинетика и дозирование",
   "definition": [
-   "Как организм обращается с дозой: связь между дозой и концентрацией препарата во времени."
+   "Что организм делает с лекарством: всасывание, распределение, метаболизм и выведение."
   ],
   "classification": [
-   "Всасывание, распределение, метаболизм, выведение.",
-   "Кинетика первого порядка (постоянная доля) или нулевого (постоянное количество).",
-   "Нагрузочная и поддерживающая дозы."
+   "Элиминация первого порядка (постоянная доля за единицу времени)",
+   "Нулевого порядка (постоянное количество; этанол, высокие дозы фенитоина).",
+   "Основные параметры: биодоступность, объём распределения, клиренс, период полувыведения."
   ],
   "causes": [
-   "Функция органов, масса тела, возраст, связывание с белками, взаимодействия, генетика."
+   "Кинетика меняется с возрастом, функцией почек и печени, массой тела, беременностью и взаимодействиями."
   ],
   "mechanism": [
-   "Нагрузочная доза зависит от объема распределения, поддерживающая — от клиренса. Равновесие достигается через несколько периодов полувыведения."
+   "T½ = 0,693 × Vd / клиренс. Равновесная концентрация достигается примерно за 4–5 периодов полувыведения. Нагрузочная доза = целевая концентрация × Vd / биодоступность; поддерживающая = целевая концентрация × клиренс / биодоступность."
   ],
   "diagnosis": [
-   "Концентрация в нужное время, функция почек и печени, масса тела."
+   "Учитывать массу и функцию почек; для препаратов с узким терапевтическим диапазоном измерять концентрацию в правильное время после дозы."
   ],
   "writing": [
-   "Указать: препарат, нагрузочную и поддерживающую дозы, интервал, целевую концентрацию."
+   "Записать дозу, время введения и забора крови, концентрацию и функцию почек."
   ],
   "treatment": [
-   "Нагрузочная доза = объем распределения × целевая концентрация / биодоступность.",
-   "Скорость поддерживающей дозы = клиренс × целевая концентрация / биодоступность.",
-   "При болезни почек меняют поддерживающую дозу, а не нагрузочную."
+   "Большой объём распределения или долгий период полувыведения — может понадобиться нагрузочная доза.",
+   "Низкий клиренс — меньшая поддерживающая доза или больший интервал.",
+   "Перепроверять после изменений."
   ]
  }
 }

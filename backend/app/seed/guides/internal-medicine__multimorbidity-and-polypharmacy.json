@@ -17,60 +17,70 @@
   {
    "source": "multi",
    "quote": "Management of polypharmacy is a challenge for all healthcare providers"
+  },
+  {
+   "source": "multi",
+   "quote": "Avoid starting potentially harmful medications; use Beers Criteria"
+  },
+  {
+   "source": "multi",
+   "quote": "clinicians must differentiate between appropriate polypharmacy"
   }
  ],
  "en": {
   "title": "Multimorbidity and polypharmacy",
   "definition": [
-   "Two or more long-term conditions; use of many medicines, commonly five or more."
+   "Multimorbidity: several long-term conditions in one person. Polypharmacy: many medicines at once (often counted as five or more); it can be appropriate or problematic."
   ],
   "classification": [
-   "Appropriate or problematic polypharmacy.",
-   "Interactions: drug-drug, drug-disease."
+   "Appropriate polypharmacy (each drug has a purpose and therapy is optimised)",
+   "Problematic polypharmacy (no clear indication, harm, interactions, burden the person cannot manage)."
   ],
   "causes": [
-   "Ageing, single-disease guidelines added together, several prescribers, prescribing cascades."
+   "Disease-by-disease prescribing, several prescribers, prescribing cascades (a side effect treated as a new disease), over-the-counter products."
   ],
   "mechanism": [
-   "Each added drug raises the chance of adverse effects and interactions; ageing kidneys and liver reduce clearance."
+   "More drugs mean more interactions and adverse reactions; older age changes kidney function and sensitivity."
   ],
   "diagnosis": [
-   "Full medicine review, adherence, kidney function, falls, cognition, patient priorities; tools such as Beers or STOPP/START."
+   "Full medication reconciliation including over-the-counter and herbal products; match each drug to an indication; screen with Beers or STOPP/START criteria; ask about falls, confusion, adherence."
   ],
   "writing": [
-   "State: conditions, medicines, problems, priorities."
+   "List the conditions, the medicines with their indications, the person's priorities, and what was stopped, changed or kept and why."
   ],
   "treatment": [
-   "Deprescribe drugs without a current indication or with more harm than benefit, one at a time with monitoring.",
-   "Simplify the regimen and agree goals with the patient.",
-   "Name one coordinator of care."
+   "Agree goals that matter to the person.",
+   "Deprescribe one drug at a time with a monitoring plan.",
+   "Avoid starting potentially harmful drugs (Beers criteria).",
+   "Review after hospital admissions and at least yearly."
   ]
  },
  "ru": {
   "title": "Мультиморбидность и полипрагмазия",
   "definition": [
-   "Два и более хронических заболевания; прием многих лекарств, обычно пяти и более."
+   "Мультиморбидность — несколько хронических болезней у одного человека. Полипрагмазия — одновременный приём многих лекарств (часто от пяти); бывает обоснованной и проблемной."
   ],
   "classification": [
-   "Оправданная и проблемная полипрагмазия.",
-   "Взаимодействия лекарство-лекарство и лекарство-болезнь."
+   "Обоснованная (у каждого препарата есть цель, терапия оптимизирована)",
+   "Проблемная (нет показания, вред, взаимодействия, непосильная нагрузка)."
   ],
   "causes": [
-   "Возраст, суммирование рекомендаций по отдельным болезням, несколько назначающих врачей, каскады назначений."
+   "Назначения по каждой болезни отдельно, несколько назначающих врачей, каскады назначений (побочный эффект лечат как новую болезнь), безрецептурные средства."
   ],
   "mechanism": [
-   "Каждый новый препарат повышает риск побочных эффектов; с возрастом снижается клиренс почек и печени."
+   "Чем больше препаратов, тем больше взаимодействий и реакций; с возрастом меняются функция почек и чувствительность."
   ],
   "diagnosis": [
-   "Полный пересмотр лекарств, приверженность, почки, падения, когнитивные функции, приоритеты пациента; критерии Бирса, STOPP/START."
+   "Полная сверка лекарств, включая безрецептурные и растительные; у каждого препарата должно быть показание; критерии Бирса или STOPP/START; спросить о падениях, спутанности, приверженности."
   ],
   "writing": [
-   "Указать: заболевания, лекарства, проблемы, приоритеты."
+   "Перечислить болезни, лекарства с показаниями, приоритеты пациента и что отменено, изменено или оставлено и почему."
   ],
   "treatment": [
-   "Отменять препараты без показания или с преобладанием вреда, по одному с контролем.",
-   "Упростить схему и согласовать цели.",
-   "Назначить одного координатора помощи."
+   "Согласовать значимые для пациента цели.",
+   "Отменять по одному препарату с наблюдением.",
+   "Не начинать потенциально вредные (критерии Бирса).",
+   "Пересматривать после госпитализаций и не реже раза в год."
   ]
  }
 }
