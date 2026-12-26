@@ -1,3 +1,4 @@
+import { usePublicConfig } from '../api/usePublicConfig'
 import { LEGAL_PUBLIC } from '../legal-public'
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -14,6 +15,7 @@ const source = 'https://www.niddk.nih.gov/health-information/digestive-diseases/
 export default function Preview() {
   const t = useT()
   const { user } = useAuth()
+  const cfg = usePublicConfig()
   const [choice, setChoice] = useState<(typeof options)[number] | null>(null)
   const [answered, setAnswered] = useState(false)
   const result = useRef<HTMLHeadingElement>(null)
@@ -50,7 +52,7 @@ export default function Preview() {
             <p>{t('preview.explanation')}</p>
             <p className="small" style={{ margin: 0 }}>{t('common.source')}: <a href={source} target="_blank" rel="noopener noreferrer">{t('preview.source')}</a></p>
           </section>}
-          {answered && <div className="row"><Link className="btn primary" to={user ? '/dashboard' : '/register'}>{t(user ? 'landing.open' : 'preview.register')}</Link></div>}
+          {answered && (user || cfg?.registration_enabled) && <div className="row"><Link className="btn primary" to={user ? '/dashboard' : '/register'}>{t(user ? 'landing.open' : 'preview.register')}</Link></div>}
         </section>
         <StudySafetyNotice />
         {LEGAL_PUBLIC && <p className="center small"><LegalLinks /></p>}

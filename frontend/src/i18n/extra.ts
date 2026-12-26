@@ -509,6 +509,7 @@ const T = {
   'challenge.score': ['Score', 'النتيجة', 'Баллы', 'Punkte'],
   'challenge.time': ['Time', 'الزمن', 'Время', 'Zeit'],
   'challenge.review': ['Your answers', 'إجاباتك', 'Ваши ответы', 'Ihre Antworten'],
+  'preview.only': ['This is a free public preview. No account or payment is needed. New accounts and paid plans are paused.', 'هذه معاينة مجانية ولا تحتاج إلى حساب أو دفع. التسجيل الجديد والاشتراكات المدفوعة متوقفان مؤقتًا.', 'Это бесплатная ознакомительная версия: не нужны аккаунт и оплата. Новые регистрации и платные подписки приостановлены.', 'Dies ist eine kostenlose Vorschau ohne Konto und Zahlung. Neue Konten und kostenpflichtige Abos sind pausiert.'],
   'preview.try': ['Try a sample question', 'جرّب سؤالًا بدون تسجيل', 'Попробовать пробный вопрос', 'Eine Beispielfrage ausprobieren'],
   'preview.title': ['Sample clinical question', 'سؤال سريري تجريبي', 'Пример клинического вопроса', 'Klinische Beispielfrage'],
   'preview.intro': ['Choose the most likely diagnosis, then see the explanation. No account needed.', 'اختر التشخيص الأرجح، ثم اطّلع على الشرح. لا تحتاج إلى حساب.', 'Выберите наиболее вероятный диагноз и прочитайте объяснение. Регистрация не нужна.', 'Wählen Sie die wahrscheinlichste Diagnose und lesen Sie danach die Erklärung. Kein Konto nötig.'],

@@ -139,7 +139,7 @@ def _issue_tokens(db: Session, user: User, request: Request, response: Response)
 
 @router.post("/register", status_code=201)
 def register(body: RegisterIn, request: Request, response: Response, background: BackgroundTasks, db: Session = Depends(get_db)):
-    if not settings.ALLOW_REGISTRATION:
+    if settings.PUBLIC_PREVIEW_ONLY or not settings.ALLOW_REGISTRATION:
         raise HTTPException(403, "Registration is disabled")
     captcha.require(body.captcha_token, client_ip(request))
     err = validate_password_strength(body.password)
@@ -208,7 +208,8 @@ def public_config(db: Session = Depends(get_db)):
     runtime_settings.maybe_refresh(db)
     return {
         "chat_enabled": settings.CHAT_ENABLED, "announcement": {"text": settings.ANNOUNCEMENT_TEXT, "tone": settings.ANNOUNCEMENT_TONE} if settings.ANNOUNCEMENT_TEXT else None,
-        "google_client_id": settings.GOOGLE_CLIENT_ID, "registration_enabled": settings.ALLOW_REGISTRATION,
+        "google_client_id": settings.GOOGLE_CLIENT_ID, "registration_enabled": settings.ALLOW_REGISTRATION and not settings.PUBLIC_PREVIEW_ONLY,
+        "preview_only": settings.PUBLIC_PREVIEW_ONLY,
         "email_enabled": mailer.configured(), "email_verification_required": settings.REQUIRE_EMAIL_VERIFICATION and mailer.configured(),
         "support_email": settings.SUPPORT_EMAIL, "captcha_site_key": settings.TURNSTILE_SITE_KEY if captcha.enabled() else "",
         "trial_days": settings.NEW_USER_TRIAL_DAYS if settings.NEW_USER_TRIAL_PLAN.upper() != "FREE" else 0,
@@ -310,7 +311,7 @@ def google_sign_in(body: GoogleIn, request: Request, response: Response, db: Ses
     if user is None:
         if db.scalar(select(User).where(User.email == ident.email)):
             raise HTTPException(409, "An account with this email already exists. Sign in with your password, then connect Google in Settings.")
-        if not settings.ALLOW_REGISTRATION:
+        if settings.PUBLIC_PREVIEW_ONLY or not settings.ALLOW_REGISTRATION:
             raise HTTPException(403, "Registration is disabled")
         user = User(email=ident.email, password_hash=hash_password(secrets.token_urlsafe(48)), password_set=False, role="student", google_sub=ident.sub, email_verified=True)
         db.add(user)

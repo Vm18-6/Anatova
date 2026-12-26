@@ -1,3 +1,4 @@
+import { usePublicConfig } from '../api/usePublicConfig'
 import { useState, type FormEvent } from 'react'
 import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
@@ -32,6 +33,7 @@ function useGoogleSignIn(googleLogin: (credential: string) => Promise<void>, set
 export function Login() {
   const t = useT()
   const { user, login, googleLogin } = useAuth()
+  const cfg = usePublicConfig()
   const nav = useNavigate()
   const loc = useLocation()
   const [email, setEmail] = useState('')
@@ -57,7 +59,7 @@ export function Login() {
         {captchaKey && <Captcha siteKey={captchaKey} onToken={setCaptchaToken} resetKey={captchaReset} />}
         <button className="btn primary" disabled={busy || (!!captchaKey && !captchaToken)}>{busy ? <Spinner /> : t('auth.login')}</button>
         <p className="small center" style={{ margin: 0 }}><Link to="/forgot-password">{t('auth.forgot')}</Link></p>
-        <p className="small muted center" style={{ margin: 0 }}>{t('auth.noAccount')} <Link to="/register">{t('auth.register')}</Link></p>
+        {cfg?.registration_enabled && <p className="small muted center" style={{ margin: 0 }}>{t('auth.noAccount')} <Link to="/register">{t('auth.register')}</Link></p>}
         <LegalNotice />
       </form>
     </Shell>
@@ -68,6 +70,7 @@ export function Register() {
   const t = useT()
   const { lang } = useUi()
   const { user, register, googleLogin } = useAuth()
+  const cfg = usePublicConfig()
   const nav = useNavigate()
   const [f, setF] = useState({ full_name: '', email: '', password: '', level: 'student' })
   const captchaKey = useCaptchaKey()
@@ -77,6 +80,9 @@ export function Register() {
   const [busy, setBusy] = useState(false)
   const onGoogle = useGoogleSignIn(googleLogin, setErr, setBusy)
   if (user) return <Navigate to="/dashboard" replace />
+  if (cfg?.preview_only) return <Navigate to="/preview" replace />
+  if (cfg && !cfg.registration_enabled) return <Shell title={t('auth.createTitle')}><Alert tone="warn">{t('err.regDisabled')}</Alert></Shell>
+  if (!cfg) return <Shell title={t('auth.createTitle')}><Spinner /></Shell>
   const submit = async (e: FormEvent) => {
     e.preventDefault(); setBusy(true); setErr('')
     try { await register({ ...f, email: f.email.trim(), language: lang as Lang, ...(captchaKey ? { captcha_token: captchaToken } : {}) }); nav('/dashboard', { replace: true }) } catch (x) { setErr(errorMessage(x)); if (captchaKey) setCaptchaReset((n) => n + 1) } finally { setBusy(false) }

@@ -122,7 +122,7 @@ def subscription(user: User = Depends(get_current_user), db: Session = Depends(g
     plans = []
     for name in ent.PLANS:
         feats = [f for f, mp in ent.FEATURE_MIN_PLAN.items() if ent.PLAN_RANK[name] >= ent.PLAN_RANK[mp]]
-        price = {"PRO": settings.MANUAL_PRICE_PRO, "PREMIUM": settings.MANUAL_PRICE_PREMIUM}.get(name, "")
+        price = "" if settings.PUBLIC_PREVIEW_ONLY else {"PRO": settings.MANUAL_PRICE_PRO, "PREMIUM": settings.MANUAL_PRICE_PREMIUM}.get(name, "")
         plans.append({"plan": name, **PLAN_INFO[name], "price": price, "features": [{"key": f, "label": ent.FEATURE_LABELS[f]} for f in feats], "quotas": ent.QUOTAS[name]})
     my_manual = [manual_billing.user_summary(req) for req in manual_billing.my_active_requests(db, user)]
     return {
@@ -136,7 +136,7 @@ def subscription(user: User = Depends(get_current_user), db: Session = Depends(g
 @router.post("/subscription/change")
 def change_plan(body: PlanChangeIn, request: Request, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     """Development/demo only ('simulated' mode): records a plan switch directly. Real plans are activated by an admin."""
-    if settings.is_production or settings.PAYMENTS_MODE != "simulated":
+    if settings.PUBLIC_PREVIEW_ONLY or settings.is_production or settings.PAYMENTS_MODE != "simulated":
         raise HTTPException(501, "Plans are activated by an administrator after payment: send a subscription request from the subscription page.")
     sub = db.scalar(select(Subscription).where(Subscription.user_id == user.id))
     old = sub.plan if sub else "FREE"

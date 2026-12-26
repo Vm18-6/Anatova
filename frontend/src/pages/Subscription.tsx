@@ -12,7 +12,7 @@ interface PlanInfo { plan: Plan; price: string; tagline: string; highlights: str
 // Billing is manual only: the user requests a plan, pays the admin outside ANATOVA and an admin activates it for N days.
 interface BillingState { status: string; plan: Plan; source: string; expires_at: string | null; started_at: string | null }
 type ContactChannel = 'telegram' | 'whatsapp' | 'email'
-interface ManualBillingConfig { contacts: Partial<Record<ContactChannel, string>>; prices: { PRO: string | null; PREMIUM: string | null } }
+interface ManualBillingConfig { preview_only?: boolean; contacts: Partial<Record<ContactChannel, string>>; prices: { PRO: string | null; PREMIUM: string | null } }
 interface ManualRequest { id: string; plan: Plan; status: string; contact_channel: ContactChannel; created_at: string }
 interface Data {
   current: Entitlements & { status: string; source: string }; billing: BillingState; plans: PlanInfo[]; payments_mode: string; planned_features: string[]
@@ -51,7 +51,8 @@ export default function Subscription() {
   const b = data.billing
   const cur = data.current.plan
   const admin = user?.role === 'admin'
-  const simulated = data.payments_mode === 'simulated'
+  const preview = data.manual_billing.preview_only === true
+  const simulated = !preview && data.payments_mode === 'simulated'
   const pending = data.manual_requests ?? (data.manual_request ? [data.manual_request] : [])
 
   const simulate = (plan: Plan) => act(`sim-${plan}`, () => api.post('/subscription/change', { plan }), async () => { await reload(); refetch() })
@@ -81,8 +82,9 @@ export default function Subscription() {
   return (
     <>
       <PageHeader title={t('sub.title')} sub={`${t('sub.current')}: ${admin ? t('sub.adminAll') : cur}`} />
+      {preview && <Alert tone="warn">{t('preview.only')}</Alert>}
       {simulated && <Alert tone="warn">{t('sub.simulated')}</Alert>}
-      {!simulated && contacts.length === 0 && !admin && <Alert tone="warn">{t('sub.manualNoContact')}</Alert>}
+      {!preview && !simulated && contacts.length === 0 && !admin && <Alert tone="warn">{t('sub.manualNoContact')}</Alert>}
       {pending.map((req) => (
         <Alert tone="ok" key={req.id}>
           <span className="row between" style={{ gap: '.5rem', flexWrap: 'wrap' }}>
@@ -114,14 +116,14 @@ export default function Subscription() {
             <div key={p.plan} className={`card plan-card ${isCurrent ? 'current' : ''}`}>
               <div className="row between"><h2 style={{ margin: 0 }}>{p.plan}</h2>{isCurrent && <Badge tone="brand">{t('sub.current')}</Badge>}</div>
               {p.price && <div><span className="price">{p.price}</span> <span className="muted">{t('sub.perMonth')}</span></div>}
-              {!p.price && p.plan !== 'FREE' && <div className="small muted">{t('sub.priceAsk')}</div>}
+              {!preview && !p.price && p.plan !== 'FREE' && <div className="small muted">{t('sub.priceAsk')}</div>}
               <p className="muted small">{t(`plan.${p.plan}.tagline` as Key)}</p>
               <ul className="small">{HIGHLIGHTS[p.plan].filter((h) => chatEnabled() || (h !== 'feature.chat' && h !== 'feature.chat_history' && h !== 'hl.voicePers')).map((h) => <li key={h}>{t(h)}</li>)}</ul>
               <div style={{ marginTop: 'auto' }}>
                 {pending.some((req) => req.plan === p.plan) ? <button className="btn" disabled>{t('sub.manualPending')}</button>
                   : renew ? <button className="btn primary" disabled={busy !== null} onClick={() => openManual(p.plan)}>{t('sub.manualRenewCta')}</button>
                   : isCurrent ? <button className="btn" disabled>{t('sub.current')}</button>
-                  : p.plan === 'FREE' ? null
+                  : p.plan === 'FREE' || preview ? null
                     : simulated ? <button className={`btn ${higher ? 'primary' : ''}`} disabled={busy !== null} onClick={() => void simulate(p.plan)}>{higher ? t('common.upgrade') : t('sub.choose')}</button>
                       : contacts.length > 0 ? <button className="btn primary" disabled={busy !== null} onClick={() => openManual(p.plan)}>{t('sub.manualCta')}</button>
                           : <button className="btn" disabled>{t('common.upgrade')}</button>}

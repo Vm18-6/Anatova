@@ -69,6 +69,7 @@ class Settings(BaseSettings):
     ADMIN_EMAIL: str = ""
     ADMIN_PASSWORD: str = ""
     ALLOW_REGISTRATION: bool = True
+    PUBLIC_PREVIEW_ONLY: bool = False  # pause new accounts and purchases; preserve existing accounts and grants
     # Open beta: every new account starts with this plan for this many days (0 = new accounts start on FREE). After that the account returns to
     # FREE unless an administrator activates a plan. The daily quotas of the plan and GLOBAL_DAILY_LLM_CALLS still apply.
     NEW_USER_TRIAL_PLAN: str = "PREMIUM"

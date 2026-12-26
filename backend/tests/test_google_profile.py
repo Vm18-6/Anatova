@@ -55,7 +55,7 @@ def sign_in(client, **kw):
 
 def test_public_config_exposes_only_the_public_client_id(client, monkeypatch):
     r = client.get("/api/auth/config")
-    assert r.status_code == 200 and r.json() == {"google_client_id": CLIENT_ID, "registration_enabled": True, "email_enabled": False, "email_verification_required": False, "support_email": "", "trial_days": 0, "captcha_site_key": "", "chat_enabled": False, "announcement": None}
+    assert r.status_code == 200 and r.json() == {"google_client_id": CLIENT_ID, "registration_enabled": True, "preview_only": False, "email_enabled": False, "email_verification_required": False, "support_email": "", "trial_days": 0, "captcha_site_key": "", "chat_enabled": False, "announcement": None}
     monkeypatch.setattr(settings, "GOOGLE_CLIENT_ID", "")
     assert client.get("/api/auth/config").json()["google_client_id"] == ""
     assert sign_in(client).status_code == 401  # not configured -> never accepts a token

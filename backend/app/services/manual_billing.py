@@ -46,6 +46,8 @@ def contact_options() -> dict:
 
 
 def config_for_user() -> dict:
+    if settings.PUBLIC_PREVIEW_ONLY:
+        return {"contacts": {}, "prices": {"PRO": None, "PREMIUM": None}, "preview_only": True}
     return {
         "contacts": contact_options(),
         "prices": {"PRO": settings.MANUAL_PRICE_PRO or None, "PREMIUM": settings.MANUAL_PRICE_PREMIUM or None},
@@ -78,6 +80,8 @@ def user_summary(req: ManualSubscriptionRequest) -> dict:
 
 
 def create_request(db: Session, user: User, *, plan: str, contact_channel: str, message: str) -> ManualSubscriptionRequest:
+    if settings.PUBLIC_PREVIEW_ONLY:
+        raise ManualBillingError("New subscriptions are paused during the public preview.", 403, "preview_only")
     if plan not in PAID_PLANS:
         raise ManualBillingError("Choose PRO or PREMIUM.", 422, "invalid_plan")
     if contact_channel not in CONTACT_CHANNELS:
