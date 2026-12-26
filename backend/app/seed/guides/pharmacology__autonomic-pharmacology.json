@@ -19,6 +19,12 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482124/",
    "region": "International",
    "version": "StatPearls, NCBI Bookshelf"
+  },
+  "op": {
+   "title": "Eddleston et al., Lancet 2008: management of acute organophosphorus pesticide poisoning",
+   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2807%2961202-1/fulltext",
+   "region": "International",
+   "version": "2008 review"
   }
  },
  "evidence": [
@@ -31,12 +37,28 @@
    "quote": "alpha-1, alpha-2, beta-1, beta-2, beta-3"
   },
   {
-   "source": "atr",
-   "quote": "Organophosphate or muscarinic poisoning: 2 to 3 mg every 20 to 30 minutes (may require doses up to 20 mg, titrate to effect for secretion control) - Bradycardia: 1 mg every 3 to 5 minutes (3 mg max)"
-  },
-  {
    "source": "ana",
    "quote": "0.3 to 0.5 mL of 1:1,000 concentration of epinephrine. Pediatric dosing is 0.01 mg/kg or 0.15 mg intramuscularly"
+  },
+  {
+   "source": "atr",
+   "quote": "Bradycardia: 1 mg every 3 to 5 minutes (3 mg max)"
+  },
+  {
+   "source": "op",
+   "quote": "Obtain intravenous access and give 1–3 mg of atropine as a bolus, depending on severity."
+  },
+  {
+   "source": "op",
+   "quote": "Continue to review every 5 min; give doubling doses of atropine if response is still absent."
+  },
+  {
+   "source": "op",
+   "quote": "with the aim of raising the pulse above 80 beats per minute and systolic blood pressure above 80 mm Hg"
+  },
+  {
+   "source": "op",
+   "quote": "start an infusion of atropine giving every hour about 10–20% of the total dose needed to stabilise the patient."
   }
  ],
  "en": {
@@ -64,7 +86,8 @@
   "treatment": [
    "Match receptor to need: adrenaline for anaphylaxis, noradrenaline for septic shock, atropine for symptomatic bradycardia.",
    "Avoid non-selective beta-blockers in asthma and antimuscarinics in angle-closure glaucoma or retention.",
-   "Atropine: symptomatic bradycardia 1 mg IV every 3–5 minutes (maximum 3 mg); organophosphate poisoning 2–3 mg every 20–30 minutes, titrated to secretions, sometimes up to 20 mg.",
+   "Atropine, symptomatic bradycardia in adults: 1 mg IV every 3–5 minutes (maximum 3 mg). This maximum does not apply to organophosphate poisoning.",
+   "Organophosphate poisoning: 1–3 mg IV, then double the dose every 5 minutes until the chest is clear, pulse is above 80 and systolic pressure above 80 mmHg. Large total doses may be needed. Then infuse about 10–20% of the stabilising total per hour, with toxicology support.",
    "Adrenaline for anaphylaxis, intramuscular: adults 0.3–0.5 mL of 1:1,000; children 0.01 mg/kg.",
    "Check the drug dose and allergies against the official label."
   ]
@@ -94,7 +117,8 @@
   "treatment": [
    "Подбирать рецептор под задачу: эпинефрин при анафилаксии, норэпинефрин при септическом шоке, атропин при брадикардии с симптомами.",
    "Избегать неселективных бета-блокаторов при астме и антимускариновых при закрытоугольной глаукоме и задержке мочи.",
-   "Атропин: симптомная брадикардия 1 мг в/в каждые 3–5 минут (максимум 3 мг); отравление ФОС 2–3 мг каждые 20–30 минут по секреции, иногда до 20 мг.",
+   "Атропин, симптомная брадикардия у взрослых: 1 мг в/в каждые 3–5 минут (максимум 3 мг). Этот максимум не относится к отравлению ФОС.",
+   "Отравление ФОС: 1–3 мг в/в, затем удваивать дозу каждые 5 минут, пока не очистятся лёгкие, пульс не станет выше 80, а систолическое давление выше 80 мм рт. ст. Суммарная доза может быть большой. Далее инфузия около 10–20% стабилизирующей суммарной дозы в час при поддержке токсиколога.",
    "Адреналин при анафилаксии в/м: взрослым 0,3–0,5 мл раствора 1 мг/мл; детям 0,01 мг/кг.",
    "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]

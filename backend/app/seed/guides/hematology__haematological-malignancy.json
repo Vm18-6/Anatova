@@ -13,6 +13,12 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK531459/",
    "region": "International",
    "version": "StatPearls, NCBI Bookshelf"
+  },
+  "bos": {
+   "title": "DailyMed: bosutinib tablets, US prescribing information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cb7a8d1d-07c0-462d-960f-214d44705e76",
+   "region": "United States",
+   "version": "DailyMed label"
   }
  },
  "evidence": [
@@ -27,6 +33,14 @@
   {
    "source": "cml",
    "quote": "Imatinib: 400 mg daily [13] [14] - Bosutinib: 500 mg daily [15] - Dasatinib: 100 mg daily [16] - Nilotinib: 300 mg twice a day"
+  },
+  {
+   "source": "bos",
+   "quote": "Adult patients with newly-diagnosed chronic phase Ph+ CML: 400 mg orally once daily with food."
+  },
+  {
+   "source": "bos",
+   "quote": "chronic, accelerated, or blast phase Ph+ CML with resistance or intolerance to prior therapy: 500 mg orally once daily with food."
   }
  ],
  "en": {
@@ -54,7 +68,7 @@
    "Urgent referral for blasts, unexplained cytopenias or persistent nodes.",
    "Treatment by subtype: chemotherapy, targeted drugs, immunotherapy, stem cell transplant.",
    "Support: transfusion, infection management, tumour lysis prevention.",
-   "Example of targeted therapy, chronic-phase CML: imatinib 400 mg daily; dasatinib 100 mg daily, bosutinib 500 mg daily or nilotinib 300 mg twice daily are alternatives.",
+   "Example of targeted therapy, newly diagnosed chronic-phase CML in adults: imatinib 400 mg daily; dasatinib 100 mg daily, bosutinib 400 mg daily or nilotinib 300 mg twice daily are alternatives. Bosutinib 500 mg daily is the US label dose after resistance or intolerance to earlier therapy.",
    "Check the drug dose and allergies against the official label."
   ]
  },
@@ -83,7 +97,7 @@
    "Срочное направление при бластах, необъяснимых цитопениях, стойком увеличении узлов.",
    "Лечение по подтипу: химиотерапия, таргетные и иммунные препараты, трансплантация стволовых клеток.",
    "Поддержка: трансфузии, инфекции, профилактика лизиса опухоли.",
-   "Пример таргетной терапии, хроническая фаза ХМЛ: иматиниб 400 мг в сутки; альтернативы — дазатиниб 100 мг, бозутиниб 500 мг в сутки или нилотиниб 300 мг дважды в день.",
+   "Пример таргетной терапии, впервые выявленный ХМЛ в хронической фазе у взрослых: иматиниб 400 мг в сутки; альтернативы — дазатиниб 100 мг, бозутиниб 400 мг в сутки или нилотиниб 300 мг дважды в день. Бозутиниб 500 мг в сутки указан в инструкции США при резистентности или непереносимости предшествующей терапии.",
    "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
