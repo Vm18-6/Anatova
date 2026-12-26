@@ -7,6 +7,12 @@
    "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B5%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-%D1%8D%D0%BF%D0%B8%D0%B7%D0%BE%D0%B4-%D1%80%D0%B5%D0%BA%D1%83%D1%80%D1%80%D0%B5%D0%BD%D1%82%D0%BD%D0%BE%D0%B5-%D0%B4%D0%B5%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5-%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D1%80-%D1%80%D1%84-2024/18164",
    "region": "Russia",
    "version": "КР РФ"
+  },
+  "bostwick": {
+   "title": "Bostwick JM, Pankratz VS. Affective disorders and suicide risk: a reexamination. Am J Psychiatry 2000;157:1925-1932 (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11097952/",
+   "region": "International",
+   "version": "2000"
   }
  },
  "evidence": [
@@ -19,8 +25,16 @@
    "quote": "доступ к средствам самоубийства"
   },
   {
-   "source": "suicide",
-   "quote": "до 15% депрессивных больных совершают суициды"
+   "source": "bostwick",
+   "quote": "The estimate of the lifetime prevalence of suicide in those ever hospitalized for suicidality was 8.6%."
+  },
+  {
+   "source": "bostwick",
+   "quote": "For affective disorder patients hospitalized without specification of suicidality, the lifetime risk of suicide was 4.0%."
+  },
+  {
+   "source": "bostwick",
+   "quote": "The lifetime suicide prevalence for mixed inpatient/outpatient populations was 2.2%"
   }
  ],
  "en": {
@@ -50,7 +64,7 @@
    "Asking does not increase risk.",
    "High acute risk: constant observation, urgent psychiatry, admission.",
    "Remove access to means, write a safety plan, involve family, arrange early follow-up.",
-   "Treat the underlying disorder; up to 15% of people with depression die by suicide in the cited guidance."
+   "Treat the underlying disorder. Lifetime suicide risk in affective disorders is about 2.2% in mixed inpatient and outpatient groups, 4.0% after hospital admission and 8.6% after admission for suicidality (Bostwick and Pankratz, 2000); an older figure of 15% overstates it."
   ]
  },
  "ru": {
@@ -80,7 +94,37 @@
    "Вопрос о суициде не повышает риск.",
    "Высокий острый риск: постоянное наблюдение, срочно психиатр, госпитализация.",
    "Убрать средства, составить план безопасности, привлечь семью, ранний повторный прием.",
-   "Лечить основное расстройство; по приведенным в рекомендациях данным до 15% больных депрессией совершают суицид."
+   "Лечить основное расстройство. Пожизненный риск суицида при аффективных расстройствах: около 2,2% в смешанных группах стационарных и амбулаторных пациентов, 4,0% после госпитализации и 8,6% после госпитализации по поводу суицидальности (Bostwick и Pankratz, 2000); прежняя цифра 15% его завышает."
+  ]
+ },
+ "ar": {
+  "title": "تقييم خطر الانتحار",
+  "definition": [
+   "حكم منظم على الخطر الحالي لإيذاء النفس وعلى ما يمكن أن يخفضه."
+  ],
+  "classification": [
+   "تمني الموت السلبي، الأفكار الفعالة، النية، الخطة، التحضير، المحاولة.",
+   "الخطر الحاد مقابل المزمن."
+  ],
+  "causes": [
+   "الاكتئاب وأمراض نفسية أخرى، محاولات سابقة، تعاطي المواد، الفقد، الألم، العزلة، توفر الوسائل."
+  ],
+  "mechanism": [
+   "قابلية طويلة الأمد مع ضغوط حادة ويأس وتوفر الوسائل."
+  ],
+  "diagnosis": [
+   "اسأل مباشرة عن الأفكار والنية والخطة والمحاولات السابقة.",
+   "تحقق من توفر الوسائل والتسمم والذهان والدعم والعوامل الواقية. المقاييس لا تغني عن المقابلة."
+  ],
+  "writing": [
+   "اذكر: الأفكار، النية، الخطة، السوابق، عوامل الخطر والوقاية، خطة الرعاية.",
+   "مثال: أفكار فعالة مع خطة ومحاولة سابقة؛ خطر حاد مرتفع."
+  ],
+  "treatment": [
+   "السؤال لا يزيد الخطر.",
+   "الخطر الحاد المرتفع: مراقبة مستمرة، طب نفسي عاجل، دخول المستشفى.",
+   "أزل الوصول إلى الوسائل، اكتب خطة سلامة، أشرك الأسرة، رتب متابعة مبكرة.",
+   "عالج الاضطراب الأساسي. خطر الانتحار مدى الحياة في الاضطرابات العاطفية نحو 2.2% في المجموعات المختلطة من مرضى الداخل والخارج، و4.0% بعد دخول المستشفى، و8.6% بعد الدخول بسبب الانتحارية (Bostwick وPankratz، 2000)؛ أما الرقم الأقدم 15% فيبالغ فيه."
   ]
  }
 }
