@@ -13,6 +13,12 @@
    "url": "https://diseases.medelement.com/disease/%D1%86%D0%B8%D1%81%D1%82%D0%B8%D1%82-%D1%83-%D0%B6%D0%B5%D0%BD%D1%89%D0%B8%D0%BD-%D0%BA%D1%80-%D1%80%D1%84-2024/18287",
    "region": "Russia",
    "version": "КР РФ 2024"
+  },
+  "ema": {
+   "title": "EMA: Rocephin (ceftriaxone) summary of product characteristics",
+   "url": "https://www.ema.europa.eu/en/documents/referral/rocephin-article-30-referral-annex-iii_en.pdf",
+   "region": "European Union",
+   "version": "Article 30 referral annex III"
   }
  },
  "evidence": [
@@ -59,6 +65,14 @@
   {
    "source": "p",
    "quote": "Цефтриаксон** В/в, в/м 1–2 г 2 р/сут"
+  },
+  {
+   "source": "ema",
+   "quote": "| 1-2 g | Once daily | Community acquired pneumonia |"
+  },
+  {
+   "source": "ema",
+   "quote": "Complicated urinary tract infections (including pyelonephritis)"
   }
  ],
  "en": {
@@ -90,7 +104,7 @@
    "Acute uncomplicated cystitis in women: fosfomycin 3 g as a single dose. Alternatives: furazidin or nitrofurantoin at label doses.",
    "Cefixime 400 mg a day for 5 days when first-line drugs cannot be used.",
    "Non-severe uncomplicated pyelonephritis: ciprofloxacin 500 mg 2 times a day for 7-10 days, after checking local resistance and fluoroquinolone safety.",
-   "Severe or complicated: intravenous therapy, for example ceftriaxone 1-2 g 2 times a day, length and drug adjusted to culture.",
+   "Severe or complicated: intravenous therapy, for example ceftriaxone 1-2 g once daily (EU product information; the cited Russian guideline allows 1-2 g 2 times a day), length and drug adjusted to culture.",
    "Relieve obstruction urgently. Do not treat asymptomatic bacteriuria in most non-pregnant adults."
   ]
  },
@@ -123,7 +137,7 @@
    "Острый неосложненный цистит у женщин: фосфомицин 3 г однократно. Альтернатива: фуразидин или нитрофурантоин по инструкции.",
    "Цефиксим 400 мг в сутки 5 дней, если препараты первой линии невозможны.",
    "Нетяжелый неосложненный пиелонефрит: ципрофлоксацин 500 мг 2 раза в сутки 7-10 дней с учетом местной резистентности и безопасности фторхинолонов.",
-   "Тяжелый или осложненный: внутривенно, например цефтриаксон 1-2 г 2 раза в сутки, с коррекцией препарата и сроков по посеву.",
+   "Тяжёлое или осложнённое течение: внутривенная терапия, например цефтриаксон 1-2 г 1 раз в сутки (инструкция ЕС; цитируемая российская рекомендация допускает 1-2 г 2 раза в сутки), срок и препарат по посеву.",
    "Обструкцию устранить срочно. Бессимптомную бактериурию у большинства небеременных взрослых не лечат."
   ]
  }
