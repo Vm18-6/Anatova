@@ -7,6 +7,12 @@
    "url": "https://diseases.medelement.com/material/%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B5-%D0%B8-%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8E-%D0%BF%D0%B0%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D1%81-%D1%81%D0%B8%D0%BD%D0%BA%D0%BE%D0%BF%D0%B5-2018/967362481522186162",
    "region": "Europe",
    "version": "guideline"
+  },
+  "oh": {
+   "title": "StatPearls: Orthostatic Hypotension",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK448192/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -29,6 +35,10 @@
   {
    "source": "s",
    "quote": "мидодрин или флудрокортизон у молодых пациентов с фенотипом низкого АД"
+  },
+  {
+   "source": "oh",
+   "quote": "doses should not exceed 0.2 mg/d"
   }
  ],
  "en": {
@@ -59,7 +69,9 @@
    "Reflex: explain, avoid triggers, fluids, counter-pressure manoeuvres.",
    "Orthostatic: review drugs, fluids and salt, compression; midodrine or fludrocortisone if needed.",
    "Cardiac: treat the arrhythmia or lesion, pacing or defibrillator.",
-   "High risk: admit for monitoring."
+   "High risk: admit for monitoring.",
+   "If fludrocortisone is used for orthostatic hypotension, do not exceed 0.2 mg a day (heart failure and kidney harm).",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -90,7 +102,9 @@
    "Рефлекторное: объяснить, избегать триггеров, жидкость, изометрические приемы.",
    "Ортостатическое: пересмотр лекарств, жидкость и соль, компрессия; при необходимости мидодрин или флудрокортизон.",
    "Кардиогенное: лечить аритмию или порок, стимулятор или дефибриллятор.",
-   "Высокий риск: госпитализация и мониторинг."
+   "Высокий риск: госпитализация и мониторинг.",
+   "Если при ортостатической гипотензии применяют флудрокортизон, не более 0,2 мг в сутки (риск сердечной недостаточности и поражения почек).",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

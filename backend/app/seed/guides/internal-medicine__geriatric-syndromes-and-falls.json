@@ -7,6 +7,12 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK560761/",
    "region": "International",
    "version": "Reference review"
+  },
+  "vitd": {
+   "title": "StatPearls: Vitamin D Deficiency",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532266/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -17,6 +23,10 @@
   {
    "source": "falls",
    "quote": "Falls account for one of the most common and serious issues contributing to a disability"
+  },
+  {
+   "source": "vitd",
+   "quote": "For adults aged 65 and older, a daily intake of 800 to 1,000 IU of vitami"
   }
  ],
  "en": {
@@ -43,7 +53,9 @@
    "Example: Recurrent falls from postural hypotension and a hypnotic."
   ],
   "treatment": [
-   "Strength and balance training, review and withdraw risky medicines, correct vision, treat postural hypotension, home hazard changes, bone protection."
+   "Strength and balance training, review and withdraw risky medicines, correct vision, treat postural hypotension, home hazard changes, bone protection.",
+   "Vitamin D for adults aged 65 and older: 800–1,000 IU a day to prevent deficiency.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -70,7 +82,9 @@
    "Пример: Повторные падения из-за ортостатической гипотензии и снотворного."
   ],
   "treatment": [
-   "Тренировка силы и равновесия, пересмотр опасных лекарств, коррекция зрения, лечение ортостатической гипотензии, изменения дома, защита костей."
+   "Тренировка силы и равновесия, пересмотр опасных лекарств, коррекция зрения, лечение ортостатической гипотензии, изменения дома, защита костей.",
+   "Витамин D людям от 65 лет: 800–1,000 МЕ в сутки для профилактики дефицита.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

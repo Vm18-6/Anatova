@@ -7,6 +7,12 @@
    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513253/",
    "region": "International",
    "version": "Reference review"
+  },
+  "met": {
+   "title": "StatPearls: Metformin",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK518983/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -17,6 +23,14 @@
   {
    "source": "dmlong",
    "quote": "Insulin resistance is a key feature of type 2 diabetes"
+  },
+  {
+   "source": "met",
+   "quote": "typically prescribed at daily doses ranging from 500 to 2550 mg"
+  },
+  {
+   "source": "met",
+   "quote": "begin with an initial dosage of either 500 mg, once or twice daily, or 850 mg, once daily"
   }
  ],
  "en": {
@@ -45,7 +59,9 @@
    "Lifestyle and education, individual glycated haemoglobin target.",
    "Metformin when appropriate; add an SGLT2 inhibitor or incretin-based agonist for heart or kidney disease.",
    "Statin, blood pressure control, ACE inhibitor or ARB for albuminuria.",
-   "Vaccinations, foot care, review hypoglycaemia and wellbeing."
+   "Vaccinations, foot care, review hypoglycaemia and wellbeing.",
+   "Metformin immediate release: start 500 mg once or twice daily or 850 mg once daily, with food; usual total 500–2550 mg a day, titrated weekly, checked against kidney function.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -74,7 +90,9 @@
    "Образ жизни и обучение, индивидуальная цель гликированного гемоглобина.",
    "Метформин при отсутствии противопоказаний; при болезни сердца или почек добавить ингибитор SGLT2 или агонист рецепторов инкретинов.",
    "Статин, контроль АД, иАПФ или БРА при альбуминурии.",
-   "Вакцинация, уход за стопами, обсуждение гипогликемий и самочувствия."
+   "Вакцинация, уход за стопами, обсуждение гипогликемий и самочувствия.",
+   "Метформин обычного высвобождения: старт 500 мг один-два раза в день или 850 мг ежедневно, с едой; обычная суточная доза 500–2550 мг, титрация еженедельно с учётом функции почек.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

@@ -7,6 +7,12 @@
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13365620/",
    "region": "International",
    "version": "Reference review"
+  },
+  "ne": {
+   "title": "StatPearls: Norepinephrine",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537259/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -17,6 +23,10 @@
   {
    "source": "organ",
    "quote": "postcardiac arrest syndrome (PCAS) is the most typical manifestation of systemic IRI"
+  },
+  {
+   "source": "ne",
+   "quote": "starting at an initial dose of 0.05 to 0.1 μg/kg/min. The dosage can be titrated to achieve the desired effect up to a maximum dose of 2 μg/kg/min"
   }
  ],
  "en": {
@@ -44,7 +54,9 @@
    "Treat the cause early; give each support for a clear target.",
    "Lung-protective ventilation, restore perfusion, renal replacement for refractory acidosis, potassium or overload.",
    "Prevent thrombosis, stress ulcer, pressure injury and infection.",
-   "Review goals daily with the family."
+   "Review goals daily with the family.",
+   "Septic shock not responding to fluids: noradrenaline infusion starting 0.05–0.1 micrograms/kg per minute, titrated up to 2.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -72,7 +84,9 @@
    "Рано лечить причину; каждая поддержка с ясной целью.",
    "Протективная ИВЛ, восстановление перфузии, заместительная терапия почек при рефрактерном ацидозе, гиперкалиемии или перегрузке.",
    "Профилактика тромбозов, стресс-язв, пролежней и инфекций.",
-   "Ежедневно пересматривать цели с семьей."
+   "Ежедневно пересматривать цели с семьей.",
+   "Септический шок, не отвечающий на инфузию: норадреналин с 0,05–0,1 мкг/кг в минуту с титрованием до 2.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

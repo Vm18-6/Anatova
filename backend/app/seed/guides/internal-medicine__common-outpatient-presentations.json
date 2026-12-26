@@ -7,6 +7,12 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538173/",
    "region": "International",
    "version": "Reference review"
+  },
+  "ibu": {
+   "title": "StatPearls: Ibuprofen",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542299/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -17,6 +23,10 @@
   {
    "source": "outpt",
    "quote": "Cauda equina syndrome is the most critical indication and constitutes a surgical emergency"
+  },
+  {
+   "source": "ibu",
+   "quote": "Pain relief: 200 to 400 mg orally every 4 to 6 hours, with a maximum daily limit of 1200 mg unless otherwise instructed by a physician. Physicians may prescribe higher doses of 400 to 800 mg orally every 6 hours, not to exceed 3200 mg daily"
   }
  ],
  "en": {
@@ -44,7 +54,9 @@
   "treatment": [
    "Reassure, keep active, short course of an anti-inflammatory if safe, physiotherapy.",
    "New urinary retention, saddle anaesthesia or bilateral leg weakness: emergency surgical referral.",
-   "Safety-net and review."
+   "Safety-net and review.",
+   "Ibuprofen as the example NSAID, adults: 200–400 mg every 4–6 hours, up to 1200 mg a day without medical direction; prescribed 400–800 mg every 6 hours, never above 3200 mg a day.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -72,7 +84,9 @@
   "treatment": [
    "Успокоить, сохранять активность, короткий курс противовоспалительного при безопасности, физиотерапия.",
    "Задержка мочи, седловидная анестезия или слабость обеих ног: экстренно к хирургу.",
-   "Инструкции тревоги и повторный осмотр."
+   "Инструкции тревоги и повторный осмотр.",
+   "Ибупрофен как пример НПВП, взрослые: 200–400 мг каждые 4–6 часов, без назначения врача до 1200 мг в сутки; по назначению 400–800 мг каждые 6 часов, не более 3200 мг в сутки.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

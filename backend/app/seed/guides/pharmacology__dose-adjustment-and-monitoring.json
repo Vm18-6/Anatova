@@ -7,6 +7,12 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK560512/",
    "region": "International",
    "version": "Reference review"
+  },
+  "dig": {
+   "title": "StatPearls: Digoxin",
+   "url": "https://ncbi.nlm.nih.gov/books/NBK556025/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -17,6 +23,14 @@
   {
    "source": "tdm",
    "quote": "Accurate estimation of renal function is crucial for determining appropriate doses"
+  },
+  {
+   "source": "dig",
+   "quote": "The recommended serum levels stand between 0.8 to 2 ng/mL"
+  },
+  {
+   "source": "dig",
+   "quote": "drawing blood at least 6 to 8 hours after the last dose"
   }
  ],
  "en": {
@@ -43,7 +57,9 @@
   ],
   "treatment": [
    "Keep the loading dose when a rapid effect is needed; reduce the maintenance dose or lengthen the interval.",
-   "Recheck as kidney function changes; stop nephrotoxic drugs where possible."
+   "Recheck as kidney function changes; stop nephrotoxic drugs where possible.",
+   "Level-guided example, digoxin: serum 0.8–2 ng/mL, sampled at least 6–8 hours after the last dose.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -70,7 +86,9 @@
   ],
   "treatment": [
    "Нагрузочную дозу сохраняют, когда нужен быстрый эффект; уменьшают поддерживающую или удлиняют интервал.",
-   "Повторно оценивать функцию почек; по возможности отменить нефротоксичные средства."
+   "Повторно оценивать функцию почек; по возможности отменить нефротоксичные средства.",
+   "Пример мониторинга: дигоксин, концентрация 0,8–2 нг/мл, кровь не раньше чем через 6–8 часов после дозы.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

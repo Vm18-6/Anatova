@@ -7,6 +7,12 @@
    "url": "https://diseases.medelement.com/disease/%D1%81%D0%BA%D0%B5%D0%BB%D0%B5%D1%82%D0%BD%D0%BE-%D0%BC%D1%8B%D1%88%D0%B5%D1%87%D0%BD%D1%8B%D0%B5-%D0%BD%D0%B5%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%B1%D0%BE%D0%BB%D0%B8-%D0%B2-%D0%BD%D0%B8%D0%B6%D0%BD%D0%B5%D0%B9-%D1%87%D0%B0%D1%81%D1%82%D0%B8-%D1%81%D0%BF%D0%B8%D0%BD%D1%8B-%D0%BA%D1%80-%D1%80%D1%84-2023/17785",
    "region": "Russia",
    "version": "КР РФ"
+  },
+  "ibu": {
+   "title": "StatPearls: Ibuprofen",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542299/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -33,6 +39,10 @@
   {
    "source": "b",
    "quote": "Нестероидные противовоспалительные и противоревматические препараты (НПВП)"
+  },
+  {
+   "source": "ibu",
+   "quote": "Pain relief: 200 to 400 mg orally every 4 to 6 hours, with a maximum daily limit of 1200 mg unless otherwise instructed by a physician. Physicians may prescribe higher doses of 400 to 800 mg orally every 6 hours, not to exceed 3200 mg daily"
   }
  ],
  "en": {
@@ -62,7 +72,9 @@
    "Explain the good outlook and keep active; bed rest only for severe pain and not more than 1-2 days.",
    "An NSAID in the lowest effective dose for the shortest time, after checking stomach, kidney and heart risk.",
    "Chronic pain: exercise therapy and psychological approaches.",
-   "Red flags: urgent imaging and referral; cauda equina is an emergency."
+   "Red flags: urgent imaging and referral; cauda equina is an emergency.",
+   "Ibuprofen as the example NSAID, adults: 200–400 mg every 4–6 hours, up to 1200 mg a day without medical direction; prescribed 400–800 mg every 6 hours, never above 3200 mg a day.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -92,7 +104,9 @@
    "Объяснить благоприятный прогноз и сохранять активность; постельный режим только при сильной боли и не более 1-2 дней.",
    "НПВП в минимальной эффективной дозе коротким курсом с учетом риска для желудка, почек и сердца.",
    "Хроническая боль: лечебная физкультура и психологические методы.",
-   "«Красные флаги»: срочная визуализация и направление; конский хвост — неотложное состояние."
+   "«Красные флаги»: срочная визуализация и направление; конский хвост — неотложное состояние.",
+   "Ибупрофен как пример НПВП, взрослые: 200–400 мг каждые 4–6 часов, без назначения врача до 1200 мг в сутки; по назначению 400–800 мг каждые 6 часов, не более 3200 мг в сутки.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

@@ -7,12 +7,22 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK459212/",
    "region": "International",
    "version": "Reference review"
+  },
+  "ibu": {
+   "title": "StatPearls: Ibuprofen",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542299/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
   {
    "source": "sports",
    "quote": "Lateral ankle ligament injuries, particularly involving the ATFL, CFL, and PTFL, are the most common and typically result from inversion injuries"
+  },
+  {
+   "source": "ibu",
+   "quote": "Pain relief: 200 to 400 mg orally every 4 to 6 hours, with a maximum daily limit of 1200 mg unless otherwise instructed by a physician. Physicians may prescribe higher doses of 400 to 800 mg orally every 6 hours, not to exceed 3200 mg daily"
   }
  ],
  "en": {
@@ -39,7 +49,9 @@
   "treatment": [
    "Protect, rest briefly, ice, compression, elevation; early movement and weight bearing as tolerated.",
    "Balance and strength rehabilitation to prevent recurrence.",
-   "Refer for fracture, complete tear with instability or failure to improve."
+   "Refer for fracture, complete tear with instability or failure to improve.",
+   "Ibuprofen as the example NSAID, adults: 200–400 mg every 4–6 hours, up to 1200 mg a day without medical direction; prescribed 400–800 mg every 6 hours, never above 3200 mg a day.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -66,7 +78,9 @@
   "treatment": [
    "Защита, краткий покой, холод, компрессия, возвышение; раннее движение и нагрузка по переносимости.",
    "Реабилитация равновесия и силы против рецидива.",
-   "Направление при переломе, полном разрыве с нестабильностью, отсутствии улучшения."
+   "Направление при переломе, полном разрыве с нестабильностью, отсутствии улучшения.",
+   "Ибупрофен как пример НПВП, взрослые: 200–400 мг каждые 4–6 часов, без назначения врача до 1200 мг в сутки; по назначению 400–800 мг каждые 6 часов, не более 3200 мг в сутки.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

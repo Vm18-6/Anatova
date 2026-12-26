@@ -7,6 +7,12 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK436002/",
    "region": "International",
    "version": "Reference review"
+  },
+  "spo2": {
+   "title": "StatPearls: Oxygen Saturation",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK525974/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -17,6 +23,10 @@
   {
    "source": "rf",
    "quote": "ARDS is defined by acute onset, bilateral lung infiltrates"
+  },
+  {
+   "source": "spo2",
+   "quote": "a target oxygen saturation of 88% to 92% is generally recommended"
   }
  ],
  "en": {
@@ -45,7 +55,9 @@
    "Titrate oxygen to a target; lower targets in carbon dioxide retainers.",
    "Non-invasive ventilation for acidotic hypercapnia and cardiogenic oedema.",
    "ARDS: low tidal volume ventilation, plateau pressure limit, PEEP, prone position.",
-   "Treat the cause."
+   "Treat the cause.",
+   "Risk of carbon dioxide retention (for example COPD): target oxygen saturation 88–92%.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -74,7 +86,9 @@
    "Титровать кислород до цели; при задержке углекислоты цель ниже.",
    "Неинвазивная вентиляция при гиперкапнии с ацидозом и кардиогенном отеке.",
    "ОРДС: малые объемы, ограничение давления плато, PEEP, положение на животе.",
-   "Лечить причину."
+   "Лечить причину.",
+   "Риск задержки CO₂ (например, ХОБЛ): целевая сатурация 88–92%.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

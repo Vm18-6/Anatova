@@ -7,6 +7,12 @@
    "url": "https://diseases.medelement.com/disease/%D1%8D%D0%BD%D0%B4%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BE%D0%B7-%D0%BA%D0%BF-%D1%80%D1%84-2024/18199",
    "region": "Russia",
    "version": "КР РФ"
+  },
+  "vv": {
+   "title": "VVOG clinical guidance: pharmacological treatment of endometriosis-related pain",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12309268/",
+   "region": "Europe",
+   "version": "PMC open access"
   }
  },
  "evidence": [
@@ -29,6 +35,10 @@
   {
    "source": "e",
    "quote": "доказательства положительного эффекта гормональной терапии на фертильность отсутствуют"
+  },
+  {
+   "source": "vv",
+   "quote": "Long-term use of dienogest 2 mg/day significantly reduces endometriosis-related pain"
   }
  ],
  "en": {
@@ -59,7 +69,9 @@
    "Pain: anti-inflammatory drugs and hormonal suppression (combined pill or a progestogen) when pregnancy is not wanted now.",
    "Surgery for endometriomas, deep disease or failed medical therapy.",
    "Do not give hormones before surgery to improve results, and hormonal therapy does not improve fertility.",
-   "Refer for assisted reproduction when indicated."
+   "Refer for assisted reproduction when indicated.",
+   "Progestogen example: dienogest 2 mg daily, shown to reduce endometriosis pain with long-term use.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -90,7 +102,9 @@
    "Боль: НПВС и гормональная супрессия (КОК или гестаген), если беременность сейчас не планируется.",
    "Операция при эндометриомах, глубоком процессе, неэффективности лекарств.",
    "Гормоны перед операцией не назначают; на фертильность гормональная терапия не влияет положительно.",
-   "Направить на ВРТ по показаниям."
+   "Направить на ВРТ по показаниям.",
+   "Пример гестагена: диеногест 2 мг в сутки, при длительном приёме уменьшает боль при эндометриозе.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

@@ -7,6 +7,18 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK459328/",
    "region": "International",
    "version": "Reference review"
+  },
+  "mor": {
+   "title": "StatPearls: Morphine",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK526115/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
+  },
+  "who": {
+   "title": "WHO: The AWaRe (Access, Watch, Reserve) antibiotic book, 2022",
+   "url": "https://iris.who.int/server/api/core/bitstreams/61517f8b-3a34-413c-ae36-67a059ebe485/content",
+   "region": "International",
+   "version": "World Health Organization (2022)"
   }
  },
  "evidence": [
@@ -17,6 +29,18 @@
   {
    "source": "abdomen",
    "quote": "Stretch is the primary stimulus involved in visceral pain perception"
+  },
+  {
+   "source": "mor",
+   "quote": "the initial oral morphine dose is 15 mg to 30 mg every 4 hours as needed"
+  },
+  {
+   "source": "who",
+   "quote": "Ceftriaxone 2 g q24h IV"
+  },
+  {
+   "source": "who",
+   "quote": "Metronidazole 500 mg q8h IV/ORA"
   }
  ],
  "en": {
@@ -45,7 +69,9 @@
    "Resuscitate, give analgesia early, keep nil by mouth.",
    "Antibiotics for suspected perforation or sepsis.",
    "Urgent surgical review for peritonitis, ischaemia or shock.",
-   "Reassess often if the diagnosis is unclear."
+   "Reassess often if the diagnosis is unclear.",
+   "Suspected intra-abdominal sepsis, one WHO AWaRe option for severe disease: ceftriaxone 2 g IV every 24 hours plus metronidazole 500 mg every 8 hours.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -74,7 +100,9 @@
    "Стабилизация, раннее обезболивание, не кормить и не поить.",
    "Антибиотики при перфорации или сепсисе.",
    "Срочный хирург при перитоните, ишемии или шоке.",
-   "Повторные осмотры при неясном диагнозе."
+   "Повторные осмотры при неясном диагнозе.",
+   "Подозрение на внутрибрюшной сепсис, один из вариантов ВОЗ AWaRe при тяжёлом течении: цефтриаксон 2 г в/в каждые 24 часа плюс метронидазол 500 мг каждые 8 часов.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }
