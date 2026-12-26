@@ -7,6 +7,12 @@
    "url": "https://diseases.medelement.com/disease/%D0%BF%D1%81%D0%BE%D1%80%D0%B8%D0%B0%D0%B7-%D0%BA%D1%80-%D1%80%D1%84-2023/17540",
    "region": "Russia",
    "version": "КР РФ"
+  },
+  "mtxp": {
+   "title": "DailyMed: methotrexate tablets, US prescribing information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4741a44f-0d0b-4380-84f6-231a8d1560fb",
+   "region": "United States",
+   "version": "DailyMed label"
   }
  },
  "evidence": [
@@ -45,6 +51,10 @@
   {
    "source": "p",
    "quote": "апремиласт** взрослым пациентам по 30 мг 2 раза в день"
+  },
+  {
+   "source": "mtxp",
+   "quote": "For non-neoplastic diseases, Methotrexate Tablets is contraindicated in pregnancy."
   }
  ],
  "en": {
@@ -76,7 +86,8 @@
    "Calcipotriol 0.005% ointment 2 times a day for 6-8 weeks, or betamethasone with calcipotriol 1 time a day for up to 4 weeks.",
    "Moderate to severe: phototherapy (narrow-band UVB or PUVA) or systemic therapy.",
    "Methotrexate 10-20 mg, up to 25-30 mg, 1 time a week, with folic acid 5 mg 1 time a week 24 hours after the dose.",
-   "Alternatives: ciclosporin, apremilast 30 mg 2 times a day after titration, biological agents."
+   "Alternatives: ciclosporin, apremilast 30 mg 2 times a day after titration, biological agents.",
+   "Methotrexate is contraindicated in pregnancy for these diseases (embryo-fetal toxicity): exclude pregnancy and use effective contraception."
   ]
  },
  "ru": {
@@ -108,7 +119,8 @@
    "Кальципотриол 0,005% мазь 2 раза в сутки 6-8 недель или бетаметазон с кальципотриолом 1 раз в сутки до 4 недель.",
    "Средняя и тяжелая степень: фототерапия (узкополосная UVB или ПУВА) или системная терапия.",
    "Метотрексат 10-20 мг, до 25-30 мг, 1 раз в неделю, с фолиевой кислотой 5 мг 1 раз в неделю через 24 часа.",
-   "Альтернативы: циклоспорин, апремиласт 30 мг 2 раза в день после титрования, генно-инженерные препараты."
+   "Альтернативы: циклоспорин, апремиласт 30 мг 2 раза в день после титрования, генно-инженерные препараты.",
+   "Метотрексат при этих заболеваниях противопоказан при беременности (токсичен для эмбриона и плода): исключить беременность и использовать надёжную контрацепцию."
   ]
  }
 }

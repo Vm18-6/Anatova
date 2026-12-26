@@ -13,6 +13,12 @@
    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr382_2_fp2025.pdf",
    "region": "RU",
    "version": "Минздрав России (2025)"
+  },
+  "xar": {
+   "title": "UK SmPC: Xarelto (rivaroxaban)",
+   "url": "https://www.medicines.org.uk/emc/product/2793/smpc",
+   "region": "United Kingdom",
+   "version": "emc product information"
   }
  },
  "evidence": [
@@ -71,6 +77,14 @@
   {
    "source": "a",
    "quote": "Шкала CHA2DS2-VASc представлена в таблице П3"
+  },
+  {
+   "source": "xar",
+   "quote": "Xarelto is contraindicated during pregnancy"
+  },
+  {
+   "source": "xar",
+   "quote": "Pregnancy and breast-feeding (see section 4.6)."
   }
  ],
  "en": {
@@ -103,7 +117,8 @@
    "Unfractionated heparin: 80 units/kg (not above 5000 units), then 18 units/kg/h adjusted by APTT.",
    "Warfarin: start 5 mg 1 time a day with heparin for at least 5 days; target INR 2.0-3.0.",
    "Atrial fibrillation: apixaban 2.5 mg 2 times a day with creatinine clearance 15-29 mL/min, or two of age 80 or over, weight 60 kg or less, creatinine 133 micromol/L or more.",
-   "Reversal: idarucizumab for dabigatran; prothrombin complex concentrate when no specific antidote is available."
+   "Reversal: idarucizumab for dabigatran; prothrombin complex concentrate when no specific antidote is available.",
+   "Pregnancy and breast-feeding: rivaroxaban is contraindicated (UK product information). Choose another anticoagulant with specialist advice."
   ]
  },
  "ru": {
@@ -136,7 +151,8 @@
    "Нефракционированный гепарин: 80 ЕД/кг (не более 5000 ЕД), затем 18 ЕД/кг/ч под контролем АЧТВ.",
    "Варфарин: начать с 5 мг 1 раз в день на фоне гепарина не менее 5 дней; целевое МНО 2,0-3,0.",
    "Фибрилляция предсердий: апиксабан 2,5 мг 2 раза в день при клиренсе креатинина 15-29 мл/мин или двух из признаков: возраст 80 лет и старше, масса 60 кг и меньше, креатинин 133 мкмоль/л и выше.",
-   "Нейтрализация: идаруцизумаб для дабигатрана; концентрат протромбинового комплекса при отсутствии специфического антагониста."
+   "Нейтрализация: идаруцизумаб для дабигатрана; концентрат протромбинового комплекса при отсутствии специфического антагониста.",
+   "Беременность и кормление грудью: ривароксабан противопоказан (инструкция в Великобритании). Выбрать другой антикоагулянт по совету специалиста."
   ]
  }
 }

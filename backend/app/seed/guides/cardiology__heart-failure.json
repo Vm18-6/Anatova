@@ -13,6 +13,12 @@
    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f",
    "region": "United States",
    "version": "DailyMed label"
+  },
+  "entp": {
+   "title": "DailyMed: Entresto, fetal toxicity",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f",
+   "region": "United States",
+   "version": "DailyMed label"
   }
  },
  "evidence": [
@@ -107,6 +113,10 @@
   {
    "source": "ent",
    "quote": "patients with moderate hepatic impairment"
+  },
+  {
+   "source": "entp",
+   "quote": "ENTRESTO can cause fetal harm when administered to a pregnant woman."
   }
  ],
  "en": {
@@ -150,7 +160,8 @@
    "Dapagliflozin or empagliflozin: 10 mg once daily, with or without diabetes.",
    "If ARB is needed: candesartan 4 mg once daily, target 32 mg; valsartan 40 mg twice daily, target 160 mg twice daily.",
    "Ivabradine (sinus rhythm, heart rate 70 or more despite beta-blocker, or beta-blocker not tolerated): 5 mg twice daily, after 2 weeks up to 7.5 mg twice daily.",
-   "Devices and procedures when indicated: cardiac resynchronisation, implantable defibrillator, revascularisation, valve intervention."
+   "Devices and procedures when indicated: cardiac resynchronisation, implantable defibrillator, revascularisation, valve intervention.",
+   "Pregnancy: sacubitril/valsartan, ACE inhibitors and ARBs harm the fetus. Do not use them; plan pregnancy with a specialist."
   ]
  },
  "ru": {
@@ -194,7 +205,8 @@
    "Дапаглифлозин или эмпаглифлозин: 10 мг 1 раз в день, при диабете и без него.",
    "Если нужен БРА: кандесартан 4 мг 1 раз в день, цель 32 мг; валсартан 40 мг 2 раза, цель 160 мг 2 раза в день.",
    "Ивабрадин (синусовый ритм, ЧСС 70 и более на фоне бета-блокатора или при его непереносимости): 5 мг 2 раза в день, через 2 недели до 7,5 мг 2 раза.",
-   "По показаниям: ресинхронизирующая терапия, кардиовертер-дефибриллятор, реваскуляризация, вмешательство на клапанах."
+   "По показаниям: ресинхронизирующая терапия, кардиовертер-дефибриллятор, реваскуляризация, вмешательство на клапанах.",
+   "Беременность: сакубитрил/валсартан, ИАПФ и БРА вредят плоду. Не применять; беременность планировать со специалистом."
   ]
  }
 }
