@@ -1,3 +1,4 @@
+import { studyLanguage } from '../i18n/active'
 import { useState } from 'react'
 import type { Key } from '../i18n/dictionary'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
@@ -36,7 +37,7 @@ export default function Mcq() {
   const start = async () => {
     setBusy(true); setErr('')
     try {
-      const s = await api.post<{ id: string }>('/practice/sessions', { mode, subject_id: subject || undefined, topic_id: topic || undefined, count, preferred_language: lang, difficulty: difficulty ? Number(difficulty) : undefined })
+      const s = await api.post<{ id: string }>('/practice/sessions', { mode, subject_id: subject || undefined, topic_id: topic || undefined, count, preferred_language: studyLanguage(lang), difficulty: difficulty ? Number(difficulty) : undefined })
       nav(`/mcq/session/${s.id}`)
     } catch (e) { setErr(errorMessage(e)) } finally { setBusy(false) }
   }
@@ -53,7 +54,7 @@ export default function Mcq() {
   const generate = async () => {
     setBusy(true); setErr(''); setGen(null)
     try {
-      const r = await api.post<Generated>('/mcq/generate', { topic: gTopic, subject_id: subject || undefined, topic_id: topic || undefined, count: gCount, difficulty: gDiff, language: lang })
+      const r = await api.post<Generated>('/mcq/generate', { topic: gTopic, subject_id: subject || undefined, topic_id: topic || undefined, count: gCount, difficulty: gDiff, language: studyLanguage(lang) })
       setGen(r)
       if (r.error) toast(r.error)
     } catch (e) { setErr(errorMessage(e)) } finally { setBusy(false) }

@@ -1,3 +1,4 @@
+import { studyLanguage } from '../i18n/active'
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { api, errorMessage } from '../api/client'
@@ -16,7 +17,7 @@ export default function Exams() {
   const tr = useTr()
   const { lang } = useUi()
   const nav = useNavigate()
-  const { data, loading, error } = useAsync(() => api.get<{ items: Exam[] }>('/exams', { lang }), [lang])
+  const { data, loading, error } = useAsync(() => api.get<{ items: Exam[] }>('/exams', { lang: studyLanguage(lang) }), [lang])
   const [sel, setSel] = useState<Exam | null>(null)
   const [count, setCount] = useState(20)
   const [mode, setMode] = useState<'exam' | 'practice'>('exam')
@@ -31,7 +32,7 @@ export default function Exams() {
     if (!sel) return
     setBusy(true); setErr('')
     try {
-      const s = await api.post<{ id: string }>('/practice/sessions', { mode: limited(sel) ? 'practice' : mode, exam_code: sel.code, count, ...(localeExclusive(sel.code) ? { language: lang } : {}) })
+      const s = await api.post<{ id: string }>('/practice/sessions', { mode: limited(sel) ? 'practice' : mode, exam_code: sel.code, count, ...(localeExclusive(sel.code) ? { language: studyLanguage(lang) } : {}) })
       nav(`/mcq/session/${s.id}`)
     } catch (e) { setErr(errorMessage(e)) } finally { setBusy(false) }
   }

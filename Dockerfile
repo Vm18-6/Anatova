@@ -18,7 +18,7 @@ ENV VITE_API_BASE_URL=${VITE_API_BASE_URL}
 # the AI chat is hidden unless this is exactly "true" (frontend/src/features.ts); on Render set it as an environment variable and redeploy
 ARG VITE_ENABLE_CHAT=""
 ENV VITE_ENABLE_CHAT=${VITE_ENABLE_CHAT}
-ARG VITE_LEARNER_LANGUAGES="en,ru"
+ARG VITE_LEARNER_LANGUAGES="en,ru,ar"
 ENV VITE_LEARNER_LANGUAGES=${VITE_LEARNER_LANGUAGES}
 # Public, non-secret build flag. Only set true after the operator approves the legal copy.
 ARG VITE_LEGAL_PUBLIC="false"

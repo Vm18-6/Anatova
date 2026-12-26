@@ -2,7 +2,7 @@ import { LEGAL_PUBLIC } from '../legal-public'
 import { Link } from 'react-router-dom'
 import { BetaBanner } from '../components/BetaBanner'
 import { LegalLinks } from '../components/LegalLinks'
-import { Icon, LangSwitch, ThemeSwitch, type IconName } from '../components/ui'
+import { Icon, LangSwitch, StudySafetyNotice, ThemeSwitch, type IconName } from '../components/ui'
 import { useAuth, useT, useUi } from '../state/app'
 import type { Key } from '../i18n/dictionary'
 import { chatEnabled } from '../features'
@@ -42,7 +42,7 @@ export default function Landing() {
             </div>
           ))}
         </div>
-        <p className="center muted small mt">{t('chat.disclaimer')}</p>
+        <StudySafetyNotice />
         <p className="center small"><a href={lang === 'ru' ? '/glossary?lang=ru' : '/glossary'}>{t('landing.glossary')}</a>{LEGAL_PUBLIC && <> · <LegalLinks /></>}</p>
       </div>
     </>

@@ -68,7 +68,7 @@ FEATURE_LABELS = {
     "live_literature": "Live literature retrieval (PubMed / Europe PMC)",
     "advanced_ai": "Advanced AI (strongest reasoning model)",
     "mcq": "Adaptive MCQs & review",
-    "mcq_generate": "AI-generated validated MCQs",
+    "mcq_generate": "AI-assisted practice questions",
     "cases": "Interactive clinical cases",
     "osce": "OSCE preparation & AI patient",
     "flashcards": "Flashcards with spaced repetition",
