@@ -232,7 +232,7 @@ function Knowledge() {
 // ---------------------------------------------------------------- billing
 interface BillingOverview { contacts: Record<string, string>; subscriptions: { source: string; plan: string; status: string; count: number }[]; manual_requests_pending: number; expiring_within_7_days: number }
 interface ManualReq {
-  id: string; user_id: string; email: string | null; requested_plan: string; status: string; contact_channel: string; message: string
+  id: string; user_id: string; email: string | null; requested_plan: string; status: string; contact_channel: string; message: string; quote_currency?: string | null; quote_amount?: number | null; quote_rate_date?: string | null
   created_at: string; reviewed_at: string | null; reviewed_by: string | null; admin_note: string; payment_reference: string
   activated_at: string | null; activated_plan: string | null; expires_at: string | null
 }
@@ -268,7 +268,7 @@ function ManualRequestsSection() {
           {data.items.map((r) => (
             <tr key={r.id}>
               <td className="small">{r.email ?? r.user_id}</td>
-              <td>{r.requested_plan}</td>
+              <td>{r.requested_plan}{r.quote_amount ? <div className="tiny muted"><bdi>{r.quote_amount} {r.quote_currency}</bdi> ({r.quote_rate_date})</div> : null}</td>
               <td><Badge tone={MANUAL_STATUS_TONE[r.status]}>{ta(r.status)}</Badge></td>
               <td className="small">{new Date(r.created_at).toLocaleString()}</td>
               <td className="small">{r.contact_channel}{r.message && <div className="tiny muted" dir="auto">{r.message}</div>}</td>

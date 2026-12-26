@@ -47,6 +47,11 @@ test('new learner verifies email and receives paid access after admin activation
     const card = page.locator('.plan-card').filter({ has: page.getByRole('heading', { name: 'PREMIUM', exact: true }) })
     await card.getByRole('button', { name: 'Subscribe' }).click()
     await expect(page.getByRole('radio', { name: 'Email' })).toBeChecked()
+    if (process.env.DAILY_FX_PRICING === 'true') {
+      await expect(page.getByRole('radio', { name: / RUB$/ })).toBeChecked()
+      await page.getByRole('radio', { name: / EGP$/ }).check()
+      if (process.env.E2E_SCREENSHOT_DIR) await page.getByRole('dialog').screenshot({ path: join(process.env.E2E_SCREENSHOT_DIR, 'anatova-fx-quote-390.png') })
+    }
     await page.getByRole('button', { name: 'Send request' }).click()
     await expect(page.getByText('Request sent. Contact us to complete payment.')).toBeVisible()
     await expect(page.getByRole('dialog').getByRole('link', { name: 'Continue via Email' })).toHaveAttribute('href', 'mailto:billing@example.test')

@@ -154,6 +154,9 @@ class ManualSubscriptionRequest(Base, TimestampMixin):
     payment_reference: Mapped[str] = mapped_column(String(120), default="")  # whatever the admin typed to identify the manual payment; not a card/account number
     activated_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
     activated_plan: Mapped[str | None] = mapped_column(String(10), nullable=True)  # plan actually granted (admin may override the requested one)
+    quote_currency: Mapped[str | None] = mapped_column(String(3), nullable=True)  # RUB | EGP, only with daily pricing
+    quote_amount: Mapped[int | None] = mapped_column(Integer, nullable=True)  # whole units the learner was shown
+    quote_rate_date: Mapped[str | None] = mapped_column(String(10), nullable=True)  # ISO date of the Bank of Russia rate
     expires_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)  # mirrors the expiration set on the Subscription row at activation time
 
 

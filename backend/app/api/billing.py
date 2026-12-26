@@ -19,6 +19,9 @@ class ManualRequestIn(BaseModel):
     plan: str = Field(pattern="^(PRO|PREMIUM)$")
     preferred_contact: str = Field(pattern="^(telegram|whatsapp|email)$")
     message: str = Field(default="", max_length=500)
+    currency: str | None = Field(default=None, pattern="^(RUB|EGP)$")
+    amount: int | None = Field(default=None, ge=1)
+    rate_date: str | None = Field(default=None, max_length=10)
 
 
 def _manual_http(e: manual_billing.ManualBillingError) -> HTTPException:
@@ -35,7 +38,8 @@ def config(user: User = Depends(get_current_user)):
 def manual_request(body: ManualRequestIn, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     """The target user is always the authenticated caller, never client-supplied."""
     try:
-        req = manual_billing.create_request(db, user, plan=body.plan, contact_channel=body.preferred_contact, message=body.message)
+        req = manual_billing.create_request(db, user, plan=body.plan, contact_channel=body.preferred_contact, message=body.message,
+                                            currency=body.currency, amount=body.amount, rate_date=body.rate_date)
     except manual_billing.ManualBillingError as e:
         raise _manual_http(e) from e
     return manual_billing.user_summary(req)

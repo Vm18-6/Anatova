@@ -19,6 +19,7 @@ from sqlalchemy.orm import Session
 from app.core.config import settings
 from app.core.security import utcnow
 from app.db.models import ManualSubscriptionRequest, Subscription, User
+from app.services import fx
 from app.services.entitlements import PAID as PAID_PLANS
 
 ACTIVE_STATUSES = ("pending", "contacted", "payment_pending")
@@ -48,6 +49,8 @@ def contact_options() -> dict:
 def config_for_user() -> dict:
     if settings.PUBLIC_PREVIEW_ONLY:
         return {"contacts": {}, "prices": {"PRO": None, "PREMIUM": None}, "preview_only": True}
+    if settings.DAILY_FX_PRICING:
+        return {"contacts": contact_options(), "prices": {"PRO": None, "PREMIUM": None}, "daily_fx": True, "quote": fx.quotes()}
     return {
         "contacts": contact_options(),
         "prices": {"PRO": settings.MANUAL_PRICE_PRO or None, "PREMIUM": settings.MANUAL_PRICE_PREMIUM or None},
@@ -74,12 +77,19 @@ def cancel_request(db: Session, user: User, *, plan: str | None) -> ManualSubscr
     return req
 
 
+def _quote_of(req: ManualSubscriptionRequest) -> dict:
+    return {"quote_currency": req.quote_currency, "quote_amount": req.quote_amount, "quote_rate_date": req.quote_rate_date}
+
+
 def user_summary(req: ManualSubscriptionRequest) -> dict:
     """What a normal user may see about their own request: never admin_note, payment_reference or reviewed_by."""
-    return {"id": req.id, "plan": req.requested_plan, "status": req.status, "contact_channel": req.contact_channel, "created_at": req.created_at}
+    return {"id": req.id, "plan": req.requested_plan, "status": req.status, "contact_channel": req.contact_channel, "created_at": req.created_at, **_quote_of(req)}
 
 
-def create_request(db: Session, user: User, *, plan: str, contact_channel: str, message: str) -> ManualSubscriptionRequest:
+def create_request(
+    db: Session, user: User, *, plan: str, contact_channel: str, message: str,
+    currency: str | None = None, amount: int | None = None, rate_date: str | None = None,
+) -> ManualSubscriptionRequest:
     if settings.PUBLIC_PREVIEW_ONLY:
         raise ManualBillingError("New subscriptions are paused during the public preview.", 403, "preview_only")
     if plan not in PAID_PLANS:
@@ -88,6 +98,17 @@ def create_request(db: Session, user: User, *, plan: str, contact_channel: str, 
         raise ManualBillingError("Choose telegram, whatsapp or email.", 422, "invalid_contact_channel")
     if contact_channel not in contact_options():
         raise ManualBillingError("This contact channel is not available. Choose another way to contact us.", 422, "contact_unavailable")
+    quoted: dict = {}
+    if settings.DAILY_FX_PRICING:
+        # The server's quote is the record; the learner must have seen exactly this amount.
+        quote = fx.quotes()
+        if not quote:
+            raise ManualBillingError("Today's price is not available right now. Try again later.", 503, "quote_unavailable")
+        if currency not in fx.CURRENCIES:
+            raise ManualBillingError("Choose RUB or EGP.", 422, "invalid_currency")
+        if amount != quote["plans"][plan][currency] or rate_date != quote["rate_date"]:
+            raise ManualBillingError("The price was updated. Check the new amount and send the request again.", 409, "quote_changed")
+        quoted = {"quote_currency": currency, "quote_amount": amount, "quote_rate_date": quote["rate_date"]}
     # Serialize submissions for one learner so two deliveries cannot create the same open request.
     db.execute(select(User.id).where(User.id == user.id).with_for_update()).scalar_one()
     dup = db.scalar(
@@ -97,7 +118,7 @@ def create_request(db: Session, user: User, *, plan: str, contact_channel: str, 
     )
     if dup:
         raise ManualBillingError("You already have a pending request for this plan.", 409, "request_pending")
-    req = ManualSubscriptionRequest(user_id=user.id, requested_plan=plan, status="pending", contact_channel=contact_channel, message=message[:500])
+    req = ManualSubscriptionRequest(user_id=user.id, requested_plan=plan, status="pending", contact_channel=contact_channel, message=message[:500], **quoted)
     db.add(req)
     db.commit()
     return req
@@ -111,7 +132,7 @@ def admin_detail(req: ManualSubscriptionRequest, user: User | None) -> dict:
         "id": req.id, "user_id": req.user_id, "email": user.email if user else None, "requested_plan": req.requested_plan, "status": req.status,
         "contact_channel": req.contact_channel, "message": req.message, "created_at": req.created_at, "reviewed_at": req.reviewed_at,
         "reviewed_by": req.reviewed_by, "admin_note": req.admin_note, "payment_reference": req.payment_reference,
-        "activated_at": req.activated_at, "activated_plan": req.activated_plan, "expires_at": req.expires_at,
+        "activated_at": req.activated_at, "activated_plan": req.activated_plan, "expires_at": req.expires_at, **_quote_of(req),
     }
 
 

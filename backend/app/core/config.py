@@ -232,6 +232,9 @@ class Settings(BaseSettings):
     # Display-only monthly prices, free text including the currency, e.g. "990 RUB" or "300 EGP" (the UI adds "/ month"). Never used to grant anything.
     MANUAL_PRICE_PRO: str = ""
     MANUAL_PRICE_PREMIUM: str = ""
+    DAILY_FX_PRICING: bool = False  # quote USD reference prices in RUB and EGP at the Bank of Russia daily rate (replaces MANUAL_PRICE_*)
+    PRICE_USD_PRO: int = 5
+    PRICE_USD_PREMIUM: int = 10
     SUPPORT_TELEGRAM_URL: str = ""  # where "forgot password" and other help requests go; falls back to MANUAL_BILLING_TELEGRAM_URL
     PASSWORD_RESET_HOURS: int = 24  # lifetime of an admin-issued password-reset link
 

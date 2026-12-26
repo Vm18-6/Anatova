@@ -62,7 +62,7 @@ describe('answer mode selector in the chat', () => {
     const labels = within(mode).getAllByRole('option').map((o) => o.textContent)
     expect(labels).toEqual(['Auto', 'Disease', 'Pharmacology', 'Clinical case', 'Emergency', 'Oral exam', 'OSCE', 'Lab interpretation', 'Evidence-based medicine', 'Mind map', 'Active recall'])
     expect(within(screen.getByRole('combobox', { name: 'Depth' })).getAllByRole('option')).toHaveLength(4)
-    expect(within(screen.getByRole('combobox', { name: 'Answer language' })).getAllByRole('option')).toHaveLength(3)
+    expect(within(screen.getByRole('combobox', { name: 'Answer language' })).getAllByRole('option')).toHaveLength(4)
     expect(within(screen.getByRole('combobox', { name: 'Format' })).getAllByRole('option')).toHaveLength(6)
   })
 

@@ -12,7 +12,8 @@ interface PlanInfo { plan: Plan; price: string; tagline: string; highlights: str
 // Billing is manual only: the user requests a plan, pays the admin outside ANATOVA and an admin activates it for N days.
 interface BillingState { status: string; plan: Plan; source: string; expires_at: string | null; started_at: string | null }
 type ContactChannel = 'telegram' | 'whatsapp' | 'email'
-interface ManualBillingConfig { preview_only?: boolean; contacts: Partial<Record<ContactChannel, string>>; prices: { PRO: string | null; PREMIUM: string | null } }
+interface Quote { source: string; rate_date: string; plans: Record<'PRO' | 'PREMIUM', { USD: number; RUB: number; EGP: number }> }
+interface ManualBillingConfig { daily_fx?: boolean; quote?: Quote | null; preview_only?: boolean; contacts: Partial<Record<ContactChannel, string>>; prices: { PRO: string | null; PREMIUM: string | null } }
 interface ManualRequest { id: string; plan: Plan; status: string; contact_channel: ContactChannel; created_at: string }
 interface Data {
   current: Entitlements & { status: string; source: string }; billing: BillingState; plans: PlanInfo[]; payments_mode: string; planned_features: string[]
@@ -40,6 +41,7 @@ export default function Subscription() {
   const [manualBusy, setManualBusy] = useState(false)
   const [manualErr, setManualErr] = useState('')
   const [manualSent, setManualSent] = useState(false)
+  const [currency, setCurrency] = useState<'RUB' | 'EGP'>('RUB')
 
   const act = useCallback(async (key: string, fn: () => Promise<unknown>, after?: () => void | Promise<void>) => {
     setBusy(key); setErr('')
@@ -60,13 +62,18 @@ export default function Subscription() {
 
   const contacts = Object.entries(data.manual_billing.contacts) as [ContactChannel, string][]
   const priceOf = (plan: Plan) => (plan === 'PRO' ? data.manual_billing.prices.PRO : plan === 'PREMIUM' ? data.manual_billing.prices.PREMIUM : null)
+  const fx = !preview && data.manual_billing.daily_fx === true
+  const quote = fx ? data.manual_billing.quote ?? null : null
+  const quoteOf = (plan: Plan) => (quote && plan !== 'FREE' ? quote.plans[plan] : null)
+  const noQuote = fx && !quote
   const openManual = (plan: Plan) => { setManualPlan(plan); setManualChannel(contacts[0]?.[0] ?? ''); setManualMsg(''); setManualErr(''); setManualSent(false) }
   const closeManual = () => setManualPlan(null)
   const submitManual = async () => {
-    if (!manualPlan || !manualChannel) return
+    if (!manualPlan || !manualChannel || noQuote) return
+    const shown = quoteOf(manualPlan)
     setManualBusy(true); setManualErr('')
-    try { await api.post('/billing/manual/request', { plan: manualPlan, preferred_contact: manualChannel, message: manualMsg.trim() }); setManualSent(true); refetch() }
-    catch (e) { setManualErr(errorMessage(e)) } finally { setManualBusy(false) }
+    try { await api.post('/billing/manual/request', { plan: manualPlan, preferred_contact: manualChannel, message: manualMsg.trim(), ...(shown && quote ? { currency, amount: shown[currency], rate_date: quote.rate_date } : {}) }); setManualSent(true); refetch() }
+    catch (e) { setManualErr(errorMessage(e)); if (fx) refetch() } finally { setManualBusy(false) }
   }
   const contactHref = (ch: ContactChannel, value: string) => (ch === 'email' ? `mailto:${value}` : value)
   const contactLabel: Record<ContactChannel, string> = { telegram: 'Telegram', whatsapp: 'WhatsApp', email: 'Email' }
@@ -96,6 +103,8 @@ export default function Subscription() {
           </span>
         </Alert>
       ))}
+      {noQuote && <Alert tone="warn">{t('sub.fxUnavailable')}</Alert>}
+      {quote && <p className="small muted">{t('sub.fxNote', { date: fmtDate(quote.rate_date) })}</p>}
       {err && <Alert tone="error">{err}</Alert>}
 
       {paid && (
@@ -116,7 +125,8 @@ export default function Subscription() {
             <div key={p.plan} className={`card plan-card ${isCurrent ? 'current' : ''}`}>
               <div className="row between"><h2 style={{ margin: 0 }}>{p.plan}</h2>{isCurrent && <Badge tone="brand">{t('sub.current')}</Badge>}</div>
               {p.price && <div><span className="price">{p.price}</span> <span className="muted">{t('sub.perMonth')}</span></div>}
-              {!preview && !p.price && p.plan !== 'FREE' && <div className="small muted">{t('sub.priceAsk')}</div>}
+              {quoteOf(p.plan) && <div><span className="price" dir="ltr">${quoteOf(p.plan)!.USD}</span> <span className="muted">{t('sub.perMonth')}</span><div className="small">{t('sub.fxAmounts', { rub: quoteOf(p.plan)!.RUB, egp: quoteOf(p.plan)!.EGP })}</div></div>}
+              {!preview && !fx && !p.price && p.plan !== 'FREE' && <div className="small muted">{t('sub.priceAsk')}</div>}
               <p className="muted small">{t(`plan.${p.plan}.tagline` as Key)}</p>
               <ul className="small">{HIGHLIGHTS[p.plan].filter((h) => chatEnabled() || (h !== 'feature.chat' && h !== 'feature.chat_history' && h !== 'hl.voicePers')).map((h) => <li key={h}>{t(h)}</li>)}</ul>
               <div style={{ marginTop: 'auto' }}>
@@ -151,6 +161,14 @@ export default function Subscription() {
             <div className="col">
               <p><strong>{manualPlan}</strong>{priceOf(manualPlan) && <span className="muted small"> - {t('sub.manualPriceNote', { price: priceOf(manualPlan) ?? '' })}</span>}</p>
               {manualErr && <Alert tone="error">{manualErr}</Alert>}
+              {quoteOf(manualPlan) && (
+                <fieldset className="field" style={{ margin: 0, minWidth: 0 }}>
+                  <legend>{t('sub.fxChoose')}</legend>
+                  <div className="row" style={{ flexWrap: 'wrap' }}>
+                    {(['RUB', 'EGP'] as const).map((c) => <label key={c} className="row"><input type="radio" name="quote-currency" checked={currency === c} onChange={() => setCurrency(c)} /><bdi>{quoteOf(manualPlan)![c]} {c}</bdi></label>)}
+                  </div>
+                </fieldset>
+              )}
               {contacts.length === 0 ? <Alert tone="warn">{t('sub.manualNoContact')}</Alert> : (
                 <fieldset className="field" style={{ margin: 0, minWidth: 0 }}>
                   <legend>{t('sub.manualContact')}</legend>
@@ -165,7 +183,7 @@ export default function Subscription() {
               {LEGAL_PUBLIC && <p className="tiny muted" style={{ margin: 0 }}><LegalLinks newTab /></p>}
               <p className="tiny muted">{t('sub.manualNote')}</p>
               <div className="row end"><button className="btn" onClick={closeManual}>{t('common.cancel')}</button>
-                <button className="btn primary" disabled={manualBusy || !manualChannel} onClick={() => void submitManual()}>{manualBusy ? t('common.loading') : t('sub.manualSend')}</button></div>
+                <button className="btn primary" disabled={manualBusy || !manualChannel || noQuote} onClick={() => void submitManual()}>{manualBusy ? t('common.loading') : t('sub.manualSend')}</button></div>
             </div>
           )}
         </Modal>

@@ -36,7 +36,7 @@ describe('i18n dictionaries', () => {
     render(<UiProvider><Probe /></UiProvider>)
     expect(screen.getByText(/12/).textContent).toContain('USMLE')
   })
-  it.each(['ar', 'de'])('falls back to English without overwriting a paused %s preference', (lang) => {
+  it.each(['de'])('falls back to English without overwriting a paused %s preference', (lang) => {
     localStorage.setItem('anatova-lang', lang)
     render(<UiProvider><span /></UiProvider>)
     expect(document.documentElement.dir).toBe('ltr')

@@ -10,7 +10,7 @@ interface GsiId {
 }
 declare global { interface Window { google?: { accounts: { id: GsiId } } } }
 
-const OFF: PublicConfig = { google_client_id: '', registration_enabled: false, email_enabled: false, email_verification_required: false }
+const OFF: PublicConfig = { google_client_id: '', registration_enabled: true, email_enabled: false, email_verification_required: false }
 let config: Promise<PublicConfig> | null = null
 let script: Promise<void> | null = null
 
