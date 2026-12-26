@@ -7,6 +7,12 @@
    "url": "https://diseases.medelement.com/disease/%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D1%80%D0%BE%D0%B4%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BA%D1%80%D0%BE%D0%B2%D0%BE%D1%82%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D1%84-2025/18936",
    "region": "Russia",
    "version": "КР РФ"
+  },
+  "who": {
+   "title": "WHO 2017 recommendation on tranexamic acid for postpartum haemorrhage",
+   "url": "https://www.thelancet.com/journals/langlo/article/PIIS2214-109X%2817%2930428-X/fulltext",
+   "region": "International",
+   "version": "official information"
   }
  },
  "evidence": [
@@ -41,6 +47,14 @@
   {
    "source": "h",
    "quote": "баллонную тампонаду матки (установка внутриматочного баллона) и наложение гемостатических компрессионных швов"
+  },
+  {
+   "source": "who",
+   "quote": "early use of intravenous tranexamic acid (within 3 h of birth)"
+  },
+  {
+   "source": "who",
+   "quote": "a second dose of 1 g intravenously if bleeding continues after 30 min, or if bleeding restarts within 24 h of completing the first dose"
   }
  ],
  "en": {
@@ -70,7 +84,7 @@
   "treatment": [
    "Prevention at every birth: oxytocin 10 units intramuscularly after delivery of the baby.",
    "Call for help, two cannulae, warm balanced crystalloid, empty the bladder, massage the uterus, give uterotonics.",
-   "Tranexamic acid 15 mg/kg (about 1000 mg) intravenously over 10 minutes; a repeat is possible after 8 hours.",
+   "Tranexamic acid within 3 hours of birth. WHO: 1 g IV over 10 minutes, with a second 1 g if bleeding continues after 30 minutes or restarts within 24 hours. The cited Russian guideline gives 15 mg/kg (about 1000 mg) and allows a repeat after 8 hours.",
    "If oxytocin fails: misoprostol 800 micrograms.",
    "Refractory: uterine balloon with compression sutures, then vascular ligation or hysterectomy; replace blood components early."
   ]
@@ -102,7 +116,7 @@
   "treatment": [
    "Профилактика при каждых родах: окситоцин 10 ЕД в/м после рождения ребенка.",
    "Позвать помощь, два венозных доступа, теплые сбалансированные растворы, опорожнить мочевой пузырь, массаж матки, утеротоники.",
-   "Транексамовая кислота 15 мг/кг (около 1000 мг) в/в за 10 минут; повтор возможен через 8 часов.",
+   "Транексамовая кислота в первые 3 часа после родов. ВОЗ: 1 г в/в за 10 минут, повторно 1 г, если кровотечение продолжается через 30 минут или возобновляется в течение 24 часов. В цитируемой российской рекомендации: 15 мг/кг (около 1000 мг), повтор возможен через 8 часов.",
    "При неэффективности окситоцина: мизопростол 800 мкг.",
    "При рефрактерном кровотечении: баллонная тампонада с компрессионными швами, затем перевязка сосудов или гистерэктомия; ранняя трансфузия компонентов."
   ]

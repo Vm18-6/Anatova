@@ -7,6 +7,12 @@
    "url": "https://sepsisforum.ru/upload/documents/CR%20Sepsis%2003062024.pdf",
    "region": "RU",
    "version": "Минздрав России (2024)"
+  },
+  "ssc": {
+   "title": "Surviving Sepsis Campaign: international guidelines 2021",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486643/",
+   "region": "International",
+   "version": "2021"
   }
  },
  "evidence": [
@@ -73,6 +79,10 @@
   {
    "source": "s",
    "quote": "санация очага инфекции с использованием различных оперативно-технических вариантов"
+  },
+  {
+   "source": "ssc",
+   "quote": "we suggest that at least 30 mL/kg of intravenous (IV) crystalloid fluid should be given within the first 3 h of resuscitation"
   }
  ],
  "en": {
@@ -103,7 +113,7 @@
   ],
   "treatment": [
    "Antimicrobials: preferably within 1 hour in septic shock; in suspected sepsis without shock, rapid work-up and treatment within 3 hours.",
-   "Fluids: in the first 3 hours no more than 30 ml/kg of electrolyte solution, preferring balanced solutions, then reassess.",
+   "Fluids in the first 3 hours: the Russian guideline says no more than 30 ml/kg of electrolyte solution (preferably balanced); Surviving Sepsis Campaign suggests at least 30 ml/kg for hypoperfusion or shock. Give in steps and reassess, especially in heart or kidney failure.",
    "Vasopressor (norepinephrine) to a mean arterial pressure of at least 65 mmHg.",
    "Shock needing norepinephrine or epinephrine of 0.25 mcg/kg/min or more: hydrocortisone 200 mg a day (50 mg every 6 hours or infusion), started 4 hours after the vasopressor.",
    "Source control: drain or remove the focus.",
@@ -138,7 +148,7 @@
   ],
   "treatment": [
    "Антимикробная терапия: при септическом шоке предпочтительно в течение 1 часа; при сепсисе без шока быстрый диагностический поиск и лечение в течение 3 часов.",
-   "Инфузия: в первые 3 часа не более 30 мл/кг электролитного раствора, предпочтительно сбалансированного, затем переоценка.",
+   "Инфузия в первые 3 часа: российская рекомендация — не более 30 мл/кг электролитного раствора (предпочтительно сбалансированного); Surviving Sepsis Campaign — не менее 30 мл/кг при гипоперфузии или шоке. Вводить порциями с переоценкой, особенно при сердечной или почечной недостаточности.",
    "Вазопрессор (норэпинефрин) до среднего АД не ниже 65 мм рт. ст.",
    "Шок при дозе норэпинефрина или эпинефрина 0,25 мкг/кг/мин и выше: гидрокортизон 200 мг/сут (по 50 мг каждые 6 ч или инфузией), начинать через 4 часа после вазопрессора.",
    "Санация очага: дренировать или удалить.",

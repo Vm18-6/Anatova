@@ -7,6 +7,12 @@
    "url": "https://diseases.medelement.com/disease/%D0%B1%D0%B8%D0%BF%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D0%BE%D0%B5-%D0%B0%D1%84%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5-%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D0%BF-%D1%80%D1%84-2025/18839",
    "region": "Russia",
    "version": "КР РФ"
+  },
+  "lam": {
+   "title": "FDA: LAMICTAL (lamotrigine) prescribing information, 2025",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020241s068s069%2C020764s061s062%2C022251s032s033lbl.pdf",
+   "region": "United States",
+   "version": "official information"
   }
  },
  "evidence": [
@@ -37,6 +43,22 @@
   {
    "source": "b",
    "quote": "начальная доза ламотриджина составляет 25 мг/сут. Доза увеличивается еженедельно на 25 мг до достижения 200 мг/сут"
+  },
+  {
+   "source": "lam",
+   "quote": "Weeks 1 and 2 | 25 mg every other day | 25 mg daily"
+  },
+  {
+   "source": "lam",
+   "quote": "Weeks 3 and 4 | 25 mg daily | 50 mg daily"
+  },
+  {
+   "source": "lam",
+   "quote": "Week 5 | 50 mg daily | 100 mg daily"
+  },
+  {
+   "source": "lam",
+   "quote": "Week 6 | 100 mg daily | 200 mg daily"
   }
  ],
  "en": {
@@ -66,7 +88,8 @@
   "treatment": [
    "Lithium: 300-600 mg 3 times a day guided by levels, target 0.6-1.0 mmol/L, never above 1.2.",
    "Mania: lithium, valproate or an antipsychotic such as olanzapine 5-20 mg a day; stop antidepressants. Avoid valproate in women who could become pregnant.",
-   "Depression: avoid antidepressant alone; quetiapine, lamotrigine (25 mg a day, increased by 25 mg weekly to 200 mg) or olanzapine with fluoxetine.",
+   "Depression: avoid antidepressant alone; quetiapine, lamotrigine or olanzapine with fluoxetine.",
+   "Lamotrigine must be raised slowly because of serious rash (FDA label, adults without interacting drugs): 25 mg daily in weeks 1 and 2, 50 mg daily in weeks 3 and 4, 100 mg in week 5, 200 mg from week 6. With valproate start 25 mg every other day, target 100 mg. Enzyme inducers need a different schedule.",
    "Long-term maintenance and relapse plan."
   ]
  },
@@ -97,7 +120,8 @@
   "treatment": [
    "Литий: 300-600 мг 3 раза в сутки под контролем концентрации, цель 0,6-1,0 ммоль/л, не выше 1,2.",
    "Мания: литий, вальпроат или антипсихотик, например оланзапин 5-20 мг в сутки; отменить антидепрессанты. Избегать вальпроата у женщин, способных забеременеть.",
-   "Депрессия: не назначать антидепрессант в монотерапии; кветиапин, ламотриджин (25 мг в сутки, с увеличением на 25 мг в неделю до 200 мг) или оланзапин с флуоксетином.",
+   "Депрессия: не назначать антидепрессант в монотерапии; кветиапин, ламотриджин или оланзапин с флуоксетином.",
+   "Ламотриджин повышают медленно из-за риска тяжёлой сыпи (инструкция FDA, взрослые без взаимодействующих препаратов): 25 мг в сутки в 1 и 2 недели, 50 мг в 3 и 4 недели, 100 мг на 5 неделе, 200 мг с 6 недели. На фоне вальпроата начинают с 25 мг через день, цель 100 мг. При индукторах ферментов схема другая.",
    "Длительная поддерживающая терапия и план на случай рецидива."
   ]
  }

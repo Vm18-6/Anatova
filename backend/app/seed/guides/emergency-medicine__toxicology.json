@@ -13,6 +13,12 @@
    "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D1%8B%D0%B5-%D0%BE%D1%82%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BD%D0%B5%D0%BE%D0%BF%D0%B8%D0%BE%D0%B8%D0%B4%D0%BD%D1%8B%D0%BC%D0%B8-%D0%B0%D0%BD%D0%B0%D0%BB%D1%8C%D0%B3%D0%B5%D0%B7%D0%B8%D1%80%D1%83%D1%8E%D1%89%D0%B8%D0%BC%D0%B8-%D0%B6%D0%B0%D1%80%D0%BE%D0%BF%D0%BE%D0%BD%D0%B8%D0%B6%D0%B0%D1%8E%D1%89%D0%B8%D0%BC%D0%B8-%D0%B8-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BE%D1%80%D0%B5%D0%B2%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC%D0%B8-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B0%D0%BC%D0%B8-%D0%BA%D1%80-%D1%80%D1%84-2024/18497",
    "region": "Russia",
    "version": "КР РФ"
+  },
+  "bnf": {
+   "title": "BNF (NICE): acetylcysteine",
+   "url": "https://bnf.nice.org.uk/drugs/Acetylcysteine/",
+   "region": "United Kingdom",
+   "version": "official information"
   }
  },
  "evidence": [
@@ -31,6 +37,10 @@
   {
    "source": "tox",
    "quote": "отравления парацетамолом** и салициловой кислотой"
+  },
+  {
+   "source": "bnf",
+   "quote": "150 mg/kg over 1 hour, dose to be administered in 200 mL glucose 5% or sodium chloride 0.9%, then 50 mg/kg over 4 hours"
   }
  ],
  "en": {
@@ -59,7 +69,7 @@
   "treatment": [
    "Airway, breathing, circulation first; specific antidote (naloxone for opioids).",
    "Activated charcoal within the first 4 hours if the airway is safe.",
-   "Paracetamol: acetylcysteine 150 mg/kg over 15 minutes, then 50 mg/kg over 4 hours, then 100 mg/kg over 16 hours.",
+   "Paracetamol: acetylcysteine 150 mg/kg over 1 hour, then 50 mg/kg over 4 hours, then 100 mg/kg over 16 hours (BNF). The cited Russian guideline gives the first dose over 15 minutes; a slower first infusion lowers the risk of reactions. Use the local poisons protocol.",
    "Liver failure: discuss transplant early.",
    "Every deliberate overdose needs psychiatric assessment."
   ]
@@ -90,7 +100,7 @@
   "treatment": [
    "Сначала дыхательные пути, дыхание, кровообращение; специфический антидот (налоксон при опиоидах).",
    "Активированный уголь в первые 4 часа при защищенных дыхательных путях.",
-   "Парацетамол: ацетилцистеин 150 мг/кг за 15 минут, затем 50 мг/кг за 4 часа и 100 мг/кг за 16 часов.",
+   "Парацетамол: ацетилцистеин 150 мг/кг за 1 час, затем 50 мг/кг за 4 часа и 100 мг/кг за 16 часов (BNF). В цитируемой российской рекомендации первая доза вводится за 15 минут; более медленное введение снижает риск реакций. Следовать местному токсикологическому протоколу.",
    "При печеночной недостаточности рано обсудить трансплантацию.",
    "После преднамеренной передозировки осмотр психиатра."
   ]
