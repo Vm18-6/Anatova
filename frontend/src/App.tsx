@@ -11,11 +11,11 @@ import NotFound from './pages/NotFound'
 import Dashboard from './pages/Dashboard'
 import Tutor from './pages/Tutor'
 import VerifyEmail, { VerifyPending } from './pages/VerifyEmail'
-import Legal from './pages/Legal'
 import { SlowNotice } from './components/SlowNotice'
 import { chatEnabled, setChatFromServer } from './features'
 import { Announcement } from './components/Announcement'
 
+const Legal = import.meta.env.VITE_LEGAL_PUBLIC === 'true' ? lazy(() => import('./pages/Legal')) : null
 const Preview = lazy(() => import('./pages/Preview'))
 const SearchPage = lazy(() => import('./pages/SearchResearch').then((m) => ({ default: m.SearchPage })))
 const ResearchPage = lazy(() => import('./pages/SearchResearch').then((m) => ({ default: m.ResearchPage })))
@@ -82,8 +82,8 @@ export default function App() {
         <Route path="/forgot-password" element={<ForgotPassword />} />
         <Route path="/reset-password" element={<ResetPassword />} />
         <Route path="/verify-email" element={<VerifyEmail />} />
-        <Route path="/privacy" element={<Legal kind="privacy" />} />
-        <Route path="/terms" element={<Legal kind="terms" />} />
+        {Legal && <Route path="/privacy" element={<Legal kind="privacy" />} />}
+        {Legal && <Route path="/terms" element={<Legal kind="terms" />} />}
         <Route path="/welcome" element={<Protected><Welcome /></Protected>} />
         <Route element={<Protected><Layout /></Protected>}>
           <Route path="/dashboard" element={<Dashboard />} />

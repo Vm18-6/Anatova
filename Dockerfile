@@ -20,6 +20,9 @@ ARG VITE_ENABLE_CHAT=""
 ENV VITE_ENABLE_CHAT=${VITE_ENABLE_CHAT}
 ARG VITE_LEARNER_LANGUAGES="en,ru"
 ENV VITE_LEARNER_LANGUAGES=${VITE_LEARNER_LANGUAGES}
+# Public, non-secret build flag. Only set true after the operator approves the legal copy.
+ARG VITE_LEGAL_PUBLIC="false"
+ENV VITE_LEGAL_PUBLIC=${VITE_LEGAL_PUBLIC}
 RUN npm run build
 
 # ---------------------------------------------------------------- stage 2: Python dependencies in an isolated venv

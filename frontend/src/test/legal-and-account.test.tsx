@@ -13,6 +13,8 @@ import { Register } from '../pages/Auth'
 import Legal from '../pages/Legal'
 import { AuthProvider, UiProvider } from '../state/app'
 
+vi.mock('../legal-public', () => ({ LEGAL_PUBLIC: true }))
+
 const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } })
 const PROFILE: Profile = {
   full_name: 'Dr Test', level: 'student', specialty: '', language: 'en', learning_style: 'balanced', country: '', target_exam: '', exam_date: null, theme: 'light',

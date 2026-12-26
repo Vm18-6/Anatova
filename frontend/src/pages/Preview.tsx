@@ -1,3 +1,4 @@
+import { LEGAL_PUBLIC } from '../legal-public'
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { LegalLinks } from '../components/LegalLinks'
@@ -52,7 +53,7 @@ export default function Preview() {
           {answered && <div className="row"><Link className="btn primary" to={user ? '/dashboard' : '/register'}>{t(user ? 'landing.open' : 'preview.register')}</Link></div>}
         </section>
         <p className="center muted small mt">{t('chat.disclaimer')}</p>
-        <p className="center small"><LegalLinks /></p>
+        {LEGAL_PUBLIC && <p className="center small"><LegalLinks /></p>}
       </main>
     </>
   )

@@ -1,3 +1,4 @@
+import { LEGAL_PUBLIC } from '../legal-public'
 import { useEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
 import { api } from '../api/client'
@@ -60,7 +61,7 @@ export default function Layout() {
             ? <details key={g.label} open={g.items.some((i) => loc.pathname === i.to) || undefined}><summary className="nav-group" style={{ cursor: 'pointer' }}>{t(g.label)}</summary>{links}</details>
             : <div key={g.label}><div className="nav-group">{t(g.label)}</div>{links}</div>
         })}
-        <div className="tiny muted side-legal"><LegalLinks /></div>
+        {LEGAL_PUBLIC && <div className="tiny muted side-legal"><LegalLinks /></div>}
       </aside>
       {open && <div className="scrim" onClick={close} />}
       <div className="main">

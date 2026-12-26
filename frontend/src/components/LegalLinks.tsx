@@ -1,16 +1,20 @@
 import { Fragment } from 'react'
 import { Link } from 'react-router-dom'
 import { useT } from '../state/app'
+import { LEGAL_PUBLIC } from '../legal-public'
 
 /** "Terms of Use · Privacy Policy": the footer links of the public pages. */
-export function LegalLinks() {
+export function LegalLinks({ newTab = false }: { newTab?: boolean } = {}) {
   const t = useT()
-  return <><Link to="/terms">{t('legal.terms')}</Link> · <Link to="/privacy">{t('legal.privacy')}</Link></>
+  if (!LEGAL_PUBLIC) return null
+  const target = newTab ? '_blank' : undefined
+  return <><Link to="/terms" target={target} rel={newTab ? 'noopener noreferrer' : undefined}>{t('legal.terms')}</Link> · <Link to="/privacy" target={target} rel={newTab ? 'noopener noreferrer' : undefined}>{t('legal.privacy')}</Link></>
 }
 
 /** The sentence under the sign-up and sign-in forms: the two names are links, and their order follows the language of the sentence. */
 export function LegalNotice() {
   const t = useT()
+  if (!LEGAL_PUBLIC) return null
   const parts = t('legal.agree').split(/(\{terms\}|\{privacy\})/)
   return (
     <p className="tiny muted center" style={{ margin: 0 }}>

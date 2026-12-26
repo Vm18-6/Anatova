@@ -1,6 +1,6 @@
 # Privacy policy, terms of use and what they rest on
 
-The texts are in `frontend/src/i18n/legal.ts` (English, Arabic, Russian, German), shown at `/privacy` and `/terms` (public pages), linked from the landing page, the sign-in and sign-up forms and the sidebar. They are a **general template for an educational service: have a lawyer review them for the country you operate from** (and the countries your learners live in) before relying on them. Change `LEGAL_UPDATED` whenever the text changes in a way that matters.
+The texts are in `frontend/src/i18n/legal.ts` (English, Arabic, Russian, German), The legal routes and links are excluded from the ordinary production bundle. To publish the owner-approved copies, build and redeploy with `VITE_LEGAL_PUBLIC=true` (Docker build argument or Render build environment), then verify both pages and the links from a signed-out session. Do not set the flag while the text is a template. This does not remove copies already distributed or stored in repository history. They are a **general template for an educational service: have a lawyer review them for the country you operate from** (and the countries your learners live in) before relying on them. Change `LEGAL_UPDATED` whenever the text changes in a way that matters.
 
 ## Facts the texts must keep true
 

@@ -1,3 +1,5 @@
+import { LegalLinks } from '../components/LegalLinks'
+import { LEGAL_PUBLIC } from '../legal-public'
 import { useCallback, useState } from 'react'
 import { api, errorMessage } from '../api/client'
 import type { Entitlements, Plan } from '../api/types'
@@ -158,7 +160,7 @@ export default function Subscription() {
                 </fieldset>
               )}
               <label className="field">{t('sub.manualMessage')}<textarea className="input" rows={3} maxLength={500} value={manualMsg} onChange={(e) => setManualMsg(e.target.value)} /></label>
-              <p className="tiny muted" style={{ margin: 0 }}><a href="/terms" target="_blank" rel="noopener">{t('legal.terms')}</a> · <a href="/privacy" target="_blank" rel="noopener">{t('legal.privacy')}</a></p>
+              {LEGAL_PUBLIC && <p className="tiny muted" style={{ margin: 0 }}><LegalLinks newTab /></p>}
               <p className="tiny muted">{t('sub.manualNote')}</p>
               <div className="row end"><button className="btn" onClick={closeManual}>{t('common.cancel')}</button>
                 <button className="btn primary" disabled={manualBusy || !manualChannel} onClick={() => void submitManual()}>{manualBusy ? t('common.loading') : t('sub.manualSend')}</button></div>
