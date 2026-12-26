@@ -1,0 +1,250 @@
+[
+ {
+  "title": "The worst headache, out of nowhere",
+  "difficulty": 3,
+  "subject": "neurology",
+  "specialty": "Neurology",
+  "data": {
+   "patient": {
+    "age": 42,
+    "sex": "female"
+   },
+   "presentation": {
+    "text": "A 42-year-old woman has a severe headache that began two hours ago. She asks for a strong painkiller so that she can go home.",
+    "prompt": "What would you assess first, and what cannot wait?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "How quickly did the pain reach its worst?",
+      "answer": "Within about a minute, like being struck.",
+      "key": true,
+      "keywords": [
+       "quick",
+       "sudden",
+       "peak",
+       "onset",
+       "внезап",
+       "быстро"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Exactly when did it start?",
+      "answer": "Two hours ago, while lifting a box.",
+      "key": true,
+      "keywords": [
+       "when",
+       "start",
+       "time",
+       "когда",
+       "начал"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Any vomiting, fainting, neck pain or new neurological symptoms?",
+      "answer": "I vomited once and my neck is becoming stiff. I did not pass out.",
+      "key": true,
+      "keywords": [
+       "vomit",
+       "neck",
+       "faint",
+       "conscious",
+       "рвот",
+       "шея",
+       "сознан"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Level of consciousness and neurological examination",
+      "finding": "GCS 15. No focal weakness. Pupils equal and reactive.",
+      "key": true,
+      "keywords": [
+       "gcs",
+       "neurolog",
+       "conscious",
+       "невролог",
+       "сознан"
+      ]
+     },
+     {
+      "id": "e2",
+      "label": "Neck examination",
+      "finding": "Mild neck stiffness.",
+      "key": true,
+      "keywords": [
+       "neck",
+       "stiff",
+       "meningism",
+       "ригидн",
+       "шея"
+      ]
+     },
+     {
+      "id": "e3",
+      "label": "Vital signs",
+      "finding": "Blood pressure 168/94, pulse 76, temperature 36.8 C, saturation 98%.",
+      "key": true,
+      "keywords": [
+       "vital",
+       "blood pressure",
+       "temperature",
+       "давлен",
+       "температ"
+      ]
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Urgent non-contrast CT of the head",
+      "result": "At two and a half hours from onset the CT shows blood in the basal cisterns.",
+      "key": true,
+      "appropriate": true
+     },
+     {
+      "id": "i2",
+      "label": "Lumbar puncture now, before any imaging",
+      "result": "This is the wrong order. Imaging comes first.",
+      "key": false,
+      "appropriate": false
+     },
+     {
+      "id": "i3",
+      "label": "Routine outpatient MRI next week",
+      "result": "This leaves a possible haemorrhage undiagnosed.",
+      "key": false,
+      "appropriate": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Subarachnoid haemorrhage",
+      "synonyms": [
+       "sah",
+       "субарахноид"
+      ],
+      "required": true,
+      "why": "Sudden severe headache peaking within minutes is a red flag."
+     },
+     {
+      "name": "Migraine",
+      "synonyms": [
+       "мигрен"
+      ],
+      "required": false,
+      "why": "Do not accept it until a haemorrhage has been excluded."
+     },
+     {
+      "name": "Meningitis",
+      "synonyms": [
+       "менингит"
+      ],
+      "required": false,
+      "why": "Neck stiffness occurs, but there is no fever and the onset was instant."
+     }
+    ]
+   },
+   "diagnosis": {
+    "display": "Subarachnoid haemorrhage",
+    "accepted": [
+     "subarachnoid haemorrhage",
+     "subarachnoid hemorrhage",
+     "sah",
+     "субарахноидальное кровоизлияние"
+    ],
+    "partial": [
+     "intracranial haemorrhage",
+     "внутричерепное кровоизлияние"
+    ],
+    "explanation": "Thunderclap headache with neck stiffness, confirmed by CT."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Get a senior review at once and discuss urgently with a specialist neurosurgical centre.",
+      "keywords": [
+       [
+        "neurosurg",
+        "нейрохирург"
+       ],
+       [
+        "urgent",
+        "immediately",
+        "срочно",
+        "немедленно"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Keep her in and monitor consciousness and neurological signs; do not discharge with painkillers.",
+      "keywords": [
+       [
+        "monitor",
+        "observ",
+        "наблюд",
+        "монитор"
+       ],
+       [
+        "admit",
+        "do not discharge",
+        "keep",
+        "госпитал",
+        "не выпис"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Consider enteral nimodipine once the haemorrhage is confirmed.",
+      "keywords": [
+       [
+        "nimodipine",
+        "нимодипин"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     }
+    ],
+    "explanation": "A confirmed haemorrhage needs urgent neurosurgical discussion because the risk of rebleeding is highest in the first 24 hours. Study simulation written with AI help from the named source. A physician has not reviewed it.",
+    "references": [
+     {
+      "title": "NICE NG228: Subarachnoid haemorrhage caused by a ruptured aneurysm",
+      "section": "1.1: Diagnosis; 1.2: Managing SAH",
+      "url": "https://www.nice.org.uk/guidance/ng228/chapter/Recommendations"
+     }
+    ]
+   },
+   "followup": {
+    "text": "The neurosurgical centre accepts her and arranges vascular imaging.",
+    "key_points": [
+     "Sudden severe headache needs urgent assessment for subarachnoid haemorrhage."
+    ]
+   },
+   "teaching_points": [
+    "A headache that peaks within 1 to 5 minutes is a red flag.",
+    "A CT within 6 hours of onset is most accurate. If it is negative and doubt remains later, follow NICE on lumbar puncture, at least 12 hours after onset.",
+    "Study simulation written with AI help from the named source. A physician has not reviewed it."
+   ]
+  }
+ }
+]

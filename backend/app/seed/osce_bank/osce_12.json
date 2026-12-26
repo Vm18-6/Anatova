@@ -1,0 +1,177 @@
+[
+ {
+  "title": "Phoning a high potassium result to a senior",
+  "station_type": "history",
+  "specialty": "Patient safety",
+  "difficulty": 2,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "The laboratory reports a potassium of 6.8 mmol/L on a ward patient. Phone the senior doctor, hand over clearly and close the loop. Study simulation written with AI help from the named source. A physician has not reviewed it.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "opening": "The senior doctor answers: I am listening.",
+   "default_reply": "The examiner has no additional information for that action.",
+   "references": [
+    {
+     "title": "AHRQ TeamSTEPPS: SBAR",
+     "section": "Situation, background, assessment, recommendation",
+     "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+    },
+    {
+     "title": "AHRQ TeamSTEPPS: Check-back",
+     "section": "Closed-loop communication",
+     "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html"
+    }
+   ],
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "situation",
+     "keywords": [
+      "situation",
+      "identify",
+      "patient"
+     ],
+     "reveal": "The senior doctor confirms which patient you mean and that the potassium is 6.8."
+    },
+    {
+     "id": "f2",
+     "topic": "background",
+     "keywords": [
+      "background",
+      "history",
+      "medicines"
+     ],
+     "reveal": "The patient has kidney disease and takes a medicine that can raise potassium."
+    },
+    {
+     "id": "f3",
+     "topic": "assessment",
+     "keywords": [
+      "ecg",
+      "vitals",
+      "assess"
+     ],
+     "reveal": "The ECG shows tall peaked T waves. The senior doctor says this is urgent."
+    },
+    {
+     "id": "f4",
+     "topic": "checkback",
+     "keywords": [
+      "repeat",
+      "read back",
+      "confirm"
+     ],
+     "reveal": "The senior doctor gives instructions, hears your repeat and answers: Correct."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "On the phone",
+      "options": [
+       {
+        "id": "o1",
+        "text": "State who you are, the ward, the patient and that the potassium is 6.8 mmol/L.",
+        "fact": "f1"
+       },
+       {
+        "id": "x1",
+        "text": "Send a text message with the number and carry on with other work.",
+        "reply": "Nobody confirms that the result has been seen.",
+        "bad": true,
+        "why": "A message that is not acknowledged may never be read or may be misunderstood."
+       },
+       {
+        "id": "o2",
+        "text": "Give the relevant background: kidney disease, medicines and earlier results.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Report the ECG, vital signs and your concern, and ask for urgent review.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Repeat the instructions back and wait for confirmation.",
+        "fact": "f4"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose how to end the call",
+      "multi": false,
+      "options": [
+       {
+        "id": "p1",
+        "text": "Agree who does what and when you will call back, then record the conversation.",
+        "good": true
+       },
+       {
+        "id": "p2",
+        "text": "Assume the senior will look at the chart later and end the call.",
+        "good": false,
+        "why": "Without an agreed plan and record the urgent action can be missed."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "State who you are, the ward, the patient and that the potassium is 6.8 mmol/L.",
+    "critical": true,
+    "points": 3,
+    "topic": "situation"
+   },
+   {
+    "id": "c2",
+    "domain": "history",
+    "text": "Give the relevant background: kidney disease, medicines and earlier results.",
+    "critical": false,
+    "points": 2,
+    "topic": "background"
+   },
+   {
+    "id": "c3",
+    "domain": "safety",
+    "text": "Report the ECG, vital signs and your concern, and ask for urgent review.",
+    "critical": true,
+    "points": 3,
+    "topic": "assessment"
+   },
+   {
+    "id": "c4",
+    "domain": "communication",
+    "text": "Repeat the instructions back and wait for confirmation.",
+    "critical": true,
+    "points": 3,
+    "topic": "checkback"
+   },
+   {
+    "id": "cplan",
+    "domain": "planning",
+    "text": "Select a safe final plan.",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Agree who does what and when you will call back, then record the conversation."
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "Ending a call without a check-back."
+  ],
+  "model_approach": "Use SBAR: situation, background, assessment, recommendation. Then repeat back what you were told and agree the next step."
+ }
+]
