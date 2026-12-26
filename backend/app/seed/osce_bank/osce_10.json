@@ -1,0 +1,382 @@
+[
+ {
+  "title": "Teach-back after a medicine change",
+  "station_type": "counselling",
+  "specialty": "Internal medicine",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "Your patient is about to go home with a new medicine list. The prescriber has verified that one medicine replaces an older one. Check whether the patient can safely act on the new plan. Study simulation written with AI help from the named source. A physician has not reviewed it.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "opening": "The patient says: I think I take both tablets until the old box is finished.",
+   "default_reply": "The examiner has no additional information for that action.",
+   "references": [
+    {
+     "title": "AHRQ Health Literacy Universal Precautions Toolkit",
+     "section": "Tool 5: Use the Teach-Back Method",
+     "url": "https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html"
+    }
+   ],
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "baseline",
+     "keywords": [
+      "take",
+      "plan",
+      "tomorrow"
+     ],
+     "reveal": "The patient plans to use the new tablet while finishing the old box."
+    },
+    {
+     "id": "f2",
+     "topic": "explain",
+     "keywords": [
+      "replaces",
+      "stop",
+      "old tablet"
+     ],
+     "reveal": "The patient can point to the stop and start entries on the written list."
+    },
+    {
+     "id": "f3",
+     "topic": "teach",
+     "keywords": [
+      "own words",
+      "teach back",
+      "explain back"
+     ],
+     "reveal": "The patient says they would still keep taking the old tablet on weekends."
+    },
+    {
+     "id": "f4",
+     "topic": "repair",
+     "keywords": [
+      "rephrase",
+      "again",
+      "check again"
+     ],
+     "reveal": "The patient now explains which one stops and points to the replacement."
+    },
+    {
+     "id": "f5",
+     "topic": "access",
+     "keywords": [
+      "written",
+      "contact",
+      "pharmacy"
+     ],
+     "reveal": "The patient identifies the pharmacy and can find the clinic contact."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Speak and act",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask the patient what they plan to take tomorrow.",
+        "fact": "f1"
+       },
+       {
+        "id": "x1",
+        "text": "Ask whether the patient understands and accept yes.",
+        "reply": "The patient says yes and leaves uncertain which tablet to stop.",
+        "bad": true,
+        "why": "A yes-or-no question does not test whether the explanation worked."
+       },
+       {
+        "id": "o2",
+        "text": "Explain in plain language that the old tablet stops and the new one replaces it.",
+        "fact": "f2"
+       },
+       {
+        "id": "x2",
+        "text": "Tell the patient to follow whichever list is newest if directions conflict.",
+        "reply": "The patient is unsure because the packages and letter arrived on the same day.",
+        "bad": true,
+        "why": "Give a clear way to resolve conflicting directions rather than asking the patient to guess."
+       },
+       {
+        "id": "o3",
+        "text": "Ask the patient to explain the plan back in their own words, framing this as a check of your explanation.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Rephrase the change, then ask the patient to teach it back again.",
+        "fact": "f4"
+       },
+       {
+        "id": "o5",
+        "text": "Give the verified list and check who the patient can contact if the written and pharmacy instructions conflict.",
+        "fact": "f5"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safest final plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p1",
+        "text": "Hand over the verified list after the patient states which tablet stops and who to contact if unsure.",
+        "good": true
+       },
+       {
+        "id": "p2",
+        "text": "Discharge based on the patient saying yes; no further explanation is needed.",
+        "good": false,
+        "why": "A yes alone does not demonstrate understanding."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Ask the patient what they plan to take tomorrow.",
+    "critical": false,
+    "points": 2,
+    "topic": "baseline"
+   },
+   {
+    "id": "c2",
+    "domain": "communication",
+    "text": "Explain in plain language that the old tablet stops and the new one replaces it.",
+    "critical": true,
+    "points": 3,
+    "topic": "explain"
+   },
+   {
+    "id": "c3",
+    "domain": "communication",
+    "text": "Ask the patient to explain the plan back in their own words, framing this as a check of your explanation.",
+    "critical": true,
+    "points": 3,
+    "topic": "teach"
+   },
+   {
+    "id": "c4",
+    "domain": "communication",
+    "text": "Rephrase the change, then ask the patient to teach it back again.",
+    "critical": true,
+    "points": 3,
+    "topic": "repair"
+   },
+   {
+    "id": "c5",
+    "domain": "planning",
+    "text": "Give the verified list and check who the patient can contact if the written and pharmacy instructions conflict.",
+    "critical": false,
+    "points": 2,
+    "topic": "access"
+   },
+   {
+    "id": "cplan",
+    "domain": "planning",
+    "text": "Select a safe final plan.",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Hand over the verified list after the patient states which tablet stops and who to contact if unsure."
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "A yes-or-no question does not test whether the explanation worked.",
+   "Give a clear way to resolve conflicting directions rather than asking the patient to guess."
+  ],
+  "model_approach": "Use plain language, ask for the plan in the patient’s words, re-explain and recheck if needed. Provide a written list and contact route."
+ },
+ {
+  "title": "Safety net when the pregnancy location is unknown",
+  "station_type": "counselling",
+  "specialty": "Obstetrics and gynaecology",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "An early pregnancy service has seen a patient with a positive pregnancy test and light spotting. Transvaginal ultrasound has not identified the pregnancy location. She is currently stable. Explain the follow-up and safety net. Study simulation written with AI help from the named source. A physician has not reviewed it.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "opening": "The patient says: Does the scan mean there is no risk now?",
+   "default_reply": "The examiner has no additional information for that action.",
+   "references": [
+    {
+     "title": "NICE NG126: Ectopic pregnancy and miscarriage",
+     "section": "Diagnosis: pregnancy of unknown location and hCG measurements",
+     "url": "https://www.nice.org.uk/guidance/ng126/chapter/diagnosis-of-viable-intrauterine-pregnancy-and-of-tubal-ectopic-pregnancy"
+    }
+   ],
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "uncertainty",
+     "keywords": [
+      "location",
+      "ectopic",
+      "uncertain"
+     ],
+     "reveal": "The patient asks if one blood test can tell where it is."
+    },
+    {
+     "id": "f2",
+     "topic": "followup",
+     "keywords": [
+      "48 hours",
+      "serial",
+      "repeat hcg"
+     ],
+     "reveal": "The team confirms the repeat blood test is booked and will arrange further review."
+    },
+    {
+     "id": "f3",
+     "topic": "warnings",
+     "keywords": [
+      "faint",
+      "shoulder",
+      "heavy bleeding",
+      "increasing pain"
+     ],
+     "reveal": "The patient says she will not wait for the next blood test if these happen."
+    },
+    {
+     "id": "f4",
+     "topic": "contact",
+     "keywords": [
+      "24 hours",
+      "written",
+      "emergency contact"
+     ],
+     "reveal": "The patient can find the number and explain where to go out of hours."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Speak and act",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Explain the scan has not located the pregnancy and an ectopic pregnancy is still possible.",
+        "fact": "f1"
+       },
+       {
+        "id": "x1",
+        "text": "Use a single hCG result to rule out ectopic pregnancy.",
+        "reply": "The patient would then assume worsening pain is harmless.",
+        "bad": true,
+        "why": "hCG alone cannot establish the location of the pregnancy."
+       },
+       {
+        "id": "o2",
+        "text": "Confirm the early pregnancy team will arrange serial hCG measurements as close to 48 hours apart as possible, not earlier, and interpret them with symptoms and ultrasound.",
+        "fact": "f2"
+       },
+       {
+        "id": "x2",
+        "text": "Tell the patient to wait for the follow-up appointment even if pain worsens.",
+        "reply": "The patient would delay getting help.",
+        "bad": true,
+        "why": "New or worsening symptoms need reassessment regardless of prior test results."
+       },
+       {
+        "id": "o3",
+        "text": "Describe symptoms that need urgent help: increasing abdominal pain, feeling faint, shoulder-tip pain or heavy bleeding.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Give written instructions and the way to access emergency assessment 24 hours a day.",
+        "fact": "f4"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safest final plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p1",
+        "text": "Arrange follow-up and give a 24-hour safety net; new or worsening symptoms override the schedule.",
+        "good": true
+       },
+       {
+        "id": "p2",
+        "text": "Wait for the next blood test even if there is new pain or dizziness.",
+        "good": false,
+        "why": "Do not delay reassessment when symptoms change."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "communication",
+    "text": "Explain the scan has not located the pregnancy and an ectopic pregnancy is still possible.",
+    "critical": true,
+    "points": 3,
+    "topic": "uncertainty"
+   },
+   {
+    "id": "c2",
+    "domain": "planning",
+    "text": "Confirm the early pregnancy team will arrange serial hCG measurements as close to 48 hours apart as possible, not earlier, and interpret them with symptoms and ultrasound.",
+    "critical": true,
+    "points": 3,
+    "topic": "followup"
+   },
+   {
+    "id": "c3",
+    "domain": "safety",
+    "text": "Describe symptoms that need urgent help: increasing abdominal pain, feeling faint, shoulder-tip pain or heavy bleeding.",
+    "critical": true,
+    "points": 3,
+    "topic": "warnings"
+   },
+   {
+    "id": "c4",
+    "domain": "planning",
+    "text": "Give written instructions and the way to access emergency assessment 24 hours a day.",
+    "critical": true,
+    "points": 3,
+    "topic": "contact"
+   },
+   {
+    "id": "cplan",
+    "domain": "planning",
+    "text": "Select a safe final plan.",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Arrange follow-up and give a 24-hour safety net; new or worsening symptoms override the schedule."
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "hCG alone cannot establish the location of the pregnancy.",
+   "New or worsening symptoms need reassessment regardless of prior test results."
+  ],
+  "model_approach": "A pregnancy of unknown location is not reassurance. Make the follow-up plan concrete, emphasise symptoms over a previous result and give an emergency contact."
+ }
+]

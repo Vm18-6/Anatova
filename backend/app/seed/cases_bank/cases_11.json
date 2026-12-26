@@ -1,0 +1,562 @@
+[
+ {
+  "title": "New arm weakness after a fall",
+  "difficulty": 3,
+  "subject": "emergency-medicine",
+  "specialty": "Emergency medicine",
+  "data": {
+   "patient": {
+    "age": 74,
+    "sex": "female"
+   },
+   "presentation": {
+    "text": "A 74-year-old woman comes to the emergency department after hitting her head in a fall. Her daughter says she started dropping items from her right hand on the way in.",
+    "prompt": "What would you assess first, and what action cannot wait?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "When and how did you fall?",
+      "answer": "I tripped on a doorstep and hit the left side of my head about 3 hours ago.",
+      "key": true,
+      "keywords": [
+       "fall",
+       "hit",
+       "mechanism",
+       "when"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "When did the arm problem start?",
+      "answer": "My right arm was fine at first. It became weak during the drive.",
+      "key": true,
+      "keywords": [
+       "arm",
+       "weak",
+       "onset"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Which medicines do you take?",
+      "answer": "Apixaban for atrial fibrillation. I took it this morning.",
+      "key": true,
+      "keywords": [
+       "medicine",
+       "apixaban",
+       "anticoag"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "Any loss of consciousness or vomiting?",
+      "answer": "No blackout. I have a worsening headache but have not vomited.",
+      "key": true,
+      "keywords": [
+       "blackout",
+       "consciousness",
+       "vomit",
+       "headache"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Immediate observations",
+      "finding": "Airway patent, breathing and circulation stable.",
+      "key": true,
+      "keywords": [
+       "airway",
+       "observations",
+       "vitals"
+      ]
+     },
+     {
+      "id": "e2",
+      "label": "Conscious level and pupils",
+      "finding": "GCS 15; pupils equal and reactive.",
+      "key": true,
+      "keywords": [
+       "gcs",
+       "pupil",
+       "conscious"
+      ]
+     },
+     {
+      "id": "e3",
+      "label": "Focused neurological examination",
+      "finding": "New right arm drift and weaker right hand grip.",
+      "key": true,
+      "keywords": [
+       "neuro",
+       "grip",
+       "motor",
+       "drift"
+      ]
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Urgent noncontrast CT head",
+      "result": "Acute left subdural haemorrhage. The CT result is available after you order it.",
+      "key": true,
+      "appropriate": true
+     },
+     {
+      "id": "i2",
+      "label": "Bedside glucose",
+      "result": "Within the local reference range.",
+      "key": true,
+      "appropriate": true
+     },
+     {
+      "id": "i3",
+      "label": "Blood count and renal function without delaying CT",
+      "result": "Samples are collected while imaging is being arranged.",
+      "key": true,
+      "appropriate": true
+     },
+     {
+      "id": "i4",
+      "label": "Plain skull radiograph instead of CT",
+      "result": "A skull film cannot exclude intracranial haemorrhage.",
+      "key": false,
+      "appropriate": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Traumatic intracranial haemorrhage",
+      "synonyms": [
+       "subdural",
+       "intracranial bleed",
+       "субдуральн"
+      ],
+      "required": true,
+      "why": "The timing and focal deficit make an acute haemorrhage a priority."
+     },
+     {
+      "name": "Acute ischaemic stroke",
+      "synonyms": [
+       "stroke",
+       "infarct",
+       "инсульт"
+      ],
+      "required": false,
+      "why": "The deficit warrants a stroke differential, but the recent injury and anticoagulation make urgent imaging essential."
+     },
+     {
+      "name": "Hypoglycaemia",
+      "synonyms": [
+       "low glucose",
+       "гипогликем"
+      ],
+      "required": false,
+      "why": "A bedside glucose checks this mimic without delaying imaging."
+     }
+    ]
+   },
+   "diagnosis": {
+    "display": "Acute traumatic subdural haemorrhage on apixaban",
+    "accepted": [
+     "subdural",
+     "субдуральн"
+    ],
+    "partial": [
+     "head injury",
+     "intracranial bleed",
+     "черепно-мозговая травма"
+    ],
+    "explanation": "The new focal deficit after a head injury warrants urgent imaging even with GCS 15. CT identifies the bleed."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Reassess airway, circulation and neurological status while calling for senior help.",
+      "keywords": [
+       [
+        "reassess",
+        "airway",
+        "monitor",
+        "невролог"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Arrange noncontrast CT head within 1 hour of identifying the focal deficit under NICE NG232.",
+      "keywords": [
+       [
+        "ct",
+        "кт"
+       ],
+       [
+        "urgent",
+        "1 hour",
+        "срочн",
+        "час"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Flag apixaban, its last dose, and the CT result; urgently involve the appropriate specialist and follow local reversal guidance.",
+      "keywords": [
+       [
+        "apixaban",
+        "anticoag",
+        "апиксабан"
+       ],
+       [
+        "specialist",
+        "neurosurg",
+        "reversal",
+        "нейрохирург",
+        "специалист"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m4",
+      "text": "Repeat and document neurological observations while awaiting transfer.",
+      "keywords": [
+       [
+        "repeat",
+        "serial",
+        "повтор"
+       ],
+       [
+        "gcs",
+        "neuro",
+        "невролог"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     }
+    ],
+    "explanation": "A new focal deficit is an urgent CT indication in its own right. Do not use the less urgent anticoagulant-only pathway when a focal deficit is present. Study simulation written with AI help from the named source. A physician has not reviewed it.",
+    "references": [
+     {
+      "title": "NICE NG232: Head injury: assessment and early management",
+      "section": "1.5: Criteria for doing a CT head scan",
+      "url": "https://www.nice.org.uk/guidance/ng232/chapter/recommendations"
+     }
+    ]
+   },
+   "followup": {
+    "text": "The team continues close observation and arranges urgent specialist management after imaging.",
+    "key_points": [
+     "A new focal deficit is an urgent CT indication in its own right. Do not use the less urgent anticoagulant-only pathway when a focal deficit is present.",
+     "A normal GCS does not exclude an intracranial bleed. Document anticoagulant and last dose early."
+    ]
+   },
+   "teaching_points": [
+    "A new focal deficit is an urgent CT indication in its own right. Do not use the less urgent anticoagulant-only pathway when a focal deficit is present.",
+    "A normal GCS does not exclude an intracranial bleed. Document anticoagulant and last dose early.",
+    "Study simulation written with AI help from the named source. A physician has not reviewed it."
+   ]
+  }
+ },
+ {
+  "title": "Two beta blockers after discharge",
+  "difficulty": 3,
+  "subject": "internal-medicine",
+  "specialty": "Internal medicine",
+  "data": {
+   "patient": {
+    "age": 68,
+    "sex": "male"
+   },
+   "presentation": {
+    "text": "A 68-year-old man feels faint the morning after leaving hospital. He brings his pill organiser and the discharge prescription.",
+    "prompt": "What would you assess first, and what action cannot wait?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "What have you taken since leaving hospital?",
+      "answer": "I took my old metoprolol tablet and the new bisoprolol this morning.",
+      "key": true,
+      "keywords": [
+       "medicine",
+       "tablet",
+       "taken"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "What did the discharge team say about the old tablet?",
+      "answer": "I thought the new one was an addition. The letter says bisoprolol replaces metoprolol.",
+      "key": true,
+      "keywords": [
+       "discharge",
+       "replace",
+       "letter"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Any chest pain, shortness of breath or loss of consciousness?",
+      "answer": "No chest pain or collapse. I get light-headed even walking a few steps.",
+      "key": true,
+      "keywords": [
+       "chest",
+       "breath",
+       "conscious",
+       "faint"
+      ]
+     },
+     {
+      "id": "h4",
+      "question": "What else do you take?",
+      "answer": "I brought the other prescription packs; no over-the-counter medicines today.",
+      "key": true,
+      "keywords": [
+       "other",
+       "prescription",
+       "supplement"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Vital signs",
+      "finding": "Pulse 42/min, blood pressure 84/50 mmHg.",
+      "key": true,
+      "keywords": [
+       "vital",
+       "pulse",
+       "pressure"
+      ]
+     },
+     {
+      "id": "e2",
+      "label": "Perfusion and mental state",
+      "finding": "Alert but pale and cool.",
+      "key": true,
+      "keywords": [
+       "perfusion",
+       "mental",
+       "skin"
+      ]
+     },
+     {
+      "id": "e3",
+      "label": "Cardiorespiratory examination",
+      "finding": "Regular slow pulse, lungs clear.",
+      "key": true,
+      "keywords": [
+       "heart",
+       "lung",
+       "cardio"
+      ]
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "12-lead ECG with cardiac monitoring",
+      "result": "Sinus bradycardia; no acute ischaemic changes on this tracing.",
+      "key": true,
+      "appropriate": true
+     },
+     {
+      "id": "i2",
+      "label": "Bedside glucose",
+      "result": "Within the local reference range.",
+      "key": true,
+      "appropriate": true
+     },
+     {
+      "id": "i3",
+      "label": "Reconcile the pill packs and discharge records with the patient",
+      "result": "Both beta blockers were taken; the intention was a switch.",
+      "key": true,
+      "appropriate": true
+     },
+     {
+      "id": "i4",
+      "label": "Routine outpatient review instead of urgent assessment",
+      "result": "The patient remains symptomatic and hypotensive.",
+      "key": false,
+      "appropriate": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Medication-related bradycardia from duplicate beta blockade",
+      "synonyms": [
+       "drug-related bradycardia",
+       "beta blockade",
+       "бета-блокатор"
+      ],
+      "required": true,
+      "why": "Two agents were taken after a planned switch."
+     },
+     {
+      "name": "Conduction disease",
+      "synonyms": [
+       "heart block",
+       "conduction",
+       "блокада"
+      ],
+      "required": false,
+      "why": "An ECG is needed to distinguish sinus bradycardia from a conduction block."
+     },
+     {
+      "name": "Acute myocardial ischaemia",
+      "synonyms": [
+       "ischaemia",
+       "ischemia",
+       "инфаркт"
+      ],
+      "required": false,
+      "why": "Consider it in an unstable patient; lack of chest pain is not an absolute exclusion."
+     }
+    ]
+   },
+   "diagnosis": {
+    "display": "Symptomatic bradycardia with probable duplicate beta-blocker exposure",
+    "accepted": [
+     "duplicate beta blocker",
+     "beta-blocker duplication",
+     "duplicate beta-blocker",
+     "дублирование бета-блокатор"
+    ],
+    "partial": [
+     "symptomatic bradycardia",
+     "брадикардия"
+    ],
+    "explanation": "The ECG confirms bradycardia. A documented switch and ingestion of both medicines strongly suggest a duplicate-medication error; acute assessment must also consider other causes."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Escalate urgently and monitor while treating symptomatic bradycardia under the local emergency protocol.",
+      "keywords": [
+       [
+        "urgent",
+        "emergency",
+        "экстренн",
+        "срочн"
+       ],
+       [
+        "monitor",
+        "bradycard",
+        "монитор",
+        "брадикард"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Compare hospital and home lists plus actual pill packs; identify the duplicate and involve the prescribing team or pharmacist.",
+      "keywords": [
+       [
+        "reconcil",
+        "compare",
+        "свер"
+       ],
+       [
+        "prescrib",
+        "pharmac",
+        "врач",
+        "фармацевт"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m3",
+      "text": "Clarify which agent was stopped and which is intended, and document the reason for the switch.",
+      "keywords": [
+       [
+        "document",
+        "record",
+        "запис"
+       ],
+       [
+        "stop",
+        "switch",
+        "отмен",
+        "замен"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     },
+     {
+      "id": "m4",
+      "text": "After acute stabilisation, send the reconciled list to the patient and the next care team.",
+      "keywords": [
+       [
+        "list",
+        "список"
+       ],
+       [
+        "patient",
+        "care team",
+        "пациент",
+        "поликлиник"
+       ]
+      ],
+      "points": 2,
+      "critical": false
+     }
+    ],
+    "explanation": "Treat haemodynamic instability first. The reconciliation exercise explains the likely cause but does not replace the local bradycardia pathway. Study simulation written with AI help from the named source. A physician has not reviewed it.",
+    "references": [
+     {
+      "title": "NICE NG5: Medicines optimisation",
+      "section": "1.2: Medicines-related communication; 1.3: Medicines reconciliation",
+      "url": "https://www.nice.org.uk/guidance/ng5/chapter/recommendations"
+     }
+    ]
+   },
+   "followup": {
+    "text": "The patient is treated in a monitored setting. The prescriber confirms the intended regimen before anyone issues a new list or supply.",
+    "key_points": [
+     "Treat haemodynamic instability first. The reconciliation exercise explains the likely cause but does not replace the local bradycardia pathway.",
+     "A discharge list should explicitly identify what was stopped, what replaces it and why. Verify what was actually taken."
+    ]
+   },
+   "teaching_points": [
+    "Treat haemodynamic instability first. The reconciliation exercise explains the likely cause but does not replace the local bradycardia pathway.",
+    "A discharge list should explicitly identify what was stopped, what replaces it and why. Verify what was actually taken.",
+    "Study simulation written with AI help from the named source. A physician has not reviewed it."
+   ]
+  }
+ }
+]
