@@ -13,3 +13,12 @@ Revision 0169 removes 17 English-language links from the USMLE tracks. It does n
 - The AKI question explicitly asks for the Belarus protocol's stage criterion. In the [KDIGO recommendations summary](https://pmc.ncbi.nlm.nih.gov/articles/PMC4089654/), emergency renal replacement therapy responds to life-threatening derangements and the decision considers clinical context and trends, not a single threshold.
 
 Rewrites for the US exam tracks should make the decision context explicit, use a US primary guideline or label where recommendations differ, and retain the clinical review flag.
+
+## Second pass: medication and monitoring thresholds
+
+Revision 0171 removes five Step 2 CK links. No question text, other track, or attempt history changes.
+
+- Adult DKA: the [ADA and partner associations consensus](https://www.diabetes.org.uk/sites/default/files/2024-07/Hyperglycaemic%20Crisis%20Global%20Consensus.pdf) uses a different potassium replacement threshold from the keyed item. Its resolution criteria include ketone clearance and do not rely on the anion gap.
+- Severe symptomatic hyponatraemia: the [comparison of the US expert panel and European guidelines](https://pmc.ncbi.nlm.nih.gov/articles/PMC5407738/) documents different bolus volumes and infusion times. The question keys the European one without specifying a jurisdiction.
+- Prevention of recurrent preeclampsia: [the USPSTF final recommendation](https://uspstf.ahrq.gov/uspstf/document/RecommendationStatementFinal/low-dose-aspirin-use-for-the-prevention-of-morbidity-and-mortality-from-preeclampsia-preventive-medication) recommends a different US regimen from the keyed item.
+- Postpartum haemorrhage: the keyed weight-based tranexamic acid answer differs from the fixed treatment dose in the [WHO 2025 updated bedside guidance](https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs)/csy/pph-quick-card.pdf?sfvrsn=359ae7aa_2). The USMLE question did not identify its regional protocol.
