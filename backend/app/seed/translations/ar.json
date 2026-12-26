@@ -3,6 +3,10 @@
 "en": "The midwife says: the pad is soaked again and she feels faint.",
 "t": "تقول القابلة: امتلأ الفوط مرة أخرى وهي تشعر بالإغماء."
 },
+"001f4da990a78aab2d2835fb67177ed2efa8de9c4f1c3615b240e5eef9d7aeca": {
+"en": "Give the planned subcutaneous dose and maintain IV insulin for the overlap specified in the protocol.",
+"t": "إعطاء الجرعة المخططة تحت الجلد والإبقاء على الإنسولين الوريدي لمدة التداخل المحددة في البروتوكول."
+},
 "0029f3e60ecf7a6930c4f5e55ad616a7166dce54c2ea4ad78e9f2a68be45a99b": {
 "en": "Exertional syncope needs cardiac assessment.",
 "t": "الغشي الجهدي يحتاج إلى تقييم قلبي."
@@ -1039,6 +1043,10 @@
 "en": "A raised serum procalcitonin concentration",
 "t": "ارتفاع بروكالسيتونين المصل"
 },
+"079543b8cfdf7560a9fd3ae95c0f17ba05a551bb58b2f9ef06ba6da2db81d3bc": {
+"en": "Separate proliferative treatment from observation",
+"t": "فرق بين العلاج التكاثري والمراقبة"
+},
 "07954b19bca5bed43a92dae6854bdd2ba3257a3c26537700e41f00520d53c8e7": {
 "en": "No haemorrhage; no large established infarct.",
 "t": "لا نزف؛ لا احتشاء واسع مثبت."
@@ -1137,6 +1145,10 @@
 "0859b07b4f4c1f0ecba6a6b2216240a9c3bb17271b9f1ad13204e5ab97c5d539": {
 "en": "Flecainide 100 mg twice daily",
 "t": "فليكاينيد 100 ملغ مرتين يومياً"
+},
+"0859b0a40d207bd7edb81e94fda90cf7951c6397fffda5f4a4280987946fc858": {
+"en": "Do not wait for visual symptoms",
+"t": "لا تنتظر الأعراض البصرية"
 },
 "0861adfcd12ed318d6c9c3f50055e8bcb3786a644fd680fe27fdafa32c9af43b": {
 "en": "Children and adolescents with viral illness (risk of Reye syndrome)",
@@ -1574,6 +1586,10 @@
 "0bb247a8143af440ad1ecf8ccdc5a8d48aa9924cb86c241ce8acead2b3072da9": {
 "en": "A patient with gallstones has a suspected stone in the common bile duct that needs confirming without a therapeutic procedure. Which test is appropriate?",
 "t": "مريض بحصيات مرارية يشتبه بحصاة في القناة الصفراوية المشتركة تحتاج إلى تأكيد دون إجراء علاجي. أي اختبار مناسب؟"
+},
+"0bbeae00bae8295d7bcaa1923a07bbf2427b057a0bac424429657901ab25f162": {
+"en": "With symptoms, the cited random plasma glucose threshold is 11.1 mmol/L.",
+"t": "مع وجود أعراض، عتبة غلوكوز البلازما العشوائي المذكورة هي 11.1 ميلي مول/ل."
 },
 "0bf3358186cf2d4671d3915f1a26c510a0963ee4e26a3c59dee30c66b2008daf": {
 "en": "Fludrocortisone together with a strict low-salt diet",
@@ -2920,6 +2936,10 @@
 "en": "Blood pressure, glucose, weight, mood",
 "t": "ضغط الدم، الغلوكوز، الوزن، المزاج"
 },
+"15e6599d61e841c56e4b6776c0e307f69e88b006a6c75f8fbf91e3391e2c9009": {
+"en": "Elevated HbA1c alone",
+"t": "ارتفاع HbA1c وحده"
+},
 "15f386aeddc019aadde2448a640c7234a6a56ae8f423ee5cfce674a68f6f4a32": {
 "en": "CT head first",
 "t": "تصوير مقطعي للرأس أولاً"
@@ -3056,6 +3076,10 @@
 "en": "Examiner: Hernial orifices are clear; no cough impulse.",
 "t": "الممتحن: فتحات الفتق سليمة ولا توجد دفعة عند السعال.",
 "by": "curated"
+},
+"16ecad9c98753669f9b538e075522c0f036c1a0695560486bd9ec86db37b2194": {
+"en": "DKA has not resolved; continue protocol-led insulin and add IV glucose when indicated.",
+"t": "لم يزل DKA؛ واصل الإنسولين وفق البروتوكول وأضف الغلوكوز الوريدي عند الاستطباب."
 },
 "170267c6696e6a77300d078d924ee9174203f49aefd3fa87e4f9b94b096f72ad": {
 "en": "After successful cardioversion of atrial fibrillation, how long at least should anticoagulation continue?",
@@ -3401,6 +3425,10 @@
 "en": "SpO2 below 92% with a silent chest",
 "t": "SpO2 أقل من 92% مع صدر صامت"
 },
+"19742b659abffb5d908ae19d5c4d43215ed5049c8be0be2dccab632b97dfa121": {
+"en": "Follow glucose, blood ketones, venous acid-base status and potassium during treatment. If glucose reaches the threshold for IV glucose but ketosis or acidosis persists, add IV glucose and continue supervised insulin according to protocol. Review progress and escalate if the expected response is not seen.",
+"t": "تابع الغلوكوز وكيتونات الدم والحالة الحمضية القلوية الوريدية والبوتاسيوم أثناء العلاج. إذا بلغ الغلوكوز عتبة الغلوكوز الوريدي لكن استمر فرط الكيتون أو الحماض، أضف الغلوكوز الوريدي وواصل الإنسولين تحت الإشراف وفق البروتوكول. راجع التقدم وصعّد إذا لم تظهر الاستجابة المتوقعة."
+},
 "197c472f8ed9af254c48fefc866d48abe21433bc7efddc26f686aaecfb1e86e6": {
 "en": "A 19-year-old develops wheeze, flushing and hypotension minutes after eating peanuts. Which mechanism is responsible?",
 "t": "شخص عمره 19 عاماً يصاب بأزيز واحمرار وهبوط ضغط بعد دقائق من تناول الفول السوداني. ما الآلية المسؤولة؟"
@@ -3698,6 +3726,10 @@
 "t": "نورإبينفرين هو مضيق الأوعية من الخط الأول في الصدمة الإنتانية، مع إضافة فازوبريسين أو إبينفرين إذا لزم الأمر. يرتبط دوبامين بمزيد من عدم انتظام ضربات القلب، ودوبوتامين هو مقوٍ لعضلة القلب وليس مضيقاً للأوعية.",
 "by": "curated"
 },
+"1b807e5d21bb5b3c23ed4f6804d1a899bb469034ff7df16d4b8341528bdf07c8": {
+"en": "Do not stop because glucose falls",
+"t": "لا توقف لأن الغلوكوز انخفض"
+},
 "1b941799260c9b47877fee84be9eb014674c5d86b20107dd86e8867fe41ee910": {
 "en": "neutropenic fever",
 "t": "حمى قلة العدلات"
@@ -3706,6 +3738,10 @@
 "en": "Prescribe antifungal drops.",
 "t": "صف قطرات مضادة للفطور."
 },
+"1b9c5c2b29a17521811b48f520f4cc29b5218b65f6bb4c27b377010555a987ed": {
+"en": "An HbA1c below the diagnostic threshold still does not rule out diabetes when plasma glucose meets diagnostic criteria.",
+"t": "لا ينفي HbA1c دون العتبة التشخيصية السكري عندما يحقق غلوكوز البلازما المعايير التشخيصية."
+},
 "1ba7573640bbbb13a9e25d5b6946b560307af27e6c9cd040840583b186d280b5": {
 "en": "stroke",
 "t": "سكتة"
@@ -3713,6 +3749,10 @@
 "1bc2c6cbb5721d856ddef6cd0d1d2d0d336c0042dfb94ac8f8cf1c6f1fb9ff0a": {
 "en": "I do not know.",
 "t": "لا أعرف."
+},
+"1bdf3e84c8a43f60ae1acad424bcb46cfb8c10e3bb68189664ff508500e29937": {
+"en": "The NICE monitoring intervals refer to moderate through very severe non-proliferative disease in hospital eye services, if not previously or currently treated.",
+"t": "تشير فواصل المراقبة لدى NICE إلى المرض غير التكاثري المتوسط حتى الشديد جداً في خدمات العيون بالمشفى، إذا لم يعالج سابقاً أو حالياً."
 },
 "1be366fbea3be83d12fa52c12981a755a4adbd6f3ef16b550a3c07724eacefdf": {
 "en": "Total IgE one week after onset",
@@ -4399,6 +4439,10 @@
 "en": "A wheezy baby",
 "t": "رضيع يئز"
 },
+"21315f8004945a15d0a84abd290980d528a0ed7b411638115e65cef21cb14fbb": {
+"en": "Recognise the problem beyond the glucose value",
+"t": "تعرف على المشكلة أبعد من قيمة الغلوكوز"
+},
 "2139ea61b0b3dde09df69b2175ff3e113be219304b86263f86cfdefb4d8d6ae6": {
 "en": "Oral hydration first; tube or intravenous fluid only if it is not possible. Based on medical recommendations: Минздрав России: Острый бронхиолит у детей. Клинические рекомендации 2024 (копия на MedElement).",
 "t": "الإماهة الفموية أولاً؛ الأنبوب أو السوائل الوريدية فقط إذا تعذر ذلك. استناداً إلى التوصيات الطبية: Минздрав России: Острый бронхиолит у детей. Клинические рекомендации 2024 (копия на MedElement)."
@@ -4426,6 +4470,10 @@
 "217985ff950f00e6a62904eda7e84dae425e2b36a0993e4a353899c11d705441": {
 "en": "Saddle embolus.",
 "t": "صمة سرجية."
+},
+"218255df50cd3462132e86f0434d392772a27e8bbc3021d6fca9f6ed382ec143": {
+"en": "Match monitoring to untreated disease severity",
+"t": "طابق المراقبة مع شدة المرض غير المعالج"
 },
 "218788358300ead0dccb7ad6880df9ee8d87153154de44f4b1dd1389c29b70b1": {
 "en": "Thyroid function",
@@ -4458,6 +4506,10 @@
 "21aa34342df68247e9421219aaa759eea980fdd661dc9cdb5ca9fe81bcba2062": {
 "en": "200 micrograms",
 "t": "200 ميكروغرام"
+},
+"21ae04b87d1793a4fbefbf9afcb59dc73a6be8488810fbb699a7cfa919e809a0": {
+"en": "New vessels on the disc or retina",
+"t": "أوعية مستحدثة على القرص أو الشبكية"
 },
 "21b0fc734782d2304f250a258bcf7484357d6f773bc3a5eaa59d652ba8b3162e": {
 "en": "Protamine sulfate",
@@ -6382,6 +6434,10 @@
 "en": "A renin-angiotensin blocker plus a calcium-channel blocker or diuretic, ideally in one pill",
 "t": "حاصر رينين-أنجيوتنسين مع حاصر قنوات الكالسيوم أو مدر، ويفضل في قرص واحد"
 },
+"3133f7b15e52d85fd88c983b4577ee49c32918ff76da0e9383d680399fd33830": {
+"en": "No follow-up without symptoms",
+"t": "لا متابعة دون أعراض"
+},
 "313602c8ea5740854b8062e94952184169a9bbef35896e2b53bf3d736adfbc20": {
 "en": "Chronic autoimmune thyroiditis",
 "t": "التهاب الدرق المناعي الذاتي المزمن"
@@ -6907,6 +6963,10 @@
 "en": "A single 300 mg loading dose",
 "t": "جرعة تحميل وحيدة 300 ملغ"
 },
+"354b9412f29bd552402f1a1a79ccd9c6b4db1484c84cb335e9a8ed533e1d1a9b": {
+"en": "Coordinate ophthalmology and diabetes management",
+"t": "نسق بين طب العيون وتدبير السكري"
+},
 "3552ead51e1ca6e260a2724422b6b80a675894e10d13cbe0999d8385171c8d7f": {
 "en": "Stage guides prognosis and adjuvant therapy. Based on medical recommendations: Colon Cancer - StatPearls (NCBI Bookshelf).",
 "t": "توجه المرحلة الإنذار والعلاج المساعد. استناداً إلى التوصيات الطبية: Colon Cancer - StatPearls (NCBI Bookshelf)."
@@ -6914,6 +6974,10 @@
 "35567ebd682b38883c5a059b4fbf0e128aafe5bf1ac251ed93d02b27e3905cf5": {
 "en": "Pre-bronchodilator FEV1 below 100%",
 "t": "FEV1 قبل الموسع أقل من 100%"
+},
+"3560e23654bdcd098eb306ab343b7134ac7fead94208d0bc4d8c5449a43b55cd": {
+"en": "Patients with diabetic retinopathy or macular oedema require ophthalmic assessment during diagnosis and follow-up.",
+"t": "يحتاج مرضى اعتلال الشبكية السكري أو وذمة البقعة إلى تقييم عيني أثناء التشخيص والمتابعة."
 },
 "356339ae64cb30221228e8fbb9d68ea1efda47485a8c35d9a30a47dcbae61908": {
 "en": "Gout, intermittent course, acute attack, tophaceous form",
@@ -6956,6 +7020,10 @@
 "35b4d042abd5ec9d18f49019216ca1e4ae9a597f39915721e4ae8386f030c883": {
 "en": "Only above 50",
 "t": "فقط فوق 50"
+},
+"35bfb0c68333140a945323b64bbb3b89a9415a9cfb705837d0c3d18fb008a654": {
+"en": "A normal retina without vascular change",
+"t": "شبكية طبيعية دون تبدل وعائي"
 },
 "35d679ddc9fce0697bc53bd8a93cf554bd90b986d6f9d1e3d2bcea205917a0d8": {
 "en": "Note the temperature.",
@@ -7259,9 +7327,17 @@
 "en": "About ten minutes without stopping.",
 "t": "نحو عشر دقائق دون توقف."
 },
+"37d20dbbb6d56457f4271a9af74f7445755d94f23369a0b11af994128d7e799c": {
+"en": "At least five years",
+"t": "خمس سنوات على الأقل"
+},
 "37d7fc42f69d78889325afe9e97e4a58b9f1b0dbf45937b712978115a2c24467": {
 "en": "He needs no further foot checks or special footwear advice",
 "t": "لا يحتاج إلى فحوص قدم إضافية أو نصائح حذاء خاصة"
+},
+"37e0f314b38c731eb214a3f9b7223b2b80d8653a56ffbdb8e2a87ff72828f4ea": {
+"en": "The JBDS meal-time transition calls for at least 30 minutes of overlap between the subcutaneous short-acting insulin dose and stopping the IV insulin infusion. Follow the local transition protocol with the diabetes team.",
+"t": "يتطلب انتقال JBDS عند وقت الوجبة تداخلاً لا يقل عن 30 دقيقة بين جرعة الإنسولين قصير المفعول تحت الجلد وإيقاف تسريب الإنسولين الوريدي. اتبع بروتوكول الانتقال المحلي مع فريق السكري."
 },
 "37e844fc0c7e55a998d4b74f64b5275bf094000e61855067a14dea516a50c9f8": {
 "en": "Arterial embolism to the ileum",
@@ -7945,6 +8021,10 @@
 "en": "It makes the diagnosis unlikely",
 "t": "يجعل التشخيص غير مرجح"
 },
+"3d0bd8aa803ce7fa131316289bc24d99b6a369cb946b8a4c3dc786dbab3700fb": {
+"en": "In NICE CKS, HbA1c of at least 6.5% (48 mmol/mol), fasting plasma glucose of at least 7.0 mmol/L, or random plasma glucose of at least 11.1 mmol/L with symptoms or signs supports the diagnosis. A WHO-based alternative is plasma glucose of at least 11.1 mmol/L 2 hours after 75 g oral glucose. These thresholds identify diabetes, not its type by themselves.",
+"t": "في NICE CKS، يدعم التشخيص HbA1c لا يقل عن 6.5% (48 ميلي مول/مول)، أو غلوكوز بلازما صيامي لا يقل عن 7.0 ميلي مول/ل، أو غلوكوز عشوائي لا يقل عن 11.1 ميلي مول/ل مع أعراض أو علامات. والبديل المبني على WHO هو غلوكوز بلازما لا يقل عن 11.1 ميلي مول/ل بعد 2 من الساعات من 75 غ غلوكوز فموي. تحدد هذه العتبات السكري، لا نمطه وحدها."
+},
 "3d19663fb39f6d3f61df3bf26f7610ced3439fbc00a102f4a8be2808cda9eeb1": {
 "en": "When timely primary PCI is not available, consider eligibility for fibrinolysis under the applicable time window and protocol.",
 "t": "عندما لا يتوفر PCI الأولي في الوقت المناسب، فكّر بأهلية حل الفيبرين ضمن النافذة الزمنية والبروتوكول المعمول بهما."
@@ -8047,6 +8127,10 @@
 "en": "No acute pathology. (Not indicated: abdominal pain is explained by ketoacidosis.)",
 "t": "لا توجد حالة مرضية حادة. (غير مستطب: الألم البطني يفسره الحماض الكيتوني.)"
 },
+"3dbbafdc256dc73f962b59e5dd1db55c889d90618e35b17d7e51b893d01a5842": {
+"en": "Elevated ketones and metabolic acidosis",
+"t": "ارتفاع الكيتونات وحماض استقلابي"
+},
 "3dc3406700f862c510ae7b1c92d536d1cede9d36710d043b734b01fc07ad5958": {
 "en": "Any fainting or near-fainting?",
 "t": "هل حدث أي إغماء أو شبه إغماء؟"
@@ -8090,6 +8174,10 @@
 "3e2ca4728e46830b30bc69fb9d9297846804b8d243d148c3865e0d9e7d4ac593": {
 "en": "Carbamazepine",
 "t": "كاربامازيبين"
+},
+"3e2d43543aba1291fceaabf3e584457f4799e1510d3b0f7af79b24fd6782b8b8": {
+"en": "NICE CKS recommends repeating an abnormal test in an adult without symptoms, preferably the same test. The Russian guideline requires two results in the diabetic range without acute metabolic decompensation, using repeated HbA1c or a combination of HbA1c and glucose as examples.",
+"t": "توصي NICE CKS بإعادة الاختبار الشاذ عند بالغ دون أعراض، ويفضل الاختبار نفسه. يتطلب الإرشاد الروسي نتيجتين في المجال السكري دون انكسار استقلابي حاد، مثل HbA1c متكرر أو مشاركة HbA1c والغلوكوز."
 },
 "3e2f9b12af28e24508fff10531140938ff54becb0310a14057a3947fdce0cb3f": {
 "en": "A weight measurement alone.",
@@ -8297,6 +8385,10 @@
 "en": "Chronic hypertension",
 "t": "ارتفاع ضغط مزمن"
 },
+"3fcd16acf22262b2f2c93805b0020990a2e1c7001797d6fc6f86f0a2af457d5f": {
+"en": "Assess circulation and electrolytes during treatment",
+"t": "قيّم الدوران والشوارد أثناء العلاج"
+},
 "3fd13c65b302877b7dfeb5dc4677c28c44b2948dc30e7d3ebba211736691b620": {
 "en": "Imaging shows exudative inflammatory foci larger than 1 cm with caseous necrosis in one lobe. Which clinical form is this?",
 "t": "يظهر التصوير بؤراً التهابية نضحية أكبر من 1 سم مع تنخر متجبن في فص واحد. أي شكل سريري هذا؟"
@@ -8340,6 +8432,10 @@
 "4031b5db6217b347d961dadc00d71151bebafc33ebdbf828d06b8f42cd930b4d": {
 "en": "Which supplementation accompanies anti-resorptive treatment of osteoporosis?",
 "t": "أي مكملات ترافق العلاج المضاد للارتشاف لهشاشة العظام؟"
+},
+"40417f064d9fd10291836e10c0374b879b75f1b72f435b1314ec618720d549b1": {
+"en": "Confirm an abnormal finding when asymptomatic",
+"t": "أكد الموجودة الشاذة عند غياب الأعراض"
 },
 "404349c8fbc80910e37ced3ca90017e5adbfecf0128dfb5c5cc62d06b711c19d": {
 "en": "Type 2 eosinophilic inflammation",
@@ -8462,6 +8558,10 @@
 "41160b9046a3b48bda4a7cfffdbabe85c90541c1d1087ed34600b4e375c73d25": {
 "en": "Vital signs and consciousness",
 "t": "العلامات الحيوية والوعي"
+},
+"41168b015e107cc67835c4b6949430513322265c957ed6d16a2a3afef0b9a9e6": {
+"en": "Gestational diabetes: testing and initial management",
+"t": "السكري الحملي: الفحص والتدبير الأولي"
 },
 "4116f8c2fe54cf7c6907da815755973805576733b0158316ea62c5037243ad79": {
 "en": "Fever after chemotherapy: the first hour",
@@ -8598,6 +8698,10 @@
 "4216ee7e804e1beb07dab96602e05cb00b45233e6ea6ef2c76240b374e1e14be": {
 "en": "Immediate electrical cardioversion",
 "t": "قلب النظم الكهربائي الفوري"
+},
+"42232dc1b1e75ff3a642d0eca2e12798ca1edb22b514ac7d954276450c90bc86": {
+"en": "New vessels are characteristic of the proliferative stage.",
+"t": "الأوعية المستحدثة مميزة للمرحلة التكاثرية."
 },
 "4224567ec79cdc7ccdcb22f58f450f58a167320c3a5ec34d0030ec2875e6d8c3": {
 "en": "aortic stenosis",
@@ -8949,6 +9053,10 @@
 "en": "Thank you. At least there is something I can do.",
 "t": "شكراً لك. على الأقل هناك شيء يمكنني فعله.",
 "by": "curated"
+},
+"44b0319a5e2fa0346944ff426625fd63c45c28bbafc3fb00f60184930eafd2e0": {
+"en": "What treatment does NICE offer when proliferative retinopathy is first diagnosed?",
+"t": "ما العلاج الذي تعرضه NICE عند أول تشخيص لاعتلال الشبكية التكاثري؟"
 },
 "44b04c8ff5558dd04fba491db13c90abb1bf70fb2da5c69722525772817e8e1f": {
 "en": "Histamine release",
@@ -9487,6 +9595,10 @@
 "4853be5f593db9348c83b312aea5ee2d12a268e98bce2ebcb9e5e66edb9b8739": {
 "en": "Send him home with oral painkillers.",
 "t": "أرسله إلى المنزل مع مسكنات فموية."
+},
+"4857994250eff54fc290a839ec80b7ba925771d55583862c5c8b0a263bba68fe": {
+"en": "HbA1c is reported in mmol/mol or as a percentage. Plasma glucose here is measured in mmol/L.",
+"t": "يسجل HbA1c بوحدة ميلي مول/مول أو كنسبة مئوية. يقاس غلوكوز البلازما هنا بالميلي مول/ل."
 },
 "4859ba67cd4a56b096cdd74259c942015eac51e18b62be1a983f283d99447c50": {
 "en": "About three weeks. She gets up several times every night to drink and go to the toilet.",
@@ -10661,6 +10773,10 @@
 "en": "A stable patient has adhesive obstruction without ischaemia or peritonitis. Which initial management is appropriate?",
 "t": "مريض مستقر لديه انسداد التصاقي دون إقفار أو التهاب صفاق. أي تدبير أولي مناسب؟"
 },
+"50cf404bc57614d72cfb776a43d950839048c98b5549a4522815ff3dac9ef518": {
+"en": "The 2024 consensus requires hyperglycaemia or known diabetes together with elevated ketones and metabolic acidosis. DKA can occur in either major diabetes type and, in someone with known diabetes, without marked hyperglycaemia.",
+"t": "يتطلب إجماع 2024 فرط سكر الدم أو سكرياً معروفاً مع ارتفاع الكيتونات وحماض استقلابي. يمكن أن يحدث DKA في أي من نمطي السكري الرئيسيين، وعند مريض سكري معروف دون فرط سكر ملحوظ."
+},
 "50e5f619da0dab4b90381bfe9a03f26a47323fa9c7db72dd6c60e4fdfadd6b83": {
 "en": "Small boluses with reassessment.",
 "t": "دفعات صغيرة مع إعادة التقييم."
@@ -11016,6 +11132,10 @@
 "en": "stevens johnson syndrome",
 "t": "متلازمة ستيفنز جونسون"
 },
+"537fec290fca0b9635e44946c6941b1aefad53dae52621f0b207c04e84a9a651": {
+"en": "Coordinate care using retinopathy stage, HbA1c, renal function and blood pressure.",
+"t": "نسق الرعاية باستخدام مرحلة اعتلال الشبكية وHbA1c ووظيفة الكلية وضغط الدم."
+},
 "53809e9ceaeb5a3a6d8716c554653fb0dd517dfbfcc06a64122c09ae304b32d9": {
 "en": "By mouth",
 "t": "عن طريق الفم"
@@ -11125,6 +11245,10 @@
 "5412d75efa67aa404d3ae7e5f5a0c9454b2e7c5e64e3cfee410835285cb73b9b": {
 "en": "Flare prophylaxis for 6 months",
 "t": "وقاية من النوبات لمدة 6 أشهر"
+},
+"5415c75270ba837f461dd4d94caed42c159e8cb12a6a1c80bcc1796573317775": {
+"en": "No assessment or treatment",
+"t": "لا تقييم ولا علاج"
 },
 "54238e9415df5dffbf4ba272ca6a2e44609356c20e74a3c60abc4e54e2eba443": {
 "en": "paracetamol",
@@ -11568,6 +11692,10 @@
 "en": "Secondary prevention of myocardial infarction and ischaemic stroke",
 "t": "الوقاية الثانوية من احتشاء عضلة القلب والسكتة الدماغية الإقفارية"
 },
+"5843064885b422830dd4c96cb6b511150ffb0747896a94a60ef31632354d8874": {
+"en": "How should you interpret a modest glucose level in this case?",
+"t": "كيف يجب أن تفسر مستوى غلوكوز متواضعاً في هذه الحالة؟"
+},
 "5846e77121a6a34d154db44998871100cb5e01ad72edee52a8a2494d7292d5c9": {
 "en": "Zidovudine alone as a single drug",
 "t": "زيدوفودين وحده كدواء وحيد"
@@ -11752,6 +11880,10 @@
 "5986cd1c6cc46670f2c9368116919feaa7cfc11363f16fa594108789d4159eed": {
 "en": "Looks for peritonitis",
 "t": "يبحث عن التهاب الصفاق"
+},
+"5989f831331bc5e4f830461b0a67b6e6a35aa6eacf5fbc17cf4020f2c63a2184": {
+"en": "New vessels at the disc or retina indicate a proliferative pattern and may be accompanied by preretinal or vitreous haemorrhage.",
+"t": "تشير الأوعية المستحدثة على القرص أو الشبكية إلى نمط تكاثري وقد ترافقها نزوف أمام الشبكية أو في الزجاجي."
 },
 "598a07195b8ea0d60f07912a436b73b18c37dcbe2569ee92c0e551a7b19e25a0": {
 "en": "Ask what he takes for pain.",
@@ -12169,6 +12301,10 @@
 "en": "cholecystitis",
 "t": "التهاب المرارة"
 },
+"5d00389c55eb1e399eec80da812eb5a9e6d7703695ed5f609f0092895a13af41": {
+"en": "The insulin is needed to clear ketones. IV glucose can help prevent hypoglycaemia while treatment continues.",
+"t": "الإنسولين لازم لإزالة الكيتونات. يمكن للغلوكوز الوريدي أن يساعد على منع نقص سكر الدم أثناء استمرار العلاج."
+},
 "5d0084d9a9c3bcbf38210ac3f7c187ff4e990755804ef44605ca6bbe29dbcbd1": {
 "en": "Criteria of the third stage",
 "t": "معايير المرحلة الثالثة"
@@ -12192,6 +12328,10 @@
 "5d1d13e5a51e59173447c467c272ff8bcc4479fc969ef4bcd3c820ddd354a273": {
 "en": "12 weeks",
 "t": "12 أسبوعاً"
+},
+"5d2f24e5955169baddeae5f2cbad64359aa94b4b34e4cbea836a71af3cc6a066": {
+"en": "Yes, it exceeds the symptomatic random glucose threshold",
+"t": "نعم، يتجاوز عتبة الغلوكوز العشوائي عند وجود أعراض"
 },
 "5d3a5c9e21de8172441893ef99ef44ee08407941eb1450172d2136b0e2d20537": {
 "en": "Escalate urgently and monitor while treating symptomatic bradycardia under the local emergency protocol.",
@@ -12535,6 +12675,10 @@
 "603877d3f80d273ad7eb749c2cc4fc339373353336c8b99307883f4986edcbe1": {
 "en": "10 IU written quickly straight after the drug name",
 "t": "10 IU تكتب بسرعة بعد اسم الدواء مباشرة"
+},
+"6038c9eb5dd7f9d874fb8a5783cde72218aa56bcd28d679a1ba6f6da092e406a": {
+"en": "The Russian guideline uses retinal OCT when technically available to assess suspected or confirmed diabetic macular oedema and monitor treatment.",
+"t": "يستخدم الإرشاد الروسي OCT الشبكية عند توفره تقنياً لتقييم وذمة البقعة السكرية المشتبهة أو المؤكدة ومراقبة العلاج."
 },
 "6056bfb261b693d8b4549c8cc3aee4424fb847e8fac806f5814525cbaaa7f999": {
 "en": "Repeated blood pressure",
@@ -12968,6 +13112,10 @@
 "en": "Vision stays poor; anticoagulation and carotid surgery are arranged.",
 "t": "تبقى الرؤية ضعيفة؛ ويرتب منع التخثر وجراحة السباتي."
 },
+"633fa488747488b2647f7c25c6b94050e581ffc8a025b657d18d4eb07c16f817": {
+"en": "Only if HbA1c is below 6.5%",
+"t": "فقط إذا كان HbA1c دون 6.5%"
+},
 "6343dfcf072ed0cdb58ad3d7c80e20c05bdb3a7569de1ab144ff0120ae64b5e1": {
 "en": "Red eyes without discharge; cracked lips and a red tongue.",
 "t": "احمرار العينين دون مفرزات؛ تشقق الشفتين واحمرار اللسان."
@@ -13041,6 +13189,10 @@
 "63d5cd06e276cb8d9f1a2b61d9b9e105f77209f755e04c7d69d5ef97dd887709": {
 "en": "Sudden loss of sight",
 "t": "فقد مفاجئ للبصر"
+},
+"63daaa9b6a2bf555e1eb4fc12e41e9975bba64108048b8560c10523b258318ac": {
+"en": "Identify a proliferative pattern",
+"t": "حدد النمط التكاثري"
 },
 "63db4a3340d558ce6285f1989683e352e687145b1cfc97dc9ce1140dba50bbcd": {
 "en": "A smoker has face and arm swelling with distended chest veins. Likely emergency?",
@@ -13257,6 +13409,10 @@
 "en": "An injection of ceftriaxone a few minutes ago.",
 "t": "حقنة سيفترياكسون قبل دقائق قليلة."
 },
+"65a8ad36f4b6b68b20f1ed569e5d9fcbc79c85bb210403a12207e59594ed03e5": {
+"en": "An adult with type 1 diabetes has vomiting and missed insulin during an illness. The first glucose value is not strikingly high. Decide which tests to obtain, what to monitor during treatment and how to know when IV insulin can stop.",
+"t": "بالغ مصاب بالسكري من النمط 1 لديه إقياء ونسي الإنسولين أثناء مرض. قيمة الغلوكوز الأولى ليست مرتفعة بشكل لافت. قرر أي الفحوص تطلب، وماذا تراقب أثناء العلاج، وكيف تعرف متى يمكن إيقاف الإنسولين الوريدي."
+},
 "65b9f26c39eae8396fdf919f0b8c0dd12a41d9807289add3345386bb60cbbd63": {
 "en": "He goes to theatre and embolisation and recovers.",
 "t": "يذهب إلى غرفة العمليات ويخضع للإصمام ويتعافى."
@@ -13382,6 +13538,10 @@
 "66cebe811caded2798825118e2e24a7f3275f89bd9723e3e18023a23c3e61093": {
 "en": "A stable patient with heart failure and reduced ejection fraction is switched to sacubitril-valsartan. What starting dose is recommended?",
 "t": "مريض مستقر بقصور قلب وكسر قذفي منخفض يحول إلى ساكوبيتريل-فالسارتان. ما جرعة البدء الموصى بها؟"
+},
+"66d56f1df02b8ae2dd3fdd782feaa392266c0f2662f7a693c18b4d80bf31edf3": {
+"en": "The patient meets biochemical resolution criteria and can eat. How do you prevent an insulin gap?",
+"t": "يحقق المريض معايير الزوال الكيميائي الحيوي ويستطيع الأكل. كيف تمنع فجوة الإنسولين؟"
 },
 "66d87c67d615ba61ab3d0d49b793bdd88e03d3db5846317da7bdf46a8b9673f0": {
 "en": "Fever or burning urine?",
@@ -14231,6 +14391,10 @@
 "en": "decompensated cirrhosis with spontaneous bacterial peritonitis",
 "t": "تشمع غير معاوض مع التهاب صفاق جرثومي عفوي"
 },
+"6d02b20c8bda6b8cd19147c9ff75719ef1246da286adb87371dbc067a8dd284a": {
+"en": "Diabetic macular oedema may cause distorted vision, a spot in the field of vision or loss of visual acuity.",
+"t": "قد تسبب وذمة البقعة السكرية تشوه الرؤية أو بقعة في ساحة البصر أو فقد حدة البصر."
+},
 "6d176662ee1c87da2f54586f0bd1231c0716724d012da2ac0f76769500348fa5": {
 "en": "Osteoporosis and avascular necrosis",
 "t": "هشاشة العظام والنخر اللاوعائي"
@@ -14532,6 +14696,10 @@
 "6f41ba0eeed262de00abdd3322ac7fd62081b93ddd56d38dfd2d5c2590be7792": {
 "en": "Chest radiograph",
 "t": "صورة الصدر"
+},
+"6f454f9bcc87c6f57768225475a1a2c4c362a166f3d73ceed2548324448418b0": {
+"en": "Measure potassium early and repeat it during treatment. Abnormal potassium requires review of replacement and senior input when indicated.",
+"t": "قس البوتاسيوم باكراً وأعده أثناء العلاج. يتطلب البوتاسيوم الشاذ مراجعة التعويض ورأي كبير الأطباء عند الاستطباب."
 },
 "6f53d7a4eaf12275d440626687f88d124b683121749cbdec3f827308d60fb9cd": {
 "en": "folate",
@@ -15286,6 +15454,10 @@
 "en": "Medication-related bradycardia from duplicate beta blockade",
 "t": "بطء قلب دوائي من ازدواج حصر بيتا"
 },
+"75530d885b8efa00bf889706e6edb940fbce948b28f604311c2584f032855488": {
+"en": "No, a random result can never contribute",
+"t": "لا، لا يمكن لنتيجة عشوائية أن تساهم أبداً"
+},
 "75573fc6393190fa0d802098574b01daffef1885841e101c56daf3ff37727d7d": {
 "en": "essential hypertension grade 2",
 "t": "ارتفاع ضغط الدم الأساسي درجة 2"
@@ -15456,6 +15628,10 @@
 "en": "Uncoupling that raises heat production",
 "t": "فك اقتران يرفع إنتاج الحرارة"
 },
+"76a54d505427d7b0744dfb8881cab04d00e4314404a61597afe6607e8dec9edb": {
+"en": "Use a supervised, protocol-based fixed-rate IV insulin infusion in the JBDS pathway, with monitoring of glucose, ketones and electrolytes.",
+"t": "استخدم تسريب إنسولين وريدياً ثابت المعدل تحت الإشراف ووفق بروتوكول في مسار JBDS، مع مراقبة الغلوكوز والكيتونات والشوارد."
+},
 "76aec8f4140d834f2747b8511d1ab80fad98e5e186510af8a53c6069e900e8b9": {
 "en": "After 1 week",
 "t": "بعد 1 أسبوع"
@@ -15471,6 +15647,10 @@
 "76b7d10062423428d712f1f1d4718376d20ef370015b52d246b3e623080cc36d": {
 "en": "Distended, tinkling bowel sounds.",
 "t": "أمعاء متمددة مع أصوات رنانة."
+},
+"76c46e8c9c7e7afa37fe3e5fd24b6094c54eecf744c2d96e8e48c2a812edb50a": {
+"en": "It confirms DKA without further tests.",
+"t": "يؤكد DKA دون فحوص إضافية."
 },
 "76c5cc8d9dde2df9cb2f07b1aa6db6e09f2cfd1060f5bad76df0f893a3e278ac": {
 "en": "A 45-year-old man has resistant hypertension despite three antihypertensive drugs. Serum potassium is 3.0 mmol/L and he has a mild metabolic alkalosis. What is the most appropriate screening test?",
@@ -15727,9 +15907,17 @@
 "en": "Oesophageal spasm or reflux",
 "t": "تشنج المريء أو الارتجاع"
 },
+"78b372f12f3abed69a1ad3ff7b4195eabe82c46790c3b7bfb66fe5253a5b5ee4": {
+"en": "Recognise possible diabetes and assess acuity",
+"t": "تعرف على السكري المحتمل وقيّم الحدة"
+},
 "78bfdf317af24470581b15faa02b8fcdb11ff4402aad2197027248b7418f6abd": {
 "en": "Start amoxicillin for ten days",
 "t": "بدء أموكسيسيلين لعشرة أيام"
+},
+"78c2c801b1ee65dd5aaa9540986634f4d0d6f51f9018bf6a313ae4c4b2943933": {
+"en": "Diagnose on this result alone",
+"t": "التشخيص من هذه النتيجة وحدها"
 },
 "78c788a7f4a4edfc50ea4ddbb40cb3fe360bb2ed7e6a32e90732d4aff1343f1f": {
 "en": "Which finding is seen in vitamin B12 deficiency but not in isolated folate deficiency?",
@@ -15902,6 +16090,10 @@
 "t": "أعطي الكلورفينامين والهيدروكورتيزون ونبولايزر السالبوتامول كعلاجات مساعدة ثانوية فقط بعد الأدرينالين",
 "by": "curated"
 },
+"7a44faaebc75de90584cf5294a9b3345229cbdaf405f83b76f0700f2f02e167a": {
+"en": "Diabetic retinopathy can cause no symptoms for a long time; later, vision may decline or floaters may develop.",
+"t": "قد لا يسبب اعتلال الشبكية السكري أي أعراض لمدة طويلة؛ ولاحقاً قد تتراجع الرؤية أو تظهر أجسام طافية."
+},
 "7a4b26c9ec716937c39cab5869df8f0fc4153347b8b098a9caee0ec9085a2ec3": {
 "en": "Otoscopy of both ears",
 "t": "تنظير الأذنين"
@@ -15979,6 +16171,10 @@
 "en": "He stopped his anticoagulant a month ago. No surgery or bleeding.",
 "t": "أوقف مضاد التخثر قبل شهر. لا جراحة ولا نزف."
 },
+"7af5f8a6eca81fd13dddf6ff99662ac5fa6fdcbd78bf5761d6dd3ae10510a6e0": {
+"en": "Repeat testing to confirm, preferably with the same test",
+"t": "إعادة الاختبار للتأكيد، ويفضل الاختبار نفسه"
+},
 "7b11ebc068f46fa4cb65721b1770d1309f3a5c9323c331fbe8eeed99af8fdb67": {
 "en": "Start a 10% glucose infusion",
 "t": "بدء تسريب غلوكوز 10%"
@@ -16024,6 +16220,10 @@
 "en": "Sudden left sensorineural hearing loss",
 "t": "نقص سمع حسي عصبي مفاجئ أيسر"
 },
+"7b5b59c4ded798d424649637502d18011dd27401e2e619f560d31d5ddcf7ed3b": {
+"en": "JBDS confirms DKA using three components: known diabetes or hyperglycaemia, raised ketones, and metabolic acidosis. Assess ketones and venous pH or bicarbonate rather than relying on glucose alone.",
+"t": "تؤكد JBDS تشخيص DKA باستخدام ثلاثة مكونات: سكري معروف أو فرط سكر الدم، وارتفاع الكيتونات، وحماض استقلابي. قيّم الكيتونات وpH الوريدي أو البيكربونات بدلاً من الاعتماد على الغلوكوز وحده."
+},
 "7b6297baef9988481b5271e5bfcdfc36566ce3c83ebed4ff0ba8b19b2e64464e": {
 "en": "Request an immediate non-contrast CT and CT angiography.",
 "t": "اطلب تصويراً مقطعياً فورياً دون مادة ظليلة وتصوير أوعية مقطعياً."
@@ -16064,6 +16264,10 @@
 "en": "white-coat",
 "t": "ظاهرة المعطف الأبيض"
 },
+"7b915bafde06d722a56193ad98ccad02e7cefcae3842bba1d4ac23d3fdd56f7b": {
+"en": "An asymptomatic adult needs confirmation rather than a diagnosis from one abnormal test.",
+"t": "البالغ اللاعرضي يحتاج إلى تأكيد لا إلى تشخيص من اختبار شاذ واحد."
+},
 "7ba245e4b93f2981e1fa02021c9c7ef06586ce59a1b09a1c9127a45170840166": {
 "en": "Diet and activity?",
 "t": "الحمية والنشاط؟"
@@ -16083,6 +16287,10 @@
 "7bab76e44646f1c6e923174891e292e927e7cc6bad3bae0d78b5772fe2074ae6": {
 "en": "ACE inhibitor and ARNI together as the initial combination.",
 "t": "مثبط ACE وARNI معاً كمشاركة أولية."
+},
+"7bae2a67821cfd2c7b89917a992b7b8b5013ffaa6931fde7f1c0db701a7a7a6c": {
+"en": "Glucose has fallen, but ketones remain high and acidosis persists. What is the best interpretation?",
+"t": "انخفض الغلوكوز لكن الكيتونات ما زالت مرتفعة والحماض مستمر. ما أفضل تفسير؟"
 },
 "7bc209af91087a74de062d9ced8eebb07c00bbac42419d7b7bdc7080a50961a8": {
 "en": "Running within the hour.",
@@ -16257,6 +16465,10 @@
 "en": "Combine the history, signs, blood tests and ultrasound findings.",
 "t": "اجمع بين القصة المرضية، والعلامات، وفحوصات الدم، ونتائج التصوير بالموجات فوق الصوتية."
 },
+"7d23f8441357ba28d324563d31da1e75b53390d77ce49db77367c811f61a58f0": {
+"en": "Someone with known diabetes can have DKA without marked hyperglycaemia.",
+"t": "يمكن أن يحدث DKA عند مريض سكري معروف دون فرط سكر ملحوظ."
+},
 "7d2568e3abd8b218b15af7f8d8e1f382d5b2d088b9c691f527c3113237d15b15": {
 "en": "When is migraine classified as chronic?",
 "t": "متى تصنف الشقيقة مزمنة؟"
@@ -16268,6 +16480,10 @@
 "7d2ad5ff50122b32e6426b3d9da362d63ffd0ffbe3eb68307a8bd8d15ba1bb8e": {
 "en": "There is no hypertensive emergency.",
 "t": "لا توجد حالة إسعافية لارتفاع الضغط."
+},
+"7d3acaa5030c4b92cd6375113df2b7ca282f7b9b710dd73d64779e825ba9f910": {
+"en": "These are hospital follow-up intervals for diagnosed disease under the conditions above. They are not screening intervals for all people with diabetes.",
+"t": "هذه فواصل متابعة في المشفى لمرض مشخص وفق الشروط أعلاه. وليست فواصل تحرٍّ لكل مرضى السكري."
 },
 "7d3da164bf61b48d4fbf9189a2895e6486361a6ac1f3730022a1fd748519e936": {
 "en": "Low yield for a patient with 18 hours of abdominal pain: keep to the abdominal examination within the time.",
@@ -17026,6 +17242,10 @@
 "en": "Admitted once last year, not to intensive care.",
 "t": "قُبلت مرة العام الماضي، ليس في العناية المركزة."
 },
+"82dc0e6aaa61b97184164eeca6b64c6949275c4f4114934e592f5205b40bd0e2": {
+"en": "Identify and address likely triggers, such as intercurrent illness or missed insulin, before discharge.",
+"t": "حدد المحرضات المرجحة وعالجها، كمرض طارئ أو نسيان الإنسولين، قبل التخريج."
+},
 "82de159ab1d58b4db7382f0713148bcc8dabf174676c3ca7e3632d43796bf99a": {
 "en": "In adhesive obstruction, water-soluble contrast has not reached the colon after 24 hours. What does this suggest?",
 "t": "في الانسداد الالتصاقي، لم تصل المادة الظليلة الذوابة بالماء إلى القولون بعد 24 ساعة. بماذا يوحي ذلك؟"
@@ -17301,6 +17521,10 @@
 "84d3dab8ee6f8a930ccb6e75a246e1669400aeaa92e6afe75eb12fd1b2f36567": {
 "en": "Palpates liver, spleen, kidneys and aorta",
 "t": "يجس الكبد، والطحال، والكليتين، والأبهر"
+},
+"84d5d3d4d17b76780bca0c852f6878c8296c6fe159895a4eb96a02f2693a7af9": {
+"en": "Which additional findings distinguish DKA from uncomplicated hyperglycaemia?",
+"t": "أي موجودات إضافية تميز DKA عن فرط سكر الدم غير المختلط؟"
 },
 "84d711bb0ea748a022468bbd0c99d9b7f0e5625f12a5e13e25eedf5bec4eab1d": {
 "en": "Oral potassium binder",
@@ -18005,6 +18229,10 @@
 "en": "Oral prednisolone 5 mg for a year",
 "t": "بريدنيزولون فموي 5 ملغ لمدة سنة"
 },
+"8a7af682d24e07113c9f69fd1b41638b38b3fd5f81b6640f8d8cbf58555ca622": {
+"en": "A second high glucose value alone",
+"t": "قيمة غلوكوز مرتفعة ثانية وحدها"
+},
 "8a803f512974b25d31a753217fc55d83e7d0d823d90bf2a2b602ab9ea8070793": {
 "en": "Think in order: antiplatelets, anticoagulation, reperfusion, symptom relief, monitoring.",
 "t": "فكر بالترتيب: مضادات الصفيحات، مضادات التخثر، إعادة التروية، تخفيف الأعراض، المراقبة."
@@ -18057,6 +18285,10 @@
 "8acde18a26fcaa52ae632d7799f791caf3217e789a6c6ce71405a6529c3300ad": {
 "en": "Start oral fluids and subcutaneous insulin",
 "t": "البدء بالسوائل الفموية والإنسولين تحت الجلد"
+},
+"8ace52708f4dc8ed9bfa0a765e8215714b8f50e38d95d304eaeffd7a447433f0": {
+"en": "Refractive error alone",
+"t": "سوء انكسار وحده"
 },
 "8ade83e7c9dda022932d4a6576e0e87ff293fc8529ddfd00068045fdfa9a1916": {
 "en": "Gives a sensible differential (e.g. aortic dissection, PE, GORD, musculoskeletal)",
@@ -18155,6 +18387,10 @@
 "8bc72b6c66ae0afe16719ef24f8bc6f27fb3e5b25014ac41f594a3419d3b10f2": {
 "en": "He is decompensating now.",
 "t": "إنه ينكسر معاوضته الآن."
+},
+"8bc94bd950fa7ae107f78292e98f3f247a62bab3b1fb800b20f9e58e38f1ca31": {
+"en": "One HbA1c result is 6.7% in a well adult without symptoms. What does NICE CKS advise?",
+"t": "نتيجة HbA1c واحدة 6.7% عند بالغ بحالة جيدة دون أعراض. بماذا تنصح NICE CKS؟"
 },
 "8bca92364dabdc30029c6fbf0c9337dcf330b2c7362d6a8752c639b777c2bea3": {
 "en": "The patient says: I have not passed anything since yesterday and I keep being sick.",
@@ -18286,6 +18522,10 @@
 "8d1490614278acabc147393388335796a0912c6a56123a18d18b3d145612f5ad": {
 "en": "Ibuprofen daily for knee pain and low-dose aspirin.",
 "t": "إيبوبروفين يومياً لألم الركبة وأسبرين بجرعة منخفضة."
+},
+"8d15bc517dfa413bca3e10917329d1ada9456e5c6d7945f7923f0d3ab67eeb17": {
+"en": "Diabetic ketoacidosis in adults",
+"t": "الحماض الكيتوني السكري عند البالغين"
 },
 "8d1a9fef22f71ef83b070159e8391eabf80125c879a5dcf80d22ba183c01104f": {
 "en": "Creatinine 70 µmol/L, platelets 280 ×10⁹/L, INR normal — safe for contrast and anticoagulation.",
@@ -18460,6 +18700,10 @@
 "8ea72c354dc426ef785f3c12c271a4d31062a5516f9122f2a17285a7965babe9": {
 "en": "30-40 mg daily for 6 weeks",
 "t": "30-40 ملغ يومياً لمدة 6 أسابيع"
+},
+"8ea83f7a83668906c15b4be366be83bfa564840223849ab1d92971c587a39fd7": {
+"en": "Normalising glucose proves the DKA is over.",
+"t": "عودة الغلوكوز إلى الطبيعي تثبت انتهاء DKA."
 },
 "8eab8f98ced91a9f7d836a2d04565d215e58ef63cc8fe8fd5129e12dc9b99fab": {
 "en": "Plan anticoagulation and secondary prevention after the acute phase",
@@ -18669,6 +18913,10 @@
 "90143dec9bf2209568f270921e3e5028541174299c2644f2759f1b7fd6d71830": {
 "en": "transfusion",
 "t": "نقل الدم"
+},
+"9021b8d28bd9b80b04ef2502f58302e55f9e99cea3de9e98265d7d48976e167a": {
+"en": "Do not mistake hyperglycaemia alone for DKA",
+"t": "لا تخلط بين فرط سكر الدم وحده وDKA"
 },
 "902986b9864e6de90e03b754ddebbd21a79b45254fc6c8e7d22390e012d5aa10": {
 "en": "Intussusception",
@@ -19464,6 +19712,10 @@
 "en": "Treat as acute coronary syndrome without ST elevation: antithrombotics, monitoring and early angiography.",
 "t": "عالج على أنها متلازمة إكليلية حادة دون ارتفاع ST: مضادات الخثار والمراقبة وتصوير الأوعية الباكر."
 },
+"96577bc9a6ba9d0a34ff48b562d6bb7566c98cbb34dd9f487bc49409b03c5366": {
+"en": "Ignore the result because HbA1c cannot help",
+"t": "تجاهل النتيجة لأن HbA1c لا يفيد"
+},
 "9659e9117a9784c383df08642e5ef6363998cb13d7cbbfcc639be0c0eebad193": {
 "en": "Aspirin: loading dose 150-300 mg (chewed and swallowed), then a continuous maintenance dose of 75-100 mg once daily from the second day.",
 "t": "الأسبرين: جرعة تحميل 150–300 ملغ (تُمضغ القرص وتُبلع)، ثم جرعة صيانة دائمة 75–100 ملغ مرة واحدة يومياً ابتداءً من اليوم الثاني.",
@@ -19832,6 +20084,10 @@
 "en": "Which ascitic fluid result is above the neutrophil cutoff printed in BSG/BASL for spontaneous bacterial peritonitis?",
 "t": "أي نتيجة لسائل الحبن تتجاوز عتبة العدلات المطبوعة في BSG/BASL لالتهاب الصفاق الجرثومي العفوي؟"
 },
+"993864b44a55a55ba2ad2cb260a75e86a5534c2e876e6275ce3faf82b5fb42d1": {
+"en": "Falling glucose does not show that ketones have cleared. Add IV glucose at the protocol threshold and continue insulin as directed while treating persistent ketoacidosis.",
+"t": "انخفاض الغلوكوز لا يدل على زوال الكيتونات. أضف الغلوكوز الوريدي عند عتبة البروتوكول وواصل الإنسولين حسب التوجيه أثناء علاج الحماض الكيتوني المستمر."
+},
 "993f5665219468d79613d46c51827e328e711d681aa0a129168dd7013924ad72": {
 "en": "gdm",
 "t": "GDM"
@@ -19988,6 +20244,10 @@
 "en": "Think of transplant after decompensation.",
 "t": "فكّر بالزرع بعد انكسار المعاوضة."
 },
+"9a381aca7456b03e38bd6997ea663016cd7abd7650392a46269530af1b3b3d2f": {
+"en": "Use documented resolution and an insulin overlap",
+"t": "استخدم الزوال الموثق وتداخل الإنسولين"
+},
 "9a3e57520f4e612a2ea5ec08518fe53e8f3f6e8a19e4427b7276dced373b8996": {
 "en": "Combined TPA and DNase is used; either agent alone and streptokinase are not advised. Based on medical recommendations: British Thoracic Society Guideline for pleural disease (Thorax 2023).",
 "t": "تستخدم مشاركة TPA وDNase؛ ولا ينصح بأي منهما وحده ولا بالستربتوكيناز. استناداً إلى التوصيات الطبية: British Thoracic Society Guideline for pleural disease (Thorax 2023)."
@@ -20016,6 +20276,10 @@
 "en": "crohn",
 "t": "crohn"
 },
+"9a55ee1cc53b40f7d627bccce289c305c6b83ff48d019c6902f9534bae962843": {
+"en": "Do not rely on HbA1c when symptoms are recent or a high-risk patient is acutely ill. Altered red cell turnover or haemoglobin type also affects interpretation. Use plasma glucose and the clinical picture in these situations.",
+"t": "لا تعتمد على HbA1c عندما تكون الأعراض حديثة أو المريض عالي الخطورة مصاباً بمرض حاد. يؤثر أيضاً تبدل دوران الكريات الحمر أو نمط الخضاب في التفسير. استخدم غلوكوز البلازما والصورة السريرية في هذه الحالات."
+},
 "9a5a0d475ec80b4eb9fcfba61fd9d4f69c77f1647c1028300ffcfe563a3aeaab": {
 "en": "The deficit warrants a stroke differential, but the recent injury and anticoagulation make urgent imaging essential.",
 "t": "يستدعي العجز تشخيصاً تفريقياً للسكتة، لكن الأذية الحديثة ومضاد التخثر يجعلان التصوير العاجل ضرورياً."
@@ -20023,6 +20287,10 @@
 "9a5c3ba66237e7dd872251ed7f4736832a9f6fce524f8388c4acbdd35dd00b82": {
 "en": "A patient in septic shock still needs a high dose of norepinephrine after fluids. Which adjunct is recommended?",
 "t": "مريض بصدمة إنتانية ما زال يحتاج إلى جرعة عالية من النورإبينفرين بعد السوائل. أي علاج مساعد يوصى به؟"
+},
+"9a5cc52dc41ef4a254ad4ec0acb06a37f61576376363f22235dc9aa5583fa1d4": {
+"en": "Address the trigger before discharge",
+"t": "عالج المحرض قبل التخريج"
 },
 "9a64af9a0c776010f7c6fe6c31fa75a07d002115af7521a81e932e0f528884b7": {
 "en": "Give ceftriaxone before admission",
@@ -20199,6 +20467,10 @@
 "en": "Pupils and pressure",
 "t": "الحدقتان والضغط"
 },
+"9b9800e320d91e2cf8c2908fe80eaa504ec17bc8382a39252d37ea1b1a548b59": {
+"en": "Vomiting, dehydration or altered mental state can accompany a hyperglycaemic crisis; deep breathing can suggest DKA. Suspected DKA needs emergency assessment. Obtain glucose, electrolytes, venous blood gases and ketones as part of that work-up. Do not postpone the acute assessment for a repeat outpatient HbA1c.",
+"t": "قد يرافق الإقياء أو التجفاف أو تبدل الحالة العقلية نوبة فرط سكر الدم؛ وقد يوحي التنفس العميق بـ DKA. يحتاج DKA المشتبه إلى تقييم إسعافي. خذ الغلوكوز والشوارد وغازات الدم الوريدي والكيتونات ضمن هذا الاستقصاء. لا تؤجل التقييم الحاد من أجل HbA1c خارجي متكرر."
+},
 "9b9aa51850331d613c482ade31b937b66be193ee347beaecc2fd9a651afa83c3": {
 "en": "Tension pneumothorax",
 "t": "استرواح الصدر الضاغط"
@@ -20214,6 +20486,10 @@
 "9bb33194e61559ac7c7ff485e52d3ab426e9d8c7289ba809567d96f91597d4c4": {
 "en": "No chest pain or collapse. I get light-headed even walking a few steps.",
 "t": "لا ألم صدري ولا انهيار. أشعر بخفة الرأس حتى عند المشي بضع خطوات."
+},
+"9bb40c557882ca935e9e5a17c3e9b0197e7ddc4369743e586abd4c5852ba5dff": {
+"en": "Assess circulation, hydration and kidney function. Start IV crystalloid as indicated, with extra care if heart or kidney failure affects fluid tolerance. Check baseline potassium before IV insulin. If it is markedly low, get urgent senior advice, correct potassium first and start insulin when potassium meets the protocol threshold. Start and monitor IV insulin using the local DKA protocol.",
+"t": "قيّم الدوران والإماهة ووظيفة الكلية. ابدأ البلورانيات الوريدية حسب الاستطباب، مع عناية إضافية إذا أثر قصور القلب أو الكلية في تحمل السوائل. تحقق من البوتاسيوم الأساسي قبل الإنسولين الوريدي. إذا كان منخفضاً بشكل ملحوظ، اطلب رأي كبير الأطباء بشكل عاجل، وصحح البوتاسيوم أولاً وابدأ الإنسولين عندما يبلغ البوتاسيوم عتبة البروتوكول. ابدأ وراقب الإنسولين الوريدي وفق بروتوكول DKA المحلي."
 },
 "9bb522484c0d2397e500f43ca65ea1f3551a6d9e59ec4991c69ff87995c9af60": {
 "en": "Glucose is low.",
@@ -20751,9 +21027,17 @@
 "en": "Not suitable long term.",
 "t": "غير مناسب على المدى الطويل."
 },
+"9fb35ed28e5bc71e4d370d1a85f541ac389d0dcc0101ece018140a2483f3f7cf": {
+"en": "What hospital monitoring interval does NICE consider for untreated severe non-proliferative disease?",
+"t": "ما فاصل المراقبة في المشفى الذي تفكر به NICE للمرض غير التكاثري الشديد غير المعالج؟"
+},
 "9fbd286e498584530755861e1a3794c1436ddf9ba881e4104b004c7a0ef8303d": {
 "en": "The mother says: is this normal? My friend said all babies go yellow.",
 "t": "تقول الأم: هل هذا طبيعي؟ قالت صديقتي إن كل الأطفال يصفرون."
+},
+"9fc182a6769d8ad7ef26341586675200d8c2a659861e3d2ce7b9f4937e8a14a0": {
+"en": "Start appropriate IV crystalloid to restore circulating volume and tailor fluid rate and volume to the patient, especially in heart or kidney failure.",
+"t": "ابدأ محاليل بلورانية وريدية مناسبة لاستعادة الحجم الدوراني وفصّل معدل وحجم السوائل للمريض، خاصة في قصور القلب أو الكلية."
 },
 "9fc85c1e9f0c8f45df47ef6d0cd875e038a6fc54b619141eb599193a18811d94": {
 "en": "A newly diagnosed patient with type 2 diabetes has an HbA1c of 8.8% and an individual target of 7.0%, without metabolic decompensation. Which starting strategy fits Russian diabetes standards?",
@@ -21184,6 +21468,10 @@
 "a2c63cdcb90b4f081b1602db012c1758c4c91847aa59e89802cc6a20a955294d": {
 "en": "Based on medical recommendations: Ministry of Health of Russia recommendations on bronchial asthma, 2024. A physician has not reviewed this case.",
 "t": "استناداً إلى التوصيات الطبية: توصيات وزارة الصحة الروسية حول الربو القصبي، 2024. لم يراجع طبيب هذه الحالة."
+},
+"a2cf48525581c986160bd561bf54caf8dca57b7cf3858ca91d660f00213cbadd": {
+"en": "Both ketosis and metabolic acidosis are required alongside hyperglycaemia or known diabetes.",
+"t": "يلزم كل من فرط الكيتون والحماض الاستقلابي إلى جانب فرط سكر الدم أو السكري المعروف."
 },
 "a2d33994988079e90c962a4a3c30c547d37a2cc9e90a83b4f5ada6c5c4dd6f95": {
 "en": "A 20-year-old has fever, headache and a spreading rash. Act in the right order. This is a study simulation based on the named recommendation, without physician review.",
@@ -22044,6 +22332,10 @@
 "en": "Give aspirin and a second antiplatelet such as ticagrelor",
 "t": "أعط الأسبرين ومضاد صفيحات ثانياً مثل تيكاغريلور"
 },
+"a8af1d751e979fab8b8495617bf2e6a51ac8d636d88843427aa07ff043b12c03": {
+"en": "The interval is shorter than for moderate disease; these are specialist monitoring intervals, not routine population screening.",
+"t": "الفاصل أقصر من المرض المتوسط؛ وهذه فواصل مراقبة مختصة، لا تحرٍّ سكاني روتيني."
+},
 "a8afacde60f5194e4124b2d8269e3fe7150a4f2618e12a6e502f83589add866b": {
 "en": "Avoiding the question",
 "t": "تجنب السؤال"
@@ -22229,6 +22521,10 @@
 "aa28986c69a24d7a3aa3eb39afc6b1fd795f2411e4a1703993cf895e195ee232": {
 "en": "P2Y12 inhibitor (ticagrelor, prasugrel or clopidogrel)",
 "t": "مثبط P2Y12 (تيكاجريلور، أو براسوغريل، أو كلوبيدوغريل)"
+},
+"aa2b1873e83bf1ad473e2159ea43b687a8a25099468c4b1893ee50cfaa2bf39f": {
+"en": "Escalate suspected DKA without awaiting routine confirmation",
+"t": "صعّد DKA المشتبه دون انتظار التأكيد الروتيني"
 },
 "aa2fe9bdc35bfb2c8220db5a26b0a26f6b6b55ea5e5d485bc61110614b1956b4": {
 "en": "Erythema multiforme",
@@ -22480,6 +22776,10 @@
 "en": "Below 1.4 mmol/L and at least a 50% reduction",
 "t": "أقل من 1.4 ميلي مول/ل وخفض 50% على الأقل"
 },
+"abbaaa23a6ed5101b984276f96dc1dd72aa540f6f1a869431dfc14ebcb57a777": {
+"en": "Notify ophthalmology before starting diabetes treatment likely to cause a rapid, substantial HbA1c fall, so eyes can be assessed before and after the change.",
+"t": "أبلغ طب العيون قبل بدء علاج للسكري يرجح أن يسبب انخفاضاً سريعاً وكبيراً في HbA1c، حتى تقيم العينان قبل التغيير وبعده."
+},
 "abbd312950012c00539f66029cfe13f0b65b295707de8b4bd6475f20e622226a": {
 "en": "Aspirate when in doubt.",
 "t": "ابزل عند الشك."
@@ -22568,6 +22868,10 @@
 "ac4ef3e6ec0d76b67c263161256efa1c3f1de2b4db4f36f0dc03806b952ed661": {
 "en": "Intravenous beta-blocker in a bradycardic, hypotensive patient",
 "t": "حاصر بيتا وريدي لمريض يعاني من بطء القلب وانخفاض ضغط الدم"
+},
+"ac58332d8d37eb6ab993c30db241f6ad980dc83bbef7d9e6bbbbf35ebb37e3ec": {
+"en": "WHO notes that HbA1c below 6.5% does not exclude diabetes diagnosed by glucose testing.",
+"t": "تشير WHO إلى أن HbA1c دون 6.5% لا ينفي السكري المشخص باختبار الغلوكوز."
 },
 "ac5de2d243d34aa8272842a69a5b76c42417703df81b9ade8b6b6f67a11b334e": {
 "en": "Stop insulin until glucose rises",
@@ -22793,6 +23097,10 @@
 "ae371d158aa528f1d80b4fb29a5f093a867156ceac3034a0378e756692d14634": {
 "en": "Intravenous loop diuretic for congestion, with urine output and weight monitoring",
 "t": "مدر عروي وريدي للاحتقان، مع مراقبة حصيل البول والوزن"
+},
+"ae3f40b00e8d97020ffdcd91e4981846374681c3121538f7b924c3076230a52b": {
+"en": "Stop the infusion before ordering subcutaneous insulin.",
+"t": "إيقاف التسريب قبل طلب الإنسولين تحت الجلد."
 },
 "ae4afd4b4e66d04cfbaa740e8808ae2d3b8bbbf01ad756591f7677fbdcafba87": {
 "en": "Explores hallucinations and delusions",
@@ -23171,6 +23479,10 @@
 "b15a697e183a5bead85a80924d28149e28bae5513a274a163c6bb5ddcabd3966": {
 "en": "Intravenous fluid resuscitation with 0.9% saline (careful, guideline-based volumes)",
 "t": "الإنعاش بالسوائل الوريدية باستخدام محلول ملحي 0.9% (أحجام حذرة ومبنية على الإرشادات التوجيهية)"
+},
+"b1654c6f05f392e3c7388fad6114d807825f9e50aa244212533cd48b4aa3bbe8": {
+"en": "A two-hour plasma glucose of at least 11.1 mmol/L after a 75 g glucose load is in the diagnostic range.",
+"t": "اختبار غلوكوز البلازما بعد الساعتَين بقيمة لا تقل عن 11.1 ميلي مول/ل بعد تحميل 75 غ من الغلوكوز يقع في المجال التشخيصي."
 },
 "b16b897d4299574e3bc1bbc5c10610f0ab514f5a425f5a05a688f2be48796313": {
 "en": "aortic",
@@ -23862,6 +24174,10 @@
 "en": "Acute bronchiolitis (RSV) with respiratory failure",
 "t": "التهاب قصيبات حاد (RSV) مع قصور تنفسي"
 },
+"b69c56c70a6f47b94ae8f2f74a486be6118696906370b147a36de8c227dbde9d": {
+"en": "Wait until the next day to plan a subcutaneous dose.",
+"t": "الانتظار إلى اليوم التالي للتخطيط لجرعة تحت الجلد."
+},
 "b6a1a8a125f413418b0e6fdb6e59b1d29341f556efedd3c74fda88a8bc95ad9c": {
 "en": "Ask him to promise not to act and send him home.",
 "t": "اطلب منه أن يعدك بعدم الإقدام وأرسله إلى المنزل."
@@ -24150,6 +24466,10 @@
 "en": "Performs otoscopy",
 "t": "يجري تنظير الأذن"
 },
+"b8e8fef7286c17fa91d2357cb0343b2daeadb017940794acbb0631012a785114": {
+"en": "To reduce recurrence, provide written sick-day guidance and agree how to check ketones at home and how to contact the diabetes team for help.",
+"t": "لتقليل النكس، قدم إرشادات مكتوبة لأيام المرض واتفقا على كيفية فحص الكيتونات في المنزل وكيفية الاتصال بفريق السكري للمساعدة."
+},
 "b8f57999f43e6147958debe72261d0812d7747ddb8164aefe033e58419de29d9": {
 "en": "He undergoes primary PCI with a stent to a proximally occluded right coronary artery within 70 minutes of arrival. He recovers uneventfully, is discharged on day 3 and completes cardiac rehabilitation.",
 "t": "خضع لـ التدخل التاجي عبر الجلد الأولي مع تركيب دعامة لشريان تاجي أيمن مسدود قريبًا في غضون 70 دقيقة من وصوله. وتماثل للشفاء دون مضاعفات، وخرج في اليوم 3 وأتم إعادة التأهيل القلبي.",
@@ -24216,6 +24536,10 @@
 "en": "States situation",
 "t": "يذكر الموقف"
 },
+"b968f157fc2863c7a9b755d10a4dcc2b8b54bbf297a0bd14038ea09595a23800": {
+"en": "Identify results in the diagnostic range",
+"t": "حدد النتائج في المجال التشخيصي"
+},
 "b97a0449de083828c11ddbdc76ce2ee659cc973d306ab374cf6a5149a5a2dad3": {
 "en": "Normal. (Not indicated: no neurological symptoms.)",
 "t": "طبيعي. (غير مستطب: لا توجد أعراض عصبية.)"
@@ -24235,6 +24559,10 @@
 "b9b67dd11297e301b798d5ab9f6ec2e0dbb53b527ff255d41ef1eb9b5ca2ee88": {
 "en": "ST depression in V4 to V6.",
 "t": "انخفاض ST في V4 إلى V6."
+},
+"b9dd748c18956d2b76411f232400b50137417ca447eb5a7ad58a18326e058fc7": {
+"en": "Overlap keeps insulin active as the patient changes routes.",
+"t": "يبقي التداخل الإنسولين فعالاً أثناء تغيير المريض طريق الإعطاء."
 },
 "b9e2393e87fdc9bc6988346e40b6353d2177f1891ab33826dda75e8abeeee14f": {
 "en": "Only when the course ends",
@@ -25286,6 +25614,10 @@
 "en": "Meropenem 1 g three times daily",
 "t": "ميروبينيم 1 غ ثلاث مرات يومياً"
 },
+"c208cf9259cd1f5ed9f0cc6700eccc55564f9700c8c5d3cc3ad3aa706c2d71dc": {
+"en": "An adult has classical diabetes symptoms and a random plasma glucose of 12.0 mmol/L. Is it in the diagnostic range on this NICE CKS pathway?",
+"t": "بالغ لديه أعراض سكري كلاسيكية وغلوكوز بلازما عشوائي 12.0 ميلي مول/ل. هل يقع في المجال التشخيصي وفق مسار NICE CKS هذا؟"
+},
 "c224456ed393ff905eff202a0a88ee92618c7754cb8e68f9d4638d4b2ab73ef3": {
 "en": "A painful lump in the groin",
 "t": "كتلة مؤلمة في المغبن"
@@ -25431,6 +25763,10 @@
 "en": "Calling it physiological",
 "t": "تسميته فيزيولوجياً"
 },
+"c331e58647e8de3a64df7a7164dbf5e16daa51194d0b103834b976e70790a284": {
+"en": "Ask about thirst, polyuria, weight loss and blurred vision. Type 2 diabetes can be asymptomatic. If acute metabolic decompensation is possible, use an urgent assessment pathway rather than routine follow-up.",
+"t": "اسأل عن العطش وكثرة التبول ونقص الوزن وتشوش الرؤية. قد يكون السكري من النمط 2 لاعرضياً. إذا كان الانكسار الاستقلابي الحاد ممكناً، استخدم مسار تقييم عاجل بدلاً من المتابعة الروتينية."
+},
 "c33ee186338610cb35d9f2987396ba458f2d6a4af0188fc0d14202453eb81bb2": {
 "en": "Based on medical recommendations: Ministry of Health of Russia recommendations on acute scrotal disease in children, 2025. A physician has not reviewed this case.",
 "t": "استناداً إلى التوصيات الطبية: توصيات وزارة الصحة الروسية حول أمراض الصفن الحادة عند الأطفال، 2025. لم يراجع طبيب هذه الحالة."
@@ -25551,6 +25887,10 @@
 "en": "Anterolateral thigh",
 "t": "الوجه الأمامي الجانبي للفخذ"
 },
+"c40a63884708ca66c6bfe6af28157cf309c26ba880c4d37a7f3f45d54622c750": {
+"en": "JBDS uses capillary ketones below 0.6 mmol/L and venous pH above 7.3 for biochemical resolution before the usual transition. The patient must also be ready and able to eat.",
+"t": "تستخدم JBDS كيتونات شعرية دون 0.6 ميلي مول/ل وpH وريدياً فوق 7.3 للزوال الكيميائي الحيوي قبل الانتقال المعتاد. ويجب أن يكون المريض جاهزاً وقادراً على الأكل أيضاً."
+},
 "c40cb28dd691d578e9d6f7a72d7c78a1145d32331b5eaaf35af6cb2fc86eee5f": {
 "en": "Jaundice in the first 24 hours is pathological.",
 "t": "اليرقان في أول 24 ساعة مرضي."
@@ -25668,6 +26008,10 @@
 "c51a2fb868d2c4c2fc0028043dc3b1da67bc7604edd887021d35fb1073825674": {
 "en": "He needs continued treatment and monitoring.",
 "t": "يحتاج إلى استمرار العلاج والمراقبة."
+},
+"c52514ada92454ea8dd7f83756770c13a731e36ea07847726ec92d5cc48adae9": {
+"en": "It does not rule out DKA; check ketones and venous acid-base status.",
+"t": "لا ينفي DKA؛ تحقق من الكيتونات والحالة الحمضية القلوية الوريدية."
 },
 "c52c0dfb8f537a2a57bf2559cbadb3308f980fd20f6162a6dc1fb82743fa98db": {
 "en": "Which parameter mainly determines the size of a loading dose?",
@@ -25796,6 +26140,10 @@
 "t": "افحص واسأل أولاً: الفحص هو الذي يقرر أي تصوير تحتاج إليه، إن احتاجت.",
 "by": "curated"
 },
+"c61c09121f50ca9bc542ed3190e202cf4b32ca00a337d02d7454fc248475dd42": {
+"en": "Review the trigger with the diabetes team. Check for difficulty taking insulin or using a pump, make sure the patient knows how to check ketones and obtain help, and give a written sick-day plan. The key decisions are to diagnose beyond glucose, reassess electrolytes, document resolution and avoid interruption of insulin.",
+"t": "راجع المحرض مع فريق السكري. تحقق من صعوبة أخذ الإنسولين أو استخدام المضخة، وتأكد من أن المريض يعرف كيف يفحص الكيتونات ويطلب المساعدة، وقدم خطة مكتوبة لأيام المرض. القرارات الأساسية هي التشخيص أبعد من الغلوكوز، وإعادة تقييم الشوارد، وتوثيق الزوال وتجنب انقطاع الإنسولين."
+},
 "c61fcd5a5518f8227feddcb766d190587d2db7611b434f064e2a5248f80e9060": {
 "en": "Assesses circulation (pulse, BP, capillary refill) and obtains IV access/monitoring",
 "t": "يقيم الدوران (النبض، ضغط الدم، زمن الامتلاء الشعري) ويؤمن مدخلاً وريدياً IV ومراقبة العلامات الحيوية"
@@ -25823,6 +26171,10 @@
 "c630d2c23d26cc4278157192cd95c50f6192a44b24f5bbee3e9d2ae77b5df4c5": {
 "en": "120 mg every day",
 "t": "120 ملغ كل يوم"
+},
+"c6376ecb80f38e169fddd21b63d95e4031beacbc84a6bd8ed77ad1b676728ba3": {
+"en": "It rules out DKA.",
+"t": "ينفي DKA."
 },
 "c63ce0e417c7939b7f9eb12a22f2d8f6ad22af3e3db1dc32eb5eb339a733a195": {
 "en": "Pseudogout",
@@ -26347,9 +26699,17 @@
 "t": "ليس استجابة مناسبة لمتلازمة تاجية حادة محتملة.",
 "by": "curated"
 },
+"c9aa27fa22e319f4ba162b0208d7c4e4d6f31b17d0dae6ccb164e086ec625a94": {
+"en": "In someone with known diabetes, normal or only modestly raised glucose does not exclude DKA.",
+"t": "عند شخص مصاب بسكري معروف، لا ينفي الغلوكوز الطبيعي أو المرتفع قليلاً DKA."
+},
 "c9b109094fc700df5ebe4496b785102d7807f701013dc7ff3b12c76aeca3af85": {
 "en": "No further antibiotics",
 "t": "لا مزيد من المضادات الحيوية"
+},
+"c9c69c49c190850e2b44454739b5691774cc2c3e6abc4c7042b5f099a66b15f6": {
+"en": "Panretinal photocoagulation",
+"t": "التخثير الضوئي لكامل الشبكية المحيطية"
 },
 "c9ccffd6c14d9c7cdad401a2ea6b3b29bbeb031af9b67140044a2ac2e69d4336": {
 "en": "The senior doctor confirms which patient you mean and that the potassium is 6.8.",
@@ -27402,6 +27762,10 @@
 "en": "The result needs confirmatory testing before a diagnosis",
 "t": "تحتاج النتيجة إلى اختبار تأكيدي قبل التشخيص"
 },
+"d109e62144277c8020362c613e04f531cc935ae7e52b4795ee7ca63fbdd643f4": {
+"en": "Recognise silent disease and sight-threatening findings, then separate hospital follow-up from specialist treatment.",
+"t": "تعرف على المرض الصامت والموجودات المهددة للبصر، ثم فرق بين المتابعة في المشفى والعلاج المختص."
+},
 "d10ca198381de348acfe9303963f67125eedcb4db4dd517f6ed7d125475ec086": {
 "en": "Sofortiger Beginn der Insulininfusion",
 "t": "البدء الفوري بتسريب الأنسولين"
@@ -27685,6 +28049,10 @@
 "d34f8c50e66b2331602a7b6e1303126b8582c5e3dc9c4272fde98b3f17ade9db": {
 "en": "Chest radiograph in two views",
 "t": "صورة صدر بوضعيتين"
+},
+"d3569200b476a9c34aa73dd1c2ed0a2ec24b704307cf3f9c19eaee7fd5974a34": {
+"en": "Which finding points to proliferative diabetic retinopathy?",
+"t": "أي موجودة تشير إلى اعتلال الشبكية السكري التكاثري؟"
 },
 "d360c73dd70889a89d8f93a577ea936ffcea2373cf59e086854842bd5d866534": {
 "en": "Start antibiotics and fluids; yes, that is right.",
@@ -28632,6 +29000,10 @@
 "en": "Double the insulin dose",
 "t": "مضاعفة جرعة الإنسولين"
 },
+"dabb9ea124997022a6bfce0fb49c2d3024470928383ee8805da6d3b9550a6117": {
+"en": "Use the applicable biochemical resolution criteria and confirm the patient can eat before the usual meal-time transition. Coordinate the subcutaneous regimen and the overlap with IV insulin; do not leave a gap in insulin coverage. Box 6 in JBDS gives specific thresholds and an overlap interval, not a universal rule across all protocols.",
+"t": "استخدم معايير الزوال الكيميائي الحيوي المعمول بها وتأكد من أن المريض يستطيع الأكل قبل الانتقال المعتاد عند وقت الوجبة. نسق النظام تحت الجلد والتداخل مع الإنسولين الوريدي؛ لا تترك فجوة في تغطية الإنسولين. يعطي المربع 6 في JBDS عتبات محددة وفاصل تداخل، لا قاعدة عامة لكل البروتوكولات."
+},
 "dac3a49d4d14040652c76c4acfa0e9692d7fb6bf4bd8a769ea0adb1a7a25759b": {
 "en": "A 58-year-old man is brought to the emergency department by ambulance with central chest pain that started about 50 minutes ago. He looks pale and sweaty and is clutching his chest.",
 "t": "يُحضر رجل يبلغ من العمر 58 عاماً إلى قسم الطوارئ بواسطة سيارة الإسعاف وهو يعاني من ألم في وسط الصدر بدأ قبل حوالي 50 دقيقة. يبدو شاحباً ومتعرقاً ويمسك بصدره."
@@ -28919,6 +29291,10 @@
 "en": "Pyridoxine (vitamin B6)",
 "t": "البيريدوكسين (فيتامين B6)"
 },
+"dce95c0cfc14c62e9b9f7a9cd2b722e66d6c833ba2a124f7f975384c04541a8a": {
+"en": "In the international consensus, initial low potassium requires potassium replacement and delaying insulin until potassium rises above 3.5 mmol/L.",
+"t": "في الإجماع الدولي، يتطلب البوتاسيوم المنخفض أولياً تعويض البوتاسيوم وتأخير الإنسولين حتى يرتفع البوتاسيوم فوق 3.5 ميلي مول/ل."
+},
 "dd05a73afc036c2d8590b01364728be21729c4c790eae9465fd56547b020befa": {
 "en": "CT head after the seizure is controlled",
 "t": "تصوير مقطعي للرأس بعد السيطرة على النوبة"
@@ -29162,6 +29538,10 @@
 "t": "في أي حالة لا يُوصى بإعطاء حاصر بيتا وريدياً مبكراً؟",
 "by": "curated"
 },
+"ded5810cfb1114cb6e318755c12e16a8f894b7553586b7407acd3b1959b624f1": {
+"en": "Give IV glucose alone and stop insulin regardless of ketones.",
+"t": "أعط الغلوكوز الوريدي وحده وأوقف الإنسولين بغض النظر عن الكيتونات."
+},
 "dedbc0f00bc49828d0a87f157d215229b09d12c3da8ec6beae8a775dea05bca7": {
 "en": "50 mg once daily",
 "t": "50 ملغ مرة يومياً"
@@ -29269,6 +29649,10 @@
 "dfa613e992e99975e9ee5c91e3e8c9387c35baebc84ae317fad88d4371ec910d": {
 "en": "Without acute metabolic decompensation, the Russian guideline requires two results in the diabetic range, such as repeated HbA1c or HbA1c plus blood glucose.",
 "t": "دون انكسار استقلابي حاد، يتطلب الإرشاد الروسي نتيجتين في المجال السكري، مثل HbA1c متكرر أو HbA1c مع غلوكوز الدم."
+},
+"dfa6ea9c973e67d09b414ecad3a36d479a5e85c39d5c89107bf5da21d9e12c37": {
+"en": "NICE considers visits every 6–12 months for moderate untreated non-proliferative disease and every 3–6 months if severe or very severe.",
+"t": "تفكر NICE بزيارات كل 6–12 شهراً للمرض غير التكاثري المتوسط غير المعالج وكل 3–6 أشهر إذا كان شديداً أو شديداً جداً."
 },
 "dfa87c0c1643a7ee657955762da6dcb0ba0e93fc79b20ca8431250ae5b6ee117": {
 "en": "Below 110 mmHg from the first visit",
@@ -29416,6 +29800,10 @@
 "e0ae24bd2c976a21f4cc92790e49201ce4eba0cfedfa9f401338ae2d132c3baa": {
 "en": "400 neutrophils/mm³",
 "t": "400 عدلة/مم³"
+},
+"e0b8deaafebc465c23023f9adca3eeaea17cf7a2af076628b1dd6716b07c2802": {
+"en": "NICE offers panretinal photocoagulation at first diagnosis.",
+"t": "تعرض NICE التخثير الضوئي لكامل الشبكية المحيطية عند أول تشخيص."
 },
 "e0ba2edf1d3c06b4d2ebe3605e30c581a56bbf45ebddc9bf55502d69a58e7a5f": {
 "en": "diabetic retinopathy",
@@ -29669,6 +30057,10 @@
 "en": "Pyuria, nitrites, blood; culture sent.",
 "t": "بيلة قيحية ونتريت ودم؛ أرسل الزرع."
 },
+"e27ba61ec76e1f71b7f0830bcd81e9012ff1d7068f48519d58205d81bb639f70": {
+"en": "Confirm diabetic ketoacidosis (DKA), monitor fluids, electrolytes and insulin in hospital, and plan a safe transition after the acidosis resolves. Pregnancy and paediatric DKA need their own pathways.",
+"t": "أكد الحماض الكيتوني السكري (DKA)، وراقب السوائل والشوارد والإنسولين في المشفى، وخطط لانتقال آمن بعد زوال الحماض. للحمل ولـ DKA عند الأطفال مساراتهما الخاصة."
+},
 "e27f16f81d24f5010bc0b28ff9f6d48eda358686644a454a74fa86054a2477c3": {
 "en": "10 mg twice daily",
 "t": "10 ملغ مرتين يومياً"
@@ -29914,6 +30306,10 @@
 "e44cd68f8896f085079979a42e549bf9eb4507b0af49745dcbfe36fb61a122ca": {
 "en": "Vitamin D deficiency",
 "t": "عوز فيتامين D"
+},
+"e44fc8988532ca5a4da91b2e3c3530821b301989a553e77eb34e2ae20c0d18f3": {
+"en": "Compare who is tested, how to read the glucose tolerance test and how to start treatment under NICE and Russian guidance.",
+"t": "قارن من يفحص، وكيف تقرأ اختبار تحمل الغلوكوز، وكيف يبدأ العلاج وفق إرشادي NICE والروسي."
 },
 "e4552aed7a483af7fc0c5f6875608ff23b13c18597d17e9432dd76f9e4b5a2ec": {
 "en": "Total protein and the serum–ascites albumin gradient are part of the initial fluid work-up. For suspected infection, check the ascitic neutrophil count and send culture. BSG/BASL prints its SBP neutrophil threshold as greater than 250 cells/mm³. Do not confuse the neutrophil count with the albumin gradient.",
@@ -30620,6 +31016,10 @@
 "en": "Ferritin reflects iron stores and is not disturbed by a recent iron tablet as serum iron is. Based on medical recommendations: Минздрав России: Аномальные маточные кровотечения. Клинические рекомендации (копия на MedElement).",
 "t": "يعكس الفيريتين مخازن الحديد ولا يتأثر بقرص حديد حديث كما يتأثر حديد المصل. استناداً إلى التوصيات الطبية: Минздрав России: Аномальные маточные кровотечения. Клинические рекомендации (копия на MedElement)."
 },
+"e9e613e1b85f2ad7735cf2e2387a7880a20d5e4055f88860c2f0df6cb089f678": {
+"en": "NICE offers panretinal photocoagulation at first diagnosis of proliferative retinopathy.",
+"t": "تعرض NICE التخثير الضوئي لكامل الشبكية المحيطية عند أول تشخيص لاعتلال الشبكية التكاثري."
+},
 "e9e7fca8ea3f257009b7f6451e11dcdbe376892b617754024562756e6afacf82": {
 "en": "Hold the drug and give corticosteroids",
 "t": "إيقاف الدواء مؤقتاً وإعطاء الستيروئيدات القشرية"
@@ -30767,6 +31167,10 @@
 "eadf6cb16fbda388120fa9623f2c5ac7fb5dbe41f9cc544f138fe3172f5dcc87": {
 "en": "Teach-back after a medicine change",
 "t": "إعادة الشرح من المريض بعد تغيير دوائي"
+},
+"eae24ed4959f0078d94c09c3356cad1cbe7d32a2cd144c870d4c77b337bae00c": {
+"en": "The Russian adult diabetes guideline recommends testing blood or urine ketones in people with established type 1 diabetes to assess metabolic disturbance. This recommendation is not, by itself, a DKA definition.",
+"t": "يوصي الإرشاد الروسي لسكري البالغين بفحص كيتونات الدم أو البول عند المصابين بالسكري من النمط 1 المثبت لتقييم الاضطراب الاستقلابي. هذه التوصية ليست بحد ذاتها تعريفاً لـ DKA."
 },
 "eaf0736338ea707e89af684110ca14f36556a8f8f5aec95238eddd651f9e42bb": {
 "en": "Protamin",
@@ -31352,6 +31756,10 @@
 "en": "Low reproducibility",
 "t": "تكرارية منخفضة"
 },
+"ef87d16f1d2d824ae9ef7012bc91e7958503631f7cd5f4bd08496132adc3f296": {
+"en": "Diabetic retinopathy and macular oedema in adults",
+"t": "اعتلال الشبكية السكري ووذمة البقعة عند البالغين"
+},
 "ef9634fbaf39adc2b740cc83305025dd0ac88e1800d27b3d7f82a18a9bbe0f46": {
 "en": "Stop bisoprolol",
 "t": "إيقاف بيزوبرولول"
@@ -31363,6 +31771,10 @@
 "efba874b9195e08f4dc239a57598ec7493da158b23b6dcd35139e9a619084894": {
 "en": "Send electrolytes, calcium, gases and drug levels.",
 "t": "أرسل الشوارد والكالسيوم والغازات ومستويات الدواء."
+},
+"efc4202c135ced09511c0d79ff981d71eb1d1f338cd5f7ac8bd1176a5b13cb73": {
+"en": "Check blood glucose, blood ketones and venous acid-base status promptly. The Russian adult type 1 diabetes guideline supports ketone testing as part of metabolic assessment. The UK JBDS DKA pathway additionally requires evidence of metabolic acidosis for the diagnosis, including when glucose is only modestly raised in someone with known diabetes.",
+"t": "تحقق من غلوكوز الدم وكيتونات الدم والحالة الحمضية القلوية الوريدية بسرعة. يدعم الإرشاد الروسي لسكري النمط 1 عند البالغين فحص الكيتونات ضمن التقييم الاستقلابي. ويتطلب مسار JBDS البريطاني لـ DKA أيضاً دليلاً على الحماض الاستقلابي للتشخيص، حتى عندما يكون الغلوكوز مرتفعاً قليلاً عند مريض سكري معروف."
 },
 "efc7f3c223a4d1881833a67e044945cdc85a623b6570235023b8fc41a8ed440f": {
 "en": "Treat as testicular torsion and send for urgent surgical exploration without waiting for imaging.",
@@ -31787,6 +32199,10 @@
 "en": "Analgesia for pleuritic pain",
 "t": "تسكين الألم للألم الجنبوي"
 },
+"f335d713d1d150e55775b733a14e2585f755931fde48ba99a2665e33cd852f43": {
+"en": "Confirm ketosis and metabolic acidosis",
+"t": "أكد فرط الكيتون والحماض الاستقلابي"
+},
 "f3386223d9f643c15fd158cd64d04f7514ff17c8fc59b580c9c83b0cd8e166c0": {
 "en": "Communicate the high-risk features",
 "t": "أبلغ بالمعالم عالية الخطورة"
@@ -31887,6 +32303,10 @@
 "f49f91e0fce1ceb78623d7e81ee435f4d871d7c354448dee16553333207549a3": {
 "en": "Explains in plain words",
 "t": "يشرح بكلمات بسيطة"
+},
+"f4a2701abf4698db6d9a1429f09fe88d69e923556b259bb13a7973cf2dd1037f": {
+"en": "Assess suspected diabetic macular oedema",
+"t": "قيّم وذمة البقعة السكرية المشتبهة"
 },
 "f4a2ba4a370e8c219d5ca1fd60b205097f3e8e22bc115e5ee091db646a4e554d": {
 "en": "Give paracetamol and review tomorrow.",
@@ -32444,6 +32864,10 @@
 "en": "Small firm diffuse goitre, no nodules.",
 "t": "دراق صغير قاسٍ منتشر، دون عقيدات."
 },
+"f8a83b5863bea026c3ba2d686f9ff05a173846d0ac20590ae053533e227d00db": {
+"en": "Routine screening alone",
+"t": "التحري الروتيني وحده"
+},
 "f8ace8e9c053d01ad187cf4067c8bc2a2d1d4fbdedae375388bb753092c1efc0": {
 "en": "Assess suspected acute coronary syndrome (ACS), choose the STEMI or NSTE-ACS pathway and plan follow-up after myocardial infarction. For clinical training, not a patient-specific protocol.",
 "t": "قيّم المتلازمة الإكليلية الحادة (ACS) المشتبهة، واختر مسار STEMI أو NSTE-ACS وخطط للمتابعة بعد احتشاء العضلة القلبية. للتدريب السريري، وليس بروتوكولاً خاصاً بمريض."
@@ -32716,6 +33140,10 @@
 "fa52c50cda43fe9d6cbd2f08ec695bf1064a3f959d54fad3dacf0da97b8d0329": {
 "en": "Diarrhoea",
 "t": "الإسهال"
+},
+"fa5859af2e5e15267b4be09c94c11c2c2b008f250b80f3a22ee308c29b4a8659": {
+"en": "Every three to six months",
+"t": "كل ثلاثة إلى ستة أشهر"
 },
 "fa61b2d2ccb68d16c473a10095a9dfa14f3ffd2ead4a7d1d0e6d08958a7e95eb": {
 "en": "Parenteral anticoagulation (heparin)",
@@ -33317,6 +33745,10 @@
 "ff7666bf35e34eba55cc000e1e6bacf990bf88e26658d09061d184ee9f05d5d2": {
 "en": "Pulse deficit, unequal blood pressure, focal neurological signs with pain, or shock are high-risk examination features.",
 "t": "عجز النبض أو عدم تساوي ضغط الدم أو علامات عصبية بؤرية مع الألم أو الصدمة معالم فحص عالية الخطورة."
+},
+"ffa02de0e045c411483954c05faa7ddb49b0f04b6b050aa89ce22ffb8e463826": {
+"en": "Use glucose when HbA1c may mislead",
+"t": "استخدم الغلوكوز عندما قد يضلل HbA1c"
 },
 "ffa0ec0787ffdad4bff6d44d49a2a8e077bff0e8e7de10480f21204c6a0058e1": {
 "en": "Sinus rhythm, old anterior Q waves.",
