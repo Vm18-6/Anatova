@@ -13,7 +13,7 @@ from app.seed.run import seed_curriculum
 import pytest
 
 
-@pytest.mark.parametrize("filename", ["0169_usmle_scope.py", "0171_usmle_scope_b.py"])
+@pytest.mark.parametrize("filename", ["0169_usmle_scope.py", "0171_usmle_scope_b.py", "0174_usmle_scope_c.py"])
 def test_usmle_scope_preserves_all_other_links_and_questions(filename):
     path = Path(__file__).resolve().parents[1] / "alembic" / "versions" / filename
     spec = importlib.util.spec_from_file_location('usmle_scope_migration', path)
