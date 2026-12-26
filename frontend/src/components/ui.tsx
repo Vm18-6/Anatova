@@ -68,7 +68,7 @@ export function ThemeSwitch() {
 /** Honest notice on screens that show study material, which is machine-translated for learners who use another interface language. */
 export function ContentNote() {
   const { lang, t } = useUi()
-  if (lang === 'en' || lang === 'ar') return null
+  if (lang === 'en') return null
   return <p className="tiny muted" role="note" style={{ margin: '0 0 .6rem' }}>{t('content.autoTranslated')}</p>
 }
 
