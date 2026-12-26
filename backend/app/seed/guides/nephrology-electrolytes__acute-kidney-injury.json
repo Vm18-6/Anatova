@@ -7,12 +7,6 @@
    "url": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
    "region": "UK",
    "version": "NICE NG148 (2024)"
-  },
-  "b": {
-   "title": "Минздрав Республики Беларусь: клинический протокол по острому почечному повреждению у взрослых (копия на MedElement)",
-   "url": "https://diseases.medelement.com/disease/%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B5-%D0%BF%D0%BE%D1%87%D0%B5%D1%87%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D0%B2%D1%80%D0%B5%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2021/17358",
-   "region": "International",
-   "version": "Минздрав РБ (2020-2021)"
   }
  },
  "evidence": [
@@ -37,24 +31,12 @@
    "quote": "Do not routinely offer ultrasound of the urinary tract when the cause of the acute kidney injury has been identified."
   },
   {
-   "source": "b",
-   "quote": "Диагноз или обоснованное предположение о наличии ОПП служат основанием для госпитализации"
+   "source": "n",
+   "quote": "Do not routinely offer loop diuretics to treat acute kidney injury."
   },
   {
-   "source": "b",
-   "quote": "Показанием для начала диализотерапии пациенту с ОПП является установление основных показателей третьей стадии ОПП"
-  },
-  {
-   "source": "b",
-   "quote": "раствора глюкозы 20 % 500 мл с 5–10 ЕД инсулина растворимого человеческого короткого действия в/в капельно"
-  },
-  {
-   "source": "b",
-   "quote": "100 мг/мл) 20 мл в/в в течение 2–3 минут; раств"
-  },
-  {
-   "source": "b",
-   "quote": "сохраненным диурезом (более 300 мл/12 часов) осуществляется с помощью применения фуросемида до 400 мг внутрь или в/в под контролем почасового диуреза"
+   "source": "n",
+   "quote": "if any of the following are not responding to medical management"
   }
  ],
  "en": {
@@ -87,11 +69,9 @@
    "Stop nephrotoxic drugs and adjust doses.",
    "Monitor creatinine, potassium, fluid balance and urine output daily.",
    "Treat hyperkalaemia, acidosis and overload.",
-   "Dialysis for refractory hyperkalaemia, acidosis, overload or uraemia, or third-stage criteria.",
-   "Other drug doses depend on the cause.",
-   "Hyperkalaemia in AKI (Belarus protocol): calcium gluconate or chloride 100 mg/mL, 20 mL IV over 2–3 minutes; then 500 mL of 20% glucose with 5–10 units of soluble insulin by drip, with glucose monitoring.",
-   "Overload with preserved urine output (more than 300 mL per 12 hours): furosemide up to 400 mg by mouth or IV with hourly urine output.",
-   "Check the drug dose and allergies against the official label."
+   "Seek urgent nephrology or critical-care input for hyperkalaemia, acidosis, uraemic complications, fluid overload or pulmonary oedema not responding to medical management. AKI stage alone does not dictate when to start renal replacement therapy.",
+   "Do not use loop diuretics routinely to treat AKI. They may be considered for fluid overload in selected patients; use a specialist-directed plan.",
+   "For emergency potassium management, see the separate hyperkalaemia guide and follow the local protocol. Calcium chloride and gluconate are not interchangeable by volume."
   ]
  },
  "ru": {
@@ -124,11 +104,9 @@
    "Отменить нефротоксичные препараты и скорректировать дозы.",
    "Ежедневно контролировать креатинин, калий, баланс жидкости и диурез.",
    "Лечить гиперкалиемию, ацидоз и перегрузку.",
-   "Диализ при рефрактерной гиперкалиемии, ацидозе, перегрузке, уремии или признаках третьей стадии.",
-   "Дозы зависят от причины и здесь не приводятся.",
-   "Гиперкалиемия при ОПП (протокол Беларуси): кальция глюконат или хлорид 100 мг/мл 20 мл в/в за 2–3 минуты; затем 500 мл глюкозы 20% с 5–10 ЕД растворимого инсулина капельно под контролем глюкозы.",
-   "Перегрузка при сохранённом диурезе (более 300 мл за 12 часов): фуросемид до 400 мг внутрь или в/в под контролем почасового диуреза.",
-   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
+   "Срочно обсудить заместительную почечную терапию с нефрологом или реаниматологом при гиперкалиемии, ацидозе, уремических осложнениях, перегрузке жидкостью или отёке лёгких, если медикаментозное лечение не помогает. Одна лишь стадия ОПП не определяет показания к началу терапии.",
+   "Не применять петлевые диуретики рутинно для лечения ОПП. При перегрузке жидкостью их можно рассмотреть у отдельных пациентов по согласованию со специалистом.",
+   "Для экстренного лечения гиперкалиемии см. отдельную тему и местный протокол. Хлорид и глюконат кальция нельзя заменять друг другом в одинаковом объёме."
   ]
  }
 }

@@ -8,11 +8,17 @@
    "region": "Russia",
    "version": "КР РФ"
   },
-  "kern": {
-   "title": "StatPearls: Kernicterus",
-   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK559120/",
-   "region": "International",
-   "version": "StatPearls, NCBI Bookshelf"
+  "aap": {
+   "title": "American Academy of Pediatrics: FAQ on the 2022 hyperbilirubinemia guideline",
+   "url": "https://www.aap.org/en/patient-care/hyperbilirubinemia/frequently-asked-questions-about-the-2022-aap-guideline-on-the-management-of-hyperbilirubinemia/",
+   "region": "US",
+   "version": "AAP FAQ on 2022 guideline"
+  },
+  "aap22": {
+   "title": "AAP: Clinical Practice Guideline Revision for Hyperbilirubinemia in Newborns",
+   "url": "https://publications.aap.org/pediatrics/article/150/3/e2022058859/188726/?autologincheck=redirected",
+   "region": "US",
+   "version": "AAP (2022)"
   }
  },
  "evidence": [
@@ -45,8 +51,12 @@
    "quote": "в зависимости от постнатального возраста в часах"
   },
   {
-   "source": "kern",
-   "quote": "intravenous immunoglobulin at a dose of 0.5 to 1 g/kg over 2 hours may be considered for these infants, and the dose may be repeated after 12 hours"
+   "source": "aap",
+   "quote": "TSB that has exceeded the escalation of care threshold and is rising despite intensive phototherapy"
+  },
+  {
+   "source": "aap22",
+   "quote": "Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation"
   }
  ],
  "en": {
@@ -76,7 +86,7 @@
    "Keep feeding often; give extra fluid only if needed.",
    "Exchange transfusion when exchange thresholds are reached or signs of encephalopathy appear.",
    "Check hearing after treatment.",
-   "Isoimmune haemolysis: IV immunoglobulin 0.5–1 g/kg over 2 hours may be considered (AAP), repeatable after 12 hours.",
+   "AAP guidance for infants born at 35 weeks or later: IVIG is not routine. It may be considered with neonatal specialist input for isoimmune haemolytic disease when bilirubin has exceeded the escalation threshold and is rising despite intensive phototherapy. Do not delay escalation of care or preparation for exchange transfusion.",
    "Check the drug dose and allergies against the official label."
   ]
  },
@@ -107,7 +117,7 @@
    "Частое кормление; дополнительная жидкость только по показаниям.",
    "Заменное переливание при достижении порогов или признаках энцефалопатии.",
    "После лечения проверить слух.",
-   "Изоиммунный гемолиз: можно рассмотреть в/в иммуноглобулин 0,5–1 г/кг за 2 часа (AAP), повторно через 12 часов.",
+   "Рекомендации AAP для детей, рождённых на сроке от 35 недель: в/в иммуноглобулин не применяют рутинно. Его можно рассмотреть с неонатологом при изоиммунной гемолитической болезни, если билирубин превысил порог эскалации и растёт несмотря на интенсивную фототерапию. Не откладывать усиление лечения и подготовку к заменному переливанию.",
    "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }

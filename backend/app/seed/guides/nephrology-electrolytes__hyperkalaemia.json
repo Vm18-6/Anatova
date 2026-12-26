@@ -7,6 +7,12 @@
    "url": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf",
    "region": "UK",
    "version": "UKKA (2026)"
+  },
+  "ukka16": {
+   "title": "UK Kidney Association: Hyperkalaemia in hospital, guidelines 16.1–16.6",
+   "url": "https://guidelines.ukkidney.org/hyperkalaemia/11-1-ii-hyperkalaemia-in-hospital/11-1-4-ii-hyperkalaemia-in-hospital-16-1-16-6/",
+   "region": "UK",
+   "version": "UKKA guideline 16.2b"
   }
  },
  "evidence": [
@@ -53,6 +59,10 @@
   {
    "source": "k",
    "quote": "We suggest 10% glucose infusion be initiated if the blood glucose is < 7.0 mmol/l"
+  },
+  {
+   "source": "ukka16",
+   "quote": "IV Calcium Chloride is the preferred calcium salt in resuscitation (cardiac arrest or peri arrest)"
   }
  ],
  "en": {
@@ -80,7 +90,7 @@
    "Example: Severe hyperkalaemia (K+ 6.9 mmol/L) with wide QRS, due to acute kidney injury and spironolactone."
   ],
   "treatment": [
-   "Protect the heart when the ECG is abnormal: 10 mL of 10% calcium chloride over 5 minutes, or 30 mL of 10% calcium gluconate over 10 minutes.",
+   "With ECG changes from hyperkalaemia, UKKA prefers 10 mL of 10% calcium chloride IV over 5 minutes in resuscitation (arrest or peri-arrest), and 30 mL of 10% calcium gluconate IV over 10 minutes in other patients. Do not substitute equal volumes.",
    "Shift potassium: 10 units soluble insulin with 25 g glucose IV; watch glucose for 6 hours (add 10% glucose if it is under 7.0 mmol/L).",
    "Severe: add nebulised salbutamol 10-20 mg.",
    "Remove potassium: sodium zirconium cyclosilicate 10 g three times a day for up to 72 hours; dialysis if refractory.",
@@ -112,7 +122,7 @@
    "Пример: Тяжелая гиперкалиемия (K+ 6,9 ммоль/л) с расширением QRS на фоне острого повреждения почек и приема спиронолактона."
   ],
   "treatment": [
-   "Защита сердца при изменениях ЭКГ: 10 мл 10% хлорида кальция за 5 минут или 30 мл 10% глюконата кальция за 10 минут.",
+   "При изменениях ЭКГ из-за гиперкалиемии UKKA рекомендует 10 мл 10% хлорида кальция в/в за 5 минут при остановке кровообращения или предостановочном состоянии; в остальных случаях 30 мл 10% глюконата кальция в/в за 10 минут. Не заменять равные объёмы одного препарата другим.",
    "Перевод калия в клетки: 10 ЕД растворимого инсулина с 25 г глюкозы в/в; контроль глюкозы 6 часов (добавить 10% глюкозу, если она ниже 7,0 ммоль/л).",
    "При тяжелой: небулайзер сальбутамола 10-20 мг.",
    "Выведение калия: натрия-циркония циклосиликат 10 г три раза в день до 72 часов; диализ при рефрактерности.",

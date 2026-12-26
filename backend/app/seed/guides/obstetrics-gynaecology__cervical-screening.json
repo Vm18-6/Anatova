@@ -7,6 +7,12 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK431093/",
    "region": "International",
    "version": "Reference review"
+  },
+  "usp": {
+   "title": "USPSTF final recommendation: cervical cancer screening",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/document/RecommendationStatementFinal/cervical-cancer-screening/",
+   "region": "US",
+   "version": "Final recommendation (2018)"
   }
  },
  "evidence": [
@@ -29,6 +35,14 @@
   {
    "source": "cervix",
    "quote": "discontinuing cervical cytology and HPV testing at age 65"
+  },
+  {
+   "source": "usp",
+   "quote": "The USPSTF recommends screening for cervical cancer every 3 years with cervical cytology alone in women aged 21 to 29 years."
+  },
+  {
+   "source": "usp",
+   "quote": "every 3 years with cytology alone, every 5 years with hrHPV testing alone, or in combination in women aged 30 to 65 years"
   }
  ],
  "en": {
@@ -47,7 +61,7 @@
    "Persistent high-risk HPV leads to cervical intraepithelial lesions that can progress to cancer over time, which gives a window to treat."
   ],
   "diagnosis": [
-   "USPSTF: cytology from age 21, every 3 years while results are negative; from 30, HPV testing can be combined with cytology every 5 years; stop at 65 after consistently negative screening in low-risk women; no screening after total hysterectomy with removal of the cervix for benign disease.",
+   "USPSTF final recommendation (2018), average risk: ages 21–29, cervical cytology every 3 years. Ages 30–65: cytology every 3 years, primary high-risk HPV testing every 5 years, or both together every 5 years. After 65, stop only with adequate prior screening and no high-risk factors. No screening after removal of the cervix if there is no history of high-grade precancer or cervical cancer.",
    "Colposcopy with biopsy for abnormal cytology or persistent high-risk HPV.",
    "Intervals differ by country: follow the local programme."
   ],
@@ -76,7 +90,7 @@
    "Стойкая инфекция ВПЧ высокого риска приводит к интраэпителиальным поражениям, которые со временем могут перейти в рак; это даёт окно для лечения."
   ],
   "diagnosis": [
-   "USPSTF (США): цитология с 21 года каждые 3 года при отрицательных результатах; с 30 лет можно сочетать с тестом на ВПЧ каждые 5 лет; прекращение в 65 лет после стабильно отрицательных результатов при низком риске; после экстирпации матки с шейкой по доброкачественной причине не нужен.",
+   "Итоговая рекомендация USPSTF (2018), средний риск: в возрасте 21–29 лет цитология каждые 3 года. В возрасте 30–65 лет: цитология каждые 3 года, первичный тест на ВПЧ высокого риска каждые 5 лет или оба теста каждые 5 лет. После 65 лет прекращать скрининг только при достаточном предшествующем скрининге и отсутствии высокого риска. После удаления шейки матки скрининг не проводят при отсутствии в анамнезе предрака высокой степени или рака шейки матки.",
    "Кольпоскопия с биопсией при изменениях или стойком ВПЧ.",
    "Интервалы различаются по странам: следуйте местной программе."
   ],

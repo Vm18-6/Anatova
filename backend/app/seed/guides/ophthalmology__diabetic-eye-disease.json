@@ -8,11 +8,11 @@
    "region": "Russia",
    "version": "КР РФ"
   },
-  "afl": {
-   "title": "StatPearls: Aflibercept",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK582136/",
-   "region": "International",
-   "version": "StatPearls, NCBI Bookshelf"
+  "eylea": {
+   "title": "EYLEA US prescribing information, section 2.7: Diabetic Macular Edema",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f96cfd69-da34-41ee-90a9-610a4655cd1c",
+   "region": "US",
+   "version": "US prescribing information"
   }
  },
  "evidence": [
@@ -33,12 +33,8 @@
    "quote": "препаратов ранибизумаб"
   },
   {
-   "source": "afl",
-   "quote": "the recommended dosage of aflibercept for nAMD is 2 mg (0.05 mL of a 40 mg/mL solution) administered intravitreally every 4 weeks"
-  },
-  {
-   "source": "afl",
-   "quote": "Eylea: Aflibercept IVT injection, 2 mg"
+   "source": "eylea",
+   "quote": "The recommended dose for EYLEA is 2 mg (0.05 mL of 40 mg/mL solution) administered by intravitreal injection"
   }
  ],
  "en": {
@@ -69,7 +65,7 @@
    "Panretinal laser for proliferative disease.",
    "Intravitreal anti-VEGF (for example ranibizumab) for macular oedema and proliferation.",
    "Vitrectomy for non-clearing haemorrhage or traction detachment.",
-   "Anti-VEGF example: aflibercept 2 mg (0.05 mL) intravitreally; the interval and number of loading doses depend on the indication and the product label.",
+   "Example for diabetic macular oedema (US EYLEA 40 mg/mL label): 2 mg (0.05 mL) intravitreally. The schedule and preparation are product- and indication-specific; verify the local label.",
    "Check the drug dose and allergies against the official label."
   ]
  },
@@ -101,7 +97,7 @@
    "Панретинальная лазеркоагуляция при пролиферативной стадии.",
    "Интравитреально анти-VEGF (например, ранибизумаб) при макулярном отеке и пролиферации.",
    "Витрэктомия при нерассасывающемся гемофтальме и тракционной отслойке.",
-   "Пример анти-VEGF: афлиберцепт 2 мг (0,05 мл) интравитреально; интервал и число загрузочных инъекций зависят от показания и инструкции.",
+   "Пример при диабетическом макулярном отёке (инструкция США для EYLEA 40 мг/мл): 2 мг (0,05 мл) интравитреально. Схема и форма препарата зависят от показания; сверяйтесь с местной инструкцией.",
    "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
