@@ -47,7 +47,7 @@ export default function Guide() {
   return (
     <div dir={shown === 'ar' ? 'rtl' : 'ltr'} lang={shown}>
       <PageHeader title={data.title} actions={<Link className="btn" to="/subjects">{t.back}</Link>} />
-      <p className="card mb"><strong>{t.basis}:</strong> {Object.values(data.sources).map((s) => s.title).join(' · ')}</p>
+      <p className="card mb"><strong>{t.basis}:</strong> <bdi>{Object.values(data.sources).map((s) => s.title).join(' · ')}</bdi></p>
       <div className="mb"><Alert tone="warn">{t.note}</Alert></div>
       {ORDER.map((key, i) => (
         <section key={key} className="card mb" style={{ overflowWrap: 'anywhere' }}>
