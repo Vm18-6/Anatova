@@ -7,6 +7,12 @@
    "url": "https://old.scardio.ru/content/Guidelines/2024_HSN.pdf",
    "region": "RU",
    "version": "Минздрав России (2024)"
+  },
+  "ent": {
+   "title": "DailyMed: Entresto (sacubitril/valsartan), US prescribing information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f",
+   "region": "United States",
+   "version": "DailyMed label"
   }
  },
  "evidence": [
@@ -85,6 +91,22 @@
   {
    "source": "ru",
    "quote": "с симптомной ХСНнФВ при синусовом ритме и частотой сердечных сокращений (ЧСС) ≥70 в 1 мин."
+  },
+  {
+   "source": "ent",
+   "quote": "The recommended starting dosage for adults is 49 mg/51 mg orally twice daily."
+  },
+  {
+   "source": "ent",
+   "quote": "Reduce starting dose to half the usually recommended starting dosage for: patients not currently taking an angiotensin-converting enzyme (ACE) inhibitor or angiotensin II receptor blocker (ARB) or previously taking a low dose of these agents."
+  },
+  {
+   "source": "ent",
+   "quote": "patients with severe renal impairment"
+  },
+  {
+   "source": "ent",
+   "quote": "patients with moderate hepatic impairment"
   }
  ],
  "en": {
@@ -121,6 +143,7 @@
   "treatment": [
    "HFrEF core therapy, all four groups unless contraindicated: sacubitril/valsartan or an ACE inhibitor (ARB only if neither is tolerated); a beta-blocker; a mineralocorticoid antagonist; and dapagliflozin or empagliflozin. Loop diuretics for congestion, at the lowest dose that keeps the patient dry.",
    "Sacubitril/valsartan: start 49/51 mg twice daily, target 97/103 mg twice daily. Start at least 36 hours after the last ACE inhibitor dose.",
+   "Halve the sacubitril/valsartan starting dose if the patient is not already on an ACE inhibitor or ARB (or only on a low dose), or has severe kidney or moderate liver impairment (US label).",
    "Enalapril: 2.5 mg once or twice daily, up to 10-20 mg twice daily. Ramipril: 1.25 mg once daily, up to 5 mg twice daily or 10 mg once. Perindopril: 2.5 mg, up to 10 mg once daily.",
    "Bisoprolol: 1.25 mg once daily, target 10 mg. Carvedilol: 3.125 mg twice daily, target 25-50 mg twice daily. Nebivolol: 1.25 mg, target 10 mg once daily.",
    "Spironolactone: 25 mg once daily, target 25-50 mg. Eplerenone: 25 mg, target 50 mg once daily. Watch potassium and kidney function.",
@@ -164,6 +187,7 @@
   "treatment": [
    "Основа при ХСНнФВ, все четыре группы при отсутствии противопоказаний: сакубитрил/валсартан или ИАПФ (БРА только при непереносимости); бета-блокатор; антагонист альдостерона; дапаглифлозин или эмпаглифлозин. Петлевые диуретики при застое в минимально достаточной дозе.",
    "Сакубитрил/валсартан: старт 49/51 мг 2 раза в день, цель 97/103 мг 2 раза в день. Не ранее чем через 36 часов после последней дозы ИАПФ.",
+   "Начальную дозу сакубитрила/валсартана уменьшают вдвое, если пациент ещё не получает ИАПФ или БРА (или получал низкую дозу), а также при тяжёлом нарушении функции почек или умеренном нарушении функции печени (инструкция США).",
    "Эналаприл: 2,5 мг 1-2 раза в день, до 10-20 мг 2 раза. Рамиприл: 1,25 мг 1 раз, до 5 мг 2 раза или 10 мг 1 раз. Периндоприл: 2,5 мг, до 10 мг 1 раз в день.",
    "Бисопролол: 1,25 мг 1 раз в день, цель 10 мг. Карведилол: 3,125 мг 2 раза, цель 25-50 мг 2 раза. Небиволол: 1,25 мг, цель 10 мг 1 раз в день.",
    "Спиронолактон: 25 мг 1 раз в день, цель 25-50 мг. Эплеренон: 25 мг, цель 50 мг 1 раз в день. Контроль калия и функции почек.",

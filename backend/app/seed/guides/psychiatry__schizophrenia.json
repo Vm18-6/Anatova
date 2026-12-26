@@ -7,6 +7,12 @@
    "url": "https://diseases.medelement.com/disease/%D1%88%D0%B8%D0%B7%D0%BE%D1%84%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-%D1%83-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%BA%D1%80-%D1%80%D1%84-2024/18263",
    "region": "Russia",
    "version": "КР РФ"
+  },
+  "clz": {
+   "title": "UK SmPC: Clozaril (clozapine)",
+   "url": "https://www.medicines.org.uk/emc/product/4411/smpc",
+   "region": "United Kingdom",
+   "version": "emc product information"
   }
  },
  "evidence": [
@@ -45,6 +51,18 @@
   {
    "source": "s",
    "quote": "Амисульприд 50-1200 Шизофрения"
+  },
+  {
+   "source": "clz",
+   "quote": "12.5 mg once or twice on the first day, followed by 25 mg once or twice on the second day."
+  },
+  {
+   "source": "clz",
+   "quote": "treatment should be re-initiated with 12.5 mg given once or twice on the first day"
+  },
+  {
+   "source": "clz",
+   "quote": "In patients in whom the interval since the last dose of Clozaril exceeds 2 days"
   }
  ],
  "en": {
@@ -74,6 +92,7 @@
   "treatment": [
    "Antipsychotic monotherapy at the lowest effective dose, chosen with the patient: for example olanzapine 5-20 mg a day or aripiprazole 10-30 mg a day.",
    "Resistance (two adequate trials of 4-6 weeks fail): clozapine, target 100-600 mg a day, with blood count monitoring.",
+   "Never start clozapine at the target dose: begin with 12.5 mg once or twice on the first day and increase slowly. After a break of more than 2 days, restart from 12.5 mg (UK product information).",
    "Long-acting injections when adherence is a problem; psychoeducation and psychosocial rehabilitation.",
    "Watch for neuroleptic malignant syndrome, extrapyramidal and metabolic effects."
   ]
@@ -105,6 +124,7 @@
   "treatment": [
    "Монотерапия антипсихотиком в минимальной эффективной дозе с учетом мнения пациента: например, оланзапин 5-20 мг в сутки или арипипразол 10-30 мг в сутки.",
    "Резистентность (два адекватных курса по 4-6 недель неэффективны): клозапин, целевая доза 100-600 мг в сутки, с контролем анализа крови.",
+   "Клозапин никогда не начинают с целевой дозы: в первый день 12,5 мг один или два раза, далее медленное повышение. После перерыва более 2 дней снова начинают с 12,5 мг (инструкция в Великобритании).",
    "Пролонгированные инъекционные формы при низкой приверженности; психообразование и психосоциальная реабилитация.",
    "Следить за злокачественным нейролептическим синдромом, экстрапирамидными и метаболическими эффектами."
   ]
