@@ -7,6 +7,18 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK532254/",
    "region": "International",
    "version": "Reference review"
+  },
+  "gbs20": {
+   "title": "StatPearls: Guillain-Barre syndrome",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532254/",
+   "region": "United States",
+   "version": "NCBI Bookshelf"
+  },
+  "mg": {
+   "title": "StatPearls: Myasthenia gravis",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK559331/",
+   "region": "United States",
+   "version": "NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -25,6 +37,14 @@
   {
    "source": "gbs",
    "quote": "Plasma exchange is administered at a dose of 50 mL/kg"
+  },
+  {
+   "source": "gbs20",
+   "quote": "20/30/40 rule: Vital lung capacity <20 mL/kg, or a maximal inspiratory pressure <30 cm H2O, or a maximal expiratory pressure <40 cm H2O"
+  },
+  {
+   "source": "mg",
+   "quote": "drugs (commonly aminoglycosides, fluoroquinolones, beta-blockers, neuromuscular blocking agents)"
   }
  ],
  "en": {
@@ -52,7 +72,9 @@
    "Monitor vital capacity and autonomic function; early intensive care if falling.",
    "Intravenous immunoglobulin or plasma exchange; steroids do not help.",
    "Thromboprophylaxis, pain relief, rehabilitation.",
-   "Doses: immunoglobulin 2 g/kg in total over 2-5 days, or plasma exchange of 50 mL/kg per session."
+   "Doses: immunoglobulin 2 g/kg in total over 2-5 days, or plasma exchange of 50 mL/kg per session.",
+   "Guillain-Barre, consider ventilation (20/30/40 rule): vital capacity below 20 mL/kg, maximal inspiratory pressure under 30 cm H2O, or maximal expiratory pressure under 40 cm H2O.",
+   "Myasthenia gravis: aminoglycosides, fluoroquinolones, beta-blockers and neuromuscular blockers can worsen weakness. Check every new medicine and watch breathing and swallowing."
   ]
  },
  "ru": {
@@ -80,7 +102,9 @@
    "Контролировать жизненную емкость легких и вегетативные функции; при снижении рано в реанимацию.",
    "Внутривенный иммуноглобулин или плазмообмен; глюкокортикоиды не помогают.",
    "Тромбопрофилактика, обезболивание, реабилитация.",
-   "Дозы: иммуноглобулин суммарно 2 г/кг за 2-5 дней или плазмообмен 50 мл/кг за сеанс."
+   "Дозы: иммуноглобулин суммарно 2 г/кг за 2-5 дней или плазмообмен 50 мл/кг за сеанс.",
+   "Синдром Гийена-Барре, рассмотреть ИВЛ (правило 20/30/40): жизненная ёмкость лёгких ниже 20 мл/кг, максимальное давление на вдохе менее 30 см вод. ст. или на выдохе менее 40 см вод. ст.",
+   "Миастения: аминогликозиды, фторхинолоны, бета-блокаторы и миорелаксанты могут усиливать слабость. Проверять каждый новый препарат, следить за дыханием и глотанием."
   ]
  }
 }

@@ -7,6 +7,12 @@
    "url": "https://diseases.medelement.com/disease/%D0%B8%D0%BD%D1%82%D0%B5%D0%BD%D1%81%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D1%82%D0%B5%D1%80%D0%B0%D0%BF%D0%B8%D1%8F-%D0%BA%D1%80%D0%B8%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85-%D0%B4%D0%BB%D1%8F-%D0%B6%D0%B8%D0%B7%D0%BD%D0%B8-%D1%81%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%B8%D0%B9-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2023/17708",
    "region": "Belarus",
    "version": "КП РБ"
+  },
+  "ssc": {
+   "title": "Surviving Sepsis Campaign: international guidelines 2021",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486643/",
+   "region": "International",
+   "version": "2021"
   }
  },
  "evidence": [
@@ -29,6 +35,10 @@
   {
    "source": "shock",
    "quote": "доза 0,03–0,3 мкг/кг/мин"
+  },
+  {
+   "source": "ssc",
+   "quote": "the panel recommends targeting a MAP of 65 mm Hg in the initial resuscitation of patients with septic shock who require vasopressors"
   }
  ],
  "en": {
@@ -57,7 +67,8 @@
    "Fluids first if preload-responsive, preferably balanced crystalloids.",
    "Norepinephrine first line, 0.05-3.0 micrograms/kg/min.",
    "Adrenaline 0.03-0.3 micrograms/kg/min when added pressure and output are needed.",
-   "Dobutamine for low output; reassess often and wean."
+   "Dobutamine for low output; reassess often and wean.",
+   "Septic shock needing vasopressors: initial mean arterial pressure target 65 mmHg (Surviving Sepsis Campaign)."
   ]
  },
  "ru": {
@@ -86,7 +97,8 @@
    "Сначала жидкости при ответе на преднагрузку, предпочтительно сбалансированные кристаллоиды.",
    "Норэпинефрин — первая линия, 0,05-3,0 мкг/кг/мин.",
    "Эпинефрин 0,03-0,3 мкг/кг/мин, когда нужны давление и выброс.",
-   "Добутамин при низком выбросе; частая переоценка и постепенная отмена."
+   "Добутамин при низком выбросе; частая переоценка и постепенная отмена.",
+   "Септический шок, требующий вазопрессоров: начальная цель среднего артериального давления 65 мм рт. ст. (Surviving Sepsis Campaign)."
   ]
  }
 }
