@@ -7,6 +7,12 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK567723/",
    "region": "International",
    "version": "Reference review"
+  },
+  "cdc": {
+   "title": "CDC: contraindications and precautions to vaccination",
+   "url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/contraindications-precautions.html",
+   "region": "United States",
+   "version": "CDC guidance"
   }
  },
  "evidence": [
@@ -17,6 +23,14 @@
   {
    "source": "immun",
    "quote": "The menACWY-CRM vaccine is a 4-dose series at 2, 4, 6, and 12"
+  },
+  {
+   "source": "cdc",
+   "quote": "Severely immunocompromised persons generally should not receive live vaccines"
+  },
+  {
+   "source": "cdc",
+   "quote": "women known to be pregnant generally should not receive live, attenuated virus vaccines"
   }
  ],
  "en": {
@@ -44,7 +58,8 @@
    "Follow the current national schedule, respecting minimum ages and intervals.",
    "Mild illness is not a reason to delay.",
    "Anaphylaxis to a component is a contraindication; live vaccines are avoided in severe immunosuppression.",
-   "Do not restart an interrupted series."
+   "Do not restart an interrupted series.",
+   "Live vaccines are generally not given in pregnancy or severe immunosuppression (CDC)."
   ]
  },
  "ru": {
@@ -72,7 +87,8 @@
    "Следовать действующему национальному календарю с минимальными возрастами и интервалами.",
    "Легкая болезнь не повод откладывать.",
    "Анафилаксия на компонент — противопоказание; живые вакцины нельзя при тяжелой иммуносупрессии.",
-   "Прерванный курс не начинают заново."
+   "Прерванный курс не начинают заново.",
+   "Живые вакцины, как правило, не вводят при беременности и тяжёлой иммуносупрессии (CDC)."
   ]
  }
 }

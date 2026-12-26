@@ -7,6 +7,18 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK557698/",
    "region": "International",
    "version": "Reference review"
+  },
+  "sil": {
+   "title": "DailyMed: Viagra (sildenafil), US prescribing information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b0be196-0c62-461c-94f4-9a35339b4501",
+   "region": "United States",
+   "version": "DailyMed label"
+  },
+  "sim": {
+   "title": "DailyMed: simvastatin, US prescribing information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f6fad0b-0278-433f-86db-761b673a5803",
+   "region": "United States",
+   "version": "DailyMed label"
   }
  },
  "evidence": [
@@ -17,6 +29,18 @@
   {
    "source": "ddi",
    "quote": "Because drugs can either influence CYP activity or be influenced by it, unintended interactions may arise"
+  },
+  {
+   "source": "sil",
+   "quote": "Administration of VIAGRA with nitric oxide donors such as organic nitrates or organic nitrites in any form is contraindicated."
+  },
+  {
+   "source": "sim",
+   "quote": "Concomitant use of strong CYP3A4 inhibitors (select azole anti-fungals, macrolide antibiotics, anti-viral medications, and nefazodone)"
+  },
+  {
+   "source": "sim",
+   "quote": "Concomitant use of cyclosporine, danazol or gemfibrozil"
   }
  ],
  "en": {
@@ -42,7 +66,9 @@
   ],
   "treatment": [
    "Choose a non-interacting alternative, adjust the dose, separate timing for chelation, or monitor closely.",
-   "Highest care with narrow therapeutic index drugs: warfarin, digoxin, ciclosporin."
+   "Highest care with narrow therapeutic index drugs: warfarin, digoxin, ciclosporin.",
+   "Never combine sildenafil with nitrates in any form: severe hypotension (contraindicated).",
+   "Simvastatin is contraindicated with strong CYP3A4 inhibitors such as clarithromycin or itraconazole, and with ciclosporin, danazol or gemfibrozil: risk of muscle damage."
   ]
  },
  "ru": {
@@ -68,7 +94,9 @@
   ],
   "treatment": [
    "Выбрать препарат без взаимодействия, изменить дозу, развести по времени или усилить контроль.",
-   "Особая осторожность с узким терапевтическим диапазоном: варфарин, дигоксин, циклоспорин."
+   "Особая осторожность с узким терапевтическим диапазоном: варфарин, дигоксин, циклоспорин.",
+   "Не сочетать силденафил с нитратами в любой форме: тяжёлая гипотензия (противопоказано).",
+   "Симвастатин противопоказан с сильными ингибиторами CYP3A4 (например, кларитромицин, итраконазол), а также с циклоспорином, даназолом и гемфиброзилом: риск поражения мышц."
   ]
  }
 }
