@@ -7,6 +7,12 @@
    "url": "https://diseases.medelement.com/disease/%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D1%8B%D0%B9-%D0%B3%D0%B5%D0%BC%D0%BE%D0%B4%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7-%D0%BF%D0%B0%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D0%BF%D1%80%D0%B8-%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%B8-%D0%BF%D0%BE%D1%87%D0%B5%D0%BA-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%B5-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BF-%D1%80%D0%B1-2021/17359",
    "region": "Belarus",
    "version": "КП"
+  },
+  "crrt": {
+   "title": "StatPearls: Continuous Renal Replacement Therapy",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556028/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -25,6 +31,10 @@
   {
    "source": "s",
    "quote": "Абсолютными противопоказаниями к проведению хронического гемодиализа являются"
+  },
+  {
+   "source": "crrt",
+   "quote": "The recommended average delivered effluent dose is 20 to 25 mL/kg/hr for patients with AKI needing CRRT"
   }
  ],
  "en": {
@@ -52,7 +62,9 @@
   "treatment": [
    "Plan early: education, vascular access, transplant work-up.",
    "Haemodialysis usually 3 times a week with a single-session Kt/V of at least 1.2.",
-   "Manage anaemia, bone mineral disorder, blood pressure and nutrition."
+   "Manage anaemia, bone mineral disorder, blood pressure and nutrition.",
+   "Continuous therapy in AKI: aim for a delivered effluent dose of 20–25 mL/kg per hour.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -80,7 +92,9 @@
   "treatment": [
    "Планировать заранее: обучение, сосудистый доступ, подготовка к трансплантации.",
    "Гемодиализ обычно 3 раза в неделю, Kt/V сеанса не менее 1,2.",
-   "Лечить анемию, минерально-костные нарушения, АД и питание."
+   "Лечить анемию, минерально-костные нарушения, АД и питание.",
+   "Продлённая терапия при ОПП: целевая доставленная доза эффлюента 20–25 мл/кг в час.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

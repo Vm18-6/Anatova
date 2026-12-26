@@ -7,6 +7,12 @@
    "url": "https://ncbi.nlm.nih.gov/books/NBK560490/",
    "region": "International",
    "version": "Reference review"
+  },
+  "cml": {
+   "title": "StatPearls: Chronic Myelogenous Leukemia",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK531459/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -17,6 +23,10 @@
   {
    "source": "haem",
    "quote": "It is the most common leukemia in the pediatric population"
+  },
+  {
+   "source": "cml",
+   "quote": "Imatinib: 400 mg daily [13] [14] - Bosutinib: 500 mg daily [15] - Dasatinib: 100 mg daily [16] - Nilotinib: 300 mg twice a day"
   }
  ],
  "en": {
@@ -43,7 +53,9 @@
   "treatment": [
    "Urgent referral for blasts, unexplained cytopenias or persistent nodes.",
    "Treatment by subtype: chemotherapy, targeted drugs, immunotherapy, stem cell transplant.",
-   "Support: transfusion, infection management, tumour lysis prevention."
+   "Support: transfusion, infection management, tumour lysis prevention.",
+   "Example of targeted therapy, chronic-phase CML: imatinib 400 mg daily; dasatinib 100 mg daily, bosutinib 500 mg daily or nilotinib 300 mg twice daily are alternatives.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -70,7 +82,9 @@
   "treatment": [
    "Срочное направление при бластах, необъяснимых цитопениях, стойком увеличении узлов.",
    "Лечение по подтипу: химиотерапия, таргетные и иммунные препараты, трансплантация стволовых клеток.",
-   "Поддержка: трансфузии, инфекции, профилактика лизиса опухоли."
+   "Поддержка: трансфузии, инфекции, профилактика лизиса опухоли.",
+   "Пример таргетной терапии, хроническая фаза ХМЛ: иматиниб 400 мг в сутки; альтернативы — дазатиниб 100 мг, бозутиниб 500 мг в сутки или нилотиниб 300 мг дважды в день.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

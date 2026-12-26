@@ -7,6 +7,12 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK572068/",
    "region": "International",
    "version": "Reference review"
+  },
+  "who": {
+   "title": "WHO: The AWaRe (Access, Watch, Reserve) antibiotic book, 2022",
+   "url": "https://iris.who.int/server/api/core/bitstreams/61517f8b-3a34-413c-ae36-67a059ebe485/content",
+   "region": "International",
+   "version": "World Health Organization (2022)"
   }
  },
  "evidence": [
@@ -17,6 +23,14 @@
   {
    "source": "stew",
    "quote": "there is a tendency for prolonged broad-spectrum antibiotic therapy"
+  },
+  {
+   "source": "who",
+   "quote": "Amoxicillin 1 g q8h ORAL"
+  },
+  {
+   "source": "who",
+   "quote": "Cefazolin 2 g single dose IV"
   }
  ],
  "en": {
@@ -43,7 +57,9 @@
    "Right drug, dose, route and duration, with timely de-escalation.",
    "Stop when infection is unlikely.",
    "Switch to oral when stable.",
-   "Audit prescribing and feed back."
+   "Audit prescribing and feed back.",
+   "Two stewardship examples (WHO AWaRe, adults): mild community pneumonia, amoxicillin 1 g by mouth every 8 hours (narrow spectrum); surgical prophylaxis, a single dose of cefazolin 2 g, not a multi-day course.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -70,7 +86,9 @@
    "Правильные препарат, доза, путь и длительность, своевременная деэскалация.",
    "Отменять, когда инфекция маловероятна.",
    "Переходить на прием внутрь при стабильности.",
-   "Аудит назначений с обратной связью."
+   "Аудит назначений с обратной связью.",
+   "Два примера рационального назначения (ВОЗ AWaRe, взрослые): лёгкая внебольничная пневмония — амоксициллин 1 г внутрь каждые 8 часов (узкий спектр); хирургическая профилактика — одна доза цефазолина 2 г, а не курс на несколько дней.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

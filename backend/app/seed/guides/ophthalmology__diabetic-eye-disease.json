@@ -7,6 +7,12 @@
    "url": "https://diseases.medelement.com/disease/%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D1%80%D0%B5%D1%82%D0%B8%D0%BD%D0%BE%D0%BF%D0%B0%D1%82%D0%B8%D1%8F-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%BC%D0%B0%D0%BA%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9-%D0%BE%D1%82%D0%B5%D0%BA-%D0%BA%D1%80-%D1%80%D1%84-2023/17561",
    "region": "Russia",
    "version": "КР РФ"
+  },
+  "afl": {
+   "title": "StatPearls: Aflibercept",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK582136/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -25,6 +31,14 @@
   {
    "source": "s",
    "quote": "препаратов ранибизумаб"
+  },
+  {
+   "source": "afl",
+   "quote": "the recommended dosage of aflibercept for nAMD is 2 mg (0.05 mL of a 40 mg/mL solution) administered intravitreally every 4 weeks"
+  },
+  {
+   "source": "afl",
+   "quote": "Eylea: Aflibercept IVT injection, 2 mg"
   }
  ],
  "en": {
@@ -54,7 +68,9 @@
    "Control glucose, blood pressure and lipids.",
    "Panretinal laser for proliferative disease.",
    "Intravitreal anti-VEGF (for example ranibizumab) for macular oedema and proliferation.",
-   "Vitrectomy for non-clearing haemorrhage or traction detachment."
+   "Vitrectomy for non-clearing haemorrhage or traction detachment.",
+   "Anti-VEGF example: aflibercept 2 mg (0.05 mL) intravitreally; the interval and number of loading doses depend on the indication and the product label.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -84,7 +100,9 @@
    "Контроль гликемии, АД и липидов.",
    "Панретинальная лазеркоагуляция при пролиферативной стадии.",
    "Интравитреально анти-VEGF (например, ранибизумаб) при макулярном отеке и пролиферации.",
-   "Витрэктомия при нерассасывающемся гемофтальме и тракционной отслойке."
+   "Витрэктомия при нерассасывающемся гемофтальме и тракционной отслойке.",
+   "Пример анти-VEGF: афлиберцепт 2 мг (0,05 мл) интравитреально; интервал и число загрузочных инъекций зависят от показания и инструкции.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

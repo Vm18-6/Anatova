@@ -7,12 +7,26 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK559312/",
    "region": "International",
    "version": "Reference review"
+  },
+  "who": {
+   "title": "WHO: The AWaRe (Access, Watch, Reserve) antibiotic book, 2022",
+   "url": "https://iris.who.int/server/api/core/bitstreams/61517f8b-3a34-413c-ae36-67a059ebe485/content",
+   "region": "International",
+   "version": "World Health Organization (2022)"
   }
  },
  "evidence": [
   {
    "source": "hai",
    "quote": "HAIs are the most common adverse events in healthcare"
+  },
+  {
+   "source": "who",
+   "quote": "Amoxicillin+clavulanic acid 1 g+200 mg q8h IV"
+  },
+  {
+   "source": "who",
+   "quote": "Cefotaxime 2 g q8h IV/IM"
   }
  ],
  "en": {
@@ -39,7 +53,9 @@
   "treatment": [
    "Remove or replace the infected device.",
    "Empirical cover by local resistance, then narrow.",
-   "Prevention: hand hygiene, care bundles, isolation, removing devices early, surveillance."
+   "Prevention: hand hygiene, care bundles, isolation, removing devices early, surveillance.",
+   "Example, hospital-acquired pneumonia with low risk of resistant organisms (WHO AWaRe): amoxicillin+clavulanic acid 1 g+200 mg IV every 8 hours, or cefotaxime 2 g every 8 hours.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -66,7 +82,9 @@
   "treatment": [
    "Удалить или заменить инфицированное устройство.",
    "Эмпирическая терапия по локальной резистентности, затем сузить.",
-   "Профилактика: гигиена рук, пакеты мер, изоляция, раннее удаление устройств, надзор."
+   "Профилактика: гигиена рук, пакеты мер, изоляция, раннее удаление устройств, надзор.",
+   "Пример: нозокомиальная пневмония с низким риском резистентных возбудителей (ВОЗ AWaRe): амоксициллин+клавулановая кислота 1 г+200 мг в/в каждые 8 часов или цефотаксим 2 г каждые 8 часов.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

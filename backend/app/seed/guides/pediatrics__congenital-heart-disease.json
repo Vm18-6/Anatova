@@ -7,6 +7,12 @@
    "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B5%D1%84%D0%B5%D0%BA%D1%82-%D0%BC%D0%B5%D0%B6%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BE%D1%87%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%BA%D0%B8-%D0%BA%D0%BF-%D1%80%D1%84-2024/18294",
    "region": "Russia",
    "version": "КР РФ"
+  },
+  "pge": {
+   "title": "StatPearls: Alprostadil",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542217/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -29,6 +35,14 @@
   {
    "source": "v",
    "quote": "Большие ДМЖП, не склонные к спонтанному закрытию"
+  },
+  {
+   "source": "pge",
+   "quote": "The usual starting dose is a continuous IV infusion at 0.025 mcg/kg/min"
+  },
+  {
+   "source": "pge",
+   "quote": "may range from as low as 0.01 mcg/kg/min to as high as 0.05 mcg/kg/min"
   }
  ],
  "en": {
@@ -58,7 +72,9 @@
    "Small restrictive defects: observe, many close.",
    "Heart failure: diuretic, ACE inhibitor and nutrition while planning repair.",
    "Large defects or pulmonary hypertension: surgical or device closure in time.",
-   "Established Eisenmenger syndrome: do not close; specialist care."
+   "Established Eisenmenger syndrome: do not close; specialist care.",
+   "Duct-dependent lesions: alprostadil (a prostaglandin) infusion, usual start 0.025 micrograms/kg per minute (range 0.01–0.05), watching for apnoea.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -88,7 +104,9 @@
    "Малые рестриктивные дефекты: наблюдение, многие закрываются.",
    "Сердечная недостаточность: диуретик, иАПФ и питание до коррекции.",
    "Большие дефекты или легочная гипертензия: своевременное хирургическое или эндоваскулярное закрытие.",
-   "Сформированный синдром Эйзенменгера: не закрывать; специализированное наблюдение."
+   "Сформированный синдром Эйзенменгера: не закрывать; специализированное наблюдение.",
+   "Дуктус-зависимые пороки: инфузия алпростадила (простагландин), обычно с 0,025 мкг/кг в минуту (диапазон 0,01–0,05), следить за апноэ.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

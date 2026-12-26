@@ -7,6 +7,12 @@
    "url": "https://diseases.medelement.com/disease/%D0%B8%D0%B4%D0%B8%D0%BE%D0%BF%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%BB%D0%B5%D0%B3%D0%BE%D1%87%D0%BD%D1%8B%D0%B9-%D1%84%D0%B8%D0%B1%D1%80%D0%BE%D0%B7-%D0%BA%D0%BF-%D1%80%D1%84-2021/16912",
    "region": "Russia",
    "version": "КР РФ"
+  },
+  "ipf": {
+   "title": "StatPearls: Idiopathic Pulmonary Fibrosis",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK448162/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -25,6 +31,14 @@
   {
    "source": "i",
    "quote": "Для исключения ИЗЛ, связанных с СЗСТ"
+  },
+  {
+   "source": "ipf",
+   "quote": "The recommended daily dosage of pirfenidone is 267 mg (1 capsule) taken 3 times daily, with a maximum daily dose of 2403 mg"
+  },
+  {
+   "source": "ipf",
+   "quote": "The recommended daily dosage of nintedanib is 150 mg twice daily"
   }
  ],
  "en": {
@@ -54,7 +68,9 @@
   "treatment": [
    "Antifibrotic therapy (nintedanib or pirfenidone) slows decline.",
    "Oxygen for hypoxaemia, pulmonary rehabilitation, vaccination, stop smoking.",
-   "Early transplant referral in suitable patients; do not use steroids and immunosuppressants routinely in IPF."
+   "Early transplant referral in suitable patients; do not use steroids and immunosuppressants routinely in IPF.",
+   "Idiopathic pulmonary fibrosis antifibrotics: nintedanib 150 mg twice daily, or pirfenidone starting 267 mg 3 times daily, titrated to a maximum of 2403 mg a day; monitor liver tests.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -84,7 +100,9 @@
   "treatment": [
    "Антифибротическая терапия (нинтеданиб или пирфенидон) замедляет прогрессирование.",
    "Кислород при гипоксемии, реабилитация, вакцинация, отказ от курения.",
-   "Раннее направление на трансплантацию; гормоны и иммунодепрессанты при ИЛФ рутинно не применяют."
+   "Раннее направление на трансплантацию; гормоны и иммунодепрессанты при ИЛФ рутинно не применяют.",
+   "Антифибротики при идиопатическом лёгочном фиброзе: нинтеданиб 150 мг дважды в день или пирфенидон с 267 мг 3 раза в день с повышением максимум до 2403 мг в сутки; контроль печёночных проб.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

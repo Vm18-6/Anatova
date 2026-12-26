@@ -7,12 +7,22 @@
    "url": "https://ncbi.nlm.nih.gov/books/NBK551637/",
    "region": "International",
    "version": "Reference review"
+  },
+  "gr": {
+   "title": "StatPearls: Globe Rupture",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551637/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
   {
    "source": "eye",
    "quote": "Globe rupture is the common term used to describe all potential types of open globe injuries"
+  },
+  {
+   "source": "gr",
+   "quote": "Oral levofloxacin (500 mg once a day for 7 to 10 days) covers many of the most common causative organisms"
   }
  ],
  "en": {
@@ -38,7 +48,9 @@
   ],
   "treatment": [
    "Chemical injury: irrigate at once and keep irrigating until the pH is normal.",
-   "Suspected open globe: rigid shield, no pressure or drops, antiemetic, analgesia, tetanus cover, antibiotic, nil by mouth, urgent ophthalmology."
+   "Suspected open globe: rigid shield, no pressure or drops, antiemetic, analgesia, tetanus cover, antibiotic, nil by mouth, urgent ophthalmology.",
+   "After open globe repair, oral levofloxacin 500 mg once daily for 7–10 days is one option against endophthalmitis; intravenous cover before surgery follows local protocol.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -64,7 +76,9 @@
   ],
   "treatment": [
    "Химический ожог: немедленно промывать до нормализации pH.",
-   "Подозрение на открытую травму: жесткий щиток, без давления и капель, противорвотное, обезболивание, столбняк, антибиотик, не кормить, срочно офтальмолог."
+   "Подозрение на открытую травму: жесткий щиток, без давления и капель, противорвотное, обезболивание, столбняк, антибиотик, не кормить, срочно офтальмолог.",
+   "После ушивания открытой травмы глаза один из вариантов профилактики эндофтальмита — левофлоксацин внутрь 500 мг ежедневно 7–10 дней; в/в прикрытие до операции по местному протоколу.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }

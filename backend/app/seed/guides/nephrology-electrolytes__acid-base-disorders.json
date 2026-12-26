@@ -7,6 +7,12 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK539757/",
    "region": "International",
    "version": "Reference review"
+  },
+  "bic": {
+   "title": "StatPearls: Sodium Bicarbonate",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK559139/",
+   "region": "International",
+   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -17,6 +23,14 @@
   {
    "source": "acid",
    "quote": "If it is chloride, one would have a normal anion gap metabolic acidosis because it is a measured anion"
+  },
+  {
+   "source": "bic",
+   "quote": "Acute metabolic acidosis: 2 to 5 mEq/kg/dose IV for a single dose"
+  },
+  {
+   "source": "bic",
+   "quote": "Dosing is 1 mEq/kg per dose, repeated according to arterial blood gas measurements"
   }
  ],
  "en": {
@@ -44,7 +58,9 @@
   "treatment": [
    "Treat the cause: fluids and insulin, restore perfusion, antidote, dialysis.",
    "Bicarbonate only in selected severe cases.",
-   "Ventilate for respiratory acidosis."
+   "Ventilate for respiratory acidosis.",
+   "Bicarbonate is only for selected cases (severe acidosis, hyperkalaemia, tricyclic overdose). Cardiac arrest with those causes: 1 mEq/kg per dose, repeated by blood gases; US labelled dose for acute metabolic acidosis is 2–5 mEq/kg IV.",
+   "Check the drug dose and allergies against the official label."
   ]
  },
  "ru": {
@@ -72,7 +88,9 @@
   "treatment": [
    "Лечить причину: жидкость и инсулин, перфузия, антидот, диализ.",
    "Бикарбонат только в отдельных тяжелых случаях.",
-   "При дыхательном ацидозе — вентиляция."
+   "При дыхательном ацидозе — вентиляция.",
+   "Бикарбонат — только по показаниям (тяжёлый ацидоз, гиперкалиемия, отравление трициклическими). При остановке кровообращения по этим причинам: 1 мэкв/кг на дозу, повторно по газам крови; при остром метаболическом ацидозе по инструкции США 2–5 мэкв/кг в/в.",
+   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
   ]
  }
 }
