@@ -1,0 +1,234 @@
+[
+ {
+  "title": "One ear suddenly went quiet",
+  "difficulty": 3,
+  "subject": "ent",
+  "specialty": "Ear, nose and throat",
+  "data": {
+   "patient": {
+    "age": 58,
+    "sex": "male"
+   },
+   "presentation": {
+    "text": "A 58-year-old man noticed suddenly reduced hearing in the left ear this morning. He asks if he can try earwax drops and wait until next week.",
+    "prompt": "What would you assess first, and what action cannot wait?"
+   },
+   "history": {
+    "items": [
+     {
+      "id": "h1",
+      "question": "Did it happen suddenly or gradually?",
+      "answer": "Suddenly this morning, while I was getting dressed.",
+      "key": true,
+      "keywords": [
+       "sudden",
+       "started",
+       "onset",
+       "внезап",
+       "начал"
+      ]
+     },
+     {
+      "id": "h2",
+      "question": "Any ringing, dizziness or ear pain?",
+      "answer": "There is ringing on the left, but no spinning, pain or discharge.",
+      "key": true,
+      "keywords": [
+       "ring",
+       "dizziness",
+       "pain",
+       "шум",
+       "головокруж",
+       "боль"
+      ]
+     },
+     {
+      "id": "h3",
+      "question": "Any facial weakness, change in speech or limb weakness?",
+      "answer": "No. My smile and speech are unchanged.",
+      "key": true,
+      "keywords": [
+       "face",
+       "speech",
+       "weak",
+       "лиц",
+       "речь",
+       "слаб"
+      ]
+     }
+    ]
+   },
+   "examination": {
+    "items": [
+     {
+      "id": "e1",
+      "label": "Otoscopy of both ears",
+      "finding": "Clear canals with no obstructing wax. Tympanic membranes are intact.",
+      "key": true,
+      "keywords": [
+       "otoscopy",
+       "wax",
+       "отоскоп",
+       "пробк"
+      ]
+     },
+     {
+      "id": "e2",
+      "label": "Focused neurological examination",
+      "finding": "No new facial weakness, sensory loss or limb deficit.",
+      "key": true,
+      "keywords": [
+       "neurological",
+       "facial",
+       "невролог",
+       "лиц"
+      ]
+     },
+     {
+      "id": "e3",
+      "label": "Weber and Rinne tuning fork tests",
+      "finding": "Weber lateralises to the right; air conduction is better than bone on each side.",
+      "key": true,
+      "keywords": [
+       "weber",
+       "rinne",
+       "вебер",
+       "ринне"
+      ]
+     }
+    ]
+   },
+   "investigations": {
+    "items": [
+     {
+      "id": "i1",
+      "label": "Arrange audiometry through the urgent specialist pathway",
+      "result": "Audiometry confirms left sensorineural hearing loss.",
+      "key": true,
+      "appropriate": true
+     },
+     {
+      "id": "i2",
+      "label": "Order a routine blood panel before contacting ENT",
+      "result": "This would delay the urgent referral and would not establish the type of hearing loss.",
+      "key": false,
+      "appropriate": false
+     },
+     {
+      "id": "i3",
+      "label": "Delay referral while trying earwax drops",
+      "result": "There is no obstructing wax to explain this sudden loss.",
+      "key": false,
+      "appropriate": false
+     }
+    ]
+   },
+   "differential": {
+    "max": 6,
+    "expected": [
+     {
+      "name": "Sudden sensorineural hearing loss",
+      "synonyms": [
+       "ssnhl",
+       "сенсоневральн"
+      ],
+      "required": true,
+      "why": "The sudden onset and bedside findings support it."
+     },
+     {
+      "name": "Conductive hearing loss",
+      "synonyms": [
+       "wax",
+       "otitis",
+       "кондуктивн"
+      ],
+      "required": false,
+      "why": "Otoscopy does not show an external or middle-ear explanation."
+     },
+     {
+      "name": "Central neurological cause",
+      "synonyms": [
+       "stroke",
+       "инсульт"
+      ],
+      "required": false,
+      "why": "Use a stroke pathway if new findings suggest stroke."
+     }
+    ]
+   },
+   "diagnosis": {
+    "display": "Sudden left sensorineural hearing loss",
+    "accepted": [
+     "sudden sensorineural hearing loss",
+     "ssnhl",
+     "сенсоневральн"
+    ],
+    "partial": [
+     "unilateral hearing loss",
+     "односторонняя тугоухость"
+    ],
+    "explanation": "Sudden loss without an external or middle ear cause calls for urgent assessment. Bedside tests support, but do not replace, audiometry."
+   },
+   "management": {
+    "checklist": [
+     {
+      "id": "m1",
+      "text": "Refer immediately to ENT or an emergency department, to be seen within 24 hours under NICE NG98.",
+      "keywords": [
+       [
+        "ent",
+        "emergency",
+        "лор",
+        "неотлож"
+       ],
+       [
+        "within 24 hours",
+        "immediately",
+        "немедленно",
+        "24 час"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     },
+     {
+      "id": "m2",
+      "text": "Communicate the exact onset; do not hold the referral for routine audiometry or earwax treatment.",
+      "keywords": [
+       [
+        "onset",
+        "started",
+        "начал"
+       ],
+       [
+        "delay",
+        "refer",
+        "направ"
+       ]
+      ],
+      "points": 3,
+      "critical": true
+     }
+    ],
+    "explanation": "Do not delay urgent referral for recent sudden hearing loss with no external or middle-ear explanation. Study simulation written with AI help from the named source. A physician has not reviewed it.",
+    "references": [
+     {
+      "title": "NICE NG98: Hearing loss in adults",
+      "section": "1.1: Assessment and referral",
+      "url": "https://www.nice.org.uk/guidance/ng98/chapter/Recommendations"
+     }
+    ]
+   },
+   "followup": {
+    "text": "The specialist service confirms the type of loss and discusses treatment.",
+    "key_points": [
+     "Do not delay urgent referral for recent sudden hearing loss with no external or middle-ear explanation."
+    ]
+   },
+   "teaching_points": [
+    "Do not delay urgent referral for recent sudden hearing loss with no external or middle-ear explanation.",
+    "Study simulation written with AI help from the named source. A physician has not reviewed it."
+   ]
+  }
+ }
+]

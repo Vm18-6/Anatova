@@ -1,0 +1,173 @@
+[
+ {
+  "title": "New drowsiness and inattention on the ward",
+  "station_type": "history",
+  "specialty": "Geriatric medicine",
+  "difficulty": 3,
+  "duration_min": 8,
+  "language": "en",
+  "candidate_instructions": "An older patient on a general medical ward is newly quiet and inattentive. A relative is available. Assess for delirium and explain what the team should do next. Study simulation written with AI help from the named source. A physician has not reviewed it.",
+  "patient_state": {
+   "mode": "examiner",
+   "written_response": false,
+   "opening": "The relative says: Yesterday she could tell me what she wanted for breakfast. This morning she could barely follow the conversation.",
+   "default_reply": "The examiner has no additional information for that action.",
+   "references": [
+    {
+     "title": "NICE CG103: Delirium in hospital and long-term care",
+     "section": "1.5–1.7: Indicators, assessment and treatment",
+     "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations"
+    }
+   ],
+   "facts": [
+    {
+     "id": "f1",
+     "topic": "baseline",
+     "keywords": [
+      "baseline",
+      "onset",
+      "usual"
+     ],
+     "reveal": "The change started overnight and fluctuated during the morning. She was normally independent."
+    },
+    {
+     "id": "f2",
+     "topic": "attention",
+     "keywords": [
+      "4at",
+      "attention",
+      "alertness"
+     ],
+     "reveal": "She responds slowly and struggles to keep attention. The assessment supports possible delirium."
+    },
+    {
+     "id": "f3",
+     "topic": "cause",
+     "keywords": [
+      "medicine",
+      "hydration",
+      "retention",
+      "pain"
+     ],
+     "reveal": "She has poor intake, new pain and a recent medicine change. The cause is not yet established."
+    },
+    {
+     "id": "f4",
+     "topic": "support",
+     "keywords": [
+      "reorient",
+      "reassure",
+      "hearing aids"
+     ],
+     "reveal": "She follows the conversation better with her hearing aids and a calm explanation."
+    }
+   ],
+   "menu": {
+    "groups": [
+     {
+      "title": "Speak and act",
+      "options": [
+       {
+        "id": "o1",
+        "text": "Ask about usual cognition, function and when the change began.",
+        "fact": "f1"
+       },
+       {
+        "id": "x1",
+        "text": "Assume dementia and wait for a routine review.",
+        "reply": "The acute change is missed.",
+        "bad": true,
+        "why": "New or fluctuating changes need assessment for delirium even when dementia is possible."
+       },
+       {
+        "id": "o2",
+        "text": "Assess alertness and attention using the 4AT on this ward.",
+        "fact": "f2"
+       },
+       {
+        "id": "o3",
+        "text": "Check for acute illness and reversible causes, including changes in medicines, pain, hydration and retention.",
+        "fact": "f3"
+       },
+       {
+        "id": "o4",
+        "text": "Reorient and reassure the patient; address hearing and involve her relative when appropriate.",
+        "fact": "f4"
+       }
+      ]
+     }
+    ],
+    "conclusion": [
+     {
+      "id": "plan",
+      "label": "Choose the safest final plan",
+      "multi": false,
+      "options": [
+       {
+        "id": "p1",
+        "text": "Escalate promptly for assessment of delirium and reversible causes, and reassess after the first actions.",
+        "good": true
+       },
+       {
+        "id": "p2",
+        "text": "Record likely dementia and wait for an outpatient visit.",
+        "good": false,
+        "why": "Acute onset and fluctuation need prompt assessment."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checklist": [
+   {
+    "id": "c1",
+    "domain": "history",
+    "text": "Ask about usual cognition, function and when the change began.",
+    "critical": true,
+    "points": 3,
+    "topic": "baseline"
+   },
+   {
+    "id": "c2",
+    "domain": "assessment",
+    "text": "Assess alertness and attention using the 4AT on this ward.",
+    "critical": true,
+    "points": 3,
+    "topic": "attention"
+   },
+   {
+    "id": "c3",
+    "domain": "safety",
+    "text": "Check for acute illness and reversible causes, including changes in medicines, pain, hydration and retention.",
+    "critical": true,
+    "points": 3,
+    "topic": "cause"
+   },
+   {
+    "id": "c4",
+    "domain": "communication",
+    "text": "Reorient and reassure the patient; address hearing and involve her relative when appropriate.",
+    "critical": false,
+    "points": 2,
+    "topic": "support"
+   },
+   {
+    "id": "cplan",
+    "domain": "planning",
+    "text": "Select a safe final plan.",
+    "critical": true,
+    "points": 3,
+    "keywords": [
+     [
+      "Escalate promptly for assessment of delirium and reversible causes, and reassess after the first actions."
+     ]
+    ]
+   }
+  ],
+  "common_mistakes": [
+   "New or fluctuating changes need assessment for delirium even when dementia is possible."
+  ],
+  "model_approach": "Identify the acute change and fluctuation, assess attention, look for underlying causes and support reorientation. Hypoactive delirium can be easy to miss."
+ }
+]
