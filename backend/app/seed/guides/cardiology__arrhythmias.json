@@ -7,6 +7,12 @@
    "url": "https://www.cardio.ru/files/glavny-kardiolog/rekomendation/kr382_2_fp2025.pdf",
    "region": "RU",
    "version": "Минздрав России (2025)"
+  },
+  "lix": {
+   "title": "UK SmPC: Lixiana (edoxaban)",
+   "url": "https://www.medicines.org.uk/emc/product/6905/smpc",
+   "region": "United Kingdom",
+   "version": "emc product information"
   }
  },
  "evidence": [
@@ -81,6 +87,22 @@
   {
    "source": "ru",
    "quote": "CHA2DS2-VASc ≥2 балла"
+  },
+  {
+   "source": "lix",
+   "quote": "Moderate or severe renal impairment (creatinine clearance (CrCl) 15 - 50 mL/min)"
+  },
+  {
+   "source": "lix",
+   "quote": "For patients with body weight ≤ 60 kg, the recommended dose is 30 mg edoxaban once daily"
+  },
+  {
+   "source": "lix",
+   "quote": "Edoxaban 30 mg once daily must be administered during concomitant use with the following P-gp inhibitors:"
+  },
+  {
+   "source": "lix",
+   "quote": "For NVAF and VTE the recommended dose is 30 mg edoxaban once daily"
   }
  ],
  "en": {
@@ -117,6 +139,7 @@
    "Anticoagulate by stroke risk (generally CHA2DS2-VASc 2 or more in men, 3 or more in women; consider one point lower). A direct oral anticoagulant is preferred to warfarin, except with a mechanical valve or moderate-severe mitral stenosis, where warfarin is used.",
    "Full doses: apixaban 5 mg twice daily; dabigatran 150 mg twice daily; rivaroxaban 20 mg once daily; edoxaban 60 mg once daily.",
    "Reduced apixaban 2.5 mg twice daily: creatinine clearance 15-29 ml/min, or 2 or more of age 80 or over, weight 60 kg or less, creatinine 133 µmol/L or more. Dabigatran 110 mg twice daily over 80 years. Rivaroxaban 15 mg daily with creatinine clearance 15-49.",
+   "Edoxaban 30 mg once daily with creatinine clearance 15-50 ml/min, weight 60 kg or less, or with certain P-gp inhibitors such as ciclosporin, dronedarone, erythromycin or ketoconazole (UK product information).",
    "Warfarin: INR 2.0-3.0.",
    "Haemodynamic instability: immediate electrical cardioversion.",
    "Cardioversion when the episode is long or of unknown duration: at least 3 weeks of anticoagulation first (or transoesophageal echo), and at least 4 weeks afterwards.",
@@ -158,6 +181,7 @@
    "Антикоагулянты по риску инсульта (как правило, CHA2DS2-VASc 2 и более у мужчин, 3 и более у женщин; на балл меньше — рассмотреть). ПОАК предпочтительнее варфарина, кроме механического клапана и умеренно-тяжелого митрального стеноза, где нужен варфарин.",
    "Полные дозы: апиксабан 5 мг 2 раза в сутки; дабигатран 150 мг 2 раза; ривароксабан 20 мг 1 раз; эдоксабан 60 мг 1 раз в сутки.",
    "Сниженная доза апиксабана 2,5 мг 2 раза: клиренс креатинина 15-29 мл/мин или 2 и более критерия: возраст 80 лет и старше, масса 60 кг и менее, креатинин 133 мкмоль/л и выше. Дабигатран 110 мг 2 раза старше 80 лет. Ривароксабан 15 мг при клиренсе 15-49.",
+   "Эдоксабан 30 мг 1 раз в сутки при клиренсе креатинина 15-50 мл/мин, массе тела 60 кг и менее или вместе с некоторыми ингибиторами P-gp: циклоспорином, дронедароном, эритромицином, кетоконазолом (инструкция в Великобритании).",
    "Варфарин: МНО 2,0-3,0.",
    "Гемодинамическая нестабильность: немедленная электрическая кардиоверсия.",
    "Кардиоверсия при длительном или неизвестной давности эпизоде: не менее 3 недель антикоагуляции до нее (или чреспищеводная ЭхоКГ) и не менее 4 недель после.",

@@ -13,6 +13,12 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK532909/",
    "region": "International",
    "version": "web page read 25 Dec 2026"
+  },
+  "ng39": {
+   "title": "NICE NG39: major trauma, assessment and initial management",
+   "url": "https://www.nice.org.uk/guidance/ng39/chapter/Recommendations",
+   "region": "United Kingdom",
+   "version": "NICE guideline"
   }
  },
  "evidence": [
@@ -31,6 +37,10 @@
   {
    "source": "t",
    "quote": "May repeat a 1 g dose over the next 8 hours, but do not exceed 2 grams."
+  },
+  {
+   "source": "ng39",
+   "quote": "Do not use intravenous tranexamic acid more than 3 hours after injury in patients with major trauma unless there is evidence of hyperfibrinolysis."
   }
  ],
  "en": {
@@ -60,7 +70,8 @@
    "Secure airway, decompress tension pneumothorax, give blood rather than large volumes of crystalloid, tranexamic acid early.",
    "Keep warm; damage-control surgery or embolisation for ongoing bleeding.",
    "Repeat the primary survey after any change.",
-   "Tranexamic acid, adult: 1 g in 100 mL saline over 10 minutes; a further 1 g over the next 8 hours may follow, no more than 2 g in all."
+   "Tranexamic acid, adult: 1 g in 100 mL saline over 10 minutes; a further 1 g over the next 8 hours may follow, no more than 2 g in all.",
+   "Start tranexamic acid as soon as possible. Do not give it more than 3 hours after injury unless there is evidence of hyperfibrinolysis (NICE)."
   ]
  },
  "ru": {
@@ -90,7 +101,8 @@
    "Дыхательные пути, декомпрессия напряженного пневмоторакса, кровь вместо больших объемов кристаллоидов, рано транексамовая кислота.",
    "Согревать; хирургия контроля повреждений или эмболизация.",
    "Повторять первичный осмотр после любого изменения.",
-   "Транексамовая кислота, взрослым: 1 г в 100 мл физраствора за 10 минут; возможен еще 1 г в течение следующих 8 часов, всего не более 2 г."
+   "Транексамовая кислота, взрослым: 1 г в 100 мл физраствора за 10 минут; возможен еще 1 г в течение следующих 8 часов, всего не более 2 г.",
+   "Транексамовую кислоту вводить как можно раньше. Не вводить позже 3 часов после травмы, если нет признаков гиперфибринолиза (NICE)."
   ]
  }
 }
