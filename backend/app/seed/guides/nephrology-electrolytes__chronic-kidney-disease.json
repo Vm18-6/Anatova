@@ -65,7 +65,7 @@
    "Kidney damage from any cause persisting for 3 months or more, with replacement of normal structures by fibrosis."
   ],
   "classification": [
-   "GFR category (mL/min/1.73 m2): C1 over 90, C2 60-89, C3a 45-59, C3b 30-44, C4 15-29, C5 under 15.",
+   "GFR category (mL/min/1.73 m2): G1 90 or above, G2 60-89, G3a 45-59, G3b 30-44, G4 15-29, G5 under 15.",
    "Albuminuria category A1-A3 (A3 is 300 mg/day or 300 mg/g and above).",
    "Cause, GFR and albuminuria together give the diagnosis and the risk."
   ],
@@ -81,7 +81,7 @@
   ],
   "writing": [
    "Name the kidney disease first, then CKD with GFR and albuminuria categories.",
-   "Example: Hypertensive disease stage III, risk 4. Hypertensive nephrosclerosis. CKD C3a A1."
+   "Example: Hypertensive disease stage III, risk 4. Hypertensive nephrosclerosis. CKD G3a A1."
   ],
   "treatment": [
    "ACE inhibitor or ARB to lower proteinuria and slow progression; monitor kidney function and potassium.",
@@ -89,7 +89,7 @@
    "Type 2 diabetes with CKD: include an SGLT2 inhibitor or a GLP-1 agonist.",
    "Bicarbonate below 20 mmol/L: oral sodium bicarbonate to keep 20-24 mmol/L.",
    "Protein below 0.8 g/kg a day with nutrition monitoring; statin (for example atorvastatin up to 80 mg a day).",
-   "Avoid NSAIDs and other nephrotoxins; adjust drug doses; plan renal replacement before C5."
+   "Avoid NSAIDs and other nephrotoxins; adjust drug doses; plan renal replacement before G5."
   ]
  },
  "ru": {
@@ -123,6 +123,39 @@
    "Бикарбонат ниже 20 ммоль/л: гидрокарбонат натрия внутрь с поддержанием 20-24 ммоль/л.",
    "Белок менее 0,8 г/кг в сутки под контролем питания; статин (например, аторвастатин до 80 мг в сутки).",
    "Избегать НПВП и других нефротоксинов; корректировать дозы; заранее планировать заместительную терапию."
+  ]
+ },
+ "ar": {
+  "title": "المرض الكلوي المزمن",
+  "definition": [
+   "أذية كلوية من أي سبب تستمر 3 أشهر أو أكثر، مع حلول التليف محل البنى الطبيعية."
+  ],
+  "classification": [
+   "فئة GFR (مل/دقيقة/1.73 م2): G1 فوق 90، G2 ‏60-89، G3a ‏45-59، G3b ‏30-44، G4 ‏15-29، G5 أقل من 15.",
+   "فئة البيلة الألبومينية A1-A3 (A3 هي 300 ملغ/يوم أو 300 ملغ/غ فأكثر).",
+   "السبب وGFR والبيلة الألبومينية معاً تعطي التشخيص والخطورة."
+  ],
+  "causes": [
+   "السكري، ارتفاع الضغط، أمراض الكبيبات، الأمراض الأنبوبية الخلالية، الأمراض الوراثية والبنيوية، الانسداد."
+  ],
+  "mechanism": [
+   "فقد النفرونات يؤدي إلى فرط ترشيح في الباقية، وتليف مترقٍ ثم يوريميا وحماض وفقر دم واضطراب العظم والمعادن."
+  ],
+  "diagnosis": [
+   "الكرياتينين مع eGFR ‏(CKD-EPI) ونسبة الألبومين إلى الكرياتينين في البول، مؤكدة على مدى 3 أشهر على الأقل.",
+   "تحليل البول، إيكو الكلى، الشوارد، البيكربونات، الخضاب، الكالسيوم، الفوسفات، PTH."
+  ],
+  "writing": [
+   "سمِّ المرض الكلوي أولاً، ثم CKD مع فئتي GFR والبيلة الألبومينية.",
+   "مثال: داء ارتفاع الضغط مرحلة III، خطورة 4. تصلب كلوي بارتفاع الضغط. CKD ‏G3a A1."
+  ],
+  "treatment": [
+   "مثبط ACE أو ARB لخفض البيلة البروتينية وإبطاء التقدم؛ راقب وظيفة الكلى والبوتاسيوم.",
+   "الضغط الانقباضي: 130-139 ملم زئبقي مع A1-A2؛ و120-130 والانبساطي 80 أو أقل مع A3.",
+   "سكري نمط 2 مع CKD: أضف مثبط SGLT2 أو ناهض GLP-1.",
+   "البيكربونات أقل من 20 ميلي مول/ل: بيكربونات الصوديوم فموياً للحفاظ على 20-24 ميلي مول/ل.",
+   "البروتين أقل من 0.8 غ/كغ يومياً مع مراقبة التغذية؛ ستاتين (مثلاً أتورفاستاتين حتى 80 ملغ يومياً).",
+   "تجنب NSAIDs وغيرها من السموم الكلوية؛ عدّل جرعات الأدوية؛ خطط للعلاج المعوض قبل G5."
   ]
  }
 }
