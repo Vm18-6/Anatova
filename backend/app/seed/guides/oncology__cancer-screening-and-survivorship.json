@@ -7,6 +7,12 @@
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9014377/",
    "region": "International",
    "version": "Reference review"
+  },
+  "nci_surv": {
+   "title": "Coping – Follow-Up Medical Care - NCI",
+   "url": "https://www.cancer.gov/about-cancer/coping/survivorship/follow-up-care",
+   "region": "US",
+   "version": "National Cancer Institute"
   }
  },
  "evidence": [
@@ -17,62 +23,58 @@
   {
    "source": "survivor",
    "quote": "for providing risk-based, long-term follow-up care"
+  },
+  {
+   "source": "nci_surv",
+   "quote": "Your follow-up care plan, along with a summary of your cancer treatment, is part of what is called a survivorship care plan"
   }
  ],
  "en": {
   "title": "Cancer screening and survivorship",
   "definition": [
-   "Screening finds cancer or precancer early; survivorship is care after diagnosis and treatment."
+   "Cancer screening looks for selected cancers in eligible people before symptoms develop. Survivorship care follows a cancer diagnosis and includes more than checking for recurrence."
   ],
   "classification": [
-   "Screening: population or high-risk.",
-   "Survivorship: surveillance for recurrence, late effects, second cancers, psychosocial needs."
+   "Separate population screening, investigation of new symptoms, tumour-specific recurrence surveillance, and monitoring for late effects or second cancers."
   ],
   "causes": [
-   "Late effects depend on the chemotherapy, radiation and surgery received and on age."
+   "Treatment exposure, cancer type and stage, inherited risks, age and comorbidities influence follow-up needs."
   ],
   "mechanism": [
-   "Treatment can injure heart, lungs, endocrine organs and marrow years later."
+   "Different treatments cause different late effects. A symptom may reflect recurrence, a treatment effect or an unrelated illness. Screening tests do not replace timely assessment of symptoms."
   ],
   "diagnosis": [
-   "Follow a plan listing diagnosis, treatments, risks and the tests due."
+   "Review the original diagnosis and treatments with the oncology team. Check for persistent symptoms, treatment effects and unmet needs. Choose tests and intervals using the individual follow-up plan, not a blanket schedule."
   ],
   "writing": [
-   "State: cancer, stage, treatment, years since, late effects, plan."
+   "Record the cancer and stage, dates and exposures, current problems, who owns follow-up, which tests are due and what symptoms should prompt earlier contact."
   ],
   "treatment": [
-   "Keep a written survivorship care plan and review it at least yearly.",
-   "Risk-based tests (for example heart function after anthracyclines).",
-   "Lifestyle, vaccines, fertility and mental health support.",
-   "Continue routine screening."
+   "Share a written treatment summary and follow-up plan with the patient and clinicians. Offer support for function, mental health and treatment effects. Continue appropriate screening for other cancers according to local criteria and personal risk."
   ]
  },
  "ru": {
   "title": "Онкоскрининг и наблюдение после рака",
   "definition": [
-   "Скрининг выявляет рак или предрак рано; наблюдение — помощь после диагноза и лечения."
+   "Скрининг направлен на выявление отдельных видов рака у людей без симптомов, которым он показан. Наблюдение после онкологического диагноза не ограничивается поиском рецидива."
   ],
   "classification": [
-   "Скрининг: популяционный или в группах риска.",
-   "Наблюдение: рецидив, поздние эффекты, вторые опухоли, психосоциальные нужды."
+   "Различайте популяционный скрининг, обследование при новых симптомах, наблюдение за рецидивом конкретной опухоли и контроль поздних эффектов или второй опухоли."
   ],
   "causes": [
-   "Поздние эффекты зависят от химиотерапии, облучения, операции и возраста."
+   "План зависит от вида и стадии опухоли, перенесённого лечения, наследственного риска, возраста и сопутствующих болезней."
   ],
   "mechanism": [
-   "Лечение может повредить сердце, легкие, эндокринные органы и костный мозг спустя годы."
+   "Разные методы лечения вызывают разные поздние эффекты. Симптом может быть связан с рецидивом, лечением или другой болезнью. Скрининг не заменяет своевременное обследование симптомов."
   ],
   "diagnosis": [
-   "План с диагнозом, лечением, рисками и сроками обследований."
+   "Уточните диагноз и проведённое лечение у онкологической команды. Оцените сохраняющиеся симптомы, поздние эффекты и потребность в помощи. Выбирайте исследования и сроки по индивидуальному плану, а не по единому графику."
   ],
   "writing": [
-   "Указать: опухоль, стадию, лечение, срок, поздние эффекты, план."
+   "Укажите опухоль и стадию, даты и виды лечения, текущие проблемы, ответственного за наблюдение, сроки исследований и поводы для досрочного обращения."
   ],
   "treatment": [
-   "Письменный план наблюдения, пересмотр не реже раза в год.",
-   "Обследования по риску (например функция сердца после антрациклинов).",
-   "Образ жизни, вакцины, фертильность, психическое здоровье.",
-   "Продолжать обычный скрининг."
+   "Передайте пациенту и лечащим специалистам выписку о лечении и письменный план наблюдения. Предложите помощь при нарушении функций, психологических трудностях и последствиях лечения. Продолжайте скрининг других опухолей, если он показан по местным критериям и индивидуальному риску."
   ]
  }
 }

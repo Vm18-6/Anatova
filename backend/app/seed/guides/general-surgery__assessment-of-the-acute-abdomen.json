@@ -7,6 +7,12 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK459328/",
    "region": "International",
    "version": "Reference review"
+  },
+  "acr_abd": {
+   "title": "Preview",
+   "url": "https://gravitas.acr.org/ACPortal/TopicNarrativePdf?topicId=125",
+   "region": "US",
+   "version": "ACR Appropriateness Criteria"
   }
  },
  "evidence": [
@@ -17,60 +23,58 @@
   {
    "source": "abdomen",
    "quote": "incarcerated inguinal hernia and intussusception are the most common causes"
+  },
+  {
+   "source": "acr_abd",
+   "quote": "CT abdomen and pelvis with IV contrast | Usually Appropriate"
   }
  ],
  "en": {
   "title": "Assessment of the acute abdomen",
   "definition": [
-   "A structured way to find who needs an operation."
+   "An acute abdomen is a presentation, not a diagnosis. The first job is to detect a time-critical cause and identify patients who need resuscitation and surgical review."
   ],
   "classification": [
-   "Patterns: peritonitis (lies still), colic (restless), obstruction (vomiting, distension), ischaemia (pain out of proportion)."
+   "Consider inflammatory, obstructive, perforating, vascular, urinary and gynaecological causes, as well as referred pain and metabolic mimics."
   ],
   "causes": [
-   "Causes change with age and sex: children, pregnancy and older adults present differently."
+   "Age, previous surgery, anticoagulants and pregnancy possibility change the differential. Important causes include perforation, bowel ischaemia, ruptured aneurysm and ectopic pregnancy."
   ],
   "mechanism": [
-   "Movement of an inflamed peritoneum causes pain; obstruction causes colic and fluid loss."
+   "Visceral pain may start diffuse; somatic pain can localise when the parietal peritoneum is involved. Pain out of proportion can raise concern for ischaemia, but no single pattern excludes it."
   ],
   "diagnosis": [
-   "Pain history, look, feel, percuss, listen; hernial orifices, genitalia and rectum when relevant; pregnancy test; erect chest film or CT."
+   "Assess vitals, perfusion and peritonism; repeat the exam if observing. Select tests and imaging for the scenario. ACR rates contrast-enhanced CT usually appropriate for acute nonlocalised pain with fever and no recent surgery. Pregnancy or a more specific suspected cause changes imaging."
   ],
   "writing": [
-   "State: findings, working diagnosis, differentials, urgency.",
-   "Example: Right iliac fossa peritonism, probable appendicitis, for theatre."
+   "Document location, onset and trajectory, vital signs, key exam findings, leading suspected cause, urgent alternatives and reassessment or escalation plan."
   ],
   "treatment": [
-   "Early warning signs of shock need immediate senior review.",
-   "Fluids, analgesia, antibiotics when indicated, consent and fasting before theatre.",
-   "Serial examination when observation is chosen."
+   "Escalate promptly for instability, peritonism or suspected time-critical disease. Start indicated resuscitation and analgesia without waiting for a final diagnosis. Do not delay urgent surgical or specialist input to complete routine tests."
   ]
  },
  "ru": {
   "title": "Обследование при остром животе",
   "definition": [
-   "Структурированный подход для выявления тех, кому нужна операция."
+   "Острый живот — клиническая картина, а не диагноз. Сначала выявите состояния, при которых нельзя терять время, и определите, кому нужна реанимационная помощь и осмотр хирурга."
   ],
   "classification": [
-   "Картины: перитонит (лежит неподвижно), колика (мечется), непроходимость (рвота, вздутие), ишемия (боль не соответствует находкам)."
+   "Рассмотрите воспаление, непроходимость, перфорацию, сосудистые, урологические и гинекологические причины, а также отражённую боль и метаболические состояния."
   ],
   "causes": [
-   "Причины зависят от возраста и пола: дети, беременные и пожилые проявляются иначе."
+   "Возраст, предыдущие операции, антикоагулянты и возможность беременности меняют дифференциальный ряд. Не пропустите перфорацию, ишемию кишечника, разрыв аневризмы и внематочную беременность."
   ],
   "mechanism": [
-   "Движение воспаленной брюшины вызывает боль; непроходимость — колику и потерю жидкости."
+   "Висцеральная боль вначале может быть разлитой. При вовлечении париетальной брюшины боль может локализоваться. Сильная боль при скудных данных осмотра повышает подозрение на ишемию, но ни один симптом не исключает её."
   ],
   "diagnosis": [
-   "Анамнез боли, осмотр, пальпация, перкуссия, аускультация; грыжевые ворота, половые органы и прямая кишка по показаниям; тест на беременность; обзорный снимок или КТ."
+   "Оцените жизненные показатели, перфузию и признаки раздражения брюшины; при наблюдении повторяйте осмотр. Выбирайте исследования по клинической ситуации. ACR считает КТ с внутривенным контрастом обычно подходящим методом при острой нелокализованной боли с лихорадкой без недавней операции. Беременность или подозрение на конкретную причину меняют выбор метода."
   ],
   "writing": [
-   "Указать: находки, рабочий диагноз, дифференциальные, срочность.",
-   "Пример: Перитонизм в правой подвздошной области, вероятный аппендицит, показана операция."
+   "Укажите локализацию, начало и динамику боли, жизненные показатели, важные данные осмотра, вероятную причину, опасные альтернативы и план переоценки или эскалации."
   ],
   "treatment": [
-   "Признаки шока — немедленный осмотр старшего врача.",
-   "Инфузия, обезболивание, антибиотики по показаниям, согласие и голод перед операцией.",
-   "При наблюдении повторные осмотры."
+   "Срочно эскалируйте помощь при нестабильности, признаках раздражения брюшины или подозрении на состояние, требующее немедленного вмешательства. Начните показанную стабилизацию и обезболивание до окончательного диагноза. Не задерживайте срочную консультацию ради плановых анализов."
   ]
  }
 }

@@ -7,6 +7,18 @@
    "url": "https://diseases.medelement.com/disease/%D0%B4%D0%B5%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-%D1%8D%D0%BF%D0%B8%D0%B7%D0%BE%D0%B4-%D1%80%D0%B5%D0%BA%D1%83%D1%80%D1%80%D0%B5%D0%BD%D1%82%D0%BD%D0%BE%D0%B5-%D0%B4%D0%B5%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5-%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D1%80-%D1%80%D1%84-2024/18164",
    "region": "Russia",
    "version": "КР РФ"
+  },
+  "nice_ng222": {
+   "title": "Recommendations | Depression in adults: treatment and management | Guidance | NICE",
+   "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+   "region": "UK",
+   "version": "NICE NG222"
+  },
+  "zoloft_label": {
+   "title": "NDA019839 (Zoloft, ZOLOFT): FDA Prescribing Information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7",
+   "region": "US",
+   "version": "DailyMed, Zoloft prescribing information"
   }
  },
  "evidence": [
@@ -33,72 +45,70 @@
   {
    "source": "d",
    "quote": "Таблица 2. Рекомендуемые дозы АД Генерическое название Стартовая доза (мг/с) Диапазон доз (мг/с) Селективные ингибиторы обратного захвата серотонина Пароксетин** 20 20–50 Сертралин** 50 50–200 Флувоксамин 50-100 100–300 Флуоксетин** 20 20–80 Циталопрам 20 20–40 Эсциталопрам 10 10–20 Селективные ингибиторы обратного захвата серотонина и норадреналина (в соответствии с АТХ – другие антидепрессанты) Венлафаксин 75 75–375 (>225 в стационарных условиях) Дулоксетин 60 60–120 Неселективные ингибиторы обратного захвата моноаминов (трициклические АД) Амитриптилин** 50–75 150–300 (>150 в стационарных условиях) Имипрамин** 25–75 150–300 (>200 в стационарных условиях) Кломипрамин** 50–75 100-250 Пипофезин** (в соответствии с АТХ – другие антидепрессанты) 25–50 150-500 Норадренергические и специфические серотонинергические АД (в соответствии с АТХ – другие антидепрессанты) Миансерин 30 60–90 Миртазапин 15–30 15–45"
+  },
+  {
+   "source": "nice_ng222",
+   "quote": "Do not routinely offer antidepressant medication as first-line treatment for less severe depression"
+  },
+  {
+   "source": "zoloft_label",
+   "quote": "MDD ( 2.1 ) 50 mg per day 200 mg per day"
+  },
+  {
+   "source": "nice_ng222",
+   "quote": "within 2 weeks to check their symptoms are improving and for side effects, or 1 week after starting antidepressant medication if a new prescription is for a person aged 18 to 25 years"
   }
  ],
  "en": {
   "title": "Depression",
   "definition": [
-   "Low mood, loss of interest and reduced energy, with changes in thinking, sleep and appetite, for at least two weeks."
+   "A depressive episode involves persistent depressed mood or loss of interest with other symptoms that impair function. Assess the effect on daily life, not just the symptom count."
   ],
   "classification": [
-   "Single episode or recurrent disorder; mild, moderate, severe, with or without psychotic symptoms. Severity decides psychotherapy, drugs or admission.",
-   "Exclude bipolar disorder by asking about past highs."
+   "Describe severity and impairment, single or recurrent episode, and psychotic features if present. Check previous mania or hypomania before assuming unipolar depression."
   ],
   "causes": [
-   "Genetic vulnerability, stress and loss, chronic illness, substances and some drugs."
+   "Past episodes, family history, illness, life events, medication and substance use can all be relevant. An obvious stressor does not rule out depression."
   ],
   "mechanism": [
-   "Disturbed monoamine signalling, stress-hormone axis and neuroplasticity; not fully understood."
+   "Several biological and social factors may interact. A single neurotransmitter explanation is not a diagnostic test or a reason to choose one treatment in isolation."
   ],
   "diagnosis": [
-   "Clinical interview against ICD-10 criteria; a rating scale helps follow progress.",
-   "Ask directly about suicide every time.",
-   "Check thyroid, blood count and drugs."
+   "Use a clinical interview and applicable diagnostic criteria. Ask directly about suicidal thoughts and intent, past mood elevation, psychosis, function and support. Investigate medical or drug-related alternatives when indicated."
   ],
   "writing": [
-   "State: episode or recurrent disorder, severity, psychotic features.",
-   "Example: Recurrent depressive disorder, current episode moderate, without psychotic symptoms."
+   "Document the episode, duration, impairment, severity, recurrence, suicide risk and immediate safety plan, as well as the date of follow-up."
   ],
   "treatment": [
-   "Mild: psychotherapy, activity, sleep, follow-up.",
-   "Moderate or severe: an SSRI or another newer antidepressant first, plus psychotherapy.",
-   "Response may take 4-6 or even 8 weeks; continue for months after remission to prevent relapse.",
-   "Suicide risk or psychosis: urgent specialist care; electroconvulsive therapy when severe or resistant.",
-   "Typical adult antidepressant doses (start, then range, mg per day): sertraline 50, range 50–200; escitalopram 10, range 10–20; fluoxetine 20, range 20–80; venlafaxine 75, range 75–375 (above 225 only in hospital); mirtazapine 15–30, range 15–45.",
-   "Check the drug dose and allergies against the official label."
+   "For less severe depression, NICE advises against routinely starting an antidepressant first unless it is the person’s informed preference. For more severe depression, discuss appropriate psychotherapy and medication options; urgent risk or psychotic symptoms need specialist assessment.",
+   "US Zoloft example for adult major depressive disorder: sertraline starts at 50 mg once daily; maximum 200 mg/day. Confirm the indication, local label, interactions and hepatic dosing before using it. The starting dose is not the same for every indication.",
+   "NICE: first review is usually within 2 weeks. Review after 1 week if aged 18 to 25 or if suicide risk is a particular concern when starting treatment. Address worsening risk sooner and plan withdrawal with a clinician rather than stopping abruptly."
   ]
  },
  "ru": {
   "title": "Депрессия",
   "definition": [
-   "Сниженное настроение, утрата интересов и энергии с изменениями мышления, сна и аппетита не менее двух недель."
+   "При депрессивном эпизоде стойко снижается настроение или пропадает интерес, возникают другие симптомы и страдает повседневная жизнь. Оцените влияние на жизнь, а не только число симптомов."
   ],
   "classification": [
-   "Единичный эпизод или рекуррентное расстройство; легкий, умеренный, тяжелый, с психотическими симптомами или без. Тяжесть определяет психотерапию, лекарства или госпитализацию.",
-   "Исключить биполярное расстройство, спросив о прошлых подъемах."
+   "Укажите тяжесть и нарушение функций, первый или повторный эпизод, психотические симптомы. До вывода об униполярной депрессии уточните эпизоды мании и гипомании."
   ],
   "causes": [
-   "Генетическая уязвимость, стресс и утраты, хронические болезни, ПАВ и некоторые лекарства."
+   "Важны прошлые эпизоды, семейный анамнез, болезни, жизненные события, лекарства и психоактивные вещества. Наличие явного стрессора не исключает депрессию."
   ],
   "mechanism": [
-   "Нарушения моноаминовой передачи, оси стресса и нейропластичности; изучено не полностью."
+   "Биологические и социальные факторы могут сочетаться. Объяснение через один нейромедиатор не заменяет диагностику и само по себе не определяет лечение."
   ],
   "diagnosis": [
-   "Клиническое интервью по критериям МКБ-10; шкалы для динамики.",
-   "Каждый раз прямо спрашивать о суициде.",
-   "Проверить щитовидную железу, анализ крови, лекарства."
+   "Проведите клиническое интервью и примените соответствующие критерии. Спросите о суицидальных мыслях и намерении, периодах подъёма настроения, психозе, функционировании и поддержке. По показаниям исключайте соматические и лекарственные причины."
   ],
   "writing": [
-   "Указать эпизод или рекуррентное расстройство, тяжесть, психотические симптомы.",
-   "Пример: Рекуррентное депрессивное расстройство, текущий эпизод средней тяжести, без психотических симптомов."
+   "Запишите длительность, тяжесть и влияние эпизода, повторяемость, суицидальный риск, немедленный план безопасности и дату следующего контакта."
   ],
   "treatment": [
-   "Легкая: психотерапия, активность, сон, наблюдение.",
-   "Умеренная и тяжелая: СИОЗС или другой антидепрессант нового поколения первой линией плюс психотерапия.",
-   "Эффект может наступить через 4-6 или даже 8 недель; после ремиссии лечение продолжают несколько месяцев.",
-   "Суицидальный риск или психоз: срочная помощь психиатра; ЭСТ при тяжелом или резистентном течении.",
-   "Дозы антидепрессантов у взрослых (стартовая, затем диапазон, мг/сут): сертралин 50, диапазон 50–200; эсциталопрам 10, диапазон 10–20; флуоксетин 20, диапазон 20–80; венлафаксин 75, диапазон 75–375 (выше 225 только в стационаре); миртазапин 15–30, диапазон 15–45.",
-   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
+   "При менее тяжёлой депрессии NICE не рекомендует обычно начинать с антидепрессанта, если только пациент не сделал такой информированный выбор. При более тяжёлой обсудите подходящую психотерапию и лекарства; при неотложном риске или психозе требуется оценка специалиста.",
+   "Пример из инструкции Zoloft в США для большого депрессивного расстройства у взрослых: начальная доза сертралина 50 мг один раз в сутки, максимальная 200 мг/сут. Проверьте показание, местную инструкцию, взаимодействия и дозирование при нарушении функции печени. Стартовая доза зависит от показания.",
+   "По NICE, первый контроль обычно в течение 2 недель. Если возраст 18–25 лет или есть особая тревога из-за суицидального риска, контроль через 1 неделю после начала лечения. При ухудшении оцените риск раньше; не прекращайте лечение резко, согласуйте отмену с врачом."
   ]
  }
 }

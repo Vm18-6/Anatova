@@ -7,6 +7,12 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK499956/",
    "region": "International",
    "version": "Reference review"
+  },
+  "who_incidents": {
+   "title": "Quality of care",
+   "url": "https://www.who.int/teams/integrated-health-services/quality-of-care-and-patient-safety/patient-safety-guidance-and-tools/incident-reporting-and-learning-systems",
+   "region": "International",
+   "version": "WHO"
   }
  },
  "evidence": [
@@ -17,62 +23,58 @@
   {
    "source": "adr",
    "quote": "Medical errors have more recently been recognized as a serious public health problem"
+  },
+  {
+   "source": "who_incidents",
+   "quote": "capture and provide structured learning"
   }
  ],
  "en": {
   "title": "Adverse events and medication safety",
   "definition": [
-   "A medical error is a failed planned action or a wrong plan; an adverse event is harm caused by care."
+   "A patient safety incident is an event or situation that could have resulted, or did result, in unnecessary harm. Medication incidents may occur before the medicine reaches the patient."
   ],
   "classification": [
-   "Near miss, no-harm event, adverse event, never event.",
-   "Errors of prescribing, transcribing, dispensing, administration and monitoring."
+   "Distinguish a near miss, an incident reaching a patient without apparent harm, and an incident causing harm. A drug reaction is not by itself evidence of a medication error."
   ],
   "causes": [
-   "Look-alike names, unclear orders, allergy not checked, high workload, poor handover."
+   "Check handovers, packaging or names that look or sound alike, dose calculations, interruptions and system design rather than assuming one person caused the event."
   ],
   "mechanism": [
-   "Harm occurs when gaps in several system defences line up."
+   "Harm may result when several safeguards fail together. Voluntary reports tell teams what was reported and cannot by themselves measure how often all harm occurs."
   ],
   "diagnosis": [
-   "Incident reports, chart review, trigger tools, root cause analysis."
+   "Identify any patients currently at risk and assess urgency. Establish what was ordered, dispensed and administered using contemporaneous records; keep facts separate from assumptions."
   ],
   "writing": [
-   "Report: what happened, when, harm, immediate actions, contributing factors, without blame language."
+   "Record the event and effects, time, immediate actions, senior contact and follow-up owner. Use the designated reporting system and protect identifiable details."
   ],
   "treatment": [
-   "Make the patient safe first.",
-   "Tell the patient openly what happened and apologise.",
-   "Report and analyse the system.",
-   "Prevent with reconciliation, electronic checks, double checks for high-risk drugs."
+   "Protect the patient first, seek urgent help when indicated, and communicate openly under local policy. Log near misses as well as harm. Use findings to assign a change and check whether it works."
   ]
  },
  "ru": {
   "title": "Нежелательные события и безопасность лекарств",
   "definition": [
-   "Медицинская ошибка — невыполненное действие или неверный план; нежелательное событие — вред от помощи."
+   "Инцидент безопасности пациента мог привести или привёл к необоснованному вреду. Лекарственный инцидент может произойти ещё до того, как препарат получит пациент."
   ],
   "classification": [
-   "Предотвращенная ошибка, событие без вреда, нежелательное событие, недопустимое событие.",
-   "Ошибки назначения, переписывания, отпуска, введения и контроля."
+   "Различайте перехваченную ошибку, инцидент без явного вреда после контакта с пациентом и инцидент с вредом. Нежелательная реакция сама по себе не доказывает лекарственную ошибку."
   ],
   "causes": [
-   "Похожие названия, неясные назначения, непроверенная аллергия, перегрузка, плохая передача смены."
+   "Проверьте передачу информации, похожие названия и упаковки, расчёты доз, отвлекающие факторы и устройство процесса, а не обвиняйте одного человека без проверки."
   ],
   "mechanism": [
-   "Вред возникает, когда совпадают бреши нескольких защитных барьеров."
+   "Вред может возникнуть при одновременном отказе нескольких мер защиты. Добровольные сообщения показывают, о каких событиях сообщили, но сами по себе не измеряют частоту всех случаев вреда."
   ],
   "diagnosis": [
-   "Сообщения об инцидентах, аудит карт, триггеры, анализ коренных причин."
+   "Найдите пациентов, которым сейчас может угрожать вред, и оцените срочность. По записям установите, что назначили, выдали и ввели. Отделите факты от предположений."
   ],
   "writing": [
-   "Отчет: что и когда произошло, вред, принятые меры, способствующие факторы, без обвинений."
+   "Запишите событие, последствия, время, принятые меры, контакт старшего специалиста и ответственного за дальнейшие действия. Используйте установленную систему и защищайте персональные данные."
   ],
   "treatment": [
-   "Сначала обезопасить пациента.",
-   "Открыто рассказать о случившемся и извиниться.",
-   "Сообщить и разобрать систему.",
-   "Профилактика: сверка лекарств, электронные проверки, двойной контроль препаратов высокого риска."
+   "Сначала обеспечьте безопасность пациента, при необходимости срочно зовите помощь и открыто сообщите о случившемся по местному порядку. Регистрируйте как перехваченные ошибки, так и инциденты с вредом. По результатам назначьте изменение процесса и проверьте, сработало ли оно."
   ]
  }
 }

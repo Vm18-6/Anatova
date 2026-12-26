@@ -7,6 +7,12 @@
    "url": "https://diseases.medelement.com/disease/%D0%B0%D1%82%D0%BE%D0%BF%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B4%D0%B5%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D1%82-%D0%BA%D1%80-%D1%80%D1%84-2024/18203",
    "region": "Russia",
    "version": "КР РФ"
+  },
+  "nice_topical": {
+   "title": "Frequency of application of topical corticosteroids for atopic eczema",
+   "url": "https://www.nice.org.uk/guidance/ta81/resources/frequency-of-application-of-topical-corticosteroids-for-atopic-eczema-2294813945797",
+   "region": "UK",
+   "version": "NICE TA81"
   }
  },
  "evidence": [
@@ -33,66 +39,62 @@
   {
    "source": "a",
    "quote": "Применение 0,1% мази такролимус** противопоказано детям до 16 лет"
+  },
+  {
+   "source": "nice_topical",
+   "quote": "topical corticosteroids for atopic eczema should be prescribed for application only once or twice daily"
   }
  ],
  "en": {
   "title": "Atopic dermatitis (atopic eczema)",
   "definition": [
-   "A multifactorial, genetically determined inflammatory skin disease with itch, a chronic relapsing course and age-dependent distribution."
+   "Atopic eczema is a chronic itchy inflammatory skin disorder. Contact dermatitis follows irritant or allergen exposure; it may coexist with atopic eczema."
   ],
   "classification": [
-   "Severity by SCORAD: mild below 25, moderate 25 to 50, severe above 50. Severity sets the treatment step.",
-   "By age: infant (face, extensor surfaces), childhood and adult (flexures, lichenification)."
+   "Distinguish atopic, irritant contact and allergic contact dermatitis. Note body sites, extent, duration, itch, sleep disruption and possible infection."
   ],
   "causes": [
-   "Barrier defect (filaggrin mutation), immune dysregulation, family history of atopy; triggers include irritants, allergens, infection and stress."
+   "Skin barrier impairment and inflammatory pathways contribute to atopic eczema. Repeated wet work or irritant exposure can cause irritant dermatitis. Allergic contact dermatitis follows sensitisation."
   ],
   "mechanism": [
-   "A leaky epidermal barrier lets allergens and irritants in; inflammation and scratching damage the barrier further."
+   "Irritants directly damage the skin barrier. Allergic contact dermatitis is a delayed immune reaction, so the trigger may not be obvious from immediate symptoms."
   ],
   "diagnosis": [
-   "Clinical: Hanifin and Rajka criteria (3 major and 3 minor).",
-   "Differentials: contact and seborrhoeic dermatitis, scabies, psoriasis, cutaneous T-cell lymphoma."
+   "Ask about timing, distribution, occupational and personal product exposures. Consider specialist patch testing when allergic contact dermatitis is suspected. Urgently assess painful spreading vesicles or systemic illness in a patient with eczema."
   ],
   "writing": [
-   "State: atopic dermatitis, age form, extent, severity, complications.",
-   "Example: Atopic dermatitis, adult form, widespread, moderate (SCORAD 38), flare."
+   "Record suspected type, distribution and severity, likely exposures, any infection warning signs, and the exact strength, site and duration of any topical treatment."
   ],
   "treatment": [
-   "Emollients every day for every severity, and avoidance of triggers.",
-   "Flares: topical corticosteroid, for example mometasone 0.1% once a day for 2-4 weeks, matched to site and age.",
-   "Steroid-sparing: pimecrolimus 1% cream twice a day (from 3 months, mild to moderate); tacrolimus ointment for moderate to severe disease (0.1% not under 16).",
-   "Severe disease: phototherapy or systemic therapy such as dupilumab under a specialist."
+   "Use emollients and address relevant exposures. For atopic eczema NICE advises topical corticosteroid application only once or twice daily. Match product and potency to site, age and severity; verify the local product label.",
+   "Russian guideline example: mometasone 0.1% cream or ointment applied thinly once daily for 2–4 weeks. This is not a regimen for every patient or body site; check product, age, site and intended duration. Avoid automatically applying the same potency to the face or folds.",
+   "In contact dermatitis address the offending exposure. Reconsider the diagnosis or refer if disease persists despite appropriate care."
   ]
  },
  "ru": {
   "title": "Атопический дерматит",
   "definition": [
-   "Мультифакторное генетически детерминированное воспалительное заболевание кожи с зудом, хроническим рецидивирующим течением и возрастными особенностями локализации."
+   "Атопическая экзема — хроническое зудящее воспаление кожи. Контактный дерматит возникает после воздействия раздражителя или аллергена и может сочетаться с атопической экземой."
   ],
   "classification": [
-   "Тяжесть по SCORAD: легкая менее 25, средняя 25-50, тяжелая более 50. Тяжесть определяет ступень лечения.",
-   "По возрасту: младенческая (лицо, разгибательные поверхности), детская и взрослая (сгибы, лихенификация)."
+   "Различайте атопическую экзему, раздражительный и аллергический контактный дерматит. Учитывайте локализацию, площадь, длительность, зуд, нарушения сна и возможную инфекцию."
   ],
   "causes": [
-   "Дефект барьера (мутация филаггрина), иммунные нарушения, семейная атопия; триггеры: раздражители, аллергены, инфекция, стресс."
+   "При атопической экземе важны нарушение кожного барьера и воспаление. Частая влажная работа и контакт с раздражителями могут вызывать раздражительный дерматит; аллергический дерматит появляется после сенсибилизации."
   ],
   "mechanism": [
-   "Проницаемый эпидермальный барьер пропускает аллергены и раздражители; воспаление и расчесы повреждают его еще сильнее."
+   "Раздражители напрямую повреждают кожный барьер. Аллергический контактный дерматит связан с замедленной иммунной реакцией, поэтому причина не всегда очевидна по немедленным симптомам."
   ],
   "diagnosis": [
-   "Клинически: критерии Hanifin и Rajka (3 основных и 3 дополнительных).",
-   "Дифференциальный диагноз: контактный и себорейный дерматит, чесотка, псориаз, Т-клеточная лимфома кожи."
+   "Уточните сроки, распределение, профессиональные контакты и средства ухода. При подозрении на аллергический контактный дерматит рассмотрите аппликационные пробы у специалиста. При болезненных распространяющихся пузырьках или общем недомогании на фоне экземы нужна срочная оценка."
   ],
   "writing": [
-   "Указать: атопический дерматит, возрастную форму, распространенность, тяжесть, осложнения.",
-   "Пример: Атопический дерматит, взрослая форма, распространенный, средней тяжести (SCORAD 38), обострение."
+   "Запишите предполагаемую форму, распространённость и тяжесть, вероятные контакты, признаки инфекции и точную концентрацию, участок нанесения и срок местного лечения."
   ],
   "treatment": [
-   "Эмоленты ежедневно при любой тяжести и устранение триггеров.",
-   "Обострение: топический глюкокортикоид, например мометазон 0,1% 1 раз в сутки 2-4 недели с учетом локализации и возраста.",
-   "Стероидсберегающие: пимекролимус 1% крем 2 раза в сутки (с 3 месяцев, легкое и среднетяжелое течение); такролимус при среднетяжелом и тяжелом (0,1% не применять до 16 лет).",
-   "Тяжелое течение: фототерапия или системная терапия (например, дупилумаб) у специалиста."
+   "Используйте эмоленты и устраняйте значимые воздействия. При атопической экземе по NICE местные кортикостероиды наносят только один или два раза в сутки. Подбирайте средство и силу действия по локализации, возрасту и тяжести; проверяйте местную инструкцию.",
+   "Пример из российских рекомендаций: мометазон 0,1% в форме крема или мази тонким слоем один раз в сутки в течение 2–4 недель. Это не схема для любого пациента и участка кожи. Проверьте средство, возраст, участок и срок; не переносите автоматически ту же силу действия на лицо или складки.",
+   "При контактном дерматите устраняйте причинное воздействие. Если состояние не улучшается при адекватном уходе, пересмотрите диагноз или направьте к специалисту."
   ]
  }
 }
