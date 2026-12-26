@@ -349,7 +349,7 @@ def _prose(text):
 LATIN_OK = set(
     "mmol mosm mol clostridioides difficile helicobacter pylori pseudomonas aeruginosa campylobacter jejuni listeria monocytogenes pneumocystis jirovecii mycobacterium avium complex "
     "confusion urea respiratory rate blood pressure perception invitation knowledge emotions summarise strategy step lead hmg coa atpase marcumar rztliche fung physikum hammerexamen "
-    "crohn nstemi stemi paco nt-probnp na-k- hmg-coa d-dimer dnase nacl glasgow-blatchford hfref qsofa vasc resuscitation council highland ssris yuzpe consider college optometrists".split()
+    "crohn nstemi stemi paco nt-probnp na-k- hmg-coa d-dimer dnase nacl glasgow-blatchford hfref qsofa vasc resuscitation council highland ssris yuzpe consider college optometrists borders sanpin".split()
 )
 
 
