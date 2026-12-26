@@ -13,6 +13,12 @@
    "url": "https://www.who.int/news-room/fact-sheets/detail/emergency-contraception",
    "region": "International",
    "version": "web page read 25 Dec 2026"
+  },
+  "mec": {
+   "title": "CDC US Medical Eligibility Criteria: combined hormonal contraceptives",
+   "url": "https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html",
+   "region": "United States",
+   "version": "CDC US MEC"
   }
  },
  "evidence": [
@@ -43,6 +49,22 @@
   {
    "source": "w",
    "quote": "ECPs with LNG taken as a single dose of 1.5 mg, or alternatively, LNG taken in 2 doses of 0.75 mg each, 12 hours apart."
+  },
+  {
+   "source": "mec",
+   "quote": "| b. Age ≥35 years | | |"
+  },
+  {
+   "source": "mec",
+   "quote": "| i. <15 cigarettes per day | 3 | |"
+  },
+  {
+   "source": "mec",
+   "quote": "| ii. ≥15 cigarettes per day | 4 | |"
+  },
+  {
+   "source": "mec",
+   "quote": "| ii. With aura | 4 | |"
   }
  ],
  "en": {
@@ -72,7 +94,8 @@
    "Combined pill: one tablet daily at the same time.",
    "Emergency: levonorgestrel or ulipristal within 5 days, or a copper device.",
    "Condoms protect against infections.",
-   "Emergency pill doses (WHO): ulipristal 30 mg once, or levonorgestrel 1.5 mg once (or 0.75 mg twice, 12 hours apart)."
+   "Emergency pill doses (WHO): ulipristal 30 mg once, or levonorgestrel 1.5 mg once (or 0.75 mg twice, 12 hours apart).",
+   "Do not give a combined estrogen contraceptive with migraine with aura, or at age 35 or over with 15 or more cigarettes a day (US MEC category 4); fewer than 15 a day is category 3."
   ]
  },
  "ru": {
@@ -102,7 +125,8 @@
    "КОК: по таблетке ежедневно в одно время.",
    "Экстренная: левоноргестрел или улипристал в течение 5 дней или медная спираль.",
    "Презервативы защищают от инфекций.",
-   "Дозы для экстренной контрацепции (ВОЗ): улипристал 30 мг однократно или левоноргестрел 1,5 мг однократно (либо по 0,75 мг дважды с интервалом 12 часов)."
+   "Дозы для экстренной контрацепции (ВОЗ): улипристал 30 мг однократно или левоноргестрел 1,5 мг однократно (либо по 0,75 мг дважды с интервалом 12 часов).",
+   "Не назначать комбинированные эстрогенсодержащие контрацептивы при мигрени с аурой, а также в возрасте 35 лет и старше при 15 и более сигаретах в день (категория 4 по US MEC); менее 15 сигарет — категория 3."
   ]
  }
 }

@@ -7,6 +7,12 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK459146/",
    "region": "International",
    "version": "Reference review"
+  },
+  "cg89": {
+   "title": "NICE CG89: when to suspect child maltreatment",
+   "url": "https://www.nice.org.uk/guidance/cg89/chapter/Recommendations",
+   "region": "United Kingdom",
+   "version": "NICE guideline"
   }
  },
  "evidence": [
@@ -25,6 +31,10 @@
   {
    "source": "abuse",
    "quote": "Subtle injuries or signs of underlying medical conditions"
+  },
+  {
+   "source": "cg89",
+   "quote": "bruising in a child who is not independently mobile"
   }
  ],
  "en": {
@@ -54,7 +64,8 @@
   "treatment": [
    "Make the child safe and treat injuries.",
    "Follow local law: report suspicion to child protection services; proof is not required to report.",
-   "Involve the safeguarding lead and check siblings."
+   "Involve the safeguarding lead and check siblings.",
+   "Bruising in a baby or child who cannot move independently should raise suspicion of maltreatment: examine fully, record, and escalate to safeguarding the same day (NICE)."
   ]
  },
  "ru": {
@@ -84,7 +95,8 @@
   "treatment": [
    "Обеспечить безопасность и лечить травмы.",
    "По местному закону сообщить о подозрении в службы защиты; доказательства для сообщения не требуются.",
-   "Привлечь ответственного за защиту детей и проверить братьев и сестёр."
+   "Привлечь ответственного за защиту детей и проверить братьев и сестёр.",
+   "Синяки у младенца или ребёнка, который не передвигается самостоятельно, должны вызывать подозрение на жестокое обращение: полный осмотр, запись и передача в службу защиты детей в тот же день (NICE)."
   ]
  }
 }
