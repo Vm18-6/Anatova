@@ -17,56 +17,72 @@
   {
    "source": "sbar",
    "quote": "poor communication has shown to result in patient harm"
+  },
+  {
+   "source": "sbar",
+   "quote": "Situation – what is occurring with the patient"
+  },
+  {
+   "source": "sbar",
+   "quote": "Recommendation – what needs to be done"
   }
  ],
  "en": {
   "title": "Handover and clinical communication",
   "definition": [
-   "Transfer of information and responsibility for a patient between clinicians."
+   "Transfer of information and responsibility for a patient between clinicians, teams or places of care."
   ],
   "classification": [
-   "Shift handover, referral, transfer, discharge, escalation call.",
-   "Tools: SBAR (situation, background, assessment, recommendation), I-PASS, closed-loop communication."
+   "Verbal at the bedside, written and electronic.",
+   "Shift change, ward or unit transfer, discharge.",
+   "Urgent escalation about a deteriorating patient."
   ],
   "causes": [
-   "Failures: interruptions, hierarchy, assumptions, missing results and unclear ownership."
+   "Failures come from hierarchy that stops people speaking up, language and cultural differences, stress, workload, staffing and lack of training."
   ],
   "mechanism": [
-   "A fixed structure reduces omissions and makes the request explicit."
+   "When information does not move up and down the team, poor decisions go unchallenged and patients are harmed."
   ],
   "diagnosis": [
-   "Check what the receiver heard with read-back."
+   "Audit for missed results, unclear plans and unnamed responsible clinicians."
   ],
   "writing": [
-   "SBAR example: S: rising oxygen need. B: day 2 of pneumonia. A: I think he is deteriorating. R: please review now."
+   "SBAR note: Situation (what is happening now), Background (relevant history), Assessment (what you think the problem is), Recommendation (what needs to be done, by whom and when)."
   ],
   "treatment": [
-   "Hand over in a quiet place, sickest patients first, name who does each task, and escalate again if the response is inadequate."
+   "Use a structured tool such as SBAR, especially for a deteriorating patient.",
+   "Speak directly, give priority patients first and leave time for questions.",
+   "Ask the receiver to repeat back key actions (closed loop).",
+   "Practise with simulation."
   ]
  },
  "ru": {
   "title": "Передача пациента и клиническая коммуникация",
   "definition": [
-   "Передача информации и ответственности за пациента между врачами."
+   "Передача информации и ответственности за пациента между врачами, сменами или подразделениями."
   ],
   "classification": [
-   "Сменная передача, направление, перевод, выписка, срочный вызов.",
-   "Инструменты: SBAR (ситуация, анамнез, оценка, рекомендация), I-PASS, замкнутый цикл."
+   "Устная у постели, письменная и электронная.",
+   "Смена дежурства, перевод, выписка.",
+   "Срочное сообщение об ухудшении состояния."
   ],
   "causes": [
-   "Сбои: прерывания, иерархия, допущения, потерянные результаты, неясная ответственность."
+   "Причины сбоев: иерархия, мешающая высказываться, языковые и культурные различия, стресс, нагрузка, нехватка персонала и обучения."
   ],
   "mechanism": [
-   "Единая структура уменьшает пропуски и делает просьбу явной."
+   "Когда информация не проходит вверх и вниз по команде, ошибочные решения никто не оспаривает, и страдает пациент."
   ],
   "diagnosis": [
-   "Проверить услышанное повторением."
+   "Проверять пропущенные результаты, неясные планы и отсутствие ответственного."
   ],
   "writing": [
-   "Пример SBAR: С: растет потребность в кислороде. B: второй день пневмонии. A: считаю, что ухудшается. R: прошу осмотреть сейчас."
+   "Запись по SBAR: ситуация (что происходит), предыстория, оценка (в чём, по-вашему, проблема), рекомендация (что сделать, кто и когда)."
   ],
   "treatment": [
-   "Передавать в тихом месте, сначала самых тяжелых, назначать ответственного за каждую задачу и повторно эскалировать при недостаточном ответе."
+   "Использовать структуру SBAR, особенно при ухудшении состояния.",
+   "Начинать с самых тяжёлых и оставлять время на вопросы.",
+   "Просить получателя повторить ключевые действия (замкнутая связь).",
+   "Тренироваться в симуляции."
   ]
  }
 }
