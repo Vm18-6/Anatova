@@ -47,7 +47,7 @@ export default function Subjects() {
                     <div className="row between" style={{ gap: '.3rem' }}>
                       {has('question_bank') && (tp.question_count ?? 0) > 0 ? <Link to={`/mcq?subject=${s.id}&topic=${tp.id}`} dir="auto">{topicName(tp)}</Link> : <span dir="auto">{topicName(tp)}</span>}
                       <div className="row" style={{ gap: '.55rem' }}>
-                        {tp.has_guide && <Link className="tiny" to={`/guides/${s.slug}/${tp.slug}`}>{lang === 'ru' ? 'Конспект темы' : 'Topic guide'}</Link>}
+                        {tp.has_guide && <Link className="tiny" to={`/guides/${s.slug}/${tp.slug}`}>{lang === 'ru' ? 'Конспект темы' : lang === 'ar' ? 'دليل الموضوع (بالإنجليزية)' : 'Topic guide'}</Link>}
                         {tp.lesson_slug && <Link className="tiny" to={`/lessons/${tp.lesson_slug}`}>{t('subjects.lesson')}</Link>}
                         <span className="tiny muted">{(tp.question_count ?? 0) > 0 ? questionLabel(tp.question_count ?? 0) : t('subjects.planned')}</span>
                       </div>

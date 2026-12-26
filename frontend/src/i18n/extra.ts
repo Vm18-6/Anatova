@@ -194,7 +194,7 @@ const T = {
   'plan.FREE.tagline': ['Start: play, compete and come back every day', 'ابدأ: العب وتنافس وعد كل يوم', 'Старт: играйте, соревнуйтесь и возвращайтесь каждый день', 'Start: spielen, messen und jeden Tag wiederkommen'],
   'plan.PRO.tagline': ['Study: everything for the written exams', 'ادرس: كل ما تحتاجه للامتحانات المكتوبة', 'Учёба: всё для письменных экзаменов', 'Lernen: alles für die schriftlichen Prüfungen'],
   'plan.PREMIUM.tagline': ['Clinical: turn knowledge into practice', 'سريري: حوّل المعرفة إلى ممارسة', 'Клиника: превратите знания в практику', 'Klinik: Wissen in Praxis verwandeln'],
-  'hl.language': ['Language selection (EN / RU)', 'اختيار اللغة (EN / AR / RU / DE)', 'Выбор языка (EN / RU)', 'Sprachauswahl (EN / AR / RU / DE)'],
+  'hl.language': ['Language selection (EN / AR / RU)', 'اختيار اللغة (EN / AR / RU)', 'Выбор языка (EN / AR / RU)', 'Sprachauswahl (EN / AR / RU)'],
   'hl.everythingFree': ['Everything in Free', 'كل ما في الخطة المجانية', 'Всё из бесплатного тарифа', 'Alles aus Free'],
   'hl.searchResearch': ['Medical search & research mode', 'البحث الطبي ووضع البحث', 'Медицинский поиск и режим исследования', 'Medizinische Suche & Forschungsmodus'],
   'hl.cited': ['Cited answers from authoritative sources', 'إجابات موثّقة من مصادر موثوقة', 'Ответы со ссылками на авторитетные источники', 'Antworten mit Quellenangaben aus maßgeblichen Quellen'],
