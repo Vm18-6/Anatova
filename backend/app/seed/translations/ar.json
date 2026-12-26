@@ -1,4 +1,8 @@
 {
+"000ba64fb5a87444080dee3d197041324a2d7a34cd724b600662ef05eaf50bb5": {
+"en": "Use mild potency on face and neck; the short moderate-potency exception is for severe flares.",
+"t": "استخدم قوة خفيفة على الوجه والرقبة؛ والاستثناء القصير بقوة متوسطة للهبّات الشديدة."
+},
 "000ef9fc23b6aff3f5afafc4759e5287173792d6ec407ea4b8f34f78ea895528": {
 "en": "The midwife says: the pad is soaked again and she feels faint.",
 "t": "تقول القابلة: امتلأ الفوط مرة أخرى وهي تشعر بالإغماء."
@@ -471,6 +475,10 @@
 "02ca95b7841221a0a6109b14ea8e3b1f346c9fef9007a73a13dff50578b835b3": {
 "en": "Distinguish relapse from temporary worsening, assess its functional impact, and seek timely specialist input.",
 "t": "ميز النكس من التفاقم المؤقت، وقيّم أثره الوظيفي، واطلب رأياً مختصاً في الوقت المناسب."
+},
+"02cb11c05eab6926ba74ab7f6ee68f7d6a13c8ee62e9961b38d07ed455fa2786": {
+"en": "Check randomisation independently in an open-label trial",
+"t": "تحقق من التعشية بشكل مستقل في تجربة مفتوحة"
 },
 "02d036ed6295e00d84f4e0f359c31b50479dcf31a4796e6562506bb4fe2fb36b": {
 "en": "miscarriage",
@@ -1469,9 +1477,17 @@
 "en": "Bulimia nervosa",
 "t": "النهام العصبي"
 },
+"082f615a547d541e2b13cce89b64a30f68329dab318c62dafdf59007d21c5ddb": {
+"en": "Ask who knew the treatment",
+"t": "اسأل من كان يعرف العلاج"
+},
 "0842641435052a375dbe6406c39789e775e44c13f9dd84a31b177808fb793adb": {
 "en": "Neck veins",
 "t": "أوردة العنق"
+},
+"0844cd34c80f8b0d50174e6accdd239a7f1a212d4442857ac587ab89fdf9a60e": {
+"en": "Ask when staff can see the next assignment",
+"t": "اسأل متى يستطيع العاملون رؤية التوزيع التالي"
 },
 "084704ef2ca606925638af1b1cdcf8dc84b2b78e55d5be1579e5f68ec0713592": {
 "en": "Pre-eclampsia",
@@ -1926,6 +1942,10 @@
 "en": "Specificity = true negatives divided by true negatives plus false positives.",
 "t": "النوعية = السلبيات الحقيقية مقسومة على السلبيات الحقيقية زائد الإيجابيات الكاذبة."
 },
+"0b068a5d3cd5dee71417f37e89073652745e9261967507aa5bb66ae06131501b": {
+"en": "Adjust potency for site and age",
+"t": "عدل القوة حسب الموضع والعمر"
+},
 "0b081dde8bace16880620329f6436f00fa570b99297ed9aed9a3b981861b8a9e": {
 "en": "Conscious level and pupils",
 "t": "مستوى الوعي والحدقتان"
@@ -2026,6 +2046,10 @@
 "0b96419b9542f0332bd849b8a6bbdc6f970bb5f3ecfb79335af8690b7182649c": {
 "en": "Breathless every time he lies flat",
 "t": "ضيق نفس كلما استلقى"
+},
+"0b9a06efc1f7ae03e90b931fb3b540b987026189b28ce2e9b239364327d5bf02": {
+"en": "Send unstable patients for emergency care",
+"t": "أرسل المرضى غير المستقرين إلى الرعاية الإسعافية"
 },
 "0b9eaa855b4fd4c835eb56d75b21111656c360e73c9992869b080d1956e2974d": {
 "en": "Chest examination",
@@ -3345,6 +3369,10 @@
 "en": "Modified-release metformin plus an SGLT2 inhibitor.",
 "t": "ميتفورمين معدل التحرر مع مثبط SGLT2."
 },
+"12e0d73907fc8bfa0b67095f38f18f8cfdbe07209ea18014b588fdb1be8879db": {
+"en": "Childhood atopic eczema: everyday care and flares",
+"t": "الأكزيما التأتبية عند الأطفال: الرعاية اليومية والهبّات"
+},
 "12eb16e756852bc00393a4e84d3c85f3235f401b2d7b2288527840ae0137b04a": {
 "en": "Temperature 38.6 C with neutrophils 0.2 x10^9/L ten days after chemotherapy.",
 "t": "حرارة 38.6 C مع عدلات 0.2 x10^9/L بعد عشرة أيام من المعالجة الكيميائية."
@@ -3405,6 +3433,10 @@
 "137e232c7608f6bbbe59eaa887c7ce40c5336927527da71b6efc193e212dc17b": {
 "en": "appendicitis",
 "t": "التهاب الزائدة الدودية"
+},
+"137f40bae1b2e1df7bf8ff49abf65fd923960017769590e8585d636ead2ca926": {
+"en": "Make emollients the baseline",
+"t": "اجعل المرطبات أساساً"
 },
 "138ff511c427d8a1d6b33f90c37ee79b5d8939fa9963caafe5869d2bd40f42af": {
 "en": "Which lobe, how severe, and where was it acquired?",
@@ -3608,6 +3640,10 @@
 "en": "chronic disease",
 "t": "مرض مزمن"
 },
+"14cc879bd37ad60d54a063ea0234f1f621260ae61f0d0ed957be3f78ef6f4ee2": {
+"en": "Randomisation tends to produce groups with similar distributions of known and unknown prognostic factors; it does not promise identical groups.",
+"t": "تميل التعشية إلى إنتاج مجموعات ذات توزيعات متشابهة للعوامل الإنذارية المعروفة وغير المعروفة؛ ولا تعد بمجموعات متطابقة."
+},
 "14d018309743832f7d13a3a0aace931febefe27b73d7cd9ff8ea847b85e2e40c": {
 "en": "Vital signs",
 "t": "العلامات الحيوية"
@@ -3696,6 +3732,10 @@
 "en": "Community-acquired pneumonia of the right lower lobe, non-severe, with type 2 diabetes",
 "t": "ذات رئة مكتسبة من المجتمع في الفص السفلي الأيمن، غير شديدة، مع سكري من النمط 2"
 },
+"15556bd3a0eea97a3b2723c3074843ba0dbd144dea2d1d88bfddb9ecd7b996ce": {
+"en": "The empty uterus alone does not confirm ectopic pregnancy.",
+"t": "الرحم الفارغ وحده لا يؤكد الحمل المنتبذ."
+},
 "155b418953645cab84e6ed2269736e97b25f5708dd1839ae2d9e3d187d536b89": {
 "en": "Intramuscular adrenaline (epinephrine)",
 "t": "الأدرينالين (الإبينفرين) داخل العضل"
@@ -3711,6 +3751,10 @@
 "15725d979cdb6d491e648182aee8c6ea44f41c6a9d8dd8d848a9308cefdc3ebe": {
 "en": "After a diagnosis, activate the local urgent specialist pathway as appropriate.",
 "t": "بعد التشخيص، فعّل المسار المحلي للاختصاصيين العاجل حسب الملاءمة."
+},
+"1583b19a913095fbb3af4d7bf008d628c32def29fe754806832b999738ca48f7": {
+"en": "Randomisation, allocation concealment and masking",
+"t": "التعشية وإخفاء التوزيع والتعمية"
 },
 "1586397c4483b6a8897a36fa928cbaabec9090c930092b092ffc752818f7a8ac": {
 "en": "Central nervous system effects (seizures, confusion)",
@@ -3759,6 +3803,10 @@
 "15c6fd4f907b1d55a477870ea34703d1e937e8a50944714769a811acdd66952f": {
 "en": "Pyridoxine if at risk of neuropathy; monitor liver tests and vision",
 "t": "بيريدوكسين عند خطر الاعتلال العصبي؛ راقب وظائف الكبد والرؤية"
+},
+"15c96a85222c9ccec98cd14085c92fa152ad7862eca19d57748a558c19460c67": {
+"en": "A clinician assessing outcomes does not know which treatment a participant received. What design feature is this?",
+"t": "طبيب يقيم النتائج لا يعرف العلاج الذي تلقاه المشارك. ما هذه السمة في التصميم؟"
 },
 "15dd45f63ecad2ecb2b68eedfd211697d88fee9b9bbba7d131366fcc8b79c0a6": {
 "en": "Sinus tachycardia 108/min, T-wave inversion in V1–V3.",
@@ -3993,6 +4041,10 @@
 "en": "cardiogenic",
 "t": "قلبية المنشأ"
 },
+"1720e939d0ee54362dc5c2aaa88047565090bcf241e0536f094ee0add20c8f11": {
+"en": "Masking the outcome assessor",
+"t": "تعمية مقيم النتائج"
+},
 "1720e996f3282bb564b65468d9f9ee6eff2a002375de2b28333bbd31ed942866": {
 "en": "Needle-shaped monosodium urate crystals; no organisms.",
 "t": "بلورات يورات أحادية الصوديوم إبرية الشكل؛ لا جراثيم."
@@ -4074,6 +4126,10 @@
 "177e4f3ba5696723d5fa240073614d22de1f1100d54b14c4bdfdaf520c66a01b": {
 "en": "Document the ejection fraction category, medicine changes, who will check renal function and electrolytes, and when to return. Agree what symptoms warrant earlier review and what requires urgent assessment.",
 "t": "وثق فئة الجزء المقذوف وتغييرات الأدوية ومن سيتحقق من وظيفة الكلية والشوارد ومتى يعود. اتفقا على الأعراض التي تستدعي مراجعة أبكر وما يتطلب تقييماً عاجلاً."
+},
+"1790c8420febc000cdf18d09879ffc5afce0280f049f1ff736c18d9c4e957bea": {
+"en": "Start systemic aciclovir immediately and seek same-day dermatology advice",
+"t": "بدء الأسيكلوفير الجهازي فوراً وطلب نصيحة الجلدية في اليوم نفسه"
 },
 "17930faba3b77e76c6fd1c51062d9cf974e6373633c3560e12b0369b71c98369": {
 "en": "unstable angina",
@@ -4614,6 +4670,10 @@
 "en": "Two unprovoked seizures more than 24 hours apart",
 "t": "نوبتان غير محرضتين بفاصل أكثر من 24 ساعة"
 },
+"1abb859b8adfd9cd7991977cb9271cf70eb0610ad88a24070d583beb0c838bf1": {
+"en": "Masking means that one or more parties in the trial do not know which treatment a participant was assigned.",
+"t": "تعني التعمية أن طرفاً أو أكثر في التجربة لا يعرف العلاج المخصص للمشارك."
+},
 "1abdf7b7d7858f8579f010f0db5f50f0fba525371c70aac44509c97b20c7dfdb": {
 "en": "Encourage the patient to invite a relative or carer to provide a corroborative history",
 "t": "تشجيع المريض على دعوة قريب أو مقدم رعاية لإعطاء قصة مؤيدة"
@@ -4662,6 +4722,10 @@
 "1af5b5647fdb50ca0cee9e03261ded221e8ec5be1c5021ab7591b8cbcd054a78": {
 "en": "Free fluid; open-book pelvic fracture.",
 "t": "سائل حر؛ كسر حوض مفتوح ككتاب."
+},
+"1afe1f9d10648882c9afc8e4e44abe938385c579c5e361ff9b12d61a1d1eeca6": {
+"en": "Choose treatment only after checking eligibility",
+"t": "اختر العلاج فقط بعد التحقق من الأهلية"
 },
 "1b065f6bc9b4c8b137cca69dda65e655f244b8eecb14dbc645e6361b2833542d": {
 "en": "Different crystals and joints.",
@@ -5076,6 +5140,10 @@
 "en": "Creatinine, potassium, glucose and lipids",
 "t": "الكرياتينين والبوتاسيوم والغلوكوز والشحوم"
 },
+"1dacefac2c5ac0fd7c3f9cf6a61c1e9e607c53e5493ab40c427962bcbb797bce": {
+"en": "Yes, as long as the outcomes are binary",
+"t": "نعم، ما دامت النتائج ثنائية"
+},
 "1dad704ce68558b8851d0079ef75f70508bf7fc4d7203be233ad22e336d06000": {
 "en": "Think of the age and the cold before the wheeze.",
 "t": "فكّر بالعمر والزكام قبل الأزيز."
@@ -5198,6 +5266,10 @@
 "en": "No warning; awake within a minute, not confused.",
 "t": "دون إنذار؛ استيقظ خلال دقيقة، غير مشوش."
 },
+"1e460aba9793f9bf5f3485e32375289a72713a820b8e51f1ed1772f7146a4446": {
+"en": "Can methotrexate be given at the first visit when pregnancy location is still unknown?",
+"t": "هل يمكن إعطاء الميثوتريكسات في الزيارة الأولى عندما يكون موقع الحمل ما زال مجهولاً؟"
+},
 "1e4bf3bfd023fa9d59b2ff458af15739d1e81e488819fdd82cd0486d2dbc20c2": {
 "en": "No imaging until after discharge.",
 "t": "لا تصوير إلى ما بعد التخريج."
@@ -5233,6 +5305,10 @@
 "1eaff5dbd5d36a3764ddc7ca6ae8816bf98b8884382bba140713299f09e744d5": {
 "en": "Cause. Plain explanation. Side effects. Follow-up.",
 "t": "السبب. شرح بسيط. الآثار الجانبية. المتابعة."
+},
+"1eb203785fcf15cdc84859f277a12a3d1542c0d501976935a23140bc2069fd2c": {
+"en": "Keep using it regularly",
+"t": "مواصلة استخدامه بانتظام"
 },
 "1ebda9087eef65254b1bc814d1b9b3028fa4d8213ef7bcd908d6ba8752fa48cb": {
 "en": "Choose imaging for the patient and setting",
@@ -5563,6 +5639,10 @@
 "en": "Benign paroxysmal positional vertigo",
 "t": "دوار الوضعة الانتيابي الحميد"
 },
+"20ad01830b22006842916b506fd9360dc9a9db7852a1a41075f06ff7db07ca8e": {
+"en": "Yes, if the patient has only mild pain.",
+"t": "نعم، إذا كان لدى المريضة ألم خفيف فقط."
+},
 "20c4c148e197522fbb506ff764ac34e90bd6980ef5162cdf51fe6013afcaf063": {
 "en": "Lactate 1.8 mmol/L.",
 "t": "اللاكتات 1.8 ميلي مول/ل."
@@ -5647,6 +5727,10 @@
 "en": "Oral hydration first; tube or intravenous fluid only if it is not possible. Based on medical recommendations: Минздрав России: Острый бронхиолит у детей. Клинические рекомендации 2024 (копия на MedElement).",
 "t": "الإماهة الفموية أولاً؛ الأنبوب أو السوائل الوريدية فقط إذا تعذر ذلك. استناداً إلى التوصيات الطبية: Минздрав России: Острый бронхиолит у детей. Клинические рекомендации 2024 (копия на MedElement)."
 },
+"213a6a3c1574d899b92e4c00ff724006f211d78ce373bbf8456819de267c9d8e": {
+"en": "Recognise convulsive status epilepticus, start resuscitation and treatment in parallel, and escalate if seizures or impaired consciousness persist.",
+"t": "تعرف على الحالة الصرعية الاختلاجية، وابدأ الإنعاش والعلاج بالتوازي، وصعّد إذا استمرت الاختلاجات أو اضطراب الوعي."
+},
 "213e012f835aa9495d4f54d5cec7657af370cff0b3bd0f1a317ea5aecea20e1d": {
 "en": "Treat the ECG first.",
 "t": "عالج تخطيط القلب أولاً."
@@ -5662,6 +5746,10 @@
 "2151d51469432fbac5afe7e3b953532adf336c206cf12b123c05a9645d337504": {
 "en": "Grade the severity from SpO2, speech and peak flow.",
 "t": "صنّف الشدة من SpO2 والكلام وذروة الجريان."
+},
+"2167c74e105e18aeee9ab43f80df2fe216df80227be2480742b36c7ef3749611": {
+"en": "When eczema herpeticum is suspected, start systemic aciclovir immediately and arrange same-day specialist dermatology advice under NICE.",
+"t": "عند الاشتباه بالأكزيما الهربسية، ابدأ الأسيكلوفير الجهازي فوراً ورتب نصيحة مختص الجلدية في اليوم نفسه وفق NICE."
 },
 "2170fc4646b802bd72ef39cb66754143bf6488c75f9865b4c7488102b5820462": {
 "en": "Refer to gynaecology for the heavy bleeding.",
@@ -6331,6 +6419,10 @@
 "t": "إضافةً إلى الأسبرين، يُفضَّل براسوغريل على تيكاغريلور في العلاج التدخلي المبكر (الفئة IIa، مستوى الدليل B).",
 "by": "curated"
 },
+"2582849acbce5128b14f5cf463b5a22dd28059142248d8c6b18d37358262e178": {
+"en": "At the first visit, NICE offers methotrexate only when the ectopic diagnosis is definitive and a viable intrauterine pregnancy has been excluded.",
+"t": "في الزيارة الأولى، تعرض NICE الميثوتريكسات فقط عندما يكون تشخيص الحمل المنتبذ قاطعاً وقد استبعد حمل داخل الرحم قابل للحياة."
+},
 "258966e4a39aa6669d498b5ad3b68030700c28edafd9d597dc3fd1d58490d0d3": {
 "en": "Raised resistance to blood flow through the fibrotic liver",
 "t": "ارتفاع مقاومة جريان الدم عبر الكبد المتليف"
@@ -6438,6 +6530,14 @@
 "263a16d18457297c35da133b6383dc3eef37c9b53dbc4364c852fd9505e5e67a": {
 "en": "Infiltrative pulmonary tuberculosis",
 "t": "سل رئوي ارتشاحي"
+},
+"263d60505035eedb1b45d14441b9ef977bdfce91671a4c9d40393ea314b3bfd1": {
+"en": "If no immediately available individual plan directs treatment, NICE advises a second benzodiazepine dose if the seizure has not stopped within 5 to 10 minutes of the first dose.",
+"t": "إذا لم توجه خطة فردية متاحة فوراً العلاج، تنصح NICE بجرعة بنزوديازيبين ثانية إذا لم يتوقف الاختلاج خلال 5 إلى 10 دقائق من الجرعة الأولى."
+},
+"263fc45289fe0bcf29c511bdeacd24b8ac8cc28bd4cedb83703d39d1308ac908": {
+"en": "Separate outcome assessment from allocation",
+"t": "افصل تقييم النتائج عن التوزيع"
 },
 "2643c27f12dec3c8a5fb5cf61ce43a6200a3360a18c551b7dc72ffebd584c030": {
 "en": "With the Glasgow-Blatchford score",
@@ -7613,6 +7713,10 @@
 "en": "A second ACE inhibitor added to the first",
 "t": "مثبط ACE ثان يضاف إلى الأول"
 },
+"2da04ddb3bcf40c555ba7ffd69ab4ca7d1fa8460dea450e6f2b37a6639cde546": {
+"en": "Ectopic pregnancy is confirmed by the empty uterus alone.",
+"t": "يتأكد الحمل المنتبذ من الرحم الفارغ وحده."
+},
 "2da12396c6340d37470f50574b11a19d1f57871ef12d04a54f1864592b40420b": {
 "en": "Blood, not large volumes of saline.",
 "t": "الدم، لا حجوم كبيرة من المحلول الملحي."
@@ -7677,6 +7781,10 @@
 "2e1957a12910b0be2a76cfe6de86486c6614813dbcd11b88a38580779c2501fd": {
 "en": "Review within a few weeks with home readings",
 "t": "راجع خلال بضعة أسابيع مع القراءات المنزلية"
+},
+"2e1f1400aef7bf6a04eecabfd180532639a49b9a0535df033cd29163e9add961": {
+"en": "Rapidly worsening painful eczema, grouped vesicles or uniform punched-out erosions raise concern for eczema herpeticum. Fever or lethargy can be present, but are not required. Do not treat this as an ordinary flare.",
+"t": "تثير الأكزيما المؤلمة المتفاقمة بسرعة أو الحويصلات المتجمعة أو التآكلات المثقوبة المتماثلة القلق من الأكزيما الهربسية. قد توجد حمى أو خمول لكنهما غير لازمين. لا تعالجها على أنها هبّة عادية."
 },
 "2e2e9164f85c6d9705b74937a1a7a3c310b00939cb195b20be6bc04371a9f767": {
 "en": "Which tests change what you do today?",
@@ -8173,6 +8281,14 @@
 "en": "decompensated heart failure",
 "t": "قصور قلب غير معاوض"
 },
+"3107d0a220afc5aca5ed512258302f06757078c527fae7b1c782b44bc2c61956": {
+"en": "Reliable follow-up does not replace diagnostic confirmation before methotrexate.",
+"t": "المتابعة الموثوقة لا تغني عن التأكيد التشخيصي قبل الميثوتريكسات."
+},
+"3109d9c780555e9f72dbb7b2d5624f9eacfd22794d489eab91a6aedfda580055": {
+"en": "Use emollients even when eczema is clear.",
+"t": "استخدم المرطبات حتى عندما تكون الأكزيما صافية."
+},
 "3111fc4c89d2067e446f664546efb73166ec733a56f63df68a26b76853695efb": {
 "en": "With an early invasive strategy (angiography in the first hours with intent to perform PCI), which P2Y12 inhibitor does the recommendation prefer?",
 "t": "مع الاستراتيجية التدخلية المبكرة (تصوير الشرايين التاجية في الساعات الأولى بنيّة إجراء تدخل تاجي عبر الجلد)، أي مثبط لمستقبل P2Y12 تفضّله التوصية؟",
@@ -8189,6 +8305,10 @@
 "312bbacf34c51dbb7a67e149e0016807a61ebb6ea9103c2eeb08971be204f327": {
 "en": "High blood pressure and high cholesterol for about ten years. No diabetes that I know of.",
 "t": "ارتفاع ضغط الدم وارتفاع الكوليسترول منذ حوالي عشر سنوات. لا يوجد داء سكري على حد علمي."
+},
+"312d44bb6b8f6e99c4ad2fe7a6989d7732649e2983cacb5fe65595e263ba90db": {
+"en": "If the first benzodiazepine dose does not stop convulsive status, NICE advises calling emergency services in the community or seeking expert guidance in hospital.",
+"t": "إذا لم توقف جرعة البنزوديازيبين الأولى الحالة الاختلاجية، تنصح NICE بالاتصال بخدمات الإسعاف في المجتمع أو طلب مشورة خبير في المشفى."
 },
 "312f17efa53995bfa9a4a3743b05f1d4b4dfaa04021c1d8b9bc0e68185271aa0": {
 "en": "A renin-angiotensin blocker plus a calcium-channel blocker or diuretic, ideally in one pill",
@@ -8393,6 +8513,10 @@
 "3284fd03a62bcf0ad84867f5a12b84742ae566d50b42f9a4a5ae2d54ba2cdd89": {
 "en": "New right arm drift and weaker right hand grip.",
 "t": "انحراف جديد في الذراع اليمنى وضعف قبضة اليد اليمنى."
+},
+"32902f64c64686afd7280e1426c017be6b030c4f4a147128732c328c43fc739d": {
+"en": "A patient with a positive pregnancy test and abdominal pain becomes hypotensive. What is the next step?",
+"t": "مريضة لديها اختبار حمل إيجابي وألم بطني يهبط ضغطها. ما الخطوة التالية؟"
 },
 "329288342319ec86a47e0bd2d6b03562fe5025270a0ac18bd2b320b6b2887ec7": {
 "en": "Choose urgent imaging",
@@ -10092,6 +10216,10 @@
 "en": "Do not delay urgent surgery for extra tests",
 "t": "لا تؤخر الجراحة العاجلة من أجل فحوص إضافية"
 },
+"3c877b6c56a0cc1670607c4f903a23ad7398856101a35be00ab44dd3d111b7e6": {
+"en": "Use mild potency on face and neck unless a severe flare warrants moderate potency for 3–5 days under NICE.",
+"t": "استخدم قوة خفيفة على الوجه والرقبة ما لم تستدعِ هبّة شديدة قوة متوسطة لمدة 3–5 أيام وفق NICE."
+},
 "3c89ec78306ed723afdbd91832c28ba7fe9349d595f80eb8e4bcf8d149912084": {
 "en": "Stop aspirin completely and cancel the remaining heart ultrasound checks",
 "t": "إيقاف الأسبرين كلياً وإلغاء فحوص إيكو القلب المتبقية"
@@ -10165,6 +10293,10 @@
 "en": "Serum potassium and estimated GFR",
 "t": "بوتاسيوم المصل وGFR المقدر"
 },
+"3ce9d1ce08e49faf832359978d8a147cba6b0e79ca9737c10782bece02583092": {
+"en": "NICE restricts moderate or potent agents on vulnerable sites including axillae and groin to short courses of 7–14 days.",
+"t": "تقصر NICE المستحضرات المتوسطة أو القوية على المواضع المعرضة، ومنها الإبط والمغبن، بدورات قصيرة من 7–14 يوماً."
+},
 "3cf0e3ec1c4a6305a8ff2ccfe5847e1f58a12f9c1c2ecadfaf435d2e603e2dcc": {
 "en": "psychogenic",
 "t": "نفسي المنشأ"
@@ -10192,6 +10324,10 @@
 "3d015da43025d8d239cc0ead41ed48b8e45c593b17d00fdf864c7b46a9ea4c51": {
 "en": "Test plausible alternatives",
 "t": "اختبر البدائل المعقولة"
+},
+"3d07eb3b650391345ff2eeccc0b6ce3ce583e69b43be9a218d5f41d0fffcc88d": {
+"en": "Russian guidance recommends topical emollients at every severity.",
+"t": "يوصي الإرشاد الروسي بالمرطبات الموضعية في كل درجات الشدة."
 },
 "3d0bd8aa803ce7fa131316289bc24d99b6a369cb946b8a4c3dc786dbab3700fb": {
 "en": "In NICE CKS, HbA1c of at least 6.5% (48 mmol/mol), fasting plasma glucose of at least 7.0 mmol/L, or random plasma glucose of at least 11.1 mmol/L with symptoms or signs supports the diagnosis. A WHO-based alternative is plasma glucose of at least 11.1 mmol/L 2 hours after 75 g oral glucose. These thresholds identify diabetes, not its type by themselves.",
@@ -11307,6 +11443,10 @@
 "en": "Based on medical recommendations: Ministry of Health of Russia recommendations on pre-eclampsia and eclampsia. A physician has not reviewed this case.",
 "t": "استناداً إلى التوصيات الطبية: توصيات وزارة الصحة الروسية حول مقدمة الارتعاج والارتعاج. لم يراجع طبيب هذه الحالة."
 },
+"437ee551d33ab9a7a5272ad77c66157c5dbe151732838a89665e843a57166540": {
+"en": "A stable patient has a positive pregnancy test, and the scan shows an empty uterus with no definitive extrauterine pregnancy. What can be concluded?",
+"t": "مريضة مستقرة لديها اختبار حمل إيجابي، ويظهر التصوير رحماً فارغاً دون حمل خارج الرحم قاطع. ماذا يمكن استنتاجه؟"
+},
 "439427bf58d0a5a0e2aff98d9a07264b493711819f3ea4bc1cd18e0a587f2fbe": {
 "en": "Palliation when replacement cannot be done",
 "t": "علاج ملطف عندما لا يمكن الاستبدال"
@@ -11464,6 +11604,10 @@
 "44679e20e9155422cd1efd3084b7ae3d461a8c02eb74b606a66a8ec618ee9dcd": {
 "en": "Gelatin solution",
 "t": "محلول الجيلاتين"
+},
+"446b004d671fd52ce1a65d1ee1c8fc898b796fed042f947ba46c04a4eb7ace79": {
+"en": "A random number table or computer-generated random sequence can be used to generate assignments.",
+"t": "يمكن استخدام جدول أرقام عشوائية أو تسلسل عشوائي مولد بالحاسوب لتوليد التوزيعات."
 },
 "447906990176bc5e8a8a40401eef99268b25b081a2ef3db2e3ddc34bad2383f5": {
 "en": "Ask about chest pain and palpitations.",
@@ -11876,6 +12020,10 @@
 "466522bfb9c5c361f4b86c0f61aa4ab8f84690709aed227561f431c880dd347b": {
 "en": "Do not start a vitamin K antagonist for confirmed HIT with DVT before platelet recovery.",
 "t": "لا تبدأ مضاد فيتامين K في HIT المؤكد مع DVT قبل تعافي الصفيحات."
+},
+"46690fd518503ee9a21ef3199cd935c8efe99cd5c2c3fa703df64329b0c4b907": {
+"en": "Look for treatable causes such as hypoglycaemia or alcohol withdrawal that may need additional immediate treatment.",
+"t": "ابحث عن أسباب قابلة للعلاج كنقص سكر الدم أو سحب الكحول قد تحتاج علاجاً فورياً إضافياً."
 },
 "466b45e7aaee392ebbaeaa3a9fee90735aa244c1362943a92706311501ef050c": {
 "en": "Correct fluids and potassium; give thromboprophylaxis",
@@ -13181,6 +13329,10 @@
 "en": "Immediate surgery for every incidental stone",
 "t": "جراحة فورية لكل حصاة مكتشفة صدفة"
 },
+"4e06299b60791f8c001e250219bbd95522ad7e108cf3702004410cccf267d60e": {
+"en": "Yes. The arms are of similar size",
+"t": "نعم. الذراعان متساويا الحجم تقريباً"
+},
 "4e0af952db17e968f1972a7f842c7c31502ea52f2bd67df02f2998285224cab5": {
 "en": "duplicate beta blocker",
 "t": "ازدواج حاصر بيتا"
@@ -13200,6 +13352,10 @@
 "4e1b9a08496fddba58454eaf6e78312b498b8d454c995bb8aef5f03fb82bdeb6": {
 "en": "Haemoglobin can normalise before iron stores are restored; continue replacement to replenish them.",
 "t": "قد يعود الخضاب إلى الطبيعي قبل امتلاء مخازن الحديد؛ واصل المعاوضة لملئها."
+},
+"4e24d04baff6ca3f2f33fd7317bbb58ba0515bfc882946fc4b4923da206f7594": {
+"en": "Allocation concealment",
+"t": "إخفاء التوزيع"
 },
 "4e2d128bf15e96951cadaa475970a3bfe58e4798f9ab3b71679d7791d43fd61d": {
 "en": "Regional ST elevation in a compatible clinical presentation should trigger the local STEMI pathway.",
@@ -13304,6 +13460,10 @@
 "4ec178e8b14f05b6f640913e0bb4373aab5dce1818e84ce84789f7845e57877d": {
 "en": "500 mg once",
 "t": "500 ملغ مرة واحدة"
+},
+"4eca6aa6eb01896056acf53bfc391bd622b6edaa6428b0421ae572871b635020": {
+"en": "Emollients remain the basis of care when eczema is clear.",
+"t": "تبقى المرطبات أساس الرعاية عندما تكون الأكزيما صافية."
 },
 "4eca6b94b2d73e61fa2d28b9a8eecef2a0ea3815db56aea991221f7c124a90a6": {
 "en": "Sudden pain in the scrotum",
@@ -13477,6 +13637,10 @@
 "en": "Assess capacity",
 "t": "قيّم الأهلية"
 },
+"4faf009f5bf4f7aa8a398e691486684e91ab1c6b4ff7d9ac5426a20986645e53": {
+"en": "Treat a flare as soon as signs or symptoms appear.",
+"t": "عالج الهبّة فور ظهور العلامات أو الأعراض."
+},
 "4fb408d73aff2683634410da5745715b3e4d3671fd5596384251e3c8b3d73139": {
 "en": "Prolonged NSAID use may be associated with CKD progression in adults.",
 "t": "قد يرتبط الاستخدام المطول لـ مضاد الالتهاب غير الستيروئيدي بترقي CKD عند البالغين."
@@ -13580,6 +13744,10 @@
 "en": "Low yield here: there is no fever or infection feature, and the time is better spent on risk factors and the pain itself.",
 "t": "قيمته ضعيفة هنا: لا توجد حمى ولا علامات عدوى، والأفضل صرف الوقت على عوامل الخطر وعلى الألم نفسه.",
 "by": "curated"
+},
+"5071a675a9c1cd868846fb4c3645f3c798200531b1ac963b4312d00386bba72f": {
+"en": "Haemodynamic instability requires emergency referral, not serial outpatient tests.",
+"t": "عدم الاستقرار الحركي الدموي يتطلب إحالة إسعافية، لا فحوصاً خارجية متسلسلة."
 },
 "50733213bcd678dac0d5c5585905ca3949d1a47a822a114f7beb18b18c82eb36": {
 "en": "A toe that woke him at night",
@@ -13957,6 +14125,10 @@
 "529b5233987574773c771df7e93eeb14fcdaa1014192e44190aa2110ab6ef7f0": {
 "en": "Urgent specialist mental health assessment",
 "t": "تقييم مختص عاجل للصحة النفسية"
+},
+"52a1300ccd942095f2957c4343cbb9c3211524cace54b1f57145f87780167351": {
+"en": "For persistent depressed consciousness or refractory status, use continuous electroencephalography when available.",
+"t": "عند استمرار انخفاض الوعي أو الحالة المعندة، استخدم تخطيط الدماغ الكهربائي المستمر عند توفره."
 },
 "52be28ab1f48bebeb110b1b83ae47eb3965cfc25c1eed76399f2448322e0c0b4": {
 "en": "Oxygen is given for hypoxaemia (SpO2 below 90%); routine oxygen at normal saturation gives no benefit and may harm. Based on medical recommendations: Минздрав России: Острый инфаркт миокарда с подъемом сегмента ST. Клинические рекомендации 2024.",
@@ -14961,6 +15133,10 @@
 "en": "A loading dose of 20 mg on the first day, then 20 mg every morning",
 "t": "جرعة تحميل 20 ملغ في اليوم الأول، ثم 20 ملغ كل صباح"
 },
+"58fc9f96656edddd1934026c7a3fa444404672374a49a99d64ba1d84ae6bc421": {
+"en": "NICE matches mild, moderate and potent topical corticosteroids to mild, moderate and severe eczema respectively, adjusting for site.",
+"t": "تطابق NICE القشرانيات الموضعية الخفيفة والمتوسطة والقوية مع الأكزيما الخفيفة والمتوسطة والشديدة على التوالي، مع التعديل حسب الموضع."
+},
 "5902280ed6f6b2f174028b5ac0ce1bc0150098a22430e3f751e2441fa4e1b4ea": {
 "en": "Abrupt severe abdominal pain is a classic presentation of perforation.",
 "t": "الألم البطني الشديد المفاجئ تظاهر تقليدي للانثقاب."
@@ -15720,6 +15896,10 @@
 "5dcfba78235629ee1cbae7e725d703569ea6b5b6b4819b261e8964aea6faff23": {
 "en": "If a patient has started intravenous antibiotics, NICE calls for a review by 48 hours.",
 "t": "إذا بدأ المريض صادات وريدية، تدعو NICE إلى مراجعة خلال 48 ساعة."
+},
+"5dd23bc73131f64569c499025f8472bda7cf61f0f96c33c99137a8e279c5d979": {
+"en": "An inconclusive scan requires follow-up, not a diagnosis based on one finding.",
+"t": "التصوير غير الحاسم يتطلب متابعة، لا تشخيصاً مبنياً على موجودة واحدة."
 },
 "5dd4a315bf5d33c4f081fa81165a87e17d664756beda23a5733f545e38955713": {
 "en": "Lead-time bias",
@@ -16786,9 +16966,17 @@
 "en": "INR at initiation and regularly thereafter",
 "t": "INR عند بدء العلاج وبشكل منتظم بعد ذلك"
 },
+"63f3dd3668afdca35203d7c14bebc34eb3fcab727bc14c5ea284c58c22a60e86": {
+"en": "Status epilepticus can be identified at five minutes of continuous seizure activity, or with repeated seizures over that period without recovery of consciousness between them.",
+"t": "يمكن تحديد الحالة الصرعية عند خمس دقائق من النشاط الاختلاجي المستمر، أو مع اختلاجات متكررة خلال تلك الفترة دون استعادة الوعي بينها."
+},
 "63f69af01149e090601931da3b0340d2b5a16c6e3faa408f8046bde794c74dd1": {
 "en": "Lamotrigine by nasogastric tube",
 "t": "لاموتريجين عبر أنبوب أنفي معدي"
+},
+"63fa651cbf5db302df7904dbeb00efba65cc4d75e0d2873eee903adb45c8b1fb": {
+"en": "Explain why similar does not mean identical",
+"t": "اشرح لماذا لا يعني التشابه التطابق"
 },
 "63ff58f8d7163458ac51d6c3f657f5c24574389456418d1c9e8c4bf90fded806": {
 "en": "Starts alpha-blocker",
@@ -16814,6 +17002,10 @@
 "6421e0de3099bc9117f1cc477eb42df7bf0b138c96549af131ed2b94d37458d0": {
 "en": "A patient with CKD C4 has serum bicarbonate 17 mmol/L. Which treatment is recommended?",
 "t": "مريض CKD ‏C4 بيكربونات مصله 17 ميلي مول/ل. أي علاج يوصى به؟"
+},
+"64387f2c3fbf98f373a6c55b0a1dce77857bbf7800b0c6d4dff4f3e6915b0827": {
+"en": "The pregnancy has definitely ended.",
+"t": "انتهى الحمل حتماً."
 },
 "643c1b391a8b271aca13454b30001b258699d01092803d90fb15724b08efd6ef": {
 "en": "The Russian guideline calls for dysphagia screening before feeding after ischaemic stroke.",
@@ -17138,6 +17330,10 @@
 "en": "An adult admitted with infection has falling urine output and a creatinine result higher than a previous baseline. Decide how to confirm AKI, which causes are reversible and which complications cannot wait.",
 "t": "بالغ مقبول بعدوى لديه تناقص النتاج البولي ونتيجة كرياتينين أعلى من قيمة أساسية سابقة. قرر كيف تؤكد AKI، وأي الأسباب قابلة للعكس، وأي المضاعفات لا تحتمل الانتظار."
 },
+"663c4c3707b071ed3edb4f9188ab0d988ed0bbe78f9a6d3f31eff41f1caab2e3": {
+"en": "Very potent",
+"t": "قوية جداً"
+},
 "664521a2a9c69c6a9cf32567ce03cf5d8db820563bcc19c1dae2c4411aad86b8": {
 "en": "Do not routinely offer imaging in a non-specialist setting for low back pain with or without sciatica.",
 "t": "لا تعرض التصوير روتينياً في مكان غير مختص لألم أسفل الظهر مع العرق الوركي أو دونه."
@@ -17162,6 +17358,10 @@
 "666ac12455c1fc11aab526f08f29e44a42f8e09d4c70ce53bdaf4d6bb066971a": {
 "en": "pH 7.50 with low carbon dioxide",
 "t": "pH ‏7.50 مع ثاني أكسيد كربون منخفض"
+},
+"666b94e85292e13b29d9d59bf561e549856e691fd91df53f3eea32f5c4e06e18": {
+"en": "When recurrence is a concern, agree an individual emergency plan after the episode if the patient does not already have one.",
+"t": "عندما يقلق النكس، اتفقا على خطة طوارئ فردية بعد النوبة إذا لم تكن لدى المريض خطة."
 },
 "66715600ec5fd04b2bbadfd981c9945180ccdfdada835885c64e169d04dd6bf3": {
 "en": "Once, last year.",
@@ -17306,6 +17506,10 @@
 "6765c748c4b68b6af8ff4b09ee8afe3f34d44b2f6b67fca77b8098aff89fe0a2": {
 "en": "Hypertension (less common)",
 "t": "ارتفاع ضغط الدم (أقل شيوعاً)"
+},
+"676b43e2c4e6555cd23fba2402fc6ce45d4f39712472c999cdddfa5ae54638de": {
+"en": "Predictability of assignments can introduce bias during participant selection and allocation.",
+"t": "يمكن لقابلية التنبؤ بالتوزيعات أن تدخل تحيزاً أثناء اختيار المشاركين وتوزيعهم."
 },
 "676c1e51481919bab29114073b4daf42ffe5e52ec48d397e71f9881c1a245b20": {
 "en": "Order of treatment: fluids, insulin (after checking potassium), potassium, monitoring, find the cause.",
@@ -18982,6 +19186,10 @@
 "en": "Ibuprofen 400 mg",
 "t": "إيبوبروفين 400 ملغ"
 },
+"71d41fc8d6d617ac1dca853f801fa35e31917bfbe8cb2a8f2fad967c60071f36": {
+"en": "A child with eczema develops painful clustered vesicles and uniform erosions. What is the NICE action for suspected eczema herpeticum?",
+"t": "طفل مصاب بالأكزيما تظهر لديه حويصلات متجمعة مؤلمة وتآكلات متماثلة. ما إجراء NICE للأكزيما الهربسية المشتبهة؟"
+},
 "71d607ae74b0975303bc216726a1a615f96e8306c5cdf3811cee42feb803b4ff": {
 "en": "Set the review and escalation plan",
 "t": "ضع خطة المراجعة والتصعيد"
@@ -19373,6 +19581,10 @@
 "73fa82531bcb537dc47aa3e3230874aa41998b316dbbdc74035b89cea76a166c": {
 "en": "An adult with established type 2 diabetes is above the previously agreed HbA1c goal. Before changing treatment, ask which goal still fits, which conditions affect drug choice, and which checks are due.",
 "t": "بالغ مصاب بالسكري من النمط 2 المثبت فوق هدف HbA1c المتفق عليه سابقاً. قبل تغيير العلاج، اسأل أي هدف ما زال مناسباً، وأي الحالات تؤثر في اختيار الدواء، وأي الفحوص مستحقة."
+},
+"740dadb62302e4e32d0a8dce6209c4bd675d4e49a7b48fa5225e7f3ad15e74c5": {
+"en": "Follow pregnancy of unknown location actively",
+"t": "تابع الحمل مجهول الموقع بفعالية"
 },
 "74116c0e7a78fb59c4be320a9e533e2ff288e01c4d9dc6d8a2a482af8d3c839d": {
 "en": "Explain that this is like a stroke in the eye.",
@@ -20203,6 +20415,10 @@
 "en": "The stage is read directly from the current grade",
 "t": "تقرأ المرحلة مباشرة من الدرجة الحالية"
 },
+"7910450cc612d9eac395dd3b69b46fd73ec650774f157e65a3f96e7ac4ce4357": {
+"en": "Assess and maintain airway patency during the seizure.",
+"t": "قيّم انفتاح الطريق الهوائي وحافظ عليه أثناء الاختلاج."
+},
 "791404e696f1fefa22f3cdf8664d16086d8dc0f0bee669b3df03f174ffa77ee6": {
 "en": "Prospective cohort study of the general population",
 "t": "دراسة أترابية مستقبلية على عموم السكان"
@@ -20671,6 +20887,10 @@
 "7bff370273cdc85edb0575c2eb7b63d4147c86e1558773bad85ab70d95cc812a": {
 "en": "asthma exacerbation",
 "t": "سورة ربو"
+},
+"7c07e380a20c5b0043d88522a7948be9c5eac2439402d29ba89edc62740a0fd8": {
+"en": "Arrange immediate emergency assessment.",
+"t": "ترتيب تقييم إسعافي فوري."
 },
 "7c34e6cbbd71771d21fe8fdd1c61c65eef1aeac46303118a20599027129f4c9c": {
 "en": "Shows empathy",
@@ -21581,6 +21801,10 @@
 "en": "A woman with pain has hCG of 1,600 IU/L and no sac seen in the uterus on transvaginal ultrasound. What should be suspected?",
 "t": "امرأة تعاني ألماً وhCG لديها 1,600 IU/L ولا يرى كيس في الرحم بالإيكو عبر المهبل. ما الذي يجب الاشتباه به؟"
 },
+"8138d3763906580c3d18141e29506347eb84d259278f9191e3a6352678d0faa7": {
+"en": "Send her home for a routine scan next week.",
+"t": "إرسالها إلى المنزل لتصوير روتيني الأسبوع القادم."
+},
 "8140bcb761308e78d906400392042d7f79d249cf2041c093017628ba577e5020": {
 "en": "Did it reduce before?",
 "t": "هل كان يرتد من قبل؟"
@@ -22302,6 +22526,10 @@
 "858f17ba6e48629484bea0995e9f64a7914285a804b6701c059ea1203044b427": {
 "en": "Stop triggers and give dantrolene. Based on medical recommendations: Malignant Hyperthermia - StatPearls (NCBI Bookshelf).",
 "t": "أوقف المحرضات وأعط دانترولين. استناداً إلى التوصيات الطبية: Malignant Hyperthermia - StatPearls (NCBI Bookshelf)."
+},
+"85a30945ac248925267ad116624acf10ea8a4d90fe2568ef29369010e9232bbb": {
+"en": "Yes, if she can return for follow-up.",
+"t": "نعم، إذا استطاعت العودة للمتابعة."
 },
 "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e": {
 "en": "Yes",
@@ -23600,6 +23828,10 @@
 "en": "Binds glucocorticoid receptors, altering gene transcription to suppress inflammatory mediators and immune cell activity; also has mineralocorticoid activity to a lesser degree.",
 "t": "يرتبط بمستقبلات القشريات السكرية، مما يغير نسخ الجينات لتثبيط الوسائط الالتهابية ونشاط الخلايا المناعية؛ كما أن له نشاطًا قشريًا معدنيًا بدرجة أقل."
 },
+"8e4ec695e55e59ed52c73fe309b4e1c8985389bb2505e6806f6d803838955860": {
+"en": "In an open-label trial the treatments are known; that alone does not tell you whether allocation was random.",
+"t": "في التجربة المفتوحة تكون العلاجات معروفة؛ وهذا وحده لا يخبرك ما إذا كان التوزيع عشوائياً."
+},
 "8e535924258feffdc08d03add3ed174f6881c1f0b5ed95e0755e29f3267afb4d": {
 "en": "One dose a year",
 "t": "جرعة واحدة سنوياً"
@@ -23624,6 +23856,10 @@
 "en": "Anaphylaxis",
 "t": "التأق"
 },
+"8e6d8324cfe9b553a68ce0e3c899dd915022b720c029db03d166ed74f701b643": {
+"en": "Think of ectopic pregnancy early",
+"t": "فكر بالحمل المنتبذ باكراً"
+},
 "8e8ea69ac70008dc9c0996dcde2e93c7135377117ec4d53e435a347eb11791dc": {
 "en": "For stable suspected adrenal insufficiency in adults, NICE uses an 8 to 9 am serum cortisol test.",
 "t": "للبالغين المشتبه بقصور كظر مستقر لديهم، تستخدم NICE فحص كورتيزول المصل من 8 إلى 9 صباحاً."
@@ -23636,6 +23872,10 @@
 "8e92522b62b49fa27bfe9c27e9f567ef52ec809536b5924f309ec2212a92fb93": {
 "en": "Two hours ago; once before it settled.",
 "t": "قبل ساعتَين؛ وزال مرة من قبل."
+},
+"8e96b6d8632c18f4d3c2a2ca9e06603fceb4fad908502eacdd6f8fe461f577fb": {
+"en": "Offer unperfumed emollients for daily moisturising.",
+"t": "اعرض مرطبات غير معطرة للترطيب اليومي."
 },
 "8e9ae483e8038084dedbab7cab8b9c0c0eb4b02213ae4cee3048a1a052d00f17": {
 "en": "Neutrophils 0.2 x10^9/L.",
@@ -24740,6 +24980,14 @@
 "en": "sjs",
 "t": "SJS"
 },
+"955595ac7d70e157250c1910bb34054143876a9709dacec7eeda884ae8741c9e": {
+"en": "Use emollients regularly, select flare treatment by severity and site, and act immediately on suspected eczema herpeticum.",
+"t": "استخدم المرطبات بانتظام، واختر علاج الهبّة حسب الشدة والموضع، وتصرف فوراً عند الاشتباه بالأكزيما الهربسية."
+},
+"9559dbe66a4890377f03de99c4363f282d29ac6b528e25312d04f39d886d2973": {
+"en": "With allocation concealment, the next treatment assignment is unavailable to those enrolling a participant until entry into the trial is confirmed.",
+"t": "مع إخفاء التوزيع، لا يتاح التوزيع العلاجي التالي لمن يسجل المشارك حتى يتأكد دخوله التجربة."
+},
 "9559e57e536dad2b89524130b88f7612a32b6a1b211a9f869070c9ac8d5f5941": {
 "en": "Any level above 4 mmol/L",
 "t": "أي مستوى فوق 4 ميلي مول/ل"
@@ -24823,6 +25071,10 @@
 "95f0a7bd3a214ace09407d6215da810150cbb3e870c3d46b175f31cf919773c1": {
 "en": "GRADE assesses the evidence for each outcome; do not assume all outcomes have equal certainty.",
 "t": "تقيم GRADE الأدلة لكل نتيجة؛ لا تفترض أن لكل النتائج موثوقية متساوية."
+},
+"95f2a8f3401bf850c1996b7c63daeee805c02ceeb34923ad199ee969065a5fc8": {
+"en": "For face and neck, NICE uses mild potency unless a severe flare warrants 3–5 days of moderate potency. For axillae or groin, moderate or potent preparations are limited to short courses. Under 12 months, do not use potent preparations without specialist supervision.",
+"t": "للوجه والرقبة، تستخدم NICE قوة خفيفة ما لم تستدعِ هبّة شديدة 3–5 أيام من قوة متوسطة. للإبط أو المغبن، تقصر المستحضرات المتوسطة أو القوية على دورات قصيرة. دون 12 شهراً، لا تستخدم المستحضرات القوية دون إشراف مختص."
 },
 "95f8ebf97e0e9940ff55de94e92db2aa41811402561a23a18b74a8f55d86a482": {
 "en": "A hot swollen big toe",
@@ -25034,6 +25286,10 @@
 "en": "Give the full diagnosis to be helpful",
 "t": "إعطاء التشخيص الكامل للمساعدة"
 },
+"97197b517ecc67a14aad662efae480db610f419718e54051c419b4fb4b478351": {
+"en": "Arrange the repeat blood tests and make clear who will review them. For the NICE pathway, the first two serum samples are taken about 48 hours apart, not sooner. Give written instructions for emergency care if symptoms worsen or new symptoms appear; prior test results do not cancel that advice.",
+"t": "رتب إعادة فحوص الدم ووضح من سيراجعها. في مسار NICE، تؤخذ العينتان المصليتان الأوليان بفاصل نحو 48 ساعة، لا أقرب. أعط تعليمات مكتوبة للرعاية الإسعافية إذا ساءت الأعراض أو ظهرت أعراض جديدة؛ لا تلغي نتائج الفحوص السابقة تلك النصيحة."
+},
 "971b7c762d099bb68b838dfa125b97f26e94cc0eada6af2554e665421daadf2e": {
 "en": "The paediatric EAU guideline gives an ideal interval of 4–6 hours from symptom onset to intervention. It is not permission to wait and not a reason to abandon referral if presentation is later. The mixed-age IAEM guidance still calls for exploration when diagnosis was delayed.",
 "t": "يعطي إرشاد EAU للأطفال فاصلاً مثالياً قدره 4–6 ساعات من بدء الأعراض حتى التدخل. وهو ليس إذناً بالانتظار ولا سبباً للتخلي عن الإحالة إذا كانت المراجعة متأخرة. ويظل إرشاد IAEM للأعمار المختلطة يدعو إلى الاستقصاء عند تأخر التشخيص."
@@ -25145,6 +25401,10 @@
 "97a763eda2bca0508045c6640ca888c1743d48c7ff868cf765da23268dd21e1b": {
 "en": "Fever and cough: decide how sick and where to treat",
 "t": "حمى وسعال: قرر شدة المرض ومكان العلاج"
+},
+"97aaacc1e6b05ef8c94d8f93b15375e55a519c93d5670a2b63a10cdd900d4749": {
+"en": "Randomisation assigns participants to intervention or control groups by chance to reduce subjectivity.",
+"t": "توزع التعشية المشاركين على مجموعتي التدخل أو الشاهد بالمصادفة لتقليل الذاتية."
 },
 "97ab0bba1f5b39c174ff14bfa44af3cdbc74f37434ced78f48282cadd56479fb": {
 "en": "Bradycardia, low blood pressure, dizziness on standing or fainting can be warning signs.",
@@ -25846,6 +26106,10 @@
 "9b3da8a9ebd1f2c5a239e61b7661ffccd5d58f34f7819ed6b39a89e19688e503": {
 "en": "Ask about her reasons and values.",
 "t": "اسأل عن أسبابها وقيمها."
+},
+"9b40441fb250d4550ee2c9d6525be1aaacb5e0f7f82a0d07c706e46ee644df59": {
+"en": "NICE calls for resuscitation and immediate emergency treatment when convulsive seizures last 5 minutes or longer.",
+"t": "تدعو NICE إلى الإنعاش والعلاج الإسعافي الفوري عندما تستمر الاختلاجات 5 دقائق أو أكثر."
 },
 "9b4214537d50e3d2b3b7997413b18a9134430bd4d62b80c04a3ec260cbbece3c": {
 "en": "Five days after bowel resection a patient develops fever, tachycardia and new abdominal pain. What must be excluded?",
@@ -26599,6 +26863,10 @@
 "en": "What hospital monitoring interval does NICE consider for untreated severe non-proliferative disease?",
 "t": "ما فاصل المراقبة في المشفى الذي تفكر به NICE للمرض غير التكاثري الشديد غير المعالج؟"
 },
+"9fb7763e786d463c954fee40f495f3df724beda56e8b1facd988ba7c050bd48e": {
+"en": "NICE calls for immediate systemic aciclovir and same-day specialist dermatology advice for suspected eczema herpeticum. Do not wait for the skin to worsen further.",
+"t": "تدعو NICE إلى أسيكلوفير جهازي فوري ونصيحة مختص الجلدية في اليوم نفسه للأكزيما الهربسية المشتبهة. لا تنتظر تفاقم الجلد أكثر."
+},
 "9fbd286e498584530755861e1a3794c1436ddf9ba881e4104b004c7a0ef8303d": {
 "en": "The mother says: is this normal? My friend said all babies go yellow.",
 "t": "تقول الأم: هل هذا طبيعي؟ قالت صديقتي إن كل الأطفال يصفرون."
@@ -26784,6 +27052,10 @@
 "a0947d40dc8a1f164652140c816dfe501af9e743aea2571e2d871cfde9817425": {
 "en": "Discharge with a seizure diary",
 "t": "التخريج مع مذكرة نوب"
+},
+"a09c959ecdfdb9bbf90a7454c0b105b1641ef7e7df600739e71e665f4d2074e6": {
+"en": "NICE offers surgery first when follow-up after methotrexate is not possible, pain is significant, the adnexal mass is at least 35 mm, a heartbeat is visible, or serum hCG is at least 5,000 IU/L.",
+"t": "تعرض NICE الجراحة أولاً عندما تتعذر المتابعة بعد الميثوتريكسات، أو يكون الألم ملحوظاً، أو الكتلة الملحقية 35 ملم على الأقل، أو النبض مرئياً، أو hCG المصلي 5,000 IU/L على الأقل."
 },
 "a0a8c75de08ba992c88b5f2a4fe8884dd76daf1d628d0a81690b93e43af41067": {
 "en": "Insulin activates the sodium-potassium pump; total body potassium is unchanged, so removal is still needed. Based on medical recommendations: UK Kidney Association: Management of Hyperkalaemia in Adults (July 2026).",
@@ -27141,6 +27413,10 @@
 "en": "Leg swelling?",
 "t": "تورم الساق؟"
 },
+"a2ab354cbc5c01a591b59116e7bee5a392f3d0000d46f79a3e0c8446e15dab64": {
+"en": "Periocular involvement requires systemic aciclovir and same-day ophthalmology and dermatology advice.",
+"t": "تتطلب الإصابة حول العينين أسيكلوفير جهازياً ونصيحة طب العيون والجلدية في اليوم نفسه."
+},
 "a2c38e7fe546de044469a958e00eb552d2ae96fdb1ced39cd2fc5feda35d996e": {
 "en": "Intravenous aminophylline only",
 "t": "أمينوفيلين وريدي فقط"
@@ -27152,6 +27428,10 @@
 "a2cf48525581c986160bd561bf54caf8dca57b7cf3858ca91d660f00213cbadd": {
 "en": "Both ketosis and metabolic acidosis are required alongside hyperglycaemia or known diabetes.",
 "t": "يلزم كل من فرط الكيتون والحماض الاستقلابي إلى جانب فرط سكر الدم أو السكري المعروف."
+},
+"a2d140ad5b5be64e628ae19a6dd89d8e168982e4ecc9dfa19b0882eaf0b9ba62": {
+"en": "A child’s eczema has cleared. What should the family do with their emollient?",
+"t": "صفت أكزيما طفل. ماذا يجب أن تفعل الأسرة بالمرطب؟"
 },
 "a2d33994988079e90c962a4a3c30c547d37a2cc9e90a83b4f5ada6c5c4dd6f95": {
 "en": "A 20-year-old has fever, headache and a spreading rash. Act in the right order. This is a study simulation based on the named recommendation, without physician review.",
@@ -27460,6 +27740,10 @@
 "en": "Functional diarrhoea",
 "t": "إسهال وظيفي"
 },
+"a49977c3f0ab3506d34ffb85296975d43d51d1bb91517be7eb594269957f35ff": {
+"en": "For suitable patients, NICE offers methotrexate when the tubal ectopic is unruptured and less than 35 mm, no heartbeat is visible, pain is not significant, serum hCG is below 1,500 IU/L, ultrasound shows no intrauterine pregnancy, and follow-up is possible.",
+"t": "للمريضات المناسبات، تعرض NICE الميثوتريكسات عندما يكون الحمل المنتبذ البوقي غير منفجر وأقل من 35 ملم، دون نبض مرئي، والألم غير ملحوظ، وhCG المصلي دون 1,500 IU/L، ولا يظهر التصوير حملاً داخل الرحم، والمتابعة ممكنة."
+},
 "a4adc84f9100a18d168bb793be813020384000e408c055356ef5d4643368164b": {
 "en": "Quantifies the deficit",
 "t": "يقيس العجز"
@@ -27648,6 +27932,10 @@
 "en": "Delaying antibiotics for tests",
 "t": "تأخير المضادات من أجل الفحوص"
 },
+"a5a6301288b9c9738dc23120b0d376b479554f08000a414d88d9e647de80dda6": {
+"en": "Predictable assignment",
+"t": "التوزيع القابل للتنبؤ"
+},
 "a5a8b9a3d49b9d58c2081c2cb80930b3f95dfc961b1cd2c04d71f8bb252f18dd": {
 "en": "Which combination is a preferred first-line antiretroviral regimen for an adult?",
 "t": "أي مشاركة هي نظام مضاد فيروسات قهقرية خط أول مفضل للبالغ؟"
@@ -27829,6 +28117,10 @@
 "en": "Encourage normal activity",
 "t": "شجع النشاط الطبيعي"
 },
+"a6ce4f9bc7d34270d08335ba786cc638db19a5183c086472adb889b87d4ae163": {
+"en": "Replace it with a potent corticosteroid",
+"t": "استبداله بقشراني قوي"
+},
 "a6cf11df311fafc171cd881abdc938c51115c6147befd28b13fea7e37c0ce59e": {
 "en": "Below 180/105 mm Hg",
 "t": "أقل من 180/105 ملم زئبقي"
@@ -27980,6 +28272,10 @@
 "a754b82269de1f5a1c2daea891690964ced3a5fb06ffbd2102484fc84f15fa5e": {
 "en": "A 68-year-old man suddenly dropped his cup at breakfast an hour ago and cannot move his right arm.",
 "t": "رجل عمره 68 عاماً أسقط فنجانه فجأة على الفطور قبل ساعة ولا يستطيع تحريك ذراعه اليمنى."
+},
+"a755466d46fe5474183a706a231a7206ce3a7ba9f6ad1dc8a963dde21e376c2b": {
+"en": "Staff alternate assignments A, B, A, B as participants arrive. Is that randomisation?",
+"t": "يبدل العاملون التوزيعات A وB وA وB مع وصول المشاركين. هل هذه تعشية؟"
 },
 "a7583342d5afcda1e7dc466591893cdcdbb3a568601553e761ed084456704a2b": {
 "en": "There is no one normal count. A reduction or change from the baby’s usual pattern is what matters.",
@@ -28162,6 +28458,10 @@
 "a874cf8724dcf4c70e2d8f53b73abe422235bd090acede27e683e6fbb58bb319": {
 "en": "Dermographism",
 "t": "الكتابة الجلدية"
+},
+"a876b41aa280d02a55a77b15743f20d925eb2de3af521af681f25e7897c11743": {
+"en": "Use an unperfumed emollient every day, even when the skin is clear. Russian guidance also recommends topical emollients at every severity. This lesson applies the NICE treatment sequence to children under 12.",
+"t": "استخدم مرطباً غير معطر كل يوم حتى عندما يكون الجلد صافياً. ويوصي الإرشاد الروسي أيضاً بالمرطبات الموضعية في كل درجات الشدة. يطبق هذا الدرس تسلسل علاج NICE على الأطفال دون 12."
 },
 "a878d91c45f8459cca64dfb103830ae7a528304590c021f4bd300038911c9a4f": {
 "en": "Two exacerbations a year or one admission means high risk.",
@@ -28346,6 +28646,10 @@
 "en": "Recognise the acute presentation",
 "t": "تعرف على التظاهر الحاد"
 },
+"a9b4048c70cd6931a21a1490829a4178dda12d66c67f7565198b9dfe57f1c4a6": {
+"en": "Seek early critical care review if seizures continue after adequate benzodiazepine and second-line antiseizure treatment.",
+"t": "اطلب مراجعة مبكرة من العناية المشددة إذا استمرت الاختلاجات بعد علاج كافٍ بالبنزوديازيبين ودواء الخط الثاني."
+},
 "a9bee2e3a84dd87ad47b89f7b07806d13c2f9c3a1ce714597ae29716b4ff0076": {
 "en": "Stopping maintenance invites relapse.",
 "t": "إيقاف المداومة يدعو إلى النكس."
@@ -28463,6 +28767,10 @@
 "aa63053538a6de26b472ad6d76f8da1237bd300dc1c8cc57a1366439d6750875": {
 "en": "Ask about previous urinary symptoms and new medicines.",
 "t": "اسأل عن أعراض بولية سابقة وأدوية جديدة."
+},
+"aa71f34d3afee278e871364f68058f1a1539eea672ebfb86961aaa0af2cc7aba": {
+"en": "Escalate on suspicion",
+"t": "صعّد عند الاشتباه"
 },
 "aa73105868d6f6b1fa1248ece66e79ec92eca4eac23cc128348cede46e237480": {
 "en": "Keep each guideline’s later intervals separate",
@@ -29082,6 +29390,10 @@
 "en": "Yes, provided parents agree with the score",
 "t": "نعم، بشرط موافقة الوالدين على الدرجة"
 },
+"adee842b5e158e7160a8b155292a40ff827e7fbe183886f82e4a94fb4663f661": {
+"en": "Arrange only a routine appointment",
+"t": "ترتيب موعد روتيني فقط"
+},
 "adf2f5e8808ce2e3abab70f223145bd6fcb98d8117f463282ae8b42e6dd9da38": {
 "en": "Increase the checkpoint inhibitor dose",
 "t": "زيادة جرعة مثبط نقاط التفتيش"
@@ -29263,6 +29575,10 @@
 "af64940ea3fc69048779ef97e1dbc2c48189e8d294983e274fd7c368f055d6bd": {
 "en": "No swelling; face symmetrical.",
 "t": "لا تورم؛ الوجه متناظر."
+},
+"af669ce6dabc1c59e84928fc8c1adff77e0c32da83bcde6658c622e3a5afb392": {
+"en": "Read a trial methods section and distinguish how assignments were generated, concealed and masked.",
+"t": "اقرأ قسم طرق تجربة وميز كيف ولدت التوزيعات وأخفيت وعميت."
 },
 "af6e87fc18ebbfd1d15384630363a5a1e5340c0f8182335cb1f45012e938156e": {
 "en": "Prescribe oral iron and explain stomach upset and dark stools.",
@@ -29540,6 +29856,10 @@
 "en": "Endoscopic biliary stent only",
 "t": "دعامة صفراوية بالتنظير فقط"
 },
+"b0bd12f9c82370982bcb9265c302fe956c83d7f1ac380c643af700bda3fc285f": {
+"en": "The trigger is involvement of skin around the eyes; it does not require established ocular disease.",
+"t": "المحفز هو إصابة الجلد حول العينين؛ ولا يتطلب مرضاً عينياً مثبتاً."
+},
 "b0c16d79225bf10670036ebebffdbbff5cc782f9dfb98a3deec0670e8921201f": {
 "en": "Within 1 hour",
 "t": "خلال 1 ساعة"
@@ -29579,6 +29899,10 @@
 "b11237784729a2f118cda0a67c12d129e4e0dca235d905339f40671e4fc28d82": {
 "en": "Give aspirin and discharge when the pain settles.",
 "t": "أعط الأسبرين وأخرجها عندما يهدأ الألم."
+},
+"b11b07490f973425f568b4652e09ff7f282796017d07dca9092d3aeca0e997a0": {
+"en": "For confirmed tubal ectopic pregnancy, a specialist selects observation, methotrexate or surgery based on stability, pain, diagnostic findings and ability to return. Under NICE, do not give methotrexate at the first visit without confirmed ectopic pregnancy and exclusion of a viable intrauterine pregnancy. The Russian guideline describes a separate committee and hospital process for methotrexate.",
+"t": "للحمل المنتبذ البوقي المؤكد، يختار مختص المراقبة أو الميثوتريكسات أو الجراحة بناء على الاستقرار والألم والموجودات التشخيصية والقدرة على العودة. وفق NICE، لا تعط الميثوتريكسات في الزيارة الأولى دون حمل منتبذ مؤكد واستبعاد حمل داخل الرحم قابل للحياة. ويصف الإرشاد الروسي إجراءً منفصلاً عبر لجنة ومشفى للميثوتريكسات."
 },
 "b11bcc7282610aae4472b1f0e8211fa7850b487b1bf66ac25275e3871e2f199b": {
 "en": "Fomepizole",
@@ -29867,6 +30191,10 @@
 "b30ea9f60279cffca2e4304b16b0333cb0f75936c987b58af66ab61200c988a8": {
 "en": "Which statin prescription is appropriate early after acute coronary syndrome?",
 "t": "أي وصفة ستاتين مناسبة باكراً بعد المتلازمة الإكليلية الحادة؟"
+},
+"b311557d4c957e8e635faa12f5580f70166f390b395d7ebcd1c55a565469d432": {
+"en": "No, NICE requires a definitive ectopic diagnosis and exclusion of a viable intrauterine pregnancy.",
+"t": "لا، تتطلب NICE تشخيصاً قاطعاً بالمنتبذ واستبعاد حمل داخل الرحم قابل للحياة."
 },
 "b318c0f16a75748bdac6550ca1d18b073467f9de3e18248fd16fbfe0022b9ef0": {
 "en": "A 52-year-old with newly diagnosed type 2 diabetes, no cardiovascular or kidney disease and normal renal function needs a drug. Which is first choice?",
@@ -30550,6 +30878,10 @@
 "en": "Risk of bias and inconsistency across studies can reduce confidence in an effect.",
 "t": "يمكن لخطر التحيز وعدم الاتساق بين الدراسات أن يقللا الثقة بالأثر."
 },
+"b6a6b9cdcf5c02d01b570c0b138491f4df006a42edd9cf124282fd74219dffac": {
+"en": "Knowledge of treatment can bias the assessment of outcomes; masking outcome assessors is separate from the act of random assignment.",
+"t": "يمكن لمعرفة العلاج أن تحيز تقييم النتائج؛ وتعمية مقيمي النتائج منفصلة عن فعل التوزيع العشوائي."
+},
 "b6aa149efbe81a06d8bde3c09cf03e7ed6167c445158d403a3d57c74f5afbf3d": {
 "en": "Takes key samples",
 "t": "يأخذ العينات الأساسية"
@@ -30893,6 +31225,10 @@
 "b8b431e2e97033a95c0bafaeafbbb65fa183f693e5224ba54606d8fd22763651": {
 "en": "Give parents return advice",
 "t": "أعط الوالدين نصائح العودة"
+},
+"b8b8a8435c289a23d427a358652e79911db54b9656676b3dbedf35bcbb006b8b": {
+"en": "Look for a genuine element of chance",
+"t": "ابحث عن عنصر مصادفة حقيقي"
 },
 "b8ba0d2003a3710b4e49c83e4847d3dc10972a2b925008979b24a1a562835345": {
 "en": "NICE offers laparoscopic cholecystectomy for diagnosed symptomatic gallbladder stones.",
@@ -31420,6 +31756,10 @@
 "en": "Prescribe strict bed rest in every case",
 "t": "وصف راحة صارمة في السرير في كل الحالات"
 },
+"bc47d6ce22defbfad66c2ccfacf67691371b834fc2320947a16b113df7582912": {
+"en": "Make sure follow-up has an owner",
+"t": "تأكد من وجود مسؤول عن المتابعة"
+},
 "bc486c9b34e3a17116698b635dc669add5fa66b6ed6d429bff5da50132c73e93": {
 "en": "A haemodynamically stable patient with STEMI has significant multivessel disease. Which plan does NICE advise?",
 "t": "مريض STEMI مستقر ديناميكياً لديه مرض مهم متعدد الأوعية. ما الخطة التي ينصح بها NICE؟"
@@ -31654,6 +31994,10 @@
 "en": "Which starting dose of enalapril is used in heart failure?",
 "t": "ما جرعة البدء من إنالابريل المستخدمة في قصور القلب؟"
 },
+"bdb0861115b4fceeac3c65ad8a36633314b565d886620a05f9e13b9a3231b770": {
+"en": "If seizures persist after two benzodiazepine doses, NICE recommends a second-line IV antiseizure medicine: levetiracetam, phenytoin or sodium valproate, with applicable safety restrictions for valproate.",
+"t": "إذا استمرت الاختلاجات بعد جرعتين من البنزوديازيبين، توصي NICE بدواء وريدي مضاد للاختلاج من الخط الثاني: ليفيتيراسيتام أو فينيتوين أو فالبروات الصوديوم، مع قيود السلامة المنطبقة على الفالبروات."
+},
 "bdb46758da1582d0cead6d429505a254fd460de822f11eb1386386970db86018": {
 "en": "Get immediate specialist input for possible renal replacement therapy.",
 "t": "احصل على رأي مختص فوري لعلاج كلوي معيض محتمل."
@@ -31870,6 +32214,10 @@
 "bf0e0450f6237da0e1bc84cc0491cc73bc1d820b89ecd5c714ff960b55308389": {
 "en": "Coronary assessment before intervention",
 "t": "تقييم الأوعية الإكليلية قبل التداخل"
+},
+"bf0fc062e6de434f8b88847d52dde30aa73c7f652ebe011eed52ce2ce6b7bc02": {
+"en": "A computer generates a random sequence, but recruiters can view it before confirming enrolment. What is missing?",
+"t": "يولد حاسوب تسلسلاً عشوائياً، لكن المجندين يستطيعون رؤيته قبل تأكيد التسجيل. ما الناقص؟"
 },
 "bf19a0383d32bb635ecfdd36901da612d2dde2acff6112a36c5f073167b537c3": {
 "en": "A woman of 36 asks for the combined pill. Check safety and advise. This is a study simulation based on the named recommendation, without physician review.",
@@ -32141,6 +32489,10 @@
 "en": "A patient with very high surgical risk",
 "t": "مريض بخطر جراحي مرتفع جداً"
 },
+"c072ac879ca94aa9a0486ad012ca48041ffd1ea370c77d85d52fa3d8d8d7cc64": {
+"en": "In a stable patient with a positive test, use transvaginal ultrasound to look for the pregnancy. If the scan cannot establish its location, avoid diagnosing ectopic pregnancy from an empty uterus or a single hormone level. Continue the pregnancy-of-unknown-location pathway.",
+"t": "عند مريضة مستقرة باختبار إيجابي، استخدم التصوير بالأمواج فوق الصوتية عبر المهبل للبحث عن الحمل. إذا لم يستطع التصوير تحديد موقعه، تجنب تشخيص الحمل المنتبذ من رحم فارغ أو مستوى هرمون واحد. تابع مسار الحمل مجهول الموقع."
+},
 "c0794fa8c3436ac0c9a1045261cd49d144db995141245ae48ed08c228aa70f34": {
 "en": "A patient has abrupt painless profound loss in one eye and suspected acute CRAO. What is the priority?",
 "t": "مريض لديه فقد عميق مفاجئ غير مؤلم في عين واحدة واشتباه بـ CRAO حاد. ما الأولوية؟"
@@ -32402,6 +32754,10 @@
 "en": "Sulfonamide hypersensitivity is a caution rather than absolute contraindication",
 "t": "فرط الحساسية للسلفوناميد هو تحذير وليس مانع استعمال مطلق"
 },
+"c23d6e5cfc200996105753972395ee130c38ca8e5efb516358f6ad4dd11c143e": {
+"en": "A random sequence can still be visible too early.",
+"t": "قد يظل التسلسل العشوائي مرئياً أبكر من اللازم."
+},
 "c242cda65006da57dcb69250a15a66374f962c93e6cdf89956c3c686180893f6": {
 "en": "Severe pain out of proportion to the findings on examination should raise concern for acute mesenteric ischaemia.",
 "t": "يجب أن يثير الألم الشديد غير المتناسب مع موجودات الفحص القلق من نقص تروية مساريقي حاد."
@@ -32457,6 +32813,10 @@
 "c28b18148fdb7223e57af64a7a6f9372277de36e6a917f726cfdfee8a173d1ba": {
 "en": "About 20 cigarettes a day for 35 years. A couple of beers at weekends.",
 "t": "حوالي 20 سيجارة يومياً لمدة 35 عاماً. كأسان من البيرة في عطلات نهاية الأسبوع."
+},
+"c293a25966a035cbbb3b52c6123346467e2e0512100284c6941f446abb8d470e": {
+"en": "Recognise possible eczema herpeticum",
+"t": "تعرف على الأكزيما الهربسية المحتملة"
 },
 "c294ec8e6323631278c26c9b53d578617c07529912f114a31306725216f14dda": {
 "en": "Use the next test to answer the remaining question",
@@ -32554,6 +32914,10 @@
 "c32ce654e1288c82395c1a730a271bd149d9f3219be2293fd218d4e582835b74": {
 "en": "Calling it physiological",
 "t": "تسميته فيزيولوجياً"
+},
+"c3315ebd76c1c7e8a14eb8999739f33e9d51fe3aa480f5b5d73af75284634fdf": {
+"en": "The Russian guideline limits the methotrexate option to specified hospitals after a medical committee decision and informed consent.",
+"t": "يقصر الإرشاد الروسي خيار الميثوتريكسات على مشافٍ محددة بعد قرار لجنة طبية وموافقة مستنيرة."
 },
 "c331e58647e8de3a64df7a7164dbf5e16daa51194d0b103834b976e70790a284": {
 "en": "Ask about thirst, polyuria, weight loss and blurred vision. Type 2 diabetes can be asymptomatic. If acute metabolic decompensation is possible, use an urgent assessment pathway rather than routine follow-up.",
@@ -33010,6 +33374,10 @@
 "en": "Delivers the news clearly and honestly in plain language, without jargon or false reassurance, and states that the diagnosis is not yet confirmed",
 "t": "ينقل الخبر بوضوح وصدق بلغة مبسطة، دون مصطلحات معقدة أو طمأنينة كاذبة، ويوضح أن التشخيص لم يتأكد بعد"
 },
+"c5d8d4f2f5358d1d5d5c06064c287383549adb2eebbbc9882a29049c134294bd": {
+"en": "Potent",
+"t": "قوية"
+},
 "c5db5668f85d22415476d56c8f804560a3fa33a495a9d2a8d04ae67064056c5c": {
 "en": "Introduce yourself and check identity. Establish what she already knows and how she feels, using open questions and empathy (her mother's experience). Explain type 2 diabetes in simple terms (the body doesn't use insulin well so sugar stays high), reassure that many people manage with lifestyle change and tablets and that insulin is not inevitable, and explain how good control and regular eye, foot and kidney checks prevent complications. Explore diet and activity and set achievable goals, mention structured education and dietitian referral, check understanding with teach-back, invite questions, and agree follow-up.",
 "t": "عرّف بنفسك وتحقق من الهوية. حدد ما تعرفه بالفعل وما تشعر به، باستخدام أسئلة مفتوحة وتعاطف (تجربة والدتها). اشرح مرض السكري من النوع 2 بعبارات بسيطة (الجسم لا يستخدم الأنسولين بشكل جيد وبالتالي يظل السكر مرتفعاً)، وطمئنها بأن العديد من الأشخاص يتعايشون معه من خلال تغيير نمط الحياة والأقراص وأن الأنسولين ليس حتمياً، واشرح كيف يمنع التحكم الجيد والفحوصات الدورية للعين والقدم والكلى حدوث المضاعفات. استكشف النظام الغذائي والنشاط البدني وحدد أهدافاً قابلة للتحقيق، واذكر التعليم المنظم والإحالة إلى أخصائي التغذية، وتحقق من الفهم بطريقة \"أعد الشرح لي\"، وادعُ لطرح الأسئلة، واتفق على المتابعة.",
@@ -33195,6 +33563,10 @@
 "c69aef1b31c3030da510182b006f07d756548e590028208bd0cef1fc9915efbd": {
 "en": "Airway patent, breathing and circulation stable.",
 "t": "مجرى الهواء سالك والتنفس والدوران مستقران."
+},
+"c69e744e80fac951e9ca52c4c36e9595907ff9c3ff32543ef4dd819b5c77f660": {
+"en": "The escalation applies on suspicion; treatment and referral should not wait.",
+"t": "ينطبق التصعيد عند الاشتباه؛ ولا ينبغي أن ينتظر العلاج والإحالة."
 },
 "c6a2748a6adb661af6c5a9ee72979f6d7e8883fe675c8601281b27aa2dfcc61a": {
 "en": "Avoided in neutropenia.",
@@ -33411,6 +33783,10 @@
 "c7cf995d4f5a077b9cce621bc8bea0afdaae2c984b01c1afdddf1d7defe5a257": {
 "en": "Low and slow.",
 "t": "هابط وبطيء."
+},
+"c7d0282859d75947e96b5959621ba7fbf67b61d6d7aa2bd1155b1761fb281cbd": {
+"en": "Check blood pressure, heart rhythm, respiratory rate and glucose during the emergency assessment.",
+"t": "تحقق من ضغط الدم ونظم القلب ومعدل التنفس والغلوكوز أثناء التقييم الإسعافي."
 },
 "c7d62ef639d920dfcac4b3ef3134ebec76336e458a130fd301c79c9e0b81e399": {
 "en": "Consider specialist mental health assessment",
@@ -33900,6 +34276,10 @@
 "en": "The June 2026 RCEM/RCR recommendation concerns UK emergency departments. The Russian recommendations cited here describe symptoms and examination; use the local emergency imaging and surgical pathway.",
 "t": "توصية RCEM/RCR لشهر يونيو 2026 تخص أقسام الطوارئ في المملكة المتحدة. التوصيات الروسية المذكورة هنا تصف الأعراض والفحص؛ استخدم مسار التصوير والجراحة الإسعافي المحلي."
 },
+"ca8c1d7f2f5d935a0df3ae8edf70cd17a25ef7a4c7b7a9a0082189cb2d136fe4": {
+"en": "The Russian adult guideline recommends diazepam as an option to terminate status with continuous seizures; do not assume availability or the same first-choice agent across settings.",
+"t": "يوصي الإرشاد الروسي للبالغين بالديازيبام خياراً لإنهاء الحالة مع اختلاجات مستمرة؛ لا تفترض التوفر أو الدواء الأول نفسه في كل الأماكن."
+},
 "ca8cd9179122be3be0e739d3424f4ce752516b887fa48fd2d7a882bb03c15cc1": {
 "en": "Never before discharge",
 "t": "أبداً قبل التخريج"
@@ -34358,6 +34738,10 @@
 "cd34ad7d30de8506710188a117b5f2778eeb4ea156d09cc34298b444fba2f65f": {
 "en": "No repeat blood gas",
 "t": "لا إعادة لغازات الدم"
+},
+"cd35d9b597cbee0a2d0a429f4cf13636cefebf6aeae85888b2f629e563c0cfde": {
+"en": "No. Alternation is fixed and does not use chance",
+"t": "لا. التناوب ثابت ولا يستخدم المصادفة"
 },
 "cd4bdaf385801f665945c64877b6a27659bf7cc4dc7531c12c3b257e2dea390e": {
 "en": "Beyond 12 hours, angiography is still considered when there is evidence of continuing ischaemia. Based on medical recommendations: NICE NG185: Acute coronary syndromes.",
@@ -34952,6 +35336,10 @@
 "t": "التنفس: معدل التنفس وإشباع الأكسجين، وأصغي إلى الأزيز",
 "by": "curated"
 },
+"d04e8dceda61bc061505888afcf2d2c4c45231838b3fe6264ba3494a88af9ff6": {
+"en": "If haemodynamics are unstable or the degree of pain or bleeding is concerning, escalate to emergency care immediately. Do not wait for a scheduled scan or a repeat hormone result. Stable patients still need a clear plan for establishing pregnancy location.",
+"t": "إذا كانت الحركية الدموية غير مستقرة أو كانت درجة الألم أو النزف مقلقة، صعّد إلى الرعاية الإسعافية فوراً. لا تنتظر تصويراً مجدولاً أو إعادة نتيجة الهرمون. يظل المرضى المستقرون بحاجة إلى خطة واضحة لتحديد موقع الحمل."
+},
 "d04efb822b97c8595431861513dc5669020b31ae417777886a2be4eaf9f3885f": {
 "en": "Repeat anti-HCV after five years",
 "t": "إعادة أضداد HCV بعد خمس سنوات"
@@ -35402,6 +35790,10 @@
 "en": "The senior doctor gives instructions, hears your repeat and answers: Correct.",
 "t": "يعطي الطبيب الأقدم التعليمات، ويسمع إعادتك لها ويجيب: صحيح."
 },
+"d30a118e2f6f9c07de0f483ff562c39912e6490ea0ecf977b6d210e5ef389164": {
+"en": "Stop it until the next flare",
+"t": "إيقافه حتى الهبّة التالية"
+},
 "d310876a748a4d40a80cc7619f3b0b9db0bf085b3b92369a9bec65f3210c7df4": {
 "en": "100 mg by mouth",
 "t": "100 ملغ فموياً"
@@ -35517,6 +35909,10 @@
 "d39f8a4d1c9f86094ebb1986c1adcd6c19101575e5eec05e00f38a2c78e90279": {
 "en": "Chronic stable angina",
 "t": "الذبحة الصدرية المستقرة المزمنة"
+},
+"d3a67b81dff0836b9e2398bd28f5676916c1fd78f98563fd2eff127437d0bd18": {
+"en": "Periocular involvement adds same-day ophthalmology advice to the same-day dermatology pathway and systemic aciclovir.",
+"t": "تضيف الإصابة حول العينين نصيحة طب العيون في اليوم نفسه إلى مسار الجلدية في اليوم نفسه والأسيكلوفير الجهازي."
 },
 "d3bd76313c4dc23b9b1367910d5c9dd65ebfa0b22081d2f91e1597ce66705cb7": {
 "en": "Confirmed GAD has not improved with education and monitoring, without marked impairment. Which option fits NICE step 2?",
@@ -35634,6 +36030,10 @@
 "en": "In the under-five fever pathway, failure to wake or stay awake when roused is a high-risk sign.",
 "t": "في مسار الحمى لما دون الخامسة، يعد الإخفاق في الاستيقاظ أو البقاء مستيقظاً عند الإيقاظ علامة عالية الخطورة."
 },
+"d48011e02b45cf1f0d74d190d97c464335978d476fdc6dd3d58a7be62b07d886": {
+"en": "Treat prolonged convulsions as an emergency",
+"t": "عالج الاختلاجات المطولة كحالة إسعافية"
+},
 "d48693ae148c7808316bf53befc99eadde59a11caf1357aa860019106d42cd16": {
 "en": "How did it start?",
 "t": "كيف بدأ؟"
@@ -35649,6 +36049,10 @@
 "d48aa01462b6b5919e4050f96f91e043f1ec7f62a33b216b8225a3134e384016": {
 "en": "Yes, a little bit of blood-streaked phlegm this morning.",
 "t": "نعم، القليل من البلغم الموشح بالدم هذا الصباح."
+},
+"d4909e708fa1aee18052836e2aa309a828ac4269c204c2f089a9a4b2e3ba1ebd": {
+"en": "Rapidly worsening painful eczema, grouped blisters or uniform punched-out erosions suggest eczema herpeticum.",
+"t": "توحي الأكزيما المؤلمة المتفاقمة بسرعة أو الحويصلات المتجمعة أو التآكلات المثقوبة المتماثلة بالأكزيما الهربسية."
 },
 "d49c800133f65baffb84a22bc380a8cb116df6494d2c8191d51dcd83a70fc9f3": {
 "en": "Reassess the working diagnosis when new information appears or the patient fails to improve, and seek timely clinical review if concern persists.",
@@ -35757,6 +36161,10 @@
 "d51e7adbec976d1fefdc77f4991de7e724f127a45b81b2bde2dd253b23cd487f": {
 "en": "A single seizure qualifies if recurrence risk approaches that after two seizures, at least 60% over the following years. Based on medical recommendations: Минздрав России: Эпилепсия и эпилептический статус у взрослых и детей. Клинические рекомендации 2022 (копия на MedElement).",
 "t": "تكفي نوبة وحيدة إذا اقترب خطر النكس من خطره بعد نوبتين، أي 60% على الأقل خلال السنوات التالية. استناداً إلى التوصيات الطبية: Минздрав России: Эпилепсия и эпилептический статус у взрослых и детей. Клинические рекомендации 2022 (копия на MedElement)."
+},
+"d53409e5fb98d6652bff7bc1f318bd6a7cef5a2ead5eb798090fd232c120ba71": {
+"en": "Document the working diagnosis, next test or review, who will check it and how the patient can reach emergency care. Arrange the follow-up required by the chosen treatment pathway. Significant pain or inability to return can change the treatment plan; instability changes the urgency.",
+"t": "وثق التشخيص العامل والفحص أو المراجعة التالية ومن سيتحقق منها وكيف تصل المريضة إلى الرعاية الإسعافية. رتب المتابعة التي يتطلبها مسار العلاج المختار. يمكن للألم الملحوظ أو عدم القدرة على العودة تغيير خطة العلاج؛ وعدم الاستقرار يغير الإلحاح."
 },
 "d536881118af959dc8501d874552ab8d36a3e82071d8b3a0a1ea3e8f9618f855": {
 "en": "Since childhood. I only use salbutamol; I stopped the preventer months ago.",
@@ -35995,6 +36403,10 @@
 "d6c224de8c6f833b34b8387ecea2992925b97718cf43944164baa50ab2b6f63a": {
 "en": "Sinus tachycardia, no arrhythmia, T waves of normal height.",
 "t": "تسرع قلب جيبي، لا يوجد اضطراب في نظم القلب، موجات T ذات ارتفاع طبيعي."
+},
+"d6c23f3ddc0a1e7262c42fe4db71f3054e3106a165a346d08c9406bcf70142eb": {
+"en": "Convulsive status epilepticus in adults",
+"t": "الحالة الصرعية الاختلاجية عند البالغين"
 },
 "d6c8001cb9501fd088f494f031b56097c1ccd1a4135cf38e2723437a55a0c214": {
 "en": "Migraine",
@@ -36244,6 +36656,10 @@
 "en": "Anastomotic leak",
 "t": "تسرب المفاغرة"
 },
+"d875795adf803547796083e715ba237490ddf43fd1986fcd7e24b3b25a21f3c5": {
+"en": "Masking concerns who knows the assigned treatment.",
+"t": "تتعلق التعمية بمن يعرف العلاج المخصص."
+},
 "d881f7e46c1aea90814e5f1bb7efeb53e350e7ed6c7df21c875130c7733c4ca4": {
 "en": "Right-sided ECG leads (V4R)",
 "t": "مساري ECG اليمنى (V4R)"
@@ -36369,6 +36785,10 @@
 "en": "What is your initial approach? What would you like to ask, examine and order first?",
 "t": "ما هو نهجك الأولي؟ ما الذي تود السؤال عنه وفحصه وطلبه أولاً؟"
 },
+"d9366f0171ff1ddf875602b45ddc98d971a04a3f9cecf678452d52b864bbea74": {
+"en": "Wait for a second hormone measurement in 48 hours.",
+"t": "انتظار قياس هرمون ثانٍ بعد 48 ساعة."
+},
 "d937537f6c9c13efda9efee12898c8637c9cad0b90aa4cb0bcbb4ba773182c35": {
 "en": "Any long-term illness or medicines?",
 "t": "أي مرض مزمن أو أدوية؟"
@@ -36408,6 +36828,10 @@
 "d952f473171821a252944c8da4b212ff1d82c4d97525b47898a84730d9535cfe": {
 "en": "Takes cultures without delay",
 "t": "يأخذ الزروع دون تأخير"
+},
+"d9602c3dfa61c970ba00c5d3ffa3bd1c27c352469c27adbcce214a701ad13b58": {
+"en": "Check the skin around the eyes",
+"t": "تحقق من الجلد حول العينين"
 },
 "d9605af4705ff08129d5bf43a1c2a1b32e9d07c5b9f7c788a135fed2cdeafb8b": {
 "en": "Abrupt first MTP arthritis, previous attacks, tophus and crystals.",
@@ -36583,6 +37007,14 @@
 "da2ebdc83e35b518c2573909523d2ef7e929f797a5b3f12159e8e03eb539b4ab": {
 "en": "Record the last-known-well time first.",
 "t": "سجل أولاً وقت آخر مرة كان فيها بخير."
+},
+"da376880c7780e8b66b7cee60321b18b4b0fef1b5b9f0b9196f900eed76ac755": {
+"en": "Which potency does NICE ordinarily use for a mild facial flare?",
+"t": "ما القوة التي تستخدمها NICE عادة لهبّة وجهية خفيفة؟"
+},
+"da379d3dc2d5b7fc85cace3197186561c6e279061df60632ff512eccc202051d": {
+"en": "An adult with a missed period has pelvic pain and spotting. Consider a pregnancy test and assess stability before choosing an outpatient or emergency pathway. The key questions are whether there could be immediate harm and whether the pregnancy location is known.",
+"t": "بالغة غاب طمثها لديها ألم حوضي وتمشيح. فكر باختبار الحمل وقيّم الاستقرار قبل اختيار مسار خارجي أو إسعافي. السؤالان الأساسيان: هل يمكن أن يوجد أذى فوري، وهل موقع الحمل معروف."
 },
 "da4114ef2a989866523cb6c72d013eaf44fd6449b73d7fa62b493983812ad8a4": {
 "en": "Only the numerical risk score",
@@ -36938,6 +37370,10 @@
 "dc63cacc9b7307e87d35e961e66c8003ecd2827a761b7c485d7157fb3ce5344b": {
 "en": "Increased nitric oxide and prostacyclin production",
 "t": "زيادة إنتاج أكسيد النتريك والبروستاسيكلين"
+},
+"dc72adba7e2aa80d44fe35df4ac4a3fca405f61d96e2e40a94f9e889f4a44b55": {
+"en": "Give medication as specified in the individual emergency plan when it is immediately available.",
+"t": "أعط الدواء المحدد في خطة الطوارئ الفردية عندما يكون متاحاً فوراً."
 },
 "dc8454151499dc4f867651c4d4ee25e37460676784b8324bf70e0c0488cd3249": {
 "en": "The combined contraceptive pill. Nothing else, and no allergies.",
@@ -37735,6 +38171,10 @@
 "en": "Heavy drinking yesterday; no known gallstones.",
 "t": "شرب كثيراً أمس؛ لا حصيات معروفة."
 },
+"e15475cc2f12869d6d3b1d7df0d0a8803ee8275f2a88b136e88e82363781fb3e": {
+"en": "Computer generation of the allocation sequence",
+"t": "توليد تسلسل التوزيع بالحاسوب"
+},
 "e159923d27bca4ec871ae4d4aba916bb87ce8ae71650cd7e54bb282e1ae5c961": {
 "en": "If emergency laparotomy may be needed, arrange early senior and surgical review while investigations proceed. For possible sepsis from a surgical source, activate the local sepsis pathway, including timely antibiotics and surgical involvement. Do not turn a pending scan into a condition for referral.",
 "t": "إذا كان فتح البطن الإسعافي قد يلزم، رتب مراجعة مبكرة من طبيب أقدم ومن الجراحة أثناء متابعة الاستقصاءات. عند إنتان محتمل من مصدر جراحي، فعّل مسار الإنتان المحلي، بما فيه الصادات في الوقت المناسب وإشراك الجراحة. لا تجعل تصويراً منتظراً شرطاً للإحالة."
@@ -37872,6 +38312,10 @@
 "e1f755ffa5ba04845944b04008b55d0fc89d6b3fec3f5de0f19fec28c0865372": {
 "en": "Rovsing sign",
 "t": "علامة روفسينغ"
+},
+"e1fa5860178f6942d664a3b27f96428886e00974cf75d05f72d3c719173896be": {
+"en": "Random sequence generation",
+"t": "توليد التسلسل العشوائي"
 },
 "e1ff4ca233c188f313c4508fc3792d74ba3f5b8b374ea727dfacebef5a7593cd": {
 "en": "An older man faints on standing and takes three blood pressure drugs. What is the first step?",
@@ -38365,6 +38809,10 @@
 "en": "Look for duct disease even if no stone is seen initially",
 "t": "ابحث عن مرض القناة حتى لو لم ترَ حصاة أولاً"
 },
+"e4d727c10eb48c0af2aadffc339a2427575e181f23cfc19d75f38426093e04af": {
+"en": "Step up when a flare begins",
+"t": "صعّد عند بدء الهبّة"
+},
 "e4de1f9e9e1cccf54f0f56cf62dc11282ab903d0b67916d3b5908c3f5427ca27": {
 "en": "Pale retina with a cherry-red spot.",
 "t": "شبكية شاحبة مع بقعة حمراء كرزية."
@@ -38682,6 +39130,10 @@
 "e6afa24c163dceb67fbe1a4f119a39ddd9c8d40c911aa613bf17ee08bd66d05c": {
 "en": "Change to a different drug each week until one of them works",
 "t": "التبديل إلى دواء مختلف كل أسبوع حتى ينجح أحدها"
+},
+"e6b2d26f1ae66be34d90271793de21801e01c73fec23345aad6ebb168bde2dac": {
+"en": "Do not use potent topical corticosteroids in children younger than 12 months without specialist dermatological supervision.",
+"t": "لا تستخدم القشرانيات الموضعية القوية للأطفال دون 12 شهراً دون إشراف مختص بالأمراض الجلدية."
 },
 "e6c334c5e4f064e20facc5982c802c74b5cda87bc1607d675c6a75da134f712f": {
 "en": "Evidence certainty and recommendation strength",
@@ -39420,6 +39872,10 @@
 "en": "Removes causes",
 "t": "يزيل الأسباب"
 },
+"eb25a220d5ce85531dbd252a180c72c633ccaa90705fb6db124512a59bd5bb8e": {
+"en": "Fever, lethargy or distress can accompany eczema herpeticum.",
+"t": "يمكن أن ترافق الحمى أو الخمول أو الضائقة الأكزيما الهربسية."
+},
 "eb2a39ed649a484218781740aa000eb8448ffd401eb0b44051fa1c25620dde81": {
 "en": "Both potassium and kidney function are needed for safe follow-up.",
 "t": "كل من البوتاسيوم ووظيفة الكلية لازم لمتابعة آمنة."
@@ -39639,6 +40095,10 @@
 "ec4be7bdf28ea815db65a69f924730b8d0b54597c6c6859019e0a34e675aba20": {
 "en": "Informed consent before elective care",
 "t": "الموافقة المستنيرة قبل الرعاية الانتقائية"
+},
+"ec4f23826e9aca03783573ce40af69f029eef0924ccf8ad910399d3d24ff1539": {
+"en": "Without an immediately available individual plan, NICE uses a benzodiazepine first; in hospital it uses IV lorazepam when IV access and resuscitation facilities are immediately available.",
+"t": "دون خطة فردية متاحة فوراً، تستخدم NICE البنزوديازيبين أولاً؛ وفي المشفى تستخدم اللورازيبام الوريدي عندما يتوفر المدخل الوريدي ومرافق الإنعاش فوراً."
 },
 "ec53479778c35c1349cb7723e2ffbdccf7dddd948c4f5d404f16bebe1be9da5a": {
 "en": "Low saturation and acidosis argue against it.",
@@ -40164,6 +40624,10 @@
 "en": "What else have you noticed?",
 "t": "ماذا لاحظت أيضاً؟"
 },
+"ef31bbc3a0bc64c47c83fc03ab7badea7b135e5698db7e16c9f38c031047a9f8": {
+"en": "Use ultrasound to locate the pregnancy",
+"t": "استخدم التصوير لتحديد موقع الحمل"
+},
 "ef3473b6d09a2022843904e7e533e782adc8fe99179be1e1f61939f87a745ab6": {
 "en": "Trace protein, no nitrites, no leucocytes, no blood.",
 "t": "أثر بروتين، لا توجد نتريت، لا توجد كريات بيضاء، لا يوجد دم."
@@ -40543,6 +41007,10 @@
 "en": "CT-guided percutaneous drainage",
 "t": "نزح عبر الجلد موجه بالـ CT"
 },
+"f18a364bef980f78b070625d60b042e94e11a870fe78eeaa31598e19913d791f": {
+"en": "A requirement for identical group sizes",
+"t": "شرط تساوي أحجام المجموعات"
+},
 "f18c7492665171e6aa29c038fc601be9c3180410da8eee3383a4f4bbe6cc2f22": {
 "en": "Secure the airway and stop the drug permanently",
 "t": "تأمين مجرى الهواء وإيقاف الدواء نهائياً"
@@ -40606,6 +41074,10 @@
 "f1e2894f3c4098782ff521a943ac327964fc53ba5660491bcf337ea821eddceb": {
 "en": "Identify prolonged exposure during medicine review",
 "t": "حدد التعرض المطول أثناء مراجعة الأدوية"
+},
+"f1e53afe9fc66d5023c99df93e0a1252cdbe4ebe0f14f0319c06d998d2c21634": {
+"en": "Alternation makes the next assignment predictable.",
+"t": "التناوب يجعل التوزيع التالي قابلاً للتنبؤ."
 },
 "f1ea11ca3448222cbba9bc549fd8cf6fdac021470c6f298c29fb14d1795f508d": {
 "en": "Excisional biopsy of the whole lesion",
@@ -41451,6 +41923,10 @@
 "f72d298028bfe0c5539d39450c5885351d7824463ba0a34656a20e0541ab71ce": {
 "en": "Ascites, with or without infection, is a manifestation of decompensated cirrhosis. Other manifestations include variceal bleeding and hepatic encephalopathy.",
 "t": "الحبن، مع العدوى أو دونها، تظاهر لتشمع غير معاوض. ومن التظاهرات الأخرى نزف الدوالي والاعتلال الدماغي الكبدي."
+},
+"f731305dd3d5e1951280c2d67f380ca91478419b00bd1b8d0b137c86b5f9d7ac": {
+"en": "Start flare treatment promptly and continue baseline emollients. NICE matches mild, moderate or potent topical corticosteroids to mild, moderate or severe eczema, with a separate decision for each affected site.",
+"t": "ابدأ علاج الهبّة بسرعة وواصل المرطبات الأساسية. تطابق NICE القشرانيات الموضعية الخفيفة أو المتوسطة أو القوية مع الأكزيما الخفيفة أو المتوسطة أو الشديدة، مع قرار منفصل لكل موضع مصاب."
 },
 "f7380796f78e1c9cbe3210afe07ed6a1f8d2e9c76a76f70f8b169dca7ea502c0": {
 "en": "Stroke prevention depends on risk, not on whether the rhythm returns to normal.",
@@ -42383,6 +42859,10 @@
 "fc22872542551fb4675613c8535d0ac164834f4abf344a87ee4b3064d8f1f73c": {
 "en": "NICE CKS uses urgent examination within 24 hours for new flashes or floaters only when there is no field loss, acuity change or relevant fundus sign. This does not replace the immediate route for field or acuity loss, or the emergency stroke route for suspected acute retinal artery occlusion.",
 "t": "تستخدم NICE CKS الفحص العاجل خلال 24 ساعة للومضات أو الأجسام الطافية الجديدة فقط عند غياب فقد الساحة أو تبدل الحدة أو علامة ذات صلة في القعر. لا يغني هذا عن المسار الفوري لفقد الساحة أو الحدة، ولا عن مسار السكتة الإسعافي عند الاشتباه بانسداد شريان الشبكية الحاد."
+},
+"fc24b47733d8068dc07583ab90f31e26a08e6603d2e5dcc97009fe4e53d1e577": {
+"en": "Increase topical corticosteroid and wait",
+"t": "زيادة القشراني الموضعي والانتظار"
 },
 "fc26645cebc36fc442a40dd04c3537241eefcba9c33c39a3e803028874ac2c81": {
 "en": "New confusion is a life-threatening warning feature in the NICE severe hypertension pathway.",
