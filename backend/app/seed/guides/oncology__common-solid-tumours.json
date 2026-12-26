@@ -2,75 +2,67 @@
  "subject": "oncology",
  "topic": "common-solid-tumours",
  "sources": {
-  "solid": {
-   "title": "Colon Cancer - StatPearls (NCBI Bookshelf)",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470380/",
-   "region": "International",
-   "version": "Reference review"
+  "nci": {
+   "title": "Types of Cancer Treatment - NCI",
+   "url": "https://www.cancer.gov/about-cancer/treatment/types",
+   "region": "US",
+   "version": "National Cancer Institute"
   }
  },
  "evidence": [
   {
-   "source": "solid",
-   "quote": "Surgery is the mainstay of curative treatment, with chemotherapy being a necessary adjunct"
-  },
-  {
-   "source": "solid",
-   "quote": "The most important prognostic indicator is the pathological stage"
+   "source": "nci",
+   "quote": "The types of treatment that you receive will depend on the type of cancer you have and how advanced it is"
   }
  ],
  "en": {
   "title": "Common solid tumours",
   "definition": [
-   "Cancers of organs, such as lung, breast, colorectum and prostate. Colon cancer is a model example."
+   "Solid tumours arise in tissues or organs. A solid mass may be benign; clinical suspicion and imaging do not replace tumour-specific diagnosis."
   ],
   "classification": [
-   "By histology and TNM stage; grade and molecular markers."
+   "Describe the primary site, histology, grade, stage and actionable biomarkers where relevant. TNM describes the tumour, regional lymph nodes and distant metastases in cancers that use that system."
   ],
   "causes": [
-   "Colon: age, adenomas, inflammatory bowel disease, Lynch syndrome, red and processed meat, smoking, alcohol, obesity."
+   "Risks differ by cancer site and include age, inherited predisposition and exposures. An absence of obvious risks does not exclude cancer."
   ],
   "mechanism": [
-   "Accumulating mutations turn adenoma into carcinoma, which invades and spreads to nodes, liver and lungs."
+   "Some tumours remain localized; others invade adjacent tissue or spread through lymph or blood. Histological grade is not the same as stage."
   ],
   "diagnosis": [
-   "Colonoscopy with biopsy, CT staging, CEA, mismatch repair testing."
+   "Use symptom-directed imaging and tissue sampling when indicated. Stage using the specific tumour pathway. Select biomarkers when they inform prognosis or treatment; a normal marker cannot by itself exclude cancer."
   ],
   "writing": [
-   "State: site, histology, TNM, markers.",
-   "Example: Adenocarcinoma of the sigmoid colon, T3 N1 M0."
+   "Document the primary site, pathology, clinical or pathological stage, relevant markers, functional status and treatment goal."
   ],
   "treatment": [
-   "Surgery is the main curative treatment; adjuvant chemotherapy for node-positive disease.",
-   "Metastatic disease: systemic therapy, selected resection, palliative care.",
-   "Decide in a multidisciplinary team."
+   "Choose treatment according to tumour type, stage, biomarkers and the patient’s goals. Surgery or radiotherapy can control local disease. Systemic therapy may be used before or after local treatment or for advanced disease.",
+   "Discuss with the multidisciplinary team. Distinguish curative intent from symptom control and integrate supportive care early. Do not apply colon cancer treatment across solid tumours."
   ]
  },
  "ru": {
   "title": "Частые солидные опухоли",
   "definition": [
-   "Рак органов: легкого, молочной железы, толстой кишки, простаты. Рак ободочной кишки — показательный пример."
+   "Солидная опухоль возникает в ткани или органе. Объёмное образование может быть доброкачественным; клиническое подозрение и визуализация не заменяют профильную диагностику."
   ],
   "classification": [
-   "По гистологии и стадии TNM; степень дифференцировки и молекулярные маркеры."
+   "Опишите первичную локализацию, гистологию, степень злокачественности, стадию и значимые биомаркеры. TNM описывает первичную опухоль, регионарные узлы и отдалённые метастазы там, где применяют эту систему."
   ],
   "causes": [
-   "Толстая кишка: возраст, аденомы, воспалительные болезни кишечника, синдром Линча, красное и переработанное мясо, курение, алкоголь, ожирение."
+   "Риск зависит от локализации и может быть связан с возрастом, наследственностью и воздействиями. Отсутствие явных факторов риска не исключает рак."
   ],
   "mechanism": [
-   "Накопление мутаций превращает аденому в карциному с инвазией и метастазами в узлы, печень и легкие."
+   "Одни опухоли остаются локальными, другие прорастают соседние ткани или распространяются по лимфе или крови. Степень злокачественности не равна стадии."
   ],
   "diagnosis": [
-   "Колоноскопия с биопсией, КТ для стадирования, РЭА, тест системы репарации."
+   "Назначайте визуализацию по симптомам и получайте материал для морфологии по показаниям. Стадию определяют по правилам конкретной опухоли. Выбирайте маркеры, влияющие на прогноз или лечение; нормальный маркер сам по себе не исключает рак."
   ],
   "writing": [
-   "Указать: локализацию, гистологию, TNM, маркеры.",
-   "Пример: Аденокарцинома сигмовидной кишки, T3 N1 M0."
+   "Запишите первичную локализацию, морфологию, клиническую или патологическую стадию, значимые маркеры, функциональный статус и цель лечения."
   ],
   "treatment": [
-   "Операция — основной радикальный метод; адъювантная химиотерапия при пораженных узлах.",
-   "При метастазах системная терапия, отдельные резекции, паллиативная помощь.",
-   "Решения принимает консилиум."
+   "Лечение зависит от вида опухоли, стадии, биомаркеров и целей пациента. Операция или лучевая терапия способны контролировать локальный процесс. Системное лечение применяют до или после местного лечения либо при распространённой болезни.",
+   "Обсудите случай на консилиуме. Различайте попытку излечения и контроль симптомов; рано подключайте поддерживающую помощь. Не переносите схему лечения рака толстой кишки на другие солидные опухоли."
   ]
  }
 }

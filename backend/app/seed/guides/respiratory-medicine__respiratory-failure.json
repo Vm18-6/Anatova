@@ -2,17 +2,23 @@
  "subject": "respiratory-medicine",
  "topic": "respiratory-failure",
  "sources": {
+  "bts": {
+   "title": "British Thoracic Society Guideline for oxygen use in adults in healthcare and emergency settings | BMJ Open Respiratory Research",
+   "url": "https://bmjopenrespres.bmj.com/content/4/1/e000170",
+   "region": "UK",
+   "version": "British Thoracic Society (2017)"
+  },
+  "ats": {
+   "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870893/",
+   "region": "International",
+   "version": "ATS (2024)"
+  },
   "rf": {
    "title": "Acute Respiratory Distress Syndrome - StatPearls (NCBI Bookshelf)",
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK436002/",
    "region": "International",
    "version": "Reference review"
-  },
-  "spo2": {
-   "title": "StatPearls: Oxygen Saturation",
-   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK525974/",
-   "region": "International",
-   "version": "StatPearls, NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -25,70 +31,64 @@
    "quote": "ARDS is defined by acute onset, bilateral lung infiltrates"
   },
   {
-   "source": "spo2",
-   "quote": "a target oxygen saturation of 88% to 92% is generally recommended"
+   "source": "bts",
+   "quote": "94–98% for most acutely ill patients or 88–92% or patient-specific target range for those at risk of hypercapnic respiratory failure"
+  },
+  {
+   "source": "ats",
+   "quote": "tidal volume (4–8 mL/kg predicted body weight) and inspiratory pressures (plateau pressure <30 cm H 2 O)"
   }
  ],
  "en": {
   "title": "Respiratory failure",
   "definition": [
-   "The lungs cannot keep oxygen or carbon dioxide at safe levels."
+   "Respiratory failure means inadequate oxygenation, ventilation or both. Pulse oximetry does not measure ventilation."
   ],
   "classification": [
-   "Type one: low oxygen with normal or low carbon dioxide. Type two: high carbon dioxide with low oxygen.",
-   "Acute, chronic, acute on chronic. ARDS is a severe inflammatory form."
+   "Hypoxaemic failure: oxygen is low without elevated arterial carbon dioxide. Hypercapnic failure: carbon dioxide is elevated; use pH and bicarbonate to assess acute and chronic components."
   ],
   "causes": [
-   "Pneumonia, oedema, embolism, asthma, COPD, sedatives, neuromuscular disease, sepsis."
+   "Consider airway obstruction, pneumonia, pulmonary oedema, pulmonary embolism, severe asthma or COPD, sedatives and neuromuscular weakness."
   ],
   "mechanism": [
-   "Ventilation-perfusion mismatch, shunt, diffusion limit or hypoventilation."
+   "Gas exchange can fail from ventilation-perfusion mismatch, shunt or hypoventilation. Oxygen can improve saturation without correcting carbon dioxide retention or respiratory muscle fatigue."
   ],
   "diagnosis": [
-   "Arterial blood gas, saturation, respiratory rate, chest imaging, ECG, echocardiography."
+   "Assess work of breathing, mental status, circulation and oxygen delivery. Obtain a blood gas when hypoventilation, acidosis or severe respiratory failure is possible. Investigate the likely cause without delaying support."
   ],
   "writing": [
-   "State: type, acuity, cause, support.",
-   "Example: Acute type two respiratory failure from COPD exacerbation, on non-invasive ventilation."
+   "Record type and acuity, likely cause, blood gas and oxygen device, saturation target, escalation plan and reassessment time."
   ],
   "treatment": [
-   "Titrate oxygen to a target; lower targets in carbon dioxide retainers.",
-   "Non-invasive ventilation for acidotic hypercapnia and cardiogenic oedema.",
-   "ARDS: low tidal volume ventilation, plateau pressure limit, PEEP, prone position.",
-   "Treat the cause.",
-   "Risk of carbon dioxide retention (for example COPD): target oxygen saturation 88–92%.",
-   "Check the drug dose and allergies against the official label."
+   "BTS targets 94–98% for most acutely ill adults without hypercapnia risk and 88–92% for those at risk pending blood gases. Individual targets and immediate resuscitation of critical illness are exceptions. Reassess against the clinical situation and local protocol.",
+   "Consider non-invasive ventilation for appropriate patients with acute hypercapnic acidosis. Escalate urgently for airway compromise, exhaustion or failed support.",
+   "In adult ARDS on invasive ventilation, ATS recommends 4–8 mL/kg predicted body weight and plateau pressure below 30 cm H₂O. Treat the cause and use a specialist protocol for PEEP and prone positioning."
   ]
  },
  "ru": {
   "title": "Дыхательная недостаточность",
   "definition": [
-   "Легкие не поддерживают безопасные уровни кислорода или углекислого газа."
+   "Дыхательная недостаточность — нарушение оксигенации, вентиляции или обоих процессов. Пульсоксиметрия не измеряет вентиляцию."
   ],
   "classification": [
-   "Первый тип: гипоксемия без гиперкапнии. Второй тип: гиперкапния с гипоксемией.",
-   "Острая, хроническая, острая на фоне хронической. ОРДС — тяжелая воспалительная форма."
+   "Гипоксемическая форма: низкий уровень кислорода без повышения артериального CO₂. Гиперкапническая форма: CO₂ повышен; оцените pH и бикарбонат для различения острого и хронического нарушения."
   ],
   "causes": [
-   "Пневмония, отек легких, эмболия, астма, ХОБЛ, седативные, нервно-мышечные болезни, сепсис."
+   "Рассмотрите обструкцию дыхательных путей, пневмонию, отёк лёгких, тромбоэмболию, тяжёлую астму или ХОБЛ, воздействие седативных средств и нервно-мышечную слабость."
   ],
   "mechanism": [
-   "Нарушение вентиляционно-перфузионных отношений, шунт, диффузии или гиповентиляция."
+   "Газообмен страдает из-за дисбаланса вентиляции и перфузии, шунта или гиповентиляции. Кислород может повысить сатурацию, не устраняя задержку CO₂ или утомление дыхательных мышц."
   ],
   "diagnosis": [
-   "Газы артериальной крови, сатурация, частота дыхания, снимок груди, ЭКГ, эхокардиография."
+   "Оцените работу дыхания, сознание, кровообращение и подачу кислорода. При подозрении на гиповентиляцию, ацидоз или тяжёлую дыхательную недостаточность исследуйте газы крови. Не задерживайте поддержку из-за обследования."
   ],
   "writing": [
-   "Указать: тип, остроту, причину, поддержку.",
-   "Пример: Острая дыхательная недостаточность второго типа при обострении ХОБЛ, на неинвазивной вентиляции."
+   "Укажите форму и остроту, предполагаемую причину, газы крови и способ подачи кислорода, целевую сатурацию, план эскалации и срок переоценки."
   ],
   "treatment": [
-   "Титровать кислород до цели; при задержке углекислоты цель ниже.",
-   "Неинвазивная вентиляция при гиперкапнии с ацидозом и кардиогенном отеке.",
-   "ОРДС: малые объемы, ограничение давления плато, PEEP, положение на животе.",
-   "Лечить причину.",
-   "Риск задержки CO₂ (например, ХОБЛ): целевая сатурация 88–92%.",
-   "Перед назначением проверьте дозу и аллергии по официальной инструкции."
+   "Ориентиры BTS: сатурация 94–98% у большинства остро заболевших взрослых без риска гиперкапнии; 88–92% при наличии риска до получения газов крови. Исключения — индивидуальная цель и критическое состояние, требующее немедленной реанимации. Уточняйте цель по состоянию и местному протоколу.",
+   "При подходящих показаниях и остром гиперкапническом ацидозе рассмотрите неинвазивную вентиляцию. При угрозе дыхательным путям, утомлении или неэффективности поддержки срочно эскалируйте помощь.",
+   "При инвазивной вентиляции взрослых с ОРДС ATS рекомендует дыхательный объём 4–8 мл/кг расчётной массы тела и давление плато ниже 30 см вод. ст. Лечите причину; ПДКВ и прон-позицию применяйте по профильному протоколу."
   ]
  }
 }

@@ -32,3 +32,16 @@ A learner's questions go to **one** AI provider. Set `AI_PROVIDER=groq` and `AI_
 
 ## Status
 Live at https://anatova.onrender.com since 2026-10-03: built from the Dockerfile by Render, CI green on GitHub. Not verified: e-mail delivery through Brevo (configure, send one real sign-up mail, then set `REQUIRE_EMAIL_VERIFICATION=true`), and Groq's current free-tier limits (read them in the Groq console before choosing `GLOBAL_DAILY_LLM_CALLS`).
+
+## Restoring versus bootstrapping a database
+
+Use a verified backup when recovering an existing deployment. A fresh schema plus the repository's seed content does **not** restore accounts, attempts, subscriptions, admin edits, or the exact production question-to-exam assignments. Do not test a blank rebuild by replacing the live database.
+
+Migration-only startup on a blank database can finish while omitting both USMLE exams and part of the older content. Some historical content migrations need the curriculum subjects and exam codes before they run. To rehearse a clean seed rebuild in **an isolated, empty SQLite database** from `backend/`, do the following in order:
+
+1. Point `DATABASE_URL` at a new local SQLite file and run `python -m alembic upgrade 0016`.
+2. In that same environment call `app.seed.run.seed_curriculum(db)` using `app.db.session.SessionLocal()`.
+3. Run `python -m alembic upgrade head`; check the Alembic head and inspect the actual catalogue and links, not just the exit code.
+4. Seed the base question, case and OSCE records using `app.seed.run.seed_questions(db, subjects)`, `seed_cases(db, subjects)` and `seed_osce(db)` in the same isolated environment. `subjects` is the dictionary returned by `seed_curriculum(db)`. This is a study-content rehearsal, not a substitute for inspecting production, provisioning an operator account, or validating every subsystem.
+
+At revision 0171 this rehearsal produced 1,496 question rows, 47 clinical cases, 50 OSCE stations and 70 Step 1 / 436 Step 2 CK links. Those are local, raw row counts. Display totals can differ by locale, status or account access, and other exam links need not match an older production database. A fresh PostgreSQL rehearsal and a tested backup restore remain separate checks before any production database move.

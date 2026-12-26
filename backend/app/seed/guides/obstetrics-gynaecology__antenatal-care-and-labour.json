@@ -7,6 +7,12 @@
    "url": "https://diseases.medelement.com/disease/%D0%BD%D0%BE%D1%80%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B1%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%BA%D0%BF-%D1%80%D1%84-2023/17856",
    "region": "Russia",
    "version": "КР РФ"
+  },
+  "nice247": {
+   "title": "Recommendations | Maternal and child nutrition: nutrition and weight management in pregnancy, and nutrition in children up to 5 years | Guidance | NICE",
+   "url": "https://www.nice.org.uk/guidance/ng247/chapter/recommendations",
+   "region": "UK",
+   "version": "NICE NG247 (2025)"
   }
  },
  "evidence": [
@@ -21,6 +27,14 @@
   {
    "source": "antenatal",
    "quote": "калия йодида**) в дозе 200 мкг в день"
+  },
+  {
+   "source": "nice247",
+   "quote": "first 12 weeks of pregnancy to take 400 micrograms of folic acid a day"
+  },
+  {
+   "source": "nice247",
+   "quote": "Offer a high-dose folic acid supplement (5 mg a day)"
   }
  ],
  "en": {
@@ -47,7 +61,7 @@
    "Example: Pregnancy 32 weeks, second birth, cephalic presentation, previous caesarean."
   ],
   "treatment": [
-   "Folic acid before conception and in early pregnancy; potassium iodide 200 micrograms a day.",
+   "UK NICE: folic acid 400 micrograms daily before conception and during the first 12 weeks. Offer 5 mg daily for specified higher-risk groups, such as a previous pregnancy affected by a neural tube defect. The Russian guideline cited here separately specifies potassium iodide 200 micrograms daily; do not apply this as a universal regimen.",
    "Anti-D for RhD-negative women; recommended vaccines; low-dose aspirin if high pre-eclampsia risk.",
    "Active management of the third stage with oxytocin.",
    "Red flags: bleeding, severe headache, visual symptoms, reduced movements."
@@ -77,7 +91,7 @@
    "Пример: Беременность 32 недели, вторые роды, головное предлежание, рубец на матке."
   ],
   "treatment": [
-   "Фолиевая кислота до зачатия и в начале беременности; калия йодид 200 мкг в день.",
+   "По NICE (Великобритания) фолиевая кислота 400 мкг в сутки до зачатия и в первые 12 недель. Для отдельных групп повышенного риска, например после беременности с дефектом нервной трубки, предлагают 5 мг в сутки. В указанной рекомендации РФ отдельно приведён приём йодида калия 200 мкг в сутки; это не универсальная схема.",
    "Анти-D при резус-отрицательной крови; рекомендованные вакцины; аспирин в низкой дозе при высоком риске преэклампсии.",
    "Активное ведение третьего периода с окситоцином.",
    "Тревожные признаки: кровотечение, сильная головная боль, нарушения зрения, ослабление шевелений."
