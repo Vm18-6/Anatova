@@ -115,11 +115,56 @@ const L: Record<string, readonly [string, string, string]> = {
   'Proton pump inhibitor': ['مثبط مضخة البروتون', 'Ингибитор протонной помпы', 'Protonenpumpenhemmer'],
 }
 
+// Specialty names as the seed content spells them (matched without regard to case).
+const S: Record<string, readonly [string, string, string]> = {
+  'cardiology': ['أمراض القلب', 'Кардиология', 'Kardiologie'],
+  'clinical pharmacology': ['علم الأدوية السريري', 'Клиническая фармакология', 'Klinische Pharmakologie'],
+  'clinical communication': ['التواصل السريري', 'Клиническое общение', 'Klinische Kommunikation'],
+  'dermatology': ['الأمراض الجلدية', 'Дерматология', 'Dermatologie'],
+  'ent': ['الأنف والأذن والحنجرة', 'Оториноларингология', 'HNO'],
+  'ear, nose and throat': ['الأنف والأذن والحنجرة', 'Оториноларингология', 'HNO'],
+  'otorhinolaryngology': ['الأنف والأذن والحنجرة', 'Оториноларингология', 'HNO'],
+  'emergency medicine': ['طب الطوارئ', 'Неотложная медицина', 'Notfallmedizin'],
+  'endocrinology': ['الغدد الصماء', 'Эндокринология', 'Endokrinologie'],
+  'ethics': ['الأخلاقيات', 'Этика', 'Ethik'],
+  'ethics and patient safety': ['الأخلاقيات وسلامة المرضى', 'Этика и безопасность пациентов', 'Ethik und Patientensicherheit'],
+  'gastroenterology': ['أمراض الجهاز الهضمي', 'Гастроэнтерология', 'Gastroenterologie'],
+  'general surgery': ['الجراحة العامة', 'Общая хирургия', 'Allgemeinchirurgie'],
+  'surgery': ['الجراحة', 'Хирургия', 'Chirurgie'],
+  'general medicine': ['الطب العام', 'Общая медицина', 'Allgemeinmedizin'],
+  'geriatric medicine': ['طب المسنين', 'Гериатрия', 'Geriatrie'],
+  'geriatrics': ['طب المسنين', 'Гериатрия', 'Geriatrie'],
+  'haematology': ['أمراض الدم', 'Гематология', 'Hämatologie'],
+  'hematology': ['أمراض الدم', 'Гематология', 'Hämatologie'],
+  'infectious diseases': ['الأمراض المعدية', 'Инфекционные болезни', 'Infektiologie'],
+  'internal medicine': ['الأمراض الباطنة', 'Внутренние болезни', 'Innere Medizin'],
+  'internal medicine and primary care': ['الأمراض الباطنة والرعاية الأولية', 'Внутренние болезни и первичная помощь', 'Innere Medizin und Primärversorgung'],
+  'nephrology': ['أمراض الكلى', 'Нефрология', 'Nephrologie'],
+  'nephrology and electrolytes': ['أمراض الكلى والكهارل', 'Нефрология и электролиты', 'Nephrologie und Elektrolyte'],
+  'neurology': ['الأعصاب', 'Неврология', 'Neurologie'],
+  'obstetrics': ['التوليد', 'Акушерство', 'Geburtshilfe'],
+  'obstetrics and gynaecology': ['التوليد وأمراض النساء', 'Акушерство и гинекология', 'Geburtshilfe und Gynäkologie'],
+  'oncology': ['الأورام', 'Онкология', 'Onkologie'],
+  'ophthalmology': ['طب العيون', 'Офтальмология', 'Augenheilkunde'],
+  'orthopaedics': ['جراحة العظام', 'Ортопедия', 'Orthopädie'],
+  'paediatrics': ['طب الأطفال', 'Педиатрия', 'Pädiatrie'],
+  'pediatrics': ['طب الأطفال', 'Педиатрия', 'Pädiatrie'],
+  'palliative care': ['الرعاية التلطيفية', 'Паллиативная помощь', 'Palliativmedizin'],
+  'patient safety': ['سلامة المرضى', 'Безопасность пациентов', 'Patientensicherheit'],
+  'pharmacology': ['علم الأدوية', 'Фармакология', 'Pharmakologie'],
+  'psychiatry': ['الطب النفسي', 'Психиатрия', 'Psychiatrie'],
+  'public health and biostatistics': ['الصحة العامة والإحصاء الحيوي', 'Общественное здоровье и биостатистика', 'Public Health und Biostatistik'],
+  'respiratory medicine': ['أمراض الجهاز التنفسي', 'Пульмонология', 'Pneumologie'],
+  'rheumatology': ['أمراض الروماتيزم', 'Ревматология', 'Rheumatologie'],
+  'urology': ['المسالك البولية', 'Урология', 'Urologie'],
+  'anaesthesia and critical care': ['التخدير والعناية المركزة', 'Анестезиология и интенсивная терапия', 'Anästhesie und Intensivmedizin'],
+}
+
 const INDEX: Record<Exclude<Lang, 'en'>, 0 | 1 | 2> = { ar: 0, ru: 1, de: 2 }
 
 /** The display text of built-in content in the given language; unknown text is returned unchanged. */
 export function labelFor(text: string, lang: Lang): string {
   if (lang === 'en' || !text) return text
-  const row = L[text] ?? L[text.trim()] ?? L[text.trim().toLowerCase()]
+  const row = L[text] ?? L[text.trim()] ?? L[text.trim().toLowerCase()] ?? S[text.trim().toLowerCase()]
   return row ? row[INDEX[lang]] : text
 }

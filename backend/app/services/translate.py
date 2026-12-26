@@ -358,9 +358,12 @@ def load_bundle(db: Session) -> dict[str, int]:
             db.execute(delete(ContentTranslation).where(ContentTranslation.lang == lang, ContentTranslation.text_hash.in_(bad[i : i + 400])))
         have_rows = {h: m for h, m in have_rows.items() if h not in set(bad)}
         have = set(have_rows)
-        for h, e in entries.items():  # a hand-written (curated) translation replaces a machine one that reached the database first
-            if e.get("by") == "curated" and h in have_rows and have_rows[h] != "curated" and isinstance(e.get("t"), str) and valid_translation(e.get("en", ""), e["t"], lang):
-                db.execute(update(ContentTranslation).where(ContentTranslation.text_hash == h, ContentTranslation.lang == lang).values(text=e["t"], model="curated"))
+        for h, e in entries.items():  # a shipped translation replaces a live machine one that reached the database first
+            stored, hand = have_rows.get(h), e.get("by") == "curated"
+            if stored is None or stored == "curated" or not (hand or stored == "runtime"):
+                continue
+            if isinstance(e.get("t"), str) and valid_translation(e.get("en", ""), e["t"], lang):
+                db.execute(update(ContentTranslation).where(ContentTranslation.text_hash == h, ContentTranslation.lang == lang).values(text=e["t"], model="curated" if hand else "bundle"))
         rows = [
             {"id": new_id(), "text_hash": h, "lang": lang, "text": e["t"], "model": "curated" if e.get("by") == "curated" else "bundle", "created_at": utcnow()}
             for h, e in entries.items()

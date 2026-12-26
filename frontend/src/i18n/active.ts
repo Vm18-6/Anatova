@@ -7,5 +7,5 @@ export const ACTIVE_LANGUAGES: readonly Lang[] = (['en', 'ru', 'ar', 'de'] as co
 export const isActiveLanguage = (value: string | null): value is Lang => ACTIVE_LANGUAGES.some((l) => l === value)
 export const activeLanguage = (value: string | null): Lang => isActiveLanguage(value) ? value : 'en'
 
-// Arabic is an interface launch, not a promise that the clinical bank is translated.
+// Question pools and exam lists stay on the English bank for Arabic readers. The server still translates what it returns (X-Content-Language).
 export const studyLanguage = (lang: Lang): Lang => lang === 'ar' ? 'en' : lang

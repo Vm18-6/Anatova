@@ -4,7 +4,7 @@ import type { AuthResponse, Lang, Plan, User } from '../api/types'
 import { ar, de, en, ru, type Key } from '../i18n/dictionary'
 import { setTextLang } from '../i18n/adminTexts'
 import { labelFor } from '../i18n/labels'
-import { activeLanguage, isActiveLanguage, studyLanguage } from '../i18n/active'
+import { activeLanguage, isActiveLanguage } from '../i18n/active'
 
 const dicts: Record<Lang, Partial<Record<Key, string>>> = { en, ar, ru, de }
 const LANGUAGE_OPTIONS: { code: Lang; label: string; native: string }[] = [
@@ -44,7 +44,7 @@ export function UiProvider({ children }: { children: ReactNode }) {
   }, [lang])
   setTextLang(lang)  // the admin console's texts read the language from here (see i18n/adminTexts.ts)
   const tr = useCallback((text: string) => labelFor(text, lang), [lang])
-  useEffect(() => { setErrorTranslator(t, studyLanguage(lang)); return () => setErrorTranslator(null) }, [t, lang])
+  useEffect(() => { setErrorTranslator(t, lang); return () => setErrorTranslator(null) }, [t, lang])
   const value = useMemo(() => ({ lang, setLang, t, tr, theme, setTheme, dir }), [lang, setLang, t, tr, theme, setTheme, dir])
   return <Ui.Provider value={value}>{children}</Ui.Provider>
 }
