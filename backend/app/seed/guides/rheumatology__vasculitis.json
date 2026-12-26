@@ -7,6 +7,12 @@
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK545186/",
    "region": "International",
    "version": "Reference review"
+  },
+  "gca": {
+   "title": "StatPearls: Giant cell arteritis",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545186/",
+   "region": "United States",
+   "version": "NCBI Bookshelf"
   }
  },
  "evidence": [
@@ -17,6 +23,14 @@
   {
    "source": "vascul",
    "quote": "starting at doses of 40 to 60 mg a day"
+  },
+  {
+   "source": "gca",
+   "quote": "Intravenous pulse steroids are an option in patients with recent vision loss."
+  },
+  {
+   "source": "gca",
+   "quote": "Glucocorticoid treatment should be initiated without delay in patients with a strong suspicion for GCA."
   }
  ],
  "en": {
@@ -45,7 +59,8 @@
    "Organ-threatening disease: corticosteroids plus rituximab or cyclophosphamide.",
    "Suspected giant cell arteritis: high-dose corticosteroid at once, before biopsy.",
    "Maintenance therapy, infection prophylaxis and bone protection.",
-   "Giant cell arteritis: start corticosteroid at 40-60 mg a day, as one or divided doses."
+   "Giant cell arteritis: start corticosteroid at 40-60 mg a day, as one or divided doses.",
+   "Recent visual loss in suspected giant cell arteritis is an emergency: do not wait for biopsy; intravenous pulse corticosteroid is an option, with same-day eye assessment."
   ]
  },
  "ru": {
@@ -74,7 +89,8 @@
    "При угрозе органу: глюкокортикоиды с ритуксимабом или циклофосфамидом.",
    "Подозрение на гигантоклеточный артериит: высокая доза глюкокортикоида сразу, до биопсии.",
    "Поддерживающая терапия, профилактика инфекций и остеопороза.",
-   "Гигантоклеточный артериит: глюкокортикоид с 40-60 мг в сутки, однократно или в несколько приемов."
+   "Гигантоклеточный артериит: глюкокортикоид с 40-60 мг в сутки, однократно или в несколько приемов.",
+   "Недавняя потеря зрения при подозрении на гигантоклеточный артериит — неотложное состояние: не ждать биопсии; возможна внутривенная пульс-терапия глюкокортикоидами и осмотр офтальмолога в тот же день."
   ]
  }
 }
