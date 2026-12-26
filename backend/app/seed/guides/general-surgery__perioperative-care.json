@@ -2,6 +2,18 @@
  "subject": "general-surgery",
  "topic": "perioperative-care",
  "sources": {
+  "nice": {
+   "title": "Recommendations | Perioperative care in adults | Guidance | NICE",
+   "url": "https://www.nice.org.uk/guidance/ng180/chapter/recommendations",
+   "region": "UK",
+   "version": "NICE NG180"
+  },
+  "mhaus": {
+   "title": "Managing A Crisis - MHAUS",
+   "url": "https://www.mhaus.org/healthcare-professionals/managing-a-crisis/",
+   "region": "US",
+   "version": "MHAUS crisis guidance"
+  },
   "periop": {
    "title": "Malignant Hyperthermia - StatPearls (NCBI Bookshelf)",
    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK430828/",
@@ -15,64 +27,72 @@
    "quote": "The gene encoding the ryanodine receptor RYR1 is the primary site of mutations linked to malignant hyperthermia"
   },
   {
-   "source": "periop",
-   "quote": "Dantrolene at 2.5 mg/kg must be administered intravenously immediately, up to a maximum of 10 mg/kg"
+   "source": "nice",
+   "quote": "Use a validated risk stratification tool to supplement clinical assessment when planning surgery"
+  },
+  {
+   "source": "nice",
+   "quote": "Ensure that the World Health Organization (WHO) surgical safety checklist is completed for each surgical procedure"
+  },
+  {
+   "source": "mhaus",
+   "quote": "Give IV dantrolene 2.5 mg/kg rapidly through large-bore IV, if possible."
+  },
+  {
+   "source": "mhaus",
+   "quote": "Large doses (>10mg/kg) may be required for patients with persistent contractures or rigidity."
   }
  ],
  "en": {
   "title": "Perioperative care and malignant hyperthermia",
   "definition": [
-   "Safe care before, during and after surgery; malignant hyperthermia is a key anaesthetic emergency."
+   "Perioperative care is the coordinated plan before, during and after an operation. Malignant hyperthermia is a distinct anaesthetic emergency."
   ],
   "classification": [
-   "Phases: preoperative assessment, intraoperative, postoperative.",
-   "Risk by ASA class."
+   "Plan separately for preoperative assessment, intraoperative safety and postoperative recovery. Use a validated risk tool to supplement clinical assessment and a shared decision with the patient."
   ],
   "causes": [
-   "Malignant hyperthermia: inherited susceptibility (mostly RYR1), triggered by volatile agents and suxamethonium."
+   "Risk varies with the procedure, urgency, frailty and comorbidity. In malignant hyperthermia, volatile anaesthetics or suxamethonium trigger a crisis in a susceptible person."
   ],
   "mechanism": [
-   "Uncontrolled calcium release in muscle causes hypermetabolism."
+   "Routine checks catch the wrong procedure, drug or timing before harm. In malignant hyperthermia, dysregulated skeletal muscle calcium release causes a hypermetabolic crisis."
   ],
   "diagnosis": [
-   "Rising end-tidal carbon dioxide, tachycardia, rigidity, then fever; potassium, gases, CK."
+   "Before surgery, review the operation, medicines, allergies, prior anaesthesia and postoperative care needs. During anaesthesia, suspect malignant hyperthermia with unexpected rising end-tidal carbon dioxide, rigidity or tachycardia; fever may develop later."
   ],
   "writing": [
-   "State: reaction, trigger, time, dantrolene dose."
+   "Document the risk and agreed plan, any drug changes and the recovery handover. For suspected malignant hyperthermia record triggering drugs, timing, observed signs and the response to treatment."
   ],
   "treatment": [
-   "Stop triggers, call for help, hyperventilate with oxygen.",
-   "Dantrolene 2.5 mg/kg intravenously at once, repeated up to 10 mg/kg.",
-   "Cool, treat hyperkalaemia and arrhythmia, intensive care.",
-   "Counsel family and refer for testing."
+   "Complete the WHO surgical safety checklist. Plan postoperative monitoring, pain relief and escalation with the team.",
+   "If malignant hyperthermia is suspected, stop triggers, call for help, ventilate with high-flow oxygen per the crisis protocol, and give IV dantrolene promptly. MHAUS starts at 2.5 mg/kg and repeats according to response. If there is no response after large doses above 10 mg/kg, reconsider alternative diagnoses with the crisis team; do not treat 10 mg/kg as a universal maximum.",
+   "Manage complications, arrange intensive monitoring and refer for evaluation before future anaesthesia."
   ]
  },
  "ru": {
   "title": "Периоперационная помощь и злокачественная гипертермия",
   "definition": [
-   "Безопасная помощь до, во время и после операции; злокачественная гипертермия — ключевое анестезиологическое неотложное состояние."
+   "Периоперационная помощь объединяет план до, во время и после операции. Злокачественная гипертермия — отдельное неотложное осложнение анестезии."
   ],
   "classification": [
-   "Этапы: предоперационный, интраоперационный, послеоперационный.",
-   "Риск по ASA."
+   "Отдельно планируйте предоперационную оценку, безопасность во время вмешательства и восстановление. Валидированная шкала дополняет клиническую оценку и обсуждение риска с пациентом."
   ],
   "causes": [
-   "Наследственная предрасположенность (чаще RYR1), триггеры — ингаляционные анестетики и суксаметоний."
+   "Риск зависит от вмешательства, срочности, старческой астении и сопутствующих заболеваний. При предрасположенности злокачественную гипертермию вызывают летучие анестетики или суксаметоний."
   ],
   "mechanism": [
-   "Неконтролируемый выход кальция в мышце вызывает гиперметаболизм."
+   "Стандартные проверки помогают выявить ошибку в процедуре, препарате или времени его введения. При злокачественной гипертермии нарушенное высвобождение кальция в мышцах приводит к резкому усилению обмена."
   ],
   "diagnosis": [
-   "Рост CO₂ на выдохе, тахикардия, ригидность, затем лихорадка; калий, газы, КФК."
+   "До операции уточните вид вмешательства, лекарства, аллергии, прежние реакции на анестезию и план после операции. Во время анестезии возможные ранние признаки злокачественной гипертермии: рост CO₂ в конце выдоха, ригидность или тахикардия; лихорадка может появиться позже."
   ],
   "writing": [
-   "Указать: реакцию, триггер, время, дозу дантролена."
+   "Запишите оценку риска, согласованный план, изменения терапии и передачу после операции. При подозрении на злокачественную гипертермию укажите возможный триггер, время начала, проявления и ответ на лечение."
   ],
   "treatment": [
-   "Отменить триггеры, позвать помощь, гипервентиляция кислородом.",
-   "Дантролен 2,5 мг/кг внутривенно сразу, повторять до 10 мг/кг.",
-   "Охлаждение, лечение гиперкалиемии и аритмий, реанимация.",
-   "Консультировать семью и направить на тестирование."
+   "Заполните хирургический чек-лист ВОЗ. Согласуйте наблюдение, обезболивание и порядок эскалации после операции.",
+   "При подозрении на злокачественную гипертермию прекратите введение триггеров, вызовите помощь, подавайте кислород по неотложному протоколу и срочно введите дантролен в/в. По MHAUS начальная доза 2,5 мг/кг, повторение зависит от ответа. Если эффекта нет после доз свыше 10 мг/кг, пересмотрите диагноз; 10 мг/кг не является универсальным пределом.",
+   "Лечите осложнения, обеспечьте интенсивное наблюдение и направьте пациента на обследование перед будущей анестезией."
   ]
  }
 }

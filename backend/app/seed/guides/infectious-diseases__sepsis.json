@@ -2,11 +2,11 @@
  "subject": "infectious-diseases",
  "topic": "sepsis",
  "sources": {
-  "sepsis": {
-   "title": "Bacterial Sepsis - StatPearls (NCBI Bookshelf)",
-   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537054/",
+  "ssc": {
+   "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+   "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
    "region": "International",
-   "version": "Reference review"
+   "version": "SSC (2026)"
   },
   "sofa": {
    "title": "The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3) (PubMed Central)",
@@ -25,68 +25,78 @@
    "quote": "vasopressor requirement to maintain a mean arterial pressure of 65 mm Hg or greater and serum lactate level greater than 2 mmol/L"
   },
   {
-   "source": "sepsis",
-   "quote": "Administer antimicrobial therapy immediately, ideally within 1 hour of recognition"
+   "source": "ssc",
+   "quote": "administering at least 30 mL/kg of IV crystalloid in the first 3 hr."
   },
   {
-   "source": "sepsis",
-   "quote": "suggest administering up to 30 mL/kg"
+   "source": "ssc",
+   "quote": "therapy immediately, ideally within 1 hr of recognition"
+  },
+  {
+   "source": "ssc",
+   "quote": "within 3 hours from the time when sepsis was first suspected"
+  },
+  {
+   "source": "ssc",
+   "quote": "an initial MAP target of 65 mm Hg over higher MAP targets"
+  },
+  {
+   "source": "ssc",
+   "quote": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026"
   }
  ],
  "en": {
   "title": "Suspected sepsis in adults",
   "definition": [
-   "Life-threatening organ dysfunction caused by a dysregulated host response to infection."
+   "Sepsis is life-threatening organ dysfunction caused by a dysregulated host response to infection. Suspected septic shock is a time-critical emergency."
   ],
   "classification": [
-   "Sepsis and septic shock (vasopressor needed to keep mean pressure at 65 mmHg with lactate above 2 mmol/L despite fluid)."
+   "Sepsis-3 identifies septic shock by the need for vasopressors to maintain a mean arterial pressure of at least 65 mmHg, together with lactate above 2 mmol/L despite adequate volume resuscitation. Do not wait for every criterion before treating shock."
   ],
   "causes": [
-   "Pneumonia, urinary, abdominal, skin and line infections."
+   "Look for lung, urinary, abdominal, skin or line infection. Consider noninfectious causes of shock in parallel."
   ],
   "mechanism": [
-   "Inflammation, vasodilatation, leak and microthrombi reduce tissue oxygen use."
+   "Inflammation, vasodilatation and capillary leak can impair perfusion. Falling urine output, altered mentation and a rising lactate can flag deterioration, but are not specific for sepsis."
   ],
   "diagnosis": [
-   "Vital signs, mental state, lactate, cultures, SOFA score, source search."
+   "Assess vital signs, mental status, perfusion and organ dysfunction. Measure lactate and investigate the source. Obtain blood cultures promptly, ideally before antimicrobials without delaying urgent treatment. Do not use qSOFA alone to screen hospitalized patients."
   ],
   "writing": [
-   "State: sepsis or septic shock, source, organs affected.",
-   "Example: Septic shock from pneumonia with acute kidney injury."
+   "Record suspected source, organ dysfunction and diagnostic certainty. Note when sepsis was recognized, time of antimicrobials and reassessment, and who owns source control."
   ],
   "treatment": [
-   "Cultures, then antibiotics within 1 hour when sepsis is likely.",
-   "Balanced fluid, up to 30 mL/kg, reassessing often.",
-   "Noradrenaline to a mean pressure of 65 mmHg; source control.",
-   "Review and narrow antibiotics daily."
+   "SSC 2026: for possible, probable or definite septic shock, or probable or definite sepsis without shock, give antimicrobials immediately, ideally within 1 hour of recognition. In possible sepsis without shock, investigate rapidly and give antimicrobials within 3 hours if concern for infection persists.",
+   "For sepsis-induced hypoperfusion or septic shock in adults, SSC suggests at least 30 mL/kg IV crystalloid in the first 3 hours (low certainty). Individualize and reassess perfusion and fluid tolerance; this is not a dose for all suspected infections.",
+   "Norepinephrine is the usual first vasopressor in septic shock; the general initial mean arterial pressure target is 65 mmHg. Individualize the target with critical-care input.",
+   "Assess the need for urgent source control and use the clinical course and microbiology to narrow or stop antimicrobials."
   ]
  },
  "ru": {
   "title": "Подозрение на сепсис у взрослых",
   "definition": [
-   "Угрожающая жизни органная дисфункция из-за нарушенного ответа организма на инфекцию."
+   "Сепсис — угрожающая жизни органная дисфункция из-за нарушенного ответа организма на инфекцию. При подозрении на септический шок нужна немедленная помощь."
   ],
   "classification": [
-   "Сепсис и септический шок (нужен вазопрессор для среднего АД 65 мм рт.ст. и лактат выше 2 ммоль/л несмотря на инфузию)."
+   "По Sepsis-3 при септическом шоке после адекватной инфузии нужны вазопрессоры для поддержания среднего АД не ниже 65 мм рт. ст., а лактат выше 2 ммоль/л. Не откладывайте помощь до выполнения всех критериев."
   ],
   "causes": [
-   "Пневмония, мочевая, абдоминальная, кожная и катетерная инфекции."
+   "Ищите инфекцию лёгких, мочевых путей, брюшной полости, кожи или внутрисосудистого катетера. Параллельно рассматривайте неинфекционные причины шока."
   ],
   "mechanism": [
-   "Воспаление, вазодилатация, утечка и микротромбы нарушают доставку кислорода."
+   "Воспаление, вазодилатация и повышение проницаемости капилляров могут нарушать перфузию. Снижение диуреза, изменение сознания и рост лактата могут говорить об ухудшении, но неспецифичны."
   ],
   "diagnosis": [
-   "Витальные показатели, сознание, лактат, посевы, SOFA, поиск очага."
+   "Оцените жизненные показатели, сознание, перфузию и органную дисфункцию. Измерьте лактат и ищите источник. Посев крови берут быстро, по возможности до антибиотиков, если это не задержит срочную помощь. Не используйте только qSOFA для скрининга в стационаре."
   ],
   "writing": [
-   "Указать: сепсис или септический шок, очаг, пораженные органы.",
-   "Пример: Септический шок при пневмонии с острым повреждением почек."
+   "Укажите предполагаемый источник, органную дисфункцию и степень уверенности. Отметьте время распознавания, лечения и повторной оценки, а также ответственного за контроль источника."
   ],
   "treatment": [
-   "Посевы и антибиотик в течение 1 часа при вероятном сепсисе.",
-   "Сбалансированные растворы до 30 мл/кг с повторной оценкой.",
-   "Норэпинефрин до среднего АД 65 мм рт.ст.; санация очага.",
-   "Ежедневно пересматривать и сужать антибиотики."
+   "SSC 2026: при возможном, вероятном или подтверждённом септическом шоке либо вероятном или подтверждённом сепсисе без шока начните антимикробную терапию немедленно, желательно в течение 1 часа. При возможном сепсисе без шока быстро уточните диагноз; если подозрение сохраняется, начните лечение в течение 3 часов.",
+   "При гипоперфузии из-за сепсиса или септическом шоке у взрослых SSC предлагает не менее 30 мл/кг кристаллоидов в/в за первые 3 часа (низкая уверенность в доказательствах). Учитывайте состояние пациента и переоценивайте перфузию и переносимость жидкости. Это не доза для всех при подозрении на инфекцию.",
+   "Норадреналин обычно является первым вазопрессором при септическом шоке; общий начальный ориентир среднего АД 65 мм рт. ст. Цель уточняют с реаниматологом.",
+   "Оцените необходимость срочного контроля источника. По клинической динамике и микробиологическим результатам сужайте спектр или отменяйте препараты."
   ]
  }
 }

@@ -2,6 +2,12 @@
  "subject": "internal-medicine",
  "topic": "clinical-reasoning-in-primary-care",
  "sources": {
+  "nam": {
+   "title": "Read \"Improving Diagnosis in Health Care\" at NAP.edu",
+   "url": "https://www.nationalacademies.org/read/21794/chapter/4",
+   "region": "US",
+   "version": "National Academies (2015)"
+  },
   "reason": {
    "title": "The Diagnostic Process - Improving Diagnosis in Health Care (NCBI Bookshelf)",
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK338593/",
@@ -13,60 +19,60 @@
   {
    "source": "reason",
    "quote": "the diagnostic process is a complex, patient-centered, collaborative activity that involves information gathering and clinical reasoning"
+  },
+  {
+   "source": "nam",
+   "quote": "an iterative process of information gathering, information integration and interpretation, and determining a working diagnosis"
   }
  ],
  "en": {
   "title": "Clinical reasoning in primary care",
   "definition": [
-   "How a clinician turns information into a working diagnosis and a plan."
+   "Clinical reasoning turns the patient’s story and findings into a provisional explanation and an action plan. Update the diagnosis as information arrives."
   ],
   "classification": [
-   "Intuitive pattern recognition and deliberate analytical reasoning."
+   "Separate the leading diagnosis, dangerous alternatives that change today’s plan, and less likely options. Pattern recognition and deliberate comparison both help."
   ],
   "causes": [
-   "Errors: anchoring, premature closure, availability bias, missing follow-up of results."
+   "Errors can follow anchoring, overlooking findings that do not fit, missed results, unclear ownership or unrealistic follow-up plans."
   ],
   "mechanism": [
-   "Information gathering, interpretation and a working diagnosis are repeated as new facts arrive."
+   "Build a short problem description from the time course, key findings and risks. Ask what would make the leading explanation wrong and what a missed diagnosis could cost the patient."
   ],
   "diagnosis": [
-   "History, examination, focused tests chosen by pre-test probability, time as a test."
+   "Choose focused history, examination and tests that can change management. First decide whether waiting is safe. Normal findings early on do not always exclude disease."
   ],
   "writing": [
-   "State: problem, leading diagnosis, dangerous alternatives, plan and safety net."
+   "Record the working diagnosis, uncertainty, time-sensitive alternatives, reason for testing, who checks results and when the patient should return."
   ],
   "treatment": [
-   "Ask what must not be missed.",
-   "Test only when the result would change management.",
-   "Explain uncertainty, give safety-net advice and a follow-up time.",
-   "Revisit the diagnosis if the course does not fit."
+   "Explain what to watch for, who to contact and when. Confirm the plan is feasible.",
+   "Track test results through review and communication and reassess if symptoms worsen or the course no longer fits."
   ]
  },
  "ru": {
   "title": "Клиническое мышление в первичном звене",
   "definition": [
-   "Как врач превращает информацию в рабочий диагноз и план."
+   "Клиническое мышление помогает выбрать предварительное объяснение симптомов и план действий. Уточняйте диагноз по мере поступления данных."
   ],
   "classification": [
-   "Интуитивное распознавание картины и сознательный аналитический разбор."
+   "Выделите ведущий диагноз, опасные альтернативы, которые меняют тактику сегодня, и менее вероятные варианты. Узнавание типичной картины сочетайте с её проверкой."
   ],
   "causes": [
-   "Ошибки: якорение, преждевременное закрытие диагноза, доступность примеров, пропущенные результаты."
+   "Причины ошибок: фиксация на первом диагнозе, игнорирование нетипичных находок, пропуск результатов, неясная ответственность и невыполнимый план контроля."
   ],
   "mechanism": [
-   "Сбор и интерпретация информации и рабочий диагноз повторяются по мере новых данных."
+   "Кратко опишите динамику, ключевые находки и риски. Спросите, что опровергнет ведущий диагноз и чем опасна задержка другого диагноза."
   ],
   "diagnosis": [
-   "Анамнез, осмотр, прицельные тесты по претестовой вероятности, наблюдение во времени."
+   "Соберите целевой анамнез, осмотрите пациента и выбирайте тесты, которые могут изменить тактику. Сначала определите, безопасно ли ждать. Нормальные результаты на ранней стадии не всегда исключают заболевание."
   ],
   "writing": [
-   "Указать: проблему, ведущий диагноз, опасные альтернативы, план и страховку."
+   "Запишите рабочий диагноз, степень неопределённости, опасные альтернативы, зачем нужны тесты, кто проверит результаты и когда обращаться повторно."
   ],
   "treatment": [
-   "Спросить, что нельзя пропустить.",
-   "Обследовать, только если результат изменит тактику.",
-   "Объяснить неопределенность, дать инструкции тревоги и срок повторного визита.",
-   "Пересмотреть диагноз, если течение не соответствует."
+   "Объясните, за чем следить, куда и когда обращаться. Убедитесь, что план выполним.",
+   "Проследите, чтобы результаты проверили и сообщили пациенту; повторно оцените состояние при ухудшении или нетипичной динамике."
   ]
  }
 }

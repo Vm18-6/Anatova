@@ -2,6 +2,12 @@
  "subject": "pharmacology",
  "topic": "prescribing-safety",
  "sources": {
+  "nice": {
+   "title": "Recommendations | Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes | Guidance | NICE",
+   "url": "https://www.nice.org.uk/guidance/ng5/chapter/recommendations",
+   "region": "UK",
+   "version": "NICE NG5"
+  },
   "adr": {
    "title": "Medical Error Reduction and Prevention - StatPearls (NCBI Bookshelf)",
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK499956/",
@@ -13,56 +19,60 @@
   {
    "source": "adr",
    "quote": "the failure of a planned action to be completed as intended or the use of a wrong plan to achieve an aim"
+  },
+  {
+   "source": "nice",
+   "quote": "Recognise that medicines reconciliation may need to be carried out on more than one occasion during a hospital stay"
   }
  ],
  "en": {
   "title": "Prescribing safety",
   "definition": [
-   "Choosing and writing a medicine so that benefit outweighs harm and the order cannot be misread."
+   "Prescribing safety means choosing, writing and monitoring a medicine so that the plan is appropriate and unambiguous."
   ],
   "classification": [
-   "Errors of choice, dose, route, frequency, duration, omission and monitoring."
+   "Errors can involve the medicine, dose, units, formulation, route, interval, duration or monitoring. A stopped drug left on the list can be as consequential as a missing one."
   ],
   "causes": [
-   "No allergy or kidney check, interactions, polypharmacy, unclear abbreviations, look-alike names."
+   "Risk rises with incomplete lists, similar drug names, changes in kidney function, interactions, ambiguous units and poorly documented transfers."
   ],
   "mechanism": [
-   "An error early in the chain passes to the patient unless a check stops it."
+   "Prescribing, dispensing, administration and review are separate chances to catch an error. Electronic alerts help but do not establish what the patient actually takes."
   ],
   "diagnosis": [
-   "Reconcile medicines on every admission, transfer and discharge; check allergy, pregnancy, kidney and liver function, weight."
+   "Compare the best available list with the patient’s actual medicines, including nonprescription products. Check indication, allergy, weight, kidney or liver function, interactions and relevant pregnancy status."
   ],
   "writing": [
-   "A complete order: patient, drug (generic name), dose, unit written in full, route, frequency, indication, duration, date and signature."
+   "Record patient, generic name and formulation, dose and units, route, frequency, indication, duration or review date, monitoring and prescriber. For any change, write what started or stopped and why."
   ],
   "treatment": [
-   "Start only with a clear indication, review regularly, stop what no longer helps, and tell the patient what to watch for.",
-   "Double check high-risk drugs: insulin, anticoagulants, opioids, potassium."
+   "Resolve discrepancies before adding a medicine. Use local safeguards for high-risk drugs, and name who checks results and when.",
+   "At transfer or discharge, communicate the reconciled list to the patient and receiving team and check the patient can describe the change."
   ]
  },
  "ru": {
   "title": "Безопасность назначения лекарств",
   "definition": [
-   "Выбор и запись препарата так, чтобы польза превышала вред и назначение нельзя было прочесть неверно."
+   "Безопасное назначение включает обоснованный выбор препарата, однозначную запись и контроль лечения."
   ],
   "classification": [
-   "Ошибки выбора, дозы, пути, кратности, длительности, пропуска и мониторинга."
+   "Ошибки касаются выбора средства, дозы, единиц, лекарственной формы, пути введения, интервала, длительности и контроля. Отменённое средство, оставшееся в списке, тоже опасно."
   ],
   "causes": [
-   "Не проверены аллергия и почки, взаимодействия, полипрагмазия, неясные сокращения, похожие названия."
+   "Риск повышают неполный список, похожие названия, изменение функции почек, взаимодействия, двусмысленные единицы и неполная передача сведений."
   ],
   "mechanism": [
-   "Ранняя ошибка дойдет до пациента, если ее не остановит проверка."
+   "Назначение, отпуск, введение и пересмотр лечения дают отдельные возможности заметить ошибку. Электронные предупреждения не показывают, что пациент действительно принимает."
   ],
   "diagnosis": [
-   "Сверка лекарств при поступлении, переводе и выписке; аллергия, беременность, функция почек и печени, масса тела."
+   "Сверьте наиболее полный список с фактическим приёмом, включая безрецептурные средства. Уточните показание, аллергии, массу тела, функцию почек и печени, взаимодействия и беременность, когда это важно."
   ],
   "writing": [
-   "Полное назначение: пациент, МНН, доза, единица полностью, путь, кратность, показание, длительность, дата и подпись."
+   "Запишите сведения о пациенте, международное непатентованное название и форму, дозу и единицы, путь введения, кратность, показание, длительность или дату пересмотра, контроль и автора назначения. Для изменений укажите, что начали или отменили и почему."
   ],
   "treatment": [
-   "Назначать по четкому показанию, регулярно пересматривать, отменять бесполезное, объяснить, за чем следить.",
-   "Двойной контроль: инсулин, антикоагулянты, опиоиды, калий."
+   "Разберите расхождения до добавления препарата. Применяйте местные меры безопасности для препаратов высокого риска; укажите, кто и когда проверит результаты.",
+   "При переводе или выписке передайте сверенный список пациенту и принимающей команде, попросите пациента объяснить изменения."
   ]
  }
 }
